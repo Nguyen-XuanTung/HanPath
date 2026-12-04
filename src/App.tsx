@@ -25,6 +25,7 @@ import { PersonalNotesPage } from "@ui/pages/PersonalNotesPage";
 import { BookmarksPage } from "@ui/pages/BookmarksPage";
 import { AnalyticsPage } from "@ui/pages/AnalyticsPage";
 import { SettingsPage } from "@ui/pages/SettingsPage";
+import { ExamCenterPage } from "@ui/pages/ExamCenterPage";
 import { ModuleScaffoldPage } from "@ui/pages/ModuleStubViews";
 
 export const App: React.FC = () => (
@@ -51,19 +52,7 @@ export const App: React.FC = () => (
           <Route path="/dictionary" element={<DictionaryPage />} />
           <Route path="/review" element={<DailyReviewPage />} />
           <Route path="/errors" element={<ErrorNotebookPage />} />
-          <Route
-            path="/exams"
-            element={
-              <ModuleScaffoldPage
-                title="Trung tâm luyện thi HSK"
-                subtitle="60 bộ đề thi thử từ HSK 1 đến HSK 6, chế độ thi máy, mô phỏng thi giấy và HSKK."
-                milestoneTag="M19"
-                capabilities={[
-                  "Phân tích điểm yếu sau thi và chuyển lỗi vào Sổ tay lỗi sai."
-                ]}
-              />
-            }
-          />
+          <Route path="/exams" element={<ExamCenterPage />} />
           <Route
             path="/workbook"
             element={

@@ -108,6 +108,13 @@ def main() -> None:
             checked += 1
             check_pair(f"listenings:{li['id']}", li["transcriptZh"], li["transcriptPinyin"], errors)
 
+    exam_p = DATA / "exam-pool.json"
+    if exam_p.exists():
+        for eq in json.loads(exam_p.read_text(encoding="utf-8")):
+            if eq.get("pinyin"):
+                checked += 1
+                check_pair(f"exam-pool:{eq['id']}", eq["stimulusZh"], eq["pinyin"], errors)
+
     if errors:
         print(f"[validate-pinyin] Phát hiện {len(errors)} lỗi khớp pinyin:")
         for e in errors[:20]:

@@ -11,7 +11,8 @@ import {
   TopicEntrySchema,
   TranslationItemSchema,
   VocabEntrySchema,
-  WritingTaskSchema
+  WritingTaskSchema,
+  ExamPoolQuestionSchema
 } from "../src/domain/schemas/index.ts";
 import { z } from "zod";
 
@@ -34,7 +35,8 @@ const TARGETS: CheckTarget[] = [
   { file: "translations.json", schema: z.array(TranslationItemSchema), required: false },
   { file: "speakings.json", schema: z.array(SpeakingTaskSchema), required: false },
   { file: "listenings.json", schema: z.array(ListeningTaskSchema), required: false },
-  { file: "topics.json", schema: z.array(TopicEntrySchema), required: false }
+  { file: "topics.json", schema: z.array(TopicEntrySchema), required: false },
+  { file: "exam-pool.json", schema: z.array(ExamPoolQuestionSchema), required: false }
 ];
 
 function main() {

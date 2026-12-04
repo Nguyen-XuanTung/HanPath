@@ -165,3 +165,13 @@
 - **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop`, `validate:content`, `validate:pinyin`, `vitest run` (bao gồm `errorRemediation.test.ts`).
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M19: Trung tâm luyện thi HSK (`/exams`) với 60 bộ đề thi thử HSK 1 đến 6, chế độ thi máy và mô phỏng thi giấy, HSKK và phân tích sau thi.
+
+## M19: Trung tâm luyện thi HSK và 60 bộ đề thi thử (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Tạo `scripts/m19_build_exam_pool.py` sinh `public/data/exam-pool.json` (1.306 câu hỏi gắn nhãn `hanpath-exam-sim-hsk3.0`, đối chiếu Pinyin 0 lỗi) phủ đủ các phần Nghe, Đọc, Viết của HSK 1 đến 6.
+  - Triển khai `src/domain/exams/examComposer.ts` tổng hợp trọn vẹn 60 bộ đề thi thử (`hsk1-mock-01..10` đến `hsk6-mock-01..10`) khớp cấu trúc câu hỏi (40, 60, 70, 70, 72, 82 câu), chấm điểm ước lượng kèm miễn trừ rõ ràng và tạo payload đưa lỗi sai sang Sổ tay lỗi sai.
+  - Xây dựng `/exams` (`ExamCenterPage.tsx`) gồm: 60 đề thi thử (chế độ Thi máy vs Mô phỏng thi giấy có bảng viết nét), luyện từng kỹ năng, mô phỏng thi nói HSKK Sơ/Trung/Cao cấp, và bảng đối chiếu HSK 3.0 (11/2025) với HSK 2.0 cũ.
+- **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop`, `validate:content` (12 tệp dữ liệu), `validate:pinyin` (1.531 câu), `vitest run` (bao gồm `examComposer.test.ts`).
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M20: Hệ thống xuất bài tập in khổ A4 hai mặt (`/workbook`) với font tĩnh tiếng Việt + chữ Hán, mặt trước là đề và ô chữ điền, mặt sau là đáp án.

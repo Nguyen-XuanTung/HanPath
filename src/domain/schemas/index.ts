@@ -535,3 +535,20 @@ export const ErrorEntrySchema = z.object({
   status: z.enum(["open", "practicing", "resolved"]).default("open")
 });
 export type ErrorEntry = z.infer<typeof ErrorEntrySchema>;
+
+export const ExamPoolQuestionSchema = z.object({
+  id: z.string().min(1),
+  hskLevel: HskLevelSchema,
+  skill: z.enum(["listening", "reading", "writing"]),
+  partNumber: z.number().int().positive(),
+  questionType: z.string().min(1),
+  promptVi: z.string().min(1),
+  stimulusZh: z.string().min(1),
+  pinyin: z.string().default(""),
+  options: z.array(z.string()),
+  correctAnswer: z.string().min(1),
+  explanationVi: z.string().min(1),
+  errorCategory: ErrorCategorySchema.default("reading_misinterpretation"),
+  provenance: ProvenanceSchema
+});
+export type ExamPoolQuestion = z.infer<typeof ExamPoolQuestionSchema>;
