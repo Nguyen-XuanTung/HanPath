@@ -19,6 +19,7 @@ import { WritingStudioPage } from "@ui/pages/WritingStudioPage";
 import { SpeakingStudioPage } from "@ui/pages/SpeakingStudioPage";
 import { ListeningStudioPage } from "@ui/pages/ListeningStudioPage";
 import { TopicEncyclopediaPage } from "@ui/pages/TopicEncyclopediaPage";
+import { AiTutorPage } from "@ui/pages/AiTutorPage";
 import { ModuleScaffoldPage } from "@ui/pages/ModuleStubViews";
 
 export const App: React.FC = () => (
@@ -41,20 +42,7 @@ export const App: React.FC = () => (
           <Route path="/speaking" element={<SpeakingStudioPage />} />
           <Route path="/listening" element={<ListeningStudioPage />} />
           <Route path="/topics" element={<TopicEncyclopediaPage />} />
-          <Route
-            path="/tutor"
-            element={
-              <ModuleScaffoldPage
-                title="Gia sư tiếng Trung"
-                subtitle="Hoạt động 3 chế độ: Phân tích offline, cầu nối Gemini Ultra thủ công và Gemini API."
-                milestoneTag="M17"
-                capabilities={[
-                  "Tạo prompt đóng gói đầy đủ ngữ cảnh bài học và lỗi sai để dán vào Google AI Ultra.",
-                  "Kiểm định đầu ra bằng schema trước khi lưu vào hồ sơ học tập."
-                ]}
-              />
-            }
-          />
+          <Route path="/tutor" element={<AiTutorPage />} />
           <Route path="/dictionary" element={<DictionaryPage />} />
           <Route path="/review" element={<DailyReviewPage />} />
           <Route

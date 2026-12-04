@@ -145,3 +145,13 @@
 - **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop`, `validate:content` (11 tệp dữ liệu hợp lệ), `validate:pinyin` (225 câu, 0 lỗi), `vitest run`.
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M17: Xây dựng máy chủ Hono Gemini Gateway (`server/`), Cầu nối Gemini Ultra thủ công và trang AI Tutor (`/tutor`) hỗ trợ đủ 13 chế độ.
+
+## M17: AI Tutor, Cầu nối Gemini Ultra và Gemini API Server Gateway (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Xây dựng máy chủ Hono cục bộ (`server/index.ts`, `server/ai/geminiGateway.ts`) chỉ lắng nghe `127.0.0.1:8787`, giữ API key thuần túy ở phía máy chủ (`.data/ai-secrets.json` với `mode 0600`), kiểm soát giới hạn tần suất (15 lượt/phút), giới hạn ngày/tháng, bộ nhớ đệm theo SHA-256 (`.data/ai-cache/`), timeout 25 giây và cổng xác nhận đồng ý chi phí (`costConsent`).
+  - Triển khai `src/domain/ai/aiProvider.ts` với đủ 13 chế độ dạy, chế độ Ngoại tuyến (tra từ ngắn gọn, phân tích câu 7 phần, chiết tự chữ Hán, gợi ý Socratic tự sửa trước khi hiện đáp án) và Cầu nối Google AI Ultra thủ công (`buildGeminiUltraPrompt` + `parseManualUltraPastedResponse`).
+  - Xây dựng `/tutor` (`src/ui/pages/AiTutorPage.tsx`) đọc trực tiếp hồ sơ năng lực, từ vựng đã học và lỗi lặp từ Dexie IndexedDB; viết kiểm thử `tests/unit/aiProvider.test.ts`.
+- **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop` (73 tệp, 0 vi phạm), `validate:content` (11 tệp), `validate:pinyin` (225 câu, 0 lỗi), `vitest run` (9 tệp, 26/26 test đạt).
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M18: Sổ tay lỗi sai thông minh (`/errors`), Ghi chú cá nhân (`/notes`), Đánh dấu (`/bookmarks`), Phân tích năng lực (`/analytics`), đồng bộ tùy chọn Supabase và Cài đặt/Sao lưu (`/settings`).
