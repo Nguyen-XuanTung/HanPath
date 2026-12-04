@@ -46,3 +46,14 @@
 - **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop` (36 tệp, 0 vi phạm), `validate:content` (5.400 từ + 1.940 chữ Hán hợp lệ), `vitest run` (4 tệp, 12/12 test đạt).
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M04: Hoàn thiện Curriculum Engine, bài học 10 bước, Kế hoạch học tập cá nhân và Bài kiểm tra đầu vào thích ứng 12 năng lực.
+
+## M04: Curriculum engine và placement test (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Triển khai `src/domain/fsrs/fsrsEngine.ts` (FSRS v5 chuẩn toán học theo dõi 8 chiều kỹ năng độc lập, phân tách trạng thái `Đã tiếp xúc`, `Nhận diện được`, `Chủ động sử dụng`, điều tiết hàng đợi khi quá tải hoặc sai nhiều).
+  - Triển khai `src/domain/curriculum/studyPlanEngine.ts` (lộ trình 18 đến 24 tháng, 30 đến 180 phút/ngày, bật/tắt Nghe, cổng điều kiện chuyển cấp) và `src/domain/curriculum/lessonEngine.ts` (10 bước bài học chuẩn sư phạm + DAG tiên quyết).
+  - Triển khai `src/domain/placement/placementEngine.ts` kiểm tra thích ứng đầy đủ 12 năng lực, phát hiện lỗ hổng nền tảng HSK 1 đến 2 và hỗ trợ kiểm tra vượt cấp.
+  - Xây dựng giao diện thực tế cho `/placement-test`, `/study-plan`, và `/lessons/:lessonId`.
+- **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop` (43 tệp, 0 vi phạm), `vitest run` (5 tệp, 17/17 test đạt).
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M05: Hoàn thiện Vocabulary Academy (14 chiều luyện tập + Từ gần nghĩa) và Smart Review Engine (`/review` với 9 bộ lọc ôn tập).

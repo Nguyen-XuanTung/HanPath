@@ -4,6 +4,9 @@ import { AppStateProvider } from "@ui/context/AppStateContext";
 import { AppShell } from "@ui/layout/AppShell";
 import { DashboardPage } from "@ui/pages/DashboardPage";
 import { DictionaryPage } from "@ui/pages/DictionaryPage";
+import { PlacementTestPage } from "@ui/pages/PlacementTestPage";
+import { StudyPlanPage } from "@ui/pages/StudyPlanPage";
+import { LessonPlayerPage } from "@ui/pages/LessonPlayerPage";
 import { HskAcademyPlaceholder, ModuleScaffoldPage } from "@ui/pages/ModuleStubViews";
 
 export const App: React.FC = () => (
@@ -12,51 +15,10 @@ export const App: React.FC = () => (
       <Routes>
         <Route element={<AppShell />}>
           <Route path="/" element={<DashboardPage />} />
-          <Route
-            path="/study-plan"
-            element={
-              <ModuleScaffoldPage
-                title="Kế hoạch học tập cá nhân"
-                subtitle="Lộ trình 18 đến 24 tháng từ HSK 1 đến HSK 6, tự động điều tiết theo thời lượng ngày và tỷ lệ lỗi."
-                milestoneTag="M04"
-                capabilities={[
-                  "Điều chỉnh thời lượng học từ 30 đến 180 phút mỗi ngày.",
-                  "Cho phép bật hoặc tắt phần Nghe khỏi lịch học hằng ngày.",
-                  "Tự giảm lượng từ mới khi số thẻ đến hạn ôn tăng cao."
-                ]}
-              />
-            }
-          />
-          <Route
-            path="/placement-test"
-            element={
-              <ModuleScaffoldPage
-                title="Kiểm tra đầu vào thích ứng"
-                subtitle="Chẩn đoán đầy đủ 12 năng lực từ nhận diện chữ Hán, thanh điệu đến dịch câu và giao tiếp."
-                milestoneTag="M04"
-                capabilities={[
-                  "Phát hiện lỗ hổng nền tảng ở HSK 1 và HSK 2.",
-                  "Hỗ trợ kiểm tra vượt cấp khi kết quả tốt.",
-                  "Xuất hồ sơ năng lực chi tiết theo từng mảng kiến thức."
-                ]}
-              />
-            }
-          />
+          <Route path="/study-plan" element={<StudyPlanPage />} />
+          <Route path="/placement-test" element={<PlacementTestPage />} />
           <Route path="/hsk/:level" element={<HskAcademyPlaceholder />} />
-          <Route
-            path="/lessons/:lessonId"
-            element={
-              <ModuleScaffoldPage
-                title="Bài học 10 bước"
-                subtitle="Ôn kiến thức cũ, giảng giải bản chất, ví dụ, phân tích và ứng dụng thực tế."
-                milestoneTag="M04"
-                capabilities={[
-                  "Quy trình 10 bước dạy từ đầu, không mặc định người học đã biết.",
-                  "Tự động lên lịch ôn tập FSRS sau khi hoàn thành."
-                ]}
-              />
-            }
-          />
+          <Route path="/lessons/:lessonId" element={<LessonPlayerPage />} />
           <Route
             path="/vocabulary"
             element={
