@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { Globe } from "lucide-react";
 import { NavLink, Outlet } from "react-router-dom";
 import {
   AlertTriangle,
@@ -82,6 +83,7 @@ const NAV_GROUPS: NavGroup[] = [
     label: "Chủ đề, gia sư và thi thử",
     items: [
       { to: "/topics", label: "Bách khoa chủ đề", icon: Compass },
+      { to: "/culture", label: "Khám phá văn hóa", icon: Globe },
       { to: "/tutor", label: "Gia sư AI", icon: Sparkles },
       { to: "/dictionary", label: "Từ điển cá nhân", icon: Search },
       { to: "/exams", label: "Trung tâm luyện thi", icon: GraduationCap },

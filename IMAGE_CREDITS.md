@@ -2,8 +2,8 @@
 
 Tất cả tài nguyên hình ảnh phục vụ học tập trong HanPath đều được lưu cục bộ tại `public/assets/` (không dùng hotlink ngoài) kèm thông tin nguồn gốc, tác giả và giấy phép tường minh.
 
-- Tổng số tài nguyên hình ảnh độc lập (đã khử trùng lặp theo SHA-256): **3,541**
-- Tổng dung lượng tối ưu WebP + SVG: **17.95 MB**
+- Tổng số tài nguyên hình ảnh độc lập (đã khử trùng lặp theo SHA-256): **3,752**
+- Tổng dung lượng tối ưu WebP + SVG: **29.78 MB**
 
 ## 1. Phân bổ theo nguồn cung cấp và giấy phép
 
@@ -16,6 +16,7 @@ Tất cả tài nguyên hình ảnh phục vụ học tập trong HanPath đều
 | HanPath Hanzi Structural Diagrams | CC BY 4.0 (HanPath Project) | 324 | `/licenses/CC-BY-4.0.txt` |
 | HanPath Conversation Scenes | CC BY 4.0 (HanPath Project) | 300 | `/licenses/CC-BY-4.0.txt` |
 | HanPath Grammar Flow Diagrams | CC BY 4.0 (HanPath Project) | 255 | `/licenses/CC-BY-4.0.txt` |
+| Wikimedia Commons / Openverse (CC-licensed Real Photograph) | CC0 / Public Domain / CC BY / CC BY-SA | 211 | `/licenses/CC-BY-SA-4.0.txt` |
 | HanPath Studio Diagrams | CC BY 4.0 (HanPath Project) | 205 | `/licenses/CC-BY-4.0.txt` |
 | HanPath Comic Dialogues | CC BY 4.0 (HanPath Project) | 150 | `/licenses/CC-BY-4.0.txt` |
 
@@ -25,6 +26,7 @@ Tất cả tài nguyên hình ảnh phục vụ học tập trong HanPath đều
 | :--- | ---: |
 | `conversation_comic` | 150 |
 | `conversation_scene` | 300 |
+| `culture` | 211 |
 | `grammar` | 255 |
 | `hanzi` | 324 |
 | `reading` | 432 |
@@ -36,6 +38,217 @@ Tất cả tài nguyên hình ảnh phục vụ học tập trong HanPath đều
 
 | Asset ID | Đường dẫn | Nguồn | Tác giả | Giấy phép |
 | :--- | :--- | :--- | :--- | :--- |
+| `vis-cul-001` | `/assets/culture/cul_001.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Anagoria | CC BY 3.0 |
+| `vis-cul-002` | `/assets/culture/cul_002.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | 유신예 | CC0 |
+| `vis-cul-003` | `/assets/culture/cul_003.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | N509FZ | CC BY-SA 4.0 |
+| `vis-cul-004` | `/assets/culture/cul_004.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | afterdog | CC0 |
+| `vis-cul-005` | `/assets/culture/cul_005.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | 大众点评 | CC BY-SA 4.0 |
+| `vis-cul-006` | `/assets/culture/cul_006.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Ccyber5 | Public domain |
+| `vis-cul-007` | `/assets/culture/cul_007.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | 水餃喵 | CC BY 4.0 |
+| `vis-cul-009` | `/assets/culture/cul_009.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Jason M. C., Han | CC BY-SA 4.0 |
+| `vis-cul-010` | `/assets/culture/cul_010.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Popolon | CC BY-SA 4.0 |
+| `vis-cul-011` | `/assets/culture/cul_011.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Huihermit | CC0 |
+| `vis-cul-012` | `/assets/culture/cul_012.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | N509FZ | CC BY-SA 4.0 |
+| `vis-cul-013` | `/assets/culture/cul_013.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | WMaryLockmena Tcsa | CC0 |
+| `vis-cul-014` | `/assets/culture/cul_014.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Sichuanfoodlover | CC BY-SA 4.0 |
+| `vis-cul-015` | `/assets/culture/cul_015.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Ewan Munro from London, UK | CC BY-SA 2.0 |
+| `vis-cul-016` | `/assets/culture/cul_016.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Peachyeung316 | CC BY-SA 4.0 |
+| `vis-cul-017` | `/assets/culture/cul_017.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | LANENWM Meso Amermbalin | CC0 |
+| `vis-cul-018` | `/assets/culture/cul_018.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Toby Hudson | CC BY-SA 3.0 |
+| `vis-cul-019` | `/assets/culture/cul_019.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | 曾 成訓 | CC BY 2.0 |
+| `vis-cul-021` | `/assets/culture/cul_021.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Peter Olshevsky | CC BY-SA 4.0 |
+| `vis-cul-022` | `/assets/culture/cul_022.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | doctorho | CC BY-SA 2.0 |
+| `vis-cul-023` | `/assets/culture/cul_023.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Ambassador of the United States of America to the Peopl | Public domain |
+| `vis-cul-024` | `/assets/culture/cul_024.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | 阿道 | CC BY-SA 4.0 |
+| `vis-cul-025` | `/assets/culture/cul_025.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | pelican from Tokyo, Japan | CC BY-SA 2.0 |
+| `vis-cul-026` | `/assets/culture/cul_026.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Chun Xia | CC BY 2.0 |
+| `vis-cul-027` | `/assets/culture/cul_027.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | N509FZ | CC BY-SA 4.0 |
+| `vis-cul-028` | `/assets/culture/cul_028.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Memes | CC BY-SA 4.0 |
+| `vis-cul-029` | `/assets/culture/cul_029.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Patricia BjaalandWelch | CC BY-SA 3.0 |
+| `vis-cul-030` | `/assets/culture/cul_030.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | 18600025200 | CC BY-SA 3.0 |
+| `vis-cul-032` | `/assets/culture/cul_032.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Peachyeung316 | CC BY-SA 4.0 |
+| `vis-cul-033` | `/assets/culture/cul_033.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Gauthier DELECROIX - 郭天 from Qingdao, China | CC BY 2.0 |
+| `vis-cul-034` | `/assets/culture/cul_034.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | ThomasYehYeh | CC BY-SA 4.0 |
+| `vis-cul-035` | `/assets/culture/cul_035.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Arian Zwegers | CC BY 2.0 |
+| `vis-cul-038` | `/assets/culture/cul_038.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Syced | CC0 |
+| `vis-cul-039` | `/assets/culture/cul_039.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | InSapphoWeTrust from Los Angeles, California, USA | CC BY-SA 2.0 |
+| `vis-cul-040` | `/assets/culture/cul_040.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | David Maximillian Waterman | CC BY-SA 3.0 |
+| `vis-cul-041` | `/assets/culture/cul_041.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Jmps2016 | CC BY-SA 4.0 |
+| `vis-cul-042` | `/assets/culture/cul_042.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | N509FZ | CC BY-SA 4.0 |
+| `vis-cul-043` | `/assets/culture/cul_043.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | ThomasYehYeh | CC BY-SA 4.0 |
+| `vis-cul-044` | `/assets/culture/cul_044.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | メイド理世 | CC BY-SA 4.0 |
+| `vis-cul-046` | `/assets/culture/cul_046.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Wikimedia Commons contributor | CC BY 4.0 |
+| `vis-cul-047` | `/assets/culture/cul_047.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Infrogmation of New Orleans | CC BY-SA 4.0 |
+| `vis-cul-048` | `/assets/culture/cul_048.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | U.S. Department of Agriculture | Public domain |
+| `vis-cul-049` | `/assets/culture/cul_049.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | N509FZ | CC BY-SA 4.0 |
+| `vis-cul-050` | `/assets/culture/cul_050.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | University of Texas at Arlington Photograph Collection | CC BY 4.0 |
+| `vis-cul-051` | `/assets/culture/cul_051.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Songhao Luo | CC BY-SA 4.0 |
+| `vis-cul-052` | `/assets/culture/cul_052.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Anonymous ( China ) Unknown author | Public domain |
+| `vis-cul-053` | `/assets/culture/cul_053.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Diliff | CC BY-SA 3.0 |
+| `vis-cul-054` | `/assets/culture/cul_054.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | 4084470 0.smil | CC BY 4.0 |
+| `vis-cul-055` | `/assets/culture/cul_055.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Miha Bukleski | CC BY 4.0 |
+| `vis-cul-056` | `/assets/culture/cul_056.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Thepresido | CC BY-SA 4.0 |
+| `vis-cul-057` | `/assets/culture/cul_057.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Wikimedia Commons contributor | Public domain |
+| `vis-cul-058` | `/assets/culture/cul_058.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | David Howard | CC BY-SA 2.0 |
+| `vis-cul-059` | `/assets/culture/cul_059.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Eric Chan | CC BY 2.0 |
+| `vis-cul-060` | `/assets/culture/cul_060.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Kambai Akau | CC BY-SA 4.0 |
+| `vis-cul-061` | `/assets/culture/cul_061.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Alison wood | CC BY 3.0 |
+| `vis-cul-062` | `/assets/culture/cul_062.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Windmemories | CC BY-SA 4.0 |
+| `vis-cul-063` | `/assets/culture/cul_063.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | The Anarchist Library | CC0 |
+| `vis-cul-064` | `/assets/culture/cul_064.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Unknown author Unknown author | Public domain |
+| `vis-cul-065` | `/assets/culture/cul_065.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Benlisquare | CC BY-SA 4.0 |
+| `vis-cul-066` | `/assets/culture/cul_066.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | 4300streetcar | CC BY 4.0 |
+| `vis-cul-067` | `/assets/culture/cul_067.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | contains modified Copernicus Sentinel data (2020/2016/2 | CC BY-SA 3.0 igo |
+| `vis-cul-068` | `/assets/culture/cul_068.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Nrg800 | CC BY-SA 4.0 |
+| `vis-cul-069` | `/assets/culture/cul_069.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Tyfulcrum | CC BY-SA 4.0 |
+| `vis-cul-070` | `/assets/culture/cul_070.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | N509FZ | CC BY-SA 4.0 |
+| `vis-cul-071` | `/assets/culture/cul_071.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | N509FZ | CC BY-SA 4.0 |
+| `vis-cul-072` | `/assets/culture/cul_072.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Hermann Luyken | CC0 |
+| `vis-cul-074` | `/assets/culture/cul_074.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Peter K Burian | CC BY-SA 4.0 |
+| `vis-cul-075` | `/assets/culture/cul_075.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Daniel Case | CC BY-SA 3.0 |
+| `vis-cul-076` | `/assets/culture/cul_076.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | MNXANL | CC BY-SA 4.0 |
+| `vis-cul-077` | `/assets/culture/cul_077.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | MNXANL | CC BY-SA 4.0 |
+| `vis-cul-078` | `/assets/culture/cul_078.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Yaohua2000 | CC BY-SA 3.0 |
+| `vis-cul-079` | `/assets/culture/cul_079.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | CEphoto, Uwe Aranas | CC BY-SA 3.0 |
+| `vis-cul-080` | `/assets/culture/cul_080.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | LERK | CC BY-SA 4.0 |
+| `vis-cul-081` | `/assets/culture/cul_081.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Reinhold Möller Ermell | CC BY-SA 4.0 |
+| `vis-cul-082` | `/assets/culture/cul_082.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Daniel Case | CC BY-SA 3.0 |
+| `vis-cul-083` | `/assets/culture/cul_083.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Mk2010 | CC BY-SA 4.0 |
+| `vis-cul-084` | `/assets/culture/cul_084.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Chinatravelsavvy | CC BY-SA 3.0 |
+| `vis-cul-085` | `/assets/culture/cul_085.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Balon Greyjoy | CC0 |
+| `vis-cul-086` | `/assets/culture/cul_086.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Huangdan2060 | CC BY 3.0 |
+| `vis-cul-087` | `/assets/culture/cul_087.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Alan Islas | CC BY-SA 4.0 |
+| `vis-cul-088` | `/assets/culture/cul_088.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | teresachin2007 | CC BY-SA 2.0 |
+| `vis-cul-089` | `/assets/culture/cul_089.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Unknown author Unknown author | Public domain |
+| `vis-cul-090` | `/assets/culture/cul_090.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | cogdogblog | CC0 |
+| `vis-cul-091` | `/assets/culture/cul_091.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | nathan | CC BY-SA 2.0 |
+| `vis-cul-092` | `/assets/culture/cul_092.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Randy Rambo | CC BY 3.0 |
+| `vis-cul-093` | `/assets/culture/cul_093.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Jakub Hałun | CC BY-SA 4.0 |
+| `vis-cul-094` | `/assets/culture/cul_094.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | xiquinhosilva | CC BY 4.0 |
+| `vis-cul-095` | `/assets/culture/cul_095.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Bjoertvedt | CC BY-SA 4.0 |
+| `vis-cul-096` | `/assets/culture/cul_096.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Charlotte Marillet from Tokyo, Japan | CC BY-SA 2.0 |
+| `vis-cul-097` | `/assets/culture/cul_097.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Jakub Hałun | CC BY-SA 3.0 |
+| `vis-cul-098` | `/assets/culture/cul_098.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | chensiyuan | CC BY-SA 4.0 |
+| `vis-cul-099` | `/assets/culture/cul_099.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Chi King | CC BY 2.0 |
+| `vis-cul-100` | `/assets/culture/cul_100.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Chensiyuan | CC BY-SA 4.0 |
+| `vis-cul-101` | `/assets/culture/cul_101.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Diane Lee | CC BY 2.0 |
+| `vis-cul-102` | `/assets/culture/cul_102.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | chensiyuan | CC BY-SA 4.0 |
+| `vis-cul-103` | `/assets/culture/cul_103.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | ICOLEF / visualtravelguide.com | CC BY-SA 4.0 |
+| `vis-cul-104` | `/assets/culture/cul_104.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Alex Kwok | CC BY-SA 3.0 |
+| `vis-cul-105` | `/assets/culture/cul_105.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Missvain Original author: User:Leruswing | CC BY-SA 3.0 |
+| `vis-cul-106` | `/assets/culture/cul_106.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Jakub Hałun | CC BY-SA 3.0 |
+| `vis-cul-107` | `/assets/culture/cul_107.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Emmazzye | CC BY-SA 4.0 |
+| `vis-cul-108` | `/assets/culture/cul_108.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | CEphoto, Uwe Aranas | CC BY-SA 3.0 |
+| `vis-cul-109` | `/assets/culture/cul_109.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | NASA | Public domain |
+| `vis-cul-110` | `/assets/culture/cul_110.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Xiaotong Gao | CC BY-SA 3.0 |
+| `vis-cul-111` | `/assets/culture/cul_111.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Cogburn CC | CC BY-SA 2.0 |
+| `vis-cul-112` | `/assets/culture/cul_112.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Yumeto | CC BY-SA 4.0 |
+| `vis-cul-113` | `/assets/culture/cul_113.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | xiquinhosilva | CC BY 2.0 |
+| `vis-cul-114` | `/assets/culture/cul_114.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | 林非帶你飛 | CC BY-SA 4.0 |
+| `vis-cul-115` | `/assets/culture/cul_115.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Unknown author Unknown author | Public domain |
+| `vis-cul-116` | `/assets/culture/cul_116.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | McKay Savage from London, UK | CC BY 2.0 |
+| `vis-cul-117` | `/assets/culture/cul_117.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Calistemon | CC BY-SA 4.0 |
+| `vis-cul-118` | `/assets/culture/cul_118.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Suzuki Harunobu | Public domain |
+| `vis-cul-119` | `/assets/culture/cul_119.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | xiquinhosilva | CC BY 2.0 |
+| `vis-cul-120` | `/assets/culture/cul_120.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | 星星 | CC BY-SA 4.0 |
+| `vis-cul-121` | `/assets/culture/cul_121.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Gary Todd | CC0 |
+| `vis-cul-122` | `/assets/culture/cul_122.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | xiquinhosilva | CC BY 2.0 |
+| `vis-cul-123` | `/assets/culture/cul_123.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Hari K Patibanda | CC BY 2.0 |
+| `vis-cul-124` | `/assets/culture/cul_124.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | crazlei | CC BY 2.0 |
+| `vis-cul-126` | `/assets/culture/cul_126.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | User:Vmenkov | CC BY-SA 3.0 |
+| `vis-cul-127` | `/assets/culture/cul_127.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Yumeto | CC BY-SA 4.0 |
+| `vis-cul-128` | `/assets/culture/cul_128.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Gary Todd from Xinzheng, China | CC0 |
+| `vis-cul-129` | `/assets/culture/cul_129.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Bairuilong | CC BY-SA 4.0 |
+| `vis-cul-130` | `/assets/culture/cul_130.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Hua Yan | CC0 |
+| `vis-cul-131` | `/assets/culture/cul_131.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Ruiitian | CC BY-SA 4.0 |
+| `vis-cul-132` | `/assets/culture/cul_132.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Windmemories | CC BY-SA 4.0 |
+| `vis-cul-133` | `/assets/culture/cul_133.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Print made by: Robert Seymour Published by: Thomas McLe | Public domain |
+| `vis-cul-134` | `/assets/culture/cul_134.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Creator:Prince Lu | CC0 |
+| `vis-cul-135` | `/assets/culture/cul_135.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Cyclohexane233 | CC BY-SA 4.0 |
+| `vis-cul-136` | `/assets/culture/cul_136.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Ancient Chinese character, unknown authorship. | Public domain |
+| `vis-cul-137` | `/assets/culture/cul_137.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Wikimedia Commons contributor | Public domain |
+| `vis-cul-138` | `/assets/culture/cul_138.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | 악준동 | CC BY-SA 4.0 |
+| `vis-cul-139` | `/assets/culture/cul_139.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Gary Lee Todd, Ph.D. | CC0 |
+| `vis-cul-140` | `/assets/culture/cul_140.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Wikimedia Commons contributor | CC BY-SA 2.0 |
+| `vis-cul-141` | `/assets/culture/cul_141.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Miguel Discart | CC BY-SA 2.0 |
+| `vis-cul-142` | `/assets/culture/cul_142.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Gary Todd | CC0 |
+| `vis-cul-143` | `/assets/culture/cul_143.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Gary Todd from Xinzheng, China | CC0 |
+| `vis-cul-144` | `/assets/culture/cul_144.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Daderot | Public domain |
+| `vis-cul-145` | `/assets/culture/cul_145.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Chen Yixi | Public domain |
+| `vis-cul-146` | `/assets/culture/cul_146.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | MEWO 228 Leongmenapu | CC0 |
+| `vis-cul-147` | `/assets/culture/cul_147.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Wikimedia Commons contributor | Public domain |
+| `vis-cul-148` | `/assets/culture/cul_148.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Daderot | CC0 |
+| `vis-cul-149` | `/assets/culture/cul_149.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Dennis G. Jarvis | CC BY-SA 2.0 |
+| `vis-cul-150` | `/assets/culture/cul_150.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Anonymous Unknown author | Public domain |
+| `vis-cul-151` | `/assets/culture/cul_151.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | 猫猫的日记本 | CC BY-SA 4.0 |
+| `vis-cul-152` | `/assets/culture/cul_152.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Wikimedia Commons contributor | CC BY 4.0 |
+| `vis-cul-153` | `/assets/culture/cul_153.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | mpan | CC BY-SA 4.0 |
+| `vis-cul-154` | `/assets/culture/cul_154.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Yumeto | CC BY-SA 4.0 |
+| `vis-cul-155` | `/assets/culture/cul_155.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Wikimedia Commons contributor | CC BY 4.0 |
+| `vis-cul-156` | `/assets/culture/cul_156.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Xu Wei | Public domain |
+| `vis-cul-157` | `/assets/culture/cul_157.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Vyacheslav Argenberg | CC BY 4.0 |
+| `vis-cul-158` | `/assets/culture/cul_158.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Print made by: George Cruikshank Published by: J Sidebo | Public domain |
+| `vis-cul-159` | `/assets/culture/cul_159.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Wikimedia Commons contributor | CC BY-SA 2.0 |
+| `vis-cul-160` | `/assets/culture/cul_160.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Fatih Renkligil | CC BY-SA 4.0 |
+| `vis-cul-161` | `/assets/culture/cul_161.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Neptunati | Public domain |
+| `vis-cul-162` | `/assets/culture/cul_162.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Aaaatu | CC BY-SA 4.0 |
+| `vis-cul-163` | `/assets/culture/cul_163.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Fanny (Appleton) Longfellow (1817-1861) | Public domain |
+| `vis-cul-164` | `/assets/culture/cul_164.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Roman Eisele | CC BY-SA 4.0 |
+| `vis-cul-165` | `/assets/culture/cul_165.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | American Rolling Mill Company | Public domain |
+| `vis-cul-166` | `/assets/culture/cul_166.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Cloud Consciousness | CC0 |
+| `vis-cul-169` | `/assets/culture/cul_169.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | John Thomson | Public domain |
+| `vis-cul-170` | `/assets/culture/cul_170.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | MESAML Goluoa | CC BY-SA 4.0 |
+| `vis-cul-171` | `/assets/culture/cul_171.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Jackma01 | CC BY-SA 4.0 |
+| `vis-cul-172` | `/assets/culture/cul_172.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Chanmeiling214 | CC0 |
+| `vis-cul-173` | `/assets/culture/cul_173.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Tim Sackton from Somerville, MA | CC BY-SA 2.0 |
+| `vis-cul-174` | `/assets/culture/cul_174.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | John Thomson | Public domain |
+| `vis-cul-175` | `/assets/culture/cul_175.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Trudy Vianda | CC BY-SA 4.0 |
+| `vis-cul-176` | `/assets/culture/cul_176.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | istolethetv from Hong Kong, China | CC BY 2.0 |
+| `vis-cul-177` | `/assets/culture/cul_177.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Dofyindia | CC0 |
+| `vis-cul-178` | `/assets/culture/cul_178.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Kristoffer Trolle | CC BY 2.0 |
+| `vis-cul-179` | `/assets/culture/cul_179.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | NASA Earth Observatory images by Michala Garrison, usin | Public domain |
+| `vis-cul-180` | `/assets/culture/cul_180.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | NASA Earth Observatory images by Lauren Dauphin, using  | Public domain |
+| `vis-cul-181` | `/assets/culture/cul_181.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Nathanial Bradford from UK | CC BY 2.0 |
+| `vis-cul-182` | `/assets/culture/cul_182.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | NASA | Public domain |
+| `vis-cul-183` | `/assets/culture/cul_183.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | U.S. Army USASC by [null Courtesy] | Public domain |
+| `vis-cul-184` | `/assets/culture/cul_184.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Pedro Ribeiro Simões from Lisboa, Portugal | CC BY 2.0 |
+| `vis-cul-185` | `/assets/culture/cul_185.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Shreesha Sharma | CC BY-SA 4.0 |
+| `vis-cul-186` | `/assets/culture/cul_186.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | David from Colorado Springs, United States | CC BY 2.0 |
+| `vis-cul-187` | `/assets/culture/cul_187.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Eccateagle | CC BY-SA 4.0 |
+| `vis-cul-188` | `/assets/culture/cul_188.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | BalticServers.com | CC BY-SA 3.0 |
+| `vis-cul-189` | `/assets/culture/cul_189.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Silver Dovelet | CC BY-SA 4.0 |
+| `vis-cul-190` | `/assets/culture/cul_190.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | NASA | Public domain |
+| `vis-cul-191` | `/assets/culture/cul_191.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | trolvag | CC BY-SA 3.0 |
+| `vis-cul-192` | `/assets/culture/cul_192.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Biswarup Ganguly | CC BY 3.0 |
+| `vis-cul-193` | `/assets/culture/cul_193.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | DXR | CC BY-SA 4.0 |
+| `vis-cul-194` | `/assets/culture/cul_194.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | CEphoto, Uwe Aranas | CC BY-SA 3.0 |
+| `vis-cul-195` | `/assets/culture/cul_195.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | kherzig | CC BY-SA 3.0 |
+| `vis-cul-196` | `/assets/culture/cul_196.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | 歪歪 | CC BY-SA 4.0 |
+| `vis-cul-197` | `/assets/culture/cul_197.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Joseph Gong | CC BY-SA 4.0 |
+| `vis-cul-198` | `/assets/culture/cul_198.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Yumeto | CC BY-SA 4.0 |
+| `vis-cul-199` | `/assets/culture/cul_199.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Windmemories | CC BY-SA 4.0 |
+| `vis-cul-202` | `/assets/culture/cul_202.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | 螺钉 | CC BY-SA 3.0 |
+| `vis-cul-203` | `/assets/culture/cul_203.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Rincewind42 from China | CC BY 2.0 |
+| `vis-cul-204` | `/assets/culture/cul_204.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Windmemories | CC BY-SA 4.0 |
+| `vis-cul-205` | `/assets/culture/cul_205.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | kevinmcgill from Den Bosch, Netherlands | CC BY-SA 2.0 |
+| `vis-cul-206` | `/assets/culture/cul_206.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Dan Lundberg | CC BY-SA 2.0 |
+| `vis-cul-207` | `/assets/culture/cul_207.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | jiang-wen-jie | CC BY-SA 3.0 |
+| `vis-cul-208` | `/assets/culture/cul_208.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Wuchernchau | CC BY-SA 4.0 |
+| `vis-cul-209` | `/assets/culture/cul_209.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | EditQ | CC BY-SA 4.0 |
+| `vis-cul-210` | `/assets/culture/cul_210.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Giovanni Boccardi | CC BY-SA 3.0 igo |
+| `vis-cul-211` | `/assets/culture/cul_211.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | John Thomson | Public domain |
+| `vis-cul-212` | `/assets/culture/cul_212.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Lord Koxinga | CC BY-SA 3.0 |
+| `vis-cul-213` | `/assets/culture/cul_213.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | NASA Earth Observatory image by Michala Garrison, using | Public domain |
+| `vis-cul-215` | `/assets/culture/cul_215.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | dayu490301 | CC BY 3.0 |
+| `vis-cul-216` | `/assets/culture/cul_216.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Matt Ming from Beijing, China | CC BY 2.0 |
+| `vis-cul-217` | `/assets/culture/cul_217.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | After: Jan Huygens van Linschoten Print made by: Lamber | Public domain |
+| `vis-cul-218` | `/assets/culture/cul_218.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Fanghong | CC BY-SA 3.0 |
+| `vis-cul-219` | `/assets/culture/cul_219.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | After Li Shida | Public domain |
+| `vis-cul-220` | `/assets/culture/cul_220.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Andy Li | CC0 |
+| `vis-cul-221` | `/assets/culture/cul_221.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Radosław Botev | CC BY 3.0 pl |
+| `vis-cul-222` | `/assets/culture/cul_222.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | Tina | CC BY 2.0 |
+| `vis-cul-223` | `/assets/culture/cul_223.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | christiali | CC BY 3.0 |
+| `vis-cul-224` | `/assets/culture/cul_224.webp` | Wikimedia Commons / Openverse (CC-licensed Real Photograph) | NPS | Public domain |
 | `vis-vocab-v-10` | `/assets/vocab/wp_v-10.webp` | Wikimedia Commons | Jonathan Wilkins | CC BY-SA 3.0 |
 | `vis-vocab-v-103` | `/assets/vocab/wp_v-103.webp` | Wikimedia Commons | Waerfelu | CC BY 3.0 |
 | `vis-vocab-v-105` | `/assets/vocab/wp_v-105.webp` | Wikimedia Commons | USFS | Public domain |
@@ -477,4 +690,4 @@ Tất cả tài nguyên hình ảnh phục vụ học tập trong HanPath đều
 | `vis-conv-cm-059` | `/assets/conversations/comics/cm_059.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
 | `vis-conv-cm-060` | `/assets/conversations/comics/cm_060.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
 
-Ghi chú: Toàn bộ danh sách ghi công chi tiết của đủ 3,541 tài nguyên (từng author và URL gốc) được lưu đầy đủ trong `ASSET_MANIFEST.json`.
+Ghi chú: Toàn bộ danh sách ghi công chi tiết của đủ 3,752 tài nguyên (từng author và URL gốc) được lưu đầy đủ trong `ASSET_MANIFEST.json`.

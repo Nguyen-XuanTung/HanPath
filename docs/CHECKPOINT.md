@@ -293,3 +293,14 @@
 - **Dữ liệu đã kiểm định**: `npm run validate:assets` (3.541 tài nguyên độc lập), `npm run lint`, `npm run validate:all` (17 tệp JSON, 17 tệp Vitest đạt).
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M32: Xây dựng Chinese Culture Explorer (`/culture`) với tối thiểu 200 ảnh tư liệu thật kiểm chứng bản quyền qua 14 lĩnh vực văn hóa.
+
+## M32: Chinese Culture Explorer (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Tạo `scripts/m32_build_culture_explorer.py` tải, kiểm chứng bản quyền mở (Wikimedia Commons & Openverse CC0/PD/CC-BY/CC-BY-SA) và tối ưu WebP thành **211 ảnh tư liệu thật độc lập** phủ đầy **14 lĩnh vực văn hóa Trung Quốc** (`cuisine`: 15, `festivals`: 14, `daily_life`: 13, `school`: 16, `transport`: 15, `architecture`: 16, `geography`: 16, `history`: 15, `art`: 16, `literature`: 16, `customs`: 14, `technology`: 16, `cities`: 14, `rural`: 15), loại bỏ trùng lặp theo cả `sourceUrl` lẫn `sha256` trên toàn hệ thống.
+  - Tổng tài nguyên hình ảnh độc lập trong `ASSET_MANIFEST.json` đạt **3.752 mục** (vượt mục tiêu >= 3.600).
+  - Xây dựng trang `CultureExplorerPage.tsx` (`/culture`), gắn vào `App.tsx` và `AppShell.tsx`, kèm bài đọc song ngữ, từ vựng văn hóa, trắc nghiệm và ghi công tác giả/giấy phép rõ ràng.
+  - Mở rộng `scripts/validate_pinyin.py` và viết unit test `tests/unit/cultureExplorer.test.ts`.
+- **Dữ liệu đã kiểm định**: `npm run validate:assets` (3.752 tài nguyên độc lập), `npm run lint`, `npm run validate:all` (18 tệp JSON, 18 tệp Vitest đạt).
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M33: Khắc phục triệt để toàn bộ vấn đề chất lượng sư phạm đã kiểm toán ở M25 (lỗi markup CC-CEDICT, ví dụ từ vựng, giải thích ngữ pháp, hội thoại nhân bản, khử trùng 3.024 câu dịch, đa dạng hóa ngân hàng đề, gắn 7 nút tự học lại trong `LessonPlayerPage.tsx`, xuất báo cáo `VISUAL_CONTENT_COVERAGE.md` và `PEDAGOGICAL_QUALITY_REPORT.md`).

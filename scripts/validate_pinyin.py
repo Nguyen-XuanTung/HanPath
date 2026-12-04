@@ -145,6 +145,13 @@ def main() -> None:
             checked += 1
             check_pair(f"picture-writing:{pw['id']}", pw["referenceAnswerZh"], pw["referencePinyin"], errors)
 
+    cul_p = DATA / "visual" / "culture.json"
+    if cul_p.exists():
+        for cl in json.loads(cul_p.read_text(encoding="utf-8")):
+            checked += 2
+            check_pair(f"culture:{cl['id']}#title", cl["titleZh"], cl["titlePinyin"], errors)
+            check_pair(f"culture:{cl['id']}#text", cl["chineseText"], cl["chinesePinyin"], errors)
+
     if errors:
         print(f"[validate-pinyin] Phát hiện {len(errors)} lỗi khớp pinyin:")
         for e in errors[:20]:
