@@ -95,3 +95,12 @@
 - **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop`, `validate:content` (465 mục ngữ pháp hợp lệ), `vitest run`.
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M09: Hoàn thiện toàn bộ chương trình HSK 1 và HSK 2 vào `public/data/lessons.json` và trang `/hsk/1`, `/hsk/2`.
+
+## M09: Hoàn thiện toàn bộ chương trình HSK 1 và HSK 2 (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Tạo `scripts/m09_build_hsk12_lessons.py` biên soạn 27 bài học 10 bước có điều kiện tiên quyết: 15 bài HSK 1 phủ trọn 300 từ + 246 chữ nhận diện, và 12 bài HSK 2 phủ trọn 200 từ mới + 125 chữ nhận diện mới.
+  - Xây dựng `/hsk/:level` (`HskAcademyPage.tsx`) liên kết dữ liệu thực của từng cấp HSK 1 đến 6, đối chiếu mốc HSK 2.0 cũ, hiển thị tiến độ bài học từ Dexie và cổng khóa điều kiện tiên quyết.
+- **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop`, `validate:content` (27 bài học hợp lệ), `vitest run` (7 tệp, 19/19 test đạt).
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M10: Reading Academy và Reading Studio (`/reading`) với 14 thể loại, tách từ có thể chỉnh sửa, tra từ tại chỗ, thống kê tốc độ đọc và câu hỏi chỉ rõ câu bằng chứng.

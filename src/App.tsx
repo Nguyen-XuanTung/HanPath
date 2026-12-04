@@ -13,7 +13,8 @@ import { HanziLabPage } from "@ui/pages/HanziLabPage";
 import { PronunciationLabPage } from "@ui/pages/PronunciationLabPage";
 import { GrammarAcademyPage } from "@ui/pages/GrammarAcademyPage";
 import { SentenceBuilderPage } from "@ui/pages/SentenceBuilderPage";
-import { HskAcademyPlaceholder, ModuleScaffoldPage } from "@ui/pages/ModuleStubViews";
+import { HskAcademyPage } from "@ui/pages/HskAcademyPage";
+import { ModuleScaffoldPage } from "@ui/pages/ModuleStubViews";
 
 export const App: React.FC = () => (
   <AppStateProvider>
@@ -23,7 +24,7 @@ export const App: React.FC = () => (
           <Route path="/" element={<DashboardPage />} />
           <Route path="/study-plan" element={<StudyPlanPage />} />
           <Route path="/placement-test" element={<PlacementTestPage />} />
-          <Route path="/hsk/:level" element={<HskAcademyPlaceholder />} />
+          <Route path="/hsk/:level" element={<HskAcademyPage />} />
           <Route path="/lessons/:lessonId" element={<LessonPlayerPage />} />
           <Route path="/vocabulary" element={<VocabularyAcademyPage />} />
           <Route path="/hanzi-lab" element={<HanziLabPage />} />

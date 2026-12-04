@@ -1,0 +1,5140 @@
+[
+  {
+    "id": "l-1-01",
+    "hskLevel": 1,
+    "order": 1,
+    "topicId": "topic-chao-hoi-dai-tu",
+    "titleVi": "Bài 1: Chào hỏi và đại từ cơ bản",
+    "titleZh": "问候与代词",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 20 từ vựng trọng tâm về chủ đề chào hỏi và đại từ cơ bản.",
+      "Nhận diện 17 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [],
+    "newVocabIds": [
+      "v-1",
+      "v-2",
+      "v-3",
+      "v-4",
+      "v-5",
+      "v-6",
+      "v-7",
+      "v-8",
+      "v-9",
+      "v-10",
+      "v-11",
+      "v-12",
+      "v-13",
+      "v-14",
+      "v-15",
+      "v-16",
+      "v-17",
+      "v-18",
+      "v-19",
+      "v-20"
+    ],
+    "newHanziChars": [
+      "爱",
+      "八",
+      "爸",
+      "吧",
+      "白",
+      "百",
+      "班",
+      "半",
+      "包",
+      "杯",
+      "本",
+      "边",
+      "便",
+      "病",
+      "不",
+      "菜",
+      "茶"
+    ],
+    "newGrammarIds": [
+      "gram-1-word-order"
+    ],
+    "reviewVocabIds": [],
+    "lectureSteps": {
+      "warmUpReviewVi": "Đây là bài mở đầu, em tập làm quen với cách đặt câu ngắn và phát âm đúng 4 thanh điệu.",
+      "coreExplanationVi": "Khi mới gặp ai đó, em chỉ cần chào ngắn gọn kèm câu hỏi thăm sức khỏe hoặc hỏi tên. Chủ ngữ đặt đầu câu giống tiếng Việt.\n\nNhóm từ mới mở đầu của bài gồm: 爱 (ài), 八 (bā), 爸爸 (bàba), 吧 (ba), 白天 (báitiān), 百 (bǎi)...",
+      "simpleExamples": [
+        {
+          "id": "l-1-01-ex1",
+          "zh": "你好！请问你叫什么名字？",
+          "pinyin": "Nǐ hǎo! Qǐngwèn nǐ jiào shénme míngzi?",
+          "vi": "Chào bạn! Xin hỏi bạn tên là gì?"
+        },
+        {
+          "id": "l-1-01-ex2",
+          "zh": "我叫陈明，我是越南人。",
+          "pinyin": "Wǒ jiào Chén Míng, wǒ shì Yuènánrén.",
+          "vi": "Tôi tên Trần Minh, tôi là người Việt Nam."
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm chào hỏi và đại từ cơ bản vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-1-word-order.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề chào hỏi và đại từ cơ bản trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: Chào hỏi và đại từ cơ bản",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề chào hỏi và đại từ cơ bản.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "你好！请问你叫什么名字？",
+          "pinyin": "Nǐ hǎo! Qǐngwèn nǐ jiào shénme míngzi?",
+          "vi": "Chào bạn! Xin hỏi bạn tên là gì?"
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "我叫陈明，我是越南人。",
+          "pinyin": "Wǒ jiào Chén Míng, wǒ shì Yuènánrén.",
+          "vi": "Tôi tên Trần Minh, tôi là người Việt Nam."
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-1-01-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '爱' (ài):",
+        "promptZh": "爱",
+        "options": [
+          "yêu; thích; tình cảm; có khuynh hướng (làm gì đó); có xu hướng (xảy ra)",
+          "tám; 8",
+          "(thông tục) cha; ba; LT:個|个[ge4],位[wei4]",
+          "(trợ từ ngữ khí chỉ gợi ý hoặc phỏng đoán); ...phải không?; ...được chứ?"
+        ],
+        "answer": "yêu; thích; tình cảm; có khuynh hướng (làm gì đó); có xu hướng (xảy ra)",
+        "acceptedVariants": [],
+        "explanationVi": "爱 đọc là ài, nghĩa là: yêu; thích; tình cảm; có khuynh hướng (làm gì đó); có xu hướng (xảy ra).",
+        "targetIds": [
+          "v-1"
+        ]
+      },
+      {
+        "id": "l-1-01-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa 'tám; 8' (gợi ý pinyin: bā):",
+        "answer": "八",
+        "acceptedVariants": [
+          "八"
+        ],
+        "explanationVi": "bā viết là 八.",
+        "targetIds": [
+          "v-2"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-1-01-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'bàba'?",
+        "options": [
+          "爸爸",
+          "爱",
+          "八",
+          "吧"
+        ],
+        "answer": "爸爸",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 爸爸 đọc là bàba, nghĩa là (thông tục) cha; ba; LT:個|个[ge4],位[wei4].",
+        "targetIds": [
+          "v-3"
+        ]
+      },
+      {
+        "id": "l-1-01-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Chào bạn! Xin hỏi bạn tên là gì?'",
+        "answer": "你好！请问你叫什么名字？",
+        "acceptedVariants": [
+          "你好！请问你叫什么名字"
+        ],
+        "explanationVi": "Câu chuẩn: 你好！请问你叫什么名字？ (Nǐ hǎo! Qǐngwèn nǐ jiào shénme míngzi?).",
+        "targetIds": [
+          "v-1",
+          "gram-1-word-order"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-1-01-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Tôi tên Trần Minh, tôi là người Việt Nam.'",
+        "answer": "我叫陈明，我是越南人。",
+        "acceptedVariants": [
+          "我叫陈明，我是越南人"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 我叫陈明，我是越南人。 (Wǒ jiào Chén Míng, wǒ shì Yuènánrén.).",
+        "targetIds": [
+          "v-4",
+          "gram-1-word-order"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 20 từ HSK 1 phân bổ theo đề cương 11/2025."
+    }
+  },
+  {
+    "id": "l-1-02",
+    "hskLevel": 1,
+    "order": 2,
+    "topicId": "topic-gia-dinh-so-dem",
+    "titleVi": "Bài 2: Gia đình và số đếm",
+    "titleZh": "家庭与数字",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 20 từ vựng trọng tâm về chủ đề gia đình và số đếm.",
+      "Nhận diện 17 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [
+      "l-1-01"
+    ],
+    "newVocabIds": [
+      "v-21",
+      "v-22",
+      "v-23",
+      "v-24",
+      "v-25",
+      "v-26",
+      "v-27",
+      "v-28",
+      "v-29",
+      "v-30",
+      "v-31",
+      "v-32",
+      "v-33",
+      "v-34",
+      "v-35",
+      "v-36",
+      "v-37",
+      "v-38",
+      "v-39",
+      "v-40"
+    ],
+    "newHanziChars": [
+      "常",
+      "唱",
+      "超",
+      "车",
+      "吃",
+      "出",
+      "穿",
+      "床",
+      "打",
+      "大",
+      "蛋",
+      "到",
+      "道",
+      "得",
+      "的",
+      "弟",
+      "第"
+    ],
+    "newGrammarIds": [
+      "gram-1-questions"
+    ],
+    "reviewVocabIds": [
+      "v-1",
+      "v-2",
+      "v-3",
+      "v-4",
+      "v-5"
+    ],
+    "lectureSteps": {
+      "warmUpReviewVi": "Trước khi học 20 từ mới hôm nay, em hãy nhớ lại các từ bài trước đã học.",
+      "coreExplanationVi": "Khi giới thiệu số thành viên trong nhà, tiếng Trung dùng lượng từ 口 (nhân khẩu) hoặc 个 (người) giữa số đếm và danh từ.\n\nNhóm từ mới mở đầu của bài gồm: 吃 (chī), 出租车 (chūzūchē), 穿 (chuān), 打电话 (dǎ diànhuà), 大 (dà), 大家 (dàjiā)...",
+      "simpleExamples": [
+        {
+          "id": "l-1-02-ex1",
+          "zh": "我家有四口人。",
+          "pinyin": "Wǒ jiā yǒu sì kǒu rén.",
+          "vi": "Nhà tôi có bốn người."
+        },
+        {
+          "id": "l-1-02-ex2",
+          "zh": "爸爸和妈妈都在河内工作。",
+          "pinyin": "Bàba hé māma dōu zài Hénèi gōngzuò.",
+          "vi": "Bố và mẹ đều làm việc ở Hà Nội."
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm gia đình và số đếm vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-1-questions.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề gia đình và số đếm trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: Gia đình và số đếm",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề gia đình và số đếm.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "我家有四口人。",
+          "pinyin": "Wǒ jiā yǒu sì kǒu rén.",
+          "vi": "Nhà tôi có bốn người."
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "爸爸和妈妈都在河内工作。",
+          "pinyin": "Bàba hé māma dōu zài Hénèi gōngzuò.",
+          "vi": "Bố và mẹ đều làm việc ở Hà Nội."
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-1-02-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '吃' (chī):",
+        "promptZh": "吃",
+        "options": [
+          "ăn; tiêu thụ; ăn ở (nhà ăn, v.v.); tiêu diệt; phá hủy",
+          "taxi; xe thuê (Đài Loan)",
+          "mặc; mang; mặc vào",
+          "gọi điện thoại"
+        ],
+        "answer": "ăn; tiêu thụ; ăn ở (nhà ăn, v.v.); tiêu diệt; phá hủy",
+        "acceptedVariants": [],
+        "explanationVi": "吃 đọc là chī, nghĩa là: ăn; tiêu thụ; ăn ở (nhà ăn, v.v.); tiêu diệt; phá hủy.",
+        "targetIds": [
+          "v-21"
+        ]
+      },
+      {
+        "id": "l-1-02-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa 'taxi; xe thuê (Đài Loan)' (gợi ý pinyin: chūzūchē):",
+        "answer": "出租车",
+        "acceptedVariants": [
+          "出租車"
+        ],
+        "explanationVi": "chūzūchē viết là 出租车.",
+        "targetIds": [
+          "v-22"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-1-02-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'chuān'?",
+        "options": [
+          "穿",
+          "吃",
+          "出租车",
+          "打电话"
+        ],
+        "answer": "穿",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 穿 đọc là chuān, nghĩa là mặc; mang; mặc vào.",
+        "targetIds": [
+          "v-23"
+        ]
+      },
+      {
+        "id": "l-1-02-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Nhà tôi có bốn người.'",
+        "answer": "我家有四口人。",
+        "acceptedVariants": [
+          "我家有四口人"
+        ],
+        "explanationVi": "Câu chuẩn: 我家有四口人。 (Wǒ jiā yǒu sì kǒu rén.).",
+        "targetIds": [
+          "v-21",
+          "gram-1-questions"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-1-02-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Bố và mẹ đều làm việc ở Hà Nội.'",
+        "answer": "爸爸和妈妈都在河内工作。",
+        "acceptedVariants": [
+          "爸爸和妈妈都在河内工作"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 爸爸和妈妈都在河内工作。 (Bàba hé māma dōu zài Hénèi gōngzuò.).",
+        "targetIds": [
+          "v-24",
+          "gram-1-questions"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 20 từ HSK 1 phân bổ theo đề cương 11/2025."
+    }
+  },
+  {
+    "id": "l-1-03",
+    "hskLevel": 1,
+    "order": 3,
+    "topicId": "topic-thoi-gian-ngay-thang",
+    "titleVi": "Bài 3: Thời gian, thứ ngày và tháng",
+    "titleZh": "时间与日期",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 20 từ vựng trọng tâm về chủ đề thời gian, thứ ngày và tháng.",
+      "Nhận diện 17 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [
+      "l-1-02"
+    ],
+    "newVocabIds": [
+      "v-41",
+      "v-42",
+      "v-43",
+      "v-44",
+      "v-45",
+      "v-46",
+      "v-47",
+      "v-48",
+      "v-49",
+      "v-50",
+      "v-51",
+      "v-52",
+      "v-53",
+      "v-54",
+      "v-55",
+      "v-56",
+      "v-57",
+      "v-58",
+      "v-59",
+      "v-60"
+    ],
+    "newHanziChars": [
+      "点",
+      "电",
+      "东",
+      "都",
+      "读",
+      "对",
+      "多",
+      "儿",
+      "二",
+      "饭",
+      "房",
+      "飞",
+      "非",
+      "分",
+      "服",
+      "高",
+      "哥"
+    ],
+    "newGrammarIds": [
+      "gram-1-word-order"
+    ],
+    "reviewVocabIds": [
+      "v-21",
+      "v-22",
+      "v-23",
+      "v-24",
+      "v-25"
+    ],
+    "lectureSteps": {
+      "warmUpReviewVi": "Trước khi học 20 từ mới hôm nay, em hãy nhớ lại các từ bài trước đã học.",
+      "coreExplanationVi": "Tiếng Trung xếp thời gian từ đơn vị lớn tới đơn vị nhỏ: Năm trước, tháng giữa, ngày sau (ví dụ: 2026年12月4日).\n\nNhóm từ mới mở đầu của bài gồm: 都 (dōu), 读 (dú), 读书 (dúshū), 对 (duì), 对不起 (duìbuqǐ), 多 (duō)...",
+      "simpleExamples": [
+        {
+          "id": "l-1-03-ex1",
+          "zh": "今天是十二月四号，星期五。",
+          "pinyin": "Jīntiān shì shí'èr yuè sì hào, xīngqīwǔ.",
+          "vi": "Hôm nay là mùng bốn tháng mười hai, thứ sáu."
+        },
+        {
+          "id": "l-1-03-ex2",
+          "zh": "我们明天上午九点半见面。",
+          "pinyin": "Wǒmen míngtiān shàngwǔ jiǔ diǎn bàn jiànmiàn.",
+          "vi": "Sáng mai chín giờ rưỡi chúng ta gặp nhau."
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm thời gian, thứ ngày và tháng vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-1-word-order.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề thời gian, thứ ngày và tháng trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: Thời gian, thứ ngày và tháng",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề thời gian, thứ ngày và tháng.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "今天是十二月四号，星期五。",
+          "pinyin": "Jīntiān shì shí'èr yuè sì hào, xīngqīwǔ.",
+          "vi": "Hôm nay là mùng bốn tháng mười hai, thứ sáu."
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "我们明天上午九点半见面。",
+          "pinyin": "Wǒmen míngtiān shàngwǔ jiǔ diǎn bàn jiànmiàn.",
+          "vi": "Sáng mai chín giờ rưỡi chúng ta gặp nhau."
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-1-03-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '都' (dōu):",
+        "promptZh": "都",
+        "options": [
+          "tất cả; cả hai; hoàn toàn; (dùng để nhấn mạnh) thậm chí; đã",
+          "đọc ra; đọc to; đọc; theo học (trường); học (một môn ở trường)",
+          "đọc sách; học; học ở trường",
+          "đúng; chính xác; hướng đến; tại; vì; về; liên quan đến"
+        ],
+        "answer": "tất cả; cả hai; hoàn toàn; (dùng để nhấn mạnh) thậm chí; đã",
+        "acceptedVariants": [],
+        "explanationVi": "都 đọc là dōu, nghĩa là: tất cả; cả hai; hoàn toàn; (dùng để nhấn mạnh) thậm chí; đã.",
+        "targetIds": [
+          "v-41"
+        ]
+      },
+      {
+        "id": "l-1-03-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa 'đọc ra; đọc to; đọc; theo học (trường); học (một môn ở trường)' (gợi ý pinyin: dú):",
+        "answer": "读",
+        "acceptedVariants": [
+          "讀"
+        ],
+        "explanationVi": "dú viết là 读.",
+        "targetIds": [
+          "v-42"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-1-03-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'dúshū'?",
+        "options": [
+          "读书",
+          "都",
+          "读",
+          "对"
+        ],
+        "answer": "读书",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 读书 đọc là dúshū, nghĩa là đọc sách; học; học ở trường.",
+        "targetIds": [
+          "v-43"
+        ]
+      },
+      {
+        "id": "l-1-03-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Hôm nay là mùng bốn tháng mười hai, thứ sáu.'",
+        "answer": "今天是十二月四号，星期五。",
+        "acceptedVariants": [
+          "今天是十二月四号，星期五"
+        ],
+        "explanationVi": "Câu chuẩn: 今天是十二月四号，星期五。 (Jīntiān shì shí'èr yuè sì hào, xīngqīwǔ.).",
+        "targetIds": [
+          "v-41",
+          "gram-1-word-order"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-1-03-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Sáng mai chín giờ rưỡi chúng ta gặp nhau.'",
+        "answer": "我们明天上午九点半见面。",
+        "acceptedVariants": [
+          "我们明天上午九点半见面"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 我们明天上午九点半见面。 (Wǒmen míngtiān shàngwǔ jiǔ diǎn bàn jiànmiàn.).",
+        "targetIds": [
+          "v-44",
+          "gram-1-word-order"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 20 từ HSK 1 phân bổ theo đề cương 11/2025."
+    }
+  },
+  {
+    "id": "l-1-04",
+    "hskLevel": 1,
+    "order": 4,
+    "topicId": "topic-an-uong-do-uong",
+    "titleVi": "Bài 4: Đồ ăn, thức uống và gọi món",
+    "titleZh": "饮食与点餐",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 20 từ vựng trọng tâm về chủ đề đồ ăn, thức uống và gọi món.",
+      "Nhận diện 17 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [
+      "l-1-03"
+    ],
+    "newVocabIds": [
+      "v-61",
+      "v-62",
+      "v-63",
+      "v-64",
+      "v-65",
+      "v-66",
+      "v-67",
+      "v-68",
+      "v-69",
+      "v-70",
+      "v-71",
+      "v-72",
+      "v-73",
+      "v-74",
+      "v-75",
+      "v-76",
+      "v-77",
+      "v-78",
+      "v-79",
+      "v-80"
+    ],
+    "newHanziChars": [
+      "歌",
+      "个",
+      "给",
+      "工",
+      "公",
+      "狗",
+      "关",
+      "贵",
+      "国",
+      "果",
+      "还",
+      "孩",
+      "汉",
+      "好",
+      "号",
+      "喝",
+      "和"
+    ],
+    "newGrammarIds": [
+      "gram-1-negation-bu-mei"
+    ],
+    "reviewVocabIds": [
+      "v-41",
+      "v-42",
+      "v-43",
+      "v-44",
+      "v-45"
+    ],
+    "lectureSteps": {
+      "warmUpReviewVi": "Trước khi học 20 từ mới hôm nay, em hãy nhớ lại các từ bài trước đã học.",
+      "coreExplanationVi": "Khi gọi món lịch sự, em có thể dùng 我想... (tôi muốn nhẹ nhàng) hoặc 我要... (tôi lấy món này). Phủ định sở thích ăn uống dùng 不.\n\nNhóm từ mới mở đầu của bài gồm: 给 (gěi), 公司 (gōngsī), 工作 (gōngzuò), 狗 (gǒu), 贵 (guì), 国 (guó)...",
+      "simpleExamples": [
+        {
+          "id": "l-1-04-ex1",
+          "zh": "请问，你想喝茶还是喝水？",
+          "pinyin": "Qǐngwèn, nǐ xiǎng hē chá háishi hē shuǐ?",
+          "vi": "Xin hỏi, bạn muốn uống trà hay uống nước?"
+        },
+        {
+          "id": "l-1-04-ex2",
+          "zh": "我不太喜欢喝咖啡，我要一杯热茶。",
+          "pinyin": "Wǒ bú tài xǐhuan hē kāfēi, wǒ yào yì bēi rè chá.",
+          "vi": "Tôi không thích uống cà phê lắm, cho tôi một ly trà nóng."
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm đồ ăn, thức uống và gọi món vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-1-negation-bu-mei.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề đồ ăn, thức uống và gọi món trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: Đồ ăn, thức uống và gọi món",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề đồ ăn, thức uống và gọi món.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "请问，你想喝茶还是喝水？",
+          "pinyin": "Qǐngwèn, nǐ xiǎng hē chá háishi hē shuǐ?",
+          "vi": "Xin hỏi, bạn muốn uống trà hay uống nước?"
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "我不太喜欢喝咖啡，我要一杯热茶。",
+          "pinyin": "Wǒ bú tài xǐhuan hē kāfēi, wǒ yào yì bēi rè chá.",
+          "vi": "Tôi không thích uống cà phê lắm, cho tôi một ly trà nóng."
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-1-04-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '给' (gěi):",
+        "promptZh": "给",
+        "options": [
+          "cho; để; cho lợi ích của",
+          "công ty; hãng; tập đoàn; LT:家[jia1]",
+          "làm việc; (máy móc) vận hành; công việc",
+          "chó; LT:隻|只[zhi1],條|条[tiao2]"
+        ],
+        "answer": "cho; để; cho lợi ích của",
+        "acceptedVariants": [],
+        "explanationVi": "给 đọc là gěi, nghĩa là: cho; để; cho lợi ích của.",
+        "targetIds": [
+          "v-61"
+        ]
+      },
+      {
+        "id": "l-1-04-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa 'công ty; hãng; tập đoàn; LT:家[jia1]' (gợi ý pinyin: gōngsī):",
+        "answer": "公司",
+        "acceptedVariants": [
+          "公司"
+        ],
+        "explanationVi": "gōngsī viết là 公司.",
+        "targetIds": [
+          "v-62"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-1-04-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'gōngzuò'?",
+        "options": [
+          "工作",
+          "给",
+          "公司",
+          "狗"
+        ],
+        "answer": "工作",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 工作 đọc là gōngzuò, nghĩa là làm việc; (máy móc) vận hành; công việc.",
+        "targetIds": [
+          "v-63"
+        ]
+      },
+      {
+        "id": "l-1-04-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Xin hỏi, bạn muốn uống trà hay uống nước?'",
+        "answer": "请问，你想喝茶还是喝水？",
+        "acceptedVariants": [
+          "请问，你想喝茶还是喝水"
+        ],
+        "explanationVi": "Câu chuẩn: 请问，你想喝茶还是喝水？ (Qǐngwèn, nǐ xiǎng hē chá háishi hē shuǐ?).",
+        "targetIds": [
+          "v-61",
+          "gram-1-negation-bu-mei"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-1-04-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Tôi không thích uống cà phê lắm, cho tôi một ly trà nóng.'",
+        "answer": "我不太喜欢喝咖啡，我要一杯热茶。",
+        "acceptedVariants": [
+          "我不太喜欢喝咖啡，我要一杯热茶"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 我不太喜欢喝咖啡，我要一杯热茶。 (Wǒ bú tài xǐhuan hē kāfēi, wǒ yào yì bēi rè chá.).",
+        "targetIds": [
+          "v-64",
+          "gram-1-negation-bu-mei"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 20 từ HSK 1 phân bổ theo đề cương 11/2025."
+    }
+  },
+  {
+    "id": "l-1-05",
+    "hskLevel": 1,
+    "order": 5,
+    "topicId": "topic-mua-sam-tien-te",
+    "titleVi": "Bài 5: Mua sắm và hỏi giá tiền",
+    "titleZh": "购物与价格",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 20 từ vựng trọng tâm về chủ đề mua sắm và hỏi giá tiền.",
+      "Nhận diện 17 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [
+      "l-1-04"
+    ],
+    "newVocabIds": [
+      "v-81",
+      "v-82",
+      "v-83",
+      "v-84",
+      "v-85",
+      "v-86",
+      "v-87",
+      "v-88",
+      "v-89",
+      "v-90",
+      "v-91",
+      "v-92",
+      "v-93",
+      "v-94",
+      "v-95",
+      "v-96",
+      "v-97",
+      "v-98",
+      "v-99",
+      "v-100"
+    ],
+    "newHanziChars": [
+      "很",
+      "后",
+      "候",
+      "话",
+      "欢",
+      "回",
+      "会",
+      "火",
+      "机",
+      "鸡",
+      "几",
+      "家",
+      "间",
+      "见",
+      "件",
+      "叫",
+      "姐"
+    ],
+    "newGrammarIds": [
+      "gram-1-questions"
+    ],
+    "reviewVocabIds": [
+      "v-61",
+      "v-62",
+      "v-63",
+      "v-64",
+      "v-65"
+    ],
+    "lectureSteps": {
+      "warmUpReviewVi": "Trước khi học 20 từ mới hôm nay, em hãy nhớ lại các từ bài trước đã học.",
+      "coreExplanationVi": "Hỏi giá dùng 多少钱 (bao nhiêu tiền) hoặc 怎么卖 (bán thế nào). Đơn vị tiền tệ khẩu ngữ hay dùng là 块 (tệ) và 毛 (hào).\n\nNhóm từ mới mở đầu của bài gồm: 回 (huí), 会 (huì), 火车 (huǒchē), 鸡蛋 (jīdàn), 几 (jǐ), 家 (jiā)...",
+      "simpleExamples": [
+        {
+          "id": "l-1-05-ex1",
+          "zh": "请问，这件衣服多少钱？",
+          "pinyin": "Qǐngwèn, zhè jiàn yīfu duōshao qián?",
+          "vi": "Xin hỏi, chiếc áo này bao nhiêu tiền?"
+        },
+        {
+          "id": "l-1-05-ex2",
+          "zh": "八十五块钱，有点儿贵，能便宜一点儿吗？",
+          "pinyin": "Bāshíwǔ kuài qián, yǒudiǎnr guì, néng piányi yìdiǎnr ma?",
+          "vi": "Tám mươi lăm tệ, hơi đắt một chút, có bớt được chút nào không?"
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm mua sắm và hỏi giá tiền vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-1-questions.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề mua sắm và hỏi giá tiền trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: Mua sắm và hỏi giá tiền",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề mua sắm và hỏi giá tiền.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "请问，这件衣服多少钱？",
+          "pinyin": "Qǐngwèn, zhè jiàn yīfu duōshao qián?",
+          "vi": "Xin hỏi, chiếc áo này bao nhiêu tiền?"
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "八十五块钱，有点儿贵，能便宜一点儿吗？",
+          "pinyin": "Bāshíwǔ kuài qián, yǒudiǎnr guì, néng piányi yìdiǎnr ma?",
+          "vi": "Tám mươi lăm tệ, hơi đắt một chút, có bớt được chút nào không?"
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-1-05-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '回' (huí):",
+        "promptZh": "回",
+        "options": [
+          "xoay vòng; quay lại; quay quanh",
+          "có thể; có kỹ năng; biết cách; có khả năng; chắc chắn; gặp gỡ; tụ họp",
+          "tàu hỏa; LT:列[lie4],節|节[jie2],班[ban1],趟[tang4]",
+          "trứng (gà); trứng gà; LT:個|个[ge4],打[da2]"
+        ],
+        "answer": "xoay vòng; quay lại; quay quanh",
+        "acceptedVariants": [],
+        "explanationVi": "回 đọc là huí, nghĩa là: xoay vòng; quay lại; quay quanh.",
+        "targetIds": [
+          "v-81"
+        ]
+      },
+      {
+        "id": "l-1-05-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa 'có thể; có kỹ năng; biết cách; có khả năng; chắc chắn; gặp gỡ; tụ họp' (gợi ý pinyin: huì):",
+        "answer": "会",
+        "acceptedVariants": [
+          "會"
+        ],
+        "explanationVi": "huì viết là 会.",
+        "targetIds": [
+          "v-82"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-1-05-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'huǒchē'?",
+        "options": [
+          "火车",
+          "回",
+          "会",
+          "鸡蛋"
+        ],
+        "answer": "火车",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 火车 đọc là huǒchē, nghĩa là tàu hỏa; LT:列[lie4],節|节[jie2],班[ban1],趟[tang4].",
+        "targetIds": [
+          "v-83"
+        ]
+      },
+      {
+        "id": "l-1-05-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Xin hỏi, chiếc áo này bao nhiêu tiền?'",
+        "answer": "请问，这件衣服多少钱？",
+        "acceptedVariants": [
+          "请问，这件衣服多少钱"
+        ],
+        "explanationVi": "Câu chuẩn: 请问，这件衣服多少钱？ (Qǐngwèn, zhè jiàn yīfu duōshao qián?).",
+        "targetIds": [
+          "v-81",
+          "gram-1-questions"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-1-05-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Tám mươi lăm tệ, hơi đắt một chút, có bớt được chút nào không?'",
+        "answer": "八十五块钱，有点儿贵，能便宜一点儿吗？",
+        "acceptedVariants": [
+          "八十五块钱，有点儿贵，能便宜一点儿吗"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 八十五块钱，有点儿贵，能便宜一点儿吗？ (Bāshíwǔ kuài qián, yǒudiǎnr guì, néng piányi yìdiǎnr ma?).",
+        "targetIds": [
+          "v-84",
+          "gram-1-questions"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 20 từ HSK 1 phân bổ theo đề cương 11/2025."
+    }
+  },
+  {
+    "id": "l-1-06",
+    "hskLevel": 1,
+    "order": 6,
+    "topicId": "topic-truong-hoc-hoc-tap",
+    "titleVi": "Bài 6: Trường lớp, thầy cô và học tập",
+    "titleZh": "学校与学习",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 20 từ vựng trọng tâm về chủ đề trường lớp, thầy cô và học tập.",
+      "Nhận diện 17 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [
+      "l-1-05"
+    ],
+    "newVocabIds": [
+      "v-101",
+      "v-102",
+      "v-103",
+      "v-104",
+      "v-105",
+      "v-106",
+      "v-107",
+      "v-108",
+      "v-109",
+      "v-110",
+      "v-111",
+      "v-112",
+      "v-113",
+      "v-114",
+      "v-115",
+      "v-116",
+      "v-117",
+      "v-118",
+      "v-119",
+      "v-120"
+    ],
+    "newHanziChars": [
+      "今",
+      "九",
+      "觉",
+      "开",
+      "看",
+      "可",
+      "客",
+      "课",
+      "口",
+      "块",
+      "来",
+      "老",
+      "了",
+      "冷",
+      "里",
+      "两",
+      "亮"
+    ],
+    "newGrammarIds": [
+      "gram-1-word-order"
+    ],
+    "reviewVocabIds": [
+      "v-81",
+      "v-82",
+      "v-83",
+      "v-84",
+      "v-85"
+    ],
+    "lectureSteps": {
+      "warmUpReviewVi": "Trước khi học 20 từ mới hôm nay, em hãy nhớ lại các từ bài trước đã học.",
+      "coreExplanationVi": "Động từ ly hợp như 上课 (vào học), 读书 (đọc sách) khi đi cùng thời lượng hoặc tân ngữ sẽ có cách tách riêng; trước mắt em dùng liền mạch như một cụm hành động.\n\nNhóm từ mới mở đầu của bài gồm: 看见 (kànjiàn), 可以 (kěyǐ), 课 (kè), 口 (kǒu), 块 (kuài), 来 (lái)...",
+      "simpleExamples": [
+        {
+          "id": "l-1-06-ex1",
+          "zh": "王老师教我们写汉字。",
+          "pinyin": "Wáng lǎoshī jiāo wǒmen xiě Hànzì.",
+          "vi": "Thầy Vương dạy chúng tôi viết chữ Hán."
+        },
+        {
+          "id": "l-1-06-ex2",
+          "zh": "我每天晚上复习生词。",
+          "pinyin": "Wǒ měitiān wǎnshang fùxí shēngcí.",
+          "vi": "Mỗi tối tôi đều ôn lại từ mới."
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm trường lớp, thầy cô và học tập vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-1-word-order.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề trường lớp, thầy cô và học tập trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: Trường lớp, thầy cô và học tập",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề trường lớp, thầy cô và học tập.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "王老师教我们写汉字。",
+          "pinyin": "Wáng lǎoshī jiāo wǒmen xiě Hànzì.",
+          "vi": "Thầy Vương dạy chúng tôi viết chữ Hán."
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "我每天晚上复习生词。",
+          "pinyin": "Wǒ měitiān wǎnshang fùxí shēngcí.",
+          "vi": "Mỗi tối tôi đều ôn lại từ mới."
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-1-06-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '看见' (kànjiàn):",
+        "promptZh": "看见",
+        "options": [
+          "nhìn thấy; bắt gặp",
+          "có thể; được; khả thi",
+          "môn học; khoá học; LT:門|门[men2]",
+          "miệng; lượng từ cho những thứ có miệng (người, động vật nuôi, đại bác, giếng, v.v.); lượng từ cho vết cắn hoặc ngụm"
+        ],
+        "answer": "nhìn thấy; bắt gặp",
+        "acceptedVariants": [],
+        "explanationVi": "看见 đọc là kànjiàn, nghĩa là: nhìn thấy; bắt gặp.",
+        "targetIds": [
+          "v-101"
+        ]
+      },
+      {
+        "id": "l-1-06-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa 'có thể; được; khả thi' (gợi ý pinyin: kěyǐ):",
+        "answer": "可以",
+        "acceptedVariants": [
+          "可以"
+        ],
+        "explanationVi": "kěyǐ viết là 可以.",
+        "targetIds": [
+          "v-102"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-1-06-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'kè'?",
+        "options": [
+          "课",
+          "看见",
+          "可以",
+          "口"
+        ],
+        "answer": "课",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 课 đọc là kè, nghĩa là môn học; khoá học; LT:門|门[men2].",
+        "targetIds": [
+          "v-103"
+        ]
+      },
+      {
+        "id": "l-1-06-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Thầy Vương dạy chúng tôi viết chữ Hán.'",
+        "answer": "王老师教我们写汉字。",
+        "acceptedVariants": [
+          "王老师教我们写汉字"
+        ],
+        "explanationVi": "Câu chuẩn: 王老师教我们写汉字。 (Wáng lǎoshī jiāo wǒmen xiě Hànzì.).",
+        "targetIds": [
+          "v-101",
+          "gram-1-word-order"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-1-06-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Mỗi tối tôi đều ôn lại từ mới.'",
+        "answer": "我每天晚上复习生词。",
+        "acceptedVariants": [
+          "我每天晚上复习生词"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 我每天晚上复习生词。 (Wǒ měitiān wǎnshang fùxí shēngcí.).",
+        "targetIds": [
+          "v-104",
+          "gram-1-word-order"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 20 từ HSK 1 phân bổ theo đề cương 11/2025."
+    }
+  },
+  {
+    "id": "l-1-07",
+    "hskLevel": 1,
+    "order": 7,
+    "topicId": "topic-vi-tri-phuong-huong",
+    "titleVi": "Bài 7: Vị trí, đồ vật và phương hướng",
+    "titleZh": "方位与物品",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 20 từ vựng trọng tâm về chủ đề vị trí, đồ vật và phương hướng.",
+      "Nhận diện 16 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [
+      "l-1-06"
+    ],
+    "newVocabIds": [
+      "v-121",
+      "v-122",
+      "v-123",
+      "v-124",
+      "v-125",
+      "v-126",
+      "v-127",
+      "v-128",
+      "v-129",
+      "v-130",
+      "v-131",
+      "v-132",
+      "v-133",
+      "v-134",
+      "v-135",
+      "v-136",
+      "v-137",
+      "v-138",
+      "v-139",
+      "v-140"
+    ],
+    "newHanziChars": [
+      "零",
+      "六",
+      "妈",
+      "吗",
+      "买",
+      "卖",
+      "忙",
+      "猫",
+      "么",
+      "没",
+      "妹",
+      "们",
+      "米",
+      "面",
+      "名",
+      "明"
+    ],
+    "newGrammarIds": [
+      "gram-1-word-order"
+    ],
+    "reviewVocabIds": [
+      "v-101",
+      "v-102",
+      "v-103",
+      "v-104",
+      "v-105"
+    ],
+    "lectureSteps": {
+      "warmUpReviewVi": "Trước khi học 20 từ mới hôm nay, em hãy nhớ lại các từ bài trước đã học.",
+      "coreExplanationVi": "Để nói đồ vật nằm ở đâu, đặt chữ 在 (ở) trước tên vị trí: Đồ vật + 在 + Nơi chốn + 上/下/里.\n\nNhóm từ mới mở đầu của bài gồm: 没事 (méishì), 没有 (méiyǒu), 妹妹 (mèimei), 们 (men), 米饭 (mǐfàn), 面包 (miànbāo)...",
+      "simpleExamples": [
+        {
+          "id": "l-1-07-ex1",
+          "zh": "我的电脑在桌子上。",
+          "pinyin": "Wǒ de diànnǎo zài zhuōzi shàng.",
+          "vi": "Máy tính của tôi ở trên bàn."
+        },
+        {
+          "id": "l-1-07-ex2",
+          "zh": "图书馆在教学楼的右边。",
+          "pinyin": "Túshūguǎn zài jiàoxuélóu de yòubian.",
+          "vi": "Thư viện nằm ở bên phải tòa nhà học."
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm vị trí, đồ vật và phương hướng vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-1-word-order.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề vị trí, đồ vật và phương hướng trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: Vị trí, đồ vật và phương hướng",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề vị trí, đồ vật và phương hướng.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "我的电脑在桌子上。",
+          "pinyin": "Wǒ de diànnǎo zài zhuōzi shàng.",
+          "vi": "Máy tính của tôi ở trên bàn."
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "图书馆在教学楼的右边。",
+          "pinyin": "Túshūguǎn zài jiàoxuélóu de yòubian.",
+          "vi": "Thư viện nằm ở bên phải tòa nhà học."
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-1-07-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '没事' (méishì):",
+        "promptZh": "没事",
+        "options": [
+          "không quan trọng; không có gì; đừng bận tâm",
+          "không có; không tồn tại; chưa",
+          "em gái; phụ nữ trẻ; LT:個|个[ge4]",
+          "dùng để chỉ số nhiều cho đại từ và danh từ chỉ người"
+        ],
+        "answer": "không quan trọng; không có gì; đừng bận tâm",
+        "acceptedVariants": [],
+        "explanationVi": "没事 đọc là méishì, nghĩa là: không quan trọng; không có gì; đừng bận tâm.",
+        "targetIds": [
+          "v-121"
+        ]
+      },
+      {
+        "id": "l-1-07-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa 'không có; không tồn tại; chưa' (gợi ý pinyin: méiyǒu):",
+        "answer": "没有",
+        "acceptedVariants": [
+          "沒有"
+        ],
+        "explanationVi": "méiyǒu viết là 没有.",
+        "targetIds": [
+          "v-122"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-1-07-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'mèimei'?",
+        "options": [
+          "妹妹",
+          "没事",
+          "没有",
+          "们"
+        ],
+        "answer": "妹妹",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 妹妹 đọc là mèimei, nghĩa là em gái; phụ nữ trẻ; LT:個|个[ge4].",
+        "targetIds": [
+          "v-123"
+        ]
+      },
+      {
+        "id": "l-1-07-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Máy tính của tôi ở trên bàn.'",
+        "answer": "我的电脑在桌子上。",
+        "acceptedVariants": [
+          "我的电脑在桌子上"
+        ],
+        "explanationVi": "Câu chuẩn: 我的电脑在桌子上。 (Wǒ de diànnǎo zài zhuōzi shàng.).",
+        "targetIds": [
+          "v-121",
+          "gram-1-word-order"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-1-07-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Thư viện nằm ở bên phải tòa nhà học.'",
+        "answer": "图书馆在教学楼的右边。",
+        "acceptedVariants": [
+          "图书馆在教学楼的右边"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 图书馆在教学楼的右边。 (Túshūguǎn zài jiàoxuélóu de yòubian.).",
+        "targetIds": [
+          "v-124",
+          "gram-1-word-order"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 20 từ HSK 1 phân bổ theo đề cương 11/2025."
+    }
+  },
+  {
+    "id": "l-1-08",
+    "hskLevel": 1,
+    "order": 8,
+    "topicId": "topic-di-lai-hoi-duong",
+    "titleVi": "Bài 8: Đi lại, phương tiện và hỏi đường",
+    "titleZh": "交通与问路",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 20 từ vựng trọng tâm về chủ đề đi lại, phương tiện và hỏi đường.",
+      "Nhận diện 16 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [
+      "l-1-07"
+    ],
+    "newVocabIds": [
+      "v-141",
+      "v-142",
+      "v-143",
+      "v-144",
+      "v-145",
+      "v-146",
+      "v-147",
+      "v-148",
+      "v-149",
+      "v-150",
+      "v-151",
+      "v-152",
+      "v-153",
+      "v-154",
+      "v-155",
+      "v-156",
+      "v-157",
+      "v-158",
+      "v-159",
+      "v-160"
+    ],
+    "newHanziChars": [
+      "哪",
+      "那",
+      "奶",
+      "男",
+      "脑",
+      "呢",
+      "能",
+      "你",
+      "年",
+      "您",
+      "牛",
+      "女",
+      "朋",
+      "漂",
+      "苹",
+      "七"
+    ],
+    "newGrammarIds": [
+      "gram-1-word-order"
+    ],
+    "reviewVocabIds": [
+      "v-121",
+      "v-122",
+      "v-123",
+      "v-124",
+      "v-125"
+    ],
+    "lectureSteps": {
+      "warmUpReviewVi": "Trước khi học 20 từ mới hôm nay, em hãy nhớ lại các từ bài trước đã học.",
+      "coreExplanationVi": "Phương tiện di chuyển (坐公交车, 骑车, 开车) luôn đứng trước động từ đi đến nơi nào đó (去公司, 去机场).\n\nNhóm từ mới mở đầu của bài gồm: 那些 (nàxiē), 男 (nán), 男朋友 (nánpéngyou), 呢 (ne), 能 (néng), 你 (nǐ)...",
+      "simpleExamples": [
+        {
+          "id": "l-1-08-ex1",
+          "zh": "请问，去火车站怎么走？",
+          "pinyin": "Qǐngwèn, qù huǒchēzhàn zěnme zǒu?",
+          "vi": "Xin hỏi, đi ga tàu hỏa đi đường nào ạ?"
+        },
+        {
+          "id": "l-1-08-ex2",
+          "zh": "我每天坐地铁去上班。",
+          "pinyin": "Wǒ měitiān zuò dìtiě qù shàngbān.",
+          "vi": "Mỗi ngày tôi đi tàu điện ngầm đi làm."
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm đi lại, phương tiện và hỏi đường vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-1-word-order.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề đi lại, phương tiện và hỏi đường trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: Đi lại, phương tiện và hỏi đường",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề đi lại, phương tiện và hỏi đường.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "请问，去火车站怎么走？",
+          "pinyin": "Qǐngwèn, qù huǒchēzhàn zěnme zǒu?",
+          "vi": "Xin hỏi, đi ga tàu hỏa đi đường nào ạ?"
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "我每天坐地铁去上班。",
+          "pinyin": "Wǒ měitiān zuò dìtiě qù shàngbān.",
+          "vi": "Mỗi ngày tôi đi tàu điện ngầm đi làm."
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-1-08-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '那些' (nàxiē):",
+        "promptZh": "那些",
+        "options": [
+          "những cái đó",
+          "nam; Nam tước, cấp thấp nhất trong năm cấp bậc quý tộc 五等爵位[wu3 deng3 jue2 wei4]",
+          "bạn trai",
+          "trợ từ chỉ rằng câu hỏi được hỏi trước đó áp dụng cho từ đứng trước (\"Còn ...?\", \"Và ...?\"); trợ từ để hỏi về địa điểm (\"Ở đâu ...?\"); trợ từ biểu thị ngắt quãng, nhấn mạnh từ đứng trước và cho người nghe thời gian tiếp nhận (\"được không?\", \"bạn hiểu không?\")"
+        ],
+        "answer": "những cái đó",
+        "acceptedVariants": [],
+        "explanationVi": "那些 đọc là nàxiē, nghĩa là: những cái đó.",
+        "targetIds": [
+          "v-141"
+        ]
+      },
+      {
+        "id": "l-1-08-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa 'nam; Nam tước, cấp thấp nhất trong năm cấp bậc quý tộc 五等爵位[wu3 deng3 jue2 wei4]' (gợi ý pinyin: nán):",
+        "answer": "男",
+        "acceptedVariants": [
+          "男"
+        ],
+        "explanationVi": "nán viết là 男.",
+        "targetIds": [
+          "v-142"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-1-08-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'nánpéngyou'?",
+        "options": [
+          "男朋友",
+          "那些",
+          "男",
+          "呢"
+        ],
+        "answer": "男朋友",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 男朋友 đọc là nánpéngyou, nghĩa là bạn trai.",
+        "targetIds": [
+          "v-143"
+        ]
+      },
+      {
+        "id": "l-1-08-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Xin hỏi, đi ga tàu hỏa đi đường nào ạ?'",
+        "answer": "请问，去火车站怎么走？",
+        "acceptedVariants": [
+          "请问，去火车站怎么走"
+        ],
+        "explanationVi": "Câu chuẩn: 请问，去火车站怎么走？ (Qǐngwèn, qù huǒchēzhàn zěnme zǒu?).",
+        "targetIds": [
+          "v-141",
+          "gram-1-word-order"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-1-08-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Mỗi ngày tôi đi tàu điện ngầm đi làm.'",
+        "answer": "我每天坐地铁去上班。",
+        "acceptedVariants": [
+          "我每天坐地铁去上班"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 我每天坐地铁去上班。 (Wǒ měitiān zuò dìtiě qù shàngbān.).",
+        "targetIds": [
+          "v-144",
+          "gram-1-word-order"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 20 từ HSK 1 phân bổ theo đề cương 11/2025."
+    }
+  },
+  {
+    "id": "l-1-09",
+    "hskLevel": 1,
+    "order": 9,
+    "topicId": "topic-thoi-tiet-bon-mua",
+    "titleVi": "Bài 9: Thời tiết và cảm nhận nóng lạnh",
+    "titleZh": "天气与季节",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 20 từ vựng trọng tâm về chủ đề thời tiết và cảm nhận nóng lạnh.",
+      "Nhận diện 16 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [
+      "l-1-08"
+    ],
+    "newVocabIds": [
+      "v-161",
+      "v-162",
+      "v-163",
+      "v-164",
+      "v-165",
+      "v-166",
+      "v-167",
+      "v-168",
+      "v-169",
+      "v-170",
+      "v-171",
+      "v-172",
+      "v-173",
+      "v-174",
+      "v-175",
+      "v-176",
+      "v-177",
+      "v-178",
+      "v-179",
+      "v-180"
+    ],
+    "newHanziChars": [
+      "期",
+      "起",
+      "气",
+      "千",
+      "前",
+      "钱",
+      "请",
+      "去",
+      "热",
+      "人",
+      "认",
+      "日",
+      "三",
+      "商",
+      "上",
+      "少"
+    ],
+    "newGrammarIds": [
+      "gram-1-negation-bu-mei"
+    ],
+    "reviewVocabIds": [
+      "v-141",
+      "v-142",
+      "v-143",
+      "v-144",
+      "v-145"
+    ],
+    "lectureSteps": {
+      "warmUpReviewVi": "Trước khi học 20 từ mới hôm nay, em hãy nhớ lại các từ bài trước đã học.",
+      "coreExplanationVi": "Khi nhận xét thời tiết như 冷, 热, 凉快, nhớ thêm 很 hoặc 挺 trước tính từ trong câu khẳng định nếu không có ý so sánh.\n\nNhóm từ mới mở đầu của bài gồm: 起床 (qǐchuáng), 千 (qiān), 前 (qián), 钱 (qián), 请 (qǐng), 请问 (qǐngwèn)...",
+      "simpleExamples": [
+        {
+          "id": "l-1-09-ex1",
+          "zh": "今天天气很暖和，不冷也不热。",
+          "pinyin": "Jīntiān tiānqì hěn nuǎnhuo, bù lěng yě bú rè.",
+          "vi": "Thời tiết hôm nay rất ấm áp, không lạnh cũng không nóng."
+        },
+        {
+          "id": "l-1-09-ex2",
+          "zh": "外面下雨了，记得带伞。",
+          "pinyin": "Wàimiàn xiàyǔ le, jìde dài sǎn.",
+          "vi": "Ngoài trời mưa rồi, nhớ mang theo ô nhé."
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm thời tiết và cảm nhận nóng lạnh vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-1-negation-bu-mei.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề thời tiết và cảm nhận nóng lạnh trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: Thời tiết và cảm nhận nóng lạnh",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề thời tiết và cảm nhận nóng lạnh.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "今天天气很暖和，不冷也不热。",
+          "pinyin": "Jīntiān tiānqì hěn nuǎnhuo, bù lěng yě bú rè.",
+          "vi": "Thời tiết hôm nay rất ấm áp, không lạnh cũng không nóng."
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "外面下雨了，记得带伞。",
+          "pinyin": "Wàimiàn xiàyǔ le, jìde dài sǎn.",
+          "vi": "Ngoài trời mưa rồi, nhớ mang theo ô nhé."
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-1-09-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '起床' (qǐchuáng):",
+        "promptZh": "起床",
+        "options": [
+          "thức dậy; ngủ dậy",
+          "một nghìn",
+          "trước; phía trước; tiến lên",
+          "họ [Qian2]"
+        ],
+        "answer": "thức dậy; ngủ dậy",
+        "acceptedVariants": [],
+        "explanationVi": "起床 đọc là qǐchuáng, nghĩa là: thức dậy; ngủ dậy.",
+        "targetIds": [
+          "v-161"
+        ]
+      },
+      {
+        "id": "l-1-09-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa 'một nghìn' (gợi ý pinyin: qiān):",
+        "answer": "千",
+        "acceptedVariants": [
+          "千"
+        ],
+        "explanationVi": "qiān viết là 千.",
+        "targetIds": [
+          "v-162"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-1-09-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'qián'?",
+        "options": [
+          "前",
+          "起床",
+          "千",
+          "钱"
+        ],
+        "answer": "前",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 前 đọc là qián, nghĩa là trước; phía trước; tiến lên.",
+        "targetIds": [
+          "v-163"
+        ]
+      },
+      {
+        "id": "l-1-09-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Thời tiết hôm nay rất ấm áp, không lạnh cũng không nóng.'",
+        "answer": "今天天气很暖和，不冷也不热。",
+        "acceptedVariants": [
+          "今天天气很暖和，不冷也不热"
+        ],
+        "explanationVi": "Câu chuẩn: 今天天气很暖和，不冷也不热。 (Jīntiān tiānqì hěn nuǎnhuo, bù lěng yě bú rè.).",
+        "targetIds": [
+          "v-161",
+          "gram-1-negation-bu-mei"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-1-09-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Ngoài trời mưa rồi, nhớ mang theo ô nhé.'",
+        "answer": "外面下雨了，记得带伞。",
+        "acceptedVariants": [
+          "外面下雨了，记得带伞"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 外面下雨了，记得带伞。 (Wàimiàn xiàyǔ le, jìde dài sǎn.).",
+        "targetIds": [
+          "v-164",
+          "gram-1-negation-bu-mei"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 20 từ HSK 1 phân bổ theo đề cương 11/2025."
+    }
+  },
+  {
+    "id": "l-1-10",
+    "hskLevel": 1,
+    "order": 10,
+    "topicId": "topic-sinh-hoat-hang-ngay",
+    "titleVi": "Bài 10: Sinh hoạt và thói quen mỗi ngày",
+    "titleZh": "日常生活",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 20 từ vựng trọng tâm về chủ đề sinh hoạt và thói quen mỗi ngày.",
+      "Nhận diện 16 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [
+      "l-1-09"
+    ],
+    "newVocabIds": [
+      "v-181",
+      "v-182",
+      "v-183",
+      "v-184",
+      "v-185",
+      "v-186",
+      "v-187",
+      "v-188",
+      "v-189",
+      "v-190",
+      "v-191",
+      "v-192",
+      "v-193",
+      "v-194",
+      "v-195",
+      "v-196",
+      "v-197",
+      "v-198",
+      "v-199",
+      "v-200"
+    ],
+    "newHanziChars": [
+      "谁",
+      "什",
+      "生",
+      "师",
+      "十",
+      "时",
+      "识",
+      "士",
+      "市",
+      "事",
+      "视",
+      "是",
+      "手",
+      "书",
+      "水",
+      "睡"
+    ],
+    "newGrammarIds": [
+      "gram-1-word-order"
+    ],
+    "reviewVocabIds": [
+      "v-161",
+      "v-162",
+      "v-163",
+      "v-164",
+      "v-165"
+    ],
+    "lectureSteps": {
+      "warmUpReviewVi": "Trước khi học 20 từ mới hôm nay, em hãy nhớ lại các từ bài trước đã học.",
+      "coreExplanationVi": "Các mốc giờ giấc cụ thể đặt trước động từ để kể lịch trình một ngày từ sáng tới tối.\n\nNhóm từ mới mở đầu của bài gồm: 谁 (shéi/shuí), 什么 (shénme), 生病 (shēngbìng), 十 (shí), 时候 (shíhou), 时间 (shíjiān)...",
+      "simpleExamples": [
+        {
+          "id": "l-1-10-ex1",
+          "zh": "我早上六点半起床，七点吃早饭。",
+          "pinyin": "Wǒ zǎoshang liù diǎn bàn qǐchuáng, qī diǎn chī zǎofàn.",
+          "vi": "Buổi sáng tôi dậy lúc sáu giờ rưỡi, bảy giờ ăn sáng."
+        },
+        {
+          "id": "l-1-10-ex2",
+          "zh": "晚上十一点睡觉。",
+          "pinyin": "Wǎnshang shíyī diǎn shuìjiào.",
+          "vi": "Tối mười một giờ đi ngủ."
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm sinh hoạt và thói quen mỗi ngày vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-1-word-order.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề sinh hoạt và thói quen mỗi ngày trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: Sinh hoạt và thói quen mỗi ngày",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề sinh hoạt và thói quen mỗi ngày.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "我早上六点半起床，七点吃早饭。",
+          "pinyin": "Wǒ zǎoshang liù diǎn bàn qǐchuáng, qī diǎn chī zǎofàn.",
+          "vi": "Buổi sáng tôi dậy lúc sáu giờ rưỡi, bảy giờ ăn sáng."
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "晚上十一点睡觉。",
+          "pinyin": "Wǎnshang shíyī diǎn shuìjiào.",
+          "vi": "Tối mười một giờ đi ngủ."
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-1-10-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '谁' (shéi/shuí):",
+        "promptZh": "谁",
+        "options": [
+          "ai; cũng đọc là [shui2]",
+          "gì?; điều gì đó; bất kỳ điều gì",
+          "bị ốm",
+          "mười; 10"
+        ],
+        "answer": "ai; cũng đọc là [shui2]",
+        "acceptedVariants": [],
+        "explanationVi": "谁 đọc là shéi/shuí, nghĩa là: ai; cũng đọc là [shui2].",
+        "targetIds": [
+          "v-181"
+        ]
+      },
+      {
+        "id": "l-1-10-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa 'gì?; điều gì đó; bất kỳ điều gì' (gợi ý pinyin: shénme):",
+        "answer": "什么",
+        "acceptedVariants": [
+          "什麼"
+        ],
+        "explanationVi": "shénme viết là 什么.",
+        "targetIds": [
+          "v-182"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-1-10-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'shēngbìng'?",
+        "options": [
+          "生病",
+          "谁",
+          "什么",
+          "十"
+        ],
+        "answer": "生病",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 生病 đọc là shēngbìng, nghĩa là bị ốm.",
+        "targetIds": [
+          "v-183"
+        ]
+      },
+      {
+        "id": "l-1-10-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Buổi sáng tôi dậy lúc sáu giờ rưỡi, bảy giờ ăn sáng.'",
+        "answer": "我早上六点半起床，七点吃早饭。",
+        "acceptedVariants": [
+          "我早上六点半起床，七点吃早饭"
+        ],
+        "explanationVi": "Câu chuẩn: 我早上六点半起床，七点吃早饭。 (Wǒ zǎoshang liù diǎn bàn qǐchuáng, qī diǎn chī zǎofàn.).",
+        "targetIds": [
+          "v-181",
+          "gram-1-word-order"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-1-10-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Tối mười một giờ đi ngủ.'",
+        "answer": "晚上十一点睡觉。",
+        "acceptedVariants": [
+          "晚上十一点睡觉"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 晚上十一点睡觉。 (Wǎnshang shíyī diǎn shuìjiào.).",
+        "targetIds": [
+          "v-184",
+          "gram-1-word-order"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 20 từ HSK 1 phân bổ theo đề cương 11/2025."
+    }
+  },
+  {
+    "id": "l-1-11",
+    "hskLevel": 1,
+    "order": 11,
+    "topicId": "topic-cong-viec-nghe-nghiep",
+    "titleVi": "Bài 11: Công việc, nghề nghiệp và nơi làm",
+    "titleZh": "工作与职业",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 20 từ vựng trọng tâm về chủ đề công việc, nghề nghiệp và nơi làm.",
+      "Nhận diện 16 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [
+      "l-1-10"
+    ],
+    "newVocabIds": [
+      "v-201",
+      "v-202",
+      "v-203",
+      "v-204",
+      "v-205",
+      "v-206",
+      "v-207",
+      "v-208",
+      "v-209",
+      "v-210",
+      "v-211",
+      "v-212",
+      "v-213",
+      "v-214",
+      "v-215",
+      "v-216",
+      "v-217",
+      "v-218",
+      "v-219",
+      "v-220"
+    ],
+    "newHanziChars": [
+      "说",
+      "司",
+      "四",
+      "岁",
+      "他",
+      "它",
+      "她",
+      "太",
+      "题",
+      "天",
+      "条",
+      "听",
+      "同",
+      "外",
+      "玩",
+      "晚"
+    ],
+    "newGrammarIds": [
+      "gram-1-questions"
+    ],
+    "reviewVocabIds": [
+      "v-181",
+      "v-182",
+      "v-183",
+      "v-184",
+      "v-185"
+    ],
+    "lectureSteps": {
+      "warmUpReviewVi": "Trước khi học 20 từ mới hôm nay, em hãy nhớ lại các từ bài trước đã học.",
+      "coreExplanationVi": "Hỏi nghề nghiệp lịch sự dùng 你做什么工作？ hoặc 你在哪儿工作？\n\nNhóm từ mới mở đầu của bài gồm: 它 (tā), 她 (tā), 他们 (tāmen), 它们 (tāmen), 她们 (tāmen), 太 (tài)...",
+      "simpleExamples": [
+        {
+          "id": "l-1-11-ex1",
+          "zh": "哥哥在一家医院工作，他是医生。",
+          "pinyin": "Gēge zài yì jiā yīyuàn gōngzuò, tā shì yīshēng.",
+          "vi": "Anh trai làm việc ở một bệnh viện, anh ấy là bác sĩ."
+        },
+        {
+          "id": "l-1-11-ex2",
+          "zh": "我下个月开始找工作。",
+          "pinyin": "Wǒ xià ge yuè kāishǐ zhǎo gōngzuò.",
+          "vi": "Tháng sau tôi bắt đầu tìm việc."
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm công việc, nghề nghiệp và nơi làm vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-1-questions.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề công việc, nghề nghiệp và nơi làm trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: Công việc, nghề nghiệp và nơi làm",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề công việc, nghề nghiệp và nơi làm.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "哥哥在一家医院工作，他是医生。",
+          "pinyin": "Gēge zài yì jiā yīyuàn gōngzuò, tā shì yīshēng.",
+          "vi": "Anh trai làm việc ở một bệnh viện, anh ấy là bác sĩ."
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "我下个月开始找工作。",
+          "pinyin": "Wǒ xià ge yuè kāishǐ zhǎo gōngzuò.",
+          "vi": "Tháng sau tôi bắt đầu tìm việc."
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-1-11-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '它' (tā):",
+        "promptZh": "它",
+        "options": [
+          "nó",
+          "cô ấy",
+          "họ; bọn họ",
+          "chúng; chúng nó"
+        ],
+        "answer": "nó",
+        "acceptedVariants": [],
+        "explanationVi": "它 đọc là tā, nghĩa là: nó.",
+        "targetIds": [
+          "v-201"
+        ]
+      },
+      {
+        "id": "l-1-11-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa 'cô ấy' (gợi ý pinyin: tā):",
+        "answer": "她",
+        "acceptedVariants": [
+          "她"
+        ],
+        "explanationVi": "tā viết là 她.",
+        "targetIds": [
+          "v-202"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-1-11-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'tāmen'?",
+        "options": [
+          "他们",
+          "它",
+          "她",
+          "它们"
+        ],
+        "answer": "他们",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 他们 đọc là tāmen, nghĩa là họ; bọn họ.",
+        "targetIds": [
+          "v-203"
+        ]
+      },
+      {
+        "id": "l-1-11-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Anh trai làm việc ở một bệnh viện, anh ấy là bác sĩ.'",
+        "answer": "哥哥在一家医院工作，他是医生。",
+        "acceptedVariants": [
+          "哥哥在一家医院工作，他是医生"
+        ],
+        "explanationVi": "Câu chuẩn: 哥哥在一家医院工作，他是医生。 (Gēge zài yì jiā yīyuàn gōngzuò, tā shì yīshēng.).",
+        "targetIds": [
+          "v-201",
+          "gram-1-questions"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-1-11-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Tháng sau tôi bắt đầu tìm việc.'",
+        "answer": "我下个月开始找工作。",
+        "acceptedVariants": [
+          "我下个月开始找工作"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 我下个月开始找工作。 (Wǒ xià ge yuè kāishǐ zhǎo gōngzuò.).",
+        "targetIds": [
+          "v-204",
+          "gram-1-questions"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 20 từ HSK 1 phân bổ theo đề cương 11/2025."
+    }
+  },
+  {
+    "id": "l-1-12",
+    "hskLevel": 1,
+    "order": 12,
+    "topicId": "topic-suc-khoe-co-the",
+    "titleVi": "Bài 12: Cơ thể và sức khỏe cơ bản",
+    "titleZh": "身体与健康",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 20 từ vựng trọng tâm về chủ đề cơ thể và sức khỏe cơ bản.",
+      "Nhận diện 16 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [
+      "l-1-11"
+    ],
+    "newVocabIds": [
+      "v-221",
+      "v-222",
+      "v-223",
+      "v-224",
+      "v-225",
+      "v-226",
+      "v-227",
+      "v-228",
+      "v-229",
+      "v-230",
+      "v-231",
+      "v-232",
+      "v-233",
+      "v-234",
+      "v-235",
+      "v-236",
+      "v-237",
+      "v-238",
+      "v-239",
+      "v-240"
+    ],
+    "newHanziChars": [
+      "喂",
+      "文",
+      "问",
+      "我",
+      "五",
+      "午",
+      "西",
+      "息",
+      "习",
+      "喜",
+      "系",
+      "下",
+      "先",
+      "现",
+      "想",
+      "小"
+    ],
+    "newGrammarIds": [
+      "gram-1-negation-bu-mei"
+    ],
+    "reviewVocabIds": [
+      "v-201",
+      "v-202",
+      "v-203",
+      "v-204",
+      "v-205"
+    ],
+    "lectureSteps": {
+      "warmUpReviewVi": "Trước khi học 20 từ mới hôm nay, em hãy nhớ lại các từ bài trước đã học.",
+      "coreExplanationVi": "Diễn tả mệt mỏi hay đau nhức dùng 很累, 不舒服; nếu hôm qua ốm không đi làm được dùng 没去.\n\nNhóm từ mới mở đầu của bài gồm: 我 (wǒ), 我们 (wǒmen), 五 (wǔ), 午饭 (wǔfàn), 喜欢 (xǐhuan), 下 (xià)...",
+      "simpleExamples": [
+        {
+          "id": "l-1-12-ex1",
+          "zh": "他今天有点儿不舒服，去医院看病了。",
+          "pinyin": "Tā jīntiān yǒudiǎnr bù shūfu, qù yīyuàn kànbìng le.",
+          "vi": "Hôm nay anh ấy hơi khó chịu nên đã đi bệnh viện khám bệnh."
+        },
+        {
+          "id": "l-1-12-ex2",
+          "zh": "多喝热水，好好休息。",
+          "pinyin": "Duō hē rè shuǐ, hǎohao xiūxi.",
+          "vi": "Uống nhiều nước ấm và nghỉ ngơi cho khỏe nhé."
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm cơ thể và sức khỏe cơ bản vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-1-negation-bu-mei.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề cơ thể và sức khỏe cơ bản trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: Cơ thể và sức khỏe cơ bản",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề cơ thể và sức khỏe cơ bản.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "他今天有点儿不舒服，去医院看病了。",
+          "pinyin": "Tā jīntiān yǒudiǎnr bù shūfu, qù yīyuàn kànbìng le.",
+          "vi": "Hôm nay anh ấy hơi khó chịu nên đã đi bệnh viện khám bệnh."
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "多喝热水，好好休息。",
+          "pinyin": "Duō hē rè shuǐ, hǎohao xiūxi.",
+          "vi": "Uống nhiều nước ấm và nghỉ ngơi cho khỏe nhé."
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-1-12-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '我' (wǒ):",
+        "promptZh": "我",
+        "options": [
+          "tôi; mình; của tôi",
+          "chúng tôi; chúng ta; bản thân chúng ta; của chúng tôi",
+          "năm; 5",
+          "bữa trưa; LT:份[fen4],頓|顿[dun4],次[ci4],餐[can1]"
+        ],
+        "answer": "tôi; mình; của tôi",
+        "acceptedVariants": [],
+        "explanationVi": "我 đọc là wǒ, nghĩa là: tôi; mình; của tôi.",
+        "targetIds": [
+          "v-221"
+        ]
+      },
+      {
+        "id": "l-1-12-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa 'chúng tôi; chúng ta; bản thân chúng ta; của chúng tôi' (gợi ý pinyin: wǒmen):",
+        "answer": "我们",
+        "acceptedVariants": [
+          "我們"
+        ],
+        "explanationVi": "wǒmen viết là 我们.",
+        "targetIds": [
+          "v-222"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-1-12-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'wǔ'?",
+        "options": [
+          "五",
+          "我",
+          "我们",
+          "午饭"
+        ],
+        "answer": "五",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 五 đọc là wǔ, nghĩa là năm; 5.",
+        "targetIds": [
+          "v-223"
+        ]
+      },
+      {
+        "id": "l-1-12-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Hôm nay anh ấy hơi khó chịu nên đã đi bệnh viện khám bệnh.'",
+        "answer": "他今天有点儿不舒服，去医院看病了。",
+        "acceptedVariants": [
+          "他今天有点儿不舒服，去医院看病了"
+        ],
+        "explanationVi": "Câu chuẩn: 他今天有点儿不舒服，去医院看病了。 (Tā jīntiān yǒudiǎnr bù shūfu, qù yīyuàn kànbìng le.).",
+        "targetIds": [
+          "v-221",
+          "gram-1-negation-bu-mei"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-1-12-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Uống nhiều nước ấm và nghỉ ngơi cho khỏe nhé.'",
+        "answer": "多喝热水，好好休息。",
+        "acceptedVariants": [
+          "多喝热水，好好休息"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 多喝热水，好好休息。 (Duō hē rè shuǐ, hǎohao xiūxi.).",
+        "targetIds": [
+          "v-224",
+          "gram-1-negation-bu-mei"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 20 từ HSK 1 phân bổ theo đề cương 11/2025."
+    }
+  },
+  {
+    "id": "l-1-13",
+    "hskLevel": 1,
+    "order": 13,
+    "topicId": "topic-dien-thoai-hen-gap",
+    "titleVi": "Bài 13: Gọi điện thoại và hẹn gặp",
+    "titleZh": "打电话与约会",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 20 từ vựng trọng tâm về chủ đề gọi điện thoại và hẹn gặp.",
+      "Nhận diện 16 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [
+      "l-1-12"
+    ],
+    "newVocabIds": [
+      "v-241",
+      "v-242",
+      "v-243",
+      "v-244",
+      "v-245",
+      "v-246",
+      "v-247",
+      "v-248",
+      "v-249",
+      "v-250",
+      "v-251",
+      "v-252",
+      "v-253",
+      "v-254",
+      "v-255",
+      "v-256",
+      "v-257",
+      "v-258",
+      "v-259",
+      "v-260"
+    ],
+    "newHanziChars": [
+      "校",
+      "些",
+      "写",
+      "谢",
+      "新",
+      "星",
+      "兴",
+      "休",
+      "学",
+      "雪",
+      "样",
+      "要",
+      "也",
+      "一",
+      "衣",
+      "医"
+    ],
+    "newGrammarIds": [
+      "gram-1-questions"
+    ],
+    "reviewVocabIds": [
+      "v-221",
+      "v-222",
+      "v-223",
+      "v-224",
+      "v-225"
+    ],
+    "lectureSteps": {
+      "warmUpReviewVi": "Trước khi học 20 từ mới hôm nay, em hãy nhớ lại các từ bài trước đã học.",
+      "coreExplanationVi": "Mở đầu cuộc gọi dùng 喂 (alo); hẹn thời gian và địa điểm đặt trước động từ gặp mặt (见面).\n\nNhóm từ mới mở đầu của bài gồm: 谢谢 (xièxie), 新 (xīn), 星期 (xīngqī), 星期日 (xīngqīrì), 星期天 (xīngqītiān), 休息 (xiūxi)...",
+      "simpleExamples": [
+        {
+          "id": "l-1-13-ex1",
+          "zh": "喂，请问李明在吗？",
+          "pinyin": "Wèi, qǐngwèn Lǐ Míng zài ma?",
+          "vi": "Alo, xin hỏi Lý Minh có ở đó không?"
+        },
+        {
+          "id": "l-1-13-ex2",
+          "zh": "我们星期六下午两点在咖啡馆见面吧。",
+          "pinyin": "Wǒmen xīngqīliù xiàwǔ liǎng diǎn zài kāfēiguǎn jiànmiàn ba.",
+          "vi": "Chiều thứ Bảy hai giờ chúng mình gặp nhau ở quán cà phê nhé."
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm gọi điện thoại và hẹn gặp vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-1-questions.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề gọi điện thoại và hẹn gặp trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: Gọi điện thoại và hẹn gặp",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề gọi điện thoại và hẹn gặp.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "喂，请问李明在吗？",
+          "pinyin": "Wèi, qǐngwèn Lǐ Míng zài ma?",
+          "vi": "Alo, xin hỏi Lý Minh có ở đó không?"
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "我们星期六下午两点在咖啡馆见面吧。",
+          "pinyin": "Wǒmen xīngqīliù xiàwǔ liǎng diǎn zài kāfēiguǎn jiànmiàn ba.",
+          "vi": "Chiều thứ Bảy hai giờ chúng mình gặp nhau ở quán cà phê nhé."
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-1-13-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '谢谢' (xièxie):",
+        "promptZh": "谢谢",
+        "options": [
+          "cảm ơn; cảm ơn bạn",
+          "viết tắt của Tân Cương 新疆[Xin1jiang1]; viết tắt của Singapore 新加坡[Xin1jia1po1]; họ [Xin1]",
+          "tuần; LT:個|个[ge4]; ngày trong tuần",
+          "chủ nhật; LT:個|个[ge4]"
+        ],
+        "answer": "cảm ơn; cảm ơn bạn",
+        "acceptedVariants": [],
+        "explanationVi": "谢谢 đọc là xièxie, nghĩa là: cảm ơn; cảm ơn bạn.",
+        "targetIds": [
+          "v-241"
+        ]
+      },
+      {
+        "id": "l-1-13-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa 'viết tắt của Tân Cương 新疆[Xin1jiang1]; viết tắt của Singapore 新加坡[Xin1jia1po1]; họ [Xin1]' (gợi ý pinyin: xīn):",
+        "answer": "新",
+        "acceptedVariants": [
+          "新"
+        ],
+        "explanationVi": "xīn viết là 新.",
+        "targetIds": [
+          "v-242"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-1-13-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'xīngqī'?",
+        "options": [
+          "星期",
+          "谢谢",
+          "新",
+          "星期日"
+        ],
+        "answer": "星期",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 星期 đọc là xīngqī, nghĩa là tuần; LT:個|个[ge4]; ngày trong tuần.",
+        "targetIds": [
+          "v-243"
+        ]
+      },
+      {
+        "id": "l-1-13-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Alo, xin hỏi Lý Minh có ở đó không?'",
+        "answer": "喂，请问李明在吗？",
+        "acceptedVariants": [
+          "喂，请问李明在吗"
+        ],
+        "explanationVi": "Câu chuẩn: 喂，请问李明在吗？ (Wèi, qǐngwèn Lǐ Míng zài ma?).",
+        "targetIds": [
+          "v-241",
+          "gram-1-questions"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-1-13-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Chiều thứ Bảy hai giờ chúng mình gặp nhau ở quán cà phê nhé.'",
+        "answer": "我们星期六下午两点在咖啡馆见面吧。",
+        "acceptedVariants": [
+          "我们星期六下午两点在咖啡馆见面吧"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 我们星期六下午两点在咖啡馆见面吧。 (Wǒmen xīngqīliù xiàwǔ liǎng diǎn zài kāfēiguǎn jiànmiàn ba.).",
+        "targetIds": [
+          "v-244",
+          "gram-1-questions"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 20 từ HSK 1 phân bổ theo đề cương 11/2025."
+    }
+  },
+  {
+    "id": "l-1-14",
+    "hskLevel": 1,
+    "order": 14,
+    "topicId": "topic-so-thich-giai-tri",
+    "titleVi": "Bài 14: Sở thích và hoạt động cuối tuần",
+    "titleZh": "爱好与周末",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 20 từ vựng trọng tâm về chủ đề sở thích và hoạt động cuối tuần.",
+      "Nhận diện 16 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [
+      "l-1-13"
+    ],
+    "newVocabIds": [
+      "v-261",
+      "v-262",
+      "v-263",
+      "v-264",
+      "v-265",
+      "v-266",
+      "v-267",
+      "v-268",
+      "v-269",
+      "v-270",
+      "v-271",
+      "v-272",
+      "v-273",
+      "v-274",
+      "v-275",
+      "v-276",
+      "v-277",
+      "v-278",
+      "v-279",
+      "v-280"
+    ],
+    "newHanziChars": [
+      "宜",
+      "以",
+      "椅",
+      "影",
+      "友",
+      "有",
+      "雨",
+      "语",
+      "元",
+      "院",
+      "月",
+      "再",
+      "在",
+      "早",
+      "怎",
+      "找"
+    ],
+    "newGrammarIds": [
+      "gram-1-word-order"
+    ],
+    "reviewVocabIds": [
+      "v-241",
+      "v-242",
+      "v-243",
+      "v-244",
+      "v-245"
+    ],
+    "lectureSteps": {
+      "warmUpReviewVi": "Trước khi học 20 từ mới hôm nay, em hãy nhớ lại các từ bài trước đã học.",
+      "coreExplanationVi": "Dùng 喜欢 + Động từ/Danh từ để nói sở thích; dùng 会 để nói khả năng học được như hát, bơi, nấu ăn.\n\nNhóm từ mới mở đầu của bài gồm: 一点儿 (yìdiǎnr), 一些 (yìxiē), 有 (yǒu), 有的 (yǒude), 有点儿 (yǒudiǎnr), 有些 (yǒuxiē)...",
+      "simpleExamples": [
+        {
+          "id": "l-1-14-ex1",
+          "zh": "我喜欢看电影，也喜欢听音乐。",
+          "pinyin": "Wǒ xǐhuan kàn diànyǐng, yě xǐhuan tīng yīnyuè.",
+          "vi": "Tôi thích xem phim, cũng thích nghe nhạc."
+        },
+        {
+          "id": "l-1-14-ex2",
+          "zh": "周末我常和朋友一起打球。",
+          "pinyin": "Zhōumò wǒ cháng hé péngyou yìqǐ dǎqiú.",
+          "vi": "Cuối tuần tôi hay chơi bóng cùng bạn bè."
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm sở thích và hoạt động cuối tuần vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-1-word-order.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề sở thích và hoạt động cuối tuần trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: Sở thích và hoạt động cuối tuần",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề sở thích và hoạt động cuối tuần.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "我喜欢看电影，也喜欢听音乐。",
+          "pinyin": "Wǒ xǐhuan kàn diànyǐng, yě xǐhuan tīng yīnyuè.",
+          "vi": "Tôi thích xem phim, cũng thích nghe nhạc."
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "周末我常和朋友一起打球。",
+          "pinyin": "Zhōumò wǒ cháng hé péngyou yìqǐ dǎqiú.",
+          "vi": "Cuối tuần tôi hay chơi bóng cùng bạn bè."
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-1-14-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '一点儿' (yìdiǎnr):",
+        "promptZh": "一点儿",
+        "options": [
+          "biến thể er hoá của 一點|一点[yi1 dian3]",
+          "một số; một vài; một ít",
+          "có; có (gì đó); (dạng kết hợp) có; với; mang tính chất gì đó (như trong 有意[you3 yi4] cố ý)",
+          "(có) một số (người...); một số (tồn tại)"
+        ],
+        "answer": "biến thể er hoá của 一點|一点[yi1 dian3]",
+        "acceptedVariants": [],
+        "explanationVi": "一点儿 đọc là yìdiǎnr, nghĩa là: biến thể er hoá của 一點|一点[yi1 dian3].",
+        "targetIds": [
+          "v-261"
+        ]
+      },
+      {
+        "id": "l-1-14-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa 'một số; một vài; một ít' (gợi ý pinyin: yìxiē):",
+        "answer": "一些",
+        "acceptedVariants": [
+          "一些"
+        ],
+        "explanationVi": "yìxiē viết là 一些.",
+        "targetIds": [
+          "v-262"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-1-14-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'yǒu'?",
+        "options": [
+          "有",
+          "一点儿",
+          "一些",
+          "有的"
+        ],
+        "answer": "有",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 有 đọc là yǒu, nghĩa là có; có (gì đó); (dạng kết hợp) có; với; mang tính chất gì đó (như trong 有意[you3 yi4] cố ý).",
+        "targetIds": [
+          "v-263"
+        ]
+      },
+      {
+        "id": "l-1-14-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Tôi thích xem phim, cũng thích nghe nhạc.'",
+        "answer": "我喜欢看电影，也喜欢听音乐。",
+        "acceptedVariants": [
+          "我喜欢看电影，也喜欢听音乐"
+        ],
+        "explanationVi": "Câu chuẩn: 我喜欢看电影，也喜欢听音乐。 (Wǒ xǐhuan kàn diànyǐng, yě xǐhuan tīng yīnyuè.).",
+        "targetIds": [
+          "v-261",
+          "gram-1-word-order"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-1-14-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Cuối tuần tôi hay chơi bóng cùng bạn bè.'",
+        "answer": "周末我常和朋友一起打球。",
+        "acceptedVariants": [
+          "周末我常和朋友一起打球"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 周末我常和朋友一起打球。 (Zhōumò wǒ cháng hé péngyou yìqǐ dǎqiú.).",
+        "targetIds": [
+          "v-264",
+          "gram-1-word-order"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 20 từ HSK 1 phân bổ theo đề cương 11/2025."
+    }
+  },
+  {
+    "id": "l-1-15",
+    "hskLevel": 1,
+    "order": 15,
+    "topicId": "topic-on-tap-tong-hop-hsk1",
+    "titleVi": "Bài 15: Tổng hợp giao tiếp thiết yếu HSK 1",
+    "titleZh": "HSK一级综合运用",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 20 từ vựng trọng tâm về chủ đề tổng hợp giao tiếp thiết yếu hsk 1.",
+      "Nhận diện 16 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [
+      "l-1-14"
+    ],
+    "newVocabIds": [
+      "v-281",
+      "v-282",
+      "v-283",
+      "v-284",
+      "v-285",
+      "v-286",
+      "v-287",
+      "v-288",
+      "v-289",
+      "v-290",
+      "v-291",
+      "v-292",
+      "v-293",
+      "v-294",
+      "v-295",
+      "v-296",
+      "v-297",
+      "v-298",
+      "v-299",
+      "v-300"
+    ],
+    "newHanziChars": [
+      "这",
+      "真",
+      "正",
+      "知",
+      "只",
+      "中",
+      "钟",
+      "住",
+      "桌",
+      "子",
+      "字",
+      "租",
+      "昨",
+      "作",
+      "坐",
+      "做"
+    ],
+    "newGrammarIds": [
+      "gram-1-questions"
+    ],
+    "reviewVocabIds": [
+      "v-261",
+      "v-262",
+      "v-263",
+      "v-264",
+      "v-265"
+    ],
+    "lectureSteps": {
+      "warmUpReviewVi": "Trước khi học 20 từ mới hôm nay, em hãy nhớ lại các từ bài trước đã học.",
+      "coreExplanationVi": "Bài tổng kết giúp em kết nối toàn bộ 300 từ vựng HSK 1 thành đoạn giới thiệu bản thân và hội thoại trôi chảy.\n\nNhóm từ mới mở đầu của bài gồm: 这个 (zhège), 这里 (zhèlǐ), 这儿 (zhèr), 这些 (zhèxiē), 真 (zhēn), 正在 (zhèngzài)...",
+      "simpleExamples": [
+        {
+          "id": "l-1-15-ex1",
+          "zh": "大家好，我学汉语三个月了，现在能看懂简单的问题。",
+          "pinyin": "Dàjiā hǎo, wǒ xué Hànyǔ sān ge yuè le, xiànzài néng kàndǒng jiǎndān de wèntí.",
+          "vi": "Chào mọi người, tôi học tiếng Trung được ba tháng rồi, giờ đọc hiểu được các câu hỏi đơn giản."
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm tổng hợp giao tiếp thiết yếu hsk 1 vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-1-questions.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề tổng hợp giao tiếp thiết yếu hsk 1 trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: Tổng hợp giao tiếp thiết yếu HSK 1",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề tổng hợp giao tiếp thiết yếu hsk 1.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "大家好，我学汉语三个月了，现在能看懂简单的问题。",
+          "pinyin": "Dàjiā hǎo, wǒ xué Hànyǔ sān ge yuè le, xiànzài néng kàndǒng jiǎndān de wèntí.",
+          "vi": "Chào mọi người, tôi học tiếng Trung được ba tháng rồi, giờ đọc hiểu được các câu hỏi đơn giản."
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "大家好，我学汉语三个月了，现在能看懂简单的问题。",
+          "pinyin": "Dàjiā hǎo, wǒ xué Hànyǔ sān ge yuè le, xiànzài néng kàndǒng jiǎndān de wèntí.",
+          "vi": "Chào mọi người, tôi học tiếng Trung được ba tháng rồi, giờ đọc hiểu được các câu hỏi đơn giản."
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-1-15-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '这个' (zhège):",
+        "promptZh": "这个",
+        "options": [
+          "(đại từ) này; (tính từ) này",
+          "biến thể của 這裡|这里[zhe4 li3]",
+          "ở đây",
+          "những... này"
+        ],
+        "answer": "(đại từ) này; (tính từ) này",
+        "acceptedVariants": [],
+        "explanationVi": "这个 đọc là zhège, nghĩa là: (đại từ) này; (tính từ) này.",
+        "targetIds": [
+          "v-281"
+        ]
+      },
+      {
+        "id": "l-1-15-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa 'biến thể của 這裡|这里[zhe4 li3]' (gợi ý pinyin: zhèlǐ):",
+        "answer": "这里",
+        "acceptedVariants": [
+          "這裏"
+        ],
+        "explanationVi": "zhèlǐ viết là 这里.",
+        "targetIds": [
+          "v-282"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-1-15-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'zhèr'?",
+        "options": [
+          "这儿",
+          "这个",
+          "这里",
+          "这些"
+        ],
+        "answer": "这儿",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 这儿 đọc là zhèr, nghĩa là ở đây.",
+        "targetIds": [
+          "v-283"
+        ]
+      },
+      {
+        "id": "l-1-15-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Chào mọi người, tôi học tiếng Trung được ba tháng rồi, giờ đọc hiểu được các câu hỏi đơn giản.'",
+        "answer": "大家好，我学汉语三个月了，现在能看懂简单的问题。",
+        "acceptedVariants": [
+          "大家好，我学汉语三个月了，现在能看懂简单的问题"
+        ],
+        "explanationVi": "Câu chuẩn: 大家好，我学汉语三个月了，现在能看懂简单的问题。 (Dàjiā hǎo, wǒ xué Hànyǔ sān ge yuè le, xiànzài néng kàndǒng jiǎndān de wèntí.).",
+        "targetIds": [
+          "v-281",
+          "gram-1-questions"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-1-15-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Chào mọi người, tôi học tiếng Trung được ba tháng rồi, giờ đọc hiểu được các câu hỏi đơn giản.'",
+        "answer": "大家好，我学汉语三个月了，现在能看懂简单的问题。",
+        "acceptedVariants": [
+          "大家好，我学汉语三个月了，现在能看懂简单的问题"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 大家好，我学汉语三个月了，现在能看懂简单的问题。 (Dàjiā hǎo, wǒ xué Hànyǔ sān ge yuè le, xiànzài néng kàndǒng jiǎndān de wèntí.).",
+        "targetIds": [
+          "v-284",
+          "gram-1-questions"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 20 từ HSK 1 phân bổ theo đề cương 11/2025."
+    }
+  },
+  {
+    "id": "l-2-01",
+    "hskLevel": 2,
+    "order": 1,
+    "topicId": "topic-ngoai-hinh-sinh-nhat",
+    "titleVi": "Bài 1: Ngoại hình, trang phục và sinh nhật",
+    "titleZh": "外貌与生日",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 17 từ vựng trọng tâm về chủ đề ngoại hình, trang phục và sinh nhật.",
+      "Nhận diện 11 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [
+      "l-1-15"
+    ],
+    "newVocabIds": [
+      "v-301",
+      "v-302",
+      "v-303",
+      "v-304",
+      "v-305",
+      "v-306",
+      "v-307",
+      "v-308",
+      "v-309",
+      "v-310",
+      "v-311",
+      "v-312",
+      "v-313",
+      "v-314",
+      "v-315",
+      "v-316",
+      "v-317"
+    ],
+    "newHanziChars": [
+      "啊",
+      "帮",
+      "备",
+      "比",
+      "笔",
+      "表",
+      "别",
+      "步",
+      "场",
+      "词",
+      "次"
+    ],
+    "newGrammarIds": [
+      "gram-2-particles-de"
+    ],
+    "reviewVocabIds": [],
+    "lectureSteps": {
+      "warmUpReviewVi": "Đây là bài mở đầu, em tập làm quen với cách đặt câu ngắn và phát âm đúng 4 thanh điệu.",
+      "coreExplanationVi": "Khi miêu tả ai đó mặc gì đang giữ nguyên trên người, dùng Động từ + 着 (chẳng hạn 穿着蓝衣服, 戴着眼镜).\n\nNhóm từ mới mở đầu của bài gồm: 啊 (a), 爱好 (àihào), 白色 (báisè), 班 (bān), 帮 (bāng), 帮忙 (bāngmáng)...",
+      "simpleExamples": [
+        {
+          "id": "l-2-01-ex1",
+          "zh": "那个穿着白衬衫的人是我的同学。",
+          "pinyin": "Nàge chuān zhe bái chènshān de rén shì wǒ de tóngxué.",
+          "vi": "Người mặc áo sơ mi trắng kia là bạn học của tôi."
+        },
+        {
+          "id": "l-2-01-ex2",
+          "zh": "祝你生日快乐！",
+          "pinyin": "Zhù nǐ shēngri kuàilè!",
+          "vi": "Chúc bạn sinh nhật vui vẻ!"
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm ngoại hình, trang phục và sinh nhật vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-2-particles-de.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề ngoại hình, trang phục và sinh nhật trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: Ngoại hình, trang phục và sinh nhật",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề ngoại hình, trang phục và sinh nhật.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "那个穿着白衬衫的人是我的同学。",
+          "pinyin": "Nàge chuān zhe bái chènshān de rén shì wǒ de tóngxué.",
+          "vi": "Người mặc áo sơ mi trắng kia là bạn học của tôi."
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "祝你生日快乐！",
+          "pinyin": "Zhù nǐ shēngri kuàilè!",
+          "vi": "Chúc bạn sinh nhật vui vẻ!"
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-2-01-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '啊' (a):",
+        "promptZh": "啊",
+        "options": [
+          "thán từ kết thúc câu, thể hiện sự khẳng định, tán thành hoặc đồng ý",
+          "thích; đam mê; lấy làm thú vui; say mê; sở thích; LT:個|个[ge4]",
+          "màu trắng; nghĩa bóng: phản động; chống cộng sản",
+          "họ [Ban1]"
+        ],
+        "answer": "thán từ kết thúc câu, thể hiện sự khẳng định, tán thành hoặc đồng ý",
+        "acceptedVariants": [],
+        "explanationVi": "啊 đọc là a, nghĩa là: thán từ kết thúc câu, thể hiện sự khẳng định, tán thành hoặc đồng ý.",
+        "targetIds": [
+          "v-301"
+        ]
+      },
+      {
+        "id": "l-2-01-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa 'thích; đam mê; lấy làm thú vui; say mê; sở thích; LT:個|个[ge4]' (gợi ý pinyin: àihào):",
+        "answer": "爱好",
+        "acceptedVariants": [
+          "愛好"
+        ],
+        "explanationVi": "àihào viết là 爱好.",
+        "targetIds": [
+          "v-302"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-2-01-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'báisè'?",
+        "options": [
+          "白色",
+          "啊",
+          "爱好",
+          "班"
+        ],
+        "answer": "白色",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 白色 đọc là báisè, nghĩa là màu trắng; nghĩa bóng: phản động; chống cộng sản.",
+        "targetIds": [
+          "v-303"
+        ]
+      },
+      {
+        "id": "l-2-01-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Người mặc áo sơ mi trắng kia là bạn học của tôi.'",
+        "answer": "那个穿着白衬衫的人是我的同学。",
+        "acceptedVariants": [
+          "那个穿着白衬衫的人是我的同学"
+        ],
+        "explanationVi": "Câu chuẩn: 那个穿着白衬衫的人是我的同学。 (Nàge chuān zhe bái chènshān de rén shì wǒ de tóngxué.).",
+        "targetIds": [
+          "v-301",
+          "gram-2-particles-de"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-2-01-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Chúc bạn sinh nhật vui vẻ!'",
+        "answer": "祝你生日快乐！",
+        "acceptedVariants": [
+          "祝你生日快乐"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 祝你生日快乐！ (Zhù nǐ shēngri kuàilè!).",
+        "targetIds": [
+          "v-304",
+          "gram-2-particles-de"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 17 từ HSK 2 phân bổ theo đề cương 11/2025."
+    }
+  },
+  {
+    "id": "l-2-02",
+    "hskLevel": 2,
+    "order": 2,
+    "topicId": "topic-mua-sam-mac-ca",
+    "titleVi": "Bài 2: Chọn cỡ đồ, màu sắc và so sánh giá",
+    "titleZh": "挑选与比较",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 17 từ vựng trọng tâm về chủ đề chọn cỡ đồ, màu sắc và so sánh giá.",
+      "Nhận diện 11 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [
+      "l-2-01"
+    ],
+    "newVocabIds": [
+      "v-318",
+      "v-319",
+      "v-320",
+      "v-321",
+      "v-322",
+      "v-323",
+      "v-324",
+      "v-325",
+      "v-326",
+      "v-327",
+      "v-328",
+      "v-329",
+      "v-330",
+      "v-331",
+      "v-332",
+      "v-333",
+      "v-334"
+    ],
+    "newHanziChars": [
+      "从",
+      "错",
+      "但",
+      "地",
+      "等",
+      "店",
+      "懂",
+      "动",
+      "啡",
+      "夫",
+      "告"
+    ],
+    "newGrammarIds": [
+      "gram-2-compare-bi"
+    ],
+    "reviewVocabIds": [
+      "v-301",
+      "v-302",
+      "v-303",
+      "v-304",
+      "v-305"
+    ],
+    "lectureSteps": {
+      "warmUpReviewVi": "Trước khi học 17 từ mới hôm nay, em hãy nhớ lại các từ bài trước đã học.",
+      "coreExplanationVi": "Khi so sánh hai món đồ, đặt A + 比 + B + Tính từ. Nhớ không đặt 很 trước tính từ sau 比.\n\nNhóm từ mới mở đầu của bài gồm: 出来 (chūlái), 出门 (chūmén), 出去 (chūqù), 床 (chuáng), 词 (cí), 次 (cì)...",
+      "simpleExamples": [
+        {
+          "id": "l-2-02-ex1",
+          "zh": "这双鞋比那双好看，但是贵了一点儿。",
+          "pinyin": "Zhè shuāng xié bǐ nà shuāng hǎokàn, dànshì guì le yìdiǎnr.",
+          "vi": "Đôi giày này đẹp hơn đôi kia, nhưng đắt hơn một chút."
+        },
+        {
+          "id": "l-2-02-ex2",
+          "zh": "请问有没有小一号的？",
+          "pinyin": "Qǐngwèn yǒu méiyǒu xiǎo yí hào de?",
+          "vi": "Xin hỏi có cỡ nhỏ hơn một số không ạ?"
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm chọn cỡ đồ, màu sắc và so sánh giá vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-2-compare-bi.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề chọn cỡ đồ, màu sắc và so sánh giá trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: Chọn cỡ đồ, màu sắc và so sánh giá",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề chọn cỡ đồ, màu sắc và so sánh giá.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "这双鞋比那双好看，但是贵了一点儿。",
+          "pinyin": "Zhè shuāng xié bǐ nà shuāng hǎokàn, dànshì guì le yìdiǎnr.",
+          "vi": "Đôi giày này đẹp hơn đôi kia, nhưng đắt hơn một chút."
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "请问有没有小一号的？",
+          "pinyin": "Qǐngwèn yǒu méiyǒu xiǎo yí hào de?",
+          "vi": "Xin hỏi có cỡ nhỏ hơn một số không ạ?"
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-2-02-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '出来' (chūlái):",
+        "promptZh": "出来",
+        "options": [
+          "đi ra; xuất hiện; phát sinh",
+          "ra ngoài; rời nhà; đi du lịch",
+          "đi ra ngoài",
+          "giường; ghế dài; lượng từ cho giường"
+        ],
+        "answer": "đi ra; xuất hiện; phát sinh",
+        "acceptedVariants": [],
+        "explanationVi": "出来 đọc là chūlái, nghĩa là: đi ra; xuất hiện; phát sinh.",
+        "targetIds": [
+          "v-318"
+        ]
+      },
+      {
+        "id": "l-2-02-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa 'ra ngoài; rời nhà; đi du lịch' (gợi ý pinyin: chūmén):",
+        "answer": "出门",
+        "acceptedVariants": [
+          "出門"
+        ],
+        "explanationVi": "chūmén viết là 出门.",
+        "targetIds": [
+          "v-319"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-2-02-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'chūqù'?",
+        "options": [
+          "出去",
+          "出来",
+          "出门",
+          "床"
+        ],
+        "answer": "出去",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 出去 đọc là chūqù, nghĩa là đi ra ngoài.",
+        "targetIds": [
+          "v-320"
+        ]
+      },
+      {
+        "id": "l-2-02-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Đôi giày này đẹp hơn đôi kia, nhưng đắt hơn một chút.'",
+        "answer": "这双鞋比那双好看，但是贵了一点儿。",
+        "acceptedVariants": [
+          "这双鞋比那双好看，但是贵了一点儿"
+        ],
+        "explanationVi": "Câu chuẩn: 这双鞋比那双好看，但是贵了一点儿。 (Zhè shuāng xié bǐ nà shuāng hǎokàn, dànshì guì le yìdiǎnr.).",
+        "targetIds": [
+          "v-318",
+          "gram-2-compare-bi"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-2-02-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Xin hỏi có cỡ nhỏ hơn một số không ạ?'",
+        "answer": "请问有没有小一号的？",
+        "acceptedVariants": [
+          "请问有没有小一号的"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 请问有没有小一号的？ (Qǐngwèn yǒu méiyǒu xiǎo yí hào de?).",
+        "targetIds": [
+          "v-321",
+          "gram-2-compare-bi"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 17 từ HSK 2 phân bổ theo đề cương 11/2025."
+    }
+  },
+  {
+    "id": "l-2-03",
+    "hskLevel": 2,
+    "order": 3,
+    "topicId": "topic-am-thuc-khau-vi",
+    "titleVi": "Bài 3: Khẩu vị, nấu ăn và đánh giá món ăn",
+    "titleZh": "饮食与口味",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 17 từ vựng trọng tâm về chủ đề khẩu vị, nấu ăn và đánh giá món ăn.",
+      "Nhận diện 11 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [
+      "l-2-02"
+    ],
+    "newVocabIds": [
+      "v-335",
+      "v-336",
+      "v-337",
+      "v-338",
+      "v-339",
+      "v-340",
+      "v-341",
+      "v-342",
+      "v-343",
+      "v-344",
+      "v-345",
+      "v-346",
+      "v-347",
+      "v-348",
+      "v-349",
+      "v-350",
+      "v-351"
+    ],
+    "newHanziChars": [
+      "跟",
+      "馆",
+      "过",
+      "黑",
+      "红",
+      "花",
+      "画",
+      "坏",
+      "己",
+      "记",
+      "交"
+    ],
+    "newGrammarIds": [
+      "gram-2-particles-de"
+    ],
+    "reviewVocabIds": [
+      "v-318",
+      "v-319",
+      "v-320",
+      "v-321",
+      "v-322"
+    ],
+    "lectureSteps": {
+      "warmUpReviewVi": "Trước khi học 17 từ mới hôm nay, em hãy nhớ lại các từ bài trước đã học.",
+      "coreExplanationVi": "Nhận xét ai nấu ăn ngon hay ăn cay được không dùng Động từ + 得 + Nhận xét: 做菜做得很好吃.\n\nNhóm từ mới mở đầu của bài gồm: 地铁 (dìtiě), 点 (diǎn), 懂 (dǒng), 动 (dòng), 饭馆 (fànguǎn), 飞 (fēi)...",
+      "simpleExamples": [
+        {
+          "id": "l-2-03-ex1",
+          "zh": "我妈妈做菜做得非常好。",
+          "pinyin": "Wǒ māma zuò cài zuò de fēicháng hǎo.",
+          "vi": "Mẹ tôi nấu ăn rất ngon."
+        },
+        {
+          "id": "l-2-03-ex2",
+          "zh": "这个菜味道不错，就是有点儿辣。",
+          "pinyin": "Zhège cài wèidào búcuò, jiùshì yǒudiǎnr là.",
+          "vi": "Món này vị ngon đấy, chỉ hơi cay một chút."
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm khẩu vị, nấu ăn và đánh giá món ăn vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-2-particles-de.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề khẩu vị, nấu ăn và đánh giá món ăn trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: Khẩu vị, nấu ăn và đánh giá món ăn",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề khẩu vị, nấu ăn và đánh giá món ăn.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "我妈妈做菜做得非常好。",
+          "pinyin": "Wǒ māma zuò cài zuò de fēicháng hǎo.",
+          "vi": "Mẹ tôi nấu ăn rất ngon."
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "这个菜味道不错，就是有点儿辣。",
+          "pinyin": "Zhège cài wèidào búcuò, jiùshì yǒudiǎnr là.",
+          "vi": "Món này vị ngon đấy, chỉ hơi cay một chút."
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-2-03-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '地铁' (dìtiě):",
+        "promptZh": "地铁",
+        "options": [
+          "đường sắt ngầm; tàu điện ngầm; tàu điện ngầm",
+          "điểm; chấm; giọt",
+          "hiểu; nhận thức",
+          "(cái gì đó) di chuyển; bắt đầu chuyển động; dịch chuyển"
+        ],
+        "answer": "đường sắt ngầm; tàu điện ngầm; tàu điện ngầm",
+        "acceptedVariants": [],
+        "explanationVi": "地铁 đọc là dìtiě, nghĩa là: đường sắt ngầm; tàu điện ngầm; tàu điện ngầm.",
+        "targetIds": [
+          "v-335"
+        ]
+      },
+      {
+        "id": "l-2-03-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa 'điểm; chấm; giọt' (gợi ý pinyin: diǎn):",
+        "answer": "点",
+        "acceptedVariants": [
+          "點"
+        ],
+        "explanationVi": "diǎn viết là 点.",
+        "targetIds": [
+          "v-336"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-2-03-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'dǒng'?",
+        "options": [
+          "懂",
+          "地铁",
+          "点",
+          "动"
+        ],
+        "answer": "懂",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 懂 đọc là dǒng, nghĩa là hiểu; nhận thức.",
+        "targetIds": [
+          "v-337"
+        ]
+      },
+      {
+        "id": "l-2-03-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Mẹ tôi nấu ăn rất ngon.'",
+        "answer": "我妈妈做菜做得非常好。",
+        "acceptedVariants": [
+          "我妈妈做菜做得非常好"
+        ],
+        "explanationVi": "Câu chuẩn: 我妈妈做菜做得非常好。 (Wǒ māma zuò cài zuò de fēicháng hǎo.).",
+        "targetIds": [
+          "v-335",
+          "gram-2-particles-de"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-2-03-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Món này vị ngon đấy, chỉ hơi cay một chút.'",
+        "answer": "这个菜味道不错，就是有点儿辣。",
+        "acceptedVariants": [
+          "这个菜味道不错，就是有点儿辣"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 这个菜味道不错，就是有点儿辣。 (Zhège cài wèidào búcuò, jiùshì yǒudiǎnr là.).",
+        "targetIds": [
+          "v-338",
+          "gram-2-particles-de"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 17 từ HSK 2 phân bổ theo đề cương 11/2025."
+    }
+  },
+  {
+    "id": "l-2-04",
+    "hskLevel": 2,
+    "order": 4,
+    "topicId": "topic-chi-duong-chuyen-xe",
+    "titleVi": "Bài 4: Chỉ đường chi tiết và chuyển tuyến",
+    "titleZh": "指路与换乘",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 17 từ vựng trọng tâm về chủ đề chỉ đường chi tiết và chuyển tuyến.",
+      "Nhận diện 11 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [
+      "l-2-03"
+    ],
+    "newVocabIds": [
+      "v-352",
+      "v-353",
+      "v-354",
+      "v-355",
+      "v-356",
+      "v-357",
+      "v-358",
+      "v-359",
+      "v-360",
+      "v-361",
+      "v-362",
+      "v-363",
+      "v-364",
+      "v-365",
+      "v-366",
+      "v-367",
+      "v-368"
+    ],
+    "newHanziChars": [
+      "教",
+      "介",
+      "进",
+      "近",
+      "经",
+      "睛",
+      "酒",
+      "就",
+      "咖",
+      "考",
+      "裤"
+    ],
+    "newGrammarIds": [
+      "gram-2-aspects-le-zhe-guo"
+    ],
+    "reviewVocabIds": [
+      "v-335",
+      "v-336",
+      "v-337",
+      "v-338",
+      "v-339"
+    ],
+    "lectureSteps": {
+      "warmUpReviewVi": "Trước khi học 17 từ mới hôm nay, em hãy nhớ lại các từ bài trước đã học.",
+      "coreExplanationVi": "Khi chỉ đường, dùng 往 + Hướng + 走 (đi về hướng...) rồi kết hợp 过马路 (qua đường), 到了 (tới nơi).\n\nNhóm từ mới mở đầu của bài gồm: 还是 (háishi), 黑色 (hēisè), 红茶 (hóngchá), 红色 (hóngsè), 后面 (hòumiàn), 花 (huā)...",
+      "simpleExamples": [
+        {
+          "id": "l-2-04-ex1",
+          "zh": "从这儿往前走三百米，到了路口往左拐。",
+          "pinyin": "Cóng zhèr wǎng qián zǒu sānbǎi mǐ, dào le lùkǒu wǎng zuǒ guǎi.",
+          "vi": "Từ đây đi thẳng phía trước ba trăm mét, tới ngã tư thì rẽ trái."
+        },
+        {
+          "id": "l-2-04-ex2",
+          "zh": "坐二路公共汽车能直接到学校门口。",
+          "pinyin": "Zuò èr lù gōnggòng qìchē néng zhíjiē dào xuéxiào ménkǒu.",
+          "vi": "Đi xe buýt tuyến số 2 có thể tới thẳng cổng trường."
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm chỉ đường chi tiết và chuyển tuyến vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-2-aspects-le-zhe-guo.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề chỉ đường chi tiết và chuyển tuyến trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: Chỉ đường chi tiết và chuyển tuyến",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề chỉ đường chi tiết và chuyển tuyến.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "从这儿往前走三百米，到了路口往左拐。",
+          "pinyin": "Cóng zhèr wǎng qián zǒu sānbǎi mǐ, dào le lùkǒu wǎng zuǒ guǎi.",
+          "vi": "Từ đây đi thẳng phía trước ba trăm mét, tới ngã tư thì rẽ trái."
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "坐二路公共汽车能直接到学校门口。",
+          "pinyin": "Zuò èr lù gōnggòng qìchē néng zhíjiē dào xuéxiào ménkǒu.",
+          "vi": "Đi xe buýt tuyến số 2 có thể tới thẳng cổng trường."
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-2-04-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '还是' (háishi):",
+        "promptZh": "还是",
+        "options": [
+          "vẫn (như trước); nên (tốt hơn); không ngờ",
+          "màu đen",
+          "trà đen; LT:杯[bei1],壺|壶[hu2]",
+          "màu đỏ (màu sắc); cách mạng"
+        ],
+        "answer": "vẫn (như trước); nên (tốt hơn); không ngờ",
+        "acceptedVariants": [],
+        "explanationVi": "还是 đọc là háishi, nghĩa là: vẫn (như trước); nên (tốt hơn); không ngờ.",
+        "targetIds": [
+          "v-352"
+        ]
+      },
+      {
+        "id": "l-2-04-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa 'màu đen' (gợi ý pinyin: hēisè):",
+        "answer": "黑色",
+        "acceptedVariants": [
+          "黑色"
+        ],
+        "explanationVi": "hēisè viết là 黑色.",
+        "targetIds": [
+          "v-353"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-2-04-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'hóngchá'?",
+        "options": [
+          "红茶",
+          "还是",
+          "黑色",
+          "红色"
+        ],
+        "answer": "红茶",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 红茶 đọc là hóngchá, nghĩa là trà đen; LT:杯[bei1],壺|壶[hu2].",
+        "targetIds": [
+          "v-354"
+        ]
+      },
+      {
+        "id": "l-2-04-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Từ đây đi thẳng phía trước ba trăm mét, tới ngã tư thì rẽ trái.'",
+        "answer": "从这儿往前走三百米，到了路口往左拐。",
+        "acceptedVariants": [
+          "从这儿往前走三百米，到了路口往左拐"
+        ],
+        "explanationVi": "Câu chuẩn: 从这儿往前走三百米，到了路口往左拐。 (Cóng zhèr wǎng qián zǒu sānbǎi mǐ, dào le lùkǒu wǎng zuǒ guǎi.).",
+        "targetIds": [
+          "v-352",
+          "gram-2-aspects-le-zhe-guo"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-2-04-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Đi xe buýt tuyến số 2 có thể tới thẳng cổng trường.'",
+        "answer": "坐二路公共汽车能直接到学校门口。",
+        "acceptedVariants": [
+          "坐二路公共汽车能直接到学校门口"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 坐二路公共汽车能直接到学校门口。 (Zuò èr lù gōnggòng qìchē néng zhíjiē dào xuéxiào ménkǒu.).",
+        "targetIds": [
+          "v-355",
+          "gram-2-aspects-le-zhe-guo"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 17 từ HSK 2 phân bổ theo đề cương 11/2025."
+    }
+  },
+  {
+    "id": "l-2-05",
+    "hskLevel": 2,
+    "order": 5,
+    "topicId": "topic-hoc-tap-ky-thi",
+    "titleVi": "Bài 5: Chuẩn bị bài vở, kiểm tra và tiến bộ",
+    "titleZh": "学习与考试",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 17 từ vựng trọng tâm về chủ đề chuẩn bị bài vở, kiểm tra và tiến bộ.",
+      "Nhận diện 11 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [
+      "l-2-04"
+    ],
+    "newVocabIds": [
+      "v-369",
+      "v-370",
+      "v-371",
+      "v-372",
+      "v-373",
+      "v-374",
+      "v-375",
+      "v-376",
+      "v-377",
+      "v-378",
+      "v-379",
+      "v-380",
+      "v-381",
+      "v-382",
+      "v-383",
+      "v-384",
+      "v-385"
+    ],
+    "newHanziChars": [
+      "快",
+      "篮",
+      "乐",
+      "累",
+      "离",
+      "留",
+      "楼",
+      "路",
+      "旅",
+      "绿",
+      "慢"
+    ],
+    "newGrammarIds": [
+      "gram-2-particles-de"
+    ],
+    "reviewVocabIds": [
+      "v-352",
+      "v-353",
+      "v-354",
+      "v-355",
+      "v-356"
+    ],
+    "lectureSteps": {
+      "warmUpReviewVi": "Trước khi học 17 từ mới hôm nay, em hãy nhớ lại các từ bài trước đã học.",
+      "coreExplanationVi": "Để khen hoặc nhận xét khả năng làm bài, lặp lại động từ trước 得: 写汉字写得很快.\n\nNhóm từ mới mở đầu của bài gồm: 介绍 (jièshào), 进 (jìn), 近 (jìn), 进来 (jìnlái), 进去 (jìnqù), 经常 (jīngcháng)...",
+      "simpleExamples": [
+        {
+          "id": "l-2-05-ex1",
+          "zh": "为了准备下周的考试，我每天复习一个小时。",
+          "pinyin": "Wèile zhǔnbèi xià zhōu de kǎoshì, wǒ měitiān fùxí yí ge xiǎoshí.",
+          "vi": "Để chuẩn bị kỳ thi tuần tới, mỗi ngày tôi ôn bài một tiếng."
+        },
+        {
+          "id": "l-2-05-ex2",
+          "zh": "这次阅读部分比上次容易得多。",
+          "pinyin": "Zhè cì yuèdú bùfen bǐ shàng cì róngyì de duō.",
+          "vi": "Phần đọc lần này dễ hơn lần trước nhiều."
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm chuẩn bị bài vở, kiểm tra và tiến bộ vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-2-particles-de.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề chuẩn bị bài vở, kiểm tra và tiến bộ trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: Chuẩn bị bài vở, kiểm tra và tiến bộ",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề chuẩn bị bài vở, kiểm tra và tiến bộ.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "为了准备下周的考试，我每天复习一个小时。",
+          "pinyin": "Wèile zhǔnbèi xià zhōu de kǎoshì, wǒ měitiān fùxí yí ge xiǎoshí.",
+          "vi": "Để chuẩn bị kỳ thi tuần tới, mỗi ngày tôi ôn bài một tiếng."
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "这次阅读部分比上次容易得多。",
+          "pinyin": "Zhè cì yuèdú bùfen bǐ shàng cì róngyì de duō.",
+          "vi": "Phần đọc lần này dễ hơn lần trước nhiều."
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-2-05-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '介绍' (jièshào):",
+        "promptZh": "介绍",
+        "options": [
+          "giới thiệu (ai với ai); thuyết trình; trình bày (ai cho công việc, v.v.)",
+          "tiến lên; tiến bộ; đi vào",
+          "gần; sát; khoảng chừng",
+          "đến; vào"
+        ],
+        "answer": "giới thiệu (ai với ai); thuyết trình; trình bày (ai cho công việc, v.v.)",
+        "acceptedVariants": [],
+        "explanationVi": "介绍 đọc là jièshào, nghĩa là: giới thiệu (ai với ai); thuyết trình; trình bày (ai cho công việc, v.v.).",
+        "targetIds": [
+          "v-369"
+        ]
+      },
+      {
+        "id": "l-2-05-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa 'tiến lên; tiến bộ; đi vào' (gợi ý pinyin: jìn):",
+        "answer": "进",
+        "acceptedVariants": [
+          "進"
+        ],
+        "explanationVi": "jìn viết là 进.",
+        "targetIds": [
+          "v-370"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-2-05-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'jìn'?",
+        "options": [
+          "近",
+          "介绍",
+          "进",
+          "进来"
+        ],
+        "answer": "近",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 近 đọc là jìn, nghĩa là gần; sát; khoảng chừng.",
+        "targetIds": [
+          "v-371"
+        ]
+      },
+      {
+        "id": "l-2-05-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Để chuẩn bị kỳ thi tuần tới, mỗi ngày tôi ôn bài một tiếng.'",
+        "answer": "为了准备下周的考试，我每天复习一个小时。",
+        "acceptedVariants": [
+          "为了准备下周的考试，我每天复习一个小时"
+        ],
+        "explanationVi": "Câu chuẩn: 为了准备下周的考试，我每天复习一个小时。 (Wèile zhǔnbèi xià zhōu de kǎoshì, wǒ měitiān fùxí yí ge xiǎoshí.).",
+        "targetIds": [
+          "v-369",
+          "gram-2-particles-de"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-2-05-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Phần đọc lần này dễ hơn lần trước nhiều.'",
+        "answer": "这次阅读部分比上次容易得多。",
+        "acceptedVariants": [
+          "这次阅读部分比上次容易得多"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 这次阅读部分比上次容易得多。 (Zhè cì yuèdú bùfen bǐ shàng cì róngyì de duō.).",
+        "targetIds": [
+          "v-372",
+          "gram-2-particles-de"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 17 từ HSK 2 phân bổ theo đề cương 11/2025."
+    }
+  },
+  {
+    "id": "l-2-06",
+    "hskLevel": 2,
+    "order": 6,
+    "topicId": "topic-thoi-tiet-mua-gio",
+    "titleVi": "Bài 6: So sánh thời tiết và thay đổi khí hậu",
+    "titleZh": "气候变化",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 17 từ vựng trọng tâm về chủ đề so sánh thời tiết và thay đổi khí hậu.",
+      "Nhận diện 10 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [
+      "l-2-05"
+    ],
+    "newVocabIds": [
+      "v-386",
+      "v-387",
+      "v-388",
+      "v-389",
+      "v-390",
+      "v-391",
+      "v-392",
+      "v-393",
+      "v-394",
+      "v-395",
+      "v-396",
+      "v-397",
+      "v-398",
+      "v-399",
+      "v-400",
+      "v-401",
+      "v-402"
+    ],
+    "newHanziChars": [
+      "每",
+      "门",
+      "拿",
+      "鸟",
+      "旁",
+      "跑",
+      "票",
+      "妻",
+      "情",
+      "晴"
+    ],
+    "newGrammarIds": [
+      "gram-2-compare-bi"
+    ],
+    "reviewVocabIds": [
+      "v-369",
+      "v-370",
+      "v-371",
+      "v-372",
+      "v-373"
+    ],
+    "lectureSteps": {
+      "warmUpReviewVi": "Trước khi học 17 từ mới hôm nay, em hãy nhớ lại các từ bài trước đã học.",
+      "coreExplanationVi": "Dùng 了 ở cuối câu khi báo thời tiết vừa thay đổi (刮风了, 变冷了).\n\nNhóm từ mới mở đầu của bài gồm: 快要 (kuàiyào), 篮球 (lánqiú), 累 (lèi), 离 (lí), 里面 (lǐmiàn), 楼 (lóu)...",
+      "simpleExamples": [
+        {
+          "id": "l-2-06-ex1",
+          "zh": "下午突然刮大风了，比早上冷多了。",
+          "pinyin": "Xiàwǔ tūrán guā dàfēng le, bǐ zǎoshang lěng duō le.",
+          "vi": "Buổi chiều đột nhiên nổi gió to, lạnh hơn buổi sáng nhiều."
+        },
+        {
+          "id": "l-2-06-ex2",
+          "zh": "我觉得春天比夏天舒服。",
+          "pinyin": "Wǒ juéde chūntiān bǐ xiàtiān shūfu.",
+          "vi": "Tôi thấy mùa xuân dễ chịu hơn mùa hè."
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm so sánh thời tiết và thay đổi khí hậu vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-2-compare-bi.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề so sánh thời tiết và thay đổi khí hậu trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: So sánh thời tiết và thay đổi khí hậu",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề so sánh thời tiết và thay đổi khí hậu.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "下午突然刮大风了，比早上冷多了。",
+          "pinyin": "Xiàwǔ tūrán guā dàfēng le, bǐ zǎoshang lěng duō le.",
+          "vi": "Buổi chiều đột nhiên nổi gió to, lạnh hơn buổi sáng nhiều."
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "我觉得春天比夏天舒服。",
+          "pinyin": "Wǒ juéde chūntiān bǐ xiàtiān shūfu.",
+          "vi": "Tôi thấy mùa xuân dễ chịu hơn mùa hè."
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-2-06-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '快要' (kuàiyào):",
+        "promptZh": "快要",
+        "options": [
+          "gần như sắp (làm gì đó); sắp (làm gì đó)",
+          "bóng rổ; LT:個|个[ge4],隻|只[zhi1]",
+          "mệt; mỏi; căng thẳng",
+          "họ [Li2]"
+        ],
+        "answer": "gần như sắp (làm gì đó); sắp (làm gì đó)",
+        "acceptedVariants": [],
+        "explanationVi": "快要 đọc là kuàiyào, nghĩa là: gần như sắp (làm gì đó); sắp (làm gì đó).",
+        "targetIds": [
+          "v-386"
+        ]
+      },
+      {
+        "id": "l-2-06-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa 'bóng rổ; LT:個|个[ge4],隻|只[zhi1]' (gợi ý pinyin: lánqiú):",
+        "answer": "篮球",
+        "acceptedVariants": [
+          "籃球"
+        ],
+        "explanationVi": "lánqiú viết là 篮球.",
+        "targetIds": [
+          "v-387"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-2-06-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'lèi'?",
+        "options": [
+          "累",
+          "快要",
+          "篮球",
+          "离"
+        ],
+        "answer": "累",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 累 đọc là lèi, nghĩa là mệt; mỏi; căng thẳng.",
+        "targetIds": [
+          "v-388"
+        ]
+      },
+      {
+        "id": "l-2-06-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Buổi chiều đột nhiên nổi gió to, lạnh hơn buổi sáng nhiều.'",
+        "answer": "下午突然刮大风了，比早上冷多了。",
+        "acceptedVariants": [
+          "下午突然刮大风了，比早上冷多了"
+        ],
+        "explanationVi": "Câu chuẩn: 下午突然刮大风了，比早上冷多了。 (Xiàwǔ tūrán guā dàfēng le, bǐ zǎoshang lěng duō le.).",
+        "targetIds": [
+          "v-386",
+          "gram-2-compare-bi"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-2-06-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Tôi thấy mùa xuân dễ chịu hơn mùa hè.'",
+        "answer": "我觉得春天比夏天舒服。",
+        "acceptedVariants": [
+          "我觉得春天比夏天舒服"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 我觉得春天比夏天舒服。 (Wǒ juéde chūntiān bǐ xiàtiān shūfu.).",
+        "targetIds": [
+          "v-389",
+          "gram-2-compare-bi"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 17 từ HSK 2 phân bổ theo đề cương 11/2025."
+    }
+  },
+  {
+    "id": "l-2-07",
+    "hskLevel": 2,
+    "order": 7,
+    "topicId": "topic-kham-benh-thuoc-men",
+    "titleVi": "Bài 7: Khám bệnh, triệu chứng và dặn dò",
+    "titleZh": "看病与吃药",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 17 từ vựng trọng tâm về chủ đề khám bệnh, triệu chứng và dặn dò.",
+      "Nhận diện 10 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [
+      "l-2-06"
+    ],
+    "newVocabIds": [
+      "v-403",
+      "v-404",
+      "v-405",
+      "v-406",
+      "v-407",
+      "v-408",
+      "v-409",
+      "v-410",
+      "v-411",
+      "v-412",
+      "v-413",
+      "v-414",
+      "v-415",
+      "v-416",
+      "v-417",
+      "v-418",
+      "v-419"
+    ],
+    "newHanziChars": [
+      "球",
+      "然",
+      "让",
+      "肉",
+      "色",
+      "绍",
+      "身",
+      "始",
+      "试",
+      "室"
+    ],
+    "newGrammarIds": [
+      "gram-2-aspects-le-zhe-guo"
+    ],
+    "reviewVocabIds": [
+      "v-386",
+      "v-387",
+      "v-388",
+      "v-389",
+      "v-390"
+    ],
+    "lectureSteps": {
+      "warmUpReviewVi": "Trước khi học 17 từ mới hôm nay, em hãy nhớ lại các từ bài trước đã học.",
+      "coreExplanationVi": "Kể triệu chứng đã bắt đầu từ hôm qua dùng 了; hỏi đã uống thuốc chưa dùng 吃药了吗 hoặc 吃过药了吗.\n\nNhóm từ mới mở đầu của bài gồm: 面 (miàn), 名 (míng), 拿 (ná), 那么 (nàme), 那样 (nàyàng), 奶茶 (nǎichá)...",
+      "simpleExamples": [
+        {
+          "id": "l-2-07-ex1",
+          "zh": "我昨天晚上就开始发烧了。",
+          "pinyin": "Wǒ zuótiān wǎnshang jiù kāishǐ fāshāo le.",
+          "vi": "Từ tối qua tôi đã bắt đầu sốt rồi."
+        },
+        {
+          "id": "l-2-07-ex2",
+          "zh": "医生说要多休息，按时吃药。",
+          "pinyin": "Yīshēng shuō yào duō xiūxi, ànshí chīyào.",
+          "vi": "Bác sĩ bảo phải nghỉ ngơi nhiều và uống thuốc đúng giờ."
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm khám bệnh, triệu chứng và dặn dò vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-2-aspects-le-zhe-guo.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề khám bệnh, triệu chứng và dặn dò trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: Khám bệnh, triệu chứng và dặn dò",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề khám bệnh, triệu chứng và dặn dò.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "我昨天晚上就开始发烧了。",
+          "pinyin": "Wǒ zuótiān wǎnshang jiù kāishǐ fāshāo le.",
+          "vi": "Từ tối qua tôi đã bắt đầu sốt rồi."
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "医生说要多休息，按时吃药。",
+          "pinyin": "Yīshēng shuō yào duō xiūxi, ànshí chīyào.",
+          "vi": "Bác sĩ bảo phải nghỉ ngơi nhiều và uống thuốc đúng giờ."
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-2-07-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '面' (miàn):",
+        "promptZh": "面",
+        "options": [
+          "mặt; bên; bề mặt",
+          "tên; danh từ (loại từ); vị trí (vd: trong danh sách trúng giải)",
+          "biến thể cũ của 拿[na2]",
+          "như vậy; theo cách đó; hoặc là"
+        ],
+        "answer": "mặt; bên; bề mặt",
+        "acceptedVariants": [],
+        "explanationVi": "面 đọc là miàn, nghĩa là: mặt; bên; bề mặt.",
+        "targetIds": [
+          "v-403"
+        ]
+      },
+      {
+        "id": "l-2-07-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa 'tên; danh từ (loại từ); vị trí (vd: trong danh sách trúng giải)' (gợi ý pinyin: míng):",
+        "answer": "名",
+        "acceptedVariants": [
+          "名"
+        ],
+        "explanationVi": "míng viết là 名.",
+        "targetIds": [
+          "v-404"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-2-07-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'ná'?",
+        "options": [
+          "拿",
+          "面",
+          "名",
+          "那么"
+        ],
+        "answer": "拿",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 拿 đọc là ná, nghĩa là biến thể cũ của 拿[na2].",
+        "targetIds": [
+          "v-405"
+        ]
+      },
+      {
+        "id": "l-2-07-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Từ tối qua tôi đã bắt đầu sốt rồi.'",
+        "answer": "我昨天晚上就开始发烧了。",
+        "acceptedVariants": [
+          "我昨天晚上就开始发烧了"
+        ],
+        "explanationVi": "Câu chuẩn: 我昨天晚上就开始发烧了。 (Wǒ zuótiān wǎnshang jiù kāishǐ fāshāo le.).",
+        "targetIds": [
+          "v-403",
+          "gram-2-aspects-le-zhe-guo"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-2-07-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Bác sĩ bảo phải nghỉ ngơi nhiều và uống thuốc đúng giờ.'",
+        "answer": "医生说要多休息，按时吃药。",
+        "acceptedVariants": [
+          "医生说要多休息，按时吃药"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 医生说要多休息，按时吃药。 (Yīshēng shuō yào duō xiūxi, ànshí chīyào.).",
+        "targetIds": [
+          "v-406",
+          "gram-2-aspects-le-zhe-guo"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 17 từ HSK 2 phân bổ theo đề cương 11/2025."
+    }
+  },
+  {
+    "id": "l-2-08",
+    "hskLevel": 2,
+    "order": 8,
+    "topicId": "topic-trai-nghiem-qua-khu",
+    "titleVi": "Bài 8: Kể trải nghiệm từng làm với 过",
+    "titleZh": "经历与回忆",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 17 từ vựng trọng tâm về chủ đề kể trải nghiệm từng làm với 过.",
+      "Nhận diện 10 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [
+      "l-2-07"
+    ],
+    "newVocabIds": [
+      "v-420",
+      "v-421",
+      "v-422",
+      "v-423",
+      "v-424",
+      "v-425",
+      "v-426",
+      "v-427",
+      "v-428",
+      "v-429",
+      "v-430",
+      "v-431",
+      "v-432",
+      "v-433",
+      "v-434",
+      "v-435",
+      "v-436"
+    ],
+    "newHanziChars": [
+      "舒",
+      "思",
+      "送",
+      "诉",
+      "虽",
+      "所",
+      "疼",
+      "踢",
+      "体",
+      "跳"
+    ],
+    "newGrammarIds": [
+      "gram-2-aspects-le-zhe-guo"
+    ],
+    "reviewVocabIds": [
+      "v-403",
+      "v-404",
+      "v-405",
+      "v-406",
+      "v-407"
+    ],
+    "lectureSteps": {
+      "warmUpReviewVi": "Trước khi học 17 từ mới hôm nay, em hãy nhớ lại các từ bài trước đã học.",
+      "coreExplanationVi": "Khi hỏi hay kể về trải nghiệm trong đời ('đã từng đến/ăn/xem qua chưa'), dùng Động từ + 过; phủ định là 没(有) + Động từ + 过.\n\nNhóm từ mới mở đầu của bài gồm: 晴 (qíng), 球 (qiú), 让 (ràng), 肉 (ròu), 商场 (shāngchǎng), 上来 (shànglái)...",
+      "simpleExamples": [
+        {
+          "id": "l-2-08-ex1",
+          "zh": "你去过中国北方吗？",
+          "pinyin": "Nǐ qù guo Zhōngguó běifāng ma?",
+          "vi": "Bạn đã từng đi miền Bắc Trung Quốc chưa?"
+        },
+        {
+          "id": "l-2-08-ex2",
+          "zh": "我学过半年太极拳。",
+          "pinyin": "Wǒ xué guo bàn nián tàijíquán.",
+          "vi": "Tôi từng học Thái Cực Quyền nửa năm."
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm kể trải nghiệm từng làm với 过 vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-2-aspects-le-zhe-guo.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề kể trải nghiệm từng làm với 过 trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: Kể trải nghiệm từng làm với 过",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề kể trải nghiệm từng làm với 过.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "你去过中国北方吗？",
+          "pinyin": "Nǐ qù guo Zhōngguó běifāng ma?",
+          "vi": "Bạn đã từng đi miền Bắc Trung Quốc chưa?"
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "我学过半年太极拳。",
+          "pinyin": "Wǒ xué guo bàn nián tàijíquán.",
+          "vi": "Tôi từng học Thái Cực Quyền nửa năm."
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-2-08-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '晴' (qíng):",
+        "promptZh": "晴",
+        "options": [
+          "trời quang; rõ ràng (thời tiết)",
+          "quả bóng; hình cầu; địa cầu",
+          "nhường; cho phép; để ai đó làm gì",
+          "thịt; thịt quả; phần thịt (của quả)"
+        ],
+        "answer": "trời quang; rõ ràng (thời tiết)",
+        "acceptedVariants": [],
+        "explanationVi": "晴 đọc là qíng, nghĩa là: trời quang; rõ ràng (thời tiết).",
+        "targetIds": [
+          "v-420"
+        ]
+      },
+      {
+        "id": "l-2-08-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa 'quả bóng; hình cầu; địa cầu' (gợi ý pinyin: qiú):",
+        "answer": "球",
+        "acceptedVariants": [
+          "球"
+        ],
+        "explanationVi": "qiú viết là 球.",
+        "targetIds": [
+          "v-421"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-2-08-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'ràng'?",
+        "options": [
+          "让",
+          "晴",
+          "球",
+          "肉"
+        ],
+        "answer": "让",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 让 đọc là ràng, nghĩa là nhường; cho phép; để ai đó làm gì.",
+        "targetIds": [
+          "v-422"
+        ]
+      },
+      {
+        "id": "l-2-08-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Bạn đã từng đi miền Bắc Trung Quốc chưa?'",
+        "answer": "你去过中国北方吗？",
+        "acceptedVariants": [
+          "你去过中国北方吗"
+        ],
+        "explanationVi": "Câu chuẩn: 你去过中国北方吗？ (Nǐ qù guo Zhōngguó běifāng ma?).",
+        "targetIds": [
+          "v-420",
+          "gram-2-aspects-le-zhe-guo"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-2-08-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Tôi từng học Thái Cực Quyền nửa năm.'",
+        "answer": "我学过半年太极拳。",
+        "acceptedVariants": [
+          "我学过半年太极拳"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 我学过半年太极拳。 (Wǒ xué guo bàn nián tàijíquán.).",
+        "targetIds": [
+          "v-423",
+          "gram-2-aspects-le-zhe-guo"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 17 từ HSK 2 phân bổ theo đề cương 11/2025."
+    }
+  },
+  {
+    "id": "l-2-09",
+    "hskLevel": 2,
+    "order": 9,
+    "topicId": "topic-van-phong-dong-nghiep",
+    "titleVi": "Bài 9: Công việc văn phòng và nhờ hỗ trợ",
+    "titleZh": "办公与协助",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 16 từ vựng trọng tâm về chủ đề công việc văn phòng và nhờ hỗ trợ.",
+      "Nhận diện 10 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [
+      "l-2-08"
+    ],
+    "newVocabIds": [
+      "v-437",
+      "v-438",
+      "v-439",
+      "v-440",
+      "v-441",
+      "v-442",
+      "v-443",
+      "v-444",
+      "v-445",
+      "v-446",
+      "v-447",
+      "v-448",
+      "v-449",
+      "v-450",
+      "v-451",
+      "v-452"
+    ],
+    "newHanziChars": [
+      "铁",
+      "头",
+      "完",
+      "万",
+      "网",
+      "往",
+      "忘",
+      "望",
+      "为",
+      "位"
+    ],
+    "newGrammarIds": [
+      "gram-2-particles-de"
+    ],
+    "reviewVocabIds": [
+      "v-420",
+      "v-421",
+      "v-422",
+      "v-423",
+      "v-424"
+    ],
+    "lectureSteps": {
+      "warmUpReviewVi": "Trước khi học 16 từ mới hôm nay, em hãy nhớ lại các từ bài trước đã học.",
+      "coreExplanationVi": "Nhờ đồng nghiệp hoặc bạn bè giúp đỡ một việc dùng 帮我一个忙 hoặc 帮我 + Động từ; không dùng 帮忙我.\n\nNhóm từ mới mở đầu của bài gồm: 送 (sòng), 虽然 (suīrán), 所以 (suǒyǐ), 疼 (téng), 踢 (tī), 题 (tí)...",
+      "simpleExamples": [
+        {
+          "id": "l-2-09-ex1",
+          "zh": "麻烦你帮我把这份文件发给张经理。",
+          "pinyin": "Máfan nǐ bāng wǒ bǎ zhè fèn wénjiàn fā gěi Zhāng jīnglǐ.",
+          "vi": "Phiền bạn gửi giúp tôi tài liệu này cho giám đốc Trương."
+        },
+        {
+          "id": "l-2-09-ex2",
+          "zh": "这个会议室比楼上那个安静。",
+          "pinyin": "Zhège huìyìshì bǐ lóushàng nàge ānjìng.",
+          "vi": "Phòng họp này yên tĩnh hơn phòng ở tầng trên."
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm công việc văn phòng và nhờ hỗ trợ vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-2-particles-de.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề công việc văn phòng và nhờ hỗ trợ trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: Công việc văn phòng và nhờ hỗ trợ",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề công việc văn phòng và nhờ hỗ trợ.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "麻烦你帮我把这份文件发给张经理。",
+          "pinyin": "Máfan nǐ bāng wǒ bǎ zhè fèn wénjiàn fā gěi Zhāng jīnglǐ.",
+          "vi": "Phiền bạn gửi giúp tôi tài liệu này cho giám đốc Trương."
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "这个会议室比楼上那个安静。",
+          "pinyin": "Zhège huìyìshì bǐ lóushàng nàge ānjìng.",
+          "vi": "Phòng họp này yên tĩnh hơn phòng ở tầng trên."
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-2-09-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '送' (sòng):",
+        "promptZh": "送",
+        "options": [
+          "gửi; giao; truyền; tặng (như một món quà); tiễn",
+          "mặc dù; cho dù (thường dùng kết hợp với 可是[ke3 shi4] hoặc 但是[dan4 shi4],...)",
+          "vì vậy; do đó; nên",
+          "(bị) đau; nhức; yêu thương hết mực"
+        ],
+        "answer": "gửi; giao; truyền; tặng (như một món quà); tiễn",
+        "acceptedVariants": [],
+        "explanationVi": "送 đọc là sòng, nghĩa là: gửi; giao; truyền; tặng (như một món quà); tiễn.",
+        "targetIds": [
+          "v-437"
+        ]
+      },
+      {
+        "id": "l-2-09-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa 'mặc dù; cho dù (thường dùng kết hợp với 可是[ke3 shi4] hoặc 但是[dan4 shi4],...)' (gợi ý pinyin: suīrán):",
+        "answer": "虽然",
+        "acceptedVariants": [
+          "雖然"
+        ],
+        "explanationVi": "suīrán viết là 虽然.",
+        "targetIds": [
+          "v-438"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-2-09-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'suǒyǐ'?",
+        "options": [
+          "所以",
+          "送",
+          "虽然",
+          "疼"
+        ],
+        "answer": "所以",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 所以 đọc là suǒyǐ, nghĩa là vì vậy; do đó; nên.",
+        "targetIds": [
+          "v-439"
+        ]
+      },
+      {
+        "id": "l-2-09-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Phiền bạn gửi giúp tôi tài liệu này cho giám đốc Trương.'",
+        "answer": "麻烦你帮我把这份文件发给张经理。",
+        "acceptedVariants": [
+          "麻烦你帮我把这份文件发给张经理"
+        ],
+        "explanationVi": "Câu chuẩn: 麻烦你帮我把这份文件发给张经理。 (Máfan nǐ bāng wǒ bǎ zhè fèn wénjiàn fā gěi Zhāng jīnglǐ.).",
+        "targetIds": [
+          "v-437",
+          "gram-2-particles-de"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-2-09-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Phòng họp này yên tĩnh hơn phòng ở tầng trên.'",
+        "answer": "这个会议室比楼上那个安静。",
+        "acceptedVariants": [
+          "这个会议室比楼上那个安静"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 这个会议室比楼上那个安静。 (Zhège huìyìshì bǐ lóushàng nàge ānjìng.).",
+        "targetIds": [
+          "v-440",
+          "gram-2-particles-de"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 16 từ HSK 2 phân bổ theo đề cương 11/2025."
+    }
+  },
+  {
+    "id": "l-2-10",
+    "hskLevel": 2,
+    "order": 10,
+    "topicId": "topic-nha-cua-do-dac",
+    "titleVi": "Bài 10: Phòng ốc, thuê nhà và sắp xếp đồ đạc",
+    "titleZh": "居住与环境",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 16 từ vựng trọng tâm về chủ đề phòng ốc, thuê nhà và sắp xếp đồ đạc.",
+      "Nhận diện 10 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [
+      "l-2-09"
+    ],
+    "newVocabIds": [
+      "v-453",
+      "v-454",
+      "v-455",
+      "v-456",
+      "v-457",
+      "v-458",
+      "v-459",
+      "v-460",
+      "v-461",
+      "v-462",
+      "v-463",
+      "v-464",
+      "v-465",
+      "v-466",
+      "v-467",
+      "v-468"
+    ],
+    "newHanziChars": [
+      "舞",
+      "希",
+      "洗",
+      "笑",
+      "姓",
+      "颜",
+      "眼",
+      "药",
+      "爷",
+      "已"
+    ],
+    "newGrammarIds": [
+      "gram-2-aspects-le-zhe-guo"
+    ],
+    "reviewVocabIds": [
+      "v-437",
+      "v-438",
+      "v-439",
+      "v-440",
+      "v-441"
+    ],
+    "lectureSteps": {
+      "warmUpReviewVi": "Trước khi học 16 từ mới hôm nay, em hãy nhớ lại các từ bài trước đã học.",
+      "coreExplanationVi": "Dùng 着 để miêu tả trạng thái bày biện trong phòng (桌子上放着一盆花 = trên bàn đang đặt một chậu hoa).\n\nNhóm từ mới mở đầu của bài gồm: 位 (wèi), 为什么 (wèi shénme), 希望 (xīwàng), 洗 (xǐ), 洗手间 (xǐshǒujiān), 下来 (xiàlái)...",
+      "simpleExamples": [
+        {
+          "id": "l-2-10-ex1",
+          "zh": "新房间不大，但是又干净又亮堂。",
+          "pinyin": "Xīn fángjiān bú dà, dànshì yòu gānjìng yòu liàngtang.",
+          "vi": "Phòng mới tuy không lớn nhưng vừa sạch sẽ vừa sáng sủa."
+        },
+        {
+          "id": "l-2-10-ex2",
+          "zh": "门口放着两双运动鞋。",
+          "pinyin": "Ménkǒu fàng zhe liǎng shuāng yùndòngxié.",
+          "vi": "Ở cửa có đặt sẵn hai đôi giày thể thao."
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm phòng ốc, thuê nhà và sắp xếp đồ đạc vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-2-aspects-le-zhe-guo.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề phòng ốc, thuê nhà và sắp xếp đồ đạc trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: Phòng ốc, thuê nhà và sắp xếp đồ đạc",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề phòng ốc, thuê nhà và sắp xếp đồ đạc.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "新房间不大，但是又干净又亮堂。",
+          "pinyin": "Xīn fángjiān bú dà, dànshì yòu gānjìng yòu liàngtang.",
+          "vi": "Phòng mới tuy không lớn nhưng vừa sạch sẽ vừa sáng sủa."
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "门口放着两双运动鞋。",
+          "pinyin": "Ménkǒu fàng zhe liǎng shuāng yùndòngxié.",
+          "vi": "Ở cửa có đặt sẵn hai đôi giày thể thao."
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-2-10-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '位' (wèi):",
+        "promptZh": "位",
+        "options": [
+          "vị trí; địa điểm; chỗ",
+          "tại sao?; vì lý do gì?",
+          "hy vọng; một hy vọng; một điều ước (LT:個|个[ge4])",
+          "rửa; tắm; rửa ảnh; xào bài (lá,...)"
+        ],
+        "answer": "vị trí; địa điểm; chỗ",
+        "acceptedVariants": [],
+        "explanationVi": "位 đọc là wèi, nghĩa là: vị trí; địa điểm; chỗ.",
+        "targetIds": [
+          "v-453"
+        ]
+      },
+      {
+        "id": "l-2-10-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa 'tại sao?; vì lý do gì?' (gợi ý pinyin: wèi shénme):",
+        "answer": "为什么",
+        "acceptedVariants": [
+          "為什麼"
+        ],
+        "explanationVi": "wèi shénme viết là 为什么.",
+        "targetIds": [
+          "v-454"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-2-10-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'xīwàng'?",
+        "options": [
+          "希望",
+          "位",
+          "为什么",
+          "洗"
+        ],
+        "answer": "希望",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 希望 đọc là xīwàng, nghĩa là hy vọng; một hy vọng; một điều ước (LT:個|个[ge4]).",
+        "targetIds": [
+          "v-455"
+        ]
+      },
+      {
+        "id": "l-2-10-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Phòng mới tuy không lớn nhưng vừa sạch sẽ vừa sáng sủa.'",
+        "answer": "新房间不大，但是又干净又亮堂。",
+        "acceptedVariants": [
+          "新房间不大，但是又干净又亮堂"
+        ],
+        "explanationVi": "Câu chuẩn: 新房间不大，但是又干净又亮堂。 (Xīn fángjiān bú dà, dànshì yòu gānjìng yòu liàngtang.).",
+        "targetIds": [
+          "v-453",
+          "gram-2-aspects-le-zhe-guo"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-2-10-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Ở cửa có đặt sẵn hai đôi giày thể thao.'",
+        "answer": "门口放着两双运动鞋。",
+        "acceptedVariants": [
+          "门口放着两双运动鞋"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 门口放着两双运动鞋。 (Ménkǒu fàng zhe liǎng shuāng yùndòngxié.).",
+        "targetIds": [
+          "v-456",
+          "gram-2-aspects-le-zhe-guo"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 16 từ HSK 2 phân bổ theo đề cương 11/2025."
+    }
+  },
+  {
+    "id": "l-2-11",
+    "hskLevel": 2,
+    "order": 11,
+    "topicId": "topic-du-lich-dat-phong",
+    "titleVi": "Bài 11: Lên kế hoạch du lịch và đặt phòng",
+    "titleZh": "旅游与计划",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 16 từ vựng trọng tâm về chủ đề lên kế hoạch du lịch và đặt phòng.",
+      "Nhận diện 10 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [
+      "l-2-10"
+    ],
+    "newVocabIds": [
+      "v-469",
+      "v-470",
+      "v-471",
+      "v-472",
+      "v-473",
+      "v-474",
+      "v-475",
+      "v-476",
+      "v-477",
+      "v-478",
+      "v-479",
+      "v-480",
+      "v-481",
+      "v-482",
+      "v-483",
+      "v-484"
+    ],
+    "newHanziChars": [
+      "意",
+      "因",
+      "阴",
+      "泳",
+      "游",
+      "右",
+      "鱼",
+      "远",
+      "运",
+      "站"
+    ],
+    "newGrammarIds": [
+      "gram-2-compare-bi"
+    ],
+    "reviewVocabIds": [
+      "v-453",
+      "v-454",
+      "v-455",
+      "v-456",
+      "v-457"
+    ],
+    "lectureSteps": {
+      "warmUpReviewVi": "Trước khi học 16 từ mới hôm nay, em hãy nhớ lại các từ bài trước đã học.",
+      "coreExplanationVi": "Diễn đạt hai phương án thay thế trong câu hỏi dùng 还是, trong câu kể dùng 或者.\n\nNhóm từ mới mở đầu của bài gồm: 药店 (yàodiàn), 爷爷 (yéye), 一会儿 (yíhuìr), 已经 (yǐjīng), 一起 (yìqǐ), 意思 (yìsi)...",
+      "simpleExamples": [
+        {
+          "id": "l-2-11-ex1",
+          "zh": "我们坐火车去还是坐飞机去？",
+          "pinyin": "Wǒmen zuò huǒchē qù háishi zuò fēijī qù?",
+          "vi": "Chúng ta đi bằng tàu hỏa hay đi máy bay?"
+        },
+        {
+          "id": "l-2-11-ex2",
+          "zh": "我已经订好两晚的房间了。",
+          "pinyin": "Wǒ yǐjīng dìng hǎo liǎng wǎn de fángjiān le.",
+          "vi": "Tôi đã đặt xong phòng hai đêm rồi."
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm lên kế hoạch du lịch và đặt phòng vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-2-compare-bi.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề lên kế hoạch du lịch và đặt phòng trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: Lên kế hoạch du lịch và đặt phòng",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề lên kế hoạch du lịch và đặt phòng.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "我们坐火车去还是坐飞机去？",
+          "pinyin": "Wǒmen zuò huǒchē qù háishi zuò fēijī qù?",
+          "vi": "Chúng ta đi bằng tàu hỏa hay đi máy bay?"
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "我已经订好两晚的房间了。",
+          "pinyin": "Wǒ yǐjīng dìng hǎo liǎng wǎn de fángjiān le.",
+          "vi": "Tôi đã đặt xong phòng hai đêm rồi."
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-2-11-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '药店' (yàodiàn):",
+        "promptZh": "药店",
+        "options": [
+          "nhà thuốc",
+          "(thân mật) ông nội; ông bên nội; LT:個|个[ge4]",
+          "một lúc; một thời gian; ngay lập tức",
+          "đã"
+        ],
+        "answer": "nhà thuốc",
+        "acceptedVariants": [],
+        "explanationVi": "药店 đọc là yàodiàn, nghĩa là: nhà thuốc.",
+        "targetIds": [
+          "v-469"
+        ]
+      },
+      {
+        "id": "l-2-11-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa '(thân mật) ông nội; ông bên nội; LT:個|个[ge4]' (gợi ý pinyin: yéye):",
+        "answer": "爷爷",
+        "acceptedVariants": [
+          "爺爺"
+        ],
+        "explanationVi": "yéye viết là 爷爷.",
+        "targetIds": [
+          "v-470"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-2-11-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'yíhuìr'?",
+        "options": [
+          "一会儿",
+          "药店",
+          "爷爷",
+          "已经"
+        ],
+        "answer": "一会儿",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 一会儿 đọc là yíhuìr, nghĩa là một lúc; một thời gian; ngay lập tức.",
+        "targetIds": [
+          "v-471"
+        ]
+      },
+      {
+        "id": "l-2-11-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Chúng ta đi bằng tàu hỏa hay đi máy bay?'",
+        "answer": "我们坐火车去还是坐飞机去？",
+        "acceptedVariants": [
+          "我们坐火车去还是坐飞机去"
+        ],
+        "explanationVi": "Câu chuẩn: 我们坐火车去还是坐飞机去？ (Wǒmen zuò huǒchē qù háishi zuò fēijī qù?).",
+        "targetIds": [
+          "v-469",
+          "gram-2-compare-bi"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-2-11-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Tôi đã đặt xong phòng hai đêm rồi.'",
+        "answer": "我已经订好两晚的房间了。",
+        "acceptedVariants": [
+          "我已经订好两晚的房间了"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 我已经订好两晚的房间了。 (Wǒ yǐjīng dìng hǎo liǎng wǎn de fángjiān le.).",
+        "targetIds": [
+          "v-472",
+          "gram-2-compare-bi"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 16 từ HSK 2 phân bổ theo đề cương 11/2025."
+    }
+  },
+  {
+    "id": "l-2-12",
+    "hskLevel": 2,
+    "order": 12,
+    "topicId": "topic-on-tap-tong-hop-hsk2",
+    "titleVi": "Bài 12: Tổng hợp giao tiếp và viết câu HSK 2",
+    "titleZh": "HSK二级综合运用",
+    "objectivesVi": [
+      "Nắm vững và sử dụng 16 từ vựng trọng tâm về chủ đề tổng hợp giao tiếp và viết câu hsk 2.",
+      "Nhận diện 10 chữ Hán mới và áp dụng điểm ngữ pháp cốt lõi trong giao tiếp."
+    ],
+    "prerequisites": [
+      "l-2-11"
+    ],
+    "newVocabIds": [
+      "v-485",
+      "v-486",
+      "v-487",
+      "v-488",
+      "v-489",
+      "v-490",
+      "v-491",
+      "v-492",
+      "v-493",
+      "v-494",
+      "v-495",
+      "v-496",
+      "v-497",
+      "v-498",
+      "v-499",
+      "v-500"
+    ],
+    "newHanziChars": [
+      "长",
+      "丈",
+      "周",
+      "着",
+      "准",
+      "自",
+      "走",
+      "足",
+      "最",
+      "左"
+    ],
+    "newGrammarIds": [
+      "gram-2-aspects-le-zhe-guo"
+    ],
+    "reviewVocabIds": [
+      "v-469",
+      "v-470",
+      "v-471",
+      "v-472",
+      "v-473"
+    ],
+    "lectureSteps": {
+      "warmUpReviewVi": "Trước khi học 16 từ mới hôm nay, em hãy nhớ lại các từ bài trước đã học.",
+      "coreExplanationVi": "Tổng kết toàn bộ 500 từ tích lũy HSK 1-2 và 100 chữ viết tay, chuẩn bị chuyển tiếp mượt mà lên HSK 3.\n\nNhóm từ mới mở đầu của bài gồm: 运动 (yùndòng), 站 (zhàn), 丈夫 (zhàngfu), 这么 (zhème), 这样 (zhèyàng), 着 (zhe)...",
+      "simpleExamples": [
+        {
+          "id": "l-2-12-ex1",
+          "zh": "学完二级以后，我可以用中文跟朋友聊日常安排和旅游经历了。",
+          "pinyin": "Xuéwán èrjí yǐhòu, wǒ kěyǐ yòng Zhōngwén gēn péngyou liáo rìcháng ānpái hé lǚyóu jīnglì le.",
+          "vi": "Học xong cấp 2, tôi đã có thể trò chuyện bằng tiếng Trung với bạn bè về lịch trình hằng ngày và trải nghiệm du lịch."
+        }
+      ],
+      "componentBreakdownVi": "Trong bài này, em chú ý ghép từng từ thuộc nhóm tổng hợp giao tiếp và viết câu hsk 2 vào đúng vị trí chủ ngữ, trạng ngữ và vị ngữ theo khung ngữ pháp gram-2-aspects-le-zhe-guo.",
+      "commonMistakesVi": [
+        "Không dịch từng từ một từ tiếng Việt sang tiếng Trung khi đặt câu có thời gian và địa điểm.",
+        "Phát âm tách bạch thanh 2, thanh 3 và các âm bật hơi khi đọc câu mẫu."
+      ],
+      "realWorldTaskVi": "Tự nói hoặc viết 3 câu liên quan đến chủ đề tổng hợp giao tiếp và viết câu hsk 2 trong sinh hoạt hằng ngày của bản thân."
+    },
+    "dialogue": {
+      "titleVi": "Hội thoại tình huống: Tổng hợp giao tiếp và viết câu HSK 2",
+      "contextVi": "Giao tiếp thực tế gắn với chủ đề tổng hợp giao tiếp và viết câu hsk 2.",
+      "lines": [
+        {
+          "speaker": "Minh (明)",
+          "zh": "学完二级以后，我可以用中文跟朋友聊日常安排和旅游经历了。",
+          "pinyin": "Xuéwán èrjí yǐhòu, wǒ kěyǐ yòng Zhōngwén gēn péngyou liáo rìcháng ānpái hé lǚyóu jīnglì le.",
+          "vi": "Học xong cấp 2, tôi đã có thể trò chuyện bằng tiếng Trung với bạn bè về lịch trình hằng ngày và trải nghiệm du lịch."
+        },
+        {
+          "speaker": "Lan (兰)",
+          "zh": "学完二级以后，我可以用中文跟朋友聊日常安排和旅游经历了。",
+          "pinyin": "Xuéwán èrjí yǐhòu, wǒ kěyǐ yòng Zhōngwén gēn péngyou liáo rìcháng ānpái hé lǚyóu jīnglì le.",
+          "vi": "Học xong cấp 2, tôi đã có thể trò chuyện bằng tiếng Trung với bạn bè về lịch trình hằng ngày và trải nghiệm du lịch."
+        }
+      ]
+    },
+    "guidedDrills": [
+      {
+        "id": "l-2-12-gd1",
+        "type": "multiple_choice",
+        "promptVi": "Chọn nghĩa đúng của từ '运动' (yùndòng):",
+        "promptZh": "运动",
+        "options": [
+          "di chuyển; tập thể dục; thể thao",
+          "trạm; đứng; dừng",
+          "chồng; LT: 個|个[ge4]",
+          "nhiều như vậy; như thế này; bao nhiêu?"
+        ],
+        "answer": "di chuyển; tập thể dục; thể thao",
+        "acceptedVariants": [],
+        "explanationVi": "运动 đọc là yùndòng, nghĩa là: di chuyển; tập thể dục; thể thao.",
+        "targetIds": [
+          "v-485"
+        ]
+      },
+      {
+        "id": "l-2-12-gd2",
+        "type": "short_answer",
+        "promptVi": "Gõ lại chữ Hán của từ có nghĩa 'trạm; đứng; dừng' (gợi ý pinyin: zhàn):",
+        "answer": "站",
+        "acceptedVariants": [
+          "站"
+        ],
+        "explanationVi": "zhàn viết là 站.",
+        "targetIds": [
+          "v-486"
+        ]
+      }
+    ],
+    "independentDrills": [
+      {
+        "id": "l-2-12-ind1",
+        "type": "multiple_choice",
+        "promptVi": "Từ nào đọc là 'zhàngfu'?",
+        "options": [
+          "丈夫",
+          "运动",
+          "站",
+          "这么"
+        ],
+        "answer": "丈夫",
+        "acceptedVariants": [],
+        "explanationVi": "Chữ 丈夫 đọc là zhàngfu, nghĩa là chồng; LT: 個|个[ge4].",
+        "targetIds": [
+          "v-487"
+        ]
+      },
+      {
+        "id": "l-2-12-ind2",
+        "type": "translation_vi_zh",
+        "promptVi": "Gõ lại câu mẫu hoàn chỉnh cho ý: 'Học xong cấp 2, tôi đã có thể trò chuyện bằng tiếng Trung với bạn bè về lịch trình hằng ngày và trải nghiệm du lịch.'",
+        "answer": "学完二级以后，我可以用中文跟朋友聊日常安排和旅游经历了。",
+        "acceptedVariants": [
+          "学完二级以后，我可以用中文跟朋友聊日常安排和旅游经历了"
+        ],
+        "explanationVi": "Câu chuẩn: 学完二级以后，我可以用中文跟朋友聊日常安排和旅游经历了。 (Xuéwán èrjí yǐhòu, wǒ kěyǐ yòng Zhōngwén gēn péngyou liáo rìcháng ānpái hé lǚyóu jīnglì le.).",
+        "targetIds": [
+          "v-485",
+          "gram-2-aspects-le-zhe-guo"
+        ]
+      }
+    ],
+    "transferDrills": [
+      {
+        "id": "l-2-12-tr1",
+        "type": "translation_vi_zh",
+        "promptVi": "Áp dụng từ mới vừa học, viết câu cho tình huống: 'Học xong cấp 2, tôi đã có thể trò chuyện bằng tiếng Trung với bạn bè về lịch trình hằng ngày và trải nghiệm du lịch.'",
+        "answer": "学完二级以后，我可以用中文跟朋友聊日常安排和旅游经历了。",
+        "acceptedVariants": [
+          "学完二级以后，我可以用中文跟朋友聊日常安排和旅游经历了"
+        ],
+        "explanationVi": "Gợi ý tự nhiên: 学完二级以后，我可以用中文跟朋友聊日常安排和旅游经历了。 (Xuéwán èrjí yǐhòu, wǒ kěyǐ yòng Zhōngwén gēn péngyou liáo rìcháng ānpái hé lǚyóu jīnglì le.).",
+        "targetIds": [
+          "v-488",
+          "gram-2-aspects-le-zhe-guo"
+        ]
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked",
+      "notes": "Gồm trọn bộ 16 từ HSK 2 phân bổ theo đề cương 11/2025."
+    }
+  }
+]
