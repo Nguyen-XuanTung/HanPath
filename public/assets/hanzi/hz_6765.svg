@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <rect width="640" height="420" fill="#F7F5EF"/>
+  <rect x="28" y="24" width="584" height="372" rx="16" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="2"/>
+  <rect x="48" y="48" width="244" height="244" rx="14" fill="#FAF8F3" stroke="#1B5E53" stroke-width="2"/>
+  <line x1="170" y1="48" x2="170" y2="292" stroke="#E5E7EB" stroke-dasharray="5 5"/>
+  <line x1="48" y1="170" x2="292" y2="170" stroke="#E5E7EB" stroke-dasharray="5 5"/>
+  <g transform="translate(62, 58) scale(0.21, -0.21) translate(0, -900)"><path d="M 529 635 Q 590 645 655 653 Q 716 663 725 671 Q 735 678 730 688 Q 723 701 695 710 Q 664 717 633 708 Q 584 695 533 682 L 483 673 Q 401 660 308 657 Q 271 653 296 634 Q 341 606 395 617 Q 438 624 484 629 L 529 635 Z" fill="#B63A2E"/><path d="M 321 517 Q 346 492 372 462 Q 384 450 398 449 Q 408 449 413 461 Q 417 474 412 501 Q 405 531 320 560 Q 307 564 300 563 Q 296 559 296 548 Q 297 538 321 517 Z" fill="#181C1A"/><path d="M 637 574 Q 615 540 572 490 Q 565 483 571 475 Q 578 474 587 478 Q 671 530 712 550 Q 731 554 727 565 Q 721 581 702 602 Q 683 621 660 624 Q 644 624 645 604 Q 646 589 637 574 Z" fill="#181C1A"/><path d="M 542 376 Q 555 377 847 377 Q 869 376 874 385 Q 881 398 863 413 Q 809 456 768 449 Q 677 433 527 413 L 484 409 Q 337 396 166 379 Q 144 378 160 359 Q 175 343 193 337 Q 215 330 233 335 Q 330 359 439 368 L 542 376 Z" fill="#B63A2E"/><path d="M 481 326 Q 481 161 456 68 Q 444 29 471 -34 Q 478 -52 486 -55 Q 493 -62 500 -53 Q 507 -49 518 -28 Q 528 -3 526 29 Q 525 69 526 356 L 527 413 Q 527 602 529 635 L 533 682 Q 537 722 547 756 Q 556 772 553 785 Q 546 795 490 829 Q 466 845 445 830 Q 441 826 447 809 Q 483 757 483 673 L 484 629 Q 487 548 484 409 L 481 326 Z" fill="#B63A2E"/><path d="M 439 368 Q 432 349 414 325 Q 359 250 297 199 Q 245 153 139 89 Q 120 76 137 73 Q 167 67 269 118 Q 336 161 405 229 Q 448 274 474 315 Q 477 321 481 326 C 515 380 464 424 439 368 Z" fill="#B63A2E"/><path d="M 526 356 Q 616 221 733 77 Q 752 53 787 53 Q 905 52 943 57 Q 953 60 956 65 Q 957 71 941 79 Q 785 142 732 186 Q 644 265 542 376 C 522 398 509 381 526 356 Z" fill="#B63A2E"/></g>
+  <rect x="316" y="48" width="272" height="58" rx="10" fill="#E6F2EF"/>
+  <text x="332" y="72" font-family="Noto Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#1B5E53">Hội ý ghép nghĩa</text>
+  <text x="332" y="94" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#181C1A">Cấu trúc: ⿻未丷 | 7 nét</text>
+  <rect x="316" y="122" width="272" height="72" rx="10" fill="#FDF7F5" stroke="#B63A2E" stroke-opacity="0.35"/>
+  <text x="332" y="148" font-family="Noto Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#B63A2E">Nét tô đỏ: Bộ 木 (cây gỗ)</text>
+  <text x="332" y="172" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#181C1A">Thành phần biểu nghĩa: 木</text>
+  <rect x="316" y="210" width="272" height="82" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="332" y="236" font-family="Noto Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">Âm đọc &amp; nghĩa chính</text>
+  <text x="332" y="258" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#181C1A">lái (Hán Việt: không)</text>
+  <text x="332" y="278" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#475569">đến</text>
+  <text x="320" y="340" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#181C1A">Bộ thủ: 木 (cây gỗ). Cấu trúc chiết tự: ⿻未丷. Chữ hội ý, kết hợp các thành phần để b</text>
+  <text x="320" y="366" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#5B615E">Dữ liệu nét đối chiếu từ Make Me a Hanzi (Arphic Public License)</text>
+</svg>

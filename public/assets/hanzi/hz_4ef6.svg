@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <rect width="640" height="420" fill="#F7F5EF"/>
+  <rect x="28" y="24" width="584" height="372" rx="16" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="2"/>
+  <rect x="48" y="48" width="244" height="244" rx="14" fill="#FAF8F3" stroke="#1B5E53" stroke-width="2"/>
+  <line x1="170" y1="48" x2="170" y2="292" stroke="#E5E7EB" stroke-dasharray="5 5"/>
+  <line x1="48" y1="170" x2="292" y2="170" stroke="#E5E7EB" stroke-dasharray="5 5"/>
+  <g transform="translate(62, 58) scale(0.21, -0.21) translate(0, -900)"><path d="M 272 555 Q 303 601 339 658 Q 366 707 389 730 Q 399 742 394 757 Q 390 770 357 795 Q 327 814 306 814 Q 285 813 295 788 Q 310 757 298 729 Q 264 638 209 552 Q 155 470 83 378 Q 73 366 70 360 Q 66 347 82 350 Q 121 360 242 514 L 272 555 Z" fill="#B63A2E"/><path d="M 242 514 Q 270 450 251 257 Q 244 202 229 143 Q 214 94 251 46 Q 252 43 256 40 Q 275 24 287 52 Q 302 94 302 142 Q 301 416 310 477 Q 317 507 291 535 Q 285 541 272 555 C 251 577 232 542 242 514 Z" fill="#B63A2E"/><path d="M 498 557 Q 514 587 531 611 Q 540 623 526 636 Q 486 666 462 660 Q 452 657 455 644 Q 470 572 401 485 Q 385 464 376 451 Q 369 438 383 442 Q 396 443 413 458 Q 458 495 486 537 L 498 557 Z" fill="#181C1A"/><path d="M 674 543 Q 821 577 827 583 Q 836 592 831 600 Q 824 612 794 619 Q 763 625 732 612 Q 704 602 675 593 L 617 577 Q 563 567 501 558 Q 498 558 498 557 C 469 551 465 550 486 537 Q 495 528 530 521 Q 558 517 591 525 Q 603 528 617 530 L 674 543 Z" fill="#181C1A"/><path d="M 673 352 Q 761 362 887 365 Q 912 365 933 366 Q 955 366 961 376 Q 967 389 948 404 Q 884 449 828 430 Q 765 417 673 398 L 617 388 Q 490 369 341 345 Q 319 342 336 323 Q 352 308 372 303 Q 396 297 413 303 Q 557 345 617 345 L 673 352 Z" fill="#181C1A"/><path d="M 617 345 Q 614 -18 632 -48 Q 647 -64 656 -42 Q 672 -2 673 352 L 673 398 Q 673 480 674 543 L 675 593 Q 676 734 699 770 Q 706 786 685 803 Q 660 822 615 834 Q 594 840 581 825 Q 571 816 584 804 Q 614 779 616 743 Q 617 679 617 577 L 617 530 Q 620 403 617 388 L 617 345 Z" fill="#181C1A"/></g>
+  <rect x="316" y="48" width="272" height="58" rx="10" fill="#E6F2EF"/>
+  <text x="332" y="72" font-family="Noto Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#1B5E53">Hội ý ghép nghĩa</text>
+  <text x="332" y="94" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#181C1A">Cấu trúc: ⿰亻牛 | 6 nét</text>
+  <rect x="316" y="122" width="272" height="72" rx="10" fill="#FDF7F5" stroke="#B63A2E" stroke-opacity="0.35"/>
+  <text x="332" y="148" font-family="Noto Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#B63A2E">Nét tô đỏ: Bộ 亻 (người (nhân đứng))</text>
+  <text x="332" y="172" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#181C1A">Thành phần biểu nghĩa: 亻</text>
+  <rect x="316" y="210" width="272" height="82" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="332" y="236" font-family="Noto Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">Âm đọc &amp; nghĩa chính</text>
+  <text x="332" y="258" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#181C1A">jiàn (Hán Việt: kiện)</text>
+  <text x="332" y="278" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#475569">món</text>
+  <text x="320" y="340" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#181C1A">Bộ thủ: 亻 (người (nhân đứng)). Cấu trúc chiết tự: ⿰亻牛. Chữ hội ý, kết hợp các thàn</text>
+  <text x="320" y="366" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#5B615E">Dữ liệu nét đối chiếu từ Make Me a Hanzi (Arphic Public License)</text>
+</svg>

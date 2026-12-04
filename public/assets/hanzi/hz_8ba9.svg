@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <rect width="640" height="420" fill="#F7F5EF"/>
+  <rect x="28" y="24" width="584" height="372" rx="16" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="2"/>
+  <rect x="48" y="48" width="244" height="244" rx="14" fill="#FAF8F3" stroke="#1B5E53" stroke-width="2"/>
+  <line x1="170" y1="48" x2="170" y2="292" stroke="#E5E7EB" stroke-dasharray="5 5"/>
+  <line x1="48" y1="170" x2="292" y2="170" stroke="#E5E7EB" stroke-dasharray="5 5"/>
+  <g transform="translate(62, 58) scale(0.21, -0.21) translate(0, -900)"><path d="M 282 734 Q 319 707 357 675 Q 373 662 391 663 Q 404 664 408 680 Q 412 698 400 731 Q 387 767 273 788 Q 255 791 248 787 Q 242 783 245 768 Q 249 755 282 734 Z" fill="#B63A2E"/><path d="M 141 462 Q 90 447 62 445 Q 47 445 44 438 Q 40 429 52 421 Q 74 406 91 404 Q 107 400 218 452 Q 245 465 254 457 Q 261 453 254 343 Q 250 226 214 122 Q 196 88 241 38 Q 251 25 262 32 Q 269 39 281 63 Q 323 118 408 211 Q 421 223 418 230 Q 417 239 405 229 Q 362 199 319 166 Q 277 130 284 183 Q 285 250 313 415 Q 317 440 341 463 Q 354 473 344 486 Q 334 502 294 521 Q 282 528 264 517 Q 186 477 141 462 Z" fill="#B63A2E"/><path d="M 643 175 Q 647 299 652 416 L 653 448 Q 656 578 677 668 Q 681 681 657 697 Q 617 718 590 722 Q 571 726 562 716 Q 553 707 563 690 Q 594 647 595 615 Q 607 408 596 168 C 595 138 642 145 643 175 Z" fill="#181C1A"/><path d="M 652 416 Q 700 412 766 428 Q 854 453 857 455 Q 866 464 860 472 Q 853 484 822 489 Q 791 493 761 478 Q 736 468 709 460 Q 682 454 653 448 C 624 442 622 418 652 416 Z" fill="#181C1A"/><path d="M 596 168 Q 509 156 413 143 Q 391 142 407 123 Q 438 95 489 106 Q 621 142 906 142 Q 927 142 931 151 Q 937 163 920 177 Q 868 216 826 208 Q 759 193 643 175 L 596 168 Z" fill="#181C1A"/></g>
+  <rect x="316" y="48" width="272" height="58" rx="10" fill="#E6F2EF"/>
+  <text x="332" y="72" font-family="Noto Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#1B5E53">Hình thanh (Nghĩa + Âm)</text>
+  <text x="332" y="94" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#181C1A">Cấu trúc: ⿰讠上 | 5 nét</text>
+  <rect x="316" y="122" width="272" height="72" rx="10" fill="#FDF7F5" stroke="#B63A2E" stroke-opacity="0.35"/>
+  <text x="332" y="148" font-family="Noto Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#B63A2E">Nét tô đỏ: Bộ 讠 (lời nói (ngôn))</text>
+  <text x="332" y="172" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#181C1A">Biểu nghĩa (讠) + Biểu âm (上)</text>
+  <rect x="316" y="210" width="272" height="82" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="332" y="236" font-family="Noto Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">Âm đọc &amp; nghĩa chính</text>
+  <text x="332" y="258" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#181C1A">ràng (Hán Việt: không)</text>
+  <text x="332" y="278" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#475569">nhường</text>
+  <text x="320" y="340" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#181C1A">Bộ thủ: 讠 (lời nói (ngôn)). Cấu trúc chiết tự: ⿰讠上. Chữ hình thanh: thành phần 讠 g</text>
+  <text x="320" y="366" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#5B615E">Dữ liệu nét đối chiếu từ Make Me a Hanzi (Arphic Public License)</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <rect width="640" height="420" fill="#F7F5EF"/>
+  <rect x="24" y="22" width="592" height="376" rx="16" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="2"/>
+  <rect x="44" y="38" width="552" height="40" rx="8" fill="#F0F7F5"/>
+  <text x="58" y="63" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#1B5E53">HSK 2 | 助词 - 动态助词: 过</text>
+  
+  <rect x="46" y="96" width="548" height="170" rx="12" fill="#FAF8F3" stroke="#CBD5E1"/>
+  <line x1="80" y1="186" x2="560" y2="186" stroke="#181C1A" stroke-width="3"/>
+  <polygon points="568,186 552,178 552,194" fill="#181C1A"/>
+  <circle cx="170" cy="186" r="14" fill="#0369A1"/>
+  <text x="170" y="148" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#0369A1">过 (Đã từng)</text>
+  <rect x="260" y="174" width="110" height="24" rx="12" fill="#1B5E53"/>
+  <text x="315" y="148" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#1B5E53">着 (Đang duy trì)</text>
+  <circle cx="465" cy="186" r="16" fill="#B63A2E"/>
+  <text x="465" y="148" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#B63A2E">了 (Hoàn tất / Đổi)</text>
+  <text x="320" y="236" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#5B615E">Quá khứ -------- Trạng thái kéo dài -------- Thời điểm mốc / Hiện tại</text>
+
+  <rect x="44" y="286" width="552" height="88" rx="10" fill="#FAF8F3" stroke="#E2DFD7"/>
+  <text x="60" y="314" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#181C1A">Ý nghĩa sử dụng:</text>
+  <text x="60" y="340" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#334155">Mục ngữ pháp chính thức HSK 2 thuộc nhóm 词类 (助词): 过.</text>
+  <text x="60" y="360" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#5B615E">Khung cấu trúc #078: 过</text>
+</svg>

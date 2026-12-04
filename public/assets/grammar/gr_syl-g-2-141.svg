@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <rect width="640" height="420" fill="#F7F5EF"/>
+  <rect x="24" y="22" width="592" height="376" rx="16" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="2"/>
+  <rect x="44" y="38" width="552" height="40" rx="8" fill="#F0F7F5"/>
+  <text x="58" y="63" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#1B5E53">HSK 2 | 特殊表达法数的表达法: （3）数词+量词+多</text>
+  
+  <rect x="44" y="102" width="122" height="68" rx="10" fill="#E6F2EF" stroke="#1B5E53" stroke-width="2"/>
+  <text x="105" y="141" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#1B5E53">1. Chủ ngữ</text>
+  <rect x="180" y="102" width="136" height="68" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="248" y="141" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#B45309">2. Thời gian / Nơi</text>
+  <rect x="330" y="102" width="126" height="68" rx="10" fill="#FDF7F5" stroke="#B63A2E" stroke-width="2"/>
+  <text x="393" y="141" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#B63A2E">3. Động từ + Bổ</text>
+  <rect x="470" y="102" width="124" height="68" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="532" y="141" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#1D4ED8">4. Tân ngữ</text>
+  <rect x="86" y="198" width="468" height="44" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="320" y="225" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" fill="#B63A2E">Lưu ý Việt-Trung: Không đưa địa điểm hay định ngữ dài ra cuối câu</text>
+
+  <rect x="44" y="286" width="552" height="88" rx="10" fill="#FAF8F3" stroke="#E2DFD7"/>
+  <text x="60" y="314" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#181C1A">Ý nghĩa sử dụng:</text>
+  <text x="60" y="340" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#334155">Mục ngữ pháp chính thức HSK 2 thuộc nhóm 动作的态 (特殊表达法数的表达法): （3）数词+量词+多.</text>
+  <text x="60" y="360" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#5B615E">Khung cấu trúc #100: （3）数词+量词+多</text>
+</svg>

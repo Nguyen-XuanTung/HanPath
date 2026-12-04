@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <rect width="640" height="420" fill="#F7F5EF"/>
+  <rect x="28" y="24" width="584" height="372" rx="16" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="2"/>
+  <text x="52" y="54" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#B63A2E">Cặp chữ dễ viết nhầm: so sánh nét bộ thủ (tô màu)</text>
+  <rect x="56" y="70" width="228" height="194" rx="12" fill="#FDF7F5" stroke="#B63A2E" stroke-width="2"/>
+  <line x1="170" y1="70" x2="170" y2="264" stroke="#E5E7EB" stroke-dasharray="4 4"/>
+  <line x1="56" y1="167" x2="284" y2="167" stroke="#E5E7EB" stroke-dasharray="4 4"/>
+  <g transform="translate(90, 74) scale(0.16, -0.16) translate(0, -900)"><path d="M 535 428 Q 602 441 673 451 Q 739 464 749 472 Q 759 481 755 490 Q 748 505 715 514 Q 681 523 647 511 Q 592 495 537 481 L 483 470 Q 395 454 293 449 Q 251 445 280 424 Q 320 397 409 409 Q 445 415 483 420 L 535 428 Z" fill="#B63A2E"/><path d="M 521 151 Q 528 293 535 428 L 537 481 Q 538 595 566 720 Q 570 733 546 751 Q 504 773 475 779 Q 456 783 446 773 Q 436 763 447 746 Q 481 694 481 658 Q 484 567 483 470 L 483 420 Q 480 290 471 145 C 469 115 520 121 521 151 Z" fill="#B63A2E"/><path d="M 471 145 Q 314 130 132 111 Q 107 110 125 87 Q 162 50 211 60 Q 452 121 842 114 Q 875 113 903 112 Q 928 111 935 122 Q 942 137 922 154 Q 847 212 795 192 Q 689 176 521 151 L 471 145 Z" fill="#181C1A"/></g>
+  <text x="320" y="176" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#5B615E">vs</text>
+  <rect x="356" y="70" width="228" height="194" rx="12" fill="#F0F7F5" stroke="#1B5E53" stroke-width="2"/>
+  <line x1="470" y1="70" x2="470" y2="264" stroke="#E5E7EB" stroke-dasharray="4 4"/>
+  <line x1="356" y1="167" x2="584" y2="167" stroke="#E5E7EB" stroke-dasharray="4 4"/>
+  <g transform="translate(386, 74) scale(0.16, -0.16) translate(0, -900)"><path d="M 535 412 Q 718 436 872 423 Q 897 420 903 430 Q 910 443 898 456 Q 867 484 821 504 Q 806 510 779 501 Q 713 485 645 475 Q 581 468 536 461 L 482 454 Q 473 457 297 431 Q 231 421 132 418 Q 119 417 117 406 Q 116 393 136 378 Q 154 365 186 353 Q 198 349 216 358 Q 232 364 302 377 Q 383 396 482 407 L 535 412 Z" fill="#181C1A"/><path d="M 530 159 Q 533 292 535 412 L 536 461 Q 536 650 554 701 Q 566 723 551 736 Q 514 764 484 773 Q 468 777 453 764 Q 447 757 454 745 Q 484 697 482 642 Q 482 551 482 454 L 482 407 Q 482 284 482 153 C 482 123 529 129 530 159 Z" fill="#181C1A"/><path d="M 482 153 Q 386 141 274 128 Q 252 127 268 107 Q 284 91 303 85 Q 327 78 344 83 Q 443 108 704 108 Q 717 108 731 107 Q 753 106 759 116 Q 765 129 747 144 Q 684 192 614 174 Q 578 168 530 159 L 482 153 Z" fill="#181C1A"/></g>
+  <text x="170" y="290" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#B63A2E">Chữ 1 (tǔ)</text>
+  <text x="470" y="290" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#1B5E53">Chữ đối chiếu</text>
+  <text x="320" y="336" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" fill="#181C1A">Chữ 土 (đất) nét ngang dưới dài hơn; chữ 士 (kẻ sĩ) nét ngang trên dài hơn.</text>
+  <text x="320" y="362" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#5B615E"></text>
+</svg>

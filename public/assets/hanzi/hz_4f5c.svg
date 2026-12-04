@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <rect width="640" height="420" fill="#F7F5EF"/>
+  <rect x="28" y="24" width="584" height="372" rx="16" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="2"/>
+  <rect x="48" y="48" width="244" height="244" rx="14" fill="#FAF8F3" stroke="#1B5E53" stroke-width="2"/>
+  <line x1="170" y1="48" x2="170" y2="292" stroke="#E5E7EB" stroke-dasharray="5 5"/>
+  <line x1="48" y1="170" x2="292" y2="170" stroke="#E5E7EB" stroke-dasharray="5 5"/>
+  <g transform="translate(62, 58) scale(0.21, -0.21) translate(0, -900)"><path d="M 277 543 Q 314 594 356 656 Q 384 707 410 731 Q 420 741 416 757 Q 412 770 381 796 Q 353 815 332 816 Q 313 815 321 791 Q 334 757 322 729 Q 250 566 80 369 Q 70 359 66 352 Q 62 339 78 342 Q 117 346 224 478 Q 239 496 256 516 L 277 543 Z" fill="#B63A2E"/><path d="M 256 516 Q 260 503 268 491 Q 299 433 280 241 Q 273 187 260 131 Q 248 80 282 41 Q 283 38 286 36 Q 302 20 314 46 Q 329 86 328 131 Q 324 396 332 455 Q 339 482 330 492 Q 288 538 277 543 C 253 561 245 544 256 516 Z" fill="#B63A2E"/><path d="M 561 573 Q 609 657 659 762 Q 675 801 676 801 Q 664 831 619 837 Q 597 841 585 837 Q 576 833 581 820 Q 608 742 501 566 Q 498 565 497 560 Q 466 511 383 413 Q 376 406 387 405 Q 435 414 543 547 Q 544 550 547 552 L 561 573 Z" fill="#181C1A"/><path d="M 652 539 Q 758 561 869 584 Q 918 596 927 603 Q 936 610 931 620 Q 924 632 894 639 Q 870 645 754 609 Q 613 579 562 574 Q 561 574 561 573 C 532 567 521 565 547 552 Q 548 552 551 550 Q 578 535 609 535 L 652 539 Z" fill="#181C1A"/><path d="M 674 230 Q 673 288 674 343 Q 674 349 674 354 L 674 387 Q 675 466 681 501 Q 684 516 652 539 C 629 558 598 563 609 535 Q 642 475 617 154 Q 614 129 611 107 Q 610 76 605 60 Q 593 24 631 -34 Q 644 -53 652 -59 Q 665 -60 670 -46 Q 683 -12 679 20 Q 675 114 674 198 L 674 230 Z" fill="#181C1A"/><path d="M 674 354 Q 698 363 850 385 Q 875 389 865 403 Q 853 419 825 424 Q 798 427 674 387 C 645 378 645 345 674 354 Z" fill="#181C1A"/><path d="M 674 198 Q 680 197 689 198 Q 792 217 868 227 Q 896 231 885 247 Q 873 263 843 269 Q 815 273 674 230 C 645 221 644 200 674 198 Z" fill="#181C1A"/></g>
+  <rect x="316" y="48" width="272" height="58" rx="10" fill="#E6F2EF"/>
+  <text x="332" y="72" font-family="Noto Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#1B5E53">Hội ý ghép nghĩa</text>
+  <text x="332" y="94" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#181C1A">Cấu trúc: ⿰亻乍 | 7 nét</text>
+  <rect x="316" y="122" width="272" height="72" rx="10" fill="#FDF7F5" stroke="#B63A2E" stroke-opacity="0.35"/>
+  <text x="332" y="148" font-family="Noto Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#B63A2E">Nét tô đỏ: Bộ 亻 (người (nhân đứng))</text>
+  <text x="332" y="172" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#181C1A">Thành phần biểu nghĩa: 亻</text>
+  <rect x="316" y="210" width="272" height="82" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="332" y="236" font-family="Noto Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">Âm đọc &amp; nghĩa chính</text>
+  <text x="332" y="258" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#181C1A">zuò (Hán Việt: tác)</text>
+  <text x="332" y="278" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#475569">làm</text>
+  <text x="320" y="340" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#181C1A">Bộ thủ: 亻 (người (nhân đứng)). Cấu trúc chiết tự: ⿰亻乍. Chữ hội ý, kết hợp các thàn</text>
+  <text x="320" y="366" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#5B615E">Dữ liệu nét đối chiếu từ Make Me a Hanzi (Arphic Public License)</text>
+</svg>

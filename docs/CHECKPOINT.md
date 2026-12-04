@@ -248,3 +248,14 @@
 - **Dữ liệu đã kiểm định**: `npm run validate:assets` (1.580 tài nguyên hợp lệ, 0 trùng SHA-256), `npm run lint`, `npm run validate:all` (13 tệp Vitest, 36/36 test đạt bao gồm `tests/unit/visualVocab.test.ts`).
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M28: Bổ sung >= 300 minh họa cấu tạo chữ Hán (tượng hình, hội ý, hình thanh, chữ dễ nhầm) trong Illustrated Hanzi Lab và >= 250 sơ đồ ngữ pháp tương tác trong Visual Grammar Academy.
+
+## M28: Illustrated Hanzi Lab và Visual Grammar Academy (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Tạo `scripts/m28_build_hanzi_and_grammar_visuals.py` dựng đúng **324 minh họa cấu tạo chữ Hán** dùng tọa độ nét thật từ Arphic / Make Me a Hanzi (tượng hình, hội ý, hình thanh và 30 cặp chữ dễ viết nhầm tô màu nét phân biệt) và **255 sơ đồ minh họa ngữ pháp** cho người Việt (`把` trước-sau, `比` so sánh, `了/着/过` dòng thời gian, `的/地/得`, trật tự từ, lượng từ, bổ ngữ, câu phức).
+  - Nâng cấp `HanziLabPage.tsx` hiển thị hình minh họa ngay bên cạnh bảng viết nét với 3 mục tách bạch rõ ràng (Nguồn gốc có căn cứ, Cấu tạo hiện đại, Mẹo liên tưởng ghi nhớ) và tab thư viện 324 minh họa.
+  - Nâng cấp `GrammarAcademyPage.tsx` hiển thị sơ đồ trực quan theo điểm ngữ pháp kèm ô thực hành quan sát hình đặt câu chấm trực tiếp qua `evaluateChineseWriting`.
+  - Viết unit test `tests/unit/visualHanziGrammar.test.ts`.
+- **Dữ liệu đã kiểm định**: `npm run validate:assets` (2.159 tài nguyên hợp lệ), `npm run lint`, `npm run validate:all` (14 tệp JSON, 14 tệp Vitest / 38 test đạt).
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M29: Xây dựng Illustrated Conversation Studio (`/conversations`) gồm 300 tình huống giao tiếp có minh họa và 150 hội thoại dạng truyện tranh đa khung, hỗ trợ ẩn lời thoại và nhiều đáp án nhập vai.

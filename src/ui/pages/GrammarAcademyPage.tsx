@@ -1,27 +1,45 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, BookOpen } from "lucide-react";
-import type { GrammarPoint, HskLevel } from "@domain/schemas";
+import { ArrowRight, BookOpen, CheckCircle2 } from "lucide-react";
+import { db } from "@db/hanpathDb";
+import { evaluateChineseWriting } from "@domain/writing-evaluator/writingEvaluator";
+import type { ErrorCategory, GrammarPoint, HskLevel, VisualGrammar } from "@domain/schemas";
 import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
+import { VisualAssetFigure } from "@ui/components/VisualAssetFigure";
 
 export const GrammarAcademyPage: React.FC = () => {
   const [grammarList, setGrammarList] = useState<GrammarPoint[]>([]);
+  const [visualDiagrams, setVisualDiagrams] = useState<VisualGrammar[]>([]);
+  const [onlyVisual, setOnlyVisual] = useState(false);
   const [levelFilter, setLevelFilter] = useState<number>(0);
   const [query, setQuery] = useState("");
   const [selectedId, setSelectedId] = useState<string>("gram-1-word-order");
+  const [practiceInput, setPracticeInput] = useState("");
+  const [practiceFeedback, setPracticeFeedback] = useState<{ ok: boolean; msg: string } | null>(null);
+  const [showSample, setShowSample] = useState(false);
 
   useEffect(() => {
-    void fetch("/data/grammar/hsk1-6.json")
-      .then((r) => r.json() as Promise<GrammarPoint[]>)
-      .then((data) => {
-        setGrammarList(data);
-        if (data[0]) setSelectedId(data[0].id);
-      });
+    void Promise.all([
+      fetch("/data/grammar/hsk1-6.json").then((r) => r.json() as Promise<GrammarPoint[]>),
+      fetch("/data/visual/grammar-diagrams.json")
+        .then((r) => (r.ok ? (r.json() as Promise<VisualGrammar[]>) : []))
+        .catch(() => [] as VisualGrammar[])
+    ]).then(([data, diags]) => {
+      setGrammarList(data);
+      setVisualDiagrams(diags);
+      if (data[0]) setSelectedId(data[0].id);
+    });
   }, []);
+
+  const diagramByGrammarId = useMemo(
+    () => new Map(visualDiagrams.map((d) => [d.grammarId, d])),
+    [visualDiagrams]
+  );
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     return grammarList.filter((g) => {
+      if (onlyVisual && !diagramByGrammarId.has(g.id)) return false;
       if (levelFilter > 0 && g.hskLevel !== levelFilter) return false;
       if (!q) return true;
       return (
@@ -31,12 +49,62 @@ export const GrammarAcademyPage: React.FC = () => {
         g.category.toLowerCase().includes(q)
       );
     });
-  }, [grammarList, levelFilter, query]);
+  }, [grammarList, onlyVisual, diagramByGrammarId, levelFilter, query]);
 
   const current = useMemo(
     () => grammarList.find((g) => g.id === selectedId) ?? filtered[0] ?? null,
     [grammarList, filtered, selectedId]
   );
+
+  const currentDiagram = current ? diagramByGrammarId.get(current.id) ?? null : null;
+
+  useEffect(() => {
+    setPracticeInput("");
+    setPracticeFeedback(null);
+    setShowSample(false);
+  }, [current?.id]);
+
+  const handleCheckVisualPractice = async () => {
+    if (!current || !practiceInput.trim()) return;
+    const evalRes = evaluateChineseWriting(practiceInput.trim(), {
+      hskLevel: current.hskLevel,
+      targetWords: currentDiagram?.targetWords ?? [],
+      minChars: 4,
+      taskType: "make_sentence"
+    });
+    if (evalRes.isCleanPass) {
+      setPracticeFeedback({
+        ok: true,
+        msg: "Câu đúng trật tự và quy tắc cơ bản. Em thử làm biến thể đổi chủ ngữ hoặc thời gian bên dưới."
+      });
+    } else {
+      const first = evalRes.diagnostics[0];
+      const msg = first
+        ? `${first.explanationVi} Gợi ý sửa: ${evalRes.correctedText}`
+        : "Câu còn thiếu thành phần hoặc độ dài quá ngắn.";
+      setPracticeFeedback({ ok: false, msg });
+      const now = new Date().toISOString();
+      const mappedCategory: ErrorCategory =
+        !first || first.category === "missing_content" || first.category === "cohesion"
+          ? "grammar_rule"
+          : first.category;
+      await db.errors.put({
+        id: `err-gram-${current.id}`,
+        module: "grammar",
+        category: mappedCategory,
+        hskLevel: current.hskLevel,
+        originalInput: practiceInput.trim(),
+        correctedAnswer: evalRes.correctedText,
+        explanationVi: msg,
+        relatedKnowledgeId: current.id,
+        relatedKnowledgeLabel: current.title,
+        occurrences: 1,
+        detectedAt: now,
+        nextReviewAt: now,
+        status: "open"
+      });
+    }
+  };
 
   return (
     <div className="space-y-6">
@@ -71,12 +139,20 @@ export const GrammarAcademyPage: React.FC = () => {
             HSK {lv}
           </Button>
         ))}
+        <label className="ml-auto flex cursor-pointer items-center gap-1.5 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-2.5 py-1.5 text-xs">
+          <input
+            type="checkbox"
+            checked={onlyVisual}
+            onChange={(e) => setOnlyVisual(e.target.checked)}
+          />
+          <span>Có sơ đồ trực quan ({visualDiagrams.length})</span>
+        </label>
         <input
           type="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder="Tìm theo từ khóa (把, 被, 了, 比, bổ ngữ...)"
-          className="ml-auto min-w-[220px] flex-1 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-1.5 text-sm sm:max-w-xs"
+          className="min-w-[220px] flex-1 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-1.5 text-sm sm:max-w-xs"
         />
       </div>
 
@@ -148,6 +224,66 @@ export const GrammarAcademyPage: React.FC = () => {
                   {current.structureFormula}
                 </p>
               </div>
+
+              {currentDiagram && (
+                <div className="space-y-3 rounded-xl border border-[var(--brand-jade)]/30 bg-[var(--bg-canvas)] p-4">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs font-semibold text-[var(--brand-jade)]">
+                      Sơ đồ minh họa ngữ pháp
+                    </span>
+                    <Badge tone="jade">{currentDiagram.topicTag}</Badge>
+                  </div>
+                  <VisualAssetFigure
+                    assetId={currentDiagram.assetId}
+                    assetPath={currentDiagram.assetPath}
+                    altVi={`Sơ đồ minh họa ngữ pháp ${current.title}`}
+                    aspectClass="aspect-[16/10]"
+                  />
+                  <div className="space-y-2 text-xs">
+                    <p className="font-semibold">{currentDiagram.visualPromptVi}</p>
+                    <p className="text-[var(--text-secondary)]">
+                      Biến thể tình huống: {currentDiagram.variationPromptVi}
+                    </p>
+                    <div className="flex flex-col gap-2 sm:flex-row">
+                      <input
+                        type="text"
+                        value={practiceInput}
+                        onChange={(e) => setPracticeInput(e.target.value)}
+                        placeholder="Quan sát hình và tự viết 1 câu tiếng Trung vào đây..."
+                        className="font-hanzi flex-1 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-2 text-sm"
+                      />
+                      <Button size="sm" onClick={() => void handleCheckVisualPractice()} disabled={!practiceInput.trim()}>
+                        Kiểm tra câu
+                      </Button>
+                    </div>
+                    {practiceFeedback && (
+                      <div
+                        className={`flex items-start gap-1.5 rounded-lg p-2.5 text-xs ${
+                          practiceFeedback.ok
+                            ? "bg-[var(--brand-jade-soft)]/50 text-[var(--brand-jade)]"
+                            : "bg-[var(--accent-seal-soft)]/50 text-[var(--accent-seal)]"
+                        }`}
+                      >
+                        <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0" />
+                        <span>{practiceFeedback.msg}</span>
+                      </div>
+                    )}
+                    <button
+                      type="button"
+                      onClick={() => setShowSample((s) => !s)}
+                      className="cursor-pointer text-xs font-medium text-[var(--brand-jade)] underline"
+                    >
+                      {showSample ? "Ẩn câu mẫu" : "Xem câu mẫu tham khảo"}
+                    </button>
+                    {showSample && (
+                      <div className="rounded-lg bg-[var(--bg-surface)] p-2.5">
+                        <p className="font-hanzi text-base">{currentDiagram.sampleAnswerZh}</p>
+                        <PinyinText pinyin={currentDiagram.samplePinyin} className="text-xs" />
+                      </div>
+                    )}
+                  </div>
+                </div>
+              )}
 
               <div className="grid gap-3 md:grid-cols-2">
                 <div className="rounded-lg bg-[var(--bg-canvas)] p-3 text-xs">

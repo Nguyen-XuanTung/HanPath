@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <rect width="640" height="420" fill="#F7F5EF"/>
+  <rect x="28" y="24" width="584" height="372" rx="16" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="2"/>
+  <rect x="48" y="48" width="244" height="244" rx="14" fill="#FAF8F3" stroke="#1B5E53" stroke-width="2"/>
+  <line x1="170" y1="48" x2="170" y2="292" stroke="#E5E7EB" stroke-dasharray="5 5"/>
+  <line x1="48" y1="170" x2="292" y2="170" stroke="#E5E7EB" stroke-dasharray="5 5"/>
+  <g transform="translate(62, 58) scale(0.21, -0.21) translate(0, -900)"><path d="M 548 647 Q 567 654 593 663 Q 642 678 679 697 Q 724 718 764 728 Q 780 729 785 738 Q 788 750 775 760 Q 753 776 706 791 Q 690 798 676 795 Q 669 791 669 780 Q 669 753 537 669 C 512 653 520 637 548 647 Z" fill="#181C1A"/><path d="M 538 507 Q 542 553 543 609 Q 547 643 548 647 C 550 663 550 663 537 669 Q 536 670 532 672 Q 483 694 467 691 Q 446 687 463 665 Q 493 625 480 450 Q 474 405 456 352 Q 438 304 371 228 Q 356 215 353 208 Q 352 201 364 202 Q 397 202 457 266 Q 523 344 535 478 L 538 507 Z" fill="#181C1A"/><path d="M 707 501 Q 761 511 853 517 Q 895 517 902 527 Q 906 539 890 550 Q 832 589 777 564 Q 737 555 679 539 Q 612 524 538 507 C 509 500 506 487 535 478 Q 556 469 597 477 Q 622 486 655 492 L 707 501 Z" fill="#181C1A"/><path d="M 680 126 Q 684 104 691 95 Q 695 88 703 90 Q 715 99 722 152 Q 722 359 737 463 Q 740 479 728 488 Q 716 495 707 501 C 682 517 644 520 655 492 Q 670 452 672 446 Q 675 364 675 234 Q 676 153 680 126 Z" fill="#181C1A"/><path d="M 257 718 Q 282 694 309 665 Q 324 649 342 650 Q 354 650 360 665 Q 367 681 357 716 Q 348 749 253 773 Q 235 777 228 775 Q 222 771 223 756 Q 227 743 257 718 Z" fill="#B63A2E"/><path d="M 299 190 Q 312 199 319 216 Q 331 255 292 321 Q 262 381 345 470 Q 367 488 348 504 Q 329 520 294 535 Q 272 548 254 532 Q 221 510 179 495 Q 122 474 104 478 Q 97 478 95 473 Q 94 469 101 464 Q 143 443 243 479 Q 253 482 261 470 Q 282 448 259 420 Q 211 375 253 304 Q 280 249 279 224 Q 279 206 273 192 C 265 163 278 169 299 190 Z" fill="#B63A2E"/><path d="M 273 192 Q 233 193 192 181 Q 149 166 85 162 Q 78 162 74 153 Q 70 146 79 136 Q 95 117 119 105 Q 131 98 150 112 Q 231 166 308 148 Q 374 132 506 68 Q 722 -40 816 -22 Q 817 -21 820 -21 Q 883 -2 937 35 Q 961 50 936 50 Q 707 50 530 109 Q 461 133 381 167 Q 341 186 299 190 L 273 192 Z" fill="#B63A2E"/></g>
+  <rect x="316" y="48" width="272" height="58" rx="10" fill="#E6F2EF"/>
+  <text x="332" y="72" font-family="Noto Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#1B5E53">Hình thanh (Nghĩa + Âm)</text>
+  <text x="332" y="94" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#181C1A">Cấu trúc: ⿺辶斤 | 7 nét</text>
+  <rect x="316" y="122" width="272" height="72" rx="10" fill="#FDF7F5" stroke="#B63A2E" stroke-opacity="0.35"/>
+  <text x="332" y="148" font-family="Noto Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#B63A2E">Nét tô đỏ: Bộ 辶 (bước đi (quai xước))</text>
+  <text x="332" y="172" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#181C1A">Biểu nghĩa (辶) + Biểu âm (斤)</text>
+  <rect x="316" y="210" width="272" height="82" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="332" y="236" font-family="Noto Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">Âm đọc &amp; nghĩa chính</text>
+  <text x="332" y="258" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#181C1A">jìn (Hán Việt: cận)</text>
+  <text x="332" y="278" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#475569">gần</text>
+  <text x="320" y="340" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#181C1A">Bộ thủ: 辶 (bước đi (quai xước)). Cấu trúc chiết tự: ⿺辶斤. Chữ hình thanh: thành phầ</text>
+  <text x="320" y="366" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#5B615E">Dữ liệu nét đối chiếu từ Make Me a Hanzi (Arphic Public License)</text>
+</svg>

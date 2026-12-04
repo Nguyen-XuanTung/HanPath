@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <rect width="640" height="420" fill="#F7F5EF"/>
+  <rect x="28" y="24" width="584" height="372" rx="16" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="2"/>
+  <text x="52" y="54" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#B63A2E">Cặp chữ dễ viết nhầm: so sánh nét bộ thủ (tô màu)</text>
+  <rect x="56" y="70" width="228" height="194" rx="12" fill="#FDF7F5" stroke="#B63A2E" stroke-width="2"/>
+  <line x1="170" y1="70" x2="170" y2="264" stroke="#E5E7EB" stroke-dasharray="4 4"/>
+  <line x1="56" y1="167" x2="284" y2="167" stroke="#E5E7EB" stroke-dasharray="4 4"/>
+  <g transform="translate(90, 74) scale(0.16, -0.16) translate(0, -900)"><path d="M 475 485 Q 547 653 563 683 Q 573 695 565 708 Q 558 721 519 742 Q 491 757 480 754 Q 462 750 465 730 Q 484 537 292 308 Q 280 296 269 284 Q 212 217 68 102 Q 58 92 66 89 Q 76 86 90 92 Q 190 138 274 210 Q 380 294 462 456 L 475 485 Z" fill="#181C1A"/><path d="M 462 456 Q 480 423 575 292 Q 666 171 733 101 Q 764 67 793 69 Q 881 75 958 79 Q 991 80 992 89 Q 993 98 956 112 Q 772 178 740 205 Q 617 304 490 466 Q 481 476 475 485 C 457 509 447 482 462 456 Z" fill="#181C1A"/></g>
+  <text x="320" y="176" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#5B615E">vs</text>
+  <rect x="356" y="70" width="228" height="194" rx="12" fill="#F0F7F5" stroke="#1B5E53" stroke-width="2"/>
+  <line x1="470" y1="70" x2="470" y2="264" stroke="#E5E7EB" stroke-dasharray="4 4"/>
+  <line x1="356" y1="167" x2="584" y2="167" stroke="#E5E7EB" stroke-dasharray="4 4"/>
+  <g transform="translate(386, 74) scale(0.16, -0.16) translate(0, -900)"><path d="M 499 518 Q 414 338 228 186 Q 180 147 112 96 Q 99 83 109 81 Q 118 77 132 82 Q 282 139 428 311 Q 528 444 534 455 C 551 480 512 545 499 518 Z" fill="#181C1A"/><path d="M 534 455 Q 691 137 740 111 Q 782 98 945 83 Q 966 79 977 84 Q 989 90 980 97 Q 973 104 956 110 Q 775 198 729 244 Q 645 328 554 498 Q 479 642 432 671 Q 396 693 358 690 Q 348 691 341 688 Q 337 685 338 681 Q 338 678 398 647 Q 437 626 493 528 Q 496 524 499 518 L 534 455 Z" fill="#181C1A"/></g>
+  <text x="170" y="290" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#B63A2E">Chữ 1 (rén)</text>
+  <text x="470" y="290" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#1B5E53">Chữ đối chiếu</text>
+  <text x="320" y="336" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" fill="#181C1A">Chữ 人 nét phẩy dài nằm trên nét mác; chữ 入 nét mác vươn cao đè lên nét phẩy.</text>
+  <text x="320" y="362" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#5B615E"></text>
+</svg>

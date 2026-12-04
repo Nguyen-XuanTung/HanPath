@@ -3,9 +3,10 @@ import { useSearchParams } from "react-router-dom";
 import { Info } from "lucide-react";
 import { db, type HanziPracticeRecord } from "@db/hanpathDb";
 import { createInitialCard, scheduleFSRSReview } from "@domain/fsrs/fsrsEngine";
-import type { HanziEntry, HskLevel, VocabEntry } from "@domain/schemas";
+import type { HanziEntry, HskLevel, IllustratedHanzi, VocabEntry } from "@domain/schemas";
 import { AudioButton, Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
 import { HanziStrokePad, type HanziPadMode } from "@ui/components/HanziStrokePad";
+import { VisualAssetFigure } from "@ui/components/VisualAssetFigure";
 
 const PAD_MODES: Array<{ id: HanziPadMode; labelVi: string }> = [
   { id: "animation", labelVi: "Xem animation nét" },
@@ -66,16 +67,22 @@ export const HanziLabPage: React.FC = () => {
   const [selectedChar, setSelectedChar] = useState<string>(searchParams.get("char") || "好");
   const [padMode, setPadMode] = useState<HanziPadMode>("trace");
   const [history, setHistory] = useState<HanziPracticeRecord[]>([]);
-  const [tab, setTab] = useState<"lab" | "families">("lab");
+  const [tab, setTab] = useState<"lab" | "families" | "illustrations">("lab");
+  const [illustrations, setIllustrations] = useState<IllustratedHanzi[]>([]);
+  const [illKindFilter, setIllKindFilter] = useState<"all" | IllustratedHanzi["illustrationKind"]>("all");
 
   useEffect(() => {
     void Promise.all([
       fetch("/data/hanzi/hsk-all.json").then((r) => r.json() as Promise<HanziEntry[]>),
       fetch("/data/vocab/hsk-all.json").then((r) => r.json() as Promise<VocabEntry[]>),
+      fetch("/data/visual/hanzi-illustrations.json")
+        .then((r) => (r.ok ? (r.json() as Promise<IllustratedHanzi[]>) : []))
+        .catch(() => [] as IllustratedHanzi[]),
       db.hanziPractice.orderBy("practicedAt").reverse().limit(25).toArray()
-    ]).then(([hz, vb, hist]) => {
+    ]).then(([hz, vb, ills, hist]) => {
       setHanziList(hz);
       setVocabMap(new Map(vb.map((v) => [v.id, v])));
+      setIllustrations(ills);
       setHistory(hist);
       const paramChar = searchParams.get("char");
       if (paramChar && hz.some((x) => x.char === paramChar)) {
@@ -108,6 +115,19 @@ export const HanziLabPage: React.FC = () => {
   const currentHanzi = useMemo(
     () => hanziList.find((h) => h.char === selectedChar) ?? hanziList[0] ?? null,
     [hanziList, selectedChar]
+  );
+
+  const currentIllustration = useMemo(
+    () => illustrations.find((x) => x.char === currentHanzi?.char) ?? null,
+    [illustrations, currentHanzi]
+  );
+
+  const filteredIllustrations = useMemo(
+    () =>
+      illustrations
+        .filter((x) => illKindFilter === "all" || x.illustrationKind === illKindFilter)
+        .slice(0, 60),
+    [illustrations, illKindFilter]
   );
 
   const selectChar = (ch: string) => {
@@ -188,11 +208,18 @@ export const HanziLabPage: React.FC = () => {
             >
               Nhóm chữ hình thanh
             </Button>
+            <Button
+              size="sm"
+              variant={tab === "illustrations" ? "primary" : "secondary"}
+              onClick={() => setTab("illustrations")}
+            >
+              Minh họa cấu tạo ({illustrations.length})
+            </Button>
           </div>
         }
       />
 
-      {tab === "lab" ? (
+      {tab === "lab" && (
         <div className="grid gap-6 lg:grid-cols-12">
           {/* Danh sách chọn chữ */}
           <Card className="space-y-3 lg:col-span-5">
@@ -316,19 +343,41 @@ export const HanziLabPage: React.FC = () => {
 
                 <Card className="space-y-3">
                   <h3 className="text-sm font-semibold">Cấu tạo chữ và ghi nhớ</h3>
+                  {currentIllustration && (
+                    <div className="max-w-lg">
+                      <VisualAssetFigure
+                        assetId={currentIllustration.assetId}
+                        assetPath={currentIllustration.assetPath}
+                        altVi={`Minh họa cấu tạo chữ ${currentHanzi.char}`}
+                        aspectClass="aspect-[16/10]"
+                      />
+                    </div>
+                  )}
                   <div className="rounded-lg bg-[var(--bg-canvas)] p-3 text-xs">
                     <p className="font-semibold text-[var(--brand-jade)]">
-                      Phân tích có căn cứ (Unihan / Make Me a Hanzi)
+                      1. Nguồn gốc chữ Hán có căn cứ (Unihan / Make Me a Hanzi)
                     </p>
-                    <p className="mt-1 text-[var(--text-primary)]">{currentHanzi.attestedAnalysis}</p>
+                    <p className="mt-1 text-[var(--text-primary)]">
+                      {currentIllustration?.attestedOriginVi ?? currentHanzi.attestedAnalysis}
+                    </p>
                   </div>
-                  {currentHanzi.pedagogicalMnemonic && (
+                  {currentIllustration && (
                     <div className="rounded-lg bg-[var(--bg-canvas)] p-3 text-xs">
                       <p className="font-semibold text-[var(--text-primary)]">
-                        Mẹo liên tưởng sư phạm (do giáo viên tổng hợp)
+                        2. Phân tích cấu tạo hiện đại
                       </p>
                       <p className="mt-1 text-[var(--text-secondary)]">
-                        {currentHanzi.pedagogicalMnemonic}
+                        {currentIllustration.modernStructureVi}
+                      </p>
+                    </div>
+                  )}
+                  {(currentIllustration?.mnemonicTipVi || currentHanzi.pedagogicalMnemonic) && (
+                    <div className="rounded-lg bg-[var(--bg-canvas)] p-3 text-xs">
+                      <p className="font-semibold text-[var(--text-primary)]">
+                        3. Mẹo liên tưởng phục vụ ghi nhớ (tách biệt với sử tự)
+                      </p>
+                      <p className="mt-1 text-[var(--text-secondary)]">
+                        {currentIllustration?.mnemonicTipVi ?? currentHanzi.pedagogicalMnemonic}
                       </p>
                     </div>
                   )}
@@ -387,7 +436,8 @@ export const HanziLabPage: React.FC = () => {
             )}
           </div>
         </div>
-      ) : (
+      )}
+      {tab === "families" && (
         <div className="space-y-4">
           {PHONETIC_FAMILIES.map((fam) => (
             <Card key={fam.phonetic} className="space-y-3">
@@ -420,6 +470,62 @@ export const HanziLabPage: React.FC = () => {
               </div>
             </Card>
           ))}
+        </div>
+      )}
+      {tab === "illustrations" && (
+        <div className="space-y-4">
+          <Card padding="sm" className="flex flex-wrap items-center gap-2">
+            {(
+              [
+                ["all", "Tất cả minh họa"],
+                ["pictographic", "Tượng hình"],
+                ["ideographic", "Hội ý ghép chữ"],
+                ["pictophonetic", "Hình thanh (Nghĩa + Âm)"],
+                ["confusable", "Cặp dễ viết nhầm"]
+              ] as Array<["all" | IllustratedHanzi["illustrationKind"], string]>
+            ).map(([k, lbl]) => (
+              <Button
+                key={k}
+                size="sm"
+                variant={illKindFilter === k ? "primary" : "secondary"}
+                onClick={() => setIllKindFilter(k)}
+              >
+                {lbl}
+              </Button>
+            ))}
+          </Card>
+
+          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+            {filteredIllustrations.map((ill) => (
+              <Card key={ill.id} padding="sm" className="flex flex-col justify-between gap-2.5">
+                <VisualAssetFigure
+                  assetId={ill.assetId}
+                  assetPath={ill.assetPath}
+                  altVi={`Minh họa chữ ${ill.char}`}
+                  showAttribution={false}
+                  aspectClass="aspect-[16/10]"
+                />
+                <div className="space-y-1 text-xs">
+                  <div className="flex items-center justify-between">
+                    <span className="font-hanzi text-2xl font-bold text-[var(--brand-jade)]">{ill.char}</span>
+                    <Badge tone="neutral">HSK {ill.hskLevel}</Badge>
+                  </div>
+                  <p className="font-medium text-[var(--text-primary)]">{ill.modernStructureVi}</p>
+                  <p className="text-[var(--text-secondary)]">{ill.mnemonicTipVi}</p>
+                </div>
+                <Button
+                  size="sm"
+                  variant="secondary"
+                  onClick={() => {
+                    selectChar(ill.char);
+                    setTab("lab");
+                  }}
+                >
+                  Luyện viết chữ {ill.char}
+                </Button>
+              </Card>
+            ))}
+          </div>
         </div>
       )}
     </div>

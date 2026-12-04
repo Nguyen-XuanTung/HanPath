@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <rect width="640" height="420" fill="#F7F5EF"/>
+  <rect x="28" y="24" width="584" height="372" rx="16" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="2"/>
+  <rect x="48" y="48" width="244" height="244" rx="14" fill="#FAF8F3" stroke="#1B5E53" stroke-width="2"/>
+  <line x1="170" y1="48" x2="170" y2="292" stroke="#E5E7EB" stroke-dasharray="5 5"/>
+  <line x1="48" y1="170" x2="292" y2="170" stroke="#E5E7EB" stroke-dasharray="5 5"/>
+  <g transform="translate(62, 58) scale(0.21, -0.21) translate(0, -900)"><path d="M 218 589 Q 245 561 273 528 Q 286 512 305 511 Q 318 510 324 525 Q 331 541 324 576 Q 320 598 287 617 Q 208 653 192 647 Q 186 643 186 629 Q 190 616 218 589 Z" fill="#B63A2E"/><path d="M 171 243 Q 161 228 144 231 Q 134 234 125 238 Q 107 245 107 223 Q 125 148 170 134 Q 188 130 198 154 Q 231 232 334 395 Q 347 408 346 419 Q 346 432 330 423 Q 249 333 171 243 Z" fill="#B63A2E"/><path d="M 530 587 Q 548 623 561 658 Q 583 719 606 771 Q 615 787 596 800 Q 542 828 515 820 Q 502 816 508 799 Q 541 685 438 514 Q 411 478 387 438 Q 381 419 397 427 Q 437 440 514 558 L 530 587 Z" fill="#181C1A"/><path d="M 514 558 Q 535 539 561 547 Q 624 572 695 586 Q 731 596 743 592 Q 759 582 755 572 Q 755 566 692 473 Q 685 463 689 456 Q 693 452 705 462 Q 820 544 870 563 Q 883 566 883 576 Q 884 589 854 607 Q 832 623 807 638 Q 779 656 762 648 Q 674 612 530 587 C 500 582 489 575 514 558 Z" fill="#181C1A"/><path d="M 568 334 Q 572 350 576 369 Q 580 391 586 402 Q 593 409 587 420 Q 581 427 551 439 Q 517 455 502 450 Q 489 444 500 427 Q 527 355 495 268 Q 455 151 304 80 Q 280 70 253 58 Q 228 46 258 44 Q 349 41 453 114 Q 466 126 479 140 Q 530 195 559 297 L 568 334 Z" fill="#181C1A"/><path d="M 559 297 Q 667 132 750 46 Q 774 19 797 20 Q 863 29 920 36 Q 944 39 944 45 Q 945 52 917 65 Q 767 134 739 157 Q 657 227 568 334 C 549 357 543 322 559 297 Z" fill="#181C1A"/></g>
+  <rect x="316" y="48" width="272" height="58" rx="10" fill="#E6F2EF"/>
+  <text x="332" y="72" font-family="Noto Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#1B5E53">Hội ý ghép nghĩa</text>
+  <text x="332" y="94" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#181C1A">Cấu trúc: ⿰冫欠 | 6 nét</text>
+  <rect x="316" y="122" width="272" height="72" rx="10" fill="#FDF7F5" stroke="#B63A2E" stroke-opacity="0.35"/>
+  <text x="332" y="148" font-family="Noto Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#B63A2E">Nét tô đỏ: Bộ 欠 (ngáp, thiếu)</text>
+  <text x="332" y="172" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#181C1A">Thành phần biểu nghĩa: 欠</text>
+  <rect x="316" y="210" width="272" height="82" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="332" y="236" font-family="Noto Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">Âm đọc &amp; nghĩa chính</text>
+  <text x="332" y="258" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#181C1A">cì (Hán Việt: thứ)</text>
+  <text x="332" y="278" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#475569">tiếp theo</text>
+  <text x="320" y="340" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#181C1A">Bộ thủ: 欠 (ngáp, thiếu). Cấu trúc chiết tự: ⿰冫欠. Chữ hội ý, kết hợp các thành phần</text>
+  <text x="320" y="366" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#5B615E">Dữ liệu nét đối chiếu từ Make Me a Hanzi (Arphic Public License)</text>
+</svg>

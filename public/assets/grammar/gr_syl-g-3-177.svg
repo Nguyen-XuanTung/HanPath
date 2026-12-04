@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <rect width="640" height="420" fill="#F7F5EF"/>
+  <rect x="24" y="22" width="592" height="376" rx="16" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="2"/>
+  <rect x="44" y="38" width="552" height="40" rx="8" fill="#F0F7F5"/>
+  <text x="58" y="63" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#1B5E53">HSK 3 | 固定短语 - 其他: 不一会儿</text>
+  
+  <rect x="52" y="104" width="220" height="104" rx="12" fill="#E6F2EF" stroke="#1B5E53" stroke-width="2"/>
+  <text x="162" y="148" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#1B5E53">Vế điều kiện / Tiền đề</text>
+  <text x="162" y="174" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#475569">Mốc dẫn nhập ý</text>
+  <path d="M 284 156 L 348 156" stroke="#B63A2E" stroke-width="4"/>
+  <polygon points="360,156 342,146 342,166" fill="#B63A2E"/>
+  <rect x="368" y="104" width="220" height="104" rx="12" fill="#FDF7F5" stroke="#B63A2E" stroke-width="2"/>
+  <text x="478" y="148" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#B63A2E">Vế kết quả / Kết luận</text>
+  <text x="478" y="174" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#475569">Trọng tâm thông điệp</text>
+  <text x="320" y="246" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#181C1A">Khung câu: 不一会儿</text>
+
+  <rect x="44" y="286" width="552" height="88" rx="10" fill="#FAF8F3" stroke="#E2DFD7"/>
+  <text x="60" y="314" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#181C1A">Ý nghĩa sử dụng:</text>
+  <text x="60" y="340" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#334155">Mục ngữ pháp chính thức HSK 3 thuộc nhóm 短语 (固定短语): 不一会儿.</text>
+  <text x="60" y="360" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#5B615E">Khung cấu trúc #118: 不一会儿</text>
+</svg>

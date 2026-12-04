@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <rect width="640" height="420" fill="#F7F5EF"/>
+  <rect x="28" y="24" width="584" height="372" rx="16" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="2"/>
+  <rect x="48" y="48" width="244" height="244" rx="14" fill="#FAF8F3" stroke="#1B5E53" stroke-width="2"/>
+  <line x1="170" y1="48" x2="170" y2="292" stroke="#E5E7EB" stroke-dasharray="5 5"/>
+  <line x1="48" y1="170" x2="292" y2="170" stroke="#E5E7EB" stroke-dasharray="5 5"/>
+  <g transform="translate(62, 58) scale(0.21, -0.21) translate(0, -900)"><path d="M 309 330 Q 336 436 346 565 Q 349 604 366 649 Q 373 662 362 672 Q 341 691 299 710 Q 274 722 255 716 Q 231 707 249 686 Q 282 652 281 615 Q 280 482 263 395 Q 227 212 112 102 Q 90 83 63 60 Q 50 53 46 47 Q 42 40 60 40 Q 96 36 193 118 Q 263 181 303 307 L 309 330 Z" fill="#B63A2E"/><path d="M 303 307 Q 339 271 415 176 Q 428 157 442 151 Q 449 150 457 158 Q 469 170 461 210 Q 451 264 309 330 C 282 343 282 328 303 307 Z" fill="#B63A2E"/><path d="M 647 367 Q 660 433 680 609 Q 683 655 702 709 Q 709 722 698 732 Q 677 751 635 770 Q 610 782 591 776 Q 567 767 585 746 Q 618 712 617 675 Q 616 503 591 391 Q 558 213 441 94 Q 413 69 375 36 Q 360 29 358 23 Q 352 16 372 15 Q 414 15 515 100 Q 591 169 637 326 Q 636 327 637 327 L 647 367 Z" fill="#181C1A"/><path d="M 637 327 Q 793 39 842 35 Q 911 34 970 32 Q 995 31 996 37 Q 997 44 971 59 Q 830 132 800 165 Q 718 256 647 367 C 631 392 623 353 637 327 Z" fill="#181C1A"/></g>
+  <rect x="316" y="48" width="272" height="58" rx="10" fill="#E6F2EF"/>
+  <text x="332" y="72" font-family="Noto Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#1B5E53">Hội ý ghép nghĩa</text>
+  <text x="332" y="94" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#181C1A">Cấu trúc: ⿰人人 | 4 nét</text>
+  <rect x="316" y="122" width="272" height="72" rx="10" fill="#FDF7F5" stroke="#B63A2E" stroke-opacity="0.35"/>
+  <text x="332" y="148" font-family="Noto Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#B63A2E">Nét tô đỏ: Bộ 人 (người)</text>
+  <text x="332" y="172" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#181C1A">Thành phần biểu nghĩa: 人</text>
+  <rect x="316" y="210" width="272" height="82" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="332" y="236" font-family="Noto Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">Âm đọc &amp; nghĩa chính</text>
+  <text x="332" y="258" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#181C1A">cóng (Hán Việt: không)</text>
+  <text x="332" y="278" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#475569">biến thể của 從|从[cong2]</text>
+  <text x="320" y="340" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#181C1A">Bộ thủ: 人 (người). Cấu trúc chiết tự: ⿰人人. Chữ hội ý, kết hợp các thành phần để bi</text>
+  <text x="320" y="366" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#5B615E">Dữ liệu nét đối chiếu từ Make Me a Hanzi (Arphic Public License)</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <rect width="640" height="420" fill="#F7F5EF"/>
+  <rect x="28" y="24" width="584" height="372" rx="16" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="2"/>
+  <rect x="48" y="48" width="244" height="244" rx="14" fill="#FAF8F3" stroke="#1B5E53" stroke-width="2"/>
+  <line x1="170" y1="48" x2="170" y2="292" stroke="#E5E7EB" stroke-dasharray="5 5"/>
+  <line x1="48" y1="170" x2="292" y2="170" stroke="#E5E7EB" stroke-dasharray="5 5"/>
+  <g transform="translate(62, 58) scale(0.21, -0.21) translate(0, -900)"><path d="M 461 797 Q 489 773 521 745 Q 537 730 555 732 Q 567 733 572 748 Q 576 766 565 799 Q 553 830 453 851 Q 435 855 428 851 Q 422 847 425 832 Q 429 819 461 797 Z" fill="#B63A2E"/><path d="M 528 639 Q 754 669 877 659 Q 917 659 921 664 Q 928 677 916 689 Q 846 752 784 727 Q 663 702 484 678 Q 193 639 142 636 Q 135 637 129 636 Q 114 635 114 624 Q 113 611 133 598 Q 149 585 181 575 Q 191 571 210 579 Q 226 586 299 600 Q 369 619 459 630 L 528 639 Z" fill="#B63A2E"/><path d="M 327 484 Q 309 502 275 499 Q 262 495 268 483 Q 307 413 277 287 Q 255 254 282 208 Q 285 204 291 196 Q 298 183 308 189 Q 336 213 337 353 Q 337 425 339 448 C 341 473 341 473 327 484 Z" fill="#181C1A"/><path d="M 538 481 Q 601 491 665 496 Q 698 497 699 476 Q 708 305 689 284 Q 674 272 613 284 Q 597 287 593 281 Q 590 275 603 266 Q 664 227 703 197 Q 719 184 732 199 Q 759 236 760 314 Q 754 420 765 484 Q 769 505 759 515 Q 731 540 711 552 Q 698 559 687 549 Q 680 540 538 510 L 483 502 Q 425 496 327 484 C 297 480 309 445 339 448 Q 346 447 357 449 Q 421 462 483 472 L 538 481 Z" fill="#181C1A"/><path d="M 484 -24 Q 490 -51 497 -61 Q 503 -68 511 -66 Q 526 -57 533 6 Q 542 90 539 172 Q 536 238 538 481 L 538 510 Q 538 511 539 513 Q 540 562 551 604 Q 554 623 539 632 Q 533 636 528 639 C 504 656 447 657 459 630 Q 481 590 483 509 Q 483 506 483 502 L 483 472 Q 484 345 480 170 Q 479 25 484 -24 Z" fill="#181C1A"/></g>
+  <rect x="316" y="48" width="272" height="58" rx="10" fill="#E6F2EF"/>
+  <text x="332" y="72" font-family="Noto Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#1B5E53">Hình thanh (Nghĩa + Âm)</text>
+  <text x="332" y="94" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#181C1A">Cấu trúc: ⿱亠巾 | 5 nét</text>
+  <rect x="316" y="122" width="272" height="72" rx="10" fill="#FDF7F5" stroke="#B63A2E" stroke-opacity="0.35"/>
+  <text x="332" y="148" font-family="Noto Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#B63A2E">Nét tô đỏ: Bộ 巾 (bộ thủ)</text>
+  <text x="332" y="172" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#181C1A">Biểu nghĩa (巾) + Biểu âm (không rõ âm)</text>
+  <rect x="316" y="210" width="272" height="82" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="332" y="236" font-family="Noto Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">Âm đọc &amp; nghĩa chính</text>
+  <text x="332" y="258" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#181C1A">shì (Hán Việt: thị)</text>
+  <text x="332" y="278" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#475569">chợ</text>
+  <text x="320" y="340" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#181C1A">Bộ thủ: 巾. Cấu trúc chiết tự: ⿱亠巾.</text>
+  <text x="320" y="366" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#5B615E">Dữ liệu nét đối chiếu từ Make Me a Hanzi (Arphic Public License)</text>
+</svg>
