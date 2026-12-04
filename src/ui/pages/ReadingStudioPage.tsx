@@ -14,8 +14,10 @@ import { db } from "@db/hanpathDb";
 import { useAppState } from "@ui/context/AppStateContext";
 import { createInitialCard } from "@domain/fsrs/fsrsEngine";
 import { isCjk } from "@domain/segmentation/segmenter";
+import { evaluateChineseWriting } from "@domain/writing-evaluator/writingEvaluator";
 import type { FSRSCardState, HskLevel, ReadingPassage, VocabEntry } from "@domain/schemas";
 import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
+import { VisualAssetFigure } from "@ui/components/VisualAssetFigure";
 
 const GENRE_LABELS_VI: Record<string, string> = {
   dialogue: "Hội thoại",
@@ -41,7 +43,12 @@ export const ReadingStudioPage: React.FC = () => {
   const [fsrsCards, setFsrsCards] = useState<FSRSCardState[]>([]);
   const [levelFilter, setLevelFilter] = useState<number>(0);
   const [genreFilter, setGenreFilter] = useState<string>("all");
+  const [seriesFilter, setSeriesFilter] = useState<string>("all");
   const [selectedId, setSelectedId] = useState<string>("");
+  const [retellDraft, setRetellDraft] = useState<string>("");
+  const [retellFeedback, setRetellFeedback] = useState<string | null>(null);
+  const [discussDraft, setDiscussDraft] = useState<string>("");
+  const [discussFeedback, setDiscussFeedback] = useState<string | null>(null);
   const [showPinyin, setShowPinyin] = useState<boolean>(true);
   const [showTranslation, setShowTranslation] = useState<boolean>(false);
   const [revealedSentVi, setRevealedSentVi] = useState<Record<number, boolean>>({});
@@ -78,20 +85,42 @@ export const ReadingStudioPage: React.FC = () => {
     });
   }, []);
 
+  const seriesList = useMemo(() => {
+    const map = new Map<string, { seriesId: string; hskLevel: number; label: string }>();
+    for (const r of readings) {
+      if (r.seriesId && !map.has(r.seriesId)) {
+        map.set(r.seriesId, {
+          seriesId: r.seriesId,
+          hskLevel: r.hskLevel,
+          label: r.titleVi.split(" - Chương")[0] ?? r.seriesId
+        });
+      }
+    }
+    return Array.from(map.values());
+  }, [readings]);
+
   const filteredReadings = useMemo(
     () =>
       readings.filter((r) => {
         if (levelFilter > 0 && r.hskLevel !== levelFilter) return false;
         if (genreFilter !== "all" && r.genre !== genreFilter) return false;
+        if (seriesFilter !== "all" && r.seriesId !== seriesFilter) return false;
         return true;
       }),
-    [readings, levelFilter, genreFilter]
+    [readings, levelFilter, genreFilter, seriesFilter]
   );
 
   const current = useMemo(
-    () => readings.find((r) => r.id === selectedId) ?? filteredReadings[0] ?? null,
-    [readings, filteredReadings, selectedId]
+    () => filteredReadings.find((r) => r.id === selectedId) ?? filteredReadings[0] ?? null,
+    [filteredReadings, selectedId]
   );
+
+  const currentSeriesChapters = useMemo(() => {
+    if (!current?.seriesId) return [];
+    return readings
+      .filter((r) => r.seriesId === current.seriesId)
+      .sort((a, b) => (a.chapterNumber ?? 0) - (b.chapterNumber ?? 0));
+  }, [readings, current?.seriesId]);
 
   useEffect(() => {
     if (!current) return;
@@ -101,6 +130,10 @@ export const ReadingStudioPage: React.FC = () => {
     setEvidenceSentence(null);
     setQuizAnswers({});
     setRevealedSentVi({});
+    setRetellDraft("");
+    setRetellFeedback(null);
+    setDiscussDraft("");
+    setDiscussFeedback(null);
 
     void db.readingHistory.get(current.id).then((hist) => {
       setCustomSegments(hist?.customSegments ?? {});
@@ -357,6 +390,34 @@ export const ReadingStudioPage: React.FC = () => {
         )}
 
         <div className={fullscreen ? "mx-auto max-w-4xl lg:col-span-12" : "space-y-4 lg:col-span-8"}>
+          {seriesList.length > 0 && (
+            <div className="flex flex-wrap items-center gap-2 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3 py-2 text-xs">
+              <span className="font-semibold text-[var(--text-secondary)]">Truyện nhiều chương (12 bộ):</span>
+              <select
+                aria-label="Chọn series truyện nhiều chương"
+                value={seriesFilter}
+                onChange={(e) => {
+                  const val = e.target.value;
+                  setSeriesFilter(val);
+                  if (val !== "all") {
+                    setGenreFilter("all");
+                    setLevelFilter(0);
+                    const firstChap = readings.find((r) => r.seriesId === val);
+                    if (firstChap) setSelectedId(firstChap.id);
+                  }
+                }}
+                className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-2.5 py-1 text-xs"
+              >
+                <option value="all">Xem tất cả bài đọc & truyện ({readings.length})</option>
+                {seriesList.map((sr) => (
+                  <option key={sr.seriesId} value={sr.seriesId}>
+                    HSK {sr.hskLevel} - {sr.label}
+                  </option>
+                ))}
+              </select>
+            </div>
+          )}
+
           {current ? (
             <>
               <Card className="space-y-4">
@@ -385,6 +446,31 @@ export const ReadingStudioPage: React.FC = () => {
                     </Button>
                   </div>
                 </div>
+
+                {currentSeriesChapters.length > 0 && (
+                  <div className="flex flex-wrap items-center gap-1.5 rounded-lg bg-[var(--bg-canvas)] p-2.5 text-xs">
+                    <span className="mr-1 font-semibold text-[var(--text-secondary)]">Các chương:</span>
+                    {currentSeriesChapters.map((ch) => (
+                      <Button
+                        key={ch.id}
+                        size="sm"
+                        variant={ch.id === current.id ? "primary" : "secondary"}
+                        onClick={() => setSelectedId(ch.id)}
+                      >
+                        Ch.{ch.chapterNumber}
+                      </Button>
+                    ))}
+                  </div>
+                )}
+
+                {current.assetPath && (
+                  <VisualAssetFigure
+                    assetId={current.assetId}
+                    assetPath={current.assetPath}
+                    altVi={current.titleVi}
+                    aspectClass="aspect-[16/10] max-w-xl"
+                  />
+                )}
 
                 {/* Văn bản phân đoạn tương tác */}
                 <div className="space-y-4">
@@ -568,6 +654,98 @@ export const ReadingStudioPage: React.FC = () => {
                   );
                 })}
               </Card>
+
+              {/* Phân tích câu khó và luyện kể lại / thảo luận */}
+              {(current.difficultSentencesVi.length > 0 || current.retellPromptVi || current.discussionPromptVi) && (
+                <Card className="space-y-4">
+                  {current.difficultSentencesVi.length > 0 && (
+                    <div className="space-y-2">
+                      <h3 className="text-sm font-semibold text-[var(--brand-jade)]">
+                        Phân tích câu khó và điểm ngữ pháp trong bài
+                      </h3>
+                      {current.difficultSentencesVi.map((ds) => (
+                        <div
+                          key={`${ds.sentenceIndex}-${ds.noteVi}`}
+                          className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-2.5 text-xs space-y-1"
+                        >
+                          <p className="font-hanzi text-sm font-semibold">
+                            Câu {ds.sentenceIndex + 1}: {current.sentences[ds.sentenceIndex]?.zh ?? ""}
+                          </p>
+                          <p className="text-[var(--text-secondary)]">{ds.noteVi}</p>
+                        </div>
+                      ))}
+                    </div>
+                  )}
+
+                  {current.retellPromptVi && (
+                    <div className="space-y-1.5 border-t border-[var(--border-subtle)] pt-3">
+                      <p className="text-xs font-semibold">Kể lại nội dung bằng tiếng Trung: {current.retellPromptVi}</p>
+                      <textarea
+                        rows={2}
+                        value={retellDraft}
+                        onChange={(e) => setRetellDraft(e.target.value)}
+                        placeholder="Viết tóm tắt bằng tiếng Trung..."
+                        className="w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-canvas)] p-2 font-hanzi text-sm"
+                      />
+                      <Button
+                        size="sm"
+                        variant="secondary"
+                        disabled={!retellDraft.trim()}
+                        onClick={() => {
+                          const res = evaluateChineseWriting(retellDraft, {
+                            hskLevel: current.hskLevel,
+                            targetWords: [],
+                            minChars: 10,
+                            taskType: "summary"
+                          });
+                          setRetellFeedback(
+                            res.diagnostics[0]
+                              ? `${res.diagnostics[0].explanationVi} Gợi ý chỉnh: ${res.correctedText}`
+                              : `Tóm tắt mạch lạc (${res.charCount} chữ Hán).`
+                          );
+                        }}
+                      >
+                        Kiểm tra phần kể lại
+                      </Button>
+                      {retellFeedback && <p className="text-xs text-[var(--brand-jade)]">{retellFeedback}</p>}
+                    </div>
+                  )}
+
+                  {current.discussionPromptVi && (
+                    <div className="space-y-1.5 border-t border-[var(--border-subtle)] pt-3">
+                      <p className="text-xs font-semibold">Câu hỏi mở rộng / Thảo luận: {current.discussionPromptVi}</p>
+                      <textarea
+                        rows={2}
+                        value={discussDraft}
+                        onChange={(e) => setDiscussDraft(e.target.value)}
+                        placeholder="Viết suy nghĩ của em bằng tiếng Trung..."
+                        className="w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-canvas)] p-2 font-hanzi text-sm"
+                      />
+                      <Button
+                        size="sm"
+                        variant="secondary"
+                        disabled={!discussDraft.trim()}
+                        onClick={() => {
+                          const res = evaluateChineseWriting(discussDraft, {
+                            hskLevel: current.hskLevel,
+                            targetWords: [],
+                            minChars: 12,
+                            taskType: "opinion_essay"
+                          });
+                          setDiscussFeedback(
+                            res.diagnostics[0]
+                              ? `${res.diagnostics[0].explanationVi} Gợi ý chỉnh: ${res.correctedText}`
+                              : `Trình bày rõ ràng (${res.charCount} chữ Hán).`
+                          );
+                        }}
+                      >
+                        Kiểm tra ý kiến thảo luận
+                      </Button>
+                      {discussFeedback && <p className="text-xs text-[var(--brand-jade)]">{discussFeedback}</p>}
+                    </div>
+                  )}
+                </Card>
+              )}
 
               {/* Ghi chú gắn bài đọc */}
               <Card className="space-y-2">

@@ -2,8 +2,8 @@
 
 Tất cả tài nguyên hình ảnh phục vụ học tập trong HanPath đều được lưu cục bộ tại `public/assets/` (không dùng hotlink ngoài) kèm thông tin nguồn gốc, tác giả và giấy phép tường minh.
 
-- Tổng số tài nguyên hình ảnh độc lập (đã khử trùng lặp theo SHA-256): **3,109**
-- Tổng dung lượng tối ưu WebP + SVG: **17.31 MB**
+- Tổng số tài nguyên hình ảnh độc lập (đã khử trùng lặp theo SHA-256): **3,541**
+- Tổng dung lượng tối ưu WebP + SVG: **17.95 MB**
 
 ## 1. Phân bổ theo nguồn cung cấp và giấy phép
 
@@ -11,6 +11,7 @@ Tất cả tài nguyên hình ảnh phục vụ học tập trong HanPath đều
 | :--- | :--- | ---: | :--- |
 | OpenMoji | CC BY-SA 4.0 | 995 | `/licenses/OPENMOJI_LICENSE.txt` |
 | HanPath Educational Vector Studio | CC BY 4.0 (HanPath Project) | 500 | `/licenses/CC-BY-4.0.txt` |
+| HanPath Graded Reader Studio | CC BY 4.0 (HanPath Project) | 432 | `/licenses/CC-BY-4.0.txt` |
 | Wikimedia Commons | CC0 / Public Domain / CC BY / CC BY-SA | 380 | `/licenses/CC-BY-SA-4.0.txt` |
 | HanPath Hanzi Structural Diagrams | CC BY 4.0 (HanPath Project) | 324 | `/licenses/CC-BY-4.0.txt` |
 | HanPath Conversation Scenes | CC BY 4.0 (HanPath Project) | 300 | `/licenses/CC-BY-4.0.txt` |
@@ -26,6 +27,7 @@ Tất cả tài nguyên hình ảnh phục vụ học tập trong HanPath đều
 | `conversation_scene` | 300 |
 | `grammar` | 255 |
 | `hanzi` | 324 |
+| `reading` | 432 |
 | `speaking` | 300 |
 | `vocab` | 1,580 |
 | `writing` | 200 |
@@ -475,4 +477,4 @@ Tất cả tài nguyên hình ảnh phục vụ học tập trong HanPath đều
 | `vis-conv-cm-059` | `/assets/conversations/comics/cm_059.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
 | `vis-conv-cm-060` | `/assets/conversations/comics/cm_060.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
 
-Ghi chú: Toàn bộ danh sách ghi công chi tiết của đủ 3,109 tài nguyên (từng author và URL gốc) được lưu đầy đủ trong `ASSET_MANIFEST.json`.
+Ghi chú: Toàn bộ danh sách ghi công chi tiết của đủ 3,541 tài nguyên (từng author và URL gốc) được lưu đầy đủ trong `ASSET_MANIFEST.json`.

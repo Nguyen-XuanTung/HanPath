@@ -281,3 +281,15 @@
 - **Dữ liệu đã kiểm định**: `npm run validate:assets` (3.109 tài nguyên độc lập), `npm run lint`, `npm run validate:all` (17 tệp JSON, 16 tệp Vitest đạt).
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M31: Xây dựng Illustrated Graded Readers (>= 400 bài đọc có minh họa và 12 series truyện nhiều chương liên tục).
+
+## M31: Illustrated Graded Readers và 12 Series truyện nhiều chương (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Tạo `scripts/m31_build_illustrated_readers.py` xây mới hoàn toàn `public/data/readings.json` gồm **432 bài đọc có minh họa** (`12` series truyện x `10` chương = `120` chương nối tiếp và `312` bài đọc độc lập đủ 14 thể loại), loại bỏ triệt để mẫu hội thoại/thông báo nhân bản M21.
+  - Độ dài phân cấp tăng dần thực sự theo cấp HSK (HSK 1 ~100 chữ Hán đến HSK 6 >= 700 chữ Hán), kèm `difficultSentencesVi`, `retellPromptVi` và `discussionPromptVi`.
+  - Sinh **432 tệp SVG minh họa độc lập** trong `public/assets/reading/`, nâng tổng tài nguyên độc lập lên **3.541 mục**.
+  - Nâng cấp `ReadingStudioPage.tsx` tại chỗ với bộ lọc 12 series, thanh chuyển Chương 1..10, ảnh minh họa `VisualAssetFigure`, mục phân tích câu khó và khung kiểm tra kể lại / thảo luận bằng tiếng Trung.
+  - Viết unit test `tests/unit/visualReaders.test.ts`.
+- **Dữ liệu đã kiểm định**: `npm run validate:assets` (3.541 tài nguyên độc lập), `npm run lint`, `npm run validate:all` (17 tệp JSON, 17 tệp Vitest đạt).
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M32: Xây dựng Chinese Culture Explorer (`/culture`) với tối thiểu 200 ảnh tư liệu thật kiểm chứng bản quyền qua 14 lĩnh vực văn hóa.
