@@ -1,16 +1,28 @@
 import React, { useEffect, useMemo, useState } from "react";
-import { Link } from "react-router-dom";
-import { ArrowRight, Headphones, Lock, ShieldCheck } from "lucide-react";
+import { Link, useSearchParams } from "react-router-dom";
+import { ArrowRight, Headphones, Lock, ShieldCheck, Sparkles } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import { useAppState } from "@ui/context/AppStateContext";
 import { buildDailyStudyPlan } from "@domain/curriculum/studyPlanEngine";
 import type { ErrorEntry, FSRSCardState, HskLevel } from "@domain/schemas";
+import { DailyChineseSession } from "@ui/components/DailyChineseSession";
 import { Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
 
 export const StudyPlanPage: React.FC = () => {
   const { prefs, updatePrefs } = useAppState();
+  const [searchParams, setSearchParams] = useSearchParams();
+  const [viewMode, setViewMode] = useState<"daily" | "planner">(() =>
+    searchParams.get("mode") === "planner" ? "planner" : "daily"
+  );
   const [cards, setCards] = useState<FSRSCardState[]>([]);
   const [errors, setErrors] = useState<ErrorEntry[]>([]);
+
+  useEffect(() => {
+    const mode = searchParams.get("mode");
+    if (mode === "daily" || mode === "planner") {
+      setViewMode(mode);
+    }
+  }, [searchParams]);
 
   useEffect(() => {
     void Promise.all([db.fsrsCards.toArray(), db.errors.toArray()]).then(([c, e]) => {
@@ -36,10 +48,38 @@ export const StudyPlanPage: React.FC = () => {
   return (
     <div className="space-y-6">
       <PageHeader
-        title="Kế hoạch học tập cá nhân"
-        subtitle="Lộ trình 18 đến 24 tháng từ HSK 1 đến HSK 6, điều tiết kiến thức mới theo nhịp trí nhớ thực tế."
+        title="Daily Chinese & Lịch học cá nhân"
+        subtitle="Mỗi ngày một buổi học thống nhất theo chủ đề (9 bước liên kết chặt chẽ) kết hợp lộ trình 18 đến 24 tháng từ HSK 1 đến HSK 6."
+        actions={
+          <div className="flex flex-wrap gap-2">
+            <Button
+              size="sm"
+              variant={viewMode === "daily" ? "primary" : "secondary"}
+              onClick={() => {
+                setViewMode("daily");
+                setSearchParams({ mode: "daily" });
+              }}
+            >
+              <Sparkles className="h-3.5 w-3.5" />
+              Buổi học Daily Chinese hôm nay
+            </Button>
+            <Button
+              size="sm"
+              variant={viewMode === "planner" ? "primary" : "secondary"}
+              onClick={() => {
+                setViewMode("planner");
+                setSearchParams({ mode: "planner" });
+              }}
+            >
+              Cấu hình lịch học & cột mốc
+            </Button>
+          </div>
+        }
       />
 
+      {viewMode === "daily" ? (
+        <DailyChineseSession />
+      ) : (
       <div className="grid gap-6 lg:grid-cols-12">
         <Card className="space-y-4 lg:col-span-5">
           <h2 className="text-base font-semibold">Cấu hình lộ trình</h2>
@@ -197,6 +237,7 @@ export const StudyPlanPage: React.FC = () => {
           </Card>
         </div>
       </div>
+      )}
     </div>
   );
 };

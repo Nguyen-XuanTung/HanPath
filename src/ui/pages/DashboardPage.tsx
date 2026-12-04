@@ -129,6 +129,26 @@ export const DashboardPage: React.FC = () => {
         </Card>
       )}
 
+      <Card className="border-[var(--brand-jade)]/40 bg-[var(--brand-jade-soft)]/30">
+        <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
+          <div>
+            <Badge tone="jade">Buổi học thống nhất Daily Chinese</Badge>
+            <h2 className="mt-1.5 text-base font-semibold text-[var(--text-primary)]">
+              Một buổi học liên kết 9 bước theo chủ đề HSK {prefs.currentEstimatedLevel}
+            </h2>
+            <p className="mt-1 text-xs text-[var(--text-secondary)]">
+              Ôn cũ, từ mới, chữ Hán, ngữ pháp, hội thoại, bài đọc, luyện viết, luyện nói và kiểm tra cuối buổi. Tự động giảm dần Pinyin và tiếng Việt khi trí nhớ ổn định (100% offline).
+            </p>
+          </div>
+          <Link to="/study-plan?mode=daily" className="shrink-0">
+            <Button>
+              Vào buổi học Daily Chinese hôm nay
+              <ArrowRight className="h-4 w-4" />
+            </Button>
+          </Link>
+        </div>
+      </Card>
+
       {/* Thống kê thực tế (không số liệu giả) */}
       <section aria-label="Tổng quan nhiệm vụ hôm nay" className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         <Card>
