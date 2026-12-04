@@ -133,6 +133,18 @@ def main() -> None:
                 checked += 1
                 check_pair(f"conversations:{cv['id']}#L{l_idx}", ln["zh"], ln["pinyin"], errors)
 
+    sp_p = DATA / "visual" / "picture-speaking.json"
+    if sp_p.exists():
+        for ps in json.loads(sp_p.read_text(encoding="utf-8")):
+            checked += 1
+            check_pair(f"picture-speaking:{ps['id']}", ps["sampleResponseZh"], ps["sampleResponsePinyin"], errors)
+
+    wr_p = DATA / "visual" / "picture-writing.json"
+    if wr_p.exists():
+        for pw in json.loads(wr_p.read_text(encoding="utf-8")):
+            checked += 1
+            check_pair(f"picture-writing:{pw['id']}", pw["referenceAnswerZh"], pw["referencePinyin"], errors)
+
     if errors:
         print(f"[validate-pinyin] Phát hiện {len(errors)} lỗi khớp pinyin:")
         for e in errors[:20]:

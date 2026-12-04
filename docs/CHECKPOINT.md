@@ -270,3 +270,14 @@
 - **Dữ liệu đã kiểm định**: `npm run validate:assets` (2.609 tài nguyên hợp lệ), `npm run validate:content` (15 tệp JSON hợp lệ), `npm run validate:pinyin` (11.773 cặp đạt chuẩn).
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M30: Xây dựng Picture Speaking Lab (300 bài tập nói theo hình) và Picture Writing Lab (200 bài tập viết theo tranh).
+
+## M30: Picture Speaking Lab (300) và Picture Writing Lab (200) (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Tạo `scripts/m30_build_picture_speaking_and_writing.py` dựng **300 bài luyện nói theo hình** (100 HSK 1-2, 100 HSK 3-4, 100 HSK 5-6; tách bạch `practice_only` và `hskk_intermediate_part2` / `hskk_advanced_part3`) và **200 bài luyện viết theo tranh** (đủ 10 dạng từ đặt câu đến chuỗi 4 khung sắp xếp trình tự `sequence_order` và viết đoạn). Toàn bộ 300 bài mẫu nói và 200 bài mẫu viết khác biệt hoàn toàn, kiểm chứng `pypinyin`.
+  - Sinh **500 tệp SVG chuẩn XML** trong `public/assets/speaking/` (300) và `public/assets/writing/` (200), nâng tổng tài nguyên độc lập lên **3.109 mục**.
+  - Nâng cấp `SpeakingStudioPage.tsx` và `WritingStudioPage.tsx` tại chỗ qua `PictureSpeakingPanel.tsx` và `PictureWritingPanel.tsx`: luyện viết theo tranh ẩn hoàn toàn `referenceAnswerZh` trước khi nộp bài, hỗ trợ sắp xếp thứ tự 4 khung tranh và viết lại so sánh `Word Diff`.
+  - Viết unit test `tests/unit/visualSpeakingWriting.test.ts` và mở rộng `scripts/validate_pinyin.py`.
+- **Dữ liệu đã kiểm định**: `npm run validate:assets` (3.109 tài nguyên độc lập), `npm run lint`, `npm run validate:all` (17 tệp JSON, 16 tệp Vitest đạt).
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M31: Xây dựng Illustrated Graded Readers (>= 400 bài đọc có minh họa và 12 series truyện nhiều chương liên tục).

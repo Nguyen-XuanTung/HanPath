@@ -10,9 +10,10 @@ import {
 import { checkExerciseAnswer } from "@domain/curriculum/lessonEngine";
 import type { HskLevel, TranslationItem, VocabEntry, WritingTask } from "@domain/schemas";
 import { Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
+import { PictureWritingPanel } from "@ui/components/PictureWritingPanel";
 
 export const WritingStudioPage: React.FC = () => {
-  const [tab, setTab] = useState<"compose" | "translate">("compose");
+  const [tab, setTab] = useState<"compose" | "translate" | "picture">("compose");
   const [tasks, setTasks] = useState<WritingTask[]>([]);
   const [translations, setTranslations] = useState<TranslationItem[]>([]);
   const [vocab, setVocab] = useState<VocabEntry[]>([]);
@@ -191,6 +192,13 @@ export const WritingStudioPage: React.FC = () => {
               onClick={() => setTab("translate")}
             >
               Luyện dịch ({translations.length})
+            </Button>
+            <Button
+              size="sm"
+              variant={tab === "picture" ? "primary" : "secondary"}
+              onClick={() => setTab("picture")}
+            >
+              Luyện viết theo tranh (200)
             </Button>
           </div>
         }
@@ -523,6 +531,8 @@ export const WritingStudioPage: React.FC = () => {
           )}
         </Card>
       )}
+
+      {tab === "picture" && <PictureWritingPanel />}
     </div>
   );
 };

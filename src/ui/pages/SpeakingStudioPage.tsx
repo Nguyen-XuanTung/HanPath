@@ -4,6 +4,7 @@ import { db } from "@db/hanpathDb";
 import { evaluateChineseWriting } from "@domain/writing-evaluator/writingEvaluator";
 import type { HskLevel, SpeakingTask } from "@domain/schemas";
 import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
+import { PictureSpeakingPanel } from "@ui/components/PictureSpeakingPanel";
 
 interface SpeechRecLike {
   lang: string;
@@ -27,6 +28,7 @@ function createSpeechRecognition(): SpeechRecLike | null {
 }
 
 export const SpeakingStudioPage: React.FC = () => {
+  const [studioTab, setStudioTab] = useState<"dialogue" | "picture">("dialogue");
   const [tasks, setTasks] = useState<SpeakingTask[]>([]);
   const [levelFilter, setLevelFilter] = useState<number>(0);
   const [selectedId, setSelectedId] = useState<string>("");
@@ -236,24 +238,47 @@ export const SpeakingStudioPage: React.FC = () => {
         title="Xưởng luyện nói và giao tiếp"
         subtitle="Hội thoại đa lượt theo tình huống thực tế và nhiệm vụ thi nói HSKK. Không suy diễn điểm phát âm giả từ văn bản."
         actions={
-          <div className="flex gap-2">
+          <div className="flex flex-wrap gap-2">
             <Button
               size="sm"
-              variant={mode === "practice" ? "primary" : "secondary"}
-              onClick={() => setMode("practice")}
+              variant={studioTab === "dialogue" ? "primary" : "secondary"}
+              onClick={() => setStudioTab("dialogue")}
             >
-              Chế độ luyện tập (sửa lỗi ngay)
+              Hội thoại & HSKK ({tasks.length})
             </Button>
             <Button
               size="sm"
-              variant={mode === "exam" ? "danger" : "secondary"}
-              onClick={() => setMode("exam")}
+              variant={studioTab === "picture" ? "primary" : "secondary"}
+              onClick={() => setStudioTab("picture")}
             >
-              Chế độ thi (không ngắt lời)
+              Luyện nói theo hình ảnh (300)
             </Button>
+            {studioTab === "dialogue" && (
+              <>
+                <Button
+                  size="sm"
+                  variant={mode === "practice" ? "primary" : "secondary"}
+                  onClick={() => setMode("practice")}
+                >
+                  Chế độ luyện tập (sửa lỗi ngay)
+                </Button>
+                <Button
+                  size="sm"
+                  variant={mode === "exam" ? "danger" : "secondary"}
+                  onClick={() => setMode("exam")}
+                >
+                  Chế độ thi (không ngắt lời)
+                </Button>
+              </>
+            )}
           </div>
         }
       />
+
+      {studioTab === "picture" ? (
+        <PictureSpeakingPanel />
+      ) : (
+        <>
 
       <div className="flex flex-wrap gap-2">
         <Button size="sm" variant={levelFilter === 0 ? "primary" : "secondary"} onClick={() => setLevelFilter(0)}>
@@ -424,6 +449,8 @@ export const SpeakingStudioPage: React.FC = () => {
           )}
         </div>
       </div>
+        </>
+      )}
     </div>
   );
 };
