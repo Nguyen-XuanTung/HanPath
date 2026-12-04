@@ -135,3 +135,13 @@
 - **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop`, `validate:content` (10 tệp), `validate:pinyin`, `vitest run` (8 tệp, 22/22 test đạt).
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M14 & M15: Mở rộng chương trình bài học 10 bước phủ trọn vẹn HSK 3, HSK 4, HSK 5 và HSK 6 (tổng 5.400 mục từ).
+
+## M14, M15 & M16: HSK 3 đến 6 và Topic Encyclopedia (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Chạy `scripts/m14_m15_build_hsk3_to_6_lessons.py` mở rộng `public/data/lessons.json` thành 80 bài học 10 bước nối chuỗi tiên quyết, phủ trọn 5.400 mục từ và 1.940 chữ nhận diện qua cả 6 cấp HSK 1 đến HSK 6.
+  - Tạo `scripts/m16_build_topics.py` (`public/data/topics.json`) bao phủ đủ 38 lĩnh vực lớn mở rộng thành 152 mục chủ đề với cấu trúc học vòng xoáy 3 tầng (HSK 2 -> HSK 4 -> HSK 6).
+  - Xây dựng `/topics` (`TopicEncyclopediaPage.tsx`) cho phép lọc theo 38 lĩnh vực, tìm kiếm và học theo chiều sâu từng cấp độ.
+- **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop`, `validate:content` (11 tệp dữ liệu hợp lệ), `validate:pinyin` (225 câu, 0 lỗi), `vitest run`.
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M17: Xây dựng máy chủ Hono Gemini Gateway (`server/`), Cầu nối Gemini Ultra thủ công và trang AI Tutor (`/tutor`) hỗ trợ đủ 13 chế độ.

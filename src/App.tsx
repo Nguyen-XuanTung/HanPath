@@ -18,6 +18,7 @@ import { ReadingStudioPage } from "@ui/pages/ReadingStudioPage";
 import { WritingStudioPage } from "@ui/pages/WritingStudioPage";
 import { SpeakingStudioPage } from "@ui/pages/SpeakingStudioPage";
 import { ListeningStudioPage } from "@ui/pages/ListeningStudioPage";
+import { TopicEncyclopediaPage } from "@ui/pages/TopicEncyclopediaPage";
 import { ModuleScaffoldPage } from "@ui/pages/ModuleStubViews";
 
 export const App: React.FC = () => (
@@ -39,19 +40,7 @@ export const App: React.FC = () => (
           <Route path="/writing" element={<WritingStudioPage />} />
           <Route path="/speaking" element={<SpeakingStudioPage />} />
           <Route path="/listening" element={<ListeningStudioPage />} />
-          <Route
-            path="/topics"
-            element={
-              <ModuleScaffoldPage
-                title="Bách khoa chủ đề"
-                subtitle="Hơn 100 chủ đề thuộc 38 lĩnh vực, học lặp theo vòng xoáy từ HSK 1 đến HSK 6."
-                milestoneTag="M16"
-                capabilities={[
-                  "Mỗi chủ đề kết nối kiến thức nền, từ vựng, ngữ pháp, đọc, viết và nói."
-                ]}
-              />
-            }
-          />
+          <Route path="/topics" element={<TopicEncyclopediaPage />} />
           <Route
             path="/tutor"
             element={
