@@ -209,3 +209,11 @@
 - **Dữ liệu đã kiểm định**: `npm run build` (0 lỗi, PWA `dist/sw.js` hợp lệ), `npm run test:e2e` (4/4 test Playwright đạt trong 19.1s).
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M24: Hoàn thiện đầy đủ 12 tài liệu nghiệm thu ở thư mục gốc, chạy bộ kiểm định cuối cùng (`audit:reports`, `lint`, `build`, `validate:all`, `test:e2e`, `validate:no-slop`) và đóng gói bàn giao.
+
+## M24: Tài liệu nghiệm thu và Xác nhận phát hành cuối cùng (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Hoàn thiện trọn bộ 12 tài liệu nghiệm thu tại thư mục gốc (`README.md`, `USER_GUIDE_VI.md`, `CURRICULUM_MAP.md`, `HSK_SYLLABUS_MAPPING.md`, `CONTENT_SOURCES.md`, `DATA_LICENSES.md`, `CONTENT_COVERAGE_REPORT.md`, `CONTENT_VALIDATION_REPORT.md`, `ARCHITECTURE.md`, `TEST_REPORT.md`, `SECURITY_REVIEW.md`, `FINAL_RELEASE_REPORT.md`).
+  - Chạy trọn bộ kiểm định cuối cùng: `audit:reports`, `lint` (0 lỗi), `build` (0 lỗi, tạo `dist/sw.js`), `validate:all` (12 tệp JSON, 9.973 câu Pinyin, 12 tệp Vitest / 34/34 test đạt), `test:e2e` (4/4 ca Playwright đạt), và `validate:no-slop` (0 vi phạm trên cả mã nguồn, dữ liệu và toàn bộ 12 tài liệu nghiệm thu).
+- **Lỗi tồn tại**: Không có.
+- **Trạng thái**: Sẵn sàng sử dụng học tập hằng ngày.
