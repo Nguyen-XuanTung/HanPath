@@ -26,7 +26,7 @@ import { BookmarksPage } from "@ui/pages/BookmarksPage";
 import { AnalyticsPage } from "@ui/pages/AnalyticsPage";
 import { SettingsPage } from "@ui/pages/SettingsPage";
 import { ExamCenterPage } from "@ui/pages/ExamCenterPage";
-import { ModuleScaffoldPage } from "@ui/pages/ModuleStubViews";
+import { PrintableWorkbookPage } from "@ui/pages/PrintableWorkbookPage";
 
 export const App: React.FC = () => (
   <AppStateProvider>
@@ -53,19 +53,7 @@ export const App: React.FC = () => (
           <Route path="/review" element={<DailyReviewPage />} />
           <Route path="/errors" element={<ErrorNotebookPage />} />
           <Route path="/exams" element={<ExamCenterPage />} />
-          <Route
-            path="/workbook"
-            element={
-              <ModuleScaffoldPage
-                title="Xuất bài tập in khổ A4"
-                subtitle="Tạo tệp PDF 2 mặt: mặt trước là bài tập và ô chữ điền, mặt sau là đáp án."
-                milestoneTag="M20"
-                capabilities={[
-                  "Nhúng bộ font hỗ trợ đầy đủ chữ Hán, Pinyin có dấu thanh và tiếng Việt."
-                ]}
-              />
-            }
-          />
+          <Route path="/workbook" element={<PrintableWorkbookPage />} />
           <Route path="/notes" element={<PersonalNotesPage />} />
           <Route path="/bookmarks" element={<BookmarksPage />} />
           <Route path="/analytics" element={<AnalyticsPage />} />

@@ -175,3 +175,13 @@
 - **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop`, `validate:content` (12 tệp dữ liệu), `validate:pinyin` (1.531 câu), `vitest run` (bao gồm `examComposer.test.ts`).
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M20: Hệ thống xuất bài tập in khổ A4 hai mặt (`/workbook`) với font tĩnh tiếng Việt + chữ Hán, mặt trước là đề và ô chữ điền, mặt sau là đáp án.
+
+## M20: Hệ thống xuất bài tập in khổ A4 hai mặt (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Xây dựng `src/domain/workbook/pdfWorkbookGenerator.ts` sử dụng `pdf-lib` + `@pdf-lib/fontkit`, nhúng bộ font tĩnh SIL OFL 1.1 (`LXGWWenKai-HSK.ttf`, `NotoSans-Static-Regular.ttf`, `NotoSans-Static-Bold.ttf`) với bộ tách đoạn ký tự hỗn hợp CJK + tiếng Việt + Pinyin có dấu thanh.
+  - Đảm bảo quy chuẩn in hai mặt khổ A4 (`595.28 x 841.89`, tổng trang luôn là số chẵn): trang lẻ chỉ chứa đề bài, dòng kẻ viết hoặc ô chữ điền `田字格`; trang chẵn kế tiếp chứa đáp án và giải thích tiếng Việt tương ứng từng câu.
+  - Hỗ trợ đầy đủ 12 dạng phiếu bài tập in tại `/workbook` (`PrintableWorkbookPage.tsx`), xóa bỏ hoàn toàn `ModuleStubViews.tsx` khi toàn bộ 30 tuyến đường trong `src/App.tsx` đã gắn màn hình thật.
+- **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop`, `validate:content`, `validate:pinyin`, `vitest run` (bao gồm `tests/unit/pdfWorkbook.test.ts` kiểm tra header `%PDF-`, số trang chẵn và kích thước A4).
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M21: Mở rộng quy mô học liệu lên đầy đủ ngưỡng mục tiêu (>=300 bài học, >=600 bài đọc/hội thoại, >=500 bài viết, >=1.000 bài nói, >=500 nhóm từ dễ nhầm, >=3.000 câu dịch, >=10.000 bài tập nhỏ) và tạo báo cáo kiểm định tự động `CONTENT_COVERAGE_REPORT.md`, `CONTENT_VALIDATION_REPORT.md`.
