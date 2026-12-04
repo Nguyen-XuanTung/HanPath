@@ -3,6 +3,7 @@ import {
   Bookmark,
   BookOpen,
   CheckCircle2,
+  GitBranch,
   Highlighter,
   Maximize2,
   Minimize2,
@@ -12,10 +13,11 @@ import {
 } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import { useAppState } from "@ui/context/AppStateContext";
-import { createInitialCard } from "@domain/fsrs/fsrsEngine";
+import { seedEntityDimensions } from "@domain/fsrs/fsrsEngine";
 import { isCjk } from "@domain/segmentation/segmenter";
 import { evaluateChineseWriting } from "@domain/writing-evaluator/writingEvaluator";
 import type { FSRSCardState, HskLevel, ReadingPassage, VocabEntry } from "@domain/schemas";
+import { KnowledgeMapDrawer } from "@ui/components/KnowledgeMapDrawer";
 import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
 import { VisualAssetFigure } from "@ui/components/VisualAssetFigure";
 
@@ -65,6 +67,7 @@ export const ReadingStudioPage: React.FC = () => {
   const [evidenceSentence, setEvidenceSentence] = useState<number | null>(null);
   const [noteText, setNoteText] = useState<string>("");
   const [statusMsg, setStatusMsg] = useState<string>("");
+  const [knowledgeSentence, setKnowledgeSentence] = useState<string | null>(null);
   const [elapsedSec, setElapsedSec] = useState<number>(1);
   const timerStartRef = useRef<number>(Date.now());
 
@@ -181,18 +184,19 @@ export const ReadingStudioPage: React.FC = () => {
 
   const saveWordToFSRS = async (v: VocabEntry) => {
     const now = new Date().toISOString();
-    for (const dim of ["meaning_recall", "hanzi_recognition"] as const) {
-      const card = createInitialCard({
-        entityType: "vocab",
-        entityId: v.id,
-        dimension: dim,
-        hskLevel: v.hskLevel,
-        nowIso: now
-      });
+    const cards = seedEntityDimensions({
+      entityType: "vocab",
+      entityId: v.id,
+      hskLevel: v.hskLevel,
+      includeListening: prefs.includeListening,
+      includeWriting: v.hskLevel >= 2,
+      nowIso: now
+    });
+    for (const card of cards) {
       const exists = await db.fsrsCards.get(card.key);
       if (!exists) await db.fsrsCards.put(card);
     }
-    setStatusMsg(`Đã lưu "${v.simplified}" vào sổ từ và hàng đợi ôn FSRS.`);
+    setStatusMsg(`Đã lưu "${v.simplified}" vào sổ từ và hàng đợi ôn FSRS 8 chiều.`);
   };
 
   const toggleHighlightSentence = async (sentIdx: number) => {
@@ -547,6 +551,14 @@ export const ReadingStudioPage: React.FC = () => {
                             <Highlighter className="h-3 w-3" />
                             {isHighlighted ? "Bỏ đánh dấu câu" : "Đánh dấu câu"}
                           </button>
+                          <button
+                            type="button"
+                            onClick={() => setKnowledgeSentence(s.zh)}
+                            className="inline-flex cursor-pointer items-center gap-1 text-xs font-medium text-[var(--brand-jade)] hover:underline"
+                          >
+                            <GitBranch className="h-3 w-3" />
+                            Truy ngược tiên quyết
+                          </button>
                         </div>
                       </div>
                     );
@@ -770,6 +782,7 @@ export const ReadingStudioPage: React.FC = () => {
           )}
         </div>
       </div>
+      <KnowledgeMapDrawer sentenceZh={knowledgeSentence} onClose={() => setKnowledgeSentence(null)} />
     </div>
   );
 };

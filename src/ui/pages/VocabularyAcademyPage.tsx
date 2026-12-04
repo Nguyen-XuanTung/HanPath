@@ -1,13 +1,13 @@
 import React, { useEffect, useMemo, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { ArrowRight, BookOpen, CheckCircle2, Image as ImageIcon, Layers, Sparkles } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import { useAppState } from "@ui/context/AppStateContext";
 import {
-  ALL_SKILL_DIMENSIONS,
   createInitialCard,
   evaluateEntityMastery,
   scheduleFSRSReview,
+  seedEntityDimensions,
   type MasteryStage
 } from "@domain/fsrs/fsrsEngine";
 import {
@@ -56,9 +56,10 @@ const MASTERY_BADGE: Record<MasteryStage, { label: string; tone: "neutral" | "am
 
 export const VocabularyAcademyPage: React.FC = () => {
   const { prefs } = useAppState();
+  const [searchParams] = useSearchParams();
   const [tab, setTab] = useState<VocabTab>("browse");
   const [levelFilter, setLevelFilter] = useState<HskLevel>(prefs.currentEstimatedLevel);
-  const [search, setSearch] = useState("");
+  const [search, setSearch] = useState(() => searchParams.get("q") ?? "");
   const [categoryFilter, setCategoryFilter] = useState<string>("all");
   const [onlyVisual, setOnlyVisual] = useState<boolean>(false);
   const [vocabPool, setVocabPool] = useState<VocabEntry[]>([]);
@@ -135,14 +136,15 @@ export const VocabularyAcademyPage: React.FC = () => {
   const handleEnrollInFSRS = async (v: VocabEntry) => {
     const now = new Date().toISOString();
     const newCards: FSRSCardState[] = [];
-    for (const dim of ALL_SKILL_DIMENSIONS.slice(0, 4)) {
-      const card = createInitialCard({
-        entityType: "vocab",
-        entityId: v.id,
-        dimension: dim,
-        hskLevel: v.hskLevel,
-        nowIso: now
-      });
+    const seeded = seedEntityDimensions({
+      entityType: "vocab",
+      entityId: v.id,
+      hskLevel: v.hskLevel,
+      includeListening: prefs.includeListening,
+      includeWriting: v.hskLevel >= 2,
+      nowIso: now
+    });
+    for (const card of seeded) {
       const existing = await db.fsrsCards.get(card.key);
       if (!existing) {
         await db.fsrsCards.put(card);
@@ -152,7 +154,7 @@ export const VocabularyAcademyPage: React.FC = () => {
     if (newCards.length > 0) {
       setCards((prev) => [...prev, ...newCards]);
     }
-    setStatusMsg(`Đã thêm "${v.simplified}" vào hàng đợi ôn tập FSRS.`);
+    setStatusMsg(`Đã thêm "${v.simplified}" vào hàng đợi ôn tập FSRS đủ các chiều.`);
   };
 
   const handleCheckDrill = async (responseOverride?: string) => {

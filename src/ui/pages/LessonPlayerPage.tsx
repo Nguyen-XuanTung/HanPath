@@ -1,14 +1,17 @@
 import React, { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { ArrowLeft, ArrowRight, CheckCircle2 } from "lucide-react";
+import { ArrowLeft, ArrowRight, CheckCircle2, GitBranch } from "lucide-react";
 import { db } from "@db/hanpathDb";
+import { useAppState } from "@ui/context/AppStateContext";
 import { checkExerciseAnswer, LESSON_STEPS_META } from "@domain/curriculum/lessonEngine";
-import { createInitialCard } from "@domain/fsrs/fsrsEngine";
+import { seedEntityDimensions } from "@domain/fsrs/fsrsEngine";
 import type { Lesson, VocabEntry } from "@domain/schemas";
+import { KnowledgeMapDrawer } from "@ui/components/KnowledgeMapDrawer";
 import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
 import { LessonRescueSection, RESCUE_BUTTONS, type RescueToolKey } from "@ui/components/LessonRescueSection";
 
 export const LessonPlayerPage: React.FC = () => {
+  const { prefs } = useAppState();
   const { lessonId } = useParams();
   const [lesson, setLesson] = useState<Lesson | null>(null);
   const [vocabMap, setVocabMap] = useState<Map<string, VocabEntry>>(new Map());
@@ -18,6 +21,7 @@ export const LessonPlayerPage: React.FC = () => {
   const [completed, setCompleted] = useState(false);
   const [loading, setLoading] = useState(true);
   const [rescueTool, setRescueTool] = useState<RescueToolKey | null>(null);
+  const [knowledgeSentence, setKnowledgeSentence] = useState<string | null>(null);
 
   useEffect(() => {
     let active = true;
@@ -78,16 +82,17 @@ export const LessonPlayerPage: React.FC = () => {
       score: 100
     });
 
-    // Đưa từ mới vào hàng đợi FSRS (chiều nhận nghĩa và nhận mặt chữ)
+    // Đưa từ mới vào hàng đợi FSRS đủ các chiều kỹ năng áp dụng
     for (const vid of lesson.newVocabIds) {
-      for (const dim of ["meaning_recall", "hanzi_recognition"] as const) {
-        const card = createInitialCard({
-          entityType: "vocab",
-          entityId: vid,
-          dimension: dim,
-          hskLevel: lesson.hskLevel,
-          nowIso: now
-        });
+      const cards = seedEntityDimensions({
+        entityType: "vocab",
+        entityId: vid,
+        hskLevel: lesson.hskLevel,
+        includeListening: prefs.includeListening,
+        includeWriting: lesson.hskLevel >= 2,
+        nowIso: now
+      });
+      for (const card of cards) {
         const exists = await db.fsrsCards.get(card.key);
         if (!exists) {
           await db.fsrsCards.put(card);
@@ -304,7 +309,13 @@ export const LessonPlayerPage: React.FC = () => {
                     <PinyinText pinyin={ln.pinyin} className="text-xs" />
                     <p className="text-sm text-[var(--text-secondary)]">{ln.vi}</p>
                   </div>
-                  <AudioButton textZh={ln.zh} label="Nghe" />
+                  <div className="flex shrink-0 flex-wrap items-center gap-2">
+                    <AudioButton textZh={ln.zh} label="Nghe" />
+                    <Button size="sm" variant="secondary" onClick={() => setKnowledgeSentence(ln.zh)}>
+                      <GitBranch className="h-3.5 w-3.5" />
+                      Truy ngược tiên quyết
+                    </Button>
+                  </div>
                 </div>
               ))}
             </div>
@@ -388,6 +399,7 @@ export const LessonPlayerPage: React.FC = () => {
           <LessonRescueSection activeTool={rescueTool} lesson={lesson} vocabMap={vocabMap} />
         )}
       </Card>
+      <KnowledgeMapDrawer sentenceZh={knowledgeSentence} onClose={() => setKnowledgeSentence(null)} />
     </div>
   );
 };

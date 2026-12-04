@@ -153,14 +153,130 @@ export function scheduleFSRSReview(
   };
 }
 
+export const RECEPTIVE_DIMENSIONS: SkillDimension[] = [
+  "meaning_recall",
+  "hanzi_recognition",
+  "pinyin_recall",
+  "tone_accuracy",
+  "listening_recognition"
+];
+
+export const PRODUCTIVE_DIMENSIONS: SkillDimension[] = [
+  "hanzi_writing",
+  "contextual_usage",
+  "active_production"
+];
+
+export function seedEntityDimensions(params: {
+  entityType: FSRSCardState["entityType"];
+  entityId: string;
+  hskLevel: HskLevel;
+  includeListening: boolean;
+  includeWriting: boolean;
+  nowIso?: string;
+}): FSRSCardState[] {
+  const baseMs = new Date(params.nowIso ?? new Date().toISOString()).getTime();
+  const offsetsHours: Partial<Record<SkillDimension, number>> = {
+    meaning_recall: 0,
+    hanzi_recognition: 0,
+    pinyin_recall: 1,
+    tone_accuracy: 2,
+    contextual_usage: 6,
+    active_production: 12
+  };
+  if (params.includeListening) {
+    offsetsHours.listening_recognition = 3;
+  }
+  if (params.includeWriting || params.entityType === "hanzi") {
+    offsetsHours.hanzi_writing = 4;
+  }
+
+  return ALL_SKILL_DIMENSIONS.filter((d) => offsetsHours[d] !== undefined).map((dim) => {
+    const dueIso = new Date(baseMs + (offsetsHours[dim] ?? 0) * 3_600_000).toISOString();
+    return createInitialCard({
+      entityType: params.entityType,
+      entityId: params.entityId,
+      dimension: dim,
+      hskLevel: params.hskLevel,
+      nowIso: dueIso
+    });
+  });
+}
+
+const TONE_VOWEL_TO_NUM: Record<string, [string, string]> = {
+  ā: ["a", "1"], á: ["a", "2"], ǎ: ["a", "3"], à: ["a", "4"],
+  ē: ["e", "1"], é: ["e", "2"], ě: ["e", "3"], è: ["e", "4"],
+  ī: ["i", "1"], í: ["i", "2"], ǐ: ["i", "3"], ì: ["i", "4"],
+  ō: ["o", "1"], ó: ["o", "2"], ǒ: ["o", "3"], ò: ["o", "4"],
+  ū: ["u", "1"], ú: ["u", "2"], ǔ: ["u", "3"], ù: ["u", "4"],
+  ǖ: ["ü", "1"], ǘ: ["ü", "2"], ǚ: ["ü", "3"], ǜ: ["ü", "4"]
+};
+
+export function extractTonePattern(pinyinDisplay: string): string {
+  const parts = pinyinDisplay
+    .toLowerCase()
+    .replace(/[,.?!:;'"()]/g, " ")
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean);
+  return parts
+    .map((syl) => {
+      for (const ch of syl) {
+        const hit = TONE_VOWEL_TO_NUM[ch];
+        if (hit) return hit[1];
+      }
+      const numMatch = syl.match(/[1-5]$/);
+      return numMatch ? numMatch[0] : "5";
+    })
+    .join("-");
+}
+
+export function normalizePinyinForCompare(input: string, pinyinNumberedHint?: string): string {
+  const raw = input.trim().toLowerCase().replace(/v/g, "ü");
+  const normalizedFromMarks = raw
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((syl) => {
+      if (/[1-5]$/.test(syl)) return syl;
+      let tone = "5";
+      let plain = "";
+      for (const ch of syl) {
+        const hit = TONE_VOWEL_TO_NUM[ch];
+        if (hit) {
+          plain += hit[0];
+          tone = hit[1];
+        } else {
+          plain += ch;
+        }
+      }
+      return `${plain}${tone}`;
+    })
+    .join(" ");
+  if (pinyinNumberedHint && normalizedFromMarks === pinyinNumberedHint.toLowerCase().replace(/v/g, "ü")) {
+    return normalizedFromMarks;
+  }
+  return normalizedFromMarks;
+}
+
 export type MasteryStage = "unseen" | "exposed" | "recognized" | "active_mastered";
 
 /**
  * Một lần trả lời đúng không đủ để đánh giá thành thạo.
- * Chỉ đánh dấu "Chủ động sử dụng" khi người học đạt ổn định >= 21 ngày ở các chiều sản sinh.
+ * Chỉ đánh dấu "Chủ động sử dụng" khi người học vững cả chiều nhận diện (>= 7 ngày)
+ * lẫn chiều sản sinh/chuyển hóa ngữ cảnh (>= 21 ngày, >= 3 lượt, 0 lần quên).
  */
 export function evaluateEntityMastery(cardsForEntity: FSRSCardState[]): MasteryStage {
   if (cardsForEntity.length === 0) return "unseen";
+
+  const receptiveMastered = cardsForEntity.some(
+    (c) =>
+      (c.dimension === "meaning_recall" ||
+        c.dimension === "hanzi_recognition" ||
+        c.dimension === "pinyin_recall" ||
+        c.dimension === "tone_accuracy") &&
+      c.reps >= 2 &&
+      c.stability >= 7
+  );
 
   const productiveMastered = cardsForEntity.some(
     (c) =>
@@ -169,17 +285,56 @@ export function evaluateEntityMastery(cardsForEntity: FSRSCardState[]): MasteryS
       c.lapses === 0 &&
       c.stability >= 21
   );
-  if (productiveMastered) return "active_mastered";
 
-  const receptiveMastered = cardsForEntity.some(
-    (c) =>
-      (c.dimension === "meaning_recall" || c.dimension === "hanzi_recognition") &&
-      c.reps >= 2 &&
-      c.stability >= 7
-  );
+  if (receptiveMastered && productiveMastered) return "active_mastered";
   if (receptiveMastered) return "recognized";
 
   return "exposed";
+}
+
+export interface DimensionProfileMetric {
+  total: number;
+  due: number;
+  stableCount: number;
+  avgStability: number;
+  weakRate: number;
+}
+
+export function evaluateEightDimensionProfile(
+  cards: FSRSCardState[],
+  nowIso: string = new Date().toISOString()
+): Record<SkillDimension, DimensionProfileMetric> {
+  const out = {} as Record<SkillDimension, DimensionProfileMetric>;
+  for (const dim of ALL_SKILL_DIMENSIONS) {
+    const sub = cards.filter((c) => c.dimension === dim);
+    const total = sub.length;
+    const due = sub.filter((c) => c.dueAt <= nowIso).length;
+    const stableCount = sub.filter((c) => c.stability >= 7 && c.reps >= 2).length;
+    const avgStability = total > 0 ? Number((sub.reduce((s, c) => s + c.stability, 0) / total).toFixed(1)) : 0;
+    const weakCount = sub.filter((c) => c.lapses > 0 || c.difficulty >= 7).length;
+    const weakRate = total > 0 ? Number((weakCount / total).toFixed(2)) : 0;
+    out[dim] = { total, due, stableCount, avgStability, weakRate };
+  }
+  return out;
+}
+
+export function selectLongTermRetentionCards(
+  cards: FSRSCardState[],
+  nowIso: string = new Date().toISOString(),
+  minStabilityDays = 14
+): FSRSCardState[] {
+  return cards
+    .filter(
+      (c) =>
+        (c.stability >= minStabilityDays || c.dimension === "contextual_usage" || c.dimension === "active_production") &&
+        c.reps >= 2
+    )
+    .sort((a, b) => {
+      const aDue = a.dueAt <= nowIso ? 0 : 1;
+      const bDue = b.dueAt <= nowIso ? 0 : 1;
+      if (aDue !== bDue) return aDue - bDue;
+      return a.dueAt.localeCompare(b.dueAt);
+    });
 }
 
 export interface DailyQueueBudget {
@@ -199,6 +354,18 @@ export function computeAdaptiveQueueBudget(params: {
   const dueCount = params.allCards.filter((c) => c.dueAt <= nowIso).length;
   const baseNew = Math.max(4, Math.min(25, Math.round(params.dailyMinutes / 4)));
 
+  if (dueCount >= 80 || params.recentErrorRate >= 0.42) {
+    return {
+      dueCount,
+      recommendedNewItems: 0,
+      throttledByBacklog: true,
+      reasonVi:
+        dueCount >= 80
+          ? `Có ${dueCount} mục tồn đọng quá hạn. Hôm nay tạm dừng nạp từ mới (0 mục mới) để dọn sạch nợ ôn tập trước.`
+          : "Tỷ lệ sai gần đây rất cao. Tạm dừng học bài mới để ưu tiên sửa lỗi và ôn lại kiến thức cũ."
+    };
+  }
+
   if (dueCount >= 60 || params.recentErrorRate > 0.35) {
     return {
       dueCount,
@@ -206,7 +373,7 @@ export function computeAdaptiveQueueBudget(params: {
       throttledByBacklog: true,
       reasonVi:
         dueCount >= 60
-          ? `Có ${dueCount} mục đến hạn ôn, hệ thống tạm giảm lượng kiến thức mới để em củng cố trí nhớ trước.`
+          ? `Có ${dueCount} mục đến hạn ôn, hệ thống tạm giảm lượng kiến thức mới để củng cố trí nhớ trước.`
           : "Tỷ lệ sai gần đây hơi cao, hệ thống ưu tiên ôn tập lỗi cũ và giảm từ mới hôm nay."
     };
   }
@@ -224,6 +391,6 @@ export function computeAdaptiveQueueBudget(params: {
     dueCount,
     recommendedNewItems: baseNew,
     throttledByBacklog: false,
-    reasonVi: "Nhịp ôn tập ổn định, em có thể học đủ lượng từ mới theo kế hoạch ngày."
+    reasonVi: "Nhịp ôn tập ổn định, có thể học đủ lượng từ mới theo kế hoạch ngày."
   };
 }

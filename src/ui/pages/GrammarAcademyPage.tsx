@@ -1,22 +1,25 @@
 import React, { useEffect, useMemo, useState } from "react";
-import { Link } from "react-router-dom";
-import { ArrowRight, BookOpen, CheckCircle2 } from "lucide-react";
+import { Link, useSearchParams } from "react-router-dom";
+import { ArrowRight, BookOpen, CheckCircle2, GitBranch } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import { evaluateChineseWriting } from "@domain/writing-evaluator/writingEvaluator";
 import type { ErrorCategory, GrammarPoint, HskLevel, VisualGrammar } from "@domain/schemas";
+import { KnowledgeMapDrawer } from "@ui/components/KnowledgeMapDrawer";
 import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
 import { VisualAssetFigure } from "@ui/components/VisualAssetFigure";
 
 export const GrammarAcademyPage: React.FC = () => {
+  const [searchParams] = useSearchParams();
   const [grammarList, setGrammarList] = useState<GrammarPoint[]>([]);
   const [visualDiagrams, setVisualDiagrams] = useState<VisualGrammar[]>([]);
   const [onlyVisual, setOnlyVisual] = useState(false);
   const [levelFilter, setLevelFilter] = useState<number>(0);
   const [query, setQuery] = useState("");
-  const [selectedId, setSelectedId] = useState<string>("gram-1-word-order");
+  const [selectedId, setSelectedId] = useState<string>(() => searchParams.get("id") || "gram-1-word-order");
   const [practiceInput, setPracticeInput] = useState("");
   const [practiceFeedback, setPracticeFeedback] = useState<{ ok: boolean; msg: string } | null>(null);
   const [showSample, setShowSample] = useState(false);
+  const [knowledgeSentence, setKnowledgeSentence] = useState<string | null>(null);
 
   useEffect(() => {
     void Promise.all([
@@ -27,9 +30,14 @@ export const GrammarAcademyPage: React.FC = () => {
     ]).then(([data, diags]) => {
       setGrammarList(data);
       setVisualDiagrams(diags);
-      if (data[0]) setSelectedId(data[0].id);
+      const urlId = searchParams.get("id");
+      if (urlId && data.some((d) => d.id === urlId)) {
+        setSelectedId(urlId);
+      } else if (data[0]) {
+        setSelectedId(data[0].id);
+      }
     });
-  }, []);
+  }, [searchParams]);
 
   const diagramByGrammarId = useMemo(
     () => new Map(visualDiagrams.map((d) => [d.grammarId, d])),
@@ -191,6 +199,12 @@ export const GrammarAcademyPage: React.FC = () => {
                   </div>
                   <h2 className="mt-2 text-lg font-bold">{current.title}</h2>
                 </div>
+                {current.easyExamples[0] && (
+                  <Button size="sm" variant="secondary" onClick={() => setKnowledgeSentence(current.easyExamples[0]!.zh)}>
+                    <GitBranch className="h-3.5 w-3.5" />
+                    Bản đồ kiến thức & tiên quyết
+                  </Button>
+                )}
               </div>
 
               {current.prerequisites.length > 0 && (
@@ -367,6 +381,7 @@ export const GrammarAcademyPage: React.FC = () => {
           )}
         </div>
       </div>
+      <KnowledgeMapDrawer sentenceZh={knowledgeSentence} onClose={() => setKnowledgeSentence(null)} />
     </div>
   );
 };

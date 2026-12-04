@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { AlertTriangle, CheckCircle2, Plus, RefreshCw } from "lucide-react";
+import { AlertTriangle, CheckCircle2, GitBranch, Plus, RefreshCw } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import {
   ERROR_CATEGORY_LABELS_VI,
@@ -11,6 +11,7 @@ import {
   type TransferDrill
 } from "@domain/error-notebook/errorRemediationEngine";
 import type { ErrorCategory, ErrorEntry, HskLevel, VocabEntry } from "@domain/schemas";
+import { KnowledgeMapDrawer } from "@ui/components/KnowledgeMapDrawer";
 import { Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
 
 export const ErrorNotebookPage: React.FC = () => {
@@ -25,6 +26,7 @@ export const ErrorNotebookPage: React.FC = () => {
   const [drills, setDrills] = useState<TransferDrill[]>([]);
   const [drillAnswers, setDrillAnswers] = useState<Record<string, string>>({});
   const [drillFeedback, setDrillFeedback] = useState<string | null>(null);
+  const [knowledgeSentence, setKnowledgeSentence] = useState<string | null>(null);
 
   // Ghi nhận lỗi thủ công
   const [manualInput, setManualInput] = useState("");
@@ -244,7 +246,15 @@ export const ErrorNotebookPage: React.FC = () => {
 
                 <p className="text-xs text-[var(--text-secondary)]">{err.explanationVi}</p>
 
-                <div className="flex items-center justify-end gap-2 pt-1">
+                <div className="flex flex-wrap items-center justify-end gap-2 pt-1">
+                  <Button
+                    size="sm"
+                    variant="secondary"
+                    onClick={() => setKnowledgeSentence(err.correctedAnswer)}
+                  >
+                    <GitBranch className="h-3.5 w-3.5" />
+                    Truy ngược kiến thức gốc
+                  </Button>
                   <Button size="sm" variant="primary" onClick={() => handleStartRemediation(err)}>
                     <RefreshCw className="h-3.5 w-3.5" />
                     Luyện 3 bài tập biến thể mới
@@ -393,6 +403,7 @@ export const ErrorNotebookPage: React.FC = () => {
           </Card>
         </div>
       </div>
+      <KnowledgeMapDrawer sentenceZh={knowledgeSentence} onClose={() => setKnowledgeSentence(null)} />
     </div>
   );
 };

@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { Info } from "lucide-react";
 import { db, type HanziPracticeRecord } from "@db/hanpathDb";
-import { createInitialCard, scheduleFSRSReview } from "@domain/fsrs/fsrsEngine";
+import { createInitialCard, scheduleFSRSReview, seedEntityDimensions } from "@domain/fsrs/fsrsEngine";
 import type { HanziEntry, HskLevel, IllustratedHanzi, VocabEntry } from "@domain/schemas";
 import { AudioButton, Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
 import { HanziStrokePad, type HanziPadMode } from "@ui/components/HanziStrokePad";
@@ -166,6 +166,18 @@ export const HanziLabPage: React.FC = () => {
         });
       const grade = res.mistakes === 0 ? 4 : res.mistakes <= 2 ? 3 : 1;
       await db.fsrsCards.put(scheduleFSRSReview(existing, grade, now));
+      const relatedSeeds = seedEntityDimensions({
+        entityType: "hanzi",
+        entityId: currentHanzi.char,
+        hskLevel: currentHanzi.recognitionLevel,
+        includeListening: false,
+        includeWriting: true,
+        nowIso: now.toISOString()
+      });
+      for (const sc of relatedSeeds) {
+        const has = await db.fsrsCards.get(sc.key);
+        if (!has) await db.fsrsCards.put(sc);
+      }
 
       if (res.mistakes >= 3) {
         await db.errors.put({
