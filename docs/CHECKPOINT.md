@@ -155,3 +155,13 @@
 - **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop` (73 tệp, 0 vi phạm), `validate:content` (11 tệp), `validate:pinyin` (225 câu, 0 lỗi), `vitest run` (9 tệp, 26/26 test đạt).
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M18: Sổ tay lỗi sai thông minh (`/errors`), Ghi chú cá nhân (`/notes`), Đánh dấu (`/bookmarks`), Phân tích năng lực (`/analytics`), đồng bộ tùy chọn Supabase và Cài đặt/Sao lưu (`/settings`).
+
+## M18: Sổ tay lỗi sai, Ghi chú, Đánh dấu, Phân tích năng lực và Cài đặt (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Triển khai `src/domain/error-notebook/errorRemediationEngine.ts` và `/errors` (`ErrorNotebookPage.tsx`): tổng hợp lỗi, sinh bài giải ngắn theo thói quen tiếng Việt và 3 bài luyện chuyển hóa dùng từ vựng/ngữ cảnh mới (không lặp lại nguyên văn câu cũ), yêu cầu qua bước `practicing` trước khi đóng `resolved`.
+  - Xây dựng `/notes` (`PersonalNotesPage.tsx`), `/bookmarks` (`BookmarksPage.tsx`), `/analytics` (`AnalyticsPage.tsx` tính thực tế độ ổn định 8 chiều FSRS, phân tách Nhận diện >= 7 ngày vs Chủ động >= 21 ngày, tốc độ đọc CPM, lịch sử thi).
+  - Triển khai `src/infrastructure/sync/supabaseSync.ts` (tùy chọn bật thủ công) và `/settings` (`SettingsPage.tsx` gồm cấu hình lịch học, sao lưu/khôi phục `.hanpath.json`, tải bộ nhớ đệm ngoại tuyến PWA, cấu hình Gemini API máy chủ cục bộ và trang dẫn 4 văn bản giấy phép dữ liệu mở).
+- **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop`, `validate:content`, `validate:pinyin`, `vitest run` (bao gồm `errorRemediation.test.ts`).
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M19: Trung tâm luyện thi HSK (`/exams`) với 60 bộ đề thi thử HSK 1 đến 6, chế độ thi máy và mô phỏng thi giấy, HSKK và phân tích sau thi.

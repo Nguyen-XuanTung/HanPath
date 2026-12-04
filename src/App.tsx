@@ -20,6 +20,11 @@ import { SpeakingStudioPage } from "@ui/pages/SpeakingStudioPage";
 import { ListeningStudioPage } from "@ui/pages/ListeningStudioPage";
 import { TopicEncyclopediaPage } from "@ui/pages/TopicEncyclopediaPage";
 import { AiTutorPage } from "@ui/pages/AiTutorPage";
+import { ErrorNotebookPage } from "@ui/pages/ErrorNotebookPage";
+import { PersonalNotesPage } from "@ui/pages/PersonalNotesPage";
+import { BookmarksPage } from "@ui/pages/BookmarksPage";
+import { AnalyticsPage } from "@ui/pages/AnalyticsPage";
+import { SettingsPage } from "@ui/pages/SettingsPage";
 import { ModuleScaffoldPage } from "@ui/pages/ModuleStubViews";
 
 export const App: React.FC = () => (
@@ -45,19 +50,7 @@ export const App: React.FC = () => (
           <Route path="/tutor" element={<AiTutorPage />} />
           <Route path="/dictionary" element={<DictionaryPage />} />
           <Route path="/review" element={<DailyReviewPage />} />
-          <Route
-            path="/errors"
-            element={
-              <ModuleScaffoldPage
-                title="Sổ tay lỗi sai"
-                subtitle="Tự động thu thập lỗi từ toàn bộ phân hệ và sinh bài luyện chuyển hóa mới."
-                milestoneTag="M18"
-                capabilities={[
-                  "Không lặp lại nguyên văn câu cũ để tránh học vẹt đáp án."
-                ]}
-              />
-            }
-          />
+          <Route path="/errors" element={<ErrorNotebookPage />} />
           <Route
             path="/exams"
             element={
@@ -84,53 +77,10 @@ export const App: React.FC = () => (
               />
             }
           />
-          <Route
-            path="/notes"
-            element={
-              <ModuleScaffoldPage
-                title="Ghi chú cá nhân"
-                subtitle="Lưu ghi chú học tập gắn trực tiếp với từng từ vựng, chữ Hán, ngữ pháp hoặc bài đọc."
-                milestoneTag="M18"
-                capabilities={["Tìm kiếm theo thẻ và xuất kèm bản sao lưu."]}
-              />
-            }
-          />
-          <Route
-            path="/bookmarks"
-            element={
-              <ModuleScaffoldPage
-                title="Đánh dấu của tôi"
-                subtitle="Quản lý các mục đã lưu và chuyển nhanh sang phiên ôn tập hoặc phiếu bài tập in."
-                milestoneTag="M18"
-                capabilities={["Phân nhóm đánh dấu theo chủ đề và cấp độ."]}
-              />
-            }
-          />
-          <Route
-            path="/analytics"
-            element={
-              <ModuleScaffoldPage
-                title="Phân tích năng lực"
-                subtitle="Theo dõi độ ổn định trí nhớ FSRS, khoảng cách nhận diện và chủ động dùng từ."
-                milestoneTag="M18"
-                capabilities={["Hiển thị số liệu thực tế từ lịch sử học tập trong IndexedDB."]}
-              />
-            }
-          />
-          <Route
-            path="/settings"
-            element={
-              <ModuleScaffoldPage
-                title="Cài đặt và sao lưu"
-                subtitle="Cấu hình lịch học, chế độ chữ, giao diện, Gemini API, sao lưu và giấy phép dữ liệu."
-                milestoneTag="M18"
-                capabilities={[
-                  "Xuất và nhập tệp sao lưu .hanpath.json.",
-                  "Quản lý giới hạn chi phí Gemini API ở máy chủ cục bộ."
-                ]}
-              />
-            }
-          />
+          <Route path="/notes" element={<PersonalNotesPage />} />
+          <Route path="/bookmarks" element={<BookmarksPage />} />
+          <Route path="/analytics" element={<AnalyticsPage />} />
+          <Route path="/settings" element={<SettingsPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
       </Routes>
