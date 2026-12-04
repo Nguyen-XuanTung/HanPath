@@ -43,6 +43,7 @@ const TARGETS: CheckTarget[] = [
   { file: "listenings.json", schema: z.array(ListeningTaskSchema), required: false },
   { file: "topics.json", schema: z.array(TopicEntrySchema), required: false },
   { file: "exam-pool.json", schema: z.array(ExamPoolQuestionSchema), required: false },
+  { file: "exam-unseen-assessment.json", schema: z.array(ExamPoolQuestionSchema), required: false },
   { file: "visual/hanzi-illustrations.json", schema: z.array(IllustratedHanziSchema), required: false },
   { file: "visual/grammar-diagrams.json", schema: z.array(VisualGrammarSchema), required: false },
   { file: "visual/conversations.json", schema: z.array(IllustratedConversationSchema), required: false },

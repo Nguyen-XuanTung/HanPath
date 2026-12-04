@@ -101,23 +101,35 @@ export function composeMockExam(
 
       if (candidates.length === 0) continue;
 
-      const stride = Math.max(
-        1,
-        Math.floor(Math.max(1, candidates.length - part.questionCount) / 9)
-      );
-      const start = ((boundedSet - 1) * stride) % candidates.length;
+      if (candidates.length >= part.questionCount * 10) {
+        const offset = (boundedSet - 1) * part.questionCount;
+        const slice = candidates.slice(offset, offset + part.questionCount);
+        for (const q of slice) {
+          if (!usedIds.has(q.id)) {
+            usedIds.add(q.id);
+            secQuestions.push(q);
+            allQuestions.push(q);
+          }
+        }
+      } else {
+        const stride = Math.max(
+          1,
+          Math.floor(Math.max(1, candidates.length - part.questionCount) / 9)
+        );
+        const start = ((boundedSet - 1) * stride) % candidates.length;
 
-      let picked = 0;
-      let cursor = 0;
-      while (picked < part.questionCount && cursor < candidates.length * 2) {
-        const idx = (start + cursor) % candidates.length;
-        const q = candidates[idx]!;
-        cursor++;
-        if (!usedIds.has(q.id)) {
-          usedIds.add(q.id);
-          secQuestions.push(q);
-          allQuestions.push(q);
-          picked++;
+        let picked = 0;
+        let cursor = 0;
+        while (picked < part.questionCount && cursor < candidates.length * 2) {
+          const idx = (start + cursor) % candidates.length;
+          const q = candidates[idx]!;
+          cursor++;
+          if (!usedIds.has(q.id)) {
+            usedIds.add(q.id);
+            secQuestions.push(q);
+            allQuestions.push(q);
+            picked++;
+          }
         }
       }
     }
@@ -134,6 +146,81 @@ export function composeMockExam(
     disclaimerVi: EXAM_DISCLAIMER_VI,
     sections,
     allQuestions
+  };
+}
+
+export function composeUnseenAssessmentExam(
+  level: HskLevel,
+  unseenPool: ExamPoolQuestion[]
+): ComposedMockExam {
+  const spec = HSK_3_0_SPEC.levels[level];
+  const descriptor: MockExamDescriptor = {
+    examId: `hsk${level}-unseen-assessment`,
+    hskLevel: level,
+    setNumber: 0,
+    titleVi: `Đề đánh giá độc lập HSK ${level} (chưa từng gặp)`,
+    totalQuestions: spec.totalQuestions,
+    totalMinutes: spec.totalMinutes,
+    maxScore: spec.maxScore,
+    passReferenceScore: spec.passReferenceScore
+  };
+
+  const sections: ComposedExamSection[] = [];
+  const allQuestions: ExamPoolQuestion[] = [];
+  for (const sec of spec.sections) {
+    const secQuestions: ExamPoolQuestion[] = [];
+    for (const part of sec.parts) {
+      const partQuestions = unseenPool
+        .filter(
+          (q) =>
+            q.hskLevel === level &&
+            q.skill === sec.skill &&
+            q.partNumber === part.partNumber
+        )
+        .slice(0, part.questionCount);
+      secQuestions.push(...partQuestions);
+      allQuestions.push(...partQuestions);
+    }
+    sections.push({ sectionSpec: sec, questions: secQuestions });
+  }
+
+  return {
+    descriptor,
+    examVersion: HSK_3_0_SPEC.version,
+    disclaimerVi: EXAM_DISCLAIMER_VI,
+    sections,
+    allQuestions
+  };
+}
+
+export interface ExamRetakeStatus {
+  isRetake: boolean;
+  previousAttempts: number;
+  lastTakenAt: string | null;
+  warningVi: string | null;
+}
+
+export function checkExamRetakeStatus(
+  examId: string,
+  priorAttempts: Array<{ examId: string; takenAt: string }>
+): ExamRetakeStatus {
+  const matched = priorAttempts
+    .filter((a) => a.examId === examId)
+    .sort((a, b) => b.takenAt.localeCompare(a.takenAt));
+  if (matched.length === 0) {
+    return {
+      isRetake: false,
+      previousAttempts: 0,
+      lastTakenAt: null,
+      warningVi: null
+    };
+  }
+  const latest = matched[0]!.takenAt;
+  return {
+    isRetake: true,
+    previousAttempts: matched.length,
+    lastTakenAt: latest,
+    warningVi: `Cảnh báo làm lại đề đã gặp: Bộ đề này đã được làm ${matched.length} lần trước đó (gần nhất: ${latest.slice(0, 10)}). Điểm số lần làm lại có thể cao hơn năng lực thực tế do hiệu ứng quen mặt đề.`
   };
 }
 

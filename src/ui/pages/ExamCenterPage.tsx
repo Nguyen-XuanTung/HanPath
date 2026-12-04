@@ -1,10 +1,12 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { CheckCircle2, Clock, FileCheck2, Mic, Scale, Volume2 } from "lucide-react";
-import { db } from "@db/hanpathDb";
+import { db, type ExamAttemptRecord } from "@db/hanpathDb";
 import {
   EXAM_DISCLAIMER_VI,
+  checkExamRetakeStatus,
   composeMockExam,
+  composeUnseenAssessmentExam,
   gradeMockExam,
   listAllMockExamSets,
   type ComposedMockExam,
@@ -76,6 +78,8 @@ export const ExamCenterPage: React.FC = () => {
   const { prefs } = useAppState();
   const [tab, setTab] = useState<CenterTab>("mock_60");
   const [pool, setPool] = useState<ExamPoolQuestion[]>([]);
+  const [unseenPool, setUnseenPool] = useState<ExamPoolQuestion[]>([]);
+  const [priorAttempts, setPriorAttempts] = useState<ExamAttemptRecord[]>([]);
   const [selectedLevel, setSelectedLevel] = useState<HskLevel>(prefs.currentEstimatedLevel);
   const [examMode, setExamMode] = useState<"computer" | "paper_sim">("computer");
   const [sectionOnly, setSectionOnly] = useState<"all" | "listening" | "reading" | "writing">("all");
@@ -98,10 +102,19 @@ export const ExamCenterPage: React.FC = () => {
   const recorderRef = useRef<MediaRecorder | null>(null);
 
   useEffect(() => {
-    void fetch("/data/exam-pool.json")
-      .then((r) => (r.ok ? (r.json() as Promise<ExamPoolQuestion[]>) : []))
-      .then((items) => setPool(items))
-      .catch(() => setPool([]));
+    void Promise.all([
+      fetch("/data/exam-pool.json")
+        .then((r) => (r.ok ? (r.json() as Promise<ExamPoolQuestion[]>) : []))
+        .catch(() => [] as ExamPoolQuestion[]),
+      fetch("/data/exam-unseen-assessment.json")
+        .then((r) => (r.ok ? (r.json() as Promise<ExamPoolQuestion[]>) : []))
+        .catch(() => [] as ExamPoolQuestion[]),
+      db.examAttempts.toArray()
+    ]).then(([items, unseenItems, attempts]) => {
+      setPool(items);
+      setUnseenPool(unseenItems);
+      setPriorAttempts(attempts);
+    });
   }, []);
 
   useEffect(() => {
@@ -118,9 +131,7 @@ export const ExamCenterPage: React.FC = () => {
     [allSets, selectedLevel]
   );
 
-  const handleStartExam = (setNumber: number) => {
-    if (pool.length === 0) return;
-    const composed = composeMockExam(selectedLevel, setNumber, pool);
+  const startComposedExam = (composed: ComposedMockExam) => {
     const filteredSections =
       sectionOnly === "all"
         ? composed.sections
@@ -145,6 +156,16 @@ export const ExamCenterPage: React.FC = () => {
     );
   };
 
+  const handleStartExam = (setNumber: number) => {
+    if (pool.length === 0) return;
+    startComposedExam(composeMockExam(selectedLevel, setNumber, pool));
+  };
+
+  const handleStartUnseenAssessment = () => {
+    if (unseenPool.length === 0) return;
+    startComposedExam(composeUnseenAssessmentExam(selectedLevel, unseenPool));
+  };
+
   const handlePlayListeningPrompt = (q: ExamPoolQuestion) => {
     const played = listenPlayCounts[q.id] ?? 0;
     if (played >= 2) return;
@@ -165,7 +186,7 @@ export const ExamCenterPage: React.FC = () => {
     const result = gradeMockExam(activeExam, answers);
     setGradedResult(result);
 
-    await db.examAttempts.put({
+    const attemptRec: ExamAttemptRecord = {
       id: `attempt-${result.examId}-${Date.now()}`,
       examId: result.examId,
       examVersion: activeExam.examVersion,
@@ -176,7 +197,9 @@ export const ExamCenterPage: React.FC = () => {
       durationSeconds: usedSeconds,
       wrongQuestionIds: result.wrongQuestions.map((w) => w.id),
       takenAt: new Date().toISOString()
-    });
+    };
+    await db.examAttempts.put(attemptRec);
+    setPriorAttempts((prev) => [attemptRec, ...prev]);
   };
 
   const handlePushErrorsToNotebook = async () => {
@@ -314,25 +337,65 @@ export const ExamCenterPage: React.FC = () => {
                   {levelSpec.computerVsPaperNotesVi}
                 </p>
 
+                <div className="flex flex-col gap-3 rounded-xl border border-[var(--brand-jade)]/40 bg-[var(--brand-jade-soft)]/30 p-3.5 sm:flex-row sm:items-center sm:justify-between">
+                  <div>
+                    <div className="flex flex-wrap items-center gap-2">
+                      <Badge tone="jade">Đánh giá độc lập</Badge>
+                      {checkExamRetakeStatus(`hsk${selectedLevel}-unseen-assessment`, priorAttempts).isRetake && (
+                        <Badge tone="amber">
+                          Đã làm {checkExamRetakeStatus(`hsk${selectedLevel}-unseen-assessment`, priorAttempts).previousAttempts} lần
+                        </Badge>
+                      )}
+                    </div>
+                    <p className="mt-1 text-sm font-semibold">
+                      Đề đánh giá độc lập HSK {selectedLevel} (chưa từng gặp trong luyện tập)
+                    </p>
+                    <p className="text-xs text-[var(--text-secondary)]">
+                      Ngân hàng tách biệt hoàn toàn với 60 bộ đề thi thử và bài tập hằng ngày để đo độ chuyển hóa kiến thức thực chất.
+                    </p>
+                  </div>
+                  <Button
+                    size="sm"
+                    onClick={handleStartUnseenAssessment}
+                    disabled={unseenPool.length === 0}
+                    className="shrink-0"
+                  >
+                    Làm đề đánh giá độc lập
+                  </Button>
+                </div>
+
                 <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
-                  {setsForLevel.map((s) => (
-                    <Card key={s.examId} padding="sm" className="flex flex-col justify-between gap-2 bg-[var(--bg-subtle)]">
-                      <div>
-                        <div className="text-xs font-bold">{s.titleVi}</div>
-                        <div className="mt-0.5 text-[11px] text-[var(--text-muted)]">
-                          {s.totalQuestions} câu | {s.totalMinutes} phút
+                  {setsForLevel.map((s) => {
+                    const retake = checkExamRetakeStatus(s.examId, priorAttempts);
+                    return (
+                      <Card key={s.examId} padding="sm" className="flex flex-col justify-between gap-2 bg-[var(--bg-subtle)]">
+                        <div>
+                          <div className="flex items-center justify-between gap-1">
+                            <span className="text-xs font-bold">{s.titleVi}</span>
+                            {retake.isRetake && (
+                              <Badge tone="amber">Lần {retake.previousAttempts + 1}</Badge>
+                            )}
+                          </div>
+                          <div className="mt-0.5 text-[11px] text-[var(--text-muted)]">
+                            {s.totalQuestions} câu | {s.totalMinutes} phút
+                          </div>
                         </div>
-                      </div>
-                      <Button size="sm" onClick={() => handleStartExam(s.setNumber)}>
-                        Bắt đầu làm đề
-                      </Button>
-                    </Card>
-                  ))}
+                        <Button size="sm" onClick={() => handleStartExam(s.setNumber)}>
+                          {retake.isRetake ? "Làm lại đề này" : "Bắt đầu làm đề"}
+                        </Button>
+                      </Card>
+                    );
+                  })}
                 </div>
               </Card>
             </>
           ) : (
             <div className="space-y-5">
+              {checkExamRetakeStatus(activeExam.descriptor.examId, priorAttempts).warningVi && !gradedResult && (
+                <Card padding="sm" className="border-amber-400/60 bg-amber-50/70 text-xs text-amber-900 dark:bg-amber-950/30 dark:text-amber-200">
+                  {checkExamRetakeStatus(activeExam.descriptor.examId, priorAttempts).warningVi}
+                </Card>
+              )}
               {/* Thanh trạng thái phòng thi */}
               <Card padding="sm" className="flex flex-wrap items-center justify-between gap-3">
                 <div className="flex flex-wrap items-center gap-2">

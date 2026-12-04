@@ -126,6 +126,13 @@ def main() -> None:
                 checked += 1
                 check_pair(f"exam-pool:{eq['id']}", eq["stimulusZh"], eq["pinyin"], errors)
 
+    unseen_p = DATA / "exam-unseen-assessment.json"
+    if unseen_p.exists():
+        for eq in json.loads(unseen_p.read_text(encoding="utf-8")):
+            if eq.get("pinyin"):
+                checked += 1
+                check_pair(f"exam-unseen-assessment:{eq['id']}", eq["stimulusZh"], eq["pinyin"], errors)
+
     conv_p = DATA / "visual" / "conversations.json"
     if conv_p.exists():
         for cv in json.loads(conv_p.read_text(encoding="utf-8")):
