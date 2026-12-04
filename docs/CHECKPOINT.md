@@ -85,3 +85,13 @@
 - **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop`, `vitest run` (bao gồm `pitchAnalyzer.test.ts`).
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M08: Grammar Academy (`/grammar`) với cây tiên quyết HSK 1 đến 6 và Sentence Builder (`/sentence-builder`) chấp nhận nhiều trật tự từ hợp lệ.
+
+## M08: Grammar Academy và Sentence Builder (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Biên dịch `public/data/grammar/hsk1-6.json` (465 mục ngữ pháp kết hợp toàn bộ bảng đề cương chính thức HSK 1 đến 6 với bài giảng tiếng Việt tự nhiên theo cây tiên quyết).
+  - Xây dựng `/grammar` (`GrammarAcademyPage.tsx`) hiển thị điều kiện tiên quyết, cấu trúc khung, khi nào dùng / không dùng, lỗi tiếng Việt thường gặp và so sánh tương tự.
+  - Triển khai `src/domain/sentence-builder/sentenceBuilderEngine.ts` và `/sentence-builder` (`SentenceBuilderPage.tsx`) hỗ trợ kéo thả lẫn phím điều hướng, tô màu vai trò thành phần câu, chấp nhận nhiều trật tự hợp lệ kèm giải thích trọng tâm.
+- **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop`, `validate:content` (465 mục ngữ pháp hợp lệ), `vitest run`.
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M09: Hoàn thiện toàn bộ chương trình HSK 1 và HSK 2 vào `public/data/lessons.json` và trang `/hsk/1`, `/hsk/2`.

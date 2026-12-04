@@ -11,6 +11,8 @@ import { VocabularyAcademyPage } from "@ui/pages/VocabularyAcademyPage";
 import { DailyReviewPage } from "@ui/pages/DailyReviewPage";
 import { HanziLabPage } from "@ui/pages/HanziLabPage";
 import { PronunciationLabPage } from "@ui/pages/PronunciationLabPage";
+import { GrammarAcademyPage } from "@ui/pages/GrammarAcademyPage";
+import { SentenceBuilderPage } from "@ui/pages/SentenceBuilderPage";
 import { HskAcademyPlaceholder, ModuleScaffoldPage } from "@ui/pages/ModuleStubViews";
 
 export const App: React.FC = () => (
@@ -26,34 +28,8 @@ export const App: React.FC = () => (
           <Route path="/vocabulary" element={<VocabularyAcademyPage />} />
           <Route path="/hanzi-lab" element={<HanziLabPage />} />
           <Route path="/pronunciation-lab" element={<PronunciationLabPage />} />
-          <Route
-            path="/grammar"
-            element={
-              <ModuleScaffoldPage
-                title="Học viện ngữ pháp"
-                subtitle="Toàn bộ điểm ngữ pháp HSK 1 đến 6 sắp xếp theo cây kiến thức tiên quyết."
-                milestoneTag="M08"
-                capabilities={[
-                  "Giải thích bằng tiếng Việt tự nhiên, so sánh trực diện lỗi dịch từ tiếng Việt.",
-                  "Chỉ rõ ngữ cảnh dùng đúng và trường hợp không được dùng."
-                ]}
-              />
-            }
-          />
-          <Route
-            path="/sentence-builder"
-            element={
-              <ModuleScaffoldPage
-                title="Xưởng ghép câu tiếng Trung"
-                subtitle="Kéo thả và sắp xếp thành phần câu, chấp nhận nhiều trật tự hợp lệ."
-                milestoneTag="M08"
-                capabilities={[
-                  "Tô màu vai trò thành phần câu, thêm trạng ngữ, bổ ngữ và chuyển đổi câu.",
-                  "Giải thích sự khác nhau về trọng tâm diễn đạt giữa các trật tự đúng."
-                ]}
-              />
-            }
-          />
+          <Route path="/grammar" element={<GrammarAcademyPage />} />
+          <Route path="/sentence-builder" element={<SentenceBuilderPage />} />
           <Route
             path="/reading"
             element={
