@@ -34,10 +34,35 @@ const PREFETCH_URLS = [
   "/data/speakings.json",
   "/data/listenings.json",
   "/data/topics.json",
+  "/data/visual/hanzi-illustrations.json",
+  "/data/visual/grammar-diagrams.json",
+  "/data/visual/conversations.json",
+  "/data/visual/picture-speaking.json",
+  "/data/visual/picture-writing.json",
+  "/data/visual/culture.json",
   "/fonts/NotoSans-Static-Regular.ttf",
   "/fonts/NotoSans-Static-Bold.ttf",
   "/fonts/LXGWWenKai-HSK.ttf"
 ];
+
+type VisualPackKey = "hsk1_2" | "hsk3_4" | "hsk5_6" | "hanzi_grammar" | "conv_sp_wr" | "culture";
+
+const VISUAL_PACK_META: Array<{ key: VisualPackKey; label: string }> = [
+  { key: "hsk1_2", label: "Gói hình ảnh HSK 1-2" },
+  { key: "hsk3_4", label: "Gói hình ảnh HSK 3-4" },
+  { key: "hsk5_6", label: "Gói hình ảnh HSK 5-6" },
+  { key: "hanzi_grammar", label: "Chữ Hán và Ngữ pháp" },
+  { key: "conv_sp_wr", label: "Hội thoại, Nói và Viết" },
+  { key: "culture", label: "Khám phá văn hóa (ảnh thật)" }
+];
+
+interface AssetManifestLite {
+  id: string;
+  path: string;
+  category: string;
+  hskLevel: number;
+  bytes: number;
+}
 
 export const SettingsPage: React.FC = () => {
   const { prefs, updatePrefs } = useAppState();
@@ -48,6 +73,8 @@ export const SettingsPage: React.FC = () => {
   // Tải gói ngoại tuyến
   const [prefetchProgress, setPrefetchProgress] = useState<string | null>(null);
   const [prefetchRunning, setPrefetchRunning] = useState(false);
+  const [packProgress, setPackProgress] = useState<string | null>(null);
+  const [manifestAssets, setManifestAssets] = useState<AssetManifestLite[]>([]);
 
   // Cấu hình Gemini API phía máy chủ cục bộ
   const [aiServerOnline, setAiServerOnline] = useState(false);
@@ -68,6 +95,13 @@ export const SettingsPage: React.FC = () => {
   useEffect(() => {
     setSupabaseUrl(prefs.supabaseUrl);
   }, [prefs.supabaseUrl]);
+
+  useEffect(() => {
+    fetch("/data/asset-manifest.json")
+      .then((r) => (r.ok ? (r.json() as Promise<AssetManifestLite[]>) : []))
+      .then((rows) => setManifestAssets(Array.isArray(rows) ? rows : []))
+      .catch(() => setManifestAssets([]));
+  }, []);
 
   useEffect(() => {
     let active = true;
@@ -130,6 +164,56 @@ export const SettingsPage: React.FC = () => {
       setPrefetchProgress(`Đang tải ngoại tuyến: ${i + 1}/${PREFETCH_URLS.length} tệp...`);
     }
     setPrefetchProgress(`Hoàn tất bộ nhớ đệm ngoại tuyến: ${okCount}/${PREFETCH_URLS.length} tệp sẵn sàng.`);
+    setPrefetchRunning(false);
+  };
+
+  const getPackAssets = (packKey: VisualPackKey): AssetManifestLite[] => {
+    switch (packKey) {
+      case "hsk1_2":
+        return manifestAssets.filter((a) => a.hskLevel <= 2 && (a.category === "vocab" || a.category === "reading"));
+      case "hsk3_4":
+        return manifestAssets.filter((a) => a.hskLevel >= 3 && a.hskLevel <= 4 && (a.category === "vocab" || a.category === "reading"));
+      case "hsk5_6":
+        return manifestAssets.filter((a) => a.hskLevel >= 5 && (a.category === "vocab" || a.category === "reading"));
+      case "hanzi_grammar":
+        return manifestAssets.filter((a) => a.category === "hanzi" || a.category === "grammar");
+      case "conv_sp_wr":
+        return manifestAssets.filter(
+          (a) =>
+            a.category === "conversation_scene" ||
+            a.category === "conversation_comic" ||
+            a.category === "speaking" ||
+            a.category === "writing"
+        );
+      case "culture":
+        return manifestAssets.filter((a) => a.category === "culture");
+    }
+  };
+
+  const handlePrefetchVisualPack = async (packKey: VisualPackKey, label: string) => {
+    const items = getPackAssets(packKey);
+    if (items.length === 0) return;
+    setPrefetchRunning(true);
+    let ok = 0;
+    const cache = "caches" in window ? await caches.open("hanpath-visual-assets-v1") : null;
+    for (let i = 0; i < items.length; i += 10) {
+      const batch = items.slice(i, i + 10);
+      await Promise.all(
+        batch.map(async (item) => {
+          try {
+            const res = await fetch(item.path);
+            if (res.ok) {
+              if (cache) await cache.put(item.path, res.clone());
+              ok++;
+            }
+          } catch {
+            // Bỏ qua lỗi mạng cục bộ
+          }
+        })
+      );
+      setPackProgress(`Đang lưu ${label}: ${Math.min(i + 10, items.length)}/${items.length} hình...`);
+    }
+    setPackProgress(`Đã lưu ngoại tuyến ${label}: ${ok}/${items.length} hình ảnh sẵn sàng khi mất mạng.`);
     setPrefetchRunning(false);
   };
 
@@ -382,6 +466,31 @@ export const SettingsPage: React.FC = () => {
             </Button>
             {prefetchProgress && (
               <p className="text-xs text-[var(--text-secondary)]">{prefetchProgress}</p>
+            )}
+            {manifestAssets.length > 0 && (
+              <div className="space-y-2 pt-2">
+                <p className="text-xs font-medium text-[var(--text-secondary)]">
+                  Tải bộ hình ảnh học tập theo cấp độ hoặc mô-đun ({manifestAssets.length.toLocaleString("en-US")} hình, tránh tải dồn):
+                </p>
+                <div className="flex flex-wrap gap-1.5">
+                  {VISUAL_PACK_META.map((pk) => {
+                    const list = getPackAssets(pk.key);
+                    const mb = (list.reduce((s, a) => s + a.bytes, 0) / (1024 * 1024)).toFixed(1);
+                    return (
+                      <Button
+                        key={pk.key}
+                        size="sm"
+                        variant="secondary"
+                        disabled={prefetchRunning || list.length === 0}
+                        onClick={() => void handlePrefetchVisualPack(pk.key, pk.label)}
+                      >
+                        {pk.label} ({list.length} / {mb} MB)
+                      </Button>
+                    );
+                  })}
+                </div>
+                {packProgress && <p className="text-xs text-[var(--brand-jade)]">{packProgress}</p>}
+              </div>
             )}
           </div>
         </Card>

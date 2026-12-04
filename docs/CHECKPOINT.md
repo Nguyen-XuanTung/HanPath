@@ -315,3 +315,13 @@
 - **Dữ liệu đã kiểm định**: `npm run audit:reports`, `npm run validate:assets`, `npm run lint`, `npm run validate:all`.
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M34: Tối ưu hiệu năng bundle, bộ nhớ đệm ngoại tuyến theo cấp độ HSK/mô-đun trong `SettingsPage.tsx`, kiểm thử tương thích sao lưu v1 `.hanpath.json`, và xuất `PERFORMANCE_REPORT.md`.
+
+## M34: Hiệu năng, bộ nhớ đệm theo cấp độ và tương thích sao lưu v1 (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Nâng cấp `SettingsPage.tsx` cho phép tải trước bộ nhớ đệm hình ảnh ngoại tuyến theo 6 gói chọn lọc (`HSK 1-2`, `HSK 3-4`, `HSK 5-6`, `Chữ Hán và Ngữ pháp`, `Hội thoại, Nói và Viết`, `Khám phá văn hóa`) kèm số tệp và dung lượng MB chính xác.
+  - Bổ sung test tương thích ngược tệp sao lưu `.hanpath.json` chuẩn v1 (baseline `cfaece3`) trong `tests/unit/backup.test.ts`.
+  - Tạo `scripts/m34_performance_audit.ts` đo thực tế bản dựng `dist/` và xuất `PERFORMANCE_REPORT.md` (xác nhận 0 hình học liệu bị ép precache trong `dist/sw.js`).
+- **Dữ liệu đã kiểm định**: `npm run lint`, `npm run validate:assets`, `npm run validate:all`, `npm run build`, `npx tsx scripts/m34_performance_audit.ts`, `npm run validate:no-slop`.
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M35: Kiểm thử Playwright E2E trực quan qua toàn bộ tính năng hình ảnh + 7 nút dạy lại kiến thức, kiểm tra ảnh chụp thực tế, hoàn thiện tài liệu và nghiệm thu cuối.

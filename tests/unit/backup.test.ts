@@ -80,4 +80,94 @@ describe("Local-first Dexie persistence and Backup/Restore", () => {
     await expect(importBackup({ schemaVersion: 99, invalid: true }, dbBad)).rejects.toThrow();
     await dbBad.delete();
   });
+
+  it("imports legacy cfaece3 baseline v1 backup payloads cleanly with zero data loss", async () => {
+    const legacyV1Payload = {
+      schemaVersion: 1,
+      appName: "HanPath",
+      exportedAt: "2026-12-03T12:00:00Z",
+      data: {
+        preferences: [
+          {
+            id: "primary",
+            targetLevel: 6,
+            currentEstimatedLevel: 2,
+            dailyMinutes: 45,
+            targetMonths: 18,
+            includeListening: true,
+            scriptVariant: "simplified",
+            themeMode: "light",
+            reducedMotion: false,
+            fontScale: 1,
+            aiMode: "offline",
+            supabaseSyncEnabled: false,
+            supabaseUrl: "",
+            updatedAt: "2026-12-03T12:00:00Z"
+          }
+        ],
+        placements: [],
+        lessonProgress: [
+          {
+            lessonId: "l-2-01",
+            hskLevel: 2,
+            currentStep: 6,
+            completedSteps: [1, 2, 3, 4, 5],
+            completedAt: null,
+            lastStudiedAt: "2026-12-03T11:30:00Z",
+            score: 85
+          }
+        ],
+        hanziPractice: [],
+        fsrsCards: [
+          {
+            key: "vocab:v-301:meaning_recall",
+            entityType: "vocab",
+            entityId: "v-301",
+            dimension: "meaning_recall",
+            hskLevel: 2,
+            stability: 5.0,
+            difficulty: 5.0,
+            elapsedDays: 1,
+            scheduledDays: 5,
+            reps: 2,
+            lapses: 0,
+            state: "review",
+            dueAt: "2026-12-08T00:00:00Z",
+            lastReviewAt: "2026-12-03T00:00:00Z"
+          }
+        ],
+        errors: [],
+        notes: [
+          {
+            id: "note-legacy-1",
+            entityType: "grammar",
+            entityId: "syl-g-1-8",
+            title: "Ôn lại chữ 把",
+            content: "Ghi nhớ cấu trúc đưa tân ngữ lên trước động từ.",
+            tags: ["grammar"],
+            createdAt: "2026-12-03T10:00:00Z",
+            updatedAt: "2026-12-03T10:00:00Z"
+          }
+        ],
+        bookmarks: [],
+        readingHistory: [],
+        writingSubmissions: [],
+        speakingSessions: [],
+        listeningAttempts: [],
+        externalListening: [],
+        customDictionary: [],
+        examAttempts: [],
+        dailyPlans: [],
+        studyLogs: []
+      }
+    };
+
+    const dbCompat = new HanPathDatabase(`hanpath_test_v1_${Date.now()}`);
+    const res = await importBackup(legacyV1Payload, dbCompat);
+    expect(res.importedRecords).toBe(4);
+    expect((await dbCompat.lessonProgress.get("l-2-01"))?.score).toBe(85);
+    expect((await dbCompat.notes.get("note-legacy-1"))?.title).toBe("Ôn lại chữ 把");
+    expect((await dbCompat.fsrsCards.get("vocab:v-301:meaning_recall"))?.reps).toBe(2);
+    await dbCompat.delete();
+  });
 });
