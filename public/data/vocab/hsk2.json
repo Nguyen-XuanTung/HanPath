@@ -318,9 +318,6 @@
       "sourcePage": 87,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-304",
-    "assetPath": "/assets/vocab/om_v-304.svg",
-    "visualCategory": "school",
     "basicExample": {
       "id": "ex-v-304-basic",
       "zh": "经过反复商量，大家一致认为班才是解决难题的根本。",
@@ -383,9 +380,6 @@
       "sourcePage": 87,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-305",
-    "assetPath": "/assets/vocab/om_v-305.svg",
-    "visualCategory": "professions",
     "basicExample": {
       "id": "ex-v-305-basic",
       "zh": "箱子太重了，麻烦你帮我一起抬上楼。",
@@ -503,9 +497,6 @@
       "sourcePage": 87,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-306",
-    "assetPath": "/assets/vocab/om_v-306.svg",
-    "visualCategory": "body",
     "basicExample": {
       "id": "ex-v-306-basic",
       "zh": "刚来新环境时不要怕生，多主动和身边人一起帮忙就会慢慢适应。",
@@ -714,14 +705,14 @@
     "pinyinPlain": "bi",
     "pos": "动、介",
     "posVi": "Động từ, Giới từ",
-    "viMeaning": "Bỉ; Người Bỉ; viết tắt của 比利時|比利时",
+    "viMeaning": "Bỉ; Người Bỉ; viết tắt của",
     "hanViet": "tỉ",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-309-s1",
         "pos": "动、介",
-        "viMeaning": "Bỉ; Người Bỉ; viết tắt của 比利時|比利时",
+        "viMeaning": "Bỉ; Người Bỉ; viết tắt của",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -1113,14 +1104,14 @@
     "pinyinPlain": "bu haoyisi",
     "pos": "",
     "posVi": "Từ ngữ",
-    "viMeaning": "cảm thấy xấu hổ; thấy ngại; ngại quá (vì làm phiền ai đó)",
+    "viMeaning": "cảm thấy xấu hổ; thấy ngại; ngại quá",
     "hanViet": "bất háo ý tư",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-313-s1",
         "pos": "通用",
-        "viMeaning": "cảm thấy xấu hổ; thấy ngại; ngại quá (vì làm phiền ai đó)",
+        "viMeaning": "cảm thấy xấu hổ; thấy ngại; ngại quá",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -1333,14 +1324,14 @@
     "pinyinPlain": "chezhan",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "ga tàu; dừng xe buýt; 個|个",
+    "viMeaning": "ga tàu; dừng xe buýt",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-315-s1",
         "pos": "名",
-        "viMeaning": "ga tàu; dừng xe buýt; 個|个",
+        "viMeaning": "ga tàu; dừng xe buýt",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -2066,9 +2057,6 @@
       "sourcePage": 88,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-322",
-    "assetPath": "/assets/vocab/om_v-322.svg",
-    "visualCategory": "objects",
     "basicExample": {
       "id": "ex-v-322-basic",
       "zh": "阅读长文章时遇到不认识的词，可以先结合上下文猜意思。",
@@ -3086,7 +3074,7 @@
     },
     "assetId": "vis-vocab-v-334",
     "assetPath": "/assets/vocab/om_v-334.svg",
-    "visualCategory": "actions",
+    "visualCategory": "daily_life",
     "basicExample": {
       "id": "ex-v-334-basic",
       "zh": "周末天气凉爽，正好约上两位好友去郊外慢慢等。",
@@ -3729,14 +3717,14 @@
     "pinyinPlain": "gaozhong",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "trường trung học phổ thông; viết tắt của 高級中學|高级中学",
+    "viMeaning": "trường trung học phổ thông; viết tắt của",
     "hanViet": "cao trung",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-342-s1",
         "pos": "名",
-        "viMeaning": "trường trung học phổ thông; viết tắt của 高級中學|高级中学",
+        "viMeaning": "trường trung học phổ thông; viết tắt của",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -4115,14 +4103,14 @@
     "pinyinPlain": "gongjiaoche",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "phương tiện giao thông công cộng; xe buýt thành phố; Lượng từ: 輛|辆",
+    "viMeaning": "phương tiện giao thông công cộng; xe buýt thành phố",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-346-s1",
         "pos": "名",
-        "viMeaning": "phương tiện giao thông công cộng; xe buýt thành phố; Lượng từ: 輛|辆",
+        "viMeaning": "phương tiện giao thông công cộng; xe buýt thành phố",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -4218,14 +4206,14 @@
     "pinyinPlain": "guo",
     "pos": "动",
     "posVi": "Động từ",
-    "viMeaning": "băng qua; đi qua; trải qua (thời gian)",
+    "viMeaning": "băng qua; đi qua; trải qua",
     "hanViet": "quá",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-347-s1",
         "pos": "动",
-        "viMeaning": "băng qua; đi qua; trải qua (thời gian)",
+        "viMeaning": "băng qua; đi qua; trải qua",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -4578,9 +4566,6 @@
       "sourcePage": 88,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-350",
-    "assetPath": "/assets/vocab/om_v-350.svg",
-    "visualCategory": "actions",
     "basicExample": {
       "id": "ex-v-350-basic",
       "zh": "在大家齐心协力配合下，这项任务比原计划提前过去了两天。",
@@ -4604,14 +4589,14 @@
     "pinyinPlain": "guo",
     "pos": "助",
     "posVi": "Trợ từ",
-    "viMeaning": "(trợ từ chỉ hành động đã trải qua)",
+    "viMeaning": "từ vựng HSK 2",
     "hanViet": "quá",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-351-s1",
         "pos": "助",
-        "viMeaning": "(trợ từ chỉ hành động đã trải qua)",
+        "viMeaning": "từ vựng HSK 2",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -4849,14 +4834,14 @@
     "pinyinPlain": "hongcha",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "trà đen; 壺|壶",
+    "viMeaning": "trà đen",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-354-s1",
         "pos": "名",
-        "viMeaning": "trà đen; 壺|壶",
+        "viMeaning": "trà đen",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -5119,14 +5104,14 @@
     "pinyinPlain": "hua",
     "pos": "动",
     "posVi": "Động từ",
-    "viMeaning": "hoa; tiêu (tiền, thời gian)",
+    "viMeaning": "hoa; bông hoa; tiêu tốn (tiền/thời gian)",
     "hanViet": "hoa",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-357-s1",
         "pos": "动",
-        "viMeaning": "hoa; tiêu (tiền, thời gian)",
+        "viMeaning": "hoa; bông hoa; tiêu tốn (tiền/thời gian)",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -5159,7 +5144,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-357",
-    "assetPath": "/assets/vocab/wp_v-357.webp",
+    "assetPath": "/assets/vocab/om_v-357.svg",
     "visualCategory": "plants",
     "basicExample": {
       "id": "ex-v-357-basic",
@@ -5184,14 +5169,14 @@
     "pinyinPlain": "hua",
     "pos": "名、（形）",
     "posVi": "Danh từ, Tính từ",
-    "viMeaning": "hoa; tiêu (tiền, thời gian)",
+    "viMeaning": "hoa; bông hoa; tiêu tốn (tiền/thời gian)",
     "hanViet": "hoa",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-358-s1",
         "pos": "名、（形）",
-        "viMeaning": "hoa; tiêu (tiền, thời gian)",
+        "viMeaning": "hoa; bông hoa; tiêu tốn (tiền/thời gian)",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -5249,14 +5234,14 @@
     "pinyinPlain": "hua",
     "pos": "动、名",
     "posVi": "Động từ, Danh từ",
-    "viMeaning": "vẽ; tô tranh; bức tranh; hội họa ]); vẽ (một đường) ])",
+    "viMeaning": "vẽ; tô tranh; bức tranh; hội họa; vẽ (một đường)",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-359-s1",
         "pos": "动、名",
-        "viMeaning": "vẽ; tô tranh; bức tranh; hội họa ]); vẽ (một đường) ])",
+        "viMeaning": "vẽ; tô tranh; bức tranh; hội họa; vẽ (một đường)",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -5344,7 +5329,7 @@
     },
     "assetId": "vis-vocab-v-359",
     "assetPath": "/assets/vocab/om_v-359.svg",
-    "visualCategory": "actions",
+    "visualCategory": "objects",
     "basicExample": {
       "id": "ex-v-359-basic",
       "zh": "这次社区调查收上来的建议里，大家谈得最多的是画。",
@@ -5637,14 +5622,14 @@
     "pinyinPlain": "jichang",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "sân bay; phi trường; (tiếng lóng) nhà cung cấp dịch vụ cho Shadowsocks hoặc phần mềm tương tự để vượt kiểm duyệt Internet; Lượng từ: 家,處|处",
+    "viMeaning": "sân bay; phi trường; (tiếng lóng) nhà cung cấp dịch vụ cho Shadowsocks hoặc phần mềm tương tự để vượt kiểm duyệt Internet",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-363-s1",
         "pos": "名",
-        "viMeaning": "sân bay; phi trường; (tiếng lóng) nhà cung cấp dịch vụ cho Shadowsocks hoặc phần mềm tương tự để vượt kiểm duyệt Internet; Lượng từ: 家,處|处",
+        "viMeaning": "sân bay; phi trường; (tiếng lóng) nhà cung cấp dịch vụ cho Shadowsocks hoặc phần mềm tương tự để vượt kiểm duyệt Internet",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -6175,14 +6160,14 @@
     "pinyinPlain": "jieshao",
     "pos": "动",
     "posVi": "Động từ",
-    "viMeaning": "giới thiệu (ai với ai); thuyết trình; trình bày (ai cho công việc, v.v.)",
+    "viMeaning": "giới thiệu (ai với ai); thuyết trình; trình bày",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-369-s1",
         "pos": "动",
-        "viMeaning": "giới thiệu (ai với ai); thuyết trình; trình bày (ai cho công việc, v.v.)",
+        "viMeaning": "giới thiệu (ai với ai); thuyết trình; trình bày",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -6866,14 +6851,14 @@
     "pinyinPlain": "jiu",
     "pos": "副、（介）",
     "posVi": "Phó từ, Giới từ",
-    "viMeaning": "(sau một mệnh đề giả định) trong trường hợp đó; thì; (sau một mệnh đề hành động) ngay khi; ngay sau khi; ]) chỉ; không gì khác ngoài; đơn giản là; chỉ là; chính xác; đúng",
+    "viMeaning": "(sau một mệnh đề giả định) trong trường hợp đó; thì; (sau một mệnh đề hành động) ngay khi; ngay sau khi; chỉ; không gì khác ngoài; đơn giản là; chỉ là; chính xác; đúng",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-376-s1",
         "pos": "副、（介）",
-        "viMeaning": "(sau một mệnh đề giả định) trong trường hợp đó; thì; (sau một mệnh đề hành động) ngay khi; ngay sau khi; ]) chỉ; không gì khác ngoài; đơn giản là; chỉ là; chính xác; đúng",
+        "viMeaning": "(sau một mệnh đề giả định) trong trường hợp đó; thì; (sau một mệnh đề hành động) ngay khi; ngay sau khi; chỉ; không gì khác ngoài; đơn giản là; chỉ là; chính xác; đúng",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -6982,14 +6967,14 @@
     "pinyinPlain": "kafei",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "cà phê (từ mượn)",
+    "viMeaning": "cà phê",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-377-s1",
         "pos": "名",
-        "viMeaning": "cà phê (từ mượn)",
+        "viMeaning": "cà phê",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -7041,7 +7026,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-377",
-    "assetPath": "/assets/vocab/wp_v-377.webp",
+    "assetPath": "/assets/vocab/om_v-377.svg",
     "visualCategory": "drinks",
     "basicExample": {
       "id": "ex-v-377-basic",
@@ -7621,9 +7606,6 @@
       "sourcePage": 89,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-382",
-    "assetPath": "/assets/vocab/om_v-382.svg",
-    "visualCategory": "actions",
     "basicExample": {
       "id": "ex-v-382-basic",
       "zh": "随着生活节奏变化，如今越来越多的年轻人开始关注可能。",
@@ -7913,14 +7895,14 @@
     "pinyinPlain": "kuaiyao",
     "pos": "副",
     "posVi": "Phó từ",
-    "viMeaning": "gần như sắp (làm gì đó); sắp (làm gì đó)",
+    "viMeaning": "gần như sắp (làm gì đó); sắp",
     "hanViet": "khoái yếu",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-386-s1",
         "pos": "副",
-        "viMeaning": "gần như sắp (làm gì đó); sắp (làm gì đó)",
+        "viMeaning": "gần như sắp (làm gì đó); sắp",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -7976,14 +7958,14 @@
     "pinyinPlain": "lanqiu",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "bóng rổ; 隻|只",
+    "viMeaning": "bóng rổ",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-387-s1",
         "pos": "名",
-        "viMeaning": "bóng rổ; 隻|只",
+        "viMeaning": "bóng rổ",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -8218,9 +8200,6 @@
       "sourcePage": 89,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-389",
-    "assetPath": "/assets/vocab/edu_v-389.svg",
-    "visualCategory": "actions",
     "basicExample": {
       "id": "ex-v-389-basic",
       "zh": "他平时不爱多说话，但每当需要离时总能拿得出真本事。",
@@ -8411,14 +8390,14 @@
     "pinyinPlain": "lu",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "đường",
+    "viMeaning": "đường; con đường; tuyến đường",
     "hanViet": "lộ",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-392-s1",
         "pos": "名",
-        "viMeaning": "đường",
+        "viMeaning": "đường; con đường; tuyến đường",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -9078,14 +9057,14 @@
     "pinyinPlain": "men",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "cửa; cổng",
+    "viMeaning": "cửa; cổng; môn học",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-400-s1",
         "pos": "名",
-        "viMeaning": "cửa; cổng",
+        "viMeaning": "cửa; cổng; môn học",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -9245,14 +9224,14 @@
     "pinyinPlain": "menpiao",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "vé (xem kịch, rạp chiếu phim, v.v.)",
+    "viMeaning": "vé",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-402-s1",
         "pos": "名",
-        "viMeaning": "vé (xem kịch, rạp chiếu phim, v.v.)",
+        "viMeaning": "vé",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -9430,14 +9409,14 @@
     "pinyinPlain": "ming",
     "pos": "名、量",
     "posVi": "Danh từ, Lượng từ",
-    "viMeaning": "tên; danh từ (loại từ); vị trí (vd: trong danh sách trúng giải)",
+    "viMeaning": "tên; danh từ (loại từ); vị trí",
     "hanViet": "danh",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-404-s1",
         "pos": "名、量",
-        "viMeaning": "tên; danh từ (loại từ); vị trí (vd: trong danh sách trúng giải)",
+        "viMeaning": "tên; danh từ (loại từ); vị trí",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -9523,9 +9502,6 @@
       "sourcePage": 90,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-404",
-    "assetPath": "/assets/vocab/om_v-404.svg",
-    "visualCategory": "school",
     "basicExample": {
       "id": "ex-v-404-basic",
       "zh": "沿着湖边小路散步时，远处的名在阳光下特别清晰。",
@@ -9588,9 +9564,6 @@
       "sourcePage": 90,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-405",
-    "assetPath": "/assets/vocab/om_v-405.svg",
-    "visualCategory": "actions",
     "basicExample": {
       "id": "ex-v-405-basic",
       "zh": "你手里拿着这么多文件，我帮你推一下门吧。",
@@ -10065,14 +10038,14 @@
     "pinyinPlain": "niao",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "chim; Lượng từ: 隻|只,群; bộ \"chim\" trong chữ Hán (bộ Khang Hy số 196)",
+    "viMeaning": "con chim",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-411-s1",
         "pos": "名",
-        "viMeaning": "chim; Lượng từ: 隻|只,群; bộ \"chim\" trong chữ Hán (bộ Khang Hy số 196)",
+        "viMeaning": "con chim",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -10159,7 +10132,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-411",
-    "assetPath": "/assets/vocab/wp_v-411.webp",
+    "assetPath": "/assets/vocab/om_v-411.svg",
     "visualCategory": "animals",
     "basicExample": {
       "id": "ex-v-411-basic",
@@ -10927,14 +10900,14 @@
     "pinyinPlain": "qing",
     "pos": "形",
     "posVi": "Tính từ",
-    "viMeaning": "trời quang; rõ ràng (thời tiết)",
+    "viMeaning": "trời quang; rõ ràng",
     "hanViet": "tạnh",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-420-s1",
         "pos": "形",
-        "viMeaning": "trời quang; rõ ràng (thời tiết)",
+        "viMeaning": "trời quang; rõ ràng",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -11222,9 +11195,6 @@
       "sourcePage": 90,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-422",
-    "assetPath": "/assets/vocab/edu_v-422.svg",
-    "visualCategory": "emotions",
     "basicExample": {
       "id": "ex-v-422-basic",
       "zh": "在大家齐心协力配合下，这项任务比原计划提前让了两天。",
@@ -11248,14 +11218,14 @@
     "pinyinPlain": "rou",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "thịt; thịt quả; phần thịt (của quả)",
+    "viMeaning": "thịt; thịt quả; phần thịt",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-423-s1",
         "pos": "名",
-        "viMeaning": "thịt; thịt quả; phần thịt (của quả)",
+        "viMeaning": "thịt; thịt quả; phần thịt",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -11487,14 +11457,14 @@
     "pinyinPlain": "shanglai",
     "pos": "动",
     "posVi": "Động từ",
-    "viMeaning": "đi lên; tiếp cận; (bổ ngữ động từ chỉ sự thành công)",
+    "viMeaning": "đi lên; tiếp cận",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-425-s1",
         "pos": "动",
-        "viMeaning": "đi lên; tiếp cận; (bổ ngữ động từ chỉ sự thành công)",
+        "viMeaning": "đi lên; tiếp cận",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -12084,9 +12054,6 @@
       "sourcePage": 90,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-431",
-    "assetPath": "/assets/vocab/om_v-431.svg",
-    "visualCategory": "objects",
     "basicExample": {
       "id": "ex-v-431-basic",
       "zh": "这次社区调查收上来的建议里，大家谈得最多的是时。",
@@ -12110,14 +12077,14 @@
     "pinyinPlain": "shiqing",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "sự việc; vấn đề; điều; công việc; 樁|桩",
+    "viMeaning": "sự việc; vấn đề; điều; công việc",
     "hanViet": "sự tình",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-432-s1",
         "pos": "名",
-        "viMeaning": "sự việc; vấn đề; điều; công việc; 樁|桩",
+        "viMeaning": "sự việc; vấn đề; điều; công việc",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -12313,14 +12280,14 @@
     "pinyinPlain": "shoubiao",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "đồng hồ đeo tay; 隻|只,個|个",
+    "viMeaning": "đồng hồ đeo tay",
     "hanViet": "thủ biểu",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-434-s1",
         "pos": "名",
-        "viMeaning": "đồng hồ đeo tay; 隻|只,個|个",
+        "viMeaning": "đồng hồ đeo tay",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -12720,14 +12687,14 @@
     "pinyinPlain": "suiran",
     "pos": "连",
     "posVi": "Liên từ",
-    "viMeaning": "mặc dù; cho dù ],...)",
+    "viMeaning": "mặc dù; cho dù ]",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-438-s1",
         "pos": "连",
-        "viMeaning": "mặc dù; cho dù ],...)",
+        "viMeaning": "mặc dù; cho dù ]",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -12983,14 +12950,14 @@
     "pinyinPlain": "ti",
     "pos": "动",
     "posVi": "Động từ",
-    "viMeaning": "đá; chơi (ví dụ: bóng đá); (lóng) đồng tính nữ nam tính (trong mối quan hệ đồng tính nữ)",
+    "viMeaning": "đá; chơi (ví dụ: bóng đá); (lóng) đồng tính nữ nam tính",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-441-s1",
         "pos": "动",
-        "viMeaning": "đá; chơi (ví dụ: bóng đá); (lóng) đồng tính nữ nam tính (trong mối quan hệ đồng tính nữ)",
+        "viMeaning": "đá; chơi (ví dụ: bóng đá); (lóng) đồng tính nữ nam tính",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -13750,9 +13717,6 @@
       "sourcePage": 91,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-448",
-    "assetPath": "/assets/vocab/om_v-448.svg",
-    "visualCategory": "actions",
     "basicExample": {
       "id": "ex-v-448-basic",
       "zh": "周末天气凉爽，正好约上两位好友去郊外慢慢完。",
@@ -13776,14 +13740,14 @@
     "pinyinPlain": "wan",
     "pos": "数",
     "posVi": "Số từ",
-    "viMeaning": "mười nghìn (1 vạn)",
+    "viMeaning": "mười nghìn",
     "hanViet": "vạn",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-449-s1",
         "pos": "数",
-        "viMeaning": "mười nghìn (1 vạn)",
+        "viMeaning": "mười nghìn",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -13934,9 +13898,6 @@
       "sourcePage": 91,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-450",
-    "assetPath": "/assets/vocab/edu_v-450.svg",
-    "visualCategory": "transport",
     "basicExample": {
       "id": "ex-v-450-basic",
       "zh": "刚来新环境时不要怕生，多主动和身边人一起往就会慢慢适应。",
@@ -14328,14 +14289,14 @@
     "pinyinPlain": "xiwang",
     "pos": "动",
     "posVi": "Động từ",
-    "viMeaning": "hy vọng; một hy vọng; một điều ước ])",
+    "viMeaning": "hy vọng; một hy vọng; một điều ước",
     "hanViet": "hơi vọng",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-455-s1",
         "pos": "动",
-        "viMeaning": "hy vọng; một hy vọng; một điều ước ])",
+        "viMeaning": "hy vọng; một hy vọng; một điều ước",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -14386,9 +14347,6 @@
       "sourcePage": 91,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-455",
-    "assetPath": "/assets/vocab/edu_v-455.svg",
-    "visualCategory": "actions",
     "basicExample": {
       "id": "ex-v-455-basic",
       "zh": "我们由衷希望明年春天能抽出时间再回江南看看老朋友。",
@@ -14412,14 +14370,14 @@
     "pinyinPlain": "xi",
     "pos": "动",
     "posVi": "Động từ",
-    "viMeaning": "rửa; tắm; rửa ảnh; xào bài (lá,...)",
+    "viMeaning": "rửa; tắm; rửa ảnh; xào bài",
     "hanViet": "tẩy",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-456-s1",
         "pos": "动",
-        "viMeaning": "rửa; tắm; rửa ảnh; xào bài (lá,...)",
+        "viMeaning": "rửa; tắm; rửa ảnh; xào bài",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -14507,7 +14465,7 @@
     },
     "assetId": "vis-vocab-v-456",
     "assetPath": "/assets/vocab/om_v-456.svg",
-    "visualCategory": "actions",
+    "visualCategory": "daily_life",
     "basicExample": {
       "id": "ex-v-456-basic",
       "zh": "刚来新环境时不要怕生，多主动和身边人一起洗就会慢慢适应。",
@@ -14634,14 +14592,14 @@
     "pinyinPlain": "xialai",
     "pos": "动",
     "posVi": "Động từ",
-    "viMeaning": "đi xuống; (thành tố động tác hoàn thành); (sau động từ chỉ sự chuyển động xuống và hướng về phía chúng ta, cả nghĩa bóng)",
+    "viMeaning": "đi xuống; (thành tố động tác hoàn thành)",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-458-s1",
         "pos": "动",
-        "viMeaning": "đi xuống; (thành tố động tác hoàn thành); (sau động từ chỉ sự chuyển động xuống và hướng về phía chúng ta, cả nghĩa bóng)",
+        "viMeaning": "đi xuống; (thành tố động tác hoàn thành)",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -16915,14 +16873,14 @@
     "pinyinPlain": "yu",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "cá",
+    "viMeaning": "con cá",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-483-s1",
         "pos": "名",
-        "viMeaning": "cá",
+        "viMeaning": "con cá",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 2.",
         "register": "neutral",
         "collocations": [],
@@ -16955,7 +16913,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-483",
-    "assetPath": "/assets/vocab/wp_v-483.webp",
+    "assetPath": "/assets/vocab/om_v-483.svg",
     "visualCategory": "animals",
     "basicExample": {
       "id": "ex-v-483-basic",
@@ -17193,9 +17151,6 @@
       "sourcePage": 92,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-485",
-    "assetPath": "/assets/vocab/om_v-485.svg",
-    "visualCategory": "actions",
     "basicExample": {
       "id": "ex-v-485-basic",
       "zh": "刚到城市生活的那半年，我对当地的运动印象最深刻。",

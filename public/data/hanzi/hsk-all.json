@@ -7,7 +7,7 @@
     "pinyin": [
       "ài"
     ],
-    "viMeaning": "yêu; thích; tình cảm; có khuynh hướng (làm gì đó); có xu hướng (xảy ra)",
+    "viMeaning": "yêu; thích; tình cảm; có khuynh hướng (làm gì đó); có xu hướng",
     "hanViet": null,
     "radical": "爫",
     "radicalMeaningVi": "",
@@ -569,7 +569,7 @@
     "pinyin": [
       "cài"
     ],
-    "viMeaning": "rau ]); món ăn ]); (kỹ năng, v.v.) yếu; kém",
+    "viMeaning": "rau; thức ăn; món ăn",
     "hanViet": null,
     "radical": "艹",
     "radicalMeaningVi": "cỏ cây",
@@ -601,7 +601,7 @@
     "pinyin": [
       "chá"
     ],
-    "viMeaning": "trà; cây trà; 壺|壶",
+    "viMeaning": "trà; cây chè",
     "hanViet": "trà",
     "radical": "艹",
     "radicalMeaningVi": "cỏ cây",
@@ -965,7 +965,7 @@
     "pinyin": [
       "dà"
     ],
-    "viMeaning": "to; lớn; vĩ đại; lớn tuổi hơn; người lớn nhất ])",
+    "viMeaning": "to; lớn; vĩ đại; lớn tuổi hơn",
     "hanViet": "đại",
     "radical": "大",
     "radicalMeaningVi": "",
@@ -1043,7 +1043,7 @@
     "pinyin": [
       "dào"
     ],
-    "viMeaning": "đến; tới; rời đi đến; đi đến; đến (một nơi); cho đến (một thời gian); lên đến (một điểm)",
+    "viMeaning": "đến; tới; rời đi đến; đi đến; đến (một nơi); cho đến (một thời gian); lên đến",
     "hanViet": "đáo",
     "radical": "刂",
     "radicalMeaningVi": "dao (đao đứng)",
@@ -1084,7 +1084,7 @@
     "pinyin": [
       "dào"
     ],
-    "viMeaning": "đường; con đường ]); (hình thức kết hợp) cách; lý do; nguyên tắc; (hình thức kết hợp) một kỹ năng; một nghệ thuật; một chuyên môn",
+    "viMeaning": "con đường; cách; lý lẽ; nói; lượng từ cho món ăn/câu hỏi",
     "hanViet": "đạo",
     "radical": "辶",
     "radicalMeaningVi": "bước đi (quai xước)",
@@ -1169,7 +1169,7 @@
     "pinyin": [
       "de"
     ],
-    "viMeaning": "của; ~(hậu tố sở hữu); (dùng sau định ngữ); (dùng để tạo thành cụm danh từ)",
+    "viMeaning": "của; ~(hậu tố sở hữu); (dùng sau định ngữ)",
     "hanViet": "đích",
     "radical": "白",
     "radicalMeaningVi": "",
@@ -1209,7 +1209,7 @@
     "pinyin": [
       "dì"
     ],
-    "viMeaning": "em trai; nam nhỏ tuổi hơn; tôi (lời khiêm tốn trong thư)",
+    "viMeaning": "em trai; nam nhỏ tuổi hơn; tôi",
     "hanViet": "đệ",
     "radical": "弓",
     "radicalMeaningVi": "",
@@ -1424,7 +1424,7 @@
     "pinyin": [
       "dú"
     ],
-    "viMeaning": "đọc ra; đọc to; đọc; theo học (trường); học (một môn ở trường)",
+    "viMeaning": "đọc ra; đọc to; đọc; theo học (trường); học",
     "hanViet": null,
     "radical": "讠",
     "radicalMeaningVi": "lời nói (ngôn)",
@@ -1733,7 +1733,7 @@
     "pinyin": [
       "fēi"
     ],
-    "viMeaning": "viết tắt của 非洲, Châu Phi",
+    "viMeaning": "Châu Phi",
     "hanViet": "phi",
     "radical": "非",
     "radicalMeaningVi": "",
@@ -1765,7 +1765,7 @@
     "pinyin": [
       "fēn"
     ],
-    "viMeaning": "chia; tách; phân phối; phân bổ; phân biệt (tốt và xấu)",
+    "viMeaning": "chia; tách; phân phối; phân bổ; phân biệt",
     "hanViet": "phân",
     "radical": "刀",
     "radicalMeaningVi": "dao",
@@ -1919,7 +1919,7 @@
     "pinyin": [
       "gē"
     ],
-    "viMeaning": "bài hát; 首; hát",
+    "viMeaning": "bài hát; hát",
     "hanViet": "ca",
     "radical": "欠",
     "radicalMeaningVi": "ngáp, thiếu",
@@ -2111,7 +2111,7 @@
     "pinyin": [
       "gǒu"
     ],
-    "viMeaning": "chó; 條|条",
+    "viMeaning": "chó; con chó",
     "hanViet": "cẩu",
     "radical": "犭",
     "radicalMeaningVi": "thú (khuyển)",
@@ -2141,7 +2141,7 @@
     "pinyin": [
       "guān"
     ],
-    "viMeaning": "ải núi; đóng; khép; tắt; giam giữ; nhốt; nhốt (ai đó trong phòng, chim trong lồng, v.v.)",
+    "viMeaning": "ải núi; đóng; khép; tắt; giam giữ; nhốt; nhốt",
     "hanViet": null,
     "radical": "丷",
     "radicalMeaningVi": "",
@@ -2374,7 +2374,7 @@
     "pinyin": [
       "hàn"
     ],
-    "viMeaning": "dân tộc Hán; tiếng Trung Quốc; triều đại Hán (206 TCN-220 SCN)",
+    "viMeaning": "dân tộc Hán; tiếng Trung Quốc; triều đại Hán",
     "hanViet": null,
     "radical": "氵",
     "radicalMeaningVi": "nước (ba chấm thủy)",
@@ -2814,7 +2814,7 @@
     "pinyin": [
       "huǒ"
     ],
-    "viMeaning": "lửa; khẩn cấp; đạn dược",
+    "viMeaning": "lửa; nóng; giận",
     "hanViet": "hoả",
     "radical": "火",
     "radicalMeaningVi": "lửa",
@@ -2921,7 +2921,7 @@
     "pinyin": [
       "jǐ"
     ],
-    "viMeaning": "bao nhiêu; mấy; một vài",
+    "viMeaning": "mấy; vài; chiếc bàn nhỏ",
     "hanViet": "kỉ",
     "radical": "几",
     "radicalMeaningVi": "",
@@ -3535,7 +3535,7 @@
     "pinyin": [
       "kuài"
     ],
-    "viMeaning": "cục; tảng; miếng; lượng từ cho miếng vải, bánh, xà phòng, v.v; (thông tục) lượng từ cho tiền và đơn vị tiền tệ",
+    "viMeaning": "cục; tảng; miếng; lượng từ cho miếng vải, bánh, xà phòng, v.v; lượng từ cho tiền và đơn vị tiền tệ",
     "hanViet": null,
     "radical": "土",
     "radicalMeaningVi": "đất",
@@ -3568,7 +3568,7 @@
     "pinyin": [
       "lái"
     ],
-    "viMeaning": "đến; (dùng thay cho động từ cụ thể hơn); lại đây ])",
+    "viMeaning": "đến; tới",
     "hanViet": null,
     "radical": "木",
     "radicalMeaningVi": "cây gỗ",
@@ -3651,7 +3651,7 @@
       "le",
       "liǎo"
     ],
-    "viMeaning": "(trợ từ chỉ hành động đã hoàn thành); (trợ từ ngữ khí chỉ sự thay đổi trạng thái, tình huống hiện tại); (trợ từ ngữ khí nhấn mạnh mệnh đề đứng trước)",
+    "viMeaning": "(trợ từ chỉ hành động đã hoàn thành); (trợ từ ngữ khí chỉ sự thay đổi trạng thái, tình huống hiện tại)",
     "hanViet": "liễu",
     "radical": "亅",
     "radicalMeaningVi": "",
@@ -3921,7 +3921,7 @@
     "pinyin": [
       "ma"
     ],
-    "viMeaning": "(trợ từ nghi vấn cho câu hỏi \"có-không\")",
+    "viMeaning": "từ vựng HSK 1",
     "hanViet": null,
     "radical": "口",
     "radicalMeaningVi": "miệng",
@@ -4056,7 +4056,7 @@
     "pinyin": [
       "māo"
     ],
-    "viMeaning": "mèo ]); (phương ngữ) trốn; (từ mượn) (thông tục) modem",
+    "viMeaning": "mèo; con mèo",
     "hanViet": null,
     "radical": "犭",
     "radicalMeaningVi": "thú (khuyển)",
@@ -4087,7 +4087,7 @@
     "pinyin": [
       "me"
     ],
-    "viMeaning": "hậu tố, dùng để tạo câu hỏi 什麼|什么 là gì?, không xác định 這麼|这么 như vậy, v.v",
+    "viMeaning": "hậu tố trong 什么, 怎么, 这么",
     "hanViet": null,
     "radical": "丿",
     "radicalMeaningVi": "",
@@ -4305,7 +4305,7 @@
     "pinyin": [
       "míng"
     ],
-    "viMeaning": "tên; danh từ (loại từ); vị trí (vd: trong danh sách trúng giải)",
+    "viMeaning": "tên; danh từ (loại từ); vị trí",
     "hanViet": "danh",
     "radical": "口",
     "radicalMeaningVi": "miệng",
@@ -4346,7 +4346,7 @@
     "pinyin": [
       "míng"
     ],
-    "viMeaning": "Triều Minh (1368-1644); họ; Minh (khoảng 2000 TCN), vị thứ tư trong truyền thuyết Viêm Đế, 炎帝 hậu duệ của Thần Nông 神農|神农 Thần Nông",
+    "viMeaning": "sáng; rõ ràng; hiểu rõ; ngày mai",
     "hanViet": "minh",
     "radical": "日",
     "radicalMeaningVi": "mặt trời, ngày",
@@ -4387,7 +4387,7 @@
     "pinyin": [
       "nǎ"
     ],
-    "viMeaning": "như thế nào; cái nào",
+    "viMeaning": "nào; đâu",
     "hanViet": "ná",
     "radical": "口",
     "radicalMeaningVi": "miệng",
@@ -4424,7 +4424,7 @@
     "pinyin": [
       "nà"
     ],
-    "viMeaning": "(chỉ định) đó; cái; những ]); (đại từ) đó (chỉ người, sự vật hoặc tình huống); vậy thì (trong trường hợp đó)",
+    "viMeaning": "kia; đó; cái đó",
     "hanViet": "na",
     "radical": "阝",
     "radicalMeaningVi": "gò đất hoặc thành ấp",
@@ -4570,7 +4570,7 @@
       "né",
       "ne"
     ],
-    "viMeaning": "trợ từ chỉ rằng câu hỏi được hỏi trước đó áp dụng cho từ đứng trước (\"Còn ...?\", \"Và ...?\"); trợ từ để hỏi về địa điểm (\"Ở đâu ...?\"); trợ từ biểu thị ngắt quãng, nhấn mạnh từ đứng trước và cho người nghe thời gian tiếp nhận (\"được không?\", \"bạn hiểu không?\")",
+    "viMeaning": "trợ từ chỉ rằng câu hỏi được hỏi trước đó áp dụng cho từ đứng trước (\"Còn ...?\", \"Và ...?\"); trợ từ để hỏi về địa điểm (\"Ở đâu ...?\"); trợ từ biểu thị ngắt quãng, nhấn mạnh từ đứng trước và cho người nghe thời gian tiếp nhận",
     "hanViet": "nài",
     "radical": "口",
     "radicalMeaningVi": "miệng",
@@ -4641,7 +4641,7 @@
     "pinyin": [
       "nǐ"
     ],
-    "viMeaning": "bạn ])",
+    "viMeaning": "bạn; anh; chị; em (ngôi thứ hai số ít)",
     "hanViet": "nể",
     "radical": "亻",
     "radicalMeaningVi": "người (nhân đứng)",
@@ -4673,7 +4673,7 @@
     "pinyin": [
       "nián"
     ],
-    "viMeaning": "năm; Lượng từ: 個|个",
+    "viMeaning": "năm; tuổi",
     "hanViet": "nên",
     "radical": "干",
     "radicalMeaningVi": "",
@@ -4717,7 +4717,7 @@
     "pinyin": [
       "nín"
     ],
-    "viMeaning": "bạn ])",
+    "viMeaning": "ngài; ông; bà; bạn (kính ngữ)",
     "hanViet": null,
     "radical": "心",
     "radicalMeaningVi": "tim, tâm trạng",
@@ -4747,7 +4747,7 @@
     "pinyin": [
       "niú"
     ],
-    "viMeaning": "con bò",
+    "viMeaning": "con bò; con trâu",
     "hanViet": "ngưu",
     "radical": "牛",
     "radicalMeaningVi": "",
@@ -5189,7 +5189,7 @@
     "pinyin": [
       "qǐng"
     ],
-    "viMeaning": "mời; mời mọc; xin (làm gì đó)",
+    "viMeaning": "mời; mời mọc; xin",
     "hanViet": null,
     "radical": "讠",
     "radicalMeaningVi": "lời nói (ngôn)",
@@ -5273,7 +5273,7 @@
     "pinyin": [
       "rè"
     ],
-    "viMeaning": "hâm nóng; làm nóng; nóng (thời tiết)",
+    "viMeaning": "hâm nóng; làm nóng; nóng",
     "hanViet": null,
     "radical": "灬",
     "radicalMeaningVi": "lửa (bốn chấm hỏa)",
@@ -5314,7 +5314,7 @@
     "pinyin": [
       "rén"
     ],
-    "viMeaning": "người; mọi người; 位",
+    "viMeaning": "người; mọi người",
     "hanViet": "nhân",
     "radical": "人",
     "radicalMeaningVi": "người",
@@ -5399,7 +5399,7 @@
     "pinyin": [
       "rì"
     ],
-    "viMeaning": "viết tắt của 日本, Nhật Bản",
+    "viMeaning": "Nhật Bản",
     "hanViet": "nhật",
     "radical": "日",
     "radicalMeaningVi": "mặt trời, ngày",
@@ -5598,7 +5598,7 @@
     "pinyin": [
       "shuí"
     ],
-    "viMeaning": "ai; cũng đọc là",
+    "viMeaning": "ai",
     "hanViet": null,
     "radical": "讠",
     "radicalMeaningVi": "lời nói (ngôn)",
@@ -6091,7 +6091,7 @@
     "pinyin": [
       "shū"
     ],
-    "viMeaning": "viết tắt của 書經|书经",
+    "viMeaning": "sách; viết; thư",
     "hanViet": null,
     "radical": "丨",
     "radicalMeaningVi": "",
@@ -6246,7 +6246,7 @@
     "pinyin": [
       "sī"
     ],
-    "viMeaning": "phụ trách; quản lý; phòng ban (dưới một bộ)",
+    "viMeaning": "phụ trách; quản lý; phòng ban",
     "hanViet": "ti",
     "radical": "口",
     "radicalMeaningVi": "miệng",
@@ -6343,7 +6343,7 @@
     "pinyin": [
       "tā"
     ],
-    "viMeaning": "anh ấy; ông ấy (dùng cho bất kỳ giới tính nào khi giới tính không được biết hoặc không quan trọng); (dùng trước tên ai đó để nhấn mạnh); (dùng như một tân ngữ không có nghĩa)",
+    "viMeaning": "anh ấy; ông ấy (dùng cho bất kỳ giới tính nào khi giới tính không được biết hoặc không quan trọng); (dùng trước tên ai đó để nhấn mạnh)",
     "hanViet": "tha",
     "radical": "亻",
     "radicalMeaningVi": "người (nhân đứng)",
@@ -6450,7 +6450,7 @@
     "pinyin": [
       "tài"
     ],
-    "viMeaning": "cao nhất; vĩ đại; quá (nhiều)",
+    "viMeaning": "cao nhất; vĩ đại; quá",
     "hanViet": "thái",
     "radical": "大",
     "radicalMeaningVi": "",
@@ -6611,7 +6611,7 @@
     "pinyin": [
       "tīng"
     ],
-    "viMeaning": "nghe; nghe theo; tuân theo; một lon (từ mượn từ tiếng Anh \"tin\")",
+    "viMeaning": "nghe; nghe theo; tuân theo; một lon",
     "hanViet": "thính",
     "radical": "口",
     "radicalMeaningVi": "miệng",
@@ -6810,7 +6810,7 @@
     "pinyin": [
       "wèi"
     ],
-    "viMeaning": "này; cho ăn (động vật, em bé, người bệnh v.v.)",
+    "viMeaning": "này; cho ăn",
     "hanViet": "ỏi",
     "radical": "口",
     "radicalMeaningVi": "miệng",
@@ -6991,7 +6991,7 @@
     "pinyin": [
       "wǔ"
     ],
-    "viMeaning": "địa chi thứ 7: 11 giờ sáng-1 giờ chiều, buổi trưa, tháng âm lịch thứ 5 (6 tháng 6-6 tháng 7), năm Ngọ; hướng la bàn cổ đại Trung Quốc: 180° (nam)",
+    "viMeaning": "địa chi thứ 7: 11 giờ sáng-1 giờ chiều, buổi trưa, tháng âm lịch thứ 5 (6 tháng 6-6 tháng 7), năm Ngọ; hướng la bàn cổ đại Trung Quốc: 180°",
     "hanViet": "ngọ",
     "radical": "十",
     "radicalMeaningVi": "",
@@ -7067,7 +7067,7 @@
     "pinyin": [
       "xī"
     ],
-    "viMeaning": "hơi thở; tin tức; lãi (trên khoản đầu tư hoặc khoản vay)",
+    "viMeaning": "hơi thở; tin tức; lãi",
     "hanViet": "tức",
     "radical": "心",
     "radicalMeaningVi": "tim, tâm trạng",
@@ -7334,7 +7334,7 @@
     "pinyin": [
       "xiǎng"
     ],
-    "viMeaning": "nghĩ (về); nghĩ đến; nghĩ ra; nghĩ (rằng); tin (rằng)",
+    "viMeaning": "nghĩ (về); nghĩ đến; nghĩ ra; nghĩ (rằng); tin",
     "hanViet": "tưởng",
     "radical": "心",
     "radicalMeaningVi": "tim, tâm trạng",
@@ -7739,7 +7739,7 @@
     "pinyin": [
       "xuě"
     ],
-    "viMeaning": "tuyết; (văn học) xoá đi (nhục nhã, v.v.)",
+    "viMeaning": "tuyết; trời rơi tuyết",
     "hanViet": null,
     "radical": "雨",
     "radicalMeaningVi": "mưa",
@@ -7885,7 +7885,7 @@
     "pinyin": [
       "yī"
     ],
-    "viMeaning": "một; đơn; một cái (mạo từ)",
+    "viMeaning": "một; đơn; một cái",
     "hanViet": "nhất",
     "radical": "一",
     "radicalMeaningVi": "",
@@ -7926,7 +7926,7 @@
     "pinyin": [
       "yī"
     ],
-    "viMeaning": "quần áo; Lượng từ: 件; Bộ Khang Hy số 145",
+    "viMeaning": "quần áo; Bộ Khang Hy số 145",
     "hanViet": "y",
     "radical": "衣",
     "radicalMeaningVi": "quần áo",
@@ -8177,7 +8177,7 @@
     "pinyin": [
       "yǒu"
     ],
-    "viMeaning": "có; có (gì đó); (dạng kết hợp) có; với; mang tính chất gì đó ] cố ý)",
+    "viMeaning": "có; có (gì đó); (dạng kết hợp) có; với; mang tính chất gì đó ] cố ý",
     "hanViet": "hữu",
     "radical": "月",
     "radicalMeaningVi": "mặt trăng, tháng, thịt",
@@ -8218,7 +8218,7 @@
     "pinyin": [
       "yǔ"
     ],
-    "viMeaning": "mưa; Lượng từ: 陣|阵, 場|场",
+    "viMeaning": "mưa; trời mưa",
     "hanViet": null,
     "radical": "雨",
     "radicalMeaningVi": "mưa",
@@ -8331,7 +8331,7 @@
     "pinyin": [
       "yuàn"
     ],
-    "viMeaning": "sân; tổ chức; Lượng từ: 個|个",
+    "viMeaning": "sân; tổ chức",
     "hanViet": "viện",
     "radical": "阝",
     "radicalMeaningVi": "gò đất hoặc thành ấp",
@@ -8406,7 +8406,7 @@
     "pinyin": [
       "zài"
     ],
-    "viMeaning": "lại; một lần nữa; tái-; lần thứ hai; cái khác; rồi sau đó (sau việc gì đó, và chỉ sau đó)",
+    "viMeaning": "lại; một lần nữa; tái-; lần thứ hai; cái khác; rồi sau đó",
     "hanViet": "tái",
     "radical": "冂",
     "radicalMeaningVi": "",
@@ -8444,7 +8444,7 @@
     "pinyin": [
       "zài"
     ],
-    "viMeaning": "tồn tại; còn sống; (ai đó hoặc cái gì đó) ở (vị trí); (dùng trước động từ để chỉ hành động đang diễn ra)",
+    "viMeaning": "tồn tại; còn sống; (ai đó hoặc cái gì đó) ở (vị trí)",
     "hanViet": "tại",
     "radical": "土",
     "radicalMeaningVi": "đất",
@@ -8592,7 +8592,7 @@
     "pinyin": [
       "zhè"
     ],
-    "viMeaning": "(đại từ) này; những...này; (hình thức kết hợp) này; (được theo sau bởi danh từ); (hình thức kết hợp) này; những...này (được theo sau bởi lượng từ) ], đặc biệt ở Bắc Kinh)",
+    "viMeaning": "(đại từ) này; những...này; (hình thức kết hợp) này; (được theo sau bởi danh từ); (hình thức kết hợp) này; những...này (được theo sau bởi lượng từ) ], đặc biệt ở Bắc Kinh",
     "hanViet": null,
     "radical": "辶",
     "radicalMeaningVi": "bước đi (quai xước)",
@@ -8823,7 +8823,7 @@
     "pinyin": [
       "zhōng"
     ],
-    "viMeaning": "cốc không quai; ly rượu; hình thức kết hợp, tập trung (tình cảm, v.v.)",
+    "viMeaning": "cốc không quai; ly rượu; hình thức kết hợp, tập trung",
     "hanViet": null,
     "radical": "钅",
     "radicalMeaningVi": "kim loại",
@@ -8923,7 +8923,7 @@
     "pinyin": [
       "zi"
     ],
-    "viMeaning": "(hậu tố danh từ)",
+    "viMeaning": "từ vựng HSK 1",
     "hanViet": "tí",
     "radical": "子",
     "radicalMeaningVi": "con cái",
@@ -9116,7 +9116,7 @@
     "pinyin": [
       "zuò"
     ],
-    "viMeaning": "ngồi; ngồi xuống; đi (xe buýt, máy bay, v.v.)",
+    "viMeaning": "ngồi; ngồi xuống; đi",
     "hanViet": null,
     "radical": "土",
     "radicalMeaningVi": "đất",
@@ -9151,7 +9151,7 @@
     "pinyin": [
       "zuò"
     ],
-    "viMeaning": "làm; sản xuất; viết; sáng tác; làm; tham gia; tổ chức (một bữa tiệc, v.v.)",
+    "viMeaning": "làm; sản xuất; viết; sáng tác; làm; tham gia; tổ chức",
     "hanViet": null,
     "radical": "亻",
     "radicalMeaningVi": "người (nhân đứng)",
@@ -9288,7 +9288,7 @@
     "pinyin": [
       "bǐ"
     ],
-    "viMeaning": "Bỉ; Người Bỉ; viết tắt của 比利時|比利时",
+    "viMeaning": "Bỉ; Người Bỉ; viết tắt của",
     "hanViet": "tỉ",
     "radical": "比",
     "radicalMeaningVi": "",
@@ -9365,7 +9365,7 @@
     "pinyin": [
       "biǎo"
     ],
-    "viMeaning": "bề mặt bên ngoài; quan hệ họ hàng qua nữ giới; thể hiện (ý kiến của một người)",
+    "viMeaning": "bề mặt bên ngoài; quan hệ họ hàng qua nữ giới; thể hiện",
     "hanViet": "biểu",
     "radical": "衣",
     "radicalMeaningVi": "quần áo",
@@ -9486,7 +9486,7 @@
     "pinyin": [
       "chǎng"
     ],
-    "viMeaning": "nơi lớn dùng cho mục đích cụ thể; sân khấu; cảnh (của vở kịch)",
+    "viMeaning": "nơi lớn dùng cho mục đích cụ thể; sân khấu; cảnh",
     "hanViet": null,
     "radical": "土",
     "radicalMeaningVi": "đất",
@@ -9792,7 +9792,7 @@
     "pinyin": [
       "diàn"
     ],
-    "viMeaning": "quán trọ; khách sạn kiểu cũ ]); (hình thức kết hợp) cửa hàng; tiệm",
+    "viMeaning": "cửa hàng; tiệm; quán",
     "hanViet": "điếm",
     "radical": "广",
     "radicalMeaningVi": "mái hiên rộng",
@@ -9901,7 +9901,7 @@
     "pinyin": [
       "fēi"
     ],
-    "viMeaning": "cà phê (trong 咖啡)",
+    "viMeaning": "cà phê",
     "hanViet": null,
     "radical": "口",
     "radicalMeaningVi": "miệng",
@@ -10042,7 +10042,7 @@
     "pinyin": [
       "guǎn"
     ],
-    "viMeaning": "quán; nhà (thư viện, bảo tàng)",
+    "viMeaning": "quán; nhà",
     "hanViet": null,
     "radical": "饣",
     "radicalMeaningVi": "ăn uống",
@@ -10079,7 +10079,7 @@
     "pinyin": [
       "guò"
     ],
-    "viMeaning": "băng qua; đi qua; trải qua (thời gian)",
+    "viMeaning": "băng qua; đi qua; trải qua",
     "hanViet": "quá",
     "radical": "辶",
     "radicalMeaningVi": "bước đi (quai xước)",
@@ -10120,7 +10120,7 @@
     "pinyin": [
       "hēi"
     ],
-    "viMeaning": "viết tắt của tỉnh Hắc Long Giang 黑龍江|黑龙江",
+    "viMeaning": "viết tắt của tỉnh Hắc Long Giang",
     "hanViet": "hắc",
     "radical": "黑",
     "radicalMeaningVi": "",
@@ -10188,7 +10188,7 @@
     "pinyin": [
       "huā"
     ],
-    "viMeaning": "hoa; tiêu (tiền, thời gian)",
+    "viMeaning": "hoa; bông hoa; tiêu tốn (tiền/thời gian)",
     "hanViet": "hoa",
     "radical": "艹",
     "radicalMeaningVi": "cỏ cây",
@@ -10229,7 +10229,7 @@
     "pinyin": [
       "huà"
     ],
-    "viMeaning": "vẽ; tô tranh; bức tranh; hội họa ]); vẽ (một đường) ])",
+    "viMeaning": "vẽ; tô tranh; bức tranh; hội họa; vẽ (một đường)",
     "hanViet": null,
     "radical": "田",
     "radicalMeaningVi": "",
@@ -10373,7 +10373,7 @@
     "pinyin": [
       "jiāo"
     ],
-    "viMeaning": "giao nộp; giao; trả (tiền); bàn giao; kết bạn; (đường) giao nhau",
+    "viMeaning": "giao; nộp; kết bạn",
     "hanViet": "giao",
     "radical": "亠",
     "radicalMeaningVi": "",
@@ -10688,7 +10688,7 @@
     "pinyin": [
       "jiù"
     ],
-    "viMeaning": "(sau một mệnh đề giả định) trong trường hợp đó; thì; (sau một mệnh đề hành động) ngay khi; ngay sau khi; ]) chỉ; không gì khác ngoài; đơn giản là; chỉ là; chính xác; đúng",
+    "viMeaning": "(sau một mệnh đề giả định) trong trường hợp đó; thì; (sau một mệnh đề hành động) ngay khi; ngay sau khi; chỉ; không gì khác ngoài; đơn giản là; chỉ là; chính xác; đúng",
     "hanViet": null,
     "radical": "尢",
     "radicalMeaningVi": "",
@@ -10869,7 +10869,7 @@
     "pinyin": [
       "lán"
     ],
-    "viMeaning": "cái rổ (đồ đựng); rổ (trong bóng rổ)",
+    "viMeaning": "cái rổ (đồ đựng); rổ",
     "hanViet": null,
     "radical": "⺮",
     "radicalMeaningVi": "tre trúc",
@@ -10969,7 +10969,7 @@
     "pinyin": [
       "lí"
     ],
-    "viMeaning": "loài thú thần thoại (cổ)",
+    "viMeaning": "loài thú thần thoại",
     "hanViet": "le",
     "radical": "禸",
     "radicalMeaningVi": "",
@@ -11073,7 +11073,7 @@
     "pinyin": [
       "lù"
     ],
-    "viMeaning": "đường",
+    "viMeaning": "đường; con đường; tuyến đường",
     "hanViet": "lộ",
     "radical": "足",
     "radicalMeaningVi": "chân",
@@ -11150,7 +11150,7 @@
     "pinyin": [
       "lǜ"
     ],
-    "viMeaning": "màu xanh lá; (tiếng lóng) ]) cắm sừng (vợ, chồng, bạn trai hoặc bạn gái)",
+    "viMeaning": "màu xanh lá; (tiếng lóng) cắm sừng",
     "hanViet": null,
     "radical": "纟",
     "radicalMeaningVi": "sợi tơ",
@@ -11244,7 +11244,7 @@
     "pinyin": [
       "mén"
     ],
-    "viMeaning": "cửa; cổng",
+    "viMeaning": "cửa; cổng; môn học",
     "hanViet": null,
     "radical": "门",
     "radicalMeaningVi": "cửa",
@@ -11317,7 +11317,7 @@
     "pinyin": [
       "niǎo"
     ],
-    "viMeaning": "chim; Lượng từ: 隻|只,群; bộ \"chim\" trong chữ Hán (bộ Khang Hy số 196)",
+    "viMeaning": "con chim",
     "hanViet": null,
     "radical": "鸟",
     "radicalMeaningVi": "chim",
@@ -11528,7 +11528,7 @@
     "pinyin": [
       "qíng"
     ],
-    "viMeaning": "trời quang; rõ ràng (thời tiết)",
+    "viMeaning": "trời quang; rõ ràng",
     "hanViet": "tạnh",
     "radical": "日",
     "radicalMeaningVi": "mặt trời, ngày",
@@ -11678,7 +11678,7 @@
     "pinyin": [
       "ròu"
     ],
-    "viMeaning": "thịt; thịt quả; phần thịt (của quả)",
+    "viMeaning": "thịt; thịt quả; phần thịt",
     "hanViet": null,
     "radical": "肉",
     "radicalMeaningVi": "",
@@ -11709,7 +11709,7 @@
     "pinyin": [
       "sè"
     ],
-    "viMeaning": "màu sắc; Lượng từ: 種|种; vẻ ngoài",
+    "viMeaning": "màu sắc; vẻ ngoài",
     "hanViet": "sắc",
     "radical": "色",
     "radicalMeaningVi": "",
@@ -12169,7 +12169,7 @@
     "pinyin": [
       "tī"
     ],
-    "viMeaning": "đá; chơi (ví dụ: bóng đá); (lóng) đồng tính nữ nam tính (trong mối quan hệ đồng tính nữ)",
+    "viMeaning": "đá; chơi (ví dụ: bóng đá); (lóng) đồng tính nữ nam tính",
     "hanViet": null,
     "radical": "足",
     "radicalMeaningVi": "chân",
@@ -12384,7 +12384,7 @@
     "pinyin": [
       "wàn"
     ],
-    "viMeaning": "mười nghìn (1 vạn)",
+    "viMeaning": "mười nghìn",
     "hanViet": "vạn",
     "radical": "一",
     "radicalMeaningVi": "",
@@ -12717,7 +12717,7 @@
     "pinyin": [
       "xǐ"
     ],
-    "viMeaning": "rửa; tắm; rửa ảnh; xào bài (lá,...)",
+    "viMeaning": "rửa; tắm; rửa ảnh; xào bài",
     "hanViet": "tẩy",
     "radical": "氵",
     "radicalMeaningVi": "nước (ba chấm thủy)",
@@ -12852,7 +12852,7 @@
     "pinyin": [
       "yǎn"
     ],
-    "viMeaning": "mắt; lỗ nhỏ; trọng tâm (của vấn đề)",
+    "viMeaning": "mắt; lỗ nhỏ; trọng tâm",
     "hanViet": "nhản",
     "radical": "目",
     "radicalMeaningVi": "mắt",
@@ -12992,7 +12992,7 @@
     "pinyin": [
       "yì"
     ],
-    "viMeaning": "Ý; tiếng Ý ])",
+    "viMeaning": "Ý; tiếng Ý",
     "hanViet": "ý",
     "radical": "心",
     "radicalMeaningVi": "tim, tâm trạng",
@@ -13203,7 +13203,7 @@
     "pinyin": [
       "yú"
     ],
-    "viMeaning": "cá",
+    "viMeaning": "con cá",
     "hanViet": null,
     "radical": "鱼",
     "radicalMeaningVi": "cá",
@@ -13757,7 +13757,7 @@
     "pinyin": [
       "ǎi"
     ],
-    "viMeaning": "thấp; ngắn (về chiều dài)",
+    "viMeaning": "thấp; ngắn",
     "hanViet": null,
     "radical": "矢",
     "radicalMeaningVi": "",
@@ -14098,7 +14098,7 @@
     "pinyin": [
       "bèi"
     ],
-    "viMeaning": "chăn; đắp (bằng); (văn học) chịu (một điều không may)",
+    "viMeaning": "chăn; đắp (bằng); (văn học) chịu",
     "hanViet": "bị",
     "radical": "衤",
     "radicalMeaningVi": "quần áo",
@@ -14236,7 +14236,7 @@
     "pinyin": [
       "bīn"
     ],
-    "viMeaning": "khách mời; khách; đối tượng (trong ngữ pháp)",
+    "viMeaning": "khách mời; khách; đối tượng",
     "hanViet": null,
     "radical": "宀",
     "radicalMeaningVi": "mái nhà",
@@ -15103,7 +15103,7 @@
     "pinyin": [
       "dāng"
     ],
-    "viMeaning": "(từ tượng thanh) đong; đinh đong (chuông)",
+    "viMeaning": "làm; đảm nhiệm; đáng; ngay lúc",
     "hanViet": null,
     "radical": "⺌",
     "radicalMeaningVi": "",
@@ -15426,7 +15426,7 @@
     "pinyin": [
       "duàn"
     ],
-    "viMeaning": "rèn luyện; rèn dũa; rèn (kim loại)",
+    "viMeaning": "rèn luyện; rèn dũa; rèn",
     "hanViet": null,
     "radical": "钅",
     "radicalMeaningVi": "kim loại",
@@ -15555,7 +15555,7 @@
     "pinyin": [
       "ěr"
     ],
-    "viMeaning": "tai; tay cầm (khảo cổ học); và đó là tất cả (Văn học cổ điển Trung Quốc)",
+    "viMeaning": "tai; tay cầm (khảo cổ học); và đó là tất cả",
     "hanViet": "nhĩ",
     "radical": "耳",
     "radicalMeaningVi": "tai",
@@ -15751,7 +15751,7 @@
     "pinyin": [
       "fēng"
     ],
-    "viMeaning": "gió; tin tức; phong cách",
+    "viMeaning": "gió; phong cách",
     "hanViet": null,
     "radical": "风",
     "radicalMeaningVi": "gió",
@@ -16528,7 +16528,7 @@
     "pinyin": [
       "hé"
     ],
-    "viMeaning": "sông; 道",
+    "viMeaning": "sông",
     "hanViet": "hà",
     "radical": "氵",
     "radicalMeaningVi": "nước (ba chấm thủy)",
@@ -16559,7 +16559,7 @@
     "pinyin": [
       "hū"
     ],
-    "viMeaning": "]) trong; tại; từ",
+    "viMeaning": "trong; tại; từ",
     "hanViet": "hồ",
     "radical": "丿",
     "radicalMeaningVi": "",
@@ -17092,7 +17092,7 @@
     "pinyin": [
       "jiā"
     ],
-    "viMeaning": "Canada ]); họ",
+    "viMeaning": "Canada; họ",
     "hanViet": "gia",
     "radical": "力",
     "radicalMeaningVi": "sức lực",
@@ -17442,7 +17442,7 @@
     "pinyin": [
       "jiǎo"
     ],
-    "viMeaning": "bàn chân; chân (của động vật hoặc đồ vật); đế, chân (của đồ vật)",
+    "viMeaning": "bàn chân; chân (của động vật hoặc đồ vật); đế, chân",
     "hanViet": null,
     "radical": "⺼",
     "radicalMeaningVi": "",
@@ -17547,7 +17547,7 @@
     "pinyin": [
       "jiē"
     ],
-    "viMeaning": "đường phố",
+    "viMeaning": "đường phố; con phố",
     "hanViet": null,
     "radical": "行",
     "radicalMeaningVi": "",
@@ -17579,7 +17579,7 @@
     "pinyin": [
       "jié"
     ],
-    "viMeaning": "khớp; đốt; (dạng kết hợp) phần; đoạn; tiết khí (một trong 24 phân đoạn của năm trong lịch truyền thống Trung Quốc)",
+    "viMeaning": "khớp; đốt; (dạng kết hợp) phần; đoạn; tiết khí",
     "hanViet": null,
     "radical": "艹",
     "radicalMeaningVi": "cỏ cây",
@@ -17766,7 +17766,7 @@
     "pinyin": [
       "jīn"
     ],
-    "viMeaning": "cân; (Trung Quốc) đơn vị đo lường bằng 500 g; (Đài Loan) đơn vị đo lường bằng 600 g",
+    "viMeaning": "cân; (Trung Quốc) đơn vị đo lường bằng 500 g; đơn vị đo lường bằng 600 g",
     "hanViet": "cân",
     "radical": "斤",
     "radicalMeaningVi": "",
@@ -18063,7 +18063,7 @@
     "pinyin": [
       "jué"
     ],
-    "viMeaning": "quyết định; xác định; xử tử (ai đó)",
+    "viMeaning": "quyết định; xác định; xử tử",
     "hanViet": null,
     "radical": "冫",
     "radicalMeaningVi": "",
@@ -18427,7 +18427,7 @@
     "pinyin": [
       "lǐ"
     ],
-    "viMeaning": "quả mận; hành lý (trong 行李)",
+    "viMeaning": "quả mận; hành lý",
     "hanViet": "lí",
     "radical": "木",
     "radicalMeaningVi": "cây gỗ",
@@ -18575,7 +18575,7 @@
     "pinyin": [
       "liǎn"
     ],
-    "viMeaning": "khuôn mặt; 個|个",
+    "viMeaning": "khuôn mặt",
     "hanViet": null,
     "radical": "⺼",
     "radicalMeaningVi": "",
@@ -18675,7 +18675,7 @@
     "pinyin": [
       "liáng"
     ],
-    "viMeaning": "năm nước Lương trong Thập lục quốc, cụ thể là: Tiền Lương 前涼|前凉 (314-376), Hậu Lương 後涼|后凉 (386-403), Bắc Lương 北涼|北凉 (398-439), Nam Lương 南涼|南凉 (397-414), Tây Lương 西涼|西凉 (400-421)",
+    "viMeaning": "mát; mát mẻ; nguội",
     "hanViet": null,
     "radical": "冫",
     "radicalMeaningVi": "",
@@ -18973,7 +18973,7 @@
     "pinyin": [
       "máo"
     ],
-    "viMeaning": "lông; hào (đơn vị tiền tệ)",
+    "viMeaning": "lông; hào",
     "hanViet": "mao",
     "radical": "毛",
     "radicalMeaningVi": "",
@@ -19662,7 +19662,7 @@
     "pinyin": [
       "qiān"
     ],
-    "viMeaning": "chì (bút chì)",
+    "viMeaning": "chì",
     "hanViet": null,
     "radical": "钅",
     "radicalMeaningVi": "kim loại",
@@ -19989,7 +19989,7 @@
     "pinyin": [
       "quán"
     ],
-    "viMeaning": "suối (dòng nước nhỏ); miệng suối; tiền xu (cổ)",
+    "viMeaning": "suối (dòng nước nhỏ); miệng suối; tiền xu",
     "hanViet": "tuyền",
     "radical": "水",
     "radicalMeaningVi": "",
@@ -20257,7 +20257,7 @@
     "pinyin": [
       "shān"
     ],
-    "viMeaning": "núi; đồi (lượng từ: 座); (thông tục) bó rơm nhỏ cho tằm làm kén",
+    "viMeaning": "núi; ngọn núi",
     "hanViet": "sơn",
     "radical": "山",
     "radicalMeaningVi": "núi",
@@ -20738,7 +20738,7 @@
     "pinyin": [
       "shù"
     ],
-    "viMeaning": "cây; trồng",
+    "viMeaning": "cây; trồng cây",
     "hanViet": null,
     "radical": "木",
     "radicalMeaningVi": "cây gỗ",
@@ -21088,7 +21088,7 @@
     "pinyin": [
       "tǐng"
     ],
-    "viMeaning": "thẳng; đứng thẳng; chìa ra (một phần cơ thể)",
+    "viMeaning": "thẳng; đứng thẳng; chìa ra",
     "hanViet": null,
     "radical": "扌",
     "radicalMeaningVi": "tay (tài gẩy)",
@@ -21191,7 +21191,7 @@
     "pinyin": [
       "tuǐ"
     ],
-    "viMeaning": "chân; Lượng từ:條|条",
+    "viMeaning": "chân",
     "hanViet": "thoái",
     "radical": "⺼",
     "radicalMeaningVi": "",
@@ -21741,7 +21741,7 @@
     "pinyin": [
       "xié"
     ],
-    "viMeaning": "giày; 隻|只",
+    "viMeaning": "giày",
     "hanViet": "hài",
     "radical": "革",
     "radicalMeaningVi": "",
@@ -22098,7 +22098,7 @@
     "pinyin": [
       "yǎn"
     ],
-    "viMeaning": "biểu diễn (vở kịch, v.v.); dàn dựng (một buổi diễn); (hình thức kết hợp) phát triển; diễn ra; thực hiện (một nhiệm vụ)",
+    "viMeaning": "diễn; biểu diễn; diễn biến",
     "hanViet": "diễn",
     "radical": "氵",
     "radicalMeaningVi": "nước (ba chấm thủy)",
@@ -22137,7 +22137,7 @@
     "pinyin": [
       "yáng"
     ],
-    "viMeaning": "con dê, con cừu",
+    "viMeaning": "con dê; con cừu",
     "hanViet": "dương",
     "radical": "羊",
     "radicalMeaningVi": "",
@@ -22167,7 +22167,7 @@
     "pinyin": [
       "yáng"
     ],
-    "viMeaning": "dương (điện); mặt trời; nguyên lý nam (Đạo giáo)",
+    "viMeaning": "dương (điện); mặt trời; nguyên lý nam",
     "hanViet": null,
     "radical": "阝",
     "radicalMeaningVi": "gò đất hoặc thành ấp",
@@ -22200,7 +22200,7 @@
     "pinyin": [
       "yǎng"
     ],
-    "viMeaning": "nuôi (động vật); nuôi dưỡng (trẻ em); nuôi (thú cưng)",
+    "viMeaning": "nuôi (động vật); nuôi dưỡng (trẻ em); nuôi",
     "hanViet": null,
     "radical": "丷",
     "radicalMeaningVi": "",
@@ -22408,7 +22408,7 @@
     "pinyin": [
       "yīn"
     ],
-    "viMeaning": "âm thanh; tiếng; nốt (trong âm nhạc)",
+    "viMeaning": "âm thanh; tiếng; nốt",
     "hanViet": "âm",
     "radical": "音",
     "radicalMeaningVi": "",
@@ -22512,7 +22512,7 @@
     "pinyin": [
       "yīng"
     ],
-    "viMeaning": "Đài Loan phát âm; họ Ưng",
+    "viMeaning": "Đài Loan phát âm",
     "hanViet": null,
     "radical": "广",
     "radicalMeaningVi": "mái hiên rộng",
@@ -22835,7 +22835,7 @@
     "pinyin": [
       "yuán"
     ],
-    "viMeaning": "đất dùng để trồng cây; nơi công cộng để giải trí; viết tắt của nơi có đuôi 園|园, như vườn bách thảo 植物園|植物园, trường mẫu giáo 幼兒園|幼儿园, v.v",
+    "viMeaning": "vườn; công viên",
     "hanViet": "vườn",
     "radical": "囗",
     "radicalMeaningVi": "",
@@ -23140,7 +23140,7 @@
     "pinyin": [
       "zhāng"
     ],
-    "viMeaning": "mở ra; lượng từ cho vật phẳng (tờ, tấm, vé, bàn)",
+    "viMeaning": "mở ra; lượng từ cho vật phẳng",
     "hanViet": null,
     "radical": "弓",
     "radicalMeaningVi": "",
@@ -23211,7 +23211,7 @@
     "pinyin": [
       "zhě"
     ],
-    "viMeaning": "(sau động từ hoặc tính từ) người mà; (sau danh từ) người liên quan đến; ] để chỉ điều đã được nhắc đến trước đó)",
+    "viMeaning": "(sau động từ hoặc tính từ) người mà; (sau danh từ) người liên quan đến; ] để chỉ điều đã được nhắc đến trước đó",
     "hanViet": null,
     "radical": "耂",
     "radicalMeaningVi": "",
@@ -23354,7 +23354,7 @@
     "pinyin": [
       "zhǒng"
     ],
-    "viMeaning": "hạt; loài; loại",
+    "viMeaning": "loại; giống; gieo trồng",
     "hanViet": null,
     "radical": "禾",
     "radicalMeaningVi": "lúa",
@@ -23392,7 +23392,7 @@
     "pinyin": [
       "zhòng"
     ],
-    "viMeaning": "nặng; nghiêm trọng; coi trọng",
+    "viMeaning": "nặng; trọng yếu; coi trọng",
     "hanViet": "trọng",
     "radical": "里",
     "radicalMeaningVi": "",
@@ -23620,7 +23620,7 @@
     "pinyin": [
       "àn"
     ],
-    "viMeaning": "nhấn; đẩy; để sang một bên hoặc gác lại",
+    "viMeaning": "ấn; nhấn; dựa theo; kìm giữ",
     "hanViet": "án",
     "radical": "扌",
     "radicalMeaningVi": "tay (tài gẩy)",
@@ -23749,7 +23749,7 @@
     "pinyin": [
       "bài"
     ],
-    "viMeaning": "đánh bại; phá hỏng; thua (một đối thủ)",
+    "viMeaning": "đánh bại; phá hỏng; thua",
     "hanViet": null,
     "radical": "贝",
     "radicalMeaningVi": "vỏ sò, tiền bạc",
@@ -23813,7 +23813,7 @@
     "pinyin": [
       "bǎo"
     ],
-    "viMeaning": "Bulgaria ])",
+    "viMeaning": "Bulgaria",
     "hanViet": "bảo",
     "radical": "亻",
     "radicalMeaningVi": "người (nhân đứng)",
@@ -24284,7 +24284,7 @@
     "pinyin": [
       "cā"
     ],
-    "viMeaning": "chà; cào; lao; đánh bóng; thoa (son, kem v.v.)",
+    "viMeaning": "chà; cào; lao; đánh bóng; thoa",
     "hanViet": "xát",
     "radical": "扌",
     "radicalMeaningVi": "tay (tài gẩy)",
@@ -24518,7 +24518,7 @@
     "pinyin": [
       "chá"
     ],
-    "viMeaning": "tên gọi tắt của tỉnh Chahar 察哈爾|察哈尔",
+    "viMeaning": "tên gọi tắt của tỉnh Chahar",
     "hanViet": "sát",
     "radical": "宀",
     "radicalMeaningVi": "mái nhà",
@@ -25137,7 +25137,7 @@
     "pinyin": [
       "dài"
     ],
-    "viMeaning": "đội (mũ), đeo (kính, đồng hồ)",
+    "viMeaning": "đội (mũ), đeo",
     "hanViet": null,
     "radical": "戈",
     "radicalMeaningVi": "",
@@ -25267,7 +25267,7 @@
     "pinyin": [
       "dào"
     ],
-    "viMeaning": "lật ngược; đặt úp hoặc lộn ngược; rót ra; đổ ra; trút ra",
+    "viMeaning": "đổ; ngã; lật ngược; rót (nước/trà)",
     "hanViet": "đảo",
     "radical": "亻",
     "radicalMeaningVi": "người (nhân đứng)",
@@ -25334,7 +25334,7 @@
     "pinyin": [
       "dī"
     ],
-    "viMeaning": "thấp; bên dưới; cúi (đầu)",
+    "viMeaning": "thấp; bên dưới; cúi",
     "hanViet": "đây",
     "radical": "亻",
     "radicalMeaningVi": "người (nhân đứng)",
@@ -25709,7 +25709,7 @@
     "pinyin": [
       "ěr"
     ],
-    "viMeaning": "mày; ấy (hậu tố, phiên âm)",
+    "viMeaning": "mày; ấy",
     "hanViet": "nể",
     "radical": "小",
     "radicalMeaningVi": "",
@@ -25917,7 +25917,7 @@
     "pinyin": [
       "fèn"
     ],
-    "viMeaning": "gắng sức (hình thức ràng buộc)",
+    "viMeaning": "gắng sức",
     "hanViet": null,
     "radical": "大",
     "radicalMeaningVi": "",
@@ -26345,7 +26345,7 @@
     "pinyin": [
       "gǎn"
     ],
-    "viMeaning": "đuổi kịp; bắt kịp; vội; gấp; cố gắng bắt (xe buýt,...)",
+    "viMeaning": "đuổi kịp; bắt kịp; vội; gấp; cố gắng bắt",
     "hanViet": null,
     "radical": "走",
     "radicalMeaningVi": "đi, chạy",
@@ -26472,7 +26472,7 @@
     "pinyin": [
       "gē"
     ],
-    "viMeaning": "cánh tay (trong 胳膊)",
+    "viMeaning": "cánh tay",
     "hanViet": "cặc",
     "radical": "⺼",
     "radicalMeaningVi": "",
@@ -26613,7 +26613,7 @@
     "pinyin": [
       "gōng"
     ],
-    "viMeaning": "cung cấp; cung ứng; dành cho (sự sử dụng hoặc tiện lợi của)",
+    "viMeaning": "cung cấp; cung ứng; dành cho",
     "hanViet": "cung",
     "radical": "亻",
     "radicalMeaningVi": "người (nhân đứng)",
@@ -26679,7 +26679,7 @@
     "pinyin": [
       "gòu"
     ],
-    "viMeaning": "đủ (đầy đủ); đủ (quá nhiều); (thông tục) (trước tính từ) thật sự",
+    "viMeaning": "đủ (đầy đủ); đủ (quá nhiều); (trước tính từ) thật sự",
     "hanViet": null,
     "radical": "夕",
     "radicalMeaningVi": "",
@@ -26743,7 +26743,7 @@
     "pinyin": [
       "gū"
     ],
-    "viMeaning": "cô (bên nội); chị em gái của chồng; mẹ chồng (cũ)",
+    "viMeaning": "cô (bên nội); chị em gái của chồng; mẹ chồng",
     "hanViet": "cô",
     "radical": "女",
     "radicalMeaningVi": "nữ, phụ nữ",
@@ -26918,7 +26918,7 @@
     "pinyin": [
       "guāng"
     ],
-    "viMeaning": "ánh sáng; tia ]); sáng; bóng loáng; chỉ; chỉ mỗi",
+    "viMeaning": "ánh sáng; tia; sáng; bóng loáng; chỉ; chỉ mỗi",
     "hanViet": "quang",
     "radical": "儿",
     "radicalMeaningVi": "",
@@ -27130,7 +27130,7 @@
     "pinyin": [
       "hǎn"
     ],
-    "viMeaning": "la hét; hò hét; gọi to (người)",
+    "viMeaning": "la hét; hò hét; gọi to",
     "hanViet": null,
     "radical": "口",
     "radicalMeaningVi": "miệng",
@@ -27160,7 +27160,7 @@
     "pinyin": [
       "hàn"
     ],
-    "viMeaning": "mồ hôi; chảy mồ hôi; 頭|头,身",
+    "viMeaning": "mồ hôi; chảy mồ hôi",
     "hanViet": null,
     "radical": "氵",
     "radicalMeaningVi": "nước (ba chấm thủy)",
@@ -27614,7 +27614,7 @@
     "pinyin": [
       "huǒ"
     ],
-    "viMeaning": "bữa ăn ])",
+    "viMeaning": "bữa ăn",
     "hanViet": null,
     "radical": "亻",
     "radicalMeaningVi": "người (nhân đứng)",
@@ -27715,7 +27715,7 @@
     "pinyin": [
       "jī"
     ],
-    "viMeaning": "rác (trong 垃圾)",
+    "viMeaning": "rác",
     "hanViet": null,
     "radical": "土",
     "radicalMeaningVi": "đất",
@@ -27778,7 +27778,7 @@
     "pinyin": [
       "jī"
     ],
-    "viMeaning": "(hình thức kết hợp) cơ sở; nền tảng; (hình thức kết hợp) gốc (hóa học); (hình thức kết hợp) gay (từ mượn từ tiếng Anh sang tiếng Quảng Đông, Jyutping: gei1, sau đó mượn chữ từ Quảng Đông)",
+    "viMeaning": "(hình thức kết hợp) cơ sở; nền tảng; (hình thức kết hợp) gốc (hóa học); (hình thức kết hợp) gay",
     "hanViet": "cơ",
     "radical": "土",
     "radicalMeaningVi": "đất",
@@ -28089,7 +28089,7 @@
     "pinyin": [
       "jì"
     ],
-    "viMeaning": "đã; kể từ; cả... (và...)",
+    "viMeaning": "đã; kể từ; cả",
     "hanViet": null,
     "radical": "旡",
     "radicalMeaningVi": "",
@@ -28530,7 +28530,7 @@
     "pinyin": [
       "jīn"
     ],
-    "viMeaning": "khăn; vải đa dụng; khăn trùm đầu của phụ nữ (xưa)",
+    "viMeaning": "khăn; vải đa dụng; khăn trùm đầu của phụ nữ",
     "hanViet": "cân",
     "radical": "巾",
     "radicalMeaningVi": "",
@@ -28562,7 +28562,7 @@
     "pinyin": [
       "jīn"
     ],
-    "viMeaning": "vàng; kim loại",
+    "viMeaning": "vàng; kim loại; tiền bạc",
     "hanViet": "kim",
     "radical": "金",
     "radicalMeaningVi": "kim loại, vàng",
@@ -28738,7 +28738,7 @@
     "pinyin": [
       "jīng"
     ],
-    "viMeaning": "thủ đô của một quốc gia; lớn; thuật ngữ đại số cho một số lớn (cổ)",
+    "viMeaning": "thủ đô của một quốc gia; lớn; thuật ngữ đại số cho một số lớn",
     "hanViet": "kinh",
     "radical": "亠",
     "radicalMeaningVi": "",
@@ -29189,7 +29189,7 @@
     "pinyin": [
       "jù"
     ],
-    "viMeaning": "cách một khoảng ... từ; cách; (dạng kết hợp) khoảng cách; cựa (ở chân của một số loài chim: gà chọi, trĩ, v.v.)",
+    "viMeaning": "cách một khoảng ... từ; cách; (dạng kết hợp) khoảng cách; cựa",
     "hanViet": "cựa",
     "radical": "足",
     "radicalMeaningVi": "chân",
@@ -29388,7 +29388,7 @@
     "pinyin": [
       "kè"
     ],
-    "viMeaning": "viết tắt của 克羅地亞|克罗地亚, Croatia; (Đài Loan) viết tắt của 克羅埃西亞|克罗埃西亚, Croatia",
+    "viMeaning": "viết tắt của , Croatia; viết tắt của , Croatia",
     "hanViet": "khắc",
     "radical": "儿",
     "radicalMeaningVi": "",
@@ -29583,7 +29583,7 @@
     "pinyin": [
       "lā"
     ],
-    "viMeaning": "rác (trong 垃圾)",
+    "viMeaning": "rác",
     "hanViet": "lắp",
     "radical": "土",
     "radicalMeaningVi": "đất",
@@ -29613,7 +29613,7 @@
     "pinyin": [
       "lā"
     ],
-    "viMeaning": "kéo; chơi (nhạc cụ dùng vĩ kéo); kéo lê",
+    "viMeaning": "kéo; lôi; chơi nhạc cụ dây",
     "hanViet": "lấp",
     "radical": "扌",
     "radicalMeaningVi": "tay (tài gẩy)",
@@ -29905,7 +29905,7 @@
     "pinyin": [
       "liǎ"
     ],
-    "viMeaning": "hai (cách nói thông tục của 兩個|两个); cả hai; một vài",
+    "viMeaning": "hai; cả hai; một vài",
     "hanViet": null,
     "radical": "亻",
     "radicalMeaningVi": "người (nhân đứng)",
@@ -30447,7 +30447,7 @@
     "pinyin": [
       "mán"
     ],
-    "viMeaning": "bánh màn thầu (trong 馒头)",
+    "viMeaning": "bánh màn thầu",
     "hanViet": null,
     "radical": "饣",
     "radicalMeaningVi": "ăn uống",
@@ -30570,7 +30570,7 @@
     "pinyin": [
       "měi"
     ],
-    "viMeaning": "(hình thái kết hợp) Châu Mỹ ]); (hình thái kết hợp) Mỹ ])",
+    "viMeaning": "(hình thái kết hợp) Châu Mỹ; (hình thái kết hợp) Mỹ",
     "hanViet": "mỉ",
     "radical": "羊",
     "radicalMeaningVi": "",
@@ -30611,7 +30611,7 @@
     "pinyin": [
       "mèng"
     ],
-    "viMeaning": "giấc mơ ]); (dạng kết hợp) mơ",
+    "viMeaning": "giấc mơ; (dạng kết hợp) mơ",
     "hanViet": null,
     "radical": "木",
     "radicalMeaningVi": "cây gỗ",
@@ -31120,7 +31120,7 @@
     "pinyin": [
       "niáng"
     ],
-    "viMeaning": "mẹ; cô gái trẻ; (thông tục) ẻo lả",
+    "viMeaning": "mẹ; cô gái trẻ; ẻo lả",
     "hanViet": "nương",
     "radical": "女",
     "radicalMeaningVi": "nữ, phụ nữ",
@@ -31548,7 +31548,7 @@
     "pinyin": [
       "piān"
     ],
-    "viMeaning": "tờ; mảnh viết; tập thẻ tre dùng để ghi chép (xưa)",
+    "viMeaning": "tờ; mảnh viết; tập thẻ tre dùng để ghi chép",
     "hanViet": null,
     "radical": "⺮",
     "radicalMeaningVi": "tre trúc",
@@ -31815,7 +31815,7 @@
     "pinyin": [
       "pú"
     ],
-    "viMeaning": "Bồ Đào Nha; người Bồ Đào Nha; viết tắt của 葡萄牙",
+    "viMeaning": "Bồ Đào Nha; người Bồ Đào Nha",
     "hanViet": null,
     "radical": "艹",
     "radicalMeaningVi": "cỏ cây",
@@ -31940,7 +31940,7 @@
     "pinyin": [
       "qiān"
     ],
-    "viMeaning": "ký tên; viết nhận xét ngắn trên tài liệu; thẻ tre được khắc chữ ])",
+    "viMeaning": "ký tên; viết nhận xét ngắn trên tài liệu; thẻ tre được khắc chữ",
     "hanViet": null,
     "radical": "⺮",
     "radicalMeaningVi": "tre trúc",
@@ -32248,7 +32248,7 @@
     "pinyin": [
       "qīng"
     ],
-    "viMeaning": "viết tắt của 青海, tỉnh Thanh Hải",
+    "viMeaning": "tỉnh Thanh Hải",
     "hanViet": "thanh",
     "radical": "青",
     "radicalMeaningVi": "",
@@ -32457,7 +32457,7 @@
     "pinyin": [
       "rǎn"
     ],
-    "viMeaning": "nhuộm; mắc (bệnh); nhiễm (thói xấu, v.v.)",
+    "viMeaning": "nhuộm; mắc (bệnh); nhiễm",
     "hanViet": "nhuộm",
     "radical": "木",
     "radicalMeaningVi": "cây gỗ",
@@ -32699,7 +32699,7 @@
     "pinyin": [
       "sēn"
     ],
-    "viMeaning": "Mori (họ Nhật Bản)",
+    "viMeaning": "Mori",
     "hanViet": "chùm",
     "radical": "木",
     "radicalMeaningVi": "cây gỗ",
@@ -32933,7 +32933,7 @@
     "pinyin": [
       "shén"
     ],
-    "viMeaning": "rất; gì (trong 甚至)",
+    "viMeaning": "rất; gì",
     "hanViet": "thậm",
     "radical": "甘",
     "radicalMeaningVi": "",
@@ -32963,7 +32963,7 @@
     "pinyin": [
       "shěng"
     ],
-    "viMeaning": "tiết kiệm; kinh tế; tằn tiện; lược bỏ; xoá; bỏ ra; tỉnh",
+    "viMeaning": "tỉnh (hành chính); tiết kiệm; tỉnh lược",
     "hanViet": "tỉnh",
     "radical": "目",
     "radicalMeaningVi": "mắt",
@@ -33068,7 +33068,7 @@
     "pinyin": [
       "shí"
     ],
-    "viMeaning": "nhặt lên; sắp xếp hoặc chỉnh lý; mười (chữ số chống gian lận của ngân hàng)",
+    "viMeaning": "nhặt lên; sắp xếp hoặc chỉnh lý; mười",
     "hanViet": "thập",
     "radical": "扌",
     "radicalMeaningVi": "tay (tài gẩy)",
@@ -33283,7 +33283,7 @@
     "pinyin": [
       "shì"
     ],
-    "viMeaning": "quả hồng; cà chua (西红柿)",
+    "viMeaning": "quả hồng; cà chua",
     "hanViet": "thị",
     "radical": "木",
     "radicalMeaningVi": "cây gỗ",
@@ -33313,7 +33313,7 @@
     "pinyin": [
       "shì"
     ],
-    "viMeaning": "giải thích; phóng thích; Phật ])",
+    "viMeaning": "giải thích; phóng thích; Phật",
     "hanViet": null,
     "radical": "釆",
     "radicalMeaningVi": "",
@@ -33375,7 +33375,7 @@
     "pinyin": [
       "shǒu"
     ],
-    "viMeaning": "đầu; trưởng; lần đầu (dịp, sự việc, v.v.)",
+    "viMeaning": "đầu; trưởng; lần đầu",
     "hanViet": "thủ",
     "radical": "首",
     "radicalMeaningVi": "",
@@ -33440,7 +33440,7 @@
     "pinyin": [
       "shòu"
     ],
-    "viMeaning": "bán; thực hiện (một kế hoạch, âm mưu, v.v.)",
+    "viMeaning": "bán; thực hiện",
     "hanViet": null,
     "radical": "口",
     "radicalMeaningVi": "miệng",
@@ -33936,7 +33936,7 @@
     "pinyin": [
       "sūn"
     ],
-    "viMeaning": "cháu (nội, ngoại)",
+    "viMeaning": "cháu",
     "hanViet": null,
     "radical": "子",
     "radicalMeaningVi": "con cái",
@@ -34200,7 +34200,7 @@
     "pinyin": [
       "táo"
     ],
-    "viMeaning": "quả nho (trong 葡萄)",
+    "viMeaning": "quả nho",
     "hanViet": null,
     "radical": "艹",
     "radicalMeaningVi": "cỏ cây",
@@ -34422,7 +34422,7 @@
     "pinyin": [
       "tíng"
     ],
-    "viMeaning": "dừng; ngừng; đỗ (xe)",
+    "viMeaning": "dừng; ngừng; đỗ",
     "hanViet": "đình",
     "radical": "亻",
     "radicalMeaningVi": "người (nhân đứng)",
@@ -34530,7 +34530,7 @@
     "pinyin": [
       "tǒng"
     ],
-    "viMeaning": "cái xô; thùng (rác); thùng (dầu, v.v.)",
+    "viMeaning": "cái xô; thùng (rác); thùng",
     "hanViet": "thùng",
     "radical": "木",
     "radicalMeaningVi": "cây gỗ",
@@ -34594,7 +34594,7 @@
     "pinyin": [
       "tǔ"
     ],
-    "viMeaning": "nhóm dân tộc Thổ; họ",
+    "viMeaning": "đất; thổ nhưỡng",
     "hanViet": "thổ",
     "radical": "土",
     "radicalMeaningVi": "đất",
@@ -35421,7 +35421,7 @@
     "pinyin": [
       "xiāo"
     ],
-    "viMeaning": "giảm bớt; lắng xuống; tiêu thụ; giảm; tiêu phí (thời gian)",
+    "viMeaning": "giảm bớt; lắng xuống; tiêu thụ; giảm; tiêu phí",
     "hanViet": "tiêu",
     "radical": "氵",
     "radicalMeaningVi": "nước (ba chấm thủy)",
@@ -35869,7 +35869,7 @@
     "pinyin": [
       "xuè"
     ],
-    "viMeaning": "máu; khẩu ngữ đọc là; Lượng từ: 滴,片",
+    "viMeaning": "máu; khẩu ngữ đọc là",
     "hanViet": "huyết",
     "radical": "血",
     "radicalMeaningVi": "",
@@ -35969,7 +35969,7 @@
     "pinyin": [
       "yān"
     ],
-    "viMeaning": "thuốc lá hoặc thuốc lào; khói",
+    "viMeaning": "khói; thuốc lá",
     "hanViet": null,
     "radical": "火",
     "radicalMeaningVi": "lửa",
@@ -36168,7 +36168,7 @@
     "pinyin": [
       "yáng"
     ],
-    "viMeaning": "viết tắt của Dương Châu 揚州|扬州 ở Giang Tô; họ",
+    "viMeaning": "viết tắt của Dương Châu ở Giang Tô; họ",
     "hanViet": null,
     "radical": "扌",
     "radicalMeaningVi": "tay (tài gẩy)",
@@ -37597,7 +37597,7 @@
     "pinyin": [
       "zhī"
     ],
-    "viMeaning": "]); anh; cô",
+    "viMeaning": "anh; cô",
     "hanViet": "chi",
     "radical": "丿",
     "radicalMeaningVi": "",
@@ -38021,7 +38021,7 @@
     "pinyin": [
       "zhòng"
     ],
-    "viMeaning": "viết tắt của 眾議院|众议院, Hạ nghị viện",
+    "viMeaning": "viết tắt của , Hạ nghị viện",
     "hanViet": null,
     "radical": "人",
     "radicalMeaningVi": "người",
@@ -38199,7 +38199,7 @@
     "pinyin": [
       "zhuǎn"
     ],
-    "viMeaning": "xoay; chuyển hướng; chuyển giao",
+    "viMeaning": "chuyển; xoay; rẽ",
     "hanViet": null,
     "radical": "车",
     "radicalMeaningVi": "xe cộ",
@@ -38478,7 +38478,7 @@
     "pinyin": [
       "āi"
     ],
-    "viMeaning": "này!; (thán từ dùng để thu hút sự chú ý hoặc biểu thị ngạc nhiên hay không tán thành)",
+    "viMeaning": "này!",
     "hanViet": null,
     "radical": "口",
     "radicalMeaningVi": "miệng",
@@ -38634,7 +38634,7 @@
     "pinyin": [
       "bàn"
     ],
-    "viMeaning": "cải trang; hóa trang; đóng (một vai)",
+    "viMeaning": "cải trang; hóa trang; đóng",
     "hanViet": null,
     "radical": "扌",
     "radicalMeaningVi": "tay (tài gẩy)",
@@ -38856,7 +38856,7 @@
     "pinyin": [
       "bèi"
     ],
-    "viMeaning": "ốc tiền; động vật có vỏ; tiền tệ (cổ)",
+    "viMeaning": "ốc tiền; động vật có vỏ; tiền tệ",
     "hanViet": null,
     "radical": "贝",
     "radicalMeaningVi": "vỏ sò, tiền bạc",
@@ -39311,7 +39311,7 @@
     "pinyin": [
       "céng"
     ],
-    "viMeaning": "đã; từng; đã từng (trong quá khứ)",
+    "viMeaning": "đã; từng; đã từng",
     "hanViet": "tằng",
     "radical": "曰",
     "radicalMeaningVi": "",
@@ -39466,7 +39466,7 @@
     "pinyin": [
       "cháo"
     ],
-    "viMeaning": "viết tắt của 朝鮮|朝鲜 Triều Tiên",
+    "viMeaning": "viết tắt của Triều Tiên",
     "hanViet": "triều",
     "radical": "月",
     "radicalMeaningVi": "mặt trăng, tháng, thịt",
@@ -39819,7 +39819,7 @@
     "pinyin": [
       "chì"
     ],
-    "viMeaning": "cánh (cánh chim, cánh gà)",
+    "viMeaning": "cánh",
     "hanViet": null,
     "radical": "羽",
     "radicalMeaningVi": "",
@@ -40042,7 +40042,7 @@
     "pinyin": [
       "chòu"
     ],
-    "viMeaning": "mùi hôi; hôi thối; ngửi (mùi khó chịu)",
+    "viMeaning": "mùi hôi; hôi thối; ngửi",
     "hanViet": "xú",
     "radical": "自",
     "radicalMeaningVi": "",
@@ -40406,7 +40406,7 @@
     "pinyin": [
       "dàn"
     ],
-    "viMeaning": "(văn học) bình minh; rạng đông; đán, vai nữ trong kinh kịch Trung Quốc (truyền thống do nam diễn viên chuyên nghiệp đóng)",
+    "viMeaning": "(văn học) bình minh; rạng đông; đán, vai nữ trong kinh kịch Trung Quốc",
     "hanViet": "đán",
     "radical": "日",
     "radicalMeaningVi": "mặt trời, ngày",
@@ -40499,7 +40499,7 @@
     "pinyin": [
       "dàng"
     ],
-    "viMeaning": "(hình thức kết hợp) kệ (để hồ sơ); ngăn kéo; (hình thức kết hợp) hồ sơ; thanh ngang (của bàn v.v.)",
+    "viMeaning": "(hình thức kết hợp) kệ (để hồ sơ); ngăn kéo; (hình thức kết hợp) hồ sơ; thanh ngang",
     "hanViet": null,
     "radical": "木",
     "radicalMeaningVi": "cây gỗ",
@@ -40591,7 +40591,7 @@
     "pinyin": [
       "dié"
     ],
-    "viMeaning": "con bướm (trong 蝴蝶)",
+    "viMeaning": "con bướm",
     "hanViet": "điệp",
     "radical": "虫",
     "radicalMeaningVi": "côn trùng",
@@ -40651,7 +40651,7 @@
     "pinyin": [
       "dòng"
     ],
-    "viMeaning": "hang; lỗ; số không (cách nói rõ ràng khi đánh vần số)",
+    "viMeaning": "hang; lỗ; số không",
     "hanViet": "đọng",
     "radical": "氵",
     "radicalMeaningVi": "nước (ba chấm thủy)",
@@ -40714,7 +40714,7 @@
     "pinyin": [
       "dòu"
     ],
-    "viMeaning": "cây họ đậu; đậu hạt; đậu; đỗ ])",
+    "viMeaning": "cây; đậu hạt; đậu; đỗ",
     "hanViet": "đậu",
     "radical": "豆",
     "radicalMeaningVi": "",
@@ -40840,7 +40840,7 @@
     "pinyin": [
       "dùn"
     ],
-    "viMeaning": "cái khiên; (tiền tệ) đồng Việt Nam; đơn vị tiền tệ của một số nước (rupiah Indonesia, gulden Hà Lan, v.v.)",
+    "viMeaning": "cái khiên; (tiền tệ) đồng Việt Nam; đơn vị tiền tệ của một số nước",
     "hanViet": "thuẫn",
     "radical": "目",
     "radicalMeaningVi": "mắt",
@@ -41966,7 +41966,7 @@
     "pinyin": [
       "guǒ"
     ],
-    "viMeaning": "gói lại; bó; gói; bưu kiện; bắt phục vụ; bắt đi lính; cuỗm đi (cái gì)",
+    "viMeaning": "gói lại; bó; gói; bưu kiện; bắt phục vụ; bắt đi lính; cuỗm đi",
     "hanViet": null,
     "radical": "衣",
     "radicalMeaningVi": "quần áo",
@@ -41996,7 +41996,7 @@
     "pinyin": [
       "hā"
     ],
-    "viMeaning": "viết tắt của 哈薩克斯坦|哈萨克斯坦, Kazakhstan; viết tắt của 哈爾濱|哈尔滨, Harbin",
+    "viMeaning": "viết tắt của , Kazakhstan; viết tắt của , Harbin",
     "hanViet": "hóp",
     "radical": "口",
     "radicalMeaningVi": "miệng",
@@ -42060,7 +42060,7 @@
     "pinyin": [
       "hàn"
     ],
-    "viMeaning": "hối tiếc (cảm giác mất mát hoặc không hài lòng)",
+    "viMeaning": "hối tiếc",
     "hanViet": "hám",
     "radical": "忄",
     "radicalMeaningVi": "tim, tâm trạng (tâm đứng)",
@@ -42182,7 +42182,7 @@
     "pinyin": [
       "hú"
     ],
-    "viMeaning": "hồ; 片",
+    "viMeaning": "hồ",
     "hanViet": "hồ",
     "radical": "氵",
     "radicalMeaningVi": "nước (ba chấm thủy)",
@@ -42212,7 +42212,7 @@
     "pinyin": [
       "hú"
     ],
-    "viMeaning": "con bướm (trong 蝴蝶)",
+    "viMeaning": "con bướm",
     "hanViet": "hà",
     "radical": "虫",
     "radicalMeaningVi": "côn trùng",
@@ -42842,7 +42842,7 @@
     "pinyin": [
       "jiǎ"
     ],
-    "viMeaning": "thiên can đầu tiên trong mười thiên can 十天干; (dùng cho người hoặc vật không xác định); đầu tiên (trong danh sách, là bên trong hợp đồng, v.v.)",
+    "viMeaning": "thiên can đầu tiên trong mười thiên can 十天干; (dùng cho người hoặc vật không xác định); đầu tiên",
     "hanViet": "giáp",
     "radical": "田",
     "radicalMeaningVi": "",
@@ -43466,7 +43466,7 @@
     "pinyin": [
       "juǎn"
     ],
-    "viMeaning": "cuộn lại; cuộn; Lượng từ cho vật nhỏ được cuộn (cuộn tiền, cuộn phim, v.v.)",
+    "viMeaning": "cuộn lại; cuộn; Lượng từ cho vật nhỏ được cuộn",
     "hanViet": "quyển",
     "radical": "㔾",
     "radicalMeaningVi": "",
@@ -43690,7 +43690,7 @@
     "pinyin": [
       "kù"
     ],
-    "viMeaning": "nhà kho; kho lưu trữ; thư viện (tập tin)",
+    "viMeaning": "nhà kho; kho lưu trữ; thư viện",
     "hanViet": null,
     "radical": "广",
     "radicalMeaningVi": "mái hiên rộng",
@@ -44042,7 +44042,7 @@
     "pinyin": [
       "lǎo"
     ],
-    "viMeaning": "bà (ngoại)",
+    "viMeaning": "bà",
     "hanViet": "mụ",
     "radical": "女",
     "radicalMeaningVi": "nữ, phụ nữ",
@@ -44143,7 +44143,7 @@
     "pinyin": [
       "lí"
     ],
-    "viMeaning": "li; phân mét (厘米)",
+    "viMeaning": "li; phân mét",
     "hanViet": "li",
     "radical": "厂",
     "radicalMeaningVi": "",
@@ -44203,7 +44203,7 @@
     "pinyin": [
       "lí"
     ],
-    "viMeaning": "thủy tinh (trong 玻璃)",
+    "viMeaning": "thủy tinh",
     "hanViet": "lê",
     "radical": "王",
     "radicalMeaningVi": "ngọc, vua",
@@ -44691,7 +44691,7 @@
     "pinyin": [
       "lù"
     ],
-    "viMeaning": "sáu (chữ số chống gian lận của ngân hàng)",
+    "viMeaning": "sáu",
     "hanViet": null,
     "radical": "阝",
     "radicalMeaningVi": "gò đất hoặc thành ấp",
@@ -44762,7 +44762,7 @@
     "pinyin": [
       "lù"
     ],
-    "viMeaning": "],...)",
+    "viMeaning": "từ vựng HSK 5",
     "hanViet": null,
     "radical": "石",
     "radicalMeaningVi": "đá",
@@ -44948,7 +44948,7 @@
     "pinyin": [
       "méi"
     ],
-    "viMeaning": "hoa hồng (trong 玫瑰)",
+    "viMeaning": "hoa hồng",
     "hanViet": null,
     "radical": "王",
     "radicalMeaningVi": "ngọc, vua",
@@ -45325,7 +45325,7 @@
     "pinyin": [
       "mù"
     ],
-    "viMeaning": "(dạng kết hợp) cây; (dạng kết hợp) gỗ; không cảm xúc; tê liệt; như gỗ",
+    "viMeaning": "gỗ; cây cối",
     "hanViet": "mộc",
     "radical": "木",
     "radicalMeaningVi": "cây gỗ",
@@ -45391,7 +45391,7 @@
     "pinyin": [
       "nài"
     ],
-    "viMeaning": "bất đắc dĩ; làm sao (无奈)",
+    "viMeaning": "bất đắc dĩ; làm sao",
     "hanViet": "nại",
     "radical": "大",
     "radicalMeaningVi": "",
@@ -45461,7 +45461,7 @@
     "pinyin": [
       "nóng"
     ],
-    "viMeaning": "đậm; đặc; mạnh (mùi,...)",
+    "viMeaning": "đậm; đặc; mạnh",
     "hanViet": null,
     "radical": "氵",
     "radicalMeaningVi": "nước (ba chấm thủy)",
@@ -45492,7 +45492,7 @@
     "pinyin": [
       "ó"
     ],
-    "viMeaning": "ồ (thán từ biểu thị nghi ngờ hoặc ngạc nhiên)",
+    "viMeaning": "từ vựng HSK 5",
     "hanViet": "nga",
     "radical": "口",
     "radicalMeaningVi": "miệng",
@@ -45522,7 +45522,7 @@
     "pinyin": [
       "ōu"
     ],
-    "viMeaning": "châu Âu ]); họ",
+    "viMeaning": "châu Âu; họ",
     "hanViet": null,
     "radical": "欠",
     "radicalMeaningVi": "ngáp, thiếu",
@@ -45583,7 +45583,7 @@
     "pinyin": [
       "péi"
     ],
-    "viMeaning": "đắp đất; trồng trọt (nghĩa đen hoặc bóng); đào tạo (con người)",
+    "viMeaning": "đắp đất; trồng trọt (nghĩa đen hoặc bóng); đào tạo",
     "hanViet": "bồi",
     "radical": "土",
     "radicalMeaningVi": "đất",
@@ -45868,7 +45868,7 @@
     "pinyin": [
       "píng"
     ],
-    "viMeaning": "bình phong (đứng)",
+    "viMeaning": "bình phong",
     "hanViet": "bình",
     "radical": "户",
     "radicalMeaningVi": "",
@@ -45961,7 +45961,7 @@
     "pinyin": [
       "qǐ"
     ],
-    "viMeaning": "(hình thức ràng buộc) nhón chân và nhìn; mong chờ; trông đợi; viết tắt của 企業|企业; cách phát âm ở Đài Loan:",
+    "viMeaning": "(hình thức ràng buộc) nhón chân và nhìn; mong chờ; trông đợi; viết tắt của; cách phát âm ở Đài Loan:",
     "hanViet": "xí",
     "radical": "人",
     "radicalMeaningVi": "người",
@@ -46029,7 +46029,7 @@
     "pinyin": [
       "qiǎn"
     ],
-    "viMeaning": "cạn; nhạt (màu)",
+    "viMeaning": "cạn; nhạt",
     "hanViet": null,
     "radical": "氵",
     "radicalMeaningVi": "nước (ba chấm thủy)",
@@ -46151,7 +46151,7 @@
     "pinyin": [
       "qiāo"
     ],
-    "viMeaning": "lặng lẽ (悄悄)",
+    "viMeaning": "lặng lẽ",
     "hanViet": null,
     "radical": "忄",
     "radicalMeaningVi": "tim, tâm trạng (tâm đứng)",
@@ -46182,7 +46182,7 @@
     "pinyin": [
       "jiā"
     ],
-    "viMeaning": "cà tím (茄子)",
+    "viMeaning": "cà tím",
     "hanViet": "nhà",
     "radical": "艹",
     "radicalMeaningVi": "cỏ cây",
@@ -47198,7 +47198,7 @@
     "pinyin": [
       "shī"
     ],
-    "viMeaning": "viết tắt của Shijing 詩經|诗经, Kinh Thi",
+    "viMeaning": "viết tắt của Shijing , Kinh Thi",
     "hanViet": null,
     "radical": "讠",
     "radicalMeaningVi": "lời nói (ngôn)",
@@ -47231,7 +47231,7 @@
     "pinyin": [
       "shī"
     ],
-    "viMeaning": "(dạng kết hợp) thực hiện (quy tắc, v.v.); phân phát (của bố thí, v.v.); áp dụng (phân bón, v.v.)",
+    "viMeaning": "(dạng kết hợp) thực hiện (quy tắc, v.v.); phân phát (của bố thí, v.v.); áp dụng",
     "hanViet": "thi",
     "radical": "方",
     "radicalMeaningVi": "",
@@ -48029,7 +48029,7 @@
     "pinyin": [
       "suǒ"
     ],
-    "viMeaning": "khóa; khóa lại; ổ khóa ])",
+    "viMeaning": "khóa; khóa lại; ổ khóa",
     "hanViet": null,
     "radical": "钅",
     "radicalMeaningVi": "kim loại",
@@ -48152,7 +48152,7 @@
     "pinyin": [
       "tiē"
     ],
-    "viMeaning": "dán; dính; đăng (ví dụ: trên blog)",
+    "viMeaning": "dán; dính; đăng",
     "hanViet": null,
     "radical": "贝",
     "radicalMeaningVi": "vỏ sò, tiền bạc",
@@ -48219,7 +48219,7 @@
     "pinyin": [
       "tóu"
     ],
-    "viMeaning": "ném (thứ gì theo hướng cụ thể: bóng, lao, lựu đạn, v.v.); bỏ phiếu; phóng (ánh nhìn, bóng, v.v.)",
+    "viMeaning": "ném (thứ gì theo hướng cụ thể: bóng, lao, lựu đạn, v.v.); bỏ phiếu; phóng",
     "hanViet": "đầu",
     "radical": "扌",
     "radicalMeaningVi": "tay (tài gẩy)",
@@ -48253,7 +48253,7 @@
     "pinyin": [
       "tú"
     ],
-    "viMeaning": "con đường (nghĩa đen và nghĩa bóng)",
+    "viMeaning": "con đường",
     "hanViet": "đồ",
     "radical": "辶",
     "radicalMeaningVi": "bước đi (quai xước)",
@@ -48419,7 +48419,7 @@
     "pinyin": [
       "wān"
     ],
-    "viMeaning": "uốn cong; cong; một khúc cua; một chỗ rẽ (trên đường, v.v.)",
+    "viMeaning": "uốn cong; cong; một khúc cua; một chỗ rẽ",
     "hanViet": null,
     "radical": "弓",
     "radicalMeaningVi": "",
@@ -48513,7 +48513,7 @@
     "pinyin": [
       "wéi"
     ],
-    "viMeaning": "chỉ; một mình; -ism ], chủ nghĩa duy lý)",
+    "viMeaning": "chỉ; một mình; -ism ], chủ nghĩa duy lý",
     "hanViet": "dõi",
     "radical": "口",
     "radicalMeaningVi": "miệng",
@@ -48543,7 +48543,7 @@
     "pinyin": [
       "wéi"
     ],
-    "viMeaning": "viết tắt của Duy Ngô Nhĩ 維吾爾|维吾尔; họ",
+    "viMeaning": "viết tắt của Duy Ngô Nhĩ; họ",
     "hanViet": null,
     "radical": "纟",
     "radicalMeaningVi": "sợi tơ",
@@ -48675,7 +48675,7 @@
     "pinyin": [
       "wèi"
     ],
-    "viMeaning": "dạ dày; Lượng từ: 個|个",
+    "viMeaning": "dạ dày",
     "hanViet": null,
     "radical": "⺼",
     "radicalMeaningVi": "",
@@ -48829,7 +48829,7 @@
     "pinyin": [
       "wǔ"
     ],
-    "viMeaning": "đội năm người lính; kết giao; văn tự phòng chống gian lận số năm (trong ngân hàng)",
+    "viMeaning": "đội năm người lính; kết giao; văn tự phòng chống gian lận số năm",
     "hanViet": "ngũ",
     "radical": "亻",
     "radicalMeaningVi": "người (nhân đứng)",
@@ -48890,7 +48890,7 @@
     "pinyin": [
       "wù"
     ],
-    "viMeaning": "sương mù; sương; 陣|阵",
+    "viMeaning": "sương mù; sương",
     "hanViet": null,
     "radical": "雨",
     "radicalMeaningVi": "mưa",
@@ -49011,7 +49011,7 @@
     "pinyin": [
       "xián"
     ],
-    "viMeaning": "đóng kín; ]) nhàn rỗi; không có việc",
+    "viMeaning": "đóng kín; nhàn rỗi; không có việc",
     "hanViet": null,
     "radical": "门",
     "radicalMeaningVi": "cửa",
@@ -49781,7 +49781,7 @@
     "pinyin": [
       "yā"
     ],
-    "viMeaning": "vịt ]); (tiếng lóng) trai mại dâm",
+    "viMeaning": "vịt; (tiếng lóng) trai mại dâm",
     "hanViet": null,
     "radical": "鸟",
     "radicalMeaningVi": "chim",
@@ -49811,7 +49811,7 @@
     "pinyin": [
       "ya"
     ],
-    "viMeaning": "(trợ từ tương đương với 啊 sau nguyên âm, biểu đạt sự ngạc nhiên hoặc nghi ngờ)",
+    "viMeaning": "từ vựng HSK 5",
     "hanViet": "nhá",
     "radical": "口",
     "radicalMeaningVi": "miệng",
@@ -50260,7 +50260,7 @@
     "pinyin": [
       "yìng"
     ],
-    "viMeaning": "phản chiếu (ánh sáng); chiếu; phát (hình ảnh lên màn hình, v.v.)",
+    "viMeaning": "phản chiếu (ánh sáng); chiếu; phát",
     "hanViet": "ánh",
     "radical": "日",
     "radicalMeaningVi": "mặt trời, ngày",
@@ -50896,7 +50896,7 @@
     "pinyin": [
       "zèng"
     ],
-    "viMeaning": "tặng; đẩy lùi; trao tặng danh hiệu sau khi chết (cũ)",
+    "viMeaning": "tặng; đẩy lùi; trao tặng danh hiệu sau khi chết",
     "hanViet": null,
     "radical": "贝",
     "radicalMeaningVi": "vỏ sò, tiền bạc",
@@ -51087,7 +51087,7 @@
     "pinyin": [
       "zhǎng"
     ],
-    "viMeaning": "tăng (giá cả, sông ngòi)",
+    "viMeaning": "tăng",
     "hanViet": null,
     "radical": "氵",
     "radicalMeaningVi": "nước (ba chấm thủy)",
@@ -51666,7 +51666,7 @@
     "pinyin": [
       "zhū"
     ],
-    "viMeaning": "lợn; heo; 頭|头",
+    "viMeaning": "lợn; heo",
     "hanViet": null,
     "radical": "犭",
     "radicalMeaningVi": "thú (khuyển)",
@@ -51696,7 +51696,7 @@
     "pinyin": [
       "zhú"
     ],
-    "viMeaning": "tre; 支,根; bộ Khang Hy số 118",
+    "viMeaning": "tre; bộ Khang Hy số 118",
     "hanViet": "trúc",
     "radical": "竹",
     "radicalMeaningVi": "tre trúc",
@@ -51787,7 +51787,7 @@
     "pinyin": [
       "zhù"
     ],
-    "viMeaning": "tên gọi tắt của Quý Dương 貴陽|贵阳",
+    "viMeaning": "tên gọi tắt của Quý Dương",
     "hanViet": "trúc",
     "radical": "⺮",
     "radicalMeaningVi": "tre trúc",
@@ -52934,7 +52934,7 @@
     "pinyin": [
       "chái"
     ],
-    "viMeaning": "củi; gầy (thịt); ốm (người)",
+    "viMeaning": "củi; gầy (thịt); ốm",
     "hanViet": "sài",
     "radical": "木",
     "radicalMeaningVi": "cây gỗ",
@@ -53666,7 +53666,7 @@
     "pinyin": [
       "cù"
     ],
-    "viMeaning": "giấm; ghen tuông (trong tình yêu)",
+    "viMeaning": "giấm; ghen tuông",
     "hanViet": null,
     "radical": "酉",
     "radicalMeaningVi": "",
@@ -53789,7 +53789,7 @@
     "pinyin": [
       "dā"
     ],
-    "viMeaning": "dựng; lắp đặt (giàn giáo); treo (quần áo lên sào)",
+    "viMeaning": "dựng; lắp đặt (giàn giáo); treo",
     "hanViet": "đắp",
     "radical": "扌",
     "radicalMeaningVi": "tay (tài gẩy)",
@@ -53970,7 +53970,7 @@
     "pinyin": [
       "dào"
     ],
-    "viMeaning": "lúa; gạo (Oryza sativa)",
+    "viMeaning": "lúa; gạo",
     "hanViet": null,
     "radical": "禾",
     "radicalMeaningVi": "lúa",
@@ -54000,7 +54000,7 @@
     "pinyin": [
       "dé"
     ],
-    "viMeaning": "nước Đức; tiếng Đức; viết tắt của 德國|德国",
+    "viMeaning": "nước Đức; tiếng Đức; viết tắt của",
     "hanViet": "đức",
     "radical": "彳",
     "radicalMeaningVi": "",
@@ -54242,7 +54242,7 @@
     "pinyin": [
       "dòng"
     ],
-    "viMeaning": "lượng từ cho nhà hoặc tòa nhà; xà nhà (cũ)",
+    "viMeaning": "lượng từ cho nhà hoặc tòa nhà; xà nhà",
     "hanViet": null,
     "radical": "木",
     "radicalMeaningVi": "cây gỗ",
@@ -54428,7 +54428,7 @@
     "pinyin": [
       "dūn"
     ],
-    "viMeaning": "ngồi xổm; ngồi chồm hỗm; lưu lại (một nơi)",
+    "viMeaning": "ngồi xổm; ngồi chồm hỗm; lưu lại",
     "hanViet": null,
     "radical": "足",
     "radicalMeaningVi": "chân",
@@ -55070,7 +55070,7 @@
     "pinyin": [
       "gān"
     ],
-    "viMeaning": "gan; 個|个; (lóng) cày cuốc thâu đêm (chơi game)",
+    "viMeaning": "gan; (lóng) cày cuốc thâu đêm",
     "hanViet": "gan",
     "radical": "⺼",
     "radicalMeaningVi": "",
@@ -55100,7 +55100,7 @@
     "pinyin": [
       "gān"
     ],
-    "viMeaning": "ngượng ngùng (trong 尴尬)",
+    "viMeaning": "ngượng ngùng",
     "hanViet": null,
     "radical": "尢",
     "radicalMeaningVi": "",
@@ -55160,7 +55160,7 @@
     "pinyin": [
       "gǎng"
     ],
-    "viMeaning": "Hồng Kông ]); họ",
+    "viMeaning": "Hồng Kông; họ",
     "hanViet": "cảng",
     "radical": "氵",
     "radicalMeaningVi": "nước (ba chấm thủy)",
@@ -55281,7 +55281,7 @@
     "pinyin": [
       "gōng"
     ],
-    "viMeaning": "cung điện; đền thờ; thiến (như một hình phạt thân thể)",
+    "viMeaning": "cung điện; đền thờ; thiến",
     "hanViet": "cung",
     "radical": "宀",
     "radicalMeaningVi": "mái nhà",
@@ -55983,7 +55983,7 @@
     "pinyin": [
       "hěn"
     ],
-    "viMeaning": "tàn nhẫn; dữ dội; hung dữ; kiên quyết; quả quyết; cứng rắn (lòng dạ)",
+    "viMeaning": "tàn nhẫn; dữ dội; hung dữ; kiên quyết; quả quyết; cứng rắn",
     "hanViet": null,
     "radical": "犭",
     "radicalMeaningVi": "thú (khuyển)",
@@ -56073,7 +56073,7 @@
     "pinyin": [
       "hóng"
     ],
-    "viMeaning": "lớn; vĩ đại; macro (tin học)",
+    "viMeaning": "lớn; vĩ đại; macro",
     "hanViet": null,
     "radical": "宀",
     "radicalMeaningVi": "mái nhà",
@@ -56443,7 +56443,7 @@
     "pinyin": [
       "jí"
     ],
-    "viMeaning": "may mắn; giga- (nghĩa là tỷ hoặc 10^9)",
+    "viMeaning": "may mắn; giga-",
     "hanViet": "cát",
     "radical": "口",
     "radicalMeaningVi": "miệng",
@@ -56533,7 +56533,7 @@
     "pinyin": [
       "jià"
     ],
-    "viMeaning": "(phụ nữ) kết hôn; gả con gái; chuyển giao (trách nhiệm, v.v.)",
+    "viMeaning": "(phụ nữ) kết hôn; gả con gái; chuyển giao",
     "hanViet": "giá",
     "radical": "女",
     "radicalMeaningVi": "nữ, phụ nữ",
@@ -56623,7 +56623,7 @@
     "pinyin": [
       "jiān"
     ],
-    "viMeaning": "vai; gánh vác (trách nhiệm, v.v.)",
+    "viMeaning": "vai; gánh vác",
     "hanViet": null,
     "radical": "⺼",
     "radicalMeaningVi": "",
@@ -56714,7 +56714,7 @@
     "pinyin": [
       "jiàn"
     ],
-    "viMeaning": "kiếm hai lưỡi; 把; lượng từ cho nhát kiếm",
+    "viMeaning": "kiếm hai lưỡi; lượng từ cho nhát kiếm",
     "hanViet": null,
     "radical": "刂",
     "radicalMeaningVi": "dao (đao đứng)",
@@ -57719,7 +57719,7 @@
     "pinyin": [
       "lán"
     ],
-    "viMeaning": "hoa lan (蘭花|兰花 Cymbidium goeringii); cây hương thảo thơm (蘭草|兰草 Eupatorium fortunei); mộc lan (木蘭|木兰)",
+    "viMeaning": "hoa lan ( Cymbidium goeringii); cây hương thảo thơm ( Eupatorium fortunei); mộc lan",
     "hanViet": null,
     "radical": "丷",
     "radicalMeaningVi": "",
@@ -57749,7 +57749,7 @@
     "pinyin": [
       "lán"
     ],
-    "viMeaning": "chặn đường; cản trở; vẫy (xe taxi)",
+    "viMeaning": "chặn đường; cản trở; vẫy",
     "hanViet": null,
     "radical": "扌",
     "radicalMeaningVi": "tay (tài gẩy)",
@@ -57839,7 +57839,7 @@
     "pinyin": [
       "láng"
     ],
-    "viMeaning": "sói; 隻|只,條|条",
+    "viMeaning": "sói",
     "hanViet": "lang",
     "radical": "犭",
     "radicalMeaningVi": "thú (khuyển)",
@@ -57930,7 +57930,7 @@
     "pinyin": [
       "láo"
     ],
-    "viMeaning": "chắc chắn; vững chắc; chuồng (cho động vật)",
+    "viMeaning": "chắc chắn; vững chắc; chuồng",
     "hanViet": "lao",
     "radical": "牛",
     "radicalMeaningVi": "",
@@ -57960,7 +57960,7 @@
     "pinyin": [
       "léi"
     ],
-    "viMeaning": "sấm sét; (dạng kết hợp) mìn (quân sự), như trong 地雷 mìn đất; (thông tục) sốc; làm kinh ngạc; làm sững sờ",
+    "viMeaning": "sấm sét; (dạng kết hợp) mìn (quân sự), như trong 地雷 mìn đất; sốc; làm kinh ngạc; làm sững sờ",
     "hanViet": "lôi",
     "radical": "雨",
     "radicalMeaningVi": "mưa",
@@ -57991,7 +57991,7 @@
     "pinyin": [
       "lì"
     ],
-    "viMeaning": "hạt; nhỏ; lượng từ cho những vật nhỏ tròn (như hạt đậu, viên đạn, đậu phộng, viên thuốc, hạt gạo, v.v.)",
+    "viMeaning": "hạt; nhỏ; lượng từ cho những vật nhỏ tròn",
     "hanViet": "lạp",
     "radical": "米",
     "radicalMeaningVi": "gạo",
@@ -58051,7 +58051,7 @@
     "pinyin": [
       "liàn"
     ],
-    "viMeaning": "dây xích; sợi cáp (đơn vị đo chiều dài: 100 sải, khoảng 185 m); dây xích (đơn vị đo chiều dài: 66 feet, khoảng 20 m)",
+    "viMeaning": "dây xích; sợi cáp (đơn vị đo chiều dài: 100 sải, khoảng 185 m); dây xích",
     "hanViet": null,
     "radical": "钅",
     "radicalMeaningVi": "kim loại",
@@ -58601,7 +58601,7 @@
     "pinyin": [
       "méi"
     ],
-    "viMeaning": "mận; hoa mơ; mơ Nhật Bản (Prunus mume)",
+    "viMeaning": "mận; hoa mơ; mơ Nhật Bản",
     "hanViet": "mai",
     "radical": "木",
     "radicalMeaningVi": "cây gỗ",
@@ -59206,7 +59206,7 @@
     "pinyin": [
       "pèi"
     ],
-    "viMeaning": "kính trọng; đeo (thắt lưng,...)",
+    "viMeaning": "kính trọng; đeo",
     "hanViet": null,
     "radical": "亻",
     "radicalMeaningVi": "người (nhân đứng)",
@@ -59236,7 +59236,7 @@
     "pinyin": [
       "pēn"
     ],
-    "viMeaning": "phun ra; bắn ra; xịt ra; phụt; (lóng) chỉ trích dữ dội (đặc biệt là trên mạng)",
+    "viMeaning": "phun ra; bắn ra; xịt ra; phụt; (lóng) chỉ trích dữ dội",
     "hanViet": null,
     "radical": "口",
     "radicalMeaningVi": "miệng",
@@ -59601,7 +59601,7 @@
     "pinyin": [
       "qí"
     ],
-    "viMeaning": "cờ (cờ vua, cờ tướng)",
+    "viMeaning": "cờ",
     "hanViet": "cời",
     "radical": "木",
     "radicalMeaningVi": "cây gỗ",
@@ -59850,7 +59850,7 @@
     "pinyin": [
       "qiāng"
     ],
-    "viMeaning": "(hình thức kết hợp) khoang; giai điệu; giọng (trong lời nói)",
+    "viMeaning": "(hình thức kết hợp) khoang; giai điệu; giọng",
     "hanViet": "xoang",
     "radical": "⺼",
     "radicalMeaningVi": "",
@@ -59880,7 +59880,7 @@
     "pinyin": [
       "qiáo"
     ],
-    "viMeaning": "nhìn; xem; khám (bác sĩ)",
+    "viMeaning": "nhìn; xem; khám",
     "hanViet": null,
     "radical": "目",
     "radicalMeaningVi": "mắt",
@@ -60001,7 +60001,7 @@
     "pinyin": [
       "qǔ"
     ],
-    "viMeaning": "lấy vợ; kết hôn (với phụ nữ)",
+    "viMeaning": "lấy vợ; kết hôn",
     "hanViet": "thú",
     "radical": "女",
     "radicalMeaningVi": "nữ, phụ nữ",
@@ -60031,7 +60031,7 @@
     "pinyin": [
       "quān"
     ],
-    "viMeaning": "hình tròn; cái vòng; vòng lặp ]); lượng từ cho vòng lặp, quỹ đạo, vòng đua, v.v; bao quanh; xoay quanh",
+    "viMeaning": "hình tròn; cái vòng; vòng lặp; lượng từ cho vòng lặp, quỹ đạo, vòng đua, v.v; bao quanh; xoay quanh",
     "hanViet": "khuyên",
     "radical": "囗",
     "radicalMeaningVi": "",
@@ -60061,7 +60061,7 @@
     "pinyin": [
       "quàn"
     ],
-    "viMeaning": "trái phiếu (đặc biệt là tài liệu chia làm hai, mỗi bên giữ một nửa); hợp đồng; văn tự (tức là giấy tờ sở hữu)",
+    "viMeaning": "trái phiếu (đặc biệt là tài liệu chia làm hai, mỗi bên giữ một nửa); hợp đồng; văn tự",
     "hanViet": null,
     "radical": "刀",
     "radicalMeaningVi": "dao",
@@ -60091,7 +60091,7 @@
     "pinyin": [
       "rǎng"
     ],
-    "viMeaning": "(hình thức kết hợp) đất; đất đai; (văn học) mặt đất ])",
+    "viMeaning": "(hình thức kết hợp) đất; đất đai; (văn học) mặt đất",
     "hanViet": "nhưỡng",
     "radical": "土",
     "radicalMeaningVi": "đất",
@@ -60245,7 +60245,7 @@
     "pinyin": [
       "sāi"
     ],
-    "viMeaning": "Serbia; Người Serbia; viết tắt của 塞爾維亞|塞尔维亚",
+    "viMeaning": "Serbia; Người Serbia; viết tắt của",
     "hanViet": "tắc",
     "radical": "土",
     "radicalMeaningVi": "đất",
@@ -61091,7 +61091,7 @@
     "pinyin": [
       "tàn"
     ],
-    "viMeaning": "cacbon (hoá học)",
+    "viMeaning": "cacbon",
     "hanViet": null,
     "radical": "石",
     "radicalMeaningVi": "đá",
@@ -61122,7 +61122,7 @@
     "pinyin": [
       "tàng"
     ],
-    "viMeaning": "làm bỏng; bị bỏng (do nước nóng); chần (nấu ăn)",
+    "viMeaning": "làm bỏng; bị bỏng (do nước nóng); chần",
     "hanViet": null,
     "radical": "火",
     "radicalMeaningVi": "lửa",
@@ -61307,7 +61307,7 @@
     "pinyin": [
       "tóng"
     ],
-    "viMeaning": "đồng (hóa học); xem thêm 紅銅|红铜",
+    "viMeaning": "đồng (hóa học); xem thêm",
     "hanViet": null,
     "radical": "钅",
     "radicalMeaningVi": "kim loại",
@@ -61338,7 +61338,7 @@
     "pinyin": [
       "tǒng"
     ],
-    "viMeaning": "ống; hình trụ; bao bọc trong vật hình trụ (như tay áo, v.v.)",
+    "viMeaning": "ống; hình trụ; bao bọc trong vật hình trụ",
     "hanViet": "đồng",
     "radical": "⺮",
     "radicalMeaningVi": "tre trúc",
@@ -61861,7 +61861,7 @@
     "pinyin": [
       "wū"
     ],
-    "viMeaning": "viết tắt của Ukraine 烏克蘭|乌克兰; họ",
+    "viMeaning": "viết tắt của Ukraine; họ",
     "hanViet": null,
     "radical": "丿",
     "radicalMeaningVi": "",
@@ -62372,7 +62372,7 @@
     "pinyin": [
       "xù"
     ],
-    "viMeaning": "tích trữ; nuôi (ví dụ: râu); ấp ủ (ý tưởng)",
+    "viMeaning": "tích trữ; nuôi (ví dụ: râu); ấp ủ",
     "hanViet": null,
     "radical": "艹",
     "radicalMeaningVi": "cỏ cây",
@@ -62738,7 +62738,7 @@
     "pinyin": [
       "yǎng"
     ],
-    "viMeaning": "ôxy (hóa học)",
+    "viMeaning": "ôxy",
     "hanViet": null,
     "radical": "气",
     "radicalMeaningVi": "",
@@ -63106,7 +63106,7 @@
     "pinyin": [
       "yīng"
     ],
-    "viMeaning": "Anh (nước); Vương Quốc Anh; viết tắt của 英國|英国",
+    "viMeaning": "Anh (nước); Vương Quốc Anh; viết tắt của",
     "hanViet": "anh",
     "radical": "艹",
     "radicalMeaningVi": "cỏ cây",
@@ -63658,7 +63658,7 @@
     "pinyin": [
       "zào"
     ],
-    "viMeaning": "khô; khô cằn; nóng nảy; bực bội; (dạng kết hợp) ]) thịt băm",
+    "viMeaning": "khô; khô cằn; nóng nảy; bực bội; (dạng kết hợp) thịt băm",
     "hanViet": "táo",
     "radical": "火",
     "radicalMeaningVi": "lửa",
@@ -63689,7 +63689,7 @@
     "pinyin": [
       "zhā"
     ],
-    "viMeaning": "chích; đâm hoặc chọc (kim, v.v.); cốc hoặc bình dùng để rót bia (từ mượn từ \"jar\")",
+    "viMeaning": "chích; đâm hoặc chọc (kim, v.v.); cốc hoặc bình dùng để rót bia",
     "hanViet": "trát",
     "radical": "扌",
     "radicalMeaningVi": "tay (tài gẩy)",
@@ -63719,7 +63719,7 @@
     "pinyin": [
       "zhái"
     ],
-    "viMeaning": "nơi cư trú; (thông tục) ở nhà; rúc ở nhà",
+    "viMeaning": "nơi cư trú; ở nhà; rúc ở nhà",
     "hanViet": null,
     "radical": "宀",
     "radicalMeaningVi": "mái nhà",
@@ -63780,7 +63780,7 @@
     "pinyin": [
       "zhǎn"
     ],
-    "viMeaning": "mới tinh (崭新)",
+    "viMeaning": "mới tinh",
     "hanViet": null,
     "radical": "山",
     "radicalMeaningVi": "núi",
@@ -63872,7 +63872,7 @@
     "pinyin": [
       "zhěn"
     ],
-    "viMeaning": "gối; gối đầu; dựa đầu ] cho nghĩa này)",
+    "viMeaning": "gối; gối đầu; dựa đầu ] cho nghĩa này",
     "hanViet": "chẳm",
     "radical": "木",
     "radicalMeaningVi": "cây gỗ",
@@ -63933,7 +63933,7 @@
     "pinyin": [
       "zhēng"
     ],
-    "viMeaning": "mở (mắt)",
+    "viMeaning": "mở",
     "hanViet": null,
     "radical": "目",
     "radicalMeaningVi": "mắt",
@@ -64054,7 +64054,7 @@
     "pinyin": [
       "zhí"
     ],
-    "viMeaning": "cháu (con anh/em trai)",
+    "viMeaning": "cháu",
     "hanViet": null,
     "radical": "亻",
     "radicalMeaningVi": "người (nhân đứng)",
@@ -64264,7 +64264,7 @@
     "pinyin": [
       "zhū"
     ],
-    "viMeaning": "hạt; trân châu; 顆|颗",
+    "viMeaning": "hạt; trân châu",
     "hanViet": "châu",
     "radical": "王",
     "radicalMeaningVi": "ngọc, vua",
@@ -64476,7 +64476,7 @@
     "pinyin": [
       "chuí"
     ],
-    "viMeaning": "búa; vồ ]); đập; đánh ])",
+    "viMeaning": "búa; vồ; đập; đánh",
     "hanViet": "chòi",
     "radical": "木",
     "radicalMeaningVi": "cây gỗ",
@@ -64626,7 +64626,7 @@
     "pinyin": [
       "zòu"
     ],
-    "viMeaning": "chơi nhạc; đạt được; dâng sớ lên hoàng đế (xưa)",
+    "viMeaning": "chơi nhạc; đạt được; dâng sớ lên hoàng đế",
     "hanViet": "tấu",
     "radical": "大",
     "radicalMeaningVi": "",

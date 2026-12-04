@@ -27,7 +27,7 @@ META_SLOP_RE = re.compile(
 )
 
 BROKEN_GLOSS_RE = re.compile(
-    r"(dạng biến thể|biến thể er hoá|dùng trong\s+\S+|phản động|chống cộng sản|\(\([^)]*\)\)|CL:|LT:|\[[a-z]+\d)"
+    r"(dạng biến thể|biến thể er hoá|dùng trong\s+\S+|phản động|chống cộng sản|\(\([^)]*\)\)|CL:|LT:|\[[a-z]+\d|[\u4e00-\u9fff]+\|[\u4e00-\u9fff]+|\]\)|Lượng từ:\s*[\u4e00-\u9fff]+|Thập lục quốc|Tứ thư 四書|viết tắt của 書經)"
 )
 
 CHINESE_NAME_RE = re.compile(r"(林娜|王朋|李友|张明|赵敏|陈刚|周琳|吴超|孙悦|高强|郑伟|马兰|杨洋|黄磊|刘芳|徐涛|谢娜|韩梅|李雷|大卫)")

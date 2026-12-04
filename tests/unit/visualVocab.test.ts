@@ -6,18 +6,49 @@ import {
   buildVocabDrill,
   evaluateVocabDrillResponse
 } from "@domain/vocabulary/vocabPracticeEngine";
-import type { VocabEntry } from "@domain/schemas";
+import type { VisualAsset, VocabEntry } from "@domain/schemas";
 
 const VOCAB_PATH = path.join(process.cwd(), "public", "data", "vocab", "hsk-all.json");
+const MANIFEST_PATH = path.join(process.cwd(), "ASSET_MANIFEST.json");
 const vocabAll = JSON.parse(fs.readFileSync(VOCAB_PATH, "utf8")) as VocabEntry[];
+const manifest = JSON.parse(fs.readFileSync(MANIFEST_PATH, "utf8")) as { assets: VisualAsset[] };
 
-describe("Visual Vocabulary Academy (M27)", () => {
-  it("attaches at least 1,500 distinct local visual assets to concrete HSK words", () => {
+const ABSTRACT_OR_FUNCTION_WORDS = new Set([
+  "是", "会", "可以", "能", "对", "去", "和", "里", "从", "帮", "班",
+  "服务", "的", "了", "着", "过", "吗", "呢", "吧", "很", "太", "真"
+]);
+
+const BANNED_OPENMOJI_URLS = [
+  "emoji-1F96B", // canned food previously attached to 会
+  "emoji-1F5D1", // wastebasket previously attached to 可以
+  "emoji-1F44A", // fist previously attached to 是
+  "emoji-1F5EF", // right anger bubble previously attached to 对
+  "emoji-1F500", // shuffle tracks previously attached to 洗
+  "emoji-1F234", // Japanese passing button
+  "emoji-1F202", // Japanese service button
+  "emoji-1FAB9"  // empty nest previously attached to 家
+];
+
+describe("Visual Vocabulary Academy (M27/M38)", () => {
+  it("attaches at least 1,100 verified local visual assets strictly to concrete HSK words without abstract mismatches", () => {
     const withVisual = vocabAll.filter((v) => Boolean(v.assetId && v.assetPath));
-    expect(withVisual.length).toBeGreaterThanOrEqual(1500);
+    expect(withVisual.length).toBeGreaterThanOrEqual(1100);
 
     const uniquePaths = new Set(withVisual.map((v) => v.assetPath));
     expect(uniquePaths.size).toBe(withVisual.length);
+
+    const leakedAbstract = withVisual.filter((v) => ABSTRACT_OR_FUNCTION_WORDS.has(v.simplified));
+    expect(leakedAbstract).toEqual([]);
+
+    const vocabAssets = manifest.assets.filter((a) => a.category === "vocab");
+    for (const badUrl of BANNED_OPENMOJI_URLS) {
+      expect(vocabAssets.some((a) => a.sourceUrl.includes(badUrl))).toBe(false);
+    }
+
+    const leaksInManifest = manifest.assets.filter(
+      (a) => /\[[a-z]+\d|CL:|LT:|dạng biến thể|phản động/.test(`${a.altVi} ${a.learningObjectiveVi}`)
+    );
+    expect(leaksInManifest).toEqual([]);
   });
 
   it("supports all 9 visual drill modes including active sentence and writing modes", () => {

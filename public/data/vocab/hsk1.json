@@ -13,14 +13,14 @@
     "pinyinPlain": "ai",
     "pos": "动",
     "posVi": "Động từ",
-    "viMeaning": "yêu; thích; tình cảm; có khuynh hướng (làm gì đó); có xu hướng (xảy ra)",
+    "viMeaning": "yêu; thích; tình cảm; có khuynh hướng (làm gì đó); có xu hướng",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-1-s1",
         "pos": "动",
-        "viMeaning": "yêu; thích; tình cảm; có khuynh hướng (làm gì đó); có xu hướng (xảy ra)",
+        "viMeaning": "yêu; thích; tình cảm; có khuynh hướng (làm gì đó); có xu hướng",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -179,14 +179,14 @@
     "pinyinPlain": "baba",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "(thông tục) cha; ba; 位",
+    "viMeaning": "cha; ba",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-3-s1",
         "pos": "名",
-        "viMeaning": "(thông tục) cha; ba; 位",
+        "viMeaning": "cha; ba",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -680,14 +680,14 @@
     "pinyinPlain": "baozi",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "bánh bao (bánh hấp có nhân)",
+    "viMeaning": "bánh bao",
     "hanViet": "bao tí",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-8-s1",
         "pos": "名",
-        "viMeaning": "bánh bao (bánh hấp có nhân)",
+        "viMeaning": "bánh bao",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -764,14 +764,14 @@
     "pinyinPlain": "beizi",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "cốc; ly; 隻|只",
+    "viMeaning": "cốc; ly",
     "hanViet": "bôi tí",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-9-s1",
         "pos": "名",
-        "viMeaning": "cốc; ly; 隻|只",
+        "viMeaning": "cốc; ly",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -841,7 +841,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-9",
-    "assetPath": "/assets/vocab/wp_v-9.webp",
+    "assetPath": "/assets/vocab/om_v-9.svg",
     "visualCategory": "objects",
     "basicExample": {
       "id": "ex-v-9-basic",
@@ -1487,14 +1487,14 @@
     "pinyinPlain": "cai",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "rau ]); món ăn ]); (kỹ năng, v.v.) yếu; kém",
+    "viMeaning": "rau; thức ăn; món ăn",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-16-s1",
         "pos": "名",
-        "viMeaning": "rau ]); món ăn ]); (kỹ năng, v.v.) yếu; kém",
+        "viMeaning": "rau; thức ăn; món ăn",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -1581,7 +1581,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-16",
-    "assetPath": "/assets/vocab/wp_v-16.webp",
+    "assetPath": "/assets/vocab/om_v-16.svg",
     "visualCategory": "vegetables",
     "basicExample": {
       "id": "ex-v-16-basic",
@@ -1606,14 +1606,14 @@
     "pinyinPlain": "cha",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "trà; cây trà; 壺|壶",
+    "viMeaning": "trà; cây chè",
     "hanViet": "trà",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-17-s1",
         "pos": "名",
-        "viMeaning": "trà; cây trà; 壺|壶",
+        "viMeaning": "trà; cây chè",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -1682,8 +1682,8 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-17",
-    "assetPath": "/assets/vocab/wp_v-17.webp",
-    "visualCategory": "plants",
+    "assetPath": "/assets/vocab/om_v-17.svg",
+    "visualCategory": "drinks",
     "basicExample": {
       "id": "ex-v-17-basic",
       "zh": "爷爷饭后习惯泡一壶绿茶，慢慢喝着休息。",
@@ -1808,14 +1808,14 @@
     "pinyinPlain": "chaoshi",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "siêu thị ])",
+    "viMeaning": "siêu thị",
     "hanViet": "siêu thị",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-19-s1",
         "pos": "名",
-        "viMeaning": "siêu thị ])",
+        "viMeaning": "siêu thị",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -2076,14 +2076,14 @@
     "pinyinPlain": "chuzuche",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "taxi; xe thuê (Đài Loan)",
+    "viMeaning": "taxi; xe thuê",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-22-s1",
         "pos": "名",
-        "viMeaning": "taxi; xe thuê (Đài Loan)",
+        "viMeaning": "taxi; xe thuê",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -2136,7 +2136,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-22",
-    "assetPath": "/assets/vocab/wp_v-22.webp",
+    "assetPath": "/assets/vocab/om_v-22.svg",
     "visualCategory": "transport",
     "basicExample": {
       "id": "ex-v-22-basic",
@@ -2347,14 +2347,14 @@
     "pinyinPlain": "da",
     "pos": "形",
     "posVi": "Tính từ",
-    "viMeaning": "to; lớn; vĩ đại; lớn tuổi hơn; người lớn nhất ])",
+    "viMeaning": "to; lớn; vĩ đại; lớn tuổi hơn",
     "hanViet": "đại",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-25-s1",
         "pos": "形",
-        "viMeaning": "to; lớn; vĩ đại; lớn tuổi hơn; người lớn nhất ])",
+        "viMeaning": "to; lớn; vĩ đại; lớn tuổi hơn",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -2565,14 +2565,14 @@
     "pinyinPlain": "daxue",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "Đại học, một trong Tứ thư 四書|四书 của Nho giáo",
+    "viMeaning": "trường đại học; bậc đại học",
     "hanViet": null,
     "hanVietWarning": "Nghĩa là 'trường đại học', phân biệt với 'lớn'.",
     "senses": [
       {
         "senseId": "v-27-s1",
         "pos": "名",
-        "viMeaning": "Đại học, một trong Tứ thư 四書|四书 của Nho giáo",
+        "viMeaning": "trường đại học; bậc đại học",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -2716,14 +2716,14 @@
     "pinyinPlain": "dao",
     "pos": "动",
     "posVi": "Động từ",
-    "viMeaning": "đến; tới; rời đi đến; đi đến; đến (một nơi); cho đến (một thời gian); lên đến (một điểm)",
+    "viMeaning": "đến; tới; rời đi đến; đi đến; đến (một nơi); cho đến (một thời gian); lên đến",
     "hanViet": "đáo",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-29-s1",
         "pos": "动",
-        "viMeaning": "đến; tới; rời đi đến; đi đến; đến (một nơi); cho đến (một thời gian); lên đến (một điểm)",
+        "viMeaning": "đến; tới; rời đi đến; đi đến; đến (một nơi); cho đến (một thời gian); lên đến",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -2809,9 +2809,6 @@
       "sourcePage": 80,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-29",
-    "assetPath": "/assets/vocab/om_v-29.svg",
-    "visualCategory": "actions",
     "basicExample": {
       "id": "ex-v-29-basic",
       "zh": "他平时不爱多说话，但每当需要到时总能拿得出真本事。",
@@ -2835,14 +2832,14 @@
     "pinyinPlain": "de",
     "pos": "助",
     "posVi": "Trợ từ",
-    "viMeaning": "của; ~(hậu tố sở hữu); (dùng sau định ngữ); (dùng để tạo thành cụm danh từ)",
+    "viMeaning": "của; ~(hậu tố sở hữu); (dùng sau định ngữ)",
     "hanViet": "đích",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-30-s1",
         "pos": "助",
-        "viMeaning": "của; ~(hậu tố sở hữu); (dùng sau định ngữ); (dùng để tạo thành cụm danh từ)",
+        "viMeaning": "của; ~(hậu tố sở hữu); (dùng sau định ngữ)",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -3070,14 +3067,14 @@
     "pinyinPlain": "didi",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "em trai; 位",
+    "viMeaning": "em trai",
     "hanViet": "đệ đệ",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-32-s1",
         "pos": "名",
-        "viMeaning": "em trai; 位",
+        "viMeaning": "em trai",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -3273,14 +3270,14 @@
     "pinyinPlain": "dian",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "quán trọ; khách sạn kiểu cũ ]); (hình thức kết hợp) cửa hàng; tiệm",
+    "viMeaning": "cửa hàng; tiệm; quán",
     "hanViet": "điếm",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-34-s1",
         "pos": "名",
-        "viMeaning": "quán trọ; khách sạn kiểu cũ ]); (hình thức kết hợp) cửa hàng; tiệm",
+        "viMeaning": "cửa hàng; tiệm; quán",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -3535,7 +3532,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-36",
-    "assetPath": "/assets/vocab/wp_v-36.webp",
+    "assetPath": "/assets/vocab/om_v-36.svg",
     "visualCategory": "objects",
     "basicExample": {
       "id": "ex-v-36-basic",
@@ -3560,14 +3557,14 @@
     "pinyinPlain": "dianshi",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "truyền hình; TV; 部",
+    "viMeaning": "truyền hình; TV",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-37-s1",
         "pos": "名",
-        "viMeaning": "truyền hình; TV; 部",
+        "viMeaning": "truyền hình; TV",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -3619,7 +3616,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-37",
-    "assetPath": "/assets/vocab/wp_v-37.webp",
+    "assetPath": "/assets/vocab/om_v-37.svg",
     "visualCategory": "objects",
     "basicExample": {
       "id": "ex-v-37-basic",
@@ -3644,14 +3641,14 @@
     "pinyinPlain": "dianying",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "phim; điện ảnh; 片,幕,場|场",
+    "viMeaning": "phim; điện ảnh",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-38-s1",
         "pos": "名",
-        "viMeaning": "phim; điện ảnh; 片,幕,場|场",
+        "viMeaning": "phim; điện ảnh",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -3728,14 +3725,14 @@
     "pinyinPlain": "dianyingyuan",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "rạp chiếu phim; rạp phim; 座",
+    "viMeaning": "rạp chiếu phim; rạp phim",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-39-s1",
         "pos": "名",
-        "viMeaning": "rạp chiếu phim; rạp phim; 座",
+        "viMeaning": "rạp chiếu phim; rạp phim",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -3995,14 +3992,14 @@
     "pinyinPlain": "du",
     "pos": "动",
     "posVi": "Động từ",
-    "viMeaning": "đọc ra; đọc to; đọc; theo học (trường); học (một môn ở trường)",
+    "viMeaning": "đọc ra; đọc to; đọc; theo học (trường); học",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-42-s1",
         "pos": "动",
-        "viMeaning": "đọc ra; đọc to; đọc; theo học (trường); học (một môn ở trường)",
+        "viMeaning": "đọc ra; đọc to; đọc; theo học (trường); học",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -4309,9 +4306,6 @@
       "sourcePage": 81,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-44",
-    "assetPath": "/assets/vocab/om_v-44.svg",
-    "visualCategory": "body",
     "basicExample": {
       "id": "ex-v-44-basic",
       "zh": "你刚才算的那笔账完全对，不用再改了。",
@@ -4513,9 +4507,6 @@
       "sourcePage": 81,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-46",
-    "assetPath": "/assets/vocab/edu_v-46.svg",
-    "visualCategory": "actions",
     "basicExample": {
       "id": "ex-v-46-basic",
       "zh": "周末来公园散步和跑步的人比平时多不少。",
@@ -4539,14 +4530,14 @@
     "pinyinPlain": "duoshao",
     "pos": "代",
     "posVi": "Đại từ",
-    "viMeaning": "số lượng; mức độ; phần nào",
+    "viMeaning": "bao nhiêu",
     "hanViet": "đa thiểu",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-47-s1",
         "pos": "代",
-        "viMeaning": "số lượng; mức độ; phần nào",
+        "viMeaning": "bao nhiêu",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -4906,14 +4897,14 @@
     "pinyinPlain": "fandian",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "nhà hàng; khách sạn; 個|个",
+    "viMeaning": "nhà hàng; khách sạn",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-51-s1",
         "pos": "名",
-        "viMeaning": "nhà hàng; khách sạn; 個|个",
+        "viMeaning": "nhà hàng; khách sạn",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -5008,14 +4999,14 @@
     "pinyinPlain": "fangjian",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "phòng; 個|个",
+    "viMeaning": "căn phòng; phòng ở",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-52-s1",
         "pos": "名",
-        "viMeaning": "phòng; 個|个",
+        "viMeaning": "căn phòng; phòng ở",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -5232,7 +5223,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-54",
-    "assetPath": "/assets/vocab/wp_v-54.webp",
+    "assetPath": "/assets/vocab/om_v-54.svg",
     "visualCategory": "transport",
     "basicExample": {
       "id": "ex-v-54-basic",
@@ -5257,14 +5248,14 @@
     "pinyinPlain": "fen",
     "pos": "量、（动、名）",
     "posVi": "Lượng từ, Động từ, Danh từ",
-    "viMeaning": "chia; tách; phân phối; phân bổ; phân biệt (tốt và xấu)",
+    "viMeaning": "chia; tách; phân phối; phân bổ; phân biệt",
     "hanViet": "phân",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-55-s1",
         "pos": "量、（动、名）",
-        "viMeaning": "chia; tách; phân phối; phân bổ; phân biệt (tốt và xấu)",
+        "viMeaning": "chia; tách; phân phối; phân bổ; phân biệt",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -5350,9 +5341,6 @@
       "sourcePage": 81,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-55",
-    "assetPath": "/assets/vocab/om_v-55.svg",
-    "visualCategory": "actions",
     "basicExample": {
       "id": "ex-v-55-basic",
       "zh": "这次社区调查收上来的建议里，大家谈得最多的是分。",
@@ -5442,14 +5430,14 @@
     "pinyinPlain": "gaoxing",
     "pos": "形",
     "posVi": "Tính từ",
-    "viMeaning": "vui; vui vẻ; sẵn lòng (làm gì đó)",
+    "viMeaning": "vui; vui vẻ; sẵn lòng",
     "hanViet": null,
     "hanVietWarning": "Nghĩa là 'vui mừng, phấn khởi', không phải 'cao hứng' kiểu tùy hứng.",
     "senses": [
       {
         "senseId": "v-57-s1",
         "pos": "形",
-        "viMeaning": "vui; vui vẻ; sẵn lòng (làm gì đó)",
+        "viMeaning": "vui; vui vẻ; sẵn lòng",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -5562,14 +5550,14 @@
     "pinyinPlain": "ge",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "bài hát; 首; hát",
+    "viMeaning": "bài hát; hát",
     "hanViet": "ca",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-58-s1",
         "pos": "名",
-        "viMeaning": "bài hát; 首; hát",
+        "viMeaning": "bài hát; hát",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -5663,14 +5651,14 @@
     "pinyinPlain": "gege",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "anh trai; 位",
+    "viMeaning": "anh trai",
     "hanViet": "ca ca",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-59-s1",
         "pos": "名",
-        "viMeaning": "anh trai; 位",
+        "viMeaning": "anh trai",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -5923,9 +5911,6 @@
       "sourcePage": 81,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-61",
-    "assetPath": "/assets/vocab/edu_v-61.svg",
-    "visualCategory": "actions",
     "basicExample": {
       "id": "ex-v-61-basic",
       "zh": "不管工作多忙，他每天都会抽出半小时静下心来给。",
@@ -6153,14 +6138,14 @@
     "pinyinPlain": "gou",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "chó; 條|条",
+    "viMeaning": "chó; con chó",
     "hanViet": "cẩu",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-64-s1",
         "pos": "名",
-        "viMeaning": "chó; 條|条",
+        "viMeaning": "chó; con chó",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -6211,7 +6196,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-64",
-    "assetPath": "/assets/vocab/wp_v-64.webp",
+    "assetPath": "/assets/vocab/om_v-64.svg",
     "visualCategory": "animals",
     "basicExample": {
       "id": "ex-v-64-basic",
@@ -6899,9 +6884,6 @@
       "sourcePage": 81,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-71",
-    "assetPath": "/assets/vocab/om_v-71.svg",
-    "visualCategory": "actions",
     "basicExample": {
       "id": "ex-v-71-basic",
       "zh": "今天的风和日丽，正适合骑车去湖边逛逛。",
@@ -6991,14 +6973,14 @@
     "pinyinPlain": "haokan",
     "pos": "形",
     "posVi": "Tính từ",
-    "viMeaning": "ưa nhìn; xinh đẹp; hay (phim, sách, chương trình TV, v.v.)",
+    "viMeaning": "ưa nhìn; xinh đẹp; hay",
     "hanViet": "háo khan",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-73-s1",
         "pos": "形",
-        "viMeaning": "ưa nhìn; xinh đẹp; hay (phim, sách, chương trình TV, v.v.)",
+        "viMeaning": "ưa nhìn; xinh đẹp; hay",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -7782,9 +7764,6 @@
       "sourcePage": 82,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-81",
-    "assetPath": "/assets/vocab/om_v-81.svg",
-    "visualCategory": "school",
     "basicExample": {
       "id": "ex-v-81-basic",
       "zh": "不管加班到多晚，他都会尽量坐末班车回家。",
@@ -7901,9 +7880,6 @@
       "sourcePage": 82,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-82",
-    "assetPath": "/assets/vocab/om_v-82.svg",
-    "visualCategory": "actions",
     "basicExample": {
       "id": "ex-v-82-basic",
       "zh": "只要每天开口练习，过半年你肯定会流利很多。",
@@ -7927,14 +7903,14 @@
     "pinyinPlain": "huoche",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "tàu hỏa; 節|节,班,趟",
+    "viMeaning": "tàu hỏa; xe lửa",
     "hanViet": null,
     "hanVietWarning": "Hán Việt là 'hỏa xa', nghĩa hiện đại là 'tàu hỏa'.",
     "senses": [
       {
         "senseId": "v-83-s1",
         "pos": "名",
-        "viMeaning": "tàu hỏa; 節|节,班,趟",
+        "viMeaning": "tàu hỏa; xe lửa",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -7986,7 +7962,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-83",
-    "assetPath": "/assets/vocab/wp_v-83.webp",
+    "assetPath": "/assets/vocab/om_v-83.svg",
     "visualCategory": "transport",
     "basicExample": {
       "id": "ex-v-83-basic",
@@ -8011,14 +7987,14 @@
     "pinyinPlain": "jidan",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "trứng (gà); trứng gà; 打",
+    "viMeaning": "trứng (gà); trứng gà",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-84-s1",
         "pos": "名",
-        "viMeaning": "trứng (gà); trứng gà; 打",
+        "viMeaning": "trứng (gà); trứng gà",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -8113,14 +8089,14 @@
     "pinyinPlain": "ji",
     "pos": "代、数",
     "posVi": "Đại từ, Số từ",
-    "viMeaning": "bao nhiêu; mấy; một vài",
+    "viMeaning": "mấy; vài; chiếc bàn nhỏ",
     "hanViet": "kỉ",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-85-s1",
         "pos": "代、数",
-        "viMeaning": "bao nhiêu; mấy; một vài",
+        "viMeaning": "mấy; vài; chiếc bàn nhỏ",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -8598,14 +8574,14 @@
     "pinyinPlain": "jiaozi",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "bánh sủi cảo; bánh hấp; 隻|只",
+    "viMeaning": "bánh sủi cảo; há cảo",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-90-s1",
         "pos": "名",
-        "viMeaning": "bánh sủi cảo; bánh hấp; 隻|只",
+        "viMeaning": "bánh sủi cảo; há cảo",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -8675,7 +8651,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-90",
-    "assetPath": "/assets/vocab/wp_v-90.webp",
+    "assetPath": "/assets/vocab/om_v-90.svg",
     "visualCategory": "food",
     "basicExample": {
       "id": "ex-v-90-basic",
@@ -8793,9 +8769,6 @@
       "sourcePage": 82,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-91",
-    "assetPath": "/assets/vocab/om_v-91.svg",
-    "visualCategory": "actions",
     "basicExample": {
       "id": "ex-v-91-basic",
       "zh": "刚才在电梯口遇到一位校友，大家叫他小陈。",
@@ -9136,14 +9109,14 @@
     "pinyinPlain": "juede",
     "pos": "动",
     "posVi": "Động từ",
-    "viMeaning": "nghĩ rằng; cảm thấy rằng; cảm thấy (không thoải mái, v.v.)",
+    "viMeaning": "nghĩ rằng; cảm thấy rằng; cảm thấy",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-96-s1",
         "pos": "动",
-        "viMeaning": "nghĩ rằng; cảm thấy rằng; cảm thấy (không thoải mái, v.v.)",
+        "viMeaning": "nghĩ rằng; cảm thấy rằng; cảm thấy",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -9194,9 +9167,6 @@
       "sourcePage": 82,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-96",
-    "assetPath": "/assets/vocab/edu_v-96.svg",
-    "visualCategory": "actions",
     "basicExample": {
       "id": "ex-v-96-basic",
       "zh": "每次雨后走进竹林，我都觉得空气格外清新甜润。",
@@ -9786,9 +9756,6 @@
       "sourcePage": 82,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-102",
-    "assetPath": "/assets/vocab/om_v-102.svg",
-    "visualCategory": "actions",
     "basicExample": {
       "id": "ex-v-102-basic",
       "zh": "这里可以扫码借还图书，不用去人工柜台排队。",
@@ -10032,14 +9999,14 @@
     "pinyinPlain": "kuai",
     "pos": "量",
     "posVi": "Lượng từ",
-    "viMeaning": "cục; tảng; miếng; lượng từ cho miếng vải, bánh, xà phòng, v.v; (thông tục) lượng từ cho tiền và đơn vị tiền tệ",
+    "viMeaning": "cục; tảng; miếng; lượng từ cho miếng vải, bánh, xà phòng, v.v; lượng từ cho tiền và đơn vị tiền tệ",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-105-s1",
         "pos": "量",
-        "viMeaning": "cục; tảng; miếng; lượng từ cho miếng vải, bánh, xà phòng, v.v; (thông tục) lượng từ cho tiền và đơn vị tiền tệ",
+        "viMeaning": "cục; tảng; miếng; lượng từ cho miếng vải, bánh, xà phòng, v.v; lượng từ cho tiền và đơn vị tiền tệ",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -10133,14 +10100,14 @@
     "pinyinPlain": "lai",
     "pos": "动",
     "posVi": "Động từ",
-    "viMeaning": "đến; (dùng thay cho động từ cụ thể hơn); lại đây ])",
+    "viMeaning": "đến; tới",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-106-s1",
         "pos": "动",
-        "viMeaning": "đến; (dùng thay cho động từ cụ thể hơn); lại đây ])",
+        "viMeaning": "đến; tới",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -10336,14 +10303,14 @@
     "pinyinPlain": "le",
     "pos": "助",
     "posVi": "Trợ từ",
-    "viMeaning": "(trợ từ chỉ hành động đã hoàn thành); (trợ từ ngữ khí chỉ sự thay đổi trạng thái, tình huống hiện tại); (trợ từ ngữ khí nhấn mạnh mệnh đề đứng trước)",
+    "viMeaning": "(trợ từ chỉ hành động đã hoàn thành); (trợ từ ngữ khí chỉ sự thay đổi trạng thái, tình huống hiện tại)",
     "hanViet": "liễu",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-108-s1",
         "pos": "助",
-        "viMeaning": "(trợ từ chỉ hành động đã hoàn thành); (trợ từ ngữ khí chỉ sự thay đổi trạng thái, tình huống hiện tại); (trợ từ ngữ khí nhấn mạnh mệnh đề đứng trước)",
+        "viMeaning": "(trợ từ chỉ hành động đã hoàn thành); (trợ từ ngữ khí chỉ sự thay đổi trạng thái, tình huống hiện tại)",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -10538,9 +10505,6 @@
       "sourcePage": 82,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-110",
-    "assetPath": "/assets/vocab/edu_v-110.svg",
-    "visualCategory": "objects",
     "basicExample": {
       "id": "ex-v-110-basic",
       "zh": "抽屉里整整齐齐放着备用的笔记本和几支黑笔。",
@@ -10885,14 +10849,14 @@
     "pinyinPlain": "mama",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "mẹ; má; 位",
+    "viMeaning": "mẹ; má",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-114-s1",
         "pos": "名",
-        "viMeaning": "mẹ; má; 位",
+        "viMeaning": "mẹ; má",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -10987,14 +10951,14 @@
     "pinyinPlain": "ma",
     "pos": "助",
     "posVi": "Trợ từ",
-    "viMeaning": "(trợ từ nghi vấn cho câu hỏi \"có-không\")",
+    "viMeaning": "từ vựng HSK 1",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-115-s1",
         "pos": "助",
-        "viMeaning": "(trợ từ nghi vấn cho câu hỏi \"có-không\")",
+        "viMeaning": "từ vựng HSK 1",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -11370,14 +11334,14 @@
     "pinyinPlain": "mao",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "mèo ]); (phương ngữ) trốn; (từ mượn) (thông tục) modem",
+    "viMeaning": "mèo; con mèo",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-119-s1",
         "pos": "名",
-        "viMeaning": "mèo ]); (phương ngữ) trốn; (từ mượn) (thông tục) modem",
+        "viMeaning": "mèo; con mèo",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -11446,7 +11410,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-119",
-    "assetPath": "/assets/vocab/wp_v-119.webp",
+    "assetPath": "/assets/vocab/om_v-119.svg",
     "visualCategory": "animals",
     "basicExample": {
       "id": "ex-v-119-basic",
@@ -11752,9 +11716,6 @@
       "sourcePage": 83,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-122",
-    "assetPath": "/assets/vocab/edu_v-122.svg",
-    "visualCategory": "actions",
     "basicExample": {
       "id": "ex-v-122-basic",
       "zh": "在大家齐心协力配合下，这项任务比原计划提前没有了两天。",
@@ -11986,7 +11947,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-125",
-    "assetPath": "/assets/vocab/wp_v-125.webp",
+    "assetPath": "/assets/vocab/om_v-125.svg",
     "visualCategory": "food",
     "basicExample": {
       "id": "ex-v-125-basic",
@@ -12011,14 +11972,14 @@
     "pinyinPlain": "mianbao",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "bánh mì; 袋,塊|块",
+    "viMeaning": "bánh mì",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-126-s1",
         "pos": "名",
-        "viMeaning": "bánh mì; 袋,塊|块",
+        "viMeaning": "bánh mì",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -12070,7 +12031,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-126",
-    "assetPath": "/assets/vocab/wp_v-126.webp",
+    "assetPath": "/assets/vocab/om_v-126.svg",
     "visualCategory": "food",
     "basicExample": {
       "id": "ex-v-126-basic",
@@ -12137,8 +12098,8 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-127",
-    "assetPath": "/assets/vocab/edu_v-127.svg",
-    "visualCategory": "objects",
+    "assetPath": "/assets/vocab/om_v-127.svg",
+    "visualCategory": "food",
     "basicExample": {
       "id": "ex-v-127-basic",
       "zh": "冬天晚上吃一碗热腾腾的西红柿鸡蛋面条儿最舒服。",
@@ -12294,14 +12255,14 @@
     "pinyinPlain": "mingzi",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "tên (của người hoặc vật)",
+    "viMeaning": "tên",
     "hanViet": "danh tự",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-130-s1",
         "pos": "名",
-        "viMeaning": "tên (của người hoặc vật)",
+        "viMeaning": "tên",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -12378,14 +12339,14 @@
     "pinyinPlain": "na",
     "pos": "代",
     "posVi": "Đại từ",
-    "viMeaning": "như thế nào; cái nào",
+    "viMeaning": "nào; đâu",
     "hanViet": "ná",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-131-s1",
         "pos": "代",
-        "viMeaning": "như thế nào; cái nào",
+        "viMeaning": "nào; đâu",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -12854,14 +12815,14 @@
     "pinyinPlain": "na",
     "pos": "代、（连）",
     "posVi": "Đại từ, Liên từ",
-    "viMeaning": "(chỉ định) đó; cái; những ]); (đại từ) đó (chỉ người, sự vật hoặc tình huống); vậy thì (trong trường hợp đó)",
+    "viMeaning": "kia; đó; cái đó",
     "hanViet": "na",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-136-s1",
         "pos": "代、（连）",
-        "viMeaning": "(chỉ định) đó; cái; những ]); (đại từ) đó (chỉ người, sự vật hoặc tình huống); vậy thì (trong trường hợp đó)",
+        "viMeaning": "kia; đó; cái đó",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -13033,14 +12994,14 @@
     "pinyinPlain": "nage",
     "pos": "代",
     "posVi": "Đại từ",
-    "viMeaning": "cái đó; điều đó; cái kia (trái với cái này)",
+    "viMeaning": "cái đó; điều đó; cái kia",
     "hanViet": "na cá",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-138-s1",
         "pos": "代",
-        "viMeaning": "cái đó; điều đó; cái kia (trái với cái này)",
+        "viMeaning": "cái đó; điều đó; cái kia",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -13489,14 +13450,14 @@
     "pinyinPlain": "ne",
     "pos": "助",
     "posVi": "Trợ từ",
-    "viMeaning": "trợ từ chỉ rằng câu hỏi được hỏi trước đó áp dụng cho từ đứng trước (\"Còn ...?\", \"Và ...?\"); trợ từ để hỏi về địa điểm (\"Ở đâu ...?\"); trợ từ biểu thị ngắt quãng, nhấn mạnh từ đứng trước và cho người nghe thời gian tiếp nhận (\"được không?\", \"bạn hiểu không?\")",
+    "viMeaning": "trợ từ chỉ rằng câu hỏi được hỏi trước đó áp dụng cho từ đứng trước (\"Còn ...?\", \"Và ...?\"); trợ từ để hỏi về địa điểm (\"Ở đâu ...?\"); trợ từ biểu thị ngắt quãng, nhấn mạnh từ đứng trước và cho người nghe thời gian tiếp nhận",
     "hanViet": "nài",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-144-s1",
         "pos": "助",
-        "viMeaning": "trợ từ chỉ rằng câu hỏi được hỏi trước đó áp dụng cho từ đứng trước (\"Còn ...?\", \"Và ...?\"); trợ từ để hỏi về địa điểm (\"Ở đâu ...?\"); trợ từ biểu thị ngắt quãng, nhấn mạnh từ đứng trước và cho người nghe thời gian tiếp nhận (\"được không?\", \"bạn hiểu không?\")",
+        "viMeaning": "trợ từ chỉ rằng câu hỏi được hỏi trước đó áp dụng cho từ đứng trước (\"Còn ...?\", \"Và ...?\"); trợ từ để hỏi về địa điểm (\"Ở đâu ...?\"); trợ từ biểu thị ngắt quãng, nhấn mạnh từ đứng trước và cho người nghe thời gian tiếp nhận",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -13644,9 +13605,6 @@
       "sourcePage": 83,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-145",
-    "assetPath": "/assets/vocab/om_v-145.svg",
-    "visualCategory": "actions",
     "basicExample": {
       "id": "ex-v-145-basic",
       "zh": "只要合理安排时间，下班后也能抽出半小时锻炼身体。",
@@ -13670,14 +13628,14 @@
     "pinyinPlain": "ni",
     "pos": "代",
     "posVi": "Đại từ",
-    "viMeaning": "bạn ])",
+    "viMeaning": "bạn; anh; chị; em (ngôi thứ hai số ít)",
     "hanViet": "nể",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-146-s1",
         "pos": "代",
-        "viMeaning": "bạn ])",
+        "viMeaning": "bạn; anh; chị; em (ngôi thứ hai số ít)",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -13813,14 +13771,14 @@
     "pinyinPlain": "nimen",
     "pos": "代",
     "posVi": "Đại từ",
-    "viMeaning": "các bạn (số nhiều)",
+    "viMeaning": "các bạn",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-148-s1",
         "pos": "代",
-        "viMeaning": "các bạn (số nhiều)",
+        "viMeaning": "các bạn",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -13876,14 +13834,14 @@
     "pinyinPlain": "nian",
     "pos": "名、量",
     "posVi": "Danh từ, Lượng từ",
-    "viMeaning": "năm; Lượng từ: 個|个",
+    "viMeaning": "năm; tuổi",
     "hanViet": "nên",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-149-s1",
         "pos": "名、量",
-        "viMeaning": "năm; Lượng từ: 個|个",
+        "viMeaning": "năm; tuổi",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -13941,14 +13899,14 @@
     "pinyinPlain": "nin",
     "pos": "代",
     "posVi": "Đại từ",
-    "viMeaning": "bạn ])",
+    "viMeaning": "ngài; ông; bà; bạn (kính ngữ)",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-150-s1",
         "pos": "代",
-        "viMeaning": "bạn ])",
+        "viMeaning": "ngài; ông; bà; bạn (kính ngữ)",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -14003,14 +13961,14 @@
     "pinyinPlain": "niunai",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "sữa bò; 杯",
+    "viMeaning": "sữa bò",
     "hanViet": "ngưu nái",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-151-s1",
         "pos": "名",
-        "viMeaning": "sữa bò; 杯",
+        "viMeaning": "sữa bò",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -14321,14 +14279,14 @@
     "pinyinPlain": "nüshi",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "quý bà; phu nhân; 位",
+    "viMeaning": "quý bà; phu nhân",
     "hanViet": "nữa sĩ",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-155-s1",
         "pos": "名",
-        "viMeaning": "quý bà; phu nhân; 位",
+        "viMeaning": "quý bà; phu nhân",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -14441,14 +14399,14 @@
     "pinyinPlain": "pengyou",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "bạn; 位",
+    "viMeaning": "bạn",
     "hanViet": "bằng hữu",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-156-s1",
         "pos": "名",
-        "viMeaning": "bạn; 位",
+        "viMeaning": "bạn",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -14693,14 +14651,14 @@
     "pinyinPlain": "pingguo",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "quả táo; 顆|颗",
+    "viMeaning": "quả táo",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-159-s1",
         "pos": "名",
-        "viMeaning": "quả táo; 顆|颗",
+        "viMeaning": "quả táo",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -14752,7 +14710,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-159",
-    "assetPath": "/assets/vocab/wp_v-159.webp",
+    "assetPath": "/assets/vocab/om_v-159.svg",
     "visualCategory": "fruits",
     "basicExample": {
       "id": "ex-v-159-basic",
@@ -15175,14 +15133,14 @@
     "pinyinPlain": "qing",
     "pos": "动",
     "posVi": "Động từ",
-    "viMeaning": "mời; mời mọc; xin (làm gì đó)",
+    "viMeaning": "mời; mời mọc; xin",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-165-s1",
         "pos": "动",
-        "viMeaning": "mời; mời mọc; xin (làm gì đó)",
+        "viMeaning": "mời; mời mọc; xin",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -15453,9 +15411,6 @@
       "sourcePage": 84,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-167",
-    "assetPath": "/assets/vocab/om_v-167.svg",
-    "visualCategory": "actions",
     "basicExample": {
       "id": "ex-v-167-basic",
       "zh": "下周三我要去一趟广州出差，大概要待三天。",
@@ -15545,14 +15500,14 @@
     "pinyinPlain": "re",
     "pos": "形",
     "posVi": "Tính từ",
-    "viMeaning": "hâm nóng; làm nóng; nóng (thời tiết)",
+    "viMeaning": "hâm nóng; làm nóng; nóng",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-169-s1",
         "pos": "形",
-        "viMeaning": "hâm nóng; làm nóng; nóng (thời tiết)",
+        "viMeaning": "hâm nóng; làm nóng; nóng",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -15664,14 +15619,14 @@
     "pinyinPlain": "ren",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "người; mọi người; 位",
+    "viMeaning": "người; mọi người",
     "hanViet": "nhân",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-170-s1",
         "pos": "名",
-        "viMeaning": "người; mọi người; 位",
+        "viMeaning": "người; mọi người",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -15867,14 +15822,14 @@
     "pinyinPlain": "ri",
     "pos": "量、（名）",
     "posVi": "Lượng từ, Danh từ",
-    "viMeaning": "viết tắt của 日本, Nhật Bản",
+    "viMeaning": "Nhật Bản",
     "hanViet": "nhật",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-172-s1",
         "pos": "量、（名）",
-        "viMeaning": "viết tắt của 日本, Nhật Bản",
+        "viMeaning": "Nhật Bản",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -15997,14 +15952,14 @@
     "pinyinPlain": "shangdian",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "cửa hàng; tiệm; 個|个",
+    "viMeaning": "cửa hàng; tiệm",
     "hanViet": "thương điếm",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-174-s1",
         "pos": "名",
-        "viMeaning": "cửa hàng; tiệm; 個|个",
+        "viMeaning": "cửa hàng; tiệm",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -16709,14 +16664,14 @@
     "pinyinPlain": "shei/shui",
     "pos": "代",
     "posVi": "Đại từ",
-    "viMeaning": "ai; cũng đọc là",
+    "viMeaning": "ai",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-181-s1",
         "pos": "代",
-        "viMeaning": "ai; cũng đọc là",
+        "viMeaning": "ai",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -16789,14 +16744,14 @@
     "pinyinPlain": "shenme",
     "pos": "代",
     "posVi": "Đại từ",
-    "viMeaning": "gì?; điều gì đó; bất kỳ điều gì",
+    "viMeaning": "cái gì; gì",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-182-s1",
         "pos": "代",
-        "viMeaning": "gì?; điều gì đó; bất kỳ điều gì",
+        "viMeaning": "cái gì; gì",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -17453,9 +17408,6 @@
       "sourcePage": 84,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-188",
-    "assetPath": "/assets/vocab/om_v-188.svg",
-    "visualCategory": "actions",
     "basicExample": {
       "id": "ex-v-188-basic",
       "zh": "那座红顶建筑原来是老火车站改建而成的博物馆。",
@@ -17479,14 +17431,14 @@
     "pinyinPlain": "shouji",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "điện thoại di động; 支",
+    "viMeaning": "điện thoại di động",
     "hanViet": "thủ cơ",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-189-s1",
         "pos": "名",
-        "viMeaning": "điện thoại di động; 支",
+        "viMeaning": "điện thoại di động",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -17538,7 +17490,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-189",
-    "assetPath": "/assets/vocab/wp_v-189.webp",
+    "assetPath": "/assets/vocab/om_v-189.svg",
     "visualCategory": "objects",
     "basicExample": {
       "id": "ex-v-189-basic",
@@ -17563,14 +17515,14 @@
     "pinyinPlain": "shu",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "viết tắt của 書經|书经",
+    "viMeaning": "sách; viết; thư",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-190-s1",
         "pos": "名",
-        "viMeaning": "viết tắt của 書經|书经",
+        "viMeaning": "sách; viết; thư",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -18433,14 +18385,14 @@
     "pinyinPlain": "ta",
     "pos": "代",
     "posVi": "Đại từ",
-    "viMeaning": "anh ấy; ông ấy (dùng cho bất kỳ giới tính nào khi giới tính không được biết hoặc không quan trọng); (dùng trước tên ai đó để nhấn mạnh); (dùng như một tân ngữ không có nghĩa)",
+    "viMeaning": "anh ấy; ông ấy (dùng cho bất kỳ giới tính nào khi giới tính không được biết hoặc không quan trọng); (dùng trước tên ai đó để nhấn mạnh)",
     "hanViet": "tha",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-200-s1",
         "pos": "代",
-        "viMeaning": "anh ấy; ông ấy (dùng cho bất kỳ giới tính nào khi giới tính không được biết hoặc không quan trọng); (dùng trước tên ai đó để nhấn mạnh); (dùng như một tân ngữ không có nghĩa)",
+        "viMeaning": "anh ấy; ông ấy (dùng cho bất kỳ giới tính nào khi giới tính không được biết hoặc không quan trọng); (dùng trước tên ai đó để nhấn mạnh)",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -18799,14 +18751,14 @@
     "pinyinPlain": "tamen",
     "pos": "代",
     "posVi": "Đại từ",
-    "viMeaning": "họ; các cô ấy (nữ)",
+    "viMeaning": "họ; các cô ấy",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-205-s1",
         "pos": "代",
-        "viMeaning": "họ; các cô ấy (nữ)",
+        "viMeaning": "họ; các cô ấy",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -18862,14 +18814,14 @@
     "pinyinPlain": "tai",
     "pos": "副",
     "posVi": "Phó từ",
-    "viMeaning": "cao nhất; vĩ đại; quá (nhiều)",
+    "viMeaning": "cao nhất; vĩ đại; quá",
     "hanViet": "thái",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-206-s1",
         "pos": "副",
-        "viMeaning": "cao nhất; vĩ đại; quá (nhiều)",
+        "viMeaning": "cao nhất; vĩ đại; quá",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -19145,14 +19097,14 @@
     "pinyinPlain": "ting",
     "pos": "动",
     "posVi": "Động từ",
-    "viMeaning": "nghe; nghe theo; tuân theo; một lon (từ mượn từ tiếng Anh \"tin\")",
+    "viMeaning": "nghe; nghe theo; tuân theo; một lon",
     "hanViet": "thính",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-209-s1",
         "pos": "动",
-        "viMeaning": "nghe; nghe theo; tuân theo; một lon (từ mượn từ tiếng Anh \"tin\")",
+        "viMeaning": "nghe; nghe theo; tuân theo; một lon",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -20149,14 +20101,14 @@
     "pinyinPlain": "wei",
     "pos": "叹",
     "posVi": "Thán từ",
-    "viMeaning": "này; cho ăn (động vật, em bé, người bệnh v.v.)",
+    "viMeaning": "này; cho ăn",
     "hanViet": "ỏi",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-218-s1",
         "pos": "叹",
-        "viMeaning": "này; cho ăn (động vật, em bé, người bệnh v.v.)",
+        "viMeaning": "này; cho ăn",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -20622,14 +20574,14 @@
     "pinyinPlain": "wufan",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "bữa trưa; 頓|顿,次,餐",
+    "viMeaning": "bữa trưa",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-224-s1",
         "pos": "名",
-        "viMeaning": "bữa trưa; 頓|顿,次,餐",
+        "viMeaning": "bữa trưa",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -21503,14 +21455,14 @@
     "pinyinPlain": "xiang",
     "pos": "动",
     "posVi": "Động từ",
-    "viMeaning": "nghĩ (về); nghĩ đến; nghĩ ra; nghĩ (rằng); tin (rằng)",
+    "viMeaning": "nghĩ (về); nghĩ đến; nghĩ ra; nghĩ (rằng); tin",
     "hanViet": "tưởng",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-233-s1",
         "pos": "动",
-        "viMeaning": "nghĩ (về); nghĩ đến; nghĩ ra; nghĩ (rằng); tin (rằng)",
+        "viMeaning": "nghĩ (về); nghĩ đến; nghĩ ra; nghĩ (rằng); tin",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -21826,14 +21778,14 @@
     "pinyinPlain": "xiaoshi",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "giờ; lượng từ: 個|个",
+    "viMeaning": "giờ",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-236-s1",
         "pos": "名",
-        "viMeaning": "giờ; lượng từ: 個|个",
+        "viMeaning": "giờ",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -21976,14 +21928,14 @@
     "pinyinPlain": "xiaoxuesheng",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "học sinh tiểu học; trẻ em đi học; 名",
+    "viMeaning": "học sinh tiểu học; trẻ em đi học",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-238-s1",
         "pos": "名",
-        "viMeaning": "học sinh tiểu học; trẻ em đi học; 名",
+        "viMeaning": "học sinh tiểu học; trẻ em đi học",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -23073,14 +23025,14 @@
     "pinyinPlain": "xuexiao",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "trường học; Lượng từ: 所",
+    "viMeaning": "trường học",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-250-s1",
         "pos": "名",
-        "viMeaning": "trường học; Lượng từ: 所",
+        "viMeaning": "trường học",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -23157,14 +23109,14 @@
     "pinyinPlain": "xue",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "tuyết; (văn học) xoá đi (nhục nhã, v.v.)",
+    "viMeaning": "tuyết; trời rơi tuyết",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-251-s1",
         "pos": "名",
-        "viMeaning": "tuyết; (văn học) xoá đi (nhục nhã, v.v.)",
+        "viMeaning": "tuyết; trời rơi tuyết",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -23403,14 +23355,14 @@
     "pinyinPlain": "yi",
     "pos": "数",
     "posVi": "Số từ",
-    "viMeaning": "một; đơn; một cái (mạo từ)",
+    "viMeaning": "một; đơn; một cái",
     "hanViet": "nhất",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-254-s1",
         "pos": "数",
-        "viMeaning": "một; đơn; một cái (mạo từ)",
+        "viMeaning": "một; đơn; một cái",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -23522,14 +23474,14 @@
     "pinyinPlain": "yifu",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "quần áo; 套",
+    "viMeaning": "quần áo",
     "hanViet": "y phục",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-255-s1",
         "pos": "名",
-        "viMeaning": "quần áo; 套",
+        "viMeaning": "quần áo",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -23606,14 +23558,14 @@
     "pinyinPlain": "yisheng",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "bác sĩ; 位,名",
+    "viMeaning": "bác sĩ",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-256-s1",
         "pos": "名",
-        "viMeaning": "bác sĩ; 位,名",
+        "viMeaning": "bác sĩ",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -23690,14 +23642,14 @@
     "pinyinPlain": "yiyuan",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "bệnh viện; 家,座",
+    "viMeaning": "bệnh viện",
     "hanViet": null,
     "hanVietWarning": "Nghĩa là 'bệnh viện', không phải 'y viện' nhỏ.",
     "senses": [
       {
         "senseId": "v-257-s1",
         "pos": "名",
-        "viMeaning": "bệnh viện; 家,座",
+        "viMeaning": "bệnh viện",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -23749,7 +23701,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-257",
-    "assetPath": "/assets/vocab/wp_v-257.webp",
+    "assetPath": "/assets/vocab/om_v-257.svg",
     "visualCategory": "places",
     "basicExample": {
       "id": "ex-v-257-basic",
@@ -23957,14 +23909,14 @@
     "pinyinPlain": "yizi",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "ghế; 套",
+    "viMeaning": "ghế",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-260-s1",
         "pos": "名",
-        "viMeaning": "ghế; 套",
+        "viMeaning": "ghế",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -24016,7 +23968,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-260",
-    "assetPath": "/assets/vocab/wp_v-260.webp",
+    "assetPath": "/assets/vocab/om_v-260.svg",
     "visualCategory": "home",
     "basicExample": {
       "id": "ex-v-260-basic",
@@ -24082,9 +24034,6 @@
       "sourcePage": 86,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-261",
-    "assetPath": "/assets/vocab/edu_v-261.svg",
-    "visualCategory": "objects",
     "basicExample": {
       "id": "ex-v-261-basic",
       "zh": "遇到复杂情况时，先冷静下来再仔细一点儿往往更稳妥。",
@@ -24228,14 +24177,14 @@
     "pinyinPlain": "you",
     "pos": "动",
     "posVi": "Động từ",
-    "viMeaning": "có; có (gì đó); (dạng kết hợp) có; với; mang tính chất gì đó ] cố ý)",
+    "viMeaning": "có; có (gì đó); (dạng kết hợp) có; với; mang tính chất gì đó ] cố ý",
     "hanViet": "hữu",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-263-s1",
         "pos": "动",
-        "viMeaning": "có; có (gì đó); (dạng kết hợp) có; với; mang tính chất gì đó ] cố ý)",
+        "viMeaning": "có; có (gì đó); (dạng kết hợp) có; với; mang tính chất gì đó ] cố ý",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -24311,14 +24260,14 @@
     "pinyinPlain": "youde",
     "pos": "代",
     "posVi": "Đại từ",
-    "viMeaning": "(có) một số (người...); một số (tồn tại)",
+    "viMeaning": "(có) một số (người...); một số",
     "hanViet": "hữu đích",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-264-s1",
         "pos": "代",
-        "viMeaning": "(có) một số (người...); một số (tồn tại)",
+        "viMeaning": "(có) một số (người...); một số",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -24573,14 +24522,14 @@
     "pinyinPlain": "yu",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "mưa; Lượng từ: 陣|阵, 場|场",
+    "viMeaning": "mưa; trời mưa",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-267-s1",
         "pos": "名",
-        "viMeaning": "mưa; Lượng từ: 陣|阵, 場|场",
+        "viMeaning": "mưa; trời mưa",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -24631,7 +24580,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-267",
-    "assetPath": "/assets/vocab/wp_v-267.webp",
+    "assetPath": "/assets/vocab/om_v-267.svg",
     "visualCategory": "weather",
     "basicExample": {
       "id": "ex-v-267-basic",
@@ -24858,14 +24807,14 @@
     "pinyinPlain": "zai",
     "pos": "副",
     "posVi": "Phó từ",
-    "viMeaning": "lại; một lần nữa; tái-; lần thứ hai; cái khác; rồi sau đó (sau việc gì đó, và chỉ sau đó)",
+    "viMeaning": "lại; một lần nữa; tái-; lần thứ hai; cái khác; rồi sau đó",
     "hanViet": "tái",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-270-s1",
         "pos": "副",
-        "viMeaning": "lại; một lần nữa; tái-; lần thứ hai; cái khác; rồi sau đó (sau việc gì đó, và chỉ sau đó)",
+        "viMeaning": "lại; một lần nữa; tái-; lần thứ hai; cái khác; rồi sau đó",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -24974,14 +24923,14 @@
     "pinyinPlain": "zai",
     "pos": "动、介、副",
     "posVi": "Động từ, Giới từ, Phó từ",
-    "viMeaning": "tồn tại; còn sống; (ai đó hoặc cái gì đó) ở (vị trí); (dùng trước động từ để chỉ hành động đang diễn ra)",
+    "viMeaning": "tồn tại; còn sống; (ai đó hoặc cái gì đó) ở (vị trí)",
     "hanViet": "tại",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-271-s1",
         "pos": "动、介、副",
-        "viMeaning": "tồn tại; còn sống; (ai đó hoặc cái gì đó) ở (vị trí); (dùng trước động từ để chỉ hành động đang diễn ra)",
+        "viMeaning": "tồn tại; còn sống; (ai đó hoặc cái gì đó) ở (vị trí)",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -25049,9 +24998,6 @@
       "sourcePage": 86,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-271",
-    "assetPath": "/assets/vocab/edu_v-271.svg",
-    "visualCategory": "actions",
     "basicExample": {
       "id": "ex-v-271-basic",
       "zh": "周末我通常在阳台一边喝茶，一边把一周的照片整理归档。",
@@ -25278,14 +25224,14 @@
     "pinyinPlain": "zaofan",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "bữa sáng; 頓|顿,次,餐",
+    "viMeaning": "bữa sáng",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-274-s1",
         "pos": "名",
-        "viMeaning": "bữa sáng; 頓|顿,次,餐",
+        "viMeaning": "bữa sáng",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -25446,14 +25392,14 @@
     "pinyinPlain": "zenme",
     "pos": "代",
     "posVi": "Đại từ",
-    "viMeaning": "như thế nào?; cái gì?; tại sao?",
+    "viMeaning": "thế nào; sao lại",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-276-s1",
         "pos": "代",
-        "viMeaning": "như thế nào?; cái gì?; tại sao?",
+        "viMeaning": "thế nào; sao lại",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -25756,9 +25702,6 @@
       "sourcePage": 86,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-278",
-    "assetPath": "/assets/vocab/om_v-278.svg",
-    "visualCategory": "actions",
     "basicExample": {
       "id": "ex-v-278-basic",
       "zh": "在大家齐心协力配合下，这项任务比原计划提前找了两天。",
@@ -25782,14 +25725,14 @@
     "pinyinPlain": "zhe",
     "pos": "代",
     "posVi": "Đại từ",
-    "viMeaning": "(đại từ) này; những...này; (hình thức kết hợp) này; (được theo sau bởi danh từ); (hình thức kết hợp) này; những...này (được theo sau bởi lượng từ) ], đặc biệt ở Bắc Kinh)",
+    "viMeaning": "(đại từ) này; những...này; (hình thức kết hợp) này; (được theo sau bởi danh từ); (hình thức kết hợp) này; những...này (được theo sau bởi lượng từ) ], đặc biệt ở Bắc Kinh",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-279-s1",
         "pos": "代",
-        "viMeaning": "(đại từ) này; những...này; (hình thức kết hợp) này; (được theo sau bởi danh từ); (hình thức kết hợp) này; những...này (được theo sau bởi lượng từ) ], đặc biệt ở Bắc Kinh)",
+        "viMeaning": "(đại từ) này; những...này; (hình thức kết hợp) này; (được theo sau bởi danh từ); (hình thức kết hợp) này; những...này (được theo sau bởi lượng từ) ], đặc biệt ở Bắc Kinh",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -26347,14 +26290,14 @@
     "pinyinPlain": "zhengzai",
     "pos": "副",
     "posVi": "Phó từ",
-    "viMeaning": "đang ở (thời điểm đó); ngay tại (nơi đó); đang trong quá trình (làm gì đó)",
+    "viMeaning": "đang ở (thời điểm đó); ngay tại (nơi đó); đang trong quá trình",
     "hanViet": "chính tại",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-286-s1",
         "pos": "副",
-        "viMeaning": "đang ở (thời điểm đó); ngay tại (nơi đó); đang trong quá trình (làm gì đó)",
+        "viMeaning": "đang ở (thời điểm đó); ngay tại (nơi đó); đang trong quá trình",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -26569,9 +26512,6 @@
       "sourcePage": 87,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-288",
-    "assetPath": "/assets/vocab/edu_v-288.svg",
-    "visualCategory": "actions",
     "basicExample": {
       "id": "ex-v-288-basic",
       "zh": "刚来新环境时不要怕生，多主动和身边人一起知道就会慢慢适应。",
@@ -27117,14 +27057,14 @@
     "pinyinPlain": "zhuozi",
     "pos": "名",
     "posVi": "Danh từ",
-    "viMeaning": "bàn; bàn làm việc; 套",
+    "viMeaning": "bàn; bàn làm việc",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-295-s1",
         "pos": "名",
-        "viMeaning": "bàn; bàn làm việc; 套",
+        "viMeaning": "bàn; bàn làm việc",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -27404,14 +27344,14 @@
     "pinyinPlain": "zuo",
     "pos": "动",
     "posVi": "Động từ",
-    "viMeaning": "ngồi; ngồi xuống; đi (xe buýt, máy bay, v.v.)",
+    "viMeaning": "ngồi; ngồi xuống; đi",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-298-s1",
         "pos": "动",
-        "viMeaning": "ngồi; ngồi xuống; đi (xe buýt, máy bay, v.v.)",
+        "viMeaning": "ngồi; ngồi xuống; đi",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -27469,14 +27409,14 @@
     "pinyinPlain": "zuo",
     "pos": "动",
     "posVi": "Động từ",
-    "viMeaning": "làm; sản xuất; viết; sáng tác; làm; tham gia; tổ chức (một bữa tiệc, v.v.)",
+    "viMeaning": "làm; sản xuất; viết; sáng tác; làm; tham gia; tổ chức",
     "hanViet": null,
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-299-s1",
         "pos": "动",
-        "viMeaning": "làm; sản xuất; viết; sáng tác; làm; tham gia; tổ chức (một bữa tiệc, v.v.)",
+        "viMeaning": "làm; sản xuất; viết; sáng tác; làm; tham gia; tổ chức",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -27562,9 +27502,6 @@
       "sourcePage": 87,
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
-    "assetId": "vis-vocab-v-299",
-    "assetPath": "/assets/vocab/om_v-299.svg",
-    "visualCategory": "professions",
     "basicExample": {
       "id": "ex-v-299-basic",
       "zh": "周末亲手做几样点心送给朋友，比在外面买现成的更有心意。",
