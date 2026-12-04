@@ -7,6 +7,8 @@ import { DictionaryPage } from "@ui/pages/DictionaryPage";
 import { PlacementTestPage } from "@ui/pages/PlacementTestPage";
 import { StudyPlanPage } from "@ui/pages/StudyPlanPage";
 import { LessonPlayerPage } from "@ui/pages/LessonPlayerPage";
+import { VocabularyAcademyPage } from "@ui/pages/VocabularyAcademyPage";
+import { DailyReviewPage } from "@ui/pages/DailyReviewPage";
 import { HskAcademyPlaceholder, ModuleScaffoldPage } from "@ui/pages/ModuleStubViews";
 
 export const App: React.FC = () => (
@@ -19,20 +21,7 @@ export const App: React.FC = () => (
           <Route path="/placement-test" element={<PlacementTestPage />} />
           <Route path="/hsk/:level" element={<HskAcademyPlaceholder />} />
           <Route path="/lessons/:lessonId" element={<LessonPlayerPage />} />
-          <Route
-            path="/vocabulary"
-            element={
-              <ModuleScaffoldPage
-                title="Học viện từ vựng"
-                subtitle="5.400 mục từ HSK 1 đến 6 kèm 14 chế độ luyện đa chiều và phân biệt từ gần nghĩa."
-                milestoneTag="M05"
-                capabilities={[
-                  "Phân biệt năng lực nhận diện và năng lực chủ động đặt câu.",
-                  "Kho từ gần nghĩa và cấu trúc dễ nhầm chi tiết cho người Việt."
-                ]}
-              />
-            }
-          />
+          <Route path="/vocabulary" element={<VocabularyAcademyPage />} />
           <Route
             path="/hanzi-lab"
             element={
@@ -173,19 +162,7 @@ export const App: React.FC = () => (
             }
           />
           <Route path="/dictionary" element={<DictionaryPage />} />
-          <Route
-            path="/review"
-            element={
-              <ModuleScaffoldPage
-                title="Ôn tập hằng ngày (FSRS)"
-                subtitle="Theo dõi 8 chiều ghi nhớ độc lập và điều tiết lượng từ mới khi quá tải."
-                milestoneTag="M05"
-                capabilities={[
-                  "Ôn tập theo từ khó, từ dễ nhầm, cùng bộ thủ, cùng chủ đề hoặc chữ từng viết sai."
-                ]}
-              />
-            }
-          />
+          <Route path="/review" element={<DailyReviewPage />} />
           <Route
             path="/errors"
             element={

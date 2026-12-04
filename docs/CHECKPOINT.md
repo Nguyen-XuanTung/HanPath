@@ -57,3 +57,13 @@
 - **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop` (43 tệp, 0 vi phạm), `vitest run` (5 tệp, 17/17 test đạt).
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M05: Hoàn thiện Vocabulary Academy (14 chiều luyện tập + Từ gần nghĩa) và Smart Review Engine (`/review` với 9 bộ lọc ôn tập).
+
+## M05: Vocabulary Academy và Smart Review Engine (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Triển khai `src/domain/vocabulary/vocabPracticeEngine.ts` hỗ trợ đầy đủ 14 chiều luyện tập từ vựng (tách biệt nhận diện và chủ động đặt câu, dịch câu, ghép cụm, sửa lỗi dùng từ, viết chữ Hán, dùng trong hội thoại).
+  - Tạo bộ dữ liệu `public/data/confusables.json` qua `scripts/m05_build_confusables.py` với 20 nhóm từ và cấu trúc dễ nhầm cốt lõi (`认识/知道`, `想/要`, `会/能/可以`, `还是/或者`, `再/又`, `二/两`, `有点儿/一点儿`, `刚/刚才`, `了解/理解`, `发现/发明`, `继续/坚持`, `合适/适合`, `通过/经过`, `本来/原来`, `差点儿/差不多`, `经常/往往`, `帮忙/帮助`, `已经/曾经`, `觉得/认为`, `虽然/尽管`).
+  - Xây dựng `/vocabulary` (`VocabularyAcademyPage.tsx`) và `/review` (`DailyReviewPage.tsx`) với 9 bộ lọc ôn tập chuyên biệt theo FSRS v5 8 chiều.
+- **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop`, `validate:content` (5.400 từ, 1.940 chữ Hán, 20 nhóm từ gần nghĩa hợp lệ), `vitest run`.
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M06: Xây dựng Hanzi Lab (`/hanzi-lab`) luyện viết 5 chế độ trên ô chữ điền offline kèm phân tích họ chữ biểu âm/biểu nghĩa.

@@ -1,0 +1,560 @@
+import React, { useEffect, useMemo, useState } from "react";
+import { Link } from "react-router-dom";
+import { ArrowRight, BookOpen, CheckCircle2, Layers, Sparkles } from "lucide-react";
+import { db } from "@db/hanpathDb";
+import { useAppState } from "@ui/context/AppStateContext";
+import {
+  ALL_SKILL_DIMENSIONS,
+  createInitialCard,
+  evaluateEntityMastery,
+  scheduleFSRSReview,
+  type MasteryStage
+} from "@domain/fsrs/fsrsEngine";
+import {
+  buildVocabDrill,
+  evaluateVocabDrillResponse,
+  VOCAB_DRILL_MODES,
+  type VocabDrillMode
+} from "@domain/vocabulary/vocabPracticeEngine";
+import type { ConfusableGroup, FSRSCardState, HskLevel, VocabEntry } from "@domain/schemas";
+import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
+
+type VocabTab = "browse" | "practice" | "confusables";
+
+const MASTERY_BADGE: Record<MasteryStage, { label: string; tone: "neutral" | "amber" | "jade" | "seal" }> = {
+  unseen: { label: "Chưa học", tone: "neutral" },
+  exposed: { label: "Đã tiếp xúc", tone: "amber" },
+  recognized: { label: "Nhận diện được", tone: "jade" },
+  active_mastered: { label: "Chủ động sử dụng", tone: "jade" }
+};
+
+export const VocabularyAcademyPage: React.FC = () => {
+  const { prefs } = useAppState();
+  const [tab, setTab] = useState<VocabTab>("browse");
+  const [levelFilter, setLevelFilter] = useState<HskLevel>(prefs.currentEstimatedLevel);
+  const [search, setSearch] = useState("");
+  const [vocabPool, setVocabPool] = useState<VocabEntry[]>([]);
+  const [confusables, setConfusables] = useState<ConfusableGroup[]>([]);
+  const [cards, setCards] = useState<FSRSCardState[]>([]);
+  const [drillMode, setDrillMode] = useState<VocabDrillMode>("hanzi_to_vi");
+  const [drillIdx, setDrillIdx] = useState(0);
+  const [userResp, setUserResp] = useState("");
+  const [drillChecked, setDrillChecked] = useState<boolean | null>(null);
+  const [confAnswers, setConfAnswers] = useState<Record<string, { choice: string; ok: boolean }>>({});
+  const [statusMsg, setStatusMsg] = useState("");
+
+  useEffect(() => {
+    let active = true;
+    void Promise.all([
+      fetch(`/data/vocab/hsk${levelFilter}.json`).then((r) => r.json() as Promise<VocabEntry[]>),
+      fetch("/data/confusables.json")
+        .then((r) => (r.ok ? (r.json() as Promise<ConfusableGroup[]>) : []))
+        .catch(() => [] as ConfusableGroup[]),
+      db.fsrsCards.where("entityType").equals("vocab").toArray()
+    ]).then(([v, conf, c]) => {
+      if (!active) return;
+      setVocabPool(v);
+      setConfusables(conf);
+      setCards(c);
+      setDrillIdx(0);
+      setDrillChecked(null);
+      setUserResp("");
+    });
+    return () => {
+      active = false;
+    };
+  }, [levelFilter]);
+
+  const cardsByVocab = useMemo(() => {
+    const map = new Map<string, FSRSCardState[]>();
+    for (const c of cards) {
+      const arr = map.get(c.entityId) ?? [];
+      arr.push(c);
+      map.set(c.entityId, arr);
+    }
+    return map;
+  }, [cards]);
+
+  const filteredVocab = useMemo(() => {
+    const q = search.trim().toLowerCase();
+    if (!q) return vocabPool.slice(0, 80);
+    return vocabPool
+      .filter(
+        (v) =>
+          v.simplified.includes(q) ||
+          v.traditional.includes(q) ||
+          v.pinyinPlain.toLowerCase().includes(q) ||
+          v.viMeaning.toLowerCase().includes(q)
+      )
+      .slice(0, 80);
+  }, [vocabPool, search]);
+
+  const activeTarget = vocabPool[drillIdx % Math.max(1, vocabPool.length)] ?? null;
+  const currentDrill = useMemo(() => {
+    if (!activeTarget) return null;
+    return buildVocabDrill(activeTarget, drillMode, vocabPool);
+  }, [activeTarget, drillMode, vocabPool]);
+
+  const handleEnrollInFSRS = async (v: VocabEntry) => {
+    const now = new Date().toISOString();
+    const newCards: FSRSCardState[] = [];
+    for (const dim of ALL_SKILL_DIMENSIONS.slice(0, 4)) {
+      const card = createInitialCard({
+        entityType: "vocab",
+        entityId: v.id,
+        dimension: dim,
+        hskLevel: v.hskLevel,
+        nowIso: now
+      });
+      const existing = await db.fsrsCards.get(card.key);
+      if (!existing) {
+        await db.fsrsCards.put(card);
+        newCards.push(card);
+      }
+    }
+    if (newCards.length > 0) {
+      setCards((prev) => [...prev, ...newCards]);
+    }
+    setStatusMsg(`Đã thêm "${v.simplified}" vào hàng đợi ôn tập FSRS.`);
+  };
+
+  const handleCheckDrill = async (responseOverride?: string) => {
+    if (!currentDrill) return;
+    const ans = responseOverride ?? userResp;
+    const ok = evaluateVocabDrillResponse(currentDrill, ans);
+    setUserResp(ans);
+    setDrillChecked(ok);
+
+    const key = `vocab:${currentDrill.target.id}:${currentDrill.dimension}`;
+    const existing =
+      (await db.fsrsCards.get(key)) ??
+      createInitialCard({
+        entityType: "vocab",
+        entityId: currentDrill.target.id,
+        dimension: currentDrill.dimension,
+        hskLevel: currentDrill.target.hskLevel
+      });
+    const updated = scheduleFSRSReview(existing, ok ? 3 : 1);
+    await db.fsrsCards.put(updated);
+    setCards((prev) => {
+      const rest = prev.filter((c) => c.key !== updated.key);
+      return [...rest, updated];
+    });
+
+    if (!ok) {
+      const now = new Date().toISOString();
+      await db.errors.put({
+        id: `err-vocab-${currentDrill.target.id}-${currentDrill.mode}`,
+        module: "vocabulary",
+        category: currentDrill.mode === "tone_id" ? "tone_or_pinyin" : "word_choice",
+        hskLevel: currentDrill.target.hskLevel,
+        originalInput: ans || "(bỏ trống)",
+        correctedAnswer: currentDrill.acceptedAnswers[0] ?? currentDrill.target.simplified,
+        explanationVi: currentDrill.explanationVi,
+        relatedKnowledgeId: currentDrill.target.id,
+        relatedKnowledgeLabel: `${currentDrill.target.simplified} (${currentDrill.target.pinyinDisplay})`,
+        occurrences: 1,
+        detectedAt: now,
+        nextReviewAt: now,
+        status: "open"
+      });
+    }
+  };
+
+  const handleConfusableDrill = async (group: ConfusableGroup, opt: string) => {
+    const drill = group.drills[0];
+    if (!drill) return;
+    const ok = opt === drill.answer;
+    setConfAnswers((prev) => ({ ...prev, [group.id]: { choice: opt, ok } }));
+    if (!ok) {
+      const now = new Date().toISOString();
+      await db.errors.put({
+        id: `err-conf-${group.id}`,
+        module: "vocabulary",
+        category: "word_choice",
+        hskLevel: group.hskLevel,
+        originalInput: opt,
+        correctedAnswer: drill.answer,
+        explanationVi: `${group.title}: ${drill.explanationVi}`,
+        relatedKnowledgeId: group.id,
+        relatedKnowledgeLabel: group.title,
+        occurrences: 1,
+        detectedAt: now,
+        nextReviewAt: now,
+        status: "open"
+      });
+    }
+  };
+
+  return (
+    <div className="space-y-6">
+      <PageHeader
+        title="Học viện từ vựng"
+        subtitle="Đủ 5.400 mục từ HSK 1 đến 6, tách biệt nhận diện và chủ động sử dụng, luyện 14 chiều và phân biệt từ gần nghĩa."
+        actions={
+          <div className="flex flex-wrap gap-1.5">
+            <Button
+              size="sm"
+              variant={tab === "browse" ? "primary" : "secondary"}
+              onClick={() => setTab("browse")}
+            >
+              <Layers className="h-3.5 w-3.5" />
+              Danh mục từ vựng
+            </Button>
+            <Button
+              size="sm"
+              variant={tab === "practice" ? "primary" : "secondary"}
+              onClick={() => setTab("practice")}
+            >
+              <Sparkles className="h-3.5 w-3.5" />
+              Luyện 14 chiều
+            </Button>
+            <Button
+              size="sm"
+              variant={tab === "confusables" ? "primary" : "secondary"}
+              onClick={() => setTab("confusables")}
+            >
+              <BookOpen className="h-3.5 w-3.5" />
+              Từ gần nghĩa ({confusables.length})
+            </Button>
+          </div>
+        }
+      />
+
+      {statusMsg && (
+        <div
+          role="status"
+          className="rounded-lg border border-[var(--brand-jade)] bg-[var(--brand-jade-soft)] px-4 py-2 text-xs font-medium text-[var(--brand-jade)]"
+        >
+          {statusMsg}
+        </div>
+      )}
+
+      {tab !== "confusables" && (
+        <div className="flex flex-wrap items-center gap-2">
+          {([1, 2, 3, 4, 5, 6] as HskLevel[]).map((lv) => (
+            <Button
+              key={lv}
+              size="sm"
+              variant={levelFilter === lv ? "primary" : "secondary"}
+              onClick={() => setLevelFilter(lv)}
+            >
+              HSK {lv}
+            </Button>
+          ))}
+          {tab === "browse" && (
+            <input
+              type="search"
+              value={search}
+              onChange={(e) => setSearch(e.target.value)}
+              placeholder={`Lọc nhanh trong ${vocabPool.length} từ HSK ${levelFilter}...`}
+              className="ml-auto min-w-[220px] flex-1 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-1.5 text-sm sm:max-w-xs"
+            />
+          )}
+        </div>
+      )}
+
+      {tab === "browse" && (
+        <div className="grid gap-3 md:grid-cols-2">
+          {filteredVocab.map((v) => {
+            const mastery = evaluateEntityMastery(cardsByVocab.get(v.id) ?? []);
+            const badgeInfo = MASTERY_BADGE[mastery];
+            const headword = prefs.scriptVariant === "traditional" ? v.traditional : v.simplified;
+            return (
+              <Card key={v.id} padding="sm" className="flex flex-col justify-between gap-2">
+                <div>
+                  <div className="flex items-start justify-between gap-2">
+                    <div className="flex flex-wrap items-baseline gap-2">
+                      <span className="font-hanzi text-2xl font-medium">{headword}</span>
+                      <PinyinText pinyin={v.pinyinDisplay} className="text-sm font-semibold" />
+                      <Badge tone={badgeInfo.tone}>{badgeInfo.label}</Badge>
+                    </div>
+                    <AudioButton textZh={v.simplified} label="Nghe" />
+                  </div>
+                  <p className="mt-1 text-sm text-[var(--text-primary)]">{v.viMeaning}</p>
+                  <p className="mt-0.5 text-xs text-[var(--text-muted)]">
+                    {v.posVi}
+                    {v.hanViet ? ` · Hán Việt: ${v.hanViet}` : ""}
+                    {v.legacyHsk2Level ? ` · HSK cũ ${v.legacyHsk2Level}` : ""}
+                  </p>
+                  {v.hanVietWarning && (
+                    <p className="mt-1 text-xs text-[var(--accent-seal)]">{v.hanVietWarning}</p>
+                  )}
+                </div>
+
+                <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[var(--border-subtle)] pt-2">
+                  <Button size="sm" variant="secondary" onClick={() => void handleEnrollInFSRS(v)}>
+                    Thêm vào ôn FSRS
+                  </Button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      const idx = vocabPool.findIndex((x) => x.id === v.id);
+                      if (idx >= 0) setDrillIdx(idx);
+                      setTab("practice");
+                      setDrillChecked(null);
+                      setUserResp("");
+                    }}
+                    className="cursor-pointer text-xs font-medium text-[var(--brand-jade)] hover:underline"
+                  >
+                    Luyện từ này ngay
+                  </button>
+                </div>
+              </Card>
+            );
+          })}
+        </div>
+      )}
+
+      {tab === "practice" && (
+        <div className="grid gap-6 lg:grid-cols-12">
+          <Card className="space-y-2 lg:col-span-4">
+            <h2 className="text-sm font-semibold">14 chế độ luyện từ</h2>
+            <div className="grid grid-cols-1 gap-1.5">
+              {VOCAB_DRILL_MODES.map((m) => (
+                <button
+                  key={m.mode}
+                  type="button"
+                  onClick={() => {
+                    setDrillMode(m.mode);
+                    setDrillChecked(null);
+                    setUserResp("");
+                  }}
+                  className={`flex cursor-pointer items-center justify-between rounded-lg border px-3 py-2 text-left text-xs ${
+                    drillMode === m.mode
+                      ? "border-[var(--brand-jade)] bg-[var(--brand-jade-soft)] font-semibold text-[var(--brand-jade)]"
+                      : "border-[var(--border-subtle)] bg-[var(--bg-canvas)] text-[var(--text-secondary)]"
+                  }`}
+                >
+                  <span>{m.labelVi}</span>
+                  <span className="text-[10px] text-[var(--text-muted)]">
+                    {m.category === "productive" ? "Chủ động" : "Nhận diện"}
+                  </span>
+                </button>
+              ))}
+            </div>
+          </Card>
+
+          <Card className="space-y-4 lg:col-span-8">
+            {currentDrill ? (
+              <>
+                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border-subtle)] pb-3">
+                  <div className="flex items-center gap-2">
+                    <Badge tone="jade">HSK {currentDrill.target.hskLevel}</Badge>
+                    <Badge tone="neutral">
+                      Từ {(drillIdx % Math.max(1, vocabPool.length)) + 1}/{vocabPool.length}
+                    </Badge>
+                  </div>
+                  <div className="flex gap-2">
+                    <Button
+                      size="sm"
+                      variant="secondary"
+                      onClick={() => {
+                        setDrillIdx((i) => i + 1);
+                        setDrillChecked(null);
+                        setUserResp("");
+                      }}
+                    >
+                      Từ tiếp theo <ArrowRight className="h-3.5 w-3.5" />
+                    </Button>
+                  </div>
+                </div>
+
+                <p className="text-base font-medium">{currentDrill.promptVi}</p>
+                {currentDrill.promptZh && (
+                  <p className="font-hanzi rounded-lg bg-[var(--bg-canvas)] px-4 py-3 text-3xl">
+                    {currentDrill.promptZh}
+                  </p>
+                )}
+                {currentDrill.audioZh && (
+                  <div>
+                    <AudioButton textZh={currentDrill.audioZh} label="Nghe âm mẫu" />
+                  </div>
+                )}
+
+                {currentDrill.inputType === "choice" && currentDrill.options && (
+                  <div className="space-y-2">
+                    {currentDrill.options.map((opt) => (
+                      <button
+                        key={opt}
+                        type="button"
+                        onClick={() => void handleCheckDrill(opt)}
+                        className={`w-full cursor-pointer rounded-lg border px-4 py-2.5 text-left text-sm ${
+                          drillChecked !== null && opt === currentDrill.acceptedAnswers[0]
+                            ? "border-[var(--brand-jade)] bg-[var(--brand-jade-soft)] font-semibold"
+                            : userResp === opt && drillChecked === false
+                            ? "border-[var(--accent-seal)] bg-[var(--accent-seal-soft)]"
+                            : "border-[var(--border-strong)] bg-[var(--bg-canvas)] hover:border-[var(--brand-jade)]"
+                        }`}
+                      >
+                        {opt}
+                      </button>
+                    ))}
+                  </div>
+                )}
+
+                {currentDrill.inputType === "text" && (
+                  <form
+                    onSubmit={(e) => {
+                      e.preventDefault();
+                      void handleCheckDrill();
+                    }}
+                    className="space-y-3"
+                  >
+                    <input
+                      type="text"
+                      value={userResp}
+                      onChange={(e) => setUserResp(e.target.value)}
+                      placeholder="Nhập câu trả lời bằng chữ Hán..."
+                      className="font-hanzi w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-canvas)] px-3 py-2.5 text-lg"
+                    />
+                    <Button type="submit" disabled={!userResp.trim()}>
+                      Kiểm tra và chấm FSRS
+                    </Button>
+                  </form>
+                )}
+
+                {currentDrill.inputType === "hanzi_link" && (
+                  <Link to={`/hanzi-lab?char=${encodeURIComponent(currentDrill.target.simplified[0] ?? "")}`}>
+                    <Button>
+                      Mở Phòng luyện chữ Hán cho "{currentDrill.target.simplified}"
+                      <ArrowRight className="h-4 w-4" />
+                    </Button>
+                  </Link>
+                )}
+
+                {drillChecked !== null && (
+                  <div
+                    className={`rounded-lg border p-3 text-sm ${
+                      drillChecked
+                        ? "border-[var(--brand-jade)] bg-[var(--brand-jade-soft)]/50"
+                        : "border-[var(--accent-seal)] bg-[var(--accent-seal-soft)]/50"
+                    }`}
+                  >
+                    <p className="flex items-center gap-1.5 font-semibold">
+                      <CheckCircle2 className="h-4 w-4" />
+                      {drillChecked
+                        ? "Chính xác! Đã cập nhật lịch ôn FSRS."
+                        : "Chưa đúng. Đã ghi vào Sổ tay lỗi sai để ôn lại."}
+                    </p>
+                    <p className="mt-1 text-xs text-[var(--text-primary)]">{currentDrill.explanationVi}</p>
+                  </div>
+                )}
+              </>
+            ) : (
+              <p className="text-sm text-[var(--text-secondary)]">Đang nạp từ vựng...</p>
+            )}
+          </Card>
+        </div>
+      )}
+
+      {tab === "confusables" && (
+        <div className="space-y-4">
+          {confusables.map((grp) => {
+            const drill = grp.drills[0];
+            const ansState = confAnswers[grp.id];
+            return (
+              <Card key={grp.id} className="space-y-3">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <h2 className="text-base font-bold">{grp.title}</h2>
+                  <div className="flex gap-1.5">
+                    <Badge tone="jade">HSK {grp.hskLevel}</Badge>
+                    <Badge tone="neutral">
+                      {grp.kind === "vocabulary" ? "Từ gần nghĩa" : "Cấu trúc dễ nhầm"}
+                    </Badge>
+                  </div>
+                </div>
+
+                <div className="grid gap-3 md:grid-cols-2">
+                  <div className="rounded-lg bg-[var(--bg-canvas)] p-3 text-xs">
+                    <p className="font-semibold text-[var(--text-primary)]">Điểm giống nhau</p>
+                    <p className="mt-1 text-[var(--text-secondary)]">{grp.similarityVi}</p>
+                  </div>
+                  <div className="rounded-lg bg-[var(--bg-canvas)] p-3 text-xs">
+                    <p className="font-semibold text-[var(--text-primary)]">Điểm khác biệt cốt lõi</p>
+                    <p className="mt-1 text-[var(--text-secondary)]">{grp.differencesVi}</p>
+                  </div>
+                </div>
+
+                <div className="grid gap-2 sm:grid-cols-2">
+                  {grp.usageContextsVi.map((u) => (
+                    <div key={u.item} className="rounded-lg border border-[var(--border-subtle)] p-2.5 text-xs">
+                      <span className="font-hanzi text-base font-semibold text-[var(--brand-jade)]">
+                        {u.item}
+                      </span>
+                      <p className="mt-0.5 text-[var(--text-secondary)]">{u.context}</p>
+                    </div>
+                  ))}
+                </div>
+
+                <div className="grid gap-3 md:grid-cols-2">
+                  <div className="space-y-1.5 text-xs">
+                    <p className="font-semibold text-[var(--brand-jade)]">Câu đúng</p>
+                    {grp.correctSentences.map((s) => (
+                      <div key={s.id} className="rounded bg-[var(--brand-jade-soft)]/40 p-2">
+                        <p className="font-hanzi text-sm">{s.zh}</p>
+                        <PinyinText pinyin={s.pinyin} className="text-[11px]" />
+                        <p className="text-[var(--text-secondary)]">{s.vi}</p>
+                      </div>
+                    ))}
+                  </div>
+                  <div className="space-y-1.5 text-xs">
+                    <p className="font-semibold text-[var(--accent-seal)]">Câu sai thường gặp</p>
+                    {grp.wrongSentences.map((w, idx) => (
+                      <div key={idx} className="rounded bg-[var(--accent-seal-soft)]/40 p-2">
+                        <p className="font-hanzi text-sm line-through">{w.wrongZh}</p>
+                        <p className="font-hanzi text-sm font-medium text-[var(--brand-jade)]">
+                          Sửa đúng: {w.correctedZh}
+                        </p>
+                        <p className="mt-0.5 text-[var(--text-secondary)]">{w.explanationVi}</p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="rounded-lg bg-[var(--bg-canvas)] p-3 text-xs space-y-1">
+                  <p>
+                    <strong>Khi nào thay thế được:</strong> {grp.interchangeableCasesVi}
+                  </p>
+                  <p>
+                    <strong>Khi nào không thay thế được:</strong> {grp.nonInterchangeableCasesVi}
+                  </p>
+                  {grp.exceptionsNoteVi && (
+                    <p>
+                      <strong>Ngoại lệ thực tế:</strong> {grp.exceptionsNoteVi}
+                    </p>
+                  )}
+                </div>
+
+                {drill && (
+                  <div className="rounded-lg border border-[var(--border-strong)] p-3">
+                    <p className="text-xs font-semibold">Bài tập phân biệt: {drill.promptVi}</p>
+                    <p className="font-hanzi mt-1 text-lg">{drill.sentenceWithBlank}</p>
+                    <div className="mt-2 flex flex-wrap gap-2">
+                      {drill.options.map((opt) => (
+                        <Button
+                          key={opt}
+                          size="sm"
+                          variant={ansState?.choice === opt ? (ansState.ok ? "primary" : "danger") : "secondary"}
+                          onClick={() => void handleConfusableDrill(grp, opt)}
+                        >
+                          {opt}
+                        </Button>
+                      ))}
+                    </div>
+                    {ansState && (
+                      <p className="mt-2 text-xs text-[var(--text-secondary)]">
+                        {ansState.ok ? "Chính xác! " : "Chưa đúng (đã lưu Sổ tay lỗi sai). "}
+                        {drill.explanationVi}
+                      </p>
+                    )}
+                  </div>
+                )}
+              </Card>
+            );
+          })}
+        </div>
+      )}
+    </div>
+  );
+};
