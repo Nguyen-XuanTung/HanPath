@@ -1,0 +1,341 @@
+[
+  {
+    "id": "li-1-tone",
+    "hskLevel": 1,
+    "mode": "tone_id",
+    "topicId": "topic-chao-hoi-dai-tu",
+    "titleVi": "Nhận diện cặp thanh điệu dễ nhầm (妈 và 马)",
+    "audioSourceType": "tts",
+    "transcriptZh": "请问，那个女的叫什么名字？不是妈，是马老师。",
+    "transcriptPinyin": "Qǐngwèn, nàge nǚ de jiào shénme míngzi? Bú shì mā, shì Mǎ lǎoshī.",
+    "transcriptVi": "Xin hỏi, cô gái kia tên gì? Không phải mẹ, là cô giáo Mã.",
+    "vocabNotes": [
+      {
+        "word": "马",
+        "pinyin": "mǎ",
+        "vi": "ngựa / họ Mã"
+      },
+      {
+        "word": "妈",
+        "pinyin": "mā",
+        "vi": "mẹ"
+      }
+    ],
+    "questions": [
+      {
+        "id": "li-1-t-q1",
+        "promptVi": "Họ của cô giáo được nhắc đến là gì?",
+        "options": [
+          "Họ Mã (mǎ, thanh 3)",
+          "Mẹ (mā, thanh 1)"
+        ],
+        "correctIndex": 0,
+        "explanationVi": "Câu nói rõ 不是妈，是马老师."
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "li-1-word",
+    "hskLevel": 1,
+    "mode": "word_id",
+    "topicId": "topic-mua-sam-tien-te",
+    "titleVi": "Nghe và nhận diện số lượng, giá tiền",
+    "audioSourceType": "tts",
+    "transcriptZh": "这些苹果三十五块钱，我买两斤。",
+    "transcriptPinyin": "Zhèxiē píngguǒ sānshíwǔ kuài qián, wǒ mǎi liǎng jīn.",
+    "transcriptVi": "Chỗ táo này ba mươi lăm tệ, tôi mua hai cân.",
+    "vocabNotes": [
+      {
+        "word": "块",
+        "pinyin": "kuài",
+        "vi": "đồng (đơn vị tiền)"
+      },
+      {
+        "word": "斤",
+        "pinyin": "jīn",
+        "vi": "cân Trung Quốc (500g)"
+      }
+    ],
+    "questions": [
+      {
+        "id": "li-1-w-q1",
+        "promptVi": "Tổng giá tiền táo là bao nhiêu?",
+        "options": [
+          "35 tệ",
+          "25 tệ",
+          "53 tệ",
+          "15 tệ"
+        ],
+        "correctIndex": 0,
+        "explanationVi": "Audio đọc 三十五块钱 (35 tệ)."
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "li-2-sentence",
+    "hskLevel": 2,
+    "mode": "sentence_comp",
+    "topicId": "topic-chi-duong-chuyen-xe",
+    "titleVi": "Nghe câu hỏi thăm phương tiện đi lại",
+    "audioSourceType": "tts",
+    "transcriptZh": "从我家到公司坐地铁只要二十分钟，比开车快多了。",
+    "transcriptPinyin": "Cóng wǒ jiā dào gōngsī zuò dìtiě zhǐyào èrshí fēnzhōng, bǐ kāichē kuài duō le.",
+    "transcriptVi": "Từ nhà tôi tới công ty đi tàu điện ngầm chỉ mất hai mươi phút, nhanh hơn lái xe nhiều.",
+    "vocabNotes": [
+      {
+        "word": "地铁",
+        "pinyin": "dìtiě",
+        "vi": "tàu điện ngầm"
+      },
+      {
+        "word": "只要",
+        "pinyin": "zhǐyào",
+        "vi": "chỉ cần / chỉ mất"
+      }
+    ],
+    "questions": [
+      {
+        "id": "li-2-s-q1",
+        "promptVi": "Đi làm bằng phương tiện nào nhanh hơn?",
+        "options": [
+          "Đi tàu điện ngầm",
+          "Tự lái ô tô",
+          "Đi xe đạp",
+          "Đi bộ"
+        ],
+        "correctIndex": 0,
+        "explanationVi": "Câu so sánh rõ: 坐地铁...比开车快多了."
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "li-2-dictation",
+    "hskLevel": 2,
+    "mode": "dictation",
+    "topicId": "topic-sinh-hoat-hang-ngay",
+    "titleVi": "Nghe chép chính tả câu sinh hoạt hằng ngày",
+    "audioSourceType": "tts",
+    "transcriptZh": "今天天气有点儿冷，别忘了多穿一件衣服。",
+    "transcriptPinyin": "Jīntiān tiānqì yǒudiǎnr lěng, bié wàng le duō chuān yí jiàn yīfu.",
+    "transcriptVi": "Hôm nay thời tiết hơi lạnh, đừng quên mặc thêm một chiếc áo.",
+    "vocabNotes": [
+      {
+        "word": "有点儿",
+        "pinyin": "yǒudiǎnr",
+        "vi": "hơi..."
+      },
+      {
+        "word": "件",
+        "pinyin": "jiàn",
+        "vi": "chiếc (lượng từ quần áo)"
+      }
+    ],
+    "questions": [
+      {
+        "id": "li-2-dc-q1",
+        "promptVi": "Người nói nhắc nhở điều gì?",
+        "options": [
+          "Mặc thêm một chiếc áo vì trời hơi lạnh",
+          "Mang ô vì sắp mưa",
+          "Uống nhiều nước đá",
+          "Về nhà sớm"
+        ],
+        "correctIndex": 0,
+        "explanationVi": "Nhắc mặc thêm áo: 多穿一件衣服."
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "li-3-dialogue",
+    "hskLevel": 3,
+    "mode": "dialogue_comp",
+    "topicId": "topic-kham-benh-thuoc-men",
+    "titleVi": "Hội thoại ngắn ở phòng khám (dạng thi HSK 3)",
+    "audioSourceType": "tts",
+    "transcriptZh": "男：医生，我昨天晚上着凉了，一直流鼻涕。女：先量一下体温吧，如果有发烧需要再检查。",
+    "transcriptPinyin": "Nán: Yīshēng, wǒ zuótiān wǎnshang zháoliáng le, yìzhí liú bítì. Nǚ: Xiān liáng yíxià tǐwēn ba, rúguǒ yǒu fāshāo xūyào zài jiǎnchá.",
+    "transcriptVi": "Nam: Bác sĩ ơi, tối qua tôi bị nhiễm lạnh, cứ chảy nước mũi suốt. Nữ: Đo nhiệt độ cơ thể trước đi nhé, nếu bị sốt cần kiểm tra thêm.",
+    "vocabNotes": [
+      {
+        "word": "着凉",
+        "pinyin": "zháoliáng",
+        "vi": "bị cảm lạnh"
+      },
+      {
+        "word": "体温",
+        "pinyin": "tǐwēn",
+        "vi": "nhiệt độ cơ thể"
+      }
+    ],
+    "questions": [
+      {
+        "id": "li-3-dl-q1",
+        "promptVi": "Bác sĩ bảo người nam làm gì trước tiên?",
+        "options": [
+          "Đo nhiệt độ cơ thể",
+          "Uống ngay hai viên thuốc",
+          "Nhập viện ngay",
+          "Đi chụp phim"
+        ],
+        "correctIndex": 0,
+        "explanationVi": "Người nữ nói 先量一下体温吧 (đo thân nhiệt trước)."
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "li-4-passage",
+    "hskLevel": 4,
+    "mode": "passage_comp",
+    "topicId": "topic-hoc-tap-ky-thi",
+    "titleVi": "Nghe đoạn văn ngắn về thói quen đọc sách (HSK 4)",
+    "audioSourceType": "tts",
+    "transcriptZh": "很多上班族觉得平时工作太忙，没有整块时间看书。其实，每天利用坐地铁或者睡前的十五分钟，一个月下来也能读完一两本好书。",
+    "transcriptPinyin": "Hěn duō shàngbānzú juéde píngshí gōngzuò tài máng, méiyǒu zhěngkuài shíjiān kànshū. Qíshí, měitiān lìyòng zuò dìtiě huòzhě shuìqián de shíwǔ fēnzhōng, yí ge yuè xiàlái yě néng dúwán yìliǎng běn hǎoshū.",
+    "transcriptVi": "Nhiều nhân viên văn phòng thấy bình thường bận quá không có khoảng thời gian dài đọc sách. Kỳ thực, mỗi ngày tận dụng mười lăm phút đi tàu điện hoặc trước khi ngủ, hết một tháng cũng đọc xong một hai quyển sách hay.",
+    "vocabNotes": [
+      {
+        "word": "上班族",
+        "pinyin": "shàngbānzú",
+        "vi": "dân văn phòng"
+      },
+      {
+        "word": "利用",
+        "pinyin": "lìyòng",
+        "vi": "tận dụng"
+      }
+    ],
+    "questions": [
+      {
+        "id": "li-4-ps-q1",
+        "promptVi": "Đoạn văn gợi ý cách nào để vẫn đọc được sách khi bận rộn?",
+        "options": [
+          "Tận dụng 15 phút đi tàu điện hoặc trước khi đi ngủ mỗi ngày",
+          "Nghỉ làm vào cuối tuần",
+          "Chỉ đọc phần tóm tắt trên mạng",
+          "Thức đến hai giờ sáng"
+        ],
+        "correctIndex": 0,
+        "explanationVi": "Gợi ý tận dụng 15 phút lúc đi tàu điện ngầm hoặc trước khi ngủ."
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "li-5-shadowing",
+    "hskLevel": 5,
+    "mode": "shadowing",
+    "topicId": "topic-van-phong-dong-nghiep",
+    "titleVi": "Shadowing: Nhấn trọng âm và ngắt nghỉ báo cáo công việc",
+    "audioSourceType": "tts",
+    "transcriptZh": "为了确保下个月的项目按时上线，我们决定从本周起每周三召开一次简短的进度同步会。",
+    "transcriptPinyin": "Wèile quèbǎo xià ge yuè de xiàngmù ànshí shàngxiàn, wǒmen juédìng cóng běn zhōu qǐ měi zhōusān zhàokāi yí cì jiǎnduǎn de jìndù tóngbùhuì.",
+    "transcriptVi": "Để bảo đảm dự án tháng tới ra mắt đúng hạn, chúng tôi quyết định từ tuần này mỗi thứ Tư sẽ họp đồng bộ tiến độ ngắn gọn một lần.",
+    "vocabNotes": [
+      {
+        "word": "确保",
+        "pinyin": "quèbǎo",
+        "vi": "bảo đảm"
+      },
+      {
+        "word": "上线",
+        "pinyin": "shàngxiàn",
+        "vi": "ra mắt, đưa vào vận hành"
+      }
+    ],
+    "questions": [
+      {
+        "id": "li-5-sh-q1",
+        "promptVi": "Mục đích của cuộc họp thứ Tư hằng tuần là gì?",
+        "options": [
+          "Đồng bộ tiến độ để dự án ra mắt đúng hạn",
+          "Tuyển thêm nhân sự mới",
+          "Phỏng vấn khách hàng",
+          "Tổng kết cuối năm"
+        ],
+        "correctIndex": 0,
+        "explanationVi": "Mục đích nêu đầu câu: 确保...按时上线 (bảo đảm ra mắt đúng hạn)."
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "li-6-long",
+    "hskLevel": 6,
+    "mode": "long_talk",
+    "topicId": "topic-cong-viec-nghe-nghiep",
+    "titleVi": "Nghe bài nói chuyên sâu về giao tiếp liên văn hóa (HSK 6)",
+    "audioSourceType": "tts",
+    "transcriptZh": "在跨文化交流中，语言流利固然重要，但理解对方表达背后的委婉习惯同样不可忽视。有时同一句拒绝，在不同文化语境下的语气轻重截然不同，倾听者需要结合场合与双方关系来准确把握对方真正的意图。",
+    "transcriptPinyin": "Zài kuàwénhuà jiāoliú zhōng, yǔyán liúlì gùrán zhòngyào, dàn lǐjiě duìfāng biǎodá bèihòu de wěiwǎn xíguàn tóngyàng bùkě hūshì. Yǒushí tóng yí jù jùjué, zài bùtóng wénhuà yǔjìng xià de yǔqì qīngzhòng jiérán bùtóng, qīngtīngzhě xūyào jiéhé chǎnghé yǔ shuāngfāng guānxì lái zhǔnquè bǎwò duìfāng zhēnzhèng de yìtú.",
+    "transcriptVi": "Trong giao tiếp liên văn hóa, sự trôi chảy ngôn ngữ dĩ nhiên quan trọng, nhưng việc thấu hiểu thói quen nói giảm nói tránh đằng sau lời diễn đạt của đối phương cũng không thể xem nhẹ. Đôi khi cùng một câu từ chối, trong bối cảnh văn hóa khác nhau mức độ nặng nhẹ hoàn toàn khác biệt, người nghe cần kết hợp hoàn cảnh và mối quan hệ hai bên để nắm bắt chính xác ý định thực sự.",
+    "vocabNotes": [
+      {
+        "word": "跨文化",
+        "pinyin": "kuàwénhuà",
+        "vi": "liên văn hóa"
+      },
+      {
+        "word": "委婉",
+        "pinyin": "wěiwǎn",
+        "vi": "uyển chuyển, nói khéo"
+      },
+      {
+        "word": "截然不同",
+        "pinyin": "jiérán bùtóng",
+        "vi": "khác nhau hoàn toàn"
+      }
+    ],
+    "questions": [
+      {
+        "id": "li-6-lg-q1",
+        "promptVi": "Theo diễn giả, ngoài sự trôi chảy ngôn ngữ, điều gì không thể xem nhẹ khi giao tiếp liên văn hóa?",
+        "options": [
+          "Hiểu thói quen nói uyển chuyển và bối cảnh văn hóa của đối phương",
+          "Học thuộc càng nhiều thành ngữ cổ càng tốt",
+          "Nói thật nhanh để tiết kiệm thời gian",
+          "Tránh hoàn toàn việc từ chối"
+        ],
+        "correctIndex": 0,
+        "explanationVi": "Bài nói nhấn mạnh cần hiểu 委婉习惯 (thói quen nói uyển chuyển) kết hợp hoàn cảnh và quan hệ."
+      }
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    }
+  }
+]

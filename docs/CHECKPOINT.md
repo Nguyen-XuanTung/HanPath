@@ -113,3 +113,25 @@
 - **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop`, `validate:content` (15 bài đọc hợp lệ), `vitest run`.
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M11: Writing Academy, bộ chẩn đoán 10 nhóm lỗi tiếng Trung cho người Việt (`src/domain/writing-evaluator/`), và `/writing` Studio.
+
+## M11: Writing Academy và Writing Studio (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Triển khai `src/domain/writing-evaluator/writingEvaluator.ts` kiểm tra 10 nhóm lỗi viết của người Việt kèm đủ 6 thành phần phản hồi (câu gốc, sửa tối thiểu, giải thích tiếng Việt, gợi ý tự nhiên hơn, ví dụ tương tự, bài tập khắc phục) và thuật toán diff trước/sau.
+  - Tạo dữ liệu khởi đầu `public/data/writings.json` và `public/data/translations.json` qua `scripts/m11_build_writings_and_translations.py`.
+  - Xây dựng `/writing` (`src/ui/pages/WritingStudioPage.tsx`) với bộ đếm chữ Hán, lưu nháp tự động, đồng hồ, gợi ý từ/dàn ý, bộ gõ Pinyin ngay trên web, chế độ thi tắt gợi ý, lịch sử bài viết, luyện viết lại và tab Luyện dịch Việt sang Trung.
+- **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop`, `validate:content`, `vitest run` (bao gồm `writingEvaluator.test.ts`).
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M12 (Speaking Academy & Studio) và M13 (Listening Academy & Studio).
+
+## M12 & M13: Speaking Academy và Listening Academy (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Tạo `scripts/m12_build_speakings.py` (`public/data/speakings.json`) bao phủ các tình huống thực tế và nhiệm vụ thi nói HSKK Sơ, Trung, Cao cấp.
+  - Xây dựng `/speaking` (`SpeakingStudioPage.tsx`) với hội thoại đa lượt, thu âm + phát lại, phát hiện `SpeechRecognition` kèm ô nhập/sửa transcript khi trình duyệt không hỗ trợ, xử lý êm khi từ chối micro, phân biệt Chế độ luyện tập (sửa lỗi trọng tâm) và Chế độ thi (không ngắt lời).
+  - Tạo `scripts/m13_build_listenings.py` (`public/data/listenings.json`) bao phủ đủ 9 chế độ nghe từ nhận diện thanh điệu, chép chính tả, shadowing đến bài nói dài.
+  - Xây dựng `/listening` (`ListeningStudioPage.tsx`) với tốc độ đọc 0.65x đến 1.1x, khóa transcript trong Chế độ thi, gắn nhãn TTS/người thật, và Nhật ký tự luyện nghe bên ngoài.
+  - Bổ sung `scripts/validate_pinyin.py` (`npm run validate:pinyin`) kiểm tra khớp âm tiết `pypinyin` trên toàn bộ câu mẫu bài học, đọc, dịch, từ gần nghĩa, nói và nghe.
+- **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop`, `validate:content` (10 tệp), `validate:pinyin`, `vitest run` (8 tệp, 22/22 test đạt).
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M14 & M15: Mở rộng chương trình bài học 10 bước phủ trọn vẹn HSK 3, HSK 4, HSK 5 và HSK 6 (tổng 5.400 mục từ).

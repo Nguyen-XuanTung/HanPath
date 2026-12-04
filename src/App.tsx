@@ -15,6 +15,9 @@ import { GrammarAcademyPage } from "@ui/pages/GrammarAcademyPage";
 import { SentenceBuilderPage } from "@ui/pages/SentenceBuilderPage";
 import { HskAcademyPage } from "@ui/pages/HskAcademyPage";
 import { ReadingStudioPage } from "@ui/pages/ReadingStudioPage";
+import { WritingStudioPage } from "@ui/pages/WritingStudioPage";
+import { SpeakingStudioPage } from "@ui/pages/SpeakingStudioPage";
+import { ListeningStudioPage } from "@ui/pages/ListeningStudioPage";
 import { ModuleScaffoldPage } from "@ui/pages/ModuleStubViews";
 
 export const App: React.FC = () => (
@@ -33,48 +36,9 @@ export const App: React.FC = () => (
           <Route path="/grammar" element={<GrammarAcademyPage />} />
           <Route path="/sentence-builder" element={<SentenceBuilderPage />} />
           <Route path="/reading" element={<ReadingStudioPage />} />
-          <Route
-            path="/writing"
-            element={
-              <ModuleScaffoldPage
-                title="Xưởng luyện viết"
-                subtitle="Từ ghép câu, dịch Việt sang Trung đến viết đoạn văn và bài luận HSK."
-                milestoneTag="M11"
-                capabilities={[
-                  "Trình soạn thảo hỗ trợ bộ đếm chữ Hán, lưu nháp, so sánh trước và sau khi sửa.",
-                  "Phân tích 10 nhóm lỗi viết thực tế kèm bài tập khắc phục."
-                ]}
-              />
-            }
-          />
-          <Route
-            path="/speaking"
-            element={
-              <ModuleScaffoldPage
-                title="Xưởng luyện nói"
-                subtitle="Tình huống giao tiếp thực tế và luyện thi nói HSKK Sơ, Trung, Cao cấp."
-                milestoneTag="M12"
-                capabilities={[
-                  "Chế độ luyện tập sửa lỗi trọng tâm và chế độ thi không ngắt lời.",
-                  "Thu âm, nghe lại và nhập hoặc sửa transcript khi trình duyệt không hỗ trợ STT."
-                ]}
-              />
-            }
-          />
-          <Route
-            path="/listening"
-            element={
-              <ModuleScaffoldPage
-                title="Xưởng luyện nghe"
-                subtitle="Nhận diện thanh điệu, nghe chép chính tả, shadowing và dạng bài thi HSK."
-                milestoneTag="M13"
-                capabilities={[
-                  "Điều chỉnh tốc độ đọc, phân biệt audio người thật và giọng tổng hợp.",
-                  "Cho phép ghi nhận kết quả tự luyện nghe bên ngoài khi tắt Nghe hằng ngày."
-                ]}
-              />
-            }
-          />
+          <Route path="/writing" element={<WritingStudioPage />} />
+          <Route path="/speaking" element={<SpeakingStudioPage />} />
+          <Route path="/listening" element={<ListeningStudioPage />} />
           <Route
             path="/topics"
             element={

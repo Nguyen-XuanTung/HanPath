@@ -109,7 +109,7 @@ READINGS = [
             ("今天早上七点我就起床了，因为八点半有一节汉语课。", "Jīntiān zǎoshang qī diǎn wǒ jiù qǐchuáng le, yīnwèi bā diǎn bàn yǒu yì jié Hànyǔ kè.", "Sáng nay 7 giờ tôi đã dậy rồi, vì 8 giờ rưỡi có một tiết tiếng Trung.", ["今天", "早上", "七", "点", "我", "就", "起床", "了", "，", "因为", "八", "点", "半", "有", "一", "节", "汉语", "课", "。"]),
             ("老师教了我们怎么用“比”字句来比较两件东西。", "Lǎoshī jiāo le wǒmen zěnme yòng “bǐ” zì jù lái bǐjiào liǎng jiàn dōngxi.", "Thầy giáo dạy chúng tôi cách dùng câu chữ 比 để so sánh hai đồ vật.", ["老师", "教", "了", "我们", "怎么", "用", "“", "比", "”", "字", "句", "来", "比较", "两", "件", "东西", "。"]),
             ("中午我和越南同学一起吃了米饭和鸡蛋汤。", "Zhōngwǔ wǒ hé Yuènán tóngxué yìqǐ chī le mǐfàn hé jīdàntāng.", "Buổi trưa tôi ăn cơm và canh trứng cùng bạn học người Việt.", ["中午", "我", "和", "越南", "同学", "一起", "吃", "了", "米饭", "和", "鸡蛋汤", "。"]),
-            ("虽然今天有点儿累，但是我觉得自己进步了很多。", "Suīrán jīntiān yǒudiǎnr lěng, dànshì wǒ juéde zìjǐ jìnbù le hěn duō.", "Tuy hôm nay hơi mệt nhưng tôi thấy mình tiến bộ lên nhiều.", ["虽然", "今天", "有点儿", "累", "，", "但是", "我", "觉得", "自己", "进步", "了", "很", "多", "。"])
+            ("虽然今天有点儿累，但是我觉得自己进步了很多。", "Suīrán jīntiān yǒudiǎnr lèi, dànshì wǒ juéde zìjǐ jìnbù le hěn duō.", "Tuy hôm nay hơi mệt nhưng tôi thấy mình tiến bộ lên nhiều.", ["虽然", "今天", "有点儿", "累", "，", "但是", "我", "觉得", "自己", "进步", "了", "很", "多", "。"])
         ],
         [
             {

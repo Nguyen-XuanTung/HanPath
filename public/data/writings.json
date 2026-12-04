@@ -1,0 +1,254 @@
+[
+  {
+    "id": "wr-1-char-word",
+    "hskLevel": 1,
+    "taskType": "make_sentence",
+    "topicId": "topic-chao-hoi-dai-tu",
+    "titleVi": "Đặt câu giới thiệu bản thân ngắn",
+    "instructionVi": "Viết 2 đến 3 câu tiếng Trung giới thiệu tên, quốc tịch và nơi sống của em.",
+    "targetWords": [
+      "叫",
+      "是",
+      "住"
+    ],
+    "targetGrammar": [
+      "gram-1-word-order"
+    ],
+    "outlineHintsVi": [
+      "Câu 1: Tôi tên là...",
+      "Câu 2: Tôi là người Việt Nam.",
+      "Câu 3: Tôi sống ở Hà Nội / TP.HCM."
+    ],
+    "minChars": 10,
+    "maxChars": 80,
+    "referenceAnswerZh": "你好，我叫陈明。我是越南人，现在住在河内。",
+    "referencePinyin": "Nǐ hǎo, wǒ jiào Chén Míng. Wǒ shì Yuènánrén, xiànzài zhù zài Hénèi.",
+    "referenceNotesVi": "Dùng đúng trật tự Chủ ngữ + Động từ + Tân ngữ và kết thúc bằng dấu chấm tròn (。).",
+    "acceptedPatterns": [
+      "我叫",
+      "越南人"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "wr-2-fix-sentence",
+    "hskLevel": 2,
+    "taskType": "fix_sentence",
+    "topicId": "topic-nha-cua-do-dac",
+    "titleVi": "Sửa câu sai do dịch xuôi tiếng Việt",
+    "instructionVi": "Câu sau bị sai trật tự và thiếu lượng từ: '我昨天买二书在书店。' Hãy viết lại thành câu đúng.",
+    "sourcePrompt": "我昨天买二书在书店。",
+    "targetWords": [
+      "买",
+      "两",
+      "本",
+      "书店"
+    ],
+    "targetGrammar": [
+      "gram-1-word-order",
+      "gram-2-aspects-le-zhe-guo"
+    ],
+    "outlineHintsVi": [
+      "Đưa 在书店 lên trước động từ 买.",
+      "Đổi 二 thành 两 và thêm lượng từ 本 trước 书."
+    ],
+    "minChars": 8,
+    "maxChars": 50,
+    "referenceAnswerZh": "我昨天在书店买了两本书。",
+    "referencePinyin": "Wǒ zuótiān zài shūdiàn mǎi le liǎng běn shū.",
+    "referenceNotesVi": "Địa điểm (在书店) đứng trước động từ; số lượng 2 quyển sách phải là 两本书.",
+    "acceptedPatterns": [
+      "在书店买了两本书"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "wr-2-expand",
+    "hskLevel": 2,
+    "taskType": "expand_sentence",
+    "topicId": "topic-am-thuc-khau-vi",
+    "titleVi": "Mở rộng câu đơn thành câu miêu tả đầy đủ",
+    "instructionVi": "Từ câu gốc '我喝茶。', hãy mở rộng bằng cách thêm thời gian, địa điểm, người đi cùng và nhận xét hương vị.",
+    "sourcePrompt": "我喝茶。",
+    "targetWords": [
+      "今天",
+      "和",
+      "茶",
+      "好喝"
+    ],
+    "targetGrammar": [
+      "gram-2-particles-de"
+    ],
+    "outlineHintsVi": [
+      "Thêm thời gian (hôm nay / chiều nay) và địa điểm (ở quán trà / ở nhà).",
+      "Thêm câu nhận xét đồ uống rất ngon hoặc hơi nóng."
+    ],
+    "minChars": 15,
+    "maxChars": 100,
+    "referenceAnswerZh": "今天下午我和朋友在茶馆喝茶，那里的绿茶很好喝。",
+    "referencePinyin": "Jīntiān xiàwǔ wǒ hé péngyou zài cháguǎn hē chá, nàlǐ de lǜchá hěn hǎohē.",
+    "referenceNotesVi": "Đặt thời gian và người đi cùng + địa điểm gọn gàng trước động từ chính 喝.",
+    "acceptedPatterns": [
+      "喝茶"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "wr-3-combine",
+    "hskLevel": 3,
+    "taskType": "combine_sentences",
+    "topicId": "topic-hoc-tap-ky-thi",
+    "titleVi": "Kết hợp nhiều câu thành đoạn mạch lạc với 把",
+    "instructionVi": "Viết đoạn ngắn 35 đến 70 chữ kể việc em dọn dẹp bàn học và hoàn thành bài tập tối nay (bắt buộc dùng 把).",
+    "targetWords": [
+      "把",
+      "作业",
+      "完",
+      "然后"
+    ],
+    "targetGrammar": [
+      "gram-3-ba-sentence"
+    ],
+    "outlineHintsVi": [
+      "Mở đầu: Tối nay về nhà...",
+      "Dùng 把 + đồ vật + động từ + kết quả (đặt sách lên giá, làm xong bài tập)."
+    ],
+    "minChars": 30,
+    "maxChars": 120,
+    "referenceAnswerZh": "今天晚上回到家以后，我先把房间打扫干净，然后认真地把汉语作业做完了。做完作业后，我早早地就休息了。",
+    "referencePinyin": "Jīntiān wǎnshang huídào jiā yǐhòu, wǒ xiān bǎ fángjiān dǎsǎo gānjìng, ránhòu rènzhēn de bǎ Hànyǔ zuòyè zuòwán le.",
+    "referenceNotesVi": "Giữ nguyên bổ ngữ kết quả (干净, 完) sau động từ khi dùng câu chữ 把.",
+    "acceptedPatterns": [
+      "把",
+      "完"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "wr-4-paragraph",
+    "hskLevel": 4,
+    "taskType": "paragraph",
+    "topicId": "topic-van-phong-dong-nghiep",
+    "titleVi": "Viết đoạn văn giải thích thói quen học tập hiệu quả",
+    "instructionVi": "Dùng tối thiểu 60 chữ viết một đoạn văn ngắn chia sẻ kinh nghiệm học ngoại ngữ của bản thân, có dùng ít nhất một cặp liên từ (ví dụ: 只要...就... hoặc 虽然...但是...).",
+    "targetWords": [
+      "坚持",
+      "复习",
+      "只要",
+      "进步"
+    ],
+    "targetGrammar": [
+      "gram-4-complex-conjunctions"
+    ],
+    "outlineHintsVi": [
+      "Nêu khó khăn ban đầu khi học tiếng Trung.",
+      "Nêu phương pháp kiên trì mỗi ngày (nghe, đọc, ôn tập).",
+      "Kết luận về kết quả đạt được."
+    ],
+    "minChars": 60,
+    "maxChars": 200,
+    "timeLimitMinutes": 15,
+    "referenceAnswerZh": "刚开始学汉语的时候，我觉得汉字很难记。后来老师告诉我，学习语言最重要的是每天坚持复习。虽然有时候工作很忙，但是我还是尽量抽出半个小时看课文和练习写字。我相信只要方法合适并且不断努力，汉语水平就一定会慢慢提高，学习也会带来越来越明显的进步。",
+    "referencePinyin": "Gāng kāishǐ xué Hànyǔ de shíhou, wǒ juéde Hànzì hěn nán jì...",
+    "referenceNotesVi": "Kết hợp mượt mà 刚开始...的时候, 虽然...但是... và 只要...就....",
+    "acceptedPatterns": [
+      "坚持",
+      "只要"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "wr-5-opinion",
+    "hskLevel": 5,
+    "taskType": "opinion_essay",
+    "topicId": "topic-cong-viec-nghe-nghiep",
+    "titleVi": "Viết đoạn văn trình bày quan điểm (HSK 5)",
+    "instructionVi": "Viết một đoạn văn tối thiểu 90 chữ bàn về chủ đề: 'Nên đọc sách giấy hay đọc trên thiết bị điện tử?' (Sử dụng văn phong chuẩn xác, mạch lạc).",
+    "targetWords": [
+      "阅读",
+      "方便",
+      "然而",
+      "适合"
+    ],
+    "targetGrammar": [
+      "gram-5-written-structures"
+    ],
+    "outlineHintsVi": [
+      "Mở bài: Nêu thực tế hai hình thức đọc ngày nay.",
+      "Thân bài: So sánh ưu điểm của sách điện tử (tiện mang theo) và sách giấy (tập trung sâu).",
+      "Kết bài: Đưa quan điểm chọn cách phù hợp mục đích."
+    ],
+    "minChars": 90,
+    "maxChars": 300,
+    "timeLimitMinutes": 20,
+    "referenceAnswerZh": "如今，电子书的普及让随时随地阅读变得极为方便，只要带上一部手机就能查找大量资料。然而，长时间盯着屏幕容易使眼睛疲劳，也更容易被消息打断注意力。相比之下，纸质书虽然较重，却能帮助读者安静思考并做笔记。我认为与其争论哪种方式更好，不如根据阅读目的灵活选择最适合自己的形式。",
+    "referencePinyin": "Rújīn, diànzǐshū de pǔjí ràng suíshí suídì yuèdú biànde jíwéi fāngbiàn...",
+    "referenceNotesVi": "Sử dụng tốt từ nối văn viết 然而, 相比之下 và cấu trúc 与其...不如....",
+    "acceptedPatterns": [
+      "阅读",
+      "适合"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "wr-6-summary",
+    "hskLevel": 6,
+    "taskType": "summary",
+    "topicId": "topic-suc-khoe-co-the",
+    "titleVi": "Luyện tóm tắt văn bản ngắn (dạng HSK 6)",
+    "instructionVi": "Đọc ý chính sau và viết lại thành đoạn tóm tắt mạch lạc khoảng 100 chữ bằng văn phong trung tính, không lặp nguyên văn dài dòng: Một nhóm nghiên cứu phát hiện người đi bộ 30 phút mỗi ngày cải thiện giấc ngủ và giảm căng thẳng rõ rệt hơn người chỉ tập dồn vào cuối tuần, từ đó kết luận nhịp vận động đều đặn quan trọng hơn cường độ nhất thời.",
+    "targetWords": [
+      "研究",
+      "规律",
+      "从而",
+      "可见"
+    ],
+    "targetGrammar": [
+      "gram-6-formal-register"
+    ],
+    "outlineHintsVi": [
+      "Nêu phát hiện nghiên cứu (đi bộ hằng ngày so với tập dồn cuối tuần).",
+      "Nêu kết quả về giấc ngủ và giảm căng thẳng.",
+      "Chốt nhận định tổng quát bằng 从而 / 可见."
+    ],
+    "minChars": 90,
+    "maxChars": 260,
+    "timeLimitMinutes": 25,
+    "referenceAnswerZh": "一项研究表明，每天坚持步行三十分钟的人，在改善睡眠质量和缓解心理压力方面，效果明显优于只在周末集中高强度运动的人。规律而适度的日常活动能够持续调节身体状态，从而带来更稳定的健康收益。由此可见，保持长期规律的运动习惯，往往比短时间的突击锻炼更为重要。",
+    "referencePinyin": "Yí xiàng yánjiū biǎomíng, měitiān jiānchí bùxíng sānshí fēnzhōng de rén...",
+    "referenceNotesVi": "Giữ cấu trúc tóm tắt khách quan: Nghiên cứu chỉ ra -> So sánh cơ chế -> Kết luận.",
+    "acceptedPatterns": [
+      "研究",
+      "从而"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    }
+  }
+]

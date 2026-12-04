@@ -1,0 +1,313 @@
+import type { ErrorCategory, WritingTask } from "@domain/schemas";
+
+export interface WritingDiagnosticItem {
+  category: ErrorCategory | "missing_content" | "cohesion";
+  categoryLabelVi: string;
+  original: string;
+  minimalFix: string;
+  explanationVi: string;
+  naturalAlternative: string;
+  similarExample: string;
+  remediationDrill: string;
+}
+
+export interface WritingEvaluationReport {
+  charCount: number;
+  correctedText: string;
+  diagnostics: WritingDiagnosticItem[];
+  summaryVi: string;
+  isCleanPass: boolean;
+}
+
+export function countHanziChars(text: string): number {
+  return Array.from(text).filter((ch) => {
+    const cp = ch.codePointAt(0) ?? 0;
+    return cp >= 0x4e00 && cp <= 0x9fff;
+  }).length;
+}
+
+export function evaluateChineseWriting(
+  text: string,
+  task: Pick<WritingTask, "hskLevel" | "targetWords" | "minChars" | "taskType">
+): WritingEvaluationReport {
+  const trimmed = text.trim();
+  const diagnostics: WritingDiagnosticItem[] = [];
+  let corrected = trimmed;
+
+  // 1. Lỗi chữ Hán / ký tự Latin lẫn trong câu tiếng Trung
+  if (/[a-zA-Z]{2,}/.test(trimmed)) {
+    diagnostics.push({
+      category: "hanzi_mistake",
+      categoryLabelVi: "Lỗi chữ Hán",
+      original: trimmed,
+      minimalFix: trimmed.replace(/[a-zA-Z]+/g, "").trim() || trimmed,
+      explanationVi: "Bài viết tiếng Trung cần dùng chữ Hán, không để lẫn chữ Latin hoặc Pinyin chưa chuyển đổi.",
+      naturalAlternative: "Chuyển toàn bộ từ Pinyin sang chữ Hán chuẩn trước khi nộp bài.",
+      similarExample: "我喜欢学习汉语。(không viết: 我喜欢学习 hanyu.)",
+      remediationDrill: "Mở Phòng luyện chữ Hán để ôn lại các chữ còn quên mặt chữ."
+    });
+  }
+
+  // 2. Lỗi dùng từ phổ biến của người Việt
+  if (/帮忙我/.test(corrected)) {
+    const fixed = corrected.replace(/帮忙我/g, "帮助我");
+    diagnostics.push({
+      category: "word_choice",
+      categoryLabelVi: "Lỗi dùng từ",
+      original: corrected,
+      minimalFix: fixed,
+      explanationVi: "帮忙 là động từ ly hợp, không đặt tân ngữ 我 trực tiếp phía sau. Khi có tân ngữ chỉ người cần dùng 帮助.",
+      naturalAlternative: fixed.replace(/帮助我/g, "帮我一个忙"),
+      similarExample: "谢谢你帮助我。 / 谢谢你帮我。",
+      remediationDrill: "Đặt 2 câu phân biệt 帮忙 và 帮助."
+    });
+    corrected = fixed;
+  }
+
+  if (/合适(你|我|他|她|大家)/.test(corrected)) {
+    const fixed = corrected.replace(/合适(你|我|他|她|大家)/g, "适合$1");
+    diagnostics.push({
+      category: "word_choice",
+      categoryLabelVi: "Lỗi dùng từ",
+      original: corrected,
+      minimalFix: fixed,
+      explanationVi: "合适 là tính từ, không mang tân ngữ người đứng ngay sau. Có tân ngữ đi kèm hãy dùng động từ 适合.",
+      naturalAlternative: fixed,
+      similarExample: "这双鞋很适合我。 / 这双鞋的大小很合适。",
+      remediationDrill: "Viết lại: 'Bộ quần áo này rất hợp với bạn' dùng 适合."
+    });
+    corrected = fixed;
+  }
+
+  if (/二(个|本|张|件|杯|点|书|人|茶|水|衣服|朋友|手机)/.test(corrected)) {
+    const fixed = corrected.replace(/二(个|本|张|件|杯|点|书|人|茶|水|衣服|朋友|手机)/g, "两$1");
+    diagnostics.push({
+      category: "word_choice",
+      categoryLabelVi: "Lỗi dùng từ số đếm",
+      original: corrected,
+      minimalFix: fixed,
+      explanationVi: "Trước lượng từ (个, 本, 杯...) và giờ giấc (点) dùng 两 thay vì 二.",
+      naturalAlternative: fixed,
+      similarExample: "两点钟、两本书、两个人。",
+      remediationDrill: "Chuyển các cụm sau sang tiếng Trung: 2 ly trà, 2 giờ."
+    });
+    corrected = fixed;
+  }
+
+  // 3. Lỗi lượng từ (số từ 1..9 đi thẳng vào danh từ thiếu lượng từ)
+  if (/[一二两三四五六七八九十](书|人|茶|水|衣服|朋友|手机)/.test(corrected)) {
+    const fixed = corrected
+      .replace(/([一二两三四五六七八九十])书/g, "$1本书")
+      .replace(/([一二两三四五六七八九十])人/g, "$1个人")
+      .replace(/([一二两三四五六七八九十])茶/g, "$1杯茶")
+      .replace(/([一二两三四五六七八九十])水/g, "$1杯水")
+      .replace(/([一二两三四五六七八九十])衣服/g, "$1件衣服")
+      .replace(/([一二两三四五六七八九十])朋友/g, "$1个朋友")
+      .replace(/([一二两三四五六七八九十])手机/g, "$1部手机");
+    diagnostics.push({
+      category: "measure_word",
+      categoryLabelVi: "Lỗi thiếu lượng từ",
+      original: corrected,
+      minimalFix: fixed,
+      explanationVi: "Giữa số đếm và danh từ trong tiếng Trung bắt buộc có lượng từ phù hợp (本 cho sách, 杯 cho đồ uống, 件 cho áo, 个 cho người).",
+      naturalAlternative: fixed,
+      similarExample: "两本书、三杯水、一件衣服。",
+      remediationDrill: "Điền lượng từ đúng cho: 一____书, 一____茶, 一____衣服."
+    });
+    corrected = fixed;
+  }
+
+  // 4. Lỗi trật tự từ / dịch xuôi Việt -> Trung
+  if (/比.+很[冷热高快慢大小贵便宜好]/.test(corrected)) {
+    const fixed = corrected.replace(/(比[^。，！？]+)很([冷热高快慢大小贵便宜好])/g, "$1$2得多");
+    diagnostics.push({
+      category: "word_order",
+      categoryLabelVi: "Lỗi trật tự và cấu trúc so sánh",
+      original: corrected,
+      minimalFix: fixed,
+      explanationVi: "Trong câu so sánh 比 không đặt 很 ngay trước tính từ. Muốn nhấn mạnh hơn nhiều dùng 得多 ở sau tính từ.",
+      naturalAlternative: fixed,
+      similarExample: "今天比昨天冷得多。",
+      remediationDrill: "Sửa câu: 坐高铁比坐公共汽车很快。"
+    });
+    corrected = fixed;
+  }
+
+  if (/((?:吃饭|看书|学习|工作)|(?:吃|看|买|喝)[^。，！？]{0,8}?)(在家|在学校|在公司|在书店|在咖啡馆)/.test(corrected)) {
+    const fixed = corrected.replace(
+      /((?:吃饭|看书|学习|工作)|(?:吃|看|买|喝)[^。，！？]{0,8}?)(在家|在学校|在公司|在书店|在咖啡馆)/g,
+      "$2$1"
+    );
+    diagnostics.push({
+      category: "vietnamese_calque",
+      categoryLabelVi: "Lỗi trật tự từ (ảnh hưởng tiếng Việt)",
+      original: corrected,
+      minimalFix: fixed,
+      explanationVi: "Tiếng Việt đặt địa điểm sau động từ ('ăn cơm ở nhà'), còn tiếng Trung đặt cụm 在 + Địa điểm lên trước động từ.",
+      naturalAlternative: fixed,
+      similarExample: "我在家看书。 / 他们在学校学习。",
+      remediationDrill: "Đặt câu đúng trật tự với 'uống trà ở quán cà phê'."
+    });
+    corrected = fixed;
+  }
+
+  // 5. Lỗi ngữ pháp: 的 thay vì 得 sau động từ, hoặc phủ định quá khứ với 不...了
+  if (/(说|写|做|跑|唱|读)的(很好|很快|不错|很棒)/.test(corrected)) {
+    const fixed = corrected.replace(/(说|写|做|跑|唱|读)的(很好|很快|不错|很棒)/g, "$1得$2");
+    diagnostics.push({
+      category: "grammar_rule",
+      categoryLabelVi: "Lỗi trợ từ 的 và 得",
+      original: corrected,
+      minimalFix: fixed,
+      explanationVi: "Nhận xét mức độ hoặc kết quả ngay sau động từ phải dùng trợ từ 得 (đắc), không dùng 的.",
+      naturalAlternative: fixed,
+      similarExample: "他说汉语说得很快。",
+      remediationDrill: "Phân biệt: 我的书 và 写得很好."
+    });
+    corrected = fixed;
+  }
+
+  if (/把[^。，！？]{1,12}(看|喝|吃|关|放)$/.test(corrected.replace(/[。！？]$/, ""))) {
+    const bare = corrected.replace(/[。！？]$/, "");
+    const fixed = `${bare}了。`;
+    diagnostics.push({
+      category: "grammar_rule",
+      categoryLabelVi: "Lỗi thiếu thành phần kết quả trong câu chữ 把",
+      original: corrected,
+      minimalFix: fixed,
+      explanationVi: "Câu chữ 把 không kết thúc bằng động từ đơn lẻ; sau động từ cần có 了 hoặc bổ ngữ kết quả (完, 上, 好...).",
+      naturalAlternative: fixed,
+      similarExample: "我把门关上了。 / 我把水喝完了。",
+      remediationDrill: "Thêm bổ ngữ kết quả thích hợp vào sau động từ trong câu 把."
+    });
+    corrected = fixed;
+  }
+
+  // 6. Lỗi dấu câu trong văn bản tiếng Trung
+  if (trimmed.length >= 6 && (/[,.!?]$/.test(trimmed) || !/[。！？]/.test(trimmed))) {
+    const fixed = corrected.replace(/\.$/, "。").replace(/\?$/, "？").replace(/!$/, "！");
+    const finalPunct = /[。！？]$/.test(fixed) ? fixed : `${fixed}。`;
+    diagnostics.push({
+      category: "punctuation",
+      categoryLabelVi: "Lỗi dấu câu tiếng Trung",
+      original: trimmed,
+      minimalFix: finalPunct,
+      explanationVi: "Câu tiếng Trung dùng dấu chấm tròn (。), dấu phẩy toàn giác (，) và dấu hỏi/chấm than toàn giác (？/！).",
+      naturalAlternative: finalPunct,
+      similarExample: "今天天气很好，我去公园散步。",
+      remediationDrill: "Kiểm tra dấu ngắt câu toàn giác trước khi hoàn thành bài viết."
+    });
+    corrected = finalPunct;
+  }
+
+  // 7. Kiểm tra văn nói / văn viết ở HSK 5-6
+  if (
+    task.hskLevel >= 5 &&
+    (task.taskType === "opinion_essay" || task.taskType === "summary" || task.taskType === "long_essay") &&
+    /(我觉得|超级|贼)/.test(corrected)
+  ) {
+    diagnostics.push({
+      category: "register_mismatch",
+      categoryLabelVi: "Văn phong chưa hợp bài viết HSK 5 đến 6",
+      original: corrected,
+      minimalFix: corrected.replace(/我觉得/g, "我认为").replace(/超级/g, "极为"),
+      explanationVi: "Trong bài luận hoặc tóm tắt HSK 5 đến 6, nên thay các từ khẩu ngữ như 我觉得 bằng 我认为 hoặc 在我看来 để tự nhiên và trang trọng hơn.",
+      naturalAlternative: corrected.replace(/我觉得/g, "在我看来"),
+      similarExample: "在我看来，阅读习惯对思维能力至关重要。",
+      remediationDrill: "Đổi 2 cụm khẩu ngữ trong đoạn văn sang cách diễn đạt văn viết."
+    });
+  }
+
+  // 8. Kiểm tra từ vựng mục tiêu và độ dài tối thiểu (lỗi thiếu ý)
+  const missingTargets = task.targetWords.filter((w) => w && !corrected.includes(w));
+  if (missingTargets.length > 0) {
+    diagnostics.push({
+      category: "missing_content",
+      categoryLabelVi: "Thiếu từ hoặc ý yêu cầu",
+      original: trimmed,
+      minimalFix: trimmed,
+      explanationVi: `Đề bài yêu cầu sử dụng các từ sau nhưng bài viết chưa có: ${missingTargets.join(", ")}.`,
+      naturalAlternative: `Bổ sung thêm ý có chứa: ${missingTargets.join(", ")}.`,
+      similarExample: `Đưa từ "${missingTargets[0]}" vào câu có ngữ cảnh rõ ràng.`,
+      remediationDrill: `Đặt một câu hoàn chỉnh với từ "${missingTargets[0]}".`
+    });
+  }
+
+  const hanziCount = countHanziChars(trimmed);
+  if (task.minChars > 0 && hanziCount < task.minChars) {
+    diagnostics.push({
+      category: "missing_content",
+      categoryLabelVi: "Bài viết còn ngắn so với yêu cầu",
+      original: trimmed,
+      minimalFix: trimmed,
+      explanationVi: `Bài viết hiện có ${hanziCount} chữ Hán, cần triển khai thêm ý để đạt tối thiểu ${task.minChars} chữ.`,
+      naturalAlternative: "Thêm 1 đến 2 câu nêu lý do, ví dụ cụ thể hoặc kết luận ngắn.",
+      similarExample: "Dùng liên từ 因为...所以... hoặc 首先...其次... để mở rộng ý.",
+      remediationDrill: "Mở rộng đoạn văn bằng cách trả lời thêm câu hỏi 'Tại sao?' hoặc 'Kết quả ra sao?'."
+    });
+  }
+
+  // 9. Kiểm tra liên kết đoạn cho bài viết dài >= 35 chữ ở HSK 4+
+  if (
+    task.hskLevel >= 4 &&
+    hanziCount >= 35 &&
+    !/(因为|所以|虽然|但是|不过|然而|首先|其次|此外|因此|总之|而且)/.test(corrected)
+  ) {
+    diagnostics.push({
+      category: "cohesion",
+      categoryLabelVi: "Thiếu từ nối liên kết ý",
+      original: corrected,
+      minimalFix: corrected,
+      explanationVi: "Đoạn văn dài nên có ít nhất một từ nối logic (như 因为...所以..., 虽然...但是..., 首先...其次..., 因此) để câu văn gắn kết tự nhiên.",
+      naturalAlternative: "Chèn từ nối phù hợp giữa câu nêu nguyên nhân và câu kết quả.",
+      similarExample: "首先，……；其次，……；因此，……。",
+      remediationDrill: "Nối hai câu rời rạc trong bài bằng một cặp liên từ HSK 4."
+    });
+  }
+
+  const isCleanPass = diagnostics.length === 0 && hanziCount > 0;
+  const summaryVi = isCleanPass
+    ? "Không phát hiện lỗi hình thức hay ngữ pháp cơ bản. Lưu ý: đánh giá tự động cục bộ kiểm tra các mẫu lỗi phổ biến; đối với bài đoạn văn dài, em có thể gửi qua Cầu nối Gemini Ultra hoặc API (nếu bật) để nhận xét sâu hơn về ngữ nghĩa."
+    : `Phát hiện ${diagnostics.length} điểm cần chỉnh sửa để câu văn chính xác và tự nhiên hơn.`;
+
+  return {
+    charCount: hanziCount,
+    correctedText: corrected,
+    diagnostics,
+    summaryVi,
+    isCleanPass
+  };
+}
+
+export function computeWordDiffTokens(
+  original: string,
+  corrected: string
+): Array<{ text: string; kind: "same" | "removed" | "added" }> {
+  if (original === corrected) return [{ text: original, kind: "same" }];
+  const a = Array.from(original);
+  const b = Array.from(corrected);
+  const out: Array<{ text: string; kind: "same" | "removed" | "added" }> = [];
+  let i = 0;
+  let j = 0;
+  while (i < a.length && j < b.length) {
+    if (a[i] === b[j]) {
+      out.push({ text: a[i]!, kind: "same" });
+      i++;
+      j++;
+    } else {
+      out.push({ text: a[i]!, kind: "removed" });
+      out.push({ text: b[j]!, kind: "added" });
+      i++;
+      j++;
+    }
+  }
+  while (i < a.length) {
+    out.push({ text: a[i]!, kind: "removed" });
+    i++;
+  }
+  while (j < b.length) {
+    out.push({ text: b[j]!, kind: "added" });
+    j++;
+  }
+  return out;
+}

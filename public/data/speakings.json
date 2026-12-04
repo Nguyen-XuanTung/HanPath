@@ -1,0 +1,405 @@
+[
+  {
+    "id": "sp-1-greeting",
+    "hskLevel": 1,
+    "taskMode": "roleplay",
+    "topicId": "topic-chao-hoi-dai-tu",
+    "titleVi": "Chào hỏi và giới thiệu tên, quốc tịch",
+    "scenarioVi": "Em gặp một người bạn Trung Quốc mới trong buổi giao lưu câu lạc bộ.",
+    "promptZh": "你好！请问你叫什么名字？你是哪国人？",
+    "promptPinyin": "Nǐ hǎo! Qǐngwèn nǐ jiào shénme míngzi? Nǐ shì nǎ guó rén?",
+    "supportLevelViRatio": 0.9,
+    "prepSeconds": 10,
+    "speakSeconds": 30,
+    "usefulPhrases": [
+      {
+        "id": "sp-1-greeting-ph1",
+        "zh": "我叫……，我是越南人。",
+        "pinyin": "Wǒ jiào..., wǒ shì Yuènánrén.",
+        "vi": "Tôi tên là..., tôi là người Việt Nam."
+      },
+      {
+        "id": "sp-1-greeting-ph2",
+        "zh": "很高兴认识你！",
+        "pinyin": "Hěn gāoxìng rènshi nǐ!",
+        "vi": "Rất vui được quen biết bạn!"
+      }
+    ],
+    "followUpQuestionsZh": [
+      "你现在住在哪里？",
+      "你学习汉语多久了？"
+    ],
+    "sampleResponseZh": "你好！我叫陈明，我是越南人，很高兴认识你。",
+    "sampleResponseVi": "Chào bạn! Tôi tên Trần Minh, tôi là người Việt Nam, rất vui được quen biết bạn.",
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "sp-1-family",
+    "hskLevel": 1,
+    "taskMode": "topic_monologue",
+    "topicId": "topic-gia-dinh-so-dem",
+    "titleVi": "Giới thiệu các thành viên gia đình",
+    "scenarioVi": "Kể ngắn gọn nhà em có mấy người, bố mẹ làm nghề gì.",
+    "promptZh": "请介绍一下你的家庭。",
+    "promptPinyin": "Qǐng jièshào yíxià nǐ de jiātíng.",
+    "supportLevelViRatio": 0.85,
+    "prepSeconds": 15,
+    "speakSeconds": 45,
+    "usefulPhrases": [
+      {
+        "id": "sp-1-family-ph1",
+        "zh": "我家有四口人。",
+        "pinyin": "Wǒ jiā yǒu sì kǒu rén.",
+        "vi": "Nhà tôi có bốn người."
+      },
+      {
+        "id": "sp-1-family-ph2",
+        "zh": "爸爸是老师，妈妈在医院工作。",
+        "pinyin": "Bàba shì lǎoshī, māma zài yīyuàn gōngzuò.",
+        "vi": "Bố là giáo viên, mẹ làm việc ở bệnh viện."
+      }
+    ],
+    "followUpQuestionsZh": [
+      "你有哥哥或者姐姐吗？"
+    ],
+    "sampleResponseZh": "我家有四口人：爸爸、妈妈、姐姐和我。爸爸在学校工作。",
+    "sampleResponseVi": "Nhà tôi có bốn người: bố, mẹ, chị gái và tôi. Bố làm việc ở trường học.",
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "sp-2-shopping",
+    "hskLevel": 2,
+    "taskMode": "roleplay",
+    "topicId": "topic-mua-sam-mac-ca",
+    "titleVi": "Hỏi giá, chọn cỡ và mặc cả nhẹ nhàng",
+    "scenarioVi": "Em đang thử một chiếc áo khoác ở cửa hàng quần áo.",
+    "promptZh": "欢迎光临！这件衣服很适合你，你想试穿吗？",
+    "promptPinyin": "Huānyíng guānglín! Zhè jiàn yīfu hěn shìhé nǐ, nǐ xiǎng shìchuān ma?",
+    "supportLevelViRatio": 0.75,
+    "prepSeconds": 15,
+    "speakSeconds": 45,
+    "usefulPhrases": [
+      {
+        "id": "sp-2-shopping-ph1",
+        "zh": "这件衣服多少钱？",
+        "pinyin": "Zhè jiàn yīfu duōshao qián?",
+        "vi": "Chiếc áo này bao nhiêu tiền?"
+      },
+      {
+        "id": "sp-2-shopping-ph2",
+        "zh": "有点儿贵，能便宜一点儿吗？",
+        "pinyin": "Yǒudiǎnr guì, néng piányi yìdiǎnr ma?",
+        "vi": "Hơi đắt một chút, có bớt được chút nào không?"
+      }
+    ],
+    "followUpQuestionsZh": [
+      "你喜欢什么颜色的？",
+      "需要大一号的吗？"
+    ],
+    "sampleResponseZh": "谢谢，我想试穿一下中号的。请问这件多少钱？",
+    "sampleResponseVi": "Cảm ơn, tôi muốn mặc thử cỡ vừa. Xin hỏi chiếc này bao nhiêu tiền?",
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "sp-2-dining",
+    "hskLevel": 2,
+    "taskMode": "roleplay",
+    "topicId": "topic-am-thuc-khau-vi",
+    "titleVi": "Gọi món ăn và nói khẩu vị",
+    "scenarioVi": "Ngồi vào bàn ở quán ăn Trung Hoa, em gọi món và dặn ít cay.",
+    "promptZh": "您好，请问今天想吃点儿什么？",
+    "promptPinyin": "Nínhǎo, qǐngwèn jīntiān xiǎng chī diǎnr shénme?",
+    "supportLevelViRatio": 0.75,
+    "prepSeconds": 15,
+    "speakSeconds": 45,
+    "usefulPhrases": [
+      {
+        "id": "sp-2-dining-ph1",
+        "zh": "我要一碗牛肉面和一盘炒青菜。",
+        "pinyin": "Wǒ yào yì wǎn niúròumiàn hé yì pán chǎo qīngcài.",
+        "vi": "Cho tôi một bát mì bò và một đĩa rau xào."
+      },
+      {
+        "id": "sp-2-dining-ph2",
+        "zh": "请不要放太多辣椒。",
+        "pinyin": "Qǐng búyào fàng tài duō làjiāo.",
+        "vi": "Xin đừng cho quá nhiều ớt."
+      }
+    ],
+    "followUpQuestionsZh": [
+      "要喝点儿什么饮料吗？"
+    ],
+    "sampleResponseZh": "我要一碗牛肉面，不要太辣，再来一杯冰红茶。",
+    "sampleResponseVi": "Cho tôi một bát mì bò, đừng cay quá, thêm một ly hồng trà đá.",
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "sp-2-directions",
+    "hskLevel": 2,
+    "taskMode": "roleplay",
+    "topicId": "topic-chi-duong-chuyen-xe",
+    "titleVi": "Hỏi đường tới ga tàu điện ngầm",
+    "scenarioVi": "Em đứng gần cổng công viên và cần hỏi đường tới ga gần nhất.",
+    "promptZh": "请问，您知道去地铁站怎么走吗？",
+    "promptPinyin": "Qǐngwèn, nín zhīdào qù dìtiězhàn zěnme zǒu ma?",
+    "supportLevelViRatio": 0.7,
+    "prepSeconds": 15,
+    "speakSeconds": 45,
+    "usefulPhrases": [
+      {
+        "id": "sp-2-directions-ph1",
+        "zh": "一直往前走，到了红绿灯往右拐。",
+        "pinyin": "Yìzhí wǎng qián zǒu, dào le hónglǜdēng wǎng yòu guǎi.",
+        "vi": "Đi thẳng về phía trước, tới đèn xanh đèn đỏ rẽ phải."
+      }
+    ],
+    "followUpQuestionsZh": [
+      "走路大概要多长时间？"
+    ],
+    "sampleResponseZh": "从这儿往前走大概五分钟，在银行旁边就能看到地铁站。",
+    "sampleResponseVi": "Từ đây đi thẳng khoảng năm phút, bên cạnh ngân hàng là thấy ga tàu điện ngầm.",
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "sp-3-hskk-repeat",
+    "hskLevel": 3,
+    "taskMode": "listen_repeat",
+    "topicId": "topic-hoc-tap-ky-thi",
+    "titleVi": "HSKK Sơ cấp phần 1: Nghe và nhắc lại",
+    "scenarioVi": "Nghe câu mẫu rồi nhắc lại rõ ràng thanh điệu và ngắt nhịp.",
+    "promptZh": "虽然今天下雨了，但是我还是决定去图书馆复习。",
+    "promptPinyin": "Suīrán jīntiān xiàyǔ le, dànshì wǒ háishi juédìng qù túshūguǎn fùxí.",
+    "supportLevelViRatio": 0.55,
+    "prepSeconds": 5,
+    "speakSeconds": 20,
+    "usefulPhrases": [
+      {
+        "id": "sp-3-hskk-repeat-ph1",
+        "zh": "虽然……但是……",
+        "pinyin": "Suīrán... dànshì...",
+        "vi": "Tuy... nhưng..."
+      }
+    ],
+    "followUpQuestionsZh": [],
+    "sampleResponseZh": "虽然今天下雨了，但是我还是决定去图书馆复习。",
+    "sampleResponseVi": "Tuy hôm nay trời mưa nhưng tôi vẫn quyết định đi thư viện ôn bài.",
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    },
+    "hskkTier": "beginner"
+  },
+  {
+    "id": "sp-3-doctor",
+    "hskLevel": 3,
+    "taskMode": "roleplay",
+    "topicId": "topic-kham-benh-thuoc-men",
+    "titleVi": "Khám bệnh và mô tả triệu chứng",
+    "scenarioVi": "Em bị ho và đau họng từ hôm qua, đang trao đổi với bác sĩ.",
+    "promptZh": "你哪里不舒服？这种情况几天了？",
+    "promptPinyin": "Nǐ nǎlǐ bù shūfu? Zhè zhǒng qíngkuàng jǐ tiān le?",
+    "supportLevelViRatio": 0.5,
+    "prepSeconds": 15,
+    "speakSeconds": 45,
+    "usefulPhrases": [
+      {
+        "id": "sp-3-doctor-ph1",
+        "zh": "我从昨天晚上开始头疼、咳嗽。",
+        "pinyin": "Wǒ cóng zuótiān wǎnshang kāishǐ tóuténg, késou.",
+        "vi": "Tôi bắt đầu đau đầu và ho từ tối qua."
+      }
+    ],
+    "followUpQuestionsZh": [
+      "有没有发烧？吃过药了吗？"
+    ],
+    "sampleResponseZh": "我嗓子疼，还有点儿咳嗽，从昨天晚上开始的，还没吃药。",
+    "sampleResponseVi": "Tôi đau họng và hơi ho, bắt đầu từ tối qua, vẫn chưa uống thuốc.",
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    },
+    "hskkTier": "beginner"
+  },
+  {
+    "id": "sp-3-hotel",
+    "hskLevel": 3,
+    "taskMode": "roleplay",
+    "topicId": "topic-du-lich-dat-phong",
+    "titleVi": "Đặt phòng khách sạn và hỏi tiện nghi",
+    "scenarioVi": "Em gọi điện hoặc đứng tại quầy lễ tân để nhận phòng đã đặt trước.",
+    "promptZh": "您好，欢迎入住！请问您有预订吗？",
+    "promptPinyin": "Nínhǎo, huānyíng rùzhù! Qǐngwèn nín yǒu yùdìng ma?",
+    "supportLevelViRatio": 0.5,
+    "prepSeconds": 15,
+    "speakSeconds": 45,
+    "usefulPhrases": [
+      {
+        "id": "sp-3-hotel-ph1",
+        "zh": "我预订了两晚的标准间，姓陈。",
+        "pinyin": "Wǒ yùdìng le liǎng wǎn de biāozhǔnjiān, xìng Chén.",
+        "vi": "Tôi đã đặt phòng tiêu chuẩn hai đêm, họ Trần."
+      }
+    ],
+    "followUpQuestionsZh": [
+      "请问早上几点提供早餐？"
+    ],
+    "sampleResponseZh": "你好，我提前订了一间安静一点儿的房间，住两晚。",
+    "sampleResponseVi": "Chào bạn, tôi đã đặt trước một phòng yên tĩnh một chút, ở hai đêm.",
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    },
+    "hskkTier": "beginner"
+  },
+  {
+    "id": "sp-4-hskk-picture",
+    "hskLevel": 4,
+    "taskMode": "picture_describe",
+    "topicId": "topic-van-phong-dong-nghiep",
+    "titleVi": "HSKK Trung cấp: Mô tả tình huống làm việc nhóm",
+    "scenarioVi": "Tưởng tượng khung cảnh ba đồng nghiệp đang ngồi quanh bàn họp trao đổi biểu đồ trên máy tính. Hãy mô tả bằng đoạn nói 4 đến 6 câu.",
+    "promptZh": "请用四到六句话描述三位同事在会议室讨论工作的情景。",
+    "promptPinyin": "Qǐng yòng sì dào liù jù huà miáoshù sān wèi tóngshì zài huìyìshì tǎolùn gōngzuò de qíngjǐng.",
+    "supportLevelViRatio": 0.35,
+    "prepSeconds": 30,
+    "speakSeconds": 60,
+    "usefulPhrases": [
+      {
+        "id": "sp-4-hskk-picture-ph1",
+        "zh": "他们一边看电脑屏幕，一边认真地记录要点。",
+        "pinyin": "Tāmen yìbiān kàn diànnǎo píngmù, yìbiān rènzhēn de jìlù yàodiǎn.",
+        "vi": "Họ vừa nhìn màn hình máy tính vừa chăm chú ghi lại ý chính."
+      }
+    ],
+    "followUpQuestionsZh": [
+      "你觉得团队合作最重要的是什么？"
+    ],
+    "sampleResponseZh": "画面里有三位年轻人坐在会议室里讨论项目方案。中间的女生正在指着电脑屏幕介绍自己的想法，旁边的同事一边听一边做笔记，气氛既认真又融洽。",
+    "sampleResponseVi": "Trong khung hình có ba bạn trẻ đang ngồi trong phòng họp thảo luận phương án dự án...",
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    },
+    "hskkTier": "intermediate"
+  },
+  {
+    "id": "sp-4-interview",
+    "hskLevel": 4,
+    "taskMode": "roleplay",
+    "topicId": "topic-cong-viec-nghe-nghiep",
+    "titleVi": "Phỏng vấn xin việc bằng tiếng Trung",
+    "scenarioVi": "Nhà tuyển dụng hỏi về điểm mạnh và lý do em ứng tuyển vào công ty.",
+    "promptZh": "请简单介绍一下你的优势，以及为什么想申请这份工作？",
+    "promptPinyin": "Qǐng jiǎndān jièshào yíxià nǐ de yōushì, yǐjí wèishénme xiǎng shēnqǐng zhè fèn gōngzuò?",
+    "supportLevelViRatio": 0.35,
+    "prepSeconds": 20,
+    "speakSeconds": 60,
+    "usefulPhrases": [
+      {
+        "id": "sp-4-interview-ph1",
+        "zh": "我有两年相关经验，而且擅长沟通协调。",
+        "pinyin": "Wǒ yǒu liǎng nián xiāngguān jīngyàn, érqiě shàncháng gōutōng xiétiáo.",
+        "vi": "Tôi có hai năm kinh nghiệm liên quan, lại giỏi giao tiếp điều phối."
+      }
+    ],
+    "followUpQuestionsZh": [
+      "如果工作中遇到突发问题，你会怎么处理？"
+    ],
+    "sampleResponseZh": "您好，我性格比较细心，工作时能按时完成任务。贵公司的国际化环境非常吸引我，我希望能把自己的中文能力和专业经验发挥出来。",
+    "sampleResponseVi": "Xin chào, tính tôi khá cẩn thận, khi làm việc luôn hoàn thành đúng hạn...",
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    },
+    "hskkTier": "intermediate"
+  },
+  {
+    "id": "sp-5-storytelling",
+    "hskLevel": 5,
+    "taskMode": "storytelling",
+    "topicId": "topic-trai-nghiem-qua-khu",
+    "titleVi": "Kể một trải nghiệm vượt qua khó khăn",
+    "scenarioVi": "Kể lại một lần em gặp sự cố hoặc thử thách và cách em giải quyết.",
+    "promptZh": "请讲述一次你克服困难并有所收获的经历。",
+    "promptPinyin": "Qǐng jiǎngshù yí cì nǐ kèfú kùnnan bìng yǒusuǒ shōuhuò de jīnglì.",
+    "supportLevelViRatio": 0.2,
+    "prepSeconds": 30,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "id": "sp-5-storytelling-ph1",
+        "zh": "这件事让我明白，遇到问题时保持冷静比慌张更有用。",
+        "pinyin": "Zhè jiàn shì ràng wǒ míngbai, yùdào wèntí shí bǎochí lěngjìng bǐ huāngzhāng gèng yǒuyòng.",
+        "vi": "Việc này giúp tôi hiểu rằng giữ bình tĩnh khi gặp sự cố hữu ích hơn nhiều so với hoảng hốt."
+      }
+    ],
+    "followUpQuestionsZh": [
+      "如果再遇到类似情况，你会做出什么调整？"
+    ],
+    "sampleResponseZh": "去年我在准备一次重要汇报时电脑突然坏了。幸好我平时习惯把文件备份到云端，所以很快借用同事的电脑恢复了资料，并顺利完成了发言。",
+    "sampleResponseVi": "Năm ngoái khi chuẩn bị một bài báo cáo quan trọng máy tính tôi đột ngột hỏng...",
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    },
+    "hskkTier": "advanced"
+  },
+  {
+    "id": "sp-6-argument",
+    "hskLevel": 6,
+    "taskMode": "argument",
+    "topicId": "topic-cong-viec-nghe-nghiep",
+    "titleVi": "HSKK Cao cấp: Trình bày quan điểm và phản biện",
+    "scenarioVi": "Nêu quan điểm có lập luận rõ ràng: Làm việc từ xa mang lại lợi ích hay thách thức nhiều hơn cho sự gắn kết nhóm?",
+    "promptZh": "请谈谈你对“远程办公是否会影响团队凝聚力”的看法，并说明理由。",
+    "promptPinyin": "Qǐng tántan nǐ duì “yuǎnchéng bàngōng shìfǒu huì yǐngxiǎng tuánduì níngjùlì” de kànfǎ, bìng shuōmíng lǐyóu.",
+    "supportLevelViRatio": 0.1,
+    "prepSeconds": 45,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "id": "sp-6-argument-ph1",
+        "zh": "不可否认的是……，但从长远来看……",
+        "pinyin": "Bù kě fǒurèn de shì..., dàn cóng chángyuǎn lái kàn...",
+        "vi": "Không thể phủ nhận rằng..., nhưng xét về dài hạn..."
+      }
+    ],
+    "followUpQuestionsZh": [
+      "企业可以采取哪些具体措施来弥补远程沟通的不足？"
+    ],
+    "sampleResponseZh": "在我看来，远程办公本身是一把双刃剑。一方面，它节省了通勤时间，提升了个人专注度；另一方面，缺乏面对面交流确实容易削弱默契。因此，结合定期线下沟通的混合模式或许更为理想。",
+    "sampleResponseVi": "Theo tôi, làm việc từ xa là con dao hai lưỡi...",
+    "provenance": {
+      "sourceId": "hanpath-curated",
+      "sourceVersion": "1.0",
+      "verificationStatus": "automated_checked"
+    },
+    "hskkTier": "advanced"
+  }
+]

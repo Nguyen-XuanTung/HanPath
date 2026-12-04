@@ -1,0 +1,121 @@
+#!/usr/bin/env python3
+"""
+Cross-check Chinese text (`zh`) vs `pinyin` syllable inventory across curated curriculum JSONs
+using pypinyin heteronym sets to catch mismatched Pinyin syllables (e.g., 累 -> leng).
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+from pypinyin import Style, pinyin
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "public" / "data"
+
+TONE_STRIP = str.maketrans(
+    "āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜĀÁǍÀĒÉĚÈĪÍǏÌŌÓǑÒŪÚǓÙǕǗǙǛ",
+    "aaaaeeeeiiiioooouuuuüüüüAAAAEEEEIIIIOOOOUUUUÜÜÜÜ",
+)
+
+
+def strip_tones(s: str) -> str:
+    return s.translate(TONE_STRIP).lower().replace("v", "ü").replace("'", " ")
+
+
+def is_cjk(ch: str) -> bool:
+    cp = ord(ch)
+    return 0x4E00 <= cp <= 0x9FFF
+
+
+def check_pair(source: str, zh: str, py: str, errors: list[str]) -> None:
+    if "..." in py or "……" in py or "Tham khảo" in py:
+        return
+    cjk_chars = [c for c in zh if is_cjk(c)]
+    if not cjk_chars:
+        return
+    # Extract alphabetic syllables from pinyin (ignore speaker prefix before ":" if identical or Latin names)
+    py_body = py.split(":", 1)[1] if ":" in py and "：" in zh else py
+    zh_body = zh.split("：", 1)[1] if "：" in zh and ":" in py else zh
+    cjk_body = [c for c in zh_body if is_cjk(c)]
+
+    syls = re.findall(r"[a-zü]+", strip_tones(py_body))
+    if not syls or not cjk_body:
+        return
+
+    # Check if every CJK character's valid normal readings appear in order (allowing erhua 'r' merge & multi-syllable words)
+    joined_syl = "".join(syls)
+    cursor = 0
+    for ch in cjk_body:
+        if ch == "儿":
+            continue
+        readings = [r.replace("v", "ü").lower() for r in pinyin(ch, style=Style.NORMAL, heteronym=True)[0]]
+        matched = False
+        for r in readings:
+            pos = joined_syl.find(r, cursor)
+            if 0 <= pos <= cursor + 4:
+                cursor = pos + len(r)
+                matched = True
+                break
+        if not matched:
+            errors.append(f"[{source}] Char '{ch}' (expected {readings}) mismatch in '{zh_body}' -> '{py_body}'")
+            break
+
+
+def main() -> None:
+    errors: list[str] = []
+    checked = 0
+
+    readings_p = DATA / "readings.json"
+    if readings_p.exists():
+        for r in json.loads(readings_p.read_text(encoding="utf-8")):
+            for s in r["sentences"]:
+                checked += 1
+                check_pair(f"readings:{r['id']}#s{s['index']}", s["zh"], s["pinyin"], errors)
+
+    trans_p = DATA / "translations.json"
+    if trans_p.exists():
+        for t in json.loads(trans_p.read_text(encoding="utf-8")):
+            checked += 1
+            check_pair(f"translations:{t['id']}", t["zh"], t["pinyin"], errors)
+
+    conf_p = DATA / "confusables.json"
+    if conf_p.exists():
+        for c in json.loads(conf_p.read_text(encoding="utf-8")):
+            for ex in c["correctSentences"]:
+                checked += 1
+                check_pair(f"confusables:{c['id']}:{ex['id']}", ex["zh"], ex["pinyin"], errors)
+
+    lessons_p = DATA / "lessons.json"
+    if lessons_p.exists():
+        for ls in json.loads(lessons_p.read_text(encoding="utf-8")):
+            for ex in ls["lectureSteps"]["simpleExamples"]:
+                checked += 1
+                check_pair(f"lessons:{ls['id']}:{ex['id']}", ex["zh"], ex["pinyin"], errors)
+
+    speakings_p = DATA / "speakings.json"
+    if speakings_p.exists():
+        for sp in json.loads(speakings_p.read_text(encoding="utf-8")):
+            checked += 1
+            check_pair(f"speakings:{sp['id']}", sp["promptZh"], sp["promptPinyin"], errors)
+
+    listenings_p = DATA / "listenings.json"
+    if listenings_p.exists():
+        for li in json.loads(listenings_p.read_text(encoding="utf-8")):
+            checked += 1
+            check_pair(f"listenings:{li['id']}", li["transcriptZh"], li["transcriptPinyin"], errors)
+
+    if errors:
+        print(f"[validate-pinyin] Phát hiện {len(errors)} lỗi khớp pinyin:")
+        for e in errors[:20]:
+            print(" ", e)
+        sys.exit(1)
+
+    print(f"[validate-pinyin] Đạt chuẩn: đã đối chiếu {checked} câu tiếng Trung và Pinyin, 0 lỗi.")
+
+
+if __name__ == "__main__":
+    main()
