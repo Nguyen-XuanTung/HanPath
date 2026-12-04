@@ -1,37 +1,29 @@
 # Hướng dẫn sử dụng HanPath hằng ngày
 
-Tài liệu này hướng dẫn cách khai thác đầy đủ các phân hệ của HanPath cho lộ trình học dài hạn từ HSK 2 lên HSK 6.
+Tài liệu này hướng dẫn cách khai thác đầy đủ các phân hệ học liệu trực quan và bài tập chủ động của HanPath cho lộ trình dài hạn từ HSK 2 lên HSK 6.
 
 ## 1. Ngày đầu tiên: kiểm tra đầu vào và thiết lập lịch học
 
-1. Mở trang **Kiểm tra đầu vào** (`/placement-test`): làm bài chẩn đoán thích ứng 12 năng lực. Nếu em đang học HSK 2 nhưng còn hổng thanh điệu, lượng từ hay chữ Hán HSK 1, hệ thống sẽ liệt kê rõ từng lỗ hổng thay vì chỉ gán nhãn cấp độ chung.
-2. Vào **Kế hoạch học** (`/study-plan`): chọn thời gian học mỗi ngày (30 đến 180 phút) và mục tiêu số tháng (mặc định 18 đến 24 tháng).
-3. Nếu em muốn tự luyện Nghe ở ngoài, bấm nút **Nghe: Bật / Tắt** trên thanh trên cùng để bỏ bài nghe khỏi lịch hằng ngày. Em vẫn có thể ghi chép số phút tự nghe bên ngoài trong **Luyện nghe** (`/listening`).
+1. Mở trang **Kiểm tra đầu vào** (`/placement-test`): làm bài chẩn đoán thích ứng 12 năng lực để phát hiện sớm lỗ hổng thanh điệu, lượng từ hay chữ Hán HSK 1 đến 2.
+2. Vào **Kế hoạch học** (`/study-plan`): chọn thời lượng mỗi ngày (30 đến 180 phút) và mục tiêu số tháng.
+3. Nếu muốn tự luyện Nghe ở ngoài, bấm nút **Nghe: Bật / Tắt** trên thanh trên cùng để ẩn bài nghe khỏi lịch hằng ngày nhưng vẫn ghi chép thời lượng tự học trong **Luyện nghe** (`/listening`).
 
-## 2. Nhịp học hằng ngày khuyến nghị (30 đến 90 phút)
+## 2. Khai thác hệ thống học trực quan và bài học 10 bước
 
-- **Bước 1 (Ôn tập trước)**: Mở **Ôn tập hằng ngày** (`/review`). Hệ thống dùng thuật toán FSRS v5 để ưu tiên từ sắp quên hoặc lỗi lặp từ **Sổ tay lỗi sai** (`/errors`). Nếu tồn đọng quá nhiều thẻ đến hạn, hàng đợi sẽ tự giảm lượng bài mới để tránh quá tải.
-- **Bước 2 (Bài học 10 bước)**: Mở cấp độ hiện tại tại `/hsk/2` (hoặc `/hsk/3`..`6`) và học từng bài theo quy trình 10 bước: ôn kiến thức cũ, đọc giảng giải tự nhiên bằng tiếng Việt, phân tích câu, luyện có hướng dẫn, tự làm, chữa lỗi và ứng dụng hội thoại.
-- **Bước 3 (Rèn kỹ năng ưu tiên Đọc, Viết, Nói)**:
-  - **Đọc hiểu** (`/reading`): đọc bài ngắn theo 14 thể loại thực tế, bấm trực tiếp vào từng từ để tra nghĩa mà không rời trang, làm câu hỏi trắc nghiệm và xem câu bằng chứng được tô sáng.
-  - **Luyện viết và dịch** (`/writing`): dùng bộ hỗ trợ nhập chữ Pinyin nếu máy chưa cài bộ gõ, viết câu hoặc đoạn văn để bộ chấm 10 nhóm lỗi chỉ ra lỗi lượng từ, trợ từ `的/地/得`, trật tự từ và thói quen dịch từng chữ tiếng Việt.
-  - **Luyện chữ Hán** (`/hanzi-lab`): tập viết đủ 700 chữ viết tay bắt buộc trên ô chữ điền offline với 5 chế độ (từ xem mẫu đến viết không gợi ý).
-  - **Luyện nói** (`/speaking`) và **Phát âm** (`/pronunciation-lab`): nghe mẫu TTS, ghi âm đối chiếu đường cao độ F0, hoặc nhập/sửa transcript khi dùng trình duyệt không hỗ trợ SpeechRecognition.
+- **Bước 1 (Ôn tập hằng ngày tại `/review`)**: FSRS v5 ưu tiên từ sắp quên và sửa lỗi lặp từ **Sổ tay lỗi sai** (`/errors`), kèm bộ thẻ học qua hình ảnh (`visual_cards`).
+- **Bước 2 (Bài học 10 bước + 7 nút dạy lại offline)**: Tại `/hsk/2` mở bài học, nếu gặp điểm khó bấm ngay một trong 7 nút bên dưới bài giảng (`Tôi chưa hiểu`, `Giải thích lại`, `Cho ví dụ dễ hơn`, `Cho thêm hình minh họa`, `Tại sao câu này sai?`, `Luyện thêm`, `Ôn kiến thức liên quan`) để học lại lập tức kể cả khi mất mạng.
+- **Bước 3 (Từ vựng, Chữ Hán và Ngữ pháp có minh họa)**:
+  - **Học viện từ vựng** (`/vocabulary`): lọc theo 20 nhóm nghĩa có hình ảnh (1.580 thẻ) và làm 9 dạng bài luyện nhìn hình nhớ chữ, viết Pinyin, phân biệt hai hình gần nghĩa.
+  - **Phòng luyện chữ Hán** (`/hanzi-lab`): xem 324 sơ đồ cấu tạo tách bạch 3 phần (nguồn gốc có căn cứ, phân tích cấu tạo hiện đại, mẹo liên tưởng) trước khi viết 700 chữ bắt buộc trên ô điền nét offline.
+  - **Học viện ngữ pháp** (`/grammar`): quan sát 255 sơ đồ cấu tạo câu rồi tự gõ câu thực hành để bộ chấm lỗi phản hồi ngay.
+- **Bước 4 (Hội thoại, Đọc, Viết và Nói qua tình huống)**:
+  - **Hội thoại truyện tranh** (`/conversations`): luyện 300 tình huống thực tế và 150 truyện tranh 4 khung, bật chế độ ẩn lời thoại và nhập vai đa đáp án.
+  - **Đọc hiểu** (`/reading`): chọn đọc 12 bộ truyện dài x 10 chương hoặc 312 bài đọc đa thể loại có minh họa, xem phân tích câu khó và tự viết phần kể lại / thảo luận.
+  - **Luyện viết** (`/writing`): chuyển sang tab **Luyện viết theo tranh (200)** để sắp xếp trình tự 4 khung, viết theo dàn ý; bài mẫu chỉ mở khóa sau khi em bấm nộp và hỗ trợ viết lại đối chiếu `Word Diff`.
+  - **Luyện nói** (`/speaking`): chuyển sang tab **Luyện nói theo hình ảnh (300)** để luyện giao tiếp hoặc đề HSKK Trung/Cao cấp phần miêu tả tranh và đọc biểu đồ số liệu.
+  - **Khám phá văn hóa** (`/culture`): xem 211 chủ đề văn hóa, ẩm thực, địa lý, công nghệ kèm ảnh thật và bài đọc song ngữ.
 
-## 3. Dùng phím tắt và công cụ hỗ trợ nhanh
+## 3. Tải gói hình ảnh ngoại tuyến theo cấp độ và sao lưu dữ liệu
 
-- Nhấn `Ctrl + K` ở bất kỳ trang nào để mở **Ngăn kéo tra từ nhanh**.
-- Bấm nút **Học nhanh 5 đến 15 phút** trên thanh trên cùng khi bận rộn để ôn 1 lượt ngắn từ vựng/ngữ pháp đến hạn.
-- Chuyển **Giản thể / Phồn thể** hoặc **Chế độ tối** ngay ở góc phải thanh công cụ.
-
-## 4. Kết hợp Google AI Ultra và xuất bài tập in giấy
-
-- **Gia sư tiếng Trung** (`/tutor`):
-  - Dùng **Tab 1 (Ngoại tuyến)** để tách câu, tra nghĩa hoặc gợi ý tự sửa câu sai hoàn toàn không cần mạng.
-  - Dùng **Tab 2 (Cầu nối Google AI Ultra thủ công)** để bấm sao chép prompt đã gắn sẵn hồ sơ HSK, từ đã học và lỗi lặp, dán sang Google AI Ultra của em rồi dán câu trả lời quay lại HanPath kiểm định.
-- **In bài tập khổ A4 hai mặt** (`/workbook`): chọn dạng bài (viết chữ Hán `田字格`, điền từ, dịch câu, hoặc chính Sổ tay lỗi sai của em), tải tệp PDF in 2 mặt lật cạnh dài (mặt trước làm bài, mặt sau xem đáp án).
-
-## 5. Bảo vệ dữ liệu học tập lâu dài
-
-- Vào **Cài đặt** (`/settings`) hàng tuần bấm **Xuất sao lưu `.hanpath.json`** để lưu trữ cục bộ đề phòng xóa dữ liệu trình duyệt.
-- Bấm **Tải toàn bộ từ điển, nét chữ và bài học ngoại tuyến** một lần để đảm bảo PWA lưu trọn bộ dữ liệu học ngay cả khi ngắt kết nối internet.
+- Vào **Cài đặt** (`/settings`) -> **Chuẩn bị học không cần mạng (PWA)**: chọn tải riêng từng gói hình ảnh theo nhu cầu (`Gói hình ảnh HSK 1-2`, `HSK 3-4`, `HSK 5-6`, `Chữ Hán và Ngữ pháp`, `Hội thoại, Nói và Viết`, `Khám phá văn hóa`) mà không cần tải toàn bộ gần 30 MB cùng lúc.
+- Nhấn **Xuất sao lưu `.hanpath.json`** định kỳ để lưu dự phòng toàn bộ tiến độ FSRS, sổ lỗi, ghi chú và kết quả thi; tệp sao lưu tương thích ngược hoàn toàn từ phiên bản v1.

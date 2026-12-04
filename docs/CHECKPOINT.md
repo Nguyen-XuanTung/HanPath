@@ -325,3 +325,14 @@
 - **Dữ liệu đã kiểm định**: `npm run lint`, `npm run validate:assets`, `npm run validate:all`, `npm run build`, `npx tsx scripts/m34_performance_audit.ts`, `npm run validate:no-slop`.
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M35: Kiểm thử Playwright E2E trực quan qua toàn bộ tính năng hình ảnh + 7 nút dạy lại kiến thức, kiểm tra ảnh chụp thực tế, hoàn thiện tài liệu và nghiệm thu cuối.
+
+## M35: Kiểm thử Playwright E2E trực quan và Nghiệm thu cuối cùng (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Viết `tests/e2e/visual-learning.spec.ts` kiểm chứng trực tiếp `img.complete && img.naturalWidth > 0`, 0 lỗi HTTP `/assets/`, ẩn đáp án trước khi nộp ở Picture Writing, stepper 10 chương Reading Series, đủ 7 nút dạy lại kiến thức ở `/lessons/l-2-01` và giao diện mobile `375px` (`CultureExplorerPage.tsx` & `VisualAssetFigure.tsx`).
+  - Dọn sạch 288 tệp ảnh mồ côi khỏi `public/assets/`, đưa số tệp trên đĩa khớp 100% với `3.752` mục trong `ASSET_MANIFEST.json`.
+  - Chụp và kiểm tra trực tiếp bộ ảnh thực tế `12-visual-vocab.png` đến `21-visual-mobile-375.png` trong `docs/screenshots/`.
+  - Cập nhật trung thực toàn bộ tài liệu nghiệm thu (`README.md`, `USER_GUIDE_VI.md`, `TEST_REPORT.md`, `FINAL_RELEASE_REPORT.md`) khớp với các báo cáo tự động.
+- **Dữ liệu đã kiểm định**: `npm run audit:reports`, `npm run validate:assets` (3.752 mục), `npm run lint`, `npm run validate:all` (18 JSON, 13.452 cặp Pinyin, 19 tệp Vitest / 47 test đạt), `npm run build` (14 precache, 0 ảnh học tập bị precache), `npm run validate:no-slop` (0 vi phạm) và `npm run test:e2e` (5/5 Playwright đạt).
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: Hoàn tất bàn giao dự án.

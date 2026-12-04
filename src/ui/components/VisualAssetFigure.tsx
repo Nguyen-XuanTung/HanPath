@@ -53,7 +53,7 @@ export const VisualAssetFigure: React.FC<VisualAssetFigureProps> = ({
 
   return (
     <figure
-      className={`overflow-hidden rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] ${className}`}
+      className={`w-full max-w-full overflow-hidden rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] ${className}`}
     >
       <div className={`relative flex w-full items-center justify-center overflow-hidden bg-[var(--bg-subtle)] ${aspectClass}`}>
         <img
@@ -66,7 +66,7 @@ export const VisualAssetFigure: React.FC<VisualAssetFigureProps> = ({
         />
       </div>
       {(captionVi || (showAttribution && assetMeta)) && (
-        <figcaption className="space-y-0.5 border-t border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3 py-2 text-[11px] text-[var(--text-secondary)]">
+        <figcaption className="space-y-0.5 break-words border-t border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3 py-2 text-[11px] text-[var(--text-secondary)]">
           {captionVi && <div className="font-medium text-[var(--text-primary)]">{captionVi}</div>}
           {showAttribution && assetMeta && (
             <div className="truncate text-[10px] text-[var(--text-muted)]" title={assetMeta.attribution}>

@@ -68,7 +68,7 @@ export const CultureExplorerPage: React.FC = () => {
   }, [current?.id]);
 
   return (
-    <div className="space-y-6">
+    <div className="min-w-0 space-y-6 overflow-x-hidden">
       <PageHeader
         title="Khám phá văn hóa Trung Quốc qua ảnh tư liệu"
         subtitle={`${items.length} chủ đề văn hóa, địa lý, ẩm thực, lễ hội và đời sống kèm ảnh thật được kiểm chứng nguồn cấp phép mở từ Wikimedia Commons và Openverse.`}
@@ -86,7 +86,7 @@ export const CultureExplorerPage: React.FC = () => {
 
       <div className="space-y-3 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4">
         <div className="flex flex-wrap items-center gap-2">
-          <div className="relative min-w-[220px] flex-1">
+          <div className="relative w-full min-w-0 flex-1 sm:w-auto sm:min-w-[220px]">
             <Search className="pointer-events-none absolute top-2.5 left-3 h-4 w-4 text-[var(--text-muted)]" />
             <input
               type="search"
@@ -136,7 +136,7 @@ export const CultureExplorerPage: React.FC = () => {
       </div>
 
       <div className="grid gap-6 lg:grid-cols-12">
-        <div className="max-h-[640px] space-y-2 overflow-y-auto pr-1 lg:col-span-4">
+        <div className="max-h-[640px] min-w-0 space-y-2 overflow-y-auto pr-1 lg:col-span-4">
           {filtered.slice(0, 90).map((item) => (
             <button
               key={item.id}
@@ -158,7 +158,7 @@ export const CultureExplorerPage: React.FC = () => {
           ))}
         </div>
 
-        <div className="space-y-4 lg:col-span-8">
+        <div className="min-w-0 space-y-4 lg:col-span-8">
           {current ? (
             <Card className="space-y-4">
               <div className="flex flex-wrap items-start justify-between gap-2 border-b border-[var(--border-subtle)] pb-3">
