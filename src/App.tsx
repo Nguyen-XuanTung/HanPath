@@ -9,6 +9,7 @@ import { StudyPlanPage } from "@ui/pages/StudyPlanPage";
 import { LessonPlayerPage } from "@ui/pages/LessonPlayerPage";
 import { VocabularyAcademyPage } from "@ui/pages/VocabularyAcademyPage";
 import { DailyReviewPage } from "@ui/pages/DailyReviewPage";
+import { HanziLabPage } from "@ui/pages/HanziLabPage";
 import { HskAcademyPlaceholder, ModuleScaffoldPage } from "@ui/pages/ModuleStubViews";
 
 export const App: React.FC = () => (
@@ -22,20 +23,7 @@ export const App: React.FC = () => (
           <Route path="/hsk/:level" element={<HskAcademyPlaceholder />} />
           <Route path="/lessons/:lessonId" element={<LessonPlayerPage />} />
           <Route path="/vocabulary" element={<VocabularyAcademyPage />} />
-          <Route
-            path="/hanzi-lab"
-            element={
-              <ModuleScaffoldPage
-                title="Phòng luyện chữ Hán"
-                subtitle="1.940 chữ nhận diện, 700 chữ viết tay với ô chữ điền và thứ tự nét offline."
-                milestoneTag="M06"
-                capabilities={[
-                  "5 chế độ viết: xem mẫu, tô theo, nét mờ, từng nét và viết không gợi ý.",
-                  "Phân tích nhóm chữ biểu âm và biểu nghĩa tách bạch căn cứ ngôn ngữ học."
-                ]}
-              />
-            }
-          />
+          <Route path="/hanzi-lab" element={<HanziLabPage />} />
           <Route
             path="/pronunciation-lab"
             element={

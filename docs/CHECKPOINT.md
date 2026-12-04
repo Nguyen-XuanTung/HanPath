@@ -67,3 +67,12 @@
 - **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop`, `validate:content` (5.400 từ, 1.940 chữ Hán, 20 nhóm từ gần nghĩa hợp lệ), `vitest run`.
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M06: Xây dựng Hanzi Lab (`/hanzi-lab`) luyện viết 5 chế độ trên ô chữ điền offline kèm phân tích họ chữ biểu âm/biểu nghĩa.
+
+## M06: Hanzi Lab (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Tạo `src/ui/components/HanziStrokePad.tsx` tích hợp `hanzi-writer` với `charDataLoader` offline nạp từ `/data/strokes/hsk1.json..hsk6.json` (0 gọi mạng ngoài), hỗ trợ đủ 5 chế độ (animation, theo mẫu, nét mờ, từng nét, không gợi ý), chuột và cảm ứng, phản hồi ngay khi sai thứ tự nét, ghi nhận giới hạn đối chiếu hình học trung thực.
+  - Xây dựng `/hanzi-lab` (`src/ui/pages/HanziLabPage.tsx`) bao phủ đủ 1.940 chữ nhận diện và 700 chữ viết tay, lưu lịch sử luyện vào `db.hanziPractice`, cập nhật FSRS `hanzi_writing`, và mục Khám phá họ chữ hình thanh (`青`, `马`, `包`) tách bạch phân tích có căn cứ khỏi mẹo liên tưởng.
+- **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop`.
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M07: Pinyin and Pronunciation Lab (`/pronunciation-lab`) với thanh mẫu, vận mẫu, biến điệu, lỗi người Việt hay mắc, ghi âm, nghe lại và biểu đồ F0.
