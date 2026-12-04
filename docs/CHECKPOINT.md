@@ -76,3 +76,12 @@
 - **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop`.
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M07: Pinyin and Pronunciation Lab (`/pronunciation-lab`) với thanh mẫu, vận mẫu, biến điệu, lỗi người Việt hay mắc, ghi âm, nghe lại và biểu đồ F0.
+
+## M07: Pinyin and Pronunciation Lab (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Triển khai `src/domain/audio/pitchAnalyzer.ts` ước lượng tần số cơ bản F0 bằng tự tương quan chuẩn hóa (đã kiểm chứng bằng unit test sóng chuẩn 200 Hz và đoạn im lặng).
+  - Xây dựng `/pronunciation-lab` (`src/ui/pages/PronunciationLabPage.tsx`) bao phủ đủ 21 thanh mẫu, hệ thống vận mẫu, 4 thanh điệu + thanh nhẹ, biến điệu tương tác (`3+3`, `一`, `不`), quy tắc viết Pinyin và nhi hóa, ngắt nhịp giao tiếp, các cặp âm người Việt hay nhầm, thu âm/nghe lại và biểu đồ F0 trung thực (có xử lý sạch sẽ khi bị từ chối quyền micro).
+- **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop`, `vitest run` (bao gồm `pitchAnalyzer.test.ts`).
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M08: Grammar Academy (`/grammar`) với cây tiên quyết HSK 1 đến 6 và Sentence Builder (`/sentence-builder`) chấp nhận nhiều trật tự từ hợp lệ.

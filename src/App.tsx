@@ -10,6 +10,7 @@ import { LessonPlayerPage } from "@ui/pages/LessonPlayerPage";
 import { VocabularyAcademyPage } from "@ui/pages/VocabularyAcademyPage";
 import { DailyReviewPage } from "@ui/pages/DailyReviewPage";
 import { HanziLabPage } from "@ui/pages/HanziLabPage";
+import { PronunciationLabPage } from "@ui/pages/PronunciationLabPage";
 import { HskAcademyPlaceholder, ModuleScaffoldPage } from "@ui/pages/ModuleStubViews";
 
 export const App: React.FC = () => (
@@ -24,20 +25,7 @@ export const App: React.FC = () => (
           <Route path="/lessons/:lessonId" element={<LessonPlayerPage />} />
           <Route path="/vocabulary" element={<VocabularyAcademyPage />} />
           <Route path="/hanzi-lab" element={<HanziLabPage />} />
-          <Route
-            path="/pronunciation-lab"
-            element={
-              <ModuleScaffoldPage
-                title="Phòng luyện Pinyin và phát âm"
-                subtitle="Thanh mẫu, vận mẫu, 4 thanh điệu, biến điệu và các cặp âm người Việt hay nhầm."
-                milestoneTag="M07"
-                capabilities={[
-                  "Luyện các cặp z/c/s với zh/ch/sh, j/q/x, n/l, an/ang, en/eng, u/ü.",
-                  "Ghi âm, nghe lại và vẽ đường F0 tham khảo."
-                ]}
-              />
-            }
-          />
+          <Route path="/pronunciation-lab" element={<PronunciationLabPage />} />
           <Route
             path="/grammar"
             element={
