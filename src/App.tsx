@@ -18,6 +18,7 @@ import { ReadingStudioPage } from "@ui/pages/ReadingStudioPage";
 import { WritingStudioPage } from "@ui/pages/WritingStudioPage";
 import { SpeakingStudioPage } from "@ui/pages/SpeakingStudioPage";
 import { ListeningStudioPage } from "@ui/pages/ListeningStudioPage";
+import { ConversationStudioPage } from "@ui/pages/ConversationStudioPage";
 import { TopicEncyclopediaPage } from "@ui/pages/TopicEncyclopediaPage";
 import { AiTutorPage } from "@ui/pages/AiTutorPage";
 import { ErrorNotebookPage } from "@ui/pages/ErrorNotebookPage";
@@ -46,6 +47,7 @@ export const App: React.FC = () => (
           <Route path="/reading" element={<ReadingStudioPage />} />
           <Route path="/writing" element={<WritingStudioPage />} />
           <Route path="/speaking" element={<SpeakingStudioPage />} />
+          <Route path="/conversations" element={<ConversationStudioPage />} />
           <Route path="/listening" element={<ListeningStudioPage />} />
           <Route path="/topics" element={<TopicEncyclopediaPage />} />
           <Route path="/tutor" element={<AiTutorPage />} />

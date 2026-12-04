@@ -126,6 +126,13 @@ def main() -> None:
                 checked += 1
                 check_pair(f"exam-pool:{eq['id']}", eq["stimulusZh"], eq["pinyin"], errors)
 
+    conv_p = DATA / "visual" / "conversations.json"
+    if conv_p.exists():
+        for cv in json.loads(conv_p.read_text(encoding="utf-8")):
+            for l_idx, ln in enumerate(cv["lines"]):
+                checked += 1
+                check_pair(f"conversations:{cv['id']}#L{l_idx}", ln["zh"], ln["pinyin"], errors)
+
     if errors:
         print(f"[validate-pinyin] Phát hiện {len(errors)} lỗi khớp pinyin:")
         for e in errors[:20]:

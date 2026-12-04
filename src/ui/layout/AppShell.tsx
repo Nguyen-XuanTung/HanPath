@@ -18,6 +18,7 @@ import {
   Layers,
   Menu,
   MessageSquare,
+  MessagesSquare,
   Mic,
   Moon,
   PenTool,
@@ -73,6 +74,7 @@ const NAV_GROUPS: NavGroup[] = [
       { to: "/reading", label: "Đọc hiểu", icon: BookOpen },
       { to: "/writing", label: "Luyện viết", icon: FileText },
       { to: "/speaking", label: "Luyện nói", icon: MessageSquare },
+      { to: "/conversations", label: "Hội thoại truyện tranh", icon: MessagesSquare },
       { to: "/listening", label: "Luyện nghe", icon: Headphones }
     ]
   },

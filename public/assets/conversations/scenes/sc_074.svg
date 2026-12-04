@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <rect width="640" height="420" fill="#FFFBEB"/>
+  <rect x="28" y="24" width="584" height="372" rx="18" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="2"/>
+  <rect x="48" y="42" width="544" height="226" rx="14" fill="#FFFBEB"/>
+  <!-- Đường nền sàn và bối cảnh -->
+  <line x1="48" y1="224" x2="592" y2="224" stroke="#B45309" stroke-opacity="0.25" stroke-width="2"/>
+  <!-- Nhân vật A (trái) -->
+  <circle cx="206" cy="134" r="24" fill="#B45309" fill-opacity="0.22" stroke="#B45309" stroke-width="3"/>
+  <path d="M 174 224 C 174 176, 238 176, 238 224 Z" fill="#B45309" fill-opacity="0.82"/>
+  <!-- Bảng/Quầy bối cảnh ở giữa -->
+  <rect x="274" y="148" width="92" height="76" rx="10" fill="#FFFFFF" stroke="#B45309" stroke-width="2.5"/>
+  <line x1="290" y1="176" x2="350" y2="176" stroke="#B45309" stroke-opacity="0.4" stroke-width="4" stroke-linecap="round"/>
+  <line x1="290" y1="196" x2="338" y2="196" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+  <!-- Nhân vật B (phải) -->
+  <circle cx="434" cy="134" r="24" fill="#B63A2E" fill-opacity="0.2" stroke="#B63A2E" stroke-width="3"/>
+  <path d="M 402 224 C 402 176, 466 176, 466 224 Z" fill="#B63A2E" fill-opacity="0.82"/>
+  <!-- Bong bóng chỉ hướng lời thoại (không vẽ chữ Hán vào bitmap/SVG) -->
+  <rect x="136" y="64" width="132" height="40" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+  <rect x="372" y="64" width="132" height="40" rx="12" fill="#FFFFFF" stroke="#B63A2E" stroke-width="2"/>
+  <circle cx="202" cy="84" r="4" fill="#B45309"/><circle cx="216" cy="84" r="4" fill="#B45309"/><circle cx="230" cy="84" r="4" fill="#B45309"/>
+  <circle cx="438" cy="84" r="4" fill="#B63A2E"/><circle cx="452" cy="84" r="4" fill="#B63A2E"/><circle cx="466" cy="84" r="4" fill="#B63A2E"/>
+  <text x="320" y="302" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#181C1A">Gặp gỡ bạn bè cuối tuần (让)</text>
+  <text x="320" y="332" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" fill="#B45309">Bối cảnh: Quán cà phê góc phố | Trọng tâm: nhường</text>
+  <text x="320" y="362" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#5B615E">Tình huống giao tiếp trực quan #075</text>
+</svg>

@@ -259,3 +259,14 @@
 - **Dữ liệu đã kiểm định**: `npm run validate:assets` (2.159 tài nguyên hợp lệ), `npm run lint`, `npm run validate:all` (14 tệp JSON, 14 tệp Vitest / 38 test đạt).
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M29: Xây dựng Illustrated Conversation Studio (`/conversations`) gồm 300 tình huống giao tiếp có minh họa và 150 hội thoại dạng truyện tranh đa khung, hỗ trợ ẩn lời thoại và nhiều đáp án nhập vai.
+
+## M29: Illustrated Conversation Studio (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Tạo `scripts/m29_build_conversations.py` sinh **450 hội thoại có minh họa** (300 tình huống thực tế và 150 truyện tranh 4 khung) cùng **450 tệp SVG độc lập** trong `public/assets/conversations/`.
+  - Bổ sung kiểm tra pinyin cho `public/data/visual/conversations.json` trong `scripts/validate_pinyin.py`.
+  - Xây dựng trang `ConversationStudioPage.tsx` (`/conversations`) với bộ lọc cấp HSK và loại hội thoại, chế độ ẩn/hiện lời thoại tiếng Trung và pinyin, bài tập đọc hiểu tình huống, và khung nhập vai chấp nhận nhiều đáp án đúng tự nhiên.
+  - Viết unit test `tests/unit/visualConversations.test.ts`.
+- **Dữ liệu đã kiểm định**: `npm run validate:assets` (2.609 tài nguyên hợp lệ), `npm run validate:content` (15 tệp JSON hợp lệ), `npm run validate:pinyin` (11.773 cặp đạt chuẩn).
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M30: Xây dựng Picture Speaking Lab (300 bài tập nói theo hình) và Picture Writing Lab (200 bài tập viết theo tranh).

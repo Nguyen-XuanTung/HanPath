@@ -2,8 +2,8 @@
 
 Tất cả tài nguyên hình ảnh phục vụ học tập trong HanPath đều được lưu cục bộ tại `public/assets/` (không dùng hotlink ngoài) kèm thông tin nguồn gốc, tác giả và giấy phép tường minh.
 
-- Tổng số tài nguyên hình ảnh độc lập (đã khử trùng lặp theo SHA-256): **2,159**
-- Tổng dung lượng tối ưu WebP + SVG: **15.21 MB**
+- Tổng số tài nguyên hình ảnh độc lập (đã khử trùng lặp theo SHA-256): **2,609**
+- Tổng dung lượng tối ưu WebP + SVG: **16.56 MB**
 
 ## 1. Phân bổ theo nguồn cung cấp và giấy phép
 
@@ -12,13 +12,17 @@ Tất cả tài nguyên hình ảnh phục vụ học tập trong HanPath đều
 | OpenMoji | CC BY-SA 4.0 | 995 | `/licenses/OPENMOJI_LICENSE.txt` |
 | Wikimedia Commons | CC0 / Public Domain / CC BY / CC BY-SA | 380 | `/licenses/CC-BY-SA-4.0.txt` |
 | HanPath Hanzi Structural Diagrams | CC BY 4.0 (HanPath Project) | 324 | `/licenses/CC-BY-4.0.txt` |
+| HanPath Conversation Scenes | CC BY 4.0 (HanPath Project) | 300 | `/licenses/CC-BY-4.0.txt` |
 | HanPath Grammar Flow Diagrams | CC BY 4.0 (HanPath Project) | 255 | `/licenses/CC-BY-4.0.txt` |
 | HanPath Studio Diagrams | CC BY 4.0 (HanPath Project) | 205 | `/licenses/CC-BY-4.0.txt` |
+| HanPath Comic Dialogues | CC BY 4.0 (HanPath Project) | 150 | `/licenses/CC-BY-4.0.txt` |
 
 ## 2. Phân bổ theo phân hệ học tập
 
 | Phân hệ | Số tài nguyên độc lập |
 | :--- | ---: |
+| `conversation_comic` | 150 |
+| `conversation_scene` | 300 |
 | `grammar` | 255 |
 | `hanzi` | 324 |
 | `vocab` | 1,580 |
@@ -407,65 +411,65 @@ Tất cả tài nguyên hình ảnh phục vụ học tập trong HanPath đều
 | `vis-vocab-v-959` | `/assets/vocab/wp_v-959.webp` | Wikimedia Commons | Neil A. Armstrong | Public domain |
 | `vis-vocab-v-960` | `/assets/vocab/wp_v-960.webp` | Wikimedia Commons | Wikimedia Commons contributor | Public domain |
 | `vis-vocab-v-961` | `/assets/vocab/wp_v-961.webp` | Wikimedia Commons | Deiadameian | CC BY-SA 4.0 |
-| `vis-grammar-gram-1-negation-bu-mei` | `/assets/grammar/gr_gram-1-negation-bu-mei.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-gram-1-questions` | `/assets/grammar/gr_gram-1-questions.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-gram-1-word-order` | `/assets/grammar/gr_gram-1-word-order.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-gram-2-aspects-le-zhe-guo` | `/assets/grammar/gr_gram-2-aspects-le-zhe-guo.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-gram-2-compare-bi` | `/assets/grammar/gr_gram-2-compare-bi.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-gram-2-particles-de` | `/assets/grammar/gr_gram-2-particles-de.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-gram-3-ba-sentence` | `/assets/grammar/gr_gram-3-ba-sentence.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-gram-3-complements-suite` | `/assets/grammar/gr_gram-3-complements-suite.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-gram-3-shi-de` | `/assets/grammar/gr_gram-3-shi-de.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-gram-4-bei-passive` | `/assets/grammar/gr_gram-4-bei-passive.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-gram-4-complex-conjunctions` | `/assets/grammar/gr_gram-4-complex-conjunctions.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-gram-5-written-structures` | `/assets/grammar/gr_gram-5-written-structures.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-gram-6-formal-register` | `/assets/grammar/gr_gram-6-formal-register.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-1` | `/assets/grammar/gr_syl-g-1-1.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-10` | `/assets/grammar/gr_syl-g-1-10.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-11` | `/assets/grammar/gr_syl-g-1-11.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-12` | `/assets/grammar/gr_syl-g-1-12.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-13` | `/assets/grammar/gr_syl-g-1-13.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-14` | `/assets/grammar/gr_syl-g-1-14.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-15` | `/assets/grammar/gr_syl-g-1-15.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-16` | `/assets/grammar/gr_syl-g-1-16.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-17` | `/assets/grammar/gr_syl-g-1-17.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-18` | `/assets/grammar/gr_syl-g-1-18.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-19` | `/assets/grammar/gr_syl-g-1-19.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-2` | `/assets/grammar/gr_syl-g-1-2.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-20` | `/assets/grammar/gr_syl-g-1-20.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-21` | `/assets/grammar/gr_syl-g-1-21.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-22` | `/assets/grammar/gr_syl-g-1-22.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-23` | `/assets/grammar/gr_syl-g-1-23.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-24` | `/assets/grammar/gr_syl-g-1-24.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-25` | `/assets/grammar/gr_syl-g-1-25.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-26` | `/assets/grammar/gr_syl-g-1-26.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-27` | `/assets/grammar/gr_syl-g-1-27.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-28` | `/assets/grammar/gr_syl-g-1-28.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-29` | `/assets/grammar/gr_syl-g-1-29.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-3` | `/assets/grammar/gr_syl-g-1-3.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-30` | `/assets/grammar/gr_syl-g-1-30.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-31` | `/assets/grammar/gr_syl-g-1-31.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-32` | `/assets/grammar/gr_syl-g-1-32.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-33` | `/assets/grammar/gr_syl-g-1-33.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-35` | `/assets/grammar/gr_syl-g-1-35.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-37` | `/assets/grammar/gr_syl-g-1-37.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-39` | `/assets/grammar/gr_syl-g-1-39.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-4` | `/assets/grammar/gr_syl-g-1-4.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-41` | `/assets/grammar/gr_syl-g-1-41.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-43` | `/assets/grammar/gr_syl-g-1-43.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-45` | `/assets/grammar/gr_syl-g-1-45.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-47` | `/assets/grammar/gr_syl-g-1-47.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-49` | `/assets/grammar/gr_syl-g-1-49.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-5` | `/assets/grammar/gr_syl-g-1-5.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-51` | `/assets/grammar/gr_syl-g-1-51.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-53` | `/assets/grammar/gr_syl-g-1-53.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-55` | `/assets/grammar/gr_syl-g-1-55.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-57` | `/assets/grammar/gr_syl-g-1-57.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-59` | `/assets/grammar/gr_syl-g-1-59.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-6` | `/assets/grammar/gr_syl-g-1-6.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-61` | `/assets/grammar/gr_syl-g-1-61.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-63` | `/assets/grammar/gr_syl-g-1-63.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-65` | `/assets/grammar/gr_syl-g-1-65.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
-| `vis-grammar-syl-g-1-7` | `/assets/grammar/gr_syl-g-1-7.svg` | HanPath Grammar Flow Diagrams | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-001` | `/assets/conversations/comics/cm_001.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-002` | `/assets/conversations/comics/cm_002.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-003` | `/assets/conversations/comics/cm_003.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-004` | `/assets/conversations/comics/cm_004.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-005` | `/assets/conversations/comics/cm_005.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-006` | `/assets/conversations/comics/cm_006.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-007` | `/assets/conversations/comics/cm_007.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-008` | `/assets/conversations/comics/cm_008.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-009` | `/assets/conversations/comics/cm_009.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-010` | `/assets/conversations/comics/cm_010.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-011` | `/assets/conversations/comics/cm_011.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-012` | `/assets/conversations/comics/cm_012.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-013` | `/assets/conversations/comics/cm_013.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-014` | `/assets/conversations/comics/cm_014.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-015` | `/assets/conversations/comics/cm_015.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-016` | `/assets/conversations/comics/cm_016.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-017` | `/assets/conversations/comics/cm_017.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-018` | `/assets/conversations/comics/cm_018.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-019` | `/assets/conversations/comics/cm_019.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-020` | `/assets/conversations/comics/cm_020.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-021` | `/assets/conversations/comics/cm_021.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-022` | `/assets/conversations/comics/cm_022.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-023` | `/assets/conversations/comics/cm_023.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-024` | `/assets/conversations/comics/cm_024.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-025` | `/assets/conversations/comics/cm_025.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-026` | `/assets/conversations/comics/cm_026.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-027` | `/assets/conversations/comics/cm_027.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-028` | `/assets/conversations/comics/cm_028.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-029` | `/assets/conversations/comics/cm_029.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-030` | `/assets/conversations/comics/cm_030.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-031` | `/assets/conversations/comics/cm_031.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-032` | `/assets/conversations/comics/cm_032.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-033` | `/assets/conversations/comics/cm_033.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-034` | `/assets/conversations/comics/cm_034.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-035` | `/assets/conversations/comics/cm_035.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-036` | `/assets/conversations/comics/cm_036.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-037` | `/assets/conversations/comics/cm_037.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-038` | `/assets/conversations/comics/cm_038.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-039` | `/assets/conversations/comics/cm_039.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-040` | `/assets/conversations/comics/cm_040.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-041` | `/assets/conversations/comics/cm_041.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-042` | `/assets/conversations/comics/cm_042.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-043` | `/assets/conversations/comics/cm_043.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-044` | `/assets/conversations/comics/cm_044.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-045` | `/assets/conversations/comics/cm_045.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-046` | `/assets/conversations/comics/cm_046.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-047` | `/assets/conversations/comics/cm_047.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-048` | `/assets/conversations/comics/cm_048.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-049` | `/assets/conversations/comics/cm_049.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-050` | `/assets/conversations/comics/cm_050.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-051` | `/assets/conversations/comics/cm_051.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-052` | `/assets/conversations/comics/cm_052.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-053` | `/assets/conversations/comics/cm_053.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-054` | `/assets/conversations/comics/cm_054.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-055` | `/assets/conversations/comics/cm_055.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-056` | `/assets/conversations/comics/cm_056.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-057` | `/assets/conversations/comics/cm_057.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-058` | `/assets/conversations/comics/cm_058.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-059` | `/assets/conversations/comics/cm_059.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
+| `vis-conv-cm-060` | `/assets/conversations/comics/cm_060.svg` | HanPath Comic Dialogues | HanPath Curriculum Team | CC BY 4.0 |
 
-Ghi chú: Toàn bộ danh sách ghi công chi tiết của đủ 2,159 tài nguyên (từng author và URL gốc) được lưu đầy đủ trong `ASSET_MANIFEST.json`.
+Ghi chú: Toàn bộ danh sách ghi công chi tiết của đủ 2,609 tài nguyên (từng author và URL gốc) được lưu đầy đủ trong `ASSET_MANIFEST.json`.
