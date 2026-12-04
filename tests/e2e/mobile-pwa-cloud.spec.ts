@@ -1,4 +1,8 @@
 import { expect, test } from "@playwright/test";
+import fs from "node:fs";
+import path from "node:path";
+
+const SCREENSHOT_DIR = path.join(process.cwd(), "docs", "screenshots");
 
 const MOBILE_VIEWPORTS = [
   { name: "360px", width: 360, height: 800 },
@@ -6,6 +10,10 @@ const MOBILE_VIEWPORTS = [
   { name: "390px", width: 390, height: 844 },
   { name: "430px", width: 430, height: 932 }
 ];
+
+test.beforeAll(() => {
+  fs.mkdirSync(SCREENSHOT_DIR, { recursive: true });
+});
 
 test.describe("Mobile Viewport & PWA Cloud Readiness", () => {
   test("renders cleanly without horizontal overflow across 360px, 375px, 390px, and 430px viewports", async ({
@@ -22,11 +30,14 @@ test.describe("Mobile Viewport & PWA Cloud Readiness", () => {
 
     const routesToCheck = [
       "/",
-      "/study-plan?mode=daily",
+      "/study-plan?mode=daily&mins=5",
       "/review",
+      "/vocabulary",
+      "/grammar",
       "/hanzi-lab",
       "/reading",
       "/speaking",
+      "/exams",
       "/workbook",
       "/settings"
     ];
@@ -35,8 +46,8 @@ test.describe("Mobile Viewport & PWA Cloud Readiness", () => {
       await page.setViewportSize({ width: vp.width, height: vp.height });
       for (const route of routesToCheck) {
         await page.goto(route);
-        await expect(page.getByRole("heading").first()).toBeVisible();
-        await page.waitForTimeout(150);
+        await expect(page.getByRole("heading").first()).toBeVisible({ timeout: 15000 });
+        await page.waitForTimeout(120);
         const overflow = await page.evaluate(() => {
           return document.documentElement.scrollWidth - window.innerWidth;
         });
@@ -46,6 +57,125 @@ test.describe("Mobile Viewport & PWA Cloud Readiness", () => {
 
     expect(pageErrors).toEqual([]);
     expect(forbiddenLocalRequests).toEqual([]);
+  });
+
+  test("covers mobile-first Today launch, 5m/15m Daily Chinese auto-resume, Learn Hub toggle, Vocab/Grammar/Reading/Exam flows, Backup, Dark mode and captures mobile screenshots", async ({
+    page
+  }) => {
+    const pageErrors: string[] = [];
+    page.on("pageerror", (err) => pageErrors.push(err.message));
+
+    // 1. Mobile Dashboard 375px -> <= 2 taps to start 5-minute Daily Chinese
+    await page.setViewportSize({ width: 375, height: 812 });
+    await page.goto("/");
+    await expect(page.getByRole("heading", { name: "Học hôm nay" })).toBeVisible();
+    await expect(page.getByText("Nội dung cần ôn hôm nay")).toBeVisible();
+    await expect(page.getByText("Bài đang học dở")).toBeVisible();
+    await expect(page.getByText("Kiến thức đang yếu cần khắc phục")).toBeVisible();
+    await page.getByRole("button", { name: "5 phút", exact: true }).click();
+    await page.waitForTimeout(150);
+    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "26-mobile-today-375.png") });
+    await page.getByRole("link", { name: /Bắt đầu học ngay/i }).click();
+
+    // 2. Daily Chinese 5m session & auto-resume after reload at 390px
+    await page.setViewportSize({ width: 390, height: 844 });
+    await expect(page.getByText(/Bước 1\/3: Ôn kiến thức cũ/i)).toBeVisible({ timeout: 15000 });
+    await page.getByRole("button", { name: /Bước tiếp theo/i }).click();
+    await expect(page.getByText(/Bước 2\/3: Từ vựng mới/i)).toBeVisible();
+    await page.waitForTimeout(200);
+    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "27-mobile-daily-5min-390.png") });
+
+    await page.reload();
+    await expect(page.getByText(/Bước 2\/3: Từ vựng mới/i)).toBeVisible({ timeout: 15000 });
+    await expect(page.getByText("Đã khôi phục tiến độ hôm nay")).toBeVisible();
+
+    // Switch cleanly to 15-minute preset (5 steps)
+    await page.getByRole("button", { name: "15 phút", exact: true }).click();
+    await expect(page.getByText(/Bước 1\/5: Ôn kiến thức cũ/i)).toBeVisible({ timeout: 15000 });
+
+    // 3. Mobile 4-tab bottom nav & Learn Hub sheet at 360px + includeListening respect
+    await page.setViewportSize({ width: 360, height: 800 });
+    const mobileBottomNav = page.getByRole("navigation", { name: "Điều hướng chính trên điện thoại" });
+    await expect(mobileBottomNav).toBeVisible();
+    await mobileBottomNav.getByRole("button", { name: "Học" }).click();
+    const learnDialog = page.getByRole("dialog", { name: "Khu vực học nhanh" });
+    await expect(learnDialog).toBeVisible();
+    await expect(learnDialog.getByRole("button", { name: /^Nghe\b/i })).toBeVisible();
+    await page.waitForTimeout(150);
+    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "28-mobile-learn-hub-360.png") });
+    await learnDialog.getByRole("button", { name: "Đóng khu vực học" }).click();
+
+    // Toggle Listening off from header & verify Learn Hub hides Nghe
+    await page.getByRole("button", { name: "Nghe: Bật" }).click();
+    await expect(page.getByRole("button", { name: "Nghe: Tắt" })).toBeVisible();
+    await mobileBottomNav.getByRole("button", { name: "Học" }).click();
+    await expect(learnDialog.getByRole("button", { name: /^Nghe\b/i })).toHaveCount(0);
+    await learnDialog.getByRole("button", { name: "Đóng khu vực học" }).click();
+    await page.getByRole("button", { name: "Nghe: Tắt" }).click();
+
+    // 4. Vocabulary progressive disclosure & Grammar example-first + "Giải thích thêm" at 390px
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto("/vocabulary");
+    const firstDetailBtn = page.getByRole("button", { name: "Xem thêm chi tiết" }).first();
+    await expect(firstDetailBtn).toBeVisible({ timeout: 15000 });
+    await firstDetailBtn.click();
+    await expect(page.getByRole("button", { name: "Thu gọn chi tiết" }).first()).toBeVisible();
+
+    await page.goto("/grammar");
+    await expect(page.getByPlaceholder(/Viết 1 câu tiếng Trung/i)).toBeVisible({ timeout: 15000 });
+    await page.getByRole("button", { name: /Giải thích thêm/i }).click();
+    await expect(page.getByText("Khi nào sử dụng")).toBeVisible();
+
+    // 5. Reading tap-word-to-lookup & save word
+    await page.goto("/reading");
+    const firstWordToken = page.locator("main button.font-hanzi").first();
+    await expect(firstWordToken).toBeVisible({ timeout: 15000 });
+    await firstWordToken.click();
+    await expect(page.getByRole("button", { name: "Lưu vào sổ từ" })).toBeVisible();
+
+    // 6. Lesson save/resume + Flashcard 8-dimension mobile screenshot at 390px
+    await page.goto("/lessons/l-1-01");
+    await expect(page.getByRole("button", { name: /10\./ })).toBeVisible({ timeout: 15000 });
+    await page.getByRole("button", { name: /^2\./ }).click();
+    await expect(page.getByText(/Bước 2\/10/i)).toBeVisible();
+    await page.waitForTimeout(250);
+    await page.reload();
+    await expect(page.getByText(/Bước 2\/10/i)).toBeVisible({ timeout: 15000 });
+    await page.getByRole("button", { name: /10\./ }).click();
+    await page.getByRole("button", { name: /Hoàn thành bài học và lưu lịch ôn/i }).click();
+    await expect(page.getByText(/Đã hoàn thành bài học và lên lịch ôn tập/i)).toBeVisible();
+
+    await page.goto("/review");
+    await expect(page.getByRole("button", { name: /Kiểm tra đáp án và chấm mức nhớ/i })).toBeVisible({
+      timeout: 15000
+    });
+    await page.getByRole("button", { name: /Kiểm tra đáp án và chấm mức nhớ/i }).click();
+    await expect(page.getByRole("button", { name: /Nhớ tốt/i })).toBeVisible();
+    await page.waitForTimeout(150);
+    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "29-mobile-flashcard-390.png") });
+
+    // 7. Exam quick 10-question type drill & remediation links
+    await page.goto("/exams");
+    const quickDrillBtn = page.getByRole("button", { name: "Luyện nhanh 10 câu" });
+    await expect(quickDrillBtn).toBeEnabled({ timeout: 15000 });
+    await quickDrillBtn.click();
+    await expect(page.getByRole("button", { name: "Nộp bài và chấm điểm" })).toBeVisible();
+    await page.getByRole("button", { name: "Nộp bài và chấm điểm" }).click();
+    await expect(page.getByText("Ôn từ liên quan").first()).toBeVisible();
+
+    // 8. Backup download + Dark mode at 430px
+    await page.setViewportSize({ width: 430, height: 932 });
+    await page.goto("/settings");
+    const dlPromise = page.waitForEvent("download");
+    await page.getByRole("button", { name: /Xuất sao lưu \.hanpath\.json/i }).click();
+    const backupDl = await dlPromise;
+    expect(backupDl.suggestedFilename()).toMatch(/\.hanpath\.json$/);
+    await page.getByLabel("Chuyển giao diện sáng hoặc tối").click();
+    await page.waitForTimeout(200);
+    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "30-mobile-dark-430.png") });
+    await page.getByLabel("Chuyển giao diện sáng hoặc tối").click();
+
+    expect(pageErrors).toEqual([]);
   });
 
   test("serves valid PWA manifest, raster icons, Service Worker, SPA direct reloads, and IndexedDB persistence", async ({

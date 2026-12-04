@@ -557,7 +557,7 @@ export const DailyReviewPage: React.FC = () => {
         <p className="font-hanzi text-5xl font-medium">{currentVocab.simplified}</p>
         {prefs.includeListening && <AudioButton textZh={currentVocab.simplified} label="Nghe âm mẫu (TTS)" />}
         {currentVocab.assetPath && (
-          <div className="mx-auto max-w-xs pt-2 text-left">
+          <div className="mx-auto max-w-[180px] pt-2 text-left">
             <VisualAssetFigure
               assetId={currentVocab.assetId}
               assetPath={currentVocab.assetPath}
@@ -712,7 +712,9 @@ export const DailyReviewPage: React.FC = () => {
 
           {!revealed ? (
             <div className="flex justify-center">
-              <Button onClick={verifyCurrentDimensionInput}>Kiểm tra đáp án và chấm mức nhớ</Button>
+              <Button className="min-h-[48px] w-full sm:w-auto" onClick={verifyCurrentDimensionInput}>
+                Kiểm tra đáp án và chấm mức nhớ
+              </Button>
             </div>
           ) : (
             <div className="space-y-4 border-t border-[var(--border-subtle)] pt-4">
@@ -771,7 +773,7 @@ export const DailyReviewPage: React.FC = () => {
                       variant={variant}
                       size="sm"
                       onClick={() => void handleGrade(g)}
-                      className="flex-col py-2.5"
+                      className="min-h-[52px] flex-col py-2.5"
                     >
                       <span>{label}</span>
                       <span className="text-[10px] opacity-80">

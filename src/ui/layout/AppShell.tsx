@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Globe } from "lucide-react";
-import { NavLink, Outlet } from "react-router-dom";
+import { NavLink, Outlet, useLocation, useNavigate } from "react-router-dom";
 import {
   AlertTriangle,
   BarChart3,
@@ -104,6 +104,9 @@ const NAV_GROUPS: NavGroup[] = [
 export const AppShell: React.FC = () => {
   const { prefs, updatePrefs, setDictOpen, setQuickSessionOpen } = useAppState();
   const [mobileNavOpen, setMobileNavOpen] = useState(false);
+  const [learnSheetOpen, setLearnSheetOpen] = useState(false);
+  const location = useLocation();
+  const navigate = useNavigate();
 
   const toggleTheme = () => {
     const next = prefs.themeMode === "dark" ? "light" : "dark";
@@ -198,12 +201,15 @@ export const AppShell: React.FC = () => {
 
       {/* Main area */}
       <div className="flex min-w-0 flex-1 flex-col">
-        <header className="no-print sticky top-0 z-30 flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border-subtle)] bg-[var(--bg-surface)]/95 px-4 py-2.5 backdrop-blur-sm">
-          <div className="flex items-center gap-2">
+        <header className="no-print pt-safe sticky top-0 z-30 flex items-center justify-between gap-2 border-b border-[var(--border-subtle)] bg-[var(--bg-surface)]/95 px-3 py-2 backdrop-blur-sm sm:px-4 sm:py-2.5">
+          <div className="flex min-w-0 items-center gap-1.5 sm:gap-2">
             <button
               type="button"
-              onClick={() => setMobileNavOpen(true)}
-              className="cursor-pointer rounded-lg border border-[var(--border-subtle)] p-2 text-[var(--text-primary)] hover:bg-[var(--bg-subtle)] lg:hidden"
+              onClick={() => {
+                setLearnSheetOpen(false);
+                setMobileNavOpen(true);
+              }}
+              className="min-h-[38px] cursor-pointer rounded-lg border border-[var(--border-subtle)] p-2 text-[var(--text-primary)] hover:bg-[var(--bg-subtle)] lg:hidden"
               aria-label="Mở thanh điều hướng"
             >
               <Menu className="h-4 w-4" />
@@ -211,19 +217,20 @@ export const AppShell: React.FC = () => {
             <button
               type="button"
               onClick={() => setDictOpen(true)}
-              className="inline-flex cursor-pointer items-center gap-2 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-3 py-1.5 text-xs text-[var(--text-secondary)] hover:border-[var(--brand-jade)]"
+              className="inline-flex min-h-[38px] cursor-pointer items-center gap-1.5 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-2.5 py-1.5 text-xs text-[var(--text-secondary)] hover:border-[var(--brand-jade)] sm:gap-2 sm:px-3"
             >
-              <Search className="h-3.5 w-3.5" />
-              <span>Tra từ điển nhanh</span>
-              <kbd className="rounded bg-[var(--bg-subtle)] px-1.5 py-0.5 text-[10px]">Ctrl+K</kbd>
+              <Search className="h-3.5 w-3.5 shrink-0" />
+              <span className="truncate">Tra từ điển nhanh</span>
+              <kbd className="hidden rounded bg-[var(--bg-subtle)] px-1.5 py-0.5 text-[10px] sm:inline">Ctrl+K</kbd>
             </button>
           </div>
 
-          <div className="flex flex-wrap items-center gap-2">
+          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
             <button
               type="button"
               onClick={() => setQuickSessionOpen(true)}
-              className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg border border-[var(--brand-jade)] bg-[var(--brand-jade-soft)] px-2.5 py-1.5 text-xs font-medium text-[var(--brand-jade)]"
+              className="inline-flex min-h-[38px] cursor-pointer items-center gap-1.5 rounded-lg border border-[var(--brand-jade)] bg-[var(--brand-jade-soft)] px-2.5 py-1.5 text-xs font-medium text-[var(--brand-jade)]"
+              aria-label="Mở phiên học nhanh 5 đến 15 phút"
             >
               <Timer className="h-3.5 w-3.5" />
               <span className="hidden sm:inline">Học nhanh 5 đến 15 phút</span>
@@ -232,12 +239,13 @@ export const AppShell: React.FC = () => {
             <button
               type="button"
               onClick={toggleListening}
-              className={`inline-flex cursor-pointer items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium ${
+              className={`inline-flex min-h-[38px] cursor-pointer items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium ${
                 prefs.includeListening
                   ? "border-[var(--border-subtle)] bg-[var(--bg-canvas)] text-[var(--text-primary)]"
                   : "border-[var(--accent-seal)] bg-[var(--accent-seal-soft)] text-[var(--accent-seal)]"
               }`}
               title="Bật hoặc tắt phần Nghe trong kế hoạch học hằng ngày"
+              aria-label={prefs.includeListening ? "Nghe: Bật" : "Nghe: Tắt"}
             >
               <Headphones className="h-3.5 w-3.5" />
               <span className="hidden md:inline">
@@ -248,17 +256,19 @@ export const AppShell: React.FC = () => {
             <button
               type="button"
               onClick={toggleScript}
-              className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-2.5 py-1.5 text-xs font-medium text-[var(--text-primary)] hover:bg-[var(--bg-subtle)]"
+              className="inline-flex min-h-[38px] cursor-pointer items-center gap-1.5 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-2 py-1.5 text-xs font-medium text-[var(--text-primary)] hover:bg-[var(--bg-subtle)] sm:px-2.5"
               title="Chuyển đổi giữa chữ Giản thể và Phồn thể"
             >
               <Languages className="h-3.5 w-3.5" />
-              <span>{prefs.scriptVariant === "simplified" ? "Giản thể" : "Phồn thể"}</span>
+              <span className="hidden xs:inline sm:inline">
+                {prefs.scriptVariant === "simplified" ? "Giản thể" : "Phồn thể"}
+              </span>
             </button>
 
             <button
               type="button"
               onClick={toggleTheme}
-              className="cursor-pointer rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-1.5 text-[var(--text-primary)] hover:bg-[var(--bg-subtle)]"
+              className="min-h-[38px] cursor-pointer rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-2 text-[var(--text-primary)] hover:bg-[var(--bg-subtle)]"
               aria-label="Chuyển giao diện sáng hoặc tối"
             >
               {prefs.themeMode === "dark" ? (
@@ -270,10 +280,164 @@ export const AppShell: React.FC = () => {
           </div>
         </header>
 
-        <main className="mx-auto w-full max-w-6xl flex-1 p-4 md:p-6">
+        <main className="mx-auto w-full max-w-6xl flex-1 p-3.5 pb-24 sm:p-4 md:p-6 lg:pb-6">
           <Outlet />
         </main>
       </div>
+
+      {/* Bảng chọn nhanh khu vực Học trên điện thoại */}
+      {learnSheetOpen && (
+        <div
+          className="no-print fixed inset-0 z-40 flex items-end bg-black/45 lg:hidden"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Khu vực học nhanh"
+        >
+          <div className="fixed inset-0" onClick={() => setLearnSheetOpen(false)} aria-hidden="true" />
+          <div className="pb-safe relative z-10 w-full rounded-t-2xl border-t border-[var(--border-subtle)] bg-[var(--bg-surface)] px-4 pt-4 shadow-xl">
+            <div className="mb-3 flex items-center justify-between">
+              <h2 className="text-sm font-bold">Khu vực Học (HSK {prefs.currentEstimatedLevel})</h2>
+              <button
+                type="button"
+                onClick={() => setLearnSheetOpen(false)}
+                className="cursor-pointer rounded-md p-1.5 text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)]"
+                aria-label="Đóng khu vực học"
+              >
+                <X className="h-4 w-4" />
+              </button>
+            </div>
+
+            <div className="grid grid-cols-2 gap-2 text-left">
+              {(
+                [
+                  { to: "/study-plan?mode=daily", label: "Daily Chinese", hint: "Phiên 5 đến 90 phút", icon: Sparkles },
+                  { to: `/hsk/${prefs.currentEstimatedLevel}`, label: `Giáo trình HSK ${prefs.currentEstimatedLevel}`, hint: "Bài học theo cấp", icon: Calendar },
+                  { to: "/vocabulary", label: "Từ vựng", hint: "Thẻ, cụm từ, gần nghĩa", icon: Layers },
+                  { to: "/hanzi-lab", label: "Chữ Hán", hint: "Viết nét cảm ứng", icon: PenTool },
+                  { to: "/grammar", label: "Ngữ pháp", hint: "Ví dụ và đặt câu", icon: BookText },
+                  { to: "/reading", label: "Đọc", hint: "Chạm từ tra nghĩa", icon: BookOpen },
+                  { to: "/writing", label: "Viết", hint: "Dịch câu và đoạn văn", icon: FileText },
+                  { to: "/speaking", label: "Nói", hint: "Hội thoại và thu âm", icon: MessageSquare },
+                  ...(prefs.includeListening
+                    ? [{ to: "/listening", label: "Nghe", hint: "Theo cấu hình cá nhân", icon: Headphones }]
+                    : [])
+                ] as Array<{
+                  to: string;
+                  label: string;
+                  hint: string;
+                  icon: React.ComponentType<{ className?: string }>;
+                }>
+              ).map((item) => {
+                const Icon = item.icon;
+                return (
+                  <button
+                    key={item.to}
+                    type="button"
+                    onClick={() => {
+                      setLearnSheetOpen(false);
+                      navigate(item.to);
+                    }}
+                    className="flex min-h-[52px] cursor-pointer items-center gap-2.5 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-3 py-2 text-left hover:border-[var(--brand-jade)]"
+                  >
+                    <Icon className="h-4 w-4 shrink-0 text-[var(--brand-jade)]" />
+                    <div className="min-w-0">
+                      <p className="truncate text-xs font-semibold text-[var(--text-primary)]">{item.label}</p>
+                      <p className="truncate text-[11px] text-[var(--text-muted)]">{item.hint}</p>
+                    </div>
+                  </button>
+                );
+              })}
+            </div>
+
+            <div className="mt-3 flex items-center justify-between border-t border-[var(--border-subtle)] pt-2.5 pb-1">
+              <span className="text-[11px] text-[var(--text-muted)]">
+                Thống kê, lỗi sai, văn hóa, PDF, cài đặt
+              </span>
+              <button
+                type="button"
+                onClick={() => {
+                  setLearnSheetOpen(false);
+                  setMobileNavOpen(true);
+                }}
+                className="cursor-pointer text-xs font-semibold text-[var(--brand-jade)] hover:underline"
+              >
+                Mở menu phụ
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Thanh điều hướng dưới cùng cho điện thoại (4 khu vực chính) */}
+      <nav
+        aria-label="Điều hướng chính trên điện thoại"
+        className="no-print pb-safe fixed inset-x-0 bottom-0 z-30 grid grid-cols-4 border-t border-[var(--border-subtle)] bg-[var(--bg-surface)]/95 lg:hidden"
+      >
+        <NavLink
+          to="/"
+          end
+          onClick={() => setLearnSheetOpen(false)}
+          className={({ isActive }) =>
+            `flex min-h-[54px] flex-col items-center justify-center gap-0.5 text-[11px] font-medium ${
+              isActive && !learnSheetOpen ? "text-[var(--brand-jade)] font-semibold" : "text-[var(--text-secondary)]"
+            }`
+          }
+        >
+          <Home className="h-4 w-4" />
+          <span>Hôm nay</span>
+        </NavLink>
+
+        <button
+          type="button"
+          onClick={() => setLearnSheetOpen((open) => !open)}
+          aria-expanded={learnSheetOpen}
+          className={`flex min-h-[54px] cursor-pointer flex-col items-center justify-center gap-0.5 text-[11px] font-medium ${
+            learnSheetOpen ||
+            [
+              "/study-plan",
+              "/vocabulary",
+              "/hanzi-lab",
+              "/grammar",
+              "/reading",
+              "/writing",
+              "/speaking",
+              "/listening",
+              "/hsk"
+            ].some((p) => location.pathname.startsWith(p))
+              ? "text-[var(--brand-jade)] font-semibold"
+              : "text-[var(--text-secondary)]"
+          }`}
+        >
+          <BookOpen className="h-4 w-4" />
+          <span>Học</span>
+        </button>
+
+        <NavLink
+          to="/review"
+          onClick={() => setLearnSheetOpen(false)}
+          className={({ isActive }) =>
+            `flex min-h-[54px] flex-col items-center justify-center gap-0.5 text-[11px] font-medium ${
+              isActive && !learnSheetOpen ? "text-[var(--brand-jade)] font-semibold" : "text-[var(--text-secondary)]"
+            }`
+          }
+        >
+          <Brain className="h-4 w-4" />
+          <span>Ôn từ</span>
+        </NavLink>
+
+        <NavLink
+          to="/exams"
+          onClick={() => setLearnSheetOpen(false)}
+          className={({ isActive }) =>
+            `flex min-h-[54px] flex-col items-center justify-center gap-0.5 text-[11px] font-medium ${
+              isActive && !learnSheetOpen ? "text-[var(--brand-jade)] font-semibold" : "text-[var(--text-secondary)]"
+            }`
+          }
+        >
+          <GraduationCap className="h-4 w-4" />
+          <span>Luyện thi</span>
+        </NavLink>
+      </nav>
 
       <GlobalDictionaryDrawer />
       <QuickStudyModal />

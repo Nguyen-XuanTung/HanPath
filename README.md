@@ -14,15 +14,17 @@ Nền tảng web học tiếng Trung toàn diện dành riêng cho người Vi�
 
 ## 2. Ảnh chụp màn hình thực tế
 
-![Bảng điều khiển học tập chế độ sáng](docs/screenshots/01-dashboard-light.png)
+![Màn hình Hôm nay trên điện thoại 375px](docs/screenshots/26-mobile-today-375.png)
 
-![Phiên học Daily Chinese 9 bước thống nhất](docs/screenshots/22-daily-chinese-session.png)
+![Phiên Daily Chinese 5 phút tự lưu tiến độ trên điện thoại 390px](docs/screenshots/27-mobile-daily-5min-390.png)
 
-![Học từ vựng trực quan và phân biệt từ gần nghĩa](docs/screenshots/12-visual-vocab.png)
+![Khu vực Học nhanh với điều hướng 4 mục trên điện thoại 360px](docs/screenshots/28-mobile-learn-hub-360.png)
+
+![Thẻ ôn tập FSRS 8 chiều thao tác một tay trên điện thoại 390px](docs/screenshots/29-mobile-flashcard-390.png)
+
+![Bảng điều khiển học tập chế độ sáng trên máy tính](docs/screenshots/01-dashboard-light.png)
 
 ![Bản đồ kiến thức và truy ngược tiên quyết](docs/screenshots/24-knowledge-map-prereq.png)
-
-![Giao diện học tập trên màn hình điện thoại 375px](docs/screenshots/11-mobile-375.png)
 
 ## 3. Kiến trúc hệ thống
 

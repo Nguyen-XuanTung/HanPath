@@ -1,13 +1,15 @@
 import React, { useEffect, useMemo, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { ArrowLeft, ArrowRight, CheckCircle2, Eye, EyeOff, GitBranch, Sparkles } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import { useAppState } from "@ui/context/AppStateContext";
 import {
   buildDailyChineseSession,
   DAILY_CHINESE_STEPS,
+  DAILY_DURATION_PRESETS,
   type DailyChinesePlan
 } from "@domain/daily-chinese/dailySessionEngine";
+import { loadVocabForLevels } from "@infra/data/vocabLoader";
 import { evaluateEntityMastery, scheduleFSRSReview, seedEntityDimensions } from "@domain/fsrs/fsrsEngine";
 import { evaluateChineseWriting } from "@domain/writing-evaluator/writingEvaluator";
 import type {
@@ -15,12 +17,12 @@ import type {
   FSRSCardState,
   GrammarPoint,
   HanziEntry,
+  HskLevel,
   IllustratedConversation,
   Lesson,
   ReadingPassage,
   SpeakingTask,
   TopicEntry,
-  VocabEntry,
   WritingTask
 } from "@domain/schemas";
 import { HanziStrokePad } from "@ui/components/HanziStrokePad";
@@ -28,8 +30,46 @@ import { KnowledgeMapDrawer } from "@ui/components/KnowledgeMapDrawer";
 import { AudioButton, Badge, Button, Card, PinyinText } from "@ui/components/Primitives";
 import { VisualAssetFigure } from "@ui/components/VisualAssetFigure";
 
+const DAILY_PROGRESS_STORAGE_KEY = "hanpath_daily_progress_v1";
+
+interface StoredDailyProgress {
+  dateKey: string;
+  durationMins: number;
+  stepIdx: number;
+  stepTitleVi: string;
+  totalSteps: number;
+  writingDraft: string;
+  speakingDraft: string;
+  exitAnswers: Record<string, string>;
+  finished: boolean;
+}
+
 export const DailyChineseSession: React.FC = () => {
   const { prefs } = useAppState();
+  const [searchParams, setSearchParams] = useSearchParams();
+  const dateKey = useMemo(() => new Date().toISOString().slice(0, 10), []);
+
+  const initialDuration = useMemo(() => {
+    const paramMins = Number(searchParams.get("mins"));
+    if (Number.isFinite(paramMins) && paramMins >= 5 && paramMins <= 180) {
+      return paramMins;
+    }
+    try {
+      const raw = window.localStorage.getItem(DAILY_PROGRESS_STORAGE_KEY);
+      if (raw) {
+        const saved = JSON.parse(raw) as Partial<StoredDailyProgress>;
+        if (saved.dateKey === dateKey && typeof saved.durationMins === "number") {
+          return saved.durationMins;
+        }
+      }
+    } catch {
+      // Bỏ qua nếu môi trường chặn localStorage
+    }
+    return prefs.dailyMinutes;
+  }, [dateKey, prefs.dailyMinutes, searchParams]);
+
+  const [sessionMins, setSessionMins] = useState<number>(initialDuration);
+  const [forceAllSteps, setForceAllSteps] = useState(false);
   const [plan, setPlan] = useState<DailyChinesePlan | null>(null);
   const [cardsMap, setCardsMap] = useState<Map<string, FSRSCardState[]>>(new Map());
   const [loading, setLoading] = useState(true);
@@ -42,33 +82,32 @@ export const DailyChineseSession: React.FC = () => {
   const [speakingSaved, setSpeakingSaved] = useState(false);
   const [exitAnswers, setExitAnswers] = useState<Record<string, string>>({});
   const [sessionFinished, setSessionFinished] = useState(false);
+  const [resumedNotice, setResumedNotice] = useState(false);
   const [knowledgeSentence, setKnowledgeSentence] = useState<string | null>(null);
 
-  const dateKey = useMemo(() => new Date().toISOString().slice(0, 10), []);
+  useEffect(() => {
+    const paramMins = Number(searchParams.get("mins"));
+    if (Number.isFinite(paramMins) && paramMins >= 5 && paramMins <= 180) {
+      setSessionMins(paramMins);
+    }
+  }, [searchParams]);
 
   useEffect(() => {
     let active = true;
     setLoading(true);
     void Promise.all([
       db.fsrsCards.toArray(),
-      db.errors.toArray(),
-      fetch("/data/topics.json").then((r) => r.json() as Promise<TopicEntry[]>),
-      fetch("/data/vocab/hsk-all.json").then((r) => r.json() as Promise<VocabEntry[]>),
-      fetch("/data/hanzi/hsk-all.json").then((r) => r.json() as Promise<HanziEntry[]>),
-      fetch("/data/grammar/hsk1-6.json").then((r) => r.json() as Promise<GrammarPoint[]>),
-      fetch("/data/lessons.json").then((r) => r.json() as Promise<Lesson[]>),
-      fetch("/data/visual/conversations.json")
-        .then((r) => (r.ok ? (r.json() as Promise<IllustratedConversation[]>) : []))
-        .catch(() => [] as IllustratedConversation[]),
-      fetch("/data/readings.json").then((r) => r.json() as Promise<ReadingPassage[]>),
-      fetch("/data/writings.json").then((r) => r.json() as Promise<WritingTask[]>),
-      fetch("/data/speakings.json").then((r) => r.json() as Promise<SpeakingTask[]>)
-    ]).then(
-      ([
-        cards,
-        errors,
-        topics,
+      db.errors.toArray()
+    ]).then(async ([cards, errors]) => {
+      const neededLevels = new Set<HskLevel>([prefs.currentEstimatedLevel]);
+      for (const c of cards) {
+        if (c.hskLevel >= 1 && c.hskLevel <= 6) {
+          neededLevels.add(c.hskLevel);
+        }
+      }
+      const [
         vocabs,
+        topics,
         hanzis,
         grammars,
         lessons,
@@ -76,51 +115,124 @@ export const DailyChineseSession: React.FC = () => {
         readings,
         writings,
         speakings
-      ]) => {
-        if (!active) return;
-        const grouped = new Map<string, FSRSCardState[]>();
-        for (const c of cards) {
-          const arr = grouped.get(c.entityId) ?? [];
-          arr.push(c);
-          grouped.set(c.entityId, arr);
-        }
-        setCardsMap(grouped);
-
-        const built = buildDailyChineseSession({
-          dateKey,
-          currentLevel: prefs.currentEstimatedLevel,
-          dailyMinutes: prefs.dailyMinutes,
-          includeListening: prefs.includeListening,
-          fsrsCards: cards,
-          errors,
-          datasets: {
-            topics,
-            vocabs,
-            hanzis,
-            grammars,
-            lessons,
-            conversations,
-            readings,
-            writings,
-            speakings
-          }
-        });
-        setPlan(built);
-        setLoading(false);
+      ] = await Promise.all([
+        loadVocabForLevels(Array.from(neededLevels)),
+        fetch("/data/topics.json").then((r) => r.json() as Promise<TopicEntry[]>),
+        fetch("/data/hanzi/hsk-all.json").then((r) => r.json() as Promise<HanziEntry[]>),
+        fetch("/data/grammar/hsk1-6.json").then((r) => r.json() as Promise<GrammarPoint[]>),
+        fetch("/data/lessons.json").then((r) => r.json() as Promise<Lesson[]>),
+        fetch("/data/visual/conversations.json")
+          .then((r) => (r.ok ? (r.json() as Promise<IllustratedConversation[]>) : []))
+          .catch(() => [] as IllustratedConversation[]),
+        fetch("/data/readings.json").then((r) => r.json() as Promise<ReadingPassage[]>),
+        fetch("/data/writings.json").then((r) => r.json() as Promise<WritingTask[]>),
+        fetch("/data/speakings.json").then((r) => r.json() as Promise<SpeakingTask[]>)
+      ]);
+      if (!active) return;
+      const grouped = new Map<string, FSRSCardState[]>();
+      for (const c of cards) {
+        const arr = grouped.get(c.entityId) ?? [];
+        arr.push(c);
+        grouped.set(c.entityId, arr);
       }
-    );
+      setCardsMap(grouped);
+
+      const built = buildDailyChineseSession({
+        dateKey,
+        currentLevel: prefs.currentEstimatedLevel,
+        dailyMinutes: sessionMins,
+        includeListening: prefs.includeListening,
+        fsrsCards: cards,
+        errors,
+        datasets: {
+          topics,
+          vocabs,
+          hanzis,
+          grammars,
+          lessons,
+          conversations,
+          readings,
+          writings,
+          speakings
+        }
+      });
+      setPlan(built);
+
+      try {
+        const raw = window.localStorage.getItem(DAILY_PROGRESS_STORAGE_KEY);
+        if (raw) {
+          const saved = JSON.parse(raw) as Partial<StoredDailyProgress>;
+          if (saved.dateKey === dateKey) {
+            const maxIdx = Math.max(0, built.activeSteps.length - 1);
+            if (typeof saved.stepIdx === "number" && saved.stepIdx > 0) {
+              setStepIdx(Math.min(maxIdx, saved.stepIdx));
+              setResumedNotice(true);
+            } else {
+              setStepIdx(0);
+            }
+            if (typeof saved.writingDraft === "string") setWritingDraft(saved.writingDraft);
+            if (typeof saved.speakingDraft === "string") setSpeakingDraft(saved.speakingDraft);
+            if (saved.exitAnswers && typeof saved.exitAnswers === "object") {
+              setExitAnswers(saved.exitAnswers);
+            }
+            setSessionFinished(Boolean(saved.finished));
+          }
+        }
+      } catch {
+        // Bỏ qua nếu môi trường chặn localStorage
+      }
+      setLoading(false);
+    });
     return () => {
       active = false;
     };
-  }, [dateKey, prefs.currentEstimatedLevel, prefs.dailyMinutes, prefs.includeListening]);
+  }, [dateKey, prefs.currentEstimatedLevel, prefs.includeListening, sessionMins]);
+
+  const effectiveSteps = useMemo(() => {
+    if (!plan) return DAILY_CHINESE_STEPS;
+    return forceAllSteps ? DAILY_CHINESE_STEPS : plan.activeSteps;
+  }, [forceAllSteps, plan]);
+
+  useEffect(() => {
+    if (!plan || loading) return;
+    const step = effectiveSteps[Math.min(stepIdx, effectiveSteps.length - 1)] ?? effectiveSteps[0]!;
+    try {
+      const payload: StoredDailyProgress = {
+        dateKey,
+        durationMins: sessionMins,
+        stepIdx: Math.min(stepIdx, effectiveSteps.length - 1),
+        stepTitleVi: step.titleVi,
+        totalSteps: effectiveSteps.length,
+        writingDraft,
+        speakingDraft,
+        exitAnswers,
+        finished: sessionFinished
+      };
+      window.localStorage.setItem(DAILY_PROGRESS_STORAGE_KEY, JSON.stringify(payload));
+    } catch {
+      // Bỏ qua nếu môi trường chặn localStorage
+    }
+  }, [
+    dateKey,
+    effectiveSteps,
+    exitAnswers,
+    loading,
+    plan,
+    sessionFinished,
+    sessionMins,
+    speakingDraft,
+    stepIdx,
+    writingDraft
+  ]);
 
   if (loading || !plan) {
     return <Card>Đang tổng hợp buổi học Daily Chinese hôm nay...</Card>;
   }
 
+  const safeIdx = Math.min(stepIdx, Math.max(0, effectiveSteps.length - 1));
   const effectiveShowPinyin = showPinyinOverride ?? plan.scaffold.showPinyinByDefault;
   const effectiveShowVi = showViOverride ?? plan.scaffold.showViHintsByDefault;
-  const currentStep = DAILY_CHINESE_STEPS[stepIdx] ?? DAILY_CHINESE_STEPS[0]!;
+  const currentStep = effectiveSteps[safeIdx] ?? effectiveSteps[0]!;
 
   const shouldShowWordPinyin = (vocabId: string) => {
     if (showPinyinOverride !== null) return showPinyinOverride;
@@ -203,7 +315,7 @@ export const DailyChineseSession: React.FC = () => {
 
   return (
     <div className="space-y-5">
-      {/* Header chủ đề ngày + chính sách giảm dần gợi ý */}
+      {/* Header chủ đề ngày + bộ chọn thời lượng 5 đến 90 phút */}
       <Card className="space-y-3 border-[var(--brand-jade)]/40 bg-[var(--brand-jade-soft)]/25">
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
@@ -216,14 +328,17 @@ export const DailyChineseSession: React.FC = () => {
               <Badge tone={plan.budget.throttledByBacklog ? "seal" : "amber"}>
                 {plan.budget.throttledByBacklog
                   ? `Đang giảm bài mới (${plan.budget.dueCount} thẻ đến hạn)`
-                  : `Chủ đề: ${plan.themeTopic.titleVi}`}
+                  : `${sessionMins} phút · ${effectiveSteps.length} bước`}
               </Badge>
+              {resumedNotice && (
+                <Badge tone="jade">Đã khôi phục tiến độ hôm nay</Badge>
+              )}
             </div>
             <h2 className="mt-2 text-lg font-bold">
               Chủ đề hôm nay: {plan.themeTopic.titleVi} ({plan.themeTopic.titleZh})
             </h2>
             <p className="mt-0.5 text-xs text-[var(--text-secondary)]">
-              Chế độ gợi ý tự động: {plan.scaffold.stageLabelVi}. Từ khóa xuyên suốt buổi học: {plan.sharedTargetWords.join(" · ")}.
+              Chế độ gợi ý: {plan.scaffold.stageLabelVi}. Từ khóa: {plan.sharedTargetWords.join(" · ")}.
             </p>
           </div>
           <div className="flex flex-wrap gap-2">
@@ -244,24 +359,56 @@ export const DailyChineseSession: React.FC = () => {
             </Button>
           </div>
         </div>
+
+        <div className="flex flex-wrap items-center gap-1.5 pt-1">
+          <span className="text-xs font-medium text-[var(--text-secondary)]">Thời lượng:</span>
+          {DAILY_DURATION_PRESETS.map((m) => (
+            <button
+              key={m}
+              type="button"
+              onClick={() => {
+                setForceAllSteps(false);
+                setStepIdx(0);
+                setSessionMins(m);
+                setSearchParams({ mode: "daily", mins: String(m) });
+              }}
+              className={`min-h-[32px] cursor-pointer rounded-md border px-2.5 py-0.5 text-xs font-medium ${
+                sessionMins === m
+                  ? "border-[var(--brand-jade)] bg-[var(--brand-jade)] text-white"
+                  : "border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-secondary)]"
+              }`}
+            >
+              {m} phút
+            </button>
+          ))}
+          {effectiveSteps.length < DAILY_CHINESE_STEPS.length && (
+            <button
+              type="button"
+              onClick={() => setForceAllSteps(true)}
+              className="ml-auto cursor-pointer text-xs font-medium text-[var(--brand-jade)] underline"
+            >
+              Mở rộng đủ 9 bước
+            </button>
+          )}
+        </div>
       </Card>
 
-      {/* Thanh 9 bước thống nhất */}
+      {/* Thanh các bước trong phiên hiện tại */}
       <div className="flex flex-wrap gap-1.5">
-        {DAILY_CHINESE_STEPS.map((st, idx) => (
+        {effectiveSteps.map((st, idx) => (
           <button
             key={st.id}
             type="button"
             onClick={() => setStepIdx(idx)}
-            className={`cursor-pointer rounded-md border px-2.5 py-1 text-xs font-medium transition-colors ${
-              idx === stepIdx
+            className={`min-h-[34px] cursor-pointer rounded-md border px-2.5 py-1 text-xs font-medium transition-colors ${
+              idx === safeIdx
                 ? "border-[var(--brand-jade)] bg-[var(--brand-jade)] text-white"
-                : idx < stepIdx
+                : idx < safeIdx
                 ? "border-[var(--brand-jade)]/40 bg-[var(--brand-jade-soft)] text-[var(--brand-jade)]"
                 : "border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-secondary)]"
             }`}
           >
-            {st.order}. {st.titleVi}
+            {idx + 1}. {st.titleVi}
           </button>
         ))}
       </div>
@@ -269,7 +416,7 @@ export const DailyChineseSession: React.FC = () => {
       <Card className="space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border-subtle)] pb-2">
           <h3 className="text-base font-semibold">
-            Bước {currentStep.order}/9: {currentStep.titleVi}
+            Bước {safeIdx + 1}/{effectiveSteps.length}: {currentStep.titleVi}
           </h3>
           {!plan.includeListening && (
             <Badge tone="neutral">Đang tắt nghe bắt buộc (tự luyện ngoài)</Badge>
@@ -537,11 +684,11 @@ export const DailyChineseSession: React.FC = () => {
         )}
 
         <div className="flex justify-between border-t border-[var(--border-subtle)] pt-3">
-          <Button size="sm" variant="secondary" disabled={stepIdx === 0} onClick={() => setStepIdx((i) => Math.max(0, i - 1))}>
+          <Button size="sm" variant="secondary" disabled={safeIdx === 0} onClick={() => setStepIdx((i) => Math.max(0, i - 1))}>
             <ArrowLeft className="h-3.5 w-3.5" />
             Bước trước
           </Button>
-          <Button size="sm" disabled={stepIdx === DAILY_CHINESE_STEPS.length - 1} onClick={() => setStepIdx((i) => Math.min(DAILY_CHINESE_STEPS.length - 1, i + 1))}>
+          <Button size="sm" disabled={safeIdx >= effectiveSteps.length - 1} onClick={() => setStepIdx((i) => Math.min(effectiveSteps.length - 1, i + 1))}>
             Bước tiếp theo
             <ArrowRight className="h-3.5 w-3.5" />
           </Button>

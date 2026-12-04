@@ -92,17 +92,33 @@ export const StudyPlanPage: React.FC = () => {
             <input
               id="daily-mins-slider"
               type="range"
-              min={30}
+              min={5}
               max={180}
-              step={15}
+              step={5}
               value={prefs.dailyMinutes}
               onChange={(e) => void updatePrefs({ dailyMinutes: Number(e.target.value) })}
               className="mt-2 w-full accent-[var(--brand-jade)]"
             />
             <div className="flex justify-between text-[11px] text-[var(--text-muted)]">
+              <span>5 phút</span>
               <span>30 phút</span>
               <span>90 phút</span>
-              <span>180 phút</span>
+            </div>
+            <div className="mt-2 flex flex-wrap gap-1.5">
+              {[5, 10, 15, 30, 60, 90].map((m) => (
+                <button
+                  key={m}
+                  type="button"
+                  onClick={() => void updatePrefs({ dailyMinutes: m })}
+                  className={`cursor-pointer rounded-md border px-2 py-1 text-xs ${
+                    prefs.dailyMinutes === m
+                      ? "border-[var(--brand-jade)] bg-[var(--brand-jade-soft)] font-semibold text-[var(--brand-jade)]"
+                      : "border-[var(--border-subtle)] bg-[var(--bg-canvas)] text-[var(--text-secondary)]"
+                  }`}
+                >
+                  {m}p
+                </button>
+              ))}
             </div>
           </div>
 

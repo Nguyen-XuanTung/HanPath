@@ -43,6 +43,8 @@ export interface DailyChineseStepMeta {
   titleVi: string;
 }
 
+export const DAILY_DURATION_PRESETS = [5, 10, 15, 30, 60, 90] as const;
+
 export const DAILY_CHINESE_STEPS: DailyChineseStepMeta[] = [
   { id: "review", order: 1, titleVi: "Ôn kiến thức cũ" },
   { id: "vocab", order: 2, titleVi: "Từ vựng mới" },
@@ -54,6 +56,29 @@ export const DAILY_CHINESE_STEPS: DailyChineseStepMeta[] = [
   { id: "speaking", order: 8, titleVi: "Luyện nói" },
   { id: "exit_check", order: 9, titleVi: "Kiểm tra cuối buổi" }
 ];
+
+export function getDailyStepsForDuration(minutes: number): DailyChineseStepMeta[] {
+  if (minutes <= 5) {
+    return DAILY_CHINESE_STEPS.filter((s) =>
+      s.id === "review" || s.id === "vocab" || s.id === "exit_check"
+    );
+  }
+  if (minutes <= 10) {
+    return DAILY_CHINESE_STEPS.filter((s) =>
+      s.id === "review" || s.id === "vocab" || s.id === "grammar" || s.id === "exit_check"
+    );
+  }
+  if (minutes <= 15) {
+    return DAILY_CHINESE_STEPS.filter((s) =>
+      s.id === "review" ||
+      s.id === "vocab" ||
+      s.id === "hanzi" ||
+      s.id === "grammar" ||
+      s.id === "exit_check"
+    );
+  }
+  return DAILY_CHINESE_STEPS;
+}
 
 export interface DailyExitQuestion {
   id: string;
@@ -68,6 +93,8 @@ export interface DailyExitQuestion {
 
 export interface DailyChinesePlan {
   dateKey: string;
+  sessionMinutes: number;
+  activeSteps: DailyChineseStepMeta[];
   hskLevel: HskLevel;
   includeListening: boolean;
   themeTopic: TopicEntry;
@@ -157,11 +184,23 @@ export function buildDailyChineseSession(params: {
   const seed = hashDateKey(dateKey) + currentLevel * 17;
   const nowIso = `${dateKey}T12:00:00.000Z`;
 
+  const dueLimit =
+    dailyMinutes <= 5
+      ? 5
+      : dailyMinutes <= 10
+        ? 8
+        : dailyMinutes <= 15
+          ? 10
+          : dailyMinutes <= 30
+            ? 12
+            : dailyMinutes <= 60
+              ? 16
+              : 20;
   const openErrors = errors.filter((e) => e.status !== "resolved");
   const dueCards = fsrsCards
     .filter((c) => c.dueAt <= nowIso)
     .sort((a, b) => a.dueAt.localeCompare(b.dueAt))
-    .slice(0, 12);
+    .slice(0, dueLimit);
 
   const errorRate = fsrsCards.length
     ? Math.min(1, openErrors.length / Math.max(10, fsrsCards.length))
@@ -193,10 +232,21 @@ export function buildDailyChineseSession(params: {
     ).values()
   );
 
-  // Số từ mới giảm khi backlog cao (tôn trọng cơ chế giảm tải)
+  // Số từ mới co giãn theo quỹ thời gian phiên học và giảm mạnh khi tồn đọng cao
+  const timeCap =
+    dailyMinutes <= 5
+      ? 2
+      : dailyMinutes <= 15
+        ? 3
+        : dailyMinutes <= 45
+          ? 4
+          : dailyMinutes <= 60
+            ? 5
+            : 6;
   const targetNewCount = budget.throttledByBacklog
-    ? Math.min(3, Math.max(budget.recommendedNewItems > 0 ? 2 : 1, budget.recommendedNewItems))
-    : Math.min(6, Math.max(4, Math.floor(dailyMinutes / 12)));
+    ? Math.min(2, Math.max(1, budget.recommendedNewItems))
+    : timeCap;
+  const activeSteps = getDailyStepsForDuration(dailyMinutes);
 
   const levelVocabs = datasets.vocabs.filter((v) => v.hskLevel === currentLevel);
   const topicVocabs = (topicLevelBlock?.vocabIds ?? [])
@@ -332,8 +382,12 @@ export function buildDailyChineseSession(params: {
     targetVocabId: v2.id
   });
 
+  const finalExitQuestions = dailyMinutes <= 10 ? exitQuestions.slice(0, 2) : exitQuestions;
+
   return {
     dateKey,
+    sessionMinutes: dailyMinutes,
+    activeSteps,
     hskLevel: currentLevel,
     includeListening,
     themeTopic,
@@ -350,7 +404,7 @@ export function buildDailyChineseSession(params: {
     readingItem,
     writingItem,
     speakingItem,
-    exitQuestions,
+    exitQuestions: finalExitQuestions,
     sharedTargetWords: sharedWords
   };
 }

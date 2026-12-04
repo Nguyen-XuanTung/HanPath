@@ -20,6 +20,33 @@ import { useAppState } from "@ui/context/AppStateContext";
 
 type CenterTab = "mock_60" | "hskk" | "specs";
 
+const HSK_TIPS_VI: Record<HskLevel, { strategyVi: string; trapsVi: string }> = {
+  1: {
+    strategyVi: "Đọc lướt câu hỏi trước khi nghe, bám từ khóa số đếm, thời gian và địa điểm.",
+    trapsVi: "Bẫy thường gặp là câu hỏi phủ định dùng 不 hoặc 没 và nhầm lẫn thanh điệu chữ đơn."
+  },
+  2: {
+    strategyVi: "Ở phần đọc và sắp xếp câu, tìm chủ ngữ cùng động từ chính rồi mới ghép trạng ngữ thời gian.",
+    trapsVi: "Dễ mắc bẫy lượng từ như 二 và 两, vị trí từ chỉ thời gian và bổ ngữ kết quả."
+  },
+  3: {
+    strategyVi: "Xác định khung câu chữ 把, 被 và cặp liên từ 因为...所以..., 虽然...但是... để loại nhanh phương án sai.",
+    trapsVi: "Hay bẫy đảo ngược chủ thể và đối tượng trong câu bị động hoặc câu so sánh dùng 比."
+  },
+  4: {
+    strategyVi: "Đoạn văn dài cần đọc câu đầu và câu kết để chốt ý chính trước khi soi chi tiết.",
+    trapsVi: "Bẫy chọn từ gần nghĩa khác sắc thái ngữ cảnh như 合适 với 适合 hoặc 经历 với 经验."
+  },
+  5: {
+    strategyVi: "Ưu tiên xử lý nhóm điền từ ngữ cảnh theo cụm cố định trước, để dành bài viết đoạn ở cuối.",
+    trapsVi: "Dễ nhầm thành ngữ bốn chữ gần âm và câu hỏi suy luận ngầm ý tác giả."
+  },
+  6: {
+    strategyVi: "Với phần tìm câu bệnh, kiểm tra chủ vị thiếu thành phần, lặp nghĩa và lỗi phối hợp từ.",
+    trapsVi: "Phần viết tóm tắt 10 phút đọc cần nhớ nhân vật, sự kiện, bước ngoặt và tránh bình luận thêm."
+  }
+};
+
 const HSKK_PROMPTS: Record<
   "beginner" | "intermediate" | "advanced",
   Array<{ id: string; partTitle: string; promptZh: string; promptVi: string; guideVi: string }>
@@ -83,6 +110,7 @@ export const ExamCenterPage: React.FC = () => {
   const [selectedLevel, setSelectedLevel] = useState<HskLevel>(prefs.currentEstimatedLevel);
   const [examMode, setExamMode] = useState<"computer" | "paper_sim">("computer");
   const [sectionOnly, setSectionOnly] = useState<"all" | "listening" | "reading" | "writing">("all");
+  const [quickSkill, setQuickSkill] = useState<"reading" | "writing" | "listening">("reading");
 
   // Trạng thái phòng thi đang làm
   const [activeExam, setActiveExam] = useState<ComposedMockExam | null>(null);
@@ -164,6 +192,50 @@ export const ExamCenterPage: React.FC = () => {
   const handleStartUnseenAssessment = () => {
     if (unseenPool.length === 0) return;
     startComposedExam(composeUnseenAssessmentExam(selectedLevel, unseenPool));
+  };
+
+  const handleStartQuickTypeDrill = () => {
+    const candidates = pool.filter((q) => q.hskLevel === selectedLevel && q.skill === quickSkill);
+    const chosen = (candidates.length > 0 ? candidates : pool.filter((q) => q.hskLevel === selectedLevel)).slice(0, 10);
+    if (chosen.length === 0) return;
+    const skillLabel =
+      quickSkill === "reading" ? "Đọc hiểu" : quickSkill === "writing" ? "Viết câu" : "Nghe hiểu";
+    startComposedExam({
+      examVersion: "hanpath-quick-drill",
+      disclaimerVi: EXAM_DISCLAIMER_VI,
+      descriptor: {
+        examId: `hsk${selectedLevel}-quick-${quickSkill}`,
+        hskLevel: selectedLevel,
+        setNumber: 0,
+        titleVi: `Luyện nhanh 10 câu ${skillLabel} HSK ${selectedLevel}`,
+        totalQuestions: chosen.length,
+        totalMinutes: 10,
+        maxScore: 100,
+        passReferenceScore: 60
+      },
+      sections: [
+        {
+          sectionSpec: {
+            id: `quick-${quickSkill}`,
+            skill: quickSkill,
+            titleVi: `Luyện nhanh ${skillLabel}`,
+            parts: [
+              {
+                partNumber: 1,
+                descriptionVi: `Luyện nhanh 10 câu ${skillLabel} HSK ${selectedLevel}`,
+                questionCount: chosen.length,
+                questionType: chosen[0]?.questionType ?? "multiple_choice"
+              }
+            ],
+            questionCount: chosen.length,
+            durationMinutes: 10,
+            maxScore: 100
+          },
+          questions: chosen
+        }
+      ],
+      allQuestions: chosen
+    });
   };
 
   const handlePlayListeningPrompt = (q: ExamPoolQuestion) => {
@@ -336,6 +408,53 @@ export const ExamCenterPage: React.FC = () => {
                   HSK {selectedLevel}: {levelSpec.totalQuestions} câu, {levelSpec.totalMinutes} phút, thang điểm tham khảo {levelSpec.maxScore} (đạt từ {levelSpec.passReferenceScore}).{" "}
                   {levelSpec.computerVsPaperNotesVi}
                 </p>
+
+                <details className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 text-xs">
+                  <summary className="cursor-pointer font-semibold text-[var(--text-primary)]">
+                    Chiến thuật làm bài và bẫy thường gặp ở HSK {selectedLevel}
+                  </summary>
+                  <div className="mt-2 space-y-1 text-[var(--text-secondary)]">
+                    <p>
+                      <strong>Chiến thuật:</strong> {HSK_TIPS_VI[selectedLevel].strategyVi}
+                    </p>
+                    <p>
+                      <strong>Bẫy thường gặp:</strong> {HSK_TIPS_VI[selectedLevel].trapsVi}
+                    </p>
+                  </div>
+                </details>
+
+                <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 text-xs">
+                  <div>
+                    <p className="font-semibold text-[var(--text-primary)]">
+                      Luyện nhanh 10 câu theo dạng (HSK {selectedLevel})
+                    </p>
+                    <p className="text-[var(--text-muted)]">
+                      Tập trung ngay vào một kỹ năng thay vì phải mở trọn bộ đề dài.
+                    </p>
+                  </div>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <select
+                      aria-label="Chọn kỹ năng luyện nhanh 10 câu"
+                      value={quickSkill}
+                      onChange={(e) =>
+                        setQuickSkill(e.target.value as "reading" | "writing" | "listening")
+                      }
+                      className="rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1.5 text-xs"
+                    >
+                      <option value="reading">Kỹ năng Đọc</option>
+                      {selectedLevel >= 2 && <option value="writing">Kỹ năng Viết</option>}
+                      <option value="listening">Kỹ năng Nghe</option>
+                    </select>
+                    <Button
+                      size="sm"
+                      variant="secondary"
+                      disabled={pool.length === 0}
+                      onClick={handleStartQuickTypeDrill}
+                    >
+                      Luyện nhanh 10 câu
+                    </Button>
+                  </div>
+                </div>
 
                 <div className="flex flex-col gap-3 rounded-xl border border-[var(--brand-jade)]/40 bg-[var(--brand-jade-soft)]/30 p-3.5 sm:flex-row sm:items-center sm:justify-between">
                   <div>
@@ -613,14 +732,30 @@ export const ExamCenterPage: React.FC = () => {
                         )}
 
                         {gradedResult && (
-                          <div className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-subtle)] p-2.5 text-xs">
+                          <div className="space-y-1.5 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-subtle)] p-2.5 text-xs">
                             <div>
                               <strong>Đáp án chuẩn: </strong>
                               <span className="font-zh text-[var(--brand-jade)]">
                                 {q.correctAnswer}
                               </span>
                             </div>
-                            <p className="mt-1 text-[var(--text-secondary)]">{q.explanationVi}</p>
+                            {userVal !== q.correctAnswer && (
+                              <p className="text-[var(--accent-seal)]">
+                                Vì sao chưa đúng: phương án "{userVal || "(bỏ trống)"}" chưa khớp với ngữ cảnh hoặc cấu trúc yêu cầu của câu hỏi.
+                              </p>
+                            )}
+                            <p className="text-[var(--text-secondary)]">{q.explanationVi}</p>
+                            <div className="flex flex-wrap gap-3 pt-1">
+                              <Link to={`/vocabulary?q=${encodeURIComponent(q.correctAnswer.slice(0, 4))}`} className="font-medium text-[var(--brand-jade)] underline">
+                                Ôn từ liên quan
+                              </Link>
+                              <Link to="/grammar" className="font-medium text-[var(--brand-jade)] underline">
+                                Xem mẫu ngữ pháp
+                              </Link>
+                              <Link to={`/hsk/${selectedLevel}`} className="font-medium text-[var(--brand-jade)] underline">
+                                Bài học HSK {selectedLevel}
+                              </Link>
+                            </div>
                           </div>
                         )}
                       </Card>

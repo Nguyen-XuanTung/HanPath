@@ -5,7 +5,8 @@ import { db } from "@db/hanpathDb";
 import { useAppState } from "@ui/context/AppStateContext";
 import { checkExerciseAnswer, LESSON_STEPS_META } from "@domain/curriculum/lessonEngine";
 import { seedEntityDimensions } from "@domain/fsrs/fsrsEngine";
-import type { Lesson, VocabEntry } from "@domain/schemas";
+import type { HskLevel, Lesson, VocabEntry } from "@domain/schemas";
+import { loadVocabForLevels } from "@infra/data/vocabLoader";
 import { KnowledgeMapDrawer } from "@ui/components/KnowledgeMapDrawer";
 import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
 import { LessonRescueSection, RESCUE_BUTTONS, type RescueToolKey } from "@ui/components/LessonRescueSection";
@@ -30,20 +31,42 @@ export const LessonPlayerPage: React.FC = () => {
       fetch("/data/lessons.json")
         .then((r) => (r.ok ? (r.json() as Promise<Lesson[]>) : []))
         .catch(() => [] as Lesson[]),
-      fetch("/data/vocab/hsk-all.json")
-        .then((r) => (r.ok ? (r.json() as Promise<VocabEntry[]>) : []))
-        .catch(() => [] as VocabEntry[])
-    ]).then(([lessons, vocabs]) => {
-      if (!active) return;
+      lessonId ? db.lessonProgress.get(lessonId) : Promise.resolve(undefined)
+    ]).then(async ([lessons, savedProgress]) => {
       const found = lessons.find((l) => l.id === lessonId) ?? null;
+      const levelsNeeded: HskLevel[] = found
+        ? Array.from(new Set<HskLevel>([1, found.hskLevel]))
+        : [prefs.currentEstimatedLevel];
+      const vocabs = await loadVocabForLevels(levelsNeeded);
+      if (!active) return;
       setLesson(found);
       setVocabMap(new Map(vocabs.map((v) => [v.id, v])));
+      if (savedProgress && found) {
+        setStep(Math.min(10, Math.max(1, savedProgress.currentStep)));
+        setCompleted(savedProgress.completedAt !== null);
+      }
       setLoading(false);
     });
     return () => {
       active = false;
     };
-  }, [lessonId]);
+  }, [lessonId, prefs.currentEstimatedLevel]);
+
+  const persistStepProgress = async (nextStep: number) => {
+    setStep(nextStep);
+    if (!lesson) return;
+    const prev = await db.lessonProgress.get(lesson.id);
+    const doneSteps = Array.from(new Set([...(prev?.completedSteps ?? []), step])).sort((a, b) => a - b);
+    await db.lessonProgress.put({
+      lessonId: lesson.id,
+      hskLevel: lesson.hskLevel,
+      currentStep: nextStep,
+      completedSteps: doneSteps,
+      completedAt: prev?.completedAt ?? null,
+      lastStudiedAt: new Date().toISOString(),
+      score: prev?.score ?? 0
+    });
+  };
 
   const handleCheckDrill = async (drillId: string, item: Lesson["guidedDrills"][number]) => {
     const val = answers[drillId] ?? "";
@@ -146,7 +169,7 @@ export const LessonPlayerPage: React.FC = () => {
           <button
             key={m.stepNumber}
             type="button"
-            onClick={() => setStep(m.stepNumber)}
+            onClick={() => void persistStepProgress(m.stepNumber)}
             className={`cursor-pointer rounded-md border px-2.5 py-1 text-xs font-medium ${
               m.stepNumber === step
                 ? "border-[var(--brand-jade)] bg-[var(--brand-jade)] text-white"
@@ -349,7 +372,7 @@ export const LessonPlayerPage: React.FC = () => {
             variant="secondary"
             size="sm"
             disabled={step === 1}
-            onClick={() => setStep((s) => Math.max(1, s - 1))}
+            onClick={() => void persistStepProgress(Math.max(1, step - 1))}
           >
             <ArrowLeft className="h-3.5 w-3.5" />
             Bước trước
@@ -357,7 +380,7 @@ export const LessonPlayerPage: React.FC = () => {
           <Button
             size="sm"
             disabled={step === 10}
-            onClick={() => setStep((s) => Math.min(10, s + 1))}
+            onClick={() => void persistStepProgress(Math.min(10, step + 1))}
           >
             Bước tiếp theo
             <ArrowRight className="h-3.5 w-3.5" />

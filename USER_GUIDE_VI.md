@@ -1,35 +1,38 @@
-# Hướng dẫn sử dụng HanPath hằng ngày
+# Hướng dẫn sử dụng HanPath hằng ngày (Mobile-first)
 
-Tài liệu này hướng dẫn cách sử dụng đồng bộ các phân hệ học tập của HanPath cho lộ trình dài hạn từ HSK 2 lên HSK 6 mà không cần phụ thuộc vào API AI trả phí.
+Tài liệu này hướng dẫn cách học tiếng Trung mỗi ngày trên điện thoại và máy tính với lộ trình từ HSK 2 lên HSK 6, không phụ thuộc vào API AI trả phí.
 
-## 1. Ngày đầu tiên: kiểm tra đầu vào và thiết lập lịch học
+## 1. Giao diện mobile 4 khu vực và menu phụ
 
-1. Mở trang **Kiểm tra đầu vào** (`/placement-test`): làm bài chẩn đoán thích ứng 12 năng lực để phát hiện sớm lỗ hổng thanh điệu, lượng từ hay chữ Hán HSK 1 đến 2.
-2. Vào **Bảng điều khiển** (`/`) hoặc **Kế hoạch học** (`/study-plan`): chọn thời lượng mỗi ngày (30 đến 180 phút) và mục tiêu số tháng.
-3. Nếu bạn tự luyện Nghe bên ngoài, bấm nút **Nghe: Bật / Tắt** trên thanh trên cùng để bỏ phần nghe khỏi lịch bắt buộc hằng ngày nhưng vẫn ghi nhận thời gian tự nghe tại **Luyện nghe** (`/listening`).
+Khi mở HanPath trên điện thoại, thanh điều hướng dưới cùng gồm đúng 4 khu vực chính:
 
-## 2. Chế độ học thống nhất Daily Chinese 9 bước mỗi ngày
+1. **Hôm nay (`/`)**: Trả lời ngay 4 câu hỏi khi mở app: hôm nay học gì, có bao nhiêu thẻ đến hạn ôn, bài nào đang học dở và kiến thức nào đang yếu. Bấm chọn thời lượng rồi bấm **Bắt đầu học ngay** để vào bài học trong tối đa 2 thao tác.
+2. **Học**: Mở bảng chọn nhanh tới **Daily Chinese**, **Giáo trình HSK hiện tại**, **Từ vựng**, **Chữ Hán**, **Ngữ pháp**, **Đọc**, **Viết**, **Nói** và **Nghe** (mục Nghe tự ẩn khỏi khu vực học nhanh nếu bạn tắt Nghe hằng ngày).
+3. **Ôn từ (`/review`)**: Vào ngay phiên ôn thẻ FSRS 8 chiều thao tác bằng một tay.
+4. **Luyện thi (`/exams`)**: Luyện nhanh 10 câu theo dạng kỹ năng, xem chiến thuật và bẫy hay gặp, làm 60 đề thi thử hoặc đề đánh giá độc lập.
 
-Mở nút **Vào buổi học Daily Chinese hôm nay** tại Bảng điều khiển (`/study-plan?mode=daily`) để học liền mạch 9 bước gắn cùng một chủ đề và nhóm từ vựng mục tiêu:
+Các công cụ nâng cao (Sổ tay lỗi sai, Ghi chú, Đánh dấu, Phân tích tiến độ, Bách khoa chủ đề, Khám phá văn hóa, Gia sư AI, In bài tập A4, Cài đặt) được đặt gọn trong menu phụ ở góc trên bên trái.
 
-1. **Ôn kiến thức cũ**: rà nhanh các thẻ đến hạn và lỗi còn mở (tự động giảm từ mới xuống 0 nếu tồn đọng quá tải).
-2. **Từ vựng mới**: học 3 đến 6 từ cùng chủ đề; Pinyin và gợi ý tiếng Việt tự động giảm dần khi trí nhớ đạt ngưỡng ổn định (có thể bật/tắt thủ công bất cứ lúc nào).
-3. **Chữ Hán**: tập viết ngay chữ Hán rút ra từ từ vựng vừa học trên bảng nét Arphic offline.
-4. **Ngữ pháp**: xem 1 điểm ngữ pháp cùng cấp và câu mẫu thực tế.
-5. **Hội thoại**: đọc và nghe hội thoại tình huống chứa từ vựng chủ đề.
-6. **Bài đọc**: đọc văn bản cùng chủ đề; nếu gặp câu chưa hiểu, bấm **Truy ngược tiên quyết** để mở Bản đồ kiến thức về từ, bộ thủ và ngữ pháp gốc.
-7. **Luyện viết**: tự viết câu dùng từ mục tiêu để bộ chấm cục bộ kiểm tra lỗi tiếng Việt hay mắc.
-8. **Luyện nói**: tập nói theo gợi ý hoặc ghi chú lời nói.
-9. **Kiểm tra cuối buổi**: trả lời 3 câu hỏi tổng hợp nghĩa, thanh điệu và chuyển hóa ngữ cảnh để lưu lịch ôn FSRS 8 chiều.
+## 2. Chọn phiên học 5 đến 90 phút và lưu tự động
 
-## 3. Ôn tập FSRS 8 chiều, Truy ngược kiến thức và Thi thử không trùng đề
+Trong **Học hôm nay (`/`)**, cửa sổ **Học nhanh** hoặc **Daily Chinese (`/study-plan?mode=daily`)**, bạn chọn linh hoạt 6 mốc thời gian:
 
-- **Ôn tập hằng ngày (`/review`)**: Bấm vào từng thẻ trong bảng **Hồ sơ 8 chiều trí nhớ FSRS** để luyện riêng từng kỹ năng (Nhớ Pinyin, Nhớ thanh điệu, Viết chữ Hán, Dùng đúng ngữ cảnh, Đặt câu mới) hoặc chọn bộ lọc **Kiểm tra trí nhớ dài hạn**. Hệ thống chỉ đánh dấu thành thạo khi bạn vượt qua cả nhận diện lẫn sản sinh qua nhiều lần ôn cách ngày.
-- **Bản đồ kiến thức truy ngược tiên quyết**: Nút **Truy ngược tiên quyết** xuất hiện ngay trong Bài học 10 bước, Đọc hiểu, Ngữ pháp và Sổ tay lỗi sai.
-- **Học viện từ vựng (`/vocabulary`)**: 1.387 thẻ từ vựng cụ thể có ảnh/biểu tượng xác thực ngữ nghĩa (không ép gán hình sai nghĩa cho từ chức năng), kèm 520 nhóm từ dễ nhầm có cặp câu đối chiếu thật.
-- **Trung tâm luyện thi (`/exams`)**: 60 bộ đề thi thử (0% trùng câu hỏi giữa 10 đề cùng cấp) và nút **Đề đánh giá độc lập HSK X (chưa từng gặp)** tách biệt hoàn toàn với kho luyện tập; nếu làm lại đề cũ, hệ thống hiển thị cảnh báo làm lại để tránh ảo giác điểm số.
+- **5 phút**: Gồm 3 bước trọng tâm (Ôn cũ -> Từ mới -> Kiểm tra ngắn).
+- **10 phút**: Gồm 4 bước (Ôn cũ -> Từ mới -> Ngữ pháp -> Kiểm tra ngắn).
+- **15 phút**: Gồm 5 bước (Ôn cũ -> Từ mới -> Chữ Hán -> Ngữ pháp -> Kiểm tra ngắn).
+- **30, 60 và 90 phút**: Đầy đủ 9 bước liên kết (Ôn cũ, Từ mới, Chữ Hán, Ngữ pháp, Hội thoại, Bài đọc, Luyện viết, Luyện nói, Kiểm tra cuối buổi).
 
-## 4. Tải gói hình ảnh ngoại tuyến và sao lưu dữ liệu
+Tiến độ bước hiện tại và bài viết nháp của **Daily Chinese** và **Bài học HSK 10 bước** được tự động lưu cục bộ để bạn có thể thoát ra và mở lại đúng bước đang dở. Nếu đang học phiên 5 hoặc 15 phút mà muốn học sâu thêm, bấm **Mở rộng đủ 9 bước**.
 
-- Vào **Cài đặt** (`/settings`) -> **Chuẩn bị học không cần mạng (PWA)**: chọn tải riêng từng gói hình ảnh theo nhu cầu (`HSK 1-2`, `HSK 3-4`, `HSK 5-6`, `Chữ Hán & Ngữ pháp`, `Hội thoại, Nói & Viết`, `Khám phá văn hóa`).
-- Nhấn **Xuất sao lưu `.hanpath.json`** định kỳ để bảo toàn toàn bộ tiến độ FSRS, sổ lỗi, ghi chú và lịch sử thi; tệp sao lưu tương thích ngược hoàn toàn từ bản v1.
+## 3. Từ vựng, Ngữ pháp và Đọc/Viết/Nói thực dụng
+
+- **Học viện từ vựng (`/vocabulary`)**: Mỗi thẻ hiển thị ngay chữ Hán lớn, Pinyin, nút nghe âm thanh, nghĩa Việt chính, hình minh họa phù hợp, 1 đến 2 câu ví dụ ngắn và cụm từ hay dùng. Phần Hán Việt, nghĩa mở rộng và cấu thành chữ được thu gọn trong nút **Xem thêm chi tiết** để tránh quá tải khi ôn nhanh.
+- **Học viện ngữ pháp (`/grammar`)**: Mặc định lọc theo cấp HSK hiện tại của bạn, đi từ câu ví dụ thực tế trước rồi mới nêu cấu trúc ngắn gọn, kèm ngay ô **Đặt một câu tương tự**, nút **Xem ví dụ khác**, **Luyện lại** và nút **Giải thích thêm** thu gọn cho phần lý thuyết so sánh.
+- **Đọc hiểu (`/reading`)**: Mặc định ưu tiên cấp HSK hiện tại, chạm vào từng từ để tra nghĩa, bật tắt Pinyin/bản dịch, lưu nhanh vào hàng đợi FSRS và bấm câu bằng chứng.
+- **Luyện thi (`/exams`)**: Sau khi nộp bài, câu làm sai giải thích rõ vì sao phương án chọn chưa đúng và gắn link chuyển thẳng về Từ vựng, Ngữ pháp hoặc Bài học HSK liên quan thay vì ép học lại cả cấp.
+
+## 4. Học ngoại tuyến, PWA và sao lưu dữ liệu
+
+- **Cài PWA lên điện thoại**: Trên Chrome Android chọn **Cài đặt ứng dụng**; trên Safari iPhone/iPad chọn **Chia sẻ -> Thêm vào Màn hình chính**.
+- **Tải học liệu ngoại tuyến theo nhu cầu**: Vào **Cài đặt (`/settings`)** để tải riêng gói hình ảnh theo cấp độ HSK đang học mà không phải tải trước toàn bộ 3.559 hình ảnh khi vừa mở app.
+- **Sao lưu và chuyển thiết bị**: Dùng nút **Xuất sao lưu `.hanpath.json`** để lưu giữ lịch sử FSRS 8 chiều, sổ lỗi sai, bài học dang dở và lịch sử thi; tệp tương thích ngược hoàn toàn với các phiên bản trước.

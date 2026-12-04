@@ -43,7 +43,7 @@ export const ReadingStudioPage: React.FC = () => {
   const [readings, setReadings] = useState<ReadingPassage[]>([]);
   const [vocabBySimp, setVocabBySimp] = useState<Map<string, VocabEntry>>(new Map());
   const [fsrsCards, setFsrsCards] = useState<FSRSCardState[]>([]);
-  const [levelFilter, setLevelFilter] = useState<number>(0);
+  const [levelFilter, setLevelFilter] = useState<number>(prefs.currentEstimatedLevel);
   const [genreFilter, setGenreFilter] = useState<string>("all");
   const [seriesFilter, setSeriesFilter] = useState<string>("all");
   const [selectedId, setSelectedId] = useState<string>("");
@@ -472,7 +472,7 @@ export const ReadingStudioPage: React.FC = () => {
                     assetId={current.assetId}
                     assetPath={current.assetPath}
                     altVi={current.titleVi}
-                    aspectClass="aspect-[16/10] max-w-xl"
+                    aspectClass="aspect-[16/10] max-w-md"
                   />
                 )}
 

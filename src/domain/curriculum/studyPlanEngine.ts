@@ -36,7 +36,7 @@ export function buildDailyStudyPlan(params: {
   errors: ErrorEntry[];
   nowIso?: string;
 }): DailyPlanAllocation {
-  const clampedMins = Math.min(180, Math.max(30, params.dailyMinutes));
+  const clampedMins = Math.min(180, Math.max(5, params.dailyMinutes));
   const nowIso = params.nowIso ?? new Date().toISOString();
 
   const openErrors = params.errors.filter((e) => e.status !== "resolved");

@@ -70,6 +70,7 @@ export const VocabularyAcademyPage: React.FC = () => {
   const [userResp, setUserResp] = useState("");
   const [drillChecked, setDrillChecked] = useState<boolean | null>(null);
   const [confAnswers, setConfAnswers] = useState<Record<string, { choice: string; ok: boolean }>>({});
+  const [expandedCards, setExpandedCards] = useState<Record<string, boolean>>({});
   const [statusMsg, setStatusMsg] = useState("");
 
   useEffect(() => {
@@ -298,7 +299,7 @@ export const VocabularyAcademyPage: React.FC = () => {
             </Button>
           ))}
           {tab === "browse" && (
-            <div className="ml-auto flex flex-wrap items-center gap-2">
+            <div className="ml-auto flex w-full flex-wrap items-center gap-2 sm:w-auto">
               <label className="flex cursor-pointer items-center gap-1.5 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-2.5 py-1.5 text-xs">
                 <input
                   type="checkbox"
@@ -311,7 +312,7 @@ export const VocabularyAcademyPage: React.FC = () => {
                 aria-label="Lọc theo nhóm nghĩa trực quan"
                 value={categoryFilter}
                 onChange={(e) => setCategoryFilter(e.target.value)}
-                className="rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1.5 text-xs"
+                className="max-w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1.5 text-xs"
               >
                 {VISUAL_CATEGORIES.map((c) => (
                   <option key={c.id} value={c.id}>
@@ -324,7 +325,7 @@ export const VocabularyAcademyPage: React.FC = () => {
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
                 placeholder={`Lọc nhanh trong ${vocabPool.length} từ HSK ${levelFilter}...`}
-                className="min-w-[200px] rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-1.5 text-sm"
+                className="min-w-0 flex-1 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-1.5 text-sm sm:min-w-[200px]"
               />
             </div>
           )}
@@ -337,19 +338,32 @@ export const VocabularyAcademyPage: React.FC = () => {
             const mastery = evaluateEntityMastery(cardsByVocab.get(v.id) ?? []);
             const badgeInfo = MASTERY_BADGE[mastery];
             const headword = prefs.scriptVariant === "traditional" ? v.traditional : v.simplified;
+            const expanded = Boolean(expandedCards[v.id]);
+            const extraExample =
+              v.senses[0]?.examples[0] && v.senses[0].examples[0].zh !== v.basicExample?.zh
+                ? v.senses[0].examples[0]
+                : null;
+            const examples = [v.basicExample, extraExample].filter(
+              (ex): ex is NonNullable<VocabEntry["basicExample"]> => Boolean(ex)
+            );
+            const phrases = Array.from(new Set([...v.collocations, ...v.commonPhrases])).slice(0, 3);
+
             return (
-              <Card key={v.id} padding="sm" className="flex flex-col justify-between gap-2">
-                <div>
+              <Card key={v.id} padding="sm" className="min-w-0 flex flex-col justify-between gap-2.5">
+                <div className="space-y-2">
                   <div className="flex items-start justify-between gap-2">
-                    <div className="flex flex-wrap items-baseline gap-2">
-                      <span className="font-hanzi text-2xl font-medium">{headword}</span>
+                    <div className="min-w-0 flex flex-wrap items-baseline gap-2">
+                      <span className="font-hanzi text-3xl font-medium">{headword}</span>
                       <PinyinText pinyin={v.pinyinDisplay} className="text-sm font-semibold" />
                       <Badge tone={badgeInfo.tone}>{badgeInfo.label}</Badge>
                     </div>
                     <AudioButton textZh={v.simplified} label="Nghe" />
                   </div>
+
+                  <p className="text-sm font-medium text-[var(--text-primary)]">{v.viMeaning}</p>
+
                   {v.assetPath && (
-                    <div className="mt-2 max-w-[210px]">
+                    <div className="max-w-[150px]">
                       <VisualAssetFigure
                         assetId={v.assetId}
                         assetPath={v.assetPath}
@@ -359,15 +373,64 @@ export const VocabularyAcademyPage: React.FC = () => {
                       />
                     </div>
                   )}
-                  <p className="mt-1 text-sm text-[var(--text-primary)]">{v.viMeaning}</p>
-                  <p className="mt-0.5 text-xs text-[var(--text-muted)]">
-                    {v.posVi}
-                    {v.hanViet ? ` · Hán Việt: ${v.hanViet}` : ""}
-                    {v.legacyHsk2Level ? ` · HSK cũ ${v.legacyHsk2Level}` : ""}
-                  </p>
-                  {v.hanVietWarning && (
-                    <p className="mt-1 text-xs text-[var(--accent-seal)]">{v.hanVietWarning}</p>
+
+                  {examples.length > 0 && (
+                    <div className="space-y-1.5 rounded-lg bg-[var(--bg-canvas)] p-2.5 text-xs">
+                      {examples.slice(0, 2).map((ex, idx) => (
+                        <div key={idx} className="flex items-start justify-between gap-2">
+                          <div className="min-w-0">
+                            <p className="font-hanzi text-sm text-[var(--text-primary)]">{ex.zh}</p>
+                            <p className="text-[var(--text-secondary)]">{ex.vi}</p>
+                          </div>
+                          <AudioButton textZh={ex.zh} label="Nghe" />
+                        </div>
+                      ))}
+                    </div>
                   )}
+
+                  {phrases.length > 0 && (
+                    <div className="flex flex-wrap items-center gap-1.5 text-xs">
+                      <span className="text-[var(--text-muted)]">Cụm hay dùng:</span>
+                      {phrases.map((ph) => (
+                        <span
+                          key={ph}
+                          className="font-hanzi rounded-md border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-2 py-0.5 text-xs"
+                        >
+                          {ph}
+                        </span>
+                      ))}
+                    </div>
+                  )}
+
+                  <div>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setExpandedCards((prev) => ({ ...prev, [v.id]: !expanded }))
+                      }
+                      className="cursor-pointer text-xs font-medium text-[var(--brand-jade)] hover:underline"
+                    >
+                      {expanded ? "Thu gọn chi tiết" : "Xem thêm chi tiết"}
+                    </button>
+                    {expanded && (
+                      <div className="mt-2 space-y-1 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-2.5 text-xs text-[var(--text-secondary)]">
+                        <p>
+                          {v.posVi}
+                          {v.hanViet ? ` · Hán Việt: ${v.hanViet}` : ""}
+                          {v.legacyHsk2Level ? ` · HSK 2.0 cũ: cấp ${v.legacyHsk2Level}` : ""}
+                        </p>
+                        {v.hanVietWarning && (
+                          <p className="text-[var(--accent-seal)]">{v.hanVietWarning}</p>
+                        )}
+                        {v.componentChars.length > 0 && (
+                          <p>Chữ cấu thành: {v.componentChars.join(" · ")}</p>
+                        )}
+                        {v.senses.slice(1).map((s) => (
+                          <p key={s.senseId}>Nghĩa mở rộng: {s.viMeaning}</p>
+                        ))}
+                      </div>
+                    )}
+                  </div>
                 </div>
 
                 <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[var(--border-subtle)] pt-2">
@@ -396,7 +459,7 @@ export const VocabularyAcademyPage: React.FC = () => {
 
       {(tab === "practice" || tab === "visual_practice") && (
         <div className="grid gap-6 lg:grid-cols-12">
-          <Card className="space-y-2 lg:col-span-4">
+          <Card className="min-w-0 space-y-2 lg:col-span-4">
             <h2 className="text-sm font-semibold">
               {tab === "visual_practice" ? "9 bài luyện từ bằng hình ảnh" : "14 chế độ luyện từ"}
             </h2>
@@ -425,7 +488,7 @@ export const VocabularyAcademyPage: React.FC = () => {
             </div>
           </Card>
 
-          <Card className="space-y-4 lg:col-span-8">
+          <Card className="min-w-0 space-y-4 lg:col-span-8">
             {currentDrill ? (
               <>
                 <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border-subtle)] pb-3">
