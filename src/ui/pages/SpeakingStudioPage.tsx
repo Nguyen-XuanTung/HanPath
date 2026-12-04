@@ -272,8 +272,8 @@ export const SpeakingStudioPage: React.FC = () => {
       </div>
 
       <div className="grid gap-6 lg:grid-cols-12">
-        <div className="space-y-2 lg:col-span-4">
-          {filtered.map((s) => (
+        <div className="max-h-[600px] space-y-2 overflow-y-auto pr-1 lg:col-span-4">
+          {filtered.slice(0, 80).map((s) => (
             <button
               key={s.id}
               type="button"

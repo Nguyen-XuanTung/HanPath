@@ -196,3 +196,16 @@
 - **Dữ liệu đã kiểm định**: `validate:no-slop` (86 tệp, 0 vi phạm), `validate:content` (12 tệp dữ liệu lớn hợp lệ), `validate:pinyin` (9.973 câu tiếng Trung và Pinyin, 0 lỗi), `vitest run` (12 tệp, 34/34 test đạt).
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M22 & M23: Kiểm thử đầu cuối Playwright (`tests/e2e/hanpath.spec.ts`), chụp ảnh màn hình thực tế lưu tại `docs/screenshots/`, kiểm tra mobile/tablet/dark mode/rớt quyền micro và tinh chỉnh UI/UX.
+
+## M22 & M23: Kiểm thử E2E Playwright, Ảnh chụp thực tế và Tinh chỉnh UX (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Viết `tests/e2e/hanpath.spec.ts` kiểm thử 4 kịch bản thực tế trên Chromium:
+    1. Toàn bộ luồng học tập không dùng API key qua `/` (Sáng & Tối), `/placement-test`, `/study-plan`, `/hsk/2`, `/lessons/l-2-01`, `/vocabulary`, `/hanzi-lab`, `/grammar`, `/sentence-builder`, `/reading`, `/writing`, `/tutor` (phân tích câu `我把门关上了。`), `/errors`, `/review`, `/analytics` (0 lỗi JS runtime).
+    2. Mô phỏng từ chối quyền micro (`NotAllowedError`) ở `/pronunciation-lab` và `/speaking` kèm thiếu `SpeechRecognition`: hiển thị cảnh báo tiếng Việt rõ ràng và cho phép nhập/gửi transcript mượt mà.
+    3. Trung tâm luyện thi (`/exams`) với 10 bộ đề/cấp x 6 cấp = 60 đề thi và tải thành công tệp `.pdf` khổ A4 tại `/workbook`.
+    4. Phím tắt `Ctrl+K`, Cài đặt, giao diện Tablet (768px) và Mobile (375px), xuất 11 ảnh chụp màn hình thực tế tại `docs/screenshots/`.
+  - Phát hiện từ ảnh chụp thực tế và tinh chỉnh (M23): tạo `scripts/m23_polish_lexicon_senses.py` thay thế nghĩa chỉ ghi họ người (`họ [Bai2]`, `họ [Men2]`, ...) bằng nghĩa thường dùng cho 128 mục từ vựng và 242 chữ Hán; bổ sung cuộn cố định (`max-h-[600px] overflow-y-auto`) và cắt lớp danh sách cho `/writing`, `/reading`, `/speaking`, `/listening`.
+- **Dữ liệu đã kiểm định**: `npm run build` (0 lỗi, PWA `dist/sw.js` hợp lệ), `npm run test:e2e` (4/4 test Playwright đạt trong 19.1s).
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M24: Hoàn thiện đầy đủ 12 tài liệu nghiệm thu ở thư mục gốc, chạy bộ kiểm định cuối cùng (`audit:reports`, `lint`, `build`, `validate:all`, `test:e2e`, `validate:no-slop`) và đóng gói bàn giao.

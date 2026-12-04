@@ -332,7 +332,7 @@ export const ReadingStudioPage: React.FC = () => {
       <div className="grid gap-6 lg:grid-cols-12">
         {!fullscreen && (
           <div className="max-h-[600px] space-y-2 overflow-y-auto pr-1 lg:col-span-4">
-            {filteredReadings.map((r) => (
+            {filteredReadings.slice(0, 80).map((r) => (
               <button
                 key={r.id}
                 type="button"
