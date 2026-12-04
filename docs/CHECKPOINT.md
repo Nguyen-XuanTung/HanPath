@@ -227,3 +227,14 @@
 - **Dữ liệu đã kiểm định**: `npm run validate:no-slop` (0 em/en dash, 0 emoji, 0 tiếng Việt mất dấu).
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M26: Xây dựng image pipeline tập trung (`scripts/assets/pipeline_common.py`, `scripts/validate-assets.ts`, schemas, `VisualAssetFigure.tsx`, cấu hình cache PWA theo cấp độ).
+
+## M26: Asset pipeline, schema và quản lý giấy phép hình ảnh (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Mở rộng `src/domain/schemas/index.ts` với `VisualAssetSchema`, `IllustratedHanziSchema`, `VisualGrammarSchema`, `IllustratedConversationSchema`, `PictureSpeakingSchema`, `PictureWritingSchema`, `CultureExplorerItemSchema` và trường hình ảnh tương thích ngược cho `VocabEntrySchema`, `ReadingPassageSchema`.
+  - Tạo `scripts/assets/pipeline_common.py` hỗ trợ tải kiểm soát Wikimedia Commons (chỉ nhận CC0, Public Domain, CC BY, CC BY-SA), giải nén OpenMoji CC BY-SA 4.0 kèm tác giả, tối ưu WebP bằng Pillow, khử trùng lặp theo SHA-256 và xuất `ASSET_MANIFEST.json`, `IMAGE_CREDITS.md`, `public/data/asset-manifest.json`.
+  - Tạo `scripts/validate-assets.ts` (`npm run validate:assets`), `src/domain/assets/assetCatalog.ts` và linh kiện `VisualAssetFigure.tsx` có lazy-loading, giữ tỷ lệ tránh nhảy bố cục (CLS) và hiển thị ghi công nguồn.
+  - Cập nhật `vite.config.ts` để tách ảnh học tập khỏi precache khởi động và dùng chiến lược `CacheFirst` theo nhu cầu / theo cấp độ.
+- **Dữ liệu đã kiểm định**: `npm run lint` (0 lỗi), `npm run typecheck` (0 lỗi), `npm run validate:assets`, `npm run validate:no-slop`.
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M27: Nâng cấp Visual Vocabulary Academy và Daily Review với >= 1.500 hình ảnh từ vựng độc lập và 9 dạng bài luyện tập qua hình ảnh.

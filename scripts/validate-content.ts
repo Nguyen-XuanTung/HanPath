@@ -12,7 +12,13 @@ import {
   TranslationItemSchema,
   VocabEntrySchema,
   WritingTaskSchema,
-  ExamPoolQuestionSchema
+  ExamPoolQuestionSchema,
+  IllustratedHanziSchema,
+  VisualGrammarSchema,
+  IllustratedConversationSchema,
+  PictureSpeakingSchema,
+  PictureWritingSchema,
+  CultureExplorerItemSchema
 } from "../src/domain/schemas/index.ts";
 import { z } from "zod";
 
@@ -36,7 +42,13 @@ const TARGETS: CheckTarget[] = [
   { file: "speakings.json", schema: z.array(SpeakingTaskSchema), required: false },
   { file: "listenings.json", schema: z.array(ListeningTaskSchema), required: false },
   { file: "topics.json", schema: z.array(TopicEntrySchema), required: false },
-  { file: "exam-pool.json", schema: z.array(ExamPoolQuestionSchema), required: false }
+  { file: "exam-pool.json", schema: z.array(ExamPoolQuestionSchema), required: false },
+  { file: "visual/hanzi-illustrations.json", schema: z.array(IllustratedHanziSchema), required: false },
+  { file: "visual/grammar-diagrams.json", schema: z.array(VisualGrammarSchema), required: false },
+  { file: "visual/conversations.json", schema: z.array(IllustratedConversationSchema), required: false },
+  { file: "visual/picture-speaking.json", schema: z.array(PictureSpeakingSchema), required: false },
+  { file: "visual/picture-writing.json", schema: z.array(PictureWritingSchema), required: false },
+  { file: "visual/culture.json", schema: z.array(CultureExplorerItemSchema), required: false }
 ];
 
 function main() {

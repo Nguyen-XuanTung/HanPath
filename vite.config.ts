@@ -30,7 +30,7 @@ export default defineConfig({
       },
       workbox: {
         maximumFileSizeToCacheInBytes: 15 * 1024 * 1024,
-        globPatterns: ["**/*.{js,css,html,svg,webmanifest}"],
+        globPatterns: ["**/*.{js,css,html,webmanifest}", "icons/*.svg"],
         runtimeCaching: [
           {
             urlPattern: /\/data\/.*\.json$/,
@@ -38,6 +38,14 @@ export default defineConfig({
             options: {
               cacheName: "hanpath-curriculum-data",
               expiration: { maxEntries: 250, maxAgeSeconds: 60 * 60 * 24 * 90 }
+            }
+          },
+          {
+            urlPattern: /\/assets\/.*\.(webp|svg|png|jpg|avif)$/,
+            handler: "CacheFirst",
+            options: {
+              cacheName: "hanpath-visual-assets",
+              expiration: { maxEntries: 5000, maxAgeSeconds: 60 * 60 * 24 * 180 }
             }
           },
           {

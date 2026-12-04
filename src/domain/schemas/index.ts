@@ -76,6 +76,9 @@ export const VocabEntrySchema = z.object({
   advancedExample: ExampleSentenceSchema.optional(),
   commonMistake: z.string().optional(),
   audioType: z.enum(["tts", "human"]).default("tts"),
+  assetId: z.string().optional(),
+  assetPath: z.string().optional(),
+  visualCategory: z.string().optional(),
   provenance: ProvenanceSchema
 });
 export type VocabEntry = z.infer<typeof VocabEntrySchema>;
@@ -311,6 +314,11 @@ export const ReadingPassageSchema = z.object({
   sentences: z.array(ReadingSentenceSchema).min(1),
   keyVocabIds: z.array(z.string()).default([]),
   questions: z.array(ReadingQuestionSchema).min(1),
+  assetId: z.string().optional(),
+  assetPath: z.string().optional(),
+  difficultSentencesVi: z.array(z.object({ sentenceIndex: z.number().int().nonnegative(), noteVi: z.string() })).default([]),
+  retellPromptVi: z.string().optional(),
+  discussionPromptVi: z.string().optional(),
   provenance: ProvenanceSchema
 });
 export type ReadingPassage = z.infer<typeof ReadingPassageSchema>;
@@ -552,3 +560,208 @@ export const ExamPoolQuestionSchema = z.object({
   provenance: ProvenanceSchema
 });
 export type ExamPoolQuestion = z.infer<typeof ExamPoolQuestionSchema>;
+
+export const VisualAssetCategorySchema = z.enum([
+  "vocab",
+  "hanzi",
+  "grammar",
+  "conversation_scene",
+  "conversation_comic",
+  "speaking",
+  "writing",
+  "reading",
+  "culture"
+]);
+export type VisualAssetCategory = z.infer<typeof VisualAssetCategorySchema>;
+
+export const VisualAssetSchema = z.object({
+  id: z.string().min(1),
+  path: z.string().startsWith("/assets/"),
+  category: VisualAssetCategorySchema,
+  subCategory: z.string().default("general"),
+  hskLevel: HskLevelSchema,
+  mediaType: z.enum(["image/webp", "image/svg+xml"]),
+  source: z.string().min(1),
+  sourceUrl: z.string().default(""),
+  author: z.string().min(1),
+  license: z.string().min(1),
+  attribution: z.string().min(1),
+  altVi: z.string().min(1),
+  learningObjectiveVi: z.string().min(1),
+  relatedIds: z.array(z.string()).min(1),
+  width: z.number().int().positive(),
+  height: z.number().int().positive(),
+  bytes: z.number().int().positive(),
+  sha256: z.string().length(64),
+  verificationStatus: VerificationStatusSchema
+});
+export type VisualAsset = z.infer<typeof VisualAssetSchema>;
+
+export const IllustratedHanziSchema = z.object({
+  id: z.string().min(1),
+  char: z.string().length(1),
+  hskLevel: HskLevelSchema,
+  illustrationKind: z.enum(["pictographic", "ideographic", "pictophonetic", "confusable"]),
+  assetId: z.string().min(1),
+  assetPath: z.string().startsWith("/assets/"),
+  attestedOriginVi: z.string().min(1),
+  modernStructureVi: z.string().min(1),
+  mnemonicTipVi: z.string().min(1),
+  relatedChars: z.array(z.string()).min(1),
+  provenance: ProvenanceSchema
+});
+export type IllustratedHanzi = z.infer<typeof IllustratedHanziSchema>;
+
+export const VisualGrammarSchema = z.object({
+  id: z.string().min(1),
+  grammarId: z.string().min(1),
+  hskLevel: HskLevelSchema,
+  topicTag: z.string().min(1),
+  titleVi: z.string().min(1),
+  assetId: z.string().min(1),
+  assetPath: z.string().startsWith("/assets/"),
+  explanationVi: z.string().min(1),
+  visualPromptVi: z.string().min(1),
+  variationPromptVi: z.string().min(1),
+  targetWords: z.array(z.string()).default([]),
+  sampleAnswerZh: z.string().min(1),
+  samplePinyin: z.string().min(1),
+  provenance: ProvenanceSchema
+});
+export type VisualGrammar = z.infer<typeof VisualGrammarSchema>;
+
+export const IllustratedConversationSchema = z.object({
+  id: z.string().min(1),
+  hskLevel: HskLevelSchema,
+  kind: z.enum(["scenario", "comic"]),
+  situationTag: z.string().min(1),
+  titleVi: z.string().min(1),
+  contextVi: z.string().min(1),
+  assetId: z.string().min(1),
+  assetPath: z.string().startsWith("/assets/"),
+  keyVocab: z.array(z.object({ word: z.string(), pinyin: z.string(), vi: z.string() })).min(2),
+  lines: z.array(
+    z.object({
+      speaker: z.string(),
+      zh: z.string().min(1),
+      pinyin: z.string().min(1),
+      vi: z.string().min(1),
+      panel: z.number().int().positive().default(1)
+    })
+  ).min(3),
+  expressionNotesVi: z.string().min(1),
+  question: z.object({
+    promptVi: z.string().min(1),
+    options: z.array(z.string()).min(2),
+    correctIndex: z.number().int().nonnegative(),
+    explanationVi: z.string().min(1)
+  }),
+  roleplayPromptVi: z.string().min(1),
+  acceptedRoleplayReplies: z.array(z.string()).min(2),
+  provenance: ProvenanceSchema
+});
+export type IllustratedConversation = z.infer<typeof IllustratedConversationSchema>;
+
+export const PictureSpeakingSchema = z.object({
+  id: z.string().min(1),
+  hskLevel: HskLevelSchema,
+  speakingKind: z.enum([
+    "object_naming",
+    "action_id",
+    "person_place",
+    "situation_describe",
+    "event_recount",
+    "compare_images",
+    "emotion_predict",
+    "problem_analysis",
+    "storytelling",
+    "opinion",
+    "chart_explain"
+  ]),
+  examAlignment: z.enum(["practice_only", "hskk_intermediate_part2", "hskk_advanced_part3"]),
+  titleVi: z.string().min(1),
+  promptVi: z.string().min(1),
+  assetId: z.string().min(1),
+  assetPath: z.string().startsWith("/assets/"),
+  suggestedWords: z.array(z.object({ word: z.string(), pinyin: z.string(), vi: z.string() })).min(2),
+  guidingQuestionsZh: z.array(z.string()).min(1),
+  sampleResponseZh: z.string().min(1),
+  sampleResponsePinyin: z.string().min(1),
+  sampleResponseVi: z.string().min(1),
+  provenance: ProvenanceSchema
+});
+export type PictureSpeaking = z.infer<typeof PictureSpeakingSchema>;
+
+export const PictureWritingSchema = z.object({
+  id: z.string().min(1),
+  hskLevel: HskLevelSchema,
+  writingKind: z.enum([
+    "write_word",
+    "write_sentence",
+    "describe_person",
+    "describe_place",
+    "describe_action",
+    "sequence_order",
+    "storytelling",
+    "paragraph",
+    "situation_analysis",
+    "opinion_writing"
+  ]),
+  titleVi: z.string().min(1),
+  instructionVi: z.string().min(1),
+  assetId: z.string().min(1),
+  assetPath: z.string().startsWith("/assets/"),
+  sequencePanels: z.array(z.object({ label: z.string(), captionVi: z.string() })).default([]),
+  correctSequence: z.array(z.string()).default([]),
+  scaffoldStepsVi: z.array(z.string()).min(2),
+  targetWords: z.array(z.string()).default([]),
+  minChars: z.number().int().nonnegative(),
+  referenceAnswerZh: z.string().min(1),
+  referencePinyin: z.string().min(1),
+  referenceNotesVi: z.string().min(1),
+  provenance: ProvenanceSchema
+});
+export type PictureWriting = z.infer<typeof PictureWritingSchema>;
+
+export const CultureExplorerItemSchema = z.object({
+  id: z.string().min(1),
+  domain: z.enum([
+    "cuisine",
+    "festivals",
+    "daily_life",
+    "school",
+    "transport",
+    "architecture",
+    "geography",
+    "history",
+    "art",
+    "literature",
+    "customs",
+    "technology",
+    "cities",
+    "rural"
+  ]),
+  hskLevel: HskLevelSchema,
+  titleVi: z.string().min(1),
+  titleZh: z.string().min(1),
+  titlePinyin: z.string().min(1),
+  assetId: z.string().min(1),
+  assetPath: z.string().startsWith("/assets/"),
+  locationOrEraVi: z.string().min(1),
+  summaryVi: z.string().min(1),
+  chineseText: z.string().min(1),
+  chinesePinyin: z.string().min(1),
+  chineseTranslationVi: z.string().min(1),
+  keyVocab: z.array(z.object({ word: z.string(), pinyin: z.string(), vi: z.string() })).min(2),
+  questions: z.array(
+    z.object({
+      id: z.string(),
+      promptVi: z.string().min(1),
+      options: z.array(z.string()).min(2),
+      correctIndex: z.number().int().nonnegative(),
+      explanationVi: z.string().min(1)
+    })
+  ).min(1),
+  provenance: ProvenanceSchema
+});
+export type CultureExplorerItem = z.infer<typeof CultureExplorerItemSchema>;
