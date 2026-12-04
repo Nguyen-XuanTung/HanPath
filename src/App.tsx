@@ -14,6 +14,7 @@ import { PronunciationLabPage } from "@ui/pages/PronunciationLabPage";
 import { GrammarAcademyPage } from "@ui/pages/GrammarAcademyPage";
 import { SentenceBuilderPage } from "@ui/pages/SentenceBuilderPage";
 import { HskAcademyPage } from "@ui/pages/HskAcademyPage";
+import { ReadingStudioPage } from "@ui/pages/ReadingStudioPage";
 import { ModuleScaffoldPage } from "@ui/pages/ModuleStubViews";
 
 export const App: React.FC = () => (
@@ -31,20 +32,7 @@ export const App: React.FC = () => (
           <Route path="/pronunciation-lab" element={<PronunciationLabPage />} />
           <Route path="/grammar" element={<GrammarAcademyPage />} />
           <Route path="/sentence-builder" element={<SentenceBuilderPage />} />
-          <Route
-            path="/reading"
-            element={
-              <ModuleScaffoldPage
-                title="Xưởng đọc hiểu"
-                subtitle="Bài đọc phân cấp từ HSK 1 đến 6 thuộc 14 thể loại đời sống và học thuật."
-                milestoneTag="M10"
-                capabilities={[
-                  "Tách từ ngữ cảnh, bấm vào từ để tra nghĩa, lưu từ mới và chỉnh sửa tách từ.",
-                  "Câu hỏi đọc hiểu chỉ rõ câu văn làm bằng chứng."
-                ]}
-              />
-            }
-          />
+          <Route path="/reading" element={<ReadingStudioPage />} />
           <Route
             path="/writing"
             element={

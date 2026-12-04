@@ -104,3 +104,12 @@
 - **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop`, `validate:content` (27 bài học hợp lệ), `vitest run` (7 tệp, 19/19 test đạt).
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M10: Reading Academy và Reading Studio (`/reading`) với 14 thể loại, tách từ có thể chỉnh sửa, tra từ tại chỗ, thống kê tốc độ đọc và câu hỏi chỉ rõ câu bằng chứng.
+
+## M10: Reading Academy và Reading Studio (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Tạo `scripts/m10_build_readings.py` xuất `public/data/readings.json` với 15 bài đọc phân cấp HSK 1 đến 6 phủ các thể loại (hội thoại, tin nhắn, nhật ký, thông báo, truyện nhiều chương, email, thư tay, giới thiệu, hướng dẫn, truyện ngắn, bài báo, khoa học phổ thông, văn hóa, nghị luận) kèm chỉ số câu bằng chứng.
+  - Xây dựng `/reading` (`src/ui/pages/ReadingStudioPage.tsx`) với tra từ ngữ cảnh tại chỗ, bật/tắt Pinyin, bật/tắt dịch toàn bài và dịch từng câu, chỉnh sửa tách từ, highlight, ghi chú, đánh dấu, chế độ đọc toàn màn hình, tốc độ đọc CPM, tỷ lệ từ đã biết / ngoài cấp, và câu hỏi trỏ rõ câu bằng chứng.
+- **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop`, `validate:content` (15 bài đọc hợp lệ), `vitest run`.
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M11: Writing Academy, bộ chẩn đoán 10 nhóm lỗi tiếng Trung cho người Việt (`src/domain/writing-evaluator/`), và `/writing` Studio.
