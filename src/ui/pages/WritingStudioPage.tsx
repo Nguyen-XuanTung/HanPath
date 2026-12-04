@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from "react";
-import { CheckCircle2, Clock, EyeOff, History, RotateCcw } from "lucide-react";
+import { Clock, EyeOff, History, RotateCcw } from "lucide-react";
 import { db, type WritingSubmissionRecord } from "@db/hanpathDb";
 import {
   computeWordDiffTokens,
@@ -9,7 +9,9 @@ import {
 } from "@domain/writing-evaluator/writingEvaluator";
 import { checkExerciseAnswer } from "@domain/curriculum/lessonEngine";
 import type { HskLevel, TranslationItem, VocabEntry, WritingTask } from "@domain/schemas";
-import { Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
+import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
+import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
+import { Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
 import { PictureWritingPanel } from "@ui/components/PictureWritingPanel";
 
 export const WritingStudioPage: React.FC = () => {
@@ -27,7 +29,8 @@ export const WritingStudioPage: React.FC = () => {
   const [seconds, setSeconds] = useState<number>(0);
   const [trIdx, setTrIdx] = useState<number>(0);
   const [trInput, setTrInput] = useState<string>("");
-  const [trResult, setTrResult] = useState<boolean | null>(null);
+  const [trOutcome, setTrOutcome] = useState<"exact" | "unverified_variant" | "error" | null>(null);
+  const [trCopiedPrompt, setTrCopiedPrompt] = useState(false);
 
   useEffect(() => {
     void Promise.all([
@@ -149,25 +152,47 @@ export const WritingStudioPage: React.FC = () => {
       },
       trInput
     );
-    setTrResult(ok);
-    if (!ok) {
-      const now = new Date().toISOString();
-      await db.errors.put({
-        id: `err-tr-${currentTr.id}`,
-        module: "writing",
-        category: "vietnamese_calque",
-        hskLevel: currentTr.hskLevel,
-        originalInput: trInput || "(bỏ trống)",
-        correctedAnswer: currentTr.zh,
-        explanationVi: currentTr.explanationVi,
-        relatedKnowledgeId: currentTr.keyGrammarId ?? currentTr.id,
-        relatedKnowledgeLabel: `Dịch câu HSK ${currentTr.hskLevel}`,
-        occurrences: 1,
-        detectedAt: now,
-        nextReviewAt: now,
-        status: "open"
-      });
+    if (ok) {
+      setTrOutcome("exact");
+      return;
     }
+
+    const trimmedInput = trInput.trim();
+    const evalRes = evaluateChineseWriting(trimmedInput, {
+      hskLevel: currentTr.hskLevel,
+      targetWords: [],
+      minChars: 2,
+      taskType: "translate_vi_zh"
+    });
+    const hanziCnt = countHanziChars(trimmedInput);
+    const hasHintCoverage =
+      currentTr.hintWords.length === 0 ||
+      currentTr.hintWords.some((hw) => trimmedInput.includes(hw));
+
+    if (evalRes.isCleanPass && hanziCnt >= 3 && hasHintCoverage) {
+      setTrOutcome("unverified_variant");
+      return;
+    }
+
+    setTrOutcome("error");
+    const now = new Date().toISOString();
+    await db.errors.put({
+      id: `err-tr-${currentTr.id}`,
+      module: "writing",
+      category: "vietnamese_calque",
+      hskLevel: currentTr.hskLevel,
+      originalInput: trInput || "(bỏ trống)",
+      correctedAnswer: currentTr.zh,
+      correctedPinyin: currentTr.pinyin,
+      correctedVi: currentTr.vi,
+      explanationVi: evalRes.diagnostics[0]?.explanationVi ?? currentTr.explanationVi,
+      relatedKnowledgeId: currentTr.keyGrammarId ?? currentTr.id,
+      relatedKnowledgeLabel: `Dịch câu HSK ${currentTr.hskLevel}`,
+      occurrences: 1,
+      detectedAt: now,
+      nextReviewAt: now,
+      status: "open"
+    });
   };
 
   const charCount = countHanziChars(draft);
@@ -402,40 +427,48 @@ export const WritingStudioPage: React.FC = () => {
                       )}
 
                       {report.diagnostics.map((d, idx) => (
-                        <div
+                        <CorrectiveFeedbackCard
                           key={idx}
-                          className="space-y-1.5 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 text-xs"
-                        >
-                          <Badge tone="seal">{d.categoryLabelVi}</Badge>
-                          <p>
-                            <strong>1. Câu gốc:</strong> <span className="font-hanzi text-sm">{d.original}</span>
-                          </p>
-                          <p>
-                            <strong>2. Sửa tối thiểu:</strong>{" "}
-                            <span className="font-hanzi text-sm text-[var(--brand-jade)]">{d.minimalFix}</span>
-                          </p>
-                          <p>
-                            <strong>3. Giải thích:</strong> {d.explanationVi}
-                          </p>
-                          <p>
-                            <strong>4. Gợi ý tự nhiên hơn:</strong> {d.naturalAlternative}
-                          </p>
-                          <p>
-                            <strong>5. Ví dụ tương tự:</strong> <span className="font-hanzi">{d.similarExample}</span>
-                          </p>
-                          <p>
-                            <strong>6. Bài tập khắc phục:</strong> {d.remediationDrill}
-                          </p>
-                        </div>
+                          isCorrect={false}
+                          categoryLabelVi={d.categoryLabelVi}
+                          userAnswer={d.original}
+                          correctAnswer={d.minimalFix !== d.original ? d.minimalFix : undefined}
+                          correctAnswerPinyin={d.minimalFix !== d.original ? d.minimalFixPinyin : undefined}
+                          correctAnswerVi={
+                            d.minimalFix !== d.original
+                              ? "Câu đã sửa tối thiểu theo quy tắc ngữ pháp."
+                              : undefined
+                          }
+                          explanationVi={d.explanationVi}
+                          similarExamples={
+                            d.similarExample
+                              ? [
+                                  {
+                                    zh: d.similarExample,
+                                    pinyin: d.similarExamplePinyin ?? "",
+                                    vi: d.similarExampleVi ?? d.naturalAlternative
+                                  }
+                                ]
+                              : undefined
+                          }
+                          onRetry={() => {
+                            setReport(null);
+                          }}
+                          retryLabelVi="Sửa lại đoạn vừa viết"
+                        />
                       ))}
 
                       {!examMode && (
-                        <div className="rounded-lg border border-[var(--brand-jade)]/40 bg-[var(--brand-jade-soft)]/30 p-3 text-xs">
-                          <p className="font-semibold text-[var(--brand-jade)]">Bài mẫu tham khảo:</p>
-                          <p className="font-hanzi mt-1 text-base">{currentTask.referenceAnswerZh}</p>
-                          <PinyinText pinyin={currentTask.referencePinyin} className="mt-1 block" />
-                          <p className="mt-1 text-[var(--text-secondary)]">{currentTask.referenceNotesVi}</p>
-                        </div>
+                        <ChineseTextBlock
+                          label="Bài mẫu tham khảo"
+                          zh={currentTask.referenceAnswerZh}
+                          pinyin={currentTask.referencePinyin}
+                          vi={currentTask.referenceAnswerVi ?? currentTask.referenceNotesVi}
+                          mode="full"
+                          allowModeToggle
+                          tone="jade"
+                          showAudio
+                        />
                       )}
                     </Card>
                   )}
@@ -480,9 +513,11 @@ export const WritingStudioPage: React.FC = () => {
           {!examMode && (
             <div className="flex flex-wrap gap-1.5 text-xs">
               <span className="text-[var(--text-muted)]">Từ gợi ý:</span>
-              {currentTr.hintWords.map((w) => (
-                <Badge key={w} tone="neutral">
-                  {w}
+              {(currentTr.hintWordsMeta ?? currentTr.hintWords.map((w) => ({ word: w, pinyin: "", vi: "" }))).map((hm) => (
+                <Badge key={hm.word} tone="neutral">
+                  <span className="font-hanzi text-sm">{hm.word}</span>
+                  {hm.pinyin ? ` (${hm.pinyin})` : ""}
+                  {hm.vi ? `: ${hm.vi}` : ""}
                 </Badge>
               ))}
             </div>
@@ -505,28 +540,53 @@ export const WritingStudioPage: React.FC = () => {
               onClick={() => {
                 setTrIdx((i) => i + 1);
                 setTrInput("");
-                setTrResult(null);
+                setTrOutcome(null);
+                setTrCopiedPrompt(false);
               }}
             >
               Câu tiếp theo
             </Button>
           </div>
 
-          {trResult !== null && (
-            <div
-              className={`rounded-lg border p-3 text-xs space-y-1 ${
-                trResult
-                  ? "border-[var(--brand-jade)] bg-[var(--brand-jade-soft)]/50"
-                  : "border-[var(--accent-seal)] bg-[var(--accent-seal-soft)]/50"
-              }`}
-            >
-              <p className="flex items-center gap-1 font-semibold">
-                <CheckCircle2 className="h-4 w-4" />
-                {trResult ? "Chính xác!" : "Chưa khớp hoàn toàn (đã lưu Sổ tay lỗi sai)."}
-              </p>
-              <p className="font-hanzi text-base">{currentTr.zh}</p>
-              <PinyinText pinyin={currentTr.pinyin} />
-              <p className="text-[var(--text-secondary)]">{currentTr.explanationVi}</p>
+          {trOutcome !== null && (
+            <div className="space-y-2">
+              {trOutcome === "unverified_variant" && (
+                <div className="rounded-xl border border-amber-300 bg-amber-50/70 p-3 text-xs text-amber-950 dark:border-amber-800/50 dark:bg-amber-950/30 dark:text-amber-200 space-y-2">
+                  <p className="font-semibold">
+                    Câu của bạn hợp lệ về cấu trúc cơ bản và diễn đạt khác đáp án mẫu (chưa nằm trong danh sách mẫu đối chiếu sẵn).
+                  </p>
+                  <p>
+                    Hãy đối chiếu câu bạn viết với đáp án tham khảo bên dưới hoặc gửi sang Gemini Ultra để nhận xét sắc thái tự nhiên.
+                  </p>
+                  <Button
+                    size="sm"
+                    variant="secondary"
+                    onClick={() => {
+                      const prompt = `Tôi đang luyện dịch HSK ${currentTr.hskLevel}.\nCâu tiếng Việt: ${currentTr.vi}\nCâu tôi dịch: ${trInput.trim()}\nĐáp án tham khảo: ${currentTr.zh} (${currentTr.pinyin})\nHãy nhận xét câu của tôi có tự nhiên bằng tiếng Trung không, nếu cần sửa thì kèm đủ chữ Hán, Hanyu Pinyin và giải thích bằng tiếng Việt.`;
+                      void navigator.clipboard?.writeText(prompt);
+                      setTrCopiedPrompt(true);
+                    }}
+                  >
+                    {trCopiedPrompt ? "Đã sao chép prompt Gemini Ultra" : "Sao chép prompt hỏi Gemini Ultra"}
+                  </Button>
+                </div>
+              )}
+
+              <CorrectiveFeedbackCard
+                isCorrect={trOutcome === "exact"}
+                promptVi={currentTr.vi}
+                userAnswer={trInput.trim()}
+                correctAnswer={currentTr.zh}
+                correctAnswerPinyin={currentTr.pinyin}
+                correctAnswerVi={currentTr.vi}
+                explanationVi={currentTr.explanationVi}
+                similarExamples={currentTr.similarExample ? [currentTr.similarExample] : undefined}
+                onRetry={() => {
+                  setTrInput("");
+                  setTrOutcome(null);
+                  setTrCopiedPrompt(false);
+                }}
+              />
             </div>
           )}
         </Card>

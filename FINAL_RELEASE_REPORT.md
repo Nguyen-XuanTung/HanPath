@@ -41,3 +41,25 @@ HanPath là nền tảng web học tiếng Trung offline-first dành riêng cho 
 7. [TEST_REPORT.md](./TEST_REPORT.md)
 8. [FINAL_RELEASE_REPORT.md](./FINAL_RELEASE_REPORT.md)
 9. Tài liệu tham chiếu bổ sung: `README.md`, `USER_GUIDE_VI.md`, `VISUAL_CONTENT_COVERAGE.md`, `PERFORMANCE_REPORT.md`, `CONTENT_COVERAGE_REPORT.md`, `SECURITY_REVIEW.md`, `ARCHITECTURE.md`, `IMAGE_CREDITS.md`.
+
+## 5. Nâng cấp phát hành v1.2.0: Pinyin, nghĩa Việt và phần chữa bài chuẩn hóa toàn ứng dụng
+
+Ngày cập nhật: 2026-12-05.
+
+1. **Chuẩn hóa schema, tùy chọn hiển thị và bộ chú giải Pinyin ngữ cảnh (`src/domain/pinyin/chineseAnnotator.ts`, `scripts/pinyin_context.py`)**:
+   - Bổ sung trường tùy chọn tương thích ngược trên các schema học liệu (`src/domain/schemas/index.ts`), giữ nguyên 15 bảng Dexie và khả năng khôi phục `.hanpath.json` v1, thêm tùy chọn chế độ hiển thị chữ Hán (`hanzi_only`, `hanzi_pinyin`, `hanzi_vi`, `full`).
+   - Khắc phục lỗi từ đa âm (polyphone) theo ngữ cảnh (`都会 dōu huì`, `觉得 juéde`, `呼吸着 hūxī zhe`, `认真地 rènzhēn de`, `说得 shuō de`, `银行 yínháng`, `行走 xíngzǒu`, `音乐 yīnyuè`, `快乐 kuàilè`, `重新 chóngxīn`, `重要 zhòngyào`, `睡觉 shuìjiào`, `便宜 piányi`, `方便 fāngbiàn`) và quy tắc dấu ngắt âm tiết (`Xī'ān`, `píng'ān`, `nǚ'ér`).
+   - Triển khai kiểm soát hiển thị nghiêm ngặt: Chế độ thi (`examLock`) và mặt trước thẻ ôn FSRS ẩn toàn bộ đáp án, Pinyin và nghĩa Việt trước khi nộp bài hoặc lật thẻ; chỉ mở phần chữa đầy đủ sau khi hoàn thành.
+2. **Hai thành phần giao diện dùng chung (`ChineseTextBlock.tsx`, `CorrectiveFeedbackCard.tsx`) trên toàn bộ trang học và luyện tập**:
+   - Đọc rõ từng câu ở Reading Studio, Conversation Studio, Culture Explorer, Grammar Academy, Vocabulary Academy (từ vựng và từ dễ nhầm), Lesson Player, Daily Chinese, Daily Review (FSRS 8 chiều), Hanzi Lab, Writing Studio, Picture Writing, Speaking Studio, Picture Speaking, Listening Studio, Error Notebook, Exam Center, Sentence Builder và Placement Test.
+   - Mỗi lỗi sai hiển thị cấu trúc chữa bài 6 phần: Câu gốc / đề bài, Phương án người học đã chọn hoặc viết, Đáp án đúng kèm câu hoàn chỉnh, Giải thích quy tắc và phân tích phương án gây nhiễu / câu dẫn chứng, 1 đến 2 ví dụ tương tự (đủ chữ Hán, Pinyin và nghĩa Việt) và nút luyện lại tại chỗ / truy ngược bản đồ kiến thức.
+3. **Độ phủ kiểm định dữ liệu và chất lượng học liệu (`validate:annotations`, `validate:content`, `validate:pinyin`)**:
+   - `validate:content`: 19/19 tệp dữ liệu hợp lệ (bao gồm 5.400 mục từ vựng đã làm sạch toàn bộ cụm CC-CEDICT sót và chỉnh sửa các nghĩa chính thiếu tự nhiên như `新`, `比`, `考`, `药`, `机场`, `第`).
+   - `validate:annotations`: đạt chuẩn 100% trên cả 19 bộ dữ liệu (14/14 lỗi ngữ pháp thường gặp, 255/255 câu mẫu sơ đồ ngữ pháp, 1.020/1.020 bài tập từ dễ nhầm kèm 520/520 câu sai điển hình, 1.800/1.800 bài tập trong 300 bài học, 864/864 câu đọc hiểu, 424/424 câu nghe hiểu, 1.008/1.008 bài nói, 504/504 bài viết, 200/200 bài viết theo tranh, 3.940/3.940 câu ngân hàng đề thi và 394/394 câu đề đánh giá độc lập, giữ nguyên 0% trùng lặp).
+   - `validate:pinyin`: đối chiếu 16.780 cặp tiếng Trung và Pinyin, 0 lỗi.
+   - `validate:assets`: 3.559 tài nguyên hình ảnh hợp lệ.
+   - `validate:no-slop`: kiểm tra 131 tệp, 0 lỗi.
+   - Kiểm thử tự động: `vitest run` đạt 27/27 tệp (70/70 bài kiểm thử), Playwright đạt 12/12 bài kiểm thử E2E qua các kích thước 320px đến 1280px và chế độ tối.
+4. **Giới hạn trung thực**:
+   - Chất lượng Pinyin, nghĩa Việt và hiển thị giao diện được xác nhận bằng bộ script kiểm định tự động, Vitest (70/70), Playwright trên Chromium giả lập di động và đối chiếu ảnh chụp màn hình; chưa thực hiện thẩm định thủ công bởi giáo viên tiếng Trung bản ngữ hay kiểm thử trên thiết bị di động vật lý.
+

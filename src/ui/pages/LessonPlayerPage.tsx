@@ -7,6 +7,7 @@ import { checkExerciseAnswer, LESSON_STEPS_META } from "@domain/curriculum/lesso
 import { seedEntityDimensions } from "@domain/fsrs/fsrsEngine";
 import type { HskLevel, Lesson, VocabEntry } from "@domain/schemas";
 import { loadVocabForLevels } from "@infra/data/vocabLoader";
+import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { KnowledgeMapDrawer } from "@ui/components/KnowledgeMapDrawer";
 import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
 import { LessonRescueSection, RESCUE_BUTTONS, type RescueToolKey } from "@ui/components/LessonRescueSection";
@@ -74,14 +75,24 @@ export const LessonPlayerPage: React.FC = () => {
     setChecked((prev) => ({ ...prev, [drillId]: ok }));
     if (!ok && lesson) {
       const now = new Date().toISOString();
+      const ansStr = Array.isArray(item.answer) ? item.answer[0] ?? "" : item.answer;
+      const optMeta = item.optionsMeta?.find((o) => o.text === val);
       await db.errors.put({
         id: `err-lesson-${lesson.id}-${drillId}`,
         module: "grammar",
         category: "grammar_rule",
         hskLevel: lesson.hskLevel,
         originalInput: val || "(bỏ trống)",
+        originalPinyin: optMeta?.pinyin,
+        originalVi: optMeta?.vi,
         correctedAnswer: Array.isArray(item.answer) ? item.answer.join(" / ") : item.answer,
-        explanationVi: item.explanationVi,
+        correctedPinyin: item.answerPinyin,
+        correctedVi: item.answerVi,
+        sourceSentenceZh: item.fullSentenceZh ?? item.promptZh,
+        sourceSentencePinyin: item.fullSentencePinyin ?? item.promptPinyin,
+        sourceSentenceVi: item.fullSentenceVi ?? item.promptZhVi,
+        questionId: drillId,
+        explanationVi: item.explanationVi || `Đáp án chuẩn: ${ansStr}`,
         relatedKnowledgeId: lesson.id,
         relatedKnowledgeLabel: lesson.titleVi,
         occurrences: 1,
@@ -288,16 +299,38 @@ export const LessonPlayerPage: React.FC = () => {
                     <Button size="sm" onClick={() => void handleCheckDrill(dr.id, dr)}>
                       Kiểm tra
                     </Button>
-                    {status !== undefined && (
-                      <Badge tone={status ? "jade" : "seal"}>
-                        {status ? "Chính xác" : "Chưa đúng (đã lưu Sổ tay lỗi sai)"}
-                      </Badge>
-                    )}
                   </div>
                   {status !== undefined && (
-                    <p className="text-xs text-[var(--text-secondary)]">
-                      Đáp án: {Array.isArray(dr.answer) ? dr.answer.join(" / ") : dr.answer}. {dr.explanationVi}
-                    </p>
+                    <CorrectiveFeedbackCard
+                      isCorrect={status}
+                      promptVi={dr.promptVi}
+                      stimulusZh={dr.promptZh}
+                      stimulusPinyin={dr.promptPinyin}
+                      stimulusVi={dr.promptZhVi}
+                      userAnswer={val || "(bỏ trống)"}
+                      correctAnswer={Array.isArray(dr.answer) ? dr.answer[0] ?? "" : dr.answer}
+                      correctAnswerPinyin={dr.answerPinyin}
+                      correctAnswerVi={dr.answerVi}
+                      fullSentenceZh={dr.fullSentenceZh}
+                      fullSentencePinyin={dr.fullSentencePinyin}
+                      fullSentenceVi={dr.fullSentenceVi}
+                      optionsMeta={dr.optionsMeta}
+                      explanationVi={dr.explanationVi}
+                      similarExamples={dr.similarExample ? [dr.similarExample] : undefined}
+                      onOpenKnowledgeMap={(zh) => setKnowledgeSentence(zh)}
+                      onRetry={() => {
+                        setChecked((p) => {
+                          const next = { ...p };
+                          delete next[dr.id];
+                          return next;
+                        });
+                        setAnswers((p) => {
+                          const next = { ...p };
+                          delete next[dr.id];
+                          return next;
+                        });
+                      }}
+                    />
                   )}
                 </div>
               );

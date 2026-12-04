@@ -5,9 +5,12 @@ export interface WritingDiagnosticItem {
   categoryLabelVi: string;
   original: string;
   minimalFix: string;
+  minimalFixPinyin?: string;
   explanationVi: string;
   naturalAlternative: string;
   similarExample: string;
+  similarExamplePinyin?: string;
+  similarExampleVi?: string;
   remediationDrill: string;
 }
 
@@ -43,7 +46,9 @@ export function evaluateChineseWriting(
       minimalFix: trimmed.replace(/[a-zA-Z]+/g, "").trim() || trimmed,
       explanationVi: "Bài viết tiếng Trung cần dùng chữ Hán, không để lẫn chữ Latin hoặc Pinyin chưa chuyển đổi.",
       naturalAlternative: "Chuyển toàn bộ từ Pinyin sang chữ Hán chuẩn trước khi nộp bài.",
-      similarExample: "我喜欢学习汉语。(không viết: 我喜欢学习 hanyu.)",
+      similarExample: "我喜欢学习汉语。",
+      similarExamplePinyin: "wǒ xǐhuan xuéxí Hànyǔ.",
+      similarExampleVi: "Tôi thích học tiếng Trung (không để lẫn chữ Latin như hanyu).",
       remediationDrill: "Mở Phòng luyện chữ Hán để ôn lại các chữ còn quên mặt chữ."
     });
   }
@@ -58,7 +63,9 @@ export function evaluateChineseWriting(
       minimalFix: fixed,
       explanationVi: "帮忙 là động từ ly hợp, không đặt tân ngữ 我 trực tiếp phía sau. Khi có tân ngữ chỉ người cần dùng 帮助.",
       naturalAlternative: fixed.replace(/帮助我/g, "帮我一个忙"),
-      similarExample: "谢谢你帮助我。 / 谢谢你帮我。",
+      similarExample: "谢谢你帮助我。",
+      similarExamplePinyin: "xièxie nǐ bāngzhù wǒ.",
+      similarExampleVi: "Cảm ơn bạn đã giúp đỡ tôi.",
       remediationDrill: "Đặt 2 câu phân biệt 帮忙 và 帮助."
     });
     corrected = fixed;
@@ -73,7 +80,9 @@ export function evaluateChineseWriting(
       minimalFix: fixed,
       explanationVi: "合适 là tính từ, không mang tân ngữ người đứng ngay sau. Có tân ngữ đi kèm hãy dùng động từ 适合.",
       naturalAlternative: fixed,
-      similarExample: "这双鞋很适合我。 / 这双鞋的大小很合适。",
+      similarExample: "这双鞋很适合我。",
+      similarExamplePinyin: "zhè shuāng xié hěn shìhé wǒ.",
+      similarExampleVi: "Đôi giày này rất hợp với tôi.",
       remediationDrill: "Viết lại: 'Bộ quần áo này rất hợp với bạn' dùng 适合."
     });
     corrected = fixed;
@@ -89,6 +98,8 @@ export function evaluateChineseWriting(
       explanationVi: "Trước lượng từ (个, 本, 杯...) và giờ giấc (点) dùng 两 thay vì 二.",
       naturalAlternative: fixed,
       similarExample: "两点钟、两本书、两个人。",
+      similarExamplePinyin: "liǎng diǎnzhōng, liǎng běn shū, liǎng gè rén.",
+      similarExampleVi: "Hai giờ, hai quyển sách, hai người.",
       remediationDrill: "Chuyển các cụm sau sang tiếng Trung: 2 ly trà, 2 giờ."
     });
     corrected = fixed;
@@ -112,6 +123,8 @@ export function evaluateChineseWriting(
       explanationVi: "Giữa số đếm và danh từ trong tiếng Trung bắt buộc có lượng từ phù hợp (本 cho sách, 杯 cho đồ uống, 件 cho áo, 个 cho người).",
       naturalAlternative: fixed,
       similarExample: "两本书、三杯水、一件衣服。",
+      similarExamplePinyin: "liǎng běn shū, sān bēi shuǐ, yí jiàn yīfu.",
+      similarExampleVi: "Hai quyển sách, ba cốc nước, một chiếc áo.",
       remediationDrill: "Điền lượng từ đúng cho: 一____书, 一____茶, 一____衣服."
     });
     corrected = fixed;
@@ -128,6 +141,8 @@ export function evaluateChineseWriting(
       explanationVi: "Trong câu so sánh 比 không đặt 很 ngay trước tính từ. Muốn nhấn mạnh hơn nhiều dùng 得多 ở sau tính từ.",
       naturalAlternative: fixed,
       similarExample: "今天比昨天冷得多。",
+      similarExamplePinyin: "jīntiān bǐ zuótiān lěng de duō.",
+      similarExampleVi: "Hôm nay lạnh hơn hôm qua nhiều.",
       remediationDrill: "Sửa câu: 坐高铁比坐公共汽车很快。"
     });
     corrected = fixed;
@@ -145,7 +160,9 @@ export function evaluateChineseWriting(
       minimalFix: fixed,
       explanationVi: "Tiếng Việt đặt địa điểm sau động từ ('ăn cơm ở nhà'), còn tiếng Trung đặt cụm 在 + Địa điểm lên trước động từ.",
       naturalAlternative: fixed,
-      similarExample: "我在家看书。 / 他们在学校学习。",
+      similarExample: "我在家看书。",
+      similarExamplePinyin: "wǒ zài jiā kànshū.",
+      similarExampleVi: "Tôi đọc sách ở nhà.",
       remediationDrill: "Đặt câu đúng trật tự với 'uống trà ở quán cà phê'."
     });
     corrected = fixed;
@@ -162,6 +179,8 @@ export function evaluateChineseWriting(
       explanationVi: "Nhận xét mức độ hoặc kết quả ngay sau động từ phải dùng trợ từ 得 (đắc), không dùng 的.",
       naturalAlternative: fixed,
       similarExample: "他说汉语说得很快。",
+      similarExamplePinyin: "tā shuō Hànyǔ shuō de hěn kuài.",
+      similarExampleVi: "Anh ấy nói tiếng Trung rất nhanh.",
       remediationDrill: "Phân biệt: 我的书 và 写得很好."
     });
     corrected = fixed;
@@ -177,7 +196,9 @@ export function evaluateChineseWriting(
       minimalFix: fixed,
       explanationVi: "Câu chữ 把 không kết thúc bằng động từ đơn lẻ; sau động từ cần có 了 hoặc bổ ngữ kết quả (完, 上, 好...).",
       naturalAlternative: fixed,
-      similarExample: "我把门关上了。 / 我把水喝完了。",
+      similarExample: "我把门关上了。",
+      similarExamplePinyin: "wǒ bǎ mén guānshàng le.",
+      similarExampleVi: "Tôi đã đóng cửa lại rồi.",
       remediationDrill: "Thêm bổ ngữ kết quả thích hợp vào sau động từ trong câu 把."
     });
     corrected = fixed;
@@ -195,6 +216,8 @@ export function evaluateChineseWriting(
       explanationVi: "Câu tiếng Trung dùng dấu chấm tròn (。), dấu phẩy toàn giác (，) và dấu hỏi/chấm than toàn giác (？/！).",
       naturalAlternative: finalPunct,
       similarExample: "今天天气很好，我去公园散步。",
+      similarExamplePinyin: "jīntiān tiānqì hěn hǎo, wǒ qù gōngyuán sànbù.",
+      similarExampleVi: "Hôm nay thời tiết rất đẹp, tôi đi dạo ở công viên.",
       remediationDrill: "Kiểm tra dấu ngắt câu toàn giác trước khi hoàn thành bài viết."
     });
     corrected = finalPunct;
@@ -214,6 +237,8 @@ export function evaluateChineseWriting(
       explanationVi: "Trong bài luận hoặc tóm tắt HSK 5 đến 6, nên thay các từ khẩu ngữ như 我觉得 bằng 我认为 hoặc 在我看来 để tự nhiên và trang trọng hơn.",
       naturalAlternative: corrected.replace(/我觉得/g, "在我看来"),
       similarExample: "在我看来，阅读习惯对思维能力至关重要。",
+      similarExamplePinyin: "zài wǒ kànlái, yuèdú xíguàn duì sīwéi nénglì zhìguān zhòngyào.",
+      similarExampleVi: "Theo quan điểm của tôi, thói quen đọc sách vô cùng quan trọng đối với năng lực tư duy.",
       remediationDrill: "Đổi 2 cụm khẩu ngữ trong đoạn văn sang cách diễn đạt văn viết."
     });
   }
@@ -226,9 +251,9 @@ export function evaluateChineseWriting(
       categoryLabelVi: "Thiếu từ hoặc ý yêu cầu",
       original: trimmed,
       minimalFix: trimmed,
+      naturalAlternative: "Bổ sung câu chứa từ mục tiêu được yêu cầu.",
+      similarExample: missingTargets[0] ?? "",
       explanationVi: `Đề bài yêu cầu sử dụng các từ sau nhưng bài viết chưa có: ${missingTargets.join(", ")}.`,
-      naturalAlternative: `Bổ sung thêm ý có chứa: ${missingTargets.join(", ")}.`,
-      similarExample: `Đưa từ "${missingTargets[0]}" vào câu có ngữ cảnh rõ ràng.`,
       remediationDrill: `Đặt một câu hoàn chỉnh với từ "${missingTargets[0]}".`
     });
   }
@@ -242,7 +267,9 @@ export function evaluateChineseWriting(
       minimalFix: trimmed,
       explanationVi: `Bài viết hiện có ${hanziCount} chữ Hán, cần triển khai thêm ý để đạt tối thiểu ${task.minChars} chữ.`,
       naturalAlternative: "Thêm 1 đến 2 câu nêu lý do, ví dụ cụ thể hoặc kết luận ngắn.",
-      similarExample: "Dùng liên từ 因为...所以... hoặc 首先...其次... để mở rộng ý.",
+      similarExample: "因为我喜欢汉语，所以我每天学习。",
+      similarExamplePinyin: "yīnwèi wǒ xǐhuan Hànyǔ, suǒyǐ wǒ měitiān xuéxí.",
+      similarExampleVi: "Vì tôi thích tiếng Trung nên mỗi ngày tôi đều học.",
       remediationDrill: "Mở rộng đoạn văn bằng cách trả lời thêm câu hỏi 'Tại sao?' hoặc 'Kết quả ra sao?'."
     });
   }
@@ -260,7 +287,9 @@ export function evaluateChineseWriting(
       minimalFix: corrected,
       explanationVi: "Đoạn văn dài nên có ít nhất một từ nối logic (như 因为...所以..., 虽然...但是..., 首先...其次..., 因此) để câu văn gắn kết tự nhiên.",
       naturalAlternative: "Chèn từ nối phù hợp giữa câu nêu nguyên nhân và câu kết quả.",
-      similarExample: "首先，……；其次，……；因此，……。",
+      similarExample: "首先整理要点，其次补充例子，因此段落很清楚。",
+      similarExamplePinyin: "shǒuxiān zhěnglǐ yàodiǎn, qícì bǔchōng lìzi, yīncǐ duànluò hěn qīngchu.",
+      similarExampleVi: "Trước tiên sắp xếp ý chính, tiếp theo bổ sung ví dụ, vì vậy đoạn văn rất rõ ràng.",
       remediationDrill: "Nối hai câu rời rạc trong bài bằng một cặp liên từ HSK 4."
     });
   }

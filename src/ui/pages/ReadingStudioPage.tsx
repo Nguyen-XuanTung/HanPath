@@ -2,7 +2,6 @@ import React, { useEffect, useMemo, useRef, useState } from "react";
 import {
   Bookmark,
   BookOpen,
-  CheckCircle2,
   GitBranch,
   Highlighter,
   Maximize2,
@@ -17,6 +16,8 @@ import { seedEntityDimensions } from "@domain/fsrs/fsrsEngine";
 import { isCjk } from "@domain/segmentation/segmenter";
 import { evaluateChineseWriting } from "@domain/writing-evaluator/writingEvaluator";
 import type { FSRSCardState, HskLevel, ReadingPassage, VocabEntry } from "@domain/schemas";
+import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
+import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { KnowledgeMapDrawer } from "@ui/components/KnowledgeMapDrawer";
 import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
 import { VisualAssetFigure } from "@ui/components/VisualAssetFigure";
@@ -53,6 +54,7 @@ export const ReadingStudioPage: React.FC = () => {
   const [discussFeedback, setDiscussFeedback] = useState<string | null>(null);
   const [showPinyin, setShowPinyin] = useState<boolean>(true);
   const [showTranslation, setShowTranslation] = useState<boolean>(false);
+  const [revealedSentPinyin, setRevealedSentPinyin] = useState<Record<number, boolean>>({});
   const [revealedSentVi, setRevealedSentVi] = useState<Record<number, boolean>>({});
   const [fullscreen, setFullscreen] = useState<boolean>(false);
   const [tappedToken, setTappedToken] = useState<{
@@ -132,6 +134,7 @@ export const ReadingStudioPage: React.FC = () => {
     setTappedToken(null);
     setEvidenceSentence(null);
     setQuizAnswers({});
+    setRevealedSentPinyin({});
     setRevealedSentVi({});
     setRetellDraft("");
     setRetellFeedback(null);
@@ -282,6 +285,7 @@ export const ReadingStudioPage: React.FC = () => {
     if (!current) return;
     if (optIdx !== correctIdx) {
       const q = current.questions.find((x) => x.id === qId);
+      const evSent = q ? current.sentences[q.evidenceSentenceIndex] : undefined;
       const now = new Date().toISOString();
       await db.errors.put({
         id: `err-read-${qId}`,
@@ -289,7 +293,15 @@ export const ReadingStudioPage: React.FC = () => {
         category: "reading_misinterpretation",
         hskLevel: current.hskLevel,
         originalInput: q?.options[optIdx] ?? "",
+        originalPinyin: q?.optionsMeta?.[optIdx]?.pinyin,
+        originalVi: q?.optionsMeta?.[optIdx]?.vi,
         correctedAnswer: q?.options[correctIdx] ?? "",
+        correctedPinyin: q?.optionsMeta?.[correctIdx]?.pinyin,
+        correctedVi: q?.optionsMeta?.[correctIdx]?.vi,
+        sourceSentenceZh: q?.evidenceQuoteZh ?? evSent?.zh,
+        sourceSentencePinyin: q?.evidenceQuotePinyin ?? evSent?.pinyin,
+        sourceSentenceVi: q?.evidenceQuoteVi ?? evSent?.vi,
+        questionId: qId,
         explanationVi: `${q?.explanationVi ?? ""} Bằng chứng: ${q?.evidenceQuoteZh ?? ""}`,
         relatedKnowledgeId: current.id,
         relatedKnowledgeLabel: current.titleVi,
@@ -524,7 +536,7 @@ export const ReadingStudioPage: React.FC = () => {
                           })}
                         </div>
 
-                        {showPinyin && (
+                        {(showPinyin || revealedSentPinyin[s.index]) && (
                           <PinyinText pinyin={s.pinyin} className="mt-1 block text-xs" />
                         )}
 
@@ -534,6 +546,15 @@ export const ReadingStudioPage: React.FC = () => {
 
                         <div className="mt-2 flex flex-wrap items-center gap-2">
                           <AudioButton textZh={s.zh} label="Nghe câu" />
+                          <button
+                            type="button"
+                            onClick={() =>
+                              setRevealedSentPinyin((p) => ({ ...p, [s.index]: !p[s.index] }))
+                            }
+                            className="cursor-pointer text-xs text-[var(--brand-jade)] hover:underline"
+                          >
+                            {revealedSentPinyin[s.index] ? "Ẩn Pinyin câu" : "Xem Pinyin câu"}
+                          </button>
                           <button
                             type="button"
                             onClick={() =>
@@ -650,18 +671,31 @@ export const ReadingStudioPage: React.FC = () => {
                           </button>
                         ))}
                       </div>
-                      {answered && (
-                        <div className="space-y-1 pt-1 text-xs">
-                          <p className="flex items-center gap-1 font-semibold">
-                            <CheckCircle2 className="h-3.5 w-3.5 text-[var(--brand-jade)]" />
-                            {ok ? "Chính xác." : "Chưa đúng (đã lưu Sổ tay lỗi sai)."}
-                          </p>
-                          <p className="text-[var(--text-secondary)]">{q.explanationVi}</p>
-                          <p className="font-hanzi text-sm text-[var(--brand-jade)]">
-                            Bằng chứng trong bài (câu {q.evidenceSentenceIndex + 1}): {q.evidenceQuoteZh}
-                          </p>
-                        </div>
-                      )}
+                      {answered && (() => {
+                        const evSent = current.sentences[q.evidenceSentenceIndex];
+                        const evZh = q.evidenceQuoteZh || evSent?.zh || "";
+                        const evPy = q.evidenceQuotePinyin || evSent?.pinyin || "";
+                        const evVi = q.evidenceQuoteVi || evSent?.vi || "";
+                        return (
+                          <CorrectiveFeedbackCard
+                            isCorrect={ok}
+                            promptVi={q.promptVi}
+                            userAnswer={q.options[picked] ?? ""}
+                            correctAnswer={q.options[q.correctIndex] ?? ""}
+                            optionsMeta={q.optionsMeta}
+                            explanationVi={q.explanationVi}
+                            evidenceQuote={evZh ? { zh: evZh, pinyin: evPy, vi: evVi } : undefined}
+                            onOpenKnowledgeMap={evZh ? (zh) => setKnowledgeSentence(zh) : undefined}
+                            onRetry={() => {
+                              setQuizAnswers((prev) => {
+                                const next = { ...prev };
+                                delete next[q.id];
+                                return next;
+                              });
+                            }}
+                          />
+                        );
+                      })()}
                     </div>
                   );
                 })}
@@ -675,17 +709,28 @@ export const ReadingStudioPage: React.FC = () => {
                       <h3 className="text-sm font-semibold text-[var(--brand-jade)]">
                         Phân tích câu khó và điểm ngữ pháp trong bài
                       </h3>
-                      {current.difficultSentencesVi.map((ds) => (
-                        <div
-                          key={`${ds.sentenceIndex}-${ds.noteVi}`}
-                          className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-2.5 text-xs space-y-1"
-                        >
-                          <p className="font-hanzi text-sm font-semibold">
-                            Câu {ds.sentenceIndex + 1}: {current.sentences[ds.sentenceIndex]?.zh ?? ""}
-                          </p>
-                          <p className="text-[var(--text-secondary)]">{ds.noteVi}</p>
-                        </div>
-                      ))}
+                      {current.difficultSentencesVi.map((ds) => {
+                        const sentObj = current.sentences[ds.sentenceIndex];
+                        return (
+                          <div
+                            key={`${ds.sentenceIndex}-${ds.noteVi}`}
+                            className="space-y-2 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-2.5 text-xs"
+                          >
+                            {sentObj && (
+                              <ChineseTextBlock
+                                label={`Câu ${ds.sentenceIndex + 1}`}
+                                zh={sentObj.zh}
+                                pinyin={sentObj.pinyin}
+                                vi={sentObj.vi}
+                                mode="full"
+                                showAudio
+                                size="sm"
+                              />
+                            )}
+                            <p className="text-[var(--text-secondary)]">{ds.noteVi}</p>
+                          </div>
+                        );
+                      })}
                     </div>
                   )}
 

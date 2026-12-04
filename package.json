@@ -22,8 +22,9 @@
     "validate:content": "tsx scripts/validate-content.ts",
     "validate:assets": "tsx scripts/validate-assets.ts",
     "validate:pinyin": "python scripts/validate_pinyin.py",
+    "validate:annotations": "python scripts/validate_pedagogical_annotations.py",
     "audit:reports": "tsx scripts/generate_audit_reports.ts",
-    "validate:all": "npm run typecheck && npm run validate:no-slop && npm run validate:content && npm run validate:pinyin && npm test"
+    "validate:all": "npm run typecheck && npm run validate:no-slop && npm run validate:content && npm run validate:pinyin && npm run validate:annotations && npm test"
   },
   "dependencies": {
     "@hono/node-server": "^1.13.8",

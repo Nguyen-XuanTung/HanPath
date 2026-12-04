@@ -24,9 +24,11 @@ import type {
   TranslationItem,
   VocabEntry
 } from "@domain/schemas";
+import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
+import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { HanziStrokePad } from "@ui/components/HanziStrokePad";
 import { KnowledgeMapDrawer } from "@ui/components/KnowledgeMapDrawer";
-import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
+import { AudioButton, Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
 import { VisualAssetFigure } from "@ui/components/VisualAssetFigure";
 
 type ReviewDeckFilter =
@@ -285,11 +287,12 @@ export const DailyReviewPage: React.FC = () => {
 
     if (dim === "listening_recognition") {
       const ok = selectedOption === currentVocab.id;
+      const pickedVocab = listeningOptions.find((o) => o.id === selectedOption);
       setInteractiveFeedback({
         ok,
         msg: ok
-          ? `Nghe nhận đúng: ${currentVocab.simplified} (${currentVocab.pinyinDisplay}).`
-          : `Đáp án đúng là ${currentVocab.simplified} (${currentVocab.pinyinDisplay} - ${currentVocab.viMeaning}).`
+          ? `Nghe nhận đúng: ${currentVocab.simplified} (${currentVocab.pinyinDisplay} - ${currentVocab.viMeaning}).`
+          : `Đáp án đúng là ${currentVocab.simplified} (${currentVocab.pinyinDisplay} - ${currentVocab.viMeaning}).${pickedVocab ? ` Bạn đã chọn nhầm "${pickedVocab.simplified}" (${pickedVocab.pinyinDisplay}: ${pickedVocab.viMeaning.split(";")[0]}).` : ""}`
       });
       setRevealed(true);
       return;
@@ -297,11 +300,12 @@ export const DailyReviewPage: React.FC = () => {
 
     if (dim === "contextual_usage" && transferPrompt) {
       const ok = selectedOption === currentVocab.simplified;
+      const pickedV = vocabPool.find((v) => v.simplified === selectedOption);
       setInteractiveFeedback({
         ok,
         msg: ok
           ? `Chuyển hóa ngữ cảnh chuẩn xác: ${transferPrompt.fullZh}`
-          : `Từ đúng điền vào ngữ cảnh này là "${currentVocab.simplified}". Câu gốc: ${transferPrompt.fullZh}`
+          : `Từ đúng điền vào ngữ cảnh này là "${currentVocab.simplified}" (${currentVocab.pinyinDisplay}: ${currentVocab.viMeaning}).${pickedV ? ` Bạn đã chọn "${pickedV.simplified}" (${pickedV.pinyinDisplay}: ${pickedV.viMeaning.split(";")[0]}).` : ""}`
       });
       setRevealed(true);
       return;
@@ -344,6 +348,10 @@ export const DailyReviewPage: React.FC = () => {
     });
 
     if (grade === 1 && currentVocab) {
+      const pickedLabel =
+        currentCard.dimension === "listening_recognition"
+          ? listeningOptions.find((o) => o.id === selectedOption)?.simplified ?? "(bỏ trống)"
+          : selectedOption || recallInput || "(quên khi ôn tập)";
       await db.errors.put({
         id: `err-rev-${currentVocab.id}-${currentCard.dimension}`,
         module: "vocabulary",
@@ -354,9 +362,14 @@ export const DailyReviewPage: React.FC = () => {
             ? "hanzi_mistake"
             : "word_choice",
         hskLevel: currentVocab.hskLevel,
-        originalInput: selectedOption || recallInput || "(quên khi ôn tập)",
-        correctedAnswer: `${currentVocab.simplified} (${currentVocab.pinyinDisplay})`,
-        explanationVi: `Ôn lại chiều "${SKILL_DIMENSION_LABELS_VI[currentCard.dimension]}": ${currentVocab.viMeaning}`,
+        originalInput: pickedLabel,
+        correctedAnswer: currentVocab.simplified,
+        correctedPinyin: currentVocab.pinyinDisplay,
+        correctedVi: currentVocab.viMeaning,
+        sourceSentenceZh: currentVocab.basicExample?.zh,
+        sourceSentencePinyin: currentVocab.basicExample?.pinyin,
+        sourceSentenceVi: currentVocab.basicExample?.vi,
+        explanationVi: `Ôn lại chiều "${SKILL_DIMENSION_LABELS_VI[currentCard.dimension]}": ${currentVocab.simplified} (${currentVocab.pinyinDisplay}) - ${currentVocab.viMeaning}`,
         relatedKnowledgeId: currentVocab.id,
         relatedKnowledgeLabel: currentVocab.simplified,
         occurrences: 1,
@@ -698,16 +711,46 @@ export const DailyReviewPage: React.FC = () => {
             </div>
           )}
 
-          {interactiveFeedback && (
-            <div
-              className={`rounded-lg border p-3 text-xs ${
-                interactiveFeedback.ok
-                  ? "border-[var(--brand-jade)]/40 bg-[var(--brand-jade-soft)]/50 text-[var(--brand-jade)]"
-                  : "border-[var(--accent-seal)]/40 bg-red-50/70 text-[var(--accent-seal)] dark:bg-red-950/30"
-              }`}
-            >
-              {interactiveFeedback.msg}
-            </div>
+          {interactiveFeedback && currentVocab && (
+            <CorrectiveFeedbackCard
+              isCorrect={interactiveFeedback.ok}
+              userAnswer={
+                currentCard.dimension === "listening_recognition"
+                  ? listeningOptions.find((o) => o.id === selectedOption)?.simplified ?? ""
+                  : selectedOption || recallInput
+              }
+              correctAnswer={currentVocab.simplified}
+              correctAnswerPinyin={currentVocab.pinyinDisplay}
+              correctAnswerVi={currentVocab.viMeaning}
+              fullSentenceZh={
+                currentCard.dimension === "contextual_usage" && transferPrompt
+                  ? transferPrompt.fullZh
+                  : undefined
+              }
+              fullSentenceVi={
+                currentCard.dimension === "contextual_usage" && transferPrompt
+                  ? transferPrompt.contextVi
+                  : undefined
+              }
+              explanationVi={interactiveFeedback.msg}
+              similarExamples={
+                currentVocab.basicExample
+                  ? [
+                      {
+                        zh: currentVocab.basicExample.zh,
+                        pinyin: currentVocab.basicExample.pinyin,
+                        vi: currentVocab.basicExample.vi
+                      }
+                    ]
+                  : undefined
+              }
+              onRetry={() => {
+                setRevealed(false);
+                setInteractiveFeedback(null);
+                setRecallInput("");
+                setSelectedOption("");
+              }}
+            />
           )}
 
           {!revealed ? (
@@ -719,13 +762,9 @@ export const DailyReviewPage: React.FC = () => {
           ) : (
             <div className="space-y-4 border-t border-[var(--border-subtle)] pt-4">
               {currentVocab ? (
-                <div className="rounded-lg bg-[var(--bg-canvas)] p-4">
-                  <div className="flex flex-wrap items-baseline justify-between gap-2">
-                    <div className="flex flex-wrap items-baseline gap-3">
-                      <span className="font-hanzi text-3xl font-medium">{currentVocab.simplified}</span>
-                      <PinyinText pinyin={currentVocab.pinyinDisplay} className="text-base font-semibold" />
-                      <span className="text-xs text-[var(--text-muted)]">{currentVocab.posVi}</span>
-                    </div>
+                <div className="space-y-3 rounded-lg bg-[var(--bg-canvas)] p-4">
+                  <div className="flex flex-wrap items-start justify-between gap-2">
+                    <Badge tone="neutral">{currentVocab.posVi}</Badge>
                     {currentVocab.basicExample && (
                       <Button
                         size="sm"
@@ -737,23 +776,39 @@ export const DailyReviewPage: React.FC = () => {
                       </Button>
                     )}
                   </div>
-                  <p className="mt-1 text-base font-medium">{currentVocab.viMeaning}</p>
+                  <ChineseTextBlock
+                    zh={currentVocab.simplified}
+                    pinyin={currentVocab.pinyinDisplay}
+                    vi={currentVocab.viMeaning}
+                    mode="full"
+                    allowModeToggle
+                    showAudio
+                    size="lg"
+                  />
                   {currentVocab.basicExample && (
-                    <div className="mt-2 rounded bg-[var(--bg-surface)] p-2 text-xs">
-                      <p className="font-hanzi text-sm">{currentVocab.basicExample.zh}</p>
-                      <p className="text-[var(--text-secondary)]">{currentVocab.basicExample.vi}</p>
-                    </div>
+                    <ChineseTextBlock
+                      label="Ví dụ ngữ cảnh"
+                      zh={currentVocab.basicExample.zh}
+                      pinyin={currentVocab.basicExample.pinyin}
+                      vi={currentVocab.basicExample.vi}
+                      mode="full"
+                      showAudio
+                      size="sm"
+                    />
                   )}
                 </div>
               ) : (
                 currentHanzi && (
-                  <div className="rounded-lg bg-[var(--bg-canvas)] p-4 text-sm">
-                    <p className="font-hanzi text-3xl font-bold">{currentHanzi.char}</p>
-                    <p className="mt-1">
-                      Pinyin: {currentHanzi.pinyin.join(", ")} · Bộ {currentHanzi.radical} ({currentHanzi.strokeCount} nét)
-                    </p>
-                    <p className="mt-1 text-[var(--text-secondary)]">{currentHanzi.viMeaning}</p>
-                  </div>
+                  <ChineseTextBlock
+                    label={`Bộ ${currentHanzi.radical} (${currentHanzi.strokeCount} nét)`}
+                    zh={currentHanzi.char}
+                    pinyin={currentHanzi.pinyin.join(", ")}
+                    vi={currentHanzi.viMeaning}
+                    mode="full"
+                    allowModeToggle
+                    showAudio
+                    size="lg"
+                  />
                 )
               )}
 

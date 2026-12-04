@@ -27,6 +27,29 @@ export const ProvenanceSchema = z.object({
 });
 export type Provenance = z.infer<typeof ProvenanceSchema>;
 
+export const ChineseDisplayModeSchema = z.enum([
+  "hanzi_only",
+  "hanzi_pinyin",
+  "hanzi_vi",
+  "full"
+]);
+export type ChineseDisplayMode = z.infer<typeof ChineseDisplayModeSchema>;
+
+export const AnnotatedSentenceSchema = z.object({
+  zh: z.string().min(1),
+  pinyin: z.string().min(1),
+  vi: z.string().min(1)
+});
+export type AnnotatedSentence = z.infer<typeof AnnotatedSentenceSchema>;
+
+export const AnnotatedOptionSchema = z.object({
+  text: z.string(),
+  pinyin: z.string().optional(),
+  vi: z.string().optional(),
+  whyWrongVi: z.string().optional()
+});
+export type AnnotatedOption = z.infer<typeof AnnotatedOptionSchema>;
+
 export const ExampleSentenceSchema = z.object({
   id: z.string().min(1),
   zh: z.string().min(1),
@@ -118,6 +141,9 @@ export const GrammarComparisonSchema = z.object({
   differenceVi: z.string(),
   correctExample: ExampleSentenceSchema,
   wrongSentence: z.string(),
+  wrongPinyin: z.string().optional(),
+  correctPinyin: z.string().optional(),
+  correctVi: z.string().optional(),
   whyWrongVi: z.string()
 });
 
@@ -139,7 +165,11 @@ export const GrammarPointSchema = z.object({
     .array(
       z.object({
         wrongZh: z.string(),
+        wrongPinyin: z.string().optional(),
+        wrongVi: z.string().optional(),
         correctZh: z.string(),
+        correctPinyin: z.string().optional(),
+        correctVi: z.string().optional(),
         whyWrongVi: z.string()
       })
     )
@@ -164,7 +194,11 @@ export const ConfusableGroupSchema = z.object({
     .array(
       z.object({
         wrongZh: z.string(),
+        wrongPinyin: z.string().optional(),
+        wrongVi: z.string().optional(),
         correctedZh: z.string(),
+        correctedPinyin: z.string().optional(),
+        correctedVi: z.string().optional(),
         explanationVi: z.string()
       })
     )
@@ -178,8 +212,17 @@ export const ConfusableGroupSchema = z.object({
         id: z.string(),
         promptVi: z.string(),
         sentenceWithBlank: z.string(),
+        sentencePinyin: z.string().optional(),
+        sentenceVi: z.string().optional(),
+        fullSentenceZh: z.string().optional(),
+        fullSentencePinyin: z.string().optional(),
+        fullSentenceVi: z.string().optional(),
         options: z.array(z.string()).min(2),
+        optionsMeta: z.array(AnnotatedOptionSchema).optional(),
         answer: z.string(),
+        answerPinyin: z.string().optional(),
+        answerVi: z.string().optional(),
+        similarExample: AnnotatedSentenceSchema.optional(),
         explanationVi: z.string()
       })
     )
@@ -201,11 +244,20 @@ export const ExerciseItemSchema = z.object({
   ]),
   promptVi: z.string().min(1),
   promptZh: z.string().optional(),
+  promptPinyin: z.string().optional(),
+  promptZhVi: z.string().optional(),
   options: z.array(z.string()).optional(),
+  optionsMeta: z.array(AnnotatedOptionSchema).optional(),
   answer: z.union([z.string(), z.array(z.string())]),
+  answerPinyin: z.string().optional(),
+  answerVi: z.string().optional(),
+  fullSentenceZh: z.string().optional(),
+  fullSentencePinyin: z.string().optional(),
+  fullSentenceVi: z.string().optional(),
   acceptedVariants: z.array(z.string()).default([]),
   explanationVi: z.string().min(1),
   evidenceQuote: z.string().optional(),
+  similarExample: AnnotatedSentenceSchema.optional(),
   targetIds: z.array(z.string()).default([])
 });
 export type ExerciseItem = z.infer<typeof ExerciseItemSchema>;
@@ -294,9 +346,12 @@ export const ReadingQuestionSchema = z.object({
   promptVi: z.string().min(1),
   promptZh: z.string().optional(),
   options: z.array(z.string()).min(2),
+  optionsMeta: z.array(AnnotatedOptionSchema).optional(),
   correctIndex: z.number().int().nonnegative(),
   evidenceSentenceIndex: z.number().int().nonnegative(),
   evidenceQuoteZh: z.string().min(1),
+  evidenceQuotePinyin: z.string().optional(),
+  evidenceQuoteVi: z.string().optional(),
   explanationVi: z.string().min(1)
 });
 
@@ -359,6 +414,7 @@ export const WritingTaskSchema = z.object({
   timeLimitMinutes: z.number().int().positive().optional(),
   referenceAnswerZh: z.string().min(1),
   referencePinyin: z.string().min(1),
+  referenceAnswerVi: z.string().optional(),
   referenceNotesVi: z.string().min(1),
   acceptedPatterns: z.array(z.string()).default([]),
   provenance: ProvenanceSchema
@@ -375,6 +431,8 @@ export const TranslationItemSchema = z.object({
   acceptedVariants: z.array(z.string()).default([]),
   keyGrammarId: z.string().optional(),
   hintWords: z.array(z.string()).default([]),
+  hintWordsMeta: z.array(z.object({ word: z.string(), pinyin: z.string(), vi: z.string() })).optional(),
+  similarExample: AnnotatedSentenceSchema.optional(),
   explanationVi: z.string().min(1),
   provenance: ProvenanceSchema
 });
@@ -400,12 +458,15 @@ export const SpeakingTaskSchema = z.object({
   scenarioVi: z.string().min(1),
   promptZh: z.string().min(1),
   promptPinyin: z.string().min(1),
+  promptVi: z.string().optional(),
   supportLevelViRatio: z.number().min(0).max(1),
   prepSeconds: z.number().int().nonnegative().default(15),
   speakSeconds: z.number().int().positive().default(45),
   usefulPhrases: z.array(ExampleSentenceSchema).default([]),
   followUpQuestionsZh: z.array(z.string()).default([]),
+  followUpQuestionsMeta: z.array(AnnotatedSentenceSchema).optional(),
   sampleResponseZh: z.string().min(1),
+  sampleResponsePinyin: z.string().optional(),
   sampleResponseVi: z.string().min(1),
   provenance: ProvenanceSchema
 });
@@ -437,7 +498,11 @@ export const ListeningTaskSchema = z.object({
       id: z.string(),
       promptVi: z.string(),
       options: z.array(z.string()).min(2),
+      optionsMeta: z.array(AnnotatedOptionSchema).optional(),
       correctIndex: z.number().int().nonnegative(),
+      evidenceQuoteZh: z.string().optional(),
+      evidenceQuotePinyin: z.string().optional(),
+      evidenceQuoteVi: z.string().optional(),
       explanationVi: z.string()
     })
   ),
@@ -533,7 +598,15 @@ export const ErrorEntrySchema = z.object({
   category: ErrorCategorySchema,
   hskLevel: HskLevelSchema,
   originalInput: z.string().min(1),
+  originalPinyin: z.string().optional(),
+  originalVi: z.string().optional(),
   correctedAnswer: z.string().min(1),
+  correctedPinyin: z.string().optional(),
+  correctedVi: z.string().optional(),
+  sourceSentenceZh: z.string().optional(),
+  sourceSentencePinyin: z.string().optional(),
+  sourceSentenceVi: z.string().optional(),
+  questionId: z.string().optional(),
   explanationVi: z.string().min(1),
   relatedKnowledgeId: z.string().default(""),
   relatedKnowledgeLabel: z.string().default(""),
@@ -553,8 +626,16 @@ export const ExamPoolQuestionSchema = z.object({
   promptVi: z.string().min(1),
   stimulusZh: z.string().min(1),
   pinyin: z.string().default(""),
+  stimulusVi: z.string().optional(),
   options: z.array(z.string()),
+  optionsMeta: z.array(AnnotatedOptionSchema).optional(),
   correctAnswer: z.string().min(1),
+  correctAnswerPinyin: z.string().optional(),
+  correctAnswerVi: z.string().optional(),
+  fullSentenceZh: z.string().optional(),
+  fullSentencePinyin: z.string().optional(),
+  fullSentenceVi: z.string().optional(),
+  similarExample: AnnotatedSentenceSchema.optional(),
   explanationVi: z.string().min(1),
   errorCategory: ErrorCategorySchema.default("reading_misinterpretation"),
   provenance: ProvenanceSchema
@@ -626,6 +707,7 @@ export const VisualGrammarSchema = z.object({
   targetWords: z.array(z.string()).default([]),
   sampleAnswerZh: z.string().min(1),
   samplePinyin: z.string().min(1),
+  sampleAnswerVi: z.string().optional(),
   provenance: ProvenanceSchema
 });
 export type VisualGrammar = z.infer<typeof VisualGrammarSchema>;
@@ -653,11 +735,16 @@ export const IllustratedConversationSchema = z.object({
   question: z.object({
     promptVi: z.string().min(1),
     options: z.array(z.string()).min(2),
+    optionsMeta: z.array(AnnotatedOptionSchema).optional(),
     correctIndex: z.number().int().nonnegative(),
+    evidenceQuoteZh: z.string().optional(),
+    evidenceQuotePinyin: z.string().optional(),
+    evidenceQuoteVi: z.string().optional(),
     explanationVi: z.string().min(1)
   }),
   roleplayPromptVi: z.string().min(1),
   acceptedRoleplayReplies: z.array(z.string()).min(2),
+  acceptedRoleplayRepliesMeta: z.array(AnnotatedSentenceSchema).optional(),
   provenance: ProvenanceSchema
 });
 export type IllustratedConversation = z.infer<typeof IllustratedConversationSchema>;
@@ -685,6 +772,7 @@ export const PictureSpeakingSchema = z.object({
   assetPath: z.string().startsWith("/assets/"),
   suggestedWords: z.array(z.object({ word: z.string(), pinyin: z.string(), vi: z.string() })).min(2),
   guidingQuestionsZh: z.array(z.string()).min(1),
+  guidingQuestionsMeta: z.array(AnnotatedSentenceSchema).optional(),
   sampleResponseZh: z.string().min(1),
   sampleResponsePinyin: z.string().min(1),
   sampleResponseVi: z.string().min(1),
@@ -718,6 +806,7 @@ export const PictureWritingSchema = z.object({
   minChars: z.number().int().nonnegative(),
   referenceAnswerZh: z.string().min(1),
   referencePinyin: z.string().min(1),
+  referenceAnswerVi: z.string().optional(),
   referenceNotesVi: z.string().min(1),
   provenance: ProvenanceSchema
 });
@@ -758,7 +847,11 @@ export const CultureExplorerItemSchema = z.object({
       id: z.string(),
       promptVi: z.string().min(1),
       options: z.array(z.string()).min(2),
+      optionsMeta: z.array(AnnotatedOptionSchema).optional(),
       correctIndex: z.number().int().nonnegative(),
+      evidenceQuoteZh: z.string().optional(),
+      evidenceQuotePinyin: z.string().optional(),
+      evidenceQuoteVi: z.string().optional(),
       explanationVi: z.string().min(1)
     })
   ).min(1),

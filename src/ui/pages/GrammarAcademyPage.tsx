@@ -1,9 +1,11 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { ArrowRight, BookOpen, CheckCircle2, GitBranch } from "lucide-react";
+import { ArrowRight, BookOpen, GitBranch } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import { evaluateChineseWriting } from "@domain/writing-evaluator/writingEvaluator";
 import type { ErrorCategory, GrammarPoint, HskLevel, VisualGrammar } from "@domain/schemas";
+import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
+import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { KnowledgeMapDrawer } from "@ui/components/KnowledgeMapDrawer";
 import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
 import { VisualAssetFigure } from "@ui/components/VisualAssetFigure";
@@ -19,7 +21,12 @@ export const GrammarAcademyPage: React.FC = () => {
   const [query, setQuery] = useState("");
   const [selectedId, setSelectedId] = useState<string>(() => searchParams.get("id") || "");
   const [practiceInput, setPracticeInput] = useState("");
-  const [practiceFeedback, setPracticeFeedback] = useState<{ ok: boolean; msg: string } | null>(null);
+  const [practiceFeedback, setPracticeFeedback] = useState<{
+    ok: boolean;
+    msg: string;
+    correctedText?: string;
+    similarExample?: { zh: string; pinyin: string; vi: string };
+  } | null>(null);
   const [showSample, setShowSample] = useState(false);
   const [exampleOffset, setExampleOffset] = useState(0);
   const [showMoreTheory, setShowMoreTheory] = useState(false);
@@ -87,16 +94,32 @@ export const GrammarAcademyPage: React.FC = () => {
       taskType: "make_sentence"
     });
     if (evalRes.isCleanPass) {
+      const sampleEx = current.easyExamples[0];
       setPracticeFeedback({
         ok: true,
-        msg: "Câu đúng trật tự và quy tắc cơ bản. Em thử làm biến thể đổi chủ ngữ hoặc thời gian bên dưới."
+        msg: "Câu đúng trật tự và quy tắc cơ bản. Em thử làm biến thể đổi chủ ngữ hoặc thời gian bên dưới.",
+        correctedText: practiceInput.trim(),
+        similarExample: sampleEx
+          ? { zh: sampleEx.zh, pinyin: sampleEx.pinyin, vi: sampleEx.vi }
+          : undefined
       });
     } else {
       const first = evalRes.diagnostics[0];
       const msg = first
-        ? `${first.explanationVi} Gợi ý sửa: ${evalRes.correctedText}`
+        ? first.explanationVi
         : "Câu còn thiếu thành phần hoặc độ dài quá ngắn.";
-      setPracticeFeedback({ ok: false, msg });
+      const sampleEx = current.easyExamples[0];
+      setPracticeFeedback({
+        ok: false,
+        msg,
+        correctedText: evalRes.correctedText,
+        similarExample:
+          first && first.similarExamplePinyin && first.similarExampleVi
+            ? { zh: first.similarExample, pinyin: first.similarExamplePinyin, vi: first.similarExampleVi }
+            : sampleEx
+            ? { zh: sampleEx.zh, pinyin: sampleEx.pinyin, vi: sampleEx.vi }
+            : undefined
+      });
       const now = new Date().toISOString();
       const mappedCategory: ErrorCategory =
         !first || first.category === "missing_content" || first.category === "cohesion"
@@ -109,7 +132,11 @@ export const GrammarAcademyPage: React.FC = () => {
         hskLevel: current.hskLevel,
         originalInput: practiceInput.trim(),
         correctedAnswer: evalRes.correctedText,
-        explanationVi: msg,
+        correctedPinyin: first?.minimalFixPinyin,
+        sourceSentenceZh: sampleEx?.zh,
+        sourceSentencePinyin: sampleEx?.pinyin,
+        sourceSentenceVi: sampleEx?.vi,
+        explanationVi: `${msg} Gợi ý sửa: ${evalRes.correctedText}`,
         relatedKnowledgeId: current.id,
         relatedKnowledgeLabel: current.title,
         occurrences: 1,
@@ -287,16 +314,33 @@ export const GrammarAcademyPage: React.FC = () => {
                   </div>
                 </div>
                 {practiceFeedback && (
-                  <div
-                    className={`flex items-start gap-1.5 rounded-lg p-2.5 text-xs ${
-                      practiceFeedback.ok
-                        ? "bg-[var(--brand-jade-soft)]/50 text-[var(--brand-jade)]"
-                        : "bg-[var(--accent-seal-soft)]/50 text-[var(--accent-seal)]"
-                    }`}
-                  >
-                    <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0" />
-                    <span>{practiceFeedback.msg}</span>
-                  </div>
+                  <CorrectiveFeedbackCard
+                    isCorrect={practiceFeedback.ok}
+                    userAnswer={practiceInput.trim()}
+                    correctAnswer={
+                      !practiceFeedback.ok &&
+                      practiceFeedback.correctedText &&
+                      practiceFeedback.correctedText !== practiceInput.trim()
+                        ? practiceFeedback.correctedText
+                        : undefined
+                    }
+                    correctAnswerVi={
+                      !practiceFeedback.ok &&
+                      practiceFeedback.correctedText &&
+                      practiceFeedback.correctedText !== practiceInput.trim()
+                        ? "Câu đã chỉnh theo quy tắc ngữ pháp tiếng Trung."
+                        : undefined
+                    }
+                    explanationVi={practiceFeedback.msg}
+                    similarExamples={
+                      practiceFeedback.similarExample ? [practiceFeedback.similarExample] : undefined
+                    }
+                    onOpenKnowledgeMap={(zh) => setKnowledgeSentence(zh)}
+                    onRetry={() => {
+                      setPracticeInput("");
+                      setPracticeFeedback(null);
+                    }}
+                  />
                 )}
               </div>
 
@@ -324,10 +368,14 @@ export const GrammarAcademyPage: React.FC = () => {
                     {showSample ? "Ẩn câu mẫu" : "Xem câu mẫu tham khảo"}
                   </button>
                   {showSample && (
-                    <div className="rounded-lg bg-[var(--bg-surface)] p-2.5 text-xs">
-                      <p className="font-hanzi text-base">{currentDiagram.sampleAnswerZh}</p>
-                      <PinyinText pinyin={currentDiagram.samplePinyin} className="text-xs" />
-                    </div>
+                    <ChineseTextBlock
+                      zh={currentDiagram.sampleAnswerZh}
+                      pinyin={currentDiagram.samplePinyin}
+                      vi={currentDiagram.sampleAnswerVi}
+                      mode="full"
+                      showAudio
+                      size="sm"
+                    />
                   )}
                 </div>
               )}
@@ -386,13 +434,28 @@ export const GrammarAcademyPage: React.FC = () => {
                         {current.commonErrors.map((err, i) => (
                           <div
                             key={i}
-                            className="rounded-lg border border-[var(--accent-seal)]/30 bg-[var(--accent-seal-soft)]/30 p-3 text-xs"
+                            className="space-y-2 rounded-lg border border-[var(--accent-seal)]/30 bg-[var(--accent-seal-soft)]/25 p-3 text-xs"
                           >
-                            <p className="font-hanzi text-sm line-through">{err.wrongZh}</p>
-                            <p className="font-hanzi text-sm font-semibold text-[var(--brand-jade)]">
-                              Sửa đúng: {err.correctZh}
-                            </p>
-                            <p className="mt-1 text-[var(--text-secondary)]">{err.whyWrongVi}</p>
+                            <ChineseTextBlock
+                              label="Câu dễ viết sai"
+                              zh={err.wrongZh}
+                              pinyin={err.wrongPinyin}
+                              vi={err.wrongVi}
+                              mode="full"
+                              tone="seal"
+                              size="sm"
+                            />
+                            <ChineseTextBlock
+                              label="Sửa chuẩn"
+                              zh={err.correctZh}
+                              pinyin={err.correctPinyin}
+                              vi={err.correctVi}
+                              mode="full"
+                              tone="jade"
+                              showAudio
+                              size="sm"
+                            />
+                            <p className="text-[var(--text-secondary)]">{err.whyWrongVi}</p>
                           </div>
                         ))}
                       </div>
@@ -409,15 +472,28 @@ export const GrammarAcademyPage: React.FC = () => {
                       <div className="space-y-2">
                         <h3 className="text-sm font-semibold">So sánh với cấu trúc tương tự</h3>
                         {current.similarStructureComparison.map((cmp) => (
-                          <div key={cmp.targetPattern} className="space-y-1 rounded-lg border border-[var(--border-subtle)] p-3 text-xs">
+                          <div key={cmp.targetPattern} className="space-y-2 rounded-lg border border-[var(--border-subtle)] p-3 text-xs">
                             <p className="font-semibold">{cmp.targetPattern}</p>
                             <p>{cmp.differenceVi}</p>
-                            <p className="font-hanzi text-sm text-[var(--brand-jade)]">
-                              Đúng: {cmp.correctExample.zh} ({cmp.correctExample.vi})
-                            </p>
-                            <p className="font-hanzi text-sm text-[var(--accent-seal)]">
-                              Sai: {cmp.wrongSentence} ({cmp.whyWrongVi})
-                            </p>
+                            <ChineseTextBlock
+                              label="Cách dùng đúng"
+                              zh={cmp.correctExample.zh}
+                              pinyin={cmp.correctPinyin ?? cmp.correctExample.pinyin}
+                              vi={cmp.correctVi ?? cmp.correctExample.vi}
+                              mode="full"
+                              tone="jade"
+                              showAudio
+                              size="sm"
+                            />
+                            <ChineseTextBlock
+                              label="Tránh câu sai"
+                              zh={cmp.wrongSentence}
+                              pinyin={cmp.wrongPinyin}
+                              vi={cmp.whyWrongVi}
+                              mode="full"
+                              tone="seal"
+                              size="sm"
+                            />
                           </div>
                         ))}
                       </div>

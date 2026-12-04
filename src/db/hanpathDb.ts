@@ -9,6 +9,7 @@ export interface UserPreferences {
   targetMonths: number;
   includeListening: boolean;
   scriptVariant: "simplified" | "traditional";
+  chineseTextMode?: "hanzi_only" | "hanzi_pinyin" | "hanzi_vi" | "full";
   themeMode: "light" | "dark" | "system";
   reducedMotion: boolean;
   fontScale: number;
@@ -217,6 +218,7 @@ export const DEFAULT_PREFERENCES: UserPreferences = {
   targetMonths: 20,
   includeListening: true,
   scriptVariant: "simplified",
+  chineseTextMode: "full",
   themeMode: "light",
   reducedMotion: false,
   fontScale: 1,

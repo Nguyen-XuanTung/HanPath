@@ -1,8 +1,10 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
-import { AlertCircle, CheckCircle2, Mic, Square, MessageSquare } from "lucide-react";
+import { AlertCircle, Mic, Square, MessageSquare } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import { evaluateChineseWriting } from "@domain/writing-evaluator/writingEvaluator";
 import type { HskLevel, SpeakingTask } from "@domain/schemas";
+import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
+import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
 import { PictureSpeakingPanel } from "@ui/components/PictureSpeakingPanel";
 
@@ -39,7 +41,17 @@ export const SpeakingStudioPage: React.FC = () => {
   const [transcript, setTranscript] = useState("");
   const [transcriptSource, setTranscriptSource] = useState<"web_speech" | "manual_input">("manual_input");
   const [sttSupported, setSttSupported] = useState<boolean>(false);
-  const [turns, setTurns] = useState<Array<{ role: "tutor" | "learner"; textZh: string; feedbackVi?: string }>>([]);
+  const [turns, setTurns] = useState<
+    Array<{
+      role: "tutor" | "learner";
+      textZh: string;
+      pinyin?: string;
+      vi?: string;
+      feedbackVi?: string;
+      correctedText?: string;
+      hasError?: boolean;
+    }>
+  >([]);
   const [prepLeft, setPrepLeft] = useState<number>(0);
   const [speakLeft, setSpeakLeft] = useState<number>(0);
 
@@ -69,7 +81,14 @@ export const SpeakingStudioPage: React.FC = () => {
 
   useEffect(() => {
     if (!current) return;
-    setTurns([{ role: "tutor", textZh: current.promptZh }]);
+    setTurns([
+      {
+        role: "tutor",
+        textZh: current.promptZh,
+        pinyin: current.promptPinyin,
+        vi: current.promptVi ?? current.scenarioVi
+      }
+    ]);
     setTranscript("");
     setAudioUrl(null);
     setMicError(null);
@@ -184,13 +203,25 @@ export const SpeakingStudioPage: React.FC = () => {
 
     const nextTurns: typeof turns = [
       ...turns,
-      { role: "learner", textZh: text, feedbackVi: feedback }
+      {
+        role: "learner",
+        textZh: text,
+        feedbackVi: feedback,
+        correctedText: hasError ? evalRes.correctedText : undefined,
+        hasError
+      }
     ];
 
     const followUpIdx = turns.filter((t) => t.role === "learner").length;
     const nextPrompt = current.followUpQuestionsZh[followUpIdx];
+    const nextMeta = current.followUpQuestionsMeta?.[followUpIdx];
     if (nextPrompt && (mode === "practice" ? !hasError : true)) {
-      nextTurns.push({ role: "tutor", textZh: nextPrompt });
+      nextTurns.push({
+        role: "tutor",
+        textZh: nextPrompt,
+        pinyin: nextMeta?.pinyin,
+        vi: nextMeta?.vi
+      });
     }
 
     setTurns(nextTurns);
@@ -340,7 +371,7 @@ export const SpeakingStudioPage: React.FC = () => {
                   {turns.map((t, i) => (
                     <div
                       key={i}
-                      className={`rounded-lg p-3 text-sm ${
+                      className={`space-y-2 rounded-lg p-3 text-sm ${
                         t.role === "tutor"
                           ? "border border-[var(--border-subtle)] bg-[var(--bg-surface)]"
                           : "border border-[var(--brand-jade)]/40 bg-[var(--brand-jade-soft)]/40"
@@ -352,15 +383,28 @@ export const SpeakingStudioPage: React.FC = () => {
                         </span>
                         <AudioButton textZh={t.textZh} label="Nghe" />
                       </div>
-                      <p className="font-hanzi mt-1 text-lg">{t.textZh}</p>
-                      {i === 0 && mode === "practice" && (
-                        <PinyinText pinyin={current.promptPinyin} className="text-xs" />
-                      )}
-                      {t.feedbackVi && (
-                        <p className="mt-1.5 flex items-start gap-1 text-xs text-[var(--text-primary)]">
-                          <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[var(--brand-jade)]" />
-                          <span>{t.feedbackVi}</span>
-                        </p>
+                      <ChineseTextBlock
+                        zh={t.textZh}
+                        pinyin={t.pinyin}
+                        vi={t.vi}
+                        examLock={mode === "exam" && t.role === "tutor"}
+                        mode="full"
+                        size="sm"
+                      />
+                      {t.role === "learner" && t.feedbackVi && mode === "practice" && (
+                        <CorrectiveFeedbackCard
+                          isCorrect={!t.hasError}
+                          userAnswer={t.textZh}
+                          correctAnswer={t.correctedText}
+                          explanationVi={`${t.feedbackVi} (Lưu ý: hệ thống chỉ kiểm tra câu chữ từ transcript, không tự chấm thanh điệu giọng thu âm.)`}
+                          similarExamples={[
+                            {
+                              zh: current.sampleResponseZh,
+                              pinyin: current.sampleResponsePinyin ?? "",
+                              vi: current.sampleResponseVi
+                            }
+                          ]}
+                        />
                       )}
                     </div>
                   ))}
@@ -371,9 +415,10 @@ export const SpeakingStudioPage: React.FC = () => {
                     <p className="font-semibold text-[var(--text-muted)]">Cụm câu gợi ý theo trình độ:</p>
                     <div className="flex flex-wrap gap-2">
                       {current.usefulPhrases.map((p) => (
-                        <div key={p.id} className="rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-2.5 py-1.5">
-                          <span className="font-hanzi text-sm font-medium">{p.zh}</span>{" "}
-                          <span className="text-[var(--text-muted)]">({p.vi})</span>
+                        <div key={p.id} className="rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-2.5 py-1.5 space-y-0.5">
+                          <p className="font-hanzi text-sm font-medium">{p.zh}</p>
+                          <PinyinText pinyin={p.pinyin} className="block text-[11px]" />
+                          <p className="text-[var(--text-muted)]">{p.vi}</p>
                         </div>
                       ))}
                     </div>
@@ -436,11 +481,17 @@ export const SpeakingStudioPage: React.FC = () => {
                 </div>
 
                 {mode === "practice" && (
-                  <div className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 text-xs">
-                    <p className="font-semibold text-[var(--brand-jade)]">Câu trả lời mẫu tham khảo:</p>
-                    <p className="font-hanzi mt-1 text-base">{current.sampleResponseZh}</p>
-                    <p className="text-[var(--text-secondary)]">{current.sampleResponseVi}</p>
-                  </div>
+                  <ChineseTextBlock
+                    label="Câu trả lời mẫu tham khảo"
+                    zh={current.sampleResponseZh}
+                    pinyin={current.sampleResponsePinyin}
+                    vi={current.sampleResponseVi}
+                    mode="full"
+                    allowModeToggle
+                    showAudio
+                    tone="jade"
+                    size="sm"
+                  />
                 )}
               </Card>
             </>

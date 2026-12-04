@@ -14,6 +14,8 @@ import {
 } from "@domain/exams/examComposer";
 import type { ExamPoolQuestion, HskLevel } from "@domain/schemas";
 import { HSK_2_0_REFERENCE, HSK_3_0_SPEC } from "@domain/syllabus/examSpecs";
+import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
+import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { HanziStrokePad } from "@ui/components/HanziStrokePad";
 import { AudioButton, Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
 import { useAppState } from "@ui/context/AppStateContext";
@@ -49,21 +51,23 @@ const HSK_TIPS_VI: Record<HskLevel, { strategyVi: string; trapsVi: string }> = {
 
 const HSKK_PROMPTS: Record<
   "beginner" | "intermediate" | "advanced",
-  Array<{ id: string; partTitle: string; promptZh: string; promptVi: string; guideVi: string }>
+  Array<{ id: string; partTitle: string; promptZh: string; promptPinyin: string; promptVi: string; guideVi: string }>
 > = {
   beginner: [
     {
       id: "hskk-b-1",
       partTitle: "Phần 1: Nghe và nhắc lại",
       promptZh: "我每天早上七点半坐地铁去公司上班。",
-      promptVi: "Nghe câu mẫu rồi nhắc lại chính xác thanh điệu.",
+      promptPinyin: "wǒ měitiān zǎoshang qī diǎn bàn zuò dìtiě qù gōngsī shàngbān.",
+      promptVi: "Mỗi sáng tôi đi tàu điện ngầm đến công ty làm việc lúc 7 giờ rưỡi.",
       guideVi: "Giữ nhịp rõ cụm 每天早上 / 七点半 / 坐地铁."
     },
     {
       id: "hskk-b-2",
       partTitle: "Phần 3: Trả lời theo chủ đề",
       promptZh: "请介绍一下你最喜欢的季节以及原因。",
-      promptVi: "Giới thiệu mùa em thích nhất trong năm và nêu lý do (nói khoảng 45 giây).",
+      promptPinyin: "qǐng jièshào yíxià nǐ zuì xǐhuan de jìjié yǐjí yuányīn.",
+      promptVi: "Hãy giới thiệu mùa em thích nhất trong năm và nêu lý do (nói khoảng 45 giây).",
       guideVi: "Nêu tên mùa, thời tiết ra sao, và hoạt động thường làm."
     }
   ],
@@ -72,14 +76,16 @@ const HSKK_PROMPTS: Record<
       id: "hskk-i-1",
       partTitle: "Phần 2: Mô tả tình huống / tranh",
       promptZh: "两位同事正在办公室讨论下周出差的安排。",
-      promptVi: "Mô tả hai đồng nghiệp đang trao đổi kế hoạch công tác tuần tới.",
+      promptPinyin: "liǎng wèi tóngshì zhèngzài bàngōngshì tǎolùn xià zhōu chūchāi de ānpái.",
+      promptVi: "Hai đồng nghiệp đang thảo luận kế hoạch đi công tác tuần tới trong văn phòng.",
       guideVi: "Nêu ai, đang ở đâu, làm gì và dự đoán kết quả."
     },
     {
       id: "hskk-i-2",
       partTitle: "Phần 3: Trả lời câu hỏi mở rộng",
       promptZh: "你觉得周末在家休息好，还是出去旅游好？为什么？",
-      promptVi: "Cuối tuần nghỉ ngơi ở nhà hay đi du lịch tốt hơn? Hãy trình bày khoảng 1 đến 2 phút.",
+      promptPinyin: "nǐ juéde zhōumò zài jiā xiūxi hǎo, háishi chūqù lǚyóu hǎo? Wèishénme?",
+      promptVi: "Bạn thấy cuối tuần nghỉ ngơi ở nhà tốt hơn hay đi du lịch tốt hơn? Tại sao?",
       guideVi: "Dùng cặp liên từ 虽然...但是... hoặc 一方面...另一方面...."
     }
   ],
@@ -88,14 +94,16 @@ const HSKK_PROMPTS: Record<
       id: "hskk-a-1",
       partTitle: "Phần 1: Nghe và thuật lại nội dung",
       promptZh: "近年来，越来越多人开始把阅读纸质书当作放松心情和深度思考的方式。",
-      promptVi: "Nghe đoạn tin và thuật lại ý chính bằng lời của em.",
+      promptPinyin: "jìnniánlái, yuèláiyuè duō rén kāishǐ bǎ yuèdú zhǐzhì shū dàngzuò fàngsōng xīnqíng hé shēndù sīkǎo de fāngshì.",
+      promptVi: "Những năm gần đây, ngày càng nhiều người coi việc đọc sách giấy là cách thư giãn tinh thần và suy nghĩ sâu.",
       guideVi: "Không cần nhớ từng chữ, ưu tiên tóm tắt đúng quan hệ nguyên nhân kết quả."
     },
     {
       id: "hskk-a-2",
       partTitle: "Phần 3: Trình bày quan điểm",
       promptZh: "有人认为工作效率比工作时间更重要，你怎么看？",
-      promptVi: "Nêu quan điểm về việc hiệu suất làm việc quan trọng hơn số giờ làm việc (2.5 phút).",
+      promptPinyin: "yǒurén rènwéi gōngzuò xiàolǜ bǐ gōngzuò shíjiān gèng zhòngyào, nǐ zěnme kàn?",
+      promptVi: "Có người cho rằng hiệu suất công việc quan trọng hơn thời gian làm việc, bạn nghĩ sao?",
       guideVi: "Trình bày luận điểm rõ ràng, đưa ít nhất một ví dụ thực tế và câu kết."
     }
   ]
@@ -120,6 +128,9 @@ export const ExamCenterPage: React.FC = () => {
   const [listenPlayCounts, setListenPlayCounts] = useState<Record<string, number>>({});
   const [gradedResult, setGradedResult] = useState<GradedMockExamResult | null>(null);
   const [savedToErrorNotebook, setSavedToErrorNotebook] = useState(false);
+  const [retryState, setRetryState] = useState<
+    Record<string, { open: boolean; val: string; ok: boolean | null }>
+  >({});
 
   // HSKK Simulator
   const [hskkTier, setHskkTier] = useState<"beginner" | "intermediate" | "advanced">("beginner");
@@ -177,6 +188,7 @@ export const ExamCenterPage: React.FC = () => {
     setListenPlayCounts({});
     setGradedResult(null);
     setSavedToErrorNotebook(false);
+    setRetryState({});
     setSecondsLeft(
       sectionOnly === "all"
         ? effectiveExam.descriptor.totalMinutes * 60
@@ -651,22 +663,38 @@ export const ExamCenterPage: React.FC = () => {
                             <Button
                               size="sm"
                               variant="secondary"
-                              disabled={played >= 2}
+                              disabled={!gradedResult && played >= 2}
                               onClick={() => handlePlayListeningPrompt(q)}
                             >
                               <Volume2 className="h-3.5 w-3.5" />
-                              Phát câu nghe TTS ({played}/2 lượt)
+                              {gradedResult
+                                ? "Nghe lại câu này (chữa bài)"
+                                : `Phát câu nghe TTS (${played}/2 lượt)`}
                             </Button>
                             {gradedResult && (
-                              <div className="text-xs text-[var(--text-secondary)]">
-                                Transcript: <span className="font-zh">{q.stimulusZh}</span> ({q.pinyin})
-                              </div>
+                              <ChineseTextBlock
+                                label="Transcript sau khi nộp bài"
+                                zh={q.stimulusZh}
+                                pinyin={q.pinyin}
+                                vi={q.stimulusVi}
+                                mode="full"
+                                allowModeToggle
+                                showAudio
+                                size="sm"
+                              />
                             )}
                           </div>
                         ) : (
-                          <div className="rounded-lg bg-[var(--bg-subtle)] p-3 font-zh text-base">
-                            {q.stimulusZh}
-                          </div>
+                          <ChineseTextBlock
+                            zh={q.stimulusZh}
+                            pinyin={gradedResult ? q.pinyin : undefined}
+                            vi={gradedResult ? q.stimulusVi : undefined}
+                            examLock={!gradedResult}
+                            mode={gradedResult ? "full" : "hanzi_only"}
+                            allowModeToggle={Boolean(gradedResult)}
+                            showAudio={Boolean(gradedResult)}
+                            size="md"
+                          />
                         )}
 
                         {q.options.length > 0 ? (
@@ -731,33 +759,121 @@ export const ExamCenterPage: React.FC = () => {
                           </div>
                         )}
 
-                        {gradedResult && (
-                          <div className="space-y-1.5 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-subtle)] p-2.5 text-xs">
-                            <div>
-                              <strong>Đáp án chuẩn: </strong>
-                              <span className="font-zh text-[var(--brand-jade)]">
-                                {q.correctAnswer}
-                              </span>
+                        {gradedResult && (() => {
+                          const wrongSet = new Set(gradedResult.wrongQuestions.map((w) => w.id));
+                          const isQCorrect = !wrongSet.has(q.id);
+                          const rState = retryState[q.id];
+                          return (
+                            <div className="space-y-3">
+                              <CorrectiveFeedbackCard
+                                isCorrect={isQCorrect}
+                                promptVi={q.promptVi}
+                                stimulusZh={q.stimulusZh}
+                                stimulusPinyin={q.pinyin}
+                                stimulusVi={q.stimulusVi}
+                                userAnswer={userVal || "(bỏ trống)"}
+                                correctAnswer={q.correctAnswer}
+                                correctAnswerPinyin={q.correctAnswerPinyin}
+                                correctAnswerVi={q.correctAnswerVi}
+                                fullSentenceZh={q.fullSentenceZh}
+                                fullSentencePinyin={q.fullSentencePinyin}
+                                fullSentenceVi={q.fullSentenceVi}
+                                optionsMeta={q.optionsMeta}
+                                explanationVi={q.explanationVi}
+                                similarExamples={q.similarExample ? [q.similarExample] : undefined}
+                                retryLabelVi="Luyện lại câu này"
+                                onRetry={() =>
+                                  setRetryState((prev) => ({
+                                    ...prev,
+                                    [q.id]: { open: true, val: "", ok: null }
+                                  }))
+                                }
+                                links={[
+                                  {
+                                    labelVi: "Ôn từ liên quan",
+                                    to: `/vocabulary?q=${encodeURIComponent(q.correctAnswer.slice(0, 4))}`
+                                  },
+                                  { labelVi: "Xem mẫu ngữ pháp", to: "/grammar" },
+                                  { labelVi: `Bài học HSK ${selectedLevel}`, to: `/hsk/${selectedLevel}` }
+                                ]}
+                              />
+
+                              {rState?.open && (
+                                <div className="space-y-2 rounded-lg border border-[var(--brand-jade)]/45 bg-[var(--bg-canvas)] p-3 text-xs">
+                                  <p className="font-semibold text-[var(--brand-jade)]">
+                                    Luyện lại trực tiếp câu hỏi này:
+                                  </p>
+                                  {q.options.length > 0 ? (
+                                    <div className="grid gap-1.5 sm:grid-cols-2">
+                                      {q.options.map((opt) => (
+                                        <button
+                                          key={opt}
+                                          type="button"
+                                          onClick={() => {
+                                            const ok = opt.trim() === q.correctAnswer.trim();
+                                            setRetryState((prev) => ({
+                                              ...prev,
+                                              [q.id]: { open: true, val: opt, ok }
+                                            }));
+                                          }}
+                                          className={`cursor-pointer rounded border px-2.5 py-1.5 text-left ${
+                                            rState.val === opt
+                                              ? rState.ok
+                                                ? "border-[var(--brand-jade)] bg-[var(--brand-jade-soft)] font-semibold"
+                                                : "border-[var(--accent-seal)] bg-[var(--accent-seal-soft)]"
+                                              : "border-[var(--border-subtle)] bg-[var(--bg-surface)]"
+                                          }`}
+                                        >
+                                          {opt}
+                                        </button>
+                                      ))}
+                                    </div>
+                                  ) : (
+                                    <div className="flex flex-wrap gap-2">
+                                      <input
+                                        type="text"
+                                        value={rState.val}
+                                        onChange={(e) =>
+                                          setRetryState((prev) => ({
+                                            ...prev,
+                                            [q.id]: { open: true, val: e.target.value, ok: null }
+                                          }))
+                                        }
+                                        placeholder="Gõ lại đáp án chuẩn..."
+                                        className="font-hanzi min-w-0 flex-1 rounded border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1.5"
+                                      />
+                                      <Button
+                                        size="sm"
+                                        onClick={() => {
+                                          const ok =
+                                            rState.val.replace(/\s+/g, "") ===
+                                            q.correctAnswer.replace(/\s+/g, "");
+                                          setRetryState((prev) => ({
+                                            ...prev,
+                                            [q.id]: { open: true, val: rState.val, ok }
+                                          }));
+                                        }}
+                                      >
+                                        Kiểm tra lại
+                                      </Button>
+                                    </div>
+                                  )}
+                                  {rState.ok !== null && (
+                                    <p
+                                      className={`font-semibold ${
+                                        rState.ok ? "text-[var(--brand-jade)]" : "text-[var(--accent-seal)]"
+                                      }`}
+                                    >
+                                      {rState.ok
+                                        ? "Chính xác! Bạn đã nắm được câu này."
+                                        : "Chưa khớp. Đối chiếu lại phần đáp án và Pinyin bên trên rồi thử lại."}
+                                    </p>
+                                  )}
+                                </div>
+                              )}
                             </div>
-                            {userVal !== q.correctAnswer && (
-                              <p className="text-[var(--accent-seal)]">
-                                Vì sao chưa đúng: phương án "{userVal || "(bỏ trống)"}" chưa khớp với ngữ cảnh hoặc cấu trúc yêu cầu của câu hỏi.
-                              </p>
-                            )}
-                            <p className="text-[var(--text-secondary)]">{q.explanationVi}</p>
-                            <div className="flex flex-wrap gap-3 pt-1">
-                              <Link to={`/vocabulary?q=${encodeURIComponent(q.correctAnswer.slice(0, 4))}`} className="font-medium text-[var(--brand-jade)] underline">
-                                Ôn từ liên quan
-                              </Link>
-                              <Link to="/grammar" className="font-medium text-[var(--brand-jade)] underline">
-                                Xem mẫu ngữ pháp
-                              </Link>
-                              <Link to={`/hsk/${selectedLevel}`} className="font-medium text-[var(--brand-jade)] underline">
-                                Bài học HSK {selectedLevel}
-                              </Link>
-                            </div>
-                          </div>
-                        )}
+                          );
+                        })()}
                       </Card>
                     );
                   })}
@@ -819,10 +935,14 @@ export const ExamCenterPage: React.FC = () => {
                   <Badge tone="jade">{item.partTitle}</Badge>
                   <AudioButton textZh={item.promptZh} />
                 </div>
-                <p className="text-xs text-[var(--text-secondary)]">{item.promptVi}</p>
-                <div className="rounded-lg bg-[var(--bg-subtle)] p-3 font-zh text-base">
-                  {item.promptZh}
-                </div>
+                <ChineseTextBlock
+                  zh={item.promptZh}
+                  pinyin={item.promptPinyin}
+                  vi={item.promptVi}
+                  mode="full"
+                  allowModeToggle
+                  size="sm"
+                />
                 <p className="text-xs text-[var(--text-muted)]">Gợi ý: {item.guideVi}</p>
                 <textarea
                   rows={3}

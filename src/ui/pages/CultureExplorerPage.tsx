@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useState } from "react";
-import { CheckCircle2, Globe, MapPin, Search } from "lucide-react";
+import { Globe, MapPin, Search } from "lucide-react";
 import type { CultureExplorerItem, HskLevel } from "@domain/schemas";
+import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
 import { VisualAssetFigure } from "@ui/components/VisualAssetFigure";
 
@@ -240,10 +241,26 @@ export const CultureExplorerPage: React.FC = () => {
                         ))}
                       </div>
                       {answered && (
-                        <p className="flex items-center gap-1 text-xs text-[var(--brand-jade)]">
-                          <CheckCircle2 className="h-3.5 w-3.5" />
-                          {q.explanationVi}
-                        </p>
+                        <CorrectiveFeedbackCard
+                          isCorrect={picked === q.correctIndex}
+                          promptVi={q.promptVi}
+                          userAnswer={q.options[picked] ?? ""}
+                          correctAnswer={q.options[q.correctIndex] ?? ""}
+                          optionsMeta={q.optionsMeta}
+                          explanationVi={q.explanationVi}
+                          evidenceQuote={{
+                            zh: q.evidenceQuoteZh ?? current.chineseText,
+                            pinyin: q.evidenceQuotePinyin ?? current.chinesePinyin,
+                            vi: q.evidenceQuoteVi ?? current.chineseTranslationVi
+                          }}
+                          onRetry={() =>
+                            setPickedOpt((p) => {
+                              const next = { ...p };
+                              delete next[q.id];
+                              return next;
+                            })
+                          }
+                        />
                       )}
                     </div>
                   );

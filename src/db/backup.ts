@@ -31,6 +31,7 @@ const UserPreferencesSchema: z.ZodType<UserPreferences> = z.object({
   targetMonths: z.number(),
   includeListening: z.boolean(),
   scriptVariant: z.enum(["simplified", "traditional"]),
+  chineseTextMode: z.enum(["hanzi_only", "hanzi_pinyin", "hanzi_vi", "full"]).optional(),
   themeMode: z.enum(["light", "dark", "system"]),
   reducedMotion: z.boolean(),
   fontScale: z.number(),

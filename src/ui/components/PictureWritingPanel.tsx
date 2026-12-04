@@ -7,7 +7,9 @@ import {
   evaluateChineseWriting
 } from "@domain/writing-evaluator/writingEvaluator";
 import type { HskLevel, PictureWriting } from "@domain/schemas";
-import { Badge, Button, Card, PinyinText } from "@ui/components/Primitives";
+import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
+import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
+import { Badge, Button, Card } from "@ui/components/Primitives";
 import { VisualAssetFigure } from "@ui/components/VisualAssetFigure";
 
 export const PictureWritingPanel: React.FC<{ initialLevel?: HskLevel | 0 }> = ({
@@ -23,6 +25,7 @@ export const PictureWritingPanel: React.FC<{ initialLevel?: HskLevel | 0 }> = ({
   const [submitted, setSubmitted] = useState(false);
   const [correctedText, setCorrectedText] = useState("");
   const [diagMessages, setDiagMessages] = useState<string[]>([]);
+  const [isCleanPass, setIsCleanPass] = useState(true);
 
   useEffect(() => {
     fetch("/data/visual/picture-writing.json")
@@ -77,9 +80,10 @@ export const PictureWritingPanel: React.FC<{ initialLevel?: HskLevel | 0 }> = ({
     });
     setCorrectedText(res.correctedText);
     setRewriteDraft(res.correctedText);
+    setIsCleanPass(res.isCleanPass);
     setDiagMessages(
       res.diagnostics.length > 0
-        ? res.diagnostics.map((d) => `${d.explanationVi} (Gợi ý sửa: ${d.minimalFix})`)
+        ? res.diagnostics.map((d) => d.explanationVi)
         : ["Bố cục và cách dùng từ phù hợp mục tiêu. Em có thể đối chiếu thêm với bài mẫu vừa mở khóa."]
     );
     setSubmitted(true);
@@ -263,21 +267,34 @@ export const PictureWritingPanel: React.FC<{ initialLevel?: HskLevel | 0 }> = ({
 
               {submitted && (
                 <div className="space-y-4 border-t border-[var(--border-subtle)] pt-4">
-                  <div className="rounded-xl border border-[var(--brand-jade)]/40 bg-[var(--brand-jade-soft)]/25 p-3 text-xs space-y-1">
-                    {diagMessages.map((msg) => (
-                      <p key={msg}>{msg}</p>
-                    ))}
-                    <p className="pt-1 font-hanzi text-sm text-[var(--text-primary)]">
-                      Bản chỉnh tối thiểu: {correctedText}
-                    </p>
-                  </div>
+                  <CorrectiveFeedbackCard
+                    isCorrect={isCleanPass}
+                    userAnswer={draft.trim()}
+                    correctAnswer={!isCleanPass && correctedText !== draft.trim() ? correctedText : undefined}
+                    explanationVi={diagMessages.join(" ")}
+                    similarExamples={[
+                      {
+                        zh: current.referenceAnswerZh,
+                        pinyin: current.referencePinyin,
+                        vi: current.referenceAnswerVi ?? current.referenceNotesVi
+                      }
+                    ]}
+                    onRetry={() => {
+                      setDraft("");
+                      setSubmitted(false);
+                    }}
+                  />
 
-                  <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3.5 space-y-1.5">
-                    <p className="text-xs font-semibold text-[var(--brand-jade)]">Bài mẫu tham khảo (mở khóa sau khi nộp)</p>
-                    <p className="font-hanzi text-base leading-relaxed">{current.referenceAnswerZh}</p>
-                    <PinyinText pinyin={current.referencePinyin} />
-                    <p className="text-xs text-[var(--text-secondary)]">{current.referenceNotesVi}</p>
-                  </div>
+                  <ChineseTextBlock
+                    label="Bài mẫu tham khảo (mở khóa sau khi nộp)"
+                    zh={current.referenceAnswerZh}
+                    pinyin={current.referencePinyin}
+                    vi={current.referenceAnswerVi ?? current.referenceNotesVi}
+                    mode="full"
+                    allowModeToggle
+                    tone="jade"
+                    showAudio
+                  />
 
                   <div className="space-y-2">
                     <p className="flex items-center gap-1.5 text-xs font-semibold">

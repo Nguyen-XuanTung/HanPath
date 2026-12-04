@@ -4,6 +4,7 @@ import { Info } from "lucide-react";
 import { db, type HanziPracticeRecord } from "@db/hanpathDb";
 import { createInitialCard, scheduleFSRSReview, seedEntityDimensions } from "@domain/fsrs/fsrsEngine";
 import type { HanziEntry, HskLevel, IllustratedHanzi, VocabEntry } from "@domain/schemas";
+import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
 import { AudioButton, Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
 import { HanziStrokePad, type HanziPadMode } from "@ui/components/HanziStrokePad";
 import { VisualAssetFigure } from "@ui/components/VisualAssetFigure";
@@ -67,6 +68,12 @@ export const HanziLabPage: React.FC = () => {
   const [selectedChar, setSelectedChar] = useState<string>(searchParams.get("char") || "好");
   const [padMode, setPadMode] = useState<HanziPadMode>("trace");
   const [history, setHistory] = useState<HanziPracticeRecord[]>([]);
+  const [lastResult, setLastResult] = useState<{
+    char: string;
+    mode: HanziPadMode;
+    mistakes: number;
+    strokeCount: number;
+  } | null>(null);
   const [tab, setTab] = useState<"lab" | "families" | "illustrations">("lab");
   const [illustrations, setIllustrations] = useState<IllustratedHanzi[]>([]);
   const [illKindFilter, setIllKindFilter] = useState<"all" | IllustratedHanzi["illustrationKind"]>("all");
@@ -132,6 +139,7 @@ export const HanziLabPage: React.FC = () => {
 
   const selectChar = (ch: string) => {
     setSelectedChar(ch);
+    setLastResult(null);
     setSearchParams({ char: ch });
   };
 
@@ -141,6 +149,7 @@ export const HanziLabPage: React.FC = () => {
     mistakes: number;
     strokeCount: number;
   }) => {
+    setLastResult(res);
     const now = new Date();
     const rec: HanziPracticeRecord = {
       char: res.char,
@@ -186,7 +195,9 @@ export const HanziLabPage: React.FC = () => {
           category: "hanzi_mistake",
           hskLevel: currentHanzi.writingLevel ?? currentHanzi.recognitionLevel,
           originalInput: `Viết chữ ${currentHanzi.char} (nhầm ${res.mistakes} nét)`,
-          correctedAnswer: `${currentHanzi.char} (${currentHanzi.strokeCount} nét)`,
+          correctedAnswer: currentHanzi.char,
+          correctedPinyin: currentHanzi.pinyin.join(", "),
+          correctedVi: currentHanzi.viMeaning,
           explanationVi: `${currentHanzi.attestedAnalysis} Cần ôn lại thứ tự nét ở chế độ Từng nét.`,
           relatedKnowledgeId: currentHanzi.char,
           relatedKnowledgeLabel: `Chữ ${currentHanzi.char}`,
@@ -344,6 +355,77 @@ export const HanziLabPage: React.FC = () => {
                     mode={padMode}
                     onPracticeComplete={(res) => void handlePracticeComplete(res)}
                   />
+
+                  {lastResult && lastResult.char === currentHanzi.char && (
+                    <div
+                      className={`space-y-3 rounded-xl border p-3.5 text-xs ${
+                        lastResult.mistakes === 0
+                          ? "border-[var(--brand-jade)]/45 bg-[var(--brand-jade-soft)]/25"
+                          : "border-[var(--accent-seal)]/45 bg-[var(--accent-seal-soft)]/20"
+                      }`}
+                    >
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <span className="font-semibold">
+                          {lastResult.mistakes === 0
+                            ? `Hoàn thành chữ ${currentHanzi.char} chuẩn ${lastResult.strokeCount} nét, 0 lỗi!`
+                            : `Cần chú ý thứ tự nét chữ ${currentHanzi.char} (nhầm ${lastResult.mistakes} lần trên ${lastResult.strokeCount} nét)`}
+                        </span>
+                        <Badge tone={lastResult.mistakes === 0 ? "jade" : "seal"}>
+                          Bộ {currentHanzi.radical} · {currentHanzi.strokeCount} nét
+                        </Badge>
+                      </div>
+                      <ChineseTextBlock
+                        label="Chữ chuẩn và nghĩa"
+                        zh={currentHanzi.char}
+                        pinyin={currentHanzi.pinyin.join(", ")}
+                        vi={`${currentHanzi.viMeaning}${currentHanzi.hanViet ? ` (Hán Việt: ${currentHanzi.hanViet})` : ""}`}
+                        mode="full"
+                        showAudio
+                        size="md"
+                      />
+                      <p className="text-[var(--text-secondary)]">
+                        <strong>Thành phần có căn cứ:</strong>{" "}
+                        {currentHanzi.attestedAnalysis || currentHanzi.decomposition}
+                      </p>
+                      {currentHanzi.confusableChars.length > 0 && (
+                        <div className="space-y-1">
+                          <p className="font-semibold text-[var(--accent-seal)]">
+                            Đối chiếu chữ dễ viết nhầm:
+                          </p>
+                          <div className="flex flex-wrap gap-2">
+                            {currentHanzi.confusableChars.map((cc) => {
+                              const matchH = hanziList.find((x) => x.char === cc);
+                              return (
+                                <button
+                                  key={cc}
+                                  type="button"
+                                  onClick={() => selectChar(cc)}
+                                  className="cursor-pointer rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-2.5 py-1 text-left hover:border-[var(--brand-jade)]"
+                                >
+                                  <span className="font-hanzi text-base font-bold">{cc}</span>
+                                  {matchH && (
+                                    <span className="ml-1.5 text-[11px] text-[var(--text-secondary)]">
+                                      ({matchH.pinyin[0]}: {matchH.viMeaning.split(";")[0]})
+                                    </span>
+                                  )}
+                                </button>
+                              );
+                            })}
+                          </div>
+                        </div>
+                      )}
+                      {lastResult.mistakes > 0 && (
+                        <div className="flex flex-wrap gap-2">
+                          <Button size="sm" variant="secondary" onClick={() => setPadMode("animation")}>
+                            Xem animation thứ tự nét
+                          </Button>
+                          <Button size="sm" variant="secondary" onClick={() => setPadMode("step")}>
+                            Luyện lại từng nét
+                          </Button>
+                        </div>
+                      )}
+                    </div>
+                  )}
 
                   <div className="flex items-start gap-2 rounded-lg bg-[var(--bg-canvas)] p-3 text-xs text-[var(--text-secondary)]">
                     <Info className="mt-0.5 h-4 w-4 shrink-0 text-[var(--brand-jade)]" />

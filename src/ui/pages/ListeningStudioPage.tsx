@@ -1,10 +1,12 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
-import { CheckCircle2, EyeOff, Headphones, Mic, Plus, Square } from "lucide-react";
+import { EyeOff, Headphones, Mic, Plus, Square } from "lucide-react";
 import { db, type ExternalListeningRecord } from "@db/hanpathDb";
 import { useAppState } from "@ui/context/AppStateContext";
 import { normalizeChineseInput } from "@domain/curriculum/lessonEngine";
 import type { HskLevel, ListeningTask } from "@domain/schemas";
-import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
+import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
+import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
+import { AudioButton, Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
 
 const MODE_LABELS: Record<ListeningTask["mode"], string> = {
   tone_id: "Nhận diện thanh điệu",
@@ -284,9 +286,22 @@ export const ListeningStudioPage: React.FC = () => {
                     Kiểm tra chính tả
                   </Button>
                   {dictationChecked !== null && (
-                    <Badge tone={dictationChecked ? "jade" : "seal"}>
-                      {dictationChecked ? "Chép chính xác!" : "Còn sai khác (xem transcript bên dưới)"}
-                    </Badge>
+                    <CorrectiveFeedbackCard
+                      isCorrect={dictationChecked}
+                      userAnswer={dictationInput.trim()}
+                      correctAnswer={current.transcriptZh}
+                      correctAnswerPinyin={current.transcriptPinyin}
+                      correctAnswerVi={current.transcriptVi}
+                      explanationVi={
+                        dictationChecked
+                          ? "Nghe chép chính xác toàn bộ câu!"
+                          : "Hãy đối chiếu chữ Hán, thanh điệu và dấu câu với transcript chuẩn bên trên."
+                      }
+                      onRetry={() => {
+                        setDictationInput("");
+                        setDictationChecked(null);
+                      }}
+                    />
                   )}
                 </div>
               )}
@@ -335,10 +350,30 @@ export const ListeningStudioPage: React.FC = () => {
                         ))}
                       </div>
                       {answered && (!examMode || submittedExam) && (
-                        <p className="flex items-center gap-1 text-xs text-[var(--text-secondary)]">
-                          <CheckCircle2 className="h-3.5 w-3.5 text-[var(--brand-jade)]" />
-                          {q.explanationVi}
-                        </p>
+                        <CorrectiveFeedbackCard
+                          isCorrect={picked === q.correctIndex}
+                          promptVi={q.promptVi}
+                          userAnswer={q.options[picked] ?? ""}
+                          correctAnswer={q.options[q.correctIndex] ?? ""}
+                          optionsMeta={q.optionsMeta}
+                          explanationVi={q.explanationVi}
+                          evidenceQuote={
+                            q.evidenceQuoteZh
+                              ? {
+                                  zh: q.evidenceQuoteZh,
+                                  pinyin: q.evidenceQuotePinyin ?? current.transcriptPinyin,
+                                  vi: q.evidenceQuoteVi ?? current.transcriptVi
+                                }
+                              : undefined
+                          }
+                          onRetry={() =>
+                            setAnswers((p) => {
+                              const next = { ...p };
+                              delete next[q.id];
+                              return next;
+                            })
+                          }
+                        />
                       )}
                     </div>
                   );
@@ -366,12 +401,18 @@ export const ListeningStudioPage: React.FC = () => {
               </div>
 
               {canRevealTranscript && (
-                <div className="space-y-2 rounded-lg border border-[var(--brand-jade)]/40 bg-[var(--bg-canvas)] p-3.5">
-                  <p className="font-hanzi text-lg">{current.transcriptZh}</p>
-                  <PinyinText pinyin={current.transcriptPinyin} className="text-xs" />
-                  <p className="text-sm text-[var(--text-secondary)]">{current.transcriptVi}</p>
+                <div className="space-y-3 rounded-lg border border-[var(--brand-jade)]/40 bg-[var(--bg-canvas)] p-3.5">
+                  <ChineseTextBlock
+                    label="Transcript bài nghe & Giải thích song ngữ"
+                    zh={current.transcriptZh}
+                    pinyin={current.transcriptPinyin}
+                    vi={current.transcriptVi}
+                    mode="full"
+                    allowModeToggle
+                    showAudio
+                  />
                   {current.vocabNotes.length > 0 && (
-                    <div className="flex flex-wrap gap-1.5 pt-2">
+                    <div className="flex flex-wrap gap-1.5">
                       {current.vocabNotes.map((vn) => (
                         <Badge key={vn.word} tone="neutral">
                           {vn.word} ({vn.pinyin}): {vn.vi}

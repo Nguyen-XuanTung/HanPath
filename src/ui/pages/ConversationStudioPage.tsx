@@ -1,7 +1,8 @@
 import React, { useEffect, useMemo, useState } from "react";
-import { CheckCircle2, Eye, EyeOff, MessageCircle, MessagesSquare } from "lucide-react";
+import { Eye, EyeOff, MessageCircle, MessagesSquare } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import type { HskLevel, IllustratedConversation } from "@domain/schemas";
+import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
 import { VisualAssetFigure } from "@ui/components/VisualAssetFigure";
 import { useAppState } from "@ui/context/AppStateContext";
@@ -290,7 +291,24 @@ export const ConversationStudioPage: React.FC = () => {
                     ))}
                   </div>
                   {quizChoice !== null && (
-                    <p className="text-xs text-[var(--text-secondary)]">{current.question.explanationVi}</p>
+                    <CorrectiveFeedbackCard
+                      isCorrect={quizChoice === current.question.correctIndex}
+                      promptVi={current.question.promptVi}
+                      userAnswer={current.question.options[quizChoice] ?? ""}
+                      correctAnswer={current.question.options[current.question.correctIndex] ?? ""}
+                      optionsMeta={current.question.optionsMeta}
+                      explanationVi={current.question.explanationVi}
+                      evidenceQuote={
+                        current.question.evidenceQuoteZh
+                          ? {
+                              zh: current.question.evidenceQuoteZh,
+                              pinyin: current.question.evidenceQuotePinyin ?? "",
+                              vi: current.question.evidenceQuoteVi ?? ""
+                            }
+                          : undefined
+                      }
+                      onRetry={() => setQuizChoice(null)}
+                    />
                   )}
                 </Card>
 
@@ -301,14 +319,18 @@ export const ConversationStudioPage: React.FC = () => {
                     <p className="text-[11px] font-semibold text-[var(--text-muted)]">
                       Bấm thử một cách nói tự nhiên (chấp nhận nhiều đáp án đúng):
                     </p>
-                    {current.acceptedRoleplayReplies.map((rep) => (
+                    {(current.acceptedRoleplayRepliesMeta ??
+                      current.acceptedRoleplayReplies.map((r) => ({ zh: r, pinyin: "", vi: "" }))
+                    ).map((rep) => (
                       <button
-                        key={rep}
+                        key={rep.zh}
                         type="button"
-                        onClick={() => handleCheckRoleplay(rep)}
-                        className="font-hanzi w-full cursor-pointer rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-3 py-1.5 text-left text-sm hover:border-[var(--brand-jade)]"
+                        onClick={() => handleCheckRoleplay(rep.zh)}
+                        className="w-full cursor-pointer rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-3 py-2 text-left hover:border-[var(--brand-jade)]"
                       >
-                        {rep}
+                        <p className="font-hanzi text-sm font-semibold">{rep.zh}</p>
+                        {rep.pinyin && <PinyinText pinyin={rep.pinyin} className="block text-xs" />}
+                        {rep.vi && <p className="text-xs text-[var(--text-secondary)]">{rep.vi}</p>}
                       </button>
                     ))}
                   </div>
@@ -325,10 +347,19 @@ export const ConversationStudioPage: React.FC = () => {
                     </Button>
                   </div>
                   {roleplayFeedback && (
-                    <p className="flex items-start gap-1.5 text-xs text-[var(--brand-jade)]">
-                      <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0" />
-                      <span>{roleplayFeedback.msg}</span>
-                    </p>
+                    <CorrectiveFeedbackCard
+                      isCorrect={roleplayFeedback.ok}
+                      userAnswer={roleplayInput}
+                      correctAnswer={current.acceptedRoleplayReplies[0]}
+                      correctAnswerPinyin={current.acceptedRoleplayRepliesMeta?.[0]?.pinyin}
+                      correctAnswerVi={current.acceptedRoleplayRepliesMeta?.[0]?.vi}
+                      explanationVi={roleplayFeedback.msg}
+                      similarExamples={(current.acceptedRoleplayRepliesMeta ?? []).slice(0, 2)}
+                      onRetry={() => {
+                        setRoleplayInput("");
+                        setRoleplayFeedback(null);
+                      }}
+                    />
                   )}
                 </Card>
               </div>

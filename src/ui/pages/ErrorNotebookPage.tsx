@@ -11,6 +11,8 @@ import {
   type TransferDrill
 } from "@domain/error-notebook/errorRemediationEngine";
 import type { ErrorCategory, ErrorEntry, HskLevel, VocabEntry } from "@domain/schemas";
+import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
+import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { KnowledgeMapDrawer } from "@ui/components/KnowledgeMapDrawer";
 import { Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
 
@@ -233,16 +235,39 @@ export const ErrorNotebookPage: React.FC = () => {
                   </span>
                 </div>
 
-                <div className="grid gap-2 rounded-lg bg-[var(--bg-subtle)] p-2.5 text-xs sm:grid-cols-2">
-                  <div>
-                    <div className="text-[11px] text-[var(--text-muted)]">Đã viết / chọn</div>
-                    <div className="font-zh text-sm text-[var(--accent-seal)]">{err.originalInput}</div>
-                  </div>
-                  <div>
-                    <div className="text-[11px] text-[var(--text-muted)]">Đáp án đúng</div>
-                    <div className="font-zh text-sm text-[var(--brand-jade)]">{err.correctedAnswer}</div>
-                  </div>
+                <div className="grid gap-2.5 sm:grid-cols-2">
+                  <ChineseTextBlock
+                    label="Đã viết / chọn"
+                    zh={err.originalInput}
+                    pinyin={err.originalPinyin}
+                    vi={err.originalVi}
+                    mode="full"
+                    tone="seal"
+                    size="sm"
+                  />
+                  <ChineseTextBlock
+                    label="Đáp án đúng"
+                    zh={err.correctedAnswer}
+                    pinyin={err.correctedPinyin}
+                    vi={err.correctedVi}
+                    mode="full"
+                    tone="jade"
+                    showAudio
+                    size="sm"
+                  />
                 </div>
+
+                {err.sourceSentenceZh && (
+                  <ChineseTextBlock
+                    label="Ngữ cảnh gốc"
+                    zh={err.sourceSentenceZh}
+                    pinyin={err.sourceSentencePinyin}
+                    vi={err.sourceSentenceVi}
+                    mode="full"
+                    showAudio
+                    size="sm"
+                  />
+                )}
 
                 <p className="text-xs text-[var(--text-secondary)]">{err.explanationVi}</p>
 
@@ -300,7 +325,13 @@ export const ErrorNotebookPage: React.FC = () => {
                     <div className="text-xs font-medium">
                       Câu {idx + 1}: {d.promptVi}
                     </div>
-                    <div className="font-zh text-base">{d.promptZh}</div>
+                    <ChineseTextBlock
+                      zh={d.promptZh}
+                      pinyin={d.promptPinyin}
+                      vi={d.promptZhVi}
+                      mode="full"
+                      size="sm"
+                    />
                     <div className="grid gap-1.5 sm:grid-cols-2">
                       {d.options.map((opt) => (
                         <button
@@ -320,9 +351,27 @@ export const ErrorNotebookPage: React.FC = () => {
                       ))}
                     </div>
                     {drillFeedback && (
-                      <p className="text-[11px] text-[var(--text-secondary)]">
-                        Đáp án đúng: <strong>{d.correctAnswer}</strong>. {d.explanationVi}
-                      </p>
+                      <CorrectiveFeedbackCard
+                        isCorrect={drillAnswers[d.id] === d.correctAnswer}
+                        userAnswer={drillAnswers[d.id] ?? ""}
+                        correctAnswer={d.correctAnswer}
+                        correctAnswerPinyin={d.answerPinyin}
+                        correctAnswerVi={d.answerVi}
+                        fullSentenceZh={d.fullSentenceZh}
+                        fullSentencePinyin={d.fullSentencePinyin}
+                        fullSentenceVi={d.fullSentenceVi}
+                        optionsMeta={d.optionsMeta}
+                        explanationVi={d.explanationVi}
+                        similarExamples={d.similarExample ? [d.similarExample] : undefined}
+                        onRetry={() => {
+                          setDrillAnswers((prev) => {
+                            const next = { ...prev };
+                            delete next[d.id];
+                            return next;
+                          });
+                          setDrillFeedback(null);
+                        }}
+                      />
                     )}
                   </div>
                 ))}

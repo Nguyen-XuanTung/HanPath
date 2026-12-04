@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { ArrowRight, BookOpen, CheckCircle2, Image as ImageIcon, Layers, Sparkles } from "lucide-react";
+import { ArrowRight, BookOpen, Image as ImageIcon, Layers, Sparkles } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import { useAppState } from "@ui/context/AppStateContext";
 import {
@@ -18,6 +18,8 @@ import {
   type VocabDrillMode
 } from "@domain/vocabulary/vocabPracticeEngine";
 import type { ConfusableGroup, FSRSCardState, HskLevel, VocabEntry } from "@domain/schemas";
+import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
+import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
 import { VisualAssetFigure } from "@ui/components/VisualAssetFigure";
 
@@ -207,6 +209,7 @@ export const VocabularyAcademyPage: React.FC = () => {
     const ok = opt === drill.answer;
     setConfAnswers((prev) => ({ ...prev, [group.id]: { choice: opt, ok } }));
     if (!ok) {
+      const firstDrill = group.drills[0]!;
       const now = new Date().toISOString();
       await db.errors.put({
         id: `err-conf-${group.id}`,
@@ -214,7 +217,14 @@ export const VocabularyAcademyPage: React.FC = () => {
         category: "word_choice",
         hskLevel: group.hskLevel,
         originalInput: opt,
+        originalPinyin: firstDrill.optionsMeta?.find((o) => o.text === opt)?.pinyin,
+        originalVi: firstDrill.optionsMeta?.find((o) => o.text === opt)?.vi,
         correctedAnswer: drill.answer,
+        correctedPinyin: drill.answerPinyin,
+        correctedVi: drill.answerVi,
+        sourceSentenceZh: drill.fullSentenceZh ?? drill.sentenceWithBlank,
+        sourceSentencePinyin: drill.fullSentencePinyin ?? drill.sentencePinyin,
+        sourceSentenceVi: drill.fullSentenceVi ?? drill.sentenceVi,
         explanationVi: `${group.title}: ${drill.explanationVi}`,
         relatedKnowledgeId: group.id,
         relatedKnowledgeLabel: group.title,
@@ -648,21 +658,33 @@ export const VocabularyAcademyPage: React.FC = () => {
                 )}
 
                 {drillChecked !== null && (
-                  <div
-                    className={`rounded-lg border p-3 text-sm ${
-                      drillChecked
-                        ? "border-[var(--brand-jade)] bg-[var(--brand-jade-soft)]/50"
-                        : "border-[var(--accent-seal)] bg-[var(--accent-seal-soft)]/50"
-                    }`}
-                  >
-                    <p className="flex items-center gap-1.5 font-semibold">
-                      <CheckCircle2 className="h-4 w-4" />
-                      {drillChecked
-                        ? "Chính xác! Đã cập nhật lịch ôn FSRS."
-                        : "Chưa đúng. Đã ghi vào Sổ tay lỗi sai để ôn lại."}
-                    </p>
-                    <p className="mt-1 text-xs text-[var(--text-primary)]">{currentDrill.explanationVi}</p>
-                  </div>
+                  <CorrectiveFeedbackCard
+                    isCorrect={drillChecked}
+                    promptVi={currentDrill.promptVi}
+                    stimulusZh={currentDrill.target.simplified}
+                    stimulusPinyin={currentDrill.target.pinyinDisplay}
+                    stimulusVi={currentDrill.target.viMeaning}
+                    userAnswer={userResp || undefined}
+                    correctAnswer={currentDrill.acceptedAnswers[0] ?? currentDrill.target.simplified}
+                    correctAnswerPinyin={currentDrill.target.pinyinDisplay}
+                    correctAnswerVi={currentDrill.target.viMeaning}
+                    explanationVi={currentDrill.explanationVi}
+                    similarExamples={
+                      currentDrill.target.basicExample
+                        ? [
+                            {
+                              zh: currentDrill.target.basicExample.zh,
+                              pinyin: currentDrill.target.basicExample.pinyin,
+                              vi: currentDrill.target.basicExample.vi
+                            }
+                          ]
+                        : undefined
+                    }
+                    onRetry={() => {
+                      setDrillChecked(null);
+                      setUserResp("");
+                    }}
+                  />
                 )}
               </>
             ) : (
@@ -722,15 +744,30 @@ export const VocabularyAcademyPage: React.FC = () => {
                       </div>
                     ))}
                   </div>
-                  <div className="space-y-1.5 text-xs">
+                  <div className="space-y-2 text-xs">
                     <p className="font-semibold text-[var(--accent-seal)]">Câu sai thường gặp</p>
                     {grp.wrongSentences.map((w, idx) => (
-                      <div key={idx} className="rounded bg-[var(--accent-seal-soft)]/40 p-2">
-                        <p className="font-hanzi text-sm line-through">{w.wrongZh}</p>
-                        <p className="font-hanzi text-sm font-medium text-[var(--brand-jade)]">
-                          Sửa đúng: {w.correctedZh}
-                        </p>
-                        <p className="mt-0.5 text-[var(--text-secondary)]">{w.explanationVi}</p>
+                      <div key={idx} className="space-y-1.5 rounded bg-[var(--accent-seal-soft)]/25 p-2.5">
+                        <ChineseTextBlock
+                          label="Câu sai"
+                          zh={w.wrongZh}
+                          pinyin={w.wrongPinyin}
+                          vi={w.wrongVi}
+                          mode="full"
+                          tone="seal"
+                          size="sm"
+                        />
+                        <ChineseTextBlock
+                          label="Sửa đúng"
+                          zh={w.correctedZh}
+                          pinyin={w.correctedPinyin}
+                          vi={w.correctedVi}
+                          mode="full"
+                          tone="jade"
+                          showAudio
+                          size="sm"
+                        />
+                        <p className="text-[var(--text-secondary)]">{w.explanationVi}</p>
                       </div>
                     ))}
                   </div>
@@ -751,7 +788,7 @@ export const VocabularyAcademyPage: React.FC = () => {
                 </div>
 
                 {drill && (
-                  <div className="rounded-lg border border-[var(--border-strong)] p-3">
+                  <div className="space-y-3 rounded-lg border border-[var(--border-strong)] p-3">
                     <p className="text-xs font-semibold">Bài tập phân biệt: {drill.promptVi}</p>
                     <p className="font-hanzi mt-1 text-lg">{drill.sentenceWithBlank}</p>
                     <div className="mt-2 flex flex-wrap gap-2">
@@ -767,10 +804,30 @@ export const VocabularyAcademyPage: React.FC = () => {
                       ))}
                     </div>
                     {ansState && (
-                      <p className="mt-2 text-xs text-[var(--text-secondary)]">
-                        {ansState.ok ? "Chính xác! " : "Chưa đúng (đã lưu Sổ tay lỗi sai). "}
-                        {drill.explanationVi}
-                      </p>
+                      <CorrectiveFeedbackCard
+                        isCorrect={ansState.ok}
+                        promptVi={drill.promptVi}
+                        stimulusZh={drill.sentenceWithBlank}
+                        stimulusPinyin={drill.sentencePinyin}
+                        stimulusVi={drill.sentenceVi}
+                        userAnswer={ansState.choice}
+                        correctAnswer={drill.answer}
+                        correctAnswerPinyin={drill.answerPinyin}
+                        correctAnswerVi={drill.answerVi}
+                        fullSentenceZh={drill.fullSentenceZh}
+                        fullSentencePinyin={drill.fullSentencePinyin}
+                        fullSentenceVi={drill.fullSentenceVi}
+                        optionsMeta={drill.optionsMeta}
+                        explanationVi={drill.explanationVi}
+                        similarExamples={drill.similarExample ? [drill.similarExample] : undefined}
+                        onRetry={() =>
+                          setConfAnswers((prev) => {
+                            const next = { ...prev };
+                            delete next[grp.id];
+                            return next;
+                          })
+                        }
+                      />
                     )}
                   </div>
                 )}

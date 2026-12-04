@@ -12,6 +12,7 @@ import {
   type PlacementEvaluationResult,
   type PlacementSkillId
 } from "@domain/placement/placementEngine";
+import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
 
 export const PlacementTestPage: React.FC = () => {
@@ -77,6 +78,7 @@ export const PlacementTestPage: React.FC = () => {
           hskLevel: qr.question.level,
           originalInput: qr.userAnswer,
           correctedAnswer: qr.question.acceptedAnswers[0] ?? "",
+          sourceSentenceZh: qr.question.promptZh,
           explanationVi: `${qr.question.knowledgeTag}: ${qr.question.explanationVi}`,
           relatedKnowledgeId: qr.question.id,
           relatedKnowledgeLabel: qr.question.knowledgeTag,
@@ -265,30 +267,21 @@ export const PlacementTestPage: React.FC = () => {
           </div>
 
           <Card>
-            <h3 className="text-base font-semibold">Giải thích từng câu đã làm</h3>
-            <div className="mt-3 space-y-2">
+            <h3 className="text-base font-semibold">Giải thích từng câu đã làm (có Pinyin và nghĩa Việt)</h3>
+            <div className="mt-3 space-y-3">
               {result.questionResults.map((qr, i) => {
                 const ok = isPlacementAnswerCorrect(qr.question, qr.userAnswer);
                 return (
-                  <div
+                  <CorrectiveFeedbackCard
                     key={qr.question.id}
-                    className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 text-xs"
-                  >
-                    <div className="flex items-center justify-between">
-                      <span className="font-semibold">
-                        Câu {i + 1}: {PLACEMENT_SKILL_LABELS_VI[qr.question.skill]}
-                      </span>
-                      <Badge tone={ok ? "jade" : "seal"}>{ok ? "Đúng" : "Cần ôn lại"}</Badge>
-                    </div>
-                    <p className="mt-1 text-[var(--text-primary)]">{qr.question.promptVi}</p>
-                    <p className="mt-1 text-[var(--text-secondary)]">
-                      Em chọn: <span className="font-medium">{qr.userAnswer}</span> · Đáp án chuẩn:{" "}
-                      <span className="font-medium text-[var(--brand-jade)]">
-                        {qr.question.acceptedAnswers[0]}
-                      </span>
-                    </p>
-                    <p className="mt-1 text-[var(--text-muted)]">{qr.question.explanationVi}</p>
-                  </div>
+                    isCorrect={ok}
+                    categoryLabelVi={`Câu ${i + 1}: ${PLACEMENT_SKILL_LABELS_VI[qr.question.skill]}`}
+                    promptVi={qr.question.promptVi}
+                    stimulusZh={qr.question.promptZh}
+                    userAnswer={qr.userAnswer}
+                    correctAnswer={qr.question.acceptedAnswers[0]}
+                    explanationVi={qr.question.explanationVi}
+                  />
                 );
               })}
             </div>

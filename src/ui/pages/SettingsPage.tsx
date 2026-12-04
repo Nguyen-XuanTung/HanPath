@@ -366,7 +366,7 @@ export const SettingsPage: React.FC = () => {
             </div>
           </div>
 
-          <div className="grid gap-3 sm:grid-cols-3">
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             <div>
               <label htmlFor="pref-script" className="text-xs font-medium text-[var(--text-secondary)]">
                 Hệ chữ hiển thị
@@ -383,6 +383,26 @@ export const SettingsPage: React.FC = () => {
               >
                 <option value="simplified">Giản thể (chính)</option>
                 <option value="traditional">Phồn thể đối chiếu</option>
+              </select>
+            </div>
+            <div>
+              <label htmlFor="pref-zh-mode" className="text-xs font-medium text-[var(--text-secondary)]">
+                Chế độ học chữ Hán
+              </label>
+              <select
+                id="pref-zh-mode"
+                value={prefs.chineseTextMode ?? "full"}
+                onChange={(e) =>
+                  void updatePrefs({
+                    chineseTextMode: e.target.value as "hanzi_only" | "hanzi_pinyin" | "hanzi_vi" | "full"
+                  })
+                }
+                className="mt-1 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-2 text-xs"
+              >
+                <option value="full">Đầy đủ (Hán + Pinyin + Việt)</option>
+                <option value="hanzi_pinyin">Hán + Pinyin</option>
+                <option value="hanzi_vi">Hán + Nghĩa Việt</option>
+                <option value="hanzi_only">Chỉ chữ Hán (khi tự luyện)</option>
               </select>
             </div>
             <div>

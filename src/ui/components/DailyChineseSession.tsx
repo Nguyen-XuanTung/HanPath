@@ -25,6 +25,8 @@ import type {
   TopicEntry,
   WritingTask
 } from "@domain/schemas";
+import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
+import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { HanziStrokePad } from "@ui/components/HanziStrokePad";
 import { KnowledgeMapDrawer } from "@ui/components/KnowledgeMapDrawer";
 import { AudioButton, Badge, Button, Card, PinyinText } from "@ui/components/Primitives";
@@ -285,6 +287,9 @@ export const DailyChineseSession: React.FC = () => {
           hskLevel: plan.hskLevel,
           originalInput: picked || "(bỏ trống)",
           correctedAnswer: q.correctAnswer,
+          correctedPinyin: q.kind === "meaning" ? undefined : undefined,
+          sourceSentenceZh: q.stimulusZh,
+          questionId: q.id,
           explanationVi: q.explanationVi,
           relatedKnowledgeId: q.targetVocabId,
           relatedKnowledgeLabel: q.stimulusZh,
@@ -600,14 +605,51 @@ export const DailyChineseSession: React.FC = () => {
               Chấm câu viết cục bộ
             </Button>
             {writingEval && (
-              <div className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 text-xs">
-                <p className="font-semibold">
-                  {writingEval.isCleanPass ? "Câu hợp lệ theo chuẩn kiểm tra cục bộ" : `Cần chỉnh ${writingEval.diagnostics.length} điểm:`}
-                </p>
-                {writingEval.diagnostics.map((d, i) => (
-                  <p key={i} className="mt-1 text-[var(--accent-seal)]">{d.explanationVi}</p>
-                ))}
-                <p className="mt-2 text-[var(--text-muted)]">Tham khảo: {plan.writingItem.referenceAnswerZh}</p>
+              <div className="space-y-3">
+                <CorrectiveFeedbackCard
+                  isCorrect={writingEval.isCleanPass}
+                  categoryLabelVi={
+                    writingEval.isCleanPass ? "Đạt chuẩn cơ bản" : writingEval.diagnostics[0]?.categoryLabelVi
+                  }
+                  userAnswer={writingDraft.trim()}
+                  correctAnswer={
+                    !writingEval.isCleanPass && writingEval.correctedText !== writingDraft.trim()
+                      ? writingEval.correctedText
+                      : undefined
+                  }
+                  explanationVi={
+                    writingEval.diagnostics[0]?.explanationVi ?? writingEval.summaryVi
+                  }
+                  similarExamples={[
+                    {
+                      zh: plan.writingItem.referenceAnswerZh,
+                      pinyin: plan.writingItem.referencePinyin,
+                      vi:
+                        plan.writingItem.referenceAnswerVi ??
+                        plan.writingItem.referenceNotesVi
+                    }
+                  ]}
+                  onOpenKnowledgeMap={(zh) => setKnowledgeSentence(zh)}
+                  onRetry={() => {
+                    setWritingDraft("");
+                    setWritingEval(null);
+                  }}
+                />
+                {writingEval.diagnostics.length > 1 && (
+                  <div className="space-y-2">
+                    {writingEval.diagnostics.slice(1).map((d, i) => (
+                      <ChineseTextBlock
+                        key={i}
+                        label={`Gợi ý sửa thêm (${d.categoryLabelVi})`}
+                        zh={d.minimalFix}
+                        pinyin={d.minimalFixPinyin}
+                        vi={d.explanationVi}
+                        mode="full"
+                        size="sm"
+                      />
+                    ))}
+                  </div>
+                )}
               </div>
             )}
           </div>
@@ -663,11 +705,35 @@ export const DailyChineseSession: React.FC = () => {
                     </button>
                   ))}
                 </div>
-                {sessionFinished && (
-                  <p className="text-xs text-[var(--text-secondary)]">
-                    Đáp án: {q.correctAnswer}. {q.explanationVi}
-                  </p>
-                )}
+                {sessionFinished && (() => {
+                  const vMatch = plan.targetVocabs.find((v) => v.id === q.targetVocabId);
+                  return (
+                    <CorrectiveFeedbackCard
+                      isCorrect={exitAnswers[q.id] === q.correctAnswer}
+                      promptVi={q.promptVi}
+                      stimulusZh={q.stimulusZh}
+                      stimulusPinyin={vMatch?.pinyinDisplay}
+                      stimulusVi={vMatch?.viMeaning}
+                      userAnswer={exitAnswers[q.id] || "(bỏ trống)"}
+                      correctAnswer={q.correctAnswer}
+                      correctAnswerPinyin={q.kind === "tone" ? vMatch?.pinyinDisplay : undefined}
+                      correctAnswerVi={q.kind === "meaning" ? q.correctAnswer : vMatch?.viMeaning}
+                      explanationVi={q.explanationVi}
+                      similarExamples={
+                        vMatch?.basicExample
+                          ? [
+                              {
+                                zh: vMatch.basicExample.zh,
+                                pinyin: vMatch.basicExample.pinyin,
+                                vi: vMatch.basicExample.vi
+                              }
+                            ]
+                          : undefined
+                      }
+                      onOpenKnowledgeMap={(zh) => setKnowledgeSentence(zh)}
+                    />
+                  );
+                })()}
               </div>
             ))}
             {sessionFinished ? (

@@ -3,6 +3,8 @@ import { BookOpenCheck, CheckCircle2, Mic, Square } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import { evaluateChineseWriting } from "@domain/writing-evaluator/writingEvaluator";
 import type { HskLevel, PictureSpeaking } from "@domain/schemas";
+import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
+import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { AudioButton, Badge, Button, Card, PinyinText } from "@ui/components/Primitives";
 import { VisualAssetFigure } from "@ui/components/VisualAssetFigure";
 
@@ -23,7 +25,11 @@ export const PictureSpeakingPanel: React.FC<{ initialLevel?: HskLevel | 0 }> = (
   const [selectedId, setSelectedId] = useState<string>("");
   const [transcript, setTranscript] = useState("");
   const [showSample, setShowSample] = useState(false);
-  const [feedback, setFeedback] = useState<string | null>(null);
+  const [feedback, setFeedback] = useState<{
+    ok: boolean;
+    msg: string;
+    correctedText?: string;
+  } | null>(null);
   const [recording, setRecording] = useState(false);
   const [audioUrl, setAudioUrl] = useState<string | null>(null);
   const recorderRef = useRef<MediaRecorder | null>(null);
@@ -65,7 +71,10 @@ export const PictureSpeakingPanel: React.FC<{ initialLevel?: HskLevel | 0 }> = (
       return;
     }
     if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === "undefined") {
-      setFeedback("Trình duyệt không hỗ trợ micro; em hãy nhập phần mình vừa nói bằng tiếng Trung vào ô bên dưới.");
+      setFeedback({
+        ok: false,
+        msg: "Trình duyệt không hỗ trợ micro; em hãy nhập phần mình vừa nói bằng tiếng Trung vào ô bên dưới."
+      });
       return;
     }
     try {
@@ -84,7 +93,10 @@ export const PictureSpeakingPanel: React.FC<{ initialLevel?: HskLevel | 0 }> = (
       rec.start();
       setRecording(true);
     } catch {
-      setFeedback("Không thể mở micro; em có thể tự đọc to rồi nhập lời nói tiếng Trung vào ô bên dưới để kiểm tra.");
+      setFeedback({
+        ok: false,
+        msg: "Không thể mở micro; em có thể tự đọc to rồi nhập lời nói tiếng Trung vào ô bên dưới để kiểm tra."
+      });
     }
   };
 
@@ -100,8 +112,15 @@ export const PictureSpeakingPanel: React.FC<{ initialLevel?: HskLevel | 0 }> = (
     const firstErr = evalRes.diagnostics[0];
     setFeedback(
       firstErr
-        ? `Cần chỉnh thêm: ${firstErr.explanationVi} Gợi ý tự nhiên: ${evalRes.correctedText}`
-        : `Diễn đạt rõ ràng (${evalRes.charCount} chữ Hán). So sánh thêm với bài mẫu bên dưới nếu muốn mở rộng câu.`
+        ? {
+            ok: false,
+            msg: `${firstErr.explanationVi} (Lưu ý: chấm cấu trúc từ transcript, không chấm thanh điệu audio.)`,
+            correctedText: evalRes.correctedText
+          }
+        : {
+            ok: true,
+            msg: `Diễn đạt rõ ràng (${evalRes.charCount} chữ Hán). So sánh thêm với bài mẫu bên dưới nếu muốn mở rộng câu.`
+          }
     );
 
     const now = new Date().toISOString();
@@ -226,13 +245,20 @@ export const PictureSpeakingPanel: React.FC<{ initialLevel?: HskLevel | 0 }> = (
                 ))}
               </div>
 
-              <div className="rounded-xl bg-[var(--bg-canvas)] p-3 text-xs space-y-1">
+              <div className="rounded-xl bg-[var(--bg-canvas)] p-3 text-xs space-y-2">
                 <p className="font-semibold text-[var(--text-secondary)]">Câu hỏi gợi ý dẫn dắt:</p>
-                {current.guidingQuestionsZh.map((q) => (
-                  <div key={q} className="flex items-center gap-2">
-                    <span className="font-hanzi text-sm">{q}</span>
-                    <AudioButton textZh={q} />
-                  </div>
+                {(current.guidingQuestionsMeta ??
+                  current.guidingQuestionsZh.map((q) => ({ zh: q, pinyin: "", vi: "" }))
+                ).map((gq) => (
+                  <ChineseTextBlock
+                    key={gq.zh}
+                    zh={gq.zh}
+                    pinyin={gq.pinyin}
+                    vi={gq.vi}
+                    mode="full"
+                    showAudio
+                    size="sm"
+                  />
                 ))}
               </div>
 
@@ -269,21 +295,37 @@ export const PictureSpeakingPanel: React.FC<{ initialLevel?: HskLevel | 0 }> = (
                 </div>
 
                 {feedback && (
-                  <div className="rounded-lg border border-[var(--brand-jade)]/40 bg-[var(--brand-jade-soft)]/30 p-3 text-xs">
-                    {feedback}
-                  </div>
+                  <CorrectiveFeedbackCard
+                    isCorrect={feedback.ok}
+                    userAnswer={transcript.trim()}
+                    correctAnswer={!feedback.ok ? feedback.correctedText : undefined}
+                    explanationVi={feedback.msg}
+                    similarExamples={[
+                      {
+                        zh: current.sampleResponseZh,
+                        pinyin: current.sampleResponsePinyin,
+                        vi: current.sampleResponseVi
+                      }
+                    ]}
+                    onRetry={() => {
+                      setTranscript("");
+                      setFeedback(null);
+                    }}
+                  />
                 )}
 
                 {showSample && (
-                  <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3.5 space-y-1.5">
-                    <div className="flex items-center justify-between">
-                      <span className="text-xs font-semibold text-[var(--brand-jade)]">Bài nói mẫu tham khảo</span>
-                      <AudioButton textZh={current.sampleResponseZh} />
-                    </div>
-                    <p className="font-hanzi text-base leading-relaxed">{current.sampleResponseZh}</p>
-                    <PinyinText pinyin={current.sampleResponsePinyin} />
-                    <p className="text-xs text-[var(--text-secondary)]">{current.sampleResponseVi}</p>
-                  </div>
+                  <ChineseTextBlock
+                    label="Bài nói mẫu tham khảo"
+                    zh={current.sampleResponseZh}
+                    pinyin={current.sampleResponsePinyin}
+                    vi={current.sampleResponseVi}
+                    mode="full"
+                    allowModeToggle
+                    showAudio
+                    tone="jade"
+                    size="sm"
+                  />
                 )}
               </div>
             </Card>

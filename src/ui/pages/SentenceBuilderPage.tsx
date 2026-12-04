@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { ArrowLeft, ArrowRight, CheckCircle2, RotateCcw } from "lucide-react";
+import { ArrowLeft, ArrowRight, RotateCcw } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import {
   evaluateSentenceBuilderOrder,
@@ -8,6 +8,8 @@ import {
   type ConstituentRole,
   type SentenceToken
 } from "@domain/sentence-builder/sentenceBuilderEngine";
+import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
+import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { AudioButton, Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
 
 function scrambleTokens(tokens: SentenceToken[], seed: number): SentenceToken[] {
@@ -56,13 +58,16 @@ export const SentenceBuilderPage: React.FC = () => {
     setResult(evalRes);
     if (!evalRes.isValid) {
       const now = new Date().toISOString();
+      const firstAccepted = current.acceptedOrders[0];
       await db.errors.put({
         id: `err-sb-${current.id}`,
         module: "sentence_builder",
         category: "word_order",
         hskLevel: current.hskLevel,
         originalInput: evalRes.builtSentence,
-        correctedAnswer: current.acceptedOrders[0]?.sentenceZh ?? "",
+        correctedAnswer: firstAccepted?.sentenceZh ?? "",
+        sourceSentenceZh: firstAccepted?.sentenceZh,
+        sourceSentenceVi: current.instructionVi,
         explanationVi: evalRes.explanationVi,
         relatedKnowledgeId: current.id,
         relatedKnowledgeLabel: current.titleVi,
@@ -185,29 +190,29 @@ export const SentenceBuilderPage: React.FC = () => {
         </div>
 
         {result && (
-          <div
-            className={`space-y-2 rounded-lg border p-4 text-sm ${
-              result.isValid
-                ? "border-[var(--brand-jade)] bg-[var(--brand-jade-soft)]/50"
-                : "border-[var(--accent-seal)] bg-[var(--accent-seal-soft)]/50"
-            }`}
-          >
-            <p className="flex items-center gap-1.5 font-semibold">
-              <CheckCircle2 className="h-4 w-4" />
-              {result.isValid ? "Trật tự câu hợp lệ." : "Trật tự chưa tự nhiên (đã lưu Sổ tay lỗi sai)."}
-            </p>
-            <p className="text-xs text-[var(--text-primary)]">{result.explanationVi}</p>
+          <div className="space-y-3">
+            <CorrectiveFeedbackCard
+              isCorrect={result.isValid}
+              promptVi={current.instructionVi}
+              userAnswer={result.builtSentence}
+              correctAnswer={current.acceptedOrders[0]?.sentenceZh}
+              explanationVi={result.explanationVi}
+              onRetry={() => loadExercise(exIdx)}
+              retryLabelVi="Xáo trộn làm lại"
+            />
             {current.acceptedOrders.length > 1 && (
-              <div className="border-t border-current/15 pt-2 text-xs">
+              <div className="space-y-2 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 text-xs">
                 <p className="font-semibold">Các cách sắp xếp hợp lệ và sự khác biệt trọng tâm:</p>
-                <ul className="mt-1 list-disc space-y-1 pl-5">
-                  {current.acceptedOrders.map((o) => (
-                    <li key={o.sentenceZh}>
-                      <span className="font-hanzi font-semibold">{o.sentenceZh}。</span>{" "}
-                      {o.focusExplanationVi}
-                    </li>
-                  ))}
-                </ul>
+                {current.acceptedOrders.map((o) => (
+                  <ChineseTextBlock
+                    key={o.sentenceZh}
+                    zh={`${o.sentenceZh}。`}
+                    vi={o.focusExplanationVi}
+                    mode="full"
+                    showAudio
+                    size="sm"
+                  />
+                ))}
               </div>
             )}
           </div>
