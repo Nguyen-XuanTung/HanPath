@@ -22,3 +22,13 @@
 - **Dữ liệu đã kiểm định**: `tsc --noEmit` (0 lỗi), `eslint .` (0 lỗi), `validate:no-slop` (0 vi phạm), `vitest run` (2 tệp, 6/6 test đạt).
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M02: Xây dựng Design System "Modern Sinological Studio" và Application Shell kết nối 30 trang bắt buộc.
+
+## M02: Design system và application shell (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Xây dựng bảng màu và typography "Modern Sinological Studio" trong `src/styles/theme.css` (nền giấy sáng `#F7F5EF`, mực đậm `#181C1A`, ngọc bích `#1B5E53`, đỏ son tiết chế `#B63A2E`, chế độ tối `#111514`, bảng màu 4 thanh điệu sư phạm, hỗ trợ `prefers-reduced-motion` và phóng chữ).
+  - Xây dựng bộ linh kiện dùng chung (`Card`, `Badge`, `Button`, `PinyinText`, `AudioButton` gắn nhãn rõ TTS, `PageHeader`) và `AppStateContext` đồng bộ với Dexie.
+  - Triển khai `AppShell.tsx` responsive (desktop, tablet, mobile drawer), thanh tra từ nhanh `Ctrl+K` (`GlobalDictionaryDrawer`), cửa sổ `Học nhanh 5 đến 15 phút` (`QuickStudyModal`), nút bật/tắt Nghe hằng ngày, chuyển Giản thể/Phồn thể, và đầy đủ 30 tuyến đường bắt buộc trong `src/App.tsx`.
+- **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop` (19 tệp, 0 vi phạm), `vite build` (tạo bundle + PWA `dist/sw.js`), `vitest run` (3 tệp, 10/10 test đạt).
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M03: Biên dịch toàn bộ 5.400 mục từ, 1.940 chữ nhận diện, 700 chữ viết tay, dữ liệu nét viết offline, điểm ngữ pháp chính thức và trang Từ điển cá nhân.

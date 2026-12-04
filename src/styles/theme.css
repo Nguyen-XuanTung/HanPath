@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Noto Sans HanPath";
+  src: url("/fonts/NotoSans-Static-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Sans HanPath";
+  src: url("/fonts/NotoSans-Static-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "LXGW WenKai HSK";
+  src: url("/fonts/LXGWWenKai-HSK.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono HanPath";
+  src: url("/fonts/JetBrainsMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bg-canvas: #f7f5ef;
+  --bg-surface: #fcfbf8;
+  --bg-subtle: #efece3;
+  --bg-hover: #e7e2d5;
+  --text-primary: #181c1a;
+  --text-secondary: #4a524e;
+  --text-muted: #656e69;
+  --brand-jade: #1b5e53;
+  --brand-jade-hover: #14483f;
+  --brand-jade-soft: #e4f0ed;
+  --accent-seal: #b63a2e;
+  --accent-seal-soft: #f9eae8;
+  --border-subtle: #ded9cc;
+  --border-strong: #c4beb0;
+  --tone-1: #1b5e53;
+  --tone-2: #b45309;
+  --tone-3: #1d4ed8;
+  --tone-4: #b63a2e;
+  --tone-5: #5b6360;
+  --hanpath-font-scale: 1;
+  --font-ui: "Noto Sans HanPath", "Segoe UI", system-ui, sans-serif;
+  --font-hanzi: "LXGW WenKai HSK", "Kaiti SC", "KaiTi", "Microsoft YaHei", serif;
+  --font-mono: "JetBrains Mono HanPath", ui-monospace, monospace;
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #111514;
+  --bg-surface: #181e1c;
+  --bg-subtle: #212926;
+  --bg-hover: #2a3430;
+  --text-primary: #eceae2;
+  --text-secondary: #b4bdb8;
+  --text-muted: #8a958f;
+  --brand-jade: #46a796;
+  --brand-jade-hover: #5ac0ae;
+  --brand-jade-soft: #1a332e;
+  --accent-seal: #e06356;
+  --accent-seal-soft: #371c19;
+  --border-subtle: #2a3330;
+  --border-strong: #3d4945;
+  --tone-1: #5cc4b1;
+  --tone-2: #f59e0b;
+  --tone-3: #60a5fa;
+  --tone-4: #f87171;
+  --tone-5: #9ca3af;
+}
+
+html {
+  font-size: calc(16px * var(--hanpath-font-scale));
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-ui);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+.font-hanzi {
+  font-family: var(--font-hanzi);
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+}
+
+*:focus-visible {
+  outline: 2px solid var(--brand-jade);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+[data-reduced-motion="true"] *,
+[data-reduced-motion="true"] *::before,
+[data-reduced-motion="true"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+/* Tianzige grid background */
+.tianzige-grid {
+  background-color: var(--bg-surface);
+  background-image:
+    linear-gradient(to right, transparent 49.4%, var(--border-subtle) 49.4%, var(--border-subtle) 50.6%, transparent 50.6%),
+    linear-gradient(to bottom, transparent 49.4%, var(--border-subtle) 49.4%, var(--border-subtle) 50.6%, transparent 50.6%);
+  border: 1.5px solid var(--border-strong);
+}
+
+@media print {
+  body {
+    background: #ffffff;
+    color: #000000;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
