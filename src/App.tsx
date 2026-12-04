@@ -3,6 +3,7 @@ import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import { AppStateProvider } from "@ui/context/AppStateContext";
 import { AppShell } from "@ui/layout/AppShell";
 import { DashboardPage } from "@ui/pages/DashboardPage";
+import { DictionaryPage } from "@ui/pages/DictionaryPage";
 import { HskAcademyPlaceholder, ModuleScaffoldPage } from "@ui/pages/ModuleStubViews";
 
 export const App: React.FC = () => (
@@ -209,20 +210,7 @@ export const App: React.FC = () => (
               />
             }
           />
-          <Route
-            path="/dictionary"
-            element={
-              <ModuleScaffoldPage
-                title="Từ điển tiếng Trung cá nhân"
-                subtitle="Tra theo chữ Hán, Pinyin có dấu/không dấu/số thanh, nghĩa Việt, Hán Việt và bộ thủ."
-                milestoneTag="M03"
-                capabilities={[
-                  "Phân tách và tra cả câu hoặc đoạn văn.",
-                  "Lưu từ ngoài danh sách HSK vào sổ từ cá nhân."
-                ]}
-              />
-            }
-          />
+          <Route path="/dictionary" element={<DictionaryPage />} />
           <Route
             path="/review"
             element={

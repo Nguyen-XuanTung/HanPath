@@ -32,3 +32,17 @@
 - **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop` (19 tệp, 0 vi phạm), `vite build` (tạo bundle + PWA `dist/sw.js`), `vitest run` (3 tệp, 10/10 test đạt).
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M03: Biên dịch toàn bộ 5.400 mục từ, 1.940 chữ nhận diện, 700 chữ viết tay, dữ liệu nét viết offline, điểm ngữ pháp chính thức và trang Từ điển cá nhân.
+
+## M03: Nhập danh sách HSK chính thức và xây dựng từ điển (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Chạy `scripts/m03_build_lexicon_and_strokes.py` biên dịch trực tiếp từ đề cương HSK 3.0 (11/2025), Unihan, Make Me a Hanzi và CVDICT:
+    - `public/data/vocab/hsk-all.json` và `hsk1.json..hsk6.json`: đúng 5.400 mục từ chính thức (300, 200, 500, 1.000, 1.600, 1.800), giữ nguyên đồng hình (`homographIndex`), đối chiếu HSK 2.0 cũ (`legacyHsk2Level`), Pinyin đầy đủ, âm Hán Việt từ Unihan kèm cảnh báo từ Hán Việt dễ hiểu nhầm.
+    - `public/data/hanzi/hsk-all.json`: đúng 1.940 chữ nhận diện (246, 125, 284, 441, 431, 413) và 700 chữ viết tay (0, 100, 150, 150, 150, 150).
+    - `public/data/strokes/hsk1.json..hsk6.json`: dữ liệu đường nét và thứ tự nét offline (Arphic Public License) đầy đủ cho 1.940 chữ (0 chữ thiếu).
+    - `public/data/dict/cedict-vi-extended.json`: 30.000 mục từ điển mở rộng ngoài HSK (CC BY-SA 4.0).
+    - `public/data/grammar/hsk1-6-syllabus.json`: 452 dòng mục ngữ pháp chuẩn đề cương HSK 1 đến 6.
+  - Hoàn thiện `src/domain/pinyin/pinyinEngine.ts`, `src/domain/segmentation/segmenter.ts` và trang `/dictionary` (`src/ui/pages/DictionaryPage.tsx`) với 4 chế độ tra cứu (tra từ 8 chiều, tra cả câu/đoạn văn, tra theo bộ thủ, sổ từ cá nhân ngoài HSK).
+- **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop` (36 tệp, 0 vi phạm), `validate:content` (5.400 từ + 1.940 chữ Hán hợp lệ), `vitest run` (4 tệp, 12/12 test đạt).
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M04: Hoàn thiện Curriculum Engine, bài học 10 bước, Kế hoạch học tập cá nhân và Bài kiểm tra đầu vào thích ứng 12 năng lực.
