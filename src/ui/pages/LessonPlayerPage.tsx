@@ -6,6 +6,7 @@ import { checkExerciseAnswer, LESSON_STEPS_META } from "@domain/curriculum/lesso
 import { createInitialCard } from "@domain/fsrs/fsrsEngine";
 import type { Lesson, VocabEntry } from "@domain/schemas";
 import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
+import { LessonRescueSection, RESCUE_BUTTONS, type RescueToolKey } from "@ui/components/LessonRescueSection";
 
 export const LessonPlayerPage: React.FC = () => {
   const { lessonId } = useParams();
@@ -16,6 +17,7 @@ export const LessonPlayerPage: React.FC = () => {
   const [checked, setChecked] = useState<Record<string, boolean>>({});
   const [completed, setCompleted] = useState(false);
   const [loading, setLoading] = useState(true);
+  const [rescueTool, setRescueTool] = useState<RescueToolKey | null>(null);
 
   useEffect(() => {
     let active = true;
@@ -350,6 +352,41 @@ export const LessonPlayerPage: React.FC = () => {
             <ArrowRight className="h-3.5 w-3.5" />
           </Button>
         </div>
+      </Card>
+
+      {/* Thanh 7 nút Dạy lại kiến thức hoạt động hoàn toàn offline */}
+      <Card className="space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <p className="text-xs font-semibold text-[var(--text-secondary)]">
+            Cần hỗ trợ thêm ở phần này? Bấm nút bên dưới để học lại tức thì (100% offline):
+          </p>
+        </div>
+        <div className="flex flex-wrap gap-2">
+          <Button size="sm" variant={rescueTool === "not_understood" ? "primary" : "secondary"} onClick={() => setRescueTool((r) => (r === "not_understood" ? null : "not_understood"))}>
+            Tôi chưa hiểu
+          </Button>
+          <Button size="sm" variant={rescueTool === "reexplain" ? "primary" : "secondary"} onClick={() => setRescueTool((r) => (r === "reexplain" ? null : "reexplain"))}>
+            Giải thích lại
+          </Button>
+          <Button size="sm" variant={rescueTool === "easier_example" ? "primary" : "secondary"} onClick={() => setRescueTool((r) => (r === "easier_example" ? null : "easier_example"))}>
+            Cho ví dụ dễ hơn
+          </Button>
+          <Button size="sm" variant={rescueTool === "more_visuals" ? "primary" : "secondary"} onClick={() => setRescueTool((r) => (r === "more_visuals" ? null : "more_visuals"))}>
+            Cho thêm hình minh họa
+          </Button>
+          <Button size="sm" variant={rescueTool === "why_wrong" ? "primary" : "secondary"} onClick={() => setRescueTool((r) => (r === "why_wrong" ? null : "why_wrong"))}>
+            Tại sao câu này sai?
+          </Button>
+          <Button size="sm" variant={rescueTool === "practice_more" ? "primary" : "secondary"} onClick={() => setRescueTool((r) => (r === "practice_more" ? null : "practice_more"))}>
+            Luyện thêm
+          </Button>
+          <Button size="sm" variant={rescueTool === "related_review" ? "primary" : "secondary"} onClick={() => setRescueTool((r) => (r === "related_review" ? null : "related_review"))}>
+            Ôn kiến thức liên quan
+          </Button>
+        </div>
+        {RESCUE_BUTTONS.length === 7 && rescueTool && (
+          <LessonRescueSection activeTool={rescueTool} lesson={lesson} vocabMap={vocabMap} />
+        )}
       </Card>
     </div>
   );

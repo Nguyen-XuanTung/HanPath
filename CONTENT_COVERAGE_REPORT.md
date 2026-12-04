@@ -15,23 +15,23 @@ Báo cáo này được sinh tự động bằng mã kiểm toán `scripts/gener
 | Điểm ngữ pháp HSK 1 đến 6 | 465 | Trích từ bảng đề cương 11/2025 |
 | Nhóm từ và cấu trúc dễ nhầm | 520 | Kèm 1,020 bài tập phân biệt |
 | Bài học 10 bước có cấu trúc | 300 | 50 bài mỗi cấp từ HSK 1 đến 6 |
-| Bài đọc hiểu văn xuôi và thực dụng | 614 | Đủ thể loại: tin nhắn, thư, nhật ký, truyện, báo chí |
-| Hội thoại theo ngữ cảnh | 611 | 300 trong bài học + 311 trong Reading Studio |
+| Bài đọc hiểu văn xuôi và thực dụng | 408 | Đủ thể loại: tin nhắn, thư, nhật ký, truyện, báo chí |
+| Hội thoại theo ngữ cảnh | 324 | 300 trong bài học + 24 trong Reading Studio |
 | Nhiệm vụ luyện viết | 504 | Đủ dạng từ đặt câu đến bài luận |
 | Câu luyện dịch Việt sang Trung | 3,024 | Kèm phương án đúng mở rộng |
 | Nhiệm vụ luyện nói và HSKK | 1,008 | Phủ 152 chủ đề |
 | Bài luyện nghe | 216 | Đủ 9 chế độ nghe (424 câu hỏi) |
 | Bách khoa chủ đề giao tiếp | 152 | Thuộc 38 lĩnh vực đời sống |
 | Ngân hàng câu hỏi thi thử HSK | 1,306 | Tổng hợp thành 60 bộ đề thi HSK 1 đến 6 |
-| Tổng bài tập rèn kỹ năng nhỏ | 11,831 | Cộng dồn từ bài học, đọc, dịch, viết, nói, nghe, từ dễ nhầm, đề thi |
+| Tổng bài tập rèn kỹ năng nhỏ | 9,950 | Cộng dồn từ bài học, đọc, dịch, viết, nói, nghe, từ dễ nhầm, đề thi |
 
 ## 2. Phân bổ chi tiết theo từng cấp độ HSK 1 đến 6
 
 | Cấp | Từ mới | Nhận diện | Viết tay | Ngữ pháp | Bài học | Đọc + Thoại | Viết | Dịch | Nói | Nghe |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| HSK 1 | 300 | 246 | 0 | 69 | 50 | 154 | 84 | 504 | 168 | 36 |
-| HSK 2 | 200 | 125 | 100 | 78 | 50 | 156 | 84 | 504 | 168 | 36 |
-| HSK 3 | 500 | 284 | 150 | 99 | 50 | 156 | 84 | 504 | 168 | 36 |
-| HSK 4 | 1000 | 441 | 150 | 97 | 50 | 154 | 84 | 504 | 168 | 36 |
-| HSK 5 | 1600 | 431 | 150 | 71 | 50 | 153 | 84 | 504 | 168 | 36 |
-| HSK 6 | 1800 | 413 | 150 | 51 | 50 | 152 | 84 | 504 | 168 | 36 |
+| HSK 1 | 300 | 246 | 0 | 69 | 50 | 72 | 84 | 504 | 168 | 36 |
+| HSK 2 | 200 | 125 | 100 | 78 | 50 | 72 | 84 | 504 | 168 | 36 |
+| HSK 3 | 500 | 284 | 150 | 99 | 50 | 72 | 84 | 504 | 168 | 36 |
+| HSK 4 | 1000 | 441 | 150 | 97 | 50 | 72 | 84 | 504 | 168 | 36 |
+| HSK 5 | 1600 | 431 | 150 | 71 | 50 | 72 | 84 | 504 | 168 | 36 |
+| HSK 6 | 1800 | 413 | 150 | 51 | 50 | 72 | 84 | 504 | 168 | 36 |

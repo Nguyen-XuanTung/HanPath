@@ -304,3 +304,14 @@
 - **Dữ liệu đã kiểm định**: `npm run validate:assets` (3.752 tài nguyên độc lập), `npm run lint`, `npm run validate:all` (18 tệp JSON, 18 tệp Vitest đạt).
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M33: Khắc phục triệt để toàn bộ vấn đề chất lượng sư phạm đã kiểm toán ở M25 (lỗi markup CC-CEDICT, ví dụ từ vựng, giải thích ngữ pháp, hội thoại nhân bản, khử trùng 3.024 câu dịch, đa dạng hóa ngân hàng đề, gắn 7 nút tự học lại trong `LessonPlayerPage.tsx`, xuất báo cáo `VISUAL_CONTENT_COVERAGE.md` và `PEDAGOGICAL_QUALITY_REPORT.md`).
+
+## M33: Khắc phục toàn diện chất lượng sư phạm và 7 nút Dạy lại kiến thức (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Tạo và chạy `scripts/m33_remediate_curriculum_quality.py`: làm sạch 100% lỗi CC-CEDICT (`LT:`, `CL:`, `[...]`) trên `5.400` từ vựng và `1.940` chữ Hán; bổ sung `basicExample` chuẩn `pypinyin` cho đủ `5.400/5.400` từ vựng; nâng cấp `452` điểm ngữ pháp sơ sài + đồng bộ `grammar-diagrams.json`; thay mới toàn bộ `300` hội thoại bài học + `520` nhóm từ dễ nhầm + `504` viết + `1.008` nói + `216` nghe; khử trùng lặp `3.024/3.024` câu dịch; loại bỏ hoàn toàn nút thắt 4 câu gốc trên `exam-pool.json` (`1.306/1.306` câu độc nhất).
+  - Tạo `LessonRescueSection.tsx` và gắn đủ **7 nút "Dạy lại kiến thức" 100% offline** trong `LessonPlayerPage.tsx` (`Tôi chưa hiểu`, `Giải thích lại`, `Cho ví dụ dễ hơn`, `Cho thêm hình minh họa`, `Tại sao câu này sai?`, `Luyện thêm`, `Ôn kiến thức liên quan`).
+  - Mở rộng `scripts/generate_audit_reports.ts` xuất `VISUAL_CONTENT_COVERAGE.md` và `PEDAGOGICAL_QUALITY_REPORT.md` (so sánh Trước M25 vs Sau M33).
+  - Viết unit test `tests/unit/pedagogicalQuality.test.ts`.
+- **Dữ liệu đã kiểm định**: `npm run audit:reports`, `npm run validate:assets`, `npm run lint`, `npm run validate:all`.
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M34: Tối ưu hiệu năng bundle, bộ nhớ đệm ngoại tuyến theo cấp độ HSK/mô-đun trong `SettingsPage.tsx`, kiểm thử tương thích sao lưu v1 `.hanpath.json`, và xuất `PERFORMANCE_REPORT.md`.
