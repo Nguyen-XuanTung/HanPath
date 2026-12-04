@@ -1,0 +1,24 @@
+# HanPath Execution Checkpoints
+
+## M00: Nghiên cứu chuẩn HSK và xác minh nguồn (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Tải và xác minh tệp đề cương HSK 3.0 chính thức `新版HSK考试大纲1219.pdf` (406 trang, 4.943.759 bytes, SHA-256 `d8b6646599bc9a0c9616a4cb06d4b37461f8792f70a331629df6c3b45504941`) vào `.cache/raw-sources/` (đã đưa vào `.gitignore`).
+  - Trích xuất trực tiếp từ PDF: 246 / 371 / 655 / 1.096 / 1.527 / 1.940 chữ nhận diện (HSK 1 đến 6); 0 / 100 / 250 / 400 / 550 / 700 chữ viết tay (HSK 1 đến 6); 586 dòng mục bảng ngữ pháp toàn đề cương (452 dòng mục cho HSK 1 đến 6); hệ thống chủ đề và nhiệm vụ giao tiếp 6 cấp.
+  - Tải và xác minh `hsk-3.0-all.json` (300 / 500 / 1.000 / 2.000 / 3.600 / 5.400 từ cho HSK 1 đến 6), `complete-hsk.min.json`, `Unihan.zip`, `Make Me a Hanzi`, `CVDICT.u8` và toàn bộ 4 tệp giấy phép vào `public/licenses/`.
+  - Hoàn thiện `HSK_SYLLABUS_MAPPING.md`, `CONTENT_SOURCES.md`, `DATA_LICENSES.md`.
+- **Dữ liệu đã kiểm định**: Mốc số lượng từ vựng, chữ nhận diện và chữ viết tay HSK 1 đến 6 khớp 100% với tài liệu công bố 11/2025.
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M01: Khởi tạo repo Git, cấu hình Vite + React 19 + TypeScript strict + Tailwind v4 + Hono backend + Dexie + Zod + Vitest + Playwright, viết validator chống AI slop và toàn bộ domain schema.
+
+## M01: Kiến trúc, content schema và project foundation (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Khởi tạo repo Git, `package.json`, `tsconfig.json` (`strict: true`, `noUncheckedIndexedAccess: true`), Vite 6 + React 19 + Tailwind CSS v4 + `vite-plugin-pwa`, Vitest, Playwright, ESLint, Prettier.
+  - Xây dựng toàn bộ Zod schemas (`src/domain/schemas/index.ts`), cấu trúc `ExamSpec` có phiên bản tách bạch HSK 3.0 (11/2025) và HSK 2.0 cũ (`src/domain/syllabus/examSpecs.ts`).
+  - Triển khai tầng lưu trữ cục bộ Dexie IndexedDB (`src/db/hanpathDb.ts`) và hệ thống sao lưu/khôi phục `.hanpath.json` kiểm định schema tường minh (`src/db/backup.ts`).
+  - Tạo bộ kiểm tra tự động chống AI slop và tiếng Việt không dấu (`scripts/validate-no-slop.ts`), cùng bộ kiểm định dữ liệu (`scripts/validate-content.ts`).
+  - Chuẩn bị bộ font tĩnh SIL OFL 1.1 tối ưu offline cho cả Web UI và PDF (`NotoSans-Static-Regular.ttf`, `NotoSans-Static-Bold.ttf`, `LXGWWenKai-HSK.ttf`, `JetBrainsMono-Regular.ttf`).
+- **Dữ liệu đã kiểm định**: `tsc --noEmit` (0 lỗi), `eslint .` (0 lỗi), `validate:no-slop` (0 vi phạm), `vitest run` (2 tệp, 6/6 test đạt).
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M02: Xây dựng Design System "Modern Sinological Studio" và Application Shell kết nối 30 trang bắt buộc.

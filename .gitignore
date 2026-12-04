@@ -1,0 +1,24 @@
+# Dependencies and builds
+node_modules/
+dist/
+build/
+.vite/
+
+# Cached upstream raw sources (never commit copyrighted PDFs or large upstream dumps)
+.cache/
+
+# Local runtime secrets and AI caches
+.data/
+*.local
+.env
+.env.*
+
+# Test and coverage outputs
+coverage/
+playwright-report/
+test-results/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
