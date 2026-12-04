@@ -6,6 +6,7 @@ using pypinyin heteronym sets to catch mismatched Pinyin syllables (e.g., 累 ->
 
 from __future__ import annotations
 
+import functools
 import json
 import re
 import sys
@@ -31,6 +32,11 @@ def is_cjk(ch: str) -> bool:
     return 0x4E00 <= cp <= 0x9FFF
 
 
+@functools.lru_cache(maxsize=8192)
+def get_char_readings(ch: str) -> tuple[str, ...]:
+    return tuple(r.replace("v", "ü").lower() for r in pinyin(ch, style=Style.NORMAL, heteronym=True)[0])
+
+
 def check_pair(source: str, zh: str, py: str, errors: list[str]) -> None:
     if "..." in py or "……" in py or "Tham khảo" in py:
         return
@@ -52,14 +58,19 @@ def check_pair(source: str, zh: str, py: str, errors: list[str]) -> None:
     for ch in cjk_body:
         if ch == "儿":
             continue
-        readings = [r.replace("v", "ü").lower() for r in pinyin(ch, style=Style.NORMAL, heteronym=True)[0]]
+        readings = get_char_readings(ch)
         matched = False
+        best_pos: int | None = None
+        best_len = 0
         for r in readings:
             pos = joined_syl.find(r, cursor)
-            if 0 <= pos <= cursor + 4:
-                cursor = pos + len(r)
-                matched = True
-                break
+            if cursor <= pos <= cursor + 4:
+                if best_pos is None or pos < best_pos or (pos == best_pos and len(r) > best_len):
+                    best_pos = pos
+                    best_len = len(r)
+        if best_pos is not None:
+            cursor = best_pos + best_len
+            matched = True
         if not matched:
             errors.append(f"[{source}] Char '{ch}' (expected {readings}) mismatch in '{zh_body}' -> '{py_body}'")
             break

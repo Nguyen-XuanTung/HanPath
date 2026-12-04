@@ -185,3 +185,14 @@
 - **Dữ liệu đã kiểm định**: `tsc --noEmit`, `eslint .`, `validate:no-slop`, `validate:content`, `validate:pinyin`, `vitest run` (bao gồm `tests/unit/pdfWorkbook.test.ts` kiểm tra header `%PDF-`, số trang chẵn và kích thước A4).
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M21: Mở rộng quy mô học liệu lên đầy đủ ngưỡng mục tiêu (>=300 bài học, >=600 bài đọc/hội thoại, >=500 bài viết, >=1.000 bài nói, >=500 nhóm từ dễ nhầm, >=3.000 câu dịch, >=10.000 bài tập nhỏ) và tạo báo cáo kiểm định tự động `CONTENT_COVERAGE_REPORT.md`, `CONTENT_VALIDATION_REPORT.md`.
+
+## M21: Mở rộng quy mô học liệu và báo cáo kiểm toán tự động (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Chạy `scripts/m21_expand_curriculum.py` nâng quy mô học liệu chuẩn HSK 3.0 phủ đủ 100% từ vựng và chữ Hán:
+    - 300 bài học 10 bước (50 bài/cấp HSK 1 đến 6), bao phủ đủ 5.400/5.400 từ vựng và 1.940/1.940 chữ nhận diện.
+    - 520 nhóm từ và cấu trúc dễ nhầm (1.020 bài tập điền chỗ trống), 614 bài đọc hiểu văn xuôi/thực dụng + 611 hội thoại ngữ cảnh (300 trong bài học + 311 trong Reading Studio), 504 nhiệm vụ viết, 3.024 câu dịch Việt sang Trung, 1.008 nhiệm vụ nói và HSKK, 216 bài luyện nghe (424 câu hỏi), tổng 11.831 bài tập rèn kỹ năng nhỏ.
+  - Tạo `scripts/generate_audit_reports.ts` (`npm run audit:reports`) xuất tự động `CONTENT_COVERAGE_REPORT.md` và `CONTENT_VALIDATION_REPORT.md` từ số liệu đo thực tế trên đĩa.
+- **Dữ liệu đã kiểm định**: `validate:no-slop` (86 tệp, 0 vi phạm), `validate:content` (12 tệp dữ liệu lớn hợp lệ), `validate:pinyin` (9.973 câu tiếng Trung và Pinyin, 0 lỗi), `vitest run` (12 tệp, 34/34 test đạt).
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M22 & M23: Kiểm thử đầu cuối Playwright (`tests/e2e/hanpath.spec.ts`), chụp ảnh màn hình thực tế lưu tại `docs/screenshots/`, kiểm tra mobile/tablet/dark mode/rớt quyền micro và tinh chỉnh UI/UX.

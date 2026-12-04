@@ -19,6 +19,7 @@
     "validate:no-slop": "tsx scripts/validate-no-slop.ts",
     "validate:content": "tsx scripts/validate-content.ts",
     "validate:pinyin": "python scripts/validate_pinyin.py",
+    "audit:reports": "tsx scripts/generate_audit_reports.ts",
     "validate:all": "npm run typecheck && npm run validate:no-slop && npm run validate:content && npm run validate:pinyin && npm test"
   },
   "dependencies": {
