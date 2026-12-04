@@ -274,9 +274,12 @@ def main() -> None:
     # Process concrete overrides first so clean core concrete icons win unique SHA-256 slots
     asset_by_vid = {a["relatedIds"][0]: a for a in vocab_assets if a.get("relatedIds")}
 
-    # Handle words needing concrete visual overrides cleanly (even if previously pruned or assigned a wrong icon)
+    # Handle words needing concrete visual overrides cleanly — NEVER overwrite existing real Wikimedia Commons photos!
     for vid, v in vocab_by_id.items():
         w = v["simplified"]
+        existing = asset_by_vid.get(vid)
+        if existing and existing.get("source") == "Wikimedia Commons":
+            continue
         if w in CONCRETE_OPENMOJI_OVERRIDES and om_zip is not None:
             hex_code, subcat, obj_desc = CONCRETE_OPENMOJI_OVERRIDES[w]
             zip_entry = f"{hex_code}.svg"

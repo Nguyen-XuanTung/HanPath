@@ -841,7 +841,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-9",
-    "assetPath": "/assets/vocab/om_v-9.svg",
+    "assetPath": "/assets/vocab/wp_v-9.webp",
     "visualCategory": "objects",
     "basicExample": {
       "id": "ex-v-9-basic",
@@ -1581,7 +1581,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-16",
-    "assetPath": "/assets/vocab/om_v-16.svg",
+    "assetPath": "/assets/vocab/wp_v-16.webp",
     "visualCategory": "vegetables",
     "basicExample": {
       "id": "ex-v-16-basic",
@@ -1682,7 +1682,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-17",
-    "assetPath": "/assets/vocab/om_v-17.svg",
+    "assetPath": "/assets/vocab/wp_v-17.webp",
     "visualCategory": "drinks",
     "basicExample": {
       "id": "ex-v-17-basic",
@@ -2136,7 +2136,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-22",
-    "assetPath": "/assets/vocab/om_v-22.svg",
+    "assetPath": "/assets/vocab/wp_v-22.webp",
     "visualCategory": "transport",
     "basicExample": {
       "id": "ex-v-22-basic",
@@ -2832,14 +2832,14 @@
     "pinyinPlain": "de",
     "pos": "助",
     "posVi": "Trợ từ",
-    "viMeaning": "của; ~(hậu tố sở hữu); (dùng sau định ngữ)",
+    "viMeaning": "của; ~(hậu tố sở hữu)",
     "hanViet": "đích",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-30-s1",
         "pos": "助",
-        "viMeaning": "của; ~(hậu tố sở hữu); (dùng sau định ngữ)",
+        "viMeaning": "của; ~(hậu tố sở hữu)",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -3532,7 +3532,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-36",
-    "assetPath": "/assets/vocab/om_v-36.svg",
+    "assetPath": "/assets/vocab/wp_v-36.webp",
     "visualCategory": "objects",
     "basicExample": {
       "id": "ex-v-36-basic",
@@ -3616,7 +3616,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-37",
-    "assetPath": "/assets/vocab/om_v-37.svg",
+    "assetPath": "/assets/vocab/wp_v-37.webp",
     "visualCategory": "objects",
     "basicExample": {
       "id": "ex-v-37-basic",
@@ -5223,7 +5223,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-54",
-    "assetPath": "/assets/vocab/om_v-54.svg",
+    "assetPath": "/assets/vocab/wp_v-54.webp",
     "visualCategory": "transport",
     "basicExample": {
       "id": "ex-v-54-basic",
@@ -6196,7 +6196,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-64",
-    "assetPath": "/assets/vocab/om_v-64.svg",
+    "assetPath": "/assets/vocab/wp_v-64.webp",
     "visualCategory": "animals",
     "basicExample": {
       "id": "ex-v-64-basic",
@@ -7962,7 +7962,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-83",
-    "assetPath": "/assets/vocab/om_v-83.svg",
+    "assetPath": "/assets/vocab/wp_v-83.webp",
     "visualCategory": "transport",
     "basicExample": {
       "id": "ex-v-83-basic",
@@ -8651,7 +8651,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-90",
-    "assetPath": "/assets/vocab/om_v-90.svg",
+    "assetPath": "/assets/vocab/wp_v-90.webp",
     "visualCategory": "food",
     "basicExample": {
       "id": "ex-v-90-basic",
@@ -10303,14 +10303,14 @@
     "pinyinPlain": "le",
     "pos": "助",
     "posVi": "Trợ từ",
-    "viMeaning": "(trợ từ chỉ hành động đã hoàn thành); (trợ từ ngữ khí chỉ sự thay đổi trạng thái, tình huống hiện tại)",
+    "viMeaning": "(trợ từ chỉ hành động đã hoàn thành)",
     "hanViet": "liễu",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-108-s1",
         "pos": "助",
-        "viMeaning": "(trợ từ chỉ hành động đã hoàn thành); (trợ từ ngữ khí chỉ sự thay đổi trạng thái, tình huống hiện tại)",
+        "viMeaning": "(trợ từ chỉ hành động đã hoàn thành)",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -11410,7 +11410,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-119",
-    "assetPath": "/assets/vocab/om_v-119.svg",
+    "assetPath": "/assets/vocab/wp_v-119.webp",
     "visualCategory": "animals",
     "basicExample": {
       "id": "ex-v-119-basic",
@@ -11947,7 +11947,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-125",
-    "assetPath": "/assets/vocab/om_v-125.svg",
+    "assetPath": "/assets/vocab/wp_v-125.webp",
     "visualCategory": "food",
     "basicExample": {
       "id": "ex-v-125-basic",
@@ -12031,7 +12031,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-126",
-    "assetPath": "/assets/vocab/om_v-126.svg",
+    "assetPath": "/assets/vocab/wp_v-126.webp",
     "visualCategory": "food",
     "basicExample": {
       "id": "ex-v-126-basic",
@@ -14710,7 +14710,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-159",
-    "assetPath": "/assets/vocab/om_v-159.svg",
+    "assetPath": "/assets/vocab/wp_v-159.webp",
     "visualCategory": "fruits",
     "basicExample": {
       "id": "ex-v-159-basic",
@@ -17490,7 +17490,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-189",
-    "assetPath": "/assets/vocab/om_v-189.svg",
+    "assetPath": "/assets/vocab/wp_v-189.webp",
     "visualCategory": "objects",
     "basicExample": {
       "id": "ex-v-189-basic",
@@ -18385,14 +18385,14 @@
     "pinyinPlain": "ta",
     "pos": "代",
     "posVi": "Đại từ",
-    "viMeaning": "anh ấy; ông ấy (dùng cho bất kỳ giới tính nào khi giới tính không được biết hoặc không quan trọng); (dùng trước tên ai đó để nhấn mạnh)",
+    "viMeaning": "anh ấy; ông ấy (dùng cho bất kỳ giới tính nào khi giới tính không được biết hoặc không quan trọng)",
     "hanViet": "tha",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-200-s1",
         "pos": "代",
-        "viMeaning": "anh ấy; ông ấy (dùng cho bất kỳ giới tính nào khi giới tính không được biết hoặc không quan trọng); (dùng trước tên ai đó để nhấn mạnh)",
+        "viMeaning": "anh ấy; ông ấy (dùng cho bất kỳ giới tính nào khi giới tính không được biết hoặc không quan trọng)",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -23701,7 +23701,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-257",
-    "assetPath": "/assets/vocab/om_v-257.svg",
+    "assetPath": "/assets/vocab/wp_v-257.webp",
     "visualCategory": "places",
     "basicExample": {
       "id": "ex-v-257-basic",
@@ -23968,7 +23968,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-260",
-    "assetPath": "/assets/vocab/om_v-260.svg",
+    "assetPath": "/assets/vocab/wp_v-260.webp",
     "visualCategory": "home",
     "basicExample": {
       "id": "ex-v-260-basic",
@@ -24580,7 +24580,7 @@
       "notes": "Nghĩa tiếng Việt đối chiếu từ CVDICT (CC BY-SA 4.0) và hiệu đính theo đề cương 11/2025."
     },
     "assetId": "vis-vocab-v-267",
-    "assetPath": "/assets/vocab/om_v-267.svg",
+    "assetPath": "/assets/vocab/wp_v-267.webp",
     "visualCategory": "weather",
     "basicExample": {
       "id": "ex-v-267-basic",
@@ -24923,14 +24923,14 @@
     "pinyinPlain": "zai",
     "pos": "动、介、副",
     "posVi": "Động từ, Giới từ, Phó từ",
-    "viMeaning": "tồn tại; còn sống; (ai đó hoặc cái gì đó) ở (vị trí)",
+    "viMeaning": "tồn tại; còn sống; (ai đó hoặc cái gì đó) ở",
     "hanViet": "tại",
     "hanVietWarning": null,
     "senses": [
       {
         "senseId": "v-271-s1",
         "pos": "动、介、副",
-        "viMeaning": "tồn tại; còn sống; (ai đó hoặc cái gì đó) ở (vị trí)",
+        "viMeaning": "tồn tại; còn sống; (ai đó hoặc cái gì đó) ở",
         "usageContext": "Dùng trong giao tiếp và đọc hiểu HSK 1.",
         "register": "neutral",
         "collocations": [],
@@ -27135,7 +27135,7 @@
     },
     "assetId": "vis-vocab-v-295",
     "assetPath": "/assets/vocab/om_v-295.svg",
-    "visualCategory": "school",
+    "visualCategory": "home",
     "basicExample": {
       "id": "ex-v-295-basic",
       "zh": "木桌子上刻着几道浅浅的划痕，那是爷爷当年写毛笔字留下的。",

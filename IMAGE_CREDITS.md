@@ -6,9 +6,9 @@ Tài liệu này được tổng hợp trực tiếp từ `ASSET_MANIFEST.json` 
 
 | Nguồn tài nguyên | Số lượng tệp | Giấy phép chính thức | Ghi công |
 | :--- | ---: | :--- | :--- |
-| Ảnh thực tế Wikimedia Commons | 341 | CC BY / CC BY-SA / Public Domain | Ghi công tác giả và liên kết gốc từng tệp trong `ASSET_MANIFEST.json` |
+| Ảnh thực tế Wikimedia Commons | 374 | CC BY / CC BY-SA / Public Domain | Ghi công tác giả và liên kết gốc từng tệp trong `ASSET_MANIFEST.json` |
 | Ảnh thực tế Openverse | 0 | CC BY / CC0 / Public Domain | Ghi công tác giả và nguồn trong `ASSET_MANIFEST.json` |
-| Biểu tượng OpenMoji (đã lọc ngữ nghĩa) | 858 | CC BY-SA 4.0 | OpenMoji Contributors (https://openmoji.org) |
+| Biểu tượng OpenMoji (đã lọc ngữ nghĩa) | 825 | CC BY-SA 4.0 | OpenMoji Contributors (https://openmoji.org) |
 | Đồ họa SVG giáo dục HanPath Studio | 188 | Nội bộ HanPath | Biên soạn phục vụ trực quan chữ Hán, ngữ pháp, hội thoại, truyện tranh |
 
 ## 2. Phân bổ theo hạng mục học liệu
