@@ -217,3 +217,13 @@
   - Chạy trọn bộ kiểm định cuối cùng: `audit:reports`, `lint` (0 lỗi), `build` (0 lỗi, tạo `dist/sw.js`), `validate:all` (12 tệp JSON, 9.973 câu Pinyin, 12 tệp Vitest / 34/34 test đạt), `test:e2e` (4/4 ca Playwright đạt), và `validate:no-slop` (0 vi phạm trên cả mã nguồn, dữ liệu và toàn bộ 12 tài liệu nghiệm thu).
 - **Lỗi tồn tại**: Không có.
 - **Trạng thái**: Sẵn sàng sử dụng học tập hằng ngày.
+
+## M25: Kiểm toán học liệu trực quan và chất lượng sư phạm (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Tạo `scripts/m25_pedagogical_audit.py` quét thực tế toàn bộ `public/`, `src/ui/pages/` và 12 tệp JSON trong `public/data/`.
+  - Xuất báo cáo trung thực `VISUAL_AND_PEDAGOGICAL_AUDIT.md` chỉ rõ: 0 hình ảnh học tập thực tế, 820 từ vựng và 320 chữ Hán còn sót ký hiệu CC-CEDICT, 5.400 mục từ thiếu `basicExample`, 452 điểm ngữ pháp thiếu câu ví dụ thực tế, 300 bài học lặp câu mở đầu hội thoại, 910/925 bài đọc dùng 3 khuôn mẫu dài ngang nhau (~51 đến 59 chữ), 3.024 câu dịch chỉ có 2.314 câu độc nhất, nút thắt trùng lặp `exam-pool.json` (4 câu gốc ở `fill_blank`, `sentence_order`, `error_find`) và thiếu 7/7 nút Dạy lại kiến thức.
+  - Bổ sung các tài liệu báo cáo mới vào `scripts/validate-no-slop.ts`.
+- **Dữ liệu đã kiểm định**: `npm run validate:no-slop` (0 em/en dash, 0 emoji, 0 tiếng Việt mất dấu).
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M26: Xây dựng image pipeline tập trung (`scripts/assets/pipeline_common.py`, `scripts/validate-assets.ts`, schemas, `VisualAssetFigure.tsx`, cấu hình cache PWA theo cấp độ).
