@@ -16,7 +16,7 @@ HanPath tuân thủ nguyên tắc trung thực tuyệt đối: không gắn nhã
 | Trạng thái xác minh | Số bản ghi | Ý nghĩa |
 | :--- | ---: | :--- |
 | `source_verified` | 7,790 | Đối chiếu trực tiếp từ đề cương chính thức HSK 3.0 (11/2025), Unihan, Arphic Strokes |
-| `automated_checked` | 7,477 | Nội dung sư phạm do HanPath biên soạn và đã qua kiểm tra schema + pypinyin tự động |
+| `automated_checked` | 10,111 | Nội dung sư phạm do HanPath biên soạn và đã qua kiểm tra schema + pypinyin tự động |
 
 ## 3. Các giới hạn minh bạch đã ghi nhận
 

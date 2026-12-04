@@ -157,24 +157,24 @@ def collect_metrics() -> dict[str, Any]:
     pic_speak_titles = collections.Counter(p["titleVi"] for p in pic_speak)
     dup_pic_speak_titles = sum(c - 1 for c in pic_speak_titles.values() if c > 1)
 
-    # Exam overlap calculation using examSpecs counts
+    # Exam overlap calculation using exact HSK 3.0 examSpecs.ts part counts
     exam_spec_counts = {
         1: [("listening", 1, 5), ("listening", 2, 5), ("listening", 3, 5), ("listening", 4, 5),
             ("reading", 1, 5), ("reading", 2, 5), ("reading", 3, 5), ("reading", 4, 5)],
-        2: [("listening", 1, 10), ("listening", 2, 10), ("listening", 3, 10),
+        2: [("listening", 1, 5), ("listening", 2, 10), ("listening", 3, 10),
             ("reading", 1, 5), ("reading", 2, 5), ("reading", 3, 10), ("reading", 4, 5),
-            ("writing", 1, 3), ("writing", 2, 2)],
+            ("writing", 1, 5), ("writing", 2, 5)],
         3: [("listening", 1, 10), ("listening", 2, 10), ("listening", 3, 10),
             ("reading", 1, 10), ("reading", 2, 10), ("reading", 3, 10),
             ("writing", 1, 5), ("writing", 2, 5)],
-        4: [("listening", 1, 10), ("listening", 2, 15),
-            ("reading", 1, 10), ("reading", 2, 10), ("reading", 3, 20),
-            ("writing", 1, 4), ("writing", 2, 1)],
-        5: [("listening", 1, 15), ("listening", 2, 15),
-            ("reading", 1, 15), ("reading", 2, 10), ("reading", 3, 15),
+        4: [("listening", 1, 14), ("listening", 2, 18),
+            ("reading", 1, 10), ("reading", 2, 15), ("reading", 3, 7),
+            ("writing", 1, 5), ("writing", 2, 1)],
+        5: [("listening", 1, 19), ("listening", 2, 16),
+            ("reading", 1, 10), ("reading", 2, 10), ("reading", 3, 15),
             ("writing", 1, 1), ("writing", 2, 1)],
-        6: [("listening", 1, 15), ("listening", 2, 15), ("listening", 3, 20),
-            ("reading", 1, 10), ("reading", 2, 10), ("reading", 3, 10),
+        6: [("listening", 1, 8), ("listening", 2, 20), ("listening", 3, 12),
+            ("reading", 1, 10), ("reading", 2, 10), ("reading", 3, 20),
             ("writing", 1, 1), ("writing", 2, 1)],
     }
     exam_overlap_by_level: dict[str, float] = {}

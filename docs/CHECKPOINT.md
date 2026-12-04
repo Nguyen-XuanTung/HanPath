@@ -335,4 +335,48 @@
   - Cập nhật trung thực toàn bộ tài liệu nghiệm thu (`README.md`, `USER_GUIDE_VI.md`, `TEST_REPORT.md`, `FINAL_RELEASE_REPORT.md`) khớp với các báo cáo tự động.
 - **Dữ liệu đã kiểm định**: `npm run audit:reports`, `npm run validate:assets` (3.752 mục), `npm run lint`, `npm run validate:all` (18 JSON, 13.452 cặp Pinyin, 19 tệp Vitest / 47 test đạt), `npm run build` (14 precache, 0 ảnh học tập bị precache), `npm run validate:no-slop` (0 vi phạm) và `npm run test:e2e` (5/5 Playwright đạt).
 - **Lỗi tồn tại**: Không có.
-- **Nhiệm vụ tiếp theo**: Hoàn tất bàn giao dự án.
+- **Nhiệm vụ tiếp theo**: Đã chuyển sang đợt hoàn thiện độc lập M36 đến M42.
+
+## M36: Kiểm toán độc lập toàn diện hậu M35 (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Tạo `scripts/m36_independent_audit.py` kiểm chứng độc lập dữ liệu thật trong `public/data/` và `ASSET_MANIFEST.json`, lưu snapshot `.cache/audit/m36_before_snapshot.json` và xuất `INDEPENDENT_QUALITY_AUDIT.md`.
+  - Phát hiện chính xác 90%-100% khung câu siêu ngôn ngữ rập khuôn trên 13/14 bộ dữ liệu, 98 nghĩa từ vựng + 145 nghĩa chữ Hán còn sót cụm CC-CEDICT, 145 biểu tượng OpenMoji nhóm cấm + 29 từ chức năng gán nhầm hình, và 35.6%-47.2% trùng lặp giữa các bộ đề thi thử.
+
+## M37 và M37b: Cải biên toàn bộ câu ví dụ, hội thoại, bài đọc, luyện viết/nói/nghe (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Tạo `scripts/m37_real_pedagogical_content.py` và `scripts/m37b_diversify_pedagogical_content.py`.
+  - Giảm tỷ lệ câu siêu ngôn ngữ xuống **0.0%** trên cả 13 bộ dữ liệu học liệu, sửa toàn bộ nghĩa tiếng Việt lỗi CC-CEDICT về 0, đa dạng hóa 465/465 ví dụ ngữ pháp, 300/300 hội thoại bài học, 1.008/1.008 đề luyện nói và 450/450 hội thoại/truyện tranh.
+
+## M38 và M38b: Kiểm toán ngữ nghĩa tài nguyên trực quan và bảo toàn ảnh thực tế (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Chạy `scripts/m38_audit_and_fix_visuals.py` loại bỏ toàn bộ biểu tượng OpenMoji nhóm cấm (`symbols`, `extras-openmoji`) và từ chức năng gán nhầm ảnh, thay 20 biểu tượng cụ thể chuẩn xác, bảo toàn toàn bộ 374 ảnh thực tế Wikimedia Commons cho từ vựng cụ thể và đồng bộ 3.559 tệp 1-to-1 trên đĩa, `ASSET_MANIFEST.json` và `public/data/asset-manifest.json`.
+  - Cập nhật `tests/unit/visualVocab.test.ts` khẳng định >= 1.100 hình từ vựng cụ thể và 0 từ chức năng / 0 mã cấm.
+
+## M39: Động cơ ghi nhớ FSRS 8 chiều và Bản đồ kiến thức truy ngược tiên quyết (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Nâng cấp `fsrsEngine.ts` (`seedEntityDimensions`, `evaluateEightDimensionProfile`, `selectLongTermRetentionCards`, điều kiện nghiêm ngặt cho `active_mastered`, đóng băng 0 từ mới khi tồn đọng >= 80 thẻ hoặc sai >= 42%) và hoàn thiện tương tác đủ 8 chiều tại `DailyReviewPage.tsx`.
+  - Xây dựng `src/domain/knowledge-graph/knowledgeGraph.ts` và `src/ui/components/KnowledgeMapDrawer.tsx` nhúng tại chỗ vào `LessonPlayerPage.tsx`, `ReadingStudioPage.tsx`, `GrammarAcademyPage.tsx` và `ErrorNotebookPage.tsx`.
+
+## M40: Chế độ Daily Chinese thống nhất 9 bước (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Tạo `src/domain/daily-chinese/dailySessionEngine.ts` và `src/ui/components/DailyChineseSession.tsx` tích hợp trực tiếp vào `StudyPlanPage.tsx` (`?mode=daily`) và `DashboardPage.tsx`, hoạt động 100% offline kèm giảm dần Pinyin và tiếng Việt thích ứng.
+
+## M41: Đề thi 0% trùng lặp, Ngân hàng Đánh giá độc lập và Mô phỏng 365 ngày (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Tạo `scripts/m41_build_exams.py` nâng `exam-pool.json` lên **3.940 câu** độc nhất (0.0% trùng lặp giữa 10 bộ mỗi cấp) và tạo `exam-unseen-assessment.json` (394 câu tách biệt hoàn toàn với kho luyện tập).
+  - Bổ sung `composeUnseenAssessmentExam` và `checkExamRetakeStatus` trong `examComposer.ts` và `ExamCenterPage.tsx`.
+  - Tạo `src/domain/simulation/learnerSimulator.ts` và chạy `scripts/m41_run_simulation.ts` mô phỏng 4 hồ sơ qua 30, 90, 180 và 365 ngày cùng kiểm thử sao lưu/khôi phục ngày thứ 90, xuất `EXAM_QUALITY_REPORT.md`, `MEMORY_ENGINE_REPORT.md` và `LEARNING_EXPERIENCE_REPORT.md`.
+
+## M42: Kiểm thử cuối cùng, Bộ 8 báo cáo nghiệm thu và Đóng băng tính năng (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Bổ sung 3 bộ unit test mới (`independentQualityGate.test.ts`, `memoryAndKnowledgeGraph.test.ts`, `dailyChineseAndUnseenExam.test.ts`) đưa tổng Vitest lên **22 tệp / 55 ca kiểm thử đạt**.
+  - Mở rộng `tests/e2e/visual-learning.spec.ts` lên **6/6 kịch bản Playwright đạt**, chụp và kiểm tra trực quan `12-visual-vocab.png`, `22-daily-chinese-session.png`, `23-fsrs-8dim-review.png`, `24-knowledge-map-prereq.png`, `25-unseen-assessment-exam.png`.
+  - Cập nhật đồng bộ toàn bộ 8 báo cáo nghiệm thu gốc và tài liệu hướng dẫn, **chính thức đóng băng phạm vi tính năng (Feature Freeze)**.
+

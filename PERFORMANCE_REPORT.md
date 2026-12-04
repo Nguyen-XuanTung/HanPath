@@ -6,8 +6,8 @@ Ngày đo trực tiếp từ bản dựng `dist/` và thư mục `public/assets/
 
 | Hạng mục đo thực tế | Giá trị đo được | Ghi chú kiểm chứng |
 | :--- | ---: | :--- |
-| Tải khởi đầu trình duyệt (Entry JS + CSS gzipped) | 773.5 KB | Tương đương 2104.5 KB chưa nén |
-| Tổng kích thước tất cả gói JS/CSS trong `dist/assets/` | 773.5 KB gzip | 2104.5 KB nguyên bản |
+| Tải khởi đầu trình duyệt (Entry JS + CSS gzipped) | 786.2 KB | Tương đương 2161.0 KB chưa nén |
+| Tổng kích thước tất cả gói JS/CSS trong `dist/assets/` | 786.2 KB gzip | 2161.0 KB nguyên bản |
 | Tệp đăng ký precache trong `dist/sw.js` | 14 tệp | Chỉ nạp mã giao diện nền tảng |
 | Hình ảnh học liệu bị ép tải trước trong `sw.js` | 0 tệp | Xác nhận 0 ảnh học tập bị ép precache khi mới vào web |
 
@@ -15,16 +15,16 @@ Ngày đo trực tiếp từ bản dựng `dist/` và thư mục `public/assets/
 
 | Tệp chunk | Vai trò | Raw (KB) | Gzip (KB) |
 | :--- | :--- | ---: | ---: |
-| `index-mdwyfGz8.js` | Entry khởi đầu | 2064 | 765.5 |
-| `index-D30UUiIY.css` | Entry khởi đầu | 40.5 | 8 |
+| `index-C_1lsXuM.js` | Entry khởi đầu | 2117.7 | 777.8 |
+| `index-cDdwJ0IQ.css` | Entry khởi đầu | 43.3 | 8.4 |
 
 ## 2. Kích thước tài nguyên học liệu trực quan (`public/assets/`)
 
 | Hạng mục | Số lượng | Dung lượng | Trung vị (Median) | Phân vị 95 (P95) |
 | :--- | ---: | ---: | ---: | ---: |
-| Tổng tệp hình ảnh học liệu | 3,752 | 29.78 MB | N/A | N/A |
-| Ảnh thực tế WebP (từ vựng + văn hóa) | 591 | 22.31 MB | 30.9 KB | 97.4 KB |
-| Đồ họa vector SVG giáo dục | 3,161 | 7.48 MB | 2.3 KB | 4.9 KB |
+| Tổng tệp hình ảnh học liệu | 3,559 | 29.27 MB | N/A | N/A |
+| Ảnh thực tế WebP (từ vựng + văn hóa) | 585 | 22.12 MB | 30.9 KB | 97.4 KB |
+| Đồ họa vector SVG giáo dục | 2,974 | 7.15 MB | 2.4 KB | 4.9 KB |
 
 ## 3. Chiến lược tải lười và bộ nhớ đệm ngoại tuyến theo cấp độ
 

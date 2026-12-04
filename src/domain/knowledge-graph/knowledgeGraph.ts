@@ -202,7 +202,7 @@ export function traceSentencePrerequisites(
         hanzi: hz,
         openErrors: openErrs,
         sameRadicalChars: sameRadical,
-        route: `/hanzi?char=${encodeURIComponent(hz.char)}`
+        route: `/hanzi-lab?char=${encodeURIComponent(hz.char)}`
       };
     })
     .sort((a, b) => a.hanzi.recognitionLevel - b.hanzi.recognitionLevel);

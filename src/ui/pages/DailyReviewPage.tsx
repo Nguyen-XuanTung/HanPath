@@ -130,6 +130,9 @@ export const DailyReviewPage: React.FC = () => {
       const v = c.entityType === "vocab" ? vocabMap.get(c.entityId) : undefined;
       switch (deck) {
         case "due_today":
+          if (dimFilter !== "all" && c.state === "new" && cards.every((x) => x.dimension !== dimFilter || x.dueAt > nowIso)) {
+            return true;
+          }
           return c.dueAt <= nowIso;
         case "long_term_retention":
           return longTermIds.has(c.key);
@@ -600,7 +603,17 @@ export const DailyReviewPage: React.FC = () => {
               <button
                 key={dim}
                 type="button"
-                onClick={() => setDimFilter((prev) => (prev === dim ? "all" : dim))}
+                onClick={() => {
+                  const nextDim = dimFilter === dim ? "all" : dim;
+                  setDimFilter(nextDim);
+                  if (nextDim !== "all" && st.due === 0 && st.total > 0 && deck === "due_today") {
+                    setDeck("new_cards");
+                  }
+                  setRevealed(false);
+                  setRecallInput("");
+                  setSelectedOption("");
+                  setInteractiveFeedback(null);
+                }}
                 className={`cursor-pointer rounded-lg border p-2 text-left text-xs transition-colors ${
                   dimFilter === dim
                     ? "border-[var(--brand-jade)] bg-[var(--brand-jade-soft)]/50"

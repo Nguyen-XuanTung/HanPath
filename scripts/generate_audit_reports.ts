@@ -42,6 +42,10 @@ function main(): void {
   const listenings = readJson<ListeningTask[]>("listenings.json");
   const topics = readJson<TopicEntry[]>("topics.json");
   const examPool = readJson<ExamPoolQuestion[]>("exam-pool.json");
+  const examUnseenPath = path.join(DATA, "exam-unseen-assessment.json");
+  const examUnseen = fs.existsSync(examUnseenPath)
+    ? readJson<ExamPoolQuestion[]>("exam-unseen-assessment.json")
+    : [];
   const cedictExtended = readJson<Array<{ simplified: string }>>("dict/cedict-vi-extended.json");
 
   let strokeCount = 0;
@@ -119,7 +123,8 @@ Báo cáo này được sinh tự động bằng mã kiểm toán \`scripts/gene
 | Nhiệm vụ luyện nói và HSKK | ${speakings.length.toLocaleString("en-US")} | Phủ ${topics.length} chủ đề |
 | Bài luyện nghe | ${listenings.length.toLocaleString("en-US")} | Đủ 9 chế độ nghe (${listeningQuestions} câu hỏi) |
 | Bách khoa chủ đề giao tiếp | ${topics.length.toLocaleString("en-US")} | Thuộc ${uniqueDomains.size} lĩnh vực đời sống |
-| Ngân hàng câu hỏi thi thử HSK | ${examPool.length.toLocaleString("en-US")} | Tổng hợp thành 60 bộ đề thi HSK 1 đến 6 |
+| Ngân hàng câu hỏi thi thử HSK | ${examPool.length.toLocaleString("en-US")} | Tổng hợp thành 60 bộ đề thi HSK 1 đến 6 (0% trùng câu giữa 10 đề cùng cấp) |
+| Ngân hàng đề đánh giá độc lập | ${examUnseen.length.toLocaleString("en-US")} | Tách biệt 100% với kho luyện tập cho cả 6 cấp HSK 1 đến 6 |
 | Tổng bài tập rèn kỹ năng nhỏ | ${totalMicroExercises.toLocaleString("en-US")} | Cộng dồn từ bài học, đọc, dịch, viết, nói, nghe, từ dễ nhầm, đề thi |
 
 ## 2. Phân bổ chi tiết theo từng cấp độ HSK 1 đến 6
@@ -247,9 +252,9 @@ ${[...byCat.entries()]
   }
 
   // 4. PEDAGOGICAL_QUALITY_REPORT.md (Đối chiếu trực tiếp Trước M25 và Sau M33)
-  const vCedictLeak = vocab.filter((v) => v.viMeaning.includes("LT:") || v.viMeaning.includes("CL:") || v.viMeaning.includes("[")).length;
+  const vCedictLeak = vocab.filter((v) => /LT:|CL:|\[[a-z]+\d|dạng biến thể|biến thể er hoá|phản động/.test(v.viMeaning)).length;
   const vHasExample = vocab.filter((v) => Boolean(v.basicExample?.zh)).length;
-  const hCedictLeak = hanzi.filter((h) => h.viMeaning.includes("LT:") || h.viMeaning.includes("CL:") || h.viMeaning.includes("[")).length;
+  const hCedictLeak = hanzi.filter((h) => /LT:|CL:|\[[a-z]+\d|dạng biến thể|phản động/.test(h.viMeaning)).length;
   const gStubMeaning = grammar.filter((g) => g.simpleMeaningVi.startsWith("Mục ngữ pháp chính thức HSK")).length;
   const gStubExamples = grammar.filter((g) => g.easyExamples.some((e) => e.pinyin.includes("Tham khảo") || e.zh.includes("..."))).length;
   const lClonedDialogue = lessons.filter((l) => l.dialogue.lines[0]?.zh.startsWith("A：请问，我们今天先学习“")).length;

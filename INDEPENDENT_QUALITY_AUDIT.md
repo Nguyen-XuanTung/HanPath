@@ -68,3 +68,43 @@ Ví dụ các mục nghĩa tiếng Việt lỗi đã quan sát trực tiếp tr�
 - Giao diện ôn tập 8 chiều đầy đủ (`DailyReviewPage.tsx`): **Chưa đầy đủ (chỉ render 2 chiều ở giao diện ôn tập cũ)**.
 - Dịch vụ Bản đồ kiến thức và truy ngược tiên quyết hợp nhất (`knowledgeGraph.ts`): **Chưa có**.
 - Động cơ buổi học thống nhất Daily Chinese kèm giảm dần Pinyin (`dailySessionEngine.ts`): **Chưa có**.
+
+## 2. Kết quả đối chiếu trước và sau khắc phục toàn diện (M37 đến M42)
+
+| Chỉ số kiểm toán độc lập | Baseline hậu M35 | Sau khắc phục M42 | Trạng thái |
+| :--- | ---: | ---: | :--- |
+| Tỷ lệ câu siêu ngôn ngữ `vocab.basicExample` | 90.1% (4865) | 0.0% (0) | Đạt 0% |
+| Tỷ lệ câu siêu ngôn ngữ `grammar.easyExamples[0]` | 97.2% (452) | 0.0% (0) | Đạt 0% |
+| Tỷ lệ câu siêu ngôn ngữ `lessons.dialogue[0]` | 100.0% (300) | 0.0% (0) | Đạt 0% |
+| Tỷ lệ câu siêu ngôn ngữ `confusables.correct[0]` | 100.0% (520) | 0.0% (0) | Đạt 0% |
+| Tỷ lệ câu siêu ngôn ngữ `translations.zh` | 94.3% (2853) | 0.0% (0) | Đạt 0% |
+| Tỷ lệ câu siêu ngôn ngữ `writings.ref` | 91.7% (462) | 0.0% (0) | Đạt 0% |
+| Tỷ lệ câu siêu ngôn ngữ `speakings.promptZh` | 98.8% (996) | 0.0% (0) | Đạt 0% |
+| Tỷ lệ câu siêu ngôn ngữ `listenings.transcriptZh` | 96.3% (208) | 0.0% (0) | Đạt 0% |
+| Tỷ lệ câu siêu ngôn ngữ `readings.sent[1]` | 61.1% (264) | 0.0% (0) | Đạt 0% |
+| Tỷ lệ câu siêu ngôn ngữ `exam-pool.stimulusZh` | 21.1% (275) | 0.0% (0) | Đạt 0% |
+| Tỷ lệ câu siêu ngôn ngữ `visual/conversations` | 97.3% (438) | 0.0% (0) | Đạt 0% |
+| Tỷ lệ câu siêu ngôn ngữ `visual/picture-speaking` | 73.0% (219) | 0.0% (0) | Đạt 0% |
+| Tỷ lệ câu siêu ngôn ngữ `visual/picture-writing` | 62.0% (124) | 0.0% (0) | Đạt 0% |
+| Tỷ lệ câu siêu ngôn ngữ `visual/culture` | 0.9% (2) | 0.0% (0) | Đạt 0% |
+| Mục từ vựng lỗi nghĩa CC-CEDICT | 98 | 0 | Đạt 0 lỗi |
+| Mục chữ Hán lỗi nghĩa CC-CEDICT | 145 | 0 | Đạt 0 lỗi |
+| Rò rỉ CC-CEDICT trong `ASSET_MANIFEST.json` | 60 | 0 | Đạt 0 lỗi |
+| Từ chức năng/trừu tượng gán nhầm hình | 29 | 0 | Đạt 0 lỗi |
+| Biểu tượng OpenMoji thuộc nhóm cấm (`symbols`/`extras`) | 145 | 0 | Đạt 0 lỗi |
+| Tiêu đề trùng lặp trong `picture-speaking.json` | 233 | 0 | Đạt 0 trùng |
+| Tổng câu hỏi trong `exam-pool.json` | 1306 | 3940 | Đủ 3.940 câu riêng biệt |
+| Đề đánh giá độc lập `exam-unseen-assessment.json` | 0 | 394 | Tách biệt hoàn toàn (6 cấp) |
+| Tỷ lệ trùng lặp đề thi thử HSK 1 (10 bộ) | 35.6% | 0.0% | Đạt 0.0% |
+| Tỷ lệ trùng lặp đề thi thử HSK 2 (10 bộ) | 38.2% | 0.0% | Đạt 0.0% |
+| Tỷ lệ trùng lặp đề thi thử HSK 3 (10 bộ) | 35.6% | 0.0% | Đạt 0.0% |
+| Tỷ lệ trùng lặp đề thi thử HSK 4 (10 bộ) | 43.2% | 0.0% | Đạt 0.0% |
+| Tỷ lệ trùng lặp đề thi thử HSK 5 (10 bộ) | 40.9% | 0.0% | Đạt 0.0% |
+| Tỷ lệ trùng lặp đề thi thử HSK 6 (10 bộ) | 47.2% | 0.0% | Đạt 0.0% |
+| Ôn tập tương tác đủ 8 chiều FSRS | Chưa | Có | Hoàn thành |
+| Bản đồ kiến thức & truy ngược tiên quyết | Chưa | Có | Hoàn thành |
+| Chế độ Daily Chinese thống nhất 9 bước | Chưa | Có | Hoàn thành |
+
+## 3. Giới hạn trung thực cần lưu ý
+
+- Kiểm toán tự động đảm bảo sạch khung câu rập khuôn máy móc, sạch lỗi CC-CEDICT, khớp âm tiết Pinyin 100%, loại bỏ biểu tượng gây hiểu nhầm và triệt tiêu trùng lặp đề thi. Việc tinh chỉnh sắc thái tự nhiên cao cấp cho 5.400 câu và bài thi HSK 5 đến 6 vẫn cần giáo viên tiếng Trung bản ngữ thẩm định thêm trước khi coi là bản xuất bản thương mại.

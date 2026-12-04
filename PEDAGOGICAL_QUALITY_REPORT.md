@@ -12,12 +12,12 @@ Báo cáo đối chiếu tự động ngày 2026-12-04 giữa kết quả kiểm
 | Bài học dùng chung hội thoại mở đầu nhân bản | 300 / 300 | 0 / 300 | Đổi mới 100% |
 | Bài học dùng cảnh báo lỗi khuôn mẫu giống hệt | 300 / 300 | 0 / 300 | Cụ thể hóa theo bài |
 | Bài đọc sinh từ 3 khuôn mẫu lặp lại | 910 / 925 | 0 / 432 | Loại bỏ hoàn toàn |
-| Độ dài trung bình bài đọc HSK 1 so với HSK 6 | 56 so với 59 chữ | 95.8 so với 781.6 chữ | Phân cấp tăng dần rõ rệt |
+| Độ dài trung bình bài đọc HSK 1 so với HSK 6 | 56 so với 59 chữ | 87.5 so với 773 chữ | Phân cấp tăng dần rõ rệt |
 | Nhóm từ dễ nhầm dùng lời giải chung chung | 500 / 520 | 0 / 520 | Phân biệt cụ thể |
 | Đề luyện viết dùng khuôn mẫu nhắc từ khóa | 495 / 504 | 0 / 504 | Đa dạng ngữ cảnh |
 | Số câu tiếng Trung duy nhất trong `translations.json` | 13 / 3.024 | 3,024 / 3,024 | 100% duy nhất |
 | Bài nói dùng mẫu mở đầu rập khuôn | 1.000 / 1.008 | 0 / 1,008 | Đa dạng tình huống |
 | Bài nghe dùng câu hỏi số 1 giống hệt nhau | 210 / 216 | 0 / 216 | Câu hỏi theo nội dung |
-| Câu độc nhất trong `exam-pool.json` | 296 / 1.306 | 1,306 / 1,306 | Khử nút thắt trùng lặp |
-| Câu độc nhất cho `fill_blank` / `sentence_order` / `error_find` | 4 / 4 / 4 | 160 / 45 / 30 | Khử trùng lặp hoàn toàn |
+| Câu độc nhất trong `exam-pool.json` | 296 / 1.306 | 3,940 / 3,940 | Khử nút thắt trùng lặp |
+| Câu độc nhất cho `fill_blank` / `sentence_order` / `error_find` | 4 / 4 / 4 | 500 / 150 / 100 | Khử trùng lặp hoàn toàn |
 | Số nút chức năng "Dạy lại kiến thức" hoạt động offline | 0 / 7 | 7 / 7 | Đủ 7/7 chức năng |

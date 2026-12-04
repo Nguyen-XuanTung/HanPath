@@ -62649,7 +62649,7 @@
     "topicId": "topic-ban-be",
     "titleZh": "早市买菜的学问：男孩儿",
     "titlePinyin": "zǎo shì mǎi cài de xué wèn： nán hái er",
-    "titleVi": "Kinh nghiệm đi chợ sáng (男孩儿 - biến thể er hoá của 男孩)",
+    "titleVi": "Kinh nghiệm đi chợ sáng (男孩儿 - bé trai)",
     "charCount": 150,
     "sentences": [
       {
@@ -62842,7 +62842,7 @@
         "questionType": "detail",
         "promptVi": "Chi tiết nào khớp với phần mở đầu của bài đọc?",
         "options": [
-          "Mấy ngày qua trải qua sự việc xoay quanh Kinh nghiệm đi chợ sáng tại 菜市场 khiến mình hiểu thiết thực hơn về 'biến thể er hoá của 男孩'.",
+          "Mấy ngày qua trải qua sự việc xoay quanh Kinh nghiệm đi chợ sáng tại 菜市场 khiến mình hiểu thiết thực hơn về 'bé trai'.",
           "Nhân vật quyết định hủy toàn bộ kế hoạch ban đầu và chuyển sang làm việc khác hoàn toàn.",
           "Sự việc xảy ra từ nhiều năm trước và không có bất kỳ nhân vật nào xuất hiện."
         ],
@@ -62871,7 +62871,7 @@
     "difficultSentencesVi": [
       {
         "sentenceIndex": 1,
-        "noteVi": "Chú ý cách dùng 男孩儿 (biến thể er hoá của 男孩) và 小孩儿 (biến thể er hoá của 小孩) gắn liền với ngữ cảnh Kinh nghiệm đi chợ sáng."
+        "noteVi": "Chú ý cách dùng 男孩儿 (bé trai) và 小孩儿 (trẻ nhỏ) gắn liền với ngữ cảnh Kinh nghiệm đi chợ sáng."
       }
     ],
     "retellPromptVi": "Hãy tóm tắt ý chính bài 'Kinh nghiệm đi chợ sáng' bằng lời của em và cố gắng dùng lại từ 男孩儿.",
@@ -69489,7 +69489,7 @@
     "difficultSentencesVi": [
       {
         "sentenceIndex": 1,
-        "noteVi": "Chú ý cách dùng 位 (vị trí) và 女孩儿 (biến thể er hoá của 女孩) gắn liền với ngữ cảnh Quy định mới ở thư viện."
+        "noteVi": "Chú ý cách dùng 位 (vị trí) và 女孩儿 (bé gái) gắn liền với ngữ cảnh Quy định mới ở thư viện."
       }
     ],
     "retellPromptVi": "Hãy tóm tắt ý chính bài 'Quy định mới ở thư viện' bằng lời của em và cố gắng dùng lại từ 位.",
@@ -91977,7 +91977,7 @@
     "difficultSentencesVi": [
       {
         "sentenceIndex": 1,
-        "noteVi": "Chú ý cách dùng 不过 (chỉ) và 差点儿 (biến thể er hoá của 差點|差点) gắn liền với ngữ cảnh Truyền thống viết câu đối Tết."
+        "noteVi": "Chú ý cách dùng 不过 (chỉ) và 差点儿 (cách nói thân mật gắn liền với ngữ cảnh Truyền thống viết câu đối Tết."
       }
     ],
     "retellPromptVi": "Hãy tóm tắt ý chính bài 'Truyền thống viết câu đối Tết' bằng lời của em và cố gắng dùng lại từ 不过.",

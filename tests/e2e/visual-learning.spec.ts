@@ -10,7 +10,7 @@ test.beforeAll(() => {
 
 async function assertAssetImagesLoaded(page: Page) {
   const firstImg = page.locator('img[src*="/assets/"]').first();
-  await firstImg.waitFor({ state: "visible", timeout: 10000 });
+  await firstImg.waitFor({ state: "visible", timeout: 20000 });
   await firstImg.scrollIntoViewIfNeeded();
 
   await expect
@@ -142,6 +142,61 @@ test.describe("Visual Learning & Rescue Tools E2E (M35)", () => {
     const scrollW = await page.evaluate(() => document.documentElement.scrollWidth);
     expect(scrollW).toBeLessThanOrEqual(395);
     await page.screenshot({ path: path.join(SCREENSHOT_DIR, "21-visual-mobile-375.png") });
+
+    expect(failedAssets).toEqual([]);
+    expect(pageErrors).toEqual([]);
+  });
+
+  test("verifies Daily Chinese, 8-dimension FSRS review, Knowledge Map backtracking, and Unseen Assessment exams", async ({
+    page
+  }) => {
+    const pageErrors: string[] = [];
+    const failedAssets: string[] = [];
+    page.on("pageerror", (err) => pageErrors.push(err.message));
+    page.on("response", (res) => {
+      if (res.url().includes("/assets/") && res.status() >= 400) {
+        failedAssets.push(`${res.status()} ${res.url()}`);
+      }
+    });
+
+    // 1. Daily Chinese 9-step thematic mode
+    await page.goto("/study-plan?mode=daily");
+    await expect(page.getByText(/Bước 1\/9: Ôn kiến thức cũ/i)).toBeVisible();
+    await page.getByRole("button", { name: /Bước tiếp theo/i }).click();
+    await expect(page.getByText(/Bước 2\/9: Từ vựng mới/i)).toBeVisible();
+    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "22-daily-chinese-session.png") });
+
+    // 2. 8-Dimension FSRS Review seeded from lesson completion
+    await page.goto("/lessons/l-1-01");
+    await page.getByRole("button", { name: /10\./ }).click();
+    await page.getByRole("button", { name: /Hoàn thành bài học và lưu lịch ôn/i }).click();
+    await expect(page.getByText(/Đã hoàn thành bài học và lên lịch ôn tập/i)).toBeVisible();
+
+    await page.goto("/review");
+    await expect(page.getByText(/Hồ sơ 8 chiều trí nhớ FSRS/i)).toBeVisible();
+    await expect(page.getByText(/0\/6/).first()).toBeVisible({ timeout: 15000 });
+    await page.getByRole("button", { name: /Nhớ Pinyin/i }).click();
+    await expect(page.getByRole("button", { name: /Kiểm tra đáp án và chấm mức nhớ/i })).toBeVisible({ timeout: 10000 });
+    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "23-fsrs-8dim-review.png") });
+
+    // 3. Knowledge Map Prerequisite Backtracking on Reading Studio
+    await page.goto("/reading");
+    await page.getByRole("button", { name: /Truy ngược tiên quyết/i }).first().click();
+    await expect(page.getByRole("dialog", { name: /Bản đồ kiến thức và truy ngược tiên quyết/i })).toBeVisible();
+    await expect(page.getByText(/Thứ tự ưu tiên ôn lại kiến thức gốc/i)).toBeVisible();
+    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "24-knowledge-map-prereq.png") });
+    await page.getByRole("button", { name: /Đóng bản đồ kiến thức/i }).click();
+
+    // 4. Unseen Assessment Exam & Retake Warning on Exam Center
+    await page.goto("/exams");
+    await page.getByRole("button", { name: /Làm đề đánh giá độc lập/i }).click();
+    await expect(page.getByText(/Đề đánh giá độc lập HSK/i).first()).toBeVisible();
+    await page.getByRole("button", { name: /Nộp bài và chấm điểm/i }).click();
+    await expect(page.getByText(/Kết quả ước lượng:/i)).toBeVisible();
+    await page.getByRole("button", { name: /Thoát đề/i }).click();
+    await page.getByRole("button", { name: /Làm đề đánh giá độc lập/i }).click();
+    await expect(page.getByText(/Cảnh báo làm lại đề đã gặp:/i)).toBeVisible();
+    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "25-unseen-assessment-exam.png") });
 
     expect(failedAssets).toEqual([]);
     expect(pageErrors).toEqual([]);

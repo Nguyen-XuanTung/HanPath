@@ -406,6 +406,7 @@ def main() -> None:
     manifest_raw["generatedAt"] = "2026-12-04"
     manifest_raw["assetCount"] = len(kept_assets)
     (ROOT / "ASSET_MANIFEST.json").write_text(json.dumps(manifest_raw, ensure_ascii=False, indent=2), encoding="utf-8")
+    (DATA / "asset-manifest.json").write_text(json.dumps(kept_assets, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
     # Update IMAGE_CREDITS.md
     by_source = collections.Counter(a["source"] for a in kept_assets)

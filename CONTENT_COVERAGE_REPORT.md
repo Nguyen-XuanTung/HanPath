@@ -22,8 +22,9 @@ Báo cáo này được sinh tự động bằng mã kiểm toán `scripts/gener
 | Nhiệm vụ luyện nói và HSKK | 1,008 | Phủ 152 chủ đề |
 | Bài luyện nghe | 216 | Đủ 9 chế độ nghe (424 câu hỏi) |
 | Bách khoa chủ đề giao tiếp | 152 | Thuộc 38 lĩnh vực đời sống |
-| Ngân hàng câu hỏi thi thử HSK | 1,306 | Tổng hợp thành 60 bộ đề thi HSK 1 đến 6 |
-| Tổng bài tập rèn kỹ năng nhỏ | 9,950 | Cộng dồn từ bài học, đọc, dịch, viết, nói, nghe, từ dễ nhầm, đề thi |
+| Ngân hàng câu hỏi thi thử HSK | 3,940 | Tổng hợp thành 60 bộ đề thi HSK 1 đến 6 (0% trùng câu giữa 10 đề cùng cấp) |
+| Ngân hàng đề đánh giá độc lập | 394 | Tách biệt 100% với kho luyện tập cho cả 6 cấp HSK 1 đến 6 |
+| Tổng bài tập rèn kỹ năng nhỏ | 12,584 | Cộng dồn từ bài học, đọc, dịch, viết, nói, nghe, từ dễ nhầm, đề thi |
 
 ## 2. Phân bổ chi tiết theo từng cấp độ HSK 1 đến 6
 
