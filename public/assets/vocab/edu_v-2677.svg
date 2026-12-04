@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <rect width="640" height="420" fill="#F7F5EF"/>
+  <rect x="40" y="34" width="560" height="352" rx="18" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="2"/>
+  <rect x="76" y="76" width="228" height="218" rx="14" fill="#E6F2EF" stroke="#1B5E53" stroke-width="3"/>
+  <rect x="336" y="76" width="228" height="218" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <circle cx="190" cy="185" r="58" fill="#1B5E53"/>
+  <circle cx="450" cy="185" r="70" fill="#94A3B8"/>
+  <text x="190" y="328" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#1B5E53">Mức độ nổi bật: Rộng</text>
+  <text x="450" y="328" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="15" fill="#64748B">Đối chứng (wide)</text>
+</svg>

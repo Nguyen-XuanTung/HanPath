@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <rect width="640" height="420" fill="#F7F5EF"/>
+  <rect x="40" y="30" width="560" height="360" rx="18" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="2"/>
+  <circle cx="320" cy="210" r="128" fill="#F0EDE4" stroke="#1B5E53" stroke-width="3"/>
+  <line x1="320" y1="68" x2="320" y2="352" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="178" y1="210" x2="462" y2="210" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="6 4"/>
+  <polygon points="320,96 334,210 306,210" fill="#B63A2E"/>
+  <polygon points="320,324 334,210 306,210" fill="#64748B"/>
+  <circle cx="320" cy="325" r="22" fill="#B63A2E" fill-opacity="0.22" stroke="#B63A2E" stroke-width="3"/>
+  <circle cx="320" cy="325" r="8" fill="#B63A2E"/>
+  <text x="320" y="60" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#1B5E53">Bắc (N)</text>
+  <text x="320" y="372" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#1B5E53">Nam (S)</text>
+  <text x="150" y="215" text-anchor="end" font-family="Noto Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#1B5E53">Tây (W)</text>
+  <text x="490" y="215" text-anchor="start" font-family="Noto Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#1B5E53">Đông (E)</text>
+  <text x="64" y="60" font-family="Noto Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#B63A2E">Hướng Nam (trên bản đồ)</text>
+</svg>

@@ -238,3 +238,13 @@
 - **Dữ liệu đã kiểm định**: `npm run lint` (0 lỗi), `npm run typecheck` (0 lỗi), `npm run validate:assets`, `npm run validate:no-slop`.
 - **Lỗi tồn tại**: Không có.
 - **Nhiệm vụ tiếp theo**: M27: Nâng cấp Visual Vocabulary Academy và Daily Review với >= 1.500 hình ảnh từ vựng độc lập và 9 dạng bài luyện tập qua hình ảnh.
+
+## M27: Visual Vocabulary Academy và Daily Review (Hoàn thành)
+
+- **Đã hoàn thành**:
+  - Chạy `scripts/m27_build_visual_vocab.py` tạo đúng **1.580 tài nguyên hình ảnh từ vựng độc lập** (380 ảnh thật tối ưu WebP từ Wikimedia Commons, 995 SVG OpenMoji CC BY-SA 4.0 khớp 1-1, và 205 SVG khái niệm trực quan về màu sắc, không gian, so sánh, giờ giấc, số đếm và hành động), gắn trực tiếp vào `vocab/hsk-all.json`, `hsk1..6.json`, `ASSET_MANIFEST.json` và `IMAGE_CREDITS.md`.
+  - Mở rộng `src/domain/vocabulary/vocabPracticeEngine.ts` với đủ **9 bài tập từ vựng trực quan** (`image_to_word`, `word_to_image`, `image_to_hanzi_write`, `image_to_pinyin`, `audio_to_image`, `image_make_sentence`, `image_describe_action`, `distinguish_two_images`, `match_image_word`), tích hợp cập nhật các chiều chủ động trong FSRS.
+  - Nâng cấp trực tiếp `VocabularyAcademyPage.tsx` (lọc 20 nhóm nghĩa, lọc từ có hình, tab Học qua hình ảnh 9 bài) và `DailyReviewPage.tsx` (hiển thị gợi ý trực quan và bộ lọc Từ vựng có hình ảnh).
+- **Dữ liệu đã kiểm định**: `npm run validate:assets` (1.580 tài nguyên hợp lệ, 0 trùng SHA-256), `npm run lint`, `npm run validate:all` (13 tệp Vitest, 36/36 test đạt bao gồm `tests/unit/visualVocab.test.ts`).
+- **Lỗi tồn tại**: Không có.
+- **Nhiệm vụ tiếp theo**: M28: Bổ sung >= 300 minh họa cấu tạo chữ Hán (tượng hình, hội ý, hình thanh, chữ dễ nhầm) trong Illustrated Hanzi Lab và >= 250 sơ đồ ngữ pháp tương tác trong Visual Grammar Academy.

@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, BookOpen, CheckCircle2, Layers, Sparkles } from "lucide-react";
+import { ArrowRight, BookOpen, CheckCircle2, Image as ImageIcon, Layers, Sparkles } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import { useAppState } from "@ui/context/AppStateContext";
 import {
@@ -13,13 +13,39 @@ import {
 import {
   buildVocabDrill,
   evaluateVocabDrillResponse,
+  VISUAL_VOCAB_DRILL_MODES,
   VOCAB_DRILL_MODES,
   type VocabDrillMode
 } from "@domain/vocabulary/vocabPracticeEngine";
 import type { ConfusableGroup, FSRSCardState, HskLevel, VocabEntry } from "@domain/schemas";
 import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
+import { VisualAssetFigure } from "@ui/components/VisualAssetFigure";
 
-type VocabTab = "browse" | "practice" | "confusables";
+type VocabTab = "browse" | "practice" | "visual_practice" | "confusables";
+
+const VISUAL_CATEGORIES: Array<{ id: string; labelVi: string }> = [
+  { id: "all", labelVi: "Mọi nhóm trực quan" },
+  { id: "objects", labelVi: "Đồ vật" },
+  { id: "animals", labelVi: "Động vật" },
+  { id: "plants", labelVi: "Thực vật" },
+  { id: "fruits", labelVi: "Trái cây" },
+  { id: "vegetables", labelVi: "Rau củ" },
+  { id: "food", labelVi: "Thức ăn" },
+  { id: "drinks", labelVi: "Đồ uống" },
+  { id: "clothing", labelVi: "Quần áo" },
+  { id: "colors", labelVi: "Màu sắc" },
+  { id: "body", labelVi: "Bộ phận cơ thể" },
+  { id: "professions", labelVi: "Nghề nghiệp" },
+  { id: "transport", labelVi: "Phương tiện giao thông" },
+  { id: "places", labelVi: "Địa điểm" },
+  { id: "home", labelVi: "Nhà cửa" },
+  { id: "school", labelVi: "Trường học" },
+  { id: "nature", labelVi: "Thiên nhiên" },
+  { id: "weather", labelVi: "Thời tiết" },
+  { id: "actions", labelVi: "Hành động" },
+  { id: "emotions", labelVi: "Cảm xúc" },
+  { id: "daily_life", labelVi: "Hoạt động đời sống" }
+];
 
 const MASTERY_BADGE: Record<MasteryStage, { label: string; tone: "neutral" | "amber" | "jade" | "seal" }> = {
   unseen: { label: "Chưa học", tone: "neutral" },
@@ -33,6 +59,8 @@ export const VocabularyAcademyPage: React.FC = () => {
   const [tab, setTab] = useState<VocabTab>("browse");
   const [levelFilter, setLevelFilter] = useState<HskLevel>(prefs.currentEstimatedLevel);
   const [search, setSearch] = useState("");
+  const [categoryFilter, setCategoryFilter] = useState<string>("all");
+  const [onlyVisual, setOnlyVisual] = useState<boolean>(false);
   const [vocabPool, setVocabPool] = useState<VocabEntry[]>([]);
   const [confusables, setConfusables] = useState<ConfusableGroup[]>([]);
   const [cards, setCards] = useState<FSRSCardState[]>([]);
@@ -77,23 +105,32 @@ export const VocabularyAcademyPage: React.FC = () => {
 
   const filteredVocab = useMemo(() => {
     const q = search.trim().toLowerCase();
-    if (!q) return vocabPool.slice(0, 80);
     return vocabPool
-      .filter(
-        (v) =>
+      .filter((v) => {
+        if (onlyVisual && !v.assetPath) return false;
+        if (categoryFilter !== "all" && v.visualCategory !== categoryFilter) return false;
+        if (!q) return true;
+        return (
           v.simplified.includes(q) ||
           v.traditional.includes(q) ||
           v.pinyinPlain.toLowerCase().includes(q) ||
           v.viMeaning.toLowerCase().includes(q)
-      )
+        );
+      })
       .slice(0, 80);
-  }, [vocabPool, search]);
+  }, [vocabPool, search, onlyVisual, categoryFilter]);
 
-  const activeTarget = vocabPool[drillIdx % Math.max(1, vocabPool.length)] ?? null;
+  const visualVocabPool = useMemo(
+    () => vocabPool.filter((v) => Boolean(v.assetPath && v.assetId)),
+    [vocabPool]
+  );
+
+  const activePoolForTab = tab === "visual_practice" ? visualVocabPool : vocabPool;
+  const activeTarget = activePoolForTab[drillIdx % Math.max(1, activePoolForTab.length)] ?? null;
   const currentDrill = useMemo(() => {
     if (!activeTarget) return null;
-    return buildVocabDrill(activeTarget, drillMode, vocabPool);
-  }, [activeTarget, drillMode, vocabPool]);
+    return buildVocabDrill(activeTarget, drillMode, activePoolForTab);
+  }, [activeTarget, drillMode, activePoolForTab]);
 
   const handleEnrollInFSRS = async (v: VocabEntry) => {
     const now = new Date().toISOString();
@@ -204,10 +241,26 @@ export const VocabularyAcademyPage: React.FC = () => {
             <Button
               size="sm"
               variant={tab === "practice" ? "primary" : "secondary"}
-              onClick={() => setTab("practice")}
+              onClick={() => {
+                setTab("practice");
+                setDrillMode("hanzi_to_vi");
+                setDrillChecked(null);
+              }}
             >
               <Sparkles className="h-3.5 w-3.5" />
               Luyện 14 chiều
+            </Button>
+            <Button
+              size="sm"
+              variant={tab === "visual_practice" ? "primary" : "secondary"}
+              onClick={() => {
+                setTab("visual_practice");
+                setDrillMode("image_to_word");
+                setDrillChecked(null);
+              }}
+            >
+              <ImageIcon className="h-3.5 w-3.5" />
+              Học qua hình ảnh (9 bài)
             </Button>
             <Button
               size="sm"
@@ -243,13 +296,35 @@ export const VocabularyAcademyPage: React.FC = () => {
             </Button>
           ))}
           {tab === "browse" && (
-            <input
-              type="search"
-              value={search}
-              onChange={(e) => setSearch(e.target.value)}
-              placeholder={`Lọc nhanh trong ${vocabPool.length} từ HSK ${levelFilter}...`}
-              className="ml-auto min-w-[220px] flex-1 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-1.5 text-sm sm:max-w-xs"
-            />
+            <div className="ml-auto flex flex-wrap items-center gap-2">
+              <label className="flex cursor-pointer items-center gap-1.5 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-2.5 py-1.5 text-xs">
+                <input
+                  type="checkbox"
+                  checked={onlyVisual}
+                  onChange={(e) => setOnlyVisual(e.target.checked)}
+                />
+                <span>Có hình ảnh ({visualVocabPool.length})</span>
+              </label>
+              <select
+                aria-label="Lọc theo nhóm nghĩa trực quan"
+                value={categoryFilter}
+                onChange={(e) => setCategoryFilter(e.target.value)}
+                className="rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1.5 text-xs"
+              >
+                {VISUAL_CATEGORIES.map((c) => (
+                  <option key={c.id} value={c.id}>
+                    {c.labelVi}
+                  </option>
+                ))}
+              </select>
+              <input
+                type="search"
+                value={search}
+                onChange={(e) => setSearch(e.target.value)}
+                placeholder={`Lọc nhanh trong ${vocabPool.length} từ HSK ${levelFilter}...`}
+                className="min-w-[200px] rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-1.5 text-sm"
+              />
+            </div>
           )}
         </div>
       )}
@@ -271,6 +346,17 @@ export const VocabularyAcademyPage: React.FC = () => {
                     </div>
                     <AudioButton textZh={v.simplified} label="Nghe" />
                   </div>
+                  {v.assetPath && (
+                    <div className="mt-2 max-w-[210px]">
+                      <VisualAssetFigure
+                        assetId={v.assetId}
+                        assetPath={v.assetPath}
+                        altVi={`Hình minh họa từ ${v.simplified}: ${v.viMeaning}`}
+                        showAttribution={false}
+                        aspectClass="aspect-[4/3]"
+                      />
+                    </div>
+                  )}
                   <p className="mt-1 text-sm text-[var(--text-primary)]">{v.viMeaning}</p>
                   <p className="mt-0.5 text-xs text-[var(--text-muted)]">
                     {v.posVi}
@@ -306,12 +392,14 @@ export const VocabularyAcademyPage: React.FC = () => {
         </div>
       )}
 
-      {tab === "practice" && (
+      {(tab === "practice" || tab === "visual_practice") && (
         <div className="grid gap-6 lg:grid-cols-12">
           <Card className="space-y-2 lg:col-span-4">
-            <h2 className="text-sm font-semibold">14 chế độ luyện từ</h2>
+            <h2 className="text-sm font-semibold">
+              {tab === "visual_practice" ? "9 bài luyện từ bằng hình ảnh" : "14 chế độ luyện từ"}
+            </h2>
             <div className="grid grid-cols-1 gap-1.5">
-              {VOCAB_DRILL_MODES.map((m) => (
+              {(tab === "visual_practice" ? VISUAL_VOCAB_DRILL_MODES : VOCAB_DRILL_MODES).map((m) => (
                 <button
                   key={m.mode}
                   type="button"
@@ -342,7 +430,7 @@ export const VocabularyAcademyPage: React.FC = () => {
                   <div className="flex items-center gap-2">
                     <Badge tone="jade">HSK {currentDrill.target.hskLevel}</Badge>
                     <Badge tone="neutral">
-                      Từ {(drillIdx % Math.max(1, vocabPool.length)) + 1}/{vocabPool.length}
+                      Từ {(drillIdx % Math.max(1, activePoolForTab.length)) + 1}/{activePoolForTab.length}
                     </Badge>
                   </div>
                   <div className="flex gap-2">
@@ -361,6 +449,41 @@ export const VocabularyAcademyPage: React.FC = () => {
                 </div>
 
                 <p className="text-base font-medium">{currentDrill.promptVi}</p>
+                {currentDrill.promptAssetPath && !currentDrill.contrastAsset && (
+                  <div className="max-w-sm">
+                    <VisualAssetFigure
+                      assetId={currentDrill.promptAssetId}
+                      assetPath={currentDrill.promptAssetPath}
+                      altVi="Hình minh họa câu hỏi từ vựng"
+                      showAttribution={drillChecked !== null}
+                      aspectClass="aspect-[4/3]"
+                    />
+                  </div>
+                )}
+                {currentDrill.promptAssetPath && currentDrill.contrastAsset && (
+                  <div className="grid gap-3 sm:grid-cols-2">
+                    <div className="space-y-1">
+                      <span className="text-xs font-semibold text-[var(--brand-jade)]">Hình A</span>
+                      <VisualAssetFigure
+                        assetId={currentDrill.promptAssetId}
+                        assetPath={currentDrill.promptAssetPath}
+                        altVi="Hình A để phân biệt"
+                        showAttribution={drillChecked !== null}
+                        aspectClass="aspect-[4/3]"
+                      />
+                    </div>
+                    <div className="space-y-1">
+                      <span className="text-xs font-semibold text-[var(--accent-seal)]">Hình B</span>
+                      <VisualAssetFigure
+                        assetId={currentDrill.contrastAsset.assetId}
+                        assetPath={currentDrill.contrastAsset.assetPath}
+                        altVi="Hình B để đối chiếu"
+                        showAttribution={drillChecked !== null}
+                        aspectClass="aspect-[4/3]"
+                      />
+                    </div>
+                  </div>
+                )}
                 {currentDrill.promptZh && (
                   <p className="font-hanzi rounded-lg bg-[var(--bg-canvas)] px-4 py-3 text-3xl">
                     {currentDrill.promptZh}
@@ -369,6 +492,42 @@ export const VocabularyAcademyPage: React.FC = () => {
                 {currentDrill.audioZh && (
                   <div>
                     <AudioButton textZh={currentDrill.audioZh} label="Nghe âm mẫu" />
+                  </div>
+                )}
+
+                {currentDrill.inputType === "image_choice" && currentDrill.imageOptions && (
+                  <div className="grid gap-3 sm:grid-cols-2">
+                    {currentDrill.imageOptions.map((imgOpt) => {
+                      const isRight = drillChecked !== null && imgOpt.value === currentDrill.acceptedAnswers[0];
+                      const isWrongPicked = userResp === imgOpt.value && drillChecked === false;
+                      return (
+                        <button
+                          key={imgOpt.assetId || imgOpt.value}
+                          type="button"
+                          onClick={() => void handleCheckDrill(imgOpt.value)}
+                          className={`cursor-pointer overflow-hidden rounded-xl border p-2 text-left transition-colors ${
+                            isRight
+                              ? "border-[var(--brand-jade)] bg-[var(--brand-jade-soft)]/50"
+                              : isWrongPicked
+                                ? "border-[var(--accent-seal)] bg-[var(--accent-seal-soft)]/50"
+                                : "border-[var(--border-strong)] bg-[var(--bg-canvas)] hover:border-[var(--brand-jade)]"
+                          }`}
+                        >
+                          <VisualAssetFigure
+                            assetId={imgOpt.assetId}
+                            assetPath={imgOpt.assetPath}
+                            altVi={imgOpt.labelVi}
+                            showAttribution={false}
+                            aspectClass="aspect-[4/3]"
+                          />
+                          {drillChecked !== null && (
+                            <p className="mt-1.5 text-center text-xs font-semibold">
+                              {imgOpt.value} ({imgOpt.labelVi})
+                            </p>
+                          )}
+                        </button>
+                      );
+                    })}
                   </div>
                 )}
 

@@ -10,6 +10,7 @@ import {
 } from "@domain/fsrs/fsrsEngine";
 import type { ConfusableGroup, ErrorEntry, FSRSCardState, HanziEntry, VocabEntry } from "@domain/schemas";
 import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
+import { VisualAssetFigure } from "@ui/components/VisualAssetFigure";
 
 type ReviewDeckFilter =
   | "due_today"
@@ -20,7 +21,8 @@ type ReviewDeckFilter =
   | "same_radical"
   | "same_level"
   | "homophones"
-  | "error_history";
+  | "error_history"
+  | "visual_cards";
 
 const DECK_OPTIONS: Array<{ id: ReviewDeckFilter; labelVi: string }> = [
   { id: "due_today", labelVi: "Đến hạn hôm nay" },
@@ -31,7 +33,8 @@ const DECK_OPTIONS: Array<{ id: ReviewDeckFilter; labelVi: string }> = [
   { id: "same_radical", labelVi: "Từ cùng bộ thủ" },
   { id: "same_level", labelVi: "Theo cấp độ đang học" },
   { id: "homophones", labelVi: "Từ đồng âm" },
-  { id: "error_history", labelVi: "Chữ viết sai & lỗi ngữ pháp" }
+  { id: "error_history", labelVi: "Chữ viết sai & lỗi ngữ pháp" },
+  { id: "visual_cards", labelVi: "Từ vựng có hình ảnh" }
 ];
 
 export const DailyReviewPage: React.FC = () => {
@@ -110,6 +113,8 @@ export const DailyReviewPage: React.FC = () => {
           return v ? (pyFreq.get(v.pinyinPlain) ?? 0) > 1 : false;
         case "error_history":
           return errIds.has(c.entityId) || c.lapses > 0;
+        case "visual_cards":
+          return Boolean(v?.assetPath);
       }
     });
   }, [cards, deck, nowIso, confusables, errors, vocabMap, hanziMap, prefs.currentEstimatedLevel]);
@@ -220,6 +225,17 @@ export const DailyReviewPage: React.FC = () => {
                 <p className="font-hanzi text-5xl font-medium">{currentVocab.simplified}</p>
                 <AudioButton textZh={currentVocab.simplified} label="Nghe âm mẫu" />
               </>
+            )}
+            {currentVocab.assetPath && (
+              <div className="mx-auto max-w-xs pt-2 text-left">
+                <VisualAssetFigure
+                  assetId={currentVocab.assetId}
+                  assetPath={currentVocab.assetPath}
+                  altVi={`Gợi ý trực quan cho ${currentVocab.simplified}`}
+                  showAttribution={revealed}
+                  aspectClass="aspect-[4/3]"
+                />
+              </div>
             )}
           </div>
 
