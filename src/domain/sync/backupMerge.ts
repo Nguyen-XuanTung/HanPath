@@ -1,0 +1,206 @@
+import type { BackupPayload, SpeakingSessionSummary } from "@db/backup";
+
+function parseTimeMs(value: string | null | undefined): number {
+  if (!value) return 0;
+  const ms = Date.parse(value);
+  return Number.isFinite(ms) ? ms : 0;
+}
+
+function mergeByKey<T>(
+  localItems: T[],
+  remoteItems: T[],
+  getKey: (item: T) => string,
+  chooseWinner: (a: T, b: T) => T
+): T[] {
+  const map = new Map<string, T>();
+  for (const item of remoteItems) {
+    map.set(getKey(item), item);
+  }
+  for (const item of localItems) {
+    const k = getKey(item);
+    const prev = map.get(k);
+    map.set(k, prev ? chooseWinner(prev, item) : item);
+  }
+  return Array.from(map.values());
+}
+
+/**
+ * Hợp nhất hai bản sao lưu theo hướng bảo toàn tiến độ mới hơn ở cả hai thiết bị,
+ * không ghi đè dữ liệu mới bằng dữ liệu cũ và loại bỏ hoàn toàn blob âm thanh.
+ */
+export function mergeBackups(local: BackupPayload, remote: BackupPayload): BackupPayload {
+  const preferences = mergeByKey(
+    local.data.preferences,
+    remote.data.preferences,
+    (p) => p.id,
+    (a, b) => (parseTimeMs(b.updatedAt) >= parseTimeMs(a.updatedAt) ? b : a)
+  );
+
+  const fsrsCards = mergeByKey(
+    local.data.fsrsCards,
+    remote.data.fsrsCards,
+    (c) => c.key,
+    (a, b) => {
+      const diff = parseTimeMs(b.lastReviewAt) - parseTimeMs(a.lastReviewAt);
+      if (diff !== 0) return diff > 0 ? b : a;
+      if (b.reps !== a.reps) return b.reps > a.reps ? b : a;
+      return b.stability >= a.stability ? b : a;
+    }
+  );
+
+  const errors = mergeByKey(
+    local.data.errors,
+    remote.data.errors,
+    (e) => e.id,
+    (a, b) => {
+      const aTime = Math.max(parseTimeMs(a.detectedAt), parseTimeMs(a.nextReviewAt));
+      const bTime = Math.max(parseTimeMs(b.detectedAt), parseTimeMs(b.nextReviewAt));
+      const newer = bTime >= aTime ? b : a;
+      return {
+        ...newer,
+        occurrences: Math.max(a.occurrences, b.occurrences)
+      };
+    }
+  );
+
+  const placements = mergeByKey(
+    local.data.placements,
+    remote.data.placements,
+    (p) => p.id,
+    (a, b) => (parseTimeMs(b.takenAt) >= parseTimeMs(a.takenAt) ? b : a)
+  );
+
+  const lessonProgress = mergeByKey(
+    local.data.lessonProgress,
+    remote.data.lessonProgress,
+    (l) => l.lessonId,
+    (a, b) => {
+      const steps = Array.from(new Set([...a.completedSteps, ...b.completedSteps])).sort(
+        (x, y) => x - y
+      );
+      const completedAt =
+        a.completedAt && b.completedAt
+          ? parseTimeMs(a.completedAt) <= parseTimeMs(b.completedAt)
+            ? a.completedAt
+            : b.completedAt
+          : a.completedAt ?? b.completedAt;
+      return {
+        ...(parseTimeMs(b.lastStudiedAt) >= parseTimeMs(a.lastStudiedAt) ? b : a),
+        completedSteps: steps,
+        currentStep: Math.max(a.currentStep, b.currentStep),
+        score: Math.max(a.score, b.score),
+        completedAt,
+        lastStudiedAt:
+          parseTimeMs(b.lastStudiedAt) >= parseTimeMs(a.lastStudiedAt)
+            ? b.lastStudiedAt
+            : a.lastStudiedAt
+      };
+    }
+  );
+
+  const hanziPractice = mergeByKey(
+    local.data.hanziPractice,
+    remote.data.hanziPractice,
+    (h) => `${h.char}|${h.mode}|${h.practicedAt}`,
+    (a, b) => (b.completed && !a.completed ? b : a)
+  ).map(({ id: _omit, ...rest }) => rest);
+
+  const writingSubmissions = mergeByKey(
+    local.data.writingSubmissions,
+    remote.data.writingSubmissions,
+    (w) => w.id,
+    (a, b) => (parseTimeMs(b.updatedAt) >= parseTimeMs(a.updatedAt) ? b : a)
+  );
+
+  const readingHistory = mergeByKey(
+    local.data.readingHistory,
+    remote.data.readingHistory,
+    (r) => r.passageId,
+    (a, b) => {
+      const highlightMap = new Map<string, { sentenceIndex: number; text: string; note?: string }>();
+      for (const h of [...a.highlights, ...b.highlights]) {
+        highlightMap.set(`${h.sentenceIndex}|${h.text}`, h);
+      }
+      const newer = parseTimeMs(b.lastReadAt) >= parseTimeMs(a.lastReadAt) ? b : a;
+      return {
+        ...newer,
+        completed: a.completed || b.completed,
+        quizScore: Math.max(a.quizScore, b.quizScore),
+        highlights: Array.from(highlightMap.values())
+      };
+    }
+  );
+
+  const examAttempts = mergeByKey(
+    local.data.examAttempts,
+    remote.data.examAttempts,
+    (ex) => ex.id,
+    (a, b) => (parseTimeMs(b.takenAt) >= parseTimeMs(a.takenAt) ? b : a)
+  );
+
+  const externalListening = mergeByKey(
+    local.data.externalListening,
+    remote.data.externalListening,
+    (el) => el.id,
+    (a, b) => (parseTimeMs(b.recordedAt) >= parseTimeMs(a.recordedAt) ? b : a)
+  );
+
+  const customDictionary = mergeByKey(
+    local.data.customDictionary,
+    remote.data.customDictionary,
+    (cd) => cd.id,
+    (a, b) => (parseTimeMs(b.createdAt) >= parseTimeMs(a.createdAt) ? b : a)
+  );
+
+  const notes = mergeByKey(
+    local.data.notes,
+    remote.data.notes,
+    (n) => n.id,
+    (a, b) => (parseTimeMs(b.updatedAt) >= parseTimeMs(a.updatedAt) ? b : a)
+  );
+
+  const bookmarks = mergeByKey(
+    local.data.bookmarks,
+    remote.data.bookmarks,
+    (bm) => bm.id,
+    (a, b) => (parseTimeMs(b.createdAt) >= parseTimeMs(a.createdAt) ? b : a)
+  );
+
+  const studyLogs = mergeByKey(
+    local.data.studyLogs,
+    remote.data.studyLogs,
+    (s) =>
+      `${s.dateKey}|${s.module}|${s.skillDimension ?? ""}|${s.minutes}|${s.itemsReviewed}|${s.correctCount}`,
+    (a) => a
+  ).map(({ id: _omit, ...rest }) => rest);
+
+  const speakingSessions = mergeByKey<SpeakingSessionSummary>(
+    local.data.speakingSessions ?? [],
+    remote.data.speakingSessions ?? [],
+    (sp) => sp.id,
+    (a, b) => (parseTimeMs(b.createdAt) >= parseTimeMs(a.createdAt) ? b : a)
+  );
+
+  return {
+    schemaVersion: 1,
+    exportedAt: new Date().toISOString(),
+    appName: "HanPath",
+    data: {
+      preferences,
+      fsrsCards,
+      errors,
+      placements,
+      lessonProgress,
+      hanziPractice,
+      writingSubmissions,
+      readingHistory,
+      examAttempts,
+      externalListening,
+      customDictionary,
+      notes,
+      bookmarks,
+      studyLogs,
+      ...(speakingSessions.length > 0 ? { speakingSessions } : {})
+    }
+  };
+}

@@ -9,6 +9,8 @@
     "dev:server": "tsx watch server/index.ts",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
+    "cf:dev": "npm run build && wrangler dev",
+    "deploy": "npm run build && wrangler deploy",
     "server": "tsx server/index.ts",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
@@ -57,6 +59,7 @@
     "typescript-eslint": "^8.24.1",
     "vite": "^6.1.1",
     "vite-plugin-pwa": "^0.21.1",
-    "vitest": "^3.0.7"
+    "vitest": "^3.0.7",
+    "wrangler": "^4.171.0"
   }
 }

@@ -12,6 +12,7 @@ import {
   type TutorResponse
 } from "@domain/ai/aiProvider";
 import type { HanziEntry, Lesson, VocabEntry } from "@domain/schemas";
+import { fetchJsonSafe, isLocalDevHostname } from "@infra/sync/cloudSync";
 import { AudioButton, Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
 import { useAppState } from "@ui/context/AppStateContext";
 
@@ -58,7 +59,8 @@ export const AiTutorPage: React.FC = () => {
   const [pastedUltraText, setPastedUltraText] = useState("");
   const [manualError, setManualError] = useState<string | null>(null);
 
-  // Gemini API qua máy chủ cục bộ
+  // Gemini API qua máy chủ cục bộ (chỉ hỗ trợ trên máy tính localhost)
+  const localHostAvailable = isLocalDevHostname();
   const [serverStatus, setServerStatus] = useState<ServerAiStatus | null>(null);
   const [serverOffline, setServerOffline] = useState(false);
   const [apiLoading, setApiLoading] = useState(false);
@@ -122,25 +124,28 @@ export const AiTutorPage: React.FC = () => {
       });
     });
 
-    void fetch("/api/ai/config")
-      .then((r) => (r.ok ? (r.json() as Promise<ServerAiStatus>) : null))
-      .then((cfg) => {
-        if (!active) return;
-        if (cfg) {
-          setServerStatus(cfg);
-          setServerOffline(false);
-        } else {
-          setServerOffline(true);
-        }
-      })
-      .catch(() => {
-        if (active) setServerOffline(true);
-      });
+    if (localHostAvailable) {
+      void fetchJsonSafe<ServerAiStatus>("/api/ai/config")
+        .then((res) => {
+          if (!active) return;
+          if (res.ok && res.data && typeof res.data.configured === "boolean") {
+            setServerStatus(res.data);
+            setServerOffline(false);
+          } else {
+            setServerOffline(true);
+          }
+        })
+        .catch(() => {
+          if (active) setServerOffline(true);
+        });
+    } else {
+      setServerOffline(true);
+    }
 
     return () => {
       active = false;
     };
-  }, [prefs.currentEstimatedLevel, prefs.targetLevel]);
+  }, [localHostAvailable, prefs.currentEstimatedLevel, prefs.targetLevel]);
 
   const generatedPrompt = useMemo(
     () => buildGeminiUltraPrompt({ mode, userQuery, context }),
@@ -401,9 +406,15 @@ export const AiTutorPage: React.FC = () => {
 
             {tab === "gemini_api" && (
               <div className="space-y-3 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-subtle)] p-4">
-                {serverOffline ? (
+                {!localHostAvailable ? (
                   <p className="text-xs text-[var(--text-secondary)]">
-                    Máy chủ cục bộ Hono (<code>npm run dev:server</code> trên cổng 8787) chưa bật. Em vẫn dùng chế độ Ngoại tuyến hoặc Cầu nối Gemini Ultra thủ công bình thường, hoặc vào{" "}
+                    Chế độ máy chủ Gemini API chỉ chạy cục bộ trên máy tính cá nhân khi tự mở backend Node/Hono. Trên phiên bản cloud miễn phí, bạn hãy dùng tab{" "}
+                    <strong>1. Phân tích ngoại tuyến</strong> hoặc{" "}
+                    <strong>2. Cầu nối Google AI Ultra thủ công</strong> để không phát sinh phí API và không lộ khóa bí mật.
+                  </p>
+                ) : serverOffline ? (
+                  <p className="text-xs text-[var(--text-secondary)]">
+                    Máy chủ cục bộ Hono (<code>npm run dev:server</code>) chưa bật. Em vẫn dùng chế độ Ngoại tuyến hoặc Cầu nối Gemini Ultra thủ công bình thường, hoặc vào{" "}
                     <Link to="/settings" className="underline text-[var(--brand-jade)]">
                       Cài đặt
                     </Link>{" "}

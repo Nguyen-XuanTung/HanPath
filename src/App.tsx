@@ -1,5 +1,6 @@
-import React from "react";
+import React, { useEffect } from "react";
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
+import { registerOnlineSyncRetry } from "@infra/sync/cloudSync";
 import { AppStateProvider } from "@ui/context/AppStateContext";
 import { AppShell } from "@ui/layout/AppShell";
 import { DashboardPage } from "@ui/pages/DashboardPage";
@@ -30,8 +31,11 @@ import { SettingsPage } from "@ui/pages/SettingsPage";
 import { ExamCenterPage } from "@ui/pages/ExamCenterPage";
 import { PrintableWorkbookPage } from "@ui/pages/PrintableWorkbookPage";
 
-export const App: React.FC = () => (
-  <AppStateProvider>
+export const App: React.FC = () => {
+  useEffect(() => registerOnlineSyncRetry(), []);
+
+  return (
+    <AppStateProvider>
     <BrowserRouter>
       <Routes>
         <Route element={<AppShell />}>
@@ -67,4 +71,5 @@ export const App: React.FC = () => (
       </Routes>
     </BrowserRouter>
   </AppStateProvider>
-);
+  );
+};

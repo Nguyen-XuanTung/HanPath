@@ -354,7 +354,7 @@ export const ReadingStudioPage: React.FC = () => {
             aria-label="Lọc theo thể loại bài đọc"
             value={genreFilter}
             onChange={(e) => setGenreFilter(e.target.value)}
-            className="ml-auto rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs"
+            className="ml-auto max-w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs"
           >
             <option value="all">Tất cả 14 thể loại</option>
             {Object.entries(GENRE_LABELS_VI).map(([k, v]) => (
@@ -368,7 +368,7 @@ export const ReadingStudioPage: React.FC = () => {
 
       <div className="grid gap-6 lg:grid-cols-12">
         {!fullscreen && (
-          <div className="max-h-[600px] space-y-2 overflow-y-auto pr-1 lg:col-span-4">
+          <div className="min-w-0 max-h-[600px] space-y-2 overflow-y-auto pr-1 lg:col-span-4">
             {filteredReadings.slice(0, 80).map((r) => (
               <button
                 key={r.id}
@@ -393,7 +393,7 @@ export const ReadingStudioPage: React.FC = () => {
           </div>
         )}
 
-        <div className={fullscreen ? "mx-auto max-w-4xl lg:col-span-12" : "space-y-4 lg:col-span-8"}>
+        <div className={fullscreen ? "mx-auto w-full min-w-0 max-w-4xl lg:col-span-12" : "min-w-0 space-y-4 lg:col-span-8"}>
           {seriesList.length > 0 && (
             <div className="flex flex-wrap items-center gap-2 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3 py-2 text-xs">
               <span className="font-semibold text-[var(--text-secondary)]">Truyện nhiều chương (12 bộ):</span>
@@ -410,7 +410,7 @@ export const ReadingStudioPage: React.FC = () => {
                     if (firstChap) setSelectedId(firstChap.id);
                   }
                 }}
-                className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-2.5 py-1 text-xs"
+                className="w-full max-w-full sm:w-auto rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-2.5 py-1 text-xs"
               >
                 <option value="all">Xem tất cả bài đọc & truyện ({readings.length})</option>
                 {seriesList.map((sr) => (

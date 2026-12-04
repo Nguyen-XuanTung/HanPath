@@ -26,3 +26,15 @@ Thumbs.db
 # Python cache
 __pycache__/
 *.pyc
+
+# Cloudflare Wrangler & local secrets
+.wrangler/
+.dev.vars
+
+# Personal backups, audio recordings, git bundles, and agent checkpoints
+*.hanpath.json
+*.webm
+*.wav
+*.mp3
+*.bundle
+docs/CHECKPOINT.md

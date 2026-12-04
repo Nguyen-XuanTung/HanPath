@@ -242,7 +242,7 @@ describe("AI Tutor & Local Server Gateway (M17)", () => {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        apiKey: "AIzaSyTestSecretKeyNeverExposeToBrowser123",
+        apiKey: "MOCK_TEST_GEMINI_KEY_NEVER_EXPOSE_TO_BROWSER",
         costConsent: false,
         dailyRequestLimit: 25
       })
@@ -252,7 +252,7 @@ describe("AI Tutor & Local Server Gateway (M17)", () => {
     expect(cfgBody.configured).toBe(true);
     expect(cfgBody.costConsent).toBe(false);
     expect(Object.keys(cfgBody)).not.toContain("apiKey");
-    expect(JSON.stringify(cfgBody)).not.toContain("AIzaSyTestSecretKeyNeverExposeToBrowser123");
+    expect(JSON.stringify(cfgBody)).not.toContain("MOCK_TEST_GEMINI_KEY_NEVER_EXPOSE_TO_BROWSER");
 
     const blockedTutor = await app.request("/api/ai/tutor", {
       method: "POST",

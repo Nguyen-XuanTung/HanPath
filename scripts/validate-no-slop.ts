@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 const ROOT = process.cwd();
-const TARGET_DIRS = ["src", "server", "public/data"];
+const TARGET_DIRS = ["src", "server", "worker", "public/data"];
 const ROOT_FILES = [
   "index.html",
   "README.md",
@@ -25,7 +25,9 @@ const ROOT_FILES = [
   "INDEPENDENT_QUALITY_AUDIT.md",
   "LEARNING_EXPERIENCE_REPORT.md",
   "EXAM_QUALITY_REPORT.md",
-  "MEMORY_ENGINE_REPORT.md"
+  "MEMORY_ENGINE_REPORT.md",
+  "DEPLOYMENT_GUIDE_VI.md",
+  "DEPLOYMENT_REPORT.md"
 ];
 
 const EM_DASH = /\u2014/g;

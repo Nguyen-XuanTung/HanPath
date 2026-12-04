@@ -1,8 +1,14 @@
 import React, { useEffect, useState } from "react";
-import { Download, HardDriveDownload, ShieldCheck, Trash2, Upload } from "lucide-react";
-import { exportBackup, importBackup } from "@db/backup";
+import { Cloud, Download, HardDriveDownload, ShieldAlert, ShieldCheck, Trash2, Upload } from "lucide-react";
+import { clearAllLocalData, exportBackup, importBackup } from "@db/backup";
 import type { HskLevel } from "@domain/schemas";
-import { pullBackupFromSupabase, pushBackupToSupabase } from "@infra/sync/supabaseSync";
+import {
+  fetchJsonSafe,
+  getCloudSyncStatus,
+  isLocalDevHostname,
+  syncProgressWithCloud,
+  type CloudSyncStatus
+} from "@infra/sync/cloudSync";
 import { Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
 import { useAppState } from "@ui/context/AppStateContext";
 
@@ -76,7 +82,8 @@ export const SettingsPage: React.FC = () => {
   const [packProgress, setPackProgress] = useState<string | null>(null);
   const [manifestAssets, setManifestAssets] = useState<AssetManifestLite[]>([]);
 
-  // Cấu hình Gemini API phía máy chủ cục bộ
+  // Cấu hình Gemini API phía máy chủ cục bộ (chỉ hỗ trợ trên máy tính localhost)
+  const localHostAvailable = isLocalDevHostname();
   const [aiServerOnline, setAiServerOnline] = useState(false);
   const [aiConfig, setAiConfig] = useState<ServerAiConfigState | null>(null);
   const [apiKeyInput, setApiKeyInput] = useState("");
@@ -86,15 +93,13 @@ export const SettingsPage: React.FC = () => {
   const [monthlyCap, setMonthlyCap] = useState(5);
   const [aiMessage, setAiMessage] = useState<string | null>(null);
 
-  // Đồng bộ Supabase tùy chọn
-  const [supabaseUrl, setSupabaseUrl] = useState(prefs.supabaseUrl);
-  const [supabaseToken, setSupabaseToken] = useState("");
-  const [supabaseUserId, setSupabaseUserId] = useState("learner-primary");
+  // Đồng bộ Cloudflare D1 miễn phí (một cơ chế duy nhất, bảo vệ sau Cloudflare Access)
+  const [cloudStatus, setCloudStatus] = useState<CloudSyncStatus | null>(null);
+  const [syncRunning, setSyncRunning] = useState(false);
   const [syncMessage, setSyncMessage] = useState<string | null>(null);
 
-  useEffect(() => {
-    setSupabaseUrl(prefs.supabaseUrl);
-  }, [prefs.supabaseUrl]);
+  // Xác nhận hai bước xóa dữ liệu cục bộ trên thiết bị lạ
+  const [confirmClearLocal, setConfirmClearLocal] = useState(false);
 
   useEffect(() => {
     fetch("/data/asset-manifest.json")
@@ -105,24 +110,29 @@ export const SettingsPage: React.FC = () => {
 
   useEffect(() => {
     let active = true;
-    void fetch("/api/ai/config")
-      .then((r) => (r.ok ? (r.json() as Promise<ServerAiConfigState>) : null))
-      .then((cfg) => {
-        if (!active || !cfg) return;
-        setAiServerOnline(true);
-        setAiConfig(cfg);
-        setModelInput(cfg.model);
-        setCostConsent(cfg.costConsent);
-        setDailyLimit(cfg.dailyRequestLimit);
-        setMonthlyCap(cfg.monthlyUsdCap);
-      })
-      .catch(() => {
-        if (active) setAiServerOnline(false);
-      });
+    void getCloudSyncStatus().then((st) => {
+      if (active) setCloudStatus(st);
+    });
+    if (localHostAvailable) {
+      void fetchJsonSafe<ServerAiConfigState>("/api/ai/config")
+        .then((res) => {
+          if (!active || !res.ok || !res.data || typeof res.data.configured !== "boolean") return;
+          const cfg = res.data;
+          setAiServerOnline(true);
+          setAiConfig(cfg);
+          setModelInput(cfg.model);
+          setCostConsent(cfg.costConsent);
+          setDailyLimit(cfg.dailyRequestLimit);
+          setMonthlyCap(cfg.monthlyUsdCap);
+        })
+        .catch(() => {
+          if (active) setAiServerOnline(false);
+        });
+    }
     return () => {
       active = false;
     };
-  }, []);
+  }, [localHostAvailable]);
 
   const handleExportBackup = async () => {
     const payload = await exportBackup();
@@ -220,7 +230,7 @@ export const SettingsPage: React.FC = () => {
   const handleSaveAiConfig = async (clearApiKey = false) => {
     setAiMessage(null);
     try {
-      const res = await fetch("/api/ai/config", {
+      const res = await fetchJsonSafe<ServerAiConfigState>("/api/ai/config", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -232,12 +242,11 @@ export const SettingsPage: React.FC = () => {
           monthlyUsdCap: monthlyCap
         })
       });
-      const data = (await res.json()) as ServerAiConfigState;
-      if (!res.ok) {
+      if (!res.ok || !res.data) {
         setAiMessage("Không thể lưu cấu hình Gemini API.");
         return;
       }
-      setAiConfig(data);
+      setAiConfig(res.data);
       setApiKeyInput("");
       setAiMessage(
         clearApiKey
@@ -249,23 +258,26 @@ export const SettingsPage: React.FC = () => {
     }
   };
 
-  const handlePushSupabase = async () => {
-    await updatePrefs({ supabaseSyncEnabled: true, supabaseUrl });
-    const res = await pushBackupToSupabase({
-      supabaseUrl,
-      anonOrAccessToken: supabaseToken,
-      userId: supabaseUserId
-    });
+  const handleCloudSync = async () => {
+    setSyncRunning(true);
+    setSyncMessage(null);
+    const res = await syncProgressWithCloud();
     setSyncMessage(res.messageVi);
+    const refreshed = await getCloudSyncStatus();
+    setCloudStatus(refreshed);
+    setSyncRunning(false);
   };
 
-  const handlePullSupabase = async () => {
-    const res = await pullBackupFromSupabase({
-      supabaseUrl,
-      anonOrAccessToken: supabaseToken,
-      userId: supabaseUserId
-    });
-    setSyncMessage(res.messageVi);
+  const handleClearUntrustedDevice = async () => {
+    if (!confirmClearLocal) {
+      setConfirmClearLocal(true);
+      return;
+    }
+    await clearAllLocalData();
+    setConfirmClearLocal(false);
+    setBackupMessage(
+      "Đã xóa sạch toàn bộ dữ liệu học tập cục bộ trong IndexedDB và bộ nhớ đệm PWA trên thiết bị này."
+    );
   };
 
   return (
@@ -493,143 +505,191 @@ export const SettingsPage: React.FC = () => {
               </div>
             )}
           </div>
+
+          <div className="border-t border-[var(--border-subtle)] pt-3 space-y-2">
+            <div className="flex items-center gap-1.5 text-xs font-semibold text-[var(--text-primary)]">
+              <ShieldAlert className="h-3.5 w-3.5 text-[var(--accent-seal)]" />
+              Bảo mật khi dùng máy lạ hoặc thiết bị không đáng tin cậy
+            </div>
+            <p className="text-xs text-[var(--text-secondary)]">
+              Đăng xuất Cloudflare Access chỉ ngắt quyền truy cập phiên mới. Dữ liệu học tập đã lưu trong IndexedDB và PWA của trình duyệt vẫn nằm trên thiết bị đó cho tới khi em chủ động xóa bên dưới.
+            </p>
+            <div className="flex flex-wrap items-center gap-2">
+              <Button
+                size="sm"
+                variant={confirmClearLocal ? "danger" : "secondary"}
+                onClick={() => void handleClearUntrustedDevice()}
+              >
+                <Trash2 className="h-3.5 w-3.5" />
+                {confirmClearLocal
+                  ? "Xác nhận xóa vĩnh viễn dữ liệu cục bộ"
+                  : "Xóa dữ liệu cục bộ trên thiết bị này"}
+              </Button>
+              {confirmClearLocal && (
+                <Button size="sm" variant="secondary" onClick={() => setConfirmClearLocal(false)}>
+                  Hủy
+                </Button>
+              )}
+            </div>
+          </div>
         </Card>
 
-        {/* Gemini API Server Gateway */}
+        {/* Gemini API Server Gateway (chỉ hỗ trợ localhost) */}
         <Card className="space-y-4">
           <div className="flex items-center justify-between gap-2">
             <h2 className="text-base font-semibold">Gemini API trên máy chủ cục bộ</h2>
-            <Badge tone={aiServerOnline ? "jade" : "neutral"}>
-              {aiServerOnline ? "Máy chủ sẵn sàng" : "Máy chủ đang tắt"}
+            <Badge tone={!localHostAvailable ? "neutral" : aiServerOnline ? "jade" : "neutral"}>
+              {!localHostAvailable
+                ? "Chỉ chạy trên máy tính"
+                : aiServerOnline
+                  ? "Máy chủ sẵn sàng"
+                  : "Máy chủ đang tắt"}
             </Badge>
           </div>
 
-          <p className="text-xs text-[var(--text-secondary)]">
-            API key chỉ gửi tới máy chủ cục bộ <code>http://127.0.0.1:8787</code> để lưu vào{" "}
-            <code>.data/ai-secrets.json</code>, tuyệt đối không lưu trong LocalStorage hay bundle trình duyệt.
-          </p>
-
-          <div className="space-y-2.5">
-            <div>
-              <label htmlFor="ai-key-input" className="text-xs font-medium text-[var(--text-secondary)]">
-                Gemini API Key mới {aiConfig?.configured ? "(đã lưu sẵn một khóa trên máy chủ)" : ""}
-              </label>
-              <input
-                id="ai-key-input"
-                type="password"
-                value={apiKeyInput}
-                onChange={(e) => setApiKeyInput(e.target.value)}
-                placeholder="Dán AIza... (để trống nếu giữ khóa hiện có)"
-                className="mt-1 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-2 text-xs"
-              />
+          {!localHostAvailable ? (
+            <div className="space-y-2 text-xs text-[var(--text-secondary)]">
+              <p>
+                Cổng máy chủ Hono Gemini API chỉ hoạt động khi tự chạy trên máy tính cá nhân (<code>localhost</code>) để giữ khóa bí mật an toàn ngoài trình duyệt.
+              </p>
+              <p>
+                Trên bản web cloud miễn phí (Workers), toàn bộ tính năng học từ vựng, viết chữ Hán, chấm bài, 60 đề thi, gia sư ngoại tuyến và Cầu nối Google AI Ultra thủ công hoạt động đầy đủ với chi phí 0 đồng.
+              </p>
             </div>
+          ) : (
+            <>
+              <p className="text-xs text-[var(--text-secondary)]">
+                API key chỉ gửi tới máy chủ cục bộ <code>npm run dev:server</code> để lưu vào{" "}
+                <code>.data/ai-secrets.json</code>, tuyệt đối không lưu trong LocalStorage hay bundle trình duyệt.
+              </p>
 
-            <div className="grid gap-2 sm:grid-cols-3">
-              <div>
-                <label htmlFor="ai-model" className="text-xs font-medium text-[var(--text-secondary)]">
-                  Model
-                </label>
-                <input
-                  id="ai-model"
-                  type="text"
-                  value={modelInput}
-                  onChange={(e) => setModelInput(e.target.value)}
-                  className="mt-1 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1.5 text-xs"
-                />
-              </div>
-              <div>
-                <label htmlFor="ai-daily-cap" className="text-xs font-medium text-[var(--text-secondary)]">
-                  Giới hạn lượt/ngày
-                </label>
-                <input
-                  id="ai-daily-cap"
-                  type="number"
-                  min={1}
-                  max={500}
-                  value={dailyLimit}
-                  onChange={(e) => setDailyLimit(Number(e.target.value))}
-                  className="mt-1 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1.5 text-xs"
-                />
-              </div>
-              <div>
-                <label htmlFor="ai-usd-cap" className="text-xs font-medium text-[var(--text-secondary)]">
-                  Trần USD/tháng
-                </label>
-                <input
-                  id="ai-usd-cap"
-                  type="number"
-                  min={0.5}
-                  max={100}
-                  step={0.5}
-                  value={monthlyCap}
-                  onChange={(e) => setMonthlyCap(Number(e.target.value))}
-                  className="mt-1 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1.5 text-xs"
-                />
-              </div>
-            </div>
+              <div className="space-y-2.5">
+                <div>
+                  <label htmlFor="ai-key-input" className="text-xs font-medium text-[var(--text-secondary)]">
+                    Gemini API Key mới {aiConfig?.configured ? "(đã lưu sẵn một khóa trên máy chủ)" : ""}
+                  </label>
+                  <input
+                    id="ai-key-input"
+                    type="password"
+                    value={apiKeyInput}
+                    onChange={(e) => setApiKeyInput(e.target.value)}
+                    placeholder="Dán AIza... (để trống nếu giữ khóa hiện có)"
+                    className="mt-1 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-2 text-xs"
+                  />
+                </div>
 
-            <label className="flex cursor-pointer items-center gap-2 text-xs">
-              <input
-                type="checkbox"
-                checked={costConsent}
-                onChange={(e) => setCostConsent(e.target.checked)}
-              />
-              <span>
-                Tôi xác nhận cho phép gửi câu hỏi sang Gemini API theo giới hạn ngân sách đã đặt
-              </span>
-            </label>
+                <div className="grid gap-2 sm:grid-cols-3">
+                  <div>
+                    <label htmlFor="ai-model" className="text-xs font-medium text-[var(--text-secondary)]">
+                      Model
+                    </label>
+                    <input
+                      id="ai-model"
+                      type="text"
+                      value={modelInput}
+                      onChange={(e) => setModelInput(e.target.value)}
+                      className="mt-1 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1.5 text-xs"
+                    />
+                  </div>
+                  <div>
+                    <label htmlFor="ai-daily-cap" className="text-xs font-medium text-[var(--text-secondary)]">
+                      Giới hạn lượt/ngày
+                    </label>
+                    <input
+                      id="ai-daily-cap"
+                      type="number"
+                      min={1}
+                      max={500}
+                      value={dailyLimit}
+                      onChange={(e) => setDailyLimit(Number(e.target.value))}
+                      className="mt-1 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1.5 text-xs"
+                    />
+                  </div>
+                  <div>
+                    <label htmlFor="ai-usd-cap" className="text-xs font-medium text-[var(--text-secondary)]">
+                      Trần USD/tháng
+                    </label>
+                    <input
+                      id="ai-usd-cap"
+                      type="number"
+                      min={0.5}
+                      max={100}
+                      step={0.5}
+                      value={monthlyCap}
+                      onChange={(e) => setMonthlyCap(Number(e.target.value))}
+                      className="mt-1 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1.5 text-xs"
+                    />
+                  </div>
+                </div>
 
-            <div className="flex flex-wrap gap-2">
-              <Button size="sm" onClick={() => void handleSaveAiConfig(false)}>
-                <ShieldCheck className="h-3.5 w-3.5" />
-                Lưu cấu hình lên máy chủ
-              </Button>
-              <Button size="sm" variant="danger" onClick={() => void handleSaveAiConfig(true)}>
-                <Trash2 className="h-3.5 w-3.5" />
-                Xóa API Key
-              </Button>
-            </div>
-            {aiMessage && <p className="text-xs text-[var(--text-secondary)]">{aiMessage}</p>}
-          </div>
+                <label className="flex cursor-pointer items-center gap-2 text-xs">
+                  <input
+                    type="checkbox"
+                    checked={costConsent}
+                    onChange={(e) => setCostConsent(e.target.checked)}
+                  />
+                  <span>
+                    Tôi xác nhận cho phép gửi câu hỏi sang Gemini API theo giới hạn ngân sách đã đặt
+                  </span>
+                </label>
+
+                <div className="flex flex-wrap gap-2">
+                  <Button size="sm" onClick={() => void handleSaveAiConfig(false)}>
+                    <ShieldCheck className="h-3.5 w-3.5" />
+                    Lưu cấu hình lên máy chủ
+                  </Button>
+                  <Button size="sm" variant="danger" onClick={() => void handleSaveAiConfig(true)}>
+                    <Trash2 className="h-3.5 w-3.5" />
+                    Xóa API Key
+                  </Button>
+                </div>
+                {aiMessage && <p className="text-xs text-[var(--text-secondary)]">{aiMessage}</p>}
+              </div>
+            </>
+          )}
         </Card>
 
-        {/* Đồng bộ Supabase tùy chọn & Giấy phép dữ liệu */}
+        {/* Đồng bộ Cloudflare D1 miễn phí & Giấy phép dữ liệu */}
         <div className="space-y-6">
           <Card className="space-y-3">
-            <h2 className="text-base font-semibold">Đồng bộ Supabase (tùy chọn, mặc định tắt)</h2>
-            <p className="text-xs text-[var(--text-secondary)]">
-              Nếu muốn đồng bộ tiến độ giữa nhiều thiết bị qua dự án Supabase riêng của em, nhập thông tin bên dưới để đẩy hoặc kéo bản sao lưu.
-            </p>
-            <div className="grid gap-2 sm:grid-cols-2">
-              <input
-                type="url"
-                value={supabaseUrl}
-                onChange={(e) => setSupabaseUrl(e.target.value)}
-                placeholder="https://xyz.supabase.co"
-                className="rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs"
-              />
-              <input
-                type="text"
-                value={supabaseUserId}
-                onChange={(e) => setSupabaseUserId(e.target.value)}
-                placeholder="Mã người học (User ID)"
-                className="rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs"
-              />
+            <div className="flex items-center justify-between gap-2">
+              <h2 className="text-base font-semibold">Đồng bộ đám mây (Cloudflare D1 miễn phí)</h2>
+              <Badge tone={cloudStatus?.available ? "jade" : "neutral"}>
+                {cloudStatus?.available ? "Đã sẵn sàng" : "Lưu cục bộ"}
+              </Badge>
             </div>
-            <input
-              type="password"
-              value={supabaseToken}
-              onChange={(e) => setSupabaseToken(e.target.value)}
-              placeholder="Supabase Anon/Access Token (không lưu vào IndexedDB)"
-              className="w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs"
-            />
-            <div className="flex flex-wrap gap-2">
-              <Button size="sm" variant="secondary" onClick={() => void handlePushSupabase()}>
-                Đẩy sao lưu lên Supabase
+            <p className="text-xs text-[var(--text-secondary)]">
+              {cloudStatus?.reasonVi ??
+                "Dữ liệu tiến độ, FSRS, sổ lỗi sai, ghi chú, bookmark và kết quả thi luôn được lưu trước tiên trong IndexedDB. Khi bật Cloudflare D1 sau Cloudflare Access, hệ thống chỉ đồng bộ bản ghi văn bản (không tải tệp ghi âm lên đám mây) và gộp bản mới hơn theo thời gian."}
+            </p>
+            {cloudStatus?.authenticatedEmail && (
+              <p className="text-xs text-[var(--text-secondary)]">
+                Tài khoản Access đang đăng nhập: <strong>{cloudStatus.authenticatedEmail}</strong>
+              </p>
+            )}
+            {cloudStatus?.lastSyncedAt && (
+              <p className="text-xs text-[var(--text-muted)]">
+                Lần đồng bộ gần nhất: {new Date(cloudStatus.lastSyncedAt).toLocaleString("vi-VN")}
+              </p>
+            )}
+            {cloudStatus?.pendingRetry && (
+              <Badge tone="amber">Đang chờ tự động đồng bộ lại khi có mạng</Badge>
+            )}
+            <div className="flex flex-wrap items-center gap-2">
+              <Button
+                size="sm"
+                variant="secondary"
+                disabled={!cloudStatus?.available || syncRunning}
+                onClick={() => void handleCloudSync()}
+              >
+                <Cloud className="h-3.5 w-3.5" />
+                {syncRunning ? "Đang đồng bộ..." : "Đồng bộ tiến độ ngay"}
               </Button>
-              <Button size="sm" variant="secondary" onClick={() => void handlePullSupabase()}>
-                Tải về từ Supabase
-              </Button>
+              {!cloudStatus?.available && (
+                <span className="text-[11px] text-[var(--text-muted)]">
+                  Dùng nút Xuất và Khôi phục .hanpath.json để chuyển giữa máy tính và điện thoại.
+                </span>
+              )}
             </div>
             {syncMessage && <p className="text-xs text-[var(--text-secondary)]">{syncMessage}</p>}
           </Card>

@@ -380,7 +380,11 @@ export const ExamCenterPage: React.FC = () => {
                             {s.totalQuestions} câu | {s.totalMinutes} phút
                           </div>
                         </div>
-                        <Button size="sm" onClick={() => handleStartExam(s.setNumber)}>
+                        <Button
+                          size="sm"
+                          disabled={pool.length === 0}
+                          onClick={() => handleStartExam(s.setNumber)}
+                        >
                           {retake.isRetake ? "Làm lại đề này" : "Bắt đầu làm đề"}
                         </Button>
                       </Card>

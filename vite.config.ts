@@ -10,7 +10,7 @@ export default defineConfig({
     tailwindcss(),
     VitePWA({
       registerType: "autoUpdate",
-      includeAssets: ["licenses/*.txt", "licenses/*.TXT", "icons/*.svg"],
+      includeAssets: ["licenses/*.txt", "licenses/*.TXT", "icons/*.svg", "icons/*.png"],
       manifest: {
         name: "HanPath - Lộ trình học tiếng Trung HSK 1 đến 6",
         short_name: "HanPath",
@@ -21,16 +21,35 @@ export default defineConfig({
         start_url: "/",
         icons: [
           {
+            src: "/icons/icon-192.png",
+            sizes: "192x192",
+            type: "image/png",
+            purpose: "any"
+          },
+          {
+            src: "/icons/icon-512.png",
+            sizes: "512x512",
+            type: "image/png",
+            purpose: "any"
+          },
+          {
+            src: "/icons/icon-512.png",
+            sizes: "512x512",
+            type: "image/png",
+            purpose: "maskable"
+          },
+          {
             src: "/icons/hanpath-icon.svg",
             sizes: "any",
             type: "image/svg+xml",
-            purpose: "any maskable"
+            purpose: "any"
           }
         ]
       },
       workbox: {
         maximumFileSizeToCacheInBytes: 15 * 1024 * 1024,
-        globPatterns: ["**/*.{js,css,html,webmanifest}", "icons/*.svg"],
+        globPatterns: ["**/*.{js,css,html,webmanifest}", "icons/*.{svg,png}"],
+        navigateFallbackDenylist: [/^\/api\//],
         runtimeCaching: [
           {
             urlPattern: /\/data\/.*\.json$/,

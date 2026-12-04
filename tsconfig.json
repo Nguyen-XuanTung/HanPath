@@ -25,6 +25,6 @@
       "@infra/*": ["src/infrastructure/*"]
     }
   },
-  "include": ["src", "server", "scripts", "tests"],
-  "exclude": ["node_modules", "dist", ".cache"]
+  "include": ["src", "server", "worker", "scripts", "tests"],
+  "exclude": ["node_modules", "dist", ".cache", ".wrangler"]
 }

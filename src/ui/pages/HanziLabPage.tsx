@@ -205,7 +205,7 @@ export const HanziLabPage: React.FC = () => {
         title="Phòng luyện chữ Hán"
         subtitle="Đủ 1.940 chữ nhận diện và 700 chữ viết tay HSK 1 đến 6, dữ liệu nét offline và phân tích thành phần biểu nghĩa, biểu âm."
         actions={
-          <div className="flex gap-2">
+          <div className="flex flex-wrap gap-2">
             <Button
               size="sm"
               variant={tab === "lab" ? "primary" : "secondary"}
@@ -234,7 +234,7 @@ export const HanziLabPage: React.FC = () => {
       {tab === "lab" && (
         <div className="grid gap-6 lg:grid-cols-12">
           {/* Danh sách chọn chữ */}
-          <Card className="space-y-3 lg:col-span-5">
+          <Card className="min-w-0 space-y-3 lg:col-span-5">
             <div className="flex flex-wrap items-center gap-1.5">
               <Button
                 size="sm"
@@ -261,7 +261,7 @@ export const HanziLabPage: React.FC = () => {
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Tìm chữ, pinyin, Hán Việt, bộ thủ..."
-                className="flex-1 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-canvas)] px-3 py-1.5 text-sm"
+                className="min-w-0 flex-1 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-canvas)] px-3 py-1.5 text-sm"
               />
               <label className="flex cursor-pointer items-center gap-1.5 text-xs">
                 <input
@@ -296,7 +296,7 @@ export const HanziLabPage: React.FC = () => {
           </Card>
 
           {/* Khu vực luyện viết + phân tích */}
-          <div className="space-y-4 lg:col-span-7">
+          <div className="min-w-0 space-y-4 lg:col-span-7">
             {currentHanzi ? (
               <>
                 <Card className="space-y-4">

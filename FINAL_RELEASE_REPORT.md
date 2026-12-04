@@ -32,12 +32,12 @@ HanPath là nền tảng web học tiếng Trung offline-first dành riêng cho 
 
 ## 4. Bộ 8 báo cáo nghiệm thu trọng tâm và tài liệu liên quan
 
-1. [INDEPENDENT_QUALITY_AUDIT.md](file:///c:/Users/LaptopK1/Downloads/GitHub_BengBeng/HanPath/INDEPENDENT_QUALITY_AUDIT.md)
-2. [LEARNING_EXPERIENCE_REPORT.md](file:///c:/Users/LaptopK1/Downloads/GitHub_BengBeng/HanPath/LEARNING_EXPERIENCE_REPORT.md)
-3. [EXAM_QUALITY_REPORT.md](file:///c:/Users/LaptopK1/Downloads/GitHub_BengBeng/HanPath/EXAM_QUALITY_REPORT.md)
-4. [MEMORY_ENGINE_REPORT.md](file:///c:/Users/LaptopK1/Downloads/GitHub_BengBeng/HanPath/MEMORY_ENGINE_REPORT.md)
-5. [CONTENT_VALIDATION_REPORT.md](file:///c:/Users/LaptopK1/Downloads/GitHub_BengBeng/HanPath/CONTENT_VALIDATION_REPORT.md)
-6. [PEDAGOGICAL_QUALITY_REPORT.md](file:///c:/Users/LaptopK1/Downloads/GitHub_BengBeng/HanPath/PEDAGOGICAL_QUALITY_REPORT.md)
-7. [TEST_REPORT.md](file:///c:/Users/LaptopK1/Downloads/GitHub_BengBeng/HanPath/TEST_REPORT.md)
-8. [FINAL_RELEASE_REPORT.md](file:///c:/Users/LaptopK1/Downloads/GitHub_BengBeng/HanPath/FINAL_RELEASE_REPORT.md)
-9. Tài liệu tham chiếu bổ sung: `README.md`, `USER_GUIDE_VI.md`, `VISUAL_CONTENT_COVERAGE.md`, `PERFORMANCE_REPORT.md`, `CONTENT_COVERAGE_REPORT.md`, `SECURITY_REVIEW.md`, `ARCHITECTURE.md`, `IMAGE_CREDITS.md`, `docs/CHECKPOINT.md`.
+1. [INDEPENDENT_QUALITY_AUDIT.md](./INDEPENDENT_QUALITY_AUDIT.md)
+2. [LEARNING_EXPERIENCE_REPORT.md](./LEARNING_EXPERIENCE_REPORT.md)
+3. [EXAM_QUALITY_REPORT.md](./EXAM_QUALITY_REPORT.md)
+4. [MEMORY_ENGINE_REPORT.md](./MEMORY_ENGINE_REPORT.md)
+5. [CONTENT_VALIDATION_REPORT.md](./CONTENT_VALIDATION_REPORT.md)
+6. [PEDAGOGICAL_QUALITY_REPORT.md](./PEDAGOGICAL_QUALITY_REPORT.md)
+7. [TEST_REPORT.md](./TEST_REPORT.md)
+8. [FINAL_RELEASE_REPORT.md](./FINAL_RELEASE_REPORT.md)
+9. Tài liệu tham chiếu bổ sung: `README.md`, `USER_GUIDE_VI.md`, `VISUAL_CONTENT_COVERAGE.md`, `PERFORMANCE_REPORT.md`, `CONTENT_COVERAGE_REPORT.md`, `SECURITY_REVIEW.md`, `ARCHITECTURE.md`, `IMAGE_CREDITS.md`.

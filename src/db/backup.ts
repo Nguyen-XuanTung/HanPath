@@ -11,6 +11,7 @@ import {
   type PersonalNoteRecord,
   type PlacementResultRecord,
   type ReadingHistoryRecord,
+  type SpeakingSessionRecord,
   type StudySessionLog,
   type UserPreferences,
   type WritingSubmissionRecord
@@ -186,6 +187,26 @@ const StudySessionLogSchema: z.ZodType<StudySessionLog> = z.object({
   skillDimension: SkillDimensionSchema.optional()
 });
 
+export type SpeakingSessionSummary = Omit<SpeakingSessionRecord, "audioBlob">;
+
+const SpeakingSessionSummarySchema: z.ZodType<SpeakingSessionSummary> = z.object({
+  id: z.string(),
+  taskId: z.string(),
+  hskLevel: HskLevelSchema,
+  mode: z.enum(["practice", "exam"]),
+  transcript: z.string(),
+  transcriptSource: z.enum(["web_speech", "manual_input"]),
+  durationSeconds: z.number(),
+  turns: z.array(
+    z.object({
+      role: z.enum(["tutor", "learner"]),
+      textZh: z.string(),
+      feedbackVi: z.string().optional()
+    })
+  ),
+  createdAt: z.string()
+});
+
 export const BackupPayloadSchema = z.object({
   schemaVersion: z.literal(1),
   exportedAt: z.string(),
@@ -204,11 +225,26 @@ export const BackupPayloadSchema = z.object({
     customDictionary: z.array(CustomDictionaryRecordSchema),
     notes: z.array(PersonalNoteRecordSchema),
     bookmarks: z.array(BookmarkRecordSchema),
-    studyLogs: z.array(StudySessionLogSchema)
+    studyLogs: z.array(StudySessionLogSchema),
+    speakingSessions: z.array(SpeakingSessionSummarySchema).optional()
   })
 });
 
 export type BackupPayload = z.infer<typeof BackupPayloadSchema>;
+
+function stripAudioFromSpeakingSession(record: SpeakingSessionRecord): SpeakingSessionSummary {
+  return {
+    id: record.id,
+    taskId: record.taskId,
+    hskLevel: record.hskLevel,
+    mode: record.mode,
+    transcript: record.transcript,
+    transcriptSource: record.transcriptSource,
+    durationSeconds: record.durationSeconds,
+    turns: record.turns,
+    createdAt: record.createdAt
+  };
+}
 
 export async function exportBackup(database: HanPathDatabase = db): Promise<BackupPayload> {
   const [
@@ -225,7 +261,8 @@ export async function exportBackup(database: HanPathDatabase = db): Promise<Back
     customDictionary,
     notes,
     bookmarks,
-    studyLogs
+    studyLogs,
+    speakingRaw
   ] = await Promise.all([
     database.preferences.toArray(),
     database.fsrsCards.toArray(),
@@ -240,8 +277,11 @@ export async function exportBackup(database: HanPathDatabase = db): Promise<Back
     database.customDictionary.toArray(),
     database.notes.toArray(),
     database.bookmarks.toArray(),
-    database.studyLogs.toArray()
+    database.studyLogs.toArray(),
+    database.speakingSessions.toArray()
   ]);
+
+  const speakingSessions = speakingRaw.map(stripAudioFromSpeakingSession);
 
   return {
     schemaVersion: 1,
@@ -261,7 +301,8 @@ export async function exportBackup(database: HanPathDatabase = db): Promise<Back
       customDictionary,
       notes,
       bookmarks,
-      studyLogs
+      studyLogs,
+      ...(speakingSessions.length > 0 ? { speakingSessions } : {})
     }
   };
 }
@@ -270,8 +311,10 @@ export async function importBackup(
   rawJson: unknown,
   database: HanPathDatabase = db
 ): Promise<{ importedRecords: number }> {
-  const parsed = BackupPayloadSchema.parse(rawJson);
+  const normalizedInput = typeof rawJson === "string" ? (JSON.parse(rawJson) as unknown) : rawJson;
+  const parsed = BackupPayloadSchema.parse(normalizedInput);
   const d = parsed.data;
+  const speakingSessions = d.speakingSessions;
 
   await database.transaction(
     "rw",
@@ -289,7 +332,8 @@ export async function importBackup(
       database.customDictionary,
       database.notes,
       database.bookmarks,
-      database.studyLogs
+      database.studyLogs,
+      database.speakingSessions
     ],
     async () => {
       await Promise.all([
@@ -306,7 +350,8 @@ export async function importBackup(
         database.customDictionary.clear(),
         database.notes.clear(),
         database.bookmarks.clear(),
-        database.studyLogs.clear()
+        database.studyLogs.clear(),
+        ...(speakingSessions !== undefined ? [database.speakingSessions.clear()] : [])
       ]);
 
       if (d.preferences.length) await database.preferences.bulkPut(d.preferences);
@@ -323,6 +368,7 @@ export async function importBackup(
       if (d.notes.length) await database.notes.bulkPut(d.notes);
       if (d.bookmarks.length) await database.bookmarks.bulkPut(d.bookmarks);
       if (d.studyLogs.length) await database.studyLogs.bulkPut(d.studyLogs);
+      if (speakingSessions?.length) await database.speakingSessions.bulkPut(speakingSessions);
     }
   );
 
@@ -340,7 +386,40 @@ export async function importBackup(
     d.customDictionary.length +
     d.notes.length +
     d.bookmarks.length +
-    d.studyLogs.length;
+    d.studyLogs.length +
+    (speakingSessions?.length ?? 0);
 
   return { importedRecords };
+}
+
+/**
+ * Xóa toàn bộ dữ liệu học tập trong IndexedDB, bộ nhớ đồng bộ cục bộ và PWA Cache Storage
+ * khi người dùng sử dụng trên thiết bị không đáng tin cậy.
+ */
+export async function clearAllLocalData(database: HanPathDatabase = db): Promise<void> {
+  await database.transaction("rw", database.tables, async () => {
+    await Promise.all(database.tables.map((t) => t.clear()));
+  });
+
+  if (typeof window !== "undefined") {
+    try {
+      window.localStorage.removeItem("hanpath_sync_pending");
+      window.localStorage.removeItem("hanpath_last_sync_at");
+      window.localStorage.removeItem("hanpath_sync_version");
+    } catch {
+      // Bỏ qua nếu môi trường chặn localStorage
+    }
+    if ("caches" in window) {
+      try {
+        const names = await window.caches.keys();
+        await Promise.all(
+          names
+            .filter((name) => name.includes("hanpath") || name.includes("workbox"))
+            .map((name) => window.caches.delete(name))
+        );
+      } catch {
+        // Bỏ qua nếu trình duyệt hạn chế Cache API
+      }
+    }
+  }
 }
