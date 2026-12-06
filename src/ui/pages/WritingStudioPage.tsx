@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from "react";
-import { Clock, EyeOff, History, RotateCcw } from "lucide-react";
+import { BookMarked, Clock, EyeOff, History, RotateCcw } from "lucide-react";
 import { db, type WritingSubmissionRecord } from "@db/hanpathDb";
 import {
   computeWordDiffTokens,
@@ -13,6 +13,7 @@ import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
 import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
 import { PictureWritingPanel } from "@ui/components/PictureWritingPanel";
+import { PlaybookQuickDrawer } from "@ui/components/PlaybookQuickDrawer";
 
 export const WritingStudioPage: React.FC = () => {
   const [tab, setTab] = useState<"compose" | "translate" | "picture">("compose");
@@ -31,6 +32,7 @@ export const WritingStudioPage: React.FC = () => {
   const [trInput, setTrInput] = useState<string>("");
   const [trOutcome, setTrOutcome] = useState<"exact" | "unverified_variant" | "error" | null>(null);
   const [trCopiedPrompt, setTrCopiedPrompt] = useState(false);
+  const [playbookOpen, setPlaybookOpen] = useState(false);
 
   useEffect(() => {
     void Promise.all([
@@ -381,6 +383,15 @@ export const WritingStudioPage: React.FC = () => {
                       <Button onClick={() => void handleSubmitWriting()} disabled={!draft.trim()}>
                         Chấm bài và chữa lỗi chi tiết
                       </Button>
+                      {!examMode && (
+                        <Button
+                          variant="secondary"
+                          onClick={() => setPlaybookOpen(true)}
+                        >
+                          <BookMarked className="h-3.5 w-3.5" />
+                          Mở Playbook hỗ trợ
+                        </Button>
+                      )}
                       <Button
                         variant="secondary"
                         onClick={() => {
@@ -593,6 +604,13 @@ export const WritingStudioPage: React.FC = () => {
       )}
 
       {tab === "picture" && <PictureWritingPanel />}
+      <PlaybookQuickDrawer
+        open={playbookOpen && !examMode}
+        onClose={() => setPlaybookOpen(false)}
+        examLock={examMode}
+        initialFocus="sentence"
+        onInsertChinese={(zh) => handleDraftChange(draft ? `${draft} ${zh}` : zh)}
+      />
     </div>
   );
 };

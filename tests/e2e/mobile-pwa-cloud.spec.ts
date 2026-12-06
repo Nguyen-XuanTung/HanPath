@@ -30,6 +30,15 @@ test.describe("Mobile Viewport & PWA Cloud Readiness", () => {
 
     const routesToCheck = [
       "/",
+      "/hsk-hub",
+      "/playbook",
+      "/discover",
+      "/stories",
+      "/watch",
+      "/world",
+      "/what-if",
+      "/think-in-chinese",
+      "/me",
       "/study-plan?mode=daily&mins=5",
       "/review",
       "/vocabulary",
@@ -93,24 +102,24 @@ test.describe("Mobile Viewport & PWA Cloud Readiness", () => {
     await page.getByRole("button", { name: "15 phút", exact: true }).click();
     await expect(page.getByText(/Bước 1\/5: Ôn kiến thức cũ/i)).toBeVisible({ timeout: 15000 });
 
-    // 3. Mobile 4-tab bottom nav & Learn Hub sheet at 360px + includeListening respect
+    // 3. Mobile 4-tab bottom nav (Hôm nay / Luyện HSK / Khám phá / Của tôi) & HSK Hub Listening toggle at 360px
     await page.setViewportSize({ width: 360, height: 800 });
     const mobileBottomNav = page.getByRole("navigation", { name: "Điều hướng chính trên điện thoại" });
     await expect(mobileBottomNav).toBeVisible();
-    await mobileBottomNav.getByRole("button", { name: "Học" }).click();
-    const learnDialog = page.getByRole("dialog", { name: "Khu vực học nhanh" });
-    await expect(learnDialog).toBeVisible();
-    await expect(learnDialog.getByRole("button", { name: /^Nghe\b/i })).toBeVisible();
+    for (const tabLabel of ["Hôm nay", "Luyện HSK", "Khám phá", "Của tôi"]) {
+      await expect(mobileBottomNav.getByRole("link", { name: tabLabel })).toBeVisible();
+    }
+    await mobileBottomNav.getByRole("link", { name: "Luyện HSK" }).click();
+    await expect(page.getByRole("heading", { name: /^Luyện HSK/i })).toBeVisible({ timeout: 15000 });
+    await expect(page.getByRole("link", { name: /Luyện nghe hiểu/i })).toBeVisible();
     await page.waitForTimeout(150);
     await page.screenshot({ path: path.join(SCREENSHOT_DIR, "28-mobile-learn-hub-360.png") });
-    await learnDialog.getByRole("button", { name: "Đóng khu vực học" }).click();
 
-    // Toggle Listening off from header & verify Learn Hub hides Nghe
+    // Toggle Listening off from header & verify /hsk-hub hides Luyện nghe hiểu link
     await page.getByRole("button", { name: "Nghe: Bật" }).click();
     await expect(page.getByRole("button", { name: "Nghe: Tắt" })).toBeVisible();
-    await mobileBottomNav.getByRole("button", { name: "Học" }).click();
-    await expect(learnDialog.getByRole("button", { name: /^Nghe\b/i })).toHaveCount(0);
-    await learnDialog.getByRole("button", { name: "Đóng khu vực học" }).click();
+    await expect(page.getByRole("link", { name: /Luyện nghe hiểu/i })).toHaveCount(0);
+    await expect(page.getByText(/Luyện nghe đang tắt/i)).toBeVisible();
     await page.getByRole("button", { name: "Nghe: Tắt" }).click();
 
     // 4. Vocabulary progressive disclosure & Grammar example-first + "Giải thích thêm" at 390px

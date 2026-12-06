@@ -9,7 +9,13 @@ const ENTITY_LABELS: Record<PersonalNoteRecord["entityType"], string> = {
   grammar: "Ngữ pháp",
   reading: "Bài đọc",
   topic: "Chủ đề",
-  general: "Ghi chú chung"
+  general: "Ghi chú chung",
+  story: "Truyện tiếng Trung",
+  video: "Video",
+  world: "Khám phá",
+  what_if: "What If?",
+  playbook: "Bộ khung",
+  chunk: "Cụm từ ngữ cảnh"
 };
 
 export const PersonalNotesPage: React.FC = () => {

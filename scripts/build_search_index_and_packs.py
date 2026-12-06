@@ -1,0 +1,248 @@
+#!/usr/bin/env python3
+"""
+Build compact, sharded Global Search index & Featured Today bundle for HanPath:
+  - public/data/search/index-core.json (grammar + lessons + playbook + personal story bank + chunks highlights)
+  - public/data/search/index-media.json (stories + serials + videos + world + what_if + culture + ideas)
+  - public/data/discovery/featured-today.json (~20 KB fast landing bundle for Dashboard 'Hôm nay')
+All search items carry accented Vietnamese keywords (never unaccented ASCII slop on disk);
+diacritic & tone folding happens in-memory inside src/domain/search/globalSearchEngine.ts.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA_DIR = ROOT / "public" / "data"
+SEARCH_DIR = DATA_DIR / "search"
+DISC_DIR = DATA_DIR / "discovery"
+
+
+def clean_vi(s: str) -> str:
+    txt = re.sub(r"[\U0001F300-\U0001FAFF\u2600-\u27BF]", "", s or "")
+    return txt.replace("\u2014", ", ").replace("\u2013", "-").strip()
+
+
+def main():
+    SEARCH_DIR.mkdir(parents=True, exist_ok=True)
+    core = []
+    media = []
+
+    # 1. Grammar (465)
+    for g in json.loads((DATA_DIR / "grammar" / "hsk1-6.json").read_text(encoding="utf-8")):
+        core.append({
+            "id": g["id"],
+            "kind": "grammar",
+            "title": clean_vi(g["title"]),
+            "sub": clean_vi(g["simpleMeaningVi"]),
+            "zh": g["pattern"],
+            "py": g["easyExamples"][0]["pinyin"] if g.get("easyExamples") else "",
+            "hsk": g["hskLevel"],
+            "to": "/grammar",
+            "kw": clean_vi(f"{g['title']} {g['simpleMeaningVi']} {g['category']} {g.get('vietnameseComparisonVi', '')} ngữ pháp"),
+        })
+
+    # 2. Lessons (300)
+    for l in json.loads((DATA_DIR / "lessons.json").read_text(encoding="utf-8")):
+        core.append({
+            "id": l["id"],
+            "kind": "lesson",
+            "title": clean_vi(l["titleVi"]),
+            "sub": f"Bài {l['order']} - HSK {l['hskLevel']}",
+            "zh": l["titleZh"],
+            "py": "",
+            "hsk": l["hskLevel"],
+            "to": f"/lessons/{l['id']}",
+            "kw": clean_vi(f"{l['titleVi']} bài học HSK {l['hskLevel']}"),
+        })
+
+    # 3. Sentence Playbooks (300)
+    spb_raw = json.loads((DATA_DIR / "playbook" / "sentence-playbook.json").read_text(encoding="utf-8"))
+    for p in spb_raw:
+        core.append({
+            "id": p["id"],
+            "kind": "playbook",
+            "title": clean_vi(p["titleVi"]),
+            "sub": clean_vi(p["functionLabelVi"]),
+            "zh": p["tiers"][0]["exampleZh"],
+            "py": p["tiers"][0]["examplePinyin"],
+            "hsk": p["primaryHskLevel"],
+            "to": "/playbook",
+            "kw": clean_vi(f"{p['titleVi']} {p['functionLabelVi']} {p['tiers'][0]['exampleVi']} cách nói bộ khung"),
+        })
+
+    # 4. Personal Story Bank (42)
+    for ps in json.loads((DATA_DIR / "playbook" / "personal-story-bank.json").read_text(encoding="utf-8")):
+        core.append({
+            "id": ps["id"],
+            "kind": "story_bank",
+            "title": clean_vi(ps["titleVi"]),
+            "sub": clean_vi(ps["categoryLabelVi"]),
+            "zh": ps["easyVersion"]["zh"],
+            "py": ps["easyVersion"]["pinyin"],
+            "hsk": ps["hskLevel"],
+            "to": "/playbook",
+            "kw": clean_vi(f"{ps['titleVi']} {ps['categoryLabelVi']} {ps['summaryVi']} câu chuyện cá nhân"),
+        })
+
+    # 5. Chunks index (300 featured chunks)
+    for ch in json.loads((DISC_DIR / "chunks-index.json").read_text(encoding="utf-8")):
+        core.append({
+            "id": ch["id"],
+            "kind": "chunk",
+            "title": ch["zh"],
+            "sub": clean_vi(ch["idiomaticVi"]),
+            "zh": ch["zh"],
+            "py": ch["pinyin"],
+            "hsk": ch["hskLevel"],
+            "to": "/think-in-chinese",
+            "kw": clean_vi(f"{ch['idiomaticVi']} {ch['category']} cụm từ ngữ cảnh"),
+        })
+
+    # 6. Short Stories + Serials
+    shorts = json.loads((DISC_DIR / "stories-short.json").read_text(encoding="utf-8"))
+    for st in shorts:
+        media.append({
+            "id": st["id"],
+            "kind": "story",
+            "title": clean_vi(st["titleVi"]),
+            "sub": clean_vi(st["introVi"]),
+            "zh": st["titleZh"],
+            "py": st["titlePinyin"],
+            "hsk": st["hskLevel"],
+            "to": f"/stories/{st['id']}",
+            "kw": clean_vi(f"{st['titleVi']} {st['introVi']} truyện dễ đọc HSK {st['hskLevel']} {st['genre']}"),
+        })
+
+    serial_bundle = json.loads((DISC_DIR / "stories-serial.json").read_text(encoding="utf-8"))
+    for sb in serial_bundle["seriesBibles"]:
+        media.append({
+            "id": sb["seriesId"],
+            "kind": "serial",
+            "title": clean_vi(f"{sb['titleVi']} ({sb['totalChapters']} chương)"),
+            "sub": clean_vi(sb["premiseVi"]),
+            "zh": sb["titleZh"],
+            "py": sb["titlePinyin"],
+            "hsk": sb["primaryHskLevel"],
+            "to": f"/stories/{sb['chapterIds'][0]}",
+            "kw": clean_vi(f"{sb['titleVi']} {sb['premiseVi']} truyện nhiều chương HSK {sb['primaryHskLevel']}"),
+        })
+
+    # 7. Curated Videos (741+)
+    videos = json.loads((DISC_DIR / "videos.json").read_text(encoding="utf-8"))
+    for v in videos:
+        media.append({
+            "id": v["id"],
+            "kind": "video",
+            "title": clean_vi(v["titleVi"]),
+            "sub": clean_vi(f"{v['channelName']} - HSK {v['hskLevel']}"),
+            "zh": v["titleZh"],
+            "py": v["scaffoldSummary"]["pinyin"],
+            "hsk": v["hskLevel"],
+            "to": f"/watch/{v['id']}",
+            "kw": clean_vi(f"{v['titleVi']} {v['channelName']} {v['topicTag']} video giao tiếp nghe nói"),
+        })
+
+    # 8. Discover the World + What If? + Culture Discovery
+    worlds = json.loads((DISC_DIR / "world-articles.json").read_text(encoding="utf-8"))
+    whatifs = json.loads((DISC_DIR / "what-if.json").read_text(encoding="utf-8"))
+    cultures = json.loads((DISC_DIR / "culture-discovery.json").read_text(encoding="utf-8"))
+    for arr, route, kind_tag in [
+        (worlds, "/world", "world"),
+        (whatifs, "/what-if", "what_if"),
+        (cultures, "/world", "culture"),
+    ]:
+        for art in arr:
+            media.append({
+                "id": art["id"],
+                "kind": kind_tag,
+                "title": clean_vi(art["titleVi"]),
+                "sub": clean_vi(art["domainLabelVi"]),
+                "zh": art["titleZh"],
+                "py": art["titlePinyin"],
+                "hsk": art["hskLevel"],
+                "to": route,
+                "kw": clean_vi(f"{art['titleVi']} {art['domainLabelVi']} {art['premiseVi']}"),
+            })
+
+    # 9. Idea Bank (800)
+    for idea in json.loads((DATA_DIR / "playbook" / "idea-bank.json").read_text(encoding="utf-8")):
+        media.append({
+            "id": idea["id"],
+            "kind": "idea",
+            "title": clean_vi(idea["coreIdeaVi"]),
+            "sub": clean_vi(idea["topicLabelVi"]),
+            "zh": idea["simple"]["zh"],
+            "py": idea["simple"]["pinyin"],
+            "hsk": idea["hskLevel"],
+            "to": "/playbook",
+            "kw": clean_vi(f"{idea['coreIdeaVi']} {idea['topicLabelVi']} ý tưởng"),
+        })
+
+    (SEARCH_DIR / "index-core.json").write_text(json.dumps(core, ensure_ascii=False), encoding="utf-8")
+    (SEARCH_DIR / "index-media.json").write_text(json.dumps(media, ensure_ascii=False), encoding="utf-8")
+
+    # 10. Featured Today tiny payload (~20 KB) for instant Dashboard 'Hôm nay' launch
+    featured = {
+        "playbooks": [
+            {
+                "id": p["id"],
+                "hskLevel": p["primaryHskLevel"],
+                "titleVi": p["titleVi"],
+                "zh": p["tiers"][0]["exampleZh"],
+                "pinyin": p["tiers"][0]["examplePinyin"],
+                "vi": p["tiers"][0]["exampleVi"],
+                "patternZh": p["tiers"][0]["patternZh"],
+            }
+            for p in spb_raw[:6]
+        ],
+        "stories": [
+            {
+                "id": s["id"],
+                "hskLevel": s["hskLevel"],
+                "titleZh": s["titleZh"],
+                "titlePinyin": s["titlePinyin"],
+                "titleVi": s["titleVi"],
+                "introVi": s["introVi"],
+                "genre": s["genre"],
+            }
+            for s in shorts[:6]
+        ],
+        "videos": [
+            {
+                "id": v["id"],
+                "hskLevel": v["hskLevel"],
+                "youtubeVideoId": v["youtubeVideoId"],
+                "titleZh": v["titleZh"],
+                "titleVi": v["titleVi"],
+                "channelName": v["channelName"],
+                "topicTag": v["topicTag"],
+            }
+            for v in (
+                [x for x in videos if x["hskLevel"] <= 2][:3]
+                + [x for x in videos if x["hskLevel"] == 3][:2]
+                + [x for x in videos if x["hskLevel"] >= 4][:1]
+            )
+        ],
+        "whatIfs": [
+            {
+                "id": w["id"],
+                "hskLevel": w["hskLevel"],
+                "titleZh": w["titleZh"],
+                "titlePinyin": w["titlePinyin"],
+                "titleVi": w["titleVi"],
+                "domainLabelVi": w["domainLabelVi"],
+            }
+            for w in whatifs[:6]
+        ],
+    }
+    (DISC_DIR / "featured-today.json").write_text(
+        json.dumps(featured, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    print(f"[search] Built index-core ({len(core)} entries), index-media ({len(media)} entries), and featured-today.json.")
+
+
+if __name__ == "__main__":
+    main()

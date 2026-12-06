@@ -1,10 +1,11 @@
 import React, { useEffect, useMemo, useState } from "react";
-import { Eye, EyeOff, MessageCircle, MessagesSquare } from "lucide-react";
+import { BookMarked, Eye, EyeOff, MessageCircle, MessagesSquare } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import type { HskLevel, IllustratedConversation } from "@domain/schemas";
 import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
 import { VisualAssetFigure } from "@ui/components/VisualAssetFigure";
+import { PlaybookQuickDrawer } from "@ui/components/PlaybookQuickDrawer";
 import { useAppState } from "@ui/context/AppStateContext";
 
 export const ConversationStudioPage: React.FC = () => {
@@ -23,6 +24,7 @@ export const ConversationStudioPage: React.FC = () => {
   const [quizChoice, setQuizChoice] = useState<number | null>(null);
   const [roleplayInput, setRoleplayInput] = useState("");
   const [roleplayFeedback, setRoleplayFeedback] = useState<{ ok: boolean; msg: string } | null>(null);
+  const [playbookOpen, setPlaybookOpen] = useState(false);
 
   useEffect(() => {
     void fetch("/data/visual/conversations.json")
@@ -232,6 +234,10 @@ export const ConversationStudioPage: React.FC = () => {
                   <Button size="sm" variant="secondary" onClick={() => setShowVi((v) => !v)}>
                     {showVi ? "Ẩn nghĩa Việt" : "Hiện nghĩa Việt"}
                   </Button>
+                  <Button size="sm" variant="secondary" onClick={() => setPlaybookOpen(true)}>
+                    <BookMarked className="h-3.5 w-3.5" />
+                    Mở Playbook
+                  </Button>
                 </div>
 
                 {/* Hội thoại tiếng Trung */}
@@ -369,6 +375,13 @@ export const ConversationStudioPage: React.FC = () => {
           )}
         </div>
       </div>
+      <PlaybookQuickDrawer
+        open={playbookOpen}
+        onClose={() => setPlaybookOpen(false)}
+        examLock={false}
+        initialFocus="emergency"
+        onInsertChinese={(zh) => setRoleplayInput((prev) => (prev ? `${prev} ${zh}` : zh))}
+      />
     </div>
   );
 };

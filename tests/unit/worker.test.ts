@@ -92,6 +92,9 @@ describe("Cloudflare Worker API & Access Security", () => {
       {}
     );
     expect(resHealth.status).toBe(200);
+    expect(resHealth.headers.get("Referrer-Policy")).toBe("strict-origin-when-cross-origin");
+    expect(resHealth.headers.get("X-Content-Type-Options")).toBe("nosniff");
+    expect(resHealth.headers.get("Content-Security-Policy")).toContain("frame-src https://www.youtube.com");
     const healthJson = (await resHealth.json()) as { ok: boolean; localAiGateway: boolean };
     expect(healthJson.ok).toBe(true);
     expect(healthJson.localAiGateway).toBe(false);

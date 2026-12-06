@@ -1,0 +1,672 @@
+import React, { useEffect, useMemo, useState } from "react";
+import { useNavigate, useParams } from "react-router-dom";
+import {
+  Bookmark,
+  BookOpen,
+  Check,
+  CheckCircle2,
+  ChevronLeft,
+  ChevronRight,
+  Eye,
+  Plus,
+  Sparkles,
+  Type
+} from "lucide-react";
+import { db, type ContentStateRecord } from "@db/hanpathDb";
+import { seedEntityDimensions } from "@domain/fsrs/fsrsEngine";
+import type {
+  HskLevel,
+  ReadingPassage,
+  SerialStoryBible,
+  StoryItem,
+  StorySentence
+} from "@domain/schemas";
+import { useAppState } from "@ui/context/AppStateContext";
+import { ChineseSupportBar } from "@ui/components/ChineseSupportBar";
+import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
+import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
+import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
+import { VisualAssetFigure } from "@ui/components/VisualAssetFigure";
+
+interface SerialBundle {
+  seriesBibles: SerialStoryBible[];
+  chapters: StoryItem[];
+}
+
+export const StoryLibraryPage: React.FC = () => {
+  const { storyId } = useParams();
+  const navigate = useNavigate();
+  const { prefs, updatePrefs } = useAppState();
+
+  const [shortStories, setShortStories] = useState<StoryItem[]>([]);
+  const [serialBundle, setSerialBundle] = useState<SerialBundle>({ seriesBibles: [], chapters: [] });
+  const [legacyReadings, setLegacyReadings] = useState<ReadingPassage[]>([]);
+  const [includeLegacy, setIncludeLegacy] = useState(false);
+
+  const [tab, setTab] = useState<"short" | "serial" | "graded">("short");
+  const [levelFilter, setLevelFilter] = useState<number>(0);
+  const [genreFilter, setGenreFilter] = useState<string>("all");
+  const [contentStates, setContentStates] = useState<Map<string, ContentStateRecord>>(new Map());
+
+  // Reader settings
+  const [justReadMode, setJustReadMode] = useState(false);
+  const [showPinyin, setShowPinyin] = useState(prefs.showPinyinDefault ?? true);
+  const [showVi, setShowVi] = useState(prefs.showViDefault ?? false);
+  const [showSimpleZh, setShowSimpleZh] = useState(false);
+  const [readerScale, setReaderScale] = useState<"sm" | "md" | "lg">("md");
+  const [gradedBand, setGradedBand] = useState<"default" | "hsk1_2" | "hsk3_4" | "hsk5_6">("default");
+  const [revealedSentencePy, setRevealedSentencePy] = useState<Record<number, boolean>>({});
+  const [revealedSentenceVi, setRevealedSentenceVi] = useState<Record<number, boolean>>({});
+  const [tappedChunk, setTappedChunk] = useState<{
+    zh: string;
+    pinyin: string;
+    vi: string;
+    noteVi?: string;
+  } | null>(null);
+  const [quizAnswers, setQuizAnswers] = useState<Record<string, number>>({});
+  const [savedChunkMap, setSavedChunkMap] = useState<Record<string, boolean>>({});
+  const [statusNotice, setStatusNotice] = useState("");
+
+  useEffect(() => {
+    let active = true;
+    void Promise.all([
+      fetch("/data/discovery/stories-short.json").then((r) => (r.ok ? (r.json() as Promise<StoryItem[]>) : [])),
+      fetch("/data/discovery/stories-serial.json").then((r) =>
+        r.ok ? (r.json() as Promise<SerialBundle>) : { seriesBibles: [], chapters: [] }
+      ),
+      db.contentStates.toArray()
+    ]).then(([shorts, serials, states]) => {
+      if (!active) return;
+      setShortStories(shorts);
+      setSerialBundle(serials);
+      setContentStates(new Map(states.map((s) => [s.key, s])));
+    });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!includeLegacy || legacyReadings.length > 0) return;
+    void fetch("/data/readings.json")
+      .then((r) => (r.ok ? (r.json() as Promise<ReadingPassage[]>) : []))
+      .then(setLegacyReadings);
+  }, [includeLegacy, legacyReadings.length]);
+
+  const allStoryItems = useMemo(
+    () => [...shortStories, ...serialBundle.chapters],
+    [shortStories, serialBundle.chapters]
+  );
+
+  const activeStory = useMemo(() => {
+    if (storyId) {
+      return allStoryItems.find((s) => s.id === storyId) ?? null;
+    }
+    return null;
+  }, [allStoryItems, storyId]);
+
+  const activeBible = useMemo(() => {
+    if (!activeStory?.seriesId) return null;
+    return serialBundle.seriesBibles.find((b) => b.seriesId === activeStory.seriesId) ?? null;
+  }, [activeStory, serialBundle.seriesBibles]);
+
+  const seriesChapters = useMemo(() => {
+    if (!activeStory?.seriesId) return [];
+    return serialBundle.chapters
+      .filter((c) => c.seriesId === activeStory.seriesId)
+      .sort((a, b) => (a.chapterNumber ?? 0) - (b.chapterNumber ?? 0));
+  }, [activeStory?.seriesId, serialBundle.chapters]);
+
+  // Reset transient viewer controls cleanly on story switch & mark state as "reading" (never auto-"read")
+  useEffect(() => {
+    if (!activeStory) return;
+    setTappedChunk(null);
+    setQuizAnswers({});
+    setRevealedSentencePy({});
+    setRevealedSentenceVi({});
+    setGradedBand("default");
+
+    const stKey = `story:${activeStory.id}`;
+    void db.contentStates.get(stKey).then(async (existing) => {
+      const next: ContentStateRecord = existing
+        ? {
+            ...existing,
+            consumptionStatus: existing.consumptionStatus === "read" ? "read" : "reading",
+            updatedAt: new Date().toISOString()
+          }
+        : {
+            key: stKey,
+            contentType: "story",
+            contentId: activeStory.id,
+            hskLevel: activeStory.hskLevel,
+            consumptionStatus: "reading",
+            practiceStatus: "none",
+            bookmarked: false,
+            wantRevisit: false,
+            collection: activeStory.genre,
+            lastPosition: { sentenceIndex: 0, chapterNumber: activeStory.chapterNumber },
+            updatedAt: new Date().toISOString()
+          };
+      await db.contentStates.put(next);
+      setContentStates((prev) => new Map(prev).set(stKey, next));
+    });
+  }, [activeStory]);
+
+  const activeSentences: StorySentence[] = useMemo(() => {
+    if (!activeStory) return [];
+    if (gradedBand !== "default" && activeStory.gradedEditions?.length) {
+      const match = activeStory.gradedEditions.find((g) => g.band === gradedBand);
+      if (match) return match.sentences;
+    }
+    return activeStory.sentences;
+  }, [activeStory, gradedBand]);
+
+  const updateStoryState = async (patch: Partial<ContentStateRecord>) => {
+    if (!activeStory) return;
+    const key = `story:${activeStory.id}`;
+    const existing = contentStates.get(key);
+    const next: ContentStateRecord = {
+      key,
+      contentType: "story",
+      contentId: activeStory.id,
+      hskLevel: activeStory.hskLevel,
+      consumptionStatus: existing?.consumptionStatus ?? "reading",
+      practiceStatus: existing?.practiceStatus ?? "none",
+      bookmarked: existing?.bookmarked ?? false,
+      wantRevisit: existing?.wantRevisit ?? false,
+      collection: existing?.collection ?? activeStory.genre,
+      lastPosition: existing?.lastPosition ?? {},
+      ...patch,
+      updatedAt: new Date().toISOString()
+    };
+    await db.contentStates.put(next);
+    setContentStates((prev) => new Map(prev).set(key, next));
+  };
+
+  const handleSaveKeyChunkToFsrs = async (zh: string, level: HskLevel) => {
+    const cleanId = `chunk-story-${encodeURIComponent(zh)}`;
+    const cards = seedEntityDimensions({
+      entityType: "chunk",
+      entityId: cleanId,
+      hskLevel: level,
+      includeListening: prefs.includeListening,
+      includeWriting: false
+    });
+    for (const c of cards) {
+      const ex = await db.fsrsCards.get(c.key);
+      if (!ex) await db.fsrsCards.put(c);
+    }
+    setSavedChunkMap((m) => ({ ...m, [zh]: true }));
+    setStatusNotice(`Đã lưu cụm "${zh}" vào hàng đợi ôn tập FSRS.`);
+  };
+
+  // READER VIEW WHEN STORY SELECTED
+  if (activeStory) {
+    const st = contentStates.get(`story:${activeStory.id}`);
+    const chapterIdx = seriesChapters.findIndex((c) => c.id === activeStory.id);
+    const prevChapter = chapterIdx > 0 ? seriesChapters[chapterIdx - 1] : null;
+    const nextChapter = chapterIdx >= 0 && chapterIdx < seriesChapters.length - 1 ? seriesChapters[chapterIdx + 1] : null;
+    const readerBgClass =
+      prefs.readerBgMode === "sepia"
+        ? "bg-[#F4ECD8] text-[#2B251B]"
+        : prefs.readerBgMode === "dark"
+        ? "bg-[#111514] text-[#ECEAE2]"
+        : "bg-[var(--bg-surface)] text-[var(--text-primary)]";
+    const hanziSize =
+      readerScale === "sm" ? "text-lg" : readerScale === "lg" ? "text-2xl sm:text-3xl" : "text-xl sm:text-2xl";
+
+    return (
+      <div className="space-y-4">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <Button size="sm" variant="secondary" onClick={() => navigate("/stories")}>
+            <ChevronLeft className="h-4 w-4" />
+            Quay lại Thư viện truyện
+          </Button>
+          <div className="flex flex-wrap items-center gap-1.5">
+            <Button
+              size="sm"
+              variant={justReadMode ? "primary" : "secondary"}
+              onClick={() => setJustReadMode((v) => !v)}
+            >
+              <Eye className="h-3.5 w-3.5" />
+              {justReadMode ? "Thoát Just Read" : "Just Read (chỉ đọc)"}
+            </Button>
+            <Button
+              size="sm"
+              variant={st?.consumptionStatus === "read" ? "primary" : "secondary"}
+              onClick={() =>
+                void updateStoryState({
+                  consumptionStatus: st?.consumptionStatus === "read" ? "reading" : "read"
+                })
+              }
+            >
+              <CheckCircle2 className="h-3.5 w-3.5" />
+              {st?.consumptionStatus === "read" ? "Đã đọc" : "Đánh dấu đã đọc"}
+            </Button>
+            <Button
+              size="sm"
+              variant={st?.bookmarked ? "primary" : "secondary"}
+              onClick={() => void updateStoryState({ bookmarked: !st?.bookmarked })}
+            >
+              <Bookmark className="h-3.5 w-3.5" />
+              {st?.bookmarked ? "Đã lưu" : "Lưu"}
+            </Button>
+          </div>
+        </div>
+
+        {/* Thanh điều khiển đọc sách & hỗ trợ ngữ cảnh */}
+        {!justReadMode && (
+          <div className="space-y-2">
+            <ChineseSupportBar
+              showPinyin={showPinyin}
+              showVi={showVi}
+              onTogglePinyin={setShowPinyin}
+              onToggleVi={setShowVi}
+              showSimpleChinese={showSimpleZh}
+              onToggleSimpleChinese={setShowSimpleZh}
+            />
+            <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3 py-2 text-xs">
+              <div className="flex flex-wrap items-center gap-1.5">
+                <Type className="h-3.5 w-3.5 text-[var(--text-muted)]" />
+                {(["sm", "md", "lg"] as const).map((sz) => (
+                  <button
+                    key={sz}
+                    type="button"
+                    onClick={() => setReaderScale(sz)}
+                    className={`cursor-pointer rounded border px-2 py-0.5 ${
+                      readerScale === sz ? "border-[var(--brand-jade)] bg-[var(--brand-jade)] text-white" : "border-[var(--border-subtle)]"
+                    }`}
+                  >
+                    {sz === "sm" ? "A-" : sz === "md" ? "A" : "A+"}
+                  </button>
+                ))}
+                {(["paper", "sepia", "dark"] as const).map((bg) => (
+                  <button
+                    key={bg}
+                    type="button"
+                    onClick={() => void updatePrefs({ readerBgMode: bg })}
+                    className={`cursor-pointer rounded border px-2 py-0.5 ${
+                      (prefs.readerBgMode ?? "paper") === bg ? "border-[var(--brand-jade)] bg-[var(--brand-jade-soft)] font-semibold text-[var(--brand-jade)]" : "border-[var(--border-subtle)]"
+                    }`}
+                  >
+                    {bg === "paper" ? "Giấy sáng" : bg === "sepia" ? "Dịu mắt" : "Nền tối"}
+                  </button>
+                ))}
+              </div>
+
+              {activeStory.gradedEditions && activeStory.gradedEditions.length > 0 && (
+                <div className="flex flex-wrap items-center gap-1">
+                  <span className="text-[var(--text-muted)]">Bản dễ/nâng cao:</span>
+                  {(["default", ...activeStory.gradedEditions.map((g) => g.band)] as const).map((b) => (
+                    <button
+                      key={b}
+                      type="button"
+                      onClick={() => setGradedBand(b)}
+                      className={`cursor-pointer rounded border px-2 py-0.5 font-medium ${
+                        gradedBand === b ? "border-[var(--brand-jade)] bg-[var(--brand-jade)] text-white" : "border-[var(--border-subtle)]"
+                      }`}
+                    >
+                      {b === "default" ? "Gốc" : b.replace("_", "-").toUpperCase()}
+                    </button>
+                  ))}
+                </div>
+              )}
+            </div>
+          </div>
+        )}
+
+        {statusNotice && (
+          <div className="rounded-lg border border-[var(--brand-jade)]/40 bg-[var(--brand-jade-soft)]/30 px-3 py-2 text-xs text-[var(--brand-jade)]">
+            {statusNotice}
+          </div>
+        )}
+
+        {/* Nội dung truyện - bố cục dọc Book-Grade */}
+        <article className={`space-y-4 rounded-2xl border border-[var(--border-subtle)] p-4 sm:p-6 ${readerBgClass}`}>
+          <div className="space-y-1.5 border-b border-[var(--border-subtle)] pb-3">
+            <div className="flex flex-wrap items-center gap-2">
+              <Badge tone="jade">HSK {activeStory.hskLevel}</Badge>
+              <Badge tone="neutral">{activeStory.estimatedMinutes} phút đọc</Badge>
+              {activeStory.seriesId && <Badge tone="amber">Chương {activeStory.chapterNumber}</Badge>}
+            </div>
+            <h1 className="font-hanzi text-2xl font-bold sm:text-3xl">{activeStory.titleZh}</h1>
+            {(showPinyin || !justReadMode) && (
+              <PinyinText pinyin={activeStory.titlePinyin} className="block text-sm font-semibold" />
+            )}
+            <p className="text-sm font-semibold opacity-85">{activeStory.titleVi}</p>
+            <p className="text-xs opacity-75">{activeStory.introVi}</p>
+            <div className="pt-1">
+              <AudioButton textZh={activeSentences.map((s) => s.zh).join(" ")} label="Nghe cả đoạn truyện (TTS)" />
+            </div>
+          </div>
+
+          {activeStory.prevChapterSummary && !justReadMode && (
+            <div className="rounded-xl border border-[var(--brand-jade)]/35 bg-[var(--brand-jade-soft)]/25 p-3 text-xs">
+              <p className="font-semibold text-[var(--brand-jade)]">Tóm tắt chương trước (không lộ tình tiết sau):</p>
+              <ChineseTextBlock
+                zh={activeStory.prevChapterSummary.zh}
+                pinyin={activeStory.prevChapterSummary.pinyin}
+                vi={activeStory.prevChapterSummary.vi}
+                mode={showPinyin && showVi ? "full" : "hanzi_only"}
+                size="sm"
+              />
+            </div>
+          )}
+
+          {activeStory.assetPath && !justReadMode && (
+            <div className="max-w-md">
+              <VisualAssetFigure assetPath={activeStory.assetPath} altVi={activeStory.titleVi} aspectClass="aspect-[16/10]" />
+            </div>
+          )}
+
+          <div className="space-y-4 leading-relaxed">
+            {activeSentences.map((s) => {
+              const sentencePyOpen = showPinyin || Boolean(revealedSentencePy[s.index]);
+              const sentenceViOpen = showVi || Boolean(revealedSentenceVi[s.index]);
+              return (
+                <div key={s.index} className="space-y-1.5 rounded-xl border border-transparent p-2 hover:border-[var(--border-subtle)]">
+                  <p className={`font-hanzi font-medium leading-loose ${hanziSize}`}>{s.zh}</p>
+
+                  {sentencePyOpen && <PinyinText pinyin={s.pinyin} className="block text-xs sm:text-sm font-medium" />}
+                  {sentenceViOpen && <p className="text-xs sm:text-sm opacity-85">{s.vi}</p>}
+                  {showSimpleZh && s.simpleZh && (
+                    <p className="font-hanzi rounded bg-[var(--brand-jade-soft)]/30 px-2.5 py-1 text-xs font-medium text-[var(--brand-jade)]">
+                      Cách nói dễ hơn: {s.simpleZh} {s.simplePinyin ? `(${s.simplePinyin})` : ""}
+                    </p>
+                  )}
+
+                  {!justReadMode && (
+                    <div className="flex flex-wrap items-center gap-1.5 pt-1 text-[11px]">
+                      <AudioButton textZh={s.zh} label="Nghe câu" />
+                      <button
+                        type="button"
+                        onClick={() => setRevealedSentencePy((p) => ({ ...p, [s.index]: !p[s.index] }))}
+                        className="cursor-pointer rounded border border-[var(--border-subtle)] px-2 py-0.5 hover:border-[var(--brand-jade)]"
+                      >
+                        {sentencePyOpen ? "Ẩn Py" : "Py câu này"}
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setRevealedSentenceVi((p) => ({ ...p, [s.index]: !p[s.index] }))}
+                        className="cursor-pointer rounded border border-[var(--border-subtle)] px-2 py-0.5 hover:border-[var(--brand-jade)]"
+                      >
+                        {sentenceViOpen ? "Ẩn Việt" : "Nghĩa câu"}
+                      </button>
+                      {s.chunks?.map((ch) => (
+                        <button
+                          key={ch.zh}
+                          type="button"
+                          onClick={() => setTappedChunk(ch)}
+                          className="font-hanzi cursor-pointer rounded border border-[var(--brand-jade)]/40 bg-[var(--brand-jade-soft)]/30 px-2 py-0.5 font-semibold text-[var(--brand-jade)]"
+                        >
+                          {ch.zh}
+                        </button>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+
+          {activeStory.seriesId && (
+            <div className="flex items-center justify-between border-t border-[var(--border-subtle)] pt-3">
+              <Button
+                size="sm"
+                variant="secondary"
+                disabled={!prevChapter}
+                onClick={() => prevChapter && navigate(`/stories/${prevChapter.id}`)}
+              >
+                <ChevronLeft className="h-4 w-4" />
+                Chương trước
+              </Button>
+              <span className="text-xs opacity-75">
+                {activeBible?.titleVi} ({activeStory.chapterNumber}/{seriesChapters.length})
+              </span>
+              <Button
+                size="sm"
+                disabled={!nextChapter}
+                onClick={() => nextChapter && navigate(`/stories/${nextChapter.id}`)}
+              >
+                Chương tiếp theo
+                <ChevronRight className="h-4 w-4" />
+              </Button>
+            </div>
+          )}
+        </article>
+
+        {/* Bottom-sheet / Card tra nhanh cụm từ không làm mất vị trí đọc */}
+        {tappedChunk && (
+          <Card className="sticky bottom-16 z-20 space-y-2 border-[var(--brand-jade)] shadow-lg lg:bottom-4">
+            <div className="flex items-center justify-between">
+              <span className="text-xs font-bold text-[var(--brand-jade)]">Giải thích cụm từ ngữ cảnh</span>
+              <button
+                type="button"
+                onClick={() => setTappedChunk(null)}
+                className="cursor-pointer text-xs font-semibold underline"
+              >
+                Đóng
+              </button>
+            </div>
+            <ChineseTextBlock
+              zh={tappedChunk.zh}
+              pinyin={tappedChunk.pinyin}
+              vi={tappedChunk.vi}
+              showAudio
+              size="sm"
+            />
+            <Button
+              size="sm"
+              variant="secondary"
+              onClick={() => void handleSaveKeyChunkToFsrs(tappedChunk.zh, activeStory.hskLevel)}
+            >
+              {savedChunkMap[tappedChunk.zh] ? <Check className="h-3.5 w-3.5" /> : <Plus className="h-3.5 w-3.5" />}
+              {savedChunkMap[tappedChunk.zh] ? "Đã lưu vào FSRS" : "Lưu cụm vào FSRS"}
+            </Button>
+          </Card>
+        )}
+
+        {/* Cụm từ đáng chú ý & Đọc hiểu / Kể lại TÙY CHỌN */}
+        {!justReadMode && (
+          <Card className="space-y-3">
+            <h2 className="text-sm font-bold">Cụm từ quan trọng & Luyện thêm (tùy chọn)</h2>
+            <div className="grid gap-2.5 sm:grid-cols-2">
+              {activeStory.keyChunks.map((kc) => (
+                <div key={kc.zh} className="space-y-1.5 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 text-xs">
+                  <ChineseTextBlock zh={kc.zh} pinyin={kc.pinyin} vi={kc.vi} showAudio size="sm" />
+                  <p className="text-[var(--text-secondary)]">{kc.explanationVi}</p>
+                  <Button
+                    size="sm"
+                    variant="secondary"
+                    onClick={() => void handleSaveKeyChunkToFsrs(kc.zh, activeStory.hskLevel)}
+                  >
+                    {savedChunkMap[kc.zh] ? <Check className="h-3.5 w-3.5" /> : <Plus className="h-3.5 w-3.5" />}
+                    Lưu cụm vào FSRS
+                  </Button>
+                </div>
+              ))}
+            </div>
+
+            {activeStory.optionalQuestions.map((q) => {
+              const chosen = quizAnswers[q.id];
+              const answered = chosen !== undefined;
+              return (
+                <div key={q.id} className="space-y-2 border-t border-[var(--border-subtle)] pt-3 text-xs">
+                  <p className="font-semibold">{q.promptVi}</p>
+                  <div className="space-y-1.5">
+                    {q.options.map((opt, idx) => (
+                      <button
+                        key={opt}
+                        type="button"
+                        onClick={() => setQuizAnswers((p) => ({ ...p, [q.id]: idx }))}
+                        className={`block w-full cursor-pointer rounded-lg border px-3 py-2 text-left ${
+                          chosen === idx
+                            ? "border-[var(--brand-jade)] bg-[var(--brand-jade-soft)]/35 font-semibold"
+                            : "border-[var(--border-subtle)] bg-[var(--bg-canvas)]"
+                        }`}
+                      >
+                        {opt}
+                      </button>
+                    ))}
+                  </div>
+                  {answered && (
+                    <CorrectiveFeedbackCard
+                      isCorrect={chosen === q.correctIndex}
+                      promptVi={q.promptVi}
+                      userAnswer={q.options[chosen] ?? ""}
+                      correctAnswer={q.options[q.correctIndex] ?? ""}
+                      explanationVi={q.explanationVi}
+                      evidenceQuote={{
+                        zh: q.evidenceQuoteZh,
+                        pinyin: q.evidenceQuotePinyin ?? "",
+                        vi: q.evidenceQuoteVi ?? ""
+                      }}
+                      onRetry={() =>
+                        setQuizAnswers((p) => {
+                          const next = { ...p };
+                          delete next[q.id];
+                          return next;
+                        })
+                      }
+                    />
+                  )}
+                </div>
+              );
+            })}
+          </Card>
+        )}
+      </div>
+    );
+  }
+
+  // LIBRARY BROWSER VIEW
+  const visibleShort = shortStories.filter((s) => {
+    if (tab === "graded" && (!s.gradedEditions || s.gradedEditions.length === 0)) return false;
+    if (levelFilter > 0 && s.hskLevel !== levelFilter) return false;
+    if (genreFilter !== "all" && s.genre !== genreFilter) return false;
+    return true;
+  });
+
+  const visibleSerials = serialBundle.seriesBibles.filter(
+    (b) => levelFilter === 0 || b.primaryHskLevel === levelFilter
+  );
+
+  return (
+    <div className="space-y-5">
+      <PageHeader
+        title="Thư viện truyện tiếng Trung"
+        subtitle={`${shortStories.length} truyện ngắn nguyên bản, ${serialBundle.seriesBibles.length} bộ truyện nhiều chương (${serialBundle.chapters.length} chương) và truyện phân tầng độ khó.`}
+      />
+
+      <div className="flex flex-wrap items-center gap-2">
+        <Button size="sm" variant={tab === "short" ? "primary" : "secondary"} onClick={() => setTab("short")}>
+          <BookOpen className="h-3.5 w-3.5" /> Truyện ngắn ({shortStories.length})
+        </Button>
+        <Button size="sm" variant={tab === "serial" ? "primary" : "secondary"} onClick={() => setTab("serial")}>
+          Truyện nhiều chương ({serialBundle.seriesBibles.length})
+        </Button>
+        <Button size="sm" variant={tab === "graded" ? "primary" : "secondary"} onClick={() => setTab("graded")}>
+          <Sparkles className="h-3.5 w-3.5" /> Truyện đa cấp độ (24)
+        </Button>
+
+        <Button
+          size="sm"
+          variant={includeLegacy ? "primary" : "secondary"}
+          onClick={() => setIncludeLegacy((v) => !v)}
+          className="ml-auto"
+        >
+          {includeLegacy ? "Ẩn kho Đọc hiểu HSK cũ" : "Hiện thêm 432 bài Đọc hiểu HSK"}
+        </Button>
+      </div>
+
+      <div className="flex flex-wrap gap-1.5 text-xs">
+        {[0, 1, 2, 3, 4, 5, 6].map((lv) => (
+          <Button
+            key={lv}
+            size="sm"
+            variant={levelFilter === lv ? "primary" : "secondary"}
+            onClick={() => setLevelFilter(lv)}
+          >
+            {lv === 0 ? "Mọi cấp" : `HSK ${lv}`}
+          </Button>
+        ))}
+        {tab !== "serial" && (
+          <select
+            aria-label="Lọc thể loại truyện"
+            value={genreFilter}
+            onChange={(e) => setGenreFilter(e.target.value)}
+            className="rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1.5"
+          >
+            <option value="all">Tất cả 20 thể loại</option>
+            {Array.from(new Set(shortStories.map((s) => s.genre))).map((g) => (
+              <option key={g} value={g}>
+                {g}
+              </option>
+            ))}
+          </select>
+        )}
+      </div>
+
+      {tab === "serial" ? (
+        <div className="grid gap-3 md:grid-cols-2">
+          {visibleSerials.map((sb) => (
+            <Card key={sb.seriesId} className="space-y-2">
+              <div className="flex items-center justify-between">
+                <Badge tone="jade">HSK {sb.primaryHskLevel}</Badge>
+                <Badge tone="amber">{sb.totalChapters} chương</Badge>
+              </div>
+              <h2 className="font-hanzi text-xl font-bold">{sb.titleZh}</h2>
+              <PinyinText pinyin={sb.titlePinyin} className="block text-xs font-semibold" />
+              <p className="text-sm font-semibold text-[var(--brand-jade)]">{sb.titleVi}</p>
+              <p className="text-xs text-[var(--text-secondary)]">{sb.premiseVi}</p>
+              <Button size="sm" onClick={() => navigate(`/stories/${sb.chapterIds[0]}`)}>
+                Đọc từ Chương 1
+              </Button>
+            </Card>
+          ))}
+        </div>
+      ) : (
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {visibleShort.slice(0, 60).map((st) => {
+            const state = contentStates.get(`story:${st.id}`);
+            return (
+              <Card key={st.id} className="flex flex-col justify-between gap-2.5">
+                <div className="space-y-1">
+                  <div className="flex items-center justify-between gap-1.5">
+                    <Badge tone="jade">HSK {st.hskLevel}</Badge>
+                    <span className="text-[11px] text-[var(--text-muted)]">
+                      {state?.consumptionStatus === "read"
+                        ? "Đã đọc"
+                        : state?.consumptionStatus === "reading"
+                        ? "Đang đọc"
+                        : "Chưa đọc"}
+                    </span>
+                  </div>
+                  <h2 className="font-hanzi text-lg font-bold">{st.titleZh}</h2>
+                  <p className="text-sm font-semibold text-[var(--brand-jade)]">{st.titleVi}</p>
+                  <p className="line-clamp-2 text-xs text-[var(--text-secondary)]">{st.introVi}</p>
+                </div>
+                <Button size="sm" variant="secondary" onClick={() => navigate(`/stories/${st.id}`)}>
+                  Đọc truyện
+                </Button>
+              </Card>
+            );
+          })}
+        </div>
+      )}
+
+      {includeLegacy && legacyReadings.length > 0 && (
+        <Card className="space-y-2 text-xs">
+          <p className="font-bold">Kho bài đọc HSK hiện có (Reading Studio cũ - {legacyReadings.length} bài)</p>
+          <p className="text-[var(--text-secondary)]">
+            Để làm bài đọc hiểu theo định dạng HSK, mở trực tiếp{" "}
+            <button type="button" onClick={() => navigate("/reading")} className="cursor-pointer font-semibold text-[var(--brand-jade)] underline">
+              Phòng luyện đọc hiểu HSK (/reading)
+            </button>
+            .
+          </p>
+        </Card>
+      )}
+    </div>
+  );
+};

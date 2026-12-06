@@ -1,0 +1,3122 @@
+[
+  {
+    "id": "cdisc-001",
+    "collection": "culture_discovery",
+    "domainTag": "daily_life",
+    "domainLabelVi": "Ẩm thực & Văn hóa trà",
+    "hskLevel": 2,
+    "titleZh": "为什么中国不同地方喜欢喝不同的茶？",
+    "titlePinyin": "wèi shénme Zhōngguó bùtóng dìfang xǐhuan hē bùtóng de chá?",
+    "titleVi": "Vì sao mỗi vùng ở Trung Quốc lại thích loại trà khác nhau?",
+    "premiseVi": "Góc nhìn đa dạng tại Bắc Kinh và vùng Hoa Bắc (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "北方干燥，很多人喜欢味道清香的花茶；江南一带爱喝新鲜清淡的绿茶；而广东、福建习惯用小杯慢慢冲泡乌龙茶。",
+        "pinyin": "běifāng gānzào, hěn duō rén xǐhuan wèidào qīng xiāng de huā chá; jiāng nán yídài ài hē xīnxiān qīngdàn de lǜchá; ér guǎng dōng, fú jiàn xíguàn yòng xiǎo bēi màn màn chōng pào wū lóng chá.",
+        "vi": "Miền Bắc hanh khô, nhiều người thích trà hoa thơm dịu; vùng Giang Nam chuộng trà xanh thanh nhẹ; còn Quảng Đông, Phúc Kiến hay dùng chén nhỏ pha trà ô long từ từ.",
+        "simpleZh": "北方干燥，很多人喜欢味道清香的花茶。",
+        "simplePinyin": "běifāng gānzào, hěn duō rén xǐhuan wèidào qīng xiāng de huā chá."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Bắc Kinh và vùng Hoa Bắc: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_001.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-002",
+    "collection": "culture_discovery",
+    "domainTag": "cuisine",
+    "domainLabelVi": "Chợ đêm ẩm thực",
+    "hskLevel": 2,
+    "titleZh": "傍晚热闹起来的小吃街",
+    "titlePinyin": "bàngwǎn rènao qǐlái de xiǎochī jiē",
+    "titleVi": "Con phố đồ ăn vặt nhộn nhịp lúc xế chiều",
+    "premiseVi": "Góc nhìn đa dạng tại Thượng Hải và vùng Giang Nam (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "太阳刚刚落山，很多城市的老街两边就会支起小灯，卖烤串、煎饼和凉粉，下班放学的年轻人常在摊位前边聊边等出锅。",
+        "pinyin": "tàiyang gānggāng luò shān, hěn duō chéngshì de lǎo jiē liǎng biān jiù huì zhī qǐ xiǎo dēng, mài kǎo chuàn, jiān bǐng hé liáng fěn, xiàbān fàngxué de niánqīng rén cháng zài tān wèi qián biān liáo biān děng chū guō.",
+        "vi": "Mặt trời vừa lặn, hai bên phố cổ nhiều thành phố lại thắp đèn bán đồ nướng, bánh kếp và thạch mát, người trẻ tan làm tan học hay vừa trò chuyện vừa chờ đồ chín.",
+        "simpleZh": "太阳刚刚落山，很多城市的老街两边就会支起小灯，卖烤串、煎饼和凉粉，下班放学的年轻人常在摊位前边聊边等出锅。。",
+        "simplePinyin": "tàiyang gānggāng luò shān, hěn duō chéngshì de lǎo jiē liǎng biān jiù huì zhī qǐ xiǎo dēng, mài kǎo chuàn, jiān bǐng hé liáng fěn, xiàbān fàngxué de niánqīng rén cháng zài tān wèi qián biān liáo biān děng chū guō.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Thượng Hải và vùng Giang Nam: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_002.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-003",
+    "collection": "culture_discovery",
+    "domainTag": "transport",
+    "domainLabelVi": "Tàu cao tốc",
+    "hskLevel": 2,
+    "titleZh": "为什么很多人出行更喜欢坐高铁？",
+    "titlePinyin": "wèi shénme hěn duō rén chūxíng gèng xǐhuan zuò gāotiě?",
+    "titleVi": "Vì sao nhiều người thích đi lại bằng tàu cao tốc?",
+    "premiseVi": "Góc nhìn đa dạng tại Tứ Xuyên và vùng Tây Nam (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "高铁站大多建在城市附近，进站安检快、车厢平稳安静，而且车上手机信号和电源插座用起来也很方便。",
+        "pinyin": "gāotiě zhàn dàduō jiàn zài chéngshì fùjìn, jìn zhàn ānjiǎn kuài, chēxiāng píng wěn ānjìng, érqiě chē shàng shǒujī xìnhào hé diànyuán chāzuò yòng qǐlái yě hěn fāngbiàn.",
+        "vi": "Ga tàu cao tốc thường nằm gần thành phố, soát vé nhanh, toa tàu êm yên tĩnh, sóng điện thoại và ổ cắm điện trên tàu dùng cũng rất tiện.",
+        "simpleZh": "高铁站大多建在城市附近，进站安检快、车厢平稳安静，而且车上手机信号和电源插座用起来也很方便。。",
+        "simplePinyin": "gāotiě zhàn dàduō jiàn zài chéngshì fùjìn, jìn zhàn ānjiǎn kuài, chēxiāng píng wěn ānjìng, érqiě chē shàng shǒujī xìnhào hé diànyuán chāzuò yòng qǐlái yě hěn fāngbiàn.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Tứ Xuyên và vùng Tây Nam: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_003.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-004",
+    "collection": "culture_discovery",
+    "domainTag": "festivals",
+    "domainLabelVi": "So sánh văn hóa Việt - Trung",
+    "hskLevel": 3,
+    "titleZh": "越南和中国都有春节与中秋，有什么相同和不同？",
+    "titlePinyin": "yuè nán hé Zhōngguó dōu yǒu chūn jié yǔ zhōng qiū, yǒu shénme xiāngtóng hé bùtóng?",
+    "titleVi": "Việt Nam và Trung Quốc đều có Tết Nguyên Đán và Trung Thu, giống và khác gì?",
+    "premiseVi": "Góc nhìn đa dạng tại Quảng Đông và vùng Lĩnh Nam (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "两边都重视一家人团聚吃年夜饭、中秋赏月，不过食物、民间装饰和过节的细节各有地方特色，例如越南过年吃方粽，中国北方常包饺子。",
+        "pinyin": "liǎng biān dōu zhòngshì yī jiārén tuán jù chī niányèfàn, zhōng qiū shǎng yuè, búguò shíwù, mínjiān zhuāngshì hé guòjié de xìjié gè yǒu dìfang tèsè, lìrú yuè nán guònián chī fāng zòng, Zhōngguó běifāng cháng bāo jiǎozi.",
+        "vi": "Hai bên đều coi trọng sum họp ăn cơm tất niên và ngắm trăng Trung Thu, nhưng món ăn, trang trí dân gian và chi tiết đón lễ đều mang bản sắc riêng, như Việt Nam gói bánh chưng còn miền Bắc Trung Quốc hay gói sủi cảo.",
+        "simpleZh": "两边都重视一家人团聚吃年夜饭、中秋赏月，不过食物、民间装饰和过节的细节各有地方特色，例如越南过年吃方粽，中国北方常包饺子。。",
+        "simplePinyin": "liǎng biān dōu zhòngshì yī jiārén tuán jù chī niányèfàn, zhōng qiū shǎng yuè, búguò shíwù, mínjiān zhuāngshì hé guòjié de xìjié gè yǒu dìfang tèsè, lìrú yuè nán guònián chī fāng zòng, Zhōngguó běifāng cháng bāo jiǎozi.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Quảng Đông và vùng Lĩnh Nam: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_004.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-005",
+    "collection": "culture_discovery",
+    "domainTag": "school",
+    "domainLabelVi": "Văn hóa tự học",
+    "hskLevel": 2,
+    "titleZh": "大学校园里的深夜自习室",
+    "titlePinyin": "dàxué xiàoyuán lǐ de shēnyè zìxí shì",
+    "titleVi": "Phòng tự học khuya trong khuôn viên đại học",
+    "premiseVi": "Góc nhìn đa dạng tại Tây An và vùng Tây Bắc (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "每到考前两周，教学楼亮灯到深夜。大家各自带着保温杯和笔记安静复习，不用彼此打招呼也觉得挺有陪伴感。",
+        "pinyin": "měi dào kǎo qián liǎng zhōu, jiàoxué lóu liàng dēng dào shēnyè. dàjiā gèzì dài zhe bǎo wēn bēi hé bǐjì ānjìng fùxí, bú yòng bǐcǐ dǎ zhāo hū yě juéde tǐng yǒu péibàn gǎn.",
+        "vi": "Cứ trước kỳ thi hai tuần, giảng đường sáng đèn tới khuya. Mỗi người tự mang bình giữ nhiệt và sổ ghi chép ôn lặng lẽ, chẳng cần chào nhau cũng thấy có cảm giác đồng hành.",
+        "simpleZh": "每到考前两周，教学楼亮灯到深夜。大家各自带着保温杯和笔记安静复习，不用彼此打招呼也觉得挺有陪伴感。。",
+        "simplePinyin": "měi dào kǎo qián liǎng zhōu, jiàoxué lóu liàng dēng dào shēnyè. dàjiā gèzì dài zhe bǎo wēn bēi hé bǐjì ānjìng fùxí, bú yòng bǐcǐ dǎ zhāo hū yě juéde tǐng yǒu péibàn gǎn.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Tây An và vùng Tây Bắc: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_005.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-006",
+    "collection": "culture_discovery",
+    "domainTag": "daily_life",
+    "domainLabelVi": "Ẩm thực & Văn hóa trà",
+    "hskLevel": 2,
+    "titleZh": "为什么中国不同地方喜欢喝不同的茶？（视角 2）",
+    "titlePinyin": "wèi shénme Zhōngguó bùtóng dìfang xǐhuan hē bùtóng de chá? （shì jiǎo 2）",
+    "titleVi": "Vì sao mỗi vùng ở Trung Quốc lại thích loại trà khác nhau? (Các thành phố đại học hiện đại)",
+    "premiseVi": "Góc nhìn đa dạng tại Các thành phố đại học hiện đại (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "北方干燥，很多人喜欢味道清香的花茶；江南一带爱喝新鲜清淡的绿茶；而广东、福建习惯用小杯慢慢冲泡乌龙茶。",
+        "pinyin": "běifāng gānzào, hěn duō rén xǐhuan wèidào qīng xiāng de huā chá; jiāng nán yídài ài hē xīnxiān qīngdàn de lǜchá; ér guǎng dōng, fú jiàn xíguàn yòng xiǎo bēi màn màn chōng pào wū lóng chá.",
+        "vi": "Miền Bắc hanh khô, nhiều người thích trà hoa thơm dịu; vùng Giang Nam chuộng trà xanh thanh nhẹ; còn Quảng Đông, Phúc Kiến hay dùng chén nhỏ pha trà ô long từ từ.",
+        "simpleZh": "北方干燥，很多人喜欢味道清香的花茶。",
+        "simplePinyin": "běifāng gānzào, hěn duō rén xǐhuan wèidào qīng xiāng de huā chá."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Các thành phố đại học hiện đại: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_006.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-007",
+    "collection": "culture_discovery",
+    "domainTag": "cuisine",
+    "domainLabelVi": "Chợ đêm ẩm thực",
+    "hskLevel": 2,
+    "titleZh": "傍晚热闹起来的小吃街（视角 2）",
+    "titlePinyin": "bàngwǎn rènao qǐlái de xiǎochī jiē （shì jiǎo 2）",
+    "titleVi": "Con phố đồ ăn vặt nhộn nhịp lúc xế chiều (Vùng ven biển Đông Nam)",
+    "premiseVi": "Góc nhìn đa dạng tại Vùng ven biển Đông Nam (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "太阳刚刚落山，很多城市的老街两边就会支起小灯，卖烤串、煎饼和凉粉，下班放学的年轻人常在摊位前边聊边等出锅。",
+        "pinyin": "tàiyang gānggāng luò shān, hěn duō chéngshì de lǎo jiē liǎng biān jiù huì zhī qǐ xiǎo dēng, mài kǎo chuàn, jiān bǐng hé liáng fěn, xiàbān fàngxué de niánqīng rén cháng zài tān wèi qián biān liáo biān děng chū guō.",
+        "vi": "Mặt trời vừa lặn, hai bên phố cổ nhiều thành phố lại thắp đèn bán đồ nướng, bánh kếp và thạch mát, người trẻ tan làm tan học hay vừa trò chuyện vừa chờ đồ chín.",
+        "simpleZh": "太阳刚刚落山，很多城市的老街两边就会支起小灯，卖烤串、煎饼和凉粉，下班放学的年轻人常在摊位前边聊边等出锅。。",
+        "simplePinyin": "tàiyang gānggāng luò shān, hěn duō chéngshì de lǎo jiē liǎng biān jiù huì zhī qǐ xiǎo dēng, mài kǎo chuàn, jiān bǐng hé liáng fěn, xiàbān fàngxué de niánqīng rén cháng zài tān wèi qián biān liáo biān děng chū guō.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Vùng ven biển Đông Nam: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_007.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-008",
+    "collection": "culture_discovery",
+    "domainTag": "transport",
+    "domainLabelVi": "Tàu cao tốc",
+    "hskLevel": 2,
+    "titleZh": "为什么很多人出行更喜欢坐高铁？（视角 2）",
+    "titlePinyin": "wèi shénme hěn duō rén chūxíng gèng xǐhuan zuò gāotiě? （shì jiǎo 2）",
+    "titleVi": "Vì sao nhiều người thích đi lại bằng tàu cao tốc? (Ẩm thực sáng đường phố)",
+    "premiseVi": "Góc nhìn đa dạng tại Ẩm thực sáng đường phố (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "高铁站大多建在城市附近，进站安检快、车厢平稳安静，而且车上手机信号和电源插座用起来也很方便。",
+        "pinyin": "gāotiě zhàn dàduō jiàn zài chéngshì fùjìn, jìn zhàn ānjiǎn kuài, chēxiāng píng wěn ānjìng, érqiě chē shàng shǒujī xìnhào hé diànyuán chāzuò yòng qǐlái yě hěn fāngbiàn.",
+        "vi": "Ga tàu cao tốc thường nằm gần thành phố, soát vé nhanh, toa tàu êm yên tĩnh, sóng điện thoại và ổ cắm điện trên tàu dùng cũng rất tiện.",
+        "simpleZh": "高铁站大多建在城市附近，进站安检快、车厢平稳安静，而且车上手机信号和电源插座用起来也很方便。。",
+        "simplePinyin": "gāotiě zhàn dàduō jiàn zài chéngshì fùjìn, jìn zhàn ānjiǎn kuài, chēxiāng píng wěn ānjìng, érqiě chē shàng shǒujī xìnhào hé diànyuán chāzuò yòng qǐlái yě hěn fāngbiàn.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Ẩm thực sáng đường phố: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_008.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-009",
+    "collection": "culture_discovery",
+    "domainTag": "festivals",
+    "domainLabelVi": "So sánh văn hóa Việt - Trung",
+    "hskLevel": 3,
+    "titleZh": "越南和中国都有春节与中秋，有什么相同和不同？（视角 2）",
+    "titlePinyin": "yuè nán hé Zhōngguó dōu yǒu chūn jié yǔ zhōng qiū, yǒu shénme xiāngtóng hé bùtóng? （shì jiǎo 2）",
+    "titleVi": "Việt Nam và Trung Quốc đều có Tết Nguyên Đán và Trung Thu, giống và khác gì? (Nông thôn và nhịp sống chậm)",
+    "premiseVi": "Góc nhìn đa dạng tại Nông thôn và nhịp sống chậm (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "两边都重视一家人团聚吃年夜饭、中秋赏月，不过食物、民间装饰和过节的细节各有地方特色，例如越南过年吃方粽，中国北方常包饺子。",
+        "pinyin": "liǎng biān dōu zhòngshì yī jiārén tuán jù chī niányèfàn, zhōng qiū shǎng yuè, búguò shíwù, mínjiān zhuāngshì hé guòjié de xìjié gè yǒu dìfang tèsè, lìrú yuè nán guònián chī fāng zòng, Zhōngguó běifāng cháng bāo jiǎozi.",
+        "vi": "Hai bên đều coi trọng sum họp ăn cơm tất niên và ngắm trăng Trung Thu, nhưng món ăn, trang trí dân gian và chi tiết đón lễ đều mang bản sắc riêng, như Việt Nam gói bánh chưng còn miền Bắc Trung Quốc hay gói sủi cảo.",
+        "simpleZh": "两边都重视一家人团聚吃年夜饭、中秋赏月，不过食物、民间装饰和过节的细节各有地方特色，例如越南过年吃方粽，中国北方常包饺子。。",
+        "simplePinyin": "liǎng biān dōu zhòngshì yī jiārén tuán jù chī niányèfàn, zhōng qiū shǎng yuè, búguò shíwù, mínjiān zhuāngshì hé guòjié de xìjié gè yǒu dìfang tèsè, lìrú yuè nán guònián chī fāng zòng, Zhōngguó běifāng cháng bāo jiǎozi.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Nông thôn và nhịp sống chậm: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_009.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-010",
+    "collection": "culture_discovery",
+    "domainTag": "school",
+    "domainLabelVi": "Văn hóa tự học",
+    "hskLevel": 2,
+    "titleZh": "大学校园里的深夜自习室（视角 2）",
+    "titlePinyin": "dàxué xiàoyuán lǐ de shēnyè zìxí shì （shì jiǎo 2）",
+    "titleVi": "Phòng tự học khuya trong khuôn viên đại học (Giao lưu văn hóa Việt Nam - Trung Quốc)",
+    "premiseVi": "Góc nhìn đa dạng tại Giao lưu văn hóa Việt Nam - Trung Quốc (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "每到考前两周，教学楼亮灯到深夜。大家各自带着保温杯和笔记安静复习，不用彼此打招呼也觉得挺有陪伴感。",
+        "pinyin": "měi dào kǎo qián liǎng zhōu, jiàoxué lóu liàng dēng dào shēnyè. dàjiā gèzì dài zhe bǎo wēn bēi hé bǐjì ānjìng fùxí, bú yòng bǐcǐ dǎ zhāo hū yě juéde tǐng yǒu péibàn gǎn.",
+        "vi": "Cứ trước kỳ thi hai tuần, giảng đường sáng đèn tới khuya. Mỗi người tự mang bình giữ nhiệt và sổ ghi chép ôn lặng lẽ, chẳng cần chào nhau cũng thấy có cảm giác đồng hành.",
+        "simpleZh": "每到考前两周，教学楼亮灯到深夜。大家各自带着保温杯和笔记安静复习，不用彼此打招呼也觉得挺有陪伴感。。",
+        "simplePinyin": "měi dào kǎo qián liǎng zhōu, jiàoxué lóu liàng dēng dào shēnyè. dàjiā gèzì dài zhe bǎo wēn bēi hé bǐjì ānjìng fùxí, bú yòng bǐcǐ dǎ zhāo hū yě juéde tǐng yǒu péibàn gǎn.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Giao lưu văn hóa Việt Nam - Trung Quốc: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_010.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-011",
+    "collection": "culture_discovery",
+    "domainTag": "daily_life",
+    "domainLabelVi": "Ẩm thực & Văn hóa trà",
+    "hskLevel": 3,
+    "titleZh": "为什么中国不同地方喜欢喝不同的茶？（视角 3）",
+    "titlePinyin": "wèi shénme Zhōngguó bùtóng dìfang xǐhuan hē bùtóng de chá? （shì jiǎo 3）",
+    "titleVi": "Vì sao mỗi vùng ở Trung Quốc lại thích loại trà khác nhau? (Thư pháp và chữ viết hiện đại)",
+    "premiseVi": "Góc nhìn đa dạng tại Thư pháp và chữ viết hiện đại (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "北方干燥，很多人喜欢味道清香的花茶；江南一带爱喝新鲜清淡的绿茶；而广东、福建习惯用小杯慢慢冲泡乌龙茶。",
+        "pinyin": "běifāng gānzào, hěn duō rén xǐhuan wèidào qīng xiāng de huā chá; jiāng nán yídài ài hē xīnxiān qīngdàn de lǜchá; ér guǎng dōng, fú jiàn xíguàn yòng xiǎo bēi màn màn chōng pào wū lóng chá.",
+        "vi": "Miền Bắc hanh khô, nhiều người thích trà hoa thơm dịu; vùng Giang Nam chuộng trà xanh thanh nhẹ; còn Quảng Đông, Phúc Kiến hay dùng chén nhỏ pha trà ô long từ từ.",
+        "simpleZh": "北方干燥，很多人喜欢味道清香的花茶。",
+        "simplePinyin": "běifāng gānzào, hěn duō rén xǐhuan wèidào qīng xiāng de huā chá."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Thư pháp và chữ viết hiện đại: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_011.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-012",
+    "collection": "culture_discovery",
+    "domainTag": "cuisine",
+    "domainLabelVi": "Chợ đêm ẩm thực",
+    "hskLevel": 3,
+    "titleZh": "傍晚热闹起来的小吃街（视角 3）",
+    "titlePinyin": "bàngwǎn rènao qǐlái de xiǎochī jiē （shì jiǎo 3）",
+    "titleVi": "Con phố đồ ăn vặt nhộn nhịp lúc xế chiều (Công nghệ thanh toán và đời sống số)",
+    "premiseVi": "Góc nhìn đa dạng tại Công nghệ thanh toán và đời sống số (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "太阳刚刚落山，很多城市的老街两边就会支起小灯，卖烤串、煎饼和凉粉，下班放学的年轻人常在摊位前边聊边等出锅。",
+        "pinyin": "tàiyang gānggāng luò shān, hěn duō chéngshì de lǎo jiē liǎng biān jiù huì zhī qǐ xiǎo dēng, mài kǎo chuàn, jiān bǐng hé liáng fěn, xiàbān fàngxué de niánqīng rén cháng zài tān wèi qián biān liáo biān děng chū guō.",
+        "vi": "Mặt trời vừa lặn, hai bên phố cổ nhiều thành phố lại thắp đèn bán đồ nướng, bánh kếp và thạch mát, người trẻ tan làm tan học hay vừa trò chuyện vừa chờ đồ chín.",
+        "simpleZh": "太阳刚刚落山，很多城市的老街两边就会支起小灯，卖烤串、煎饼和凉粉，下班放学的年轻人常在摊位前边聊边等出锅。。",
+        "simplePinyin": "tàiyang gānggāng luò shān, hěn duō chéngshì de lǎo jiē liǎng biān jiù huì zhī qǐ xiǎo dēng, mài kǎo chuàn, jiān bǐng hé liáng fěn, xiàbān fàngxué de niánqīng rén cháng zài tān wèi qián biān liáo biān děng chū guō.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Công nghệ thanh toán và đời sống số: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_012.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-013",
+    "collection": "culture_discovery",
+    "domainTag": "transport",
+    "domainLabelVi": "Tàu cao tốc",
+    "hskLevel": 3,
+    "titleZh": "为什么很多人出行更喜欢坐高铁？（视角 3）",
+    "titlePinyin": "wèi shénme hěn duō rén chūxíng gèng xǐhuan zuò gāotiě? （shì jiǎo 3）",
+    "titleVi": "Vì sao nhiều người thích đi lại bằng tàu cao tốc? (Bắc Kinh và vùng Hoa Bắc)",
+    "premiseVi": "Góc nhìn đa dạng tại Bắc Kinh và vùng Hoa Bắc (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "高铁站大多建在城市附近，进站安检快、车厢平稳安静，而且车上手机信号和电源插座用起来也很方便。",
+        "pinyin": "gāotiě zhàn dàduō jiàn zài chéngshì fùjìn, jìn zhàn ānjiǎn kuài, chēxiāng píng wěn ānjìng, érqiě chē shàng shǒujī xìnhào hé diànyuán chāzuò yòng qǐlái yě hěn fāngbiàn.",
+        "vi": "Ga tàu cao tốc thường nằm gần thành phố, soát vé nhanh, toa tàu êm yên tĩnh, sóng điện thoại và ổ cắm điện trên tàu dùng cũng rất tiện.",
+        "simpleZh": "高铁站大多建在城市附近，进站安检快、车厢平稳安静，而且车上手机信号和电源插座用起来也很方便。。",
+        "simplePinyin": "gāotiě zhàn dàduō jiàn zài chéngshì fùjìn, jìn zhàn ānjiǎn kuài, chēxiāng píng wěn ānjìng, érqiě chē shàng shǒujī xìnhào hé diànyuán chāzuò yòng qǐlái yě hěn fāngbiàn.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Bắc Kinh và vùng Hoa Bắc: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_013.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-014",
+    "collection": "culture_discovery",
+    "domainTag": "festivals",
+    "domainLabelVi": "So sánh văn hóa Việt - Trung",
+    "hskLevel": 4,
+    "titleZh": "越南和中国都有春节与中秋，有什么相同和不同？（视角 3）",
+    "titlePinyin": "yuè nán hé Zhōngguó dōu yǒu chūn jié yǔ zhōng qiū, yǒu shénme xiāngtóng hé bùtóng? （shì jiǎo 3）",
+    "titleVi": "Việt Nam và Trung Quốc đều có Tết Nguyên Đán và Trung Thu, giống và khác gì? (Thượng Hải và vùng Giang Nam)",
+    "premiseVi": "Góc nhìn đa dạng tại Thượng Hải và vùng Giang Nam (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "两边都重视一家人团聚吃年夜饭、中秋赏月，不过食物、民间装饰和过节的细节各有地方特色，例如越南过年吃方粽，中国北方常包饺子。",
+        "pinyin": "liǎng biān dōu zhòngshì yī jiārén tuán jù chī niányèfàn, zhōng qiū shǎng yuè, búguò shíwù, mínjiān zhuāngshì hé guòjié de xìjié gè yǒu dìfang tèsè, lìrú yuè nán guònián chī fāng zòng, Zhōngguó běifāng cháng bāo jiǎozi.",
+        "vi": "Hai bên đều coi trọng sum họp ăn cơm tất niên và ngắm trăng Trung Thu, nhưng món ăn, trang trí dân gian và chi tiết đón lễ đều mang bản sắc riêng, như Việt Nam gói bánh chưng còn miền Bắc Trung Quốc hay gói sủi cảo.",
+        "simpleZh": "两边都重视一家人团聚吃年夜饭、中秋赏月，不过食物、民间装饰和过节的细节各有地方特色，例如越南过年吃方粽，中国北方常包饺子。。",
+        "simplePinyin": "liǎng biān dōu zhòngshì yī jiārén tuán jù chī niányèfàn, zhōng qiū shǎng yuè, búguò shíwù, mínjiān zhuāngshì hé guòjié de xìjié gè yǒu dìfang tèsè, lìrú yuè nán guònián chī fāng zòng, Zhōngguó běifāng cháng bāo jiǎozi.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Thượng Hải và vùng Giang Nam: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_014.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-015",
+    "collection": "culture_discovery",
+    "domainTag": "school",
+    "domainLabelVi": "Văn hóa tự học",
+    "hskLevel": 3,
+    "titleZh": "大学校园里的深夜自习室（视角 3）",
+    "titlePinyin": "dàxué xiàoyuán lǐ de shēnyè zìxí shì （shì jiǎo 3）",
+    "titleVi": "Phòng tự học khuya trong khuôn viên đại học (Tứ Xuyên và vùng Tây Nam)",
+    "premiseVi": "Góc nhìn đa dạng tại Tứ Xuyên và vùng Tây Nam (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "每到考前两周，教学楼亮灯到深夜。大家各自带着保温杯和笔记安静复习，不用彼此打招呼也觉得挺有陪伴感。",
+        "pinyin": "měi dào kǎo qián liǎng zhōu, jiàoxué lóu liàng dēng dào shēnyè. dàjiā gèzì dài zhe bǎo wēn bēi hé bǐjì ānjìng fùxí, bú yòng bǐcǐ dǎ zhāo hū yě juéde tǐng yǒu péibàn gǎn.",
+        "vi": "Cứ trước kỳ thi hai tuần, giảng đường sáng đèn tới khuya. Mỗi người tự mang bình giữ nhiệt và sổ ghi chép ôn lặng lẽ, chẳng cần chào nhau cũng thấy có cảm giác đồng hành.",
+        "simpleZh": "每到考前两周，教学楼亮灯到深夜。大家各自带着保温杯和笔记安静复习，不用彼此打招呼也觉得挺有陪伴感。。",
+        "simplePinyin": "měi dào kǎo qián liǎng zhōu, jiàoxué lóu liàng dēng dào shēnyè. dàjiā gèzì dài zhe bǎo wēn bēi hé bǐjì ānjìng fùxí, bú yòng bǐcǐ dǎ zhāo hū yě juéde tǐng yǒu péibàn gǎn.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Tứ Xuyên và vùng Tây Nam: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_015.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-016",
+    "collection": "culture_discovery",
+    "domainTag": "daily_life",
+    "domainLabelVi": "Ẩm thực & Văn hóa trà",
+    "hskLevel": 3,
+    "titleZh": "为什么中国不同地方喜欢喝不同的茶？（视角 4）",
+    "titlePinyin": "wèi shénme Zhōngguó bùtóng dìfang xǐhuan hē bùtóng de chá? （shì jiǎo 4）",
+    "titleVi": "Vì sao mỗi vùng ở Trung Quốc lại thích loại trà khác nhau? (Quảng Đông và vùng Lĩnh Nam)",
+    "premiseVi": "Góc nhìn đa dạng tại Quảng Đông và vùng Lĩnh Nam (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "北方干燥，很多人喜欢味道清香的花茶；江南一带爱喝新鲜清淡的绿茶；而广东、福建习惯用小杯慢慢冲泡乌龙茶。",
+        "pinyin": "běifāng gānzào, hěn duō rén xǐhuan wèidào qīng xiāng de huā chá; jiāng nán yídài ài hē xīnxiān qīngdàn de lǜchá; ér guǎng dōng, fú jiàn xíguàn yòng xiǎo bēi màn màn chōng pào wū lóng chá.",
+        "vi": "Miền Bắc hanh khô, nhiều người thích trà hoa thơm dịu; vùng Giang Nam chuộng trà xanh thanh nhẹ; còn Quảng Đông, Phúc Kiến hay dùng chén nhỏ pha trà ô long từ từ.",
+        "simpleZh": "北方干燥，很多人喜欢味道清香的花茶。",
+        "simplePinyin": "běifāng gānzào, hěn duō rén xǐhuan wèidào qīng xiāng de huā chá."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Quảng Đông và vùng Lĩnh Nam: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_016.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-017",
+    "collection": "culture_discovery",
+    "domainTag": "cuisine",
+    "domainLabelVi": "Chợ đêm ẩm thực",
+    "hskLevel": 3,
+    "titleZh": "傍晚热闹起来的小吃街（视角 4）",
+    "titlePinyin": "bàngwǎn rènao qǐlái de xiǎochī jiē （shì jiǎo 4）",
+    "titleVi": "Con phố đồ ăn vặt nhộn nhịp lúc xế chiều (Tây An và vùng Tây Bắc)",
+    "premiseVi": "Góc nhìn đa dạng tại Tây An và vùng Tây Bắc (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "太阳刚刚落山，很多城市的老街两边就会支起小灯，卖烤串、煎饼和凉粉，下班放学的年轻人常在摊位前边聊边等出锅。",
+        "pinyin": "tàiyang gānggāng luò shān, hěn duō chéngshì de lǎo jiē liǎng biān jiù huì zhī qǐ xiǎo dēng, mài kǎo chuàn, jiān bǐng hé liáng fěn, xiàbān fàngxué de niánqīng rén cháng zài tān wèi qián biān liáo biān děng chū guō.",
+        "vi": "Mặt trời vừa lặn, hai bên phố cổ nhiều thành phố lại thắp đèn bán đồ nướng, bánh kếp và thạch mát, người trẻ tan làm tan học hay vừa trò chuyện vừa chờ đồ chín.",
+        "simpleZh": "太阳刚刚落山，很多城市的老街两边就会支起小灯，卖烤串、煎饼和凉粉，下班放学的年轻人常在摊位前边聊边等出锅。。",
+        "simplePinyin": "tàiyang gānggāng luò shān, hěn duō chéngshì de lǎo jiē liǎng biān jiù huì zhī qǐ xiǎo dēng, mài kǎo chuàn, jiān bǐng hé liáng fěn, xiàbān fàngxué de niánqīng rén cháng zài tān wèi qián biān liáo biān děng chū guō.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Tây An và vùng Tây Bắc: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_017.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-018",
+    "collection": "culture_discovery",
+    "domainTag": "transport",
+    "domainLabelVi": "Tàu cao tốc",
+    "hskLevel": 3,
+    "titleZh": "为什么很多人出行更喜欢坐高铁？（视角 4）",
+    "titlePinyin": "wèi shénme hěn duō rén chūxíng gèng xǐhuan zuò gāotiě? （shì jiǎo 4）",
+    "titleVi": "Vì sao nhiều người thích đi lại bằng tàu cao tốc? (Các thành phố đại học hiện đại)",
+    "premiseVi": "Góc nhìn đa dạng tại Các thành phố đại học hiện đại (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "高铁站大多建在城市附近，进站安检快、车厢平稳安静，而且车上手机信号和电源插座用起来也很方便。",
+        "pinyin": "gāotiě zhàn dàduō jiàn zài chéngshì fùjìn, jìn zhàn ānjiǎn kuài, chēxiāng píng wěn ānjìng, érqiě chē shàng shǒujī xìnhào hé diànyuán chāzuò yòng qǐlái yě hěn fāngbiàn.",
+        "vi": "Ga tàu cao tốc thường nằm gần thành phố, soát vé nhanh, toa tàu êm yên tĩnh, sóng điện thoại và ổ cắm điện trên tàu dùng cũng rất tiện.",
+        "simpleZh": "高铁站大多建在城市附近，进站安检快、车厢平稳安静，而且车上手机信号和电源插座用起来也很方便。。",
+        "simplePinyin": "gāotiě zhàn dàduō jiàn zài chéngshì fùjìn, jìn zhàn ānjiǎn kuài, chēxiāng píng wěn ānjìng, érqiě chē shàng shǒujī xìnhào hé diànyuán chāzuò yòng qǐlái yě hěn fāngbiàn.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Các thành phố đại học hiện đại: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_018.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-019",
+    "collection": "culture_discovery",
+    "domainTag": "festivals",
+    "domainLabelVi": "So sánh văn hóa Việt - Trung",
+    "hskLevel": 4,
+    "titleZh": "越南和中国都有春节与中秋，有什么相同和不同？（视角 4）",
+    "titlePinyin": "yuè nán hé Zhōngguó dōu yǒu chūn jié yǔ zhōng qiū, yǒu shénme xiāngtóng hé bùtóng? （shì jiǎo 4）",
+    "titleVi": "Việt Nam và Trung Quốc đều có Tết Nguyên Đán và Trung Thu, giống và khác gì? (Vùng ven biển Đông Nam)",
+    "premiseVi": "Góc nhìn đa dạng tại Vùng ven biển Đông Nam (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "两边都重视一家人团聚吃年夜饭、中秋赏月，不过食物、民间装饰和过节的细节各有地方特色，例如越南过年吃方粽，中国北方常包饺子。",
+        "pinyin": "liǎng biān dōu zhòngshì yī jiārén tuán jù chī niányèfàn, zhōng qiū shǎng yuè, búguò shíwù, mínjiān zhuāngshì hé guòjié de xìjié gè yǒu dìfang tèsè, lìrú yuè nán guònián chī fāng zòng, Zhōngguó běifāng cháng bāo jiǎozi.",
+        "vi": "Hai bên đều coi trọng sum họp ăn cơm tất niên và ngắm trăng Trung Thu, nhưng món ăn, trang trí dân gian và chi tiết đón lễ đều mang bản sắc riêng, như Việt Nam gói bánh chưng còn miền Bắc Trung Quốc hay gói sủi cảo.",
+        "simpleZh": "两边都重视一家人团聚吃年夜饭、中秋赏月，不过食物、民间装饰和过节的细节各有地方特色，例如越南过年吃方粽，中国北方常包饺子。。",
+        "simplePinyin": "liǎng biān dōu zhòngshì yī jiārén tuán jù chī niányèfàn, zhōng qiū shǎng yuè, búguò shíwù, mínjiān zhuāngshì hé guòjié de xìjié gè yǒu dìfang tèsè, lìrú yuè nán guònián chī fāng zòng, Zhōngguó běifāng cháng bāo jiǎozi.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Vùng ven biển Đông Nam: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_019.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-020",
+    "collection": "culture_discovery",
+    "domainTag": "school",
+    "domainLabelVi": "Văn hóa tự học",
+    "hskLevel": 3,
+    "titleZh": "大学校园里的深夜自习室（视角 4）",
+    "titlePinyin": "dàxué xiàoyuán lǐ de shēnyè zìxí shì （shì jiǎo 4）",
+    "titleVi": "Phòng tự học khuya trong khuôn viên đại học (Ẩm thực sáng đường phố)",
+    "premiseVi": "Góc nhìn đa dạng tại Ẩm thực sáng đường phố (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "每到考前两周，教学楼亮灯到深夜。大家各自带着保温杯和笔记安静复习，不用彼此打招呼也觉得挺有陪伴感。",
+        "pinyin": "měi dào kǎo qián liǎng zhōu, jiàoxué lóu liàng dēng dào shēnyè. dàjiā gèzì dài zhe bǎo wēn bēi hé bǐjì ānjìng fùxí, bú yòng bǐcǐ dǎ zhāo hū yě juéde tǐng yǒu péibàn gǎn.",
+        "vi": "Cứ trước kỳ thi hai tuần, giảng đường sáng đèn tới khuya. Mỗi người tự mang bình giữ nhiệt và sổ ghi chép ôn lặng lẽ, chẳng cần chào nhau cũng thấy có cảm giác đồng hành.",
+        "simpleZh": "每到考前两周，教学楼亮灯到深夜。大家各自带着保温杯和笔记安静复习，不用彼此打招呼也觉得挺有陪伴感。。",
+        "simplePinyin": "měi dào kǎo qián liǎng zhōu, jiàoxué lóu liàng dēng dào shēnyè. dàjiā gèzì dài zhe bǎo wēn bēi hé bǐjì ānjìng fùxí, bú yòng bǐcǐ dǎ zhāo hū yě juéde tǐng yǒu péibàn gǎn.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Ẩm thực sáng đường phố: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_020.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-021",
+    "collection": "culture_discovery",
+    "domainTag": "daily_life",
+    "domainLabelVi": "Ẩm thực & Văn hóa trà",
+    "hskLevel": 3,
+    "titleZh": "为什么中国不同地方喜欢喝不同的茶？（视角 5）",
+    "titlePinyin": "wèi shénme Zhōngguó bùtóng dìfang xǐhuan hē bùtóng de chá? （shì jiǎo 5）",
+    "titleVi": "Vì sao mỗi vùng ở Trung Quốc lại thích loại trà khác nhau? (Nông thôn và nhịp sống chậm)",
+    "premiseVi": "Góc nhìn đa dạng tại Nông thôn và nhịp sống chậm (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "北方干燥，很多人喜欢味道清香的花茶；江南一带爱喝新鲜清淡的绿茶；而广东、福建习惯用小杯慢慢冲泡乌龙茶。",
+        "pinyin": "běifāng gānzào, hěn duō rén xǐhuan wèidào qīng xiāng de huā chá; jiāng nán yídài ài hē xīnxiān qīngdàn de lǜchá; ér guǎng dōng, fú jiàn xíguàn yòng xiǎo bēi màn màn chōng pào wū lóng chá.",
+        "vi": "Miền Bắc hanh khô, nhiều người thích trà hoa thơm dịu; vùng Giang Nam chuộng trà xanh thanh nhẹ; còn Quảng Đông, Phúc Kiến hay dùng chén nhỏ pha trà ô long từ từ.",
+        "simpleZh": "北方干燥，很多人喜欢味道清香的花茶。",
+        "simplePinyin": "běifāng gānzào, hěn duō rén xǐhuan wèidào qīng xiāng de huā chá."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Nông thôn và nhịp sống chậm: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_001.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-022",
+    "collection": "culture_discovery",
+    "domainTag": "cuisine",
+    "domainLabelVi": "Chợ đêm ẩm thực",
+    "hskLevel": 3,
+    "titleZh": "傍晚热闹起来的小吃街（视角 5）",
+    "titlePinyin": "bàngwǎn rènao qǐlái de xiǎochī jiē （shì jiǎo 5）",
+    "titleVi": "Con phố đồ ăn vặt nhộn nhịp lúc xế chiều (Giao lưu văn hóa Việt Nam - Trung Quốc)",
+    "premiseVi": "Góc nhìn đa dạng tại Giao lưu văn hóa Việt Nam - Trung Quốc (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "太阳刚刚落山，很多城市的老街两边就会支起小灯，卖烤串、煎饼和凉粉，下班放学的年轻人常在摊位前边聊边等出锅。",
+        "pinyin": "tàiyang gānggāng luò shān, hěn duō chéngshì de lǎo jiē liǎng biān jiù huì zhī qǐ xiǎo dēng, mài kǎo chuàn, jiān bǐng hé liáng fěn, xiàbān fàngxué de niánqīng rén cháng zài tān wèi qián biān liáo biān děng chū guō.",
+        "vi": "Mặt trời vừa lặn, hai bên phố cổ nhiều thành phố lại thắp đèn bán đồ nướng, bánh kếp và thạch mát, người trẻ tan làm tan học hay vừa trò chuyện vừa chờ đồ chín.",
+        "simpleZh": "太阳刚刚落山，很多城市的老街两边就会支起小灯，卖烤串、煎饼和凉粉，下班放学的年轻人常在摊位前边聊边等出锅。。",
+        "simplePinyin": "tàiyang gānggāng luò shān, hěn duō chéngshì de lǎo jiē liǎng biān jiù huì zhī qǐ xiǎo dēng, mài kǎo chuàn, jiān bǐng hé liáng fěn, xiàbān fàngxué de niánqīng rén cháng zài tān wèi qián biān liáo biān děng chū guō.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Giao lưu văn hóa Việt Nam - Trung Quốc: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_002.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-023",
+    "collection": "culture_discovery",
+    "domainTag": "transport",
+    "domainLabelVi": "Tàu cao tốc",
+    "hskLevel": 3,
+    "titleZh": "为什么很多人出行更喜欢坐高铁？（视角 5）",
+    "titlePinyin": "wèi shénme hěn duō rén chūxíng gèng xǐhuan zuò gāotiě? （shì jiǎo 5）",
+    "titleVi": "Vì sao nhiều người thích đi lại bằng tàu cao tốc? (Thư pháp và chữ viết hiện đại)",
+    "premiseVi": "Góc nhìn đa dạng tại Thư pháp và chữ viết hiện đại (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "高铁站大多建在城市附近，进站安检快、车厢平稳安静，而且车上手机信号和电源插座用起来也很方便。",
+        "pinyin": "gāotiě zhàn dàduō jiàn zài chéngshì fùjìn, jìn zhàn ānjiǎn kuài, chēxiāng píng wěn ānjìng, érqiě chē shàng shǒujī xìnhào hé diànyuán chāzuò yòng qǐlái yě hěn fāngbiàn.",
+        "vi": "Ga tàu cao tốc thường nằm gần thành phố, soát vé nhanh, toa tàu êm yên tĩnh, sóng điện thoại và ổ cắm điện trên tàu dùng cũng rất tiện.",
+        "simpleZh": "高铁站大多建在城市附近，进站安检快、车厢平稳安静，而且车上手机信号和电源插座用起来也很方便。。",
+        "simplePinyin": "gāotiě zhàn dàduō jiàn zài chéngshì fùjìn, jìn zhàn ānjiǎn kuài, chēxiāng píng wěn ānjìng, érqiě chē shàng shǒujī xìnhào hé diànyuán chāzuò yòng qǐlái yě hěn fāngbiàn.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Thư pháp và chữ viết hiện đại: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_003.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-024",
+    "collection": "culture_discovery",
+    "domainTag": "festivals",
+    "domainLabelVi": "So sánh văn hóa Việt - Trung",
+    "hskLevel": 4,
+    "titleZh": "越南和中国都有春节与中秋，有什么相同和不同？（视角 5）",
+    "titlePinyin": "yuè nán hé Zhōngguó dōu yǒu chūn jié yǔ zhōng qiū, yǒu shénme xiāngtóng hé bùtóng? （shì jiǎo 5）",
+    "titleVi": "Việt Nam và Trung Quốc đều có Tết Nguyên Đán và Trung Thu, giống và khác gì? (Công nghệ thanh toán và đời sống số)",
+    "premiseVi": "Góc nhìn đa dạng tại Công nghệ thanh toán và đời sống số (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "两边都重视一家人团聚吃年夜饭、中秋赏月，不过食物、民间装饰和过节的细节各有地方特色，例如越南过年吃方粽，中国北方常包饺子。",
+        "pinyin": "liǎng biān dōu zhòngshì yī jiārén tuán jù chī niányèfàn, zhōng qiū shǎng yuè, búguò shíwù, mínjiān zhuāngshì hé guòjié de xìjié gè yǒu dìfang tèsè, lìrú yuè nán guònián chī fāng zòng, Zhōngguó běifāng cháng bāo jiǎozi.",
+        "vi": "Hai bên đều coi trọng sum họp ăn cơm tất niên và ngắm trăng Trung Thu, nhưng món ăn, trang trí dân gian và chi tiết đón lễ đều mang bản sắc riêng, như Việt Nam gói bánh chưng còn miền Bắc Trung Quốc hay gói sủi cảo.",
+        "simpleZh": "两边都重视一家人团聚吃年夜饭、中秋赏月，不过食物、民间装饰和过节的细节各有地方特色，例如越南过年吃方粽，中国北方常包饺子。。",
+        "simplePinyin": "liǎng biān dōu zhòngshì yī jiārén tuán jù chī niányèfàn, zhōng qiū shǎng yuè, búguò shíwù, mínjiān zhuāngshì hé guòjié de xìjié gè yǒu dìfang tèsè, lìrú yuè nán guònián chī fāng zòng, Zhōngguó běifāng cháng bāo jiǎozi.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Công nghệ thanh toán và đời sống số: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_004.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-025",
+    "collection": "culture_discovery",
+    "domainTag": "school",
+    "domainLabelVi": "Văn hóa tự học",
+    "hskLevel": 3,
+    "titleZh": "大学校园里的深夜自习室（视角 5）",
+    "titlePinyin": "dàxué xiàoyuán lǐ de shēnyè zìxí shì （shì jiǎo 5）",
+    "titleVi": "Phòng tự học khuya trong khuôn viên đại học (Bắc Kinh và vùng Hoa Bắc)",
+    "premiseVi": "Góc nhìn đa dạng tại Bắc Kinh và vùng Hoa Bắc (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "每到考前两周，教学楼亮灯到深夜。大家各自带着保温杯和笔记安静复习，不用彼此打招呼也觉得挺有陪伴感。",
+        "pinyin": "měi dào kǎo qián liǎng zhōu, jiàoxué lóu liàng dēng dào shēnyè. dàjiā gèzì dài zhe bǎo wēn bēi hé bǐjì ānjìng fùxí, bú yòng bǐcǐ dǎ zhāo hū yě juéde tǐng yǒu péibàn gǎn.",
+        "vi": "Cứ trước kỳ thi hai tuần, giảng đường sáng đèn tới khuya. Mỗi người tự mang bình giữ nhiệt và sổ ghi chép ôn lặng lẽ, chẳng cần chào nhau cũng thấy có cảm giác đồng hành.",
+        "simpleZh": "每到考前两周，教学楼亮灯到深夜。大家各自带着保温杯和笔记安静复习，不用彼此打招呼也觉得挺有陪伴感。。",
+        "simplePinyin": "měi dào kǎo qián liǎng zhōu, jiàoxué lóu liàng dēng dào shēnyè. dàjiā gèzì dài zhe bǎo wēn bēi hé bǐjì ānjìng fùxí, bú yòng bǐcǐ dǎ zhāo hū yě juéde tǐng yǒu péibàn gǎn.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Bắc Kinh và vùng Hoa Bắc: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_005.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-026",
+    "collection": "culture_discovery",
+    "domainTag": "daily_life",
+    "domainLabelVi": "Ẩm thực & Văn hóa trà",
+    "hskLevel": 3,
+    "titleZh": "为什么中国不同地方喜欢喝不同的茶？（视角 6）",
+    "titlePinyin": "wèi shénme Zhōngguó bùtóng dìfang xǐhuan hē bùtóng de chá? （shì jiǎo 6）",
+    "titleVi": "Vì sao mỗi vùng ở Trung Quốc lại thích loại trà khác nhau? (Thượng Hải và vùng Giang Nam)",
+    "premiseVi": "Góc nhìn đa dạng tại Thượng Hải và vùng Giang Nam (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "北方干燥，很多人喜欢味道清香的花茶；江南一带爱喝新鲜清淡的绿茶；而广东、福建习惯用小杯慢慢冲泡乌龙茶。",
+        "pinyin": "běifāng gānzào, hěn duō rén xǐhuan wèidào qīng xiāng de huā chá; jiāng nán yídài ài hē xīnxiān qīngdàn de lǜchá; ér guǎng dōng, fú jiàn xíguàn yòng xiǎo bēi màn màn chōng pào wū lóng chá.",
+        "vi": "Miền Bắc hanh khô, nhiều người thích trà hoa thơm dịu; vùng Giang Nam chuộng trà xanh thanh nhẹ; còn Quảng Đông, Phúc Kiến hay dùng chén nhỏ pha trà ô long từ từ.",
+        "simpleZh": "北方干燥，很多人喜欢味道清香的花茶。",
+        "simplePinyin": "běifāng gānzào, hěn duō rén xǐhuan wèidào qīng xiāng de huā chá."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Thượng Hải và vùng Giang Nam: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_006.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-027",
+    "collection": "culture_discovery",
+    "domainTag": "cuisine",
+    "domainLabelVi": "Chợ đêm ẩm thực",
+    "hskLevel": 3,
+    "titleZh": "傍晚热闹起来的小吃街（视角 6）",
+    "titlePinyin": "bàngwǎn rènao qǐlái de xiǎochī jiē （shì jiǎo 6）",
+    "titleVi": "Con phố đồ ăn vặt nhộn nhịp lúc xế chiều (Tứ Xuyên và vùng Tây Nam)",
+    "premiseVi": "Góc nhìn đa dạng tại Tứ Xuyên và vùng Tây Nam (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "太阳刚刚落山，很多城市的老街两边就会支起小灯，卖烤串、煎饼和凉粉，下班放学的年轻人常在摊位前边聊边等出锅。",
+        "pinyin": "tàiyang gānggāng luò shān, hěn duō chéngshì de lǎo jiē liǎng biān jiù huì zhī qǐ xiǎo dēng, mài kǎo chuàn, jiān bǐng hé liáng fěn, xiàbān fàngxué de niánqīng rén cháng zài tān wèi qián biān liáo biān děng chū guō.",
+        "vi": "Mặt trời vừa lặn, hai bên phố cổ nhiều thành phố lại thắp đèn bán đồ nướng, bánh kếp và thạch mát, người trẻ tan làm tan học hay vừa trò chuyện vừa chờ đồ chín.",
+        "simpleZh": "太阳刚刚落山，很多城市的老街两边就会支起小灯，卖烤串、煎饼和凉粉，下班放学的年轻人常在摊位前边聊边等出锅。。",
+        "simplePinyin": "tàiyang gānggāng luò shān, hěn duō chéngshì de lǎo jiē liǎng biān jiù huì zhī qǐ xiǎo dēng, mài kǎo chuàn, jiān bǐng hé liáng fěn, xiàbān fàngxué de niánqīng rén cháng zài tān wèi qián biān liáo biān děng chū guō.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Tứ Xuyên và vùng Tây Nam: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_007.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-028",
+    "collection": "culture_discovery",
+    "domainTag": "transport",
+    "domainLabelVi": "Tàu cao tốc",
+    "hskLevel": 3,
+    "titleZh": "为什么很多人出行更喜欢坐高铁？（视角 6）",
+    "titlePinyin": "wèi shénme hěn duō rén chūxíng gèng xǐhuan zuò gāotiě? （shì jiǎo 6）",
+    "titleVi": "Vì sao nhiều người thích đi lại bằng tàu cao tốc? (Quảng Đông và vùng Lĩnh Nam)",
+    "premiseVi": "Góc nhìn đa dạng tại Quảng Đông và vùng Lĩnh Nam (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "高铁站大多建在城市附近，进站安检快、车厢平稳安静，而且车上手机信号和电源插座用起来也很方便。",
+        "pinyin": "gāotiě zhàn dàduō jiàn zài chéngshì fùjìn, jìn zhàn ānjiǎn kuài, chēxiāng píng wěn ānjìng, érqiě chē shàng shǒujī xìnhào hé diànyuán chāzuò yòng qǐlái yě hěn fāngbiàn.",
+        "vi": "Ga tàu cao tốc thường nằm gần thành phố, soát vé nhanh, toa tàu êm yên tĩnh, sóng điện thoại và ổ cắm điện trên tàu dùng cũng rất tiện.",
+        "simpleZh": "高铁站大多建在城市附近，进站安检快、车厢平稳安静，而且车上手机信号和电源插座用起来也很方便。。",
+        "simplePinyin": "gāotiě zhàn dàduō jiàn zài chéngshì fùjìn, jìn zhàn ānjiǎn kuài, chēxiāng píng wěn ānjìng, érqiě chē shàng shǒujī xìnhào hé diànyuán chāzuò yòng qǐlái yě hěn fāngbiàn.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Quảng Đông và vùng Lĩnh Nam: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_008.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-029",
+    "collection": "culture_discovery",
+    "domainTag": "festivals",
+    "domainLabelVi": "So sánh văn hóa Việt - Trung",
+    "hskLevel": 4,
+    "titleZh": "越南和中国都有春节与中秋，有什么相同和不同？（视角 6）",
+    "titlePinyin": "yuè nán hé Zhōngguó dōu yǒu chūn jié yǔ zhōng qiū, yǒu shénme xiāngtóng hé bùtóng? （shì jiǎo 6）",
+    "titleVi": "Việt Nam và Trung Quốc đều có Tết Nguyên Đán và Trung Thu, giống và khác gì? (Tây An và vùng Tây Bắc)",
+    "premiseVi": "Góc nhìn đa dạng tại Tây An và vùng Tây Bắc (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "两边都重视一家人团聚吃年夜饭、中秋赏月，不过食物、民间装饰和过节的细节各有地方特色，例如越南过年吃方粽，中国北方常包饺子。",
+        "pinyin": "liǎng biān dōu zhòngshì yī jiārén tuán jù chī niányèfàn, zhōng qiū shǎng yuè, búguò shíwù, mínjiān zhuāngshì hé guòjié de xìjié gè yǒu dìfang tèsè, lìrú yuè nán guònián chī fāng zòng, Zhōngguó běifāng cháng bāo jiǎozi.",
+        "vi": "Hai bên đều coi trọng sum họp ăn cơm tất niên và ngắm trăng Trung Thu, nhưng món ăn, trang trí dân gian và chi tiết đón lễ đều mang bản sắc riêng, như Việt Nam gói bánh chưng còn miền Bắc Trung Quốc hay gói sủi cảo.",
+        "simpleZh": "两边都重视一家人团聚吃年夜饭、中秋赏月，不过食物、民间装饰和过节的细节各有地方特色，例如越南过年吃方粽，中国北方常包饺子。。",
+        "simplePinyin": "liǎng biān dōu zhòngshì yī jiārén tuán jù chī niányèfàn, zhōng qiū shǎng yuè, búguò shíwù, mínjiān zhuāngshì hé guòjié de xìjié gè yǒu dìfang tèsè, lìrú yuè nán guònián chī fāng zòng, Zhōngguó běifāng cháng bāo jiǎozi.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Tây An và vùng Tây Bắc: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_009.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-030",
+    "collection": "culture_discovery",
+    "domainTag": "school",
+    "domainLabelVi": "Văn hóa tự học",
+    "hskLevel": 3,
+    "titleZh": "大学校园里的深夜自习室（视角 6）",
+    "titlePinyin": "dàxué xiàoyuán lǐ de shēnyè zìxí shì （shì jiǎo 6）",
+    "titleVi": "Phòng tự học khuya trong khuôn viên đại học (Các thành phố đại học hiện đại)",
+    "premiseVi": "Góc nhìn đa dạng tại Các thành phố đại học hiện đại (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "每到考前两周，教学楼亮灯到深夜。大家各自带着保温杯和笔记安静复习，不用彼此打招呼也觉得挺有陪伴感。",
+        "pinyin": "měi dào kǎo qián liǎng zhōu, jiàoxué lóu liàng dēng dào shēnyè. dàjiā gèzì dài zhe bǎo wēn bēi hé bǐjì ānjìng fùxí, bú yòng bǐcǐ dǎ zhāo hū yě juéde tǐng yǒu péibàn gǎn.",
+        "vi": "Cứ trước kỳ thi hai tuần, giảng đường sáng đèn tới khuya. Mỗi người tự mang bình giữ nhiệt và sổ ghi chép ôn lặng lẽ, chẳng cần chào nhau cũng thấy có cảm giác đồng hành.",
+        "simpleZh": "每到考前两周，教学楼亮灯到深夜。大家各自带着保温杯和笔记安静复习，不用彼此打招呼也觉得挺有陪伴感。。",
+        "simplePinyin": "měi dào kǎo qián liǎng zhōu, jiàoxué lóu liàng dēng dào shēnyè. dàjiā gèzì dài zhe bǎo wēn bēi hé bǐjì ānjìng fùxí, bú yòng bǐcǐ dǎ zhāo hū yě juéde tǐng yǒu péibàn gǎn.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Các thành phố đại học hiện đại: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_010.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-031",
+    "collection": "culture_discovery",
+    "domainTag": "daily_life",
+    "domainLabelVi": "Ẩm thực & Văn hóa trà",
+    "hskLevel": 3,
+    "titleZh": "为什么中国不同地方喜欢喝不同的茶？（视角 7）",
+    "titlePinyin": "wèi shénme Zhōngguó bùtóng dìfang xǐhuan hē bùtóng de chá? （shì jiǎo 7）",
+    "titleVi": "Vì sao mỗi vùng ở Trung Quốc lại thích loại trà khác nhau? (Vùng ven biển Đông Nam)",
+    "premiseVi": "Góc nhìn đa dạng tại Vùng ven biển Đông Nam (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "北方干燥，很多人喜欢味道清香的花茶；江南一带爱喝新鲜清淡的绿茶；而广东、福建习惯用小杯慢慢冲泡乌龙茶。",
+        "pinyin": "běifāng gānzào, hěn duō rén xǐhuan wèidào qīng xiāng de huā chá; jiāng nán yídài ài hē xīnxiān qīngdàn de lǜchá; ér guǎng dōng, fú jiàn xíguàn yòng xiǎo bēi màn màn chōng pào wū lóng chá.",
+        "vi": "Miền Bắc hanh khô, nhiều người thích trà hoa thơm dịu; vùng Giang Nam chuộng trà xanh thanh nhẹ; còn Quảng Đông, Phúc Kiến hay dùng chén nhỏ pha trà ô long từ từ.",
+        "simpleZh": "北方干燥，很多人喜欢味道清香的花茶。",
+        "simplePinyin": "běifāng gānzào, hěn duō rén xǐhuan wèidào qīng xiāng de huā chá."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Vùng ven biển Đông Nam: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_011.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-032",
+    "collection": "culture_discovery",
+    "domainTag": "cuisine",
+    "domainLabelVi": "Chợ đêm ẩm thực",
+    "hskLevel": 3,
+    "titleZh": "傍晚热闹起来的小吃街（视角 7）",
+    "titlePinyin": "bàngwǎn rènao qǐlái de xiǎochī jiē （shì jiǎo 7）",
+    "titleVi": "Con phố đồ ăn vặt nhộn nhịp lúc xế chiều (Ẩm thực sáng đường phố)",
+    "premiseVi": "Góc nhìn đa dạng tại Ẩm thực sáng đường phố (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "太阳刚刚落山，很多城市的老街两边就会支起小灯，卖烤串、煎饼和凉粉，下班放学的年轻人常在摊位前边聊边等出锅。",
+        "pinyin": "tàiyang gānggāng luò shān, hěn duō chéngshì de lǎo jiē liǎng biān jiù huì zhī qǐ xiǎo dēng, mài kǎo chuàn, jiān bǐng hé liáng fěn, xiàbān fàngxué de niánqīng rén cháng zài tān wèi qián biān liáo biān děng chū guō.",
+        "vi": "Mặt trời vừa lặn, hai bên phố cổ nhiều thành phố lại thắp đèn bán đồ nướng, bánh kếp và thạch mát, người trẻ tan làm tan học hay vừa trò chuyện vừa chờ đồ chín.",
+        "simpleZh": "太阳刚刚落山，很多城市的老街两边就会支起小灯，卖烤串、煎饼和凉粉，下班放学的年轻人常在摊位前边聊边等出锅。。",
+        "simplePinyin": "tàiyang gānggāng luò shān, hěn duō chéngshì de lǎo jiē liǎng biān jiù huì zhī qǐ xiǎo dēng, mài kǎo chuàn, jiān bǐng hé liáng fěn, xiàbān fàngxué de niánqīng rén cháng zài tān wèi qián biān liáo biān děng chū guō.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Ẩm thực sáng đường phố: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_012.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-033",
+    "collection": "culture_discovery",
+    "domainTag": "transport",
+    "domainLabelVi": "Tàu cao tốc",
+    "hskLevel": 3,
+    "titleZh": "为什么很多人出行更喜欢坐高铁？（视角 7）",
+    "titlePinyin": "wèi shénme hěn duō rén chūxíng gèng xǐhuan zuò gāotiě? （shì jiǎo 7）",
+    "titleVi": "Vì sao nhiều người thích đi lại bằng tàu cao tốc? (Nông thôn và nhịp sống chậm)",
+    "premiseVi": "Góc nhìn đa dạng tại Nông thôn và nhịp sống chậm (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "高铁站大多建在城市附近，进站安检快、车厢平稳安静，而且车上手机信号和电源插座用起来也很方便。",
+        "pinyin": "gāotiě zhàn dàduō jiàn zài chéngshì fùjìn, jìn zhàn ānjiǎn kuài, chēxiāng píng wěn ānjìng, érqiě chē shàng shǒujī xìnhào hé diànyuán chāzuò yòng qǐlái yě hěn fāngbiàn.",
+        "vi": "Ga tàu cao tốc thường nằm gần thành phố, soát vé nhanh, toa tàu êm yên tĩnh, sóng điện thoại và ổ cắm điện trên tàu dùng cũng rất tiện.",
+        "simpleZh": "高铁站大多建在城市附近，进站安检快、车厢平稳安静，而且车上手机信号和电源插座用起来也很方便。。",
+        "simplePinyin": "gāotiě zhàn dàduō jiàn zài chéngshì fùjìn, jìn zhàn ānjiǎn kuài, chēxiāng píng wěn ānjìng, érqiě chē shàng shǒujī xìnhào hé diànyuán chāzuò yòng qǐlái yě hěn fāngbiàn.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Nông thôn và nhịp sống chậm: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_013.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-034",
+    "collection": "culture_discovery",
+    "domainTag": "festivals",
+    "domainLabelVi": "So sánh văn hóa Việt - Trung",
+    "hskLevel": 4,
+    "titleZh": "越南和中国都有春节与中秋，有什么相同和不同？（视角 7）",
+    "titlePinyin": "yuè nán hé Zhōngguó dōu yǒu chūn jié yǔ zhōng qiū, yǒu shénme xiāngtóng hé bùtóng? （shì jiǎo 7）",
+    "titleVi": "Việt Nam và Trung Quốc đều có Tết Nguyên Đán và Trung Thu, giống và khác gì? (Giao lưu văn hóa Việt Nam - Trung Quốc)",
+    "premiseVi": "Góc nhìn đa dạng tại Giao lưu văn hóa Việt Nam - Trung Quốc (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "两边都重视一家人团聚吃年夜饭、中秋赏月，不过食物、民间装饰和过节的细节各有地方特色，例如越南过年吃方粽，中国北方常包饺子。",
+        "pinyin": "liǎng biān dōu zhòngshì yī jiārén tuán jù chī niányèfàn, zhōng qiū shǎng yuè, búguò shíwù, mínjiān zhuāngshì hé guòjié de xìjié gè yǒu dìfang tèsè, lìrú yuè nán guònián chī fāng zòng, Zhōngguó běifāng cháng bāo jiǎozi.",
+        "vi": "Hai bên đều coi trọng sum họp ăn cơm tất niên và ngắm trăng Trung Thu, nhưng món ăn, trang trí dân gian và chi tiết đón lễ đều mang bản sắc riêng, như Việt Nam gói bánh chưng còn miền Bắc Trung Quốc hay gói sủi cảo.",
+        "simpleZh": "两边都重视一家人团聚吃年夜饭、中秋赏月，不过食物、民间装饰和过节的细节各有地方特色，例如越南过年吃方粽，中国北方常包饺子。。",
+        "simplePinyin": "liǎng biān dōu zhòngshì yī jiārén tuán jù chī niányèfàn, zhōng qiū shǎng yuè, búguò shíwù, mínjiān zhuāngshì hé guòjié de xìjié gè yǒu dìfang tèsè, lìrú yuè nán guònián chī fāng zòng, Zhōngguó běifāng cháng bāo jiǎozi.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Giao lưu văn hóa Việt Nam - Trung Quốc: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_014.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-035",
+    "collection": "culture_discovery",
+    "domainTag": "school",
+    "domainLabelVi": "Văn hóa tự học",
+    "hskLevel": 3,
+    "titleZh": "大学校园里的深夜自习室（视角 7）",
+    "titlePinyin": "dàxué xiàoyuán lǐ de shēnyè zìxí shì （shì jiǎo 7）",
+    "titleVi": "Phòng tự học khuya trong khuôn viên đại học (Thư pháp và chữ viết hiện đại)",
+    "premiseVi": "Góc nhìn đa dạng tại Thư pháp và chữ viết hiện đại (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "每到考前两周，教学楼亮灯到深夜。大家各自带着保温杯和笔记安静复习，不用彼此打招呼也觉得挺有陪伴感。",
+        "pinyin": "měi dào kǎo qián liǎng zhōu, jiàoxué lóu liàng dēng dào shēnyè. dàjiā gèzì dài zhe bǎo wēn bēi hé bǐjì ānjìng fùxí, bú yòng bǐcǐ dǎ zhāo hū yě juéde tǐng yǒu péibàn gǎn.",
+        "vi": "Cứ trước kỳ thi hai tuần, giảng đường sáng đèn tới khuya. Mỗi người tự mang bình giữ nhiệt và sổ ghi chép ôn lặng lẽ, chẳng cần chào nhau cũng thấy có cảm giác đồng hành.",
+        "simpleZh": "每到考前两周，教学楼亮灯到深夜。大家各自带着保温杯和笔记安静复习，不用彼此打招呼也觉得挺有陪伴感。。",
+        "simplePinyin": "měi dào kǎo qián liǎng zhōu, jiàoxué lóu liàng dēng dào shēnyè. dàjiā gèzì dài zhe bǎo wēn bēi hé bǐjì ānjìng fùxí, bú yòng bǐcǐ dǎ zhāo hū yě juéde tǐng yǒu péibàn gǎn.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Thư pháp và chữ viết hiện đại: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_015.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-036",
+    "collection": "culture_discovery",
+    "domainTag": "daily_life",
+    "domainLabelVi": "Ẩm thực & Văn hóa trà",
+    "hskLevel": 3,
+    "titleZh": "为什么中国不同地方喜欢喝不同的茶？（视角 8）",
+    "titlePinyin": "wèi shénme Zhōngguó bùtóng dìfang xǐhuan hē bùtóng de chá? （shì jiǎo 8）",
+    "titleVi": "Vì sao mỗi vùng ở Trung Quốc lại thích loại trà khác nhau? (Công nghệ thanh toán và đời sống số)",
+    "premiseVi": "Góc nhìn đa dạng tại Công nghệ thanh toán và đời sống số (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "北方干燥，很多人喜欢味道清香的花茶；江南一带爱喝新鲜清淡的绿茶；而广东、福建习惯用小杯慢慢冲泡乌龙茶。",
+        "pinyin": "běifāng gānzào, hěn duō rén xǐhuan wèidào qīng xiāng de huā chá; jiāng nán yídài ài hē xīnxiān qīngdàn de lǜchá; ér guǎng dōng, fú jiàn xíguàn yòng xiǎo bēi màn màn chōng pào wū lóng chá.",
+        "vi": "Miền Bắc hanh khô, nhiều người thích trà hoa thơm dịu; vùng Giang Nam chuộng trà xanh thanh nhẹ; còn Quảng Đông, Phúc Kiến hay dùng chén nhỏ pha trà ô long từ từ.",
+        "simpleZh": "北方干燥，很多人喜欢味道清香的花茶。",
+        "simplePinyin": "běifāng gānzào, hěn duō rén xǐhuan wèidào qīng xiāng de huā chá."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Công nghệ thanh toán và đời sống số: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_016.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-037",
+    "collection": "culture_discovery",
+    "domainTag": "cuisine",
+    "domainLabelVi": "Chợ đêm ẩm thực",
+    "hskLevel": 3,
+    "titleZh": "傍晚热闹起来的小吃街（视角 8）",
+    "titlePinyin": "bàngwǎn rènao qǐlái de xiǎochī jiē （shì jiǎo 8）",
+    "titleVi": "Con phố đồ ăn vặt nhộn nhịp lúc xế chiều (Bắc Kinh và vùng Hoa Bắc)",
+    "premiseVi": "Góc nhìn đa dạng tại Bắc Kinh và vùng Hoa Bắc (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "太阳刚刚落山，很多城市的老街两边就会支起小灯，卖烤串、煎饼和凉粉，下班放学的年轻人常在摊位前边聊边等出锅。",
+        "pinyin": "tàiyang gānggāng luò shān, hěn duō chéngshì de lǎo jiē liǎng biān jiù huì zhī qǐ xiǎo dēng, mài kǎo chuàn, jiān bǐng hé liáng fěn, xiàbān fàngxué de niánqīng rén cháng zài tān wèi qián biān liáo biān děng chū guō.",
+        "vi": "Mặt trời vừa lặn, hai bên phố cổ nhiều thành phố lại thắp đèn bán đồ nướng, bánh kếp và thạch mát, người trẻ tan làm tan học hay vừa trò chuyện vừa chờ đồ chín.",
+        "simpleZh": "太阳刚刚落山，很多城市的老街两边就会支起小灯，卖烤串、煎饼和凉粉，下班放学的年轻人常在摊位前边聊边等出锅。。",
+        "simplePinyin": "tàiyang gānggāng luò shān, hěn duō chéngshì de lǎo jiē liǎng biān jiù huì zhī qǐ xiǎo dēng, mài kǎo chuàn, jiān bǐng hé liáng fěn, xiàbān fàngxué de niánqīng rén cháng zài tān wèi qián biān liáo biān děng chū guō.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Bắc Kinh và vùng Hoa Bắc: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_017.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-038",
+    "collection": "culture_discovery",
+    "domainTag": "transport",
+    "domainLabelVi": "Tàu cao tốc",
+    "hskLevel": 3,
+    "titleZh": "为什么很多人出行更喜欢坐高铁？（视角 8）",
+    "titlePinyin": "wèi shénme hěn duō rén chūxíng gèng xǐhuan zuò gāotiě? （shì jiǎo 8）",
+    "titleVi": "Vì sao nhiều người thích đi lại bằng tàu cao tốc? (Thượng Hải và vùng Giang Nam)",
+    "premiseVi": "Góc nhìn đa dạng tại Thượng Hải và vùng Giang Nam (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "高铁站大多建在城市附近，进站安检快、车厢平稳安静，而且车上手机信号和电源插座用起来也很方便。",
+        "pinyin": "gāotiě zhàn dàduō jiàn zài chéngshì fùjìn, jìn zhàn ānjiǎn kuài, chēxiāng píng wěn ānjìng, érqiě chē shàng shǒujī xìnhào hé diànyuán chāzuò yòng qǐlái yě hěn fāngbiàn.",
+        "vi": "Ga tàu cao tốc thường nằm gần thành phố, soát vé nhanh, toa tàu êm yên tĩnh, sóng điện thoại và ổ cắm điện trên tàu dùng cũng rất tiện.",
+        "simpleZh": "高铁站大多建在城市附近，进站安检快、车厢平稳安静，而且车上手机信号和电源插座用起来也很方便。。",
+        "simplePinyin": "gāotiě zhàn dàduō jiàn zài chéngshì fùjìn, jìn zhàn ānjiǎn kuài, chēxiāng píng wěn ānjìng, érqiě chē shàng shǒujī xìnhào hé diànyuán chāzuò yòng qǐlái yě hěn fāngbiàn.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Thượng Hải và vùng Giang Nam: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_018.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-039",
+    "collection": "culture_discovery",
+    "domainTag": "festivals",
+    "domainLabelVi": "So sánh văn hóa Việt - Trung",
+    "hskLevel": 4,
+    "titleZh": "越南和中国都有春节与中秋，有什么相同和不同？（视角 8）",
+    "titlePinyin": "yuè nán hé Zhōngguó dōu yǒu chūn jié yǔ zhōng qiū, yǒu shénme xiāngtóng hé bùtóng? （shì jiǎo 8）",
+    "titleVi": "Việt Nam và Trung Quốc đều có Tết Nguyên Đán và Trung Thu, giống và khác gì? (Tứ Xuyên và vùng Tây Nam)",
+    "premiseVi": "Góc nhìn đa dạng tại Tứ Xuyên và vùng Tây Nam (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "两边都重视一家人团聚吃年夜饭、中秋赏月，不过食物、民间装饰和过节的细节各有地方特色，例如越南过年吃方粽，中国北方常包饺子。",
+        "pinyin": "liǎng biān dōu zhòngshì yī jiārén tuán jù chī niányèfàn, zhōng qiū shǎng yuè, búguò shíwù, mínjiān zhuāngshì hé guòjié de xìjié gè yǒu dìfang tèsè, lìrú yuè nán guònián chī fāng zòng, Zhōngguó běifāng cháng bāo jiǎozi.",
+        "vi": "Hai bên đều coi trọng sum họp ăn cơm tất niên và ngắm trăng Trung Thu, nhưng món ăn, trang trí dân gian và chi tiết đón lễ đều mang bản sắc riêng, như Việt Nam gói bánh chưng còn miền Bắc Trung Quốc hay gói sủi cảo.",
+        "simpleZh": "两边都重视一家人团聚吃年夜饭、中秋赏月，不过食物、民间装饰和过节的细节各有地方特色，例如越南过年吃方粽，中国北方常包饺子。。",
+        "simplePinyin": "liǎng biān dōu zhòngshì yī jiārén tuán jù chī niányèfàn, zhōng qiū shǎng yuè, búguò shíwù, mínjiān zhuāngshì hé guòjié de xìjié gè yǒu dìfang tèsè, lìrú yuè nán guònián chī fāng zòng, Zhōngguó běifāng cháng bāo jiǎozi.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Tứ Xuyên và vùng Tây Nam: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_019.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-040",
+    "collection": "culture_discovery",
+    "domainTag": "school",
+    "domainLabelVi": "Văn hóa tự học",
+    "hskLevel": 3,
+    "titleZh": "大学校园里的深夜自习室（视角 8）",
+    "titlePinyin": "dàxué xiàoyuán lǐ de shēnyè zìxí shì （shì jiǎo 8）",
+    "titleVi": "Phòng tự học khuya trong khuôn viên đại học (Quảng Đông và vùng Lĩnh Nam)",
+    "premiseVi": "Góc nhìn đa dạng tại Quảng Đông và vùng Lĩnh Nam (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "每到考前两周，教学楼亮灯到深夜。大家各自带着保温杯和笔记安静复习，不用彼此打招呼也觉得挺有陪伴感。",
+        "pinyin": "měi dào kǎo qián liǎng zhōu, jiàoxué lóu liàng dēng dào shēnyè. dàjiā gèzì dài zhe bǎo wēn bēi hé bǐjì ānjìng fùxí, bú yòng bǐcǐ dǎ zhāo hū yě juéde tǐng yǒu péibàn gǎn.",
+        "vi": "Cứ trước kỳ thi hai tuần, giảng đường sáng đèn tới khuya. Mỗi người tự mang bình giữ nhiệt và sổ ghi chép ôn lặng lẽ, chẳng cần chào nhau cũng thấy có cảm giác đồng hành.",
+        "simpleZh": "每到考前两周，教学楼亮灯到深夜。大家各自带着保温杯和笔记安静复习，不用彼此打招呼也觉得挺有陪伴感。。",
+        "simplePinyin": "měi dào kǎo qián liǎng zhōu, jiàoxué lóu liàng dēng dào shēnyè. dàjiā gèzì dài zhe bǎo wēn bēi hé bǐjì ānjìng fùxí, bú yòng bǐcǐ dǎ zhāo hū yě juéde tǐng yǒu péibàn gǎn.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Quảng Đông và vùng Lĩnh Nam: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_020.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-041",
+    "collection": "culture_discovery",
+    "domainTag": "daily_life",
+    "domainLabelVi": "Ẩm thực & Văn hóa trà",
+    "hskLevel": 3,
+    "titleZh": "为什么中国不同地方喜欢喝不同的茶？（视角 9）",
+    "titlePinyin": "wèi shénme Zhōngguó bùtóng dìfang xǐhuan hē bùtóng de chá? （shì jiǎo 9）",
+    "titleVi": "Vì sao mỗi vùng ở Trung Quốc lại thích loại trà khác nhau? (Tây An và vùng Tây Bắc)",
+    "premiseVi": "Góc nhìn đa dạng tại Tây An và vùng Tây Bắc (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "北方干燥，很多人喜欢味道清香的花茶；江南一带爱喝新鲜清淡的绿茶；而广东、福建习惯用小杯慢慢冲泡乌龙茶。",
+        "pinyin": "běifāng gānzào, hěn duō rén xǐhuan wèidào qīng xiāng de huā chá; jiāng nán yídài ài hē xīnxiān qīngdàn de lǜchá; ér guǎng dōng, fú jiàn xíguàn yòng xiǎo bēi màn màn chōng pào wū lóng chá.",
+        "vi": "Miền Bắc hanh khô, nhiều người thích trà hoa thơm dịu; vùng Giang Nam chuộng trà xanh thanh nhẹ; còn Quảng Đông, Phúc Kiến hay dùng chén nhỏ pha trà ô long từ từ.",
+        "simpleZh": "北方干燥，很多人喜欢味道清香的花茶。",
+        "simplePinyin": "běifāng gānzào, hěn duō rén xǐhuan wèidào qīng xiāng de huā chá."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Tây An và vùng Tây Bắc: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_001.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-042",
+    "collection": "culture_discovery",
+    "domainTag": "cuisine",
+    "domainLabelVi": "Chợ đêm ẩm thực",
+    "hskLevel": 3,
+    "titleZh": "傍晚热闹起来的小吃街（视角 9）",
+    "titlePinyin": "bàngwǎn rènao qǐlái de xiǎochī jiē （shì jiǎo 9）",
+    "titleVi": "Con phố đồ ăn vặt nhộn nhịp lúc xế chiều (Các thành phố đại học hiện đại)",
+    "premiseVi": "Góc nhìn đa dạng tại Các thành phố đại học hiện đại (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "太阳刚刚落山，很多城市的老街两边就会支起小灯，卖烤串、煎饼和凉粉，下班放学的年轻人常在摊位前边聊边等出锅。",
+        "pinyin": "tàiyang gānggāng luò shān, hěn duō chéngshì de lǎo jiē liǎng biān jiù huì zhī qǐ xiǎo dēng, mài kǎo chuàn, jiān bǐng hé liáng fěn, xiàbān fàngxué de niánqīng rén cháng zài tān wèi qián biān liáo biān děng chū guō.",
+        "vi": "Mặt trời vừa lặn, hai bên phố cổ nhiều thành phố lại thắp đèn bán đồ nướng, bánh kếp và thạch mát, người trẻ tan làm tan học hay vừa trò chuyện vừa chờ đồ chín.",
+        "simpleZh": "太阳刚刚落山，很多城市的老街两边就会支起小灯，卖烤串、煎饼和凉粉，下班放学的年轻人常在摊位前边聊边等出锅。。",
+        "simplePinyin": "tàiyang gānggāng luò shān, hěn duō chéngshì de lǎo jiē liǎng biān jiù huì zhī qǐ xiǎo dēng, mài kǎo chuàn, jiān bǐng hé liáng fěn, xiàbān fàngxué de niánqīng rén cháng zài tān wèi qián biān liáo biān děng chū guō.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Các thành phố đại học hiện đại: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_002.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-043",
+    "collection": "culture_discovery",
+    "domainTag": "transport",
+    "domainLabelVi": "Tàu cao tốc",
+    "hskLevel": 3,
+    "titleZh": "为什么很多人出行更喜欢坐高铁？（视角 9）",
+    "titlePinyin": "wèi shénme hěn duō rén chūxíng gèng xǐhuan zuò gāotiě? （shì jiǎo 9）",
+    "titleVi": "Vì sao nhiều người thích đi lại bằng tàu cao tốc? (Vùng ven biển Đông Nam)",
+    "premiseVi": "Góc nhìn đa dạng tại Vùng ven biển Đông Nam (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "高铁站大多建在城市附近，进站安检快、车厢平稳安静，而且车上手机信号和电源插座用起来也很方便。",
+        "pinyin": "gāotiě zhàn dàduō jiàn zài chéngshì fùjìn, jìn zhàn ānjiǎn kuài, chēxiāng píng wěn ānjìng, érqiě chē shàng shǒujī xìnhào hé diànyuán chāzuò yòng qǐlái yě hěn fāngbiàn.",
+        "vi": "Ga tàu cao tốc thường nằm gần thành phố, soát vé nhanh, toa tàu êm yên tĩnh, sóng điện thoại và ổ cắm điện trên tàu dùng cũng rất tiện.",
+        "simpleZh": "高铁站大多建在城市附近，进站安检快、车厢平稳安静，而且车上手机信号和电源插座用起来也很方便。。",
+        "simplePinyin": "gāotiě zhàn dàduō jiàn zài chéngshì fùjìn, jìn zhàn ānjiǎn kuài, chēxiāng píng wěn ānjìng, érqiě chē shàng shǒujī xìnhào hé diànyuán chāzuò yòng qǐlái yě hěn fāngbiàn.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Vùng ven biển Đông Nam: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_003.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-044",
+    "collection": "culture_discovery",
+    "domainTag": "festivals",
+    "domainLabelVi": "So sánh văn hóa Việt - Trung",
+    "hskLevel": 4,
+    "titleZh": "越南和中国都有春节与中秋，有什么相同和不同？（视角 9）",
+    "titlePinyin": "yuè nán hé Zhōngguó dōu yǒu chūn jié yǔ zhōng qiū, yǒu shénme xiāngtóng hé bùtóng? （shì jiǎo 9）",
+    "titleVi": "Việt Nam và Trung Quốc đều có Tết Nguyên Đán và Trung Thu, giống và khác gì? (Ẩm thực sáng đường phố)",
+    "premiseVi": "Góc nhìn đa dạng tại Ẩm thực sáng đường phố (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "两边都重视一家人团聚吃年夜饭、中秋赏月，不过食物、民间装饰和过节的细节各有地方特色，例如越南过年吃方粽，中国北方常包饺子。",
+        "pinyin": "liǎng biān dōu zhòngshì yī jiārén tuán jù chī niányèfàn, zhōng qiū shǎng yuè, búguò shíwù, mínjiān zhuāngshì hé guòjié de xìjié gè yǒu dìfang tèsè, lìrú yuè nán guònián chī fāng zòng, Zhōngguó běifāng cháng bāo jiǎozi.",
+        "vi": "Hai bên đều coi trọng sum họp ăn cơm tất niên và ngắm trăng Trung Thu, nhưng món ăn, trang trí dân gian và chi tiết đón lễ đều mang bản sắc riêng, như Việt Nam gói bánh chưng còn miền Bắc Trung Quốc hay gói sủi cảo.",
+        "simpleZh": "两边都重视一家人团聚吃年夜饭、中秋赏月，不过食物、民间装饰和过节的细节各有地方特色，例如越南过年吃方粽，中国北方常包饺子。。",
+        "simplePinyin": "liǎng biān dōu zhòngshì yī jiārén tuán jù chī niányèfàn, zhōng qiū shǎng yuè, búguò shíwù, mínjiān zhuāngshì hé guòjié de xìjié gè yǒu dìfang tèsè, lìrú yuè nán guònián chī fāng zòng, Zhōngguó běifāng cháng bāo jiǎozi.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Ẩm thực sáng đường phố: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_004.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-045",
+    "collection": "culture_discovery",
+    "domainTag": "school",
+    "domainLabelVi": "Văn hóa tự học",
+    "hskLevel": 3,
+    "titleZh": "大学校园里的深夜自习室（视角 9）",
+    "titlePinyin": "dàxué xiàoyuán lǐ de shēnyè zìxí shì （shì jiǎo 9）",
+    "titleVi": "Phòng tự học khuya trong khuôn viên đại học (Nông thôn và nhịp sống chậm)",
+    "premiseVi": "Góc nhìn đa dạng tại Nông thôn và nhịp sống chậm (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "每到考前两周，教学楼亮灯到深夜。大家各自带着保温杯和笔记安静复习，不用彼此打招呼也觉得挺有陪伴感。",
+        "pinyin": "měi dào kǎo qián liǎng zhōu, jiàoxué lóu liàng dēng dào shēnyè. dàjiā gèzì dài zhe bǎo wēn bēi hé bǐjì ānjìng fùxí, bú yòng bǐcǐ dǎ zhāo hū yě juéde tǐng yǒu péibàn gǎn.",
+        "vi": "Cứ trước kỳ thi hai tuần, giảng đường sáng đèn tới khuya. Mỗi người tự mang bình giữ nhiệt và sổ ghi chép ôn lặng lẽ, chẳng cần chào nhau cũng thấy có cảm giác đồng hành.",
+        "simpleZh": "每到考前两周，教学楼亮灯到深夜。大家各自带着保温杯和笔记安静复习，不用彼此打招呼也觉得挺有陪伴感。。",
+        "simplePinyin": "měi dào kǎo qián liǎng zhōu, jiàoxué lóu liàng dēng dào shēnyè. dàjiā gèzì dài zhe bǎo wēn bēi hé bǐjì ānjìng fùxí, bú yòng bǐcǐ dǎ zhāo hū yě juéde tǐng yǒu péibàn gǎn.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Nông thôn và nhịp sống chậm: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_005.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-046",
+    "collection": "culture_discovery",
+    "domainTag": "daily_life",
+    "domainLabelVi": "Ẩm thực & Văn hóa trà",
+    "hskLevel": 3,
+    "titleZh": "为什么中国不同地方喜欢喝不同的茶？（视角 10）",
+    "titlePinyin": "wèi shénme Zhōngguó bùtóng dìfang xǐhuan hē bùtóng de chá? （shì jiǎo 10）",
+    "titleVi": "Vì sao mỗi vùng ở Trung Quốc lại thích loại trà khác nhau? (Giao lưu văn hóa Việt Nam - Trung Quốc)",
+    "premiseVi": "Góc nhìn đa dạng tại Giao lưu văn hóa Việt Nam - Trung Quốc (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "北方干燥，很多人喜欢味道清香的花茶；江南一带爱喝新鲜清淡的绿茶；而广东、福建习惯用小杯慢慢冲泡乌龙茶。",
+        "pinyin": "běifāng gānzào, hěn duō rén xǐhuan wèidào qīng xiāng de huā chá; jiāng nán yídài ài hē xīnxiān qīngdàn de lǜchá; ér guǎng dōng, fú jiàn xíguàn yòng xiǎo bēi màn màn chōng pào wū lóng chá.",
+        "vi": "Miền Bắc hanh khô, nhiều người thích trà hoa thơm dịu; vùng Giang Nam chuộng trà xanh thanh nhẹ; còn Quảng Đông, Phúc Kiến hay dùng chén nhỏ pha trà ô long từ từ.",
+        "simpleZh": "北方干燥，很多人喜欢味道清香的花茶。",
+        "simplePinyin": "běifāng gānzào, hěn duō rén xǐhuan wèidào qīng xiāng de huā chá."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Giao lưu văn hóa Việt Nam - Trung Quốc: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_006.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-047",
+    "collection": "culture_discovery",
+    "domainTag": "cuisine",
+    "domainLabelVi": "Chợ đêm ẩm thực",
+    "hskLevel": 3,
+    "titleZh": "傍晚热闹起来的小吃街（视角 10）",
+    "titlePinyin": "bàngwǎn rènao qǐlái de xiǎochī jiē （shì jiǎo 10）",
+    "titleVi": "Con phố đồ ăn vặt nhộn nhịp lúc xế chiều (Thư pháp và chữ viết hiện đại)",
+    "premiseVi": "Góc nhìn đa dạng tại Thư pháp và chữ viết hiện đại (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "太阳刚刚落山，很多城市的老街两边就会支起小灯，卖烤串、煎饼和凉粉，下班放学的年轻人常在摊位前边聊边等出锅。",
+        "pinyin": "tàiyang gānggāng luò shān, hěn duō chéngshì de lǎo jiē liǎng biān jiù huì zhī qǐ xiǎo dēng, mài kǎo chuàn, jiān bǐng hé liáng fěn, xiàbān fàngxué de niánqīng rén cháng zài tān wèi qián biān liáo biān děng chū guō.",
+        "vi": "Mặt trời vừa lặn, hai bên phố cổ nhiều thành phố lại thắp đèn bán đồ nướng, bánh kếp và thạch mát, người trẻ tan làm tan học hay vừa trò chuyện vừa chờ đồ chín.",
+        "simpleZh": "太阳刚刚落山，很多城市的老街两边就会支起小灯，卖烤串、煎饼和凉粉，下班放学的年轻人常在摊位前边聊边等出锅。。",
+        "simplePinyin": "tàiyang gānggāng luò shān, hěn duō chéngshì de lǎo jiē liǎng biān jiù huì zhī qǐ xiǎo dēng, mài kǎo chuàn, jiān bǐng hé liáng fěn, xiàbān fàngxué de niánqīng rén cháng zài tān wèi qián biān liáo biān děng chū guō.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Thư pháp và chữ viết hiện đại: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_007.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-048",
+    "collection": "culture_discovery",
+    "domainTag": "transport",
+    "domainLabelVi": "Tàu cao tốc",
+    "hskLevel": 3,
+    "titleZh": "为什么很多人出行更喜欢坐高铁？（视角 10）",
+    "titlePinyin": "wèi shénme hěn duō rén chūxíng gèng xǐhuan zuò gāotiě? （shì jiǎo 10）",
+    "titleVi": "Vì sao nhiều người thích đi lại bằng tàu cao tốc? (Công nghệ thanh toán và đời sống số)",
+    "premiseVi": "Góc nhìn đa dạng tại Công nghệ thanh toán và đời sống số (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "高铁站大多建在城市附近，进站安检快、车厢平稳安静，而且车上手机信号和电源插座用起来也很方便。",
+        "pinyin": "gāotiě zhàn dàduō jiàn zài chéngshì fùjìn, jìn zhàn ānjiǎn kuài, chēxiāng píng wěn ānjìng, érqiě chē shàng shǒujī xìnhào hé diànyuán chāzuò yòng qǐlái yě hěn fāngbiàn.",
+        "vi": "Ga tàu cao tốc thường nằm gần thành phố, soát vé nhanh, toa tàu êm yên tĩnh, sóng điện thoại và ổ cắm điện trên tàu dùng cũng rất tiện.",
+        "simpleZh": "高铁站大多建在城市附近，进站安检快、车厢平稳安静，而且车上手机信号和电源插座用起来也很方便。。",
+        "simplePinyin": "gāotiě zhàn dàduō jiàn zài chéngshì fùjìn, jìn zhàn ānjiǎn kuài, chēxiāng píng wěn ānjìng, érqiě chē shàng shǒujī xìnhào hé diànyuán chāzuò yòng qǐlái yě hěn fāngbiàn.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Công nghệ thanh toán và đời sống số: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_008.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-049",
+    "collection": "culture_discovery",
+    "domainTag": "festivals",
+    "domainLabelVi": "So sánh văn hóa Việt - Trung",
+    "hskLevel": 4,
+    "titleZh": "越南和中国都有春节与中秋，有什么相同和不同？（视角 10）",
+    "titlePinyin": "yuè nán hé Zhōngguó dōu yǒu chūn jié yǔ zhōng qiū, yǒu shénme xiāngtóng hé bùtóng? （shì jiǎo 10）",
+    "titleVi": "Việt Nam và Trung Quốc đều có Tết Nguyên Đán và Trung Thu, giống và khác gì? (Bắc Kinh và vùng Hoa Bắc)",
+    "premiseVi": "Góc nhìn đa dạng tại Bắc Kinh và vùng Hoa Bắc (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "两边都重视一家人团聚吃年夜饭、中秋赏月，不过食物、民间装饰和过节的细节各有地方特色，例如越南过年吃方粽，中国北方常包饺子。",
+        "pinyin": "liǎng biān dōu zhòngshì yī jiārén tuán jù chī niányèfàn, zhōng qiū shǎng yuè, búguò shíwù, mínjiān zhuāngshì hé guòjié de xìjié gè yǒu dìfang tèsè, lìrú yuè nán guònián chī fāng zòng, Zhōngguó běifāng cháng bāo jiǎozi.",
+        "vi": "Hai bên đều coi trọng sum họp ăn cơm tất niên và ngắm trăng Trung Thu, nhưng món ăn, trang trí dân gian và chi tiết đón lễ đều mang bản sắc riêng, như Việt Nam gói bánh chưng còn miền Bắc Trung Quốc hay gói sủi cảo.",
+        "simpleZh": "两边都重视一家人团聚吃年夜饭、中秋赏月，不过食物、民间装饰和过节的细节各有地方特色，例如越南过年吃方粽，中国北方常包饺子。。",
+        "simplePinyin": "liǎng biān dōu zhòngshì yī jiārén tuán jù chī niányèfàn, zhōng qiū shǎng yuè, búguò shíwù, mínjiān zhuāngshì hé guòjié de xìjié gè yǒu dìfang tèsè, lìrú yuè nán guònián chī fāng zòng, Zhōngguó běifāng cháng bāo jiǎozi.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Bắc Kinh và vùng Hoa Bắc: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_009.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-050",
+    "collection": "culture_discovery",
+    "domainTag": "school",
+    "domainLabelVi": "Văn hóa tự học",
+    "hskLevel": 3,
+    "titleZh": "大学校园里的深夜自习室（视角 10）",
+    "titlePinyin": "dàxué xiàoyuán lǐ de shēnyè zìxí shì （shì jiǎo 10）",
+    "titleVi": "Phòng tự học khuya trong khuôn viên đại học (Thượng Hải và vùng Giang Nam)",
+    "premiseVi": "Góc nhìn đa dạng tại Thượng Hải và vùng Giang Nam (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "每到考前两周，教学楼亮灯到深夜。大家各自带着保温杯和笔记安静复习，不用彼此打招呼也觉得挺有陪伴感。",
+        "pinyin": "měi dào kǎo qián liǎng zhōu, jiàoxué lóu liàng dēng dào shēnyè. dàjiā gèzì dài zhe bǎo wēn bēi hé bǐjì ānjìng fùxí, bú yòng bǐcǐ dǎ zhāo hū yě juéde tǐng yǒu péibàn gǎn.",
+        "vi": "Cứ trước kỳ thi hai tuần, giảng đường sáng đèn tới khuya. Mỗi người tự mang bình giữ nhiệt và sổ ghi chép ôn lặng lẽ, chẳng cần chào nhau cũng thấy có cảm giác đồng hành.",
+        "simpleZh": "每到考前两周，教学楼亮灯到深夜。大家各自带着保温杯和笔记安静复习，不用彼此打招呼也觉得挺有陪伴感。。",
+        "simplePinyin": "měi dào kǎo qián liǎng zhōu, jiàoxué lóu liàng dēng dào shēnyè. dàjiā gèzì dài zhe bǎo wēn bēi hé bǐjì ānjìng fùxí, bú yòng bǐcǐ dǎ zhāo hū yě juéde tǐng yǒu péibàn gǎn.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Thượng Hải và vùng Giang Nam: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_010.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-051",
+    "collection": "culture_discovery",
+    "domainTag": "daily_life",
+    "domainLabelVi": "Ẩm thực & Văn hóa trà",
+    "hskLevel": 3,
+    "titleZh": "为什么中国不同地方喜欢喝不同的茶？（视角 11）",
+    "titlePinyin": "wèi shénme Zhōngguó bùtóng dìfang xǐhuan hē bùtóng de chá? （shì jiǎo 11）",
+    "titleVi": "Vì sao mỗi vùng ở Trung Quốc lại thích loại trà khác nhau? (Tứ Xuyên và vùng Tây Nam)",
+    "premiseVi": "Góc nhìn đa dạng tại Tứ Xuyên và vùng Tây Nam (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "北方干燥，很多人喜欢味道清香的花茶；江南一带爱喝新鲜清淡的绿茶；而广东、福建习惯用小杯慢慢冲泡乌龙茶。",
+        "pinyin": "běifāng gānzào, hěn duō rén xǐhuan wèidào qīng xiāng de huā chá; jiāng nán yídài ài hē xīnxiān qīngdàn de lǜchá; ér guǎng dōng, fú jiàn xíguàn yòng xiǎo bēi màn màn chōng pào wū lóng chá.",
+        "vi": "Miền Bắc hanh khô, nhiều người thích trà hoa thơm dịu; vùng Giang Nam chuộng trà xanh thanh nhẹ; còn Quảng Đông, Phúc Kiến hay dùng chén nhỏ pha trà ô long từ từ.",
+        "simpleZh": "北方干燥，很多人喜欢味道清香的花茶。",
+        "simplePinyin": "běifāng gānzào, hěn duō rén xǐhuan wèidào qīng xiāng de huā chá."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Tứ Xuyên và vùng Tây Nam: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_011.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-052",
+    "collection": "culture_discovery",
+    "domainTag": "cuisine",
+    "domainLabelVi": "Chợ đêm ẩm thực",
+    "hskLevel": 3,
+    "titleZh": "傍晚热闹起来的小吃街（视角 11）",
+    "titlePinyin": "bàngwǎn rènao qǐlái de xiǎochī jiē （shì jiǎo 11）",
+    "titleVi": "Con phố đồ ăn vặt nhộn nhịp lúc xế chiều (Quảng Đông và vùng Lĩnh Nam)",
+    "premiseVi": "Góc nhìn đa dạng tại Quảng Đông và vùng Lĩnh Nam (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "太阳刚刚落山，很多城市的老街两边就会支起小灯，卖烤串、煎饼和凉粉，下班放学的年轻人常在摊位前边聊边等出锅。",
+        "pinyin": "tàiyang gānggāng luò shān, hěn duō chéngshì de lǎo jiē liǎng biān jiù huì zhī qǐ xiǎo dēng, mài kǎo chuàn, jiān bǐng hé liáng fěn, xiàbān fàngxué de niánqīng rén cháng zài tān wèi qián biān liáo biān děng chū guō.",
+        "vi": "Mặt trời vừa lặn, hai bên phố cổ nhiều thành phố lại thắp đèn bán đồ nướng, bánh kếp và thạch mát, người trẻ tan làm tan học hay vừa trò chuyện vừa chờ đồ chín.",
+        "simpleZh": "太阳刚刚落山，很多城市的老街两边就会支起小灯，卖烤串、煎饼和凉粉，下班放学的年轻人常在摊位前边聊边等出锅。。",
+        "simplePinyin": "tàiyang gānggāng luò shān, hěn duō chéngshì de lǎo jiē liǎng biān jiù huì zhī qǐ xiǎo dēng, mài kǎo chuàn, jiān bǐng hé liáng fěn, xiàbān fàngxué de niánqīng rén cháng zài tān wèi qián biān liáo biān děng chū guō.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Quảng Đông và vùng Lĩnh Nam: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_012.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-053",
+    "collection": "culture_discovery",
+    "domainTag": "transport",
+    "domainLabelVi": "Tàu cao tốc",
+    "hskLevel": 3,
+    "titleZh": "为什么很多人出行更喜欢坐高铁？（视角 11）",
+    "titlePinyin": "wèi shénme hěn duō rén chūxíng gèng xǐhuan zuò gāotiě? （shì jiǎo 11）",
+    "titleVi": "Vì sao nhiều người thích đi lại bằng tàu cao tốc? (Tây An và vùng Tây Bắc)",
+    "premiseVi": "Góc nhìn đa dạng tại Tây An và vùng Tây Bắc (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "高铁站大多建在城市附近，进站安检快、车厢平稳安静，而且车上手机信号和电源插座用起来也很方便。",
+        "pinyin": "gāotiě zhàn dàduō jiàn zài chéngshì fùjìn, jìn zhàn ānjiǎn kuài, chēxiāng píng wěn ānjìng, érqiě chē shàng shǒujī xìnhào hé diànyuán chāzuò yòng qǐlái yě hěn fāngbiàn.",
+        "vi": "Ga tàu cao tốc thường nằm gần thành phố, soát vé nhanh, toa tàu êm yên tĩnh, sóng điện thoại và ổ cắm điện trên tàu dùng cũng rất tiện.",
+        "simpleZh": "高铁站大多建在城市附近，进站安检快、车厢平稳安静，而且车上手机信号和电源插座用起来也很方便。。",
+        "simplePinyin": "gāotiě zhàn dàduō jiàn zài chéngshì fùjìn, jìn zhàn ānjiǎn kuài, chēxiāng píng wěn ānjìng, érqiě chē shàng shǒujī xìnhào hé diànyuán chāzuò yòng qǐlái yě hěn fāngbiàn.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Tây An và vùng Tây Bắc: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_013.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-054",
+    "collection": "culture_discovery",
+    "domainTag": "festivals",
+    "domainLabelVi": "So sánh văn hóa Việt - Trung",
+    "hskLevel": 4,
+    "titleZh": "越南和中国都有春节与中秋，有什么相同和不同？（视角 11）",
+    "titlePinyin": "yuè nán hé Zhōngguó dōu yǒu chūn jié yǔ zhōng qiū, yǒu shénme xiāngtóng hé bùtóng? （shì jiǎo 11）",
+    "titleVi": "Việt Nam và Trung Quốc đều có Tết Nguyên Đán và Trung Thu, giống và khác gì? (Các thành phố đại học hiện đại)",
+    "premiseVi": "Góc nhìn đa dạng tại Các thành phố đại học hiện đại (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "两边都重视一家人团聚吃年夜饭、中秋赏月，不过食物、民间装饰和过节的细节各有地方特色，例如越南过年吃方粽，中国北方常包饺子。",
+        "pinyin": "liǎng biān dōu zhòngshì yī jiārén tuán jù chī niányèfàn, zhōng qiū shǎng yuè, búguò shíwù, mínjiān zhuāngshì hé guòjié de xìjié gè yǒu dìfang tèsè, lìrú yuè nán guònián chī fāng zòng, Zhōngguó běifāng cháng bāo jiǎozi.",
+        "vi": "Hai bên đều coi trọng sum họp ăn cơm tất niên và ngắm trăng Trung Thu, nhưng món ăn, trang trí dân gian và chi tiết đón lễ đều mang bản sắc riêng, như Việt Nam gói bánh chưng còn miền Bắc Trung Quốc hay gói sủi cảo.",
+        "simpleZh": "两边都重视一家人团聚吃年夜饭、中秋赏月，不过食物、民间装饰和过节的细节各有地方特色，例如越南过年吃方粽，中国北方常包饺子。。",
+        "simplePinyin": "liǎng biān dōu zhòngshì yī jiārén tuán jù chī niányèfàn, zhōng qiū shǎng yuè, búguò shíwù, mínjiān zhuāngshì hé guòjié de xìjié gè yǒu dìfang tèsè, lìrú yuè nán guònián chī fāng zòng, Zhōngguó běifāng cháng bāo jiǎozi.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Các thành phố đại học hiện đại: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_014.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-055",
+    "collection": "culture_discovery",
+    "domainTag": "school",
+    "domainLabelVi": "Văn hóa tự học",
+    "hskLevel": 3,
+    "titleZh": "大学校园里的深夜自习室（视角 11）",
+    "titlePinyin": "dàxué xiàoyuán lǐ de shēnyè zìxí shì （shì jiǎo 11）",
+    "titleVi": "Phòng tự học khuya trong khuôn viên đại học (Vùng ven biển Đông Nam)",
+    "premiseVi": "Góc nhìn đa dạng tại Vùng ven biển Đông Nam (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "每到考前两周，教学楼亮灯到深夜。大家各自带着保温杯和笔记安静复习，不用彼此打招呼也觉得挺有陪伴感。",
+        "pinyin": "měi dào kǎo qián liǎng zhōu, jiàoxué lóu liàng dēng dào shēnyè. dàjiā gèzì dài zhe bǎo wēn bēi hé bǐjì ānjìng fùxí, bú yòng bǐcǐ dǎ zhāo hū yě juéde tǐng yǒu péibàn gǎn.",
+        "vi": "Cứ trước kỳ thi hai tuần, giảng đường sáng đèn tới khuya. Mỗi người tự mang bình giữ nhiệt và sổ ghi chép ôn lặng lẽ, chẳng cần chào nhau cũng thấy có cảm giác đồng hành.",
+        "simpleZh": "每到考前两周，教学楼亮灯到深夜。大家各自带着保温杯和笔记安静复习，不用彼此打招呼也觉得挺有陪伴感。。",
+        "simplePinyin": "měi dào kǎo qián liǎng zhōu, jiàoxué lóu liàng dēng dào shēnyè. dàjiā gèzì dài zhe bǎo wēn bēi hé bǐjì ānjìng fùxí, bú yòng bǐcǐ dǎ zhāo hū yě juéde tǐng yǒu péibàn gǎn.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Vùng ven biển Đông Nam: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_015.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-056",
+    "collection": "culture_discovery",
+    "domainTag": "daily_life",
+    "domainLabelVi": "Ẩm thực & Văn hóa trà",
+    "hskLevel": 3,
+    "titleZh": "为什么中国不同地方喜欢喝不同的茶？（视角 12）",
+    "titlePinyin": "wèi shénme Zhōngguó bùtóng dìfang xǐhuan hē bùtóng de chá? （shì jiǎo 12）",
+    "titleVi": "Vì sao mỗi vùng ở Trung Quốc lại thích loại trà khác nhau? (Ẩm thực sáng đường phố)",
+    "premiseVi": "Góc nhìn đa dạng tại Ẩm thực sáng đường phố (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "北方干燥，很多人喜欢味道清香的花茶；江南一带爱喝新鲜清淡的绿茶；而广东、福建习惯用小杯慢慢冲泡乌龙茶。",
+        "pinyin": "běifāng gānzào, hěn duō rén xǐhuan wèidào qīng xiāng de huā chá; jiāng nán yídài ài hē xīnxiān qīngdàn de lǜchá; ér guǎng dōng, fú jiàn xíguàn yòng xiǎo bēi màn màn chōng pào wū lóng chá.",
+        "vi": "Miền Bắc hanh khô, nhiều người thích trà hoa thơm dịu; vùng Giang Nam chuộng trà xanh thanh nhẹ; còn Quảng Đông, Phúc Kiến hay dùng chén nhỏ pha trà ô long từ từ.",
+        "simpleZh": "北方干燥，很多人喜欢味道清香的花茶。",
+        "simplePinyin": "běifāng gānzào, hěn duō rén xǐhuan wèidào qīng xiāng de huā chá."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Ẩm thực sáng đường phố: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_016.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-057",
+    "collection": "culture_discovery",
+    "domainTag": "cuisine",
+    "domainLabelVi": "Chợ đêm ẩm thực",
+    "hskLevel": 3,
+    "titleZh": "傍晚热闹起来的小吃街（视角 12）",
+    "titlePinyin": "bàngwǎn rènao qǐlái de xiǎochī jiē （shì jiǎo 12）",
+    "titleVi": "Con phố đồ ăn vặt nhộn nhịp lúc xế chiều (Nông thôn và nhịp sống chậm)",
+    "premiseVi": "Góc nhìn đa dạng tại Nông thôn và nhịp sống chậm (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "太阳刚刚落山，很多城市的老街两边就会支起小灯，卖烤串、煎饼和凉粉，下班放学的年轻人常在摊位前边聊边等出锅。",
+        "pinyin": "tàiyang gānggāng luò shān, hěn duō chéngshì de lǎo jiē liǎng biān jiù huì zhī qǐ xiǎo dēng, mài kǎo chuàn, jiān bǐng hé liáng fěn, xiàbān fàngxué de niánqīng rén cháng zài tān wèi qián biān liáo biān děng chū guō.",
+        "vi": "Mặt trời vừa lặn, hai bên phố cổ nhiều thành phố lại thắp đèn bán đồ nướng, bánh kếp và thạch mát, người trẻ tan làm tan học hay vừa trò chuyện vừa chờ đồ chín.",
+        "simpleZh": "太阳刚刚落山，很多城市的老街两边就会支起小灯，卖烤串、煎饼和凉粉，下班放学的年轻人常在摊位前边聊边等出锅。。",
+        "simplePinyin": "tàiyang gānggāng luò shān, hěn duō chéngshì de lǎo jiē liǎng biān jiù huì zhī qǐ xiǎo dēng, mài kǎo chuàn, jiān bǐng hé liáng fěn, xiàbān fàngxué de niánqīng rén cháng zài tān wèi qián biān liáo biān děng chū guō.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Nông thôn và nhịp sống chậm: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_017.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-058",
+    "collection": "culture_discovery",
+    "domainTag": "transport",
+    "domainLabelVi": "Tàu cao tốc",
+    "hskLevel": 3,
+    "titleZh": "为什么很多人出行更喜欢坐高铁？（视角 12）",
+    "titlePinyin": "wèi shénme hěn duō rén chūxíng gèng xǐhuan zuò gāotiě? （shì jiǎo 12）",
+    "titleVi": "Vì sao nhiều người thích đi lại bằng tàu cao tốc? (Giao lưu văn hóa Việt Nam - Trung Quốc)",
+    "premiseVi": "Góc nhìn đa dạng tại Giao lưu văn hóa Việt Nam - Trung Quốc (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "高铁站大多建在城市附近，进站安检快、车厢平稳安静，而且车上手机信号和电源插座用起来也很方便。",
+        "pinyin": "gāotiě zhàn dàduō jiàn zài chéngshì fùjìn, jìn zhàn ānjiǎn kuài, chēxiāng píng wěn ānjìng, érqiě chē shàng shǒujī xìnhào hé diànyuán chāzuò yòng qǐlái yě hěn fāngbiàn.",
+        "vi": "Ga tàu cao tốc thường nằm gần thành phố, soát vé nhanh, toa tàu êm yên tĩnh, sóng điện thoại và ổ cắm điện trên tàu dùng cũng rất tiện.",
+        "simpleZh": "高铁站大多建在城市附近，进站安检快、车厢平稳安静，而且车上手机信号和电源插座用起来也很方便。。",
+        "simplePinyin": "gāotiě zhàn dàduō jiàn zài chéngshì fùjìn, jìn zhàn ānjiǎn kuài, chēxiāng píng wěn ānjìng, érqiě chē shàng shǒujī xìnhào hé diànyuán chāzuò yòng qǐlái yě hěn fāngbiàn.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Giao lưu văn hóa Việt Nam - Trung Quốc: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_018.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-059",
+    "collection": "culture_discovery",
+    "domainTag": "festivals",
+    "domainLabelVi": "So sánh văn hóa Việt - Trung",
+    "hskLevel": 4,
+    "titleZh": "越南和中国都有春节与中秋，有什么相同和不同？（视角 12）",
+    "titlePinyin": "yuè nán hé Zhōngguó dōu yǒu chūn jié yǔ zhōng qiū, yǒu shénme xiāngtóng hé bùtóng? （shì jiǎo 12）",
+    "titleVi": "Việt Nam và Trung Quốc đều có Tết Nguyên Đán và Trung Thu, giống và khác gì? (Thư pháp và chữ viết hiện đại)",
+    "premiseVi": "Góc nhìn đa dạng tại Thư pháp và chữ viết hiện đại (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "两边都重视一家人团聚吃年夜饭、中秋赏月，不过食物、民间装饰和过节的细节各有地方特色，例如越南过年吃方粽，中国北方常包饺子。",
+        "pinyin": "liǎng biān dōu zhòngshì yī jiārén tuán jù chī niányèfàn, zhōng qiū shǎng yuè, búguò shíwù, mínjiān zhuāngshì hé guòjié de xìjié gè yǒu dìfang tèsè, lìrú yuè nán guònián chī fāng zòng, Zhōngguó běifāng cháng bāo jiǎozi.",
+        "vi": "Hai bên đều coi trọng sum họp ăn cơm tất niên và ngắm trăng Trung Thu, nhưng món ăn, trang trí dân gian và chi tiết đón lễ đều mang bản sắc riêng, như Việt Nam gói bánh chưng còn miền Bắc Trung Quốc hay gói sủi cảo.",
+        "simpleZh": "两边都重视一家人团聚吃年夜饭、中秋赏月，不过食物、民间装饰和过节的细节各有地方特色，例如越南过年吃方粽，中国北方常包饺子。。",
+        "simplePinyin": "liǎng biān dōu zhòngshì yī jiārén tuán jù chī niányèfàn, zhōng qiū shǎng yuè, búguò shíwù, mínjiān zhuāngshì hé guòjié de xìjié gè yǒu dìfang tèsè, lìrú yuè nán guònián chī fāng zòng, Zhōngguó běifāng cháng bāo jiǎozi.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Thư pháp và chữ viết hiện đại: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_019.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cdisc-060",
+    "collection": "culture_discovery",
+    "domainTag": "school",
+    "domainLabelVi": "Văn hóa tự học",
+    "hskLevel": 3,
+    "titleZh": "大学校园里的深夜自习室（视角 12）",
+    "titlePinyin": "dàxué xiàoyuán lǐ de shēnyè zìxí shì （shì jiǎo 12）",
+    "titleVi": "Phòng tự học khuya trong khuôn viên đại học (Công nghệ thanh toán và đời sống số)",
+    "premiseVi": "Góc nhìn đa dạng tại Công nghệ thanh toán và đời sống số (không khái quát hóa phiến diện).",
+    "coreSentences": [
+      {
+        "index": 0,
+        "zh": "每到考前两周，教学楼亮灯到深夜。大家各自带着保温杯和笔记安静复习，不用彼此打招呼也觉得挺有陪伴感。",
+        "pinyin": "měi dào kǎo qián liǎng zhōu, jiàoxué lóu liàng dēng dào shēnyè. dàjiā gèzì dài zhe bǎo wēn bēi hé bǐjì ānjìng fùxí, bú yòng bǐcǐ dǎ zhāo hū yě juéde tǐng yǒu péibàn gǎn.",
+        "vi": "Cứ trước kỳ thi hai tuần, giảng đường sáng đèn tới khuya. Mỗi người tự mang bình giữ nhiệt và sổ ghi chép ôn lặng lẽ, chẳng cần chào nhau cũng thấy có cảm giác đồng hành.",
+        "simpleZh": "每到考前两周，教学楼亮灯到深夜。大家各自带着保温杯和笔记安静复习，不用彼此打招呼也觉得挺有陪伴感。。",
+        "simplePinyin": "měi dào kǎo qián liǎng zhōu, jiàoxué lóu liàng dēng dào shēnyè. dàjiā gèzì dài zhe bǎo wēn bēi hé bǐjì ānjìng fùxí, bú yòng bǐcǐ dǎ zhāo hū yě juéde tǐng yǒu péibàn gǎn.."
+      },
+      {
+        "index": 1,
+        "zh": "不同城市和年代的习惯各不相同，亲自了解具体语境比概括下定论更准确。",
+        "pinyin": "bùtóng chéngshì hé niándài de xíguàn gè bù xiāngtóng, qīnzì liǎojiě jùtǐ yǔ jìng bǐ gàikuò xià dìng lùn gèng zhǔnquè.",
+        "vi": "Thói quen ở mỗi thành phố và thế hệ đều khác nhau; tìm hiểu đúng bối cảnh cụ thể luôn chính xác hơn quy chụp chung."
+      }
+    ],
+    "deeperScienceOrContextVi": "Bối cảnh văn hóa thực tế tại Công nghệ thanh toán và đời sống số: sự đa dạng theo vùng miền, độ tuổi và thói quen sinh hoạt hiện đại.",
+    "keyChunks": [
+      {
+        "zh": "地方特色",
+        "pinyin": "dìfang tèsè",
+        "vi": "nét đặc sắc địa phương"
+      },
+      {
+        "zh": "各不相同",
+        "pinyin": "gè bù xiāngtóng",
+        "vi": "mỗi nơi mỗi khác"
+      }
+    ],
+    "assetPath": "/assets/conversations/scenes/sc_020.svg",
+    "sourceLabel": "Tài liệu văn hóa đối chiếu đa vùng miền (automated_checked)",
+    "discussionPrompt": {
+      "zh": "在你的城市，人们有哪些类似的日常习惯？",
+      "pinyin": "zài nǐ de chéngshì, rénmen yǒu nǎxiē lèisì de rìcháng xíguàn?",
+      "vi": "Ở thành phố của bạn, mọi người có những thói quen hằng ngày nào tương tự?"
+    },
+    "provenance": {
+      "sourceId": "hanpath-discovery-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  }
+]

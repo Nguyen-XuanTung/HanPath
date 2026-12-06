@@ -3,13 +3,18 @@ import { Link } from "react-router-dom";
 import {
   AlertTriangle,
   ArrowRight,
+  BookMarked,
+  BookOpen,
   Brain,
   ChevronDown,
+  GraduationCap,
+  HelpCircle,
   Play,
   SlidersHorizontal,
-  Sparkles
+  Sparkles,
+  Video
 } from "lucide-react";
-import { db, type LessonProgressRecord } from "@db/hanpathDb";
+import { db, type ContentStateRecord, type LessonProgressRecord, type UserTemplateRecord } from "@db/hanpathDb";
 import { DAILY_DURATION_PRESETS } from "@domain/daily-chinese/dailySessionEngine";
 import { SKILL_DIMENSION_LABELS_VI } from "@domain/fsrs/fsrsEngine";
 import type { ErrorEntry, FSRSCardState, HskLevel } from "@domain/schemas";
@@ -25,6 +30,44 @@ interface SavedDailyProgress {
   totalSteps: number;
 }
 
+interface FeaturedTodayBundle {
+  playbooks: Array<{
+    id: string;
+    hskLevel: number;
+    titleVi: string;
+    zh: string;
+    pinyin: string;
+    vi: string;
+    patternZh: string;
+  }>;
+  stories: Array<{
+    id: string;
+    hskLevel: number;
+    titleZh: string;
+    titlePinyin: string;
+    titleVi: string;
+    introVi: string;
+    genre: string;
+  }>;
+  videos: Array<{
+    id: string;
+    hskLevel: number;
+    youtubeVideoId: string;
+    titleZh: string;
+    titleVi: string;
+    channelName: string;
+    topicTag: string;
+  }>;
+  whatIfs: Array<{
+    id: string;
+    hskLevel: number;
+    titleZh: string;
+    titlePinyin: string;
+    titleVi: string;
+    domainLabelVi: string;
+  }>;
+}
+
 interface DashboardSnapshot {
   dueCardsCount: number;
   exposedCount: number;
@@ -38,6 +81,8 @@ interface DashboardSnapshot {
   savedDaily: SavedDailyProgress | null;
   examAttemptsCount: number;
   hasPlacement: boolean;
+  recentMediaState: ContentStateRecord | null;
+  fallbackTemplate: UserTemplateRecord | null;
 }
 
 function readSavedDailyProgress(todayKey: string): SavedDailyProgress | null {
@@ -67,6 +112,7 @@ export const DashboardPage: React.FC = () => {
       ? prefs.dailyMinutes
       : 15
   );
+  const [featured, setFeatured] = useState<FeaturedTodayBundle | null>(null);
   const [snap, setSnap] = useState<DashboardSnapshot>({
     dueCardsCount: 0,
     exposedCount: 0,
@@ -79,20 +125,30 @@ export const DashboardPage: React.FC = () => {
     inProgressLesson: null,
     savedDaily: null,
     examAttemptsCount: 0,
-    hasPlacement: false
+    hasPlacement: false,
+    recentMediaState: null,
+    fallbackTemplate: null
   });
 
   useEffect(() => {
     let active = true;
     const todayKey = new Date().toISOString().slice(0, 10);
     const nowIso = new Date().toISOString();
+    void fetch("/data/discovery/featured-today.json")
+      .then((r) => (r.ok ? (r.json() as Promise<FeaturedTodayBundle>) : null))
+      .then((data) => {
+        if (active && data) setFeatured(data);
+      })
+      .catch(() => undefined);
     void Promise.all([
       db.fsrsCards.toArray(),
       db.errors.toArray(),
       db.lessonProgress.toArray(),
       db.examAttempts.toArray(),
-      db.placements.count()
-    ]).then(([cards, errors, lessons, exams, placementCount]) => {
+      db.placements.count(),
+      db.contentStates.toArray(),
+      db.userTemplates.filter((t) => !t.archived).toArray()
+    ]).then(([cards, errors, lessons, exams, placementCount, cStates, uTemplates]) => {
       if (!active) return;
       const due = cards.filter((c: FSRSCardState) => c.dueAt <= nowIso).length;
       const exposedEntities = new Set(cards.map((c) => `${c.entityType}:${c.entityId}`));
@@ -143,6 +199,13 @@ export const DashboardPage: React.FC = () => {
           .filter((l) => l.completedAt === null)
           .sort((a, b) => b.lastStudiedAt.localeCompare(a.lastStudiedAt))[0] ?? null;
 
+      const recentMediaState =
+        cStates
+          .filter((s) => s.consumptionStatus === "reading" || s.consumptionStatus === "watching")
+          .sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))[0] ?? null;
+      const fallbackTemplate =
+        uTemplates.find((t) => t.isFallback) ?? uTemplates[0] ?? null;
+
       setSnap({
         dueCardsCount: due,
         exposedCount: exposedEntities.size,
@@ -155,7 +218,9 @@ export const DashboardPage: React.FC = () => {
         inProgressLesson,
         savedDaily: readSavedDailyProgress(todayKey),
         examAttemptsCount: exams.length,
-        hasPlacement: placementCount > 0
+        hasPlacement: placementCount > 0,
+        recentMediaState,
+        fallbackTemplate
       });
     });
     return () => {
@@ -186,6 +251,40 @@ export const DashboardPage: React.FC = () => {
           ) : null
         }
       />
+
+      {/* 3 lối vào nhanh rõ ràng */}
+      <section aria-label="Ba lối vào chính hôm nay" className="grid gap-2.5 sm:grid-cols-3">
+        <Link
+          to={`/study-plan?mode=daily&mins=${selectedMins}`}
+          className="flex min-h-[54px] items-center justify-between rounded-xl border border-[var(--brand-jade)]/40 bg-[var(--brand-jade-soft)]/30 px-3.5 py-2.5 text-xs font-semibold text-[var(--text-primary)] hover:border-[var(--brand-jade)]"
+        >
+          <span className="inline-flex items-center gap-2">
+            <Sparkles className="h-4 w-4 shrink-0 text-[var(--brand-jade)]" />
+            <span>Học tiếng Trung ({selectedMins}p)</span>
+          </span>
+          <ArrowRight className="h-3.5 w-3.5 text-[var(--brand-jade)]" />
+        </Link>
+        <Link
+          to="/hsk-hub"
+          className="flex min-h-[54px] items-center justify-between rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3.5 py-2.5 text-xs font-semibold text-[var(--text-primary)] hover:border-[var(--brand-jade)]"
+        >
+          <span className="inline-flex items-center gap-2">
+            <GraduationCap className="h-4 w-4 shrink-0 text-[var(--brand-jade)]" />
+            <span>Luyện HSK {prefs.currentEstimatedLevel} & Bộ khung</span>
+          </span>
+          <ArrowRight className="h-3.5 w-3.5 text-[var(--text-muted)]" />
+        </Link>
+        <Link
+          to="/discover"
+          className="flex min-h-[54px] items-center justify-between rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3.5 py-2.5 text-xs font-semibold text-[var(--text-primary)] hover:border-[var(--brand-jade)]"
+        >
+          <span className="inline-flex items-center gap-2">
+            <BookOpen className="h-4 w-4 shrink-0 text-[var(--brand-jade)]" />
+            <span>Đọc truyện hoặc xem video</span>
+          </span>
+          <ArrowRight className="h-3.5 w-3.5 text-[var(--text-muted)]" />
+        </Link>
+      </section>
 
       {/* 1. Hôm nay học gì: Bắt đầu Daily Chinese trong 1 đến 2 thao tác */}
       <Card className="space-y-3 border-[var(--brand-jade)]/45 bg-[var(--brand-jade-soft)]/30">
@@ -362,6 +461,119 @@ export const DashboardPage: React.FC = () => {
           </Link>
         </div>
       </Card>
+
+      {/* 5. Bộ khung cá nhân + Khám phá nhẹ nhàng hôm nay */}
+      <div className="grid gap-3.5 md:grid-cols-2">
+        <Card className="flex flex-col justify-between gap-3">
+          <div className="space-y-1.5">
+            <div className="flex items-center justify-between">
+              <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--brand-jade)]">
+                <BookMarked className="h-4 w-4" />
+                Bộ khung cá nhân dự phòng
+              </span>
+              <Badge tone="jade">HSK {snap.fallbackTemplate?.hskLevel ?? prefs.currentEstimatedLevel}</Badge>
+            </div>
+            {snap.fallbackTemplate ? (
+              <>
+                <p className="text-sm font-bold">{snap.fallbackTemplate.titleVi}</p>
+                <p className="font-hanzi text-base font-semibold text-[var(--text-primary)]">
+                  {snap.fallbackTemplate.zh}
+                </p>
+                <p className="text-xs text-[var(--text-secondary)]">{snap.fallbackTemplate.vi}</p>
+              </>
+            ) : featured?.playbooks[0] ? (
+              <>
+                <p className="text-sm font-bold">{featured.playbooks[0].titleVi}</p>
+                <p className="font-hanzi text-base font-semibold text-[var(--text-primary)]">
+                  {featured.playbooks[0].zh}
+                </p>
+                <p className="text-xs font-medium text-[var(--brand-jade)]">{featured.playbooks[0].pinyin}</p>
+                <p className="text-xs text-[var(--text-secondary)]">{featured.playbooks[0].vi}</p>
+              </>
+            ) : (
+              <p className="text-xs text-[var(--text-secondary)]">
+                Mở Playbook để chọn một khung câu mặc định và 42 câu chuyện cá nhân.
+              </p>
+            )}
+          </div>
+          <Link to="/playbook">
+            <Button size="sm" variant="secondary" className="min-h-[40px] w-full justify-between">
+              <span>Mở My Chinese Playbook</span>
+              <ArrowRight className="h-4 w-4" />
+            </Button>
+          </Link>
+        </Card>
+
+        <Card className="flex flex-col justify-between gap-3">
+          <div className="min-w-0 space-y-2">
+            <div className="flex items-center justify-between">
+              <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--brand-jade)]">
+                <Video className="h-4 w-4" />
+                Nội dung thú vị hôm nay
+              </span>
+              <Link to="/discover" className="text-xs font-semibold text-[var(--brand-jade)] hover:underline">
+                Xem tất cả
+              </Link>
+            </div>
+            {snap.recentMediaState && (
+              <Link
+                to={
+                  snap.recentMediaState.contentType === "video"
+                    ? `/watch/${snap.recentMediaState.contentId}`
+                    : `/stories/${snap.recentMediaState.contentId}`
+                }
+                className="block truncate rounded-lg border border-[var(--brand-jade)]/40 bg-[var(--brand-jade-soft)]/25 p-2 text-xs font-medium"
+              >
+                Tiếp tục nội dung đang xem/đọc ({snap.recentMediaState.contentId})
+              </Link>
+            )}
+            {featured && (
+              <div className="min-w-0 space-y-1.5 text-xs">
+                {featured.stories[0] && (
+                  <Link
+                    to={`/stories/${featured.stories[0].id}`}
+                    className="flex min-w-0 items-center justify-between gap-2 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-2.5 py-2 hover:border-[var(--brand-jade)]"
+                  >
+                    <span className="min-w-0 flex-1 truncate font-medium">
+                      Truyện: {featured.stories[0].titleVi}
+                    </span>
+                    <Badge tone="neutral" className="shrink-0">HSK {featured.stories[0].hskLevel}</Badge>
+                  </Link>
+                )}
+                {featured.videos[0] && (
+                  <Link
+                    to={`/watch/${featured.videos[0].id}`}
+                    className="flex min-w-0 items-center justify-between gap-2 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-2.5 py-2 hover:border-[var(--brand-jade)]"
+                  >
+                    <span className="min-w-0 flex-1 truncate font-medium">
+                      Video: {featured.videos[0].titleVi}
+                    </span>
+                    <Badge tone="neutral" className="shrink-0">HSK {featured.videos[0].hskLevel}</Badge>
+                  </Link>
+                )}
+                {featured.whatIfs[0] && (
+                  <Link
+                    to={`/what-if?id=${featured.whatIfs[0].id}`}
+                    className="flex min-w-0 items-center justify-between gap-2 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-2.5 py-2 hover:border-[var(--brand-jade)]"
+                  >
+                    <span className="inline-flex min-w-0 flex-1 items-center gap-1 font-medium">
+                      <HelpCircle className="h-3.5 w-3.5 shrink-0 text-[var(--brand-jade)]" />
+                      <span className="truncate">{featured.whatIfs[0].titleVi}</span>
+                    </span>
+                    <Badge tone="amber" className="shrink-0">What If</Badge>
+                  </Link>
+                )}
+              </div>
+            )}
+          </div>
+          <Link to="/think-in-chinese">
+            <Button size="sm" variant="secondary" className="min-h-[40px] w-full justify-between">
+              <span>Hiểu trực tiếp theo ngữ cảnh (7 lớp)</span>
+              <ArrowRight className="h-4 w-4" />
+            </Button>
+          </Link>
+        </Card>
+      </div>
 
       {/* Thống kê chi tiết và lộ trình HSK 1 đến 6 thu gọn mặc định */}
       <details className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4">

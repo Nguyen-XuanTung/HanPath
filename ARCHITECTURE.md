@@ -21,19 +21,25 @@ src/
     vocabulary/   # 14 chiều luyện tập từ vựng
     workbook/     # Trình tạo tệp PDF 2 mặt khổ A4 (pdf-lib + fontkit)
     writing-evaluator/ # Chẩn đoán 10 nhóm lỗi viết của người Việt và diff từ
-  db/             # Dexie IndexedDB (15 bảng) và sao lưu/khôi phục .hanpath.json (Zod)
-  infrastructure/ # Bộ đồng bộ Supabase tùy chọn (mặc định tắt)
-  ui/             # Giao diện React 19 + Tailwind CSS v4 (30 tuyến đường chức năng)
+  db/             # Dexie IndexedDB v2 (18 bảng: 15 bảng v1 + userTemplates, contentStates, offlinePacks) và sao lưu/khôi phục .hanpath.json (Zod)
+  infrastructure/ # Bộ đồng bộ Cloudflare D1/Supabase tùy chọn (mặc định tắt) và bộ nạp phân mảnh từ điển
+  ui/             # Giao diện React 19 + Tailwind CSS v4 (38 tuyến đường, 4 tab di động Hôm nay / Luyện HSK / Khám phá / Của tôi)
 server/           # Máy chủ Hono cục bộ (127.0.0.1:8787) bảo vệ khóa Gemini API
-public/data/      # Dữ liệu JSON tĩnh đã kiểm định schema và pypinyin
+worker/           # Cloudflare Worker tĩnh + tiêu đề bảo mật (Referrer-Policy: strict-origin-when-cross-origin, CSP tương thích YouTube iframe)
+public/data/      # Dữ liệu JSON tĩnh HSK 1-6, Playbook (/playbook/*), Discovery (/discovery/*) và chỉ mục tìm kiếm (/search/*)
 public/fonts/     # Font tĩnh SIL OFL 1.1 (LXGWWenKai-HSK.ttf, NotoSans-Static)
 ```
 
 ## 2. Tầng lưu trữ dữ liệu cục bộ (IndexedDB + PWA)
 
-- **15 bảng Dexie (`HanPathDatabase`)**: `preferences`, `fsrsCards`, `errors`, `placements`, `lessonProgress`, `hanziPractice`, `writingSubmissions`, `speakingSessions`, `readingHistory`, `examAttempts`, `externalListening`, `customDictionary`, `notes`, `bookmarks`, `studyLogs`.
-- **Chiến lược bộ nhớ đệm PWA (`vite-plugin-pwa`)**: Precache mã ứng dụng (`dist/sw.js`), runtime cache `CacheFirst` cho `/data/*.json` và `/fonts/*`, kèm nút tải trước 1 chạm trong Cài đặt.
-- **Sao lưu kiểm định schema**: Hàm `exportBackup` và `importBackup` trong `src/db/backup.ts` xác thực toàn bộ tệp `.hanpath.json` bằng Zod trước khi ghi vào IndexedDB.
+- **18 bảng Dexie v2 (`HanPathDatabase`)**:
+  - 15 bảng v1 giữ nguyên vẹn lược đồ và chỉ mục: `preferences`, `fsrsCards`, `errors`, `placements`, `lessonProgress`, `hanziPractice`, `writingSubmissions`, `speakingSessions`, `readingHistory`, `examAttempts`, `externalListening`, `customDictionary`, `notes`, `bookmarks`, `studyLogs`.
+  - 3 bảng v2 bổ sung cho cá nhân hóa và theo dõi nội dung: `userTemplates` (lưu khung cá nhân kèm `previousVersions` để khôi phục), `contentStates` (trạng thái đọc/xem riêng biệt, không đánh dấu đã đọc chỉ vì mở trang), `offlinePacks` (ghi nhận gói dữ liệu tải sẵn cho trình duyệt).
+- **Chiến lược bộ nhớ đệm PWA (`vite-plugin-pwa`)**: Precache mã ứng dụng (`dist/sw.js`), runtime cache `CacheFirst` cho `/data/*.json` và `/fonts/*`, kèm nút tải trước 1 chạm trong Cài đặt và Quản lý gói ngoại tuyến tại `/me`.
+- **Sao lưu kiểm định schema**: Hàm `exportBackup`, `importBackup` (`src/db/backup.ts`) và `mergeBackups` (`src/domain/sync/backupMerge.ts`) duy trì `schemaVersion: 1` tương thích ngược để khôi phục an toàn tệp `.hanpath.json`.
+- **Tầng Playbook, Ngữ cảnh và Tìm kiếm (`src/domain/playbook/`, `src/domain/search/`)**:
+  - `templateSlotValidator.ts`: bắt lỗi ghép câu (`二` vs `两`, `本` vs `杯` vs `件`, trật tự nơi chốn trước động từ, động từ ly hợp) kèm lưu ý giới hạn trung thực của bộ quy tắc.
+  - `globalSearchEngine.ts`: chỉ mục hợp nhất (Từ vựng 5.400 mục + `index-core.json` + `index-media.json`), chuẩn hóa tiếng Việt không dấu `đ -> d`, Pinyin theo âm tiết/thanh số (`ba3` -> `把`), hỗ trợ ánh xạ ý định tự nhiên.
 
 ## 3. Tầng xuất bản PDF đa hệ chữ
 

@@ -16,10 +16,12 @@ import {
 import { evaluateChineseWriting } from "@domain/writing-evaluator/writingEvaluator";
 import type {
   ConfusableGroup,
+  ContextualChunk,
   ErrorEntry,
   FSRSCardState,
   HanziEntry,
   ReadingPassage,
+  SentencePlaybookGroup,
   SkillDimension,
   TranslationItem,
   VocabEntry
@@ -68,6 +70,8 @@ export const DailyReviewPage: React.FC = () => {
   const [confusables, setConfusables] = useState<ConfusableGroup[]>([]);
   const [translations, setTranslations] = useState<TranslationItem[]>([]);
   const [readings, setReadings] = useState<ReadingPassage[]>([]);
+  const [chunkMap, setChunkMap] = useState<Map<string, ContextualChunk>>(new Map());
+  const [playbookMap, setPlaybookMap] = useState<Map<string, SentencePlaybookGroup>>(new Map());
   const [errors, setErrors] = useState<ErrorEntry[]>([]);
   const [recallInput, setRecallInput] = useState("");
   const [selectedOption, setSelectedOption] = useState("");
@@ -91,8 +95,14 @@ export const DailyReviewPage: React.FC = () => {
         .catch(() => [] as TranslationItem[]),
       fetch("/data/readings.json")
         .then((r) => (r.ok ? (r.json() as Promise<ReadingPassage[]>) : []))
-        .catch(() => [] as ReadingPassage[])
-    ]).then(([c, errs, vocabs, hanzis, confs, trans, rds]) => {
+        .catch(() => [] as ReadingPassage[]),
+      fetch("/data/discovery/chunks-index.json")
+        .then((r) => (r.ok ? (r.json() as Promise<ContextualChunk[]>) : []))
+        .catch(() => [] as ContextualChunk[]),
+      fetch("/data/playbook/sentence-playbook.json")
+        .then((r) => (r.ok ? (r.json() as Promise<SentencePlaybookGroup[]>) : []))
+        .catch(() => [] as SentencePlaybookGroup[])
+    ]).then(([c, errs, vocabs, hanzis, confs, trans, rds, chs, pbs]) => {
       setCards(c);
       setErrors(errs);
       setVocabMap(new Map(vocabs.map((v) => [v.id, v])));
@@ -100,6 +110,8 @@ export const DailyReviewPage: React.FC = () => {
       setConfusables(confs);
       setTranslations(trans);
       setReadings(rds);
+      setChunkMap(new Map(chs.map((ch) => [ch.id, ch])));
+      setPlaybookMap(new Map(pbs.map((pb) => [pb.id, pb])));
     });
   }, []);
 
@@ -185,6 +197,10 @@ export const DailyReviewPage: React.FC = () => {
       : currentVocab
       ? hanziMap.get(currentVocab.componentChars[0] ?? "")
       : undefined;
+  const currentChunk =
+    currentCard && currentCard.entityType === "chunk" ? chunkMap.get(currentCard.entityId) : undefined;
+  const currentPlaybook =
+    currentCard && currentCard.entityType === "playbook" ? playbookMap.get(currentCard.entityId) : undefined;
 
   const vocabPool = useMemo(() => Array.from(vocabMap.values()), [vocabMap]);
 
@@ -254,7 +270,11 @@ export const DailyReviewPage: React.FC = () => {
   }, [currentVocab, vocabPool]);
 
   const verifyCurrentDimensionInput = () => {
-    if (!currentCard || !currentVocab) return;
+    if (!currentCard || (!currentVocab && !currentChunk && !currentPlaybook && !currentHanzi)) return;
+    if (!currentVocab) {
+      setRevealed(true);
+      return;
+    }
     const dim = currentCard.dimension;
 
     if (dim === "pinyin_recall") {
@@ -389,6 +409,43 @@ export const DailyReviewPage: React.FC = () => {
 
   const renderCardBody = () => {
     if (!currentCard) return null;
+    if (!currentVocab && currentChunk) {
+      return (
+        <div className="space-y-2 text-center">
+          <Badge tone="jade">Cụm từ theo ngữ cảnh</Badge>
+          <p className="text-xs text-[var(--text-muted)]">
+            {currentCard.dimension === "meaning_recall"
+              ? "Nhớ lại cụm tiếng Trung diễn đạt ý sau:"
+              : "Đọc cả cụm và nhớ lại nghĩa theo ngữ cảnh (không dịch từng chữ):"}
+          </p>
+          {currentCard.dimension === "meaning_recall" ? (
+            <p className="text-xl font-semibold">{currentChunk.idiomaticVi}</p>
+          ) : (
+            <p className="font-hanzi text-4xl font-medium">{currentChunk.zh}</p>
+          )}
+        </div>
+      );
+    }
+
+    if (!currentVocab && currentPlaybook) {
+      const t1 = currentPlaybook.tiers[0];
+      return (
+        <div className="space-y-2 text-center">
+          <Badge tone="amber">Bộ khung Playbook: {currentPlaybook.functionLabelVi}</Badge>
+          <p className="text-xs text-[var(--text-muted)]">
+            {currentCard.dimension === "meaning_recall" || currentCard.dimension === "active_production"
+              ? `Nhớ lại khung câu cho mục đích "${currentPlaybook.titleVi}":`
+              : "Nhìn khung câu và đặt lại một biến thể đúng trật tự từ:"}
+          </p>
+          {currentCard.dimension === "meaning_recall" ? (
+            <p className="text-base font-semibold">{currentPlaybook.titleVi}</p>
+          ) : (
+            <p className="font-hanzi text-2xl font-semibold">{t1.patternZh}</p>
+          )}
+        </div>
+      );
+    }
+
     if (!currentVocab && currentHanzi) {
       return (
         <div className="space-y-3 text-center">
@@ -669,7 +726,7 @@ export const DailyReviewPage: React.FC = () => {
         ))}
       </Card>
 
-      {currentCard && (currentVocab || currentHanzi) ? (
+      {currentCard && (currentVocab || currentHanzi || currentChunk || currentPlaybook) ? (
         <Card className="mx-auto max-w-2xl space-y-5">
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border-subtle)] pb-3">
             <div className="flex flex-wrap items-center gap-2">
@@ -796,6 +853,49 @@ export const DailyReviewPage: React.FC = () => {
                       size="sm"
                     />
                   )}
+                </div>
+              ) : currentChunk ? (
+                <div className="space-y-3 rounded-lg bg-[var(--bg-canvas)] p-4">
+                  <ChineseTextBlock
+                    label="Cụm từ ngữ cảnh"
+                    zh={currentChunk.zh}
+                    pinyin={currentChunk.pinyin}
+                    vi={currentChunk.idiomaticVi}
+                    mode="full"
+                    allowModeToggle
+                    showAudio
+                    size="lg"
+                  />
+                  {currentChunk.literalTrapVi && (
+                    <p className="text-xs text-[var(--accent-seal)]">
+                      Tránh dịch từng chữ: {currentChunk.literalTrapVi}
+                    </p>
+                  )}
+                  <ChineseTextBlock
+                    label="Ví dụ chuyển hóa"
+                    zh={currentChunk.primaryExample.zh}
+                    pinyin={currentChunk.primaryExample.pinyin}
+                    vi={currentChunk.primaryExample.vi}
+                    mode="full"
+                    showAudio
+                    size="sm"
+                  />
+                </div>
+              ) : currentPlaybook ? (
+                <div className="space-y-3 rounded-lg bg-[var(--bg-canvas)] p-4">
+                  <ChineseTextBlock
+                    label={`Khung: ${currentPlaybook.titleVi}`}
+                    zh={currentPlaybook.tiers[0].exampleZh}
+                    pinyin={currentPlaybook.tiers[0].examplePinyin}
+                    vi={currentPlaybook.tiers[0].exampleVi}
+                    mode="full"
+                    allowModeToggle
+                    showAudio
+                    size="md"
+                  />
+                  <p className="text-xs text-[var(--text-secondary)]">
+                    Khung: <span className="font-hanzi font-semibold">{currentPlaybook.tiers[0].patternZh}</span>. {currentPlaybook.coreRuleVi}
+                  </p>
                 </div>
               ) : (
                 currentHanzi && (

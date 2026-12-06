@@ -1,0 +1,5162 @@
+[
+  {
+    "id": "cpb-001",
+    "situationTag": "greeting",
+    "titleVi": "Chào hỏi gặp lại hàng ngày",
+    "hskLevel": 1,
+    "register": "casual",
+    "contextVi": "Hai bạn học tình cờ gặp nhau ở cổng thư viện buổi sáng",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "早啊！你这么早就来图书馆啦？",
+      "pinyin": "zǎo a! nǐ zhème zǎo jiù lái túshūguǎn la?",
+      "vi": "Chào buổi sáng! Sao nay cậu tới thư viện sớm thế?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "早啊！你这么早就来图书馆啦？",
+        "pinyin": "zǎo a! nǐ zhème zǎo jiù lái túshūguǎn la?",
+        "vi": "Chào buổi sáng! Sao nay cậu tới thư viện sớm thế?"
+      },
+      {
+        "speaker": "B",
+        "zh": "嗯，今天上午没课，我先把作业写完。你呢？",
+        "pinyin": "ń, jīntiān shàngwǔ méi kè, wǒ xiān bǎ zuòyè xiě wán. nǐ ne?",
+        "vi": "Ừ, sáng nay không có tiết, tớ làm xong bài tập trước đã. Còn cậu?"
+      },
+      {
+        "speaker": "A",
+        "zh": "我来借两本汉语故事书，顺便占个安静座位。",
+        "pinyin": "wǒ lái jiè liǎng běn Hànyǔ gùshi shū, shùnbiàn zhàn gè ānjìng zuòwèi.",
+        "vi": "Tớ tới mượn hai cuốn truyện tiếng Trung, tiện thể giữ chỗ yên tĩnh."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "听说下周考试时间改了，你知道吗？",
+        "pinyin": "tīngshuō xià zhōu kǎoshì shíjiān gǎi le, nǐ zhīdao ma?",
+        "vi": "Nghe nói tuần sau lịch thi đổi rồi, cậu biết chưa?"
+      },
+      "suggestedReply": {
+        "zh": "真的吗？我在学校通知里还没看到呢。",
+        "pinyin": "zhēn de ma? wǒ zài xuéxiào tōngzhī lǐ háiméi kàn dào ne.",
+        "vi": "Thật không? Tớ vẫn chưa thấy trên thông báo trường đâu."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "我刚才没说明白，简单来说……",
+      "pinyin": "wǒ gāngcái méi shuōmíng bái, jiǎndān lái shuō ……",
+      "vi": "Vừa nãy mình nói chưa rõ, nói gọn lại là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-002",
+    "situationTag": "meet_people",
+    "titleVi": "Làm quen bạn mới ở câu lạc bộ",
+    "hskLevel": 1,
+    "register": "polite",
+    "contextVi": "Gặp một người bạn mới trong buổi giao lưu sinh viên",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "你好，我是越南来的学生，叫阿明。请问你怎么称呼？",
+      "pinyin": "nǐhǎo, wǒ shì yuè nán lái de xuéshēng, jiào ā míng. qǐngwèn nǐ zěnme chēnghu?",
+      "vi": "Chào bạn, mình là sinh viên Việt Nam, tên Minh. Xin hỏi bạn tên gì?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "你好，我是越南来的学生，叫阿明。请问你怎么称呼？",
+        "pinyin": "nǐhǎo, wǒ shì yuè nán lái de xuéshēng, jiào ā míng. qǐngwèn nǐ zěnme chēnghu?",
+        "vi": "Chào bạn, mình là sinh viên Việt Nam, tên Minh. Xin hỏi bạn tên gì?"
+      },
+      {
+        "speaker": "B",
+        "zh": "你好！我叫小周，在计算机系读大二。",
+        "pinyin": "nǐhǎo! wǒ jiào xiǎo zhōu, zài jìsuànjī xì dú dà èr.",
+        "vi": "Chào bạn! Mình là Tiểu Chu, học năm hai khoa máy tính."
+      },
+      {
+        "speaker": "A",
+        "zh": "真巧，我也很喜欢编程，平时常看技术文章。",
+        "pinyin": "zhēn qiǎo, wǒ yě hěn xǐhuan biān chéng, píngshí cháng kàn jìshù wénzhāng.",
+        "vi": "Trùng hợp quá, mình cũng rất thích lập trình, ngày thường hay đọc bài kỹ thuật."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "方便加个联系方式吗？以后可以一起交流。",
+        "pinyin": "fāngbiàn jiā gè liánxì fāngshì ma? yǐhòu kěyǐ yìqǐ jiāoliú.",
+        "vi": "Có tiện kết bạn liên lạc không? Sau này có thể trao đổi cùng nhau."
+      },
+      "suggestedReply": {
+        "zh": "当然可以，我扫你的二维码吧。",
+        "pinyin": "dāngrán kěyǐ, wǒ sǎo nǐ de èrwéimǎ ba.",
+        "vi": "Tất nhiên rồi, để mình quét mã QR của bạn nhé."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-003",
+    "situationTag": "ask_personal",
+    "titleVi": "Hỏi thăm thông tin cơ bản tự nhiên",
+    "hskLevel": 1,
+    "register": "polite",
+    "contextVi": "Trò chuyện làm quen nhẹ nhàng, không hỏi dồn dập chuyện riêng tư",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "你学汉语多长时间了？发音听起来挺清楚的。",
+      "pinyin": "nǐ xué Hànyǔ duō zhǎng shíjiān le? fāyīn tīng qǐlái tǐng qīngchu de.",
+      "vi": "Bạn học tiếng Trung bao lâu rồi? Phát âm nghe khá rõ đấy."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "你学汉语多长时间了？发音听起来挺清楚的。",
+        "pinyin": "nǐ xué Hànyǔ duō zhǎng shíjiān le? fāyīn tīng qǐlái tǐng qīngchu de.",
+        "vi": "Bạn học tiếng Trung bao lâu rồi? Phát âm nghe khá rõ đấy."
+      },
+      {
+        "speaker": "B",
+        "zh": "大概半年多吧，我现在主要在准备 HSK 2，还得多练习。",
+        "pinyin": "dàgài bàn nián duō ba, wǒ xiànzài zhǔyào zài zhǔnbèi HSK 2, hái dé duō liànxí.",
+        "vi": "Khoảng hơn nửa năm thôi, hiện mình chủ yếu chuẩn bị HSK 2, vẫn cần luyện nhiều."
+      },
+      {
+        "speaker": "A",
+        "zh": "已经很不错了，能用汉语聊天就是很好的开始。",
+        "pinyin": "yǐjīng hěn bú cuò le, néng yòng Hànyǔ liáo tiān jiùshì hěn hǎo de kāishǐ.",
+        "vi": "Vậy là ổn lắm rồi, trò chuyện được bằng tiếng Trung là khởi đầu rất tốt."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "你平时周末一般怎么休息？",
+        "pinyin": "nǐ píngshí zhōumò yìbān zěnme xiūxi?",
+        "vi": "Cuối tuần bình thường bạn hay nghỉ ngơi thế nào?"
+      },
+      "suggestedReply": {
+        "zh": "我一般先运动一会儿，然后看看感兴趣的视频。",
+        "pinyin": "wǒ yìbān xiān yùndòng yíhuìr, ránhòu kàn kàn gǎn xìngqù de shìpín.",
+        "vi": "Mình thường vận động một lát trước, rồi xem video mình thích."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-004",
+    "situationTag": "directions",
+    "titleVi": "Hỏi đường đi bộ gần bến tàu",
+    "hskLevel": 1,
+    "register": "polite",
+    "contextVi": "Hỏi người đi đường tìm cổng sau bảo tàng khoa học",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "打扰一下，请问科技馆的北门往哪边走？",
+      "pinyin": "dǎrǎo yíxià, qǐngwèn kējì guǎn de běi mén wǎng nǎ biān zǒu?",
+      "vi": "Làm phiền chút ạ, xin hỏi cổng bắc Bảo tàng Khoa học đi hướng nào?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "打扰一下，请问科技馆的北门往哪边走？",
+        "pinyin": "dǎrǎo yíxià, qǐngwèn kējì guǎn de běi mén wǎng nǎ biān zǒu?",
+        "vi": "Làm phiền chút ạ, xin hỏi cổng bắc Bảo tàng Khoa học đi hướng nào?"
+      },
+      {
+        "speaker": "B",
+        "zh": "往前直走大概两百米，看到红绿灯以后左转就到了。",
+        "pinyin": "wǎng qián zhí zǒu dàgài liǎng bǎi mǐ, kàn dào hóng-lǜdēng yǐhòu zuǒ zhuǎn jiù dào le.",
+        "vi": "Đi thẳng phía trước khoảng hai trăm mét, thấy đèn giao thông rẽ trái là tới."
+      },
+      {
+        "speaker": "A",
+        "zh": "好的，前面那个路口左转，谢谢您！",
+        "pinyin": "hǎo de, qiánmiàn nàge lùkǒu zuǒ zhuǎn, xièxie nín!",
+        "vi": "Vâng ạ, tới ngã tư phía trước rẽ trái, cảm ơn cô/chú!"
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "不过今天北门好像在修路，可能得从东门进。",
+        "pinyin": "búguò jīntiān běi mén hǎoxiàng zài xiū lù, kěnéng dé cóng dōng mén jìn.",
+        "vi": "Nhưng hôm nay cổng bắc hình như đang sửa đường, có lẽ phải vào từ cổng đông đấy."
+      },
+      "suggestedReply": {
+        "zh": "明白，那我就绕到东门那边去，多谢提醒！",
+        "pinyin": "míngbai, nà wǒ jiù rào dào dōng mén nàbiān qù, duō xiè tíxǐng!",
+        "vi": "Rõ rồi ạ, vậy cháu vòng sang cổng đông, cảm ơn đã nhắc!"
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-005",
+    "situationTag": "taxi",
+    "titleVi": "Đi taxi từ ga tàu về ký túc xá",
+    "hskLevel": 2,
+    "register": "polite",
+    "contextVi": "Trao đổi với tài xế điểm xuống và hóa đơn/tuyến đường",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "师傅您好，去南门大学宿舍楼，谢谢。",
+      "pinyin": "shīfu nín hǎo, qù nán mén dàxué sùshè lóu, xièxie.",
+      "vi": "Chào bác tài, cho cháu về khu ký túc xá cổng nam Đại học, cảm ơn bác."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "师傅您好，去南门大学宿舍楼，谢谢。",
+        "pinyin": "shīfu nín hǎo, qù nán mén dàxué sùshè lóu, xièxie.",
+        "vi": "Chào bác tài, cho cháu về khu ký túc xá cổng nam Đại học, cảm ơn bác."
+      },
+      {
+        "speaker": "B",
+        "zh": "好嘞，系好安全带。走北路还是走高架快一点？",
+        "pinyin": "hǎo lei, jì hǎo ānquándài. zǒu běi lù háishì zǒu gāo jià kuài yì diǎn?",
+        "vi": "Được rồi, thắt dây an toàn nhé. Đi đường Bắc hay đường trên cao nhanh hơn?"
+      },
+      {
+        "speaker": "A",
+        "zh": "现在有点儿堵，麻烦您挑快一点的路走吧。",
+        "pinyin": "xiànzài yǒudiǎnr dǔ, máfan nín tiāo kuài yì diǎn de lù zǒu ba.",
+        "vi": "Giờ hơi kẹt một chút, phiền bác chọn đường nào nhanh hơn ạ."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "前面校门口不能停车，我在路口放你下来行吗？",
+        "pinyin": "qiánmiàn xiào ménkǒu bù néng tíngchē, wǒ zài lùkǒu fàng nǐ xiàlái xíng ma?",
+        "vi": "Trước cổng trường không được đỗ xe, bác thả cháu ngay ngã tư được không?"
+      },
+      "suggestedReply": {
+        "zh": "没问题，我走几步就到了，就在这儿停吧。",
+        "pinyin": "méi wèntí, wǒ zǒu jǐ bù jiù dào le, jiù zài zhèr tíng ba.",
+        "vi": "Không vấn đề gì ạ, cháu đi bộ vài bước là tới, dừng ngay đây được ạ."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-006",
+    "situationTag": "train",
+    "titleVi": "Đi tàu cao tốc & hỏi toa/ghế",
+    "hskLevel": 2,
+    "register": "polite",
+    "contextVi": "Xác nhận giờ tàu và chỗ để hành lý trên tàu",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "请问这趟车是在第五检票口上车吗？",
+      "pinyin": "qǐngwèn zhè tàng chē shì zài dì wǔ jiǎnpiào kǒu shàng chē ma?",
+      "vi": "Xin hỏi chuyến tàu này lên ở cửa soát vé số 5 phải không ạ?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "请问这趟车是在第五检票口上车吗？",
+        "pinyin": "qǐngwèn zhè tàng chē shì zài dì wǔ jiǎnpiào kǒu shàng chē ma?",
+        "vi": "Xin hỏi chuyến tàu này lên ở cửa soát vé số 5 phải không ạ?"
+      },
+      {
+        "speaker": "B",
+        "zh": "对，还有十分钟开始检票，您看车厢号是七号车。",
+        "pinyin": "duì, háiyǒu shífēn zhōng kāishǐ jiǎnpiào, nín kàn chēxiāng hào shì qī hào chē.",
+        "vi": "Đúng rồi, còn mười phút nữa bắt đầu soát vé, toa của bạn là toa số 7."
+      },
+      {
+        "speaker": "A",
+        "zh": "谢谢，我去那边排队等着。",
+        "pinyin": "xièxie, wǒ qù nàbiān páiduì děng zhe.",
+        "vi": "Cảm ơn anh, tôi sang bên kia xếp hàng đợi."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "麻烦让一下，请问 7F 座是不是靠窗的位置？",
+        "pinyin": "máfan ràng yíxià, qǐngwèn 7F zuò shì bú shì kào chuāng de wèizhì?",
+        "vi": "Phiền một chút, xin hỏi ghế 7F có phải chỗ cạnh cửa sổ không?"
+      },
+      "suggestedReply": {
+        "zh": "是的，里面那个靠窗的就是 7F。",
+        "pinyin": "shì de, lǐmiàn nàge kào chuāng de jiùshì 7F.",
+        "vi": "Đúng rồi, ghế bên trong cạnh cửa sổ chính là 7F đấy."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-007",
+    "situationTag": "bus",
+    "titleVi": "Đi xe buýt hỏi trạm xuống",
+    "hskLevel": 1,
+    "register": "polite",
+    "contextVi": "Hỏi bác tài hoặc hành khách trạm xuống thư viện thành phố",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "请问这路车到市图书馆吗？",
+      "pinyin": "qǐngwèn zhè lù chē dào shì túshūguǎn ma?",
+      "vi": "Xin hỏi tuyến xe này có qua Thư viện Thành phố không ạ?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "请问这路车到市图书馆吗？",
+        "pinyin": "qǐngwèn zhè lù chē dào shì túshūguǎn ma?",
+        "vi": "Xin hỏi tuyến xe này có qua Thư viện Thành phố không ạ?"
+      },
+      {
+        "speaker": "B",
+        "zh": "到的，大概还有四站，到时候屏幕会报站。",
+        "pinyin": "dào de, dàgài háiyǒu sì zhàn, dào shíhou píngmù huì bào zhàn.",
+        "vi": "Có tới đấy, còn khoảng bốn trạm nữa, lúc đó màn hình sẽ báo trạm."
+      },
+      {
+        "speaker": "A",
+        "zh": "太好了，谢谢您告诉我。",
+        "pinyin": "tài hǎo le, xièxie nín gàosu wǒ.",
+        "vi": "May quá, cảm ơn bạn đã báo cho mình."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "哎呀，刚才车里人太多，是不是快过站了？",
+        "pinyin": "āiyā, gāngcái chē lǐ rén tài duō, shì bú shì kuài guò zhàn le?",
+        "vi": "Ôi, vừa nãy trên xe đông quá, có phải sắp qua trạm rồi không?"
+      },
+      "suggestedReply": {
+        "zh": "还没到呢，下一站才下，不用着急。",
+        "pinyin": "háiméi dào ne, xià yī zhàn cái xià, bú yòng zháojí.",
+        "vi": "Chưa tới đâu, trạm sau mới xuống, đừng vội."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-008",
+    "situationTag": "order_food",
+    "titleVi": "Đặt món ăn & dặn khẩu vị",
+    "hskLevel": 2,
+    "register": "polite",
+    "contextVi": "Gọi món tại quán ăn bình dân, dặn ít cay không hành",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "老板，我们两个点一份番茄炒蛋和一碗牛肉面。",
+      "pinyin": "lǎobǎn, wǒmen liǎng gè diǎn yī fèn fānqié chǎo dàn hé yī wǎn niú ròu miàn.",
+      "vi": "Ông chủ ơi, hai người bọn em gọi một phần trứng xào cà chua và một bát mì bò."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "老板，我们两个点一份番茄炒蛋和一碗牛肉面。",
+        "pinyin": "lǎobǎn, wǒmen liǎng gè diǎn yī fèn fānqié chǎo dàn hé yī wǎn niú ròu miàn.",
+        "vi": "Ông chủ ơi, hai người bọn em gọi một phần trứng xào cà chua và một bát mì bò."
+      },
+      {
+        "speaker": "B",
+        "zh": "好，面要辣一点还是清淡一点？",
+        "pinyin": "hǎo, miàn yào là yì diǎn háishì qīngdàn yì diǎn?",
+        "vi": "Được, mì ăn cay một chút hay thanh đạm hơn?"
+      },
+      {
+        "speaker": "A",
+        "zh": "微辣就行，另外这碗面请不要放香菜，谢谢。",
+        "pinyin": "wēi là jiù xíng, lìngwài zhè wǎn miàn qǐng bú yào fàng xiāng cài, xièxie.",
+        "vi": "Cay nhẹ thôi ạ, ngoài ra bát mì này xin đừng bỏ rau mùi, cảm ơn."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "不好意思，牛肉面今天刚好卖完了，换排骨面可以吗？",
+        "pinyin": "bù hǎo yìsi, niú ròu miàn jīntiān gānghǎo mài wán le, huàn pái gǔ miàn kěyǐ ma?",
+        "vi": "Xin lỗi, mì bò hôm nay vừa hết mất rồi, đổi sang mì sườn được không?"
+      },
+      "suggestedReply": {
+        "zh": "可以，那就换成排骨面吧，一样不要香菜。",
+        "pinyin": "kěyǐ, nà jiù huàn chéng pái gǔ miàn ba, yíyàng bú yào xiāng cài.",
+        "vi": "Được ạ, vậy đổi sang mì sườn nhé, cũng không rau mùi."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-009",
+    "situationTag": "shopping",
+    "titleVi": "Mua đồ dùng học tập / quần áo",
+    "hskLevel": 2,
+    "register": "polite",
+    "contextVi": "Hỏi kích cỡ và chất liệu ở cửa hàng",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "你好，这件浅蓝色的外套有 M 号吗？",
+      "pinyin": "nǐhǎo, zhè jiàn qiǎn lán sè de wàitào yǒu M hào ma?",
+      "vi": "Chào bạn, chiếc áo khoác màu xanh nhạt này có cỡ M không?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "你好，这件浅蓝色的外套有 M 号吗？",
+        "pinyin": "nǐhǎo, zhè jiàn qiǎn lán sè de wàitào yǒu M hào ma?",
+        "vi": "Chào bạn, chiếc áo khoác màu xanh nhạt này có cỡ M không?"
+      },
+      {
+        "speaker": "B",
+        "zh": "有的，我拿给你试一下，试衣间在右边。",
+        "pinyin": "yǒude, wǒ ná gěi nǐ shì yíxià, shì yī jiān zài yòubian.",
+        "vi": "Có đấy, để mình lấy cho bạn thử nhé, phòng thử đồ ở bên phải."
+      },
+      {
+        "speaker": "A",
+        "zh": "大小刚好，面料穿着挺舒服的。",
+        "pinyin": "dàxiǎo gānghǎo, miàn liào chuān zhe tǐng shūfu de.",
+        "vi": "Kích cỡ vừa khít, chất vải mặc khá thoải mái."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "如果回去以后发现尺码不合适，能来换吗？",
+        "pinyin": "rúguǒ huíqù yǐhòu fāxiàn chǐ mǎ bù héshì, néng lái huàn ma?",
+        "vi": "Nếu mang về nhà thấy cỡ không hợp thì có quay lại đổi được không?"
+      },
+      "suggestedReply": {
+        "zh": "只要吊牌还在，七天以内都能免费换货。",
+        "pinyin": "zhǐyào diào pái hái zài, qī tiān yǐnèi dōu néng miǎnfèi huàn huò.",
+        "vi": "Chỉ cần còn nguyên nhãn mác, trong vòng bảy ngày đều đổi miễn phí được."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-010",
+    "situationTag": "bargain_price",
+    "titleVi": "Hỏi giá và khuyến mãi minh bạch",
+    "hskLevel": 2,
+    "register": "casual",
+    "contextVi": "Hỏi rõ giá tổng và ưu đãi ở tiệm sách / chợ địa phương",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "请问这两本笔记本一起买怎么算？",
+      "pinyin": "qǐngwèn zhè liǎng běn bǐjìběn yìqǐ mǎi zěnme suàn?",
+      "vi": "Xin hỏi hai cuốn sổ tay này mua cùng nhau tính giá thế nào ạ?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "请问这两本笔记本一起买怎么算？",
+        "pinyin": "qǐngwèn zhè liǎng běn bǐjìběn yìqǐ mǎi zěnme suàn?",
+        "vi": "Xin hỏi hai cuốn sổ tay này mua cùng nhau tính giá thế nào ạ?"
+      },
+      {
+        "speaker": "B",
+        "zh": "单买一本十八块，两本一起算三十块。",
+        "pinyin": "dān mǎi yī běn shí bā kuài, liǎng běn yìqǐ suàn sān shí kuài.",
+        "vi": "Mua lẻ một cuốn mười tám tệ, hai cuốn gộp lại tính ba mươi tệ."
+      },
+      {
+        "speaker": "A",
+        "zh": "这个价格挺实在的，我就要这两本吧。",
+        "pinyin": "zhège jiàgé tǐng shízài de, wǒ jiù yào zhè liǎng běn ba.",
+        "vi": "Giá này hợp lý quá, em lấy hai cuốn này luôn nhé."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "我看二维码写着学生优惠，这个能用吗？",
+        "pinyin": "wǒ kàn èrwéimǎ xiě zhe xuéshēng yōuhuì, zhège néng yòng ma?",
+        "vi": "Em thấy mã QR ghi ưu đãi sinh viên, cái này có dùng được không ạ?"
+      },
+      "suggestedReply": {
+        "zh": "可以的，出示校园卡再减两块。",
+        "pinyin": "kěyǐ de, chūshì xiàoyuán kǎ zài jiǎn liǎng kuài.",
+        "vi": "Được chứ, xuất trình thẻ sinh viên giảm thêm hai tệ."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "我刚才没说明白，简单来说……",
+      "pinyin": "wǒ gāngcái méi shuōmíng bái, jiǎndān lái shuō ……",
+      "vi": "Vừa nãy mình nói chưa rõ, nói gọn lại là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-011",
+    "situationTag": "payment",
+    "titleVi": "Thanh toán không dùng tiền mặt / kiểm tra biên lai",
+    "hskLevel": 2,
+    "register": "polite",
+    "contextVi": "Trả tiền tại quầy thu ngân và xử lý lỗi mạng",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "你好，我买这几样，请帮我扫一下。",
+      "pinyin": "nǐhǎo, wǒ mǎi zhè jǐ yàng, qǐng bāng wǒ sǎo yíxià.",
+      "vi": "Chào bạn, mình mua mấy món này, tính giúp mình nhé."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "你好，我买这几样，请帮我扫一下。",
+        "pinyin": "nǐhǎo, wǒ mǎi zhè jǐ yàng, qǐng bāng wǒ sǎo yíxià.",
+        "vi": "Chào bạn, mình mua mấy món này, tính giúp mình nhé."
+      },
+      {
+        "speaker": "B",
+        "zh": "一共五十四块，请问扫码还是刷卡？",
+        "pinyin": "yígòng wǔ shí sì kuài, qǐngwèn sǎomǎ háishì shuā kǎ?",
+        "vi": "Tổng cộng năm mươi tư tệ, bạn quét mã hay quẹt thẻ?"
+      },
+      {
+        "speaker": "A",
+        "zh": "我用手机扫码付款，好了，请核对一下。",
+        "pinyin": "wǒ yòng shǒujī sǎomǎ fù kuǎn, hǎo le, qǐng hé duì yíxià.",
+        "vi": "Mình quét mã thanh toán bằng điện thoại, xong rồi, bạn kiểm tra giúp nhé."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "奇怪，手机好像信号不好，付款页面一直转圈。",
+        "pinyin": "qíguài, shǒujī hǎoxiàng xìnhào bù hǎo, fù kuǎn yè miàn yìzhí zhuàn quān.",
+        "vi": "Lạ nhỉ, điện thoại hình như sóng yếu, trang thanh toán cứ quay mãi."
+      },
+      "suggestedReply": {
+        "zh": "没关系，你可以先连一下店里的无线网再试一次。",
+        "pinyin": "méi guānxi, nǐ kěyǐ xiān lián yíxià diàn lǐ de wú xiàn wǎng zài shì yī cì.",
+        "vi": "Không sao, bạn thử kết nối wifi của quán rồi thanh toán lại nhé."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-012",
+    "situationTag": "hotel",
+    "titleVi": "Đặt phòng và nhận phòng khách sạn",
+    "hskLevel": 3,
+    "register": "formal",
+    "contextVi": "Làm thủ tục check-in và xác nhận quy định trả phòng",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "您好，我网上预订了一间安静的单人房，姓阮。",
+      "pinyin": "nín hǎo, wǒ wǎngshang yùdìng le yī jiān ānjìng de dān rén fáng, xìng ruǎn.",
+      "vi": "Xin chào, tôi có đặt trực tuyến một phòng đơn yên tĩnh, họ Nguyễn."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "您好，我网上预订了一间安静的单人房，姓阮。",
+        "pinyin": "nín hǎo, wǒ wǎngshang yùdìng le yī jiān ānjìng de dān rén fáng, xìng ruǎn.",
+        "vi": "Xin chào, tôi có đặt trực tuyến một phòng đơn yên tĩnh, họ Nguyễn."
+      },
+      {
+        "speaker": "B",
+        "zh": "查到了，请出示一下护照，入住三晚包含早餐对吗？",
+        "pinyin": "chá dào le, qǐng chūshì yíxià hùzhào, rùzhù sān wǎn bāohán zǎocān duì ma?",
+        "vi": "Tìm thấy rồi ạ, xin xuất trình hộ chiếu, ở ba đêm gồm bữa sáng đúng không ạ?"
+      },
+      {
+        "speaker": "A",
+        "zh": "是的，另外请问退房最晚到几点？",
+        "pinyin": "shì de, lìngwài qǐngwèn tuì fáng zuì wǎn dào jǐ diǎn?",
+        "vi": "Đúng rồi, ngoài ra cho tôi hỏi trả phòng muộn nhất mấy giờ ạ?"
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "明天早晨六点这里可能要做水电检查，需要停水二十分钟。",
+        "pinyin": "míngtiān zǎochen liù diǎn zhèlǐ kěnéng yào zuò shuǐ diàn jiǎnchá, xūyào tíng shuǐ èr shífēn zhōng.",
+        "vi": "Sáng mai sáu giờ khu này có thể kiểm tra điện nước, cần cắt nước hai mươi phút."
+      },
+      "suggestedReply": {
+        "zh": "谢谢提前告知，那我今晚早点洗澡准备好。",
+        "pinyin": "xièxie tíqián gào zhī, nà wǒ jīn wǎn zǎo diǎn xǐzǎo zhǔnbèi hǎo.",
+        "vi": "Cảm ơn đã báo trước, vậy tối nay tôi tắm sớm chuẩn bị trước."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-013",
+    "situationTag": "phone_call",
+    "titleVi": "Gọi điện xác nhận lịch hẹn",
+    "hskLevel": 2,
+    "register": "polite",
+    "contextVi": "Gọi điện ngắn gọn vì hai bên không nhìn thấy biểu cảm",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "喂，你好，请问是张老师吗？我是学生阿明。",
+      "pinyin": "wèi, nǐhǎo, qǐngwèn shì zhāng lǎoshī ma? wǒ shì xuéshēng ā míng.",
+      "vi": "A lô, xin chào, có phải thầy Trương không ạ? Em là sinh viên Minh đây ạ."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "喂，你好，请问是张老师吗？我是学生阿明。",
+        "pinyin": "wèi, nǐhǎo, qǐngwèn shì zhāng lǎoshī ma? wǒ shì xuéshēng ā míng.",
+        "vi": "A lô, xin chào, có phải thầy Trương không ạ? Em là sinh viên Minh đây ạ."
+      },
+      {
+        "speaker": "B",
+        "zh": "是我，阿明，有什么事吗？",
+        "pinyin": "shì wǒ, ā míng, yǒu shénme shì ma?",
+        "vi": "Thầy đây, Minh à, có việc gì không em?"
+      },
+      {
+        "speaker": "A",
+        "zh": "我想跟您确认一下明天下午三点讨论项目的时间。",
+        "pinyin": "wǒ xiǎng gēn nín quèrèn yíxià míngtiān xiàwǔ sān diǎn tǎolùn xiàngmù dì shíjiān.",
+        "vi": "Em muốn xác nhận lại với thầy lịch ba giờ chiều mai trao đổi về dự án ạ."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "喂？刚才信号断了一下，您能再说一遍房间号吗？",
+        "pinyin": "wèi? gāngcái xìnhào duàn le yíxià, nín néng zàishuō yī biàn fángjiān hào ma?",
+        "vi": "A lô? Vừa nãy tín hiệu bị ngắt một chút, thầy nói lại số phòng giúp em được không ạ?"
+      },
+      "suggestedReply": {
+        "zh": "好的，我在实验楼 304 办公室等你。",
+        "pinyin": "hǎo de, wǒ zài shíyàn lóu 304 bàngōngshì děng nǐ.",
+        "vi": "Được, thầy đợi em ở văn phòng 304 tòa thí nghiệm nhé."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-014",
+    "situationTag": "messaging",
+    "titleVi": "Nhắn tin ngắn gọn trong nhóm học tập",
+    "hskLevel": 2,
+    "register": "casual",
+    "contextVi": "Nhắn tin WeChat/chat nhóm hỏi bài hoặc báo trễ",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "在吗？我刚到公交站，今天路面有点滑，可能晚五分钟到。",
+      "pinyin": "zài ma? wǒ gāng dào gōng jiāo zhàn, jīntiān lùmiàn yǒu diǎn huá, kěnéng wǎn wǔ fēnzhōng dào.",
+      "vi": "Đó không? Mình vừa tới bến xe buýt, nay đường hơi trơn, có lẽ tới muộn năm phút."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "在吗？我刚到公交站，今天路面有点滑，可能晚五分钟到。",
+        "pinyin": "zài ma? wǒ gāng dào gōng jiāo zhàn, jīntiān lùmiàn yǒu diǎn huá, kěnéng wǎn wǔ fēnzhōng dào.",
+        "vi": "Đó không? Mình vừa tới bến xe buýt, nay đường hơi trơn, có lẽ tới muộn năm phút."
+      },
+      {
+        "speaker": "B",
+        "zh": "收到，别跑太急，我们先把资料打开等你。",
+        "pinyin": "shōudào, bié pǎo tài jí, wǒmen xiān bǎ zīliào dǎkāi děng nǐ.",
+        "vi": "Đã nhận, đừng chạy vội quá, bọn mình mở sẵn tài liệu đợi cậu."
+      },
+      {
+        "speaker": "A",
+        "zh": "太感谢了，马上就到！",
+        "pinyin": "tài gǎnxiè le, mǎshàng jiù dào!",
+        "vi": "Cảm ơn nhiều nhé, mình sắp tới rồi!"
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "顺便问一句，刚才你发的链接我打不开，能重发一下吗？",
+        "pinyin": "shùnbiàn wèn yī jù, gāngcái nǐ fā de liànjiē wǒ dǎ bù kāi, néng zhòng fā yíxià ma?",
+        "vi": "Tiện hỏi chút, link cậu vừa gửi mình không mở được, gửi lại giúp được không?"
+      },
+      "suggestedReply": {
+        "zh": "我把压缩文件直接传进群里了，你点下载就行。",
+        "pinyin": "wǒ bǎ yāsuō wénjiàn zhíjiē chuán jìn qún lǐ le, nǐ diǎn xiàzài jiù xíng.",
+        "vi": "Mình gửi thẳng tệp nén vào nhóm rồi, cậu bấm tải về là được."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "我刚才没说明白，简单来说……",
+      "pinyin": "wǒ gāngcái méi shuōmíng bái, jiǎndān lái shuō ……",
+      "vi": "Vừa nãy mình nói chưa rõ, nói gọn lại là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-015",
+    "situationTag": "appointment",
+    "titleVi": "Hẹn gặp bạn học ôn bài",
+    "hskLevel": 2,
+    "register": "casual",
+    "contextVi": "Thống nhất thời gian, địa điểm và mục tiêu buổi học nhóm",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "周六下午你有空吗？我想找你一起练口语。",
+      "pinyin": "zhōu liù xiàwǔ nǐ yǒukòng ma? wǒ xiǎng zhǎo nǐ yìqǐ liàn kǒuyǔ.",
+      "vi": "Chiều thứ Bảy cậu rảnh không? Mình muốn rủ cậu luyện nói chung."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "周六下午你有空吗？我想找你一起练口语。",
+        "pinyin": "zhōu liù xiàwǔ nǐ yǒukòng ma? wǒ xiǎng zhǎo nǐ yìqǐ liàn kǒuyǔ.",
+        "vi": "Chiều thứ Bảy cậu rảnh không? Mình muốn rủ cậu luyện nói chung."
+      },
+      {
+        "speaker": "B",
+        "zh": "周六下午两点以后有空，去老校区咖啡店怎么样？",
+        "pinyin": "zhōu liù xiàwǔ liǎng diǎn yǐhòu yǒukòng, qù lǎo xiào qū kāfēi diàn zěnmeyàng?",
+        "vi": "Chiều thứ Bảy sau hai giờ mình rảnh, ra quán cà phê cơ sở cũ thấy sao?"
+      },
+      {
+        "speaker": "A",
+        "zh": "行啊，每个人准备一个三分钟的小故事吧。",
+        "pinyin": "xíng a, měi gèrén zhǔnbèi yí gè sān fēnzhōng de xiǎo gùshi ba.",
+        "vi": "Được đó, mỗi người chuẩn bị một câu chuyện nhỏ ba phút nhé."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "要是那家咖啡店坐满了，我们有备选地方吗？",
+        "pinyin": "yàoshi nà jiā kāfēi diàn zuò mǎn le, wǒmen yǒu bèi xuǎn dìfang ma?",
+        "vi": "Nếu quán cà phê đó kín chỗ rồi thì mình có chỗ dự phòng không?"
+      },
+      "suggestedReply": {
+        "zh": "那就去旁边的图书馆三楼自习区，肯定有空位。",
+        "pinyin": "nà jiù qù pángbiān de túshūguǎn sān lóu zìxí qū, kěndìng yǒukòng wèi.",
+        "vi": "Vậy sang khu tự học tầng ba thư viện bên cạnh, chắc chắn còn chỗ trống."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "我刚才没说明白，简单来说……",
+      "pinyin": "wǒ gāngcái méi shuōmíng bái, jiǎndān lái shuō ……",
+      "vi": "Vừa nãy mình nói chưa rõ, nói gọn lại là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-016",
+    "situationTag": "permission",
+    "titleVi": "Xin phép vắng mặt hoặc rời lớp sớm có lý do",
+    "hskLevel": 3,
+    "register": "formal",
+    "contextVi": "Nói lịch sự với giảng viên / người phụ trách",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "老师您好，抱歉打扰您，明天下午的实验课我能请半小时假吗？",
+      "pinyin": "lǎoshī nín hǎo, bàoqiàn dǎrǎo nín, míngtiān xiàwǔ de shíyàn kè wǒ néng qǐng bàn xiǎoshí jiǎ ma?",
+      "vi": "Chào thầy ạ, xin lỗi làm phiền thầy, tiết thí nghiệm chiều mai em xin phép nghỉ nửa tiếng đầu được không ạ?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "老师您好，抱歉打扰您，明天下午的实验课我能请半小时假吗？",
+        "pinyin": "lǎoshī nín hǎo, bàoqiàn dǎrǎo nín, míngtiān xiàwǔ de shíyàn kè wǒ néng qǐng bàn xiǎoshí jiǎ ma?",
+        "vi": "Chào thầy ạ, xin lỗi làm phiền thầy, tiết thí nghiệm chiều mai em xin phép nghỉ nửa tiếng đầu được không ạ?"
+      },
+      {
+        "speaker": "B",
+        "zh": "什么原因呢？实验步骤比较重要，不能落下太多。",
+        "pinyin": "shénme yuányīn ne? shíyàn bùzhòu bǐjiào zhòngyào, bù néng là xià tài duō.",
+        "vi": "Lý do gì thế em? Các bước thí nghiệm khá quan trọng, không nên lỡ nhiều."
+      },
+      {
+        "speaker": "A",
+        "zh": "我需要去办续签手续，办完立刻赶回来，之后向同学补记笔记。",
+        "pinyin": "wǒ xūyào qù bàn xù qiān shǒuxù, bàn wán lìkè gǎn huílái, zhīhòu xiàng tóngxué bǔ jì bǐjì.",
+        "vi": "Em cần đi làm thủ tục gia hạn giấy tờ, xong em quay lại ngay và chép bù ghi chú từ bạn ạ."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "明白了，不过你离开前要先把分组报告交给我。",
+        "pinyin": "míngbai le, búguò nǐ líkāi qián yào xiān bǎ fēn zǔ bàogào jiāo gěi wǒ.",
+        "vi": "Thầy hiểu rồi, nhưng trước khi đi em nhớ nộp trước báo cáo nhóm cho thầy."
+      },
+      "suggestedReply": {
+        "zh": "好的老师，我今晚整理好发给您并带纸质版来。",
+        "pinyin": "hǎo de lǎoshī, wǒ jīn wǎn zhěnglǐ hǎo fā gěi nín bìng dài zhǐ zhì bǎn lái.",
+        "vi": "Vâng ạ thầy, tối nay em soạn xong gửi thầy và mang bản giấy theo ạ."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-017",
+    "situationTag": "ask_help",
+    "titleVi": "Nhờ giúp đỡ khi máy tính hoặc phần mềm gặp lỗi",
+    "hskLevel": 2,
+    "register": "polite",
+    "contextVi": "Mô tả lỗi ngắn gọn khi nhờ bạn chuyên môn hỗ trợ",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "不好意思打扰你一下，我这段代码一直报错，能帮我看两眼吗？",
+      "pinyin": "bù hǎo yìsi dǎrǎo nǐ yíxià, wǒ zhè duàn dài mǎ yìzhí bào cuò, néng bāng wǒ kàn liǎng yǎn ma?",
+      "vi": "Xin lỗi làm phiền cậu chút, đoạn mã này của mình cứ báo lỗi mãi, cậu xem giúp hai phút được không?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "不好意思打扰你一下，我这段代码一直报错，能帮我看两眼吗？",
+        "pinyin": "bù hǎo yìsi dǎrǎo nǐ yíxià, wǒ zhè duàn dài mǎ yìzhí bào cuò, néng bāng wǒ kàn liǎng yǎn ma?",
+        "vi": "Xin lỗi làm phiền cậu chút, đoạn mã này của mình cứ báo lỗi mãi, cậu xem giúp hai phút được không?"
+      },
+      {
+        "speaker": "B",
+        "zh": "好，你把报错信息打开，是哪一行出问题？",
+        "pinyin": "hǎo, nǐ bǎ bào cuò xìnxī dǎkāi, shì nǎ yī xíng chū wèntí?",
+        "vi": "Được, cậu mở thông báo lỗi ra đi, dòng nào đang trục trặc thế?"
+      },
+      {
+        "speaker": "A",
+        "zh": "就是这个数据格式转换的地方，怎么改都不对。",
+        "pinyin": "jiùshì zhège shùjù gé shì zhuǎnhuàn de dìfang, zěnme gǎi dōu bú duì.",
+        "vi": "Chính chỗ chuyển đổi định dạng dữ liệu này, sửa thế nào cũng không khớp."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "找到问题了，你少写了一个空值判断，试试加上这一行。",
+        "pinyin": "zhǎo dào wèntí le, nǐ shǎo xiě le yí gè kōng zhí pànduàn, shì shì jiāshàng zhè yī xíng.",
+        "vi": "Tìm ra rồi, cậu thiếu một kiểm tra giá trị rỗng, thử thêm dòng này xem."
+      },
+      "suggestedReply": {
+        "zh": "啊，原来问题出在这里，真谢谢你！",
+        "pinyin": "a, yuánlái wèntí chū zài zhèlǐ, zhēn xièxie nǐ!",
+        "vi": "À, hóa ra lỗi nằm ở đây, cảm ơn cậu thật nhiều!"
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-018",
+    "situationTag": "polite_refusal",
+    "titleVi": "Từ chối lịch sự không làm mất lòng",
+    "hskLevel": 3,
+    "register": "polite",
+    "contextVi": "Từ chối lời mời đi chơi hoặc thêm việc khi đang bận deadline",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "今晚大家准备去唱卡拉OK，你一起去放松一下吧？",
+      "pinyin": "jīn wǎn dàjiā zhǔnbèi qù chàng kǎ lā OK, nǐ yìqǐ qù fàngsōng yíxià ba?",
+      "vi": "Tối nay mọi người định đi hát karaoke, cậu đi cùng thư giãn chút đi?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "今晚大家准备去唱卡拉OK，你一起去放松一下吧？",
+        "pinyin": "jīn wǎn dàjiā zhǔnbèi qù chàng kǎ lā OK, nǐ yìqǐ qù fàngsōng yíxià ba?",
+        "vi": "Tối nay mọi người định đi hát karaoke, cậu đi cùng thư giãn chút đi?"
+      },
+      {
+        "speaker": "B",
+        "zh": "听起来真不错，不过我今晚实在得把项目文档写完。",
+        "pinyin": "tīng qǐlái zhēn bú cuò, búguò wǒ jīn wǎn shízài dé bǎ xiàngmù wéndàng xiě wán.",
+        "vi": "Nghe thích thật đấy, nhưng tối nay mình thật sự phải viết xong tài liệu dự án."
+      },
+      {
+        "speaker": "A",
+        "zh": "理解理解，那等下周你忙完了我们再约一顿饭。",
+        "pinyin": "lǐjiě lǐjiě, nà děng xià zhōu nǐ máng wán le wǒmen zài yuē yī dùn fàn.",
+        "vi": "Hiểu mà hiểu mà, vậy đợi tuần sau cậu xong việc mình hẹn bữa cơm nhé."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "那你先把你的资料借我带过去参考，行吗？",
+        "pinyin": "nà nǐ xiān bǎ nǐ de zīliào jiè wǒ dài guòqù cānkǎo, xíng ma?",
+        "vi": "Vậy cậu cho mình mượn trước tài liệu mang đi tham khảo, được không?"
+      },
+      "suggestedReply": {
+        "zh": "抱歉啊，这份草稿我今晚还要一边改一边用，明天一早发给你好吗？",
+        "pinyin": "bàoqiàn a, zhè fèn cǎo gǎo wǒ jīn wǎn hái yào yìbiān gǎi yìbiān yòng, míngtiān yī zǎo fā gěi nǐhǎo ma?",
+        "vi": "Xin lỗi nhé, bản nháp này tối nay mình còn phải vừa sửa vừa dùng, sáng mai mình gửi sớm cho cậu được không?"
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-019",
+    "situationTag": "apologize",
+    "titleVi": "Xin lỗi chân thành và nêu hướng khắc phục",
+    "hskLevel": 2,
+    "register": "polite",
+    "contextVi": "Xin lỗi vì trễ hẹn hoặc gửi nhầm tệp và sửa ngay",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "真不好意思，刚才一忙我把文件版本发错了。",
+      "pinyin": "zhēn bù hǎo yìsi, gāngcái yī máng wǒ bǎ wénjiàn bǎnběn fā cuò le.",
+      "vi": "Thật xin lỗi, vừa rồi vội quá mình gửi nhầm phiên bản tệp mất rồi."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "真不好意思，刚才一忙我把文件版本发错了。",
+        "pinyin": "zhēn bù hǎo yìsi, gāngcái yī máng wǒ bǎ wénjiàn bǎnběn fā cuò le.",
+        "vi": "Thật xin lỗi, vừa rồi vội quá mình gửi nhầm phiên bản tệp mất rồi."
+      },
+      {
+        "speaker": "B",
+        "zh": "没关系，我还好还没提交，你现在发对的就行。",
+        "pinyin": "méi guānxi, wǒ hái hǎo háiméi tíjiāo, nǐ xiànzài fā duì de jiù xíng.",
+        "vi": "Không sao, may mình vẫn chưa nộp, giờ cậu gửi bản đúng là được."
+      },
+      {
+        "speaker": "A",
+        "zh": "这是修改后的最终版，给你添麻烦了。",
+        "pinyin": "zhè shì xiūgǎi hòu de zuìzhōng bǎn, gěi nǐ tiān máfan le.",
+        "vi": "Đây là bản cuối đã sửa, làm phiền cậu rồi."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "如果刚才那个错误版本已经影响到了进度，我来负责重新核对。",
+        "pinyin": "rúguǒ gāngcái nàge cuòwù bǎnběn yǐjīng yǐngxiǎng dào le jìndù, wǒ lái fùzé chóngxīn hé duì.",
+        "vi": "Nếu bản nhầm vừa rồi đã ảnh hưởng tiến độ, mình sẽ chịu trách nhiệm rà soát lại."
+      },
+      "suggestedReply": {
+        "zh": "没事儿，大家都容易看走眼，下次我们统一用日期命名就好。",
+        "pinyin": "méishì ér, dàjiā dōu róngyì kàn zǒu yǎn, xià cì wǒmen tǒngyī yòng rìqī mìngmíng jiù hǎo.",
+        "vi": "Không sao đâu, ai cũng dễ nhìn nhầm, lần sau mình thống nhất đặt tên theo ngày là ổn."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-020",
+    "situationTag": "thank",
+    "titleVi": "Cảm ơn & đáp lại lịch sự",
+    "hskLevel": 1,
+    "register": "polite",
+    "contextVi": "Cảm ơn cụ thể điều người khác đã làm cho mình",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "今天多亏你帮我修改朗读的声调，我现在听清楚多了。",
+      "pinyin": "jīntiān duōkuī nǐ bāng wǒ xiūgǎi lǎngdú de shēngdiào, wǒ xiànzài tīng qīngchu duō le.",
+      "vi": "Hôm nay may có cậu sửa giúp thanh điệu lúc đọc thành tiếng, giờ mình nghe rõ hơn nhiều rồi."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "今天多亏你帮我修改朗读的声调，我现在听清楚多了。",
+        "pinyin": "jīntiān duōkuī nǐ bāng wǒ xiūgǎi lǎngdú de shēngdiào, wǒ xiànzài tīng qīngchu duō le.",
+        "vi": "Hôm nay may có cậu sửa giúp thanh điệu lúc đọc thành tiếng, giờ mình nghe rõ hơn nhiều rồi."
+      },
+      {
+        "speaker": "B",
+        "zh": "别客气，其实你原来的底子就不错，只是第三声再放完整一点。",
+        "pinyin": "bié kèqi, qíshí nǐ yuánlái de dǐ zi jiù bú cuò, zhǐshì dì sān shēng zài fàng wánzhěng yì diǎn.",
+        "vi": "Đừng khách sáo, thật ra nền tảng ban đầu của cậu đã ổn rồi, chỉ cần đọc trọn thanh ba hơn chút thôi."
+      },
+      {
+        "speaker": "A",
+        "zh": "记住了，下次我还按你说的这样对照练。",
+        "pinyin": "jì zhù le, xià cì wǒ hái àn nǐ shuō de zhèyàng duì zhào liàn.",
+        "vi": "Mình nhớ rồi, lần sau mình vẫn tập đối chiếu đúng cách cậu chỉ."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "太不好意思了，老是占用你的复习时间。",
+        "pinyin": "tài bù hǎo yìsi le, lǎoshì zhàn yòng nǐ de fùxí shíjiān.",
+        "vi": "Ngại quá đi, cứ chiếm thời gian ôn tập của cậu mãi."
+      },
+      "suggestedReply": {
+        "zh": "不用这么见外，互相纠正其实我自己的印象也更深。",
+        "pinyin": "bú yòng zhème jiàn wài, hùxiāng jiūzhèng qíshí wǒ zìjǐ de yìnxiàng yě gēng shēn.",
+        "vi": "Không cần khách sáo vậy đâu, sửa cho nhau thật ra mình cũng nhớ sâu hơn."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-021",
+    "situationTag": "invite",
+    "titleVi": "Mời bạn tham gia hoạt động cuối tuần",
+    "hskLevel": 2,
+    "register": "casual",
+    "contextVi": "Rủ bạn tham gia buổi chia sẻ khoa học hoặc dạo phố",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "这周日学校有场关于人工智能科普的讲座，你有兴趣一起去听听吗？",
+      "pinyin": "zhè zhōu rì xuéxiào yǒu chǎng guānyú réngōng zhìnéng kēpǔ de jiǎngzuò, nǐ yǒu xìngqù yìqǐ qù tīng tīng ma?",
+      "vi": "Chủ nhật này trường có buổi nói chuyện phổ biến kiến thức AI, cậu có hứng đi nghe cùng không?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "这周日学校有场关于人工智能科普的讲座，你有兴趣一起去听听吗？",
+        "pinyin": "zhè zhōu rì xuéxiào yǒu chǎng guānyú réngōng zhìnéng kēpǔ de jiǎngzuò, nǐ yǒu xìngqù yìqǐ qù tīng tīng ma?",
+        "vi": "Chủ nhật này trường có buổi nói chuyện phổ biến kiến thức AI, cậu có hứng đi nghe cùng không?"
+      },
+      {
+        "speaker": "B",
+        "zh": "听起来挺有意思的，几点开始？要不要提前预约？",
+        "pinyin": "tīng qǐlái tǐng yǒu yìsi de, jǐ diǎn kāishǐ? yàobù yào tíqián yùyuē?",
+        "vi": "Nghe khá thú vị đấy, mấy giờ bắt đầu? Có cần đăng ký trước không?"
+      },
+      {
+        "speaker": "A",
+        "zh": "下午两点半，我已经留了两个名额，到时直接进场就行。",
+        "pinyin": "xiàwǔ liǎng diǎn bàn, wǒ yǐjīng liú le liǎng gè míng’é, dào shí zhíjiē jìn chǎng jiù xíng.",
+        "vi": "Hai rưỡi chiều, mình giữ sẵn hai suất rồi, tới lúc đó vào thẳng là được."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "对了，主讲人可能会用正常语速介绍技术细节，你会不会觉得吃力？",
+        "pinyin": "duì le, zhǔ jiǎng rén kěnéng huì yòng zhèngcháng yǔ sù jièshào jìshù xìjié, nǐ huì bú huì juéde chī lì?",
+        "vi": "À đúng rồi, diễn giả có thể nói tốc độ bình thường khi giới thiệu chi tiết kỹ thuật, cậu có thấy nặng không?"
+      },
+      "suggestedReply": {
+        "zh": "正好拿来练抓主旨，有听不懂的地方出来后我再问你！",
+        "pinyin": "zhènghǎo ná lái liàn zhuā zhǔ zhǐ, yǒu tīng bù dǒng de dìfang chūlái hòu wǒ zài wèn nǐ!",
+        "vi": "Vừa hay lấy đó luyện bắt ý chính, chỗ nào chưa hiểu ra ngoài mình hỏi lại cậu!"
+      }
+    },
+    "rescuePhrase": {
+      "zh": "我刚才没说明白，简单来说……",
+      "pinyin": "wǒ gāngcái méi shuōmíng bái, jiǎndān lái shuō ……",
+      "vi": "Vừa nãy mình nói chưa rõ, nói gọn lại là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-022",
+    "situationTag": "suggest_talk",
+    "titleVi": "Đề xuất phương án trong nhóm",
+    "hskLevel": 3,
+    "register": "polite",
+    "contextVi": "Góp ý khéo léo về cách chia công việc nhóm",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "我觉得这次演示如果从生活例子切入，大家可能更容易听懂。",
+      "pinyin": "wǒ juéde zhè cì yǎn shì rúguǒ cóng shēnghuó lìzi qiē rù, dàjiā kěnéng gèng róngyì tīng dǒng.",
+      "vi": "Mình thấy bài thuyết trình lần này nếu mở đầu bằng ví dụ đời sống, mọi người có lẽ dễ hiểu hơn."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "我觉得这次演示如果从生活例子切入，大家可能更容易听懂。",
+        "pinyin": "wǒ juéde zhè cì yǎn shì rúguǒ cóng shēnghuó lìzi qiē rù, dàjiā kěnéng gèng róngyì tīng dǒng.",
+        "vi": "Mình thấy bài thuyết trình lần này nếu mở đầu bằng ví dụ đời sống, mọi người có lẽ dễ hiểu hơn."
+      },
+      {
+        "speaker": "B",
+        "zh": "有道理，光讲概念确实有点干，那技术原理放在第二部分吧。",
+        "pinyin": "yǒu dàolǐ, guāng jiǎng gàiniàn quèshí yǒu diǎn gàn, nà jìshù yuánlǐ fàng zài dì èr bùfen ba.",
+        "vi": "Có lý đấy, nói suông khái niệm đúng là hơi khô, vậy phần nguyên lý kỹ thuật đặt ở phần hai nhé."
+      },
+      {
+        "speaker": "A",
+        "zh": "好主意，这样既有画面感又有说服力。",
+        "pinyin": "hǎo zhǔyi, zhèyàng jì yǒu huàmiàn gǎn yòu yǒu shuōfú lì.",
+        "vi": "Ý hay đấy, như vậy vừa trực quan vừa có sức thuyết phục."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "不过时间只剩两天了，我们能来得及重做配图吗？",
+        "pinyin": "búguò shíjiān zhǐ shèng liǎng tiān le, wǒmen néng láidejí zhòng zuò pèi tú ma?",
+        "vi": "Nhưng thời gian chỉ còn hai ngày, bọn mình có kịp làm lại hình minh họa không?"
+      },
+      "suggestedReply": {
+        "zh": "来得及，把核心流程画成一张清晰的结构图就够了。",
+        "pinyin": "láidejí, bǎ héxīn liúchéng huà chéng yī zhāng qīngxī de jiégòu tú jiù gòu le.",
+        "vi": "Kịp mà, vẽ quy trình cốt lõi thành một sơ đồ cấu trúc rõ ràng là đủ."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-023",
+    "situationTag": "reschedule",
+    "titleVi": "Đổi lịch hẹn khéo léo trước giờ gặp",
+    "hskLevel": 2,
+    "register": "polite",
+    "contextVi": "Chủ động báo đổi giờ và đề xuất phương án thay thế rõ ràng",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "不好意思，我下午临时多了一个实验测试，我们的口语练习能推迟一小时吗？",
+      "pinyin": "bù hǎo yìsi, wǒ xiàwǔ línshí duō le yí gè shíyàn cèshì, wǒmen de kǒuyǔ liànxí néng tuīchí yī xiǎoshí ma?",
+      "vi": "Xin lỗi nhé, chiều nay mình đột xuất thêm một bài kiểm tra thí nghiệm, buổi luyện nói của mình lùi lại một tiếng được không?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "不好意思，我下午临时多了一个实验测试，我们的口语练习能推迟一小时吗？",
+        "pinyin": "bù hǎo yìsi, wǒ xiàwǔ línshí duō le yí gè shíyàn cèshì, wǒmen de kǒuyǔ liànxí néng tuīchí yī xiǎoshí ma?",
+        "vi": "Xin lỗi nhé, chiều nay mình đột xuất thêm một bài kiểm tra thí nghiệm, buổi luyện nói của mình lùi lại một tiếng được không?"
+      },
+      {
+        "speaker": "B",
+        "zh": "今天下午四点我正好也有别的事，要不改到明天上午十点？",
+        "pinyin": "jīntiān xiàwǔ sì diǎn wǒ zhènghǎo yě yǒu biéde shì, yàobù gǎi dào míngtiān shàngwǔ shí diǎn?",
+        "vi": "Bốn giờ chiều nay mình cũng có việc khác mất rồi, hay đổi sang mười giờ sáng mai nhé?"
+      },
+      {
+        "speaker": "A",
+        "zh": "明天上午十点没问题，还是老地方见。",
+        "pinyin": "míngtiān shàngwǔ shí diǎn méi wèntí, háishì lǎo dìfang jiàn.",
+        "vi": "Mười giờ sáng mai không vấn đề gì, vẫn gặp chỗ cũ nhé."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "万一明天上午雨下得很大，我们改成线上语音聊行吗？",
+        "pinyin": "wànyī míngtiān shàngwǔ yǔ xià dé hěn dà, wǒmen gǎi chéng xiànshàng yǔyīn liáo xíng ma?",
+        "vi": "Lỡ sáng mai mưa to quá thì mình chuyển sang gọi thoại trực tuyến được không?"
+      },
+      "suggestedReply": {
+        "zh": "好主意，这样也不用耽误复习计划。",
+        "pinyin": "hǎo zhǔyi, zhèyàng yě bú yòng dānwu fùxí jìhuà.",
+        "vi": "Ý hay đấy, như vậy cũng không làm lỡ kế hoạch ôn tập."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-024",
+    "situationTag": "work_study",
+    "titleVi": "Hỏi về việc làm thêm / thực tập & công việc",
+    "hskLevel": 3,
+    "register": "formal",
+    "contextVi": "Trao đổi về tính chất công việc, giờ giấc và kinh nghiệm học được",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "听说你这个暑假在一家软件团队实习，主要负责哪一块？",
+      "pinyin": "tīngshuō nǐ zhège shǔjià zài yī jiā ruǎnjiàn tuánduì shíxí, zhǔyào fùzé nǎ yī kuài?",
+      "vi": "Nghe nói kỳ nghỉ hè này bạn thực tập ở một nhóm phần mềm, chủ yếu phụ trách mảng nào thế?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "听说你这个暑假在一家软件团队实习，主要负责哪一块？",
+        "pinyin": "tīngshuō nǐ zhège shǔjià zài yī jiā ruǎnjiàn tuánduì shíxí, zhǔyào fùzé nǎ yī kuài?",
+        "vi": "Nghe nói kỳ nghỉ hè này bạn thực tập ở một nhóm phần mềm, chủ yếu phụ trách mảng nào thế?"
+      },
+      {
+        "speaker": "B",
+        "zh": "主要协助整理测试数据和修复前端小问题，收获挺大的。",
+        "pinyin": "zhǔyào xiézhù zhěnglǐ cèshì shùjù hé xiūfù qián duān xiǎo wèntí, shōuhuò tǐng dà de.",
+        "vi": "Chủ yếu hỗ trợ sắp xếp dữ liệu kiểm thử và sửa lỗi nhỏ giao diện, thu hoạch khá nhiều."
+      },
+      {
+        "speaker": "A",
+        "zh": "既能积累实战经验，又不影响开学课程，真是很好的机会。",
+        "pinyin": "jì néng jīlěi shí zhàn jīngyàn, yòu bù yǐngxiǎng kāixué kèchéng, zhēn shì hěn hǎo de jīhuì.",
+        "vi": "Vừa tích lũy kinh nghiệm thực chiến vừa không ảnh hưởng lịch học, đúng là cơ hội tốt thật."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "工作中遇到看不懂的文档时，你一般怎么处理？",
+        "pinyin": "gōngzuò zhōng yùdào kàn bù dǒng de wéndàng shí, nǐ yìbān zěnme chǔlǐ?",
+        "vi": "Khi làm việc gặp tài liệu chưa hiểu hết, bình thường bạn xử lý thế nào?"
+      },
+      "suggestedReply": {
+        "zh": "我会先抓主干流程自己试跑一遍，再把具体疑问列清楚请教导师。",
+        "pinyin": "wǒ huì xiān zhuā zhǔ gàn liúchéng zìjǐ shì pǎo yī biàn, zài bǎ jùtǐ yíwèn liè qīngchu qǐngjiào dǎoshī.",
+        "vi": "Mình nắm quy trình chính chạy thử trước một lượt, rồi liệt kê rõ câu hỏi cụ thể để nhờ anh hướng dẫn."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-025",
+    "situationTag": "classroom",
+    "titleVi": "Trao đổi trên lớp học với bạn và thầy",
+    "hskLevel": 2,
+    "register": "polite",
+    "contextVi": "Hỏi sự khác biệt giữa hai cấu trúc dễ nhầm ngay sau giờ học",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "老师，“只要……就”和“只有……才”在实际用的时候怎么分最清楚？",
+      "pinyin": "lǎoshī, “zhǐyào …… jiù” hé “zhǐyǒu …… cái” zài shíjì yòng de shíhou zěnme fēn zuì qīngchu?",
+      "vi": "Thưa thầy, '只要……就' và '只有……才' khi dùng thực tế phân biệt thế nào cho rõ nhất ạ?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "老师，“只要……就”和“只有……才”在实际用的时候怎么分最清楚？",
+        "pinyin": "lǎoshī, “zhǐyào …… jiù” hé “zhǐyǒu …… cái” zài shíjì yòng de shíhou zěnme fēn zuì qīngchu?",
+        "vi": "Thưa thầy, '只要……就' và '只有……才' khi dùng thực tế phân biệt thế nào cho rõ nhất ạ?"
+      },
+      {
+        "speaker": "B",
+        "zh": "“只要”说的是满足这个条件就够了，而“只有”强调非这个条件不可。",
+        "pinyin": "“zhǐyào” shuō de shì mǎnzú zhège tiáojiàn jiù gòu le, ér “zhǐyǒu” qiángdiào fēi zhège tiáojiàn bù kě.",
+        "vi": "Từ '只要' nói rằng đáp ứng điều kiện này là đủ rồi, còn '只有' nhấn mạnh bắt buộc phải có điều kiện này."
+      },
+      {
+        "speaker": "A",
+        "zh": "啊，原来区别在‘够了’还是‘唯一条件’，这样一想就懂了！",
+        "pinyin": "a, yuánlái qūbié zài ‘gòu le’ háishì ‘wéiyī tiáojiàn’, zhèyàng yī xiǎng jiù dǒng le!",
+        "vi": "À, hóa ra khác nhau ở chỗ 'đủ rồi' hay 'điều kiện duy nhất', nghĩ thế là hiểu ngay ạ!"
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "那如果我想表达‘无论怎么练都有效’，这里面可以用哪一组？",
+        "pinyin": "nà rúguǒ wǒ xiǎng biǎodá ‘wúlùn zěnme liàn dōu yǒu xiào’, zhèlǐ miàn kěyǐ yòng nǎ yī zǔ?",
+        "vi": "Thế nếu em muốn diễn đạt 'bất kể luyện thế nào cũng hiệu quả', dùng cặp nào được ạ?"
+      },
+      "suggestedReply": {
+        "zh": "那样就用“无论……都”，不用“只有”。",
+        "pinyin": "nàyàng jiù yòng “wúlùn …… dōu”, bú yòng “zhǐyǒu”.",
+        "vi": "Khi đó dùng '无论……都', không dùng '只有'."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-026",
+    "situationTag": "friends_chat",
+    "titleVi": "Thảo luận thói quen đọc & phim ảnh với bạn",
+    "hskLevel": 3,
+    "register": "casual",
+    "contextVi": "Cuộc trò chuyện cởi mở bày tỏ sở thích cá nhân",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "你最近在看什么类型的视频？我看你收藏了好多科普频道。",
+      "pinyin": "nǐ zuìjìn zài kàn shénme lèixíng de shìpín? wǒ kàn nǐ shōucáng le hǎoduō kēpǔ píndào.",
+      "vi": "Dạo này cậu hay xem dạng video gì thế? Thấy cậu lưu nhiều kênh khoa học ghê."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "你最近在看什么类型的视频？我看你收藏了好多科普频道。",
+        "pinyin": "nǐ zuìjìn zài kàn shénme lèixíng de shìpín? wǒ kàn nǐ shōucáng le hǎoduō kēpǔ píndào.",
+        "vi": "Dạo này cậu hay xem dạng video gì thế? Thấy cậu lưu nhiều kênh khoa học ghê."
+      },
+      {
+        "speaker": "B",
+        "zh": "我喜欢看用日常语言把复杂物理现象讲清楚的短片，学知识顺便练听力。",
+        "pinyin": "wǒ xǐhuan kàn yòng rìcháng yǔyán bǎ fùzá wùlǐ xiànxiàng jiǎng qīngchu de duǎn piàn, xué zhīshi shùnbiàn liàn tīnglì.",
+        "vi": "Mình thích xem video ngắn dùng ngôn ngữ đời thường giảng rõ hiện tượng vật lý phức tạp, học kiến thức tiện luyện nghe luôn."
+      },
+      {
+        "speaker": "A",
+        "zh": "这种一举两得的方式很适合你，有好玩的话题也推荐我两期。",
+        "pinyin": "zhè zhǒng yī jǔ liǎng dé de fāngshì hěn shìhé nǐ, yǒu hǎowán dehuà tí yě tuījiàn wǒ liǎng qī.",
+        "vi": "Cách một công đôi việc này hợp với cậu quá, có tập nào hay giới thiệu mình hai số nhé."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "有时候里面语速太快听不清，你会开双语字幕吗？",
+        "pinyin": "yǒushí hòu lǐmiàn yǔ sù tài kuài tīng bù qīng, nǐ huì kāi shuāng yǔ zìmù ma?",
+        "vi": "Đôi khi tốc độ nói trong đó nhanh quá nghe không kịp, cậu có bật phụ đề song ngữ không?"
+      },
+      "suggestedReply": {
+        "zh": "第一遍我先盲听抓大意，第二遍再看关键字总结，尽量不逐字对照翻译。",
+        "pinyin": "dì yī biàn wǒ xiān máng tīng zhuā dà yì, dì èr biàn zài kàn guānjiàn zì zǒngjié, jǐnliàng bù zhú zì duì zhào fānyì.",
+        "vi": "Lượt đầu mình nghe chay nắm đại ý trước, lượt hai mới xem tóm tắt từ khóa, hạn chế đối chiếu dịch từng chữ."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "我刚才没说明白，简单来说……",
+      "pinyin": "wǒ gāngcái méi shuōmíng bái, jiǎndān lái shuō ……",
+      "vi": "Vừa nãy mình nói chưa rõ, nói gọn lại là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-027",
+    "situationTag": "tech_talk",
+    "titleVi": "Nói chuyện về công nghệ & trí tuệ nhân tạo",
+    "hskLevel": 3,
+    "register": "casual",
+    "contextVi": "Bàn luận cân bằng giữa mặt tiện lợi và giới hạn của AI",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "你平时写代码或者学语言的时候，觉得工具帮得上多大忙？",
+      "pinyin": "nǐ píngshí xiě dài mǎ huòzhě xué yǔyán de shíhou, juéde gōngjù bāng dé shàng duō dà máng?",
+      "vi": "Bình thường lúc viết mã hay học ngoại ngữ, cậu thấy công cụ hỗ trợ được nhiều không?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "你平时写代码或者学语言的时候，觉得工具帮得上多大忙？",
+        "pinyin": "nǐ píngshí xiě dài mǎ huòzhě xué yǔyán de shíhou, juéde gōngjù bāng dé shàng duō dà máng?",
+        "vi": "Bình thường lúc viết mã hay học ngoại ngữ, cậu thấy công cụ hỗ trợ được nhiều không?"
+      },
+      {
+        "speaker": "B",
+        "zh": "查语法错误和找类似例句特别省时间，但核心思路还是得自己先想清楚。",
+        "pinyin": "chá yǔfǎ cuòwù hé zhǎo lèisì lì jù tèbié shěng shíjiān, dàn héxīn sīlù háishì dé zìjǐ xiān xiǎng qīngchu.",
+        "vi": "Kiểm tra lỗi ngữ pháp và tìm câu ví dụ tương tự tiết kiệm thời gian lắm, nhưng ý chính vẫn phải tự nghĩ rõ trước."
+      },
+      {
+        "speaker": "A",
+        "zh": "没错，如果一味直接要现成答案，自己反而容易记不住。",
+        "pinyin": "méi cuò, rúguǒ yī wèi zhíjiē yào xiàn chéng dá’àn, zìjǐ fǎn’ér róngyì jì bú zhù.",
+        "vi": "Đúng rồi, nếu cứ đòi đáp án có sẵn ngay, bản thân ngược lại dễ quên nhanh."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "万一工具给的拼音或例句不准确怎么办？",
+        "pinyin": "wànyī gōngjù gěi de pīnyīn huò lì jù bù zhǔnquè zěnme bàn?",
+        "vi": "Lỡ công cụ đưa pinyin hoặc câu ví dụ chưa chuẩn thì sao?"
+      },
+      "suggestedReply": {
+        "zh": "所以才需要保留多音字校对和基础语法核查，不能盲目照单全收。",
+        "pinyin": "suǒyǐ cái xūyào bǎoliú duō yīn zì jiào duì hé jīchǔ yǔfǎ hé chá, bù néng máng mù zhào dān quán shōu.",
+        "vi": "Thế nên mới cần giữ bước đối chiếu từ đa âm và rà ngữ pháp cơ bản, không thể tin máy móc hoàn toàn."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "我刚才没说明白，简单来说……",
+      "pinyin": "wǒ gāngcái méi shuōmíng bái, jiǎndān lái shuō ……",
+      "vi": "Vừa nãy mình nói chưa rõ, nói gọn lại là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-028",
+    "situationTag": "culture_ask",
+    "titleVi": "Hỏi về nét văn hóa Việt Nam & Trung Quốc",
+    "hskLevel": 3,
+    "register": "polite",
+    "contextVi": "So sánh lịch sự một thói quen ẩm thực hoặc lễ tết giữa hai nước",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "我发现中国很多地方喝茶讲究不同品种，你们平时也常自己泡茶吗？",
+      "pinyin": "wǒ fāxiàn Zhōngguó hěn duō dìfang hē chá jiǎngjiu bùtóng pǐnzhǒng, nǐmen píngshí yě cháng zìjǐ pào chá ma?",
+      "vi": "Mình thấy nhiều nơi ở Trung Quốc uống trà chú ý từng loại riêng, ngày thường các bạn cũng hay tự pha trà à?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "我发现中国很多地方喝茶讲究不同品种，你们平时也常自己泡茶吗？",
+        "pinyin": "wǒ fāxiàn Zhōngguó hěn duō dìfang hē chá jiǎngjiu bùtóng pǐnzhǒng, nǐmen píngshí yě cháng zìjǐ pào chá ma?",
+        "vi": "Mình thấy nhiều nơi ở Trung Quốc uống trà chú ý từng loại riêng, ngày thường các bạn cũng hay tự pha trà à?"
+      },
+      {
+        "speaker": "B",
+        "zh": "看地方和年龄吧，年轻人喝奶茶、咖啡也很多，但在家陪长辈常会泡热茶。",
+        "pinyin": "kàn dìfang hé niánlíng ba, niánqīng rén hē nǎichá, kāfēi yě hěn duō, dàn zài jiā péi zhǎngbèi cháng huì pào rè chá.",
+        "vi": "Tùy vùng và độ tuổi đấy, người trẻ uống trà sữa, cà phê cũng nhiều, nhưng ở nhà với người lớn hay pha trà nóng."
+      },
+      {
+        "speaker": "A",
+        "zh": "在越南我们也有类似的习惯，节假日全家人总要坐下来喝杯茶聊聊天。",
+        "pinyin": "zài yuè nán wǒmen yě yǒu lèisì de xíguàn, jiéjiàrì quán jiārén zǒng yào zuò xiàlái hē bēi chá liáo liáo tiān.",
+        "vi": "Ở Việt Nam bọn mình cũng có thói quen gần giống vậy, ngày lễ cả nhà hay ngồi xuống uống chén trà trò chuyện."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "听说中秋节两边的习俗差不多，都有赏月和吃月饼吗？",
+        "pinyin": "tīngshuō zhōng qiū jié liǎng biān de xísú chàbuduō, dōu yǒu shǎng yuè hé chī yuèbing ma?",
+        "vi": "Nghe nói Tết Trung thu hai bên phong tục gần giống nhau, đều ngắm trăng ăn bánh trung thu à?"
+      },
+      "suggestedReply": {
+        "zh": "对，大框架很像，不过具体月饼口味和各地民间活动还是有不少特色差异。",
+        "pinyin": "duì, dà kuāng jià hěn xiàng, búguò jùtǐ yuèbing kǒuwèi hé gèdì mínjiān huódòng háishì yǒu bù shǎo tèsè chāyì.",
+        "vi": "Đúng rồi, khung chung rất giống, nhưng hương vị bánh cụ thể và hoạt động dân gian từng địa phương vẫn có nhiều nét khác riêng."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-029",
+    "situationTag": "explain_issue",
+    "titleVi": "Giải thích một hiểu lầm / sự cố thực tế",
+    "hskLevel": 3,
+    "register": "polite",
+    "contextVi": "Làm rõ nguyên nhân sự cố bình tĩnh không đổ lỗi",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "为什么昨天预约的教室今天门还是锁着的？是不是搞错楼号了？",
+      "pinyin": "wèi shénme zuótiān yùyuē de jiàoshì jīntiān mén háishì suǒ zhe de? shì bú shì gǎo cuò lóu hào le?",
+      "vi": "Sao phòng học đặt hôm qua hôm nay cửa vẫn khóa thế nhỉ? Có phải nhầm tòa nhà không?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "为什么昨天预约的教室今天门还是锁着的？是不是搞错楼号了？",
+        "pinyin": "wèi shénme zuótiān yùyuē de jiàoshì jīntiān mén háishì suǒ zhe de? shì bú shì gǎo cuò lóu hào le?",
+        "vi": "Sao phòng học đặt hôm qua hôm nay cửa vẫn khóa thế nhỉ? Có phải nhầm tòa nhà không?"
+      },
+      {
+        "speaker": "B",
+        "zh": "我刚核对了系统记录，原来这间教室每周三上午要做设备检修。",
+        "pinyin": "wǒ gāng hé duì le xìtǒng jìlù, yuánlái zhè jiān jiàoshì měi zhōu sān shàngwǔ yào zuò shèbèi jiǎn xiū.",
+        "vi": "Mình vừa đối chiếu lịch hệ thống, hóa ra phòng này sáng thứ Tư hằng tuần bảo trì thiết bị."
+      },
+      {
+        "speaker": "A",
+        "zh": "那管理员帮我们调去哪一间了？",
+        "pinyin": "nà guǎnlǐ yuán bāng wǒmen diào qù nǎ yī jiān le?",
+        "vi": "Vậy quản lý chuyển giúp bọn mình sang phòng nào rồi?"
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "系统提示换到了 205 室，而且设备已经提前打开好了。",
+        "pinyin": "xìtǒng tíshì huàn dào le 205 shì, érqiě shèbèi yǐjīng tíqián dǎkāi hǎo le.",
+        "vi": "Hệ thống báo chuyển sang phòng 205 rồi, thiết bị cũng đã bật sẵn."
+      },
+      "suggestedReply": {
+        "zh": "太好了，幸亏你及时查到原因，我们这就过去吧。",
+        "pinyin": "tài hǎo le, xìng kuī nǐ jíshí chá dào yuányīn, wǒmen zhè jiù guòqù ba.",
+        "vi": "May quá, nhờ cậu tra ra nguyên nhân kịp, mình qua đó luôn nhé."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-030",
+    "situationTag": "travel_comm",
+    "titleVi": "Giao tiếp tình huống thực tế khi đi du lịch",
+    "hskLevel": 2,
+    "register": "polite",
+    "contextVi": "Hỏi gửi hành lý, giờ mở cửa điểm tham quan",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "您好，请问博物馆下午几点停止入馆？现在还能买票吗？",
+      "pinyin": "nín hǎo, qǐngwèn bówùguǎn xiàwǔ jǐ diǎn tíngzhǐ rù guǎn? xiànzài hái néng mǎi piào ma?",
+      "vi": "Xin chào, cho hỏi bảo tàng buổi chiều mấy giờ ngừng nhận khách ạ? Giờ còn mua vé được không?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "您好，请问博物馆下午几点停止入馆？现在还能买票吗？",
+        "pinyin": "nín hǎo, qǐngwèn bówùguǎn xiàwǔ jǐ diǎn tíngzhǐ rù guǎn? xiànzài hái néng mǎi piào ma?",
+        "vi": "Xin chào, cho hỏi bảo tàng buổi chiều mấy giờ ngừng nhận khách ạ? Giờ còn mua vé được không?"
+      },
+      {
+        "speaker": "B",
+        "zh": "四点半停止入馆，现在四点，还来得及参观一个半小时，旁边可以寄包。",
+        "pinyin": "sì diǎn bàn tíngzhǐ rù guǎn, xiànzài sì diǎn, hái láidejí cānguān yí gè bàn xiǎoshí, pángbiān kěyǐ jì bāo.",
+        "vi": "Bốn rưỡi ngừng nhận khách, giờ là bốn giờ, vẫn kịp tham quan một tiếng rưỡi, bên cạnh có chỗ gửi ba lô."
+      },
+      {
+        "speaker": "A",
+        "zh": "太好了，请问寄包怎么收费？",
+        "pinyin": "tài hǎo le, qǐngwèn jì bāo zěnme shōufèi?",
+        "vi": "May quá, xin hỏi gửi ba lô tính phí thế nào ạ?"
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "小件背包免费寄存，五点半闭馆前过来取就行。",
+        "pinyin": "xiǎo jiàn bēibāo miǎnfèi jì cún, wǔ diǎn bàn bì guǎn qián guòlái qǔ jiù xíng.",
+        "vi": "Ba lô cỡ nhỏ gửi miễn phí, trước năm rưỡi đóng cửa quay lại lấy là được."
+      },
+      "suggestedReply": {
+        "zh": "明白了，非常感谢您的帮助！",
+        "pinyin": "míngbai le, fēicháng gǎnxiè nín de bāngzhù!",
+        "vi": "Tôi hiểu rồi, cảm ơn sự giúp đỡ của bạn rất nhiều!"
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-031",
+    "situationTag": "greeting",
+    "titleVi": "Chào hỏi gặp lại hàng ngày (Tình huống nâng cao HSK 3)",
+    "hskLevel": 3,
+    "register": "polite",
+    "contextVi": "Hai bạn học tình cờ gặp nhau ở cổng thư viện buổi sáng - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "早啊！你这么早就来图书馆啦？",
+      "pinyin": "zǎo a! nǐ zhème zǎo jiù lái túshūguǎn la?",
+      "vi": "Chào buổi sáng! Sao nay cậu tới thư viện sớm thế?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "早啊！你这么早就来图书馆啦？",
+        "pinyin": "zǎo a! nǐ zhème zǎo jiù lái túshūguǎn la?",
+        "vi": "Chào buổi sáng! Sao nay cậu tới thư viện sớm thế?"
+      },
+      {
+        "speaker": "B",
+        "zh": "嗯，今天上午没课，我先把作业写完。你呢？",
+        "pinyin": "ń, jīntiān shàngwǔ méi kè, wǒ xiān bǎ zuòyè xiě wán. nǐ ne?",
+        "vi": "Ừ, sáng nay không có tiết, tớ làm xong bài tập trước đã. Còn cậu?"
+      },
+      {
+        "speaker": "A",
+        "zh": "我来借两本汉语故事书，顺便占个安静座位。",
+        "pinyin": "wǒ lái jiè liǎng běn Hànyǔ gùshi shū, shùnbiàn zhàn gè ānjìng zuòwèi.",
+        "vi": "Tớ tới mượn hai cuốn truyện tiếng Trung, tiện thể giữ chỗ yên tĩnh."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "听说下周考试时间改了，你知道吗？",
+        "pinyin": "tīngshuō xià zhōu kǎoshì shíjiān gǎi le, nǐ zhīdao ma?",
+        "vi": "Nghe nói tuần sau lịch thi đổi rồi, cậu biết chưa?"
+      },
+      "suggestedReply": {
+        "zh": "真的吗？我在学校通知里还没看到呢。",
+        "pinyin": "zhēn de ma? wǒ zài xuéxiào tōngzhī lǐ háiméi kàn dào ne.",
+        "vi": "Thật không? Tớ vẫn chưa thấy trên thông báo trường đâu."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-032",
+    "situationTag": "meet_people",
+    "titleVi": "Làm quen bạn mới ở câu lạc bộ (Tình huống nâng cao HSK 3)",
+    "hskLevel": 3,
+    "register": "formal",
+    "contextVi": "Gặp một người bạn mới trong buổi giao lưu sinh viên - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "你好，我是越南来的学生，叫阿明。请问你怎么称呼？",
+      "pinyin": "nǐhǎo, wǒ shì yuè nán lái de xuéshēng, jiào ā míng. qǐngwèn nǐ zěnme chēnghu?",
+      "vi": "Chào bạn, mình là sinh viên Việt Nam, tên Minh. Xin hỏi bạn tên gì?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "你好，我是越南来的学生，叫阿明。请问你怎么称呼？",
+        "pinyin": "nǐhǎo, wǒ shì yuè nán lái de xuéshēng, jiào ā míng. qǐngwèn nǐ zěnme chēnghu?",
+        "vi": "Chào bạn, mình là sinh viên Việt Nam, tên Minh. Xin hỏi bạn tên gì?"
+      },
+      {
+        "speaker": "B",
+        "zh": "你好！我叫小周，在计算机系读大二。",
+        "pinyin": "nǐhǎo! wǒ jiào xiǎo zhōu, zài jìsuànjī xì dú dà èr.",
+        "vi": "Chào bạn! Mình là Tiểu Chu, học năm hai khoa máy tính."
+      },
+      {
+        "speaker": "A",
+        "zh": "真巧，我也很喜欢编程，平时常看技术文章。",
+        "pinyin": "zhēn qiǎo, wǒ yě hěn xǐhuan biān chéng, píngshí cháng kàn jìshù wénzhāng.",
+        "vi": "Trùng hợp quá, mình cũng rất thích lập trình, ngày thường hay đọc bài kỹ thuật."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "方便加个联系方式吗？以后可以一起交流。",
+        "pinyin": "fāngbiàn jiā gè liánxì fāngshì ma? yǐhòu kěyǐ yìqǐ jiāoliú.",
+        "vi": "Có tiện kết bạn liên lạc không? Sau này có thể trao đổi cùng nhau."
+      },
+      "suggestedReply": {
+        "zh": "当然可以，我扫你的二维码吧。",
+        "pinyin": "dāngrán kěyǐ, wǒ sǎo nǐ de èrwéimǎ ba.",
+        "vi": "Tất nhiên rồi, để mình quét mã QR của bạn nhé."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-033",
+    "situationTag": "ask_personal",
+    "titleVi": "Hỏi thăm thông tin cơ bản tự nhiên (Tình huống nâng cao HSK 3)",
+    "hskLevel": 3,
+    "register": "formal",
+    "contextVi": "Trò chuyện làm quen nhẹ nhàng, không hỏi dồn dập chuyện riêng tư - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "你学汉语多长时间了？发音听起来挺清楚的。",
+      "pinyin": "nǐ xué Hànyǔ duō zhǎng shíjiān le? fāyīn tīng qǐlái tǐng qīngchu de.",
+      "vi": "Bạn học tiếng Trung bao lâu rồi? Phát âm nghe khá rõ đấy."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "你学汉语多长时间了？发音听起来挺清楚的。",
+        "pinyin": "nǐ xué Hànyǔ duō zhǎng shíjiān le? fāyīn tīng qǐlái tǐng qīngchu de.",
+        "vi": "Bạn học tiếng Trung bao lâu rồi? Phát âm nghe khá rõ đấy."
+      },
+      {
+        "speaker": "B",
+        "zh": "大概半年多吧，我现在主要在准备 HSK 2，还得多练习。",
+        "pinyin": "dàgài bàn nián duō ba, wǒ xiànzài zhǔyào zài zhǔnbèi HSK 2, hái dé duō liànxí.",
+        "vi": "Khoảng hơn nửa năm thôi, hiện mình chủ yếu chuẩn bị HSK 2, vẫn cần luyện nhiều."
+      },
+      {
+        "speaker": "A",
+        "zh": "已经很不错了，能用汉语聊天就是很好的开始。",
+        "pinyin": "yǐjīng hěn bú cuò le, néng yòng Hànyǔ liáo tiān jiùshì hěn hǎo de kāishǐ.",
+        "vi": "Vậy là ổn lắm rồi, trò chuyện được bằng tiếng Trung là khởi đầu rất tốt."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "你平时周末一般怎么休息？",
+        "pinyin": "nǐ píngshí zhōumò yìbān zěnme xiūxi?",
+        "vi": "Cuối tuần bình thường bạn hay nghỉ ngơi thế nào?"
+      },
+      "suggestedReply": {
+        "zh": "我一般先运动一会儿，然后看看感兴趣的视频。",
+        "pinyin": "wǒ yìbān xiān yùndòng yíhuìr, ránhòu kàn kàn gǎn xìngqù de shìpín.",
+        "vi": "Mình thường vận động một lát trước, rồi xem video mình thích."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-034",
+    "situationTag": "directions",
+    "titleVi": "Hỏi đường đi bộ gần bến tàu (Tình huống nâng cao HSK 3)",
+    "hskLevel": 3,
+    "register": "formal",
+    "contextVi": "Hỏi người đi đường tìm cổng sau bảo tàng khoa học - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "打扰一下，请问科技馆的北门往哪边走？",
+      "pinyin": "dǎrǎo yíxià, qǐngwèn kējì guǎn de běi mén wǎng nǎ biān zǒu?",
+      "vi": "Làm phiền chút ạ, xin hỏi cổng bắc Bảo tàng Khoa học đi hướng nào?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "打扰一下，请问科技馆的北门往哪边走？",
+        "pinyin": "dǎrǎo yíxià, qǐngwèn kējì guǎn de běi mén wǎng nǎ biān zǒu?",
+        "vi": "Làm phiền chút ạ, xin hỏi cổng bắc Bảo tàng Khoa học đi hướng nào?"
+      },
+      {
+        "speaker": "B",
+        "zh": "往前直走大概两百米，看到红绿灯以后左转就到了。",
+        "pinyin": "wǎng qián zhí zǒu dàgài liǎng bǎi mǐ, kàn dào hóng-lǜdēng yǐhòu zuǒ zhuǎn jiù dào le.",
+        "vi": "Đi thẳng phía trước khoảng hai trăm mét, thấy đèn giao thông rẽ trái là tới."
+      },
+      {
+        "speaker": "A",
+        "zh": "好的，前面那个路口左转，谢谢您！",
+        "pinyin": "hǎo de, qiánmiàn nàge lùkǒu zuǒ zhuǎn, xièxie nín!",
+        "vi": "Vâng ạ, tới ngã tư phía trước rẽ trái, cảm ơn cô/chú!"
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "不过今天北门好像在修路，可能得从东门进。",
+        "pinyin": "búguò jīntiān běi mén hǎoxiàng zài xiū lù, kěnéng dé cóng dōng mén jìn.",
+        "vi": "Nhưng hôm nay cổng bắc hình như đang sửa đường, có lẽ phải vào từ cổng đông đấy."
+      },
+      "suggestedReply": {
+        "zh": "明白，那我就绕到东门那边去，多谢提醒！",
+        "pinyin": "míngbai, nà wǒ jiù rào dào dōng mén nàbiān qù, duō xiè tíxǐng!",
+        "vi": "Rõ rồi ạ, vậy cháu vòng sang cổng đông, cảm ơn đã nhắc!"
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-035",
+    "situationTag": "taxi",
+    "titleVi": "Đi taxi từ ga tàu về ký túc xá (Tình huống nâng cao HSK 4)",
+    "hskLevel": 4,
+    "register": "formal",
+    "contextVi": "Trao đổi với tài xế điểm xuống và hóa đơn/tuyến đường - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "师傅您好，去南门大学宿舍楼，谢谢。",
+      "pinyin": "shīfu nín hǎo, qù nán mén dàxué sùshè lóu, xièxie.",
+      "vi": "Chào bác tài, cho cháu về khu ký túc xá cổng nam Đại học, cảm ơn bác."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "师傅您好，去南门大学宿舍楼，谢谢。",
+        "pinyin": "shīfu nín hǎo, qù nán mén dàxué sùshè lóu, xièxie.",
+        "vi": "Chào bác tài, cho cháu về khu ký túc xá cổng nam Đại học, cảm ơn bác."
+      },
+      {
+        "speaker": "B",
+        "zh": "好嘞，系好安全带。走北路还是走高架快一点？",
+        "pinyin": "hǎo lei, jì hǎo ānquándài. zǒu běi lù háishì zǒu gāo jià kuài yì diǎn?",
+        "vi": "Được rồi, thắt dây an toàn nhé. Đi đường Bắc hay đường trên cao nhanh hơn?"
+      },
+      {
+        "speaker": "A",
+        "zh": "现在有点儿堵，麻烦您挑快一点的路走吧。",
+        "pinyin": "xiànzài yǒudiǎnr dǔ, máfan nín tiāo kuài yì diǎn de lù zǒu ba.",
+        "vi": "Giờ hơi kẹt một chút, phiền bác chọn đường nào nhanh hơn ạ."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "前面校门口不能停车，我在路口放你下来行吗？",
+        "pinyin": "qiánmiàn xiào ménkǒu bù néng tíngchē, wǒ zài lùkǒu fàng nǐ xiàlái xíng ma?",
+        "vi": "Trước cổng trường không được đỗ xe, bác thả cháu ngay ngã tư được không?"
+      },
+      "suggestedReply": {
+        "zh": "没问题，我走几步就到了，就在这儿停吧。",
+        "pinyin": "méi wèntí, wǒ zǒu jǐ bù jiù dào le, jiù zài zhèr tíng ba.",
+        "vi": "Không vấn đề gì ạ, cháu đi bộ vài bước là tới, dừng ngay đây được ạ."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-036",
+    "situationTag": "train",
+    "titleVi": "Đi tàu cao tốc & hỏi toa/ghế (Tình huống nâng cao HSK 4)",
+    "hskLevel": 4,
+    "register": "formal",
+    "contextVi": "Xác nhận giờ tàu và chỗ để hành lý trên tàu - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "请问这趟车是在第五检票口上车吗？",
+      "pinyin": "qǐngwèn zhè tàng chē shì zài dì wǔ jiǎnpiào kǒu shàng chē ma?",
+      "vi": "Xin hỏi chuyến tàu này lên ở cửa soát vé số 5 phải không ạ?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "请问这趟车是在第五检票口上车吗？",
+        "pinyin": "qǐngwèn zhè tàng chē shì zài dì wǔ jiǎnpiào kǒu shàng chē ma?",
+        "vi": "Xin hỏi chuyến tàu này lên ở cửa soát vé số 5 phải không ạ?"
+      },
+      {
+        "speaker": "B",
+        "zh": "对，还有十分钟开始检票，您看车厢号是七号车。",
+        "pinyin": "duì, háiyǒu shífēn zhōng kāishǐ jiǎnpiào, nín kàn chēxiāng hào shì qī hào chē.",
+        "vi": "Đúng rồi, còn mười phút nữa bắt đầu soát vé, toa của bạn là toa số 7."
+      },
+      {
+        "speaker": "A",
+        "zh": "谢谢，我去那边排队等着。",
+        "pinyin": "xièxie, wǒ qù nàbiān páiduì děng zhe.",
+        "vi": "Cảm ơn anh, tôi sang bên kia xếp hàng đợi."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "麻烦让一下，请问 7F 座是不是靠窗的位置？",
+        "pinyin": "máfan ràng yíxià, qǐngwèn 7F zuò shì bú shì kào chuāng de wèizhì?",
+        "vi": "Phiền một chút, xin hỏi ghế 7F có phải chỗ cạnh cửa sổ không?"
+      },
+      "suggestedReply": {
+        "zh": "是的，里面那个靠窗的就是 7F。",
+        "pinyin": "shì de, lǐmiàn nàge kào chuāng de jiùshì 7F.",
+        "vi": "Đúng rồi, ghế bên trong cạnh cửa sổ chính là 7F đấy."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-037",
+    "situationTag": "bus",
+    "titleVi": "Đi xe buýt hỏi trạm xuống (Tình huống nâng cao HSK 3)",
+    "hskLevel": 3,
+    "register": "formal",
+    "contextVi": "Hỏi bác tài hoặc hành khách trạm xuống thư viện thành phố - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "请问这路车到市图书馆吗？",
+      "pinyin": "qǐngwèn zhè lù chē dào shì túshūguǎn ma?",
+      "vi": "Xin hỏi tuyến xe này có qua Thư viện Thành phố không ạ?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "请问这路车到市图书馆吗？",
+        "pinyin": "qǐngwèn zhè lù chē dào shì túshūguǎn ma?",
+        "vi": "Xin hỏi tuyến xe này có qua Thư viện Thành phố không ạ?"
+      },
+      {
+        "speaker": "B",
+        "zh": "到的，大概还有四站，到时候屏幕会报站。",
+        "pinyin": "dào de, dàgài háiyǒu sì zhàn, dào shíhou píngmù huì bào zhàn.",
+        "vi": "Có tới đấy, còn khoảng bốn trạm nữa, lúc đó màn hình sẽ báo trạm."
+      },
+      {
+        "speaker": "A",
+        "zh": "太好了，谢谢您告诉我。",
+        "pinyin": "tài hǎo le, xièxie nín gàosu wǒ.",
+        "vi": "May quá, cảm ơn bạn đã báo cho mình."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "哎呀，刚才车里人太多，是不是快过站了？",
+        "pinyin": "āiyā, gāngcái chē lǐ rén tài duō, shì bú shì kuài guò zhàn le?",
+        "vi": "Ôi, vừa nãy trên xe đông quá, có phải sắp qua trạm rồi không?"
+      },
+      "suggestedReply": {
+        "zh": "还没到呢，下一站才下，不用着急。",
+        "pinyin": "háiméi dào ne, xià yī zhàn cái xià, bú yòng zháojí.",
+        "vi": "Chưa tới đâu, trạm sau mới xuống, đừng vội."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-038",
+    "situationTag": "order_food",
+    "titleVi": "Đặt món ăn & dặn khẩu vị (Tình huống nâng cao HSK 4)",
+    "hskLevel": 4,
+    "register": "formal",
+    "contextVi": "Gọi món tại quán ăn bình dân, dặn ít cay không hành - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "老板，我们两个点一份番茄炒蛋和一碗牛肉面。",
+      "pinyin": "lǎobǎn, wǒmen liǎng gè diǎn yī fèn fānqié chǎo dàn hé yī wǎn niú ròu miàn.",
+      "vi": "Ông chủ ơi, hai người bọn em gọi một phần trứng xào cà chua và một bát mì bò."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "老板，我们两个点一份番茄炒蛋和一碗牛肉面。",
+        "pinyin": "lǎobǎn, wǒmen liǎng gè diǎn yī fèn fānqié chǎo dàn hé yī wǎn niú ròu miàn.",
+        "vi": "Ông chủ ơi, hai người bọn em gọi một phần trứng xào cà chua và một bát mì bò."
+      },
+      {
+        "speaker": "B",
+        "zh": "好，面要辣一点还是清淡一点？",
+        "pinyin": "hǎo, miàn yào là yì diǎn háishì qīngdàn yì diǎn?",
+        "vi": "Được, mì ăn cay một chút hay thanh đạm hơn?"
+      },
+      {
+        "speaker": "A",
+        "zh": "微辣就行，另外这碗面请不要放香菜，谢谢。",
+        "pinyin": "wēi là jiù xíng, lìngwài zhè wǎn miàn qǐng bú yào fàng xiāng cài, xièxie.",
+        "vi": "Cay nhẹ thôi ạ, ngoài ra bát mì này xin đừng bỏ rau mùi, cảm ơn."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "不好意思，牛肉面今天刚好卖完了，换排骨面可以吗？",
+        "pinyin": "bù hǎo yìsi, niú ròu miàn jīntiān gānghǎo mài wán le, huàn pái gǔ miàn kěyǐ ma?",
+        "vi": "Xin lỗi, mì bò hôm nay vừa hết mất rồi, đổi sang mì sườn được không?"
+      },
+      "suggestedReply": {
+        "zh": "可以，那就换成排骨面吧，一样不要香菜。",
+        "pinyin": "kěyǐ, nà jiù huàn chéng pái gǔ miàn ba, yíyàng bú yào xiāng cài.",
+        "vi": "Được ạ, vậy đổi sang mì sườn nhé, cũng không rau mùi."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-039",
+    "situationTag": "shopping",
+    "titleVi": "Mua đồ dùng học tập / quần áo (Tình huống nâng cao HSK 4)",
+    "hskLevel": 4,
+    "register": "formal",
+    "contextVi": "Hỏi kích cỡ và chất liệu ở cửa hàng - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "你好，这件浅蓝色的外套有 M 号吗？",
+      "pinyin": "nǐhǎo, zhè jiàn qiǎn lán sè de wàitào yǒu M hào ma?",
+      "vi": "Chào bạn, chiếc áo khoác màu xanh nhạt này có cỡ M không?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "你好，这件浅蓝色的外套有 M 号吗？",
+        "pinyin": "nǐhǎo, zhè jiàn qiǎn lán sè de wàitào yǒu M hào ma?",
+        "vi": "Chào bạn, chiếc áo khoác màu xanh nhạt này có cỡ M không?"
+      },
+      {
+        "speaker": "B",
+        "zh": "有的，我拿给你试一下，试衣间在右边。",
+        "pinyin": "yǒude, wǒ ná gěi nǐ shì yíxià, shì yī jiān zài yòubian.",
+        "vi": "Có đấy, để mình lấy cho bạn thử nhé, phòng thử đồ ở bên phải."
+      },
+      {
+        "speaker": "A",
+        "zh": "大小刚好，面料穿着挺舒服的。",
+        "pinyin": "dàxiǎo gānghǎo, miàn liào chuān zhe tǐng shūfu de.",
+        "vi": "Kích cỡ vừa khít, chất vải mặc khá thoải mái."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "如果回去以后发现尺码不合适，能来换吗？",
+        "pinyin": "rúguǒ huíqù yǐhòu fāxiàn chǐ mǎ bù héshì, néng lái huàn ma?",
+        "vi": "Nếu mang về nhà thấy cỡ không hợp thì có quay lại đổi được không?"
+      },
+      "suggestedReply": {
+        "zh": "只要吊牌还在，七天以内都能免费换货。",
+        "pinyin": "zhǐyào diào pái hái zài, qī tiān yǐnèi dōu néng miǎnfèi huàn huò.",
+        "vi": "Chỉ cần còn nguyên nhãn mác, trong vòng bảy ngày đều đổi miễn phí được."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-040",
+    "situationTag": "bargain_price",
+    "titleVi": "Hỏi giá và khuyến mãi minh bạch (Tình huống nâng cao HSK 4)",
+    "hskLevel": 4,
+    "register": "polite",
+    "contextVi": "Hỏi rõ giá tổng và ưu đãi ở tiệm sách / chợ địa phương - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "请问这两本笔记本一起买怎么算？",
+      "pinyin": "qǐngwèn zhè liǎng běn bǐjìběn yìqǐ mǎi zěnme suàn?",
+      "vi": "Xin hỏi hai cuốn sổ tay này mua cùng nhau tính giá thế nào ạ?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "请问这两本笔记本一起买怎么算？",
+        "pinyin": "qǐngwèn zhè liǎng běn bǐjìběn yìqǐ mǎi zěnme suàn?",
+        "vi": "Xin hỏi hai cuốn sổ tay này mua cùng nhau tính giá thế nào ạ?"
+      },
+      {
+        "speaker": "B",
+        "zh": "单买一本十八块，两本一起算三十块。",
+        "pinyin": "dān mǎi yī běn shí bā kuài, liǎng běn yìqǐ suàn sān shí kuài.",
+        "vi": "Mua lẻ một cuốn mười tám tệ, hai cuốn gộp lại tính ba mươi tệ."
+      },
+      {
+        "speaker": "A",
+        "zh": "这个价格挺实在的，我就要这两本吧。",
+        "pinyin": "zhège jiàgé tǐng shízài de, wǒ jiù yào zhè liǎng běn ba.",
+        "vi": "Giá này hợp lý quá, em lấy hai cuốn này luôn nhé."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "我看二维码写着学生优惠，这个能用吗？",
+        "pinyin": "wǒ kàn èrwéimǎ xiě zhe xuéshēng yōuhuì, zhège néng yòng ma?",
+        "vi": "Em thấy mã QR ghi ưu đãi sinh viên, cái này có dùng được không ạ?"
+      },
+      "suggestedReply": {
+        "zh": "可以的，出示校园卡再减两块。",
+        "pinyin": "kěyǐ de, chūshì xiàoyuán kǎ zài jiǎn liǎng kuài.",
+        "vi": "Được chứ, xuất trình thẻ sinh viên giảm thêm hai tệ."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-041",
+    "situationTag": "payment",
+    "titleVi": "Thanh toán không dùng tiền mặt / kiểm tra biên lai (Tình huống nâng cao HSK 4)",
+    "hskLevel": 4,
+    "register": "formal",
+    "contextVi": "Trả tiền tại quầy thu ngân và xử lý lỗi mạng - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "你好，我买这几样，请帮我扫一下。",
+      "pinyin": "nǐhǎo, wǒ mǎi zhè jǐ yàng, qǐng bāng wǒ sǎo yíxià.",
+      "vi": "Chào bạn, mình mua mấy món này, tính giúp mình nhé."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "你好，我买这几样，请帮我扫一下。",
+        "pinyin": "nǐhǎo, wǒ mǎi zhè jǐ yàng, qǐng bāng wǒ sǎo yíxià.",
+        "vi": "Chào bạn, mình mua mấy món này, tính giúp mình nhé."
+      },
+      {
+        "speaker": "B",
+        "zh": "一共五十四块，请问扫码还是刷卡？",
+        "pinyin": "yígòng wǔ shí sì kuài, qǐngwèn sǎomǎ háishì shuā kǎ?",
+        "vi": "Tổng cộng năm mươi tư tệ, bạn quét mã hay quẹt thẻ?"
+      },
+      {
+        "speaker": "A",
+        "zh": "我用手机扫码付款，好了，请核对一下。",
+        "pinyin": "wǒ yòng shǒujī sǎomǎ fù kuǎn, hǎo le, qǐng hé duì yíxià.",
+        "vi": "Mình quét mã thanh toán bằng điện thoại, xong rồi, bạn kiểm tra giúp nhé."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "奇怪，手机好像信号不好，付款页面一直转圈。",
+        "pinyin": "qíguài, shǒujī hǎoxiàng xìnhào bù hǎo, fù kuǎn yè miàn yìzhí zhuàn quān.",
+        "vi": "Lạ nhỉ, điện thoại hình như sóng yếu, trang thanh toán cứ quay mãi."
+      },
+      "suggestedReply": {
+        "zh": "没关系，你可以先连一下店里的无线网再试一次。",
+        "pinyin": "méi guānxi, nǐ kěyǐ xiān lián yíxià diàn lǐ de wú xiàn wǎng zài shì yī cì.",
+        "vi": "Không sao, bạn thử kết nối wifi của quán rồi thanh toán lại nhé."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-042",
+    "situationTag": "hotel",
+    "titleVi": "Đặt phòng và nhận phòng khách sạn (Tình huống nâng cao HSK 5)",
+    "hskLevel": 5,
+    "register": "polite",
+    "contextVi": "Làm thủ tục check-in và xác nhận quy định trả phòng - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "您好，我网上预订了一间安静的单人房，姓阮。",
+      "pinyin": "nín hǎo, wǒ wǎngshang yùdìng le yī jiān ānjìng de dān rén fáng, xìng ruǎn.",
+      "vi": "Xin chào, tôi có đặt trực tuyến một phòng đơn yên tĩnh, họ Nguyễn."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "您好，我网上预订了一间安静的单人房，姓阮。",
+        "pinyin": "nín hǎo, wǒ wǎngshang yùdìng le yī jiān ānjìng de dān rén fáng, xìng ruǎn.",
+        "vi": "Xin chào, tôi có đặt trực tuyến một phòng đơn yên tĩnh, họ Nguyễn."
+      },
+      {
+        "speaker": "B",
+        "zh": "查到了，请出示一下护照，入住三晚包含早餐对吗？",
+        "pinyin": "chá dào le, qǐng chūshì yíxià hùzhào, rùzhù sān wǎn bāohán zǎocān duì ma?",
+        "vi": "Tìm thấy rồi ạ, xin xuất trình hộ chiếu, ở ba đêm gồm bữa sáng đúng không ạ?"
+      },
+      {
+        "speaker": "A",
+        "zh": "是的，另外请问退房最晚到几点？",
+        "pinyin": "shì de, lìngwài qǐngwèn tuì fáng zuì wǎn dào jǐ diǎn?",
+        "vi": "Đúng rồi, ngoài ra cho tôi hỏi trả phòng muộn nhất mấy giờ ạ?"
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "明天早晨六点这里可能要做水电检查，需要停水二十分钟。",
+        "pinyin": "míngtiān zǎochen liù diǎn zhèlǐ kěnéng yào zuò shuǐ diàn jiǎnchá, xūyào tíng shuǐ èr shífēn zhōng.",
+        "vi": "Sáng mai sáu giờ khu này có thể kiểm tra điện nước, cần cắt nước hai mươi phút."
+      },
+      "suggestedReply": {
+        "zh": "谢谢提前告知，那我今晚早点洗澡准备好。",
+        "pinyin": "xièxie tíqián gào zhī, nà wǒ jīn wǎn zǎo diǎn xǐzǎo zhǔnbèi hǎo.",
+        "vi": "Cảm ơn đã báo trước, vậy tối nay tôi tắm sớm chuẩn bị trước."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-043",
+    "situationTag": "phone_call",
+    "titleVi": "Gọi điện xác nhận lịch hẹn (Tình huống nâng cao HSK 4)",
+    "hskLevel": 4,
+    "register": "formal",
+    "contextVi": "Gọi điện ngắn gọn vì hai bên không nhìn thấy biểu cảm - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "喂，你好，请问是张老师吗？我是学生阿明。",
+      "pinyin": "wèi, nǐhǎo, qǐngwèn shì zhāng lǎoshī ma? wǒ shì xuéshēng ā míng.",
+      "vi": "A lô, xin chào, có phải thầy Trương không ạ? Em là sinh viên Minh đây ạ."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "喂，你好，请问是张老师吗？我是学生阿明。",
+        "pinyin": "wèi, nǐhǎo, qǐngwèn shì zhāng lǎoshī ma? wǒ shì xuéshēng ā míng.",
+        "vi": "A lô, xin chào, có phải thầy Trương không ạ? Em là sinh viên Minh đây ạ."
+      },
+      {
+        "speaker": "B",
+        "zh": "是我，阿明，有什么事吗？",
+        "pinyin": "shì wǒ, ā míng, yǒu shénme shì ma?",
+        "vi": "Thầy đây, Minh à, có việc gì không em?"
+      },
+      {
+        "speaker": "A",
+        "zh": "我想跟您确认一下明天下午三点讨论项目的时间。",
+        "pinyin": "wǒ xiǎng gēn nín quèrèn yíxià míngtiān xiàwǔ sān diǎn tǎolùn xiàngmù dì shíjiān.",
+        "vi": "Em muốn xác nhận lại với thầy lịch ba giờ chiều mai trao đổi về dự án ạ."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "喂？刚才信号断了一下，您能再说一遍房间号吗？",
+        "pinyin": "wèi? gāngcái xìnhào duàn le yíxià, nín néng zàishuō yī biàn fángjiān hào ma?",
+        "vi": "A lô? Vừa nãy tín hiệu bị ngắt một chút, thầy nói lại số phòng giúp em được không ạ?"
+      },
+      "suggestedReply": {
+        "zh": "好的，我在实验楼 304 办公室等你。",
+        "pinyin": "hǎo de, wǒ zài shíyàn lóu 304 bàngōngshì děng nǐ.",
+        "vi": "Được, thầy đợi em ở văn phòng 304 tòa thí nghiệm nhé."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-044",
+    "situationTag": "messaging",
+    "titleVi": "Nhắn tin ngắn gọn trong nhóm học tập (Tình huống nâng cao HSK 4)",
+    "hskLevel": 4,
+    "register": "polite",
+    "contextVi": "Nhắn tin WeChat/chat nhóm hỏi bài hoặc báo trễ - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "在吗？我刚到公交站，今天路面有点滑，可能晚五分钟到。",
+      "pinyin": "zài ma? wǒ gāng dào gōng jiāo zhàn, jīntiān lùmiàn yǒu diǎn huá, kěnéng wǎn wǔ fēnzhōng dào.",
+      "vi": "Đó không? Mình vừa tới bến xe buýt, nay đường hơi trơn, có lẽ tới muộn năm phút."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "在吗？我刚到公交站，今天路面有点滑，可能晚五分钟到。",
+        "pinyin": "zài ma? wǒ gāng dào gōng jiāo zhàn, jīntiān lùmiàn yǒu diǎn huá, kěnéng wǎn wǔ fēnzhōng dào.",
+        "vi": "Đó không? Mình vừa tới bến xe buýt, nay đường hơi trơn, có lẽ tới muộn năm phút."
+      },
+      {
+        "speaker": "B",
+        "zh": "收到，别跑太急，我们先把资料打开等你。",
+        "pinyin": "shōudào, bié pǎo tài jí, wǒmen xiān bǎ zīliào dǎkāi děng nǐ.",
+        "vi": "Đã nhận, đừng chạy vội quá, bọn mình mở sẵn tài liệu đợi cậu."
+      },
+      {
+        "speaker": "A",
+        "zh": "太感谢了，马上就到！",
+        "pinyin": "tài gǎnxiè le, mǎshàng jiù dào!",
+        "vi": "Cảm ơn nhiều nhé, mình sắp tới rồi!"
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "顺便问一句，刚才你发的链接我打不开，能重发一下吗？",
+        "pinyin": "shùnbiàn wèn yī jù, gāngcái nǐ fā de liànjiē wǒ dǎ bù kāi, néng zhòng fā yíxià ma?",
+        "vi": "Tiện hỏi chút, link cậu vừa gửi mình không mở được, gửi lại giúp được không?"
+      },
+      "suggestedReply": {
+        "zh": "我把压缩文件直接传进群里了，你点下载就行。",
+        "pinyin": "wǒ bǎ yāsuō wénjiàn zhíjiē chuán jìn qún lǐ le, nǐ diǎn xiàzài jiù xíng.",
+        "vi": "Mình gửi thẳng tệp nén vào nhóm rồi, cậu bấm tải về là được."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-045",
+    "situationTag": "appointment",
+    "titleVi": "Hẹn gặp bạn học ôn bài (Tình huống nâng cao HSK 4)",
+    "hskLevel": 4,
+    "register": "polite",
+    "contextVi": "Thống nhất thời gian, địa điểm và mục tiêu buổi học nhóm - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "周六下午你有空吗？我想找你一起练口语。",
+      "pinyin": "zhōu liù xiàwǔ nǐ yǒukòng ma? wǒ xiǎng zhǎo nǐ yìqǐ liàn kǒuyǔ.",
+      "vi": "Chiều thứ Bảy cậu rảnh không? Mình muốn rủ cậu luyện nói chung."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "周六下午你有空吗？我想找你一起练口语。",
+        "pinyin": "zhōu liù xiàwǔ nǐ yǒukòng ma? wǒ xiǎng zhǎo nǐ yìqǐ liàn kǒuyǔ.",
+        "vi": "Chiều thứ Bảy cậu rảnh không? Mình muốn rủ cậu luyện nói chung."
+      },
+      {
+        "speaker": "B",
+        "zh": "周六下午两点以后有空，去老校区咖啡店怎么样？",
+        "pinyin": "zhōu liù xiàwǔ liǎng diǎn yǐhòu yǒukòng, qù lǎo xiào qū kāfēi diàn zěnmeyàng?",
+        "vi": "Chiều thứ Bảy sau hai giờ mình rảnh, ra quán cà phê cơ sở cũ thấy sao?"
+      },
+      {
+        "speaker": "A",
+        "zh": "行啊，每个人准备一个三分钟的小故事吧。",
+        "pinyin": "xíng a, měi gèrén zhǔnbèi yí gè sān fēnzhōng de xiǎo gùshi ba.",
+        "vi": "Được đó, mỗi người chuẩn bị một câu chuyện nhỏ ba phút nhé."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "要是那家咖啡店坐满了，我们有备选地方吗？",
+        "pinyin": "yàoshi nà jiā kāfēi diàn zuò mǎn le, wǒmen yǒu bèi xuǎn dìfang ma?",
+        "vi": "Nếu quán cà phê đó kín chỗ rồi thì mình có chỗ dự phòng không?"
+      },
+      "suggestedReply": {
+        "zh": "那就去旁边的图书馆三楼自习区，肯定有空位。",
+        "pinyin": "nà jiù qù pángbiān de túshūguǎn sān lóu zìxí qū, kěndìng yǒukòng wèi.",
+        "vi": "Vậy sang khu tự học tầng ba thư viện bên cạnh, chắc chắn còn chỗ trống."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-046",
+    "situationTag": "permission",
+    "titleVi": "Xin phép vắng mặt hoặc rời lớp sớm có lý do (Tình huống nâng cao HSK 5)",
+    "hskLevel": 5,
+    "register": "polite",
+    "contextVi": "Nói lịch sự với giảng viên / người phụ trách - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "老师您好，抱歉打扰您，明天下午的实验课我能请半小时假吗？",
+      "pinyin": "lǎoshī nín hǎo, bàoqiàn dǎrǎo nín, míngtiān xiàwǔ de shíyàn kè wǒ néng qǐng bàn xiǎoshí jiǎ ma?",
+      "vi": "Chào thầy ạ, xin lỗi làm phiền thầy, tiết thí nghiệm chiều mai em xin phép nghỉ nửa tiếng đầu được không ạ?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "老师您好，抱歉打扰您，明天下午的实验课我能请半小时假吗？",
+        "pinyin": "lǎoshī nín hǎo, bàoqiàn dǎrǎo nín, míngtiān xiàwǔ de shíyàn kè wǒ néng qǐng bàn xiǎoshí jiǎ ma?",
+        "vi": "Chào thầy ạ, xin lỗi làm phiền thầy, tiết thí nghiệm chiều mai em xin phép nghỉ nửa tiếng đầu được không ạ?"
+      },
+      {
+        "speaker": "B",
+        "zh": "什么原因呢？实验步骤比较重要，不能落下太多。",
+        "pinyin": "shénme yuányīn ne? shíyàn bùzhòu bǐjiào zhòngyào, bù néng là xià tài duō.",
+        "vi": "Lý do gì thế em? Các bước thí nghiệm khá quan trọng, không nên lỡ nhiều."
+      },
+      {
+        "speaker": "A",
+        "zh": "我需要去办续签手续，办完立刻赶回来，之后向同学补记笔记。",
+        "pinyin": "wǒ xūyào qù bàn xù qiān shǒuxù, bàn wán lìkè gǎn huílái, zhīhòu xiàng tóngxué bǔ jì bǐjì.",
+        "vi": "Em cần đi làm thủ tục gia hạn giấy tờ, xong em quay lại ngay và chép bù ghi chú từ bạn ạ."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "明白了，不过你离开前要先把分组报告交给我。",
+        "pinyin": "míngbai le, búguò nǐ líkāi qián yào xiān bǎ fēn zǔ bàogào jiāo gěi wǒ.",
+        "vi": "Thầy hiểu rồi, nhưng trước khi đi em nhớ nộp trước báo cáo nhóm cho thầy."
+      },
+      "suggestedReply": {
+        "zh": "好的老师，我今晚整理好发给您并带纸质版来。",
+        "pinyin": "hǎo de lǎoshī, wǒ jīn wǎn zhěnglǐ hǎo fā gěi nín bìng dài zhǐ zhì bǎn lái.",
+        "vi": "Vâng ạ thầy, tối nay em soạn xong gửi thầy và mang bản giấy theo ạ."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-047",
+    "situationTag": "ask_help",
+    "titleVi": "Nhờ giúp đỡ khi máy tính hoặc phần mềm gặp lỗi (Tình huống nâng cao HSK 4)",
+    "hskLevel": 4,
+    "register": "formal",
+    "contextVi": "Mô tả lỗi ngắn gọn khi nhờ bạn chuyên môn hỗ trợ - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "不好意思打扰你一下，我这段代码一直报错，能帮我看两眼吗？",
+      "pinyin": "bù hǎo yìsi dǎrǎo nǐ yíxià, wǒ zhè duàn dài mǎ yìzhí bào cuò, néng bāng wǒ kàn liǎng yǎn ma?",
+      "vi": "Xin lỗi làm phiền cậu chút, đoạn mã này của mình cứ báo lỗi mãi, cậu xem giúp hai phút được không?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "不好意思打扰你一下，我这段代码一直报错，能帮我看两眼吗？",
+        "pinyin": "bù hǎo yìsi dǎrǎo nǐ yíxià, wǒ zhè duàn dài mǎ yìzhí bào cuò, néng bāng wǒ kàn liǎng yǎn ma?",
+        "vi": "Xin lỗi làm phiền cậu chút, đoạn mã này của mình cứ báo lỗi mãi, cậu xem giúp hai phút được không?"
+      },
+      {
+        "speaker": "B",
+        "zh": "好，你把报错信息打开，是哪一行出问题？",
+        "pinyin": "hǎo, nǐ bǎ bào cuò xìnxī dǎkāi, shì nǎ yī xíng chū wèntí?",
+        "vi": "Được, cậu mở thông báo lỗi ra đi, dòng nào đang trục trặc thế?"
+      },
+      {
+        "speaker": "A",
+        "zh": "就是这个数据格式转换的地方，怎么改都不对。",
+        "pinyin": "jiùshì zhège shùjù gé shì zhuǎnhuàn de dìfang, zěnme gǎi dōu bú duì.",
+        "vi": "Chính chỗ chuyển đổi định dạng dữ liệu này, sửa thế nào cũng không khớp."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "找到问题了，你少写了一个空值判断，试试加上这一行。",
+        "pinyin": "zhǎo dào wèntí le, nǐ shǎo xiě le yí gè kōng zhí pànduàn, shì shì jiāshàng zhè yī xíng.",
+        "vi": "Tìm ra rồi, cậu thiếu một kiểm tra giá trị rỗng, thử thêm dòng này xem."
+      },
+      "suggestedReply": {
+        "zh": "啊，原来问题出在这里，真谢谢你！",
+        "pinyin": "a, yuánlái wèntí chū zài zhèlǐ, zhēn xièxie nǐ!",
+        "vi": "À, hóa ra lỗi nằm ở đây, cảm ơn cậu thật nhiều!"
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-048",
+    "situationTag": "polite_refusal",
+    "titleVi": "Từ chối lịch sự không làm mất lòng (Tình huống nâng cao HSK 5)",
+    "hskLevel": 5,
+    "register": "formal",
+    "contextVi": "Từ chối lời mời đi chơi hoặc thêm việc khi đang bận deadline - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "今晚大家准备去唱卡拉OK，你一起去放松一下吧？",
+      "pinyin": "jīn wǎn dàjiā zhǔnbèi qù chàng kǎ lā OK, nǐ yìqǐ qù fàngsōng yíxià ba?",
+      "vi": "Tối nay mọi người định đi hát karaoke, cậu đi cùng thư giãn chút đi?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "今晚大家准备去唱卡拉OK，你一起去放松一下吧？",
+        "pinyin": "jīn wǎn dàjiā zhǔnbèi qù chàng kǎ lā OK, nǐ yìqǐ qù fàngsōng yíxià ba?",
+        "vi": "Tối nay mọi người định đi hát karaoke, cậu đi cùng thư giãn chút đi?"
+      },
+      {
+        "speaker": "B",
+        "zh": "听起来真不错，不过我今晚实在得把项目文档写完。",
+        "pinyin": "tīng qǐlái zhēn bú cuò, búguò wǒ jīn wǎn shízài dé bǎ xiàngmù wéndàng xiě wán.",
+        "vi": "Nghe thích thật đấy, nhưng tối nay mình thật sự phải viết xong tài liệu dự án."
+      },
+      {
+        "speaker": "A",
+        "zh": "理解理解，那等下周你忙完了我们再约一顿饭。",
+        "pinyin": "lǐjiě lǐjiě, nà děng xià zhōu nǐ máng wán le wǒmen zài yuē yī dùn fàn.",
+        "vi": "Hiểu mà hiểu mà, vậy đợi tuần sau cậu xong việc mình hẹn bữa cơm nhé."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "那你先把你的资料借我带过去参考，行吗？",
+        "pinyin": "nà nǐ xiān bǎ nǐ de zīliào jiè wǒ dài guòqù cānkǎo, xíng ma?",
+        "vi": "Vậy cậu cho mình mượn trước tài liệu mang đi tham khảo, được không?"
+      },
+      "suggestedReply": {
+        "zh": "抱歉啊，这份草稿我今晚还要一边改一边用，明天一早发给你好吗？",
+        "pinyin": "bàoqiàn a, zhè fèn cǎo gǎo wǒ jīn wǎn hái yào yìbiān gǎi yìbiān yòng, míngtiān yī zǎo fā gěi nǐhǎo ma?",
+        "vi": "Xin lỗi nhé, bản nháp này tối nay mình còn phải vừa sửa vừa dùng, sáng mai mình gửi sớm cho cậu được không?"
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-049",
+    "situationTag": "apologize",
+    "titleVi": "Xin lỗi chân thành và nêu hướng khắc phục (Tình huống nâng cao HSK 4)",
+    "hskLevel": 4,
+    "register": "formal",
+    "contextVi": "Xin lỗi vì trễ hẹn hoặc gửi nhầm tệp và sửa ngay - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "真不好意思，刚才一忙我把文件版本发错了。",
+      "pinyin": "zhēn bù hǎo yìsi, gāngcái yī máng wǒ bǎ wénjiàn bǎnběn fā cuò le.",
+      "vi": "Thật xin lỗi, vừa rồi vội quá mình gửi nhầm phiên bản tệp mất rồi."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "真不好意思，刚才一忙我把文件版本发错了。",
+        "pinyin": "zhēn bù hǎo yìsi, gāngcái yī máng wǒ bǎ wénjiàn bǎnběn fā cuò le.",
+        "vi": "Thật xin lỗi, vừa rồi vội quá mình gửi nhầm phiên bản tệp mất rồi."
+      },
+      {
+        "speaker": "B",
+        "zh": "没关系，我还好还没提交，你现在发对的就行。",
+        "pinyin": "méi guānxi, wǒ hái hǎo háiméi tíjiāo, nǐ xiànzài fā duì de jiù xíng.",
+        "vi": "Không sao, may mình vẫn chưa nộp, giờ cậu gửi bản đúng là được."
+      },
+      {
+        "speaker": "A",
+        "zh": "这是修改后的最终版，给你添麻烦了。",
+        "pinyin": "zhè shì xiūgǎi hòu de zuìzhōng bǎn, gěi nǐ tiān máfan le.",
+        "vi": "Đây là bản cuối đã sửa, làm phiền cậu rồi."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "如果刚才那个错误版本已经影响到了进度，我来负责重新核对。",
+        "pinyin": "rúguǒ gāngcái nàge cuòwù bǎnběn yǐjīng yǐngxiǎng dào le jìndù, wǒ lái fùzé chóngxīn hé duì.",
+        "vi": "Nếu bản nhầm vừa rồi đã ảnh hưởng tiến độ, mình sẽ chịu trách nhiệm rà soát lại."
+      },
+      "suggestedReply": {
+        "zh": "没事儿，大家都容易看走眼，下次我们统一用日期命名就好。",
+        "pinyin": "méishì ér, dàjiā dōu róngyì kàn zǒu yǎn, xià cì wǒmen tǒngyī yòng rìqī mìngmíng jiù hǎo.",
+        "vi": "Không sao đâu, ai cũng dễ nhìn nhầm, lần sau mình thống nhất đặt tên theo ngày là ổn."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-050",
+    "situationTag": "thank",
+    "titleVi": "Cảm ơn & đáp lại lịch sự (Tình huống nâng cao HSK 3)",
+    "hskLevel": 3,
+    "register": "formal",
+    "contextVi": "Cảm ơn cụ thể điều người khác đã làm cho mình - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "今天多亏你帮我修改朗读的声调，我现在听清楚多了。",
+      "pinyin": "jīntiān duōkuī nǐ bāng wǒ xiūgǎi lǎngdú de shēngdiào, wǒ xiànzài tīng qīngchu duō le.",
+      "vi": "Hôm nay may có cậu sửa giúp thanh điệu lúc đọc thành tiếng, giờ mình nghe rõ hơn nhiều rồi."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "今天多亏你帮我修改朗读的声调，我现在听清楚多了。",
+        "pinyin": "jīntiān duōkuī nǐ bāng wǒ xiūgǎi lǎngdú de shēngdiào, wǒ xiànzài tīng qīngchu duō le.",
+        "vi": "Hôm nay may có cậu sửa giúp thanh điệu lúc đọc thành tiếng, giờ mình nghe rõ hơn nhiều rồi."
+      },
+      {
+        "speaker": "B",
+        "zh": "别客气，其实你原来的底子就不错，只是第三声再放完整一点。",
+        "pinyin": "bié kèqi, qíshí nǐ yuánlái de dǐ zi jiù bú cuò, zhǐshì dì sān shēng zài fàng wánzhěng yì diǎn.",
+        "vi": "Đừng khách sáo, thật ra nền tảng ban đầu của cậu đã ổn rồi, chỉ cần đọc trọn thanh ba hơn chút thôi."
+      },
+      {
+        "speaker": "A",
+        "zh": "记住了，下次我还按你说的这样对照练。",
+        "pinyin": "jì zhù le, xià cì wǒ hái àn nǐ shuō de zhèyàng duì zhào liàn.",
+        "vi": "Mình nhớ rồi, lần sau mình vẫn tập đối chiếu đúng cách cậu chỉ."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "太不好意思了，老是占用你的复习时间。",
+        "pinyin": "tài bù hǎo yìsi le, lǎoshì zhàn yòng nǐ de fùxí shíjiān.",
+        "vi": "Ngại quá đi, cứ chiếm thời gian ôn tập của cậu mãi."
+      },
+      "suggestedReply": {
+        "zh": "不用这么见外，互相纠正其实我自己的印象也更深。",
+        "pinyin": "bú yòng zhème jiàn wài, hùxiāng jiūzhèng qíshí wǒ zìjǐ de yìnxiàng yě gēng shēn.",
+        "vi": "Không cần khách sáo vậy đâu, sửa cho nhau thật ra mình cũng nhớ sâu hơn."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-051",
+    "situationTag": "invite",
+    "titleVi": "Mời bạn tham gia hoạt động cuối tuần (Tình huống nâng cao HSK 4)",
+    "hskLevel": 4,
+    "register": "polite",
+    "contextVi": "Rủ bạn tham gia buổi chia sẻ khoa học hoặc dạo phố - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "这周日学校有场关于人工智能科普的讲座，你有兴趣一起去听听吗？",
+      "pinyin": "zhè zhōu rì xuéxiào yǒu chǎng guānyú réngōng zhìnéng kēpǔ de jiǎngzuò, nǐ yǒu xìngqù yìqǐ qù tīng tīng ma?",
+      "vi": "Chủ nhật này trường có buổi nói chuyện phổ biến kiến thức AI, cậu có hứng đi nghe cùng không?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "这周日学校有场关于人工智能科普的讲座，你有兴趣一起去听听吗？",
+        "pinyin": "zhè zhōu rì xuéxiào yǒu chǎng guānyú réngōng zhìnéng kēpǔ de jiǎngzuò, nǐ yǒu xìngqù yìqǐ qù tīng tīng ma?",
+        "vi": "Chủ nhật này trường có buổi nói chuyện phổ biến kiến thức AI, cậu có hứng đi nghe cùng không?"
+      },
+      {
+        "speaker": "B",
+        "zh": "听起来挺有意思的，几点开始？要不要提前预约？",
+        "pinyin": "tīng qǐlái tǐng yǒu yìsi de, jǐ diǎn kāishǐ? yàobù yào tíqián yùyuē?",
+        "vi": "Nghe khá thú vị đấy, mấy giờ bắt đầu? Có cần đăng ký trước không?"
+      },
+      {
+        "speaker": "A",
+        "zh": "下午两点半，我已经留了两个名额，到时直接进场就行。",
+        "pinyin": "xiàwǔ liǎng diǎn bàn, wǒ yǐjīng liú le liǎng gè míng’é, dào shí zhíjiē jìn chǎng jiù xíng.",
+        "vi": "Hai rưỡi chiều, mình giữ sẵn hai suất rồi, tới lúc đó vào thẳng là được."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "对了，主讲人可能会用正常语速介绍技术细节，你会不会觉得吃力？",
+        "pinyin": "duì le, zhǔ jiǎng rén kěnéng huì yòng zhèngcháng yǔ sù jièshào jìshù xìjié, nǐ huì bú huì juéde chī lì?",
+        "vi": "À đúng rồi, diễn giả có thể nói tốc độ bình thường khi giới thiệu chi tiết kỹ thuật, cậu có thấy nặng không?"
+      },
+      "suggestedReply": {
+        "zh": "正好拿来练抓主旨，有听不懂的地方出来后我再问你！",
+        "pinyin": "zhènghǎo ná lái liàn zhuā zhǔ zhǐ, yǒu tīng bù dǒng de dìfang chūlái hòu wǒ zài wèn nǐ!",
+        "vi": "Vừa hay lấy đó luyện bắt ý chính, chỗ nào chưa hiểu ra ngoài mình hỏi lại cậu!"
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-052",
+    "situationTag": "suggest_talk",
+    "titleVi": "Đề xuất phương án trong nhóm (Tình huống nâng cao HSK 5)",
+    "hskLevel": 5,
+    "register": "formal",
+    "contextVi": "Góp ý khéo léo về cách chia công việc nhóm - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "我觉得这次演示如果从生活例子切入，大家可能更容易听懂。",
+      "pinyin": "wǒ juéde zhè cì yǎn shì rúguǒ cóng shēnghuó lìzi qiē rù, dàjiā kěnéng gèng róngyì tīng dǒng.",
+      "vi": "Mình thấy bài thuyết trình lần này nếu mở đầu bằng ví dụ đời sống, mọi người có lẽ dễ hiểu hơn."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "我觉得这次演示如果从生活例子切入，大家可能更容易听懂。",
+        "pinyin": "wǒ juéde zhè cì yǎn shì rúguǒ cóng shēnghuó lìzi qiē rù, dàjiā kěnéng gèng róngyì tīng dǒng.",
+        "vi": "Mình thấy bài thuyết trình lần này nếu mở đầu bằng ví dụ đời sống, mọi người có lẽ dễ hiểu hơn."
+      },
+      {
+        "speaker": "B",
+        "zh": "有道理，光讲概念确实有点干，那技术原理放在第二部分吧。",
+        "pinyin": "yǒu dàolǐ, guāng jiǎng gàiniàn quèshí yǒu diǎn gàn, nà jìshù yuánlǐ fàng zài dì èr bùfen ba.",
+        "vi": "Có lý đấy, nói suông khái niệm đúng là hơi khô, vậy phần nguyên lý kỹ thuật đặt ở phần hai nhé."
+      },
+      {
+        "speaker": "A",
+        "zh": "好主意，这样既有画面感又有说服力。",
+        "pinyin": "hǎo zhǔyi, zhèyàng jì yǒu huàmiàn gǎn yòu yǒu shuōfú lì.",
+        "vi": "Ý hay đấy, như vậy vừa trực quan vừa có sức thuyết phục."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "不过时间只剩两天了，我们能来得及重做配图吗？",
+        "pinyin": "búguò shíjiān zhǐ shèng liǎng tiān le, wǒmen néng láidejí zhòng zuò pèi tú ma?",
+        "vi": "Nhưng thời gian chỉ còn hai ngày, bọn mình có kịp làm lại hình minh họa không?"
+      },
+      "suggestedReply": {
+        "zh": "来得及，把核心流程画成一张清晰的结构图就够了。",
+        "pinyin": "láidejí, bǎ héxīn liúchéng huà chéng yī zhāng qīngxī de jiégòu tú jiù gòu le.",
+        "vi": "Kịp mà, vẽ quy trình cốt lõi thành một sơ đồ cấu trúc rõ ràng là đủ."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-053",
+    "situationTag": "reschedule",
+    "titleVi": "Đổi lịch hẹn khéo léo trước giờ gặp (Tình huống nâng cao HSK 4)",
+    "hskLevel": 4,
+    "register": "formal",
+    "contextVi": "Chủ động báo đổi giờ và đề xuất phương án thay thế rõ ràng - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "不好意思，我下午临时多了一个实验测试，我们的口语练习能推迟一小时吗？",
+      "pinyin": "bù hǎo yìsi, wǒ xiàwǔ línshí duō le yí gè shíyàn cèshì, wǒmen de kǒuyǔ liànxí néng tuīchí yī xiǎoshí ma?",
+      "vi": "Xin lỗi nhé, chiều nay mình đột xuất thêm một bài kiểm tra thí nghiệm, buổi luyện nói của mình lùi lại một tiếng được không?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "不好意思，我下午临时多了一个实验测试，我们的口语练习能推迟一小时吗？",
+        "pinyin": "bù hǎo yìsi, wǒ xiàwǔ línshí duō le yí gè shíyàn cèshì, wǒmen de kǒuyǔ liànxí néng tuīchí yī xiǎoshí ma?",
+        "vi": "Xin lỗi nhé, chiều nay mình đột xuất thêm một bài kiểm tra thí nghiệm, buổi luyện nói của mình lùi lại một tiếng được không?"
+      },
+      {
+        "speaker": "B",
+        "zh": "今天下午四点我正好也有别的事，要不改到明天上午十点？",
+        "pinyin": "jīntiān xiàwǔ sì diǎn wǒ zhènghǎo yě yǒu biéde shì, yàobù gǎi dào míngtiān shàngwǔ shí diǎn?",
+        "vi": "Bốn giờ chiều nay mình cũng có việc khác mất rồi, hay đổi sang mười giờ sáng mai nhé?"
+      },
+      {
+        "speaker": "A",
+        "zh": "明天上午十点没问题，还是老地方见。",
+        "pinyin": "míngtiān shàngwǔ shí diǎn méi wèntí, háishì lǎo dìfang jiàn.",
+        "vi": "Mười giờ sáng mai không vấn đề gì, vẫn gặp chỗ cũ nhé."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "万一明天上午雨下得很大，我们改成线上语音聊行吗？",
+        "pinyin": "wànyī míngtiān shàngwǔ yǔ xià dé hěn dà, wǒmen gǎi chéng xiànshàng yǔyīn liáo xíng ma?",
+        "vi": "Lỡ sáng mai mưa to quá thì mình chuyển sang gọi thoại trực tuyến được không?"
+      },
+      "suggestedReply": {
+        "zh": "好主意，这样也不用耽误复习计划。",
+        "pinyin": "hǎo zhǔyi, zhèyàng yě bú yòng dānwu fùxí jìhuà.",
+        "vi": "Ý hay đấy, như vậy cũng không làm lỡ kế hoạch ôn tập."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-054",
+    "situationTag": "work_study",
+    "titleVi": "Hỏi về việc làm thêm / thực tập & công việc (Tình huống nâng cao HSK 5)",
+    "hskLevel": 5,
+    "register": "polite",
+    "contextVi": "Trao đổi về tính chất công việc, giờ giấc và kinh nghiệm học được - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "听说你这个暑假在一家软件团队实习，主要负责哪一块？",
+      "pinyin": "tīngshuō nǐ zhège shǔjià zài yī jiā ruǎnjiàn tuánduì shíxí, zhǔyào fùzé nǎ yī kuài?",
+      "vi": "Nghe nói kỳ nghỉ hè này bạn thực tập ở một nhóm phần mềm, chủ yếu phụ trách mảng nào thế?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "听说你这个暑假在一家软件团队实习，主要负责哪一块？",
+        "pinyin": "tīngshuō nǐ zhège shǔjià zài yī jiā ruǎnjiàn tuánduì shíxí, zhǔyào fùzé nǎ yī kuài?",
+        "vi": "Nghe nói kỳ nghỉ hè này bạn thực tập ở một nhóm phần mềm, chủ yếu phụ trách mảng nào thế?"
+      },
+      {
+        "speaker": "B",
+        "zh": "主要协助整理测试数据和修复前端小问题，收获挺大的。",
+        "pinyin": "zhǔyào xiézhù zhěnglǐ cèshì shùjù hé xiūfù qián duān xiǎo wèntí, shōuhuò tǐng dà de.",
+        "vi": "Chủ yếu hỗ trợ sắp xếp dữ liệu kiểm thử và sửa lỗi nhỏ giao diện, thu hoạch khá nhiều."
+      },
+      {
+        "speaker": "A",
+        "zh": "既能积累实战经验，又不影响开学课程，真是很好的机会。",
+        "pinyin": "jì néng jīlěi shí zhàn jīngyàn, yòu bù yǐngxiǎng kāixué kèchéng, zhēn shì hěn hǎo de jīhuì.",
+        "vi": "Vừa tích lũy kinh nghiệm thực chiến vừa không ảnh hưởng lịch học, đúng là cơ hội tốt thật."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "工作中遇到看不懂的文档时，你一般怎么处理？",
+        "pinyin": "gōngzuò zhōng yùdào kàn bù dǒng de wéndàng shí, nǐ yìbān zěnme chǔlǐ?",
+        "vi": "Khi làm việc gặp tài liệu chưa hiểu hết, bình thường bạn xử lý thế nào?"
+      },
+      "suggestedReply": {
+        "zh": "我会先抓主干流程自己试跑一遍，再把具体疑问列清楚请教导师。",
+        "pinyin": "wǒ huì xiān zhuā zhǔ gàn liúchéng zìjǐ shì pǎo yī biàn, zài bǎ jùtǐ yíwèn liè qīngchu qǐngjiào dǎoshī.",
+        "vi": "Mình nắm quy trình chính chạy thử trước một lượt, rồi liệt kê rõ câu hỏi cụ thể để nhờ anh hướng dẫn."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-055",
+    "situationTag": "classroom",
+    "titleVi": "Trao đổi trên lớp học với bạn và thầy (Tình huống nâng cao HSK 4)",
+    "hskLevel": 4,
+    "register": "formal",
+    "contextVi": "Hỏi sự khác biệt giữa hai cấu trúc dễ nhầm ngay sau giờ học - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "老师，“只要……就”和“只有……才”在实际用的时候怎么分最清楚？",
+      "pinyin": "lǎoshī, “zhǐyào …… jiù” hé “zhǐyǒu …… cái” zài shíjì yòng de shíhou zěnme fēn zuì qīngchu?",
+      "vi": "Thưa thầy, '只要……就' và '只有……才' khi dùng thực tế phân biệt thế nào cho rõ nhất ạ?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "老师，“只要……就”和“只有……才”在实际用的时候怎么分最清楚？",
+        "pinyin": "lǎoshī, “zhǐyào …… jiù” hé “zhǐyǒu …… cái” zài shíjì yòng de shíhou zěnme fēn zuì qīngchu?",
+        "vi": "Thưa thầy, '只要……就' và '只有……才' khi dùng thực tế phân biệt thế nào cho rõ nhất ạ?"
+      },
+      {
+        "speaker": "B",
+        "zh": "“只要”说的是满足这个条件就够了，而“只有”强调非这个条件不可。",
+        "pinyin": "“zhǐyào” shuō de shì mǎnzú zhège tiáojiàn jiù gòu le, ér “zhǐyǒu” qiángdiào fēi zhège tiáojiàn bù kě.",
+        "vi": "Từ '只要' nói rằng đáp ứng điều kiện này là đủ rồi, còn '只有' nhấn mạnh bắt buộc phải có điều kiện này."
+      },
+      {
+        "speaker": "A",
+        "zh": "啊，原来区别在‘够了’还是‘唯一条件’，这样一想就懂了！",
+        "pinyin": "a, yuánlái qūbié zài ‘gòu le’ háishì ‘wéiyī tiáojiàn’, zhèyàng yī xiǎng jiù dǒng le!",
+        "vi": "À, hóa ra khác nhau ở chỗ 'đủ rồi' hay 'điều kiện duy nhất', nghĩ thế là hiểu ngay ạ!"
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "那如果我想表达‘无论怎么练都有效’，这里面可以用哪一组？",
+        "pinyin": "nà rúguǒ wǒ xiǎng biǎodá ‘wúlùn zěnme liàn dōu yǒu xiào’, zhèlǐ miàn kěyǐ yòng nǎ yī zǔ?",
+        "vi": "Thế nếu em muốn diễn đạt 'bất kể luyện thế nào cũng hiệu quả', dùng cặp nào được ạ?"
+      },
+      "suggestedReply": {
+        "zh": "那样就用“无论……都”，不用“只有”。",
+        "pinyin": "nàyàng jiù yòng “wúlùn …… dōu”, bú yòng “zhǐyǒu”.",
+        "vi": "Khi đó dùng '无论……都', không dùng '只有'."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-056",
+    "situationTag": "friends_chat",
+    "titleVi": "Thảo luận thói quen đọc & phim ảnh với bạn (Tình huống nâng cao HSK 5)",
+    "hskLevel": 5,
+    "register": "polite",
+    "contextVi": "Cuộc trò chuyện cởi mở bày tỏ sở thích cá nhân - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "你最近在看什么类型的视频？我看你收藏了好多科普频道。",
+      "pinyin": "nǐ zuìjìn zài kàn shénme lèixíng de shìpín? wǒ kàn nǐ shōucáng le hǎoduō kēpǔ píndào.",
+      "vi": "Dạo này cậu hay xem dạng video gì thế? Thấy cậu lưu nhiều kênh khoa học ghê."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "你最近在看什么类型的视频？我看你收藏了好多科普频道。",
+        "pinyin": "nǐ zuìjìn zài kàn shénme lèixíng de shìpín? wǒ kàn nǐ shōucáng le hǎoduō kēpǔ píndào.",
+        "vi": "Dạo này cậu hay xem dạng video gì thế? Thấy cậu lưu nhiều kênh khoa học ghê."
+      },
+      {
+        "speaker": "B",
+        "zh": "我喜欢看用日常语言把复杂物理现象讲清楚的短片，学知识顺便练听力。",
+        "pinyin": "wǒ xǐhuan kàn yòng rìcháng yǔyán bǎ fùzá wùlǐ xiànxiàng jiǎng qīngchu de duǎn piàn, xué zhīshi shùnbiàn liàn tīnglì.",
+        "vi": "Mình thích xem video ngắn dùng ngôn ngữ đời thường giảng rõ hiện tượng vật lý phức tạp, học kiến thức tiện luyện nghe luôn."
+      },
+      {
+        "speaker": "A",
+        "zh": "这种一举两得的方式很适合你，有好玩的话题也推荐我两期。",
+        "pinyin": "zhè zhǒng yī jǔ liǎng dé de fāngshì hěn shìhé nǐ, yǒu hǎowán dehuà tí yě tuījiàn wǒ liǎng qī.",
+        "vi": "Cách một công đôi việc này hợp với cậu quá, có tập nào hay giới thiệu mình hai số nhé."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "有时候里面语速太快听不清，你会开双语字幕吗？",
+        "pinyin": "yǒushí hòu lǐmiàn yǔ sù tài kuài tīng bù qīng, nǐ huì kāi shuāng yǔ zìmù ma?",
+        "vi": "Đôi khi tốc độ nói trong đó nhanh quá nghe không kịp, cậu có bật phụ đề song ngữ không?"
+      },
+      "suggestedReply": {
+        "zh": "第一遍我先盲听抓大意，第二遍再看关键字总结，尽量不逐字对照翻译。",
+        "pinyin": "dì yī biàn wǒ xiān máng tīng zhuā dà yì, dì èr biàn zài kàn guānjiàn zì zǒngjié, jǐnliàng bù zhú zì duì zhào fānyì.",
+        "vi": "Lượt đầu mình nghe chay nắm đại ý trước, lượt hai mới xem tóm tắt từ khóa, hạn chế đối chiếu dịch từng chữ."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-057",
+    "situationTag": "tech_talk",
+    "titleVi": "Nói chuyện về công nghệ & trí tuệ nhân tạo (Tình huống nâng cao HSK 5)",
+    "hskLevel": 5,
+    "register": "polite",
+    "contextVi": "Bàn luận cân bằng giữa mặt tiện lợi và giới hạn của AI - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "你平时写代码或者学语言的时候，觉得工具帮得上多大忙？",
+      "pinyin": "nǐ píngshí xiě dài mǎ huòzhě xué yǔyán de shíhou, juéde gōngjù bāng dé shàng duō dà máng?",
+      "vi": "Bình thường lúc viết mã hay học ngoại ngữ, cậu thấy công cụ hỗ trợ được nhiều không?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "你平时写代码或者学语言的时候，觉得工具帮得上多大忙？",
+        "pinyin": "nǐ píngshí xiě dài mǎ huòzhě xué yǔyán de shíhou, juéde gōngjù bāng dé shàng duō dà máng?",
+        "vi": "Bình thường lúc viết mã hay học ngoại ngữ, cậu thấy công cụ hỗ trợ được nhiều không?"
+      },
+      {
+        "speaker": "B",
+        "zh": "查语法错误和找类似例句特别省时间，但核心思路还是得自己先想清楚。",
+        "pinyin": "chá yǔfǎ cuòwù hé zhǎo lèisì lì jù tèbié shěng shíjiān, dàn héxīn sīlù háishì dé zìjǐ xiān xiǎng qīngchu.",
+        "vi": "Kiểm tra lỗi ngữ pháp và tìm câu ví dụ tương tự tiết kiệm thời gian lắm, nhưng ý chính vẫn phải tự nghĩ rõ trước."
+      },
+      {
+        "speaker": "A",
+        "zh": "没错，如果一味直接要现成答案，自己反而容易记不住。",
+        "pinyin": "méi cuò, rúguǒ yī wèi zhíjiē yào xiàn chéng dá’àn, zìjǐ fǎn’ér róngyì jì bú zhù.",
+        "vi": "Đúng rồi, nếu cứ đòi đáp án có sẵn ngay, bản thân ngược lại dễ quên nhanh."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "万一工具给的拼音或例句不准确怎么办？",
+        "pinyin": "wànyī gōngjù gěi de pīnyīn huò lì jù bù zhǔnquè zěnme bàn?",
+        "vi": "Lỡ công cụ đưa pinyin hoặc câu ví dụ chưa chuẩn thì sao?"
+      },
+      "suggestedReply": {
+        "zh": "所以才需要保留多音字校对和基础语法核查，不能盲目照单全收。",
+        "pinyin": "suǒyǐ cái xūyào bǎoliú duō yīn zì jiào duì hé jīchǔ yǔfǎ hé chá, bù néng máng mù zhào dān quán shōu.",
+        "vi": "Thế nên mới cần giữ bước đối chiếu từ đa âm và rà ngữ pháp cơ bản, không thể tin máy móc hoàn toàn."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-058",
+    "situationTag": "culture_ask",
+    "titleVi": "Hỏi về nét văn hóa Việt Nam & Trung Quốc (Tình huống nâng cao HSK 5)",
+    "hskLevel": 5,
+    "register": "formal",
+    "contextVi": "So sánh lịch sự một thói quen ẩm thực hoặc lễ tết giữa hai nước - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "我发现中国很多地方喝茶讲究不同品种，你们平时也常自己泡茶吗？",
+      "pinyin": "wǒ fāxiàn Zhōngguó hěn duō dìfang hē chá jiǎngjiu bùtóng pǐnzhǒng, nǐmen píngshí yě cháng zìjǐ pào chá ma?",
+      "vi": "Mình thấy nhiều nơi ở Trung Quốc uống trà chú ý từng loại riêng, ngày thường các bạn cũng hay tự pha trà à?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "我发现中国很多地方喝茶讲究不同品种，你们平时也常自己泡茶吗？",
+        "pinyin": "wǒ fāxiàn Zhōngguó hěn duō dìfang hē chá jiǎngjiu bùtóng pǐnzhǒng, nǐmen píngshí yě cháng zìjǐ pào chá ma?",
+        "vi": "Mình thấy nhiều nơi ở Trung Quốc uống trà chú ý từng loại riêng, ngày thường các bạn cũng hay tự pha trà à?"
+      },
+      {
+        "speaker": "B",
+        "zh": "看地方和年龄吧，年轻人喝奶茶、咖啡也很多，但在家陪长辈常会泡热茶。",
+        "pinyin": "kàn dìfang hé niánlíng ba, niánqīng rén hē nǎichá, kāfēi yě hěn duō, dàn zài jiā péi zhǎngbèi cháng huì pào rè chá.",
+        "vi": "Tùy vùng và độ tuổi đấy, người trẻ uống trà sữa, cà phê cũng nhiều, nhưng ở nhà với người lớn hay pha trà nóng."
+      },
+      {
+        "speaker": "A",
+        "zh": "在越南我们也有类似的习惯，节假日全家人总要坐下来喝杯茶聊聊天。",
+        "pinyin": "zài yuè nán wǒmen yě yǒu lèisì de xíguàn, jiéjiàrì quán jiārén zǒng yào zuò xiàlái hē bēi chá liáo liáo tiān.",
+        "vi": "Ở Việt Nam bọn mình cũng có thói quen gần giống vậy, ngày lễ cả nhà hay ngồi xuống uống chén trà trò chuyện."
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "听说中秋节两边的习俗差不多，都有赏月和吃月饼吗？",
+        "pinyin": "tīngshuō zhōng qiū jié liǎng biān de xísú chàbuduō, dōu yǒu shǎng yuè hé chī yuèbing ma?",
+        "vi": "Nghe nói Tết Trung thu hai bên phong tục gần giống nhau, đều ngắm trăng ăn bánh trung thu à?"
+      },
+      "suggestedReply": {
+        "zh": "对，大框架很像，不过具体月饼口味和各地民间活动还是有不少特色差异。",
+        "pinyin": "duì, dà kuāng jià hěn xiàng, búguò jùtǐ yuèbing kǒuwèi hé gèdì mínjiān huódòng háishì yǒu bù shǎo tèsè chāyì.",
+        "vi": "Đúng rồi, khung chung rất giống, nhưng hương vị bánh cụ thể và hoạt động dân gian từng địa phương vẫn có nhiều nét khác riêng."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-059",
+    "situationTag": "explain_issue",
+    "titleVi": "Giải thích một hiểu lầm / sự cố thực tế (Tình huống nâng cao HSK 5)",
+    "hskLevel": 5,
+    "register": "formal",
+    "contextVi": "Làm rõ nguyên nhân sự cố bình tĩnh không đổ lỗi - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "为什么昨天预约的教室今天门还是锁着的？是不是搞错楼号了？",
+      "pinyin": "wèi shénme zuótiān yùyuē de jiàoshì jīntiān mén háishì suǒ zhe de? shì bú shì gǎo cuò lóu hào le?",
+      "vi": "Sao phòng học đặt hôm qua hôm nay cửa vẫn khóa thế nhỉ? Có phải nhầm tòa nhà không?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "为什么昨天预约的教室今天门还是锁着的？是不是搞错楼号了？",
+        "pinyin": "wèi shénme zuótiān yùyuē de jiàoshì jīntiān mén háishì suǒ zhe de? shì bú shì gǎo cuò lóu hào le?",
+        "vi": "Sao phòng học đặt hôm qua hôm nay cửa vẫn khóa thế nhỉ? Có phải nhầm tòa nhà không?"
+      },
+      {
+        "speaker": "B",
+        "zh": "我刚核对了系统记录，原来这间教室每周三上午要做设备检修。",
+        "pinyin": "wǒ gāng hé duì le xìtǒng jìlù, yuánlái zhè jiān jiàoshì měi zhōu sān shàngwǔ yào zuò shèbèi jiǎn xiū.",
+        "vi": "Mình vừa đối chiếu lịch hệ thống, hóa ra phòng này sáng thứ Tư hằng tuần bảo trì thiết bị."
+      },
+      {
+        "speaker": "A",
+        "zh": "那管理员帮我们调去哪一间了？",
+        "pinyin": "nà guǎnlǐ yuán bāng wǒmen diào qù nǎ yī jiān le?",
+        "vi": "Vậy quản lý chuyển giúp bọn mình sang phòng nào rồi?"
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "系统提示换到了 205 室，而且设备已经提前打开好了。",
+        "pinyin": "xìtǒng tíshì huàn dào le 205 shì, érqiě shèbèi yǐjīng tíqián dǎkāi hǎo le.",
+        "vi": "Hệ thống báo chuyển sang phòng 205 rồi, thiết bị cũng đã bật sẵn."
+      },
+      "suggestedReply": {
+        "zh": "太好了，幸亏你及时查到原因，我们这就过去吧。",
+        "pinyin": "tài hǎo le, xìng kuī nǐ jíshí chá dào yuányīn, wǒmen zhè jiù guòqù ba.",
+        "vi": "May quá, nhờ cậu tra ra nguyên nhân kịp, mình qua đó luôn nhé."
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "cpb-060",
+    "situationTag": "travel_comm",
+    "titleVi": "Giao tiếp tình huống thực tế khi đi du lịch (Tình huống nâng cao HSK 4)",
+    "hskLevel": 4,
+    "register": "formal",
+    "contextVi": "Hỏi gửi hành lý, giờ mở cửa điểm tham quan - xử lý thêm tình huống phát sinh ngoài dự kiến",
+    "keywords": [
+      {
+        "zh": "请问",
+        "pinyin": "qǐngwèn",
+        "vi": "xin hỏi"
+      },
+      {
+        "zh": "不好意思",
+        "pinyin": "bù hǎo yìsi",
+        "vi": "xin lỗi / ngại quá"
+      },
+      {
+        "zh": "没问题",
+        "pinyin": "méi wèntí",
+        "vi": "không vấn đề gì"
+      }
+    ],
+    "opener": {
+      "zh": "您好，请问博物馆下午几点停止入馆？现在还能买票吗？",
+      "pinyin": "nín hǎo, qǐngwèn bówùguǎn xiàwǔ jǐ diǎn tíngzhǐ rù guǎn? xiànzài hái néng mǎi piào ma?",
+      "vi": "Xin chào, cho hỏi bảo tàng buổi chiều mấy giờ ngừng nhận khách ạ? Giờ còn mua vé được không?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "您好，请问博物馆下午几点停止入馆？现在还能买票吗？",
+        "pinyin": "nín hǎo, qǐngwèn bówùguǎn xiàwǔ jǐ diǎn tíngzhǐ rù guǎn? xiànzài hái néng mǎi piào ma?",
+        "vi": "Xin chào, cho hỏi bảo tàng buổi chiều mấy giờ ngừng nhận khách ạ? Giờ còn mua vé được không?"
+      },
+      {
+        "speaker": "B",
+        "zh": "四点半停止入馆，现在四点，还来得及参观一个半小时，旁边可以寄包。",
+        "pinyin": "sì diǎn bàn tíngzhǐ rù guǎn, xiànzài sì diǎn, hái láidejí cānguān yí gè bàn xiǎoshí, pángbiān kěyǐ jì bāo.",
+        "vi": "Bốn rưỡi ngừng nhận khách, giờ là bốn giờ, vẫn kịp tham quan một tiếng rưỡi, bên cạnh có chỗ gửi ba lô."
+      },
+      {
+        "speaker": "A",
+        "zh": "太好了，请问寄包怎么收费？",
+        "pinyin": "tài hǎo le, qǐngwèn jì bāo zěnme shōufèi?",
+        "vi": "May quá, xin hỏi gửi ba lô tính phí thế nào ạ?"
+      }
+    ],
+    "alternativeReplies": [
+      {
+        "zh": "好，我也同意，我们按这个办法试一下。",
+        "pinyin": "hǎo, wǒ yě tóngyì, wǒmen àn zhège bànfǎ shì yíxià.",
+        "vi": "Được, tôi cũng đồng ý, mình thử theo cách này xem."
+      },
+      {
+        "zh": "如果方便的话，我再确认一下细节。",
+        "pinyin": "rúguǒ fāngbiàn dehuà, wǒ zài quèrèn yíxià xìjié.",
+        "vi": "Nếu tiện thì tôi xác nhận lại chi tiết một chút."
+      }
+    ],
+    "unexpectedTurn": {
+      "situationVi": "Khi bối cảnh thay đổi đột xuất trong lúc nói",
+      "speakerLine": {
+        "zh": "小件背包免费寄存，五点半闭馆前过来取就行。",
+        "pinyin": "xiǎo jiàn bēibāo miǎnfèi jì cún, wǔ diǎn bàn bì guǎn qián guòlái qǔ jiù xíng.",
+        "vi": "Ba lô cỡ nhỏ gửi miễn phí, trước năm rưỡi đóng cửa quay lại lấy là được."
+      },
+      "suggestedReply": {
+        "zh": "明白了，非常感谢您的帮助！",
+        "pinyin": "míngbai le, fēicháng gǎnxiè nín de bāngzhù!",
+        "vi": "Tôi hiểu rồi, cảm ơn sự giúp đỡ của bạn rất nhiều!"
+      }
+    },
+    "rescuePhrase": {
+      "zh": "不好意思，我的意思是……",
+      "pinyin": "bù hǎo yìsi, wǒ de yìsi shì ……",
+      "vi": "Xin lỗi, ý của tôi là..."
+    },
+    "speakingPromptVi": "Đọc vai B đối đáp lại câu mở đầu và câu phát sinh, sau đó đổi sang văn phong lịch sự hoặc thân mật hơn.",
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  }
+]

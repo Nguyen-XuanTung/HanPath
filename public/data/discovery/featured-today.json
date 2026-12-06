@@ -1,0 +1,220 @@
+{
+  "playbooks": [
+    {
+      "id": "spb-001",
+      "hskLevel": 1,
+      "titleVi": "Giới thiệu danh tính và quê quán",
+      "zh": "我是大学生，我来自越南。",
+      "pinyin": "wǒ shì dàxuéshēng, wǒ láizì yuè nán.",
+      "vi": "Tôi là sinh viên đại học, tôi đến từ Việt Nam.",
+      "patternZh": "我是[nghề/vai trò]，我来自[quốc gia/nơi ở]。"
+    },
+    {
+      "id": "spb-002",
+      "hskLevel": 1,
+      "titleVi": "Nêu sở thích và lý do tự nhiên",
+      "zh": "我喜欢编程，因为我觉得很有趣。",
+      "pinyin": "wǒ xǐhuan biān chéng, yīnwèi wǒ juéde hěn yǒuqù.",
+      "vi": "Tôi thích lập trình vì tôi thấy rất thú vị.",
+      "patternZh": "我喜欢[hoạt động]，因为[lý do]。"
+    },
+    {
+      "id": "spb-003",
+      "hskLevel": 1,
+      "titleVi": "Kể thói quen cố định mỗi ngày",
+      "zh": "每天早上我都用十分钟听中文。",
+      "pinyin": "měi tiān zǎoshang wǒ dōu yòng shífēn zhōng tīng Zhōngwén.",
+      "vi": "Mỗi sáng tôi đều dành mười phút nghe tiếng Trung.",
+      "patternZh": "每天早上我都[hoạt động]。"
+    },
+    {
+      "id": "spb-004",
+      "hskLevel": 2,
+      "titleVi": "Nêu việc thường làm vào mốc thời gian",
+      "zh": "晚上八点的时候，我常常复习生词。",
+      "pinyin": "wǎnshang bā diǎn de shíhou, wǒ chángcháng fùxí shēng cí.",
+      "vi": "Lúc tám giờ tối, tôi thường ôn từ mới.",
+      "patternZh": "[Thời gian]的时候，我常常[hoạt động]。"
+    },
+    {
+      "id": "spb-005",
+      "hskLevel": 1,
+      "titleVi": "Trật tự chuẩn tiếng Trung: Nơi chốn trước động từ",
+      "zh": "我在图书馆看中文书。",
+      "pinyin": "wǒ zài túshūguǎn kànzhòng wén shū.",
+      "vi": "Tôi đọc sách tiếng Trung ở thư viện.",
+      "patternZh": "我在[địa điểm][động tác]。"
+    },
+    {
+      "id": "spb-006",
+      "hskLevel": 1,
+      "titleVi": "Nói thật mức khả năng hiện tại",
+      "zh": "我现在会看懂简单短句，还不太会写长文章。",
+      "pinyin": "wǒ xiànzài huì kàn dǒng jiǎndān duǎn jù, hái bù tài huì xiě zhǎng wénzhāng.",
+      "vi": "Bây giờ tôi đọc hiểu được câu ngắn đơn giản, vẫn chưa viết tốt bài dài.",
+      "patternZh": "我现在会[kỹ năng]，还不太会[kỹ năng]。"
+    }
+  ],
+  "stories": [
+    {
+      "id": "story-short-001",
+      "hskLevel": 2,
+      "titleZh": "伞架上的黄雨伞",
+      "titlePinyin": "sǎn jià shàng de huáng yǔ sǎn",
+      "titleVi": "Chiếc ô vàng trên giá",
+      "introVi": "Thể loại Đời sống: Khu chung cư cũ vào buổi sáng mưa phùn.",
+      "genre": "daily_life"
+    },
+    {
+      "id": "story-short-002",
+      "hskLevel": 2,
+      "titleZh": "早茶摊的伞架上（林晨记）",
+      "titlePinyin": "zǎo chá tān de sǎn jià shàng （lín chén jì）",
+      "titleVi": "Quán trà sáng và câu chuyện 'Chiếc ô vàng trên giá' (Lâm Thần - Đời sống)",
+      "introVi": "Thể loại Đời sống: Sáng thứ Hai tại khu học tập tại quán trà sáng.",
+      "genre": "daily_life"
+    },
+    {
+      "id": "story-short-003",
+      "hskLevel": 2,
+      "titleZh": "地铁站的伞架上（陈思记）",
+      "titlePinyin": "dìtiě zhàn de sǎn jià shàng （chén sī jì）",
+      "titleVi": "Ga tàu điện và câu chuyện 'Chiếc ô vàng trên giá' (Trần Tư - Đời sống)",
+      "introVi": "Thể loại Đời sống: Chiều thứ Năm ở góc phố quen tại ga tàu điện.",
+      "genre": "daily_life"
+    },
+    {
+      "id": "story-short-004",
+      "hskLevel": 2,
+      "titleZh": "旧书店的伞架上（张明记）",
+      "titlePinyin": "jiù shūdiàn de sǎn jià shàng （zhāng míng jì）",
+      "titleVi": "Hiệu sách cũ và câu chuyện 'Chiếc ô vàng trên giá' (Trương Minh - Đời sống)",
+      "introVi": "Thể loại Đời sống: Tối muộn sau giờ tự học tại hiệu sách cũ.",
+      "genre": "daily_life"
+    },
+    {
+      "id": "story-short-005",
+      "hskLevel": 1,
+      "titleZh": "自习室的伞架上（周雨记）",
+      "titlePinyin": "zìxí shì de sǎn jià shàng （zhōu yǔ jì）",
+      "titleVi": "Phòng tự học và câu chuyện 'Chiếc ô vàng trên giá' (Chu Vũ - Đời sống)",
+      "introVi": "Thể loại Đời sống: Cuối tuần trời nắng nhẹ tại phòng tự học.",
+      "genre": "daily_life"
+    },
+    {
+      "id": "story-short-006",
+      "hskLevel": 2,
+      "titleZh": "公园小路的伞架上（赵阳记）",
+      "titlePinyin": "gōngyuán xiǎo lù de sǎn jià shàng （zhào yáng jì）",
+      "titleVi": "Lối đi công viên và câu chuyện 'Chiếc ô vàng trên giá' (Triệu Dương - Đời sống)",
+      "introVi": "Thể loại Đời sống: Buổi trưa tại nhà ăn sinh viên tại lối đi công viên.",
+      "genre": "daily_life"
+    }
+  ],
+  "videos": [
+    {
+      "id": "vid-0001",
+      "hskLevel": 1,
+      "youtubeVideoId": "1V46ErcOcW4",
+      "titleZh": "日常生活中实用的中文表达",
+      "titleVi": "HSK Chinese Listening Test With Answers Set 6 | Listening Practice Test | How To Learn Mandarin (Giao tiếp & Đời sống)",
+      "channelName": "Chinese For Us",
+      "topicTag": "language_life"
+    },
+    {
+      "id": "vid-0002",
+      "hskLevel": 1,
+      "youtubeVideoId": "BmRsKiGXr2M",
+      "titleZh": "日常生活中实用的中文表达",
+      "titleVi": "HSK1 Chinese Listening Test With Answers Set 10 | Listening Practice Test | How To Learn Mandarin (Giao tiếp & Đời sống)",
+      "channelName": "Chinese For Us",
+      "topicTag": "language_life"
+    },
+    {
+      "id": "vid-0003",
+      "hskLevel": 1,
+      "youtubeVideoId": "FnJEoW5XNII",
+      "titleZh": "日常生活中实用的中文表达",
+      "titleVi": "Mandarin Listening Test Intermediate HSK 4 Job Interview with answers | Beginner listening practice (Giao tiếp & Đời sống)",
+      "channelName": "Chinese For Us",
+      "topicTag": "language_life"
+    },
+    {
+      "id": "vid-0363",
+      "hskLevel": 3,
+      "youtubeVideoId": "-Q4ymCmGWLs",
+      "titleZh": "学中文",
+      "titleVi": "A Breakup Changed His Life...How a Star Chinese Teacher was born! | Chinese Podcast #学中文 224 (Giao tiếp & Đời sống)",
+      "channelName": "Dashu Mandarin 大叔中文",
+      "topicTag": "language_life"
+    },
+    {
+      "id": "vid-0364",
+      "hskLevel": 3,
+      "youtubeVideoId": "3RzZFFqqTn8",
+      "titleZh": "妈妈真伟大",
+      "titleVi": "妈妈真伟大 | Moms Are Truly Amazing (Giao tiếp & Đời sống)",
+      "channelName": "Dashu Mandarin 大叔中文",
+      "topicTag": "language_life"
+    },
+    {
+      "id": "vid-0511",
+      "hskLevel": 4,
+      "youtubeVideoId": "bF2MufeRzDI",
+      "titleZh": "与区块链到底将如何结合，以及你可能会有的一些误区",
+      "titleVi": "AI与区块链到底将如何结合？以及你可能会有的一些误区 (Thí nghiệm & Đời sống sinh viên)",
+      "channelName": "Aaron J",
+      "topicTag": "science_humor"
+    }
+  ],
+  "whatIfs": [
+    {
+      "id": "whatif-0001",
+      "hskLevel": 2,
+      "titleZh": "如果地球上的所有人同时跳起来，会怎么样？",
+      "titlePinyin": "rúguǒ dìqiú shàng de suǒyǒu rén tóngshí tiào qǐlái, huì zěnmeyàng?",
+      "titleVi": "Nếu tất cả mọi người trên Trái Đất cùng nhảy lên một lúc thì sao?",
+      "domainLabelVi": "Vật lý & Trái Đất"
+    },
+    {
+      "id": "whatif-0002",
+      "hskLevel": 2,
+      "titleZh": "如果月亮消失了，会怎么样？",
+      "titlePinyin": "rúguǒ yuèliang xiāoshī le, huì zěnmeyàng?",
+      "titleVi": "Nếu Mặt Trăng đột nhiên biến mất thì sao?",
+      "domainLabelVi": "Thiên văn"
+    },
+    {
+      "id": "whatif-0003",
+      "hskLevel": 2,
+      "titleZh": "如果人可以在水下呼吸，会怎么样？",
+      "titlePinyin": "rúguǒ rén kěyǐ zài shuǐ xià hūxī, huì zěnmeyàng?",
+      "titleVi": "Nếu con người có thể thở dưới nước thì sao?",
+      "domainLabelVi": "Sinh học"
+    },
+    {
+      "id": "whatif-0004",
+      "hskLevel": 2,
+      "titleZh": "如果植物会走路，会怎么样？",
+      "titlePinyin": "rúguǒ zhíwù huì zǒulù, huì zěnmeyàng?",
+      "titleVi": "Nếu thực vật biết đi lại thì thế giới sẽ ra sao?",
+      "domainLabelVi": "Sinh thái học"
+    },
+    {
+      "id": "whatif-0005",
+      "hskLevel": 2,
+      "titleZh": "如果全世界一天没有互联网，会怎么样？",
+      "titlePinyin": "rúguǒ quán shìjiè yī tiān méiyǒu hùliánwǎng, huì zěnmeyàng?",
+      "titleVi": "Nếu cả thế giới không có Internet trong một ngày thì sao?",
+      "domainLabelVi": "Công nghệ & Xã hội"
+    },
+    {
+      "id": "whatif-0006",
+      "hskLevel": 3,
+      "titleZh": "如果人缩小到蚂蚁那么大，会怎么样？",
+      "titlePinyin": "rúguǒ rén suōxiǎo dào mǎyǐ nàme dà, huì zěnmeyàng?",
+      "titleVi": "Nếu con người thu nhỏ bằng con kiến thì điều gì xảy ra?",
+      "domainLabelVi": "Vật lý sinh học"
+    }
+  ]
+}

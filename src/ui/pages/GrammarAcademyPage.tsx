@@ -1,12 +1,13 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { ArrowRight, BookOpen, GitBranch } from "lucide-react";
+import { ArrowRight, BookMarked, BookOpen, GitBranch } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import { evaluateChineseWriting } from "@domain/writing-evaluator/writingEvaluator";
 import type { ErrorCategory, GrammarPoint, HskLevel, VisualGrammar } from "@domain/schemas";
 import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
 import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { KnowledgeMapDrawer } from "@ui/components/KnowledgeMapDrawer";
+import { PlaybookQuickDrawer } from "@ui/components/PlaybookQuickDrawer";
 import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
 import { VisualAssetFigure } from "@ui/components/VisualAssetFigure";
 import { useAppState } from "@ui/context/AppStateContext";
@@ -31,6 +32,7 @@ export const GrammarAcademyPage: React.FC = () => {
   const [exampleOffset, setExampleOffset] = useState(0);
   const [showMoreTheory, setShowMoreTheory] = useState(false);
   const [knowledgeSentence, setKnowledgeSentence] = useState<string | null>(null);
+  const [playbookOpen, setPlaybookOpen] = useState(false);
 
   useEffect(() => {
     void Promise.all([
@@ -311,6 +313,10 @@ export const GrammarAcademyPage: React.FC = () => {
                     >
                       Luyện lại
                     </Button>
+                    <Button size="sm" variant="secondary" onClick={() => setPlaybookOpen(true)}>
+                      <BookMarked className="h-3.5 w-3.5" />
+                      Mở Playbook
+                    </Button>
                   </div>
                 </div>
                 {practiceFeedback && (
@@ -512,6 +518,13 @@ export const GrammarAcademyPage: React.FC = () => {
         </div>
       </div>
       <KnowledgeMapDrawer sentenceZh={knowledgeSentence} onClose={() => setKnowledgeSentence(null)} />
+      <PlaybookQuickDrawer
+        open={playbookOpen}
+        onClose={() => setPlaybookOpen(false)}
+        examLock={false}
+        initialFocus="sentence"
+        onInsertChinese={(zh) => setPracticeInput((prev) => (prev ? `${prev} ${zh}` : zh))}
+      />
     </div>
   );
 };

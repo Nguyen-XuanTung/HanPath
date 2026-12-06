@@ -162,7 +162,10 @@ function countPayloadRecords(payload: BackupPayload): number {
     d.notes.length +
     d.bookmarks.length +
     d.studyLogs.length +
-    (d.speakingSessions?.length ?? 0)
+    (d.speakingSessions?.length ?? 0) +
+    (d.userTemplates?.length ?? 0) +
+    (d.contentStates?.length ?? 0) +
+    (d.offlinePacks?.length ?? 0)
   );
 }
 

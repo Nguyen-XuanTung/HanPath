@@ -181,6 +181,46 @@ export function mergeBackups(local: BackupPayload, remote: BackupPayload): Backu
     (a, b) => (parseTimeMs(b.createdAt) >= parseTimeMs(a.createdAt) ? b : a)
   );
 
+  const userTemplates = mergeByKey(
+    local.data.userTemplates ?? [],
+    remote.data.userTemplates ?? [],
+    (t) => t.id,
+    (a, b) => {
+      const winner = parseTimeMs(b.updatedAt) >= parseTimeMs(a.updatedAt) ? b : a;
+      const versionMap = new Map<string, { savedAt: string; zh: string; pinyin: string; vi: string; notes: string }>();
+      for (const v of [...a.previousVersions, ...b.previousVersions]) {
+        versionMap.set(`${v.savedAt}|${v.zh}`, v);
+      }
+      return {
+        ...winner,
+        previousVersions: Array.from(versionMap.values()).sort((x, y) =>
+          y.savedAt.localeCompare(x.savedAt)
+        )
+      };
+    }
+  );
+
+  const contentStates = mergeByKey(
+    local.data.contentStates ?? [],
+    remote.data.contentStates ?? [],
+    (s) => s.key,
+    (a, b) => {
+      const winner = parseTimeMs(b.updatedAt) >= parseTimeMs(a.updatedAt) ? b : a;
+      return {
+        ...winner,
+        bookmarked: a.bookmarked || b.bookmarked,
+        wantRevisit: a.wantRevisit || b.wantRevisit
+      };
+    }
+  );
+
+  const offlinePacks = mergeByKey(
+    local.data.offlinePacks ?? [],
+    remote.data.offlinePacks ?? [],
+    (p) => p.packId,
+    (a, b) => (parseTimeMs(b.downloadedAt) >= parseTimeMs(a.downloadedAt) ? b : a)
+  );
+
   return {
     schemaVersion: 1,
     exportedAt: new Date().toISOString(),
@@ -200,7 +240,10 @@ export function mergeBackups(local: BackupPayload, remote: BackupPayload): Backu
       notes,
       bookmarks,
       studyLogs,
-      ...(speakingSessions.length > 0 ? { speakingSessions } : {})
+      ...(speakingSessions.length > 0 ? { speakingSessions } : {}),
+      ...(userTemplates.length > 0 ? { userTemplates } : {}),
+      ...(contentStates.length > 0 ? { contentStates } : {}),
+      ...(offlinePacks.length > 0 ? { offlinePacks } : {})
     }
   };
 }

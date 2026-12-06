@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
-import { AlertCircle, Mic, Square, MessageSquare } from "lucide-react";
+import { AlertCircle, BookMarked, Mic, Square, MessageSquare } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import { evaluateChineseWriting } from "@domain/writing-evaluator/writingEvaluator";
 import type { HskLevel, SpeakingTask } from "@domain/schemas";
@@ -7,6 +7,7 @@ import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
 import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
 import { PictureSpeakingPanel } from "@ui/components/PictureSpeakingPanel";
+import { PlaybookQuickDrawer } from "@ui/components/PlaybookQuickDrawer";
 
 interface SpeechRecLike {
   lang: string;
@@ -54,6 +55,7 @@ export const SpeakingStudioPage: React.FC = () => {
   >([]);
   const [prepLeft, setPrepLeft] = useState<number>(0);
   const [speakLeft, setSpeakLeft] = useState<number>(0);
+  const [playbookOpen, setPlaybookOpen] = useState(false);
 
   const mediaRecorderRef = useRef<MediaRecorder | null>(null);
   const speechRecRef = useRef<SpeechRecLike | null>(null);
@@ -478,6 +480,12 @@ export const SpeakingStudioPage: React.FC = () => {
                     <MessageSquare className="h-4 w-4" />
                     Gửi lượt nói
                   </Button>
+                  {mode !== "exam" && (
+                    <Button size="sm" variant="secondary" onClick={() => setPlaybookOpen(true)}>
+                      <BookMarked className="h-4 w-4" />
+                      Mở Playbook hỗ trợ
+                    </Button>
+                  )}
                 </div>
 
                 {mode === "practice" && (
@@ -502,6 +510,16 @@ export const SpeakingStudioPage: React.FC = () => {
       </div>
         </>
       )}
+      <PlaybookQuickDrawer
+        open={playbookOpen && mode !== "exam"}
+        onClose={() => setPlaybookOpen(false)}
+        examLock={mode === "exam"}
+        initialFocus="story"
+        onInsertChinese={(zh) => {
+          setTranscript((prev) => (prev ? `${prev} ${zh}` : zh));
+          setTranscriptSource("manual_input");
+        }}
+      />
     </div>
   );
 };

@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { AlertTriangle, CheckCircle2, GitBranch, Plus, RefreshCw } from "lucide-react";
+import { AlertTriangle, BookMarked, CheckCircle2, GitBranch, Plus, RefreshCw } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import {
   ERROR_CATEGORY_LABELS_VI,
@@ -14,6 +14,7 @@ import type { ErrorCategory, ErrorEntry, HskLevel, VocabEntry } from "@domain/sc
 import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
 import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { KnowledgeMapDrawer } from "@ui/components/KnowledgeMapDrawer";
+import { PlaybookQuickDrawer } from "@ui/components/PlaybookQuickDrawer";
 import { Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
 
 export const ErrorNotebookPage: React.FC = () => {
@@ -29,6 +30,7 @@ export const ErrorNotebookPage: React.FC = () => {
   const [drillAnswers, setDrillAnswers] = useState<Record<string, string>>({});
   const [drillFeedback, setDrillFeedback] = useState<string | null>(null);
   const [knowledgeSentence, setKnowledgeSentence] = useState<string | null>(null);
+  const [playbookOpen, setPlaybookOpen] = useState(false);
 
   // Ghi nhận lỗi thủ công
   const [manualInput, setManualInput] = useState("");
@@ -123,11 +125,17 @@ export const ErrorNotebookPage: React.FC = () => {
         title="Sổ tay lỗi sai thông minh"
         subtitle="Tổng hợp mọi lỗi từ Kiểm tra đầu vào, Đọc, Viết, Ghép câu và Thi thử. Sinh bài tập biến thể mới thay vì lặp lại nguyên văn câu cũ."
         actions={
-          <Link to="/workbook">
-            <Button variant="secondary" size="sm">
-              In bài luyện lỗi khổ A4
+          <div className="flex flex-wrap gap-2">
+            <Button variant="secondary" size="sm" onClick={() => setPlaybookOpen(true)}>
+              <BookMarked className="h-3.5 w-3.5" />
+              Mở Playbook hỗ trợ
             </Button>
-          </Link>
+            <Link to="/workbook">
+              <Button variant="secondary" size="sm">
+                In bài luyện lỗi khổ A4
+              </Button>
+            </Link>
+          </div>
         }
       />
 
@@ -453,6 +461,12 @@ export const ErrorNotebookPage: React.FC = () => {
         </div>
       </div>
       <KnowledgeMapDrawer sentenceZh={knowledgeSentence} onClose={() => setKnowledgeSentence(null)} />
+      <PlaybookQuickDrawer
+        open={playbookOpen}
+        onClose={() => setPlaybookOpen(false)}
+        examLock={false}
+        initialFocus="sentence"
+      />
     </div>
   );
 };

@@ -10,7 +10,13 @@ const TYPE_LABELS: Record<BookmarkRecord["entityType"], string> = {
   grammar: "Ngữ pháp",
   reading: "Bài đọc",
   topic: "Chủ đề",
-  confusable: "Từ dễ nhầm"
+  confusable: "Từ dễ nhầm",
+  story: "Truyện tiếng Trung",
+  video: "Video",
+  world: "Khám phá",
+  what_if: "What If?",
+  playbook: "Bộ khung",
+  chunk: "Cụm từ ngữ cảnh"
 };
 
 export const BookmarksPage: React.FC = () => {

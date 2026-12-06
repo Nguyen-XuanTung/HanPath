@@ -1,44 +1,60 @@
 import React, { useEffect, useMemo, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { Check, ExternalLink, Plus, Search, X } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import { seedEntityDimensions } from "@domain/fsrs/fsrsEngine";
 import type { VocabEntry } from "@domain/schemas";
+import {
+  SEARCH_KIND_LABELS_VI,
+  searchHanPathItems,
+  vocabToSearchItem,
+  type SearchIndexItem
+} from "@domain/search/globalSearchEngine";
 import { loadAllVocabCached, loadVocabForLevel } from "@infra/data/vocabLoader";
 import { useAppState } from "@ui/context/AppStateContext";
 import { AudioButton, Badge, PinyinText } from "./Primitives";
 
+type SearchFilterTab = "all" | "vocab_chunk" | "playbook_grammar" | "story" | "video" | "knowledge";
+
 export const GlobalDictionaryDrawer: React.FC = () => {
   const { dictOpen, setDictOpen, prefs } = useAppState();
+  const navigate = useNavigate();
   const [query, setQuery] = useState("");
+  const [kindFilter, setKindFilter] = useState<SearchFilterTab>("all");
   const [vocabPool, setVocabPool] = useState<VocabEntry[]>([]);
+  const [coreIndex, setCoreIndex] = useState<SearchIndexItem[]>([]);
+  const [mediaIndex, setMediaIndex] = useState<SearchIndexItem[]>([]);
   const [loading, setLoading] = useState(false);
   const [savedIds, setSavedIds] = useState<Record<string, boolean>>({});
 
   useEffect(() => {
-    if (!dictOpen || vocabPool.length > 0) return;
+    if (!dictOpen || (vocabPool.length > 0 && coreIndex.length > 0)) return;
     let active = true;
     setLoading(true);
-    void loadVocabForLevel(prefs.currentEstimatedLevel).then((levelData) => {
-      if (active && levelData.length > 0) {
-        setVocabPool(levelData);
-        setLoading(false);
-      }
+    void Promise.all([
+      loadVocabForLevel(prefs.currentEstimatedLevel),
+      fetch("/data/search/index-core.json")
+        .then((r) => (r.ok ? (r.json() as Promise<SearchIndexItem[]>) : []))
+        .catch(() => [] as SearchIndexItem[]),
+      fetch("/data/search/index-media.json")
+        .then((r) => (r.ok ? (r.json() as Promise<SearchIndexItem[]>) : []))
+        .catch(() => [] as SearchIndexItem[])
+    ]).then(([levelVocab, core, media]) => {
+      if (!active) return;
+      if (levelVocab.length > 0) setVocabPool(levelVocab);
+      setCoreIndex(core);
+      setMediaIndex(media);
+      setLoading(false);
       void loadAllVocabCached().then((allData) => {
-        if (active && allData.length > 0) {
-          setVocabPool(allData);
-          setLoading(false);
-        } else if (active) {
-          setLoading(false);
-        }
+        if (active && allData.length > 0) setVocabPool(allData);
       });
     });
     return () => {
       active = false;
     };
-  }, [dictOpen, prefs.currentEstimatedLevel, vocabPool.length]);
+  }, [dictOpen, prefs.currentEstimatedLevel, vocabPool.length, coreIndex.length]);
 
-  const handleSaveToFsrs = async (item: VocabEntry) => {
+  const handleSaveVocabToFsrs = async (item: VocabEntry) => {
     const nowIso = new Date().toISOString();
     const cards = seedEntityDimensions({
       entityType: "vocab",
@@ -55,22 +71,23 @@ export const GlobalDictionaryDrawer: React.FC = () => {
     setSavedIds((prev) => ({ ...prev, [item.id]: true }));
   };
 
-  const matches = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    if (!q) return vocabPool.slice(0, 12);
-    return vocabPool
-      .filter(
-        (v) =>
-          v.simplified.includes(q) ||
-          v.traditional.includes(q) ||
-          v.pinyinPlain.toLowerCase().includes(q) ||
-          v.pinyinNumbered.toLowerCase().includes(q) ||
-          v.pinyinDisplay.toLowerCase().includes(q) ||
-          v.viMeaning.toLowerCase().includes(q) ||
-          (v.hanViet && v.hanViet.toLowerCase().includes(q))
-      )
-      .slice(0, 20);
-  }, [query, vocabPool]);
+  const vocabById = useMemo(() => new Map(vocabPool.map((v) => [v.id, v])), [vocabPool]);
+
+  const combinedItems = useMemo(() => {
+    const vocabItems = vocabPool.map(vocabToSearchItem);
+    return [...vocabItems, ...coreIndex, ...mediaIndex];
+  }, [vocabPool, coreIndex, mediaIndex]);
+
+  const matches = useMemo(
+    () =>
+      searchHanPathItems({
+        query,
+        items: combinedItems,
+        kindFilter,
+        limit: 24
+      }),
+    [query, combinedItems, kindFilter]
+  );
 
   if (!dictOpen) return null;
 
@@ -79,13 +96,14 @@ export const GlobalDictionaryDrawer: React.FC = () => {
       className="fixed inset-0 z-50 flex justify-end bg-black/40"
       role="dialog"
       aria-modal="true"
-      aria-label="Tra cứu từ điển nhanh"
+      aria-label="Tìm kiếm toàn cục và từ điển nhanh"
     >
-      <div className="pb-safe flex h-full w-full max-w-lg flex-col border-l border-[var(--border-subtle)] bg-[var(--bg-canvas)] shadow-xl">
+      <div className="fixed inset-0" onClick={() => setDictOpen(false)} aria-hidden="true" />
+      <div className="pb-safe relative z-10 flex h-full w-full max-w-lg flex-col border-l border-[var(--border-subtle)] bg-[var(--bg-canvas)] shadow-xl">
         <div className="flex items-center justify-between border-b border-[var(--border-subtle)] bg-[var(--bg-surface)] px-4 py-3">
           <div className="flex items-center gap-2">
             <Search className="h-4 w-4 text-[var(--brand-jade)]" />
-            <h2 className="text-sm font-semibold">Tra cứu nhanh (Ctrl+K)</h2>
+            <h2 className="text-sm font-semibold">Tìm kiếm & Từ điển (Ctrl+K)</h2>
           </div>
           <button
             type="button"
@@ -97,17 +115,48 @@ export const GlobalDictionaryDrawer: React.FC = () => {
           </button>
         </div>
 
-        <div className="border-b border-[var(--border-subtle)] p-3.5 sm:p-4">
+        <div className="space-y-2.5 border-b border-[var(--border-subtle)] p-3.5 sm:p-4">
           <input
             type="search"
             autoFocus
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Nhập chữ Hán, pinyin (ni3 hao3 / nihao), nghĩa Việt hoặc Hán Việt..."
+            placeholder="Nhập chữ Hán, pinyin (ba3 / nihao), tiếng Việt có/không dấu, truyện, video..."
             className="w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-2 text-sm text-[var(--text-primary)]"
           />
-          <div className="mt-2 flex items-center justify-between text-xs text-[var(--text-muted)]">
-            <span>{vocabPool.length > 0 ? `${vocabPool.length} mục từ đã nạp` : "Đang nạp từ điển"}</span>
+
+          <div className="flex flex-wrap gap-1.5 text-xs">
+            {(
+              [
+                ["all", "Tất cả"],
+                ["vocab_chunk", "Từ & Cụm"],
+                ["playbook_grammar", "Khung & Ngữ pháp"],
+                ["story", "Truyện"],
+                ["video", "Video"],
+                ["knowledge", "Kiến thức"]
+              ] as const
+            ).map(([k, label]) => (
+              <button
+                key={k}
+                type="button"
+                onClick={() => setKindFilter(k)}
+                className={`min-h-[32px] cursor-pointer rounded-lg border px-2.5 py-1 text-[11px] font-medium ${
+                  kindFilter === k
+                    ? "border-[var(--brand-jade)] bg-[var(--brand-jade)] text-white"
+                    : "border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-secondary)]"
+                }`}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+
+          <div className="flex items-center justify-between text-xs text-[var(--text-muted)]">
+            <span>
+              {combinedItems.length > 0
+                ? `${combinedItems.length} mục từ, khung, truyện & video sẵn sàng`
+                : "Đang nạp chỉ mục..."}
+            </span>
             <Link
               to="/dictionary"
               onClick={() => setDictOpen(false)}
@@ -120,45 +169,75 @@ export const GlobalDictionaryDrawer: React.FC = () => {
         </div>
 
         <div className="flex-1 space-y-2 overflow-y-auto p-3.5 sm:p-4">
-          {loading && (
-            <p className="text-sm text-[var(--text-secondary)]">Đang nạp danh mục từ vựng HSK...</p>
+          {loading && <p className="text-sm text-[var(--text-secondary)]">Đang nạp chỉ mục tìm kiếm...</p>}
+          {!loading && matches.length === 0 && (
+            <p className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-3 text-xs text-[var(--text-secondary)]">
+              Chưa thấy mục khớp từ khóa "{query}". Hãy thử đổi từ khóa ngắn hơn (ví dụ: 了, ba3, so thich, truyen HSK 2).
+            </p>
           )}
           {matches.map((item) => {
-            const headword =
-              prefs.scriptVariant === "traditional" ? item.traditional : item.simplified;
+            const vocabObj = item.kind === "vocab" ? vocabById.get(item.id) : undefined;
+            const headword = vocabObj
+              ? prefs.scriptVariant === "traditional"
+                ? vocabObj.traditional
+                : vocabObj.simplified
+              : item.zh || item.title;
             const isSaved = Boolean(savedIds[item.id]);
+
             return (
               <div
-                key={item.id}
+                key={`${item.kind}-${item.id}`}
                 className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-3"
               >
                 <div className="flex items-start justify-between gap-2">
-                  <div className="min-w-0">
-                    <div className="flex flex-wrap items-baseline gap-2">
-                      <span className="font-hanzi text-2xl font-medium text-[var(--text-primary)]">
-                        {headword}
-                      </span>
-                      <PinyinText pinyin={item.pinyinDisplay} className="text-sm font-semibold" />
-                      <Badge tone="jade">HSK {item.hskLevel}</Badge>
+                  <div className="min-w-0 flex-1">
+                    <div className="flex flex-wrap items-center gap-1.5">
+                      <Badge tone={item.kind === "vocab" || item.kind === "chunk" ? "jade" : "amber"}>
+                        {SEARCH_KIND_LABELS_VI[item.kind]}
+                      </Badge>
+                      <Badge tone="neutral">HSK {item.hsk}</Badge>
                     </div>
-                    <p className="mt-1 text-sm text-[var(--text-primary)]">{item.viMeaning}</p>
-                    {item.hanViet && (
-                      <p className="mt-0.5 text-xs text-[var(--text-muted)]">
-                        Hán Việt: {item.hanViet}
-                        {item.hanVietWarning ? ` (Lưu ý: ${item.hanVietWarning})` : ""}
+                    <p className="font-hanzi mt-1 text-lg font-medium text-[var(--text-primary)]">
+                      {item.kind === "vocab" ? headword : item.title}
+                    </p>
+                    {item.kind !== "vocab" && item.zh && item.zh !== item.title && (
+                      <p className="font-hanzi text-sm font-medium text-[var(--brand-jade)]">{item.zh}</p>
+                    )}
+                    {item.py && (
+                      <PinyinText pinyin={vocabObj ? vocabObj.pinyinDisplay : item.py} className="mt-0.5 block text-xs font-semibold" />
+                    )}
+                    <p className="mt-1 text-xs text-[var(--text-secondary)]">{item.sub}</p>
+                    {vocabObj?.hanViet && (
+                      <p className="mt-0.5 text-[11px] text-[var(--text-muted)]">
+                        Hán Việt: {vocabObj.hanViet}
+                        {vocabObj.hanVietWarning ? ` (Lưu ý: ${vocabObj.hanVietWarning})` : ""}
                       </p>
                     )}
                   </div>
+
                   <div className="flex shrink-0 flex-col items-end gap-1.5">
-                    <AudioButton textZh={item.simplified} label="Nghe" />
-                    <button
-                      type="button"
-                      onClick={() => void handleSaveToFsrs(item)}
-                      className="inline-flex cursor-pointer items-center gap-1 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-2 py-1 text-[11px] font-medium text-[var(--brand-jade)] hover:border-[var(--brand-jade)]"
-                    >
-                      {isSaved ? <Check className="h-3 w-3" /> : <Plus className="h-3 w-3" />}
-                      {isSaved ? "Đã lưu" : "Lưu ôn"}
-                    </button>
+                    {item.zh && <AudioButton textZh={item.zh} label="Nghe" />}
+                    {vocabObj ? (
+                      <button
+                        type="button"
+                        onClick={() => void handleSaveVocabToFsrs(vocabObj)}
+                        className="inline-flex cursor-pointer items-center gap-1 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-2 py-1 text-[11px] font-medium text-[var(--brand-jade)] hover:border-[var(--brand-jade)]"
+                      >
+                        {isSaved ? <Check className="h-3 w-3" /> : <Plus className="h-3 w-3" />}
+                        {isSaved ? "Đã lưu" : "Lưu ôn"}
+                      </button>
+                    ) : (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setDictOpen(false);
+                          navigate(item.to);
+                        }}
+                        className="inline-flex cursor-pointer items-center gap-1 rounded-md border border-[var(--brand-jade)] bg-[var(--brand-jade-soft)]/50 px-2.5 py-1 text-[11px] font-semibold text-[var(--brand-jade)]"
+                      >
+                        Mở ngay <ExternalLink className="h-3 w-3" />
+                      </button>
+                    )}
                   </div>
                 </div>
               </div>

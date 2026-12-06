@@ -1,0 +1,3274 @@
+[
+  {
+    "id": "gpb-001",
+    "familyTag": "de_particles",
+    "titleVi": "的、地、得 (Ba chữ de)",
+    "patternFormula": "Định ngữ + 的 + Danh từ | Trạng ngữ + 地 + Động từ | Động từ + 得 + Bổ ngữ",
+    "hskLevel": 2,
+    "relatedGrammarIds": [
+      "gram-2-particles-de",
+      "gram-2-aspects-le-zhe-guo"
+    ],
+    "situationVi": "Phân biệt vị trí đứng để nối phần miêu tả với danh từ hay động từ.",
+    "memorableFrameZh": "她认真地听，说得很清楚，也记住了重要的词语。",
+    "memorableFramePinyin": "tā rènzhēn de tīng, shuō de hěn qīngchu, yě jì zhù le zhòngyào de cíyǔ.",
+    "memorableFrameVi": "Cô ấy lắng nghe một cách chăm chú, nói rất rõ ràng, và nhớ được các từ quan trọng.",
+    "examples": [
+      {
+        "zh": "她认真地听，说得很清楚，也记住了重要的词语。",
+        "pinyin": "tā rènzhēn de tīng, shuō de hěn qīngchu, yě jì zhù le zhòngyào de cíyǔ.",
+        "vi": "Cô ấy lắng nghe một cách chăm chú, nói rất rõ ràng, và nhớ được các từ quan trọng."
+      },
+      {
+        "zh": "他在认真地看那本新买的词典。",
+        "pinyin": "tā zài rènzhēn de kàn nà běn xīn mǎi de cídiǎn.",
+        "vi": "Anh ấy đang chăm chú đọc cuốn từ điển mới mua."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Không phân biệt được đứng trước danh từ (的), trước động từ (地) hay sau động từ (得).",
+    "comparison": {
+      "vsPattern": "虽然/但是 vs 的/地/得",
+      "diffVi": "Ba chữ đồng âm nhưng chức năng hoàn toàn phụ thuộc vào từ đứng liền trước/sau.",
+      "example": {
+        "zh": "他在认真地看那本新买的词典。",
+        "pinyin": "tā zài rènzhēn de kàn nà běn xīn mǎi de cídiǎn.",
+        "vi": "Anh ấy đang chăm chú đọc cuốn từ điển mới mua."
+      }
+    },
+    "practicePromptVi": "Đặt một câu có 认真地 hoặc 说得很清楚:",
+    "targetTokens": [
+      "的",
+      "地"
+    ],
+    "sampleAnswer": {
+      "zh": "我仔细看书。 -> 我仔细地看书。",
+      "pinyin": "wǒ zǐxì kàn shū. -> wǒ zǐxì de kàn shū.",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-002",
+    "familyTag": "le_aspect",
+    "titleVi": "了 (Trợ từ động thái và ngữ khí)",
+    "patternFormula": "Chủ ngữ + Động từ + 了 (+ Số lượng) + Tân ngữ",
+    "hskLevel": 1,
+    "relatedGrammarIds": [
+      "gram-1-negation-bu-mei",
+      "gram-1-questions"
+    ],
+    "situationVi": "Diễn đạt hành động đã hoàn thành hoặc trạng thái đã thay đổi tại mốc đang xét.",
+    "memorableFrameZh": "我昨天看了一篇中文故事。",
+    "memorableFramePinyin": "wǒ zuótiān kàn le yī piān Zhōngwén gùshi.",
+    "memorableFrameVi": "Hôm qua tôi đã đọc xong một truyện tiếng Trung.",
+    "examples": [
+      {
+        "zh": "我昨天看了一篇中文故事。",
+        "pinyin": "wǒ zuótiān kàn le yī piān Zhōngwén gùshi.",
+        "vi": "Hôm qua tôi đã đọc xong một truyện tiếng Trung."
+      },
+      {
+        "zh": "现在已经十一点了，我该睡觉了。",
+        "pinyin": "xiànzài yǐjīng shí yì diǎn le, wǒ gāi shuìjiào le.",
+        "vi": "Bây giờ đã mười một giờ rồi, tôi nên đi ngủ rồi."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Nhầm 了 hoàn toàn bằng thì quá khứ kiểu tiếng Anh; phủ định việc chưa xảy ra phải dùng 没(有) + Động từ (bỏ 了).",
+    "comparison": {
+      "vsPattern": "没 + Động từ vs Động từ + 了",
+      "diffVi": "Phủ định hành động đã qua dùng 没看 chứ không viết *没看了.",
+      "example": {
+        "zh": "现在已经十一点了，我该睡觉了。",
+        "pinyin": "xiànzài yǐjīng shí yì diǎn le, wǒ gāi shuìjiào le.",
+        "vi": "Bây giờ đã mười một giờ rồi, tôi nên đi ngủ rồi."
+      }
+    },
+    "practicePromptVi": "Viết câu nói hôm qua bạn đã làm xong một việc:",
+    "targetTokens": [
+      "了"
+    ],
+    "sampleAnswer": {
+      "zh": "我昨天没买那本书。",
+      "pinyin": "wǒ zuótiān méi mǎi nà běn shū.",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-003",
+    "familyTag": "zhe_guo",
+    "titleVi": "着 và 过 (Tiếp diễn trạng thái & từng trải)",
+    "patternFormula": "Động từ + 着 / Động từ + 过",
+    "hskLevel": 2,
+    "relatedGrammarIds": [
+      "gram-2-compare-bi",
+      "syl-g-2-67"
+    ],
+    "situationVi": "着 nhấn mạnh trạng thái đang duy trì; 过 nhấn mạnh trải nghiệm đã từng có trong quá khứ.",
+    "memorableFrameZh": "桌子上放着两本词典，我以前用过其中一本。",
+    "memorableFramePinyin": "zhuōzi shàng fàng zhe liǎng běn cídiǎn, wǒ yǐqián yòng guò qízhōng yī běn.",
+    "memorableFrameVi": "Trên bàn đang đặt hai cuốn từ điển, trước đây tôi từng dùng một trong số đó.",
+    "examples": [
+      {
+        "zh": "桌子上放着两本词典，我以前用过其中一本。",
+        "pinyin": "zhuōzi shàng fàng zhe liǎng běn cídiǎn, wǒ yǐqián yòng guò qízhōng yī běn.",
+        "vi": "Trên bàn đang đặt hai cuốn từ điển, trước đây tôi từng dùng một trong số đó."
+      },
+      {
+        "zh": "她笑着跟我解释了这个语法的用法。",
+        "pinyin": "tā xiào zhe gēn wǒ jiěshì le zhège yǔfǎ de yòngfǎ.",
+        "vi": "Cô ấy vừa cười vừa giải thích cách dùng ngữ pháp này cho tôi."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Dùng 正在 cho tư thế đứng/ngồi/đặt tĩnh (dùng 放着, 坐着) hoặc nhầm 过 với 了.",
+    "comparison": {
+      "vsPattern": "着 (duy trì) vs 正在 (đang tiến hành)",
+      "diffVi": "门开着 diễn tả cửa đang ở trạng thái mở; 正在开门 là động tác đang đẩy cửa.",
+      "example": {
+        "zh": "她笑着跟我解释了这个语法的用法。",
+        "pinyin": "tā xiào zhe gēn wǒ jiěshì le zhège yǔfǎ de yòngfǎ.",
+        "vi": "Cô ấy vừa cười vừa giải thích cách dùng ngữ pháp này cho tôi."
+      }
+    },
+    "practicePromptVi": "Đặt câu dùng 放着 hoặc 去过:",
+    "targetTokens": [
+      "着",
+      "过"
+    ],
+    "sampleAnswer": {
+      "zh": "门开着呢，请进。",
+      "pinyin": "mén kāi zhe ne, qǐng jìn.",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-004",
+    "familyTag": "shi_de",
+    "titleVi": "是……的 (Nhấn mạnh thời gian, nơi chốn, cách thức)",
+    "patternFormula": "是 + [Thời gian / Nơi chốn / Cách thức] + Động từ + 的",
+    "hskLevel": 2,
+    "relatedGrammarIds": [
+      "syl-g-2-67",
+      "syl-g-2-68"
+    ],
+    "situationVi": "Khi sự việc ĐÃ xảy ra và cả hai đều biết, dùng 是……的 để nhấn mạnh khi nào, ở đâu hoặc bằng cách nào.",
+    "memorableFrameZh": "这本书是我昨天在网上买的。",
+    "memorableFramePinyin": "zhè běn shū shì wǒ zuótiān zài wǎngshang mǎi de.",
+    "memorableFrameVi": "Cuốn sách này là tôi mua trên mạng hôm qua.",
+    "examples": [
+      {
+        "zh": "这本书是我昨天在网上买的。",
+        "pinyin": "zhè běn shū shì wǒ zuótiān zài wǎngshang mǎi de.",
+        "vi": "Cuốn sách này là tôi mua trên mạng hôm qua."
+      },
+      {
+        "zh": "我们是坐地铁来学校的。",
+        "pinyin": "wǒmen shì zuò dìtiě lái xuéxiào de.",
+        "vi": "Chúng tôi đi tàu điện ngầm tới trường."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Đặt nhầm tân ngữ sau 的 thành *买了的 hoặc bỏ sót 的 ở cuối.",
+    "comparison": {
+      "vsPattern": "了 (báo sự việc đã xảy ra) vs 是……的 (nhấn mạnh chi tiết)",
+      "diffVi": "你是怎么学的？hỏi cách thức một việc đã xong.",
+      "example": {
+        "zh": "我们是坐地铁来学校的。",
+        "pinyin": "wǒmen shì zuò dìtiě lái xuéxiào de.",
+        "vi": "Chúng tôi đi tàu điện ngầm tới trường."
+      }
+    },
+    "practicePromptVi": "Đặt câu nhấn mạnh bạn bắt đầu học tiếng Trung khi nào hoặc ở đâu:",
+    "targetTokens": [
+      "的"
+    ],
+    "sampleAnswer": {
+      "zh": "我是今年一月开始学汉语的。",
+      "pinyin": "wǒ shì jīnnián yí yuè kāishǐ xué Hànyǔ de.",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-005",
+    "familyTag": "ba_sentence",
+    "titleVi": "把字句 (Câu chữ 把)",
+    "patternFormula": "Chủ ngữ + 把 + Tân ngữ xác định + Động từ + Thành phần khác",
+    "hskLevel": 3,
+    "relatedGrammarIds": [
+      "syl-g-3-143",
+      "syl-g-3-144"
+    ],
+    "situationVi": "Nhấn mạnh việc chủ thể tác động làm tân ngữ xác định thay đổi vị trí hoặc kết quả.",
+    "memorableFrameZh": "请把生词整理到笔记本上。",
+    "memorableFramePinyin": "qǐng bǎ shēng cí zhěnglǐ dào bǐjìběn shàng.",
+    "memorableFrameVi": "Hãy sắp xếp từ mới vào sổ tay.",
+    "examples": [
+      {
+        "zh": "请把生词整理到笔记本上。",
+        "pinyin": "qǐng bǎ shēng cí zhěnglǐ dào bǐjìběn shàng.",
+        "vi": "Hãy sắp xếp từ mới vào sổ tay."
+      },
+      {
+        "zh": "我把刚刚写错的句子改好了。",
+        "pinyin": "wǒ bǎ gānggāng xiě cuò de jùzi gǎi hǎo le.",
+        "vi": "Tôi đã sửa xong câu vừa viết sai."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Động từ trong câu 把 trơ trọi (không có 了 / kết quả / xu hướng đi kèm), hoặc tân ngữ không xác định.",
+    "comparison": {
+      "vsPattern": "Câu chủ động thường vs Câu chữ 把",
+      "diffVi": "Không nói *我把书看; phải nói 我把书看完了.",
+      "example": {
+        "zh": "我把刚刚写错的句子改好了。",
+        "pinyin": "wǒ bǎ gānggāng xiě cuò de jùzi gǎi hǎo le.",
+        "vi": "Tôi đã sửa xong câu vừa viết sai."
+      }
+    },
+    "practicePromptVi": "Đặt câu với 把 và một bổ ngữ kết quả (完/好/懂):",
+    "targetTokens": [
+      "把"
+    ],
+    "sampleAnswer": {
+      "zh": "我已经把问题解决了。",
+      "pinyin": "wǒ yǐjīng bǎ wèntí jiějué le.",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-006",
+    "familyTag": "bei_sentence",
+    "titleVi": "被字句 (Câu bị động)",
+    "patternFormula": "Chủ thể chịu tác động + 被 (+ Tác nhân) + Động từ + Kết quả",
+    "hskLevel": 3,
+    "relatedGrammarIds": [
+      "gram-3-ba-sentence",
+      "gram-3-shi-de"
+    ],
+    "situationVi": "Nêu đối tượng bị tác động khi kết quả rõ ràng hoặc ngoài ý muốn.",
+    "memorableFrameZh": "我的笔记本电脑被弟弟借走了。",
+    "memorableFramePinyin": "wǒ de bǐjìběn diànnǎo bèi dìdi jiè zǒu le.",
+    "memorableFrameVi": "Máy tính xách tay của tôi bị em trai mượn mất rồi.",
+    "examples": [
+      {
+        "zh": "我的笔记本电脑被弟弟借走了。",
+        "pinyin": "wǒ de bǐjìběn diànnǎo bèi dìdi jiè zǒu le.",
+        "vi": "Máy tính xách tay của tôi bị em trai mượn mất rồi."
+      },
+      {
+        "zh": "那篇有趣的文章被大家保存了下来。",
+        "pinyin": "nà piān yǒuqù de wénzhāng bèi dàjiā bǎocún le xiàlái.",
+        "vi": "Bài viết thú vị đó được mọi người lưu lại rồi."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Dùng câu 被 cho mọi câu mang nghĩa 'được' tích cực theo thói quen tiếng Việt.",
+    "comparison": {
+      "vsPattern": "被 (bị/chịu tác động) vs câu không chủ ngữ",
+      "diffVi": "Trong tiếng Trung nhiều câu tiếng Việt dịch 'được' thực chất dùng câu tự nhiên không cần 被.",
+      "example": {
+        "zh": "那篇有趣的文章被大家保存了下来。",
+        "pinyin": "nà piān yǒuqù de wénzhāng bèi dàjiā bǎocún le xiàlái.",
+        "vi": "Bài viết thú vị đó được mọi người lưu lại rồi."
+      }
+    },
+    "practicePromptVi": "Viết một câu với 被 kèm thành phần kết quả sau động từ:",
+    "targetTokens": [
+      "被"
+    ],
+    "sampleAnswer": {
+      "zh": "窗户被风吹开了。",
+      "pinyin": "chuānghu bèi fēng chuī kāi le.",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-007",
+    "familyTag": "bi_comparison",
+    "titleVi": "比字句 (So sánh hơn với 比)",
+    "patternFormula": "A + 比 + B + Tính từ (+ 具体差值 / 得多)",
+    "hskLevel": 2,
+    "relatedGrammarIds": [
+      "gram-2-aspects-le-zhe-guo",
+      "gram-2-compare-bi"
+    ],
+    "situationVi": "So sánh trực tiếp mức độ của A và B.",
+    "memorableFrameZh": "今天比昨天暖和一点儿。",
+    "memorableFramePinyin": "jīntiān bǐ zuótiān nuǎnhuo yìdiǎnr.",
+    "memorableFrameVi": "Hôm nay ấm hơn hôm qua một chút.",
+    "examples": [
+      {
+        "zh": "今天比昨天暖和一点儿。",
+        "pinyin": "jīntiān bǐ zuótiān nuǎnhuo yìdiǎnr.",
+        "vi": "Hôm nay ấm hơn hôm qua một chút."
+      },
+      {
+        "zh": "用图片学汉字比只抄写有效得多。",
+        "pinyin": "yòng túpiàn xué Hànzì bǐ zhǐ chāo xiě yǒuxiào dé duō.",
+        "vi": "Học chữ Hán bằng hình ảnh hiệu quả hơn nhiều so với chỉ chép."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Thêm 很, 非常 trước tính từ sau 比 (sai: *A比B很好).",
+    "comparison": {
+      "vsPattern": "比 vs 没有",
+      "diffVi": "Phủ định của A比B高 là A没有B高 (A không cao bằng B).",
+      "example": {
+        "zh": "用图片学汉字比只抄写有效得多。",
+        "pinyin": "yòng túpiàn xué Hànzì bǐ zhǐ chāo xiě yǒuxiào dé duō.",
+        "vi": "Học chữ Hán bằng hình ảnh hiệu quả hơn nhiều so với chỉ chép."
+      }
+    },
+    "practicePromptVi": "So sánh hai cách học dùng 比 và 得多 hoặc 一点儿:",
+    "targetTokens": [
+      "得",
+      "比"
+    ],
+    "sampleAnswer": {
+      "zh": "这句比那句更自然。",
+      "pinyin": "zhè jù bǐ nà jù gèng zìrán.",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-008",
+    "familyTag": "yuelaiyue",
+    "titleVi": "越来越 (Ngày càng...)",
+    "patternFormula": "Chủ ngữ + 越来越 + Tính từ / Động từ tâm lý",
+    "hskLevel": 2,
+    "relatedGrammarIds": [
+      "gram-2-compare-bi",
+      "syl-g-2-67"
+    ],
+    "situationVi": "Miêu tả mức độ tăng dần đều theo thời gian.",
+    "memorableFrameZh": "天气越来越热，大家多喝水。",
+    "memorableFramePinyin": "tiānqì yuè lái yuè rè, dàjiā duō hē shuǐ.",
+    "memorableFrameVi": "Thời tiết ngày càng nóng, mọi người nhớ uống nhiều nước.",
+    "examples": [
+      {
+        "zh": "天气越来越热，大家多喝水。",
+        "pinyin": "tiānqì yuè lái yuè rè, dàjiā duō hē shuǐ.",
+        "vi": "Thời tiết ngày càng nóng, mọi người nhớ uống nhiều nước."
+      },
+      {
+        "zh": "我现在越听越觉得汉语的声调很有节奏感。",
+        "pinyin": "wǒ xiànzài yuè tīng yuè juéde Hànyǔ de shēngdiào hěn yǒu jiézòu gǎn.",
+        "vi": "Càng nghe tôi càng thấy thanh điệu tiếng Trung có nhịp điệu rất hay."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Thêm số lượng hoặc 很 sau 越来越 (sai: *越来越很高).",
+    "comparison": {
+      "vsPattern": "越来越 vs 越……越……",
+      "diffVi": "越来越 + Adj dùng một vế; 越A越B liên kết hai biến đổi tỉ lệ thuận.",
+      "example": {
+        "zh": "我现在越听越觉得汉语的声调很有节奏感。",
+        "pinyin": "wǒ xiànzài yuè tīng yuè juéde Hànyǔ de shēngdiào hěn yǒu jiézòu gǎn.",
+        "vi": "Càng nghe tôi càng thấy thanh điệu tiếng Trung có nhịp điệu rất hay."
+      }
+    },
+    "practicePromptVi": "Viết câu về một sự tiến bộ dùng 越来越:",
+    "targetTokens": [
+      "越来越"
+    ],
+    "sampleAnswer": {
+      "zh": "我的汉语越说越流利。",
+      "pinyin": "wǒ de Hànyǔ yuè shuō yuè liúlì.",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-009",
+    "familyTag": "yibian",
+    "titleVi": "一边……一边…… (Vừa... vừa...)",
+    "patternFormula": "Chủ ngữ + 一边 + Hành động 1，一边 + Hành động 2",
+    "hskLevel": 2,
+    "relatedGrammarIds": [
+      "syl-g-2-67",
+      "syl-g-2-68"
+    ],
+    "situationVi": "Hai hành động diễn ra đồng thời bởi cùng một chủ ngữ.",
+    "memorableFrameZh": "我喜欢一边喝茶，一边看中文短故事。",
+    "memorableFramePinyin": "wǒ xǐhuan yìbiān hē chá, yìbiān kànzhòng wén duǎn gùshi.",
+    "memorableFrameVi": "Tôi thích vừa uống trà vừa đọc truyện ngắn tiếng Trung.",
+    "examples": [
+      {
+        "zh": "我喜欢一边喝茶，一边看中文短故事。",
+        "pinyin": "wǒ xǐhuan yìbiān hē chá, yìbiān kànzhòng wén duǎn gùshi.",
+        "vi": "Tôi thích vừa uống trà vừa đọc truyện ngắn tiếng Trung."
+      },
+      {
+        "zh": "听视频的时候，可以一边跟读，一边注意停顿。",
+        "pinyin": "tīng shìpín de shíhou, kěyǐ yìbiān gēn dú, yìbiān zhùyì tíng dùn.",
+        "vi": "Khi xem video, có thể vừa đọc theo vừa chú ý ngắt cụm."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Dùng cho hai việc không thể cùng lúc hoặc hai chủ ngữ khác nhau.",
+    "comparison": {
+      "vsPattern": "一边……一边 vs 又……又……",
+      "diffVi": "又……又…… nối tính chất (mùa thu lại mát lại đẹp), còn 一边 nối hai động tác.",
+      "example": {
+        "zh": "听视频的时候，可以一边跟读，一边注意停顿。",
+        "pinyin": "tīng shìpín de shíhou, kěyǐ yìbiān gēn dú, yìbiān zhùyì tíng dùn.",
+        "vi": "Khi xem video, có thể vừa đọc theo vừa chú ý ngắt cụm."
+      }
+    },
+    "practicePromptVi": "Viết một câu kể hai hành động làm cùng lúc với 一边……一边:",
+    "targetTokens": [],
+    "sampleAnswer": {
+      "zh": "他一边走路，一边听音频。",
+      "pinyin": "tā yìbiān zǒulù, yìbiān tīng yīn pín.",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-010",
+    "familyTag": "yi_jiu",
+    "titleVi": "一……就…… (Hễ... là... / Vừa... liền...)",
+    "patternFormula": "Chủ ngữ 1 + 一 + Hành động 1，(Chủ ngữ 2) + 就 + Hành động 2",
+    "hskLevel": 2,
+    "relatedGrammarIds": [
+      "syl-g-2-68",
+      "syl-g-2-69"
+    ],
+    "situationVi": "Hai hành động nối tiếp sát nhau tức thì hoặc mang tính quy luật hễ A thì B.",
+    "memorableFrameZh": "我一到宿舍就复习今天的生词。",
+    "memorableFramePinyin": "wǒ yī dào sùshè jiù fùxí jīntiān de shēng cí.",
+    "memorableFrameVi": "Tôi vừa về đến ký túc xá là ôn ngay từ mới hôm nay.",
+    "examples": [
+      {
+        "zh": "我一到宿舍就复习今天的生词。",
+        "pinyin": "wǒ yī dào sùshè jiù fùxí jīntiān de shēng cí.",
+        "vi": "Tôi vừa về đến ký túc xá là ôn ngay từ mới hôm nay."
+      },
+      {
+        "zh": "一遇到生词，我就先结合上下文猜一下意思。",
+        "pinyin": "yī yùdào shēng cí, wǒ jiù xiān jiéhé shàngxià wén cāi yíxià yìsi.",
+        "vi": "Hễ gặp từ mới, tôi liền đoán nghĩa qua ngữ cảnh trước."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Đặt chủ ngữ 2 sau 就 sai vị trí (phải đặt trước 就).",
+    "comparison": {
+      "vsPattern": "一……就 vs 先……然后",
+      "diffVi": "先……然后 là trình tự hai bước thông thường, còn 一……就 nhấn mạnh tốc độ liền kề.",
+      "example": {
+        "zh": "一遇到生词，我就先结合上下文猜一下意思。",
+        "pinyin": "yī yùdào shēng cí, wǒ jiù xiān jiéhé shàngxià wén cāi yíxià yìsi.",
+        "vi": "Hễ gặp từ mới, tôi liền đoán nghĩa qua ngữ cảnh trước."
+      }
+    },
+    "practicePromptVi": "Đặt một câu quy luật thói quen bằng 一……就:",
+    "targetTokens": [],
+    "sampleAnswer": {
+      "zh": "他一听就明白了。",
+      "pinyin": "tā yī tīng jiù míngbai le.",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-011",
+    "familyTag": "yinwei_suoyi",
+    "titleVi": "因为……所以…… (Vì... nên...)",
+    "patternFormula": "因为 + Nguyên nhân，所以 + Kết quả",
+    "hskLevel": 2,
+    "relatedGrammarIds": [
+      "gram-2-particles-de",
+      "gram-2-aspects-le-zhe-guo"
+    ],
+    "situationVi": "Nối nguyên nhân và kết quả tường minh; trong văn tự nhiên có thể chỉ dùng 因为 hoặc chỉ dùng 所以.",
+    "memorableFrameZh": "因为今天有语法复习课，所以我提前十分钟到教室。",
+    "memorableFramePinyin": "yīnwèi jīntiān yǒu yǔfǎ fùxí kè, suǒyǐ wǒ tíqián shífēn zhōng dào jiàoshì.",
+    "memorableFrameVi": "Vì hôm nay có tiết ôn ngữ pháp nên tôi đến lớp sớm mười phút.",
+    "examples": [
+      {
+        "zh": "因为今天有语法复习课，所以我提前十分钟到教室。",
+        "pinyin": "yīnwèi jīntiān yǒu yǔfǎ fùxí kè, suǒyǐ wǒ tíqián shífēn zhōng dào jiàoshì.",
+        "vi": "Vì hôm nay có tiết ôn ngữ pháp nên tôi đến lớp sớm mười phút."
+      },
+      {
+        "zh": "因为我对科技和科学很有兴趣，所以常常看这方面的中文短片。",
+        "pinyin": "yīnwèi wǒ duì kējì hé kēxué hěn yǒu xìngqù, suǒyǐ chángcháng kàn zhè fāngmiàn de Zhōngwén duǎn piàn.",
+        "vi": "Vì tôi rất hứng thú với công nghệ và khoa học nên hay xem video ngắn tiếng Trung về mảng này."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Vì bị ảnh hưởng thói quen nối dài, người học hay ghép sai 虽然……所以.",
+    "comparison": {
+      "vsPattern": "因为……所以 vs 之所以……是因为",
+      "diffVi": "之所以……是因为 đưa kết quả lên trước rồi mới giải thích nguyên nhân phía sau.",
+      "example": {
+        "zh": "因为我对科技和科学很有兴趣，所以常常看这方面的中文短片。",
+        "pinyin": "yīnwèi wǒ duì kējì hé kēxué hěn yǒu xìngqù, suǒyǐ chángcháng kàn zhè fāngmiàn de Zhōngwén duǎn piàn.",
+        "vi": "Vì tôi rất hứng thú với công nghệ và khoa học nên hay xem video ngắn tiếng Trung về mảng này."
+      }
+    },
+    "practicePromptVi": "Viết câu giải thích lý do học tiếng Trung dùng 因为……所以:",
+    "targetTokens": [
+      "因为"
+    ],
+    "sampleAnswer": {
+      "zh": "因为下雨，所以比赛取消了。",
+      "pinyin": "yīnwèi xiàyǔ, suǒyǐ bǐsài qǔxiāo le.",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-012",
+    "familyTag": "suiran_danshi",
+    "titleVi": "虽然……但是…… (Mặc dù... nhưng...)",
+    "patternFormula": "虽然 + Nhượng bộ，但是 + Thực tế đối lập",
+    "hskLevel": 2,
+    "relatedGrammarIds": [
+      "gram-2-aspects-le-zhe-guo",
+      "gram-2-compare-bi"
+    ],
+    "situationVi": "Thừa nhận vế trước là đúng nhưng trọng tâm câu nằm ở vế sau sau 但是.",
+    "memorableFrameZh": "虽然今天很忙，但是我还是想学汉语。",
+    "memorableFramePinyin": "suīrán jīntiān hěn máng, dànshì wǒ háishì xiǎng xué Hànyǔ.",
+    "memorableFrameVi": "Mặc dù hôm nay rất bận, tôi vẫn muốn học tiếng Trung.",
+    "examples": [
+      {
+        "zh": "虽然今天很忙，但是我还是想学汉语。",
+        "pinyin": "suīrán jīntiān hěn máng, dànshì wǒ háishì xiǎng xué Hànyǔ.",
+        "vi": "Mặc dù hôm nay rất bận, tôi vẫn muốn học tiếng Trung."
+      },
+      {
+        "zh": "虽然汉字一开始不好记，但是理解部首以后就会轻松很多。",
+        "pinyin": "suīrán Hànzì yī kāishǐ bù hǎo jì, dànshì lǐjiě bù shǒu yǐhòu jiù huì qīngsōng hěn duō.",
+        "vi": "Dù lúc đầu chữ Hán khó nhớ, hiểu bộ thủ rồi sẽ nhẹ nhàng hơn nhiều."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Giống tiếng Việt là không được viết '虽然……但是……' nối tiếp 2 từ nhưng/tuy cùng một vế; hoặc thêm 所以 sai chỗ.",
+    "comparison": {
+      "vsPattern": "虽然……但是 vs 即使……也",
+      "diffVi": "虽然 nói sự thật đã hoặc đang có; 即使 là giả thiết nhượng bộ 'cho dù'.",
+      "example": {
+        "zh": "虽然汉字一开始不好记，但是理解部首以后就会轻松很多。",
+        "pinyin": "suīrán Hànzì yī kāishǐ bù hǎo jì, dànshì lǐjiě bù shǒu yǐhòu jiù huì qīngsōng hěn duō.",
+        "vi": "Dù lúc đầu chữ Hán khó nhớ, hiểu bộ thủ rồi sẽ nhẹ nhàng hơn nhiều."
+      }
+    },
+    "practicePromptVi": "Đặt một câu với 虽然……但是 về việc học tập:",
+    "targetTokens": [
+      "虽然"
+    ],
+    "sampleAnswer": {
+      "zh": "虽然声音有点小，但是我听得清。",
+      "pinyin": "suīrán shēngyīn yǒu diǎn xiǎo, dànshì wǒ tīng de qīng.",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-013",
+    "familyTag": "ruguo_jiu",
+    "titleVi": "如果……就…… (Nếu... thì...)",
+    "patternFormula": "如果 + Điều kiện/Giả thiết，就 + Kết quả",
+    "hskLevel": 2,
+    "relatedGrammarIds": [
+      "gram-2-compare-bi",
+      "syl-g-2-67"
+    ],
+    "situationVi": "Đặt giả thiết chưa xảy ra hoặc câu hỏi khoa học What If.",
+    "memorableFrameZh": "如果明天不下雨，我们就去公园跑步。",
+    "memorableFramePinyin": "rúguǒ míngtiān bù xiàyǔ, wǒmen jiù qù gōngyuán pǎobù.",
+    "memorableFrameVi": "Nếu ngày mai trời không mưa, chúng tôi sẽ ra công viên chạy bộ.",
+    "examples": [
+      {
+        "zh": "如果明天不下雨，我们就去公园跑步。",
+        "pinyin": "rúguǒ míngtiān bù xiàyǔ, wǒmen jiù qù gōngyuán pǎobù.",
+        "vi": "Nếu ngày mai trời không mưa, chúng tôi sẽ ra công viên chạy bộ."
+      },
+      {
+        "zh": "如果地球上突然没有互联网，很多系统会立刻停下来。",
+        "pinyin": "rúguǒ dìqiú shàng tūrán méiyǒu hùliánwǎng, hěn duō xìtǒng huì lìkè tíng xiàlái.",
+        "vi": "Nếu Trái Đất đột nhiên không có Internet, nhiều hệ thống sẽ lập tức ngừng lại."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Dịch chữ 'thì' sang 则 máy móc trong câu nói hằng ngày (hội thoại dùng 就).",
+    "comparison": {
+      "vsPattern": "如果……就 vs 只要……就",
+      "diffVi": "如果 là điều kiện thông thường; 只要 nhấn mạnh điều kiện tối thiểu 'chỉ cần'.",
+      "example": {
+        "zh": "如果地球上突然没有互联网，很多系统会立刻停下来。",
+        "pinyin": "rúguǒ dìqiú shàng tūrán méiyǒu hùliánwǎng, hěn duō xìtǒng huì lìkè tíng xiàlái.",
+        "vi": "Nếu Trái Đất đột nhiên không có Internet, nhiều hệ thống sẽ lập tức ngừng lại."
+      }
+    },
+    "practicePromptVi": "Viết một câu giả định với 如果……就:",
+    "targetTokens": [
+      "如果"
+    ],
+    "sampleAnswer": {
+      "zh": "如果有不懂的词，就先看例子。",
+      "pinyin": "rúguǒ yǒu bù dǒng de cí, jiù xiān kàn lìzi.",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-014",
+    "familyTag": "budan_erqie",
+    "titleVi": "不但……而且…… (Không những... mà còn...)",
+    "patternFormula": "Chủ ngữ + 不但 + A，而且 + B",
+    "hskLevel": 3,
+    "relatedGrammarIds": [
+      "syl-g-3-142",
+      "syl-g-3-143"
+    ],
+    "situationVi": "Tăng tiến ý: hai chủ ngữ giống nhau thì chủ ngữ đứng TRƯỚC 不但.",
+    "memorableFrameZh": "看中国故事书不但有趣，而且能帮我记住搭配。",
+    "memorableFramePinyin": "kànzhòng guó gùshi shū búdàn yǒuqù, érqiě néng bāng wǒ jì zhù dāpèi.",
+    "memorableFrameVi": "Đọc sách truyện Trung Quốc không những thú vị mà còn giúp tôi nhớ cụm đi kèm.",
+    "examples": [
+      {
+        "zh": "看中国故事书不但有趣，而且能帮我记住搭配。",
+        "pinyin": "kànzhòng guó gùshi shū búdàn yǒuqù, érqiě néng bāng wǒ jì zhù dāpèi.",
+        "vi": "Đọc sách truyện Trung Quốc không những thú vị mà còn giúp tôi nhớ cụm đi kèm."
+      },
+      {
+        "zh": "如果两个分句主语不同，第一个主语放在不但后面。",
+        "pinyin": "rúguǒ liǎng gè fēn jù zhǔ yǔ bùtóng, dì yí gè zhǔ yǔ fàng zài búdàn hòumiàn.",
+        "vi": "Nếu hai vế khác chủ ngữ, chủ ngữ thứ nhất đặt sau 不但."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Đặt sai vị trí chủ ngữ khi chỉ có một chủ ngữ (sai: *不但我喜欢代码，而且喜欢数学 -> 我不但喜欢……).",
+    "comparison": {
+      "vsPattern": "不但……而且 vs 又……又……",
+      "diffVi": "不但……而且 nhấn mạnh bước tiến bậc hai sâu hơn.",
+      "example": {
+        "zh": "如果两个分句主语不同，第一个主语放在不但后面。",
+        "pinyin": "rúguǒ liǎng gè fēn jù zhǔ yǔ bùtóng, dì yí gè zhǔ yǔ fàng zài búdàn hòumiàn.",
+        "vi": "Nếu hai vế khác chủ ngữ, chủ ngữ thứ nhất đặt sau 不但."
+      }
+    },
+    "practicePromptVi": "Đặt câu nói hai ưu điểm tăng tiến với 不但……而且:",
+    "targetTokens": [],
+    "sampleAnswer": {
+      "zh": "她不但会写程序，而且汉字写得很漂亮。",
+      "pinyin": "tā búdàn huì xiě chéngxù, érqiě Hànzì xiě de hěn piàoliang.",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-015",
+    "familyTag": "zhiyao_jiu",
+    "titleVi": "只要……就…… vs 只有……才…… (Điều kiện đủ vs duy nhất)",
+    "patternFormula": "只要 + A，就 + B | 只有 + A，才 + B",
+    "hskLevel": 3,
+    "relatedGrammarIds": [
+      "syl-g-3-143",
+      "syl-g-3-144"
+    ],
+    "situationVi": "只要……就 chỉ cần A là đạt B; 只有……才 nhấn mạnh DUY NHẤT có A mới đạt B.",
+    "memorableFrameZh": "只要每天读一点儿，语感就会慢慢变好。",
+    "memorableFramePinyin": "zhǐyào měi tiān dú yìdiǎnr, yǔ gǎn jiù huì màn màn biàn hǎo.",
+    "memorableFrameVi": "Chỉ cần mỗi ngày đọc một chút, cảm nhận ngôn ngữ sẽ dần tốt lên.",
+    "examples": [
+      {
+        "zh": "只要每天读一点儿，语感就会慢慢变好。",
+        "pinyin": "zhǐyào měi tiān dú yìdiǎnr, yǔ gǎn jiù huì màn màn biàn hǎo.",
+        "vi": "Chỉ cần mỗi ngày đọc một chút, cảm nhận ngôn ngữ sẽ dần tốt lên."
+      },
+      {
+        "zh": "只有多开口说，才能真正把知识变成自己的能力。",
+        "pinyin": "zhǐyǒu duō kāi kǒu shuō, cáinéng zhēnzhèng bǎ zhīshi biànchéng zìjǐ de nénglì.",
+        "vi": "Chỉ có nói nhiều mới thật sự biến kiến thức thành năng lực của bản thân."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Dùng lẫn 就 với 只有 (phải là 只有……才).",
+    "comparison": {
+      "vsPattern": "只要 + 就 vs 只有 + 才",
+      "diffVi": "Thay đổi từ cặp đôi sẽ đổi sắc thái từ 'đủ điều kiện' sang 'điều kiện bắt buộc'.",
+      "example": {
+        "zh": "只有多开口说，才能真正把知识变成自己的能力。",
+        "pinyin": "zhǐyǒu duō kāi kǒu shuō, cáinéng zhēnzhèng bǎ zhīshi biànchéng zìjǐ de nénglì.",
+        "vi": "Chỉ có nói nhiều mới thật sự biến kiến thức thành năng lực của bản thân."
+      }
+    },
+    "practicePromptVi": "Viết một câu với 只要……就 hoặc 只有……才:",
+    "targetTokens": [
+      "只要",
+      "只有"
+    ],
+    "sampleAnswer": {
+      "zh": "只有认真检查，才不容易出错。",
+      "pinyin": "zhǐyǒu rènzhēn jiǎnchá, cái bù róngyì chū cuò.",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-016",
+    "familyTag": "jishi_ye",
+    "titleVi": "即使……也…… (Cho dù... vẫn...)",
+    "patternFormula": "即使 + Giả thiết cực đoan，也 + Kết quả không đổi",
+    "hskLevel": 4,
+    "relatedGrammarIds": [
+      "gram-4-bei-passive",
+      "gram-4-complex-conjunctions"
+    ],
+    "situationVi": "Đưa một tình huống giả định mạnh hơn thực tế để nhấn mạnh kết quả vẫn giữ nguyên.",
+    "memorableFrameZh": "即使一开始只听懂一半，也可以继续往下听完。",
+    "memorableFramePinyin": "jíshǐ yī kāishǐ zhǐ tīng dǒng yíbàn, yě kěyǐ jìxù wǎng xià tīng wán.",
+    "memorableFrameVi": "Cho dù lúc đầu chỉ nghe hiểu một nửa, vẫn có thể nghe tiếp đến hết.",
+    "examples": [
+      {
+        "zh": "即使一开始只听懂一半，也可以继续往下听完。",
+        "pinyin": "jíshǐ yī kāishǐ zhǐ tīng dǒng yíbàn, yě kěyǐ jìxù wǎng xià tīng wán.",
+        "vi": "Cho dù lúc đầu chỉ nghe hiểu một nửa, vẫn có thể nghe tiếp đến hết."
+      },
+      {
+        "zh": "即使没有网络，保存下来的本地故事还是能正常阅读。",
+        "pinyin": "jíshǐ méiyǒu wǎngluò, bǎocún xiàlái de běndì gùshi háishì néng zhèngcháng yuèdú.",
+        "vi": "Cho dù không có mạng, truyện đã lưu ngoại tuyến vẫn đọc bình thường."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Dùng với việc đã chắc chắn xảy ra (nên dùng 虽然……但是 cho việc đã có thật).",
+    "comparison": {
+      "vsPattern": "即使……也 vs 无论……都",
+      "diffVi": "即使 đặt giả thiết cụ thể; 无论 bao trùm mọi khả năng (không kể bất kỳ điều gì).",
+      "example": {
+        "zh": "即使没有网络，保存下来的本地故事还是能正常阅读。",
+        "pinyin": "jíshǐ méiyǒu wǎngluò, bǎocún xiàlái de běndì gùshi háishì néng zhèngcháng yuèdú.",
+        "vi": "Cho dù không có mạng, truyện đã lưu ngoại tuyến vẫn đọc bình thường."
+      }
+    },
+    "practicePromptVi": "Viết một câu với 即使……也:",
+    "targetTokens": [],
+    "sampleAnswer": {
+      "zh": "即使下雨，活动也按时开始。",
+      "pinyin": "jíshǐ xiàyǔ, huódòng yě ànshí kāishǐ.",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-017",
+    "familyTag": "chuliao_yiwai",
+    "titleVi": "除了……以外 (Ngoài... ra / Ngoại trừ...)",
+    "patternFormula": "除了 + Thành phần (+ 以外)，还 / 都……",
+    "hskLevel": 3,
+    "relatedGrammarIds": [
+      "gram-3-shi-de",
+      "gram-3-complements-suite"
+    ],
+    "situationVi": "Kết hợp 还/也 mang nghĩa cộng thêm; kết hợp 都 mang nghĩa loại trừ phần đó.",
+    "memorableFrameZh": "除了复习旧词以外，我还读了一篇新故事。",
+    "memorableFramePinyin": "chúle fùxí jiù cí yǐwài, wǒ hái dú le yī piān xīn gùshi.",
+    "memorableFrameVi": "Ngoài ôn từ cũ ra, tôi còn đọc thêm một truyện mới.",
+    "examples": [
+      {
+        "zh": "除了复习旧词以外，我还读了一篇新故事。",
+        "pinyin": "chúle fùxí jiù cí yǐwài, wǒ hái dú le yī piān xīn gùshi.",
+        "vi": "Ngoài ôn từ cũ ra, tôi còn đọc thêm một truyện mới."
+      },
+      {
+        "zh": "除了第三题有一点儿难以外，其他题目我都会做。",
+        "pinyin": "chúle dì sān tí yǒu yìdiǎnr nányǐ wài, qítā tímù wǒ dōu huì zuò.",
+        "vi": "Ngoại trừ câu ba hơi khó một chút, các câu khác tôi đều làm được."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Nhầm nghĩa cộng thêm (还) và loại trừ (都).",
+    "comparison": {
+      "vsPattern": "除了……以外还 vs 除了……以外都",
+      "diffVi": "Cùng một khung mở đầu nhưng 还 thêm vào, còn 都 là trừ ra.",
+      "example": {
+        "zh": "除了第三题有一点儿难以外，其他题目我都会做。",
+        "pinyin": "chúle dì sān tí yǒu yìdiǎnr nányǐ wài, qítā tímù wǒ dōu huì zuò.",
+        "vi": "Ngoại trừ câu ba hơi khó một chút, các câu khác tôi đều làm được."
+      }
+    },
+    "practicePromptVi": "Viết một câu phân biệt 除了……以外 còn dùng 还:",
+    "targetTokens": [
+      "了",
+      "除了"
+    ],
+    "sampleAnswer": {
+      "zh": "除了周日，他每天都学习。",
+      "pinyin": "chúle zhōu rì, tā měitiān dōu xuéxí.",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-018",
+    "familyTag": "wulun_dou",
+    "titleVi": "无论……都…… (Bất kể... đều...)",
+    "patternFormula": "无论 + Từ nghi vấn / Lựa chọn，都 + Kết quả",
+    "hskLevel": 4,
+    "relatedGrammarIds": [
+      "syl-g-4-238",
+      "syl-g-4-239"
+    ],
+    "situationVi": "Khẳng định kết quả không đổi dù hoàn cảnh thế nào.",
+    "memorableFrameZh": "无论学什么语言，每天保持接触都很关键。",
+    "memorableFramePinyin": "wúlùn xué shénme yǔyán, měi tiān bǎochí jiēchù dōu hěn guānjiàn.",
+    "memorableFrameVi": "Bất kể học ngoại ngữ nào, giữ tiếp xúc hằng ngày đều rất then chốt.",
+    "examples": [
+      {
+        "zh": "无论学什么语言，每天保持接触都很关键。",
+        "pinyin": "wúlùn xué shénme yǔyán, měi tiān bǎochí jiēchù dōu hěn guānjiàn.",
+        "vi": "Bất kể học ngoại ngữ nào, giữ tiếp xúc hằng ngày đều rất then chốt."
+      },
+      {
+        "zh": "无论遇到简单还是复杂的问题，先拆解再动手总是有帮助的。",
+        "pinyin": "wúlùn yùdào jiǎndān háishì fùzá de wèntí, xiān chāi jiě zài dòngshǒu zǒngshì yǒu bāngzhù de.",
+        "vi": "Bất kể gặp vấn đề đơn giản hay phức tạp, phân tách trước khi làm luôn hữu ích."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Quên vế câu chứa từ nghi vấn (什么, 怎么, 哪) hoặc thiếu 都 ở vế sau.",
+    "comparison": {
+      "vsPattern": "无论……都 vs 不管……都",
+      "diffVi": "无论 hơi trang trọng/viết chuẩn hơn 不管 trong văn nói.",
+      "example": {
+        "zh": "无论遇到简单还是复杂的问题，先拆解再动手总是有帮助的。",
+        "pinyin": "wúlùn yùdào jiǎndān háishì fùzá de wèntí, xiān chāi jiě zài dòngshǒu zǒngshì yǒu bāngzhù de.",
+        "vi": "Bất kể gặp vấn đề đơn giản hay phức tạp, phân tách trước khi làm luôn hữu ích."
+      }
+    },
+    "practicePromptVi": "Đặt một câu với 无论……都:",
+    "targetTokens": [
+      "无论"
+    ],
+    "sampleAnswer": {
+      "zh": "无论多忙，我都要读两段。",
+      "pinyin": "wúlùn duō máng, wǒ dōu yào dú liǎng duàn.",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-019",
+    "familyTag": "resultative_comp",
+    "titleVi": "Bổ ngữ kết quả (完 / 好 / 懂 / 见 / 到)",
+    "patternFormula": "Động từ + 完 / 好 / 懂 / 见 / 到",
+    "hskLevel": 2,
+    "relatedGrammarIds": [
+      "syl-g-2-67",
+      "syl-g-2-68"
+    ],
+    "situationVi": "Bổ ngữ đứng ngay sau động từ để báo động tác đạt tới kết quả cụ thể.",
+    "memorableFrameZh": "她找了很久，但是没找到钥匙。",
+    "memorableFramePinyin": "tā zhǎo le hěn jiǔ, dànshì méi zhǎo dào yàoshi.",
+    "memorableFrameVi": "Cô ấy tìm rất lâu, nhưng không tìm thấy chìa khóa.",
+    "examples": [
+      {
+        "zh": "她找了很久，但是没找到钥匙。",
+        "pinyin": "tā zhǎo le hěn jiǔ, dànshì méi zhǎo dào yàoshi.",
+        "vi": "Cô ấy tìm rất lâu, nhưng không tìm thấy chìa khóa."
+      },
+      {
+        "zh": "我终于听懂了老师刚才解释的那句话。",
+        "pinyin": "wǒ zhōngyú tīng dǒng le lǎoshī gāngcái jiěshì de nà jù huà.",
+        "vi": "Cuối cùng tôi đã nghe hiểu được câu thầy vừa giải thích."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Chèn 着/在/了 sai vị trí (phủ định bổ ngữ kết quả luôn dùng 没, ví dụ 没找到, 没听懂).",
+    "comparison": {
+      "vsPattern": "Động tác (找) vs Kết quả (找到)",
+      "diffVi": "找 là hành động tìm; 找到 là tìm thấy kết quả.",
+      "example": {
+        "zh": "我终于听懂了老师刚才解释的那句话。",
+        "pinyin": "wǒ zhōngyú tīng dǒng le lǎoshī gāngcái jiěshì de nà jù huà.",
+        "vi": "Cuối cùng tôi đã nghe hiểu được câu thầy vừa giải thích."
+      }
+    },
+    "practicePromptVi": "Đặt câu dùng 没听懂 hoặc 找到了:",
+    "targetTokens": [],
+    "sampleAnswer": {
+      "zh": "作业我已经写完了。",
+      "pinyin": "zuòyè wǒ yǐjīng xiě wán le.",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-020",
+    "familyTag": "directional_comp",
+    "titleVi": "Bổ ngữ xu hướng (来 / 去 / 上来 / 下去 / 出来)",
+    "patternFormula": "Động từ + Xu hướng (+ 来 / 去)",
+    "hskLevel": 3,
+    "relatedGrammarIds": [
+      "syl-g-3-143",
+      "syl-g-3-144"
+    ],
+    "situationVi": "Chỉ hướng di chuyển về phía người nói (来) hay ra xa người nói (去).",
+    "memorableFrameZh": "猫跳上了桌子，又从桌子上跳了下来。",
+    "memorableFramePinyin": "māo tiào shàng le zhuōzi, yòu cóng zhuōzi shàng tiào le xiàlái.",
+    "memorableFrameVi": "Con mèo nhảy lên bàn, rồi lại từ trên bàn nhảy xuống.",
+    "examples": [
+      {
+        "zh": "猫跳上了桌子，又从桌子上跳了下来。",
+        "pinyin": "māo tiào shàng le zhuōzi, yòu cóng zhuōzi shàng tiào le xiàlái.",
+        "vi": "Con mèo nhảy lên bàn, rồi lại từ trên bàn nhảy xuống."
+      },
+      {
+        "zh": "他把刚想出来的点子记在了笔记本上。",
+        "pinyin": "tā bǎ gāng xiǎng chūlái de diǎn zi jì zài le bǐjìběn shàng.",
+        "vi": "Anh ấy ghi ý tưởng vừa nghĩ ra vào sổ tay."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Đảo sai vị trí tân ngữ chỉ nơi chốn khi đi với 来/去 (nơi chốn đặt TRƯỚC 来/去: 回宿舍去).",
+    "comparison": {
+      "vsPattern": "跳上 (lên) vs 跳下 (xuống)",
+      "diffVi": "Cần chú ý điểm mốc người nói và hướng lên/xuống rõ ràng.",
+      "example": {
+        "zh": "他把刚想出来的点子记在了笔记本上。",
+        "pinyin": "tā bǎ gāng xiǎng chūlái de diǎn zi jì zài le bǐjìběn shàng.",
+        "vi": "Anh ấy ghi ý tưởng vừa nghĩ ra vào sổ tay."
+      }
+    },
+    "practicePromptVi": "Đặt câu mô tả hướng di chuyển dùng 上来 hoặc 出来:",
+    "targetTokens": [],
+    "sampleAnswer": {
+      "zh": "你把新书拿进来吧。",
+      "pinyin": "nǐ bǎ xīn shū ná jìnlái ba.",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-021",
+    "familyTag": "potential_comp",
+    "titleVi": "Bổ ngữ khả năng (得/不 + Kết quả)",
+    "patternFormula": "Động từ + 得/不 + Kết quả/Xu hướng",
+    "hskLevel": 3,
+    "relatedGrammarIds": [
+      "gram-3-ba-sentence",
+      "gram-3-shi-de"
+    ],
+    "situationVi": "Biểu thị CÓ ĐỦ năng lực/điều kiện để đạt kết quả hay KHÔNG.",
+    "memorableFrameZh": "你写得这么清楚，我一眼就看得懂。",
+    "memorableFramePinyin": "nǐ xiě de zhème qīngchu, wǒ yī yǎn jiù kàn de dǒng.",
+    "memorableFrameVi": "Bạn viết rõ thế này, tôi nhìn thoáng qua là đọc hiểu được ngay.",
+    "examples": [
+      {
+        "zh": "你写得这么清楚，我一眼就看得懂。",
+        "pinyin": "nǐ xiě de zhème qīngchu, wǒ yī yǎn jiù kàn de dǒng.",
+        "vi": "Bạn viết rõ thế này, tôi nhìn thoáng qua là đọc hiểu được ngay."
+      },
+      {
+        "zh": "前面那辆车开得太快了，我看不清车牌号码。",
+        "pinyin": "qiánmiàn nà liàng chē kāi dé tài kuài le, wǒ kàn bù qīng chē pái hàomǎ.",
+        "vi": "Xe phía trước chạy nhanh quá, tôi không nhìn rõ biển số xe."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Ghép cả 能 với V得懂 thành *能看得懂 (thừa 能).",
+    "comparison": {
+      "vsPattern": "不看 (không nhìn) vs 看不见 (nhìn mà không thấy)",
+      "diffVi": "Phủ định năng lực dùng V不 + kết quả.",
+      "example": {
+        "zh": "前面那辆车开得太快了，我看不清车牌号码。",
+        "pinyin": "qiánmiàn nà liàng chē kāi dé tài kuài le, wǒ kàn bù qīng chē pái hàomǎ.",
+        "vi": "Xe phía trước chạy nhanh quá, tôi không nhìn rõ biển số xe."
+      }
+    },
+    "practicePromptVi": "Viết một câu với 听得懂 hoặc 记不住:",
+    "targetTokens": [
+      "得"
+    ],
+    "sampleAnswer": {
+      "zh": "太多了，我记不住。",
+      "pinyin": "tài duō le, wǒ jì bú zhù.",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-022",
+    "familyTag": "degree_comp",
+    "titleVi": "Bổ ngữ mức độ (Động từ + 得 + ...)",
+    "patternFormula": "(V + Tân ngữ) + Động từ + 得 + 很 / 非常 + Tính từ",
+    "hskLevel": 2,
+    "relatedGrammarIds": [
+      "gram-2-aspects-le-zhe-guo",
+      "gram-2-compare-bi"
+    ],
+    "situationVi": "Nhận xét mức độ hoặc trạng thái thực hiện động tác.",
+    "memorableFrameZh": "他说汉语说得很流利，声调也很准。",
+    "memorableFramePinyin": "tā shuō Hànyǔ shuō de hěn liúlì, shēngdiào yě hěn zhǔn.",
+    "memorableFrameVi": "Anh ấy nói tiếng Trung rất lưu loát, thanh điệu cũng rất chuẩn.",
+    "examples": [
+      {
+        "zh": "他说汉语说得很流利，声调也很准。",
+        "pinyin": "tā shuō Hànyǔ shuō de hěn liúlì, shēngdiào yě hěn zhǔn.",
+        "vi": "Anh ấy nói tiếng Trung rất lưu loát, thanh điệu cũng rất chuẩn."
+      },
+      {
+        "zh": "今天这段视频讲得十分清楚。",
+        "pinyin": "jīntiān zhè duàn shìpín jiǎng dé shífēn qīngchu.",
+        "vi": "Đoạn video hôm nay giảng rất rõ ràng."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Quên lặp lại động từ khi có tân ngữ (sai: *说汉语得很好 -> 说汉语说得好).",
+    "comparison": {
+      "vsPattern": "说好 (nói xong xuôi) vs 说得好 (nói hay/giỏi)",
+      "diffVi": "Không có 得 thì 好 là bổ ngữ kết quả 'xong xuôi tốt đẹp', có 得 mới đánh giá trình độ.",
+      "example": {
+        "zh": "今天这段视频讲得十分清楚。",
+        "pinyin": "jīntiān zhè duàn shìpín jiǎng dé shífēn qīngchu.",
+        "vi": "Đoạn video hôm nay giảng rất rõ ràng."
+      }
+    },
+    "practicePromptVi": "Nhận xét cách ai đó nói/viết/làm việc bằng V + 得 + ...:",
+    "targetTokens": [
+      "得"
+    ],
+    "sampleAnswer": {
+      "zh": "她写汉字写得很认真。",
+      "pinyin": "tā xiě Hànzì xiě de hěn rènzhēn.",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-023",
+    "familyTag": "time_place_order",
+    "titleVi": "Trật tự Thời gian và Nơi chốn",
+    "patternFormula": "Chủ ngữ + Thời gian + Nơi chốn + Động từ + Tân ngữ",
+    "hskLevel": 1,
+    "relatedGrammarIds": [
+      "gram-1-questions",
+      "syl-g-1-1"
+    ],
+    "situationVi": "Khác hẳn tiếng Việt (đặt nơi chốn/thời gian cuối câu), tiếng Trung đặt cả thời gian và nơi chốn TRƯỚC động từ.",
+    "memorableFrameZh": "我每天晚上八点在书桌前练习造句。",
+    "memorableFramePinyin": "wǒ měi tiān wǎnshang bā diǎn zài shū zhuō qián liànxí zào jù.",
+    "memorableFrameVi": "Tối nào tám giờ tôi cũng luyện đặt câu trước bàn học.",
+    "examples": [
+      {
+        "zh": "我每天晚上八点在书桌前练习造句。",
+        "pinyin": "wǒ měi tiān wǎnshang bā diǎn zài shū zhuō qián liànxí zào jù.",
+        "vi": "Tối nào tám giờ tôi cũng luyện đặt câu trước bàn học."
+      },
+      {
+        "zh": "周末我们一起在学校南门见面吧。",
+        "pinyin": "zhōumò wǒmen yìqǐ zài xuéxiào nán mén jiànmiàn ba.",
+        "vi": "Cuối tuần chúng ta gặp nhau ở cổng nam trường nhé."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Dịch nguyên word-by-word từ tiếng Việt: *我练习造句在房间每天晚上.",
+    "comparison": {
+      "vsPattern": "在 + Nơi chốn + V vs V + 在 + Nơi chốn",
+      "diffVi": "Phần lớn động tác diễn ra ở đâu đặt 在... trước V; chỉ vài động từ đặt để tĩnh như 住/放 mới đặt 在... sau.",
+      "example": {
+        "zh": "周末我们一起在学校南门见面吧。",
+        "pinyin": "zhōumò wǒmen yìqǐ zài xuéxiào nán mén jiànmiàn ba.",
+        "vi": "Cuối tuần chúng ta gặp nhau ở cổng nam trường nhé."
+      }
+    },
+    "practicePromptVi": "Đặt một câu có đủ Thời gian + Nơi chốn + Động từ:",
+    "targetTokens": [],
+    "sampleAnswer": {
+      "zh": "他上午在教室上课。",
+      "pinyin": "tā shàngwǔ zài jiàoshì shàngkè.",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-024",
+    "familyTag": "measure_words",
+    "titleVi": "Lượng từ thông dụng và kết hợp",
+    "patternFormula": "Số từ / 这 / 那 + Lượng từ + Danh từ",
+    "hskLevel": 1,
+    "relatedGrammarIds": [
+      "syl-g-1-1",
+      "syl-g-1-2"
+    ],
+    "situationVi": "Mọi danh từ đếm được khi có số hoặc chỉ định 这/那 đều cần lượng từ đúng nhóm nghĩa.",
+    "memorableFrameZh": "我借了两本故事书、支一支新笔和一张地图。",
+    "memorableFramePinyin": "wǒ jiè le liǎng běn gùshi shū, zhī yī zhī xīn bǐ hé yī zhāng dìtú.",
+    "memorableFrameVi": "Tôi mượn hai cuốn sách truyện, một cây bút mới và một tấm bản đồ.",
+    "examples": [
+      {
+        "zh": "我借了两本故事书、支一支新笔和一张地图。",
+        "pinyin": "wǒ jiè le liǎng běn gùshi shū, zhī yī zhī xīn bǐ hé yī zhāng dìtú.",
+        "vi": "Tôi mượn hai cuốn sách truyện, một cây bút mới và một tấm bản đồ."
+      },
+      {
+        "zh": "这里有三篇关于太空和人工智能的短文。",
+        "pinyin": "zhèlǐ yǒu sān piān guānyú tàikōng hé réngōng zhìnéng de duǎn wén.",
+        "vi": "Ở đây có ba bài viết ngắn về vũ trụ và trí tuệ nhân tạo."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Lạm dụng 个 cho sách (phải là 本), đồ uống có cốc (杯), việc/áo (件), bài viết (篇).",
+    "comparison": {
+      "vsPattern": "二 + 10/100 vs 两 + Lượng từ",
+      "diffVi": "Đứng trước lượng từ dùng 两 (两本书).",
+      "example": {
+        "zh": "这里有三篇关于太空和人工智能的短文。",
+        "pinyin": "zhèlǐ yǒu sān piān guānyú tàikōng hé réngōng zhìnéng de duǎn wén.",
+        "vi": "Ở đây có ba bài viết ngắn về vũ trụ và trí tuệ nhân tạo."
+      }
+    },
+    "practicePromptVi": "Viết một cụm có Số + Lượng từ phù hợp (本 / 杯 / 篇 / 张):",
+    "targetTokens": [],
+    "sampleAnswer": {
+      "zh": "这杯咖啡很香。",
+      "pinyin": "zhè bēi kāfēi hěn xiāng.",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-025",
+    "familyTag": "modal_particles",
+    "titleVi": "Trợ từ ngữ khí (吗 / 呢 / 吧 / 啊)",
+    "patternFormula": "Câu trần thuật + 吗 / 呢 / 吧 / 啊",
+    "hskLevel": 1,
+    "relatedGrammarIds": [
+      "syl-g-1-2",
+      "syl-g-1-3"
+    ],
+    "situationVi": "Truyền đạt sắc thái hỏi, nhắc nhẹ, đề nghị hoặc cảm thán ở cuối câu.",
+    "memorableFrameZh": "你先试试用自己的话说一遍吧。",
+    "memorableFramePinyin": "nǐ xiān shì shìyòng zìjǐ dehuà shuō yī biàn ba.",
+    "memorableFrameVi": "Bạn thử nói lại bằng lời của mình trước đi nhé.",
+    "examples": [
+      {
+        "zh": "你先试试用自己的话说一遍吧。",
+        "pinyin": "nǐ xiān shì shìyòng zìjǐ dehuà shuō yī biàn ba.",
+        "vi": "Bạn thử nói lại bằng lời của mình trước đi nhé."
+      },
+      {
+        "zh": "他还在图书馆查资料呢，等一会儿就回来。",
+        "pinyin": "tā hái zài túshūguǎn chá zīliào ne, děng yíhuìr jiù huílái.",
+        "vi": "Anh ấy vẫn đang tra tài liệu ở thư viện đấy, lát nữa là về."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Dùng 吗 cuối câu đã có từ để hỏi như 什么, 怎么 (sai: *你叫什么名字吗？).",
+    "comparison": {
+      "vsPattern": "呢 (hỏi ngược / nhấn đang diễn ra) vs 吧 (đề nghị / đoán)",
+      "diffVi": "你呢？còn bạn thì sao?; 好吧 được thôi.",
+      "example": {
+        "zh": "他还在图书馆查资料呢，等一会儿就回来。",
+        "pinyin": "tā hái zài túshūguǎn chá zīliào ne, děng yíhuìr jiù huílái.",
+        "vi": "Anh ấy vẫn đang tra tài liệu ở thư viện đấy, lát nữa là về."
+      }
+    },
+    "practicePromptVi": "Viết một câu đề nghị nhẹ nhàng dùng 吧 ở cuối:",
+    "targetTokens": [],
+    "sampleAnswer": {
+      "zh": "我们一起复习吧！",
+      "pinyin": "wǒmen yìqǐ fùxí ba!",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-026",
+    "familyTag": "modal_verbs",
+    "titleVi": "Động từ năng nguyện (能 / 会 / 可以 / 应该)",
+    "patternFormula": "Chủ ngữ + 能 / 会 / 可以 / 应该 + Động từ",
+    "hskLevel": 1,
+    "relatedGrammarIds": [
+      "gram-1-word-order",
+      "gram-1-negation-bu-mei"
+    ],
+    "situationVi": "Phân biệt biết qua học tập (会), có điều kiện/khả năng (能), được phép (可以) và nên làm (应该).",
+    "memorableFrameZh": "我会说一点儿汉语，现在已经能看懂简单新闻了。",
+    "memorableFramePinyin": "wǒ huì shuō yìdiǎnr Hànyǔ, xiànzài yǐjīng néng kàn dǒng jiǎndān xīnwén le.",
+    "memorableFrameVi": "Tôi biết nói một chút tiếng Trung, giờ đã có thể đọc hiểu tin tức đơn giản rồi.",
+    "examples": [
+      {
+        "zh": "我会说一点儿汉语，现在已经能看懂简单新闻了。",
+        "pinyin": "wǒ huì shuō yìdiǎnr Hànyǔ, xiànzài yǐjīng néng kàn dǒng jiǎndān xīnwén le.",
+        "vi": "Tôi biết nói một chút tiếng Trung, giờ đã có thể đọc hiểu tin tức đơn giản rồi."
+      },
+      {
+        "zh": "在图书馆里大家应该保持安静，不能大声打电话。",
+        "pinyin": "zài túshūguǎn lǐ dàjiā yīnggāi bǎochí ānjìng, bù néng dà shēng dǎ diànhuà.",
+        "vi": "Trong thư viện mọi người nên giữ yên lặng, không được gọi điện lớn tiếng."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Dùng 会 thay 可以 khi xin phép ('bạn có thể mở cửa không' dùng 可以/能 chứ không dùng 会).",
+    "comparison": {
+      "vsPattern": "会 (kỹ năng học được / sẽ) vs 能 (khả năng khách quan)",
+      "diffVi": "我会游泳 (tôi biết bơi) vs 我今天脚疼不能游泳 (hôm nay đau chân không bơi được).",
+      "example": {
+        "zh": "在图书馆里大家应该保持安静，不能大声打电话。",
+        "pinyin": "zài túshūguǎn lǐ dàjiā yīnggāi bǎochí ānjìng, bù néng dà shēng dǎ diànhuà.",
+        "vi": "Trong thư viện mọi người nên giữ yên lặng, không được gọi điện lớn tiếng."
+      }
+    },
+    "practicePromptVi": "Đặt một câu phân biệt 会 và 可以:",
+    "targetTokens": [],
+    "sampleAnswer": {
+      "zh": "我可以问一个问题吗？",
+      "pinyin": "wǒ kěyǐ wèn yí gè wèntí ma?",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-027",
+    "familyTag": "reduplication",
+    "titleVi": "Lặp lại động từ & tính từ (看看 / 试一试 / 慢慢地)",
+    "patternFormula": "V + V | V + 一 + V | AABB",
+    "hskLevel": 2,
+    "relatedGrammarIds": [
+      "gram-2-aspects-le-zhe-guo",
+      "gram-2-compare-bi"
+    ],
+    "situationVi": "Lặp lại động từ tạo giọng điệu nhẹ nhàng, thử một chút; lặp tính từ tăng sắc thái miêu tả.",
+    "memorableFrameZh": "有空的时候你可以听听这期科普播客，顺便想想怎么复述。",
+    "memorableFramePinyin": "yǒukòng de shíhou nǐ kěyǐ tīng tīng zhè qī kēpǔ bō kè, shùnbiàn xiǎng xiǎng zěnme fù shù.",
+    "memorableFrameVi": "Khi rảnh bạn có thể nghe thử tập podcast khoa học này, tiện nghĩ xem kể lại thế nào.",
+    "examples": [
+      {
+        "zh": "有空的时候你可以听听这期科普播客，顺便想想怎么复述。",
+        "pinyin": "yǒukòng de shíhou nǐ kěyǐ tīng tīng zhè qī kēpǔ bō kè, shùnbiàn xiǎng xiǎng zěnme fù shù.",
+        "vi": "Khi rảnh bạn có thể nghe thử tập podcast khoa học này, tiện nghĩ xem kể lại thế nào."
+      },
+      {
+        "zh": "请大家慢慢地读清楚每一个声调。",
+        "pinyin": "qǐng dàjiā mànmàn de dú qīngchu měi yí gè shēngdiào.",
+        "vi": "Mọi người hãy đọc chậm và rõ từng thanh điệu."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Thêm 一 ở giữa 2 âm tiết lặp như *休息一休息 (2 âm tiết dùng ABAB: 休息休息).",
+    "comparison": {
+      "vsPattern": "看看 (1 âm tiết AA / A一A) vs 讨论讨论 (2 âm tiết ABAB)",
+      "diffVi": "Động từ 1 âm tiết mới chèn 一 hoặc 了 ở giữa (看一看, 看了看).",
+      "example": {
+        "zh": "请大家慢慢地读清楚每一个声调。",
+        "pinyin": "qǐng dàjiā mànmàn de dú qīngchu měi yí gè shēngdiào.",
+        "vi": "Mọi người hãy đọc chậm và rõ từng thanh điệu."
+      }
+    },
+    "practicePromptVi": "Đặt câu đề nghị thử một việc bằng V + V hoặc ABAB:",
+    "targetTokens": [
+      "地"
+    ],
+    "sampleAnswer": {
+      "zh": "我们来讨论讨论这个假设吧。",
+      "pinyin": "wǒmen lái tǎolùn tǎolùn zhège jiǎshè ba.",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-028",
+    "familyTag": "bei_rang_topic",
+    "titleVi": "Cấu trúc chủ đề - bình luận (Topic-Comment)",
+    "patternFormula": "[Chủ đề]，我早就[bình luận]了。",
+    "hskLevel": 3,
+    "relatedGrammarIds": [
+      "gram-3-complements-suite",
+      "syl-g-3-142"
+    ],
+    "situationVi": "Tiếng Trung hay đưa đối tượng được nói tới lên đầu câu làm chủ đề, không cần đại từ lặp lại phức tạp.",
+    "memorableFrameZh": "这件事，我已经跟老师沟通过了。",
+    "memorableFramePinyin": "zhè jiàn shì, wǒ yǐjīng gēn lǎoshī gōutōng guò le.",
+    "memorableFrameVi": "Chuyện này tôi đã trao đổi với thầy rồi.",
+    "examples": [
+      {
+        "zh": "这件事，我已经跟老师沟通过了。",
+        "pinyin": "zhè jiàn shì, wǒ yǐjīng gēn lǎoshī gōutōng guò le.",
+        "vi": "Chuyện này tôi đã trao đổi với thầy rồi."
+      },
+      {
+        "zh": "每天复习十五分钟这个习惯，我打算一直坚持下去。",
+        "pinyin": "měi tiān fùxí shí wǔ fēnzhōng zhège xíguàn, wǒ dǎsuan yìzhí jiānchí xiàqù.",
+        "vi": "Thói quen mỗi ngày ôn mười lăm phút này, tôi dự định duy trì mãi về sau."
+      }
+    ],
+    "variationWaysVi": [
+      "Thay chủ ngữ hoặc thời gian trước khi mở rộng thêm tân ngữ.",
+      "Giữ nguyên bộ khung nối vế, đổi tình huống sang học tập hoặc đời sống."
+    ],
+    "vietnameseTrapVi": "Thêm đại từ dư ở cuối câu theo tiếng Anh (sai: *这本书我看完它了 -> 这本书我看完了).",
+    "comparison": {
+      "vsPattern": "Câu chủ đề đầu câu vs Câu 把",
+      "diffVi": "Dùng câu chủ đề khi không nhấn vào chủ thể tác động làm biến đổi vật thể mà muốn bình luận về đối tượng đó.",
+      "example": {
+        "zh": "每天复习十五分钟这个习惯，我打算一直坚持下去。",
+        "pinyin": "měi tiān fùxí shí wǔ fēnzhōng zhège xíguàn, wǒ dǎsuan yìzhí jiānchí xiàqù.",
+        "vi": "Thói quen mỗi ngày ôn mười lăm phút này, tôi dự định duy trì mãi về sau."
+      }
+    },
+    "practicePromptVi": "Viết một câu đưa chủ đề lên đầu rồi nhận xét phía sau:",
+    "targetTokens": [
+      "了"
+    ],
+    "sampleAnswer": {
+      "zh": "这个科学问题，我也很感兴趣。",
+      "pinyin": "zhège kēxué wèntí, wǒ yě hěn gǎn xìngqù.",
+      "vi": "Câu mẫu chuẩn trật tự tiếng Trung theo bộ khung."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-029",
+    "familyTag": "de_particles",
+    "titleVi": "的、地、得 (Ba chữ de) (mở rộng HSK 4)",
+    "patternFormula": "Định ngữ + 的 + Danh từ | Trạng ngữ + 地 + Động từ | Động từ + 得 + Bổ ngữ",
+    "hskLevel": 4,
+    "relatedGrammarIds": [
+      "syl-g-4-239",
+      "syl-g-4-240"
+    ],
+    "situationVi": "Phân biệt vị trí đứng để nối phần miêu tả với danh từ hay động từ.",
+    "memorableFrameZh": "他在认真地看那本新买的词典。",
+    "memorableFramePinyin": "tā zài rènzhēn de kàn nà běn xīn mǎi de cídiǎn.",
+    "memorableFrameVi": "Anh ấy đang chăm chú đọc cuốn từ điển mới mua.",
+    "examples": [
+      {
+        "zh": "她认真地听，说得很清楚，也记住了重要的词语。",
+        "pinyin": "tā rènzhēn de tīng, shuō de hěn qīngchu, yě jì zhù le zhòngyào de cíyǔ.",
+        "vi": "Cô ấy lắng nghe một cách chăm chú, nói rất rõ ràng, và nhớ được các từ quan trọng."
+      },
+      {
+        "zh": "他在认真地看那本新买的词典。",
+        "pinyin": "tā zài rènzhēn de kàn nà běn xīn mǎi de cídiǎn.",
+        "vi": "Anh ấy đang chăm chú đọc cuốn từ điển mới mua."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 4.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Không phân biệt được đứng trước danh từ (的), trước động từ (地) hay sau động từ (得).",
+    "comparison": {
+      "vsPattern": "虽然/但是 vs 的/地/得",
+      "diffVi": "Ba chữ đồng âm nhưng chức năng hoàn toàn phụ thuộc vào từ đứng liền trước/sau.",
+      "example": {
+        "zh": "他在认真地看那本新买的词典。",
+        "pinyin": "tā zài rènzhēn de kàn nà běn xīn mǎi de cídiǎn.",
+        "vi": "Anh ấy đang chăm chú đọc cuốn từ điển mới mua."
+      }
+    },
+    "practicePromptVi": "Đặt một câu có 认真地 hoặc 说得很清楚:",
+    "targetTokens": [
+      "的",
+      "地"
+    ],
+    "sampleAnswer": {
+      "zh": "我仔细看书。 -> 我仔细地看书。",
+      "pinyin": "wǒ zǐxì kàn shū. -> wǒ zǐxì de kàn shū.",
+      "vi": "Anh ấy đang chăm chú đọc cuốn từ điển mới mua."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-030",
+    "familyTag": "le_aspect",
+    "titleVi": "了 (Trợ từ động thái và ngữ khí) (mở rộng HSK 3)",
+    "patternFormula": "Chủ ngữ + Động từ + 了 (+ Số lượng) + Tân ngữ",
+    "hskLevel": 3,
+    "relatedGrammarIds": [
+      "syl-g-3-143",
+      "syl-g-3-144"
+    ],
+    "situationVi": "Diễn đạt hành động đã hoàn thành hoặc trạng thái đã thay đổi tại mốc đang xét.",
+    "memorableFrameZh": "现在已经十一点了，我该睡觉了。",
+    "memorableFramePinyin": "xiànzài yǐjīng shí yì diǎn le, wǒ gāi shuìjiào le.",
+    "memorableFrameVi": "Bây giờ đã mười một giờ rồi, tôi nên đi ngủ rồi.",
+    "examples": [
+      {
+        "zh": "我昨天看了一篇中文故事。",
+        "pinyin": "wǒ zuótiān kàn le yī piān Zhōngwén gùshi.",
+        "vi": "Hôm qua tôi đã đọc xong một truyện tiếng Trung."
+      },
+      {
+        "zh": "现在已经十一点了，我该睡觉了。",
+        "pinyin": "xiànzài yǐjīng shí yì diǎn le, wǒ gāi shuìjiào le.",
+        "vi": "Bây giờ đã mười một giờ rồi, tôi nên đi ngủ rồi."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 3.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Nhầm 了 hoàn toàn bằng thì quá khứ kiểu tiếng Anh; phủ định việc chưa xảy ra phải dùng 没(有) + Động từ (bỏ 了).",
+    "comparison": {
+      "vsPattern": "没 + Động từ vs Động từ + 了",
+      "diffVi": "Phủ định hành động đã qua dùng 没看 chứ không viết *没看了.",
+      "example": {
+        "zh": "现在已经十一点了，我该睡觉了。",
+        "pinyin": "xiànzài yǐjīng shí yì diǎn le, wǒ gāi shuìjiào le.",
+        "vi": "Bây giờ đã mười một giờ rồi, tôi nên đi ngủ rồi."
+      }
+    },
+    "practicePromptVi": "Viết câu nói hôm qua bạn đã làm xong một việc:",
+    "targetTokens": [
+      "了"
+    ],
+    "sampleAnswer": {
+      "zh": "我昨天没买那本书。",
+      "pinyin": "wǒ zuótiān méi mǎi nà běn shū.",
+      "vi": "Bây giờ đã mười một giờ rồi, tôi nên đi ngủ rồi."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-031",
+    "familyTag": "zhe_guo",
+    "titleVi": "着 và 过 (Tiếp diễn trạng thái & từng trải) (mở rộng HSK 4)",
+    "patternFormula": "Động từ + 着 / Động từ + 过",
+    "hskLevel": 4,
+    "relatedGrammarIds": [
+      "gram-4-bei-passive",
+      "gram-4-complex-conjunctions"
+    ],
+    "situationVi": "着 nhấn mạnh trạng thái đang duy trì; 过 nhấn mạnh trải nghiệm đã từng có trong quá khứ.",
+    "memorableFrameZh": "她笑着跟我解释了这个语法的用法。",
+    "memorableFramePinyin": "tā xiào zhe gēn wǒ jiěshì le zhège yǔfǎ de yòngfǎ.",
+    "memorableFrameVi": "Cô ấy vừa cười vừa giải thích cách dùng ngữ pháp này cho tôi.",
+    "examples": [
+      {
+        "zh": "桌子上放着两本词典，我以前用过其中一本。",
+        "pinyin": "zhuōzi shàng fàng zhe liǎng běn cídiǎn, wǒ yǐqián yòng guò qízhōng yī běn.",
+        "vi": "Trên bàn đang đặt hai cuốn từ điển, trước đây tôi từng dùng một trong số đó."
+      },
+      {
+        "zh": "她笑着跟我解释了这个语法的用法。",
+        "pinyin": "tā xiào zhe gēn wǒ jiěshì le zhège yǔfǎ de yòngfǎ.",
+        "vi": "Cô ấy vừa cười vừa giải thích cách dùng ngữ pháp này cho tôi."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 4.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Dùng 正在 cho tư thế đứng/ngồi/đặt tĩnh (dùng 放着, 坐着) hoặc nhầm 过 với 了.",
+    "comparison": {
+      "vsPattern": "着 (duy trì) vs 正在 (đang tiến hành)",
+      "diffVi": "门开着 diễn tả cửa đang ở trạng thái mở; 正在开门 là động tác đang đẩy cửa.",
+      "example": {
+        "zh": "她笑着跟我解释了这个语法的用法。",
+        "pinyin": "tā xiào zhe gēn wǒ jiěshì le zhège yǔfǎ de yòngfǎ.",
+        "vi": "Cô ấy vừa cười vừa giải thích cách dùng ngữ pháp này cho tôi."
+      }
+    },
+    "practicePromptVi": "Đặt câu dùng 放着 hoặc 去过:",
+    "targetTokens": [
+      "着",
+      "过"
+    ],
+    "sampleAnswer": {
+      "zh": "门开着呢，请进。",
+      "pinyin": "mén kāi zhe ne, qǐng jìn.",
+      "vi": "Cô ấy vừa cười vừa giải thích cách dùng ngữ pháp này cho tôi."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-032",
+    "familyTag": "shi_de",
+    "titleVi": "是……的 (Nhấn mạnh thời gian, nơi chốn, cách thức) (mở rộng HSK 4)",
+    "patternFormula": "是 + [Thời gian / Nơi chốn / Cách thức] + Động từ + 的",
+    "hskLevel": 4,
+    "relatedGrammarIds": [
+      "gram-4-complex-conjunctions",
+      "syl-g-4-238"
+    ],
+    "situationVi": "Khi sự việc ĐÃ xảy ra và cả hai đều biết, dùng 是……的 để nhấn mạnh khi nào, ở đâu hoặc bằng cách nào.",
+    "memorableFrameZh": "我们是坐地铁来学校的。",
+    "memorableFramePinyin": "wǒmen shì zuò dìtiě lái xuéxiào de.",
+    "memorableFrameVi": "Chúng tôi đi tàu điện ngầm tới trường.",
+    "examples": [
+      {
+        "zh": "这本书是我昨天在网上买的。",
+        "pinyin": "zhè běn shū shì wǒ zuótiān zài wǎngshang mǎi de.",
+        "vi": "Cuốn sách này là tôi mua trên mạng hôm qua."
+      },
+      {
+        "zh": "我们是坐地铁来学校的。",
+        "pinyin": "wǒmen shì zuò dìtiě lái xuéxiào de.",
+        "vi": "Chúng tôi đi tàu điện ngầm tới trường."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 4.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Đặt nhầm tân ngữ sau 的 thành *买了的 hoặc bỏ sót 的 ở cuối.",
+    "comparison": {
+      "vsPattern": "了 (báo sự việc đã xảy ra) vs 是……的 (nhấn mạnh chi tiết)",
+      "diffVi": "你是怎么学的？hỏi cách thức một việc đã xong.",
+      "example": {
+        "zh": "我们是坐地铁来学校的。",
+        "pinyin": "wǒmen shì zuò dìtiě lái xuéxiào de.",
+        "vi": "Chúng tôi đi tàu điện ngầm tới trường."
+      }
+    },
+    "practicePromptVi": "Đặt câu nhấn mạnh bạn bắt đầu học tiếng Trung khi nào hoặc ở đâu:",
+    "targetTokens": [
+      "的"
+    ],
+    "sampleAnswer": {
+      "zh": "我是今年一月开始学汉语的。",
+      "pinyin": "wǒ shì jīnnián yí yuè kāishǐ xué Hànyǔ de.",
+      "vi": "Chúng tôi đi tàu điện ngầm tới trường."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-033",
+    "familyTag": "ba_sentence",
+    "titleVi": "把字句 (Câu chữ 把) (mở rộng HSK 5)",
+    "patternFormula": "Chủ ngữ + 把 + Tân ngữ xác định + Động từ + Thành phần khác",
+    "hskLevel": 5,
+    "relatedGrammarIds": [
+      "syl-g-5-334",
+      "syl-g-5-335"
+    ],
+    "situationVi": "Nhấn mạnh việc chủ thể tác động làm tân ngữ xác định thay đổi vị trí hoặc kết quả.",
+    "memorableFrameZh": "我把刚刚写错的句子改好了。",
+    "memorableFramePinyin": "wǒ bǎ gānggāng xiě cuò de jùzi gǎi hǎo le.",
+    "memorableFrameVi": "Tôi đã sửa xong câu vừa viết sai.",
+    "examples": [
+      {
+        "zh": "请把生词整理到笔记本上。",
+        "pinyin": "qǐng bǎ shēng cí zhěnglǐ dào bǐjìběn shàng.",
+        "vi": "Hãy sắp xếp từ mới vào sổ tay."
+      },
+      {
+        "zh": "我把刚刚写错的句子改好了。",
+        "pinyin": "wǒ bǎ gānggāng xiě cuò de jùzi gǎi hǎo le.",
+        "vi": "Tôi đã sửa xong câu vừa viết sai."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 5.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Động từ trong câu 把 trơ trọi (không có 了 / kết quả / xu hướng đi kèm), hoặc tân ngữ không xác định.",
+    "comparison": {
+      "vsPattern": "Câu chủ động thường vs Câu chữ 把",
+      "diffVi": "Không nói *我把书看; phải nói 我把书看完了.",
+      "example": {
+        "zh": "我把刚刚写错的句子改好了。",
+        "pinyin": "wǒ bǎ gānggāng xiě cuò de jùzi gǎi hǎo le.",
+        "vi": "Tôi đã sửa xong câu vừa viết sai."
+      }
+    },
+    "practicePromptVi": "Đặt câu với 把 và một bổ ngữ kết quả (完/好/懂):",
+    "targetTokens": [
+      "把"
+    ],
+    "sampleAnswer": {
+      "zh": "我已经把问题解决了。",
+      "pinyin": "wǒ yǐjīng bǎ wèntí jiějué le.",
+      "vi": "Tôi đã sửa xong câu vừa viết sai."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-034",
+    "familyTag": "bei_sentence",
+    "titleVi": "被字句 (Câu bị động) (mở rộng HSK 5)",
+    "patternFormula": "Chủ thể chịu tác động + 被 (+ Tác nhân) + Động từ + Kết quả",
+    "hskLevel": 5,
+    "relatedGrammarIds": [
+      "syl-g-5-335",
+      "syl-g-5-336"
+    ],
+    "situationVi": "Nêu đối tượng bị tác động khi kết quả rõ ràng hoặc ngoài ý muốn.",
+    "memorableFrameZh": "那篇有趣的文章被大家保存了下来。",
+    "memorableFramePinyin": "nà piān yǒuqù de wénzhāng bèi dàjiā bǎocún le xiàlái.",
+    "memorableFrameVi": "Bài viết thú vị đó được mọi người lưu lại rồi.",
+    "examples": [
+      {
+        "zh": "我的笔记本电脑被弟弟借走了。",
+        "pinyin": "wǒ de bǐjìběn diànnǎo bèi dìdi jiè zǒu le.",
+        "vi": "Máy tính xách tay của tôi bị em trai mượn mất rồi."
+      },
+      {
+        "zh": "那篇有趣的文章被大家保存了下来。",
+        "pinyin": "nà piān yǒuqù de wénzhāng bèi dàjiā bǎocún le xiàlái.",
+        "vi": "Bài viết thú vị đó được mọi người lưu lại rồi."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 5.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Dùng câu 被 cho mọi câu mang nghĩa 'được' tích cực theo thói quen tiếng Việt.",
+    "comparison": {
+      "vsPattern": "被 (bị/chịu tác động) vs câu không chủ ngữ",
+      "diffVi": "Trong tiếng Trung nhiều câu tiếng Việt dịch 'được' thực chất dùng câu tự nhiên không cần 被.",
+      "example": {
+        "zh": "那篇有趣的文章被大家保存了下来。",
+        "pinyin": "nà piān yǒuqù de wénzhāng bèi dàjiā bǎocún le xiàlái.",
+        "vi": "Bài viết thú vị đó được mọi người lưu lại rồi."
+      }
+    },
+    "practicePromptVi": "Viết một câu với 被 kèm thành phần kết quả sau động từ:",
+    "targetTokens": [
+      "被"
+    ],
+    "sampleAnswer": {
+      "zh": "窗户被风吹开了。",
+      "pinyin": "chuānghu bèi fēng chuī kāi le.",
+      "vi": "Bài viết thú vị đó được mọi người lưu lại rồi."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-035",
+    "familyTag": "bi_comparison",
+    "titleVi": "比字句 (So sánh hơn với 比) (mở rộng HSK 4)",
+    "patternFormula": "A + 比 + B + Tính từ (+ 具体差值 / 得多)",
+    "hskLevel": 4,
+    "relatedGrammarIds": [
+      "syl-g-4-240",
+      "syl-g-4-241"
+    ],
+    "situationVi": "So sánh trực tiếp mức độ của A và B.",
+    "memorableFrameZh": "用图片学汉字比只抄写有效得多。",
+    "memorableFramePinyin": "yòng túpiàn xué Hànzì bǐ zhǐ chāo xiě yǒuxiào dé duō.",
+    "memorableFrameVi": "Học chữ Hán bằng hình ảnh hiệu quả hơn nhiều so với chỉ chép.",
+    "examples": [
+      {
+        "zh": "今天比昨天暖和一点儿。",
+        "pinyin": "jīntiān bǐ zuótiān nuǎnhuo yìdiǎnr.",
+        "vi": "Hôm nay ấm hơn hôm qua một chút."
+      },
+      {
+        "zh": "用图片学汉字比只抄写有效得多。",
+        "pinyin": "yòng túpiàn xué Hànzì bǐ zhǐ chāo xiě yǒuxiào dé duō.",
+        "vi": "Học chữ Hán bằng hình ảnh hiệu quả hơn nhiều so với chỉ chép."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 4.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Thêm 很, 非常 trước tính từ sau 比 (sai: *A比B很好).",
+    "comparison": {
+      "vsPattern": "比 vs 没有",
+      "diffVi": "Phủ định của A比B高 là A没有B高 (A không cao bằng B).",
+      "example": {
+        "zh": "用图片学汉字比只抄写有效得多。",
+        "pinyin": "yòng túpiàn xué Hànzì bǐ zhǐ chāo xiě yǒuxiào dé duō.",
+        "vi": "Học chữ Hán bằng hình ảnh hiệu quả hơn nhiều so với chỉ chép."
+      }
+    },
+    "practicePromptVi": "So sánh hai cách học dùng 比 và 得多 hoặc 一点儿:",
+    "targetTokens": [
+      "得",
+      "比"
+    ],
+    "sampleAnswer": {
+      "zh": "这句比那句更自然。",
+      "pinyin": "zhè jù bǐ nà jù gèng zìrán.",
+      "vi": "Học chữ Hán bằng hình ảnh hiệu quả hơn nhiều so với chỉ chép."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-036",
+    "familyTag": "yuelaiyue",
+    "titleVi": "越来越 (Ngày càng...) (mở rộng HSK 4)",
+    "patternFormula": "Chủ ngữ + 越来越 + Tính từ / Động từ tâm lý",
+    "hskLevel": 4,
+    "relatedGrammarIds": [
+      "gram-4-bei-passive",
+      "gram-4-complex-conjunctions"
+    ],
+    "situationVi": "Miêu tả mức độ tăng dần đều theo thời gian.",
+    "memorableFrameZh": "我现在越听越觉得汉语的声调很有节奏感。",
+    "memorableFramePinyin": "wǒ xiànzài yuè tīng yuè juéde Hànyǔ de shēngdiào hěn yǒu jiézòu gǎn.",
+    "memorableFrameVi": "Càng nghe tôi càng thấy thanh điệu tiếng Trung có nhịp điệu rất hay.",
+    "examples": [
+      {
+        "zh": "天气越来越热，大家多喝水。",
+        "pinyin": "tiānqì yuè lái yuè rè, dàjiā duō hē shuǐ.",
+        "vi": "Thời tiết ngày càng nóng, mọi người nhớ uống nhiều nước."
+      },
+      {
+        "zh": "我现在越听越觉得汉语的声调很有节奏感。",
+        "pinyin": "wǒ xiànzài yuè tīng yuè juéde Hànyǔ de shēngdiào hěn yǒu jiézòu gǎn.",
+        "vi": "Càng nghe tôi càng thấy thanh điệu tiếng Trung có nhịp điệu rất hay."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 4.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Thêm số lượng hoặc 很 sau 越来越 (sai: *越来越很高).",
+    "comparison": {
+      "vsPattern": "越来越 vs 越……越……",
+      "diffVi": "越来越 + Adj dùng một vế; 越A越B liên kết hai biến đổi tỉ lệ thuận.",
+      "example": {
+        "zh": "我现在越听越觉得汉语的声调很有节奏感。",
+        "pinyin": "wǒ xiànzài yuè tīng yuè juéde Hànyǔ de shēngdiào hěn yǒu jiézòu gǎn.",
+        "vi": "Càng nghe tôi càng thấy thanh điệu tiếng Trung có nhịp điệu rất hay."
+      }
+    },
+    "practicePromptVi": "Viết câu về một sự tiến bộ dùng 越来越:",
+    "targetTokens": [
+      "越来越"
+    ],
+    "sampleAnswer": {
+      "zh": "我的汉语越说越流利。",
+      "pinyin": "wǒ de Hànyǔ yuè shuō yuè liúlì.",
+      "vi": "Càng nghe tôi càng thấy thanh điệu tiếng Trung có nhịp điệu rất hay."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-037",
+    "familyTag": "yibian",
+    "titleVi": "一边……一边…… (Vừa... vừa...) (mở rộng HSK 4)",
+    "patternFormula": "Chủ ngữ + 一边 + Hành động 1，一边 + Hành động 2",
+    "hskLevel": 4,
+    "relatedGrammarIds": [
+      "gram-4-complex-conjunctions",
+      "syl-g-4-238"
+    ],
+    "situationVi": "Hai hành động diễn ra đồng thời bởi cùng một chủ ngữ.",
+    "memorableFrameZh": "听视频的时候，可以一边跟读，一边注意停顿。",
+    "memorableFramePinyin": "tīng shìpín de shíhou, kěyǐ yìbiān gēn dú, yìbiān zhùyì tíng dùn.",
+    "memorableFrameVi": "Khi xem video, có thể vừa đọc theo vừa chú ý ngắt cụm.",
+    "examples": [
+      {
+        "zh": "我喜欢一边喝茶，一边看中文短故事。",
+        "pinyin": "wǒ xǐhuan yìbiān hē chá, yìbiān kànzhòng wén duǎn gùshi.",
+        "vi": "Tôi thích vừa uống trà vừa đọc truyện ngắn tiếng Trung."
+      },
+      {
+        "zh": "听视频的时候，可以一边跟读，一边注意停顿。",
+        "pinyin": "tīng shìpín de shíhou, kěyǐ yìbiān gēn dú, yìbiān zhùyì tíng dùn.",
+        "vi": "Khi xem video, có thể vừa đọc theo vừa chú ý ngắt cụm."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 4.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Dùng cho hai việc không thể cùng lúc hoặc hai chủ ngữ khác nhau.",
+    "comparison": {
+      "vsPattern": "一边……一边 vs 又……又……",
+      "diffVi": "又……又…… nối tính chất (mùa thu lại mát lại đẹp), còn 一边 nối hai động tác.",
+      "example": {
+        "zh": "听视频的时候，可以一边跟读，一边注意停顿。",
+        "pinyin": "tīng shìpín de shíhou, kěyǐ yìbiān gēn dú, yìbiān zhùyì tíng dùn.",
+        "vi": "Khi xem video, có thể vừa đọc theo vừa chú ý ngắt cụm."
+      }
+    },
+    "practicePromptVi": "Viết một câu kể hai hành động làm cùng lúc với 一边……一边:",
+    "targetTokens": [],
+    "sampleAnswer": {
+      "zh": "他一边走路，一边听音频。",
+      "pinyin": "tā yìbiān zǒulù, yìbiān tīng yīn pín.",
+      "vi": "Khi xem video, có thể vừa đọc theo vừa chú ý ngắt cụm."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-038",
+    "familyTag": "yi_jiu",
+    "titleVi": "一……就…… (Hễ... là... / Vừa... liền...) (mở rộng HSK 4)",
+    "patternFormula": "Chủ ngữ 1 + 一 + Hành động 1，(Chủ ngữ 2) + 就 + Hành động 2",
+    "hskLevel": 4,
+    "relatedGrammarIds": [
+      "syl-g-4-238",
+      "syl-g-4-239"
+    ],
+    "situationVi": "Hai hành động nối tiếp sát nhau tức thì hoặc mang tính quy luật hễ A thì B.",
+    "memorableFrameZh": "一遇到生词，我就先结合上下文猜一下意思。",
+    "memorableFramePinyin": "yī yùdào shēng cí, wǒ jiù xiān jiéhé shàngxià wén cāi yíxià yìsi.",
+    "memorableFrameVi": "Hễ gặp từ mới, tôi liền đoán nghĩa qua ngữ cảnh trước.",
+    "examples": [
+      {
+        "zh": "我一到宿舍就复习今天的生词。",
+        "pinyin": "wǒ yī dào sùshè jiù fùxí jīntiān de shēng cí.",
+        "vi": "Tôi vừa về đến ký túc xá là ôn ngay từ mới hôm nay."
+      },
+      {
+        "zh": "一遇到生词，我就先结合上下文猜一下意思。",
+        "pinyin": "yī yùdào shēng cí, wǒ jiù xiān jiéhé shàngxià wén cāi yíxià yìsi.",
+        "vi": "Hễ gặp từ mới, tôi liền đoán nghĩa qua ngữ cảnh trước."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 4.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Đặt chủ ngữ 2 sau 就 sai vị trí (phải đặt trước 就).",
+    "comparison": {
+      "vsPattern": "一……就 vs 先……然后",
+      "diffVi": "先……然后 là trình tự hai bước thông thường, còn 一……就 nhấn mạnh tốc độ liền kề.",
+      "example": {
+        "zh": "一遇到生词，我就先结合上下文猜一下意思。",
+        "pinyin": "yī yùdào shēng cí, wǒ jiù xiān jiéhé shàngxià wén cāi yíxià yìsi.",
+        "vi": "Hễ gặp từ mới, tôi liền đoán nghĩa qua ngữ cảnh trước."
+      }
+    },
+    "practicePromptVi": "Đặt một câu quy luật thói quen bằng 一……就:",
+    "targetTokens": [],
+    "sampleAnswer": {
+      "zh": "他一听就明白了。",
+      "pinyin": "tā yī tīng jiù míngbai le.",
+      "vi": "Hễ gặp từ mới, tôi liền đoán nghĩa qua ngữ cảnh trước."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-039",
+    "familyTag": "yinwei_suoyi",
+    "titleVi": "因为……所以…… (Vì... nên...) (mở rộng HSK 4)",
+    "patternFormula": "因为 + Nguyên nhân，所以 + Kết quả",
+    "hskLevel": 4,
+    "relatedGrammarIds": [
+      "syl-g-4-239",
+      "syl-g-4-240"
+    ],
+    "situationVi": "Nối nguyên nhân và kết quả tường minh; trong văn tự nhiên có thể chỉ dùng 因为 hoặc chỉ dùng 所以.",
+    "memorableFrameZh": "因为我对科技和科学很有兴趣，所以常常看这方面的中文短片。",
+    "memorableFramePinyin": "yīnwèi wǒ duì kējì hé kēxué hěn yǒu xìngqù, suǒyǐ chángcháng kàn zhè fāngmiàn de Zhōngwén duǎn piàn.",
+    "memorableFrameVi": "Vì tôi rất hứng thú với công nghệ và khoa học nên hay xem video ngắn tiếng Trung về mảng này.",
+    "examples": [
+      {
+        "zh": "因为今天有语法复习课，所以我提前十分钟到教室。",
+        "pinyin": "yīnwèi jīntiān yǒu yǔfǎ fùxí kè, suǒyǐ wǒ tíqián shífēn zhōng dào jiàoshì.",
+        "vi": "Vì hôm nay có tiết ôn ngữ pháp nên tôi đến lớp sớm mười phút."
+      },
+      {
+        "zh": "因为我对科技和科学很有兴趣，所以常常看这方面的中文短片。",
+        "pinyin": "yīnwèi wǒ duì kējì hé kēxué hěn yǒu xìngqù, suǒyǐ chángcháng kàn zhè fāngmiàn de Zhōngwén duǎn piàn.",
+        "vi": "Vì tôi rất hứng thú với công nghệ và khoa học nên hay xem video ngắn tiếng Trung về mảng này."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 4.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Vì bị ảnh hưởng thói quen nối dài, người học hay ghép sai 虽然……所以.",
+    "comparison": {
+      "vsPattern": "因为……所以 vs 之所以……是因为",
+      "diffVi": "之所以……是因为 đưa kết quả lên trước rồi mới giải thích nguyên nhân phía sau.",
+      "example": {
+        "zh": "因为我对科技和科学很有兴趣，所以常常看这方面的中文短片。",
+        "pinyin": "yīnwèi wǒ duì kējì hé kēxué hěn yǒu xìngqù, suǒyǐ chángcháng kàn zhè fāngmiàn de Zhōngwén duǎn piàn.",
+        "vi": "Vì tôi rất hứng thú với công nghệ và khoa học nên hay xem video ngắn tiếng Trung về mảng này."
+      }
+    },
+    "practicePromptVi": "Viết câu giải thích lý do học tiếng Trung dùng 因为……所以:",
+    "targetTokens": [
+      "因为"
+    ],
+    "sampleAnswer": {
+      "zh": "因为下雨，所以比赛取消了。",
+      "pinyin": "yīnwèi xiàyǔ, suǒyǐ bǐsài qǔxiāo le.",
+      "vi": "Vì tôi rất hứng thú với công nghệ và khoa học nên hay xem video ngắn tiếng Trung về mảng này."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-040",
+    "familyTag": "suiran_danshi",
+    "titleVi": "虽然……但是…… (Mặc dù... nhưng...) (mở rộng HSK 4)",
+    "patternFormula": "虽然 + Nhượng bộ，但是 + Thực tế đối lập",
+    "hskLevel": 4,
+    "relatedGrammarIds": [
+      "syl-g-4-240",
+      "syl-g-4-241"
+    ],
+    "situationVi": "Thừa nhận vế trước là đúng nhưng trọng tâm câu nằm ở vế sau sau 但是.",
+    "memorableFrameZh": "虽然汉字一开始不好记，但是理解部首以后就会轻松很多。",
+    "memorableFramePinyin": "suīrán Hànzì yī kāishǐ bù hǎo jì, dànshì lǐjiě bù shǒu yǐhòu jiù huì qīngsōng hěn duō.",
+    "memorableFrameVi": "Dù lúc đầu chữ Hán khó nhớ, hiểu bộ thủ rồi sẽ nhẹ nhàng hơn nhiều.",
+    "examples": [
+      {
+        "zh": "虽然今天很忙，但是我还是想学汉语。",
+        "pinyin": "suīrán jīntiān hěn máng, dànshì wǒ háishì xiǎng xué Hànyǔ.",
+        "vi": "Mặc dù hôm nay rất bận, tôi vẫn muốn học tiếng Trung."
+      },
+      {
+        "zh": "虽然汉字一开始不好记，但是理解部首以后就会轻松很多。",
+        "pinyin": "suīrán Hànzì yī kāishǐ bù hǎo jì, dànshì lǐjiě bù shǒu yǐhòu jiù huì qīngsōng hěn duō.",
+        "vi": "Dù lúc đầu chữ Hán khó nhớ, hiểu bộ thủ rồi sẽ nhẹ nhàng hơn nhiều."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 4.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Giống tiếng Việt là không được viết '虽然……但是……' nối tiếp 2 từ nhưng/tuy cùng một vế; hoặc thêm 所以 sai chỗ.",
+    "comparison": {
+      "vsPattern": "虽然……但是 vs 即使……也",
+      "diffVi": "虽然 nói sự thật đã hoặc đang có; 即使 là giả thiết nhượng bộ 'cho dù'.",
+      "example": {
+        "zh": "虽然汉字一开始不好记，但是理解部首以后就会轻松很多。",
+        "pinyin": "suīrán Hànzì yī kāishǐ bù hǎo jì, dànshì lǐjiě bù shǒu yǐhòu jiù huì qīngsōng hěn duō.",
+        "vi": "Dù lúc đầu chữ Hán khó nhớ, hiểu bộ thủ rồi sẽ nhẹ nhàng hơn nhiều."
+      }
+    },
+    "practicePromptVi": "Đặt một câu với 虽然……但是 về việc học tập:",
+    "targetTokens": [
+      "虽然"
+    ],
+    "sampleAnswer": {
+      "zh": "虽然声音有点小，但是我听得清。",
+      "pinyin": "suīrán shēngyīn yǒu diǎn xiǎo, dànshì wǒ tīng de qīng.",
+      "vi": "Dù lúc đầu chữ Hán khó nhớ, hiểu bộ thủ rồi sẽ nhẹ nhàng hơn nhiều."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-041",
+    "familyTag": "ruguo_jiu",
+    "titleVi": "如果……就…… (Nếu... thì...) (mở rộng HSK 4)",
+    "patternFormula": "如果 + Điều kiện/Giả thiết，就 + Kết quả",
+    "hskLevel": 4,
+    "relatedGrammarIds": [
+      "gram-4-bei-passive",
+      "gram-4-complex-conjunctions"
+    ],
+    "situationVi": "Đặt giả thiết chưa xảy ra hoặc câu hỏi khoa học What If.",
+    "memorableFrameZh": "如果地球上突然没有互联网，很多系统会立刻停下来。",
+    "memorableFramePinyin": "rúguǒ dìqiú shàng tūrán méiyǒu hùliánwǎng, hěn duō xìtǒng huì lìkè tíng xiàlái.",
+    "memorableFrameVi": "Nếu Trái Đất đột nhiên không có Internet, nhiều hệ thống sẽ lập tức ngừng lại.",
+    "examples": [
+      {
+        "zh": "如果明天不下雨，我们就去公园跑步。",
+        "pinyin": "rúguǒ míngtiān bù xiàyǔ, wǒmen jiù qù gōngyuán pǎobù.",
+        "vi": "Nếu ngày mai trời không mưa, chúng tôi sẽ ra công viên chạy bộ."
+      },
+      {
+        "zh": "如果地球上突然没有互联网，很多系统会立刻停下来。",
+        "pinyin": "rúguǒ dìqiú shàng tūrán méiyǒu hùliánwǎng, hěn duō xìtǒng huì lìkè tíng xiàlái.",
+        "vi": "Nếu Trái Đất đột nhiên không có Internet, nhiều hệ thống sẽ lập tức ngừng lại."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 4.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Dịch chữ 'thì' sang 则 máy móc trong câu nói hằng ngày (hội thoại dùng 就).",
+    "comparison": {
+      "vsPattern": "如果……就 vs 只要……就",
+      "diffVi": "如果 là điều kiện thông thường; 只要 nhấn mạnh điều kiện tối thiểu 'chỉ cần'.",
+      "example": {
+        "zh": "如果地球上突然没有互联网，很多系统会立刻停下来。",
+        "pinyin": "rúguǒ dìqiú shàng tūrán méiyǒu hùliánwǎng, hěn duō xìtǒng huì lìkè tíng xiàlái.",
+        "vi": "Nếu Trái Đất đột nhiên không có Internet, nhiều hệ thống sẽ lập tức ngừng lại."
+      }
+    },
+    "practicePromptVi": "Viết một câu giả định với 如果……就:",
+    "targetTokens": [
+      "如果"
+    ],
+    "sampleAnswer": {
+      "zh": "如果有不懂的词，就先看例子。",
+      "pinyin": "rúguǒ yǒu bù dǒng de cí, jiù xiān kàn lìzi.",
+      "vi": "Nếu Trái Đất đột nhiên không có Internet, nhiều hệ thống sẽ lập tức ngừng lại."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-042",
+    "familyTag": "budan_erqie",
+    "titleVi": "不但……而且…… (Không những... mà còn...) (mở rộng HSK 5)",
+    "patternFormula": "Chủ ngữ + 不但 + A，而且 + B",
+    "hskLevel": 5,
+    "relatedGrammarIds": [
+      "syl-g-5-333",
+      "syl-g-5-334"
+    ],
+    "situationVi": "Tăng tiến ý: hai chủ ngữ giống nhau thì chủ ngữ đứng TRƯỚC 不但.",
+    "memorableFrameZh": "如果两个分句主语不同，第一个主语放在不但后面。",
+    "memorableFramePinyin": "rúguǒ liǎng gè fēn jù zhǔ yǔ bùtóng, dì yí gè zhǔ yǔ fàng zài búdàn hòumiàn.",
+    "memorableFrameVi": "Nếu hai vế khác chủ ngữ, chủ ngữ thứ nhất đặt sau 不但.",
+    "examples": [
+      {
+        "zh": "看中国故事书不但有趣，而且能帮我记住搭配。",
+        "pinyin": "kànzhòng guó gùshi shū búdàn yǒuqù, érqiě néng bāng wǒ jì zhù dāpèi.",
+        "vi": "Đọc sách truyện Trung Quốc không những thú vị mà còn giúp tôi nhớ cụm đi kèm."
+      },
+      {
+        "zh": "如果两个分句主语不同，第一个主语放在不但后面。",
+        "pinyin": "rúguǒ liǎng gè fēn jù zhǔ yǔ bùtóng, dì yí gè zhǔ yǔ fàng zài búdàn hòumiàn.",
+        "vi": "Nếu hai vế khác chủ ngữ, chủ ngữ thứ nhất đặt sau 不但."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 5.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Đặt sai vị trí chủ ngữ khi chỉ có một chủ ngữ (sai: *不但我喜欢代码，而且喜欢数学 -> 我不但喜欢……).",
+    "comparison": {
+      "vsPattern": "不但……而且 vs 又……又……",
+      "diffVi": "不但……而且 nhấn mạnh bước tiến bậc hai sâu hơn.",
+      "example": {
+        "zh": "如果两个分句主语不同，第一个主语放在不但后面。",
+        "pinyin": "rúguǒ liǎng gè fēn jù zhǔ yǔ bùtóng, dì yí gè zhǔ yǔ fàng zài búdàn hòumiàn.",
+        "vi": "Nếu hai vế khác chủ ngữ, chủ ngữ thứ nhất đặt sau 不但."
+      }
+    },
+    "practicePromptVi": "Đặt câu nói hai ưu điểm tăng tiến với 不但……而且:",
+    "targetTokens": [],
+    "sampleAnswer": {
+      "zh": "她不但会写程序，而且汉字写得很漂亮。",
+      "pinyin": "tā búdàn huì xiě chéngxù, érqiě Hànzì xiě de hěn piàoliang.",
+      "vi": "Nếu hai vế khác chủ ngữ, chủ ngữ thứ nhất đặt sau 不但."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-043",
+    "familyTag": "zhiyao_jiu",
+    "titleVi": "只要……就…… vs 只有……才…… (Điều kiện đủ vs duy nhất) (mở rộng HSK 5)",
+    "patternFormula": "只要 + A，就 + B | 只有 + A，才 + B",
+    "hskLevel": 5,
+    "relatedGrammarIds": [
+      "syl-g-5-334",
+      "syl-g-5-335"
+    ],
+    "situationVi": "只要……就 chỉ cần A là đạt B; 只有……才 nhấn mạnh DUY NHẤT có A mới đạt B.",
+    "memorableFrameZh": "只有多开口说，才能真正把知识变成自己的能力。",
+    "memorableFramePinyin": "zhǐyǒu duō kāi kǒu shuō, cáinéng zhēnzhèng bǎ zhīshi biànchéng zìjǐ de nénglì.",
+    "memorableFrameVi": "Chỉ có nói nhiều mới thật sự biến kiến thức thành năng lực của bản thân.",
+    "examples": [
+      {
+        "zh": "只要每天读一点儿，语感就会慢慢变好。",
+        "pinyin": "zhǐyào měi tiān dú yìdiǎnr, yǔ gǎn jiù huì màn màn biàn hǎo.",
+        "vi": "Chỉ cần mỗi ngày đọc một chút, cảm nhận ngôn ngữ sẽ dần tốt lên."
+      },
+      {
+        "zh": "只有多开口说，才能真正把知识变成自己的能力。",
+        "pinyin": "zhǐyǒu duō kāi kǒu shuō, cáinéng zhēnzhèng bǎ zhīshi biànchéng zìjǐ de nénglì.",
+        "vi": "Chỉ có nói nhiều mới thật sự biến kiến thức thành năng lực của bản thân."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 5.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Dùng lẫn 就 với 只有 (phải là 只有……才).",
+    "comparison": {
+      "vsPattern": "只要 + 就 vs 只有 + 才",
+      "diffVi": "Thay đổi từ cặp đôi sẽ đổi sắc thái từ 'đủ điều kiện' sang 'điều kiện bắt buộc'.",
+      "example": {
+        "zh": "只有多开口说，才能真正把知识变成自己的能力。",
+        "pinyin": "zhǐyǒu duō kāi kǒu shuō, cáinéng zhēnzhèng bǎ zhīshi biànchéng zìjǐ de nénglì.",
+        "vi": "Chỉ có nói nhiều mới thật sự biến kiến thức thành năng lực của bản thân."
+      }
+    },
+    "practicePromptVi": "Viết một câu với 只要……就 hoặc 只有……才:",
+    "targetTokens": [
+      "只要",
+      "只有"
+    ],
+    "sampleAnswer": {
+      "zh": "只有认真检查，才不容易出错。",
+      "pinyin": "zhǐyǒu rènzhēn jiǎnchá, cái bù róngyì chū cuò.",
+      "vi": "Chỉ có nói nhiều mới thật sự biến kiến thức thành năng lực của bản thân."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-044",
+    "familyTag": "jishi_ye",
+    "titleVi": "即使……也…… (Cho dù... vẫn...) (mở rộng HSK 6)",
+    "patternFormula": "即使 + Giả thiết cực đoan，也 + Kết quả không đổi",
+    "hskLevel": 6,
+    "relatedGrammarIds": [
+      "syl-g-6-405",
+      "syl-g-6-406"
+    ],
+    "situationVi": "Đưa một tình huống giả định mạnh hơn thực tế để nhấn mạnh kết quả vẫn giữ nguyên.",
+    "memorableFrameZh": "即使没有网络，保存下来的本地故事还是能正常阅读。",
+    "memorableFramePinyin": "jíshǐ méiyǒu wǎngluò, bǎocún xiàlái de běndì gùshi háishì néng zhèngcháng yuèdú.",
+    "memorableFrameVi": "Cho dù không có mạng, truyện đã lưu ngoại tuyến vẫn đọc bình thường.",
+    "examples": [
+      {
+        "zh": "即使一开始只听懂一半，也可以继续往下听完。",
+        "pinyin": "jíshǐ yī kāishǐ zhǐ tīng dǒng yíbàn, yě kěyǐ jìxù wǎng xià tīng wán.",
+        "vi": "Cho dù lúc đầu chỉ nghe hiểu một nửa, vẫn có thể nghe tiếp đến hết."
+      },
+      {
+        "zh": "即使没有网络，保存下来的本地故事还是能正常阅读。",
+        "pinyin": "jíshǐ méiyǒu wǎngluò, bǎocún xiàlái de běndì gùshi háishì néng zhèngcháng yuèdú.",
+        "vi": "Cho dù không có mạng, truyện đã lưu ngoại tuyến vẫn đọc bình thường."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 6.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Dùng với việc đã chắc chắn xảy ra (nên dùng 虽然……但是 cho việc đã có thật).",
+    "comparison": {
+      "vsPattern": "即使……也 vs 无论……都",
+      "diffVi": "即使 đặt giả thiết cụ thể; 无论 bao trùm mọi khả năng (không kể bất kỳ điều gì).",
+      "example": {
+        "zh": "即使没有网络，保存下来的本地故事还是能正常阅读。",
+        "pinyin": "jíshǐ méiyǒu wǎngluò, bǎocún xiàlái de běndì gùshi háishì néng zhèngcháng yuèdú.",
+        "vi": "Cho dù không có mạng, truyện đã lưu ngoại tuyến vẫn đọc bình thường."
+      }
+    },
+    "practicePromptVi": "Viết một câu với 即使……也:",
+    "targetTokens": [],
+    "sampleAnswer": {
+      "zh": "即使下雨，活动也按时开始。",
+      "pinyin": "jíshǐ xiàyǔ, huódòng yě ànshí kāishǐ.",
+      "vi": "Cho dù không có mạng, truyện đã lưu ngoại tuyến vẫn đọc bình thường."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-045",
+    "familyTag": "chuliao_yiwai",
+    "titleVi": "除了……以外 (Ngoài... ra / Ngoại trừ...) (mở rộng HSK 5)",
+    "patternFormula": "除了 + Thành phần (+ 以外)，还 / 都……",
+    "hskLevel": 5,
+    "relatedGrammarIds": [
+      "syl-g-5-336",
+      "syl-g-5-337"
+    ],
+    "situationVi": "Kết hợp 还/也 mang nghĩa cộng thêm; kết hợp 都 mang nghĩa loại trừ phần đó.",
+    "memorableFrameZh": "除了第三题有一点儿难以外，其他题目我都会做。",
+    "memorableFramePinyin": "chúle dì sān tí yǒu yìdiǎnr nányǐ wài, qítā tímù wǒ dōu huì zuò.",
+    "memorableFrameVi": "Ngoại trừ câu ba hơi khó một chút, các câu khác tôi đều làm được.",
+    "examples": [
+      {
+        "zh": "除了复习旧词以外，我还读了一篇新故事。",
+        "pinyin": "chúle fùxí jiù cí yǐwài, wǒ hái dú le yī piān xīn gùshi.",
+        "vi": "Ngoài ôn từ cũ ra, tôi còn đọc thêm một truyện mới."
+      },
+      {
+        "zh": "除了第三题有一点儿难以外，其他题目我都会做。",
+        "pinyin": "chúle dì sān tí yǒu yìdiǎnr nányǐ wài, qítā tímù wǒ dōu huì zuò.",
+        "vi": "Ngoại trừ câu ba hơi khó một chút, các câu khác tôi đều làm được."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 5.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Nhầm nghĩa cộng thêm (还) và loại trừ (都).",
+    "comparison": {
+      "vsPattern": "除了……以外还 vs 除了……以外都",
+      "diffVi": "Cùng một khung mở đầu nhưng 还 thêm vào, còn 都 là trừ ra.",
+      "example": {
+        "zh": "除了第三题有一点儿难以外，其他题目我都会做。",
+        "pinyin": "chúle dì sān tí yǒu yìdiǎnr nányǐ wài, qítā tímù wǒ dōu huì zuò.",
+        "vi": "Ngoại trừ câu ba hơi khó một chút, các câu khác tôi đều làm được."
+      }
+    },
+    "practicePromptVi": "Viết một câu phân biệt 除了……以外 còn dùng 还:",
+    "targetTokens": [
+      "了",
+      "除了"
+    ],
+    "sampleAnswer": {
+      "zh": "除了周日，他每天都学习。",
+      "pinyin": "chúle zhōu rì, tā měitiān dōu xuéxí.",
+      "vi": "Ngoại trừ câu ba hơi khó một chút, các câu khác tôi đều làm được."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-046",
+    "familyTag": "wulun_dou",
+    "titleVi": "无论……都…… (Bất kể... đều...) (mở rộng HSK 6)",
+    "patternFormula": "无论 + Từ nghi vấn / Lựa chọn，都 + Kết quả",
+    "hskLevel": 6,
+    "relatedGrammarIds": [
+      "gram-6-formal-register",
+      "syl-g-6-403"
+    ],
+    "situationVi": "Khẳng định kết quả không đổi dù hoàn cảnh thế nào.",
+    "memorableFrameZh": "无论遇到简单还是复杂的问题，先拆解再动手总是有帮助的。",
+    "memorableFramePinyin": "wúlùn yùdào jiǎndān háishì fùzá de wèntí, xiān chāi jiě zài dòngshǒu zǒngshì yǒu bāngzhù de.",
+    "memorableFrameVi": "Bất kể gặp vấn đề đơn giản hay phức tạp, phân tách trước khi làm luôn hữu ích.",
+    "examples": [
+      {
+        "zh": "无论学什么语言，每天保持接触都很关键。",
+        "pinyin": "wúlùn xué shénme yǔyán, měi tiān bǎochí jiēchù dōu hěn guānjiàn.",
+        "vi": "Bất kể học ngoại ngữ nào, giữ tiếp xúc hằng ngày đều rất then chốt."
+      },
+      {
+        "zh": "无论遇到简单还是复杂的问题，先拆解再动手总是有帮助的。",
+        "pinyin": "wúlùn yùdào jiǎndān háishì fùzá de wèntí, xiān chāi jiě zài dòngshǒu zǒngshì yǒu bāngzhù de.",
+        "vi": "Bất kể gặp vấn đề đơn giản hay phức tạp, phân tách trước khi làm luôn hữu ích."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 6.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Quên vế câu chứa từ nghi vấn (什么, 怎么, 哪) hoặc thiếu 都 ở vế sau.",
+    "comparison": {
+      "vsPattern": "无论……都 vs 不管……都",
+      "diffVi": "无论 hơi trang trọng/viết chuẩn hơn 不管 trong văn nói.",
+      "example": {
+        "zh": "无论遇到简单还是复杂的问题，先拆解再动手总是有帮助的。",
+        "pinyin": "wúlùn yùdào jiǎndān háishì fùzá de wèntí, xiān chāi jiě zài dòngshǒu zǒngshì yǒu bāngzhù de.",
+        "vi": "Bất kể gặp vấn đề đơn giản hay phức tạp, phân tách trước khi làm luôn hữu ích."
+      }
+    },
+    "practicePromptVi": "Đặt một câu với 无论……都:",
+    "targetTokens": [
+      "无论"
+    ],
+    "sampleAnswer": {
+      "zh": "无论多忙，我都要读两段。",
+      "pinyin": "wúlùn duō máng, wǒ dōu yào dú liǎng duàn.",
+      "vi": "Bất kể gặp vấn đề đơn giản hay phức tạp, phân tách trước khi làm luôn hữu ích."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-047",
+    "familyTag": "resultative_comp",
+    "titleVi": "Bổ ngữ kết quả (完 / 好 / 懂 / 见 / 到) (mở rộng HSK 4)",
+    "patternFormula": "Động từ + 完 / 好 / 懂 / 见 / 到",
+    "hskLevel": 4,
+    "relatedGrammarIds": [
+      "gram-4-complex-conjunctions",
+      "syl-g-4-238"
+    ],
+    "situationVi": "Bổ ngữ đứng ngay sau động từ để báo động tác đạt tới kết quả cụ thể.",
+    "memorableFrameZh": "我终于听懂了老师刚才解释的那句话。",
+    "memorableFramePinyin": "wǒ zhōngyú tīng dǒng le lǎoshī gāngcái jiěshì de nà jù huà.",
+    "memorableFrameVi": "Cuối cùng tôi đã nghe hiểu được câu thầy vừa giải thích.",
+    "examples": [
+      {
+        "zh": "她找了很久，但是没找到钥匙。",
+        "pinyin": "tā zhǎo le hěn jiǔ, dànshì méi zhǎo dào yàoshi.",
+        "vi": "Cô ấy tìm rất lâu, nhưng không tìm thấy chìa khóa."
+      },
+      {
+        "zh": "我终于听懂了老师刚才解释的那句话。",
+        "pinyin": "wǒ zhōngyú tīng dǒng le lǎoshī gāngcái jiěshì de nà jù huà.",
+        "vi": "Cuối cùng tôi đã nghe hiểu được câu thầy vừa giải thích."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 4.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Chèn 着/在/了 sai vị trí (phủ định bổ ngữ kết quả luôn dùng 没, ví dụ 没找到, 没听懂).",
+    "comparison": {
+      "vsPattern": "Động tác (找) vs Kết quả (找到)",
+      "diffVi": "找 là hành động tìm; 找到 là tìm thấy kết quả.",
+      "example": {
+        "zh": "我终于听懂了老师刚才解释的那句话。",
+        "pinyin": "wǒ zhōngyú tīng dǒng le lǎoshī gāngcái jiěshì de nà jù huà.",
+        "vi": "Cuối cùng tôi đã nghe hiểu được câu thầy vừa giải thích."
+      }
+    },
+    "practicePromptVi": "Đặt câu dùng 没听懂 hoặc 找到了:",
+    "targetTokens": [],
+    "sampleAnswer": {
+      "zh": "作业我已经写完了。",
+      "pinyin": "zuòyè wǒ yǐjīng xiě wán le.",
+      "vi": "Cuối cùng tôi đã nghe hiểu được câu thầy vừa giải thích."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-048",
+    "familyTag": "directional_comp",
+    "titleVi": "Bổ ngữ xu hướng (来 / 去 / 上来 / 下去 / 出来) (mở rộng HSK 5)",
+    "patternFormula": "Động từ + Xu hướng (+ 来 / 去)",
+    "hskLevel": 5,
+    "relatedGrammarIds": [
+      "syl-g-5-334",
+      "syl-g-5-335"
+    ],
+    "situationVi": "Chỉ hướng di chuyển về phía người nói (来) hay ra xa người nói (去).",
+    "memorableFrameZh": "他把刚想出来的点子记在了笔记本上。",
+    "memorableFramePinyin": "tā bǎ gāng xiǎng chūlái de diǎn zi jì zài le bǐjìběn shàng.",
+    "memorableFrameVi": "Anh ấy ghi ý tưởng vừa nghĩ ra vào sổ tay.",
+    "examples": [
+      {
+        "zh": "猫跳上了桌子，又从桌子上跳了下来。",
+        "pinyin": "māo tiào shàng le zhuōzi, yòu cóng zhuōzi shàng tiào le xiàlái.",
+        "vi": "Con mèo nhảy lên bàn, rồi lại từ trên bàn nhảy xuống."
+      },
+      {
+        "zh": "他把刚想出来的点子记在了笔记本上。",
+        "pinyin": "tā bǎ gāng xiǎng chūlái de diǎn zi jì zài le bǐjìběn shàng.",
+        "vi": "Anh ấy ghi ý tưởng vừa nghĩ ra vào sổ tay."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 5.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Đảo sai vị trí tân ngữ chỉ nơi chốn khi đi với 来/去 (nơi chốn đặt TRƯỚC 来/去: 回宿舍去).",
+    "comparison": {
+      "vsPattern": "跳上 (lên) vs 跳下 (xuống)",
+      "diffVi": "Cần chú ý điểm mốc người nói và hướng lên/xuống rõ ràng.",
+      "example": {
+        "zh": "他把刚想出来的点子记在了笔记本上。",
+        "pinyin": "tā bǎ gāng xiǎng chūlái de diǎn zi jì zài le bǐjìběn shàng.",
+        "vi": "Anh ấy ghi ý tưởng vừa nghĩ ra vào sổ tay."
+      }
+    },
+    "practicePromptVi": "Đặt câu mô tả hướng di chuyển dùng 上来 hoặc 出来:",
+    "targetTokens": [],
+    "sampleAnswer": {
+      "zh": "你把新书拿进来吧。",
+      "pinyin": "nǐ bǎ xīn shū ná jìnlái ba.",
+      "vi": "Anh ấy ghi ý tưởng vừa nghĩ ra vào sổ tay."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-049",
+    "familyTag": "potential_comp",
+    "titleVi": "Bổ ngữ khả năng (得/不 + Kết quả) (mở rộng HSK 5)",
+    "patternFormula": "Động từ + 得/不 + Kết quả/Xu hướng",
+    "hskLevel": 5,
+    "relatedGrammarIds": [
+      "syl-g-5-335",
+      "syl-g-5-336"
+    ],
+    "situationVi": "Biểu thị CÓ ĐỦ năng lực/điều kiện để đạt kết quả hay KHÔNG.",
+    "memorableFrameZh": "前面那辆车开得太快了，我看不清车牌号码。",
+    "memorableFramePinyin": "qiánmiàn nà liàng chē kāi dé tài kuài le, wǒ kàn bù qīng chē pái hàomǎ.",
+    "memorableFrameVi": "Xe phía trước chạy nhanh quá, tôi không nhìn rõ biển số xe.",
+    "examples": [
+      {
+        "zh": "你写得这么清楚，我一眼就看得懂。",
+        "pinyin": "nǐ xiě de zhème qīngchu, wǒ yī yǎn jiù kàn de dǒng.",
+        "vi": "Bạn viết rõ thế này, tôi nhìn thoáng qua là đọc hiểu được ngay."
+      },
+      {
+        "zh": "前面那辆车开得太快了，我看不清车牌号码。",
+        "pinyin": "qiánmiàn nà liàng chē kāi dé tài kuài le, wǒ kàn bù qīng chē pái hàomǎ.",
+        "vi": "Xe phía trước chạy nhanh quá, tôi không nhìn rõ biển số xe."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 5.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Ghép cả 能 với V得懂 thành *能看得懂 (thừa 能).",
+    "comparison": {
+      "vsPattern": "不看 (không nhìn) vs 看不见 (nhìn mà không thấy)",
+      "diffVi": "Phủ định năng lực dùng V不 + kết quả.",
+      "example": {
+        "zh": "前面那辆车开得太快了，我看不清车牌号码。",
+        "pinyin": "qiánmiàn nà liàng chē kāi dé tài kuài le, wǒ kàn bù qīng chē pái hàomǎ.",
+        "vi": "Xe phía trước chạy nhanh quá, tôi không nhìn rõ biển số xe."
+      }
+    },
+    "practicePromptVi": "Viết một câu với 听得懂 hoặc 记不住:",
+    "targetTokens": [
+      "得"
+    ],
+    "sampleAnswer": {
+      "zh": "太多了，我记不住。",
+      "pinyin": "tài duō le, wǒ jì bú zhù.",
+      "vi": "Xe phía trước chạy nhanh quá, tôi không nhìn rõ biển số xe."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-050",
+    "familyTag": "degree_comp",
+    "titleVi": "Bổ ngữ mức độ (Động từ + 得 + ...) (mở rộng HSK 4)",
+    "patternFormula": "(V + Tân ngữ) + Động từ + 得 + 很 / 非常 + Tính từ",
+    "hskLevel": 4,
+    "relatedGrammarIds": [
+      "syl-g-4-240",
+      "syl-g-4-241"
+    ],
+    "situationVi": "Nhận xét mức độ hoặc trạng thái thực hiện động tác.",
+    "memorableFrameZh": "今天这段视频讲得十分清楚。",
+    "memorableFramePinyin": "jīntiān zhè duàn shìpín jiǎng dé shífēn qīngchu.",
+    "memorableFrameVi": "Đoạn video hôm nay giảng rất rõ ràng.",
+    "examples": [
+      {
+        "zh": "他说汉语说得很流利，声调也很准。",
+        "pinyin": "tā shuō Hànyǔ shuō de hěn liúlì, shēngdiào yě hěn zhǔn.",
+        "vi": "Anh ấy nói tiếng Trung rất lưu loát, thanh điệu cũng rất chuẩn."
+      },
+      {
+        "zh": "今天这段视频讲得十分清楚。",
+        "pinyin": "jīntiān zhè duàn shìpín jiǎng dé shífēn qīngchu.",
+        "vi": "Đoạn video hôm nay giảng rất rõ ràng."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 4.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Quên lặp lại động từ khi có tân ngữ (sai: *说汉语得很好 -> 说汉语说得好).",
+    "comparison": {
+      "vsPattern": "说好 (nói xong xuôi) vs 说得好 (nói hay/giỏi)",
+      "diffVi": "Không có 得 thì 好 là bổ ngữ kết quả 'xong xuôi tốt đẹp', có 得 mới đánh giá trình độ.",
+      "example": {
+        "zh": "今天这段视频讲得十分清楚。",
+        "pinyin": "jīntiān zhè duàn shìpín jiǎng dé shífēn qīngchu.",
+        "vi": "Đoạn video hôm nay giảng rất rõ ràng."
+      }
+    },
+    "practicePromptVi": "Nhận xét cách ai đó nói/viết/làm việc bằng V + 得 + ...:",
+    "targetTokens": [
+      "得"
+    ],
+    "sampleAnswer": {
+      "zh": "她写汉字写得很认真。",
+      "pinyin": "tā xiě Hànzì xiě de hěn rènzhēn.",
+      "vi": "Đoạn video hôm nay giảng rất rõ ràng."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-051",
+    "familyTag": "time_place_order",
+    "titleVi": "Trật tự Thời gian và Nơi chốn (mở rộng HSK 3)",
+    "patternFormula": "Chủ ngữ + Thời gian + Nơi chốn + Động từ + Tân ngữ",
+    "hskLevel": 3,
+    "relatedGrammarIds": [
+      "gram-3-ba-sentence",
+      "gram-3-shi-de"
+    ],
+    "situationVi": "Khác hẳn tiếng Việt (đặt nơi chốn/thời gian cuối câu), tiếng Trung đặt cả thời gian và nơi chốn TRƯỚC động từ.",
+    "memorableFrameZh": "周末我们一起在学校南门见面吧。",
+    "memorableFramePinyin": "zhōumò wǒmen yìqǐ zài xuéxiào nán mén jiànmiàn ba.",
+    "memorableFrameVi": "Cuối tuần chúng ta gặp nhau ở cổng nam trường nhé.",
+    "examples": [
+      {
+        "zh": "我每天晚上八点在书桌前练习造句。",
+        "pinyin": "wǒ měi tiān wǎnshang bā diǎn zài shū zhuō qián liànxí zào jù.",
+        "vi": "Tối nào tám giờ tôi cũng luyện đặt câu trước bàn học."
+      },
+      {
+        "zh": "周末我们一起在学校南门见面吧。",
+        "pinyin": "zhōumò wǒmen yìqǐ zài xuéxiào nán mén jiànmiàn ba.",
+        "vi": "Cuối tuần chúng ta gặp nhau ở cổng nam trường nhé."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 3.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Dịch nguyên word-by-word từ tiếng Việt: *我练习造句在房间每天晚上.",
+    "comparison": {
+      "vsPattern": "在 + Nơi chốn + V vs V + 在 + Nơi chốn",
+      "diffVi": "Phần lớn động tác diễn ra ở đâu đặt 在... trước V; chỉ vài động từ đặt để tĩnh như 住/放 mới đặt 在... sau.",
+      "example": {
+        "zh": "周末我们一起在学校南门见面吧。",
+        "pinyin": "zhōumò wǒmen yìqǐ zài xuéxiào nán mén jiànmiàn ba.",
+        "vi": "Cuối tuần chúng ta gặp nhau ở cổng nam trường nhé."
+      }
+    },
+    "practicePromptVi": "Đặt một câu có đủ Thời gian + Nơi chốn + Động từ:",
+    "targetTokens": [],
+    "sampleAnswer": {
+      "zh": "他上午在教室上课。",
+      "pinyin": "tā shàngwǔ zài jiàoshì shàngkè.",
+      "vi": "Cuối tuần chúng ta gặp nhau ở cổng nam trường nhé."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-052",
+    "familyTag": "measure_words",
+    "titleVi": "Lượng từ thông dụng và kết hợp (mở rộng HSK 3)",
+    "patternFormula": "Số từ / 这 / 那 + Lượng từ + Danh từ",
+    "hskLevel": 3,
+    "relatedGrammarIds": [
+      "gram-3-shi-de",
+      "gram-3-complements-suite"
+    ],
+    "situationVi": "Mọi danh từ đếm được khi có số hoặc chỉ định 这/那 đều cần lượng từ đúng nhóm nghĩa.",
+    "memorableFrameZh": "这里有三篇关于太空和人工智能的短文。",
+    "memorableFramePinyin": "zhèlǐ yǒu sān piān guānyú tàikōng hé réngōng zhìnéng de duǎn wén.",
+    "memorableFrameVi": "Ở đây có ba bài viết ngắn về vũ trụ và trí tuệ nhân tạo.",
+    "examples": [
+      {
+        "zh": "我借了两本故事书、支一支新笔和一张地图。",
+        "pinyin": "wǒ jiè le liǎng běn gùshi shū, zhī yī zhī xīn bǐ hé yī zhāng dìtú.",
+        "vi": "Tôi mượn hai cuốn sách truyện, một cây bút mới và một tấm bản đồ."
+      },
+      {
+        "zh": "这里有三篇关于太空和人工智能的短文。",
+        "pinyin": "zhèlǐ yǒu sān piān guānyú tàikōng hé réngōng zhìnéng de duǎn wén.",
+        "vi": "Ở đây có ba bài viết ngắn về vũ trụ và trí tuệ nhân tạo."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 3.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Lạm dụng 个 cho sách (phải là 本), đồ uống có cốc (杯), việc/áo (件), bài viết (篇).",
+    "comparison": {
+      "vsPattern": "二 + 10/100 vs 两 + Lượng từ",
+      "diffVi": "Đứng trước lượng từ dùng 两 (两本书).",
+      "example": {
+        "zh": "这里有三篇关于太空和人工智能的短文。",
+        "pinyin": "zhèlǐ yǒu sān piān guānyú tàikōng hé réngōng zhìnéng de duǎn wén.",
+        "vi": "Ở đây có ba bài viết ngắn về vũ trụ và trí tuệ nhân tạo."
+      }
+    },
+    "practicePromptVi": "Viết một cụm có Số + Lượng từ phù hợp (本 / 杯 / 篇 / 张):",
+    "targetTokens": [],
+    "sampleAnswer": {
+      "zh": "这杯咖啡很香。",
+      "pinyin": "zhè bēi kāfēi hěn xiāng.",
+      "vi": "Ở đây có ba bài viết ngắn về vũ trụ và trí tuệ nhân tạo."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-053",
+    "familyTag": "modal_particles",
+    "titleVi": "Trợ từ ngữ khí (吗 / 呢 / 吧 / 啊) (mở rộng HSK 3)",
+    "patternFormula": "Câu trần thuật + 吗 / 呢 / 吧 / 啊",
+    "hskLevel": 3,
+    "relatedGrammarIds": [
+      "gram-3-complements-suite",
+      "syl-g-3-142"
+    ],
+    "situationVi": "Truyền đạt sắc thái hỏi, nhắc nhẹ, đề nghị hoặc cảm thán ở cuối câu.",
+    "memorableFrameZh": "他还在图书馆查资料呢，等一会儿就回来。",
+    "memorableFramePinyin": "tā hái zài túshūguǎn chá zīliào ne, děng yíhuìr jiù huílái.",
+    "memorableFrameVi": "Anh ấy vẫn đang tra tài liệu ở thư viện đấy, lát nữa là về.",
+    "examples": [
+      {
+        "zh": "你先试试用自己的话说一遍吧。",
+        "pinyin": "nǐ xiān shì shìyòng zìjǐ dehuà shuō yī biàn ba.",
+        "vi": "Bạn thử nói lại bằng lời của mình trước đi nhé."
+      },
+      {
+        "zh": "他还在图书馆查资料呢，等一会儿就回来。",
+        "pinyin": "tā hái zài túshūguǎn chá zīliào ne, děng yíhuìr jiù huílái.",
+        "vi": "Anh ấy vẫn đang tra tài liệu ở thư viện đấy, lát nữa là về."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 3.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Dùng 吗 cuối câu đã có từ để hỏi như 什么, 怎么 (sai: *你叫什么名字吗？).",
+    "comparison": {
+      "vsPattern": "呢 (hỏi ngược / nhấn đang diễn ra) vs 吧 (đề nghị / đoán)",
+      "diffVi": "你呢？còn bạn thì sao?; 好吧 được thôi.",
+      "example": {
+        "zh": "他还在图书馆查资料呢，等一会儿就回来。",
+        "pinyin": "tā hái zài túshūguǎn chá zīliào ne, děng yíhuìr jiù huílái.",
+        "vi": "Anh ấy vẫn đang tra tài liệu ở thư viện đấy, lát nữa là về."
+      }
+    },
+    "practicePromptVi": "Viết một câu đề nghị nhẹ nhàng dùng 吧 ở cuối:",
+    "targetTokens": [],
+    "sampleAnswer": {
+      "zh": "我们一起复习吧！",
+      "pinyin": "wǒmen yìqǐ fùxí ba!",
+      "vi": "Anh ấy vẫn đang tra tài liệu ở thư viện đấy, lát nữa là về."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-054",
+    "familyTag": "modal_verbs",
+    "titleVi": "Động từ năng nguyện (能 / 会 / 可以 / 应该) (mở rộng HSK 3)",
+    "patternFormula": "Chủ ngữ + 能 / 会 / 可以 / 应该 + Động từ",
+    "hskLevel": 3,
+    "relatedGrammarIds": [
+      "syl-g-3-142",
+      "syl-g-3-143"
+    ],
+    "situationVi": "Phân biệt biết qua học tập (会), có điều kiện/khả năng (能), được phép (可以) và nên làm (应该).",
+    "memorableFrameZh": "在图书馆里大家应该保持安静，不能大声打电话。",
+    "memorableFramePinyin": "zài túshūguǎn lǐ dàjiā yīnggāi bǎochí ānjìng, bù néng dà shēng dǎ diànhuà.",
+    "memorableFrameVi": "Trong thư viện mọi người nên giữ yên lặng, không được gọi điện lớn tiếng.",
+    "examples": [
+      {
+        "zh": "我会说一点儿汉语，现在已经能看懂简单新闻了。",
+        "pinyin": "wǒ huì shuō yìdiǎnr Hànyǔ, xiànzài yǐjīng néng kàn dǒng jiǎndān xīnwén le.",
+        "vi": "Tôi biết nói một chút tiếng Trung, giờ đã có thể đọc hiểu tin tức đơn giản rồi."
+      },
+      {
+        "zh": "在图书馆里大家应该保持安静，不能大声打电话。",
+        "pinyin": "zài túshūguǎn lǐ dàjiā yīnggāi bǎochí ānjìng, bù néng dà shēng dǎ diànhuà.",
+        "vi": "Trong thư viện mọi người nên giữ yên lặng, không được gọi điện lớn tiếng."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 3.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Dùng 会 thay 可以 khi xin phép ('bạn có thể mở cửa không' dùng 可以/能 chứ không dùng 会).",
+    "comparison": {
+      "vsPattern": "会 (kỹ năng học được / sẽ) vs 能 (khả năng khách quan)",
+      "diffVi": "我会游泳 (tôi biết bơi) vs 我今天脚疼不能游泳 (hôm nay đau chân không bơi được).",
+      "example": {
+        "zh": "在图书馆里大家应该保持安静，不能大声打电话。",
+        "pinyin": "zài túshūguǎn lǐ dàjiā yīnggāi bǎochí ānjìng, bù néng dà shēng dǎ diànhuà.",
+        "vi": "Trong thư viện mọi người nên giữ yên lặng, không được gọi điện lớn tiếng."
+      }
+    },
+    "practicePromptVi": "Đặt một câu phân biệt 会 và 可以:",
+    "targetTokens": [],
+    "sampleAnswer": {
+      "zh": "我可以问一个问题吗？",
+      "pinyin": "wǒ kěyǐ wèn yí gè wèntí ma?",
+      "vi": "Trong thư viện mọi người nên giữ yên lặng, không được gọi điện lớn tiếng."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-055",
+    "familyTag": "reduplication",
+    "titleVi": "Lặp lại động từ & tính từ (看看 / 试一试 / 慢慢地) (mở rộng HSK 4)",
+    "patternFormula": "V + V | V + 一 + V | AABB",
+    "hskLevel": 4,
+    "relatedGrammarIds": [
+      "syl-g-4-240",
+      "syl-g-4-241"
+    ],
+    "situationVi": "Lặp lại động từ tạo giọng điệu nhẹ nhàng, thử một chút; lặp tính từ tăng sắc thái miêu tả.",
+    "memorableFrameZh": "请大家慢慢地读清楚每一个声调。",
+    "memorableFramePinyin": "qǐng dàjiā mànmàn de dú qīngchu měi yí gè shēngdiào.",
+    "memorableFrameVi": "Mọi người hãy đọc chậm và rõ từng thanh điệu.",
+    "examples": [
+      {
+        "zh": "有空的时候你可以听听这期科普播客，顺便想想怎么复述。",
+        "pinyin": "yǒukòng de shíhou nǐ kěyǐ tīng tīng zhè qī kēpǔ bō kè, shùnbiàn xiǎng xiǎng zěnme fù shù.",
+        "vi": "Khi rảnh bạn có thể nghe thử tập podcast khoa học này, tiện nghĩ xem kể lại thế nào."
+      },
+      {
+        "zh": "请大家慢慢地读清楚每一个声调。",
+        "pinyin": "qǐng dàjiā mànmàn de dú qīngchu měi yí gè shēngdiào.",
+        "vi": "Mọi người hãy đọc chậm và rõ từng thanh điệu."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 4.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Thêm 一 ở giữa 2 âm tiết lặp như *休息一休息 (2 âm tiết dùng ABAB: 休息休息).",
+    "comparison": {
+      "vsPattern": "看看 (1 âm tiết AA / A一A) vs 讨论讨论 (2 âm tiết ABAB)",
+      "diffVi": "Động từ 1 âm tiết mới chèn 一 hoặc 了 ở giữa (看一看, 看了看).",
+      "example": {
+        "zh": "请大家慢慢地读清楚每一个声调。",
+        "pinyin": "qǐng dàjiā mànmàn de dú qīngchu měi yí gè shēngdiào.",
+        "vi": "Mọi người hãy đọc chậm và rõ từng thanh điệu."
+      }
+    },
+    "practicePromptVi": "Đặt câu đề nghị thử một việc bằng V + V hoặc ABAB:",
+    "targetTokens": [
+      "地"
+    ],
+    "sampleAnswer": {
+      "zh": "我们来讨论讨论这个假设吧。",
+      "pinyin": "wǒmen lái tǎolùn tǎolùn zhège jiǎshè ba.",
+      "vi": "Mọi người hãy đọc chậm và rõ từng thanh điệu."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-056",
+    "familyTag": "bei_rang_topic",
+    "titleVi": "Cấu trúc chủ đề - bình luận (Topic-Comment) (mở rộng HSK 5)",
+    "patternFormula": "[Chủ đề]，我早就[bình luận]了。",
+    "hskLevel": 5,
+    "relatedGrammarIds": [
+      "gram-5-written-structures",
+      "syl-g-5-333"
+    ],
+    "situationVi": "Tiếng Trung hay đưa đối tượng được nói tới lên đầu câu làm chủ đề, không cần đại từ lặp lại phức tạp.",
+    "memorableFrameZh": "每天复习十五分钟这个习惯，我打算一直坚持下去。",
+    "memorableFramePinyin": "měi tiān fùxí shí wǔ fēnzhōng zhège xíguàn, wǒ dǎsuan yìzhí jiānchí xiàqù.",
+    "memorableFrameVi": "Thói quen mỗi ngày ôn mười lăm phút này, tôi dự định duy trì mãi về sau.",
+    "examples": [
+      {
+        "zh": "这件事，我已经跟老师沟通过了。",
+        "pinyin": "zhè jiàn shì, wǒ yǐjīng gēn lǎoshī gōutōng guò le.",
+        "vi": "Chuyện này tôi đã trao đổi với thầy rồi."
+      },
+      {
+        "zh": "每天复习十五分钟这个习惯，我打算一直坚持下去。",
+        "pinyin": "měi tiān fùxí shí wǔ fēnzhōng zhège xíguàn, wǒ dǎsuan yìzhí jiānchí xiàqù.",
+        "vi": "Thói quen mỗi ngày ôn mười lăm phút này, tôi dự định duy trì mãi về sau."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 5.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Thêm đại từ dư ở cuối câu theo tiếng Anh (sai: *这本书我看完它了 -> 这本书我看完了).",
+    "comparison": {
+      "vsPattern": "Câu chủ đề đầu câu vs Câu 把",
+      "diffVi": "Dùng câu chủ đề khi không nhấn vào chủ thể tác động làm biến đổi vật thể mà muốn bình luận về đối tượng đó.",
+      "example": {
+        "zh": "每天复习十五分钟这个习惯，我打算一直坚持下去。",
+        "pinyin": "měi tiān fùxí shí wǔ fēnzhōng zhège xíguàn, wǒ dǎsuan yìzhí jiānchí xiàqù.",
+        "vi": "Thói quen mỗi ngày ôn mười lăm phút này, tôi dự định duy trì mãi về sau."
+      }
+    },
+    "practicePromptVi": "Viết một câu đưa chủ đề lên đầu rồi nhận xét phía sau:",
+    "targetTokens": [
+      "了"
+    ],
+    "sampleAnswer": {
+      "zh": "这个科学问题，我也很感兴趣。",
+      "pinyin": "zhège kēxué wèntí, wǒ yě hěn gǎn xìngqù.",
+      "vi": "Thói quen mỗi ngày ôn mười lăm phút này, tôi dự định duy trì mãi về sau."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-057",
+    "familyTag": "de_particles",
+    "titleVi": "的、地、得 (Ba chữ de) (mở rộng HSK 6)",
+    "patternFormula": "Định ngữ + 的 + Danh từ | Trạng ngữ + 地 + Động từ | Động từ + 得 + Bổ ngữ",
+    "hskLevel": 6,
+    "relatedGrammarIds": [
+      "syl-g-6-403",
+      "syl-g-6-404"
+    ],
+    "situationVi": "Phân biệt vị trí đứng để nối phần miêu tả với danh từ hay động từ.",
+    "memorableFrameZh": "他在认真地看那本新买的词典。",
+    "memorableFramePinyin": "tā zài rènzhēn de kàn nà běn xīn mǎi de cídiǎn.",
+    "memorableFrameVi": "Anh ấy đang chăm chú đọc cuốn từ điển mới mua.",
+    "examples": [
+      {
+        "zh": "她认真地听，说得很清楚，也记住了重要的词语。",
+        "pinyin": "tā rènzhēn de tīng, shuō de hěn qīngchu, yě jì zhù le zhòngyào de cíyǔ.",
+        "vi": "Cô ấy lắng nghe một cách chăm chú, nói rất rõ ràng, và nhớ được các từ quan trọng."
+      },
+      {
+        "zh": "他在认真地看那本新买的词典。",
+        "pinyin": "tā zài rènzhēn de kàn nà běn xīn mǎi de cídiǎn.",
+        "vi": "Anh ấy đang chăm chú đọc cuốn từ điển mới mua."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 6.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Không phân biệt được đứng trước danh từ (的), trước động từ (地) hay sau động từ (得).",
+    "comparison": {
+      "vsPattern": "虽然/但是 vs 的/地/得",
+      "diffVi": "Ba chữ đồng âm nhưng chức năng hoàn toàn phụ thuộc vào từ đứng liền trước/sau.",
+      "example": {
+        "zh": "他在认真地看那本新买的词典。",
+        "pinyin": "tā zài rènzhēn de kàn nà běn xīn mǎi de cídiǎn.",
+        "vi": "Anh ấy đang chăm chú đọc cuốn từ điển mới mua."
+      }
+    },
+    "practicePromptVi": "Đặt một câu có 认真地 hoặc 说得很清楚:",
+    "targetTokens": [
+      "的",
+      "地"
+    ],
+    "sampleAnswer": {
+      "zh": "我仔细看书。 -> 我仔细地看书。",
+      "pinyin": "wǒ zǐxì kàn shū. -> wǒ zǐxì de kàn shū.",
+      "vi": "Anh ấy đang chăm chú đọc cuốn từ điển mới mua."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-058",
+    "familyTag": "le_aspect",
+    "titleVi": "了 (Trợ từ động thái và ngữ khí) (mở rộng HSK 5)",
+    "patternFormula": "Chủ ngữ + Động từ + 了 (+ Số lượng) + Tân ngữ",
+    "hskLevel": 5,
+    "relatedGrammarIds": [
+      "syl-g-5-334",
+      "syl-g-5-335"
+    ],
+    "situationVi": "Diễn đạt hành động đã hoàn thành hoặc trạng thái đã thay đổi tại mốc đang xét.",
+    "memorableFrameZh": "现在已经十一点了，我该睡觉了。",
+    "memorableFramePinyin": "xiànzài yǐjīng shí yì diǎn le, wǒ gāi shuìjiào le.",
+    "memorableFrameVi": "Bây giờ đã mười một giờ rồi, tôi nên đi ngủ rồi.",
+    "examples": [
+      {
+        "zh": "我昨天看了一篇中文故事。",
+        "pinyin": "wǒ zuótiān kàn le yī piān Zhōngwén gùshi.",
+        "vi": "Hôm qua tôi đã đọc xong một truyện tiếng Trung."
+      },
+      {
+        "zh": "现在已经十一点了，我该睡觉了。",
+        "pinyin": "xiànzài yǐjīng shí yì diǎn le, wǒ gāi shuìjiào le.",
+        "vi": "Bây giờ đã mười một giờ rồi, tôi nên đi ngủ rồi."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 5.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Nhầm 了 hoàn toàn bằng thì quá khứ kiểu tiếng Anh; phủ định việc chưa xảy ra phải dùng 没(有) + Động từ (bỏ 了).",
+    "comparison": {
+      "vsPattern": "没 + Động từ vs Động từ + 了",
+      "diffVi": "Phủ định hành động đã qua dùng 没看 chứ không viết *没看了.",
+      "example": {
+        "zh": "现在已经十一点了，我该睡觉了。",
+        "pinyin": "xiànzài yǐjīng shí yì diǎn le, wǒ gāi shuìjiào le.",
+        "vi": "Bây giờ đã mười một giờ rồi, tôi nên đi ngủ rồi."
+      }
+    },
+    "practicePromptVi": "Viết câu nói hôm qua bạn đã làm xong một việc:",
+    "targetTokens": [
+      "了"
+    ],
+    "sampleAnswer": {
+      "zh": "我昨天没买那本书。",
+      "pinyin": "wǒ zuótiān méi mǎi nà běn shū.",
+      "vi": "Bây giờ đã mười một giờ rồi, tôi nên đi ngủ rồi."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-059",
+    "familyTag": "zhe_guo",
+    "titleVi": "着 và 过 (Tiếp diễn trạng thái & từng trải) (mở rộng HSK 6)",
+    "patternFormula": "Động từ + 着 / Động từ + 过",
+    "hskLevel": 6,
+    "relatedGrammarIds": [
+      "syl-g-6-405",
+      "syl-g-6-406"
+    ],
+    "situationVi": "着 nhấn mạnh trạng thái đang duy trì; 过 nhấn mạnh trải nghiệm đã từng có trong quá khứ.",
+    "memorableFrameZh": "她笑着跟我解释了这个语法的用法。",
+    "memorableFramePinyin": "tā xiào zhe gēn wǒ jiěshì le zhège yǔfǎ de yòngfǎ.",
+    "memorableFrameVi": "Cô ấy vừa cười vừa giải thích cách dùng ngữ pháp này cho tôi.",
+    "examples": [
+      {
+        "zh": "桌子上放着两本词典，我以前用过其中一本。",
+        "pinyin": "zhuōzi shàng fàng zhe liǎng běn cídiǎn, wǒ yǐqián yòng guò qízhōng yī běn.",
+        "vi": "Trên bàn đang đặt hai cuốn từ điển, trước đây tôi từng dùng một trong số đó."
+      },
+      {
+        "zh": "她笑着跟我解释了这个语法的用法。",
+        "pinyin": "tā xiào zhe gēn wǒ jiěshì le zhège yǔfǎ de yòngfǎ.",
+        "vi": "Cô ấy vừa cười vừa giải thích cách dùng ngữ pháp này cho tôi."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 6.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Dùng 正在 cho tư thế đứng/ngồi/đặt tĩnh (dùng 放着, 坐着) hoặc nhầm 过 với 了.",
+    "comparison": {
+      "vsPattern": "着 (duy trì) vs 正在 (đang tiến hành)",
+      "diffVi": "门开着 diễn tả cửa đang ở trạng thái mở; 正在开门 là động tác đang đẩy cửa.",
+      "example": {
+        "zh": "她笑着跟我解释了这个语法的用法。",
+        "pinyin": "tā xiào zhe gēn wǒ jiěshì le zhège yǔfǎ de yòngfǎ.",
+        "vi": "Cô ấy vừa cười vừa giải thích cách dùng ngữ pháp này cho tôi."
+      }
+    },
+    "practicePromptVi": "Đặt câu dùng 放着 hoặc 去过:",
+    "targetTokens": [
+      "着",
+      "过"
+    ],
+    "sampleAnswer": {
+      "zh": "门开着呢，请进。",
+      "pinyin": "mén kāi zhe ne, qǐng jìn.",
+      "vi": "Cô ấy vừa cười vừa giải thích cách dùng ngữ pháp này cho tôi."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "gpb-060",
+    "familyTag": "shi_de",
+    "titleVi": "是……的 (Nhấn mạnh thời gian, nơi chốn, cách thức) (mở rộng HSK 6)",
+    "patternFormula": "是 + [Thời gian / Nơi chốn / Cách thức] + Động từ + 的",
+    "hskLevel": 6,
+    "relatedGrammarIds": [
+      "syl-g-6-406",
+      "syl-g-6-407"
+    ],
+    "situationVi": "Khi sự việc ĐÃ xảy ra và cả hai đều biết, dùng 是……的 để nhấn mạnh khi nào, ở đâu hoặc bằng cách nào.",
+    "memorableFrameZh": "我们是坐地铁来学校的。",
+    "memorableFramePinyin": "wǒmen shì zuò dìtiě lái xuéxiào de.",
+    "memorableFrameVi": "Chúng tôi đi tàu điện ngầm tới trường.",
+    "examples": [
+      {
+        "zh": "这本书是我昨天在网上买的。",
+        "pinyin": "zhè běn shū shì wǒ zuótiān zài wǎngshang mǎi de.",
+        "vi": "Cuốn sách này là tôi mua trên mạng hôm qua."
+      },
+      {
+        "zh": "我们是坐地铁来学校的。",
+        "pinyin": "wǒmen shì zuò dìtiě lái xuéxiào de.",
+        "vi": "Chúng tôi đi tàu điện ngầm tới trường."
+      }
+    ],
+    "variationWaysVi": [
+      "Kết hợp thêm liên từ hoặc cụm từ khóa ở cấp HSK 6.",
+      "Thử rút gọn thành hai vế ngắn rồi kể lại không nhìn mẫu."
+    ],
+    "vietnameseTrapVi": "Đặt nhầm tân ngữ sau 的 thành *买了的 hoặc bỏ sót 的 ở cuối.",
+    "comparison": {
+      "vsPattern": "了 (báo sự việc đã xảy ra) vs 是……的 (nhấn mạnh chi tiết)",
+      "diffVi": "你是怎么学的？hỏi cách thức một việc đã xong.",
+      "example": {
+        "zh": "我们是坐地铁来学校的。",
+        "pinyin": "wǒmen shì zuò dìtiě lái xuéxiào de.",
+        "vi": "Chúng tôi đi tàu điện ngầm tới trường."
+      }
+    },
+    "practicePromptVi": "Đặt câu nhấn mạnh bạn bắt đầu học tiếng Trung khi nào hoặc ở đâu:",
+    "targetTokens": [
+      "的"
+    ],
+    "sampleAnswer": {
+      "zh": "我是今年一月开始学汉语的。",
+      "pinyin": "wǒ shì jīnnián yí yuè kāishǐ xué Hànyǔ de.",
+      "vi": "Chúng tôi đi tàu điện ngầm tới trường."
+    },
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  }
+]

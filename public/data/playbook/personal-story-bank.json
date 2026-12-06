@@ -1,0 +1,4454 @@
+[
+  {
+    "id": "psb-001",
+    "categoryTag": "self",
+    "categoryLabelVi": "Bản thân",
+    "titleVi": "Giới thiệu bản thân là sinh viên thích lập trình và học ngoại ngữ",
+    "hskLevel": 2,
+    "isConfirmedUserContext": true,
+    "placeholderGuideVi": "Giữ thông tin thật của bạn (sinh viên, học tiếng Trung & tiếng Anh, thích lập trình) và điền thêm [tên/quê quán] nếu muốn.",
+    "summaryVi": "Giới thiệu bản thân là sinh viên thích lập trình và học ngoại ngữ",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "我是一名大学生。我平时喜欢编程，也喜欢学习英语和汉语。每天晚上我都会花一点时间做小练习，希望能把学到的知识用到生活中。",
+      "pinyin": "wǒ shì yī míng dàxuéshēng. wǒ píngshí xǐhuan biān chéng, yě xǐhuan xuéxí yīng yǔ hé Hànyǔ. měi tiān wǎnshang wǒ dōu huì huā yì diǎn shíjiān zuò xiǎo liànxí, xīwàng néng bǎ xué dào de zhīshi yòng dào shēnghuó zhōng.",
+      "vi": "Tôi là sinh viên đại học. Bình thường tôi thích lập trình, cũng thích học tiếng Anh và tiếng Trung. Tối nào tôi cũng dành chút thời gian luyện tập nhỏ, hy vọng dùng được kiến thức đã học vào cuộc sống."
+    },
+    "upgradedVersion": {
+      "zh": "目前我正在大学攻读本科课程，平时热衷于软件开发和跨学科阅读。对我来说，每天保持十五分钟的高质量中文输入，比周末突击背词更让人感到踏实。",
+      "pinyin": "mùqián wǒ zhèngzài dàxué gōng dú běnkē kèchéng, píngshí rè zhōng yú ruǎnjiàn kāifā hé kuà xuékē yuèdú. duì wǒ lái shuō, měi tiān bǎochí shí wǔ fēnzhōng de gāo zhìliàng Zhōngwén shūrù, bǐ zhōumò tū jī bèi cí gèng ràng rén gǎndào tāshi.",
+      "vi": "Hiện tôi đang học đại học, bình thường say mê phát triển phần mềm và đọc kiến thức liên ngành. Với tôi, duy trì mười lăm phút tiếp xúc tiếng Trung chất lượng mỗi ngày mang lại cảm giác chắc chắn hơn hẳn học dồn cuối tuần."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-002",
+    "categoryTag": "self",
+    "categoryLabelVi": "Bản thân",
+    "titleVi": "Giới thiệu bản thân là sinh viên thích lập trình và học ngoại ngữ (Biến thể trả lời khi nói nhanh / gặp khó khăn)",
+    "hskLevel": 3,
+    "isConfirmedUserContext": true,
+    "placeholderGuideVi": "Giữ thông tin thật của bạn (sinh viên, học tiếng Trung & tiếng Anh, thích lập trình) và điền thêm [tên/quê quán] nếu muốn.",
+    "summaryVi": "Giới thiệu bản thân là sinh viên thích lập trình và học ngoại ngữ",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "我是一名大学生。虽然时间不长，但是每次认真用汉语表达时，我都会慢慢多记住几个实用的句型。",
+      "pinyin": "wǒ shì yī míng dàxuéshēng. suīrán shíjiān bù zhǎng, dànshì měi cì rènzhēn yòng Hànyǔ biǎodá shí, wǒ dōu huì màn màn duō jì zhù jǐ gè shíyòng de jù xíng.",
+      "vi": "Tôi là sinh viên đại học. Dù thời gian không dài, mỗi lần nghiêm túc diễn đạt bằng tiếng Trung tôi đều nhớ thêm vài mẫu câu thực dụng."
+    },
+    "upgradedVersion": {
+      "zh": "目前我正在大学攻读本科课程，平时热衷于软件开发和跨学科阅读。对我来说，每天保持十五分钟的高质量中文输入，比周末突击背词更让人感到踏实。",
+      "pinyin": "mùqián wǒ zhèngzài dàxué gōng dú běnkē kèchéng, píngshí rè zhōng yú ruǎnjiàn kāifā hé kuà xuékē yuèdú. duì wǒ lái shuō, měi tiān bǎochí shí wǔ fēnzhōng de gāo zhìliàng Zhōngwén shūrù, bǐ zhōumò tū jī bèi cí gèng ràng rén gǎndào tāshi.",
+      "vi": "Hiện tôi đang học đại học, bình thường say mê phát triển phần mềm và đọc kiến thức liên ngành. Với tôi, duy trì mười lăm phút tiếp xúc tiếng Trung chất lượng mỗi ngày mang lại cảm giác chắc chắn hơn hẳn học dồn cuối tuần."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-003",
+    "categoryTag": "family",
+    "categoryLabelVi": "Gia đình (câu chuyện minh họa - tự sửa chi tiết)",
+    "titleVi": "Kể ngắn gọn về thói quen sinh hoạt ấm áp trong gia đình",
+    "hskLevel": 2,
+    "isConfirmedUserContext": false,
+    "placeholderGuideVi": "Câu chuyện minh họa: bạn hãy thay [số thành viên], [nghề nghiệp/thói quen của gia đình] bằng chi tiết thật của gia đình mình.",
+    "summaryVi": "Kể ngắn gọn về thói quen sinh hoạt ấm áp trong gia đình",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "我家住在[城市/家乡]。周末有空的时候，我常常跟家人一起吃晚饭，聊聊最近的学习和生活情况。虽然大家平时各忙各的，但是这顿饭让我觉得很放松。",
+      "pinyin": "wǒ jiā zhù zài [ chéngshì/jiāxiāng ]. zhōumò yǒukòng de shíhou, wǒ chángcháng gēn jiārén yìqǐ chī wǎnfàn, liáo liáo zuìjìn de xuéxí hé shēnghuó qíngkuàng. suīrán dàjiā píngshí gè máng gè de, dànshì zhè dùn fàn ràng wǒ juéde hěn fàngsōng.",
+      "vi": "Nhà tôi ở [thành phố/quê]. Cuối tuần khi rảnh, tôi thường ăn tối cùng gia đình và trò chuyện về việc học lẫn cuộc sống gần đây. Dù ngày thường ai cũng bận việc riêng, bữa cơm này luôn giúp tôi thấy rất thoải mái."
+    },
+    "upgradedVersion": {
+      "zh": "尽管平时因为学业忙碌不能天天长谈，但只要周末全家人围坐在一起做一顿家常菜，分享各自最近遇到的小事，那种踏实的归属感总能让我重新充满动力。",
+      "pinyin": "jǐnguǎn píngshí yīnwèi xué yè mánglù bù néng tiān tiān cháng tán, dàn zhǐyào zhōumò quán jiārén wéi zuò zài yìqǐ zuò yī dùn jiācháng cài, fēnxiǎng gèzì zuìjìn yùdào de xiǎo shì, nà zhǒng tāshi de guī shǔ gǎn zǒng néng ràng wǒ chóngxīn chōngmǎn dònglì.",
+      "vi": "Dù ngày thường bận học nên không thể trò chuyện lâu mỗi ngày, chỉ cần cuối tuần cả nhà quây quần nấu bữa cơm gia đình, chia sẻ chuyện nhỏ gần đây, cảm giác gắn bó vững chãi ấy luôn tiếp thêm động lực cho tôi."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-004",
+    "categoryTag": "family",
+    "categoryLabelVi": "Gia đình (câu chuyện minh họa - tự sửa chi tiết)",
+    "titleVi": "Kể ngắn gọn về thói quen sinh hoạt ấm áp trong gia đình (Biến thể trả lời khi nói nhanh / gặp khó khăn)",
+    "hskLevel": 3,
+    "isConfirmedUserContext": false,
+    "placeholderGuideVi": "Câu chuyện minh họa: bạn hãy thay [số thành viên], [nghề nghiệp/thói quen của gia đình] bằng chi tiết thật của gia đình mình.",
+    "summaryVi": "Kể ngắn gọn về thói quen sinh hoạt ấm áp trong gia đình",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "我家住在[城市/家乡]。虽然时间不长，但是每次认真用汉语表达时，我都会慢慢多记住几个实用的句型。",
+      "pinyin": "wǒ jiā zhù zài [ chéngshì/jiāxiāng ]. suīrán shíjiān bù zhǎng, dànshì měi cì rènzhēn yòng Hànyǔ biǎodá shí, wǒ dōu huì màn màn duō jì zhù jǐ gè shíyòng de jù xíng.",
+      "vi": "Nhà tôi ở [thành phố/quê]. Dù thời gian không dài, mỗi lần nghiêm túc diễn đạt bằng tiếng Trung tôi đều nhớ thêm vài mẫu câu thực dụng."
+    },
+    "upgradedVersion": {
+      "zh": "尽管平时因为学业忙碌不能天天长谈，但只要周末全家人围坐在一起做一顿家常菜，分享各自最近遇到的小事，那种踏实的归属感总能让我重新充满动力。",
+      "pinyin": "jǐnguǎn píngshí yīnwèi xué yè mánglù bù néng tiān tiān cháng tán, dàn zhǐyào zhōumò quán jiārén wéi zuò zài yìqǐ zuò yī dùn jiācháng cài, fēnxiǎng gèzì zuìjìn yùdào de xiǎo shì, nà zhǒng tāshi de guī shǔ gǎn zǒng néng ràng wǒ chóngxīn chōngmǎn dònglì.",
+      "vi": "Dù ngày thường bận học nên không thể trò chuyện lâu mỗi ngày, chỉ cần cuối tuần cả nhà quây quần nấu bữa cơm gia đình, chia sẻ chuyện nhỏ gần đây, cảm giác gắn bó vững chãi ấy luôn tiếp thêm động lực cho tôi."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-005",
+    "categoryTag": "friends",
+    "categoryLabelVi": "Bạn bè (câu chuyện minh họa - tự sửa tên bạn)",
+    "titleVi": "Kể về một người bạn cùng học hoặc cùng sở thích",
+    "hskLevel": 2,
+    "isConfirmedUserContext": false,
+    "placeholderGuideVi": "Câu chuyện minh họa: thay [tên người bạn] và [môn/sở thích chung] theo người bạn thân của bạn.",
+    "summaryVi": "Kể về một người bạn cùng học hoặc cùng sở thích",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "我有一个好朋友叫[朋友名字]。我们平时经常一起在图书馆自习，遇到难懂的题目时就会互相讨论。有这样的朋友在身边，学习变得没那么枯燥了。",
+      "pinyin": "wǒ yǒu yí gè hǎo péngyou jiào [ péngyou míngzi ]. wǒmen píngshí jīngcháng yìqǐ zài túshūguǎn zìxí, yùdào nán dǒng de tímù shí jiù huì hùxiāng tǎolùn. yǒu zhèyàng de péngyou zài shēnbiān, xuéxí biàn dé méi nàme kūzào le.",
+      "vi": "Tôi có một người bạn thân tên là [tên bạn]. Ngày thường chúng tôi hay tự học cùng nhau ở thư viện, gặp câu khó lại cùng trao đổi. Có người bạn như vậy bên cạnh, việc học trở nên đỡ khô khan hơn nhiều."
+    },
+    "upgradedVersion": {
+      "zh": "真正合拍的朋友不需要每天都在一起，但每次当我在技术项目或学习计划里钻牛角尖时，他总能用几句冷静的提问帮我换个角度看问题。",
+      "pinyin": "zhēnzhèng hé pāi de péngyou bù xūyào měitiān dōu zài yìqǐ, dàn měi cì dāng wǒ zài jìshù xiàngmù huò xuéxí jìhuà lǐ zuān niú jiǎo jiān shí, tā zǒng néng yòng jǐ jù lěngjìng de tíwèn bāng wǒ huàn gè jiǎodù kàn wèntí.",
+      "vi": "Người bạn thật sự ăn ý không cần ngày nào cũng kè kè bên cạnh, nhưng mỗi khi tôi bị sa lầy trong dự án kỹ thuật hay kế hoạch học tập, cậu ấy luôn biết đặt vài câu hỏi bình tĩnh giúp tôi đổi góc nhìn."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-006",
+    "categoryTag": "friends",
+    "categoryLabelVi": "Bạn bè (câu chuyện minh họa - tự sửa tên bạn)",
+    "titleVi": "Kể về một người bạn cùng học hoặc cùng sở thích (Biến thể trả lời khi nói nhanh / gặp khó khăn)",
+    "hskLevel": 3,
+    "isConfirmedUserContext": false,
+    "placeholderGuideVi": "Câu chuyện minh họa: thay [tên người bạn] và [môn/sở thích chung] theo người bạn thân của bạn.",
+    "summaryVi": "Kể về một người bạn cùng học hoặc cùng sở thích",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "我有一个好朋友叫[朋友名字]。虽然时间不长，但是每次认真用汉语表达时，我都会慢慢多记住几个实用的句型。",
+      "pinyin": "wǒ yǒu yí gè hǎo péngyou jiào [ péngyou míngzi ]. suīrán shíjiān bù zhǎng, dànshì měi cì rènzhēn yòng Hànyǔ biǎodá shí, wǒ dōu huì màn màn duō jì zhù jǐ gè shíyòng de jù xíng.",
+      "vi": "Tôi có một người bạn thân tên là [tên bạn]. Dù thời gian không dài, mỗi lần nghiêm túc diễn đạt bằng tiếng Trung tôi đều nhớ thêm vài mẫu câu thực dụng."
+    },
+    "upgradedVersion": {
+      "zh": "真正合拍的朋友不需要每天都在一起，但每次当我在技术项目或学习计划里钻牛角尖时，他总能用几句冷静的提问帮我换个角度看问题。",
+      "pinyin": "zhēnzhèng hé pāi de péngyou bù xūyào měitiān dōu zài yìqǐ, dàn měi cì dāng wǒ zài jìshù xiàngmù huò xuéxí jìhuà lǐ zuān niú jiǎo jiān shí, tā zǒng néng yòng jǐ jù lěngjìng de tíwèn bāng wǒ huàn gè jiǎodù kàn wèntí.",
+      "vi": "Người bạn thật sự ăn ý không cần ngày nào cũng kè kè bên cạnh, nhưng mỗi khi tôi bị sa lầy trong dự án kỹ thuật hay kế hoạch học tập, cậu ấy luôn biết đặt vài câu hỏi bình tĩnh giúp tôi đổi góc nhìn."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-007",
+    "categoryTag": "university",
+    "categoryLabelVi": "Trường đại học",
+    "titleVi": "Miêu tả môi trường học tập tại trường đại học và thói quen tự học",
+    "hskLevel": 2,
+    "isConfirmedUserContext": true,
+    "placeholderGuideVi": "Dựa trên bối cảnh sinh viên của bạn; bổ sung tên trường hoặc tòa nhà quen thuộc nếu muốn.",
+    "summaryVi": "Miêu tả môi trường học tập tại trường đại học và thói quen tự học",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "我的大学校园很安静，我最常去的地方是图书馆和教学楼旁边的树荫长椅。课间的时候，我喜欢拿出手机复习几个刚学过的汉字。",
+      "pinyin": "wǒ de dàxué xiàoyuán hěn ānjìng, wǒ zuì cháng qù de dìfang shì túshūguǎn hé jiàoxué lóu pángbiān de shù yīn zhǎng yǐ. kè jiān de shíhou, wǒ xǐhuan ná chū shǒujī fùxí jǐ gè gāng xué guò de Hànzì.",
+      "vi": "Khuôn viên trường đại học của tôi rất yên tĩnh, nơi tôi hay đến nhất là thư viện và ghế dài dưới bóng cây cạnh giảng đường. Giữa giờ giải lao, tôi thích lấy điện thoại ra ôn vài chữ Hán vừa học."
+    },
+    "upgradedVersion": {
+      "zh": "大学校园最吸引我的地方在于随处可见的探索氛围。无论是实验室里讨论方案的同学，还是图书馆里认真整理笔记的身影，都在无形中提醒我要保持好奇心。",
+      "pinyin": "dàxué xiàoyuán zuì xīyǐn wǒ de dìfang zàiyú suí chù kějiàn de tànsuǒ fēnwéi. wúlùn shì shíyànshì lǐ tǎolùn fāng’àn de tóngxué, háishì túshūguǎn lǐ rènzhēn zhěnglǐ bǐjì de shēn yǐng, dōu zài wú xíng zhōng tíxǐng wǒ yào bǎochí hàoqí xīn.",
+      "vi": "Điều thu hút tôi nhất ở đại học là bầu không khí khám phá hiện diện khắp nơi. Dù là các bạn thảo luận phương án trong phòng thí nghiệm hay dáng người chăm chú ghi chép ở thư viện đều âm thầm nhắc tôi giữ trí tò mò."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-008",
+    "categoryTag": "university",
+    "categoryLabelVi": "Trường đại học",
+    "titleVi": "Miêu tả môi trường học tập tại trường đại học và thói quen tự học (Biến thể trả lời khi nói nhanh / gặp khó khăn)",
+    "hskLevel": 3,
+    "isConfirmedUserContext": true,
+    "placeholderGuideVi": "Dựa trên bối cảnh sinh viên của bạn; bổ sung tên trường hoặc tòa nhà quen thuộc nếu muốn.",
+    "summaryVi": "Miêu tả môi trường học tập tại trường đại học và thói quen tự học",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "我的大学校园很安静，我最常去的地方是图书馆和教学楼旁边的树荫长椅。虽然时间不长，但是每次认真用汉语表达时，我都会慢慢多记住几个实用的句型。",
+      "pinyin": "wǒ de dàxué xiàoyuán hěn ānjìng, wǒ zuì cháng qù de dìfang shì túshūguǎn hé jiàoxué lóu pángbiān de shù yīn zhǎng yǐ. suīrán shíjiān bù zhǎng, dànshì měi cì rènzhēn yòng Hànyǔ biǎodá shí, wǒ dōu huì màn màn duō jì zhù jǐ gè shíyòng de jù xíng.",
+      "vi": "Khuôn viên trường đại học của tôi rất yên tĩnh, nơi tôi hay đến nhất là thư viện và ghế dài dưới bóng cây cạnh giảng đường. Dù thời gian không dài, mỗi lần nghiêm túc diễn đạt bằng tiếng Trung tôi đều nhớ thêm vài mẫu câu thực dụng."
+    },
+    "upgradedVersion": {
+      "zh": "大学校园最吸引我的地方在于随处可见的探索氛围。无论是实验室里讨论方案的同学，还是图书馆里认真整理笔记的身影，都在无形中提醒我要保持好奇心。",
+      "pinyin": "dàxué xiàoyuán zuì xīyǐn wǒ de dìfang zàiyú suí chù kějiàn de tànsuǒ fēnwéi. wúlùn shì shíyànshì lǐ tǎolùn fāng’àn de tóngxué, háishì túshūguǎn lǐ rènzhēn zhěnglǐ bǐjì de shēn yǐng, dōu zài wú xíng zhōng tíxǐng wǒ yào bǎochí hàoqí xīn.",
+      "vi": "Điều thu hút tôi nhất ở đại học là bầu không khí khám phá hiện diện khắp nơi. Dù là các bạn thảo luận phương án trong phòng thí nghiệm hay dáng người chăm chú ghi chép ở thư viện đều âm thầm nhắc tôi giữ trí tò mò."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-009",
+    "categoryTag": "studying",
+    "categoryLabelVi": "Việc học đại học",
+    "titleVi": "Chia sẻ cách sắp xếp việc học hiệu quả mỗi ngày",
+    "hskLevel": 2,
+    "isConfirmedUserContext": true,
+    "placeholderGuideVi": "Dựa trên trải nghiệm học tập thật: kết hợp chuyên ngành và tự học hằng ngày.",
+    "summaryVi": "Chia sẻ cách sắp xếp việc học hiệu quả mỗi ngày",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "这个学期我的专业课不少，所以我习惯把每天的任务分成小块。早上精神好的时候学新概念，晚上睡前用十分钟做回顾。",
+      "pinyin": "zhège xuéqī wǒ de zhuānyè kè bù shǎo, suǒyǐ wǒ xíguàn bǎ měi tiān de rènwu fēn chéng xiǎo kuài. zǎoshang jīngshen hǎo de shíhou xué xīn gàiniàn, wǎnshang shuì qián yòng shífēn zhōng zuò huígù.",
+      "vi": "Học kỳ này môn chuyên ngành của tôi khá nhiều, nên tôi quen chia nhiệm vụ mỗi ngày thành từng phần nhỏ. Buổi sáng đầu óc tỉnh táo thì học khái niệm mới, tối trước khi ngủ dành mười phút ôn lại."
+    },
+    "upgradedVersion": {
+      "zh": "面对高强度的专业课和长期的外语目标，我发现最可靠的策略不是制订过满的计划，而是确保哪怕最忙的日子也能守住五分钟的核心复习线。",
+      "pinyin": "miànduì gāo qiángdù de zhuānyè kè hé chángqī de wàiyǔ mùbiāo, wǒ fāxiàn zuì kěkào de cèlüè bú shì zhìdìng guò mǎn de jìhuà, ér shì quèbǎo nǎpà zuì máng de rìzi yě néng shǒu zhù wǔ fēnzhōng de héxīn fùxí xiàn.",
+      "vi": "Trước khối lượng môn chuyên ngành nặng và mục tiêu ngoại ngữ dài hạn, tôi nhận ra chiến lược đáng tin nhất không phải lập lịch dày đặc, mà là bảo đảm ngay cả ngày bận nhất cũng giữ được mốc ôn cốt lõi năm phút."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-010",
+    "categoryTag": "studying",
+    "categoryLabelVi": "Việc học đại học",
+    "titleVi": "Chia sẻ cách sắp xếp việc học hiệu quả mỗi ngày (Biến thể trả lời khi nói nhanh / gặp khó khăn)",
+    "hskLevel": 3,
+    "isConfirmedUserContext": true,
+    "placeholderGuideVi": "Dựa trên trải nghiệm học tập thật: kết hợp chuyên ngành và tự học hằng ngày.",
+    "summaryVi": "Chia sẻ cách sắp xếp việc học hiệu quả mỗi ngày",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "这个学期我的专业课不少，所以我习惯把每天的任务分成小块。虽然时间不长，但是每次认真用汉语表达时，我都会慢慢多记住几个实用的句型。",
+      "pinyin": "zhège xuéqī wǒ de zhuānyè kè bù shǎo, suǒyǐ wǒ xíguàn bǎ měi tiān de rènwu fēn chéng xiǎo kuài. suīrán shíjiān bù zhǎng, dànshì měi cì rènzhēn yòng Hànyǔ biǎodá shí, wǒ dōu huì màn màn duō jì zhù jǐ gè shíyòng de jù xíng.",
+      "vi": "Học kỳ này môn chuyên ngành của tôi khá nhiều, nên tôi quen chia nhiệm vụ mỗi ngày thành từng phần nhỏ. Dù thời gian không dài, mỗi lần nghiêm túc diễn đạt bằng tiếng Trung tôi đều nhớ thêm vài mẫu câu thực dụng."
+    },
+    "upgradedVersion": {
+      "zh": "面对高强度的专业课和长期的外语目标，我发现最可靠的策略不是制订过满的计划，而是确保哪怕最忙的日子也能守住五分钟的核心复习线。",
+      "pinyin": "miànduì gāo qiángdù de zhuānyè kè hé chángqī de wàiyǔ mùbiāo, wǒ fāxiàn zuì kěkào de cèlüè bú shì zhìdìng guò mǎn de jìhuà, ér shì quèbǎo nǎpà zuì máng de rìzi yě néng shǒu zhù wǔ fēnzhōng de héxīn fùxí xiàn.",
+      "vi": "Trước khối lượng môn chuyên ngành nặng và mục tiêu ngoại ngữ dài hạn, tôi nhận ra chiến lược đáng tin nhất không phải lập lịch dày đặc, mà là bảo đảm ngay cả ngày bận nhất cũng giữ được mốc ôn cốt lõi năm phút."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-011",
+    "categoryTag": "daily_life",
+    "categoryLabelVi": "Cuộc sống hằng ngày",
+    "titleVi": "Một ngày điển hình của sinh viên bận rộn nhưng có nhịp điệu",
+    "hskLevel": 1,
+    "isConfirmedUserContext": true,
+    "placeholderGuideVi": "Có thể thay [thời gian thức dậy] và [món ăn quen thuộc] cho khớp nhịp sinh hoạt của bạn.",
+    "summaryVi": "Một ngày điển hình của sinh viên bận rộn nhưng có nhịp điệu",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "我每天早上七点起床，吃过早饭就去上课。下午没课的时候，我会在电脑前看资料或者练习中文。晚上散步半个小时以后，我就早点休息。",
+      "pinyin": "wǒ měi tiān zǎoshang qī diǎn qǐchuáng, chī guò zǎofàn jiù qù shàngkè. xiàwǔ méi kè de shíhou, wǒ huì zài diànnǎo qián kàn zīliào huòzhě liànxí Zhōngwén. wǎnshang sànbù bàn gè xiǎoshí yǐhòu, wǒ jiù zǎo diǎn xiūxi.",
+      "vi": "Sáng nào tôi cũng dậy lúc bảy giờ, ăn sáng xong rồi đi học. Buổi chiều không có tiết tôi ngồi trước máy tính xem tài liệu hoặc luyện tiếng Trung. Tối đi bộ nửa tiếng xong tôi nghỉ ngơi sớm."
+    },
+    "upgradedVersion": {
+      "zh": "在看似重复的日常作息里，我慢慢找到了让效率保持稳定的小秘密：上午专注完成需要深度思考的编程任务，傍晚则切换成轻松的语言输入和散步。",
+      "pinyin": "zài kànsì chóngfù de rìcháng zuò xī lǐ, wǒ màn màn zhǎo dào le ràng xiàolǜ bǎochí wěndìng de xiǎo mìmì: shàngwǔ zhuānzhù wánchéng xūyào shēndù sīkǎo de biān chéng rènwu, bàngwǎn zé qiè huàn chéng qīngsōng de yǔyán shūrù hé sànbù.",
+      "vi": "Trong lịch sinh hoạt tưởng chừng lặp lại mỗi ngày, tôi dần tìm thấy bí quyết giữ hiệu suất ổn định: buổi sáng tập trung giải quyết việc lập trình đòi hỏi suy nghĩ sâu, chiều tối chuyển sang tiếp xúc ngôn ngữ nhẹ nhàng và đi bộ."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-012",
+    "categoryTag": "daily_life",
+    "categoryLabelVi": "Cuộc sống hằng ngày",
+    "titleVi": "Một ngày điển hình của sinh viên bận rộn nhưng có nhịp điệu (Biến thể trả lời khi nói nhanh / gặp khó khăn)",
+    "hskLevel": 2,
+    "isConfirmedUserContext": true,
+    "placeholderGuideVi": "Có thể thay [thời gian thức dậy] và [món ăn quen thuộc] cho khớp nhịp sinh hoạt của bạn.",
+    "summaryVi": "Một ngày điển hình của sinh viên bận rộn nhưng có nhịp điệu",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "我每天早上七点起床，吃过早饭就去上课。虽然时间不长，但是每次认真用汉语表达时，我都会慢慢多记住几个实用的句型。",
+      "pinyin": "wǒ měi tiān zǎoshang qī diǎn qǐchuáng, chī guò zǎofàn jiù qù shàngkè. suīrán shíjiān bù zhǎng, dànshì měi cì rènzhēn yòng Hànyǔ biǎodá shí, wǒ dōu huì màn màn duō jì zhù jǐ gè shíyòng de jù xíng.",
+      "vi": "Sáng nào tôi cũng dậy lúc bảy giờ, ăn sáng xong rồi đi học. Dù thời gian không dài, mỗi lần nghiêm túc diễn đạt bằng tiếng Trung tôi đều nhớ thêm vài mẫu câu thực dụng."
+    },
+    "upgradedVersion": {
+      "zh": "在看似重复的日常作息里，我慢慢找到了让效率保持稳定的小秘密：上午专注完成需要深度思考的编程任务，傍晚则切换成轻松的语言输入和散步。",
+      "pinyin": "zài kànsì chóngfù de rìcháng zuò xī lǐ, wǒ màn màn zhǎo dào le ràng xiàolǜ bǎochí wěndìng de xiǎo mìmì: shàngwǔ zhuānzhù wánchéng xūyào shēndù sīkǎo de biān chéng rènwu, bàngwǎn zé qiè huàn chéng qīngsōng de yǔyán shūrù hé sànbù.",
+      "vi": "Trong lịch sinh hoạt tưởng chừng lặp lại mỗi ngày, tôi dần tìm thấy bí quyết giữ hiệu suất ổn định: buổi sáng tập trung giải quyết việc lập trình đòi hỏi suy nghĩ sâu, chiều tối chuyển sang tiếp xúc ngôn ngữ nhẹ nhàng và đi bộ."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-013",
+    "categoryTag": "hobby",
+    "categoryLabelVi": "Sở thích cá nhân",
+    "titleVi": "Nói về sở thích kết hợp công nghệ và khám phá tri thức",
+    "hskLevel": 2,
+    "isConfirmedUserContext": true,
+    "placeholderGuideVi": "Phản ánh trực tiếp sở thích lập trình, đọc hiểu và khám phá kiến thức.",
+    "summaryVi": "Nói về sở thích kết hợp công nghệ và khám phá tri thức",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "我对编程和探索科学知识特别感兴趣。每当搞懂一个原本看不懂的原理，或者用代码写出一个顺手的小工具时，我都觉得特别开心。",
+      "pinyin": "wǒ duì biān chéng hé tànsuǒ kēxué zhīshi tèbié gǎn xìngqù. měi dāng gǎo dǒng yí gè yuánběn kàn bù dǒng de yuánlǐ, huòzhě yòng dài mǎ xiě chū yí gè shùn shǒu de xiǎo gōngjù shí, wǒ dōu juéde tèbié kāixīn.",
+      "vi": "Tôi đặc biệt hứng thú với lập trình và khám phá kiến thức khoa học. Mỗi lần hiểu thông một nguyên lý vốn không rõ, hoặc viết được công cụ nhỏ tiện tay bằng mã, tôi đều thấy rất vui."
+    },
+    "upgradedVersion": {
+      "zh": "与其说编程和阅读是两项孤立的爱好，不如说它们都在满足我对世界如何运作的好奇心：写程序验证想法，阅读帮我看见更广阔的知识图景。",
+      "pinyin": "yǔqí shuō biān chéng hé yuèdú shì liǎng xiàng gū lì de àihào, bùrú shuō tāmen dōu zài mǎnzú wǒ duì shìjiè rúhé yùn zuò de hàoqí xīn: xiě chéngxù yànzhèng xiǎngfǎ, yuèdú bāng wǒ kànjiàn gèng guǎngkuò de zhīshi tú jǐng.",
+      "vi": "Thay vì gọi lập trình và đọc hiểu là hai sở thích tách rời, cả hai đều đang thỏa mãn trí tò mò của tôi về cách thế giới vận hành: viết chương trình để kiểm chứng ý tưởng, đọc sách giúp thấy bức tranh tri thức rộng hơn."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-014",
+    "categoryTag": "hobby",
+    "categoryLabelVi": "Sở thích cá nhân",
+    "titleVi": "Nói về sở thích kết hợp công nghệ và khám phá tri thức (Biến thể trả lời khi nói nhanh / gặp khó khăn)",
+    "hskLevel": 3,
+    "isConfirmedUserContext": true,
+    "placeholderGuideVi": "Phản ánh trực tiếp sở thích lập trình, đọc hiểu và khám phá kiến thức.",
+    "summaryVi": "Nói về sở thích kết hợp công nghệ và khám phá tri thức",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "我对编程和探索科学知识特别感兴趣。虽然时间不长，但是每次认真用汉语表达时，我都会慢慢多记住几个实用的句型。",
+      "pinyin": "wǒ duì biān chéng hé tànsuǒ kēxué zhīshi tèbié gǎn xìngqù. suīrán shíjiān bù zhǎng, dànshì měi cì rènzhēn yòng Hànyǔ biǎodá shí, wǒ dōu huì màn màn duō jì zhù jǐ gè shíyòng de jù xíng.",
+      "vi": "Tôi đặc biệt hứng thú với lập trình và khám phá kiến thức khoa học. Dù thời gian không dài, mỗi lần nghiêm túc diễn đạt bằng tiếng Trung tôi đều nhớ thêm vài mẫu câu thực dụng."
+    },
+    "upgradedVersion": {
+      "zh": "与其说编程和阅读是两项孤立的爱好，不如说它们都在满足我对世界如何运作的好奇心：写程序验证想法，阅读帮我看见更广阔的知识图景。",
+      "pinyin": "yǔqí shuō biān chéng hé yuèdú shì liǎng xiàng gū lì de àihào, bùrú shuō tāmen dōu zài mǎnzú wǒ duì shìjiè rúhé yùn zuò de hàoqí xīn: xiě chéngxù yànzhèng xiǎngfǎ, yuèdú bāng wǒ kànjiàn gèng guǎngkuò de zhīshi tú jǐng.",
+      "vi": "Thay vì gọi lập trình và đọc hiểu là hai sở thích tách rời, cả hai đều đang thỏa mãn trí tò mò của tôi về cách thế giới vận hành: viết chương trình để kiểm chứng ý tưởng, đọc sách giúp thấy bức tranh tri thức rộng hơn."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-015",
+    "categoryTag": "coding",
+    "categoryLabelVi": "Lập trình & phần mềm",
+    "titleVi": "Câu chuyện về niềm vui lập trình và giải quyết lỗi",
+    "hskLevel": 2,
+    "isConfirmedUserContext": true,
+    "placeholderGuideVi": "Khung đúng bối cảnh bạn yêu thích lập trình và phát triển dự án cá nhân.",
+    "summaryVi": "Câu chuyện về niềm vui lập trình và giải quyết lỗi",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "我是一名大学生。我平时喜欢编程，也喜欢学习新的知识。我做过一些自己的小项目。虽然有时候会遇到困难，但是解决问题以后，我觉得很有成就感。",
+      "pinyin": "wǒ shì yī míng dàxuéshēng. wǒ píngshí xǐhuan biān chéng, yě xǐhuan xuéxí xīn de zhīshi. wǒ zuò guò yìxiē zìjǐ de xiǎo xiàngmù. suīrán yǒushí hòu huì yùdào kùnnan, dànshì jiějué wèntí yǐhòu, wǒ juéde hěn yǒu chéngjiù gǎn.",
+      "vi": "Tôi là sinh viên đại học. Bình thường tôi thích lập trình, cũng thích học kiến thức mới. Tôi từng làm một số dự án nhỏ của riêng mình. Dù đôi lúc gặp khó khăn, nhưng sau khi giải quyết được vấn đề, tôi thấy rất có cảm giác thành tựu."
+    },
+    "upgradedVersion": {
+      "zh": "刚开始写个人软件项目时，我经常因为一个小错误卡住一两个小时。后来我学会了把大问题拆成最小步骤逐个验证，不仅代码更稳定，连带着分析学习问题的耐心也变强了。",
+      "pinyin": "gāng kāishǐ xiě gèrén ruǎnjiàn xiàngmù shí, wǒ jīngcháng yīnwèi yí gè xiǎo cuòwù kǎ zhù yī liǎng gè xiǎoshí. hòulái wǒ xuéhuì le bǎ dà wèntí chāi chéng zuì xiǎo bùzhòu zhú gè yànzhèng, bùjǐn dài mǎ gèng wěndìng, lián dài zhe fēnxī xuéxí wèntí de nàixīn yě biàn qiáng le.",
+      "vi": "Khi mới viết dự án phần mềm cá nhân, tôi hay bị kẹt một hai tiếng chỉ vì một lỗi nhỏ. Sau này tôi học cách tách vấn đề lớn thành bước nhỏ nhất để kiểm chứng dần, không chỉ mã ổn hơn mà sự kiên nhẫn phân tích bài học cũng tăng theo."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-016",
+    "categoryTag": "coding",
+    "categoryLabelVi": "Lập trình & phần mềm",
+    "titleVi": "Câu chuyện về niềm vui lập trình và giải quyết lỗi (Biến thể trả lời khi nói nhanh / gặp khó khăn)",
+    "hskLevel": 3,
+    "isConfirmedUserContext": true,
+    "placeholderGuideVi": "Khung đúng bối cảnh bạn yêu thích lập trình và phát triển dự án cá nhân.",
+    "summaryVi": "Câu chuyện về niềm vui lập trình và giải quyết lỗi",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "我是一名大学生。虽然时间不长，但是每次认真用汉语表达时，我都会慢慢多记住几个实用的句型。",
+      "pinyin": "wǒ shì yī míng dàxuéshēng. suīrán shíjiān bù zhǎng, dànshì měi cì rènzhēn yòng Hànyǔ biǎodá shí, wǒ dōu huì màn màn duō jì zhù jǐ gè shíyòng de jù xíng.",
+      "vi": "Tôi là sinh viên đại học. Dù thời gian không dài, mỗi lần nghiêm túc diễn đạt bằng tiếng Trung tôi đều nhớ thêm vài mẫu câu thực dụng."
+    },
+    "upgradedVersion": {
+      "zh": "刚开始写个人软件项目时，我经常因为一个小错误卡住一两个小时。后来我学会了把大问题拆成最小步骤逐个验证，不仅代码更稳定，连带着分析学习问题的耐心也变强了。",
+      "pinyin": "gāng kāishǐ xiě gèrén ruǎnjiàn xiàngmù shí, wǒ jīngcháng yīnwèi yí gè xiǎo cuòwù kǎ zhù yī liǎng gè xiǎoshí. hòulái wǒ xuéhuì le bǎ dà wèntí chāi chéng zuì xiǎo bùzhòu zhú gè yànzhèng, bùjǐn dài mǎ gèng wěndìng, lián dài zhe fēnxī xuéxí wèntí de nàixīn yě biàn qiáng le.",
+      "vi": "Khi mới viết dự án phần mềm cá nhân, tôi hay bị kẹt một hai tiếng chỉ vì một lỗi nhỏ. Sau này tôi học cách tách vấn đề lớn thành bước nhỏ nhất để kiểm chứng dần, không chỉ mã ổn hơn mà sự kiên nhẫn phân tích bài học cũng tăng theo."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-017",
+    "categoryTag": "technology",
+    "categoryLabelVi": "Công nghệ & AI",
+    "titleVi": "Cách tận dụng công nghệ hỗ trợ việc tự học một cách chủ động",
+    "hskLevel": 3,
+    "isConfirmedUserContext": true,
+    "placeholderGuideVi": "Trình bày góc nhìn thực dụng về công nghệ hỗ trợ học tập.",
+    "summaryVi": "Cách tận dụng công nghệ hỗ trợ việc tự học một cách chủ động",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "我平时经常使用电脑和手机辅助学习。不过我也提醒自己，工具再聪明也只是帮手，真正理解意思和张口表达还是得靠自己练习。",
+      "pinyin": "wǒ píngshí jīngcháng shǐyòng diànnǎo hé shǒujī fǔzhù xuéxí. búguò wǒ yě tíxǐng zìjǐ, gōngjù zài cōngmíng yě zhǐshì bāng shǒu, zhēnzhèng lǐjiě yìsi hé zhāng kǒu biǎodá háishì dé kào zìjǐ liànxí.",
+      "vi": "Bình thường tôi hay dùng máy tính và điện thoại hỗ trợ việc học. Nhưng tôi cũng tự nhắc mình, công cụ thông minh đến đâu cũng chỉ là trợ thủ, hiểu thật sự và mở miệng diễn đạt vẫn phải dựa vào tự luyện."
+    },
+    "upgradedVersion": {
+      "zh": "技术最迷人的价值在于降低反复试错的门槛。比如把复杂的语法现象做成清晰的对比图和错题复习卡，能帮我们把宝贵的精力留给真正的阅读与交流。",
+      "pinyin": "jìshù zuì mírén de jiàzhí zàiyú jiàngdī fǎnfù shì cuò de mén kǎn. bǐrú bǎ fùzá de yǔfǎ xiànxiàng zuò chéng qīngxī de duìbǐ tú hé cuò tí fùxí kǎ, néng bāng wǒmen bǎ bǎoguì de jīnglì liú gěi zhēnzhèng de yuèdú yǔ jiāoliú.",
+      "vi": "Giá trị cuốn hút nhất của công nghệ nằm ở việc hạ thấp rào cản thử sai lặp lại. Chẳng hạn biến hiện tượng ngữ pháp phức tạp thành sơ đồ so sánh và thẻ ôn lỗi rõ ràng giúp ta dành sức cho việc đọc và giao tiếp thật."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-018",
+    "categoryTag": "technology",
+    "categoryLabelVi": "Công nghệ & AI",
+    "titleVi": "Cách tận dụng công nghệ hỗ trợ việc tự học một cách chủ động (Biến thể trả lời khi nói nhanh / gặp khó khăn)",
+    "hskLevel": 4,
+    "isConfirmedUserContext": true,
+    "placeholderGuideVi": "Trình bày góc nhìn thực dụng về công nghệ hỗ trợ học tập.",
+    "summaryVi": "Cách tận dụng công nghệ hỗ trợ việc tự học một cách chủ động",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "我平时经常使用电脑和手机辅助学习。虽然时间不长，但是每次认真用汉语表达时，我都会慢慢多记住几个实用的句型。",
+      "pinyin": "wǒ píngshí jīngcháng shǐyòng diànnǎo hé shǒujī fǔzhù xuéxí. suīrán shíjiān bù zhǎng, dànshì měi cì rènzhēn yòng Hànyǔ biǎodá shí, wǒ dōu huì màn màn duō jì zhù jǐ gè shíyòng de jù xíng.",
+      "vi": "Bình thường tôi hay dùng máy tính và điện thoại hỗ trợ việc học. Dù thời gian không dài, mỗi lần nghiêm túc diễn đạt bằng tiếng Trung tôi đều nhớ thêm vài mẫu câu thực dụng."
+    },
+    "upgradedVersion": {
+      "zh": "技术最迷人的价值在于降低反复试错的门槛。比如把复杂的语法现象做成清晰的对比图和错题复习卡，能帮我们把宝贵的精力留给真正的阅读与交流。",
+      "pinyin": "jìshù zuì mírén de jiàzhí zàiyú jiàngdī fǎnfù shì cuò de mén kǎn. bǐrú bǎ fùzá de yǔfǎ xiànxiàng zuò chéng qīngxī de duìbǐ tú hé cuò tí fùxí kǎ, néng bāng wǒmen bǎ bǎoguì de jīnglì liú gěi zhēnzhèng de yuèdú yǔ jiāoliú.",
+      "vi": "Giá trị cuốn hút nhất của công nghệ nằm ở việc hạ thấp rào cản thử sai lặp lại. Chẳng hạn biến hiện tượng ngữ pháp phức tạp thành sơ đồ so sánh và thẻ ôn lỗi rõ ràng giúp ta dành sức cho việc đọc và giao tiếp thật."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-019",
+    "categoryTag": "language_learning",
+    "categoryLabelVi": "Học ngoại ngữ (Tiếng Trung & Tiếng Anh)",
+    "titleVi": "Quá trình học tiếng Trung và tiếng Anh song song",
+    "hskLevel": 2,
+    "isConfirmedUserContext": true,
+    "placeholderGuideVi": "Khớp mục tiêu từ HSK 2 lên HSK 6, chuyển từ dịch từng chữ sang hiểu ngữ cảnh.",
+    "summaryVi": "Quá trình học tiếng Trung và tiếng Anh song song",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "我现在同时学英语和汉语。刚开始看汉字时，我总要先查拼音再翻成越南语；最近我试着先结合句子上下文理解大意，发现记得比以前牢多了。",
+      "pinyin": "wǒ xiànzài tóngshí xué yīng yǔ hé Hànyǔ. gāng kāishǐ kàn Hànzì shí, wǒ zǒng yào xiān chá pīnyīn zài fān chéng yuè nán yǔ; zuìjìn wǒ shì zhe xiān jiéhé jùzi shàngxià wén lǐjiě dà yì, fāxiàn jìde bǐ yǐqián láo duō le.",
+      "vi": "Hiện tại tôi học song song tiếng Anh và tiếng Trung. Mới đầu nhìn chữ Hán tôi luôn phải tra pinyin rồi dịch sang tiếng Việt; gần đây tôi thử hiểu đại ý qua ngữ cảnh câu trước, thấy nhớ chắc hơn trước nhiều."
+    },
+    "upgradedVersion": {
+      "zh": "学两门外语久了以后，我发现最容易让人产生挫败感的不是单词数量，而是总是用母语逐字对应。当我开始直接去记常用词块和例句情境时，阅读终于流畅起来了。",
+      "pinyin": "xué liǎng mén wàiyǔ jiǔ le yǐhòu, wǒ fāxiàn zuì róngyì ràng rén chǎnshēng cuò bài gǎn de bú shì dān cí shùliàng, ér shì zǒngshì yòng mǔyǔ zhú zì duìyìng. dāng wǒ kāishǐ zhíjiē qù jì chángyòng cí kuài hé lì jù qíng jìng shí, yuèdú zhōngyú liú chàng qǐlái le.",
+      "vi": "Học hai ngoại ngữ lâu dần, tôi nhận ra thứ dễ gây nản nhất không phải số lượng từ vựng mà là thói quen ghép từng chữ theo tiếng mẹ đẻ. Khi bắt đầu nhớ thẳng cụm nghĩa và tình huống câu ví dụ, việc đọc cuối cùng cũng trôi chảy hơn."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-020",
+    "categoryTag": "language_learning",
+    "categoryLabelVi": "Học ngoại ngữ (Tiếng Trung & Tiếng Anh)",
+    "titleVi": "Quá trình học tiếng Trung và tiếng Anh song song (Biến thể trả lời khi nói nhanh / gặp khó khăn)",
+    "hskLevel": 3,
+    "isConfirmedUserContext": true,
+    "placeholderGuideVi": "Khớp mục tiêu từ HSK 2 lên HSK 6, chuyển từ dịch từng chữ sang hiểu ngữ cảnh.",
+    "summaryVi": "Quá trình học tiếng Trung và tiếng Anh song song",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "我现在同时学英语和汉语。虽然时间不长，但是每次认真用汉语表达时，我都会慢慢多记住几个实用的句型。",
+      "pinyin": "wǒ xiànzài tóngshí xué yīng yǔ hé Hànyǔ. suīrán shíjiān bù zhǎng, dànshì měi cì rènzhēn yòng Hànyǔ biǎodá shí, wǒ dōu huì màn màn duō jì zhù jǐ gè shíyòng de jù xíng.",
+      "vi": "Hiện tại tôi học song song tiếng Anh và tiếng Trung. Dù thời gian không dài, mỗi lần nghiêm túc diễn đạt bằng tiếng Trung tôi đều nhớ thêm vài mẫu câu thực dụng."
+    },
+    "upgradedVersion": {
+      "zh": "学两门外语久了以后，我发现最容易让人产生挫败感的不是单词数量，而是总是用母语逐字对应。当我开始直接去记常用词块和例句情境时，阅读终于流畅起来了。",
+      "pinyin": "xué liǎng mén wàiyǔ jiǔ le yǐhòu, wǒ fāxiàn zuì róngyì ràng rén chǎnshēng cuò bài gǎn de bú shì dān cí shùliàng, ér shì zǒngshì yòng mǔyǔ zhú zì duìyìng. dāng wǒ kāishǐ zhíjiē qù jì chángyòng cí kuài hé lì jù qíng jìng shí, yuèdú zhōngyú liú chàng qǐlái le.",
+      "vi": "Học hai ngoại ngữ lâu dần, tôi nhận ra thứ dễ gây nản nhất không phải số lượng từ vựng mà là thói quen ghép từng chữ theo tiếng mẹ đẻ. Khi bắt đầu nhớ thẳng cụm nghĩa và tình huống câu ví dụ, việc đọc cuối cùng cũng trôi chảy hơn."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-021",
+    "categoryTag": "reading_books",
+    "categoryLabelVi": "Đọc sách & bài khám phá",
+    "titleVi": "Niềm vui đọc sách, truyện ngắn và khám phá kiến thức",
+    "hskLevel": 2,
+    "isConfirmedUserContext": true,
+    "placeholderGuideVi": "Điền [tên cuốn sách/chủ đề gần nhất bạn thích] nếu muốn cá nhân hóa thêm.",
+    "summaryVi": "Niềm vui đọc sách, truyện ngắn và khám phá kiến thức",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "我最近很喜欢找短小有趣的中文故事和科学短文来读。哪怕每天只读十来分钟，只要故事有意思，我就会很期待明天继续往下看。",
+      "pinyin": "wǒ zuìjìn hěn xǐhuan zhǎo duǎn xiǎo yǒuqù de Zhōngwén gùshi hé kēxué duǎn wén lái dú. nǎpà měi tiān zhǐ dú shí lái fēnzhōng, zhǐyào gùshi yǒu yìsi, wǒ jiù huì hěn qīdài míngtiān jìxù wǎng xià kàn.",
+      "vi": "Gần đây tôi rất thích tìm truyện ngắn tiếng Trung và bài khoa học ngắn thú vị để đọc. Dù mỗi ngày chỉ đọc mười phút thôi, chỉ cần câu chuyện hay là tôi sẽ mong tới ngày mai đọc tiếp."
+    },
+    "upgradedVersion": {
+      "zh": "对我而言，阅读从来不是为了应付题库的练习，而更像推开一扇安静的窗。当文字里的物理规律、历史故事或人物情感慢慢浮现时，生词反而在不知不觉中留下了印象。",
+      "pinyin": "duì wǒ ér yán, yuèdú cónglái bú shì wèile yìng fù tí kù de liànxí, ér gèng xiàng tuī kāi yī shàn ānjìng de chuāng. dāng wénzì lǐ de wùlǐ guīlǜ, lìshǐ gùshi huò rénwù qínggǎn màn màn fú xiàn shí, shēng cí fǎn’ér zài bù zhī bù jué zhōng liúxia le yìnxiàng.",
+      "vi": "Với tôi, đọc chưa bao giờ chỉ để đối phó kho đề thi mà giống như mở ra một khung cửa sổ yên tĩnh. Khi quy luật vật lý, chuyện lịch sử hay cảm xúc nhân vật dần hiện ra qua con chữ, từ mới tự nhiên in sâu hơn."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-022",
+    "categoryTag": "reading_books",
+    "categoryLabelVi": "Đọc sách & bài khám phá",
+    "titleVi": "Niềm vui đọc sách, truyện ngắn và khám phá kiến thức (Biến thể trả lời khi nói nhanh / gặp khó khăn)",
+    "hskLevel": 3,
+    "isConfirmedUserContext": true,
+    "placeholderGuideVi": "Điền [tên cuốn sách/chủ đề gần nhất bạn thích] nếu muốn cá nhân hóa thêm.",
+    "summaryVi": "Niềm vui đọc sách, truyện ngắn và khám phá kiến thức",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "我最近很喜欢找短小有趣的中文故事和科学短文来读。虽然时间不长，但是每次认真用汉语表达时，我都会慢慢多记住几个实用的句型。",
+      "pinyin": "wǒ zuìjìn hěn xǐhuan zhǎo duǎn xiǎo yǒuqù de Zhōngwén gùshi hé kēxué duǎn wén lái dú. suīrán shíjiān bù zhǎng, dànshì měi cì rènzhēn yòng Hànyǔ biǎodá shí, wǒ dōu huì màn màn duō jì zhù jǐ gè shíyòng de jù xíng.",
+      "vi": "Gần đây tôi rất thích tìm truyện ngắn tiếng Trung và bài khoa học ngắn thú vị để đọc. Dù thời gian không dài, mỗi lần nghiêm túc diễn đạt bằng tiếng Trung tôi đều nhớ thêm vài mẫu câu thực dụng."
+    },
+    "upgradedVersion": {
+      "zh": "对我而言，阅读从来不是为了应付题库的练习，而更像推开一扇安静的窗。当文字里的物理规律、历史故事或人物情感慢慢浮现时，生词反而在不知不觉中留下了印象。",
+      "pinyin": "duì wǒ ér yán, yuèdú cónglái bú shì wèile yìng fù tí kù de liànxí, ér gèng xiàng tuī kāi yī shàn ānjìng de chuāng. dāng wénzì lǐ de wùlǐ guīlǜ, lìshǐ gùshi huò rénwù qínggǎn màn màn fú xiàn shí, shēng cí fǎn’ér zài bù zhī bù jué zhōng liúxia le yìnxiàng.",
+      "vi": "Với tôi, đọc chưa bao giờ chỉ để đối phó kho đề thi mà giống như mở ra một khung cửa sổ yên tĩnh. Khi quy luật vật lý, chuyện lịch sử hay cảm xúc nhân vật dần hiện ra qua con chữ, từ mới tự nhiên in sâu hơn."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-023",
+    "categoryTag": "personal_project",
+    "categoryLabelVi": "Một dự án cá nhân",
+    "titleVi": "Kể về việc xây dựng một dự án cá nhân từ ý tưởng đến sản phẩm thật",
+    "hskLevel": 3,
+    "isConfirmedUserContext": true,
+    "placeholderGuideVi": "Phù hợp chia sẻ về sản phẩm web hoặc công cụ học tập bạn tự phát triển.",
+    "summaryVi": "Kể về việc xây dựng một dự án cá nhân từ ý tưởng đến sản phẩm thật",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "我在业余时间做过一个帮助自己复习汉字的小项目。一开始功能很乱，后来我按照实际使用习惯重新整理界面，用起来顺手多了。",
+      "pinyin": "wǒ zài yèyú shíjiān zuò guò yí gè bāngzhù zìjǐ fùxí Hànzì de xiǎo xiàngmù. yī kāishǐ gōngnéng hěn luàn, hòulái wǒ ànzhào shíjì shǐyòng xíguàn chóngxīn zhěnglǐ jiè miàn, yòng qǐlái shùn shǒu duō le.",
+      "vi": "Trong thời gian rảnh tôi từng làm một dự án nhỏ giúp bản thân ôn chữ Hán. Lúc đầu tính năng hơi rối, sau tôi sắp xếp lại giao diện theo đúng thói quen dùng thật nên dùng thuận tay hơn hẳn."
+    },
+    "upgradedVersion": {
+      "zh": "独立推进一个个人项目最宝贵的收获，是学会在有限时间和真实需求之间做取舍。与其堆砌华而不实的功能，不如把最常遇到的痛点打磨到真正好用。",
+      "pinyin": "dúlì tuījìn yí gè gèrén xiàngmù zuì bǎoguì de shōuhuò, shì xuéhuì zài yǒuxiàn shíjiān hé zhēnshí xūqiú zhījiān zuò qǔ shě. yǔqí duī qì huá ér bù shí de gōngnéng, bùrú bǎ zuì cháng yùdào de tòng diǎn dǎ mó dào zhēnzhèng hǎo yòng.",
+      "vi": "Thu hoạch quý nhất khi tự triển khai một dự án cá nhân là học cách cân nhắc giữa thời gian hữu hạn và nhu cầu thật. Thay vì chất đống tính năng phô trương, thà trau chuốt đúng điểm vướng hay gặp nhất sao cho thật sự dễ dùng."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-024",
+    "categoryTag": "personal_project",
+    "categoryLabelVi": "Một dự án cá nhân",
+    "titleVi": "Kể về việc xây dựng một dự án cá nhân từ ý tưởng đến sản phẩm thật (Biến thể trả lời khi nói nhanh / gặp khó khăn)",
+    "hskLevel": 4,
+    "isConfirmedUserContext": true,
+    "placeholderGuideVi": "Phù hợp chia sẻ về sản phẩm web hoặc công cụ học tập bạn tự phát triển.",
+    "summaryVi": "Kể về việc xây dựng một dự án cá nhân từ ý tưởng đến sản phẩm thật",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "我在业余时间做过一个帮助自己复习汉字的小项目。虽然时间不长，但是每次认真用汉语表达时，我都会慢慢多记住几个实用的句型。",
+      "pinyin": "wǒ zài yèyú shíjiān zuò guò yí gè bāngzhù zìjǐ fùxí Hànzì de xiǎo xiàngmù. suīrán shíjiān bù zhǎng, dànshì měi cì rènzhēn yòng Hànyǔ biǎodá shí, wǒ dōu huì màn màn duō jì zhù jǐ gè shíyòng de jù xíng.",
+      "vi": "Trong thời gian rảnh tôi từng làm một dự án nhỏ giúp bản thân ôn chữ Hán. Dù thời gian không dài, mỗi lần nghiêm túc diễn đạt bằng tiếng Trung tôi đều nhớ thêm vài mẫu câu thực dụng."
+    },
+    "upgradedVersion": {
+      "zh": "独立推进一个个人项目最宝贵的收获，是学会在有限时间和真实需求之间做取舍。与其堆砌华而不实的功能，不如把最常遇到的痛点打磨到真正好用。",
+      "pinyin": "dúlì tuījìn yí gè gèrén xiàngmù zuì bǎoguì de shōuhuò, shì xuéhuì zài yǒuxiàn shíjiān hé zhēnshí xūqiú zhījiān zuò qǔ shě. yǔqí duī qì huá ér bù shí de gōngnéng, bùrú bǎ zuì cháng yùdào de tòng diǎn dǎ mó dào zhēnzhèng hǎo yòng.",
+      "vi": "Thu hoạch quý nhất khi tự triển khai một dự án cá nhân là học cách cân nhắc giữa thời gian hữu hạn và nhu cầu thật. Thay vì chất đống tính năng phô trương, thà trau chuốt đúng điểm vướng hay gặp nhất sao cho thật sự dễ dùng."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-025",
+    "categoryTag": "memorable_experience",
+    "categoryLabelVi": "Một trải nghiệm đáng nhớ",
+    "titleVi": "Kể một kỷ niệm bất ngờ khiến bạn suy nghĩ khác đi",
+    "hskLevel": 2,
+    "isConfirmedUserContext": false,
+    "placeholderGuideVi": "Câu chuyện minh họa: thay [địa điểm/sự kiện cụ thể] bằng trải nghiệm đáng nhớ thật của bạn.",
+    "summaryVi": "Kể một kỷ niệm bất ngờ khiến bạn suy nghĩ khác đi",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "去年有一次在[某地/活动]遇到一位同样对[共同主题]很感兴趣的人。我们虽然刚开始表达不太流利，但靠着画图和关键词还是聊了很久，那次经历让我更敢开口了。",
+      "pinyin": "qùnián yǒu yī cì zài [ mǒu dì/huódòng ] yùdào yī wèi tóngyàng duì [ gòngtóng zhǔtí ] hěn gǎn xìngqù de rén. wǒmen suīrán gāng kāishǐ biǎodá bù tài liúlì, dàn kào zhe huà tú hé guānjiàn cí háishì liáo le hěn jiǔ, nà cì jīnglì ràng wǒ gèng gǎn kāi kǒu le.",
+      "vi": "Năm ngoái có lần ở [một nơi/hoạt động] tôi gặp một người cũng rất thích [chủ đề chung]. Dù lúc đầu diễn đạt chưa trôi chảy, nhờ vẽ hình và từ khóa chúng tôi vẫn trò chuyện rất lâu, lần đó giúp tôi mạnh dạn mở miệng hơn."
+    },
+    "upgradedVersion": {
+      "zh": "真正让人难忘的往往不是完美无缺的高光时刻，而是哪怕词汇量还很有限，双方依然愿意放慢语速、认真理解彼此意图的那几分钟真实交流。",
+      "pinyin": "zhēnzhèng ràng rén nánwàng de wǎngwǎng bú shì wánměi wú quē de gāo guāng shíkè, ér shì nǎpà cíhuì liàng hái hěn yǒuxiàn, shuāngfāng yīrán yuànyì fàng màn yǔ sù, rènzhēn lǐjiě bǐcǐ yì tú de nà jǐ fēnzhōng zhēnshí jiāoliú.",
+      "vi": "Điều thật sự khó quên thường không phải khoảnh khắc hoàn hảo không tì vết, mà là vài phút giao tiếp thật lòng khi vốn từ còn hạn chế nhưng cả hai vẫn sẵn sàng nói chậm lại để hiểu đúng ý nhau."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-026",
+    "categoryTag": "memorable_experience",
+    "categoryLabelVi": "Một trải nghiệm đáng nhớ",
+    "titleVi": "Kể một kỷ niệm bất ngờ khiến bạn suy nghĩ khác đi (Biến thể trả lời khi nói nhanh / gặp khó khăn)",
+    "hskLevel": 3,
+    "isConfirmedUserContext": false,
+    "placeholderGuideVi": "Câu chuyện minh họa: thay [địa điểm/sự kiện cụ thể] bằng trải nghiệm đáng nhớ thật của bạn.",
+    "summaryVi": "Kể một kỷ niệm bất ngờ khiến bạn suy nghĩ khác đi",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "去年有一次在[某地/活动]遇到一位同样对[共同主题]很感兴趣的人。虽然时间不长，但是每次认真用汉语表达时，我都会慢慢多记住几个实用的句型。",
+      "pinyin": "qùnián yǒu yī cì zài [ mǒu dì/huódòng ] yùdào yī wèi tóngyàng duì [ gòngtóng zhǔtí ] hěn gǎn xìngqù de rén. suīrán shíjiān bù zhǎng, dànshì měi cì rènzhēn yòng Hànyǔ biǎodá shí, wǒ dōu huì màn màn duō jì zhù jǐ gè shíyòng de jù xíng.",
+      "vi": "Năm ngoái có lần ở [một nơi/hoạt động] tôi gặp một người cũng rất thích [chủ đề chung]. Dù thời gian không dài, mỗi lần nghiêm túc diễn đạt bằng tiếng Trung tôi đều nhớ thêm vài mẫu câu thực dụng."
+    },
+    "upgradedVersion": {
+      "zh": "真正让人难忘的往往不是完美无缺的高光时刻，而是哪怕词汇量还很有限，双方依然愿意放慢语速、认真理解彼此意图的那几分钟真实交流。",
+      "pinyin": "zhēnzhèng ràng rén nánwàng de wǎngwǎng bú shì wánměi wú quē de gāo guāng shíkè, ér shì nǎpà cíhuì liàng hái hěn yǒuxiàn, shuāngfāng yīrán yuànyì fàng màn yǔ sù, rènzhēn lǐjiě bǐcǐ yì tú de nà jǐ fēnzhōng zhēnshí jiāoliú.",
+      "vi": "Điều thật sự khó quên thường không phải khoảnh khắc hoàn hảo không tì vết, mà là vài phút giao tiếp thật lòng khi vốn từ còn hạn chế nhưng cả hai vẫn sẵn sàng nói chậm lại để hiểu đúng ý nhau."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-027",
+    "categoryTag": "difficulty",
+    "categoryLabelVi": "Một khó khăn & cách vượt qua",
+    "titleVi": "Nói về một trở ngại khi học và cách từng bước xử lý",
+    "hskLevel": 2,
+    "isConfirmedUserContext": true,
+    "placeholderGuideVi": "Khớp khó khăn thực tế khi học tiếng Trung từ HSK 2 (thanh điệu, nghe, nhớ chữ).",
+    "summaryVi": "Nói về một trở ngại khi học và cách từng bước xử lý",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "学汉语的过程中，我最怕的是听一段正常语速的录音时，明明单词都学过，却还是听不出来。后来我改用先慢听两遍再跟读的方法，情况比以前好了很多。",
+      "pinyin": "xué Hànyǔ de guòchéng zhōng, wǒ zuì pà de shì tīng yī duàn zhèngcháng yǔ sù de lùyīn shí, míngmíng dān cí dōu xué guò, què háishì tīng bù chūlái. hòulái wǒ gǎi yòng xiān màn tīng liǎng biàn zài gēn dú de fāngfǎ, qíngkuàng bǐ yǐqián hǎo le hěn duō.",
+      "vi": "Trong quá trình học tiếng Trung, điều tôi ngại nhất là nghe một đoạn băng tốc độ bình thường mà rõ ràng từ đã học rồi vẫn không nhận ra. Sau tôi đổi sang cách nghe chậm hai lượt trước rồi đọc theo, tình hình khá hơn trước nhiều."
+    },
+    "upgradedVersion": {
+      "zh": "面对听力和声调混杂的瓶颈，我发现责怪自己记忆力不好毫无帮助。把混淆的声调配对放回两字词和短句里反复对比收听，才真正让耳朵建立起稳定分辨力。",
+      "pinyin": "miànduì tīnglì hé shēngdiào hùn zá de píng jǐng, wǒ fāxiàn zé guài zìjǐ jìyì lì bù hǎo háowú bāngzhù. bǎ hùn xiáo de shēngdiào pèi duì fàng huí liǎng zì cí hé duǎn jù lǐ fǎnfù duìbǐ shōutīng, cái zhēnzhèng ràng ěrduo jiànlì qǐ wěndìng fēn biàn lì.",
+      "vi": "Trước điểm nghẽn nghe và lẫn thanh điệu, tôi nhận ra tự trách mình trí nhớ kém chẳng giúp ích gì. Đưa các cặp thanh dễ nhầm trở lại từ hai âm tiết và câu ngắn để nghe đối chiếu lặp lại mới thật sự giúp đôi tai hình thành khả năng phân biệt."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-028",
+    "categoryTag": "difficulty",
+    "categoryLabelVi": "Một khó khăn & cách vượt qua",
+    "titleVi": "Nói về một trở ngại khi học và cách từng bước xử lý (Biến thể trả lời khi nói nhanh / gặp khó khăn)",
+    "hskLevel": 3,
+    "isConfirmedUserContext": true,
+    "placeholderGuideVi": "Khớp khó khăn thực tế khi học tiếng Trung từ HSK 2 (thanh điệu, nghe, nhớ chữ).",
+    "summaryVi": "Nói về một trở ngại khi học và cách từng bước xử lý",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "学汉语的过程中，我最怕的是听一段正常语速的录音时，明明单词都学过，却还是听不出来。虽然时间不长，但是每次认真用汉语表达时，我都会慢慢多记住几个实用的句型。",
+      "pinyin": "xué Hànyǔ de guòchéng zhōng, wǒ zuì pà de shì tīng yī duàn zhèngcháng yǔ sù de lùyīn shí, míngmíng dān cí dōu xué guò, què háishì tīng bù chūlái. suīrán shíjiān bù zhǎng, dànshì měi cì rènzhēn yòng Hànyǔ biǎodá shí, wǒ dōu huì màn màn duō jì zhù jǐ gè shíyòng de jù xíng.",
+      "vi": "Trong quá trình học tiếng Trung, điều tôi ngại nhất là nghe một đoạn băng tốc độ bình thường mà rõ ràng từ đã học rồi vẫn không nhận ra. Dù thời gian không dài, mỗi lần nghiêm túc diễn đạt bằng tiếng Trung tôi đều nhớ thêm vài mẫu câu thực dụng."
+    },
+    "upgradedVersion": {
+      "zh": "面对听力和声调混杂的瓶颈，我发现责怪自己记忆力不好毫无帮助。把混淆的声调配对放回两字词和短句里反复对比收听，才真正让耳朵建立起稳定分辨力。",
+      "pinyin": "miànduì tīnglì hé shēngdiào hùn zá de píng jǐng, wǒ fāxiàn zé guài zìjǐ jìyì lì bù hǎo háowú bāngzhù. bǎ hùn xiáo de shēngdiào pèi duì fàng huí liǎng zì cí hé duǎn jù lǐ fǎnfù duìbǐ shōutīng, cái zhēnzhèng ràng ěrduo jiànlì qǐ wěndìng fēn biàn lì.",
+      "vi": "Trước điểm nghẽn nghe và lẫn thanh điệu, tôi nhận ra tự trách mình trí nhớ kém chẳng giúp ích gì. Đưa các cặp thanh dễ nhầm trở lại từ hai âm tiết và câu ngắn để nghe đối chiếu lặp lại mới thật sự giúp đôi tai hình thành khả năng phân biệt."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-029",
+    "categoryTag": "success",
+    "categoryLabelVi": "Một thành công nhỏ",
+    "titleVi": "Kể về một bước tiến nhỏ giúp bạn tự tin hơn",
+    "hskLevel": 2,
+    "isConfirmedUserContext": true,
+    "placeholderGuideVi": "Thay [thành tựu cụ thể của bạn] hoặc dùng ví dụ hoàn thành mục tiêu học/dự án.",
+    "summaryVi": "Kể về một bước tiến nhỏ giúp bạn tự tin hơn",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "上个月我终于不看翻译软件就看懂了一整篇简短的中文故事。虽然中间停下来查了两次词，但读完最后一句话时，我真的觉得很有成就感。",
+      "pinyin": "shàng gè yuè wǒ zhōngyú bù kàn fānyì ruǎnjiàn jiù kàn dǒng le yī zhěng piān jiǎn duǎn de Zhōngwén gùshi. suīrán zhōngjiān tíng xiàlái chá le liǎng cì cí, dàn dú wán zuìhòu yī jù huà shí, wǒ zhēn de juéde hěn yǒu chéngjiù gǎn.",
+      "vi": "Tháng trước cuối cùng tôi cũng đọc hiểu trọn vẹn một truyện ngắn tiếng Trung không cần phần mềm dịch. Dù giữa chừng có dừng tra từ hai lần, lúc đọc xong câu cuối tôi thật sự thấy rất tự hào."
+    },
+    "upgradedVersion": {
+      "zh": "相比遥远的大考目标，这种靠自己拆解上下文、完整理解一段真实故事的小胜利更能说明问题。它证明了只要支架撤得恰当，大脑已经在逐步建立直接理解通道。",
+      "pinyin": "xiāngbǐ yáoyuǎn de dà kǎo mùbiāo, zhè zhǒng kào zìjǐ chāi jiě shàngxià wén, wánzhěng lǐjiě yī duàn zhēnshí gùshi de xiǎo shènglì gèng néng shuōmíng wèntí. tā zhèngmíng liǎo zhǐyào zhī jià chè dé qiàdàng, dànǎo yǐjīng zài zhúbù jiànlì zhíjiē lǐjiě tōngdào.",
+      "vi": "So với mục tiêu thi cử ở xa, chiến thắng nhỏ từ việc tự phân tích ngữ cảnh và hiểu trọn vẹn một câu chuyện thật lại nói lên nhiều điều hơn. Nó chứng minh chỉ cần giảm hỗ trợ đúng nhịp, não bộ đang dần hình thành kênh hiểu trực tiếp."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-030",
+    "categoryTag": "success",
+    "categoryLabelVi": "Một thành công nhỏ",
+    "titleVi": "Kể về một bước tiến nhỏ giúp bạn tự tin hơn (Biến thể trả lời khi nói nhanh / gặp khó khăn)",
+    "hskLevel": 3,
+    "isConfirmedUserContext": true,
+    "placeholderGuideVi": "Thay [thành tựu cụ thể của bạn] hoặc dùng ví dụ hoàn thành mục tiêu học/dự án.",
+    "summaryVi": "Kể về một bước tiến nhỏ giúp bạn tự tin hơn",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "上个月我终于不看翻译软件就看懂了一整篇简短的中文故事。虽然时间不长，但是每次认真用汉语表达时，我都会慢慢多记住几个实用的句型。",
+      "pinyin": "shàng gè yuè wǒ zhōngyú bù kàn fānyì ruǎnjiàn jiù kàn dǒng le yī zhěng piān jiǎn duǎn de Zhōngwén gùshi. suīrán shíjiān bù zhǎng, dànshì měi cì rènzhēn yòng Hànyǔ biǎodá shí, wǒ dōu huì màn màn duō jì zhù jǐ gè shíyòng de jù xíng.",
+      "vi": "Tháng trước cuối cùng tôi cũng đọc hiểu trọn vẹn một truyện ngắn tiếng Trung không cần phần mềm dịch. Dù thời gian không dài, mỗi lần nghiêm túc diễn đạt bằng tiếng Trung tôi đều nhớ thêm vài mẫu câu thực dụng."
+    },
+    "upgradedVersion": {
+      "zh": "相比遥远的大考目标，这种靠自己拆解上下文、完整理解一段真实故事的小胜利更能说明问题。它证明了只要支架撤得恰当，大脑已经在逐步建立直接理解通道。",
+      "pinyin": "xiāngbǐ yáoyuǎn de dà kǎo mùbiāo, zhè zhǒng kào zìjǐ chāi jiě shàngxià wén, wánzhěng lǐjiě yī duàn zhēnshí gùshi de xiǎo shènglì gèng néng shuōmíng wèntí. tā zhèngmíng liǎo zhǐyào zhī jià chè dé qiàdàng, dànǎo yǐjīng zài zhúbù jiànlì zhíjiē lǐjiě tōngdào.",
+      "vi": "So với mục tiêu thi cử ở xa, chiến thắng nhỏ từ việc tự phân tích ngữ cảnh và hiểu trọn vẹn một câu chuyện thật lại nói lên nhiều điều hơn. Nó chứng minh chỉ cần giảm hỗ trợ đúng nhịp, não bộ đang dần hình thành kênh hiểu trực tiếp."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-031",
+    "categoryTag": "mistake_learned",
+    "categoryLabelVi": "Một lần mắc lỗi đáng nhớ",
+    "titleVi": "Kể lại một lỗi dùng từ hài hước và bài học rút ra",
+    "hskLevel": 2,
+    "isConfirmedUserContext": false,
+    "placeholderGuideVi": "Câu chuyện minh họa: bạn có thể sửa thành một lần nhầm thanh điệu hoặc nhầm từ thực tế của mình.",
+    "summaryVi": "Kể lại một lỗi dùng từ hài hước và bài học rút ra",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "有一次练习造句时，我把“二本书”写成了错的量词搭配，朋友看懂了意思但笑着提醒我前边要用“两”。从那以后，我每次遇到数词都会顺手在笔记本里检查一遍。",
+      "pinyin": "yǒu yī cì liànxí zào jù shí, wǒ bǎ “èr běn shū” xiě chéng le cuò de liàng cí dāpèi, péngyou kàn dǒng le yìsi dàn xiào zhe tíxǐng wǒ qián biān yào yòng “liǎng”. cóng nà yǐhòu, wǒ měi cì yùdào shù cí dōu huì shùn shǒu zài bǐjìběn lǐ jiǎnchá yī biàn.",
+      "vi": "Có lần luyện đặt câu, tôi viết nhầm 'hai quyển sách' thành cụm lượng từ sai, bạn hiểu ý nhưng cười nhắc trước lượng từ phải dùng '两'. Từ đó về sau, mỗi khi gặp số từ tôi đều tiện tay kiểm tra lại trong sổ tay."
+    },
+    "upgradedVersion": {
+      "zh": "以前我觉得犯错是很尴尬的事，现在却把它当成最精准的信号：每一个反复出现的错题背后，其实都藏着母语习惯和目标语规则冲突的地方，改通一处就能顺一片。",
+      "pinyin": "yǐqián wǒ juéde fàn cuò shì hěn gāngà de shì, xiànzài què bǎ tā dàngchéng zuì jīngzhǔn de xìnhào: měi yí gè fǎnfù chūxiàn de cuò tí bèihòu, qíshí dōu cáng zhe mǔyǔ xíguàn hé mùbiāo yǔ guīzé chōngtū de dìfang, gǎi tōng yī chù jiù néng shùn yī piàn.",
+      "vi": "Trước kia tôi thấy mắc lỗi rất ngại, giờ lại coi đó là tín hiệu chính xác nhất: sau mỗi lỗi lặp lại thực chất đều giấu một điểm va chạm giữa thói quen tiếng mẹ đẻ và quy tắc tiếng Trung, sửa thông một chỗ là thông cả mảng."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-032",
+    "categoryTag": "mistake_learned",
+    "categoryLabelVi": "Một lần mắc lỗi đáng nhớ",
+    "titleVi": "Kể lại một lỗi dùng từ hài hước và bài học rút ra (Biến thể trả lời khi nói nhanh / gặp khó khăn)",
+    "hskLevel": 3,
+    "isConfirmedUserContext": false,
+    "placeholderGuideVi": "Câu chuyện minh họa: bạn có thể sửa thành một lần nhầm thanh điệu hoặc nhầm từ thực tế của mình.",
+    "summaryVi": "Kể lại một lỗi dùng từ hài hước và bài học rút ra",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "有一次练习造句时，我把“二本书”写成了错的量词搭配，朋友看懂了意思但笑着提醒我前边要用“两”。虽然时间不长，但是每次认真用汉语表达时，我都会慢慢多记住几个实用的句型。",
+      "pinyin": "yǒu yī cì liànxí zào jù shí, wǒ bǎ “èr běn shū” xiě chéng le cuò de liàng cí dāpèi, péngyou kàn dǒng le yìsi dàn xiào zhe tíxǐng wǒ qián biān yào yòng “liǎng”. suīrán shíjiān bù zhǎng, dànshì měi cì rènzhēn yòng Hànyǔ biǎodá shí, wǒ dōu huì màn màn duō jì zhù jǐ gè shíyòng de jù xíng.",
+      "vi": "Có lần luyện đặt câu, tôi viết nhầm 'hai quyển sách' thành cụm lượng từ sai, bạn hiểu ý nhưng cười nhắc trước lượng từ phải dùng '两'. Dù thời gian không dài, mỗi lần nghiêm túc diễn đạt bằng tiếng Trung tôi đều nhớ thêm vài mẫu câu thực dụng."
+    },
+    "upgradedVersion": {
+      "zh": "以前我觉得犯错是很尴尬的事，现在却把它当成最精准的信号：每一个反复出现的错题背后，其实都藏着母语习惯和目标语规则冲突的地方，改通一处就能顺一片。",
+      "pinyin": "yǐqián wǒ juéde fàn cuò shì hěn gāngà de shì, xiànzài què bǎ tā dàngchéng zuì jīngzhǔn de xìnhào: měi yí gè fǎnfù chūxiàn de cuò tí bèihòu, qíshí dōu cáng zhe mǔyǔ xíguàn hé mùbiāo yǔ guīzé chōngtū de dìfang, gǎi tōng yī chù jiù néng shùn yī piàn.",
+      "vi": "Trước kia tôi thấy mắc lỗi rất ngại, giờ lại coi đó là tín hiệu chính xác nhất: sau mỗi lỗi lặp lại thực chất đều giấu một điểm va chạm giữa thói quen tiếng mẹ đẻ và quy tắc tiếng Trung, sửa thông một chỗ là thông cả mảng."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-033",
+    "categoryTag": "favorite_food",
+    "categoryLabelVi": "Một món ăn yêu thích (tự điền món bạn thích)",
+    "titleVi": "Miêu tả món ăn quen thuộc theo khẩu vị bản thân",
+    "hskLevel": 1,
+    "isConfirmedUserContext": false,
+    "placeholderGuideVi": "Câu chuyện minh họa: thay [tên món ăn yêu thích] theo khẩu vị của bạn (ví dụ Phở, mì kéo, sủi cảo).",
+    "summaryVi": "Miêu tả món ăn quen thuộc theo khẩu vị bản thân",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "我最喜欢的食物是[喜欢的菜名]。它吃起来[口感/味道：清淡/很香]，价格也不算贵。忙完一天的学习以后吃上一碗热乎乎的饭菜，整个人都会精神很多。",
+      "pinyin": "wǒ zuì xǐhuan de shíwù shì [ xǐhuan de cài míng ]. tā chī qǐlái [ kǒugǎn/wèidào: qīngdàn/hěn xiāng ], jiàgé yě bù suàn guì. máng wán yī tiān de xuéxí yǐhòu chī shàng yī wǎn rè hū hū de fàn cài, zhěnggè rén dōu huì jīngshen hěn duō.",
+      "vi": "Món ăn tôi thích nhất là [tên món ăn thích]. Ăn vào thấy [vị/cảm giác: thanh đạm/rất thơm], giá cũng không đắt. Học xong một ngày bận rộn được ăn một bát cơm nóng hổi, cả người phấn chấn lên nhiều."
+    },
+    "upgradedVersion": {
+      "zh": "各地的日常美食之所以让人念念不忘，往往不在于材料多么名贵，而在于它总和下课后的轻松傍晚、热气腾腾的小店和朋友聊天的笑声联系在一起。",
+      "pinyin": "gèdì de rìcháng měishí zhīsuǒyǐ ràng rén niàn niàn bù wàng, wǎngwǎng bù zàiyú cáiliào duōme míng guì, ér zàiyú tā zǒng hé xiàkè hòu de qīngsōng bàngwǎn, rè qì téng téng de xiǎo diàn hé péngyou liáo tiān de xiào shēng liánxì zài yìqǐ.",
+      "vi": "Món ăn bình dân ở mỗi nơi khiến người ta nhớ mãi thường không nằm ở nguyên liệu đắt đỏ, mà ở chỗ nó luôn gắn với buổi chiều tan học nhẹ nhàng, quán nhỏ nghi ngút khói và tiếng cười trò chuyện cùng bạn bè."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-034",
+    "categoryTag": "favorite_food",
+    "categoryLabelVi": "Một món ăn yêu thích (tự điền món bạn thích)",
+    "titleVi": "Miêu tả món ăn quen thuộc theo khẩu vị bản thân (Biến thể trả lời khi nói nhanh / gặp khó khăn)",
+    "hskLevel": 2,
+    "isConfirmedUserContext": false,
+    "placeholderGuideVi": "Câu chuyện minh họa: thay [tên món ăn yêu thích] theo khẩu vị của bạn (ví dụ Phở, mì kéo, sủi cảo).",
+    "summaryVi": "Miêu tả món ăn quen thuộc theo khẩu vị bản thân",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "我最喜欢的食物是[喜欢的菜名]。虽然时间不长，但是每次认真用汉语表达时，我都会慢慢多记住几个实用的句型。",
+      "pinyin": "wǒ zuì xǐhuan de shíwù shì [ xǐhuan de cài míng ]. suīrán shíjiān bù zhǎng, dànshì měi cì rènzhēn yòng Hànyǔ biǎodá shí, wǒ dōu huì màn màn duō jì zhù jǐ gè shíyòng de jù xíng.",
+      "vi": "Món ăn tôi thích nhất là [tên món ăn thích]. Dù thời gian không dài, mỗi lần nghiêm túc diễn đạt bằng tiếng Trung tôi đều nhớ thêm vài mẫu câu thực dụng."
+    },
+    "upgradedVersion": {
+      "zh": "各地的日常美食之所以让人念念不忘，往往不在于材料多么名贵，而在于它总和下课后的轻松傍晚、热气腾腾的小店和朋友聊天的笑声联系在一起。",
+      "pinyin": "gèdì de rìcháng měishí zhīsuǒyǐ ràng rén niàn niàn bù wàng, wǎngwǎng bù zàiyú cáiliào duōme míng guì, ér zàiyú tā zǒng hé xiàkè hòu de qīngsōng bàngwǎn, rè qì téng téng de xiǎo diàn hé péngyou liáo tiān de xiào shēng liánxì zài yìqǐ.",
+      "vi": "Món ăn bình dân ở mỗi nơi khiến người ta nhớ mãi thường không nằm ở nguyên liệu đắt đỏ, mà ở chỗ nó luôn gắn với buổi chiều tan học nhẹ nhàng, quán nhỏ nghi ngút khói và tiếng cười trò chuyện cùng bạn bè."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-035",
+    "categoryTag": "favorite_place",
+    "categoryLabelVi": "Một địa điểm yêu thích (câu chuyện minh họa)",
+    "titleVi": "Giới thiệu một góc quen thuộc bạn hay lui tới để học hoặc thư giãn",
+    "hskLevel": 2,
+    "isConfirmedUserContext": false,
+    "placeholderGuideVi": "Câu chuyện minh họa: thay [tên địa điểm quen thuộc của bạn] khi kể chuyện.",
+    "summaryVi": "Giới thiệu một góc quen thuộc bạn hay lui tới để học hoặc thư giãn",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "在城市里我最喜欢去的地方是[常去的地方，比如湖边公园/安静书店]。那里的节奏比大街上慢一点，每次心里觉得有点乱，去那里走一圈就会平静下来。",
+      "pinyin": "zài chéngshì lǐ wǒ zuì xǐhuan qù de dìfang shì [ cháng qù de dìfang, bǐrú hú biān gōngyuán/ānjìng shūdiàn ]. nàlǐ de jiézòu bǐ dà jiē shàng màn yì diǎn, měi cì xīnlǐ juéde yǒu diǎn luàn, qù nàlǐ zǒu yī quān jiù huì píngjìng xiàlái.",
+      "vi": "Trong thành phố nơi tôi thích đến nhất là [nơi hay tới, ví dụ công viên hồ/hiệu sách yên tĩnh]. Nhịp độ ở đó chậm hơn ngoài phố lớn một chút, mỗi lần lòng thấy hơi rối, ra đó đi một vòng là bình tĩnh lại ngay."
+    },
+    "upgradedVersion": {
+      "zh": "每座繁忙的城市其实都需要几个像安静书店或树荫长椅这样的留白角落。哪怕只待二十分钟，它也给了我们一个把注意力从屏幕收回到现实世界的机会。",
+      "pinyin": "měi zuò fánmáng de chéngshì qíshí dōu xūyào jǐ gè xiàng ānjìng shūdiàn huò shù yīn zhǎng yǐ zhèyàng de liú bái jiǎoluò. nǎpà zhǐ dài èr shífēn zhōng, tā yě gěi le wǒmen yí gè bǎ zhùyì lì cóng píngmù shōu huí dào xiànshí shìjiè de jīhuì.",
+      "vi": "Mỗi thành phố bận rộn thực ra đều cần vài khoảng lặng như hiệu sách yên tĩnh hay ghế đá dưới tán cây. Dù chỉ ngồi hai mươi phút, nơi đó cho ta cơ hội đưa sự chú ý từ màn hình trở về thế giới thực."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-036",
+    "categoryTag": "favorite_place",
+    "categoryLabelVi": "Một địa điểm yêu thích (câu chuyện minh họa)",
+    "titleVi": "Giới thiệu một góc quen thuộc bạn hay lui tới để học hoặc thư giãn (Biến thể trả lời khi nói nhanh / gặp khó khăn)",
+    "hskLevel": 3,
+    "isConfirmedUserContext": false,
+    "placeholderGuideVi": "Câu chuyện minh họa: thay [tên địa điểm quen thuộc của bạn] khi kể chuyện.",
+    "summaryVi": "Giới thiệu một góc quen thuộc bạn hay lui tới để học hoặc thư giãn",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "在城市里我最喜欢去的地方是[常去的地方，比如湖边公园/安静书店]。虽然时间不长，但是每次认真用汉语表达时，我都会慢慢多记住几个实用的句型。",
+      "pinyin": "zài chéngshì lǐ wǒ zuì xǐhuan qù de dìfang shì [ cháng qù de dìfang, bǐrú hú biān gōngyuán/ānjìng shūdiàn ]. suīrán shíjiān bù zhǎng, dànshì měi cì rènzhēn yòng Hànyǔ biǎodá shí, wǒ dōu huì màn màn duō jì zhù jǐ gè shíyòng de jù xíng.",
+      "vi": "Trong thành phố nơi tôi thích đến nhất là [nơi hay tới, ví dụ công viên hồ/hiệu sách yên tĩnh]. Dù thời gian không dài, mỗi lần nghiêm túc diễn đạt bằng tiếng Trung tôi đều nhớ thêm vài mẫu câu thực dụng."
+    },
+    "upgradedVersion": {
+      "zh": "每座繁忙的城市其实都需要几个像安静书店或树荫长椅这样的留白角落。哪怕只待二十分钟，它也给了我们一个把注意力从屏幕收回到现实世界的机会。",
+      "pinyin": "měi zuò fánmáng de chéngshì qíshí dōu xūyào jǐ gè xiàng ānjìng shūdiàn huò shù yīn zhǎng yǐ zhèyàng de liú bái jiǎoluò. nǎpà zhǐ dài èr shífēn zhōng, tā yě gěi le wǒmen yí gè bǎ zhùyì lì cóng píngmù shōu huí dào xiànshí shìjiè de jīhuì.",
+      "vi": "Mỗi thành phố bận rộn thực ra đều cần vài khoảng lặng như hiệu sách yên tĩnh hay ghế đá dưới tán cây. Dù chỉ ngồi hai mươi phút, nơi đó cho ta cơ hội đưa sự chú ý từ màn hình trở về thế giới thực."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-037",
+    "categoryTag": "travel_story",
+    "categoryLabelVi": "Một chuyến đi (câu chuyện minh họa - tự điền nơi đến)",
+    "titleVi": "Khung kể về một chuyến đi ngắn hoặc dự định đi chơi",
+    "hskLevel": 2,
+    "isConfirmedUserContext": false,
+    "placeholderGuideVi": "Câu chuyện minh họa: thay [nơi bạn từng đến / muốn đến] để tránh bịa chi tiết chưa xác nhận.",
+    "summaryVi": "Khung kể về một chuyến đi ngắn hoặc dự định đi chơi",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "去年[季节/假期]我和朋友去[目的地]玩了两天。那里的风景很好，空气也很新鲜。最有趣的是我们在路边小店点菜时，我试着用了几句刚学的简单汉语。",
+      "pinyin": "qùnián [ jìjié/jiàqī ] wǒ hé péngyou qù [ mùdìdì ] wán le liǎng tiān. nàlǐ de fēngjǐng hěn hǎo, kōngqì yě hěn xīnxiān. zuì yǒuqù de shì wǒmen zài lùbiān xiǎo diàn diǎn cài shí, wǒ shì zhe yòng le jǐ jù gāng xué de jiǎndān Hànyǔ.",
+      "vi": "Dịp [mùa/kỳ nghỉ] năm ngoái tôi cùng bạn đi [điểm đến] chơi hai ngày. Phong cảnh ở đó rất đẹp, không khí cũng trong lành. Điều thú vị nhất là lúc gọi món ở quán nhỏ ven đường, tôi thử dùng vài câu tiếng Trung đơn giản mới học."
+    },
+    "upgradedVersion": {
+      "zh": "出门旅行最有意思的地方未必在于打卡多少热门景点，而是当陌生街道、地方小吃和未知的路线把日常惯性打破时，人反而更能记住当下的每一个细节。",
+      "pinyin": "chūmén lǚxíng zuì yǒu yìsi de dìfang wèibì zàiyú dǎkǎ duōshao rèmén jǐngdiǎn, ér shì dāng mòshēng jiēdào, dìfang xiǎochī hé wèi zhī de lùxiàn bǎ rìcháng guàn xìng dǎpò shí, rén fǎn’ér gèng néng jì zhù dāngxià de měi yí gè xìjié.",
+      "vi": "Điều thú vị nhất khi đi du lịch chưa chắc là check-in bao nhiêu điểm nổi tiếng, mà là khi phố lạ, quán ăn địa phương và tuyến đường mới mẻ phá vỡ thói quen thường nhật, ta lại nhớ rất rõ từng chi tiết khoảnh khắc đó."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-038",
+    "categoryTag": "travel_story",
+    "categoryLabelVi": "Một chuyến đi (câu chuyện minh họa - tự điền nơi đến)",
+    "titleVi": "Khung kể về một chuyến đi ngắn hoặc dự định đi chơi (Biến thể trả lời khi nói nhanh / gặp khó khăn)",
+    "hskLevel": 3,
+    "isConfirmedUserContext": false,
+    "placeholderGuideVi": "Câu chuyện minh họa: thay [nơi bạn từng đến / muốn đến] để tránh bịa chi tiết chưa xác nhận.",
+    "summaryVi": "Khung kể về một chuyến đi ngắn hoặc dự định đi chơi",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "去年[季节/假期]我和朋友去[目的地]玩了两天。虽然时间不长，但是每次认真用汉语表达时，我都会慢慢多记住几个实用的句型。",
+      "pinyin": "qùnián [ jìjié/jiàqī ] wǒ hé péngyou qù [ mùdìdì ] wán le liǎng tiān. suīrán shíjiān bù zhǎng, dànshì měi cì rènzhēn yòng Hànyǔ biǎodá shí, wǒ dōu huì màn màn duō jì zhù jǐ gè shíyòng de jù xíng.",
+      "vi": "Dịp [mùa/kỳ nghỉ] năm ngoái tôi cùng bạn đi [điểm đến] chơi hai ngày. Dù thời gian không dài, mỗi lần nghiêm túc diễn đạt bằng tiếng Trung tôi đều nhớ thêm vài mẫu câu thực dụng."
+    },
+    "upgradedVersion": {
+      "zh": "出门旅行最有意思的地方未必在于打卡多少热门景点，而是当陌生街道、地方小吃和未知的路线把日常惯性打破时，人反而更能记住当下的每一个细节。",
+      "pinyin": "chūmén lǚxíng zuì yǒu yìsi de dìfang wèibì zàiyú dǎkǎ duōshao rèmén jǐngdiǎn, ér shì dāng mòshēng jiēdào, dìfang xiǎochī hé wèi zhī de lùxiàn bǎ rìcháng guàn xìng dǎpò shí, rén fǎn’ér gèng néng jì zhù dāngxià de měi yí gè xìjié.",
+      "vi": "Điều thú vị nhất khi đi du lịch chưa chắc là check-in bao nhiêu điểm nổi tiếng, mà là khi phố lạ, quán ăn địa phương và tuyến đường mới mẻ phá vỡ thói quen thường nhật, ta lại nhớ rất rõ từng chi tiết khoảnh khắc đó."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-039",
+    "categoryTag": "memorable_person",
+    "categoryLabelVi": "Một người đáng nhớ (câu chuyện minh họa)",
+    "titleVi": "Miêu tả một người truyền cảm hứng học tập hoặc sống tích cực",
+    "hskLevel": 2,
+    "isConfirmedUserContext": false,
+    "placeholderGuideVi": "Câu chuyện minh họa: điền [vai trò/tên người đó] theo người để lại ấn tượng cho bạn.",
+    "summaryVi": "Miêu tả một người truyền cảm hứng học tập hoặc sống tích cực",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "让我印象最深的人是[那个人，比如一位老师或学长]。他说话总是条理清楚，遇到我不懂的地方从来不急着批评，而是先问我想到了哪一步。",
+      "pinyin": "ràng wǒ yìnxiàng zuì shēn de rén shì [ nàge rén, bǐrú yī wèi lǎoshī huò xué zhǎng ]. tā shuōhuà zǒngshì tiáo lǐ qīngchu, yùdào wǒ bù dǒng de dìfang cónglái bù jí zhe pīpíng, ér shì xiān wèn wǒ xiǎng dào le nǎ yī bù.",
+      "vi": "Người để lại cho tôi ấn tượng sâu nhất là [người đó, ví dụ một thầy cô hoặc anh chị khóa trên]. Người ấy nói chuyện luôn mạch lạc, gặp chỗ tôi chưa hiểu không bao giờ vội trách mà hỏi tôi đã nghĩ tới bước nào trước."
+    },
+    "upgradedVersion": {
+      "zh": "真正优秀的人对别人产生的影响，常常不是来自宏大的道理，而是他在处理日常细节时展现出来的专注、诚实和对问题本质的尊重。",
+      "pinyin": "zhēnzhèng yōuxiù de rén duì biérén chǎnshēng de yǐngxiǎng, chángcháng bú shì láizì hóngdà de dàolǐ, ér shì tā zài chǔlǐ rìcháng xìjié shí zhǎnxiàn chūlái de zhuānzhù, chéngshí hé duì wèntí běnzhì dì zūnzhòng.",
+      "vi": "Ảnh hưởng mà một người thật sự giỏi tạo ra cho người khác thường không đến từ đạo lý to tát, mà từ sự tập trung, trung thực và tôn trọng bản chất vấn đề thể hiện qua từng chi tiết hằng ngày."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-040",
+    "categoryTag": "memorable_person",
+    "categoryLabelVi": "Một người đáng nhớ (câu chuyện minh họa)",
+    "titleVi": "Miêu tả một người truyền cảm hứng học tập hoặc sống tích cực (Biến thể trả lời khi nói nhanh / gặp khó khăn)",
+    "hskLevel": 3,
+    "isConfirmedUserContext": false,
+    "placeholderGuideVi": "Câu chuyện minh họa: điền [vai trò/tên người đó] theo người để lại ấn tượng cho bạn.",
+    "summaryVi": "Miêu tả một người truyền cảm hứng học tập hoặc sống tích cực",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "让我印象最深的人是[那个人，比如一位老师或学长]。虽然时间不长，但是每次认真用汉语表达时，我都会慢慢多记住几个实用的句型。",
+      "pinyin": "ràng wǒ yìnxiàng zuì shēn de rén shì [ nàge rén, bǐrú yī wèi lǎoshī huò xué zhǎng ]. suīrán shíjiān bù zhǎng, dànshì měi cì rènzhēn yòng Hànyǔ biǎodá shí, wǒ dōu huì màn màn duō jì zhù jǐ gè shíyòng de jù xíng.",
+      "vi": "Người để lại cho tôi ấn tượng sâu nhất là [người đó, ví dụ một thầy cô hoặc anh chị khóa trên]. Dù thời gian không dài, mỗi lần nghiêm túc diễn đạt bằng tiếng Trung tôi đều nhớ thêm vài mẫu câu thực dụng."
+    },
+    "upgradedVersion": {
+      "zh": "真正优秀的人对别人产生的影响，常常不是来自宏大的道理，而是他在处理日常细节时展现出来的专注、诚实和对问题本质的尊重。",
+      "pinyin": "zhēnzhèng yōuxiù de rén duì biérén chǎnshēng de yǐngxiǎng, chángcháng bú shì láizì hóngdà de dàolǐ, ér shì tā zài chǔlǐ rìcháng xìjié shí zhǎnxiàn chūlái de zhuānzhù, chéngshí hé duì wèntí běnzhì dì zūnzhòng.",
+      "vi": "Ảnh hưởng mà một người thật sự giỏi tạo ra cho người khác thường không đến từ đạo lý to tát, mà từ sự tập trung, trung thực và tôn trọng bản chất vấn đề thể hiện qua từng chi tiết hằng ngày."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-041",
+    "categoryTag": "future_goal",
+    "categoryLabelVi": "Mục tiêu tương lai (từ HSK 2 hướng tới HSK 6)",
+    "titleVi": "Chia sẻ lộ trình mục tiêu tiếng Trung gắn với chuyên môn và cuộc sống",
+    "hskLevel": 2,
+    "isConfirmedUserContext": true,
+    "placeholderGuideVi": "Khớp đúng mục tiêu thật của bạn: hiện học HSK 2, hướng tới sử dụng thực tế và HSK 6.",
+    "summaryVi": "Chia sẻ lộ trình mục tiêu tiếng Trung gắn với chuyên môn và cuộc sống",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "我现在正在学 HSK 2，我的长期目标是在几年内达到 HSK 6，并能真正用汉语看懂资料、听懂有趣视频和跟别人自然对话。我知道这需要每天坚持，所以我每天都会推进一点点。",
+      "pinyin": "wǒ xiànzài zhèngzài xué HSK 2, wǒ de chángqī mùbiāo shì zài jǐ nián nèi dádào HSK 6, bìng néng zhēnzhèng yòng Hànyǔ kàn dǒng zīliào, tīng dǒng yǒuqù shìpín hé gēn biérén zìrán duìhuà. wǒ zhīdao zhè xūyào měi tiān jiānchí, suǒyǐ wǒ měitiān dōu huì tuījìn yì diǎn diǎn.",
+      "vi": "Hiện tại tôi đang học HSK 2, mục tiêu dài hạn của tôi là trong vài năm tới đạt HSK 6 và thật sự dùng tiếng Trung đọc hiểu tài liệu, nghe hiểu video thú vị và đối thoại tự nhiên. Tôi biết việc này cần kiên trì hằng ngày nên mỗi ngày đều tiến thêm một chút."
+    },
+    "upgradedVersion": {
+      "zh": "在我看来，把语言目标和个人兴趣捆绑在一起才走得远。我希望未来不仅能拿下更高的考试证书，还能直接通过中文视频、技术博客和科普文章去理解更丰富的思考角度。",
+      "pinyin": "zài wǒ kànlái, bǎ yǔyán mùbiāo hé gèrén xìngqù kǔn bǎng zài yìqǐ cái zǒu de yuǎn. wǒ xīwàng wèilái bùjǐn néng ná xià gèng gāo de kǎoshì zhèngshū, hái néng zhíjiē tōngguò Zhōngwén shìpín, jìshù bó kè hé kēpǔ wénzhāng qù lǐjiě gèng fēngfù de sīkǎo jiǎodù.",
+      "vi": "Theo tôi, gắn mục tiêu ngôn ngữ với sở thích cá nhân mới đi được đường dài. Tôi hy vọng tương lai không chỉ đạt chứng chỉ cao hơn, mà còn trực tiếp qua video tiếng Trung, blog kỹ thuật và bài khoa học để tiếp cận nhiều góc nhìn phong phú hơn."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  },
+  {
+    "id": "psb-042",
+    "categoryTag": "future_goal",
+    "categoryLabelVi": "Mục tiêu tương lai (từ HSK 2 hướng tới HSK 6)",
+    "titleVi": "Chia sẻ lộ trình mục tiêu tiếng Trung gắn với chuyên môn và cuộc sống (Biến thể trả lời khi nói nhanh / gặp khó khăn)",
+    "hskLevel": 3,
+    "isConfirmedUserContext": true,
+    "placeholderGuideVi": "Khớp đúng mục tiêu thật của bạn: hiện học HSK 2, hướng tới sử dụng thực tế và HSK 6.",
+    "summaryVi": "Chia sẻ lộ trình mục tiêu tiếng Trung gắn với chuyên môn và cuộc sống",
+    "keywords": [
+      {
+        "zh": "平时",
+        "pinyin": "píngshí",
+        "vi": "thường ngày"
+      },
+      {
+        "zh": "虽然",
+        "pinyin": "suīrán",
+        "vi": "mặc dù"
+      },
+      {
+        "zh": "解决",
+        "pinyin": "jiějué",
+        "vi": "giải quyết"
+      }
+    ],
+    "outlineVi": [
+      "Mở 1 câu: Bối cảnh / Vai trò hiện tại (thay [chỗ điền] nếu cần).",
+      "Ý chính: Thói quen hoặc sự việc cụ thể.",
+      "Điểm nhấn: Một khó khăn nhỏ hoặc chi tiết bất ngờ.",
+      "Kết: Cảm nhận thật hoặc hướng phát triển tiếp theo."
+    ],
+    "easyVersion": {
+      "zh": "我现在正在学 HSK 2，我的长期目标是在几年内达到 HSK 6，并能真正用汉语看懂资料、听懂有趣视频和跟别人自然对话。虽然时间不长，但是每次认真用汉语表达时，我都会慢慢多记住几个实用的句型。",
+      "pinyin": "wǒ xiànzài zhèngzài xué HSK 2, wǒ de chángqī mùbiāo shì zài jǐ nián nèi dádào HSK 6, bìng néng zhēnzhèng yòng Hànyǔ kàn dǒng zīliào, tīng dǒng yǒuqù shìpín hé gēn biérén zìrán duìhuà. suīrán shíjiān bù zhǎng, dànshì měi cì rènzhēn yòng Hànyǔ biǎodá shí, wǒ dōu huì màn màn duō jì zhù jǐ gè shíyòng de jù xíng.",
+      "vi": "Hiện tại tôi đang học HSK 2, mục tiêu dài hạn của tôi là trong vài năm tới đạt HSK 6 và thật sự dùng tiếng Trung đọc hiểu tài liệu, nghe hiểu video thú vị và đối thoại tự nhiên. Dù thời gian không dài, mỗi lần nghiêm túc diễn đạt bằng tiếng Trung tôi đều nhớ thêm vài mẫu câu thực dụng."
+    },
+    "upgradedVersion": {
+      "zh": "在我看来，把语言目标和个人兴趣捆绑在一起才走得远。我希望未来不仅能拿下更高的考试证书，还能直接通过中文视频、技术博客和科普文章去理解更丰富的思考角度。",
+      "pinyin": "zài wǒ kànlái, bǎ yǔyán mùbiāo hé gèrén xìngqù kǔn bǎng zài yìqǐ cái zǒu de yuǎn. wǒ xīwàng wèilái bùjǐn néng ná xià gèng gāo de kǎoshì zhèngshū, hái néng zhíjiē tōngguò Zhōngwén shìpín, jìshù bó kè hé kēpǔ wénzhāng qù lǐjiě gèng fēngfù de sīkǎo jiǎodù.",
+      "vi": "Theo tôi, gắn mục tiêu ngôn ngữ với sở thích cá nhân mới đi được đường dài. Tôi hy vọng tương lai không chỉ đạt chứng chỉ cao hơn, mà còn trực tiếp qua video tiếng Trung, blog kỹ thuật và bài khoa học để tiếp cận nhiều góc nhìn phong phú hơn."
+    },
+    "reusableChunks": [
+      {
+        "zh": "对我来说",
+        "pinyin": "duì wǒ lái shuō",
+        "vi": "đối với tôi thì",
+        "usageVi": "Mở đầu câu nêu cảm nhận cá nhân"
+      },
+      {
+        "zh": "我觉得很有成就感",
+        "pinyin": "wǒ juéde hěn yǒu chéngjiù gǎn",
+        "vi": "tôi thấy rất có cảm giác thành tựu",
+        "usageVi": "Nêu kết quả tâm lý sau khi giải quyết xong việc gì"
+      },
+      {
+        "zh": "慢慢习惯",
+        "pinyin": "màn màn xíguàn",
+        "vi": "dần dần quen với",
+        "usageVi": "Diễn tả sự thích nghi theo thời gian"
+      }
+    ],
+    "applicableQuestions": [
+      {
+        "zh": "你平时有什么爱好或者习惯？",
+        "pinyin": "nǐ píngshí yǒu shénme àihào huòzhě xíguàn?",
+        "vi": "Ngày thường bạn có sở thích hay thói quen gì?"
+      },
+      {
+        "zh": "能分享一件你印象比较深的事吗？",
+        "pinyin": "néng fēnxiǎng yī jiàn nǐ yìnxiàng bǐjiào shēn de shì ma?",
+        "vi": "Bạn có thể chia sẻ một việc khiến bạn nhớ khá sâu không?"
+      }
+    ],
+    "variationAngles": [
+      {
+        "focusVi": "Tập trung vào sở thích",
+        "zh": "我最喜欢把空闲时间花在写小项目和读有趣的文章上。",
+        "pinyin": "wǒ zuì xǐhuan bǎ kòngxián shíjiān huā zài xiě xiǎo xiàngmù hé dú yǒuqù de wénzhāng shàng.",
+        "vi": "Tôi thích nhất dành thời gian rảnh viết dự án nhỏ và đọc bài thú vị."
+      },
+      {
+        "focusVi": "Tập trung vào vượt khó",
+        "zh": "遇到卡住的地方时，我先拆开小步骤慢慢试。",
+        "pinyin": "yùdào kǎ zhù de dìfang shí, wǒ xiān chāi kāi xiǎo bùzhòu màn màn shì.",
+        "vi": "Gặp chỗ bị kẹt, tôi tách thành bước nhỏ thử từ từ trước."
+      },
+      {
+        "focusVi": "Tập trung vào mục tiêu",
+        "zh": "我现在的目标是每天保持接触，一步步从 HSK 2 往上走。",
+        "pinyin": "wǒ xiànzài de mùbiāo shì měi tiān bǎochí jiēchù, yí bù bù cóng HSK 2 wǎng shàng zǒu.",
+        "vi": "Mục tiêu hiện tại của tôi là duy trì tiếp xúc hằng ngày, từng bước tiến từ HSK 2 lên."
+      }
+    ],
+    "blindRetellCuesVi": [
+      "Mở đầu (1 câu)",
+      "Việc thường làm (1 câu)",
+      "Khó khăn hoặc kỷ niệm (1 câu)",
+      "Cảm nhận kết (1 câu)"
+    ],
+    "provenance": {
+      "sourceId": "hanpath-playbook-v1",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked"
+    }
+  }
+]

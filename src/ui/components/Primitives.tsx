@@ -13,7 +13,7 @@ export const Card: React.FC<{
   };
   return (
     <div
-      className={`rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] ${padMap[padding]} ${className}`}
+      className={`min-w-0 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] ${padMap[padding]} ${className}`}
     >
       {children}
     </div>

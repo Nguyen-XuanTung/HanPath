@@ -83,6 +83,30 @@ const ExamCenterPage = lazy(() =>
 const PrintableWorkbookPage = lazy(() =>
   import("@ui/pages/PrintableWorkbookPage").then((m) => ({ default: m.PrintableWorkbookPage }))
 );
+const HskHubPage = lazy(() =>
+  import("@ui/pages/HskHubPage").then((m) => ({ default: m.HskHubPage }))
+);
+const PlaybookPage = lazy(() =>
+  import("@ui/pages/PlaybookPage").then((m) => ({ default: m.PlaybookPage }))
+);
+const DiscoverHubPage = lazy(() =>
+  import("@ui/pages/DiscoverHubPage").then((m) => ({ default: m.DiscoverHubPage }))
+);
+const StoryLibraryPage = lazy(() =>
+  import("@ui/pages/StoryLibraryPage").then((m) => ({ default: m.StoryLibraryPage }))
+);
+const WatchAndSpeakPage = lazy(() =>
+  import("@ui/pages/WatchAndSpeakPage").then((m) => ({ default: m.WatchAndSpeakPage }))
+);
+const KnowledgeWorldPage = lazy(() =>
+  import("@ui/pages/KnowledgeWorldPage").then((m) => ({ default: m.KnowledgeWorldPage }))
+);
+const ThinkInChinesePage = lazy(() =>
+  import("@ui/pages/ThinkInChinesePage").then((m) => ({ default: m.ThinkInChinesePage }))
+);
+const MyLibraryPage = lazy(() =>
+  import("@ui/pages/MyLibraryPage").then((m) => ({ default: m.MyLibraryPage }))
+);
 
 const RouteFallback: React.FC = () => (
   <div className="p-4 text-sm text-[var(--text-secondary)]">Đang mở nội dung học...</div>
@@ -100,6 +124,17 @@ export const App: React.FC = () => {
               <Route path="/" element={<DashboardPage />} />
               <Route path="/study-plan" element={<StudyPlanPage />} />
               <Route path="/placement-test" element={<PlacementTestPage />} />
+              <Route path="/hsk-hub" element={<HskHubPage />} />
+              <Route path="/playbook" element={<PlaybookPage />} />
+              <Route path="/discover" element={<DiscoverHubPage />} />
+              <Route path="/stories" element={<StoryLibraryPage />} />
+              <Route path="/stories/:storyId" element={<StoryLibraryPage />} />
+              <Route path="/watch" element={<WatchAndSpeakPage />} />
+              <Route path="/watch/:videoId" element={<WatchAndSpeakPage />} />
+              <Route path="/world" element={<KnowledgeWorldPage defaultCollection="world" />} />
+              <Route path="/what-if" element={<KnowledgeWorldPage defaultCollection="what_if" />} />
+              <Route path="/think-in-chinese" element={<ThinkInChinesePage />} />
+              <Route path="/me" element={<MyLibraryPage />} />
               <Route path="/hsk/:level" element={<HskAcademyPage />} />
               <Route path="/lessons/:lessonId" element={<LessonPlayerPage />} />
               <Route path="/vocabulary" element={<VocabularyAcademyPage />} />

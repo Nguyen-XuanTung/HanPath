@@ -58,6 +58,9 @@ jobs:
       - name: Pinyin consistency validation
         run: npm run validate:pinyin
 
+      - name: Discovery & Playbook bilingual validation
+        run: npm run validate:discovery
+
       - name: Run unit tests
         run: npm test
 

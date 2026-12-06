@@ -10,6 +10,18 @@ export interface UserPreferences {
   includeListening: boolean;
   scriptVariant: "simplified" | "traditional";
   chineseTextMode?: "hanzi_only" | "hanzi_pinyin" | "hanzi_vi" | "full";
+  supportPreset?:
+    | "full_bilingual"
+    | "hanzi_first"
+    | "chinese_immersion"
+    | "listening_first"
+    | "independent_practice";
+  showPinyinDefault?: boolean;
+  showViDefault?: boolean;
+  favoriteTopics?: string[];
+  mutedTopics?: string[];
+  readerBgMode?: "paper" | "sepia" | "dark";
+  readerLineSpacing?: "compact" | "relaxed" | "spacious";
   themeMode: "light" | "dark" | "system";
   reducedMotion: boolean;
   fontScale: number;
@@ -142,7 +154,7 @@ export interface CustomDictionaryRecord {
 
 export interface PersonalNoteRecord {
   id: string;
-  entityType: "vocab" | "hanzi" | "grammar" | "reading" | "topic" | "general";
+  entityType: "vocab" | "hanzi" | "grammar" | "reading" | "topic" | "general" | "story" | "video" | "world" | "what_if" | "playbook" | "chunk";
   entityId: string;
   title: string;
   content: string;
@@ -152,11 +164,78 @@ export interface PersonalNoteRecord {
 
 export interface BookmarkRecord {
   id: string;
-  entityType: "vocab" | "hanzi" | "grammar" | "reading" | "topic" | "confusable";
+  entityType: "vocab" | "hanzi" | "grammar" | "reading" | "topic" | "confusable" | "story" | "video" | "world" | "what_if" | "playbook" | "chunk";
   entityId: string;
   label: string;
   collection: string;
   createdAt: string;
+}
+
+export interface UserTemplateRecord {
+  id: string;
+  sourceTemplateId: string;
+  category:
+    | "sentence"
+    | "speaking"
+    | "writing"
+    | "hskk"
+    | "personal_story"
+    | "conversation"
+    | "custom";
+  hskLevel: HskLevel;
+  titleVi: string;
+  zh: string;
+  pinyin: string;
+  vi: string;
+  notes: string;
+  customSlots: Array<{
+    slotKey: string;
+    filledZh: string;
+    filledPinyin?: string;
+    filledVi?: string;
+  }>;
+  familiarWords: string[];
+  isFavorite: boolean;
+  isFallback: boolean;
+  archived: boolean;
+  previousVersions: Array<{
+    savedAt: string;
+    zh: string;
+    pinyin: string;
+    vi: string;
+    notes: string;
+  }>;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface ContentStateRecord {
+  key: string;
+  contentType: "story" | "serial" | "video" | "world" | "what_if" | "culture" | "playbook";
+  contentId: string;
+  hskLevel: HskLevel;
+  consumptionStatus: "unread" | "reading" | "read" | "unwatched" | "watching" | "watched";
+  practiceStatus: "none" | "practiced" | "comprehension_checked";
+  bookmarked: boolean;
+  wantRevisit: boolean;
+  collection: string;
+  lastPosition: {
+    scrollRatio?: number;
+    sentenceIndex?: number;
+    videoSeconds?: number;
+    chapterNumber?: number;
+    gradedBand?: string;
+  };
+  updatedAt: string;
+}
+
+export interface OfflinePackRecord {
+  packId: string;
+  titleVi: string;
+  kind: "stories" | "world" | "playbook" | "chunks";
+  urls: string[];
+  bytes: number;
+  downloadedAt: string;
 }
 
 export interface StudySessionLog {
@@ -185,6 +264,9 @@ export class HanPathDatabase extends Dexie {
   notes!: Table<PersonalNoteRecord, string>;
   bookmarks!: Table<BookmarkRecord, string>;
   studyLogs!: Table<StudySessionLog, number>;
+  userTemplates!: Table<UserTemplateRecord, string>;
+  contentStates!: Table<ContentStateRecord, string>;
+  offlinePacks!: Table<OfflinePackRecord, string>;
 
   constructor(name = "hanpath_db") {
     super(name);
@@ -204,6 +286,26 @@ export class HanPathDatabase extends Dexie {
       notes: "id, entityType, entityId, updatedAt",
       bookmarks: "id, entityType, entityId, collection",
       studyLogs: "++id, dateKey, module"
+    });
+    this.version(2).stores({
+      preferences: "id",
+      fsrsCards: "key, entityType, entityId, dimension, hskLevel, state, dueAt",
+      errors: "id, module, category, hskLevel, status, nextReviewAt, detectedAt",
+      placements: "id, takenAt",
+      lessonProgress: "lessonId, hskLevel, completedAt",
+      hanziPractice: "++id, char, mode, practicedAt",
+      writingSubmissions: "id, taskId, hskLevel, createdAt",
+      speakingSessions: "id, taskId, hskLevel, createdAt",
+      readingHistory: "passageId, hskLevel, lastReadAt",
+      examAttempts: "id, examId, hskLevel, takenAt",
+      externalListening: "id, hskLevel, recordedAt",
+      customDictionary: "id, simplified, pinyin",
+      notes: "id, entityType, entityId, updatedAt",
+      bookmarks: "id, entityType, entityId, collection",
+      studyLogs: "++id, dateKey, module",
+      userTemplates: "id, sourceTemplateId, category, hskLevel, isFavorite, isFallback, archived, updatedAt",
+      contentStates: "key, contentType, contentId, consumptionStatus, bookmarked, wantRevisit, updatedAt",
+      offlinePacks: "packId, kind, downloadedAt"
     });
   }
 }

@@ -63,3 +63,23 @@ Ngày cập nhật: 2026-12-05.
 4. **Giới hạn trung thực**:
    - Chất lượng Pinyin, nghĩa Việt và hiển thị giao diện được xác nhận bằng bộ script kiểm định tự động, Vitest (70/70), Playwright trên Chromium giả lập di động và đối chiếu ảnh chụp màn hình; chưa thực hiện thẩm định thủ công bởi giáo viên tiếng Trung bản ngữ hay kiểm thử trên thiết bị di động vật lý.
 
+## 6. Nâng cấp bản phát hành Wave 1 (HC01-HC40): My Chinese Playbook, Discovery, Think in Chinese & UX 4 Tab
+
+Ngày cập nhật: 2026-12-06. Xem đối chiếu số lượng chi tiết tại [CHECKPOINT.md](./CHECKPOINT.md).
+
+1. **My Chinese Playbook (`/playbook` và `PlaybookQuickDrawer.tsx`)**:
+   - 300 nhóm khung câu 3 cấp độ, Xưởng tạo câu 9 bước kèm `validateTemplateComposition`, 60 điểm ngữ pháp thực dụng, 87 bộ Nói/Viết HSK và HSKK CTI, 45 cụm ứng cứu khẩn cấp, 42 Personal Story Templates có thể tùy chỉnh, 60 hội thoại tình huống và 800 ý tưởng giao tiếp.
+   - Cho phép lưu khung cá nhân vào `db.userTemplates` với lịch sử `previousVersions` để chỉnh sửa và khôi phục bản trước; `PlaybookQuickDrawer` tích hợp vào Xưởng viết, Nói, Hội thoại, Bài học, Ngữ pháp, Sổ tay lỗi sai và tự động ẩn/khóa hoàn toàn khi bật `Chế độ thi` hoặc ở `/exams`.
+2. **Watch & Speak + Shadowing & Retell (`/watch`)**:
+   - Tuyển chọn và xác minh trực tiếp HTTP 200 qua `youtube.com/oembed` cho 741 video tiếng Phổ thông; `YouTubeEmbedPlayer` chỉ nạp `<iframe>` sau khi người học bấm mở, sử dụng `Referrer-Policy: strict-origin-when-cross-origin`, có tùy chỉnh tốc độ, liên kết mở YouTube dự phòng và chế độ Xem giải trí không ép quiz.
+   - Bổ sung 420 bài luyện Shadowing / Thanh điệu theo ngữ cảnh và 300 bài tập Kể lại (`Retell`).
+3. **Thư viện truyện tiếng Trung (`/stories`) & Khám phá Thế giới / What If? (`/world`, `/what-if`)**:
+   - 120 truyện ngắn (20 thể loại, 20 truyện đa cấp độ 3 tầng) + 18 bộ truyện dài (108 chương + `SerialStoryBible` + tóm tắt chương trước không tiết lộ tình tiết sau), cùng 120 bài Discover the World, 80 bài What If? và 60 bài Culture Discovery mới kết hợp 211 bài văn hóa ảnh thật hiện có.
+   - Trình đọc Book-Grade hỗ trợ `Just Read`, bật tắt độc lập Pinyin / Nghĩa Việt / Chữ Hán đơn giản hơn, bottom-sheet giải thích từng cụm và lưu trạng thái đọc `db.contentStates` (chưa đọc xong chỉ lưu `reading`, không tự đánh dấu `read`).
+4. **Think in Chinese (`/think-in-chinese`) & Tài nguyên trực quan ngữ cảnh**:
+   - 200 tình huống 7 lớp trực tiếp, 5.000 cụm từ phân mảnh HSK 1-6 lưu trực tiếp vào FSRS 8 chiều, 600 bài luyện hiểu ý 15 dạng không dịch máy và 120 sơ đồ ngữ cảnh SVG (`ctx_001.svg`..`ctx_120.svg`, nâng tổng manifest lên 3.679 tài nguyên hợp lệ).
+5. **Kiến trúc thông tin 4 tab, tìm kiếm đa chỉ mục & kiểm định**:
+   - Sắp xếp lại điều hướng di động thành 4 tab rõ ràng (`Hôm nay`, `Luyện HSK`, `Khám phá`, `Của tôi`), thêm hồ sơ học tiếng Trung cá nhân và quản lý gói ngoại tuyến tại `/me`, nâng cấp `globalSearchEngine.ts` hỗ trợ tìm tiếng Việt không dấu (`đ -> d`), Pinyin thanh số (`ba3` -> `把`), chữ Hán và ý định tự nhiên.
+   - Lưu ý trung thực: các chỉ tiêu mở rộng dài hạn quy mô lớn ở Wave 2-3 (như lên tới 600 truyện ngắn, 30 bộ truyện dài / 300 chương, 500 bài World, 200 bài What If? và 1.200 bài Shadowing) được ghi rõ phần còn lại trong [CHECKPOINT.md](./CHECKPOINT.md).
+
+

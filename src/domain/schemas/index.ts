@@ -548,7 +548,7 @@ export type SkillDimension = z.infer<typeof SkillDimensionSchema>;
 
 export const FSRSCardStateSchema = z.object({
   key: z.string().min(1), // `${entityType}:${entityId}:${dimension}`
-  entityType: z.enum(["vocab", "hanzi", "grammar", "confusable"]),
+  entityType: z.enum(["vocab", "hanzi", "grammar", "confusable", "chunk", "playbook"]),
   entityId: z.string().min(1),
   dimension: SkillDimensionSchema,
   hskLevel: HskLevelSchema,
@@ -593,7 +593,12 @@ export const ErrorEntrySchema = z.object({
     "speaking",
     "listening",
     "exam",
-    "tutor"
+    "tutor",
+    "playbook",
+    "discovery",
+    "think_in_chinese",
+    "story_reader",
+    "watch_speak"
   ]),
   category: ErrorCategorySchema,
   hskLevel: HskLevelSchema,
@@ -651,7 +656,8 @@ export const VisualAssetCategorySchema = z.enum([
   "speaking",
   "writing",
   "reading",
-  "culture"
+  "culture",
+  "context"
 ]);
 export type VisualAssetCategory = z.infer<typeof VisualAssetCategorySchema>;
 
@@ -858,3 +864,525 @@ export const CultureExplorerItemSchema = z.object({
   provenance: ProvenanceSchema
 });
 export type CultureExplorerItem = z.infer<typeof CultureExplorerItemSchema>;
+
+
+export const SupportPresetSchema = z.enum([
+  "full_bilingual",
+  "hanzi_first",
+  "chinese_immersion",
+  "listening_first",
+  "independent_practice"
+]);
+export type SupportPreset = z.infer<typeof SupportPresetSchema>;
+
+export const SlotTypeSchema = z.enum([
+  "subject",
+  "verb_phrase",
+  "object",
+  "time",
+  "place",
+  "measure_noun",
+  "adjective",
+  "reason",
+  "result",
+  "condition",
+  "topic"
+]);
+export type SlotType = z.infer<typeof SlotTypeSchema>;
+
+export const TemplateSlotSuggestionSchema = z.object({
+  zh: z.string().min(1),
+  pinyin: z.string().min(1),
+  vi: z.string().min(1),
+  hskLevel: HskLevelSchema,
+  compatibleTags: z.array(z.string()).default([])
+});
+
+export const TemplateSlotSchema = z.object({
+  slotKey: z.string().min(1),
+  labelVi: z.string().min(1),
+  slotType: SlotTypeSchema,
+  suggestions: z.array(TemplateSlotSuggestionSchema).min(1)
+});
+export type TemplateSlot = z.infer<typeof TemplateSlotSchema>;
+
+export const PlaybookTierVariantSchema = z.object({
+  tier: z.union([z.literal(1), z.literal(2), z.literal(3)]),
+  labelVi: z.string().min(1),
+  patternZh: z.string().min(1),
+  fixedParts: z.array(z.string()).default([]),
+  slots: z.array(TemplateSlotSchema).default([]),
+  exampleZh: z.string().min(1),
+  examplePinyin: z.string().min(1),
+  exampleVi: z.string().min(1),
+  notesVi: z.string().default("")
+});
+
+export const SentencePlaybookGroupSchema = z.object({
+  id: z.string().min(1),
+  functionTag: z.string().min(1),
+  functionLabelVi: z.string().min(1),
+  titleVi: z.string().min(1),
+  hskRange: z.tuple([HskLevelSchema, HskLevelSchema]),
+  primaryHskLevel: HskLevelSchema,
+  coreRuleVi: z.string().min(1),
+  usageConditionVi: z.string().min(1),
+  commonMistakeVi: z.string().min(1),
+  wrongZh: z.string().min(1),
+  wrongPinyin: z.string().min(1),
+  correctZh: z.string().min(1),
+  correctPinyin: z.string().min(1),
+  correctVi: z.string().min(1),
+  tiers: z.tuple([
+    PlaybookTierVariantSchema,
+    PlaybookTierVariantSchema,
+    PlaybookTierVariantSchema
+  ]),
+  variationDrill: ExerciseItemSchema,
+  provenance: ProvenanceSchema
+});
+export type SentencePlaybookGroup = z.infer<typeof SentencePlaybookGroupSchema>;
+
+export const GrammarPlaybookItemSchema = z.object({
+  id: z.string().min(1),
+  familyTag: z.string().min(1),
+  titleVi: z.string().min(1),
+  patternFormula: z.string().min(1),
+  hskLevel: HskLevelSchema,
+  relatedGrammarIds: z.array(z.string()).default([]),
+  situationVi: z.string().min(1),
+  memorableFrameZh: z.string().min(1),
+  memorableFramePinyin: z.string().min(1),
+  memorableFrameVi: z.string().min(1),
+  examples: z.array(AnnotatedSentenceSchema).min(2),
+  variationWaysVi: z.array(z.string()).min(1),
+  vietnameseTrapVi: z.string().min(1),
+  comparison: z.object({
+    vsPattern: z.string().min(1),
+    diffVi: z.string().min(1),
+    example: AnnotatedSentenceSchema
+  }),
+  practicePromptVi: z.string().min(1),
+  targetTokens: z.array(z.string()).default([]),
+  sampleAnswer: AnnotatedSentenceSchema,
+  provenance: ProvenanceSchema
+});
+export type GrammarPlaybookItem = z.infer<typeof GrammarPlaybookItemSchema>;
+
+export const SpeakingWritingPlaybookSchema = z.object({
+  id: z.string().min(1),
+  domain: z.enum(["speaking", "hsk_writing", "hskk"]),
+  subType: z.string().min(1),
+  hskLevel: HskLevelSchema,
+  hskkTier: z.enum(["beginner", "intermediate", "advanced"]).optional(),
+  examAlignmentNoteVi: z.string().min(1),
+  titleVi: z.string().min(1),
+  approachVi: z.string().min(1),
+  outlineStepsVi: z.array(z.string()).min(2),
+  timeBudgetSeconds: z.number().int().positive(),
+  tiers: z
+    .array(
+      z.object({
+        tier: z.union([z.literal(1), z.literal(2), z.literal(3)]),
+        frameZh: z.string().min(1),
+        modelZh: z.string().min(1),
+        modelPinyin: z.string().min(1),
+        modelVi: z.string().min(1)
+      })
+    )
+    .min(1),
+  keyPhrases: z.array(AnnotatedSentenceSchema).min(2),
+  commonMistakesVi: z.array(z.string()).min(1),
+  variationPromptVi: z.string().min(1),
+  provenance: ProvenanceSchema
+});
+export type SpeakingWritingPlaybook = z.infer<typeof SpeakingWritingPlaybookSchema>;
+
+export const PersonalStoryTemplateSchema = z.object({
+  id: z.string().min(1),
+  categoryTag: z.string().min(1),
+  categoryLabelVi: z.string().min(1),
+  titleVi: z.string().min(1),
+  hskLevel: HskLevelSchema,
+  isConfirmedUserContext: z.boolean(),
+  placeholderGuideVi: z.string().default(""),
+  summaryVi: z.string().min(1),
+  keywords: z.array(z.object({ zh: z.string().min(1), pinyin: z.string().min(1), vi: z.string().min(1) })).min(2),
+  outlineVi: z.array(z.string()).min(3),
+  easyVersion: AnnotatedSentenceSchema,
+  upgradedVersion: AnnotatedSentenceSchema,
+  reusableChunks: z
+    .array(
+      z.object({
+        zh: z.string().min(1),
+        pinyin: z.string().min(1),
+        vi: z.string().min(1),
+        usageVi: z.string().min(1)
+      })
+    )
+    .min(2),
+  applicableQuestions: z.array(AnnotatedSentenceSchema).min(1),
+  variationAngles: z
+    .array(
+      z.object({
+        focusVi: z.string().min(1),
+        zh: z.string().min(1),
+        pinyin: z.string().min(1),
+        vi: z.string().min(1)
+      })
+    )
+    .min(1),
+  blindRetellCuesVi: z.array(z.string()).min(2),
+  provenance: ProvenanceSchema
+});
+export type PersonalStoryTemplate = z.infer<typeof PersonalStoryTemplateSchema>;
+
+export const ConversationPlaybookScenarioSchema = z.object({
+  id: z.string().min(1),
+  situationTag: z.string().min(1),
+  titleVi: z.string().min(1),
+  hskLevel: HskLevelSchema,
+  register: z.enum(["casual", "polite", "formal"]),
+  contextVi: z.string().min(1),
+  keywords: z.array(z.object({ zh: z.string().min(1), pinyin: z.string().min(1), vi: z.string().min(1) })).min(2),
+  opener: AnnotatedSentenceSchema,
+  lines: z
+    .array(
+      z.object({
+        speaker: z.string().min(1),
+        zh: z.string().min(1),
+        pinyin: z.string().min(1),
+        vi: z.string().min(1)
+      })
+    )
+    .min(3),
+  alternativeReplies: z.array(AnnotatedSentenceSchema).min(1),
+  unexpectedTurn: z.object({
+    situationVi: z.string().min(1),
+    speakerLine: AnnotatedSentenceSchema,
+    suggestedReply: AnnotatedSentenceSchema
+  }),
+  rescuePhrase: AnnotatedSentenceSchema,
+  speakingPromptVi: z.string().min(1),
+  provenance: ProvenanceSchema
+});
+export type ConversationPlaybookScenario = z.infer<typeof ConversationPlaybookScenarioSchema>;
+
+export const EmergencyPhraseSchema = z.object({
+  id: z.string().min(1),
+  category: z.enum(["repeat", "slow_down", "meaning", "thinking_time", "clarify", "repair"]),
+  register: z.enum(["casual", "polite", "formal"]),
+  contextVi: z.string().min(1),
+  examPolicyNoteVi: z.string().min(1),
+  allowedInExam: z.boolean(),
+  zh: z.string().min(1),
+  pinyin: z.string().min(1),
+  vi: z.string().min(1),
+  variants: z.array(AnnotatedSentenceSchema).default([]),
+  provenance: ProvenanceSchema
+});
+export type EmergencyPhrase = z.infer<typeof EmergencyPhraseSchema>;
+
+export const IdeaBankItemSchema = z.object({
+  id: z.string().min(1),
+  topicTag: z.string().min(1),
+  topicLabelVi: z.string().min(1),
+  hskLevel: HskLevelSchema,
+  coreIdeaVi: z.string().min(1),
+  simple: AnnotatedSentenceSchema,
+  upgraded: AnnotatedSentenceSchema,
+  expansionHintVi: z.string().min(1),
+  relatedWords: z.array(z.object({ zh: z.string().min(1), pinyin: z.string().min(1), vi: z.string().min(1) })).min(2),
+  grammarPattern: z.string().min(1),
+  applicablePromptsVi: z.array(z.string()).min(1),
+  provenance: ProvenanceSchema
+});
+export type IdeaBankItem = z.infer<typeof IdeaBankItemSchema>;
+
+export const StorySentenceSchema = z.object({
+  index: z.number().int().nonnegative(),
+  zh: z.string().min(1),
+  pinyin: z.string().min(1),
+  vi: z.string().min(1),
+  simpleZh: z.string().optional(),
+  simplePinyin: z.string().optional(),
+  chunks: z
+    .array(
+      z.object({
+        zh: z.string().min(1),
+        pinyin: z.string().min(1),
+        vi: z.string().min(1),
+        noteVi: z.string().optional()
+      })
+    )
+    .optional()
+});
+export type StorySentence = z.infer<typeof StorySentenceSchema>;
+
+export const StoryItemSchema = z.object({
+  id: z.string().min(1),
+  kind: z.enum(["short", "serial_chapter"]),
+  seriesId: z.string().optional(),
+  chapterNumber: z.number().int().positive().optional(),
+  genre: z.string().min(1),
+  topicTag: z.string().min(1),
+  hskLevel: HskLevelSchema,
+  estimatedMinutes: z.number().int().positive(),
+  titleZh: z.string().min(1),
+  titlePinyin: z.string().min(1),
+  titleVi: z.string().min(1),
+  introVi: z.string().min(1),
+  characters: z.array(
+    z.object({
+      nameZh: z.string().min(1),
+      namePinyin: z.string().min(1),
+      roleVi: z.string().min(1)
+    })
+  ),
+  settingVi: z.string().min(1),
+  sentences: z.array(StorySentenceSchema).min(2),
+  gradedEditions: z
+    .array(
+      z.object({
+        band: z.enum(["hsk1_2", "hsk3_4", "hsk5_6"]),
+        hskLevel: HskLevelSchema,
+        sentences: z.array(StorySentenceSchema).min(2)
+      })
+    )
+    .optional(),
+  keyChunks: z
+    .array(
+      z.object({
+        zh: z.string().min(1),
+        pinyin: z.string().min(1),
+        vi: z.string().min(1),
+        explanationVi: z.string().min(1)
+      })
+    )
+    .min(2),
+  prevChapterSummary: AnnotatedSentenceSchema.optional(),
+  assetId: z.string().optional(),
+  assetPath: z.string().optional(),
+  optionalQuestions: z.array(ReadingQuestionSchema).default([]),
+  optionalRetellPrompt: AnnotatedSentenceSchema.extend({
+    cuesVi: z.array(z.string()).default([])
+  }),
+  provenance: ProvenanceSchema
+});
+export type StoryItem = z.infer<typeof StoryItemSchema>;
+
+export const SerialStoryBibleSchema = z.object({
+  seriesId: z.string().min(1),
+  titleZh: z.string().min(1),
+  titlePinyin: z.string().min(1),
+  titleVi: z.string().min(1),
+  genre: z.string().min(1),
+  primaryHskLevel: HskLevelSchema,
+  totalChapters: z.number().int().positive(),
+  premiseVi: z.string().min(1),
+  characters: z.array(
+    z.object({
+      nameZh: z.string().min(1),
+      namePinyin: z.string().min(1),
+      traitsVi: z.string().min(1),
+      relationVi: z.string().min(1)
+    })
+  ),
+  settingVi: z.string().min(1),
+  timelineSummaryVi: z.string().min(1),
+  coreConflictVi: z.string().min(1),
+  continuityFactsVi: z.array(z.string()).min(1),
+  chapterIds: z.array(z.string()).min(2),
+  provenance: ProvenanceSchema
+});
+export type SerialStoryBible = z.infer<typeof SerialStoryBibleSchema>;
+
+export const KnowledgeArticleSchema = z.object({
+  id: z.string().min(1),
+  collection: z.enum(["world", "what_if", "culture_discovery"]),
+  domainTag: z.string().min(1),
+  domainLabelVi: z.string().min(1),
+  hskLevel: HskLevelSchema,
+  titleZh: z.string().min(1),
+  titlePinyin: z.string().min(1),
+  titleVi: z.string().min(1),
+  premiseVi: z.string().min(1),
+  coreSentences: z.array(StorySentenceSchema).min(2),
+  deeperScienceOrContextVi: z.string().min(1),
+  deeperSentences: z.array(AnnotatedSentenceSchema).optional(),
+  keyChunks: z.array(z.object({ zh: z.string().min(1), pinyin: z.string().min(1), vi: z.string().min(1) })).min(2),
+  assetId: z.string().optional(),
+  assetPath: z.string().optional(),
+  sourceLabel: z.string().min(1),
+  sourceUrl: z.string().optional(),
+  discussionPrompt: AnnotatedSentenceSchema,
+  optionalQuestion: ReadingQuestionSchema.optional(),
+  provenance: ProvenanceSchema
+});
+export type KnowledgeArticle = z.infer<typeof KnowledgeArticleSchema>;
+
+export const CuratedVideoSchema = z.object({
+  id: z.string().min(1),
+  youtubeVideoId: z.string().regex(/^[A-Za-z0-9_-]{11}$/),
+  canonicalUrl: z.string().url(),
+  titleZh: z.string().min(1),
+  titleVi: z.string().min(1),
+  channelName: z.string().min(1),
+  durationSeconds: z.number().int().positive(),
+  durationLabel: z.string().min(1),
+  topicTag: z.string().min(1),
+  language: z.literal("mandarin"),
+  accentOrDialectNoteVi: z.string().optional(),
+  hskLevel: HskLevelSchema,
+  speechRate: z.enum(["slow", "moderate", "natural"]),
+  embeddable: z.boolean(),
+  availabilityStatus: z.enum(["verified_oembed", "fallback_external"]),
+  captionType: z.enum([
+    "manual_zh_hans",
+    "manual_zh_hant",
+    "auto_zh",
+    "manual_vi",
+    "auto_translated",
+    "none",
+    "unverified_in_iframe"
+  ]),
+  captionNoteVi: z.string().min(1),
+  introVi: z.string().min(1),
+  scaffoldSummary: AnnotatedSentenceSchema,
+  keyChunks: z.array(z.object({ zh: z.string().min(1), pinyin: z.string().min(1), vi: z.string().min(1) })).min(3),
+  comprehensionQuestions: z
+    .array(
+      z.object({
+        id: z.string().min(1),
+        promptVi: z.string().min(1),
+        options: z.array(z.string()).min(2),
+        correctIndex: z.number().int().nonnegative(),
+        explanationVi: z.string().min(1)
+      })
+    )
+    .default([]),
+  speakingPrompts: z.array(AnnotatedSentenceSchema).min(1),
+  lastCheckedAt: z.string().min(1),
+  provenance: ProvenanceSchema
+});
+export type CuratedVideo = z.infer<typeof CuratedVideoSchema>;
+
+export const ThinkInChineseSceneSchema = z.object({
+  id: z.string().min(1),
+  hskLevel: HskLevelSchema,
+  topicTag: z.string().min(1),
+  assetId: z.string().optional(),
+  assetPath: z.string().optional(),
+  contextVi: z.string().min(1),
+  original: AnnotatedSentenceSchema,
+  simpleChinese: AnnotatedSentenceSchema.extend({
+    appropriateMinLevel: HskLevelSchema
+  }).optional(),
+  meaningChunks: z
+    .array(
+      z.object({
+        zh: z.string().min(1),
+        pinyin: z.string().min(1),
+        meaningVi: z.string().min(1),
+        roleNoteVi: z.string().min(1)
+      })
+    )
+    .min(2),
+  sandhiOrPronunciationNoteVi: z.string().optional(),
+  meaningCheck: z.object({
+    promptVi: z.string().min(1),
+    options: z.array(z.string()).min(2),
+    optionsMeta: z.array(AnnotatedOptionSchema).optional(),
+    correctIndex: z.number().int().nonnegative(),
+    explanationVi: z.string().min(1),
+    similarExample: AnnotatedSentenceSchema
+  }),
+  provenance: ProvenanceSchema
+});
+export type ThinkInChineseScene = z.infer<typeof ThinkInChineseSceneSchema>;
+
+export const ContextualChunkSchema = z.object({
+  id: z.string().min(1),
+  zh: z.string().min(1),
+  pinyin: z.string().min(1),
+  idiomaticVi: z.string().min(1),
+  literalTrapVi: z.string().optional(),
+  category: z.enum([
+    "verb_object",
+    "resultative",
+    "directional",
+    "time_place",
+    "emotion",
+    "cause_effect",
+    "conversational",
+    "idiom",
+    "collocation"
+  ]),
+  hskLevel: HskLevelSchema,
+  topicTag: z.string().min(1),
+  primaryExample: AnnotatedSentenceSchema,
+  transferExample: AnnotatedSentenceSchema,
+  provenance: ProvenanceSchema
+});
+export type ContextualChunk = z.infer<typeof ContextualChunkSchema>;
+
+export const MeaningExerciseSchema = z.object({
+  id: z.string().min(1),
+  exerciseKind: z.enum([
+    "image_to_sentence",
+    "audio_to_scene",
+    "sentence_to_situation",
+    "paraphrase",
+    "chronology",
+    "cause_effect",
+    "emotion",
+    "predict_next",
+    "main_idea",
+    "inference",
+    "dialogue_reply",
+    "chunk_fill",
+    "minimal_pair_contrast"
+  ]),
+  hskLevel: HskLevelSchema,
+  topicTag: z.string().min(1),
+  assetId: z.string().optional(),
+  assetPath: z.string().optional(),
+  audioFirst: z.boolean().optional(),
+  promptVi: z.string().min(1),
+  stimulusZh: z.string().optional(),
+  stimulusPinyin: z.string().optional(),
+  stimulusVi: z.string().optional(),
+  options: z.array(z.string()).min(2),
+  optionsMeta: z.array(AnnotatedOptionSchema),
+  correctIndex: z.number().int().nonnegative(),
+  explanationVi: z.string().min(1),
+  similarExample: AnnotatedSentenceSchema,
+  provenance: ProvenanceSchema
+});
+export type MeaningExercise = z.infer<typeof MeaningExerciseSchema>;
+
+export const ShadowingToneItemSchema = z.object({
+  id: z.string().min(1),
+  kind: z.enum(["shadowing", "tone_in_context", "minimal_pair", "retell"]),
+  hskLevel: HskLevelSchema,
+  topicTag: z.string().min(1),
+  focusTag: z.string().min(1),
+  focusTipVi: z.string().min(1),
+  zh: z.string().min(1),
+  phrasedZh: z.string().min(1),
+  pinyin: z.string().min(1),
+  sandhiNoteVi: z.string().optional(),
+  vi: z.string().min(1),
+  slowRate: z.number().positive(),
+  naturalRate: z.number().positive(),
+  contrastPair: AnnotatedSentenceSchema.optional(),
+  retellScaffold: z
+    .object({
+      cuesVi: z.array(z.string()).min(1),
+      frameZh: z.string().min(1),
+      sample: AnnotatedSentenceSchema
+    })
+    .optional(),
+  provenance: ProvenanceSchema
+});
+export type ShadowingToneItem = z.infer<typeof ShadowingToneItemSchema>;

@@ -2,18 +2,21 @@ import { z } from "zod";
 import {
   db,
   type BookmarkRecord,
+  type ContentStateRecord,
   type CustomDictionaryRecord,
   type ExamAttemptRecord,
   type ExternalListeningRecord,
   type HanPathDatabase,
   type HanziPracticeRecord,
   type LessonProgressRecord,
+  type OfflinePackRecord,
   type PersonalNoteRecord,
   type PlacementResultRecord,
   type ReadingHistoryRecord,
   type SpeakingSessionRecord,
   type StudySessionLog,
   type UserPreferences,
+  type UserTemplateRecord,
   type WritingSubmissionRecord
 } from "./hanpathDb";
 import {
@@ -32,6 +35,21 @@ const UserPreferencesSchema: z.ZodType<UserPreferences> = z.object({
   includeListening: z.boolean(),
   scriptVariant: z.enum(["simplified", "traditional"]),
   chineseTextMode: z.enum(["hanzi_only", "hanzi_pinyin", "hanzi_vi", "full"]).optional(),
+  supportPreset: z
+    .enum([
+      "full_bilingual",
+      "hanzi_first",
+      "chinese_immersion",
+      "listening_first",
+      "independent_practice"
+    ])
+    .optional(),
+  showPinyinDefault: z.boolean().optional(),
+  showViDefault: z.boolean().optional(),
+  favoriteTopics: z.array(z.string()).optional(),
+  mutedTopics: z.array(z.string()).optional(),
+  readerBgMode: z.enum(["paper", "sepia", "dark"]).optional(),
+  readerLineSpacing: z.enum(["compact", "relaxed", "spacious"]).optional(),
   themeMode: z.enum(["light", "dark", "system"]),
   reducedMotion: z.boolean(),
   fontScale: z.number(),
@@ -161,7 +179,20 @@ const CustomDictionaryRecordSchema: z.ZodType<CustomDictionaryRecord> = z.object
 
 const PersonalNoteRecordSchema: z.ZodType<PersonalNoteRecord> = z.object({
   id: z.string(),
-  entityType: z.enum(["vocab", "hanzi", "grammar", "reading", "topic", "general"]),
+  entityType: z.enum([
+    "vocab",
+    "hanzi",
+    "grammar",
+    "reading",
+    "topic",
+    "general",
+    "story",
+    "video",
+    "world",
+    "what_if",
+    "playbook",
+    "chunk"
+  ]),
   entityId: z.string(),
   title: z.string(),
   content: z.string(),
@@ -171,11 +202,96 @@ const PersonalNoteRecordSchema: z.ZodType<PersonalNoteRecord> = z.object({
 
 const BookmarkRecordSchema: z.ZodType<BookmarkRecord> = z.object({
   id: z.string(),
-  entityType: z.enum(["vocab", "hanzi", "grammar", "reading", "topic", "confusable"]),
+  entityType: z.enum([
+    "vocab",
+    "hanzi",
+    "grammar",
+    "reading",
+    "topic",
+    "confusable",
+    "story",
+    "video",
+    "world",
+    "what_if",
+    "playbook",
+    "chunk"
+  ]),
   entityId: z.string(),
   label: z.string(),
   collection: z.string(),
   createdAt: z.string()
+});
+
+const UserTemplateRecordSchema: z.ZodType<UserTemplateRecord> = z.object({
+  id: z.string(),
+  sourceTemplateId: z.string(),
+  category: z.enum([
+    "sentence",
+    "speaking",
+    "writing",
+    "hskk",
+    "personal_story",
+    "conversation",
+    "custom"
+  ]),
+  hskLevel: HskLevelSchema,
+  titleVi: z.string(),
+  zh: z.string(),
+  pinyin: z.string(),
+  vi: z.string(),
+  notes: z.string(),
+  customSlots: z.array(
+    z.object({
+      slotKey: z.string(),
+      filledZh: z.string(),
+      filledPinyin: z.string().optional(),
+      filledVi: z.string().optional()
+    })
+  ),
+  familiarWords: z.array(z.string()),
+  isFavorite: z.boolean(),
+  isFallback: z.boolean(),
+  archived: z.boolean(),
+  previousVersions: z.array(
+    z.object({
+      savedAt: z.string(),
+      zh: z.string(),
+      pinyin: z.string(),
+      vi: z.string(),
+      notes: z.string()
+    })
+  ),
+  createdAt: z.string(),
+  updatedAt: z.string()
+});
+
+const ContentStateRecordSchema: z.ZodType<ContentStateRecord> = z.object({
+  key: z.string(),
+  contentType: z.enum(["story", "serial", "video", "world", "what_if", "culture", "playbook"]),
+  contentId: z.string(),
+  hskLevel: HskLevelSchema,
+  consumptionStatus: z.enum(["unread", "reading", "read", "unwatched", "watching", "watched"]),
+  practiceStatus: z.enum(["none", "practiced", "comprehension_checked"]),
+  bookmarked: z.boolean(),
+  wantRevisit: z.boolean(),
+  collection: z.string(),
+  lastPosition: z.object({
+    scrollRatio: z.number().optional(),
+    sentenceIndex: z.number().optional(),
+    videoSeconds: z.number().optional(),
+    chapterNumber: z.number().optional(),
+    gradedBand: z.string().optional()
+  }),
+  updatedAt: z.string()
+});
+
+const OfflinePackRecordSchema: z.ZodType<OfflinePackRecord> = z.object({
+  packId: z.string(),
+  titleVi: z.string(),
+  kind: z.enum(["stories", "world", "playbook", "chunks"]),
+  urls: z.array(z.string()),
+  bytes: z.number(),
+  downloadedAt: z.string()
 });
 
 const StudySessionLogSchema: z.ZodType<StudySessionLog> = z.object({
@@ -227,7 +343,10 @@ export const BackupPayloadSchema = z.object({
     notes: z.array(PersonalNoteRecordSchema),
     bookmarks: z.array(BookmarkRecordSchema),
     studyLogs: z.array(StudySessionLogSchema),
-    speakingSessions: z.array(SpeakingSessionSummarySchema).optional()
+    speakingSessions: z.array(SpeakingSessionSummarySchema).optional(),
+    userTemplates: z.array(UserTemplateRecordSchema).optional(),
+    contentStates: z.array(ContentStateRecordSchema).optional(),
+    offlinePacks: z.array(OfflinePackRecordSchema).optional()
   })
 });
 
@@ -263,7 +382,10 @@ export async function exportBackup(database: HanPathDatabase = db): Promise<Back
     notes,
     bookmarks,
     studyLogs,
-    speakingRaw
+    speakingRaw,
+    userTemplates,
+    contentStates,
+    offlinePacks
   ] = await Promise.all([
     database.preferences.toArray(),
     database.fsrsCards.toArray(),
@@ -279,7 +401,10 @@ export async function exportBackup(database: HanPathDatabase = db): Promise<Back
     database.notes.toArray(),
     database.bookmarks.toArray(),
     database.studyLogs.toArray(),
-    database.speakingSessions.toArray()
+    database.speakingSessions.toArray(),
+    database.userTemplates.toArray(),
+    database.contentStates.toArray(),
+    database.offlinePacks.toArray()
   ]);
 
   const speakingSessions = speakingRaw.map(stripAudioFromSpeakingSession);
@@ -303,7 +428,10 @@ export async function exportBackup(database: HanPathDatabase = db): Promise<Back
       notes,
       bookmarks,
       studyLogs,
-      ...(speakingSessions.length > 0 ? { speakingSessions } : {})
+      ...(speakingSessions.length > 0 ? { speakingSessions } : {}),
+      ...(userTemplates.length > 0 ? { userTemplates } : {}),
+      ...(contentStates.length > 0 ? { contentStates } : {}),
+      ...(offlinePacks.length > 0 ? { offlinePacks } : {})
     }
   };
 }
@@ -316,6 +444,9 @@ export async function importBackup(
   const parsed = BackupPayloadSchema.parse(normalizedInput);
   const d = parsed.data;
   const speakingSessions = d.speakingSessions;
+  const userTemplates = d.userTemplates;
+  const contentStates = d.contentStates;
+  const offlinePacks = d.offlinePacks;
 
   await database.transaction(
     "rw",
@@ -334,7 +465,10 @@ export async function importBackup(
       database.notes,
       database.bookmarks,
       database.studyLogs,
-      database.speakingSessions
+      database.speakingSessions,
+      database.userTemplates,
+      database.contentStates,
+      database.offlinePacks
     ],
     async () => {
       await Promise.all([
@@ -352,7 +486,10 @@ export async function importBackup(
         database.notes.clear(),
         database.bookmarks.clear(),
         database.studyLogs.clear(),
-        ...(speakingSessions !== undefined ? [database.speakingSessions.clear()] : [])
+        ...(speakingSessions !== undefined ? [database.speakingSessions.clear()] : []),
+        ...(userTemplates !== undefined ? [database.userTemplates.clear()] : []),
+        ...(contentStates !== undefined ? [database.contentStates.clear()] : []),
+        ...(offlinePacks !== undefined ? [database.offlinePacks.clear()] : [])
       ]);
 
       if (d.preferences.length) await database.preferences.bulkPut(d.preferences);
@@ -370,6 +507,9 @@ export async function importBackup(
       if (d.bookmarks.length) await database.bookmarks.bulkPut(d.bookmarks);
       if (d.studyLogs.length) await database.studyLogs.bulkPut(d.studyLogs);
       if (speakingSessions?.length) await database.speakingSessions.bulkPut(speakingSessions);
+      if (userTemplates?.length) await database.userTemplates.bulkPut(userTemplates);
+      if (contentStates?.length) await database.contentStates.bulkPut(contentStates);
+      if (offlinePacks?.length) await database.offlinePacks.bulkPut(offlinePacks);
     }
   );
 
@@ -388,7 +528,10 @@ export async function importBackup(
     d.notes.length +
     d.bookmarks.length +
     d.studyLogs.length +
-    (speakingSessions?.length ?? 0);
+    (speakingSessions?.length ?? 0) +
+    (userTemplates?.length ?? 0) +
+    (contentStates?.length ?? 0) +
+    (offlinePacks?.length ?? 0);
 
   return { importedRecords };
 }

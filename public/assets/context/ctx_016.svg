@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect width="640" height="360" rx="18" fill="#FAF8F2"/>
+  <rect x="24" y="12" width="592" height="336" rx="14" fill="#FFFFFF" stroke="#DED9CC" stroke-width="2"/>
+  <text x="320" y="54" text-anchor="middle" fill="#181C1A" font-family="sans-serif" font-size="18" font-weight="700">Hướng ra ngoài: 走出去 (Đi ra ngoài) (#016)</text>
+  
+        <rect x="270" y="110" width="200" height="145" rx="14" fill="#EFECE3" stroke="#181C1A" stroke-width="3"/>
+        <line x1="360" y1="171" x2="520" y2="171" stroke="#B63A2E" stroke-width="6"/>
+        <circle cx="520" cy="171" r="14" fill="#B63A2E"/>
+        <text x="370" y="142" text-anchor="middle" fill="#4A524E" font-size="15">Không gian mục tiêu</text>
+        <text x="320" y="295" text-anchor="middle" fill="#B63A2E" font-size="16" font-weight="700">Di chuyển từ trong RA ngoài</text>
+        
+  <text x="615" y="340" text-anchor="end" fill="#8A958F" font-family="sans-serif" font-size="11">HanPath Context #016</text>
+</svg>

@@ -243,7 +243,7 @@ export const PronunciationLabPage: React.FC = () => {
           <div>
             <h2 className="text-sm font-semibold">Ghi âm, nghe lại và quan sát đường cao độ F0</h2>
             <p className="text-xs text-[var(--text-muted)]">
-              Đường F0 chỉ hiển thị dao động cao độ ở các đoạn hữu thanh để tham khảo trực quan, không chấm điểm phát âm giả.
+              Phân biệt rõ: bài học phía dưới hiển thị hình minh họa thanh điệu mẫu, còn biểu đồ này vẽ đường cao độ F0 đo trực tiếp từ tín hiệu micro (hàm <code>estimatePitchTrackHz</code>) để đối chiếu tham khảo. Kết quả F0 phụ thuộc tạp âm phòng, âm vô thanh (không có F0 liên tục), tầm giọng cá nhân và biến điệu khi nói nối âm, nên hệ thống tuyệt đối không chấm điểm phát âm giả từ micro.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-2">

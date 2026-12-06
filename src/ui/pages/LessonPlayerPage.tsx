@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { ArrowLeft, ArrowRight, CheckCircle2, GitBranch } from "lucide-react";
+import { ArrowLeft, ArrowRight, BookMarked, CheckCircle2, GitBranch } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import { useAppState } from "@ui/context/AppStateContext";
 import { checkExerciseAnswer, LESSON_STEPS_META } from "@domain/curriculum/lessonEngine";
@@ -9,6 +9,7 @@ import type { HskLevel, Lesson, VocabEntry } from "@domain/schemas";
 import { loadVocabForLevels } from "@infra/data/vocabLoader";
 import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { KnowledgeMapDrawer } from "@ui/components/KnowledgeMapDrawer";
+import { PlaybookQuickDrawer } from "@ui/components/PlaybookQuickDrawer";
 import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
 import { LessonRescueSection, RESCUE_BUTTONS, type RescueToolKey } from "@ui/components/LessonRescueSection";
 
@@ -24,6 +25,7 @@ export const LessonPlayerPage: React.FC = () => {
   const [loading, setLoading] = useState(true);
   const [rescueTool, setRescueTool] = useState<RescueToolKey | null>(null);
   const [knowledgeSentence, setKnowledgeSentence] = useState<string | null>(null);
+  const [playbookOpen, setPlaybookOpen] = useState(false);
 
   useEffect(() => {
     let active = true;
@@ -450,12 +452,22 @@ export const LessonPlayerPage: React.FC = () => {
           <Button size="sm" variant={rescueTool === "related_review" ? "primary" : "secondary"} onClick={() => setRescueTool((r) => (r === "related_review" ? null : "related_review"))}>
             Ôn kiến thức liên quan
           </Button>
+          <Button size="sm" variant="secondary" onClick={() => setPlaybookOpen(true)}>
+            <BookMarked className="h-3.5 w-3.5" />
+            Mở Playbook mẫu câu
+          </Button>
         </div>
         {RESCUE_BUTTONS.length === 7 && rescueTool && (
           <LessonRescueSection activeTool={rescueTool} lesson={lesson} vocabMap={vocabMap} />
         )}
       </Card>
       <KnowledgeMapDrawer sentenceZh={knowledgeSentence} onClose={() => setKnowledgeSentence(null)} />
+      <PlaybookQuickDrawer
+        open={playbookOpen}
+        onClose={() => setPlaybookOpen(false)}
+        examLock={false}
+        initialFocus="sentence"
+      />
     </div>
   );
 };
