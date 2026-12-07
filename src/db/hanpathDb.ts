@@ -219,6 +219,7 @@ export interface ContentStateRecord {
   bookmarked: boolean;
   wantRevisit: boolean;
   collection: string;
+  seenContentRevision?: number;
   lastPosition: {
     scrollRatio?: number;
     sentenceIndex?: number;

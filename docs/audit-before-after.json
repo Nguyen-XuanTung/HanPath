@@ -1,0 +1,278 @@
+{
+  "before": {
+    "violationCount": 6447,
+    "sampleViolations": [
+      "[META_SLOP_VI] mdr-0016: slop pattern matched in '[Lượt 2] Nhìn sơ đồ hướng chuyển động, chọn câu miêu tả đúng'",
+      "[META_SLOP_VI] mdr-0017: slop pattern matched in '[Lượt 2] Nhìn mũi tên hướng đi xuống khỏi mặt bàn, câu nào k'",
+      "[META_SLOP_VI] mdr-0018: slop pattern matched in '[Lượt 2] Nhìn hình người đang tìm kiếm xung quanh mà dấu hỏi'",
+      "[META_SLOP_VI] mdr-0019: slop pattern matched in '[Lượt 2] Nghe câu mẫu (hoặc bật gợi ý) rồi chọn sơ đồ / kết '",
+      "[META_SLOP_VI] mdr-0020: slop pattern matched in '[Lượt 2] Trong tình huống nào người ta nói: ‘我来不及吃早饭了’?'",
+      "[META_SLOP_VI] mdr-0021: slop pattern matched in '[Lượt 2] Câu nào diễn đạt CÙNG Ý với: ‘他终于下定决心了’?'",
+      "[META_SLOP_VI] mdr-0022: slop pattern matched in '[Lượt 2] Theo câu sau, việc nào xảy ra TRƯỚC?'",
+      "[META_SLOP_VI] mdr-0023: slop pattern matched in '[Lượt 2] Trong câu dưới đây, ĐÂU LÀ NGUYÊN NHÂN?'",
+      "[META_SLOP_VI] mdr-0024: slop pattern matched in '[Lượt 2] Tâm trạng của người nói trong câu dưới đây là gì?'",
+      "[META_SLOP_VI] mdr-0025: slop pattern matched in '[Lượt 2] Đọc lời mở đầu, đoán xem điều gì hợp lý nhất xảy ra'",
+      "[META_SLOP_VI] mdr-0026: slop pattern matched in '[Lượt 2] Ý chính của đoạn ngắn hai câu này là gì?'",
+      "[META_SLOP_VI] mdr-0027: slop pattern matched in '[Lượt 2] Suy luận hợp lý từ câu thoại này là gì?'",
+      "[META_SLOP_VI] mdr-0028: slop pattern matched in '[Lượt 2] Khi bạn người Trung nói: ‘抱歉，我刚才没听清，能再说一遍吗？’, bạn đ'",
+      "[META_SLOP_VI] mdr-0029: slop pattern matched in '[Lượt 2] Chọn cụm phù hợp điền vào ngữ cảnh đời sống:'",
+      "[META_SLOP_VI] mdr-0030: slop pattern matched in '[Lượt 2] Phân biệt cặp âm uốn lưỡi / thẳng lưỡi: chọn từ man'",
+      "[META_SLOP_VI] mdr-0031: slop pattern matched in '[Lượt 3] Nhìn sơ đồ hướng chuyển động, chọn câu miêu tả đúng'",
+      "[META_SLOP_VI] mdr-0032: slop pattern matched in '[Lượt 3] Nhìn mũi tên hướng đi xuống khỏi mặt bàn, câu nào k'",
+      "[META_SLOP_VI] mdr-0033: slop pattern matched in '[Lượt 3] Nhìn hình người đang tìm kiếm xung quanh mà dấu hỏi'",
+      "[META_SLOP_VI] mdr-0034: slop pattern matched in '[Lượt 3] Nghe câu mẫu (hoặc bật gợi ý) rồi chọn sơ đồ / kết '",
+      "[META_SLOP_VI] mdr-0035: slop pattern matched in '[Lượt 3] Trong tình huống nào người ta nói: ‘我来不及吃早饭了’?'",
+      "[META_SLOP_VI] mdr-0036: slop pattern matched in '[Lượt 3] Câu nào diễn đạt CÙNG Ý với: ‘他终于下定决心了’?'",
+      "[META_SLOP_VI] mdr-0037: slop pattern matched in '[Lượt 3] Theo câu sau, việc nào xảy ra TRƯỚC?'",
+      "[META_SLOP_VI] mdr-0038: slop pattern matched in '[Lượt 3] Trong câu dưới đây, ĐÂU LÀ NGUYÊN NHÂN?'",
+      "[META_SLOP_VI] mdr-0039: slop pattern matched in '[Lượt 3] Tâm trạng của người nói trong câu dưới đây là gì?'",
+      "[META_SLOP_VI] mdr-0040: slop pattern matched in '[Lượt 3] Đọc lời mở đầu, đoán xem điều gì hợp lý nhất xảy ra'"
+    ],
+    "datasets": {
+      "meaning-drills": {
+        "total": 600,
+        "unique": 15,
+        "exact_dups": 585,
+        "near_dups": 0
+      },
+      "shadowing-retell": {
+        "total": 720,
+        "unique": 13,
+        "exact_dups": 707,
+        "near_dups": 0
+      },
+      "stories-short": {
+        "total": 120,
+        "unique": 120,
+        "exact_dups": 0,
+        "near_dups": 1218,
+        "questions": 20
+      },
+      "stories-serial": {
+        "total": 108,
+        "unique": 108,
+        "exact_dups": 0,
+        "near_dups": 189,
+        "questions": 0
+      },
+      "world-articles.json": {
+        "total": 120,
+        "unique": 120,
+        "exact_dups": 0,
+        "near_dups": 245,
+        "questions": 0
+      },
+      "what-if.json": {
+        "total": 80,
+        "unique": 40,
+        "exact_dups": 40,
+        "near_dups": 40,
+        "questions": 0
+      },
+      "culture-discovery.json": {
+        "total": 60,
+        "unique": 5,
+        "exact_dups": 55,
+        "near_dups": 330,
+        "questions": 0
+      },
+      "chunks": {
+        "total": 5000,
+        "unique": 5000,
+        "exact_dups": 0,
+        "near_dups": 0
+      },
+      "videos": {
+        "total": 741,
+        "oembed_only": 741,
+        "content_verified": 0
+      },
+      "think-in-chinese": {
+        "total": 200,
+        "unique": 200,
+        "exact_dups": 0,
+        "near_dups": 86
+      },
+      "sentence-playbook": {
+        "total": 300,
+        "unique": 217,
+        "exact_dups": 83,
+        "near_dups": 0
+      },
+      "grammar-playbook": {
+        "total": 60,
+        "unique": 56,
+        "exact_dups": 4,
+        "near_dups": 0
+      },
+      "personal-story-bank": {
+        "total": 42,
+        "unique": 41,
+        "exact_dups": 1,
+        "near_dups": 1
+      },
+      "conversation-playbook": {
+        "total": 60,
+        "unique": 30,
+        "exact_dups": 30,
+        "near_dups": 0
+      },
+      "idea-bank": {
+        "total": 800,
+        "unique": 800,
+        "exact_dups": 0,
+        "near_dups": 0
+      },
+      "swh-playbooks": {
+        "total": 87,
+        "unique": 37,
+        "exact_dups": 50,
+        "near_dups": 0
+      },
+      "emergency-kit": {
+        "total": 45,
+        "unique": 9,
+        "exact_dups": 36,
+        "near_dups": 0
+      },
+      "context-svgs": {
+        "total": 120,
+        "unique_skeletons": 70
+      }
+    }
+  },
+  "after": {
+    "violationCount": 0,
+    "sampleViolations": [],
+    "datasets": {
+      "meaning-drills": {
+        "total": 1643,
+        "unique": 1643,
+        "exact_dups": 0,
+        "near_dups": 0
+      },
+      "shadowing-retell": {
+        "total": 2400,
+        "unique": 2400,
+        "exact_dups": 0,
+        "near_dups": 0
+      },
+      "stories-short": {
+        "total": 600,
+        "unique": 600,
+        "exact_dups": 0,
+        "near_dups": 0,
+        "questions": 1200
+      },
+      "stories-serial": {
+        "total": 300,
+        "unique": 300,
+        "exact_dups": 0,
+        "near_dups": 0,
+        "questions": 600
+      },
+      "world-articles.json": {
+        "total": 500,
+        "unique": 500,
+        "exact_dups": 0,
+        "near_dups": 0,
+        "questions": 1490
+      },
+      "what-if.json": {
+        "total": 200,
+        "unique": 200,
+        "exact_dups": 0,
+        "near_dups": 0,
+        "questions": 590
+      },
+      "culture-discovery.json": {
+        "total": 60,
+        "unique": 60,
+        "exact_dups": 0,
+        "near_dups": 0,
+        "questions": 180
+      },
+      "chunks": {
+        "total": 5000,
+        "unique": 5000,
+        "exact_dups": 0,
+        "near_dups": 0
+      },
+      "videos": {
+        "total": 741,
+        "oembed_only": 571,
+        "content_verified": 170
+      },
+      "think-in-chinese": {
+        "total": 200,
+        "unique": 200,
+        "exact_dups": 0,
+        "near_dups": 0
+      },
+      "sentence-playbook": {
+        "total": 300,
+        "unique": 300,
+        "exact_dups": 0,
+        "near_dups": 0
+      },
+      "grammar-playbook": {
+        "total": 60,
+        "unique": 60,
+        "exact_dups": 0,
+        "near_dups": 0
+      },
+      "personal-story-bank": {
+        "total": 42,
+        "unique": 42,
+        "exact_dups": 0,
+        "near_dups": 0
+      },
+      "conversation-playbook": {
+        "total": 60,
+        "unique": 60,
+        "exact_dups": 0,
+        "near_dups": 0
+      },
+      "idea-bank": {
+        "total": 800,
+        "unique": 800,
+        "exact_dups": 0,
+        "near_dups": 0
+      },
+      "swh-playbooks": {
+        "total": 87,
+        "unique": 87,
+        "exact_dups": 0,
+        "near_dups": 0
+      },
+      "emergency-kit": {
+        "total": 45,
+        "unique": 45,
+        "exact_dups": 0,
+        "near_dups": 0
+      },
+      "situational-dialogues": {
+        "total": 600,
+        "unique": 600,
+        "exact_dups": 0,
+        "near_dups": 0
+      },
+      "writing-speaking-models": {
+        "total": 900,
+        "unique": 900,
+        "exact_dups": 0,
+        "near_dups": 0
+      },
+      "playbook-drills": {
+        "total": 1200,
+        "unique": 1200,
+        "exact_dups": 0,
+        "near_dups": 0
+      },
+      "context-svgs": {
+        "total": 150,
+        "unique_skeletons": 150
+      }
+    }
+  }
+}

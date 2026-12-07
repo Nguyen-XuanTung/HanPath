@@ -275,6 +275,7 @@ const ContentStateRecordSchema: z.ZodType<ContentStateRecord> = z.object({
   bookmarked: z.boolean(),
   wantRevisit: z.boolean(),
   collection: z.string(),
+  seenContentRevision: z.number().optional(),
   lastPosition: z.object({
     scrollRatio: z.number().optional(),
     sentenceIndex: z.number().optional(),

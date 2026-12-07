@@ -1,9 +1,9 @@
-# Báo cáo tiến độ và bàn giao thực tế HanPath (Phiên bản HC01-HC40 Wave 1)
+# Báo cáo tiến độ và bàn giao thực tế HanPath (Cập nhật Anti-Slop & Wave 2-3)
 
-Ngày cập nhật: 2026-12-06.
-Nhánh: `main`. Trạng thái: Hoàn tất bản Wave 1 đầy đủ chức năng, dữ liệu và kiểm định; không gắn nhãn hoàn thành giả 100% cho các chỉ tiêu mở rộng dài hạn Wave 2-3 ở mục D dưới đây.
+Ngày cập nhật: 2026-12-07.
+Nhánh: `main`. Trạng thái: Hoàn tất khắc phục toàn bộ lỗi nhân bản/slop của Wave 1 (giảm từ **6.447 lỗi** trong [docs/audit-before-after.json](./docs/audit-before-after.json) xuống **0 lỗi**), đồng thời hoàn thiện mở rộng học liệu Wave 2 & Wave 3 qua quy trình biên soạn đa tác tử AI kết hợp vòng phản biện độc lập (Independent Reviewer) và hệ thống kiểm định tự động.
 
-## A. Tổng quan trạng thái HC01 đến HC40
+## A. Tổng quan trạng thái HC01 đến HC40 (Lịch sử Wave 1 & Mở rộng Wave 2-3)
 
 | Nhóm cột mốc | Nội dung triển khai | Trạng thái | Ghi chú kiểm chứng thực tế |
 | :--- | :--- | :--- | :--- |
@@ -46,3 +46,37 @@ Bảng sau ghi rõ số lượng đã tạo mới trong Wave 1, số liệu gố
 5. `npm run validate:assets`: kiểm định 3.679/3.679 tài nguyên khớp đĩa, SHA-256 duy nhất, schema chuẩn.
 6. `npm run test` (Vitest): 29/29 tệp kiểm thử (77/77 test) đạt 100%.
 7. `npx playwright test`: 13/13 kịch bản E2E (bao phủ 21 đường dẫn trên 4 kích thước di động 320px-430px, Chế độ tối, Khóa Playbook khi thi, Video YouTube chỉ mở khi bấm, Reader/Playbook CRUD và Tìm kiếm toàn cục) đạt 100%, 0 lỗi console/trang, tràn ngang `<= 2px`.
+
+## D. Nghiệm thu đợt làm sạch Anti-Slop & Hoàn thiện Wave 2-3 (2026-12-07)
+
+### 1. Kết quả kiểm toán trước/sau (`docs/audit-before-after.json`)
+- **Trước sửa (`before`)**: `6.447` vi phạm chất lượng (mẫu bài luyện hiểu ý nhân bản từ ít mẫu gốc, đề retell rập khuôn, thẻ video YouTube gắn thời lượng ước lượng `300s` đồng loạt và câu hỏi không khớp nội dung, cụm từ đệm `用`/`很`, chữ Hán gốc HSK 1-2 không biến đổi, và hình SVG trùng khung xương).
+- **Sau sửa + Wave 2-3 (`after`)**: **0 vi phạm** trên toàn bộ bộ dữ liệu mới và mở rộng (`0 exact_dups`, `0 near_dups`).
+
+### 2. Bảng số liệu thực tế Wave 2-3 đã kiểm định (Zod 100% + Quality Gate 100%)
+
+| Tệp / Hạng mục | Số lượng thực tế | Ghi chú chất lượng đã xác minh |
+| :--- | :---: | :--- |
+| `sentence-playbook.json` | **300** nhóm | **80** nhóm đánh dấu `isCorePriority: true` (HSK 2-3), 100% có `slots` tương tác |
+| `grammar-playbook.json` | **60** mục | Đầy đủ lỗi người Việt hay mắc & ví dụ đối chiếu |
+| `speaking-writing-hskk.json` | **87** playbook + **45** cụm khẩn cấp | **15** cụm khẩn cấp `isCorePriority: true` |
+| `personal-story-bank.json` | **42** mẫu kể chuyện | **14** mẫu ưu tiên cốt lõi HSK 2-3 |
+| `conversation-playbook.json` & `idea-bank.json` | **60** hội thoại + **800** ý tưởng | 40 chủ đề x 20 ý tưởng phân tầng |
+| `situational-dialogues.json` | **600** hội thoại đa lượt | **1.200** câu hỏi hiểu ngữ cảnh bám chi tiết |
+| `writing-speaking-models.json` | **900** bài mẫu | Chia đều **300** `speaking`, **300** `hsk_writing`, **300** `hskk` |
+| `playbook-drills.json` | **1.200** bài luyện biến thể | Mở rộng luyện phản xạ khung câu Playbook |
+| `stories-short.json` | **600** truyện ngắn | **60** truyện đa cấp độ 3 dải HSK (`gradedEditions`), **1.200** câu hỏi dẫn chứng câu |
+| `stories-serial.json` | **30** bộ (**300** chương) | Mỗi bộ 10 chương liên hoàn, **600** câu hỏi, gồm `来自未来的手机` |
+| `world-articles.json` & `what-if.json` & `culture-discovery.json` | **500** + **200** + **60** bài | Tổng **1.700**+ câu hỏi hiểu ngữ cảnh |
+| `videos.json` | **741** video sống (`oEmbed`) | **170** `content_verified` (thời lượng thực & **315** câu hỏi), **571** `oembed_only` (`speechRate: "unverified"`, quiz `[]`); **677** nhúng trực tiếp + **64** mở ngoài (`fallback_external`) |
+| `think-in-chinese.json` | **200** tình huống 7 lớp | Bao gồm `tic-001` (`我差点儿忘了带钥匙`) có cặp tương phản `contrastPair` |
+| `chunks-hsk1..6.json` & `meaning-drills.json` | **5.000** cụm + **1.643** bài luyện | 0 từ trần HSK 1-2, 0 mẫu đệm cơ học, phủ đủ 13 dạng `exerciseKind` |
+| `shadowing-retell.json` | **2.400** mục | **1.200** luyện phát âm/thanh điệu theo ngữ cảnh + **1.200** nhiệm vụ kể lại gắn tác phẩm |
+| Tài nguyên SVG ngữ cảnh & tổng kho ảnh | **150** SVG ngữ cảnh | `unique_skeletons: 150`, tổng kho hợp lệ trên đĩa: **3.709** tài nguyên (`ASSET_MANIFEST.json`) |
+| **Tổng câu hỏi bám nội dung mới** | **7.658** câu | Tổng cộng trên Playbook mở rộng + Discovery + Video đã kiểm định |
+
+### 3. Công bố giới hạn trung thực
+1. **Quy trình biên soạn & kiểm định**: Toàn bộ học liệu Wave 2-3 được biên soạn qua workflow đa tác tử AI kèm vòng phản biện độc lập bởi tác tử Reviewer tách biệt và 8 cổng kiểm định tự động (Zod schema, Quality Gate chống trùng lặp ngữ nghĩa/rập khuôn, `validate:pinyin`, `validate:no-slop`, `validate:assets`). Nội dung chưa có chứng nhận rà soát thủ công từ giáo viên bản ngữ người Trung Quốc.
+2. **Minh bạch nguồn Video YouTube**: Trong 741 video đã xác minh HTTP 200 qua `youtube.com/oembed`, chỉ **170** video có thời lượng thực và bài học đối chiếu (`content_verified`); **571** video còn lại được gắn nhãn trung thực `oembed_only` (`speechRate: "unverified"`, không gắn quiz suy đoán), và 64 video chủ kênh tắt nhúng dùng mở tab ngoài `fallback_external`.
+3. **Số lượng minh họa ngữ cảnh SVG**: Hệ thống hiện có **150** sơ đồ SVG ngữ cảnh cấu trúc độc lập (`unique_skeletons: 150` nâng tổng tài nguyên lên **3.709**), trung thực chưa đạt con số tham vọng dài hạn `2.000` SVG ngữ cảnh từng nêu ở mục §12 do ưu tiên không sinh SVG rập khuôn đổi màu.
+4. **Kiểm định cuối đợt (2026-12-07)**: `validate:no-slop` (174 tệp), `validate:content` (19 tệp), `validate:annotations` (19 bộ), `validate:pinyin` (16.780 câu), `validate:discovery`, `validate:quality-gate` (0 lỗi), `validate:assets` (3.709), `typecheck`, `lint`, `npm test` (30/30 tệp, 80/80 test), `npm run build` (`3.856` tệp trong `dist/`, tệp lớn nhất `hsk-all.json` `13.57 MB` < `25 MiB`) và `npx playwright test` (13/13 E2E) đều đạt 100%.

@@ -36,6 +36,9 @@ test.describe("Playbook, Story/Watch Discovery, Think in Chinese & UX E2E", () =
     await page.waitForTimeout(150);
     await page.screenshot({ path: path.join(SCREENSHOT_DIR, "hc-02-playbook-mobile-390.png") });
 
+    await page.getByRole("button", { name: "Lộ trình cốt lõi HSK 2-3 (80 khung)" }).click();
+    await expect(page.getByRole("button", { name: /Đặt làm khung chính/i }).first()).toBeVisible();
+
     await page.getByRole("tab", { name: /Xưởng tạo câu/i }).click();
     await page.locator("#tb-custom-input").fill("我买了二本书。");
     await page.getByRole("button", { name: /8\. Kiểm tra tương thích slot & lỗi/i }).click();
@@ -85,10 +88,12 @@ test.describe("Playbook, Story/Watch Discovery, Think in Chinese & UX E2E", () =
     await page.getByRole("button", { name: /Đánh dấu đã đọc/i }).click();
     await expect(page.getByRole("button", { name: "Đã đọc" })).toBeVisible();
 
-    // 5. Watch & Speak (/watch): NO iframe before click, click -> official youtube.com/embed with Referrer-Policy
+    // 5. Watch & Speak (/watch): filter content_verified (170), NO iframe before click, click -> official youtube.com/embed with Referrer-Policy, plus honest oembed_only badge
     await page.goto("/watch");
     await expect(page.getByRole("heading", { name: /Watch & Speak/i })).toBeVisible({ timeout: 15000 });
+    await page.getByRole("button", { name: /Bài học đã kiểm định nội dung \(170\)/i }).click();
     await page.getByRole("button", { name: /Xem & Luyện nói/i }).first().click();
+    await expect(page.getByText("Đã kiểm định nội dung bài học").first()).toBeVisible({ timeout: 10000 });
     await expect(page.locator("iframe")).toHaveCount(0);
     await page.getByRole("button", { name: "Mở trình phát YouTube" }).click();
     const ytIframe = page.locator("iframe");
@@ -98,9 +103,17 @@ test.describe("Playbook, Story/Watch Discovery, Think in Chinese & UX E2E", () =
     await page.waitForTimeout(150);
     await page.screenshot({ path: path.join(SCREENSHOT_DIR, "hc-04-watch-mobile-390.png") });
 
-    // 6. Think in Chinese (/think-in-chinese): 7-layer + Chunk FSRS + Meaning Drill feedback
+    await page.goto("/watch/vid-0097");
+    await expect(page.getByText("Chỉ xác minh oEmbed · Xem giải trí").first()).toBeVisible({ timeout: 15000 });
+    await expect(page.getByText("Tốc độ: chưa xác minh").first()).toBeVisible();
+
+    // 6. Think in Chinese (/think-in-chinese): 7-layer + contrastPair cards + Chunk FSRS + Meaning Drill feedback
     await page.goto("/think-in-chinese");
     await expect(page.getByRole("heading", { name: /Think in Chinese/i })).toBeVisible({ timeout: 15000 });
+    await expect(page.getByText(/Tình huống A:/i).first()).toBeVisible({ timeout: 10000 });
+    await expect(page.getByText(/Tình huống B:/i).first()).toBeVisible();
+    await page.waitForTimeout(150);
+    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "hc-06-think-mobile-390.png") });
     await page.getByRole("button", { name: /Kho cụm từ theo ngữ cảnh/i }).click();
     await page.getByRole("button", { name: /Lưu cả cụm vào FSRS/i }).first().click();
     await expect(page.getByText(/Đã lưu cả cụm/i)).toBeVisible();

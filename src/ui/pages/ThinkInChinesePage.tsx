@@ -239,6 +239,30 @@ export const ThinkInChinesePage: React.FC = () => {
                   </div>
                 ))}
               </div>
+              {activeScene.contrastPair && (
+                <div className="grid gap-2 pt-2 sm:grid-cols-2">
+                  <div className="rounded-lg border border-[var(--brand-jade)]/45 bg-[var(--brand-jade-soft)]/25 p-2.5">
+                    <p className="font-semibold text-[var(--brand-jade)]">Tình huống A: {activeScene.contrastPair.situationAVi}</p>
+                    <ChineseTextBlock
+                      zh={activeScene.contrastPair.sentenceA.zh}
+                      pinyin={activeScene.contrastPair.sentenceA.pinyin}
+                      vi={activeScene.contrastPair.sentenceA.vi}
+                      showAudio
+                      size="sm"
+                    />
+                  </div>
+                  <div className="rounded-lg border border-[var(--accent-seal)]/45 bg-[var(--accent-seal-soft)]/20 p-2.5">
+                    <p className="font-semibold text-[var(--accent-seal)]">Tình huống B: {activeScene.contrastPair.situationBVi}</p>
+                    <ChineseTextBlock
+                      zh={activeScene.contrastPair.sentenceB.zh}
+                      pinyin={activeScene.contrastPair.sentenceB.pinyin}
+                      vi={activeScene.contrastPair.sentenceB.vi}
+                      showAudio
+                      size="sm"
+                    />
+                  </div>
+                </div>
+              )}
             </div>
           )}
 

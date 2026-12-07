@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect width="640" height="360" rx="18" fill="#FAF8F2"/>
+  <rect x="16" y="12" width="608" height="336" rx="14" fill="#FFFFFF" stroke="#DED9CC" stroke-width="2"/>
+  <rect x="28" y="22" width="110" height="28" rx="14" fill="#E6EFEA"/>
+  <text x="83" y="41" text-anchor="middle" fill="#1B5E53" font-family="sans-serif" font-size="13" font-weight="700">故事 · 悬疑</text>
+  <text x="380" y="42" text-anchor="middle" fill="#181C1A" font-family="sans-serif" font-size="16" font-weight="700">Truyện: Chiếc chìa khóa kỳ lạ (一把奇怪的钥匙)</text>
+  <line x1="28" y1="58" x2="612" y2="58" stroke="#EFECE3" stroke-width="2"/>
+
+  <rect x="44" y="74" width="552" height="242" rx="12" fill="#1B2430"/>
+  <polygon points="150,74 340,74 440,258 70,258" fill="#FFF3C4" opacity="0.22"/>
+  <rect x="132" y="74" width="26" height="44" rx="4" fill="#D4A853"/>
+  <path d="M 105 118 L 185 118 L 172 96 L 118 96 Z" fill="#F4C752"/>
+  <rect x="86" y="248" width="380" height="24" rx="6" fill="#7D5A3C" stroke="#4D3623" stroke-width="2"/>
+  <rect x="116" y="272" width="18" height="42" fill="#5A3E28"/>
+  <rect x="418" y="272" width="18" height="42" fill="#5A3E28"/>
+  <g transform="translate(215, 224) rotate(-8)">
+    <circle cx="0" cy="0" r="16" fill="none" stroke="#F4C752" stroke-width="6"/>
+    <rect x="14" y="-4" width="58" height="8" rx="3" fill="#F4C752"/>
+    <rect x="52" y="4" width="7" height="12" fill="#F4C752"/>
+    <rect x="64" y="4" width="7" height="9" fill="#F4C752"/>
+  </g>
+  <rect x="304" y="196" width="132" height="62" rx="4" fill="#FFFDF4" stroke="#D4C9B4" stroke-width="2" transform="rotate(4 370 227)"/>
+  <circle cx="370" cy="194" r="6" fill="#B54B3C"/>
+  <text x="370" y="220" text-anchor="middle" fill="#181C1A" font-family="sans-serif" font-size="13" font-weight="700">明早八点</text>
+  <text x="370" y="242" text-anchor="middle" fill="#1B5E53" font-family="sans-serif" font-size="12">学校后面小店</text>
+  <rect x="498" y="102" width="66" height="156" rx="4" fill="#2B394A" stroke="#6E7F91" stroke-width="2"/>
+  <circle cx="514" cy="182" r="5" fill="#D4A853"/>
+  <text x="275" y="302" text-anchor="middle" fill="#F3EFE4" font-family="sans-serif" font-size="13">22:00: Chìa khóa lạ + tờ giấy nhắn bí ẩn trên bàn</text>
+
+  <text x="612" y="340" text-anchor="end" fill="#8A958F" font-family="sans-serif" font-size="11">HanPath Story Key</text>
+</svg>

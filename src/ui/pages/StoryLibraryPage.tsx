@@ -13,6 +13,7 @@ import {
   Type
 } from "lucide-react";
 import { db, type ContentStateRecord } from "@db/hanpathDb";
+import { reconcileContentRevision } from "@domain/sync/contentRevisionGuard";
 import { seedEntityDimensions } from "@domain/fsrs/fsrsEngine";
 import type {
   HskLevel,
@@ -127,11 +128,15 @@ export const StoryLibraryPage: React.FC = () => {
     setGradedBand("default");
 
     const stKey = `story:${activeStory.id}`;
+    const storyRev = (activeStory as StoryItem & { contentRevision?: number }).contentRevision ?? 1;
     void db.contentStates.get(stKey).then(async (existing) => {
+      const reconciled = reconcileContentRevision({ existing, nextRevision: storyRev });
       const next: ContentStateRecord = existing
         ? {
             ...existing,
-            consumptionStatus: existing.consumptionStatus === "read" ? "read" : "reading",
+            consumptionStatus: reconciled.consumptionStatus,
+            practiceStatus: reconciled.practiceStatus,
+            seenContentRevision: reconciled.seenContentRevision,
             updatedAt: new Date().toISOString()
           }
         : {
@@ -144,6 +149,7 @@ export const StoryLibraryPage: React.FC = () => {
             bookmarked: false,
             wantRevisit: false,
             collection: activeStory.genre,
+            seenContentRevision: storyRev,
             lastPosition: { sentenceIndex: 0, chapterNumber: activeStory.chapterNumber },
             updatedAt: new Date().toISOString()
           };
@@ -165,6 +171,7 @@ export const StoryLibraryPage: React.FC = () => {
     if (!activeStory) return;
     const key = `story:${activeStory.id}`;
     const existing = contentStates.get(key);
+    const storyRev = (activeStory as StoryItem & { contentRevision?: number }).contentRevision ?? 1;
     const next: ContentStateRecord = {
       key,
       contentType: "story",
@@ -175,6 +182,7 @@ export const StoryLibraryPage: React.FC = () => {
       bookmarked: existing?.bookmarked ?? false,
       wantRevisit: existing?.wantRevisit ?? false,
       collection: existing?.collection ?? activeStory.genre,
+      seenContentRevision: storyRev,
       lastPosition: existing?.lastPosition ?? {},
       ...patch,
       updatedAt: new Date().toISOString()

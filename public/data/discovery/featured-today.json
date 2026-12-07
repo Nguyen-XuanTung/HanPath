@@ -2,113 +2,113 @@
   "playbooks": [
     {
       "id": "spb-001",
-      "hskLevel": 1,
-      "titleVi": "Giới thiệu danh tính và quê quán",
-      "zh": "我是大学生，我来自越南。",
-      "pinyin": "wǒ shì dàxuéshēng, wǒ láizì yuè nán.",
-      "vi": "Tôi là sinh viên đại học, tôi đến từ Việt Nam.",
-      "patternZh": "我是[nghề/vai trò]，我来自[quốc gia/nơi ở]。"
+      "hskLevel": 2,
+      "titleVi": "Đặt địa điểm trước hành động đúng trật tự tiếng Trung",
+      "zh": "妈妈在厨房做晚饭。",
+      "pinyin": "māma zài chúfáng zuò wǎnfàn.",
+      "vi": "Mẹ nấu bữa tối ở trong bếp.",
+      "patternZh": "[Chủ ngữ] + 在 + [nơi chốn] + [động từ + tân ngữ]。"
     },
     {
       "id": "spb-002",
-      "hskLevel": 1,
-      "titleVi": "Nêu sở thích và lý do tự nhiên",
-      "zh": "我喜欢编程，因为我觉得很有趣。",
-      "pinyin": "wǒ xǐhuan biān chéng, yīnwèi wǒ juéde hěn yǒuqù.",
-      "vi": "Tôi thích lập trình vì tôi thấy rất thú vị.",
-      "patternZh": "我喜欢[hoạt động]，因为[lý do]。"
+      "hskLevel": 2,
+      "titleVi": "Diễn đạt nhu cầu cá nhân và nhờ hỗ trợ lịch sự",
+      "zh": "我需要一个记事本，请问这儿有吗？",
+      "pinyin": "wǒ xūyào yí gè jì shì běn, qǐngwèn zhèr yǒu ma?",
+      "vi": "Tôi cần một quyển sổ ghi chép, xin hỏi ở đây có không ạ?",
+      "patternZh": "我需要[đồ vật]，请问这儿有吗？"
     },
     {
       "id": "spb-003",
-      "hskLevel": 1,
-      "titleVi": "Kể thói quen cố định mỗi ngày",
-      "zh": "每天早上我都用十分钟听中文。",
-      "pinyin": "měi tiān zǎoshang wǒ dōu yòng shífēn zhōng tīng Zhōngwén.",
-      "vi": "Mỗi sáng tôi đều dành mười phút nghe tiếng Trung.",
-      "patternZh": "每天早上我都[hoạt động]。"
+      "hskLevel": 2,
+      "titleVi": "Đề xuất và rủ bạn cùng làm việc gì đó",
+      "zh": "今天天气很好，我们一起去公园走走吧。",
+      "pinyin": "jīntiān tiānqì hěn hǎo, wǒmen yìqǐ qù gōngyuán zǒu zǒu ba.",
+      "vi": "Hôm nay thời tiết rất đẹp, chúng ta cùng đi công viên dạo một lát nhé.",
+      "patternZh": "[Tình huống]，我们一起[hoạt động]吧。"
     },
     {
       "id": "spb-004",
       "hskLevel": 2,
-      "titleVi": "Nêu việc thường làm vào mốc thời gian",
-      "zh": "晚上八点的时候，我常常复习生词。",
-      "pinyin": "wǎnshang bā diǎn de shíhou, wǒ chángcháng fùxí shēng cí.",
-      "vi": "Lúc tám giờ tối, tôi thường ôn từ mới.",
-      "patternZh": "[Thời gian]的时候，我常常[hoạt động]。"
+      "titleVi": "Giải thích nguyên nhân dẫn đến kết quả thực tế",
+      "zh": "因为昨天手机没电了，所以我没接到你的电话。",
+      "pinyin": "yīnwèi zuótiān shǒujī méi diàn le, suǒyǐ wǒ méi jiē dào nǐ de diànhuà.",
+      "vi": "Vì hôm qua điện thoại hết pin nên tôi không nhận được cuộc gọi của bạn.",
+      "patternZh": "因为[nguyên nhân]，所以[kết quả]。"
     },
     {
       "id": "spb-005",
-      "hskLevel": 1,
-      "titleVi": "Trật tự chuẩn tiếng Trung: Nơi chốn trước động từ",
-      "zh": "我在图书馆看中文书。",
-      "pinyin": "wǒ zài túshūguǎn kànzhòng wén shū.",
-      "vi": "Tôi đọc sách tiếng Trung ở thư viện.",
-      "patternZh": "我在[địa điểm][động tác]。"
+      "hskLevel": 2,
+      "titleVi": "Nêu điều kiện giả định và hệ quả tương ứng",
+      "zh": "如果明天不下雨，我们就去骑车。",
+      "pinyin": "rúguǒ míngtiān bù xiàyǔ, wǒmen jiù qù qí chē.",
+      "vi": "Nếu ngày mai trời không mưa thì chúng ta đi đạp xe.",
+      "patternZh": "如果[điều kiện]，[chủ ngữ]就[kết quả]。"
     },
     {
       "id": "spb-006",
-      "hskLevel": 1,
-      "titleVi": "Nói thật mức khả năng hiện tại",
-      "zh": "我现在会看懂简单短句，还不太会写长文章。",
-      "pinyin": "wǒ xiànzài huì kàn dǒng jiǎndān duǎn jù, hái bù tài huì xiě zhǎng wénzhāng.",
-      "vi": "Bây giờ tôi đọc hiểu được câu ngắn đơn giản, vẫn chưa viết tốt bài dài.",
-      "patternZh": "我现在会[kỹ năng]，还不太会[kỹ năng]。"
+      "hskLevel": 3,
+      "titleVi": "Thừa nhận một mặt rồi chuyển sang trọng tâm đối lập",
+      "zh": "虽然这本故事书不厚，但是里面的生词不少。",
+      "pinyin": "suīrán zhè běn gùshi shū bù hòu, dànshì lǐmiàn de shēng cí bù shǎo.",
+      "vi": "Mặc dù cuốn sách truyện này không dày, nhưng từ mới bên trong không ít.",
+      "patternZh": "虽然[mặt 1]，但是[mặt 2]。"
     }
   ],
   "stories": [
     {
-      "id": "story-short-001",
+      "id": "story-0001",
       "hskLevel": 2,
-      "titleZh": "伞架上的黄雨伞",
-      "titlePinyin": "sǎn jià shàng de huáng yǔ sǎn",
-      "titleVi": "Chiếc ô vàng trên giá",
-      "introVi": "Thể loại Đời sống: Khu chung cư cũ vào buổi sáng mưa phùn.",
-      "genre": "daily_life"
+      "titleZh": "一把奇怪的钥匙",
+      "titlePinyin": "yī bǎ qíguài de yàoshi",
+      "titleVi": "Chiếc chìa khóa kỳ lạ",
+      "introVi": "Mười giờ tối trở về phòng trọ, Tiểu Minh bất ngờ thấy một chiếc chìa khóa lạ đặt trên bàn kèm mảnh giấy hẹn tám giờ sáng hôm sau tại tiệm nhỏ sau trường.",
+      "genre": "mystery"
     },
     {
-      "id": "story-short-002",
-      "hskLevel": 2,
-      "titleZh": "早茶摊的伞架上（林晨记）",
-      "titlePinyin": "zǎo chá tān de sǎn jià shàng （lín chén jì）",
-      "titleVi": "Quán trà sáng và câu chuyện 'Chiếc ô vàng trên giá' (Lâm Thần - Đời sống)",
-      "introVi": "Thể loại Đời sống: Sáng thứ Hai tại khu học tập tại quán trà sáng.",
-      "genre": "daily_life"
+      "id": "story-0002",
+      "hskLevel": 3,
+      "titleZh": "画室里的红颜料",
+      "titlePinyin": "huà shì lǐ de hóng yán liào",
+      "titleVi": "Vết màu đỏ trong phòng vẽ",
+      "introVi": "Sau cơn mưa chiều, bức tranh phong cảnh sắp hoàn thành của Tô Tình bỗng xuất hiện nhiều chấm đỏ kỳ lạ.",
+      "genre": "detective"
     },
     {
-      "id": "story-short-003",
+      "id": "story-0003",
       "hskLevel": 2,
-      "titleZh": "地铁站的伞架上（陈思记）",
-      "titlePinyin": "dìtiě zhàn de sǎn jià shàng （chén sī jì）",
-      "titleVi": "Ga tàu điện và câu chuyện 'Chiếc ô vàng trên giá' (Trần Tư - Đời sống)",
-      "introVi": "Thể loại Đời sống: Chiều thứ Năm ở góc phố quen tại ga tàu điện.",
-      "genre": "daily_life"
+      "titleZh": "听话过头的新手机",
+      "titlePinyin": "tīnghuà guò tóu de xīn shǒujī",
+      "titleVi": "Chiếc điện thoại nghe lời quá mức",
+      "introVi": "A Nam mua tặng bố chiếc điện thoại thông minh nghe hiểu được tiếng người, nhưng thói quen nói một mình của bố lại gây ra tình huống dở khóc dở cười.",
+      "genre": "humor"
     },
     {
-      "id": "story-short-004",
+      "id": "story-0004",
       "hskLevel": 2,
-      "titleZh": "旧书店的伞架上（张明记）",
-      "titlePinyin": "jiù shūdiàn de sǎn jià shàng （zhāng míng jì）",
-      "titleVi": "Hiệu sách cũ và câu chuyện 'Chiếc ô vàng trên giá' (Trương Minh - Đời sống)",
-      "introVi": "Thể loại Đời sống: Tối muộn sau giờ tự học tại hiệu sách cũ.",
-      "genre": "daily_life"
+      "titleZh": "图书馆的第八排座位",
+      "titlePinyin": "túshūguǎn de dì bā pái zuòwèi",
+      "titleVi": "Hàng ghế thứ tám trong thư viện",
+      "introVi": "Trong tuần ôn thi căng thẳng ở thư viện, Hứa Nặc ngủ dậy muộn vào đúng sáng thứ Sáu và tưởng mình mất chỗ ngồi quen thuộc cạnh cửa sổ.",
+      "genre": "campus_life"
     },
     {
-      "id": "story-short-005",
-      "hskLevel": 1,
-      "titleZh": "自习室的伞架上（周雨记）",
-      "titlePinyin": "zìxí shì de sǎn jià shàng （zhōu yǔ jì）",
-      "titleVi": "Phòng tự học và câu chuyện 'Chiếc ô vàng trên giá' (Chu Vũ - Đời sống)",
-      "introVi": "Thể loại Đời sống: Cuối tuần trời nắng nhẹ tại phòng tự học.",
-      "genre": "daily_life"
+      "id": "story-0005",
+      "hskLevel": 3,
+      "titleZh": "雾中的竹林小路",
+      "titlePinyin": "wù zhōng de zhú lín xiǎo lù",
+      "titleVi": "Con đường nhỏ giữa rừng trúc mù sương",
+      "introVi": "Một mình leo lên núi trúc tìm chụp ráng chiều, Đường Phi bỗng mắc kẹt trong màn sương trắng xóa khi điện thoại mất hoàn toàn tín hiệu.",
+      "genre": "adventure"
     },
     {
-      "id": "story-short-006",
-      "hskLevel": 2,
-      "titleZh": "公园小路的伞架上（赵阳记）",
-      "titlePinyin": "gōngyuán xiǎo lù de sǎn jià shàng （zhào yáng jì）",
-      "titleVi": "Lối đi công viên và câu chuyện 'Chiếc ô vàng trên giá' (Triệu Dương - Đời sống)",
-      "introVi": "Thể loại Đời sống: Buổi trưa tại nhà ăn sinh viên tại lối đi công viên.",
-      "genre": "daily_life"
+      "id": "story-0006",
+      "hskLevel": 3,
+      "titleZh": "早到十分钟的电梯",
+      "titlePinyin": "zǎo dào shífēn zhōng de diàntī",
+      "titleVi": "Chiếc thang máy đến sớm mười phút",
+      "introVi": "Sáng nào cũng vội đi làm, Cao Viễn bỗng nhận ra chiếc thang máy cũ vừa được sửa lại tối qua dường như đang chạy ngược thời gian.",
+      "genre": "scifi"
     }
   ],
   "videos": [
@@ -116,8 +116,8 @@
       "id": "vid-0001",
       "hskLevel": 1,
       "youtubeVideoId": "1V46ErcOcW4",
-      "titleZh": "日常生活中实用的中文表达",
-      "titleVi": "HSK Chinese Listening Test With Answers Set 6 | Listening Practice Test | How To Learn Mandarin (Giao tiếp & Đời sống)",
+      "titleZh": "汉语一级听力测验第六套",
+      "titleVi": "Đề luyện nghe HSK 1 số 6 kèm đáp án (Tiếng Quan Thoại)",
       "channelName": "Chinese For Us",
       "topicTag": "language_life"
     },
@@ -125,96 +125,96 @@
       "id": "vid-0002",
       "hskLevel": 1,
       "youtubeVideoId": "BmRsKiGXr2M",
-      "titleZh": "日常生活中实用的中文表达",
-      "titleVi": "HSK1 Chinese Listening Test With Answers Set 10 | Listening Practice Test | How To Learn Mandarin (Giao tiếp & Đời sống)",
+      "titleZh": "初级中文听力练习第十套",
+      "titleVi": "Đề kiểm tra nghe hiểu HSK 1 - Bộ số 10 có đáp án",
       "channelName": "Chinese For Us",
       "topicTag": "language_life"
+    },
+    {
+      "id": "vid-0005",
+      "hskLevel": 1,
+      "youtubeVideoId": "LE1_JgGXnuc",
+      "titleZh": "中文一级听力练习第五套",
+      "titleVi": "Thực hành nghe tiếng Trung sơ cấp HSK 1 (Bộ đề 5)",
+      "channelName": "Chinese For Us",
+      "topicTag": "language_life"
+    },
+    {
+      "id": "vid-0004",
+      "hskLevel": 3,
+      "youtubeVideoId": "HgCmnu48RwU",
+      "titleZh": "三级进阶听力十题自测",
+      "titleVi": "Bài kiểm tra nghe tiếng Quan Thoại HSK 3 gồm 10 câu kèm đáp án",
+      "channelName": "Chinese For Us",
+      "topicTag": "language_life"
+    },
+    {
+      "id": "vid-0082",
+      "hskLevel": 3,
+      "youtubeVideoId": "AJMSSBCLD7c",
+      "titleZh": "起床气",
+      "titleVi": "Cáu kỉnh lúc mới ngủ dậy (Podcast 118)",
+      "channelName": "Mandarin Click",
+      "topicTag": "storytelling"
     },
     {
       "id": "vid-0003",
-      "hskLevel": 1,
+      "hskLevel": 4,
       "youtubeVideoId": "FnJEoW5XNII",
-      "titleZh": "日常生活中实用的中文表达",
-      "titleVi": "Mandarin Listening Test Intermediate HSK 4 Job Interview with answers | Beginner listening practice (Giao tiếp & Đời sống)",
+      "titleZh": "HSK四级中级中文听力测试：求职面试篇（附答案）",
+      "titleVi": "Bài kiểm tra nghe tiếng Trung trung cấp HSK 4: Phỏng vấn xin việc (kèm đáp án)",
       "channelName": "Chinese For Us",
       "topicTag": "language_life"
-    },
-    {
-      "id": "vid-0363",
-      "hskLevel": 3,
-      "youtubeVideoId": "-Q4ymCmGWLs",
-      "titleZh": "学中文",
-      "titleVi": "A Breakup Changed His Life...How a Star Chinese Teacher was born! | Chinese Podcast #学中文 224 (Giao tiếp & Đời sống)",
-      "channelName": "Dashu Mandarin 大叔中文",
-      "topicTag": "language_life"
-    },
-    {
-      "id": "vid-0364",
-      "hskLevel": 3,
-      "youtubeVideoId": "3RzZFFqqTn8",
-      "titleZh": "妈妈真伟大",
-      "titleVi": "妈妈真伟大 | Moms Are Truly Amazing (Giao tiếp & Đời sống)",
-      "channelName": "Dashu Mandarin 大叔中文",
-      "topicTag": "language_life"
-    },
-    {
-      "id": "vid-0511",
-      "hskLevel": 4,
-      "youtubeVideoId": "bF2MufeRzDI",
-      "titleZh": "与区块链到底将如何结合，以及你可能会有的一些误区",
-      "titleVi": "AI与区块链到底将如何结合？以及你可能会有的一些误区 (Thí nghiệm & Đời sống sinh viên)",
-      "channelName": "Aaron J",
-      "topicTag": "science_humor"
     }
   ],
   "whatIfs": [
     {
-      "id": "whatif-0001",
+      "id": "whatif-001",
       "hskLevel": 2,
-      "titleZh": "如果地球上的所有人同时跳起来，会怎么样？",
-      "titlePinyin": "rúguǒ dìqiú shàng de suǒyǒu rén tóngshí tiào qǐlái, huì zěnmeyàng?",
-      "titleVi": "Nếu tất cả mọi người trên Trái Đất cùng nhảy lên một lúc thì sao?",
-      "domainLabelVi": "Vật lý & Trái Đất"
-    },
-    {
-      "id": "whatif-0002",
-      "hskLevel": 2,
-      "titleZh": "如果月亮消失了，会怎么样？",
-      "titlePinyin": "rúguǒ yuèliang xiāoshī le, huì zěnmeyàng?",
-      "titleVi": "Nếu Mặt Trăng đột nhiên biến mất thì sao?",
+      "titleZh": "如果地球离太阳近一半，会怎么样？",
+      "titlePinyin": "rúguǒ dìqiú lí tàiyang jìn yíbàn, huì zěnmeyàng?",
+      "titleVi": "Nếu Trái Đất ở gần Mặt Trời hơn một nửa khoảng cách hiện tại thì sao?",
       "domainLabelVi": "Thiên văn"
     },
     {
-      "id": "whatif-0003",
+      "id": "whatif-002",
       "hskLevel": 2,
-      "titleZh": "如果人可以在水下呼吸，会怎么样？",
-      "titlePinyin": "rúguǒ rén kěyǐ zài shuǐ xià hūxī, huì zěnmeyàng?",
-      "titleVi": "Nếu con người có thể thở dưới nước thì sao?",
+      "titleZh": "如果地球上所有的蜜蜂都消失了，会怎么样？",
+      "titlePinyin": "rúguǒ dìqiú shàng suǒyǒu de mìfēng dōu xiāoshī le, huì zěnmeyàng?",
+      "titleVi": "Nếu tất cả ong mật trên Trái Đất biến mất thì sao?",
       "domainLabelVi": "Sinh học"
     },
     {
-      "id": "whatif-0004",
+      "id": "whatif-003",
       "hskLevel": 2,
-      "titleZh": "如果植物会走路，会怎么样？",
-      "titlePinyin": "rúguǒ zhíwù huì zǒulù, huì zěnmeyàng?",
-      "titleVi": "Nếu thực vật biết đi lại thì thế giới sẽ ra sao?",
-      "domainLabelVi": "Sinh thái học"
+      "titleZh": "如果人完全感觉不到疼，会怎么样？",
+      "titlePinyin": "rúguǒ rén wánquán gǎnjué bú dào téng, huì zěnmeyàng?",
+      "titleVi": "Nếu con người hoàn toàn không cảm thấy đau thì sao?",
+      "domainLabelVi": "Cơ thể người"
     },
     {
-      "id": "whatif-0005",
-      "hskLevel": 2,
-      "titleZh": "如果全世界一天没有互联网，会怎么样？",
-      "titlePinyin": "rúguǒ quán shìjiè yī tiān méiyǒu hùliánwǎng, huì zěnmeyàng?",
-      "titleVi": "Nếu cả thế giới không có Internet trong một ngày thì sao?",
-      "domainLabelVi": "Công nghệ & Xã hội"
-    },
-    {
-      "id": "whatif-0006",
+      "id": "whatif-004",
       "hskLevel": 3,
-      "titleZh": "如果人缩小到蚂蚁那么大，会怎么样？",
-      "titlePinyin": "rúguǒ rén suōxiǎo dào mǎyǐ nàme dà, huì zěnmeyàng?",
-      "titleVi": "Nếu con người thu nhỏ bằng con kiến thì điều gì xảy ra?",
-      "domainLabelVi": "Vật lý sinh học"
+      "titleZh": "如果地球突然停止自转，会怎么样？",
+      "titlePinyin": "rúguǒ dìqiú tūrán tíngzhǐ zì zhuàn, huì zěnmeyàng?",
+      "titleVi": "Nếu Trái Đất đột ngột ngừng tự quay thì sao?",
+      "domainLabelVi": "Vật lý"
+    },
+    {
+      "id": "whatif-005",
+      "hskLevel": 3,
+      "titleZh": "如果空气里的氧气多一倍，会怎么样？",
+      "titlePinyin": "rúguǒ kōngqì lǐ de yǎngqì duō yí bèi, huì zěnmeyàng?",
+      "titleVi": "Nếu lượng oxy trong không khí tăng gấp đôi thì sao?",
+      "domainLabelVi": "Hóa học"
+    },
+    {
+      "id": "whatif-006",
+      "hskLevel": 3,
+      "titleZh": "如果南北极和高山上的冰都融化了，会怎么样？",
+      "titlePinyin": "rúguǒ nán běijí hé gāo shān shàng de bīng dōu rónghuà le, huì zěnmeyàng?",
+      "titleVi": "Nếu băng ở hai cực và trên núi cao đều tan chảy hết thì sao?",
+      "domainLabelVi": "Địa lý"
     }
   ]
 }

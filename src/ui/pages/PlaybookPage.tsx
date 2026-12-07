@@ -23,8 +23,11 @@ import type {
   HskLevel,
   IdeaBankItem,
   PersonalStoryTemplate,
+  PlaybookMemoryDrill,
   SentencePlaybookGroup,
-  SpeakingWritingPlaybook
+  SituationalDialogueItem,
+  SpeakingWritingPlaybook,
+  WritingSpeakingModel
 } from "@domain/schemas";
 import { useAppState } from "@ui/context/AppStateContext";
 import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
@@ -48,6 +51,7 @@ export const PlaybookPage: React.FC = () => {
   const [tab, setTab] = useState<PlaybookTab>("sentences");
   const [levelFilter, setLevelFilter] = useState<number>(0);
   const [intentFilter, setIntentFilter] = useState<string>("all");
+  const [onlyCorePriority, setOnlyCorePriority] = useState<boolean>(false);
   const [searchTerm, setSearchTerm] = useState("");
   const [statusMsg, setStatusMsg] = useState("");
 
@@ -59,6 +63,9 @@ export const PlaybookPage: React.FC = () => {
   const [personalStories, setPersonalStories] = useState<PersonalStoryTemplate[]>([]);
   const [conversations, setConversations] = useState<ConversationPlaybookScenario[]>([]);
   const [ideas, setIdeas] = useState<IdeaBankItem[]>([]);
+  const [extraDialogues, setExtraDialogues] = useState<SituationalDialogueItem[]>([]);
+  const [writingModels, setWritingModels] = useState<WritingSpeakingModel[]>([]);
+  const [extraDrills, setExtraDrills] = useState<PlaybookMemoryDrill[]>([]);
   const [myTemplates, setMyTemplates] = useState<UserTemplateRecord[]>([]);
 
   // Template Builder state (9-step workflow)
@@ -109,8 +116,8 @@ export const PlaybookPage: React.FC = () => {
         .then((r) => (r.ok ? (r.json() as Promise<GrammarPlaybookItem[]>) : []))
         .then(setGrammars);
     } else if (tab === "speaking_writing_hskk" && spWrHskk.length === 0) {
-      void fetch("/data/playbook/speaking-writing-hskk.json")
-        .then((r) =>
+      void Promise.all([
+        fetch("/data/playbook/speaking-writing-hskk.json").then((r) =>
           r.ok
             ? (r.json() as Promise<{
                 playbooks?: SpeakingWritingPlaybook[];
@@ -120,11 +127,15 @@ export const PlaybookPage: React.FC = () => {
                 playbooks?: SpeakingWritingPlaybook[];
                 emergencyKit?: EmergencyPhrase[];
               })
-        )
-        .then((d) => {
-          setSpWrHskk(d.playbooks ?? []);
-          setEmergency(d.emergencyKit ?? []);
-        });
+        ),
+        fetch("/data/playbook/writing-speaking-models.json")
+          .then((r) => (r.ok ? (r.json() as Promise<WritingSpeakingModel[]>) : []))
+          .catch(() => [] as WritingSpeakingModel[])
+      ]).then(([d, models]) => {
+        setSpWrHskk(d.playbooks ?? []);
+        setEmergency(d.emergencyKit ?? []);
+        setWritingModels(models);
+      });
     } else if (tab === "stories" && personalStories.length === 0) {
       void fetch("/data/playbook/personal-story-bank.json")
         .then((r) => (r.ok ? (r.json() as Promise<PersonalStoryTemplate[]>) : []))
@@ -140,17 +151,26 @@ export const PlaybookPage: React.FC = () => {
                 (d) => d.emergencyKit ?? []
               )
             : []
-        )
-      ]).then(([cp, em]) => {
+        ),
+        fetch("/data/playbook/situational-dialogues.json")
+          .then((r) => (r.ok ? (r.json() as Promise<SituationalDialogueItem[]>) : []))
+          .catch(() => [] as SituationalDialogueItem[])
+      ]).then(([cp, em, dlg]) => {
         setConversations(cp);
         setEmergency(em);
+        setExtraDialogues(dlg);
       });
     } else if (tab === "ideas" && ideas.length === 0) {
       void fetch("/data/playbook/idea-bank.json")
         .then((r) => (r.ok ? (r.json() as Promise<IdeaBankItem[]>) : []))
         .then(setIdeas);
+    } else if (tab === "my_templates" && extraDrills.length === 0) {
+      void fetch("/data/playbook/playbook-drills.json")
+        .then((r) => (r.ok ? (r.json() as Promise<PlaybookMemoryDrill[]>) : []))
+        .catch(() => [] as PlaybookMemoryDrill[])
+        .then(setExtraDrills);
     }
-  }, [tab, grammars.length, spWrHskk.length, personalStories.length, conversations.length, emergency.length, ideas.length]);
+  }, [tab, grammars.length, spWrHskk.length, personalStories.length, conversations.length, emergency.length, ideas.length, extraDrills.length]);
 
   useEffect(() => {
     if (hskkSecondsLeft <= 0) return;
@@ -170,6 +190,7 @@ export const PlaybookPage: React.FC = () => {
     const q = searchTerm.trim().toLowerCase();
     return sentences
       .filter((s) => {
+        if (onlyCorePriority && !s.isCorePriority) return false;
         if (levelFilter > 0 && s.primaryHskLevel !== levelFilter) return false;
         if (intentFilter !== "all" && s.functionTag !== intentFilter) return false;
         if (
@@ -183,7 +204,7 @@ export const PlaybookPage: React.FC = () => {
         return true;
       })
       .slice(0, PAGE_LIMIT);
-  }, [sentences, levelFilter, intentFilter, searchTerm]);
+  }, [sentences, onlyCorePriority, levelFilter, intentFilter, searchTerm]);
 
   const saveToMyTemplates = async (params: {
     sourceTemplateId: string;
@@ -307,6 +328,29 @@ export const PlaybookPage: React.FC = () => {
           >
             Đóng
           </button>
+          {extraDialogues.length > 0 && (
+            <Card className="space-y-2.5 text-xs">
+              <div className="flex items-center justify-between">
+                <h2 className="text-sm font-bold text-[var(--brand-jade)]">
+                  Kho hội thoại tình huống mở rộng ({extraDialogues.length} hội thoại thực tế)
+                </h2>
+                <Badge tone="jade">Theo 60 tình huống</Badge>
+              </div>
+              <div className="space-y-2">
+                {extraDialogues.slice(0, 12).map((dlg) => (
+                  <div key={dlg.id} className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-2.5 space-y-1.5">
+                    <div className="flex items-center gap-1.5">
+                      <Badge tone="jade">HSK {dlg.hskLevel}</Badge>
+                      <span className="font-semibold">{dlg.titleVi}</span>
+                    </div>
+                    {dlg.turns.slice(0, 2).map((t, ti) => (
+                      <ChineseTextBlock key={ti} label={`Vai ${t.speaker}`} zh={t.zh} pinyin={t.pinyin} vi={t.vi} showAudio size="sm" />
+                    ))}
+                  </div>
+                ))}
+              </div>
+            </Card>
+          )}
         </div>
       )}
 
@@ -376,6 +420,13 @@ export const PlaybookPage: React.FC = () => {
                 {lv === 0 ? "Mọi cấp" : `HSK ${lv}`}
               </Button>
             ))}
+            <Button
+              size="sm"
+              variant={onlyCorePriority ? "primary" : "secondary"}
+              onClick={() => setOnlyCorePriority((v) => !v)}
+            >
+              Lộ trình cốt lõi HSK 2-3 (80 khung)
+            </Button>
           </Card>
 
           <div className="space-y-4">
@@ -473,6 +524,29 @@ export const PlaybookPage: React.FC = () => {
               </Card>
             ))}
           </div>
+          {extraDialogues.length > 0 && (
+            <Card className="space-y-2.5 text-xs">
+              <div className="flex items-center justify-between">
+                <h2 className="text-sm font-bold text-[var(--brand-jade)]">
+                  Kho hội thoại tình huống mở rộng ({extraDialogues.length} hội thoại thực tế)
+                </h2>
+                <Badge tone="jade">Theo 60 tình huống</Badge>
+              </div>
+              <div className="space-y-2">
+                {extraDialogues.slice(0, 12).map((dlg) => (
+                  <div key={dlg.id} className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-2.5 space-y-1.5">
+                    <div className="flex items-center gap-1.5">
+                      <Badge tone="jade">HSK {dlg.hskLevel}</Badge>
+                      <span className="font-semibold">{dlg.titleVi}</span>
+                    </div>
+                    {dlg.turns.slice(0, 2).map((t, ti) => (
+                      <ChineseTextBlock key={ti} label={`Vai ${t.speaker}`} zh={t.zh} pinyin={t.pinyin} vi={t.vi} showAudio size="sm" />
+                    ))}
+                  </div>
+                ))}
+              </div>
+            </Card>
+          )}
         </div>
       )}
 
@@ -686,6 +760,29 @@ export const PlaybookPage: React.FC = () => {
               </details>
             </Card>
           ))}
+          {extraDialogues.length > 0 && (
+            <Card className="space-y-2.5 text-xs">
+              <div className="flex items-center justify-between">
+                <h2 className="text-sm font-bold text-[var(--brand-jade)]">
+                  Kho hội thoại tình huống mở rộng ({extraDialogues.length} hội thoại thực tế)
+                </h2>
+                <Badge tone="jade">Theo 60 tình huống</Badge>
+              </div>
+              <div className="space-y-2">
+                {extraDialogues.slice(0, 12).map((dlg) => (
+                  <div key={dlg.id} className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-2.5 space-y-1.5">
+                    <div className="flex items-center gap-1.5">
+                      <Badge tone="jade">HSK {dlg.hskLevel}</Badge>
+                      <span className="font-semibold">{dlg.titleVi}</span>
+                    </div>
+                    {dlg.turns.slice(0, 2).map((t, ti) => (
+                      <ChineseTextBlock key={ti} label={`Vai ${t.speaker}`} zh={t.zh} pinyin={t.pinyin} vi={t.vi} showAudio size="sm" />
+                    ))}
+                  </div>
+                ))}
+              </div>
+            </Card>
+          )}
         </div>
       )}
 
@@ -754,7 +851,58 @@ export const PlaybookPage: React.FC = () => {
                 )}
               </Card>
             ))}
+            {writingModels.length > 0 && (
+              <Card className="space-y-2.5 text-xs">
+                <div className="flex items-center justify-between">
+                  <h2 className="text-sm font-bold text-[var(--brand-jade)]">
+                    Kho bài mẫu Viết & Nói mở rộng ({writingModels.length} bài)
+                  </h2>
+                  <Badge tone="jade">Chủ đề HSK 1-6</Badge>
+                </div>
+                <div className="space-y-2">
+                  {writingModels.slice(0, 15).map((wm) => (
+                    <div key={wm.id} className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-2.5 space-y-1.5">
+                      <div className="flex items-center gap-1.5">
+                        <Badge tone="neutral">{wm.domain}</Badge>
+                        <Badge tone="jade">HSK {wm.hskLevel}</Badge>
+                        <span className="font-semibold">{wm.promptVi}</span>
+                      </div>
+                      <ChineseTextBlock
+                        zh={wm.model.zh}
+                        pinyin={wm.model.pinyin}
+                        vi={wm.model.vi}
+                        showAudio
+                        size="sm"
+                      />
+                    </div>
+                  ))}
+                </div>
+              </Card>
+            )}
           </div>
+          {extraDialogues.length > 0 && (
+            <Card className="space-y-2.5 text-xs">
+              <div className="flex items-center justify-between">
+                <h2 className="text-sm font-bold text-[var(--brand-jade)]">
+                  Kho hội thoại tình huống mở rộng ({extraDialogues.length} hội thoại thực tế)
+                </h2>
+                <Badge tone="jade">Theo 60 tình huống</Badge>
+              </div>
+              <div className="space-y-2">
+                {extraDialogues.slice(0, 12).map((dlg) => (
+                  <div key={dlg.id} className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-2.5 space-y-1.5">
+                    <div className="flex items-center gap-1.5">
+                      <Badge tone="jade">HSK {dlg.hskLevel}</Badge>
+                      <span className="font-semibold">{dlg.titleVi}</span>
+                    </div>
+                    {dlg.turns.slice(0, 2).map((t, ti) => (
+                      <ChineseTextBlock key={ti} label={`Vai ${t.speaker}`} zh={t.zh} pinyin={t.pinyin} vi={t.vi} showAudio size="sm" />
+                    ))}
+                  </div>
+                ))}
+              </div>
+            </Card>
+          )}
         </div>
       )}
 
@@ -954,6 +1102,29 @@ export const PlaybookPage: React.FC = () => {
               </div>
             </Card>
           ))}
+          {extraDialogues.length > 0 && (
+            <Card className="space-y-2.5 text-xs">
+              <div className="flex items-center justify-between">
+                <h2 className="text-sm font-bold text-[var(--brand-jade)]">
+                  Kho hội thoại tình huống mở rộng ({extraDialogues.length} hội thoại thực tế)
+                </h2>
+                <Badge tone="jade">Theo 60 tình huống</Badge>
+              </div>
+              <div className="space-y-2">
+                {extraDialogues.slice(0, 12).map((dlg) => (
+                  <div key={dlg.id} className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-2.5 space-y-1.5">
+                    <div className="flex items-center gap-1.5">
+                      <Badge tone="jade">HSK {dlg.hskLevel}</Badge>
+                      <span className="font-semibold">{dlg.titleVi}</span>
+                    </div>
+                    {dlg.turns.slice(0, 2).map((t, ti) => (
+                      <ChineseTextBlock key={ti} label={`Vai ${t.speaker}`} zh={t.zh} pinyin={t.pinyin} vi={t.vi} showAudio size="sm" />
+                    ))}
+                  </div>
+                ))}
+              </div>
+            </Card>
+          )}
         </div>
       )}
 
@@ -1192,6 +1363,11 @@ export const PlaybookPage: React.FC = () => {
               })
             )}
           </div>
+          {extraDrills.length > 0 && (
+            <p className="text-xs text-[var(--text-muted)]">
+              Ngân hàng luyện nhớ khung & biến tấu mở rộng sẵn có: {extraDrills.length} bài tập bổ sung.
+            </p>
+          )}
         </div>
       )}
     </div>

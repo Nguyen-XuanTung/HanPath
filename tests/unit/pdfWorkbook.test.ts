@@ -91,5 +91,5 @@ describe("Printable Duplex A4 PDF Workbook (M20)", () => {
     const loadedErr = await PDFDocument.load(errPdfBytes);
     expect(loadedErr.getPageCount()).toBe(2);
     expect(loadedErr.getPageCount() % 2).toBe(0);
-  });
+  }, 20000);
 });

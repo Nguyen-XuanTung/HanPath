@@ -82,4 +82,17 @@ Ngày cập nhật: 2026-12-06. Xem đối chiếu số lượng chi tiết tạ
    - Sắp xếp lại điều hướng di động thành 4 tab rõ ràng (`Hôm nay`, `Luyện HSK`, `Khám phá`, `Của tôi`), thêm hồ sơ học tiếng Trung cá nhân và quản lý gói ngoại tuyến tại `/me`, nâng cấp `globalSearchEngine.ts` hỗ trợ tìm tiếng Việt không dấu (`đ -> d`), Pinyin thanh số (`ba3` -> `把`), chữ Hán và ý định tự nhiên.
    - Lưu ý trung thực: các chỉ tiêu mở rộng dài hạn quy mô lớn ở Wave 2-3 (như lên tới 600 truyện ngắn, 30 bộ truyện dài / 300 chương, 500 bài World, 200 bài What If? và 1.200 bài Shadowing) được ghi rõ phần còn lại trong [CHECKPOINT.md](./CHECKPOINT.md).
 
+## 7. Đợt làm sạch Anti-Slop, Kiểm toán độc lập & Hoàn thiện Wave 2-3 (2026-12-07)
+
+Chi tiết đầy đủ và bảng đối chiếu từng tệp xem tại [CHECKPOINT.md](./CHECKPOINT.md) và [docs/audit-before-after.json](./docs/audit-before-after.json):
+
+1. **Xử lý tận gốc lỗi chất lượng Wave 1 (`6.447` vi phạm -> `0` vi phạm)**:
+   - Viết mới bộ kiểm định `scripts/validate_content_quality_gate.py` bắt buộc `0` trùng lặp nguyên văn/gần trùng (`EXACT_DUP`/`NEAR_DUP`), `0` khung rập khuôn đổi từ khóa (`META_SLOP_VI`/`TEMPLATE_PREFIX`), `0` từ HSK 1-2 không biến đổi hay đệm cơ học trong `chunks-hsk1..6.json`, cân bằng vị trí đáp án MCQ (`<= 45%` cho mỗi vị trí), và nghiêm cấm video chưa kiểm định nội dung mang tốc độ/quiz suy diễn.
+2. **Hoàn thiện quy mô Wave 2-3 với nội dung biên soạn độc lập & phản biện tách biệt**:
+   - **Playbook**: `300` nhóm khung câu (`80` lõi ưu tiên HSK 2-3 có `slots`), `60` ngữ pháp thực dụng, `87 + 45` Nói/Viết HSK/HSKK & cụm khẩn cấp, `42` Story Bank, `60` hội thoại biến tấu, `800` ý tưởng, `600` hội thoại tình huống (`1.200` câu hỏi), `900` bài mẫu Nói/Viết/HSKK (`300+300+300`) và `1.200` bài luyện biến thể Playbook.
+   - **Discovery & Think in Chinese**: `600` truyện ngắn (gồm `60` truyện đa cấp độ 3 dải HSK), `30` bộ truyện dài kỳ (`300` chương), `500` bài Thế giới quanh ta, `200` bài Nếu như...?, `60` Khám phá văn hóa, `200` tình huống 7 lớp trực tiếp, `5.000` cụm từ ngữ cảnh, `1.643` bài luyện hiểu ý, `2.400` bài Shadowing/Retell (`1.200` phát âm + `1.200` retell bám tác phẩm), `741` video YouTube sống (`170 content_verified` có thời lượng thực và quiz + `571 oembed_only` giữ nhãn trung thực), tổng cộng **7.658** câu hỏi luyện tập mới bám nội dung.
+3. **Công bố giới hạn trung thực & Kết quả kiểm thử phát hành**:
+   - Biên soạn và phản biện thực hiện bằng hệ thống đa tác tử AI kết hợp kiểm định tự động (chưa qua rà soát thủ công của giáo viên bản ngữ); tổng tài nguyên trực quan đạt **3.709** mục trên đĩa gồm **150** SVG ngữ cảnh độc lập (chưa đạt ngưỡng tham vọng dài hạn `2.000` SVG ngữ cảnh).
+   - Toàn bộ cổng kiểm định (`validate:no-slop`, `validate:content`, `validate:annotations`, `validate:pinyin`, `validate:discovery`, `validate:quality-gate`, `validate:assets`, `typecheck`, `lint`, Vitest `30/30` tệp / `80/80` test, `npm run build` với `3.856` tệp trong `dist/`, tối đa `13.57 MB`, và Playwright `13/13` E2E) đều đạt 100%.
+
 

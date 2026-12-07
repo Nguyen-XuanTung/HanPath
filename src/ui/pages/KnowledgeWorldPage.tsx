@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { Check, CheckCircle2, Globe, HelpCircle, Plus, Sparkles } from "lucide-react";
 import { db, type ContentStateRecord } from "@db/hanpathDb";
+import { reconcileContentRevision } from "@domain/sync/contentRevisionGuard";
 import { seedEntityDimensions } from "@domain/fsrs/fsrsEngine";
 import type { HskLevel, KnowledgeArticle } from "@domain/schemas";
 import { useAppState } from "@ui/context/AppStateContext";
@@ -65,18 +66,21 @@ export const KnowledgeWorldPage: React.FC<KnowledgeWorldPageProps> = ({ defaultC
   );
 
   const toggleRead = async (art: KnowledgeArticle) => {
+    const rawRev = (art as KnowledgeArticle & { contentRevision?: number }).contentRevision ?? 1;
     const key = `${art.collection === "what_if" ? "what_if" : art.collection === "world" ? "world" : "culture"}:${art.id}`;
     const prev = states.get(key);
+    const reconciled = reconcileContentRevision({ existing: prev, nextRevision: rawRev });
     const next: ContentStateRecord = {
       key,
       contentType: art.collection === "what_if" ? "what_if" : art.collection === "world" ? "world" : "culture",
       contentId: art.id,
       hskLevel: art.hskLevel,
-      consumptionStatus: prev?.consumptionStatus === "read" ? "reading" : "read",
+      consumptionStatus: reconciled.consumptionStatus === "read" ? "reading" : "read",
       practiceStatus: "none",
       bookmarked: prev?.bookmarked ?? false,
       wantRevisit: prev?.wantRevisit ?? false,
       collection: art.domainTag,
+      seenContentRevision: rawRev,
       lastPosition: {},
       updatedAt: new Date().toISOString()
     };

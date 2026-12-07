@@ -1,18 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
   <rect width="640" height="360" rx="18" fill="#FAF8F2"/>
-  <rect x="18" y="12" width="604" height="336" rx="14" fill="#FFFFFF" stroke="#DED9CC" stroke-width="2"/>
-  <text x="320" y="54" text-anchor="middle" fill="#181C1A" font-family="sans-serif" font-size="18" font-weight="700">Chuyển động lên trên: 跳上桌子 (Nhảy lên bàn) (#071)</text>
-  
-        <rect x="330" y="185" width="210" height="22" rx="6" fill="#D4C9B4" stroke="#1B5E53" stroke-width="3"/>
-        <line x1="360" y1="207" x2="360" y2="275" stroke="#1B5E53" stroke-width="5"/>
-        <line x1="510" y1="207" x2="510" y2="275" stroke="#1B5E53" stroke-width="5"/>
-        <circle cx="155" cy="245" r="24" fill="#1B5E53" opacity="0.25" stroke="#1B5E53" stroke-width="2" stroke-dasharray="6 4"/>
-        <path d="M 180 230 Q 260 95 405 155" fill="none" stroke="#1B5E53" stroke-width="5" stroke-linecap="round"/>
-        <polygon points="415,160 392,163 402,143" fill="#1B5E53"/>
-        <circle cx="435" cy="158" r="26" fill="#1B5E53"/>
-        <text x="435" y="164" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">猫</text>
-        <text x="155" y="295" text-anchor="middle" fill="#4A524E" font-size="15">Điểm xuất phát (sàn)</text>
-        <text x="435" y="295" text-anchor="middle" fill="#1B5E53" font-size="15" font-weight="700">Điểm đích: Trên mặt bàn (上)</text>
-        
-  <text x="615" y="340" text-anchor="end" fill="#8A958F" font-family="sans-serif" font-size="11">HanPath Context #071</text>
+  <rect x="16" y="12" width="608" height="336" rx="14" fill="#FFFFFF" stroke="#DED9CC" stroke-width="2"/>
+  <rect x="28" y="22" width="110" height="28" rx="14" fill="#E6EFEA"/>
+  <text x="83" y="41" text-anchor="middle" fill="#1B5E53" font-family="sans-serif" font-size="13" font-weight="700">再过三天</text>
+  <text x="380" y="42" text-anchor="middle" fill="#181C1A" font-family="sans-serif" font-size="16" font-weight="700">Khoảng đếm tiến thêm ba ngày tới</text>
+  <line x1="28" y1="58" x2="612" y2="58" stroke="#EFECE3" stroke-width="2"/>
+  <polygon points="270,104 370,104 320,182" fill="#E6EFEA" stroke="#1E6B7B" stroke-width="3"/>
+  <polygon points="320,182 270,260 370,260" fill="#FDF2E9" stroke="#1E6B7B" stroke-width="3"/>
+  <polygon points="282,138 358,138 320,182" fill="#1E6B7B" opacity="0.7"/>
+  <rect x="66" y="148" width="154" height="68" rx="10" fill="#F4F1E8" stroke="#1E6B7B" stroke-width="2"/>
+  <rect x="420" y="148" width="154" height="68" rx="10" fill="#F4F1E8" stroke="#B54B3C" stroke-width="2"/>
+  <line x1="75" y1="286" x2="567" y2="286" stroke="#E5E1D4" stroke-width="2"/>
+  <rect x="187" y="283" width="267" height="6" rx="3" fill="#1E6B7B" opacity="0.28"/>
+  <circle cx="87" cy="280" r="4" fill="#1E6B7B" opacity="0.45"/>
+  <circle cx="153" cy="276" r="2" fill="#1E6B7B" opacity="0.45"/>
+  <circle cx="219" cy="272" r="3" fill="#1E6B7B" opacity="0.45"/>
+  <circle cx="285" cy="280" r="4" fill="#1E6B7B" opacity="0.45"/>
+  <circle cx="351" cy="276" r="2" fill="#1E6B7B" opacity="0.45"/>
+  <circle cx="417" cy="272" r="3" fill="#1E6B7B" opacity="0.45"/>
+  <circle cx="483" cy="280" r="4" fill="#1E6B7B" opacity="0.45"/>
+  <circle cx="549" cy="276" r="2" fill="#1E6B7B" opacity="0.45"/>
+  <rect x="44" y="92" width="9" height="5" rx="2" fill="#1E6B7B" opacity="0.22"/>
+  <rect x="58" y="110" width="10" height="5" rx="2" fill="#1E6B7B" opacity="0.22"/>
+  <rect x="44" y="128" width="11" height="5" rx="2" fill="#1E6B7B" opacity="0.22"/>
+  <rect x="58" y="146" width="12" height="5" rx="2" fill="#1E6B7B" opacity="0.22"/>
+  <text x="320" y="318" text-anchor="middle" fill="#181C1A" font-family="sans-serif" font-size="14" font-weight="700">再过三天: Khoảng đếm tiến thêm ba ngày tới</text>
+  <text x="612" y="340" text-anchor="end" fill="#8A958F" font-family="sans-serif" font-size="11">HanPath TIME-071</text>
 </svg>

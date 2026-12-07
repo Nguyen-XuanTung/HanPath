@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect width="640" height="360" rx="18" fill="#FAF8F2"/>
+  <rect x="16" y="12" width="608" height="336" rx="14" fill="#FFFFFF" stroke="#DED9CC" stroke-width="2"/>
+  <rect x="28" y="22" width="110" height="28" rx="14" fill="#E6EFEA"/>
+  <text x="83" y="41" text-anchor="middle" fill="#1B5E53" font-family="sans-serif" font-size="13" font-weight="700">汉语思维 · 对比</text>
+  <text x="380" y="42" text-anchor="middle" fill="#181C1A" font-family="sans-serif" font-size="16" font-weight="700">Phân biệt: 差点儿忘了 vs 真忘了 (Suýt nữa vs Quên thật)</text>
+  <line x1="28" y1="58" x2="612" y2="58" stroke="#EFECE3" stroke-width="2"/>
+
+  <rect x="34" y="74" width="276" height="240" rx="12" fill="#EAF6F1" stroke="#1B5E53" stroke-width="2"/>
+  <rect x="330" y="74" width="276" height="240" rx="12" fill="#FDF0EE" stroke="#B54B3C" stroke-width="2"/>
+  <rect x="52" y="88" width="150" height="26" rx="13" fill="#1B5E53"/>
+  <text x="127" y="106" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="700">A: 差点儿忘了 (Suýt nữa)</text>
+  <rect x="348" y="88" width="166" height="26" rx="13" fill="#B54B3C"/>
+  <text x="431" y="106" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="700">B: 真忘了 (Quên thật rồi)</text>
+  <rect x="198" y="132" width="76" height="122" rx="4" fill="#FFFFFF" stroke="#1B5E53" stroke-width="2"/>
+  <line x1="212" y1="132" x2="212" y2="254" stroke="#85B8A8" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="120" cy="176" r="20" fill="#1B5E53"/>
+  <path d="M 136 184 L 182 178" stroke="#1B5E53" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="192" cy="178" r="9" fill="#D4A853"/>
+  <rect x="192" y="175" width="24" height="5" fill="#D4A853"/>
+  <text x="172" y="280" text-anchor="middle" fill="#1B5E53" font-family="sans-serif" font-size="13" font-weight="700">Kịp cầm lấy trước khi đóng cửa!</text>
+  <text x="172" y="300" text-anchor="middle" fill="#3D5A52" font-family="sans-serif" font-size="12">Chưa xảy ra sự cố (gần như quên)</text>
+  <rect x="494" y="132" width="78" height="122" rx="4" fill="#E6C9C5" stroke="#B54B3C" stroke-width="3"/>
+  <circle cx="508" cy="196" r="6" fill="#B54B3C"/>
+  <rect x="366" y="210" width="84" height="14" rx="3" fill="#8C5A4B"/>
+  <circle cx="394" cy="200" r="8" fill="#D4A853"/>
+  <rect x="394" y="198" width="22" height="4" fill="#D4A853"/>
+  <path d="M 538 158 L 560 180 M 560 158 L 538 180" stroke="#B54B3C" stroke-width="4" stroke-linecap="round"/>
+  <text x="468" y="280" text-anchor="middle" fill="#B54B3C" font-family="sans-serif" font-size="13" font-weight="700">Khóa cửa xong mới nhớ!</text>
+  <text x="468" y="300" text-anchor="middle" fill="#6E3B34" font-family="sans-serif" font-size="12">Chìa khóa vẫn nằm trên bàn trong nhà</text>
+
+  <text x="612" y="340" text-anchor="end" fill="#8A958F" font-family="sans-serif" font-size="11">HanPath Contrast 差点儿</text>
+</svg>

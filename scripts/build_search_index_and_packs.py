@@ -25,6 +25,13 @@ def clean_vi(s: str) -> str:
     return txt.replace("\u2014", ", ").replace("\u2013", "-").strip()
 
 
+def atomic_write(path: Path, obj) -> None:
+    tmp = path.with_suffix(".tmp")
+    with tmp.open("w", encoding="utf-8", buffering=65536) as f:
+        json.dump(obj, f, ensure_ascii=False)
+    tmp.replace(path)
+
+
 def main():
     SEARCH_DIR.mkdir(parents=True, exist_ok=True)
     core = []
@@ -181,8 +188,8 @@ def main():
             "kw": clean_vi(f"{idea['coreIdeaVi']} {idea['topicLabelVi']} ý tưởng"),
         })
 
-    (SEARCH_DIR / "index-core.json").write_text(json.dumps(core, ensure_ascii=False), encoding="utf-8")
-    (SEARCH_DIR / "index-media.json").write_text(json.dumps(media, ensure_ascii=False), encoding="utf-8")
+    atomic_write(SEARCH_DIR / "index-core.json", core)
+    atomic_write(SEARCH_DIR / "index-media.json", media)
 
     # 10. Featured Today tiny payload (~20 KB) for instant Dashboard 'Hôm nay' launch
     featured = {
@@ -221,9 +228,9 @@ def main():
                 "topicTag": v["topicTag"],
             }
             for v in (
-                [x for x in videos if x["hskLevel"] <= 2][:3]
-                + [x for x in videos if x["hskLevel"] == 3][:2]
-                + [x for x in videos if x["hskLevel"] >= 4][:1]
+                [x for x in videos if x.get("verificationLevel") == "content_verified" and x["hskLevel"] <= 2][:3]
+                + [x for x in videos if x.get("verificationLevel") == "content_verified" and x["hskLevel"] == 3][:2]
+                + [x for x in videos if x.get("verificationLevel") == "content_verified" and x["hskLevel"] >= 4][:1]
             )
         ],
         "whatIfs": [

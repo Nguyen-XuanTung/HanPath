@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect width="640" height="360" rx="18" fill="#FAF8F2"/>
+  <rect x="16" y="12" width="608" height="336" rx="14" fill="#FFFFFF" stroke="#DED9CC" stroke-width="2"/>
+  <rect x="28" y="22" width="110" height="28" rx="14" fill="#E6EFEA"/>
+  <text x="83" y="41" text-anchor="middle" fill="#1B5E53" font-family="sans-serif" font-size="13" font-weight="700">连载 · 科幻</text>
+  <text x="380" y="42" text-anchor="middle" fill="#181C1A" font-family="sans-serif" font-size="16" font-weight="700">Truyện dài: Chiếc điện thoại đến từ tương lai (来自未来的手机)</text>
+  <line x1="28" y1="58" x2="612" y2="58" stroke="#EFECE3" stroke-width="2"/>
+
+  <rect x="40" y="74" width="560" height="240" rx="12" fill="#101A26"/>
+  <rect x="74" y="182" width="166" height="96" rx="8" fill="#243447" stroke="#4D6680" stroke-width="2"/>
+  <rect x="92" y="196" width="130" height="58" rx="4" fill="#152230"/>
+  <text x="157" y="222" text-anchor="middle" fill="#7CE0C3" font-family="monospace" font-size="12">DEBUG 22:00</text>
+  <text x="157" y="242" text-anchor="middle" fill="#B8C7D9" font-family="sans-serif" font-size="11">Phòng lab ký túc xá</text>
+  <rect x="278" y="108" width="94" height="164" rx="16" fill="#1F2D3D" stroke="#D4A853" stroke-width="3"/>
+  <rect x="288" y="124" width="74" height="128" rx="8" fill="#112A28"/>
+  <circle cx="325" cy="261" r="5" fill="#D4A853"/>
+  <text x="325" y="152" text-anchor="middle" fill="#F7D774" font-family="sans-serif" font-size="12" font-weight="700">+24H</text>
+  <text x="325" y="178" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="13">来自未来</text>
+  <text x="325" y="200" text-anchor="middle" fill="#7CE0C3" font-family="sans-serif" font-size="11">Tin nhắn ngày mai</text>
+  <path d="M 382 184 C 420 140 448 140 472 162" fill="none" stroke="#F4C752" stroke-width="3" stroke-dasharray="6 4"/>
+  <polygon points="480,170 462,167 472,153" fill="#F4C752"/>
+  <rect x="434" y="186" width="142" height="72" rx="10" fill="#1B5E53" stroke="#7CE0C3" stroke-width="2"/>
+  <text x="505" y="216" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="13" font-weight="700">Đếm ngược 24 giờ</text>
+  <text x="505" y="238" text-anchor="middle" fill="#D9F5EC" font-family="sans-serif" font-size="11">Thử nghiệm &amp; hệ quả</text>
+  <text x="320" y="302" text-anchor="middle" fill="#C9D6E2" font-family="sans-serif" font-size="13">Series 10 chương: 小宋 &amp; 阿哲 kiểm chứng tin nhắn từ tương lai</text>
+
+  <text x="612" y="340" text-anchor="end" fill="#8A958F" font-family="sans-serif" font-size="11">HanPath Future Phone</text>
+</svg>

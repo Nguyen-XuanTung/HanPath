@@ -32,6 +32,15 @@ const LEARN_STEPS_VI = [
   "8. Ghi nhận trạng thái & chọn nội dung tiếp theo"
 ];
 
+function formatVideoDuration(seconds: number | null, fallbackLabel: string): string {
+  if (typeof seconds === "number" && Number.isFinite(seconds) && seconds > 0) {
+    const mins = Math.floor(seconds / 60);
+    const secs = Math.floor(seconds % 60);
+    return `${mins}:${String(secs).padStart(2, "0")}`;
+  }
+  return fallbackLabel;
+}
+
 export const WatchAndSpeakPage: React.FC = () => {
   const { videoId } = useParams();
   const [searchParams] = useSearchParams();
@@ -44,6 +53,7 @@ export const WatchAndSpeakPage: React.FC = () => {
 
   const [levelFilter, setLevelFilter] = useState<number>(0);
   const [topicFilter, setTopicFilter] = useState<string>(searchParams.get("topic") ?? "all");
+  const [onlyContentVerified, setOnlyContentVerified] = useState<boolean>(false);
   const [studyMode, setStudyMode] = useState<"enjoy" | "learn">("enjoy");
   const [sessionMins, setSessionMins] = useState<5 | 10 | 15 | 30>(10);
   const [activeStep, setActiveStep] = useState<number>(0);
@@ -81,6 +91,11 @@ export const WatchAndSpeakPage: React.FC = () => {
   const activeVideo = useMemo(
     () => (videoId ? videos.find((v) => v.id === videoId || v.youtubeVideoId === videoId) ?? null : null),
     [videos, videoId]
+  );
+
+  const verifiedContentCount = useMemo(
+    () => videos.filter((v) => v.verificationLevel === "content_verified").length,
+    [videos]
   );
 
   useEffect(() => {
@@ -238,9 +253,15 @@ export const WatchAndSpeakPage: React.FC = () => {
 
         <Card className="space-y-3">
           <div className="flex flex-wrap items-center gap-1.5">
-            <Badge tone="jade">HSK {activeVideo.hskLevel} (ước lượng)</Badge>
+            <Badge tone="jade">
+              HSK {activeVideo.hskLevel} ({activeVideo.levelBasis === "content_audited" ? "đã đối chiếu nội dung" : activeVideo.levelBasis === "title_explicit_hsk" ? "theo tiêu đề gốc" : "ước lượng theo kênh"})
+            </Badge>
+            <Badge tone={activeVideo.verificationLevel === "content_verified" ? "jade" : "amber"}>
+              {activeVideo.verificationLevel === "content_verified" ? "Đã kiểm định nội dung bài học" : "Chỉ xác minh oEmbed · Xem giải trí"}
+            </Badge>
             <Badge tone="neutral">{activeVideo.channelName}</Badge>
-            <Badge tone="amber">Tốc độ: {activeVideo.speechRate}</Badge>
+            <Badge tone="neutral">Thời lượng: {formatVideoDuration(activeVideo.durationSeconds, activeVideo.durationLabel)}</Badge>
+            <Badge tone="amber">Tốc độ: {activeVideo.speechRate === "unverified" ? "chưa xác minh" : activeVideo.speechRate}</Badge>
             <Badge tone="neutral">Đã kiểm oEmbed: {activeVideo.lastCheckedAt}</Badge>
           </div>
           <h1 className="font-hanzi text-xl font-bold">{activeVideo.titleZh}</h1>
@@ -302,7 +323,16 @@ export const WatchAndSpeakPage: React.FC = () => {
 
         {/* Phần học kèm theo (Tóm tắt nền, cụm từ, Shadowing, Retell) - không ép hoàn thành */}
         <Card className="space-y-3">
-          <h2 className="text-sm font-bold">Tóm tắt nền & 5 cụm từ hữu ích</h2>
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h2 className="text-sm font-bold">
+              {activeVideo.verificationLevel === "content_verified"
+                ? "Tóm tắt nội dung & cụm từ trọng tâm"
+                : "Bài luyện nói theo chủ đề (do HanPath biên soạn)"}
+            </h2>
+            {activeVideo.practiceMaterialOrigin === "hanpath_original_for_topic" && (
+              <Badge tone="neutral">Ngữ liệu luyện tập theo chủ đề</Badge>
+            )}
+          </div>
           <ChineseTextBlock
             zh={activeVideo.scaffoldSummary.zh}
             pinyin={activeVideo.scaffoldSummary.pinyin}
@@ -445,6 +475,7 @@ export const WatchAndSpeakPage: React.FC = () => {
 
   // VIDEO LIBRARY BROWSER
   const filteredVideos = videos.filter((v) => {
+    if (onlyContentVerified && v.verificationLevel !== "content_verified") return false;
     if (levelFilter > 0 && v.hskLevel !== levelFilter) return false;
     if (topicFilter !== "all" && v.topicTag !== topicFilter) return false;
     return true;
@@ -456,10 +487,24 @@ export const WatchAndSpeakPage: React.FC = () => {
     <div className="space-y-5">
       <PageHeader
         title="Watch & Speak | Thư viện Video tiếng Trung"
-        subtitle={`${videos.length} video YouTube đã kiểm định oEmbed khả dụng qua các chủ đề khoa học, đời sống, văn hóa, công nghệ, lập trình và truyện kể. Không bắt buộc làm quiz khi xem giải trí.`}
+        subtitle={`${videos.length} video YouTube khả dụng qua oEmbed (${verifiedContentCount} video đã kiểm định nội dung bài học chi tiết). Video chỉ xác minh oEmbed luôn sẵn ở chế độ Xem giải trí.`}
       />
 
       <div className="flex flex-wrap items-center gap-1.5 text-xs">
+        <Button
+          size="sm"
+          variant={onlyContentVerified ? "secondary" : "primary"}
+          onClick={() => setOnlyContentVerified(false)}
+        >
+          Tất cả video khả dụng ({videos.length})
+        </Button>
+        <Button
+          size="sm"
+          variant={onlyContentVerified ? "primary" : "secondary"}
+          onClick={() => setOnlyContentVerified(true)}
+        >
+          Bài học đã kiểm định nội dung ({verifiedContentCount})
+        </Button>
         {[0, 1, 2, 3, 4, 5].map((lv) => (
           <Button
             key={lv}
@@ -492,8 +537,12 @@ export const WatchAndSpeakPage: React.FC = () => {
             <Card key={v.id} className="flex flex-col justify-between gap-2.5">
               <div className="space-y-1">
                 <div className="flex items-center justify-between gap-1.5">
-                  <Badge tone="jade">HSK {v.hskLevel}</Badge>
+                  <div className="flex items-center gap-1">
+                    <Badge tone="jade">HSK {v.hskLevel}</Badge>
+                    {v.verificationLevel === "content_verified" && <Badge tone="amber">Có bài học</Badge>}
+                  </div>
                   <span className="text-[11px] text-[var(--text-muted)]">
+                    {formatVideoDuration(v.durationSeconds, v.durationLabel)} ·{" "}
                     {st?.consumptionStatus === "watched"
                       ? "Đã xem"
                       : st?.consumptionStatus === "watching"
@@ -504,7 +553,7 @@ export const WatchAndSpeakPage: React.FC = () => {
                 <p className="font-hanzi text-base font-bold text-[var(--text-primary)]">{v.titleZh}</p>
                 <p className="line-clamp-2 text-sm font-semibold text-[var(--brand-jade)]">{v.titleVi}</p>
                 <p className="text-[11px] text-[var(--text-muted)]">
-                  {v.channelName} · tốc độ {v.speechRate}
+                  {v.channelName} · {v.speechRate === "unverified" ? "chưa đo tốc độ" : `tốc độ ${v.speechRate}`}
                 </p>
               </div>
               <Button size="sm" variant="secondary" onClick={() => navigate(`/watch/${v.id}`)}>

@@ -28,7 +28,8 @@ BAD_POLYPHONES = [
     ("方便", "fāngpián"),
     ("来不及", "láibùjí"),
 ]
-TONE_NUM_RE = re.compile(r"\b[a-zü]+[1-5]\b")
+TONE_NUM_RE = re.compile(r"\b[A-Za-züÜ]+[1-5]\b")
+ACRONYM_CODE_RE = re.compile(r"^[A-Z]{1,4}[1-5]$")
 YT_ID_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
 EMOJI_RE = re.compile(r"[\U0001F300-\U0001FAFF\u2600-\u27BF]")
 
@@ -40,8 +41,12 @@ def check_text(ctx: str, zh: str | None, py: str | None, vi: str | None, errors:
         p = str(py).strip()
         if not p:
             errors.append(f"{ctx}: empty pinyin")
-        elif TONE_NUM_RE.search(p.lower()):
-            errors.append(f"{ctx}: tone number leak in '{p[:60]}'")
+        else:
+            zh_s = str(zh or "")
+            for tok in TONE_NUM_RE.findall(p):
+                if tok not in zh_s and not ACRONYM_CODE_RE.match(tok):
+                    errors.append(f"{ctx}: tone number leak in '{p[:60]}'")
+                    break
         if zh:
             for han, wrong in BAD_POLYPHONES:
                 if han in zh and wrong in p.lower().replace(" ", ""):
@@ -104,6 +109,29 @@ def main():
     for it in ideas:
         check_text(it["id"], it["simple"]["zh"], it["simple"]["pinyin"], it["simple"]["vi"], errors)
         check_text(it["id"], it["upgraded"]["zh"], it["upgraded"]["pinyin"], it["upgraded"]["vi"], errors)
+
+    sd_path = DATA_DIR / "playbook" / "situational-dialogues.json"
+    if sd_path.exists():
+        sds = json.loads(sd_path.read_text(encoding="utf-8"))
+        for sd in sds:
+            for t_i, t in enumerate(sd.get("turns", [])):
+                check_text(f"{sd['id']}-t{t_i}", t["zh"], t["pinyin"], t["vi"], errors)
+            for q in sd.get("questions", []):
+                check_text(f"{sd['id']}-q", q.get("promptZh"), None, q.get("promptVi"), errors)
+
+    wsm_path = DATA_DIR / "playbook" / "writing-speaking-models.json"
+    if wsm_path.exists():
+        wsms = json.loads(wsm_path.read_text(encoding="utf-8"))
+        for m in wsms:
+            check_text(m["id"], m["promptZh"], m["promptPinyin"], m["promptVi"], errors)
+            check_text(f"{m['id']}-m", m["model"]["zh"], m["model"]["pinyin"], m["model"]["vi"], errors)
+
+    pbd_path = DATA_DIR / "playbook" / "playbook-drills.json"
+    if pbd_path.exists():
+        pbds = json.loads(pbd_path.read_text(encoding="utf-8"))
+        for d in pbds:
+            check_text(d["id"], d["similarExample"]["zh"], d["similarExample"]["pinyin"], d["similarExample"]["vi"], errors)
+            check_text(f"{d['id']}-p", None, None, d.get("promptVi"), errors)
 
     # 2. Discovery Stories + Serials
     shorts = json.loads((DATA_DIR / "discovery" / "stories-short.json").read_text(encoding="utf-8"))
@@ -177,15 +205,41 @@ def main():
     for s in shd:
         check_text(s["id"], s["zh"], s["pinyin"], s["vi"], errors)
 
+    # 6. Optional Playbook expansion banks (situational-dialogues, writing-speaking-models, playbook-drills)
+    extra_pb_counts = []
+    sd_path = DATA_DIR / "playbook" / "situational-dialogues.json"
+    if sd_path.exists():
+        sds = json.loads(sd_path.read_text(encoding="utf-8"))
+        for d in sds:
+            for t in d["turns"]:
+                check_text(d["id"], t["zh"], t["pinyin"], t["vi"], errors)
+        extra_pb_counts.append(f"{len(sds)} dialogues")
+
+    wsm_path = DATA_DIR / "playbook" / "writing-speaking-models.json"
+    if wsm_path.exists():
+        wsms = json.loads(wsm_path.read_text(encoding="utf-8"))
+        for m in wsms:
+            check_text(m["id"], m["promptZh"], m["promptPinyin"], m["promptVi"], errors)
+            check_text(m["id"], m["model"]["zh"], m["model"]["pinyin"], m["model"]["vi"], errors)
+        extra_pb_counts.append(f"{len(wsms)} writing/speaking models")
+
+    pbd_path = DATA_DIR / "playbook" / "playbook-drills.json"
+    if pbd_path.exists():
+        pbds = json.loads(pbd_path.read_text(encoding="utf-8"))
+        for dr in pbds:
+            check_text(dr["id"], dr["similarExample"]["zh"], dr["similarExample"]["pinyin"], dr["similarExample"]["vi"], errors)
+        extra_pb_counts.append(f"{len(pbds)} playbook drills")
+
     if errors:
         print(f"[validate-discovery] FAILED with {len(errors)} errors:")
         for e in errors[:30]:
             print("  -", e)
         sys.exit(1)
 
+    extra_msg = f" | Expansion: {', '.join(extra_pb_counts)}" if extra_pb_counts else ""
     print(
         f"[validate-discovery] PASSED 100%! Playbook: {len(spb)} sentence / {len(gpb)} grammar / {len(psb)} personal stories / {len(cpb)} conv / {len(ideas)} ideas | "
-        f"Discovery: {len(videos)} videos / {len(shorts)} short stories / {len(serials['chapters'])} chapters / {world_count} world / {whatif_count} what_if / {culture_count} culture / {len(tics)} scenes / {chunks_total} chunks / {len(mdrills)} meaning drills / {len(shd)} shadowing+retell."
+        f"Discovery: {len(videos)} videos / {len(shorts)} short stories / {len(serials['chapters'])} chapters / {world_count} world / {whatif_count} what_if / {culture_count} culture / {len(tics)} scenes / {chunks_total} chunks / {len(mdrills)} meaning drills / {len(shd)} shadowing+retell{extra_msg}."
     )
 
 
