@@ -5,9 +5,10 @@ import { PDFDocument } from "pdf-lib";
 import {
   WORKSHEET_TYPES,
   buildWorkbookItems,
-  generateDuplexWorkbookPdf
+  generateDuplexWorkbookPdf,
+  generateLessonHandbookPdf
 } from "@domain/workbook/pdfWorkbookGenerator";
-import type { ErrorEntry, HanziEntry, VocabEntry } from "@domain/schemas";
+import type { ErrorEntry, HanziEntry, LessonRich, VocabEntry } from "@domain/schemas";
 
 const FONTS_DIR = path.join(process.cwd(), "public", "fonts");
 const cjkFontBytes = new Uint8Array(fs.readFileSync(path.join(FONTS_DIR, "LXGWWenKai-HSK.ttf")));
@@ -91,5 +92,77 @@ describe("Printable Duplex A4 PDF Workbook (M20)", () => {
     const loadedErr = await PDFDocument.load(errPdfBytes);
     expect(loadedErr.getPageCount()).toBe(2);
     expect(loadedErr.getPageCount() % 2).toBe(0);
+  }, 20000);
+
+  it("generates A4 lesson handbook PDF with full, quick, and front-back modes", async () => {
+    const sampleLesson: LessonRich = {
+      id: "c-2-01",
+      hskLevel: 2,
+      order: 1,
+      topicId: "t-2",
+      titleZh: "我的爱好",
+      titlePinyin: "Wǒ de àihào",
+      titleVi: "Sở thích của tôi",
+      objectivesVi: ["Giới thiệu sở thích bằng tiếng Trung"],
+      prerequisites: [],
+      newVocabIds: vocabList.slice(0, 3).map((v) => v.id),
+      newHanziChars: ["喜", "欢"],
+      newGrammarIds: [],
+      reviewVocabIds: [],
+      lectureSteps: {
+        warmUpReviewVi: "Ôn tập",
+        coreExplanationVi: "Giải thích",
+        simpleExamples: [{ id: "e1", zh: "我喜欢喝茶。", pinyin: "Wǒ xǐhuan hē chá.", vi: "Tôi thích uống trà." }],
+        componentBreakdownVi: "Chiết tự",
+        commonMistakesVi: ["Lỗi thường gặp"],
+        realWorldTaskVi: "Thực hành"
+      },
+      dialogue: {
+        titleVi: "Hội thoại sở thích",
+        contextVi: "Nói chuyện cuối tuần",
+        lines: [
+          { speaker: "A", zh: "你有什么爱好？", pinyin: "Nǐ yǒu shénme àihào?", vi: "Bạn có sở thích gì?" },
+          { speaker: "B", zh: "我喜欢听音乐。", pinyin: "Wǒ xǐhuan tīng yīnyuè.", vi: "Tôi thích nghe nhạc." }
+        ]
+      },
+      guidedDrills: [
+        {
+          id: "gd-1",
+          type: "multiple_choice",
+          promptVi: "Chọn từ đúng:",
+          options: ["喜欢", "爱好"],
+          answer: "喜欢",
+          answerPinyin: "xǐhuan",
+          acceptedVariants: [],
+          targetIds: [],
+          explanationVi: "Dùng động từ 喜欢 trước động từ/hoạt động."
+        }
+      ],
+      independentDrills: [],
+      transferDrills: [],
+      provenance: { sourceId: "test", sourceVersion: "1", verificationStatus: "automated_checked" }
+    };
+
+    const fullBytes = await generateLessonHandbookPdf({
+      mode: "lesson_full",
+      hskLevel: 2,
+      lesson: sampleLesson,
+      vocabList,
+      hanziList,
+      fonts: { cjkFontBytes, latinRegularBytes, latinBoldBytes }
+    });
+    const fullDoc = await PDFDocument.load(fullBytes);
+    expect(fullDoc.getPageCount()).toBeGreaterThanOrEqual(2);
+
+    const wbBytes = await generateLessonHandbookPdf({
+      mode: "lesson_workbook_front_back",
+      hskLevel: 2,
+      lesson: sampleLesson,
+      vocabList,
+      hanziList,
+      fonts: { cjkFontBytes, latinRegularBytes, latinBoldBytes }
+    });
+    const wbDoc = await PDFDocument.load(wbBytes);
+    expect(wbDoc.getPageCount()).toBeGreaterThanOrEqual(2);
   }, 20000);
 });

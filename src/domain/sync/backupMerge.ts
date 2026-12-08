@@ -244,6 +244,29 @@ export function mergeBackups(local: BackupPayload, remote: BackupPayload): Backu
     }
   );
 
+  const personalVocab = mergeByKey(
+    local.data.personalVocab ?? [],
+    remote.data.personalVocab ?? [],
+    (pv) => pv.entityKey,
+    (a, b) => {
+      const winner = parseTimeMs(b.updatedAt) >= parseTimeMs(a.updatedAt) ? b : a;
+      const sentMap = new Map<string, { id: string; zh: string; pinyin?: string; vi?: string; createdAt: string }>();
+      for (const s of [...a.ownSentences, ...b.ownSentences]) {
+        sentMap.set(s.id, s);
+      }
+      return {
+        ...winner,
+        isHard: a.isHard || b.isHard,
+        priorityLearn: a.priorityLearn || b.priorityLearn,
+        customMnemonic: winner.customMnemonic || (a.customMnemonic || b.customMnemonic),
+        personalNote: winner.personalNote || (a.personalNote || b.personalNote),
+        savedExampleIds: Array.from(new Set([...a.savedExampleIds, ...b.savedExampleIds])),
+        customTags: Array.from(new Set([...a.customTags, ...b.customTags])),
+        ownSentences: Array.from(sentMap.values())
+      };
+    }
+  );
+
   return {
     schemaVersion: 1,
     exportedAt: new Date().toISOString(),
@@ -267,7 +290,8 @@ export function mergeBackups(local: BackupPayload, remote: BackupPayload): Backu
       ...(userTemplates.length > 0 ? { userTemplates } : {}),
       ...(contentStates.length > 0 ? { contentStates } : {}),
       ...(offlinePacks.length > 0 ? { offlinePacks } : {}),
-      ...(grammarProgress.length > 0 ? { grammarProgress } : {})
+      ...(grammarProgress.length > 0 ? { grammarProgress } : {}),
+      ...(personalVocab.length > 0 ? { personalVocab } : {})
     }
   };
 }

@@ -1,9 +1,11 @@
-import React, { useEffect, useMemo, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { Info } from "lucide-react";
 import { db, type HanziPracticeRecord } from "@db/hanpathDb";
 import { createInitialCard, scheduleFSRSReview, seedEntityDimensions } from "@domain/fsrs/fsrsEngine";
-import type { HanziEntry, HskLevel, IllustratedHanzi, VocabEntry } from "@domain/schemas";
+import type { ComponentFamily, HanziEntry, HskLevel, IllustratedHanzi, VocabEntry } from "@domain/schemas";
+import { loadComponentFamilies, loadHanziAll } from "@infra/data/hanziLoader";
+import { CharacterBreakdownView } from "@ui/components/CharacterBreakdownView";
 import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
 import { AudioButton, Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
 import { HanziStrokePad, type HanziPadMode } from "@ui/components/HanziStrokePad";
@@ -75,20 +77,26 @@ export const HanziLabPage: React.FC = () => {
     strokeCount: number;
   } | null>(null);
   const [tab, setTab] = useState<"lab" | "families" | "illustrations">("lab");
+  const [componentFamilies, setComponentFamilies] = useState<ComponentFamily[]>([]);
+  const [familyKindFilter, setFamilyKindFilter] = useState<"all" | "phonetic" | "semantic">("all");
+  const [familyQuery, setFamilyQuery] = useState("");
   const [illustrations, setIllustrations] = useState<IllustratedHanzi[]>([]);
   const [illKindFilter, setIllKindFilter] = useState<"all" | IllustratedHanzi["illustrationKind"]>("all");
+  const strokePadRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     void Promise.all([
-      fetch("/data/hanzi/hsk-all.json").then((r) => r.json() as Promise<HanziEntry[]>),
-      fetch("/data/vocab/hsk-all.json").then((r) => r.json() as Promise<VocabEntry[]>),
+      loadHanziAll(),
+      fetch("/data/vocab/hsk-all.json").then((r) => (r.ok ? (r.json() as Promise<VocabEntry[]>) : [])).catch(() => [] as VocabEntry[]),
+      loadComponentFamilies(),
       fetch("/data/visual/hanzi-illustrations.json")
         .then((r) => (r.ok ? (r.json() as Promise<IllustratedHanzi[]>) : []))
         .catch(() => [] as IllustratedHanzi[]),
       db.hanziPractice.orderBy("practicedAt").reverse().limit(25).toArray()
-    ]).then(([hz, vb, ills, hist]) => {
+    ]).then(([hz, vb, fams, ills, hist]) => {
       setHanziList(hz);
       setVocabMap(new Map(vb.map((v) => [v.id, v])));
+      setComponentFamilies(fams);
       setIllustrations(ills);
       setHistory(hist);
       const paramChar = searchParams.get("char");
@@ -310,31 +318,32 @@ export const HanziLabPage: React.FC = () => {
           <div className="min-w-0 space-y-4 lg:col-span-7">
             {currentHanzi ? (
               <>
-                <Card className="space-y-4">
-                  <div className="flex flex-wrap items-start justify-between gap-2 border-b border-[var(--border-subtle)] pb-3">
-                    <div>
-                      <div className="flex flex-wrap items-baseline gap-2.5">
-                        <span className="font-hanzi text-4xl font-bold">{currentHanzi.char}</span>
-                        <span className="text-base font-semibold text-[var(--brand-jade)]">
-                          {currentHanzi.pinyin.join(", ")}
-                        </span>
-                        <Badge tone="jade">Nhận diện HSK {currentHanzi.recognitionLevel}</Badge>
-                        {currentHanzi.writingLevel ? (
-                          <Badge tone="seal">Viết tay HSK {currentHanzi.writingLevel}</Badge>
-                        ) : (
-                          <Badge tone="neutral">Luyện bổ trợ</Badge>
-                        )}
+                <CharacterBreakdownView
+                  hanzi={currentHanzi}
+                  onSelectRelatedChar={selectChar}
+                  onOpenStrokePad={() => strokePadRef.current?.scrollIntoView({ behavior: "smooth" })}
+                />
+
+                <div ref={strokePadRef}>
+                  <Card className="space-y-4">
+                    <div className="flex flex-wrap items-start justify-between gap-2 border-b border-[var(--border-subtle)] pb-3">
+                      <div>
+                        <div className="flex flex-wrap items-baseline gap-2.5">
+                          <span className="font-hanzi text-4xl font-bold">{currentHanzi.char}</span>
+                          <span className="text-base font-semibold text-[var(--brand-jade)]">
+                            {currentHanzi.pinyin.join(", ")}
+                          </span>
+                          <Badge tone="jade">Nhận diện HSK {currentHanzi.recognitionLevel}</Badge>
+                          {currentHanzi.writingLevel ? (
+                            <Badge tone="seal">Viết tay HSK {currentHanzi.writingLevel}</Badge>
+                          ) : (
+                            <Badge tone="neutral">Luyện bổ trợ</Badge>
+                          )}
+                        </div>
+                        <p className="mt-1 text-sm">{currentHanzi.viMeaning}</p>
                       </div>
-                      <p className="mt-1 text-sm">{currentHanzi.viMeaning}</p>
-                      <p className="mt-0.5 text-xs text-[var(--text-muted)]">
-                        Bộ thủ: {currentHanzi.radical}{" "}
-                        {currentHanzi.radicalMeaningVi ? `(${currentHanzi.radicalMeaningVi})` : ""} ·{" "}
-                        {currentHanzi.strokeCount} nét
-                        {currentHanzi.hanViet ? ` · Hán Việt: ${currentHanzi.hanViet}` : ""}
-                      </p>
+                      <AudioButton textZh={currentHanzi.char} label="Nghe" />
                     </div>
-                    <AudioButton textZh={currentHanzi.char} label="Nghe" />
-                  </div>
 
                   <div className="flex flex-wrap gap-1.5">
                     {PAD_MODES.map((m) => (
@@ -434,6 +443,7 @@ export const HanziLabPage: React.FC = () => {
                     </p>
                   </div>
                 </Card>
+                </div>
 
                 <Card className="space-y-3">
                   <h3 className="text-sm font-semibold">Cấu tạo chữ và ghi nhớ</h3>
@@ -533,37 +543,140 @@ export const HanziLabPage: React.FC = () => {
       )}
       {tab === "families" && (
         <div className="space-y-4">
-          {PHONETIC_FAMILIES.map((fam) => (
-            <Card key={fam.phonetic} className="space-y-3">
-              <div className="flex items-baseline gap-2">
-                <span className="font-hanzi text-3xl font-bold text-[var(--brand-jade)]">
-                  {fam.phonetic}
-                </span>
-                <span className="text-sm font-semibold">({fam.baseReading})</span>
-              </div>
-              <p className="text-sm text-[var(--text-secondary)]">{fam.noteVi}</p>
-              <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
-                {fam.members.map((m) => (
-                  <button
-                    key={m.char}
-                    type="button"
-                    onClick={() => {
-                      selectChar(m.char);
-                      setTab("lab");
-                    }}
-                    className="cursor-pointer rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 text-left hover:border-[var(--brand-jade)]"
-                  >
-                    <div className="flex items-baseline justify-between">
-                      <span className="font-hanzi text-2xl font-bold">{m.char}</span>
-                      <span className="text-xs font-semibold text-[var(--brand-jade)]">{m.pinyin}</span>
+          <Card padding="sm" className="flex flex-wrap items-center gap-2">
+            <Button
+              size="sm"
+              variant={familyKindFilter === "all" ? "primary" : "secondary"}
+              onClick={() => setFamilyKindFilter("all")}
+            >
+              Tất cả ({componentFamilies.length || PHONETIC_FAMILIES.length})
+            </Button>
+            <Button
+              size="sm"
+              variant={familyKindFilter === "phonetic" ? "primary" : "secondary"}
+              onClick={() => setFamilyKindFilter("phonetic")}
+            >
+              Họ gợi âm ({componentFamilies.filter((f) => f.familyKind === "phonetic").length})
+            </Button>
+            <Button
+              size="sm"
+              variant={familyKindFilter === "semantic" ? "primary" : "secondary"}
+              onClick={() => setFamilyKindFilter("semantic")}
+            >
+              Họ gợi nghĩa ({componentFamilies.filter((f) => f.familyKind === "semantic").length})
+            </Button>
+            <input
+              type="search"
+              value={familyQuery}
+              onChange={(e) => setFamilyQuery(e.target.value)}
+              placeholder="Tìm thành phần (青, 马, 氵, 忄...), chữ Hán, nghĩa..."
+              className="min-w-[200px] flex-1 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-canvas)] px-3 py-1.5 text-xs"
+            />
+          </Card>
+
+          {componentFamilies.length > 0
+            ? componentFamilies
+                .filter((f) => {
+                  if (familyKindFilter !== "all" && f.familyKind !== familyKindFilter) return false;
+                  const q = familyQuery.trim().toLowerCase();
+                  if (!q) return true;
+                  return (
+                    f.component.includes(q) ||
+                    f.coreMeaningVi.toLowerCase().includes(q) ||
+                    f.members.some(
+                      (m) =>
+                        m.char.includes(q) ||
+                        m.pinyin.toLowerCase().includes(q) ||
+                        m.viMeaning.toLowerCase().includes(q)
+                    )
+                  );
+                })
+                .slice(0, 40)
+                .map((fam) => (
+                  <Card key={fam.id} className="space-y-3">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <div className="flex items-baseline gap-2.5">
+                        <span className="font-hanzi text-3xl font-bold text-[var(--brand-jade)]">
+                          {fam.component}
+                        </span>
+                        {fam.basePinyin && (
+                          <span className="text-sm font-semibold">({fam.basePinyin})</span>
+                        )}
+                        <span className="text-sm font-medium text-[var(--text-primary)]">
+                          {fam.coreMeaningVi}
+                        </span>
+                      </div>
+                      <Badge tone={fam.familyKind === "phonetic" ? "amber" : "jade"}>
+                        {fam.familyKind === "phonetic" ? "Họ gợi âm" : "Họ gợi nghĩa"} · {fam.members.length} chữ
+                      </Badge>
                     </div>
-                    <p className="mt-1 text-xs">{m.radicalNoteVi}</p>
-                    <p className="mt-0.5 text-[11px] text-[var(--text-muted)]">Ví dụ: {m.exampleVi}</p>
-                  </button>
-                ))}
-              </div>
-            </Card>
-          ))}
+                    <p className="text-xs text-[var(--text-secondary)]">{fam.explanationVi}</p>
+                    <p className="rounded-md bg-[var(--bg-canvas)] px-2.5 py-1.5 text-xs text-[var(--text-muted)]">
+                      Lưu ý sư phạm: {fam.cautionVi}
+                    </p>
+                    <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+                      {fam.members.map((m) => (
+                        <button
+                          key={`${fam.id}-${m.char}`}
+                          type="button"
+                          onClick={() => {
+                            selectChar(m.char);
+                            setTab("lab");
+                          }}
+                          className="cursor-pointer rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 text-left hover:border-[var(--brand-jade)]"
+                        >
+                          <div className="flex items-baseline justify-between">
+                            <span className="font-hanzi text-2xl font-bold">{m.char}</span>
+                            <div className="flex items-center gap-1.5">
+                              <span className="text-xs font-semibold text-[var(--brand-jade)]">{m.pinyin}</span>
+                              <Badge tone="neutral">HSK {m.hskLevel}</Badge>
+                            </div>
+                          </div>
+                          <p className="mt-1 text-xs font-medium text-[var(--text-primary)]">{m.viMeaning}</p>
+                          {m.otherComponent && (
+                            <p className="mt-0.5 text-[11px] text-[var(--text-secondary)]">
+                              Ghép thêm <span className="font-hanzi font-semibold">{m.otherComponent}</span> ({m.otherComponentRoleVi})
+                            </p>
+                          )}
+                          <p className="mt-1 text-[11px] text-[var(--text-muted)]">
+                            Từ mẫu: <span className="font-hanzi">{m.sampleWordZh}</span> ({m.sampleWordPinyin}) - {m.sampleWordVi}
+                          </p>
+                        </button>
+                      ))}
+                    </div>
+                  </Card>
+                ))
+            : PHONETIC_FAMILIES.map((fam) => (
+                <Card key={fam.phonetic} className="space-y-3">
+                  <div className="flex items-baseline gap-2">
+                    <span className="font-hanzi text-3xl font-bold text-[var(--brand-jade)]">
+                      {fam.phonetic}
+                    </span>
+                    <span className="text-sm font-semibold">({fam.baseReading})</span>
+                  </div>
+                  <p className="text-sm text-[var(--text-secondary)]">{fam.noteVi}</p>
+                  <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+                    {fam.members.map((m) => (
+                      <button
+                        key={m.char}
+                        type="button"
+                        onClick={() => {
+                          selectChar(m.char);
+                          setTab("lab");
+                        }}
+                        className="cursor-pointer rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 text-left hover:border-[var(--brand-jade)]"
+                      >
+                        <div className="flex items-baseline justify-between">
+                          <span className="font-hanzi text-2xl font-bold">{m.char}</span>
+                          <span className="text-xs font-semibold text-[var(--brand-jade)]">{m.pinyin}</span>
+                        </div>
+                        <p className="mt-1 text-xs">{m.radicalNoteVi}</p>
+                        <p className="mt-0.5 text-[11px] text-[var(--text-muted)]">Ví dụ: {m.exampleVi}</p>
+                      </button>
+                    ))}
+                  </div>
+                </Card>
+              ))}
         </div>
       )}
       {tab === "illustrations" && (

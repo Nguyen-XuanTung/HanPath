@@ -7,16 +7,16 @@ export interface LessonStepMeta {
 }
 
 export const LESSON_STEPS_META: LessonStepMeta[] = [
-  { stepNumber: 1, titleVi: "Ôn kiến thức cũ liên quan", purposeVi: "Kích hoạt từ vựng và cấu trúc nền đã học trước khi nạp điểm mới." },
-  { stepNumber: 2, titleVi: "Giải thích kiến thức mới", purposeVi: "Hiểu bản chất bằng tiếng Việt đơn giản, không bắt đầu bằng thuật ngữ khó." },
-  { stepNumber: 3, titleVi: "Ví dụ đơn giản", purposeVi: "Đọc và nghe câu mẫu ngắn gọn, tự nhiên sát đời sống." },
-  { stepNumber: 4, titleVi: "Phân tích từng phần", purposeVi: "Tách cấu trúc câu, vị trí thành phần và giới hạn sử dụng." },
-  { stepNumber: 5, titleVi: "Luyện có hướng dẫn", purposeVi: "Làm bài tập có gợi ý khung câu và kiểm tra ngay." },
-  { stepNumber: 6, titleVi: "Tự làm bài", purposeVi: "Thực hành độc lập không bật gợi ý." },
-  { stepNumber: 7, titleVi: "Chữa lỗi và tránh nhầm lẫn", purposeVi: "So sánh lỗi người Việt hay mắc và sửa trực diện." },
-  { stepNumber: 8, titleVi: "Làm bài tương tự", purposeVi: "Chuyển hóa sang câu biến thể mới để chắc chắn không học vẹt." },
-  { stepNumber: 9, titleVi: "Ứng dụng vào tình huống thực tế", purposeVi: "Đọc hội thoại và xử lý tình huống giao tiếp gắn chủ đề." },
-  { stepNumber: 10, titleVi: "Lên lịch ôn lại (FSRS)", purposeVi: "Đưa từ vựng, chữ Hán và điểm ngữ pháp mới vào hàng đợi ôn tập giãn cách." }
+  { stepNumber: 1, titleVi: "Giới thiệu bài học", purposeVi: "Nắm tình huống giao tiếp, mục tiêu đầu ra và kích hoạt lại từ vựng liên quan." },
+  { stepNumber: 2, titleVi: "Từ vựng và câu", purposeVi: "Hiểu cấu tạo chữ, ghép từ, mẹo nhớ, cách dùng và 3+ câu ví dụ theo ngữ cảnh." },
+  { stepNumber: 3, titleVi: "Ngữ pháp liên quan", purposeVi: "Nắm cấu trúc cần thiết để vận dụng ngay từ vựng vừa học, kết nối Học viện Ngữ pháp." },
+  { stepNumber: 4, titleVi: "Cụm từ thực dụng", purposeVi: "Làm chủ các tổ hợp tự nhiên và câu giao tiếp ngắn dùng ngay trong đời sống." },
+  { stepNumber: 5, titleVi: "Hội thoại thực tế", purposeVi: "Nghe, đọc và đóng vai vào hội thoại tự nhiên với nhiều biến thể tình huống." },
+  { stepNumber: 6, titleVi: "Nghe hiểu", purposeVi: "Luyện nhận diện từ, câu, biến điệu và nội dung hội thoại bằng giọng tổng hợp TTS." },
+  { stepNumber: 7, titleVi: "Nói & Speaking", purposeVi: "Trả lời câu hỏi chủ đề với từ khóa gợi ý, câu mẫu và khung biến tấu cá nhân." },
+  { stepNumber: 8, titleVi: "Đọc hiểu (Reading)", purposeVi: "Đọc trọn vẹn câu chuyện hoặc đoạn văn sử dụng kiến thức vừa học theo Think in Chinese." },
+  { stepNumber: 9, titleVi: "Viết & Vận dụng", purposeVi: "Đặt câu hoặc viết đoạn ngắn với phản hồi lỗi tức thì và gợi ý kiểm tra nâng cao." },
+  { stepNumber: 10, titleVi: "Ôn tập & Lịch FSRS", purposeVi: "Làm bài tập tổng hợp, xem chữa lỗi chi tiết và lên lịch ôn 8 chiều FSRS." }
 ];
 
 export function canUnlockLesson(lesson: Lesson, completedLessonIds: Set<string>): {

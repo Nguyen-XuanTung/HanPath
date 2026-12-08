@@ -44,7 +44,10 @@ describe("Pedagogical Quality Remediation & 7 Rescue Buttons (M33)", () => {
   });
 
   it("exposes all 7 functional offline rescue buttons directly in LessonPlayerPage.tsx", () => {
-    const src = fs.readFileSync(path.join(process.cwd(), "src", "ui", "pages", "LessonPlayerPage.tsx"), "utf8");
+    const playerSrc = fs.readFileSync(path.join(process.cwd(), "src", "ui", "pages", "LessonPlayerPage.tsx"), "utf8");
+    const rescueSrc = fs.readFileSync(path.join(process.cwd(), "src", "ui", "components", "LessonRescueSection.tsx"), "utf8");
+    expect(playerSrc).toContain("RESCUE_BUTTONS");
+    expect(playerSrc).toContain("LessonRescueSection");
     for (const label of [
       "Tôi chưa hiểu",
       "Giải thích lại",
@@ -54,7 +57,7 @@ describe("Pedagogical Quality Remediation & 7 Rescue Buttons (M33)", () => {
       "Luyện thêm",
       "Ôn kiến thức liên quan"
     ]) {
-      expect(src).toContain(label);
+      expect(rescueSrc).toContain(label);
     }
   });
 });

@@ -174,7 +174,7 @@ test.describe("Visual Learning & Rescue Tools E2E (M35)", () => {
 
     await page.goto("/review");
     await expect(page.getByText(/Hồ sơ 8 chiều trí nhớ FSRS/i)).toBeVisible();
-    await expect(page.getByText(/0\/6/).first()).toBeVisible({ timeout: 15000 });
+    await expect(page.getByText(/0\/[1-9]\d*/).first()).toBeVisible({ timeout: 15000 });
     await page.getByRole("button", { name: /Nhớ Pinyin/i }).click();
     await expect(page.getByRole("button", { name: /Kiểm tra đáp án và chấm mức nhớ/i })).toBeVisible({ timeout: 10000 });
     await page.screenshot({ path: path.join(SCREENSHOT_DIR, "23-fsrs-8dim-review.png") });

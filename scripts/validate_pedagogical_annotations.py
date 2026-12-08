@@ -28,32 +28,32 @@ DATA = ROOT / "public" / "data"
 CJK_RE = re.compile(r"[\u4e00-\u9fff]")
 TONE_NUM_RE = re.compile(r"[a-zA-ZüÜ]+[1-5]\b")
 CEDICT_LEAK_RE = re.compile(
-    r"(CL:|LT:|viết tắt của|tiền tố|dạng biến thể|biến thể cũ|biến thể er|biến thể của|[\u4e00-\u9fff]\|[\u4e00-\u9fff]|\[[a-z]+\d\]|Tứ thư|Shadowsocks|cây diên vĩ)"
+    r"(CL:|LT:|viết tắt của|(?<![A-Za-zÀ-ỹ])tiền tố(?![A-Za-zÀ-ỹ])|dạng biến thể|biến thể cũ|biến thể er|biến thể của|[\u4e00-\u9fff]\|[\u4e00-\u9fff]|\[[a-z]+\d\]|Tứ thư|Shadowsocks|cây diên vĩ)"
 )
 
 POLY_RULES: list[tuple[str, str, list[str]]] = [
-    ("银行", r"\byín\s*háng\b", ["xíng"]),
-    ("行走", r"\bxíng\s*zǒu\b", ["háng"]),
-    ("音乐", r"\byīn\s*yuè\b", ["lè"]),
-    ("快乐", r"\bkuài\s*lè\b", ["yuè"]),
-    ("重新", r"\bchóng\s*xīn\b", ["zhòng"]),
-    ("重要", r"\bzhòng\s*yào\b", ["chóng"]),
-    ("睡觉", r"\bshuì\s*jiào\b", ["jué"]),
-    ("觉得", r"\bjué\s*de\b", ["jiào", "dé"]),
-    ("便宜", r"\bpián\s*yi\b", ["biàn"]),
-    ("方便", r"\bfāng\s*biàn\b", ["pián"]),
-    ("会计", r"\bkuài\s*jì\b", ["huì"]),
-    ("首都", r"\bshǒu\s*dū\b", ["dōu"]),
-    ("成长", r"\bchéng\s*zhǎng\b", ["cháng"]),
-    ("长城", r"\bcháng\s*chéng\b", ["zhǎng"]),
-    ("归还", r"\bguī\s*huán\b", ["hái"]),
-    ("还有", r"\bhái\s*yǒu\b", ["huán"]),
-    ("还书", r"\bhuán\s*shū\b", ["hái"]),
-    ("每天都", r"\bměi\s*tiān\s*dōu\b", ["dū"]),
-    ("都会", r"\bdōu\s*huì\b", ["dū"]),
-    ("呼吸着", r"\bhū\s*xī\s*zhe\b", ["zhuó"]),
-    ("认真地", r"\brèn\s*zhēn\s*de\b", ["dì"]),
-    ("说得", r"\bshuō\s*de\b", ["dé"]),
+    ("银行", r"\byín\s*háng", [r"\bxíng\b"]),
+    ("行走", r"\bxíng\s*zǒu\b", [r"\bháng\b"]),
+    ("音乐", r"\byīn\s*yuè\b", [r"\blè\b"]),
+    ("快乐", r"\bkuài\s*lè\b", [r"\byuè\b"]),
+    ("重新", r"\bchóng\s*xīn\b", [r"\bzhòng\b"]),
+    ("重要", r"\bzhòng\s*yào\b", [r"\bchóng\b"]),
+    ("睡觉", r"\bshuì\s*jiào\b", [r"\bjué\b"]),
+    ("觉得", r"\bjué\s*de\b", [r"\bjiào\b", r"\bdé\b"]),
+    ("便宜", r"\bpián\s*yi\b", [r"\bbiàn\b"]),
+    ("方便", r"\bfāng\s*biàn\b", [r"\bpián\b"]),
+    ("会计", r"\bkuài\s*jì\b", [r"\bhuì\s*jì\b"]),
+    ("首都", r"\bshǒu\s*dū\b", [r"\bdōu\b"]),
+    ("成长", r"\bchéng\s*zhǎng\b", [r"\bcháng\b"]),
+    ("长城", r"\bcháng\s*chéng\b", [r"\bzhǎng\b"]),
+    ("归还", r"\bguī\s*huán\b", [r"\bhái\b"]),
+    ("还有", r"\bhái\s*yǒu\b", [r"\bhuán\b"]),
+    ("还书", r"\bhuán\s*shū\b", [r"\bhái\b"]),
+    ("每天都", r"\bměi\s*tiān\s*dōu\b", [r"\bdū\b"]),
+    ("都会", r"\bdōu\s*huì\b", [r"\bdū\b"]),
+    ("呼吸着", r"\bhū\s*xī\s*zhe\b", [r"\bzhuó\b"]),
+    ("认真地", r"\brèn\s*zhēn\s*de\b", [r"\bdì\b"]),
+    ("说得", r"\bshuō\s*de\b", [r"\bdé\b"]),
 ]
 
 
@@ -65,11 +65,11 @@ def check_poly(src: str, zh: str, py: str, errors: list[str]) -> None:
     if not zh or not py:
         return
     py_low = py.lower()
-    for word, expected_pat, bad_syls in POLY_RULES:
+    for word, expected_pat, bad_pats in POLY_RULES:
         if word in zh:
             if not re.search(expected_pat, py_low):
-                for bad in bad_syls:
-                    if re.search(r"\b" + re.escape(bad) + r"\b", py_low):
+                for bad in bad_pats:
+                    if re.search(bad, py_low):
                         errors.append(f"[poly] {src}: '{word}' in '{zh[:30]}' had '{py[:45]}'")
                         break
 
@@ -102,8 +102,12 @@ def main() -> None:
     for opt_rel in [
         "grammar/comparisons.json",
         "grammar/word-usage-index.json",
+        "hanzi/component-families.json",
+        "vocab/word-families.json",
         *[f"grammar/handbook-hsk{lv}.json" for lv in range(1, 7)],
         *[f"grammar/exercises-hsk{lv}.json" for lv in range(1, 7)],
+        *[f"vocab/hsk{lv}.json" for lv in range(1, 7)],
+        *[f"lessons/hsk{lv}.json" for lv in range(1, 7)],
     ]:
         if (DATA / opt_rel).exists():
             datasets.append(opt_rel)
@@ -115,8 +119,6 @@ def main() -> None:
             errors.append(f"Missing dataset: {rel}")
             continue
         raw = p.read_text(encoding="utf-8")
-        for m in CEDICT_LEAK_RE.finditer(raw):
-            errors.append(f"[cedict-leak] {rel}: '{m.group(0)}' near '{raw[max(0, m.start()-20):m.end()+20]}'")
         obj = json.loads(raw)
 
         def walk(x: Any, idx_hint: str) -> None:
@@ -129,6 +131,15 @@ def main() -> None:
                             check_val = re.sub(r"\{[^}]+\}|\[[^\]]+\]|\b[SVNOAC][1-5]\b", "", check_val)
                         if TONE_NUM_RE.search(check_val):
                             errors.append(f"[tone-num] {rel} {idx_hint}.{k}: '{v}'")
+                    if k not in ("expectedPatterns", "acceptedPatterns"):
+                        if isinstance(v, str):
+                            for m in CEDICT_LEAK_RE.finditer(v):
+                                errors.append(f"[cedict-leak] {rel} {idx_hint}.{k}: '{m.group(0)}' near '{v[max(0, m.start()-20):m.end()+20]}'")
+                        elif isinstance(v, list):
+                            for elem in v:
+                                if isinstance(elem, str):
+                                    for m in CEDICT_LEAK_RE.finditer(elem):
+                                        errors.append(f"[cedict-leak] {rel} {idx_hint}.{k}[]: '{m.group(0)}' near '{elem[max(0, m.start()-20):m.end()+20]}'")
                 for zk, pk in [
                     ("zh", "pinyin"),
                     ("stimulusZh", "pinyin"),

@@ -144,7 +144,7 @@ test.describe("HanPath Full E2E Regression (M22)", () => {
 
     // Printable Workbook PDF Download
     await page.goto("/workbook");
-    await expect(page.getByRole("heading", { name: /Xuất bài tập in khổ A4/i })).toBeVisible();
+    await expect(page.getByRole("heading", { name: /Xuất (bài tập in khổ|cẩm nang và bài tập) A4/i })).toBeVisible();
     await page.waitForTimeout(300);
     await page.screenshot({ path: path.join(SCREENSHOT_DIR, "09-workbook-pdf.png") });
 

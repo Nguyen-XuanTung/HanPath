@@ -12,6 +12,7 @@ import {
   type LessonProgressRecord,
   type OfflinePackRecord,
   type PersonalNoteRecord,
+  type PersonalVocabRecord,
   type PlacementResultRecord,
   type ReadingHistoryRecord,
   type SpeakingSessionRecord,
@@ -85,7 +86,35 @@ const LessonProgressRecordSchema: z.ZodType<LessonProgressRecord> = z.object({
   completedSteps: z.array(z.number()),
   completedAt: z.string().nullable(),
   lastStudiedAt: z.string(),
-  score: z.number()
+  score: z.number(),
+  studyMode: z.enum(["full", "quick", "review"]).optional(),
+  completedSections: z.array(z.string()).optional(),
+  sectionPositions: z.record(z.string(), z.number()).optional(),
+  migratedFromLegacyIds: z.array(z.string()).optional(),
+  partiallyMigrated: z.boolean().optional()
+});
+
+const PersonalVocabRecordSchema: z.ZodType<PersonalVocabRecord> = z.object({
+  entityKey: z.string(),
+  entityType: z.enum(["vocab", "hanzi"]),
+  entityId: z.string(),
+  hskLevel: HskLevelSchema,
+  isHard: z.boolean(),
+  priorityLearn: z.boolean(),
+  customMnemonic: z.string(),
+  personalNote: z.string(),
+  savedExampleIds: z.array(z.string()),
+  ownSentences: z.array(
+    z.object({
+      id: z.string(),
+      zh: z.string(),
+      pinyin: z.string().optional(),
+      vi: z.string().optional(),
+      createdAt: z.string()
+    })
+  ),
+  customTags: z.array(z.string()),
+  updatedAt: z.string()
 });
 
 const HanziPracticeRecordSchema: z.ZodType<HanziPracticeRecord> = z.object({
@@ -371,7 +400,8 @@ export const BackupPayloadSchema = z.object({
     userTemplates: z.array(UserTemplateRecordSchema).optional(),
     contentStates: z.array(ContentStateRecordSchema).optional(),
     offlinePacks: z.array(OfflinePackRecordSchema).optional(),
-    grammarProgress: z.array(GrammarProgressRecordSchema).optional()
+    grammarProgress: z.array(GrammarProgressRecordSchema).optional(),
+    personalVocab: z.array(PersonalVocabRecordSchema).optional()
   })
 });
 
@@ -411,7 +441,8 @@ export async function exportBackup(database: HanPathDatabase = db): Promise<Back
     userTemplates,
     contentStates,
     offlinePacks,
-    grammarProgress
+    grammarProgress,
+    personalVocab
   ] = await Promise.all([
     database.preferences.toArray(),
     database.fsrsCards.toArray(),
@@ -431,7 +462,8 @@ export async function exportBackup(database: HanPathDatabase = db): Promise<Back
     database.userTemplates.toArray(),
     database.contentStates.toArray(),
     database.offlinePacks.toArray(),
-    database.grammarProgress.toArray()
+    database.grammarProgress.toArray(),
+    database.personalVocab.toArray()
   ]);
 
   const speakingSessions = speakingRaw.map(stripAudioFromSpeakingSession);
@@ -459,7 +491,8 @@ export async function exportBackup(database: HanPathDatabase = db): Promise<Back
       ...(userTemplates.length > 0 ? { userTemplates } : {}),
       ...(contentStates.length > 0 ? { contentStates } : {}),
       ...(offlinePacks.length > 0 ? { offlinePacks } : {}),
-      ...(grammarProgress.length > 0 ? { grammarProgress } : {})
+      ...(grammarProgress.length > 0 ? { grammarProgress } : {}),
+      ...(personalVocab.length > 0 ? { personalVocab } : {})
     }
   };
 }
@@ -476,6 +509,7 @@ export async function importBackup(
   const contentStates = d.contentStates;
   const offlinePacks = d.offlinePacks;
   const grammarProgress = d.grammarProgress;
+  const personalVocab = d.personalVocab;
 
   await database.transaction(
     "rw",
@@ -498,7 +532,8 @@ export async function importBackup(
       database.userTemplates,
       database.contentStates,
       database.offlinePacks,
-      database.grammarProgress
+      database.grammarProgress,
+      database.personalVocab
     ],
     async () => {
       await Promise.all([
@@ -520,7 +555,8 @@ export async function importBackup(
         ...(userTemplates !== undefined ? [database.userTemplates.clear()] : []),
         ...(contentStates !== undefined ? [database.contentStates.clear()] : []),
         ...(offlinePacks !== undefined ? [database.offlinePacks.clear()] : []),
-        ...(grammarProgress !== undefined ? [database.grammarProgress.clear()] : [])
+        ...(grammarProgress !== undefined ? [database.grammarProgress.clear()] : []),
+        ...(personalVocab !== undefined ? [database.personalVocab.clear()] : [])
       ]);
 
       if (d.preferences.length) await database.preferences.bulkPut(d.preferences);
@@ -542,6 +578,7 @@ export async function importBackup(
       if (contentStates?.length) await database.contentStates.bulkPut(contentStates);
       if (offlinePacks?.length) await database.offlinePacks.bulkPut(offlinePacks);
       if (grammarProgress?.length) await database.grammarProgress.bulkPut(grammarProgress);
+      if (personalVocab?.length) await database.personalVocab.bulkPut(personalVocab);
     }
   );
 
@@ -564,7 +601,8 @@ export async function importBackup(
     (userTemplates?.length ?? 0) +
     (contentStates?.length ?? 0) +
     (offlinePacks?.length ?? 0) +
-    (grammarProgress?.length ?? 0);
+    (grammarProgress?.length ?? 0) +
+    (personalVocab?.length ?? 0);
 
   return { importedRecords };
 }

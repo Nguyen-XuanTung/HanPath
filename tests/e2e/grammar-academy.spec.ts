@@ -86,9 +86,9 @@ test.describe("HanPath Grammar Academy & Cross-Module Integrations (GA14)", () =
       await page.keyboard.press("Escape");
     }
 
-    // 2. Lesson Player -> "Ngữ pháp của bài"
+    // 2. Lesson Player -> "Ngữ pháp liên kết Grammar Academy"
     await page.goto("/lessons/l-1-01");
-    await expect(page.getByText(/Ngữ pháp của bài/i)).toBeVisible({ timeout: 15000 });
+    await expect(page.getByText(/Ngữ pháp (của bài|liên kết Grammar Academy)/i)).toBeVisible({ timeout: 15000 });
 
     // 3. Story Library Grammar-in-Context visible normally and hidden in Just Read
     await page.goto("/stories");

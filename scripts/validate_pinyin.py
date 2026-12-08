@@ -23,13 +23,16 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "public" / "data"
 
 TONE_STRIP = str.maketrans(
-    "āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜĀÁǍÀĒÉĚÈĪÍǏÌŌÓǑÒŪÚǓÙǕǗǙǛ",
-    "aaaaeeeeiiiioooouuuuüüüüAAAAEEEEIIIIOOOOUUUUÜÜÜÜ",
+    "āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜńňǹḿĀÁǍÀĒÉĚÈĪÍǏÌŌÓǑÒŪÚǓÙǕǗǙǛŃŇǸḾ",
+    "aaaaeeeeiiiioooouuuuüüüünnnmAAAAEEEEIIIIOOOOUUUUÜÜÜÜNNNM",
 )
 
 
 def strip_tones(s: str) -> str:
-    return s.translate(TONE_STRIP).lower().replace("v", "ü").replace("'", " ")
+    import unicodedata
+    t = unicodedata.normalize("NFC", s).translate(TONE_STRIP).lower().replace("v", "ü").replace("'", " ")
+    t = "".join(c for c in unicodedata.normalize("NFD", t) if unicodedata.category(c) != "Mn" or c == "\u0308")
+    return unicodedata.normalize("NFC", t)
 
 
 def is_cjk(ch: str) -> bool:
@@ -64,19 +67,29 @@ def check_pair(source: str, zh: str, py: str, errors: list[str]) -> None:
     if not syls or not cjk_body:
         return
 
-    # Check if every CJK character's valid normal readings appear in order (allowing erhua 'r' merge & multi-syllable words)
-    joined_syl = "".join(syls)
+    # Keep word spaces between separate Pinyin tokens so heteronyms cannot greedily eat letters across space boundaries
+    # (e.g. xiàolǜ ér must not match 率=lüe across the space), while allowing multi-syllable unspaced compounds.
+    joined_syl = " ".join(syls)
     cursor = 0
-    for ch in cjk_body:
+    digit_run = 0
+    for ch in zh_body:
+        if ch.isdigit():
+            digit_run += 1
+            continue
+        if not is_cjk(ch):
+            continue
         if ch == "儿":
+            digit_run = 0
             continue
         readings = get_char_readings(ch)
+        max_gap = 12 + digit_run * 6
+        digit_run = 0
         matched = False
         best_pos: int | None = None
         best_len = 0
         for r in readings:
             pos = joined_syl.find(r, cursor)
-            if cursor <= pos <= cursor + 10:
+            if cursor <= pos <= cursor + max_gap:
                 if best_pos is None or pos < best_pos or (pos == best_pos and len(r) > best_len):
                     best_pos = pos
                     best_len = len(r)
@@ -202,6 +215,63 @@ def main() -> None:
             for ui, u in enumerate(wu.get("usages", [])):
                 checked += 1
                 check_pair(f"word-usage:{wu['word']}:u{ui}", u["exampleZh"], u["examplePinyin"], errors)
+
+    # Scan new VC06-VC14 curriculum & vocab shards when present
+    for lv in range(1, 7):
+        vp = DATA / "vocab" / f"hsk{lv}.json"
+        if vp.exists():
+            for v in json.loads(vp.read_text(encoding="utf-8")):
+                for ei, ex in enumerate(v.get("examples", [])):
+                    checked += 1
+                    check_pair(f"vocab-hsk{lv}:{v['id']}:ex{ei}", ex["zh"], ex["pinyin"], errors)
+                for ci, col in enumerate(v.get("collocationItems", [])):
+                    checked += 1
+                    check_pair(f"vocab-hsk{lv}:{v['id']}:col{ci}", col["zh"], col["pinyin"], errors)
+
+        lp = DATA / "lessons" / f"hsk{lv}.json"
+        if lp.exists():
+            for ls in json.loads(lp.read_text(encoding="utf-8")):
+                lid = ls["id"]
+                for di, dlg in enumerate(ls.get("dialogues", [])):
+                    for li, ln in enumerate(dlg.get("lines", [])):
+                        checked += 1
+                        check_pair(f"lessons-hsk{lv}:{lid}:d{di}:L{li}", ln["zh"], ln["pinyin"], errors)
+                for it in (ls.get("listeningSection") or {}).get("items", []):
+                    checked += 1
+                    check_pair(f"lessons-hsk{lv}:{lid}:lst:{it['id']}", it["audioTextZh"], it["audioPinyin"], errors)
+                for sp in (ls.get("speakingSection") or {}).get("prompts", []):
+                    checked += 1
+                    check_pair(f"lessons-hsk{lv}:{lid}:spk:{sp['id']}", sp["zh"], sp["pinyin"], errors)
+                    if sp.get("simpleModel"):
+                        checked += 1
+                        check_pair(f"lessons-hsk{lv}:{lid}:spk:{sp['id']}:m", sp["simpleModel"]["zh"], sp["simpleModel"]["pinyin"], errors)
+                rd = ls.get("readingSection") or {}
+                for rs in rd.get("sentences", []):
+                    checked += 1
+                    check_pair(f"lessons-hsk{lv}:{lid}:rd#s{rs['index']}", rs["zh"], rs["pinyin"], errors)
+                for wr in (ls.get("writingSection") or {}).get("tasks", []):
+                    for sai, sa in enumerate(wr.get("sampleAnswers", [])):
+                        checked += 1
+                        check_pair(f"lessons-hsk{lv}:{lid}:wr:{wr['id']}:{sai}", sa["zh"], sa["pinyin"], errors)
+                for k in ("guidedDrills", "independentDrills", "transferDrills"):
+                    for dr in ls.get(k, []):
+                        if dr.get("fullSentenceZh") and dr.get("fullSentencePinyin"):
+                            checked += 1
+                            check_pair(f"lessons-hsk{lv}:{lid}:dr:{dr['id']}", dr["fullSentenceZh"], dr["fullSentencePinyin"], errors)
+
+    cf_p = DATA / "hanzi" / "component-families.json"
+    if cf_p.exists():
+        for cf in json.loads(cf_p.read_text(encoding="utf-8")):
+            for m in cf.get("members", []):
+                checked += 1
+                check_pair(f"comp-fam:{cf['id']}:{m['char']}", m["sampleWordZh"], m["sampleWordPinyin"], errors)
+
+    wf_p = DATA / "vocab" / "word-families.json"
+    if wf_p.exists():
+        for wf in json.loads(wf_p.read_text(encoding="utf-8")):
+            for m in wf.get("members", []):
+                checked += 1
+                check_pair(f"word-fam:{wf['id']}:{m['vocabId']}", m["simplified"], m["pinyin"], errors)
 
     if errors:
         print(f"[validate-pinyin] Phát hiện {len(errors)} lỗi khớp pinyin:")

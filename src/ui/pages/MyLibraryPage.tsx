@@ -48,6 +48,21 @@ const OFFLINE_PACK_CATALOG: OfflinePackCatalogItem[] = [
     estimatedKB: 2800
   },
   {
+    packId: "pack-vocab-curriculum-hsk12",
+    titleVi: "Gói Giáo trình & Từ vựng HSK 1-2 (Từ vựng, Chữ Hán, Họ từ & Bài học)",
+    kind: "grammar",
+    urls: [
+      "/data/vocab/hsk1.json",
+      "/data/vocab/hsk2.json",
+      "/data/lessons/hsk1.json",
+      "/data/lessons/hsk2.json",
+      "/data/hanzi/hsk-all.json",
+      "/data/hanzi/component-families.json",
+      "/data/vocab/word-families.json"
+    ],
+    estimatedKB: 4200
+  },
+  {
     packId: "pack-playbook-core",
     titleVi: "Gói Playbook cá nhân (Khung câu, Story Bank, Hội thoại, Cứu nguy)",
     kind: "playbook",
@@ -89,17 +104,19 @@ export const MyLibraryPage: React.FC = () => {
   const [dueFsrsCount, setDueFsrsCount] = useState(0);
   const [openErrorsCount, setOpenErrorsCount] = useState(0);
   const [learnedCount, setLearnedCount] = useState(0);
+  const [personalVocabCount, setPersonalVocabCount] = useState(0);
   const [packBusyId, setPackBusyId] = useState<string | null>(null);
   const [profileMsg, setProfileMsg] = useState("");
 
   const loadSnapshot = async () => {
     const nowIso = new Date().toISOString();
-    const [tpls, sts, packs, cards, errs] = await Promise.all([
+    const [tpls, sts, packs, cards, errs, pv] = await Promise.all([
       db.userTemplates.filter((t) => !t.archived).toArray(),
       db.contentStates.toArray(),
       db.offlinePacks.toArray(),
       db.fsrsCards.toArray(),
-      db.errors.toArray()
+      db.errors.toArray(),
+      db.personalVocab.toArray()
     ]);
     setTemplates(tpls);
     setContentStates(sts.sort((a, b) => b.updatedAt.localeCompare(a.updatedAt)));
@@ -107,6 +124,9 @@ export const MyLibraryPage: React.FC = () => {
     setDueFsrsCount(cards.filter((c) => c.dueAt <= nowIso).length);
     setLearnedCount(new Set(cards.filter((c) => c.reps >= 1).map((c) => c.entityId)).size);
     setOpenErrorsCount(errs.filter((e) => e.status !== "resolved").length);
+    setPersonalVocabCount(
+      pv.filter((p) => p.isHard || p.priorityLearn || p.customMnemonic || p.personalNote || p.ownSentences.length > 0).length
+    );
   };
 
   useEffect(() => {
@@ -315,6 +335,10 @@ export const MyLibraryPage: React.FC = () => {
               <AlertTriangle className="h-3.5 w-3.5 text-[var(--accent-seal)]" /> Sổ tay lỗi sai
             </p>
             <p className="mt-0.5 text-[var(--accent-seal)] font-bold">{openErrorsCount} lỗi đang mở</p>
+          </Link>
+          <Link to="/vocabulary" className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 hover:border-[var(--brand-jade)]">
+            <p className="font-semibold">Sổ tay từ vựng cá nhân</p>
+            <p className="mt-0.5 text-[var(--brand-jade)] font-bold">{personalVocabCount} từ đánh dấu & mẹo riêng</p>
           </Link>
           <Link to="/dictionary" className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 hover:border-[var(--brand-jade)]">
             <p className="inline-flex items-center gap-1 font-semibold">

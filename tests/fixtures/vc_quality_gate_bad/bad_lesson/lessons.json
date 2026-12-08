@@ -1,0 +1,37 @@
+[
+  {
+    "id": "c-1-01",
+    "hskLevel": 1,
+    "unitKind": "core",
+    "newVocabIds": ["v-1", "v-2"],
+    "dialogues": [
+      {
+        "id": "d1",
+        "titleVi": "Hội thoại mẫu",
+        "contextVi": "Chào hỏi",
+        "roles": ["A", "B"],
+        "lines": [
+          { "speaker": "A", "zh": "你好，请问你叫什么名字？", "pinyin": "Nǐ hǎo, qǐngwèn nǐ jiào shénme míngzi?", "vi": "Xin chào, xin hỏi bạn tên gì?" },
+          { "speaker": "B", "zh": "我叫李明，很高兴认识你。", "pinyin": "Wǒ jiào Lǐ Míng, hěn gāoxìng rènshi nǐ.", "vi": "Tôi tên Lý Minh, rất vui được làm quen với bạn." },
+          { "speaker": "A", "zh": "我也很高兴认识你。", "pinyin": "Wǒ yě hěn gāoxìng rènshi nǐ.", "vi": "Tôi cũng rất vui được làm quen." }
+        ]
+      }
+    ],
+    "listeningSection": { "audioType": "tts", "items": [] },
+    "speakingSection": { "prompts": [] },
+    "readingSection": {
+      "id": "r1",
+      "genre": "dialogue",
+      "titleZh": "认识新朋友",
+      "titlePinyin": "Rènshi xīn péngyou",
+      "titleVi": "Làm quen bạn mới",
+      "charCount": 30,
+      "sentences": [
+        { "index": 0, "zh": "你好，请问你叫什么名字？我叫李明，很高兴认识你。我也很高兴认识你。", "pinyin": "Nǐ hǎo, qǐngwèn nǐ jiào shénme míngzi? Wǒ jiào Lǐ Míng, hěn gāoxìng rènshi nǐ. Wǒ yě hěn gāoxìng rènshi nǐ.", "vi": "Sao chép nguyên hội thoại.", "chunks": ["你好"] }
+      ],
+      "questions": []
+    },
+    "writingSection": { "tasks": [] },
+    "provenance": { "sourceId": "hanpath", "sourceVersion": "1", "verificationStatus": "automated_checked" }
+  }
+]

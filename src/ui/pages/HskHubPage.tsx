@@ -18,8 +18,9 @@ import {
   SlidersHorizontal
 } from "lucide-react";
 import { db } from "@db/hanpathDb";
-import type { HskLevel } from "@domain/schemas";
+import type { HskLevel, Lesson } from "@domain/schemas";
 import { HSK_3_0_SPEC } from "@domain/syllabus/examSpecs";
+import { loadLessonIndex } from "@infra/data/lessonLoader";
 import { useAppState } from "@ui/context/AppStateContext";
 import { Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
 
@@ -28,6 +29,7 @@ export const HskHubPage: React.FC = () => {
   const navigate = useNavigate();
   const [selectedLevel, setSelectedLevel] = useState<HskLevel>(prefs.currentEstimatedLevel);
   const [doneLessons, setDoneLessons] = useState<number>(0);
+  const [levelLessons, setLevelLessons] = useState<Lesson[]>([]);
 
   useEffect(() => {
     setSelectedLevel(prefs.currentEstimatedLevel);
@@ -35,30 +37,36 @@ export const HskHubPage: React.FC = () => {
 
   useEffect(() => {
     let active = true;
-    void db.lessonProgress
-      .where("hskLevel")
-      .equals(selectedLevel)
-      .filter((p) => p.completedAt !== null)
-      .count()
-      .then((count) => {
-        if (active) setDoneLessons(count);
-      });
+    void Promise.all([
+      db.lessonProgress
+        .where("hskLevel")
+        .equals(selectedLevel)
+        .filter((p) => p.completedAt !== null && !p.lessonId.startsWith("l-"))
+        .count(),
+      loadLessonIndex()
+    ]).then(([count, allLessons]) => {
+      if (!active) return;
+      setDoneLessons(count);
+      setLevelLessons(allLessons.filter((l) => l.hskLevel === selectedLevel));
+    });
     return () => {
       active = false;
     };
   }, [selectedLevel]);
 
   const spec = HSK_3_0_SPEC.levels[selectedLevel];
+  const coreCount = levelLessons.filter((l) => (l.unitKind ?? "core") === "core").length;
+  const reviewCount = levelLessons.filter((l) => l.unitKind && l.unitKind !== "core").length;
 
   return (
     <div className="space-y-5">
       <PageHeader
         title={`Luyện HSK ${selectedLevel}`}
-        subtitle={`Mục tiêu HSK ${selectedLevel}: ${spec.cumulativeVocab} từ tích lũy (+${spec.newVocab} từ cấp này), ${spec.cumulativeRecognitionChars} chữ nhận diện, ${spec.cumulativeWritingChars} chữ viết tay. Đã hoàn thành ${doneLessons} bài học.`}
+        subtitle={`Mục tiêu HSK ${selectedLevel}: ${spec.cumulativeVocab} từ tích lũy (+${spec.newVocab} từ cấp này), ${spec.cumulativeRecognitionChars} chữ nhận diện, ${spec.cumulativeWritingChars} chữ viết tay. Đã hoàn thành ${doneLessons}/${levelLessons.length || "?"} đơn vị bài học.`}
         actions={
           <div className="flex flex-wrap gap-2">
             <Button size="sm" variant="secondary" onClick={() => navigate(`/hsk/${selectedLevel}`)}>
-              Mở lộ trình 50 bài HSK {selectedLevel}
+              Mở lộ trình {coreCount || levelLessons.length} bài{reviewCount > 0 ? ` + ${reviewCount} ôn tập` : ""} HSK {selectedLevel}
             </Button>
           </div>
         }

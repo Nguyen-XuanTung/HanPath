@@ -71,19 +71,54 @@ def main():
                 "kw": clean_vi(f"{cmp_g['titleVi']} {items_txt} phân biệt so sánh dễ nhầm ngữ pháp HSK {cmp_g['hskLevel']}"),
             })
 
-    # 2. Lessons (300)
+    # 2. Lessons (redesigned 295 units)
     for l in json.loads((DATA_DIR / "lessons.json").read_text(encoding="utf-8")):
+        topic_lbl = l.get("topicLabelVi") or ""
+        objs = " ".join(l.get("objectivesVi", []))
         core.append({
             "id": l["id"],
             "kind": "lesson",
             "title": clean_vi(l["titleVi"]),
-            "sub": f"Bài {l['order']} - HSK {l['hskLevel']}",
+            "sub": clean_vi(f"{topic_lbl + ' - ' if topic_lbl else ''}HSK {l['hskLevel']}"),
             "zh": l["titleZh"],
-            "py": "",
+            "py": clean_vi(l.get("titlePinyin", "")),
             "hsk": l["hskLevel"],
             "to": f"/lessons/{l['id']}",
-            "kw": clean_vi(f"{l['titleVi']} bài học HSK {l['hskLevel']}"),
+            "kw": clean_vi(f"{l['titleVi']} {topic_lbl} {objs} bài học HSK {l['hskLevel']}"),
         })
+
+    # 2b. Component & Word Families (if generated)
+    cf_path = DATA_DIR / "hanzi" / "component-families.json"
+    if cf_path.exists():
+        for cf in json.loads(cf_path.read_text(encoding="utf-8")):
+            chars_str = " ".join(m["char"] for m in cf.get("members", []))
+            core.append({
+                "id": cf["id"],
+                "kind": "vocab",
+                "title": clean_vi(f"Họ chữ {cf['component']}: {cf['coreMeaningVi']}"),
+                "sub": clean_vi(cf.get("explanationVi", "")[:140]),
+                "zh": chars_str,
+                "py": cf.get("basePinyin", ""),
+                "hsk": min((m["hskLevel"] for m in cf.get("members", [])), default=1),
+                "to": "/hanzi-lab",
+                "kw": clean_vi(f"họ chữ thành phần {cf['component']} {cf['coreMeaningVi']} {chars_str}"),
+            })
+
+    wf_path = DATA_DIR / "vocab" / "word-families.json"
+    if wf_path.exists():
+        for wf in json.loads(wf_path.read_text(encoding="utf-8")):
+            words_str = " ".join(m["simplified"] for m in wf.get("members", []))
+            core.append({
+                "id": wf["id"],
+                "kind": "vocab",
+                "title": clean_vi(f"Họ từ {wf['anchor']}: {wf['anchorMeaningVi']}"),
+                "sub": clean_vi(wf.get("summaryVi", "")[:140]),
+                "zh": words_str,
+                "py": wf.get("anchorPinyin", ""),
+                "hsk": min((m["hskLevel"] for m in wf.get("members", [])), default=1),
+                "to": "/vocabulary",
+                "kw": clean_vi(f"họ từ mạng lưới {wf['anchor']} {wf['anchorMeaningVi']} {words_str}"),
+            })
 
     # 3. Sentence Playbooks (300)
     spb_raw = json.loads((DATA_DIR / "playbook" / "sentence-playbook.json").read_text(encoding="utf-8"))

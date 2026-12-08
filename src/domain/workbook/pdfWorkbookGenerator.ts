@@ -1,6 +1,7 @@
 import { PDFDocument, rgb, type PDFFont, type PDFPage } from "pdf-lib";
 import fontkit from "@pdf-lib/fontkit";
-import type { ConfusableGroup, ErrorEntry, HanziEntry, HskLevel, ReadingPassage, TranslationItem, VocabEntry } from "@domain/schemas";
+import type { ConfusableGroup, ErrorEntry, GrammarPoint, HanziEntry, HskLevel, LessonRich, ReadingPassage, TranslationItem, VocabEntry } from "@domain/schemas";
+import type { PersonalVocabRecord } from "@db/hanpathDb";
 
 export const WORKSHEET_TYPES = [
   { id: "hanzi_writing", labelVi: "1. Tập viết chữ Hán trên ô chữ điền (田字格)" },
@@ -626,6 +627,293 @@ export async function generateDuplexWorkbookPdf(
       cjkFont,
       COLOR_MUTED
     );
+  }
+
+  return doc.save();
+}
+
+export const HANDBOOK_EXPORT_MODES = [
+  { id: "lesson_full", labelVi: "Cẩm nang bài học đầy đủ (Từ vựng, Chữ Hán, Ngữ pháp, Hội thoại, Nói, Đọc, Bài tập & Đáp án)" },
+  { id: "lesson_quick", labelVi: "Cẩm nang ôn nhanh bài học (Từ mới, Mẹo nhớ, Ví dụ trọng tâm)" },
+  { id: "lesson_workbook_front_back", labelVi: "Workbook bài học (Bài tập mặt trước, Đáp án mặt sau)" },
+  { id: "level_handbook", labelVi: "Cẩm nang tóm tắt cấp độ HSK (Lộ trình bài, Từ vựng & Ngữ pháp cốt lõi)" },
+  { id: "personal_hard_vocab", labelVi: "Danh sách từ khó nhớ & mẹo cá nhân" }
+] as const;
+
+export type HandbookExportMode = (typeof HANDBOOK_EXPORT_MODES)[number]["id"];
+
+export interface GenerateHandbookPdfParams {
+  mode: HandbookExportMode;
+  hskLevel: HskLevel;
+  fonts: WorkbookFontsInput;
+  lesson?: LessonRich;
+  lessonsInLevel?: LessonRich[];
+  vocabList?: VocabEntry[];
+  hanziList?: HanziEntry[];
+  grammarList?: GrammarPoint[];
+  personalVocab?: PersonalVocabRecord[];
+  learnerTag?: string;
+}
+
+class A4FlowWriter {
+  private page: PDFPage;
+  private y: number;
+  private pageNum = 1;
+
+  constructor(
+    private readonly doc: PDFDocument,
+    private readonly latinRegular: PDFFont,
+    private readonly latinBold: PDFFont,
+    private readonly cjkFont: PDFFont,
+    private readonly headerTitle: string,
+    private readonly footerText: string
+  ) {
+    this.page = this.doc.addPage([A4_WIDTH, A4_HEIGHT]);
+    this.y = this.drawPageHeader(this.page, this.pageNum);
+  }
+
+  private drawPageHeader(page: PDFPage, num: number): number {
+    drawMixedLine(page, this.headerTitle, MARGIN_X, A4_HEIGHT - 38, 11, this.latinBold, this.cjkFont, COLOR_JADE);
+    drawMixedLine(page, `Trang ${num}`, A4_WIDTH - MARGIN_X - 48, A4_HEIGHT - 38, 8.5, this.latinRegular, this.cjkFont, COLOR_MUTED);
+    page.drawLine({
+      start: { x: MARGIN_X, y: A4_HEIGHT - 46 },
+      end: { x: A4_WIDTH - MARGIN_X, y: A4_HEIGHT - 46 },
+      thickness: 0.7,
+      color: COLOR_BORDER
+    });
+    drawMixedLine(page, this.footerText, MARGIN_X, 24, 8, this.latinRegular, this.cjkFont, COLOR_MUTED);
+    return A4_HEIGHT - 64;
+  }
+
+  newPage(): void {
+    this.page = this.doc.addPage([A4_WIDTH, A4_HEIGHT]);
+    this.pageNum += 1;
+    this.y = this.drawPageHeader(this.page, this.pageNum);
+  }
+
+  ensureSpace(needed: number): void {
+    if (this.y - needed < 42) {
+      this.newPage();
+    }
+  }
+
+  heading(text: string): void {
+    this.ensureSpace(28);
+    this.y -= 6;
+    drawMixedLine(this.page, text, MARGIN_X, this.y, 12, this.latinBold, this.cjkFont, COLOR_JADE);
+    this.y -= 16;
+  }
+
+  para(text: string, size = 9.5, bold = false, indent = 0, color = COLOR_INK): void {
+    if (!text.trim()) return;
+    const font = bold ? this.latinBold : this.latinRegular;
+    const lines = wrapMixedText(text, CONTENT_WIDTH - indent, size, font, this.cjkFont);
+    for (const line of lines) {
+      this.ensureSpace(size + 5);
+      drawMixedLine(this.page, line, MARGIN_X + indent, this.y, size, font, this.cjkFont, color);
+      this.y -= size + 4;
+    }
+  }
+
+  gap(px = 6): void {
+    this.y -= px;
+  }
+}
+
+/**
+ * Tạo cẩm nang học tập khổ A4 theo từng bài học, từng cấp độ hoặc danh sách từ khó cá nhân.
+ */
+export async function generateLessonHandbookPdf(
+  params: GenerateHandbookPdfParams
+): Promise<Uint8Array> {
+  const doc = await PDFDocument.create();
+  doc.registerFontkit(fontkit);
+  const latinRegular = await doc.embedFont(params.fonts.latinRegularBytes);
+  const latinBold = await doc.embedFont(params.fonts.latinBoldBytes);
+  const cjkFont = await doc.embedFont(params.fonts.cjkFontBytes);
+
+  const vocabById = new Map((params.vocabList ?? []).map((v) => [v.id, v]));
+  const hanziByChar = new Map((params.hanziList ?? []).map((h) => [h.char, h]));
+  const grammarById = new Map((params.grammarList ?? []).map((g) => [g.id, g]));
+  const personalByKey = new Map((params.personalVocab ?? []).map((p) => [p.entityKey, p]));
+
+  const modeLabel =
+    HANDBOOK_EXPORT_MODES.find((m) => m.id === params.mode)?.id ?? "handbook";
+  const headerTitle = params.lesson
+    ? `HANPATH | ${params.lesson.titleVi} (${params.lesson.titleZh})`
+    : `HANPATH | Cẩm nang HSK ${params.hskLevel} (${modeLabel})`;
+  const footerText = `HanPath HSK 3.0 | ${params.learnerTag ? params.learnerTag + " | " : ""}Khổ A4 dễ in`;
+  const w = new A4FlowWriter(doc, latinRegular, latinBold, cjkFont, headerTitle, footerText);
+
+  if (params.mode === "personal_hard_vocab") {
+    w.heading(`Danh sách từ khó nhớ & Mẹo cá nhân (HSK ${params.hskLevel})`);
+    const hardRecords = (params.personalVocab ?? []).filter(
+      (r) => (r.isHard || r.priorityLearn || r.customMnemonic.trim().length > 0) && r.hskLevel <= params.hskLevel
+    );
+    if (hardRecords.length === 0) {
+      w.para("Chưa có từ được đánh dấu khó nhớ hoặc mẹo cá nhân ở cấp độ này. Bạn có thể đánh dấu trong Học viện Từ vựng hoặc Phòng luyện chữ Hán.");
+    } else {
+      for (const rec of hardRecords) {
+        if (rec.entityType === "vocab") {
+          const v = vocabById.get(rec.entityId);
+          if (!v) continue;
+          w.para(`${v.simplified} (${v.pinyinDisplay}) - ${v.viMeaning}`, 10.5, true);
+          if (rec.customMnemonic) w.para(`Mẹo riêng: ${rec.customMnemonic}`, 9.5, false, 10, COLOR_JADE);
+          if (rec.personalNote) w.para(`Ghi chú: ${rec.personalNote}`, 9, false, 10, COLOR_MUTED);
+        } else {
+          const h = hanziByChar.get(rec.entityId);
+          w.para(`Chữ ${rec.entityId}${h ? ` (${h.pinyin.join(", ")}) - ${h.viMeaning}` : ""}`, 10.5, true);
+          if (rec.customMnemonic) w.para(`Mẹo riêng: ${rec.customMnemonic}`, 9.5, false, 10, COLOR_JADE);
+        }
+        w.gap(4);
+      }
+    }
+    return doc.save();
+  }
+
+  if (params.mode === "level_handbook") {
+    w.heading(`Cẩm nang tổng hợp HSK ${params.hskLevel} (Chuẩn HSK 3.0)`);
+    const levelLessons = (params.lessonsInLevel ?? []).filter((l) => l.hskLevel === params.hskLevel);
+    w.para(`Tổng số bài học: ${levelLessons.length} đơn vị. Bảng tóm tắt chủ đề, từ mới chính và ngữ pháp trọng tâm:`);
+    w.gap(6);
+    for (const ls of levelLessons) {
+      w.para(`${ls.order}. ${ls.titleVi} (${ls.titleZh})`, 10, true);
+      const wordsPreview = ls.newVocabIds
+        .map((id) => vocabById.get(id)?.simplified)
+        .filter(Boolean)
+        .slice(0, 12)
+        .join(" · ");
+      if (wordsPreview) w.para(`Từ vựng (${ls.newVocabIds.length} từ): ${wordsPreview}`, 9, false, 8);
+      const gramPreview = ls.newGrammarIds
+        .map((gid) => grammarById.get(gid)?.pattern)
+        .filter(Boolean)
+        .join(" | ");
+      if (gramPreview) w.para(`Ngữ pháp: ${gramPreview}`, 8.5, false, 8, COLOR_MUTED);
+      w.gap(3);
+    }
+    return doc.save();
+  }
+
+  const lesson = params.lesson;
+  if (!lesson) {
+    w.para("Chưa chọn bài học để xuất cẩm nang.");
+    return doc.save();
+  }
+
+  const lessonVocabs = lesson.newVocabIds.map((id) => vocabById.get(id)).filter((x): x is VocabEntry => Boolean(x));
+  const lessonHanzi = lesson.newHanziChars.map((ch) => hanziByChar.get(ch)).filter((x): x is HanziEntry => Boolean(x));
+  const lessonGrams = lesson.newGrammarIds.map((id) => grammarById.get(id)).filter((x): x is GrammarPoint => Boolean(x));
+
+  if (params.mode !== "lesson_workbook_front_back") {
+    w.heading(`1. Giới thiệu bài học: ${lesson.titleZh}`);
+    if (lesson.titlePinyin) w.para(`Pinyin: ${lesson.titlePinyin}`, 9.5, false, 0, COLOR_MUTED);
+    if (lesson.situationVi) w.para(`Tình huống: ${lesson.situationVi}`, 9.5);
+    for (const obj of lesson.objectivesVi) {
+      w.para(`- Mục tiêu: ${obj}`, 9.5, false, 6);
+    }
+
+    w.heading(`2. Từ vựng trọng tâm (${lessonVocabs.length} từ)`);
+    for (const v of lessonVocabs) {
+      const pv = personalByKey.get(`vocab:${v.id}`);
+      w.para(`${v.simplified} (${v.pinyinDisplay}) [${v.posVi}]: ${v.viMeaning}`, 10.5, true);
+      if (v.compoundAnalysis?.summaryVi) {
+        w.para(`Cấu tạo từ: ${v.compoundAnalysis.summaryVi}`, 9, false, 8);
+      }
+      const tip = pv?.customMnemonic || v.memoryTipVi;
+      if (tip) {
+        w.para(`Mẹo nhớ: ${tip}`, 9, false, 8, COLOR_JADE);
+      }
+      const exList = (v.examples && v.examples.length > 0 ? v.examples : [v.basicExample, v.advancedExample].filter(Boolean));
+      const maxEx = params.mode === "lesson_quick" ? 1 : 3;
+      for (const ex of exList.slice(0, maxEx)) {
+        if (!ex) continue;
+        w.para(`VD: ${ex.zh} (${ex.pinyin}) -> ${ex.vi}`, 9, false, 10);
+      }
+      w.gap(4);
+    }
+
+    if (params.mode === "lesson_full" && lessonHanzi.length > 0) {
+      w.heading(`3. Phân tích chữ Hán mới (${lessonHanzi.length} chữ)`);
+      for (const h of lessonHanzi) {
+        w.para(`${h.char} (${h.pinyin.join(", ")}) | Bộ ${h.radical} (${h.radicalMeaningVi}) | ${h.strokeCount} nét: ${h.viMeaning}`, 9.5, true);
+        if (h.attestedAnalysis) w.para(`Cấu tạo: ${h.attestedAnalysis}`, 9, false, 8);
+        const hPv = personalByKey.get(`hanzi:${h.char}`);
+        const hMnem = hPv?.customMnemonic || h.pedagogicalMnemonic;
+        if (hMnem) w.para(`Mẹo nhớ: ${hMnem}`, 9, false, 8, COLOR_JADE);
+        w.gap(3);
+      }
+    }
+
+    if (lessonGrams.length > 0) {
+      w.heading("4. Ngữ pháp liên quan");
+      for (const g of lessonGrams) {
+        w.para(`${g.title} (${g.pattern})`, 9.5, true);
+        w.para(`Ý nghĩa & cách dùng: ${g.simpleMeaningVi} (${g.structureFormula})`, 9, false, 8);
+        if (g.easyExamples[0]) {
+          w.para(`Ví dụ: ${g.easyExamples[0].zh} (${g.easyExamples[0].pinyin}) -> ${g.easyExamples[0].vi}`, 9, false, 8);
+        }
+        w.gap(3);
+      }
+    }
+
+    if (params.mode === "lesson_full") {
+      const dlgs = lesson.dialogues && lesson.dialogues.length > 0 ? lesson.dialogues : [{ ...lesson.dialogue, id: "d1", roles: [] }];
+      w.heading("5. Hội thoại thực tế");
+      for (const d of dlgs) {
+        w.para(d.titleVi, 10, true);
+        for (const ln of d.lines) {
+          w.para(`${ln.speaker}: ${ln.zh}`, 9.5, true, 8);
+          w.para(`${ln.pinyin} | ${ln.vi}`, 8.5, false, 16, COLOR_MUTED);
+        }
+        w.gap(4);
+      }
+
+      if (lesson.speakingSection?.prompts?.length) {
+        w.heading("6. Câu hỏi Speaking & Gợi ý trả lời");
+        for (const sp of lesson.speakingSection.prompts) {
+          w.para(`Hỏi: ${sp.zh} (${sp.pinyin}) - ${sp.vi}`, 9.5, true);
+          w.para(`Gợi ý mẫu: ${sp.simpleModel.zh} (${sp.simpleModel.pinyin}) -> ${sp.simpleModel.vi}`, 9, false, 8);
+          w.gap(3);
+        }
+      }
+
+      if (lesson.readingSection) {
+        const rd = lesson.readingSection;
+        w.heading(`7. Bài đọc: ${rd.titleZh} (${rd.titleVi})`);
+        for (const s of rd.sentences) {
+          w.para(`${s.zh}`, 9.5, false, 6);
+          w.para(`${s.pinyin} | ${s.vi}`, 8.5, false, 12, COLOR_MUTED);
+        }
+      }
+    }
+  }
+
+  // Bài tập mặt trước và đáp án mặt sau (cho cả lesson_full và lesson_workbook_front_back)
+  const drills = [...lesson.guidedDrills, ...lesson.independentDrills, ...lesson.transferDrills];
+  if (drills.length > 0 && params.mode !== "lesson_quick") {
+    if (params.mode === "lesson_workbook_front_back") {
+      w.heading(`Bài tập thực hành - ${lesson.titleVi}`);
+    } else {
+      w.newPage();
+      w.heading(`8. Bài tập luyện tập - ${lesson.titleVi}`);
+    }
+    drills.forEach((dr, idx) => {
+      w.para(`${idx + 1}. ${dr.promptVi}`, 9.5, true);
+      if (dr.promptZh) w.para(dr.promptZh, 10, false, 10);
+      if (dr.options && dr.options.length > 0) {
+        w.para(`Lựa chọn: ${dr.options.join("  |  ")}`, 9, false, 10, COLOR_MUTED);
+      }
+      w.gap(4);
+    });
+
+    w.newPage();
+    w.heading(`Đáp án và giải thích - ${lesson.titleVi}`);
+    drills.forEach((dr, idx) => {
+      const ans = Array.isArray(dr.answer) ? dr.answer.join(" / ") : dr.answer;
+      w.para(`Câu ${idx + 1}: ${ans}${dr.answerPinyin ? ` (${dr.answerPinyin})` : ""}`, 9.5, true, 0, COLOR_JADE);
+      if (dr.explanationVi) w.para(`Giải thích: ${dr.explanationVi}`, 9, false, 8);
+      w.gap(3);
+    });
   }
 
   return doc.save();

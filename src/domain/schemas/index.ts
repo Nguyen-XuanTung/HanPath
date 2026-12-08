@@ -72,6 +72,29 @@ export const VocabMeaningEntrySchema = z.object({
 });
 export type VocabMeaningEntry = z.infer<typeof VocabMeaningEntrySchema>;
 
+export const CompoundAnalysisPartSchema = z.object({
+  segment: z.string().min(1),
+  pinyin: z.string().default(""),
+  meaningVi: z.string().min(1),
+  roleVi: z.string().optional()
+});
+
+export const VocabExtendedExampleSchema = ExampleSentenceSchema.extend({
+  kind: z.enum(["simple", "conversational", "extended"]).default("simple"),
+  isExtendedKnowledge: z.boolean().optional(),
+  vocabNotes: z
+    .array(
+      z.object({
+        word: z.string().min(1),
+        pinyin: z.string().min(1),
+        vi: z.string().min(1),
+        wordHskLevel: HskLevelSchema.optional()
+      })
+    )
+    .optional()
+});
+export type VocabExtendedExample = z.infer<typeof VocabExtendedExampleSchema>;
+
 export const VocabEntrySchema = z.object({
   id: z.string().min(1),
   syllabusNumber: z.number().int().positive().optional(),
@@ -102,9 +125,56 @@ export const VocabEntrySchema = z.object({
   assetId: z.string().optional(),
   assetPath: z.string().optional(),
   visualCategory: z.string().optional(),
+  lessonId: z.string().optional(),
+  curriculumSource: z
+    .enum(["hsk_core", "communicative_supplement", "discovery", "personal"])
+    .optional(),
+  compoundAnalysis: z
+    .object({
+      kind: z.enum([
+        "compositional",
+        "semi_compositional",
+        "idiomatic",
+        "loanword",
+        "reduplication",
+        "single_char"
+      ]),
+      summaryVi: z.string().min(1),
+      parts: z.array(CompoundAnalysisPartSchema).default([])
+    })
+    .optional(),
+  memoryTipVi: z.string().optional(),
+  usageDetails: z
+    .object({
+      measureWords: z.array(z.string()).default([]),
+      sentencePositionVi: z.string().optional(),
+      nuanceVi: z.string().optional(),
+      spokenVsWrittenVi: z.string().optional()
+    })
+    .optional(),
+  collocationItems: z.array(AnnotatedSentenceSchema).optional(),
+  examples: z.array(VocabExtendedExampleSchema).optional(),
+  wordFamilyIds: z.array(z.string()).optional(),
+  confusableVocabIds: z.array(z.string()).optional(),
+  relatedGrammarIds: z.array(z.string()).optional(),
   provenance: ProvenanceSchema
 });
 export type VocabEntry = z.infer<typeof VocabEntrySchema>;
+
+export const HanziComponentSchema = z.object({
+  char: z.string().min(1),
+  role: z.enum(["radical", "semantic", "phonetic", "structural", "unknown"]),
+  meaningVi: z.string().default(""),
+  pinyin: z.string().optional(),
+  noteVi: z.string().optional()
+});
+
+export const HanziConfusableDetailSchema = z.object({
+  char: z.string().length(1),
+  pinyin: z.string().min(1),
+  viMeaning: z.string().min(1),
+  diffVi: z.string().min(1)
+});
 
 export const HanziEntrySchema = z.object({
   char: z.string().length(1),
@@ -125,9 +195,104 @@ export const HanziEntrySchema = z.object({
   pedagogicalMnemonic: z.string().default(""),
   vocabIds: z.array(z.string()).default([]),
   confusableChars: z.array(z.string()).default([]),
+  structureType: z
+    .enum([
+      "left_right",
+      "top_bottom",
+      "left_mid_right",
+      "top_mid_bottom",
+      "full_enclosure",
+      "top_left_enclosure",
+      "bottom_left_enclosure",
+      "top_enclosure",
+      "bottom_enclosure",
+      "left_enclosure",
+      "overlay",
+      "single"
+    ])
+    .optional(),
+  components: z.array(HanziComponentSchema).optional(),
+  etymologyNoteVi: z.string().nullable().optional(),
+  etymologyConfidence: z
+    .enum(["verified_source", "modern_structure_only", "uncertain"])
+    .optional(),
+  mnemonicKind: z
+    .enum(["visual_story", "component_association", "phonetic_bridge", "none"])
+    .optional(),
+  modernSenseNoteVi: z.string().optional(),
+  phoneticFamilyId: z.string().nullable().optional(),
+  semanticFamilyId: z.string().nullable().optional(),
+  relatedChars: z.array(z.string()).optional(),
+  confusableDetails: z.array(HanziConfusableDetailSchema).optional(),
+  illustrationPath: z.string().optional(),
+  illustrationKind: z.string().optional(),
   provenance: ProvenanceSchema
 });
 export type HanziEntry = z.infer<typeof HanziEntrySchema>;
+
+export const ComponentFamilySchema = z.object({
+  id: z.string().min(1),
+  component: z.string().min(1),
+  familyKind: z.enum(["phonetic", "semantic"]),
+  basePinyin: z.string().default(""),
+  coreMeaningVi: z.string().min(1),
+  explanationVi: z.string().min(1),
+  cautionVi: z.string().min(1),
+  members: z
+    .array(
+      z.object({
+        char: z.string().length(1),
+        pinyin: z.string().min(1),
+        viMeaning: z.string().min(1),
+        hskLevel: HskLevelSchema,
+        otherComponent: z.string().default(""),
+        otherComponentRoleVi: z.string().default(""),
+        sampleWordZh: z.string().min(1),
+        sampleWordPinyin: z.string().min(1),
+        sampleWordVi: z.string().min(1)
+      })
+    )
+    .min(2),
+  contrastTipsVi: z.array(z.string()).default([]),
+  provenance: ProvenanceSchema
+});
+export type ComponentFamily = z.infer<typeof ComponentFamilySchema>;
+
+export const WordFamilySchema = z.object({
+  id: z.string().min(1),
+  anchor: z.string().min(1),
+  anchorPinyin: z.string().default(""),
+  anchorMeaningVi: z.string().min(1),
+  familyType: z.enum(["shared_morpheme", "semantic_field"]),
+  summaryVi: z.string().min(1),
+  cautionVi: z.string().min(1),
+  members: z
+    .array(
+      z.object({
+        vocabId: z.string().min(1),
+        simplified: z.string().min(1),
+        pinyin: z.string().min(1),
+        viMeaning: z.string().min(1),
+        hskLevel: HskLevelSchema,
+        relationType: z.enum([
+          "shared_morpheme",
+          "semantic_field",
+          "synonym",
+          "antonym",
+          "homophone",
+          "confusable",
+          "collocation"
+        ]),
+        relationNoteVi: z.string().min(1),
+        sampleZh: z.string().optional(),
+        samplePinyin: z.string().optional(),
+        sampleVi: z.string().optional()
+      })
+    )
+    .min(2),
+  provenance: ProvenanceSchema
+});
+export type WordFamily = z.infer<typeof WordFamilySchema>;
 
 export const StrokeCharDataSchema = z.object({
   strokes: z.array(z.string()).min(1),
@@ -623,6 +788,12 @@ export const LessonSchema = z.object({
   topicId: z.string().min(1),
   titleVi: z.string().min(1),
   titleZh: z.string().min(1),
+  unitKind: z.enum(["core", "cumulative_review", "level_bridge"]).optional(),
+  titlePinyin: z.string().optional(),
+  topicLabelVi: z.string().optional(),
+  situationVi: z.string().optional(),
+  estimatedMinutes: z.number().int().positive().optional(),
+  coveredLessonIds: z.array(z.string()).optional(),
   objectivesVi: z.array(z.string()).min(1),
   prerequisites: z.array(z.string()).default([]),
   newVocabIds: z.array(z.string()).default([]),
@@ -654,6 +825,7 @@ export const LessonSchema = z.object({
   guidedDrills: z.array(ExerciseItemSchema).min(1),
   independentDrills: z.array(ExerciseItemSchema).min(1),
   transferDrills: z.array(ExerciseItemSchema).min(1),
+  contentRevision: z.number().int().positive().optional(),
   provenance: ProvenanceSchema
 });
 export type Lesson = z.infer<typeof LessonSchema>;
@@ -731,6 +903,175 @@ export const ReadingPassageSchema = z.object({
   provenance: ProvenanceSchema
 });
 export type ReadingPassage = z.infer<typeof ReadingPassageSchema>;
+
+export const LessonRichSchema = LessonSchema.extend({
+  grammarNotes: z
+    .array(
+      z.object({
+        grammarId: z.string().min(1),
+        bridgeNoteVi: z.string().min(1),
+        lessonExample: AnnotatedSentenceSchema
+      })
+    )
+    .optional(),
+  practicalPhrases: z
+    .array(
+      z.object({
+        id: z.string().min(1),
+        zh: z.string().min(1),
+        pinyin: z.string().min(1),
+        vi: z.string().min(1),
+        situationVi: z.string().min(1)
+      })
+    )
+    .optional(),
+  dialogues: z
+    .array(
+      z.object({
+        id: z.string().min(1),
+        titleVi: z.string().min(1),
+        contextVi: z.string().min(1),
+        roles: z.array(z.string()).min(2),
+        lines: z
+          .array(
+            z.object({
+              speaker: z.string().min(1),
+              zh: z.string().min(1),
+              pinyin: z.string().min(1),
+              vi: z.string().min(1)
+            })
+          )
+          .min(2),
+        variationsVi: z.array(z.string()).optional()
+      })
+    )
+    .optional(),
+  listeningSection: z
+    .object({
+      audioType: z.enum(["tts", "human"]).default("tts"),
+      items: z
+        .array(
+          z.object({
+            id: z.string().min(1),
+            kind: z.enum(["word", "sentence", "dialogue_check", "picture_match"]),
+            promptVi: z.string().min(1),
+            audioTextZh: z.string().min(1),
+            audioPinyin: z.string().min(1),
+            audioVi: z.string().min(1),
+            options: z.array(z.string()).min(2),
+            optionsMeta: z.array(AnnotatedOptionSchema).optional(),
+            correctIndex: z.number().int().nonnegative(),
+            explanationVi: z.string().min(1),
+            toneSandhiNoteVi: z.string().optional()
+          })
+        )
+        .min(1)
+    })
+    .optional(),
+  speakingSection: z
+    .object({
+      prompts: z
+        .array(
+          z.object({
+            id: z.string().min(1),
+            zh: z.string().min(1),
+            pinyin: z.string().min(1),
+            vi: z.string().min(1),
+            isAdvanced: z.boolean().default(false),
+            keywordHints: z.array(
+              z.object({
+                zh: z.string().min(1),
+                pinyin: z.string().min(1),
+                vi: z.string().min(1)
+              })
+            ),
+            simpleModel: AnnotatedSentenceSchema,
+            extendedModel: AnnotatedSentenceSchema.optional(),
+            sentenceFrameZh: z.string().min(1),
+            sentenceFramePinyin: z.string().min(1),
+            sentenceFrameVi: z.string().min(1),
+            personalizeHintVi: z.string().min(1)
+          })
+        )
+        .min(1)
+    })
+    .optional(),
+  readingSection: z
+    .object({
+      id: z.string().min(1),
+      genre: ReadingGenreSchema,
+      titleZh: z.string().min(1),
+      titlePinyin: z.string().min(1),
+      titleVi: z.string().min(1),
+      charCount: z.number().int().positive(),
+      sentences: z
+        .array(
+          z.object({
+            index: z.number().int().nonnegative(),
+            zh: z.string().min(1),
+            pinyin: z.string().min(1),
+            vi: z.string().min(1),
+            chunks: z.array(z.string()).min(1),
+            simpleZhGloss: z.string().optional()
+          })
+        )
+        .min(1),
+      keyPhrases: z.array(AnnotatedSentenceSchema).default([]),
+      supplementVocabNotes: z
+        .array(
+          z.object({
+            word: z.string().min(1),
+            pinyin: z.string().min(1),
+            vi: z.string().min(1),
+            wordHskLevel: HskLevelSchema.optional()
+          })
+        )
+        .default([]),
+      grammarInContext: z
+        .array(
+          z.object({
+            grammarId: z.string().min(1),
+            pattern: z.string().min(1),
+            sentenceIndex: z.number().int().nonnegative(),
+            noteVi: z.string().min(1)
+          })
+        )
+        .default([]),
+      questions: z.array(ReadingQuestionSchema).min(1),
+      retellPromptVi: z.string().min(1)
+    })
+    .optional(),
+  writingSection: z
+    .object({
+      tasks: z
+        .array(
+          z.object({
+            id: z.string().min(1),
+            kind: z.enum([
+              "make_sentence",
+              "contrast_usage",
+              "short_paragraph",
+              "experience",
+              "opinion",
+              "summary",
+              "argument"
+            ]),
+            promptVi: z.string().min(1),
+            targetWords: z.array(z.string()).default([]),
+            targetGrammarIds: z.array(z.string()).default([]),
+            minChars: z.number().int().nonnegative().default(5),
+            maxChars: z.number().int().positive().default(300),
+            sampleAnswers: z.array(AnnotatedSentenceSchema).min(1),
+            acceptedPatterns: z.array(z.string()).default([]),
+            rubricHintsVi: z.array(z.string()).default([]),
+            geminiUltraPromptVi: z.string().min(1)
+          })
+        )
+        .min(1)
+    })
+    .optional()
+});
+export type LessonRich = z.infer<typeof LessonRichSchema>;
 
 export const WritingTaskTypeSchema = z.enum([
   "char_copy",

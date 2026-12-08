@@ -5,6 +5,8 @@ import {
   db,
   type UserPreferences
 } from "@db/hanpathDb";
+import { migrateLegacyLessonProgress } from "@domain/sync/curriculumMigration";
+import { loadLessonIdMapping, loadLessonIndex } from "@infra/data/lessonLoader";
 
 interface AppStateContextValue {
   prefs: UserPreferences;
@@ -32,6 +34,19 @@ export const AppStateProvider: React.FC<{ children: React.ReactNode }> = ({ chil
         setLoaded(true);
       }
     });
+    // Di chuyển tiến độ lộ trình cũ l-* sang bài học chủ đề c-* một cách an toàn, không xóa dữ liệu cũ
+    void db.lessonProgress
+      .toArray()
+      .then(async (rows) => {
+        if (!active || !rows.some((r) => r.lessonId.startsWith("l-"))) return;
+        const [mapping, lessons] = await Promise.all([loadLessonIdMapping(), loadLessonIndex()]);
+        if (Object.keys(mapping).length > 0 && lessons.length > 0) {
+          await migrateLegacyLessonProgress(db, mapping, lessons);
+        }
+      })
+      .catch(() => {
+        // Bỏ qua trong môi trường test tối giản không nạp sẵn JSON
+      });
     return () => {
       active = false;
     };

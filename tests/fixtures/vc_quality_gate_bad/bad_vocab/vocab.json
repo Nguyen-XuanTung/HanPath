@@ -1,0 +1,18 @@
+[
+  {
+    "id": "v-bad-1",
+    "hskLevel": 1,
+    "simplified": "喜欢",
+    "traditional": "喜歡",
+    "pinyinDisplay": "xǐhuan",
+    "viMeaning": "thích",
+    "collocations": ["喜欢喝茶"],
+    "compoundAnalysis": { "kind": "compositional", "summaryVi": "vui thích" },
+    "examples": [
+      { "id": "e1", "zh": "我喜欢看书。", "pinyin": "Wǒ xǐhuan kàn shū.", "vi": "Tôi thích đọc sách.", "kind": "simple" },
+      { "id": "e2", "zh": "你喜欢看书。", "pinyin": "Nǐ xǐhuan kàn shū.", "vi": "Bạn thích đọc sách.", "kind": "conversational" },
+      { "id": "e3", "zh": "他每天喝茶。", "pinyin": "Tā měitiān hē chá.", "vi": "Anh ấy uống trà mỗi ngày.", "kind": "extended" }
+    ],
+    "provenance": { "sourceId": "hanpath", "sourceVersion": "1", "verificationStatus": "human_reviewed" }
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "char": "妈",
+    "traditional": "媽",
+    "recognitionLevel": 1,
+    "writingLevel": 2,
+    "pinyin": ["mā"],
+    "viMeaning": "mẹ",
+    "radical": "女",
+    "radicalMeaningVi": "",
+    "strokeCount": 6,
+    "decomposition": "⿰女马",
+    "structureType": "left_right",
+    "components": [],
+    "etymologyConfidence": "verified_source",
+    "mnemonicKind": "component_association",
+    "pedagogicalMnemonic": "Nhóm âm 马: ghép với bộ 女 để phân biệt nghĩa.",
+    "provenance": { "sourceId": "hanpath", "sourceVersion": "1", "verificationStatus": "human_reviewed" }
+  }
+]

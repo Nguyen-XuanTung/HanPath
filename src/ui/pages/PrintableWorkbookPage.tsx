@@ -1,27 +1,37 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { Download, Printer } from "lucide-react";
-import { db } from "@db/hanpathDb";
+import { db, type PersonalVocabRecord } from "@db/hanpathDb";
 import type {
   ConfusableGroup,
   ErrorEntry,
+  GrammarPoint,
   HanziEntry,
   HskLevel,
+  LessonRich,
   ReadingPassage,
   TranslationItem,
   VocabEntry
 } from "@domain/schemas";
 import {
+  HANDBOOK_EXPORT_MODES,
   WORKSHEET_TYPES,
   buildWorkbookItems,
   generateDuplexWorkbookPdf,
+  generateLessonHandbookPdf,
+  type HandbookExportMode,
   type WorksheetType
 } from "@domain/workbook/pdfWorkbookGenerator";
+import { loadGrammarIndex } from "@infra/data/grammarLoader";
+import { loadRichLessonsForLevel } from "@infra/data/lessonLoader";
+import { loadVocabForLevel } from "@infra/data/vocabLoader";
 import { Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
 import { useAppState } from "@ui/context/AppStateContext";
 
 export const PrintableWorkbookPage: React.FC = () => {
   const { prefs } = useAppState();
+  const [exportTab, setExportTab] = useState<"worksheet" | "handbook">("worksheet");
   const [worksheetType, setWorksheetType] = useState<WorksheetType>("hanzi_writing");
+  const [handbookMode, setHandbookMode] = useState<HandbookExportMode>("lesson_full");
   const [hskLevel, setHskLevel] = useState<HskLevel>(prefs.currentEstimatedLevel);
   const [itemCount, setItemCount] = useState<number>(10);
   const [learnerTag, setLearnerTag] = useState("");
@@ -34,13 +44,15 @@ export const PrintableWorkbookPage: React.FC = () => {
   const [translations, setTranslations] = useState<TranslationItem[]>([]);
   const [readings, setReadings] = useState<ReadingPassage[]>([]);
   const [errors, setErrors] = useState<ErrorEntry[]>([]);
+  const [levelLessons, setLevelLessons] = useState<LessonRich[]>([]);
+  const [selectedLessonId, setSelectedLessonId] = useState<string>("");
+  const [grammarList, setGrammarList] = useState<GrammarPoint[]>([]);
+  const [personalVocab, setPersonalVocab] = useState<PersonalVocabRecord[]>([]);
 
   useEffect(() => {
     let active = true;
     void Promise.all([
-      fetch("/data/vocab/hsk-all.json")
-        .then((r) => (r.ok ? (r.json() as Promise<VocabEntry[]>) : []))
-        .catch(() => [] as VocabEntry[]),
+      loadVocabForLevel(hskLevel),
       fetch("/data/hanzi/hsk-all.json")
         .then((r) => (r.ok ? (r.json() as Promise<HanziEntry[]>) : []))
         .catch(() => [] as HanziEntry[]),
@@ -53,8 +65,11 @@ export const PrintableWorkbookPage: React.FC = () => {
       fetch("/data/readings.json")
         .then((r) => (r.ok ? (r.json() as Promise<ReadingPassage[]>) : []))
         .catch(() => [] as ReadingPassage[]),
-      db.errors.where("status").notEqual("resolved").toArray()
-    ]).then(([v, h, c, t, r, e]) => {
+      db.errors.where("status").notEqual("resolved").toArray(),
+      loadRichLessonsForLevel(hskLevel),
+      loadGrammarIndex().catch(() => [] as GrammarPoint[]),
+      db.personalVocab.toArray()
+    ]).then(([v, h, c, t, r, e, ls, gr, pv]) => {
       if (!active) return;
       setVocabList(v);
       setHanziList(h);
@@ -62,11 +77,15 @@ export const PrintableWorkbookPage: React.FC = () => {
       setTranslations(t);
       setReadings(r);
       setErrors(e);
+      setLevelLessons(ls);
+      if (ls.length > 0) setSelectedLessonId(ls[0]!.id);
+      setGrammarList(gr);
+      setPersonalVocab(pv);
     });
     return () => {
       active = false;
     };
-  }, []);
+  }, [hskLevel]);
 
   const previewItems = useMemo(
     () =>
@@ -132,23 +151,146 @@ export const PrintableWorkbookPage: React.FC = () => {
     }
   };
 
+  const handleDownloadHandbookPdf = async () => {
+    setGenerating(true);
+    setStatusMessage("Đang tạo cẩm nang bài học A4 từ dữ liệu cục bộ...");
+    try {
+      const [cjkBuf, regBuf, boldBuf] = await Promise.all([
+        fetch("/fonts/LXGWWenKai-HSK.ttf").then((r) => r.arrayBuffer()),
+        fetch("/fonts/NotoSans-Static-Regular.ttf").then((r) => r.arrayBuffer()),
+        fetch("/fonts/NotoSans-Static-Bold.ttf").then((r) => r.arrayBuffer())
+      ]);
+      const chosenLesson = levelLessons.find((l) => l.id === selectedLessonId) ?? levelLessons[0];
+      const pdfBytes = await generateLessonHandbookPdf({
+        mode: handbookMode,
+        hskLevel,
+        lesson: chosenLesson,
+        lessonsInLevel: levelLessons,
+        vocabList,
+        hanziList,
+        grammarList,
+        personalVocab,
+        learnerTag: learnerTag.trim() || undefined,
+        fonts: {
+          cjkFontBytes: new Uint8Array(cjkBuf),
+          latinRegularBytes: new Uint8Array(regBuf),
+          latinBoldBytes: new Uint8Array(boldBuf)
+        }
+      });
+      const blob = new Blob([new Uint8Array(pdfBytes)], { type: "application/pdf" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `hanpath-handbook-hsk${hskLevel}-${handbookMode}.pdf`;
+      a.click();
+      URL.revokeObjectURL(url);
+      setStatusMessage("Đã xuất xong Cẩm nang A4 dễ in.");
+    } catch (err) {
+      setStatusMessage(err instanceof Error ? err.message : "Không thể xuất Cẩm nang PDF.");
+    } finally {
+      setGenerating(false);
+    }
+  };
+
   return (
     <div className="space-y-6">
       <PageHeader
-        title="Xuất bài tập in khổ A4 hai mặt"
-        subtitle="Thiết kế riêng cho in hai mặt lật cạnh dài: mọi trang lẻ là đề bài và ô chữ điền (không lộ đáp án), mọi trang chẵn kế tiếp là đáp án và giải thích."
+        title="Xuất cẩm nang và bài tập A4"
+        subtitle="Tạo tại chỗ PDF A4 cho từng bài học (đầy đủ hoặc ôn nhanh), phiếu bài tập hai mặt (đề mặt trước, đáp án mặt sau), cẩm nang cấp HSK và danh sách từ khó nhớ."
         actions={
           <div className="flex flex-wrap items-center gap-2">
-            <Badge tone="jade">12 dạng bài tập in</Badge>
+            <Button
+              size="sm"
+              variant={exportTab === "worksheet" ? "primary" : "secondary"}
+              onClick={() => setExportTab("worksheet")}
+            >
+              Phiếu bài tập 2 mặt (12 dạng)
+            </Button>
+            <Button
+              size="sm"
+              variant={exportTab === "handbook" ? "primary" : "secondary"}
+              onClick={() => setExportTab("handbook")}
+            >
+              Cẩm nang bài học & cấp HSK
+            </Button>
             <a
               href="/grammar?tab=export"
               className="rounded-lg border border-[var(--brand-jade)]/45 bg-[var(--brand-jade-soft)]/30 px-2.5 py-1 text-xs font-semibold text-[var(--brand-jade)]"
             >
-              Xuất Cẩm nang Ngữ pháp A4
+              Cẩm nang Ngữ pháp A4
             </a>
           </div>
         }
       />
+
+      {exportTab === "handbook" && (
+        <Card className="space-y-4">
+          <h2 className="text-base font-semibold">Xuất Cẩm nang học tập theo bài hoặc cấp độ</h2>
+          <div className="grid gap-3 md:grid-cols-3">
+            <div>
+              <label htmlFor="hb-mode" className="text-xs font-medium text-[var(--text-secondary)]">
+                Loại cẩm nang
+              </label>
+              <select
+                id="hb-mode"
+                value={handbookMode}
+                onChange={(e) => setHandbookMode(e.target.value as HandbookExportMode)}
+                className="mt-1 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-2 text-xs"
+              >
+                {HANDBOOK_EXPORT_MODES.map((m) => (
+                  <option key={m.id} value={m.id}>
+                    {m.labelVi}
+                  </option>
+                ))}
+              </select>
+            </div>
+            <div>
+              <label htmlFor="hb-level" className="text-xs font-medium text-[var(--text-secondary)]">
+                Cấp độ HSK
+              </label>
+              <select
+                id="hb-level"
+                value={hskLevel}
+                onChange={(e) => setHskLevel(Number(e.target.value) as HskLevel)}
+                className="mt-1 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-2 text-xs"
+              >
+                {[1, 2, 3, 4, 5, 6].map((lv) => (
+                  <option key={lv} value={lv}>
+                    HSK {lv}
+                  </option>
+                ))}
+              </select>
+            </div>
+            <div>
+              <label htmlFor="hb-lesson" className="text-xs font-medium text-[var(--text-secondary)]">
+                Bài học (nếu xuất theo bài)
+              </label>
+              <select
+                id="hb-lesson"
+                value={selectedLessonId}
+                onChange={(e) => setSelectedLessonId(e.target.value)}
+                disabled={handbookMode === "level_handbook" || handbookMode === "personal_hard_vocab"}
+                className="mt-1 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-2 text-xs disabled:opacity-50"
+              >
+                {levelLessons.map((ls) => (
+                  <option key={ls.id} value={ls.id}>
+                    {ls.order}. {ls.titleVi} ({ls.titleZh})
+                  </option>
+                ))}
+              </select>
+            </div>
+          </div>
+          <div className="flex flex-wrap items-center gap-3">
+            <Button disabled={generating} onClick={() => void handleDownloadHandbookPdf()}>
+              <Download className="h-4 w-4" />
+              {generating ? "Đang tạo cẩm nang PDF..." : "Tải Cẩm nang A4 PDF"}
+            </Button>
+            {statusMessage && <p className="text-xs text-[var(--brand-jade)]">{statusMessage}</p>}
+          </div>
+        </Card>
+      )}
+
+      {exportTab === "worksheet" && (
 
       <div className="grid gap-6 lg:grid-cols-[380px_1fr]">
         <Card className="h-fit space-y-4">
@@ -283,6 +425,7 @@ export const PrintableWorkbookPage: React.FC = () => {
           </div>
         </Card>
       </div>
+      )}
     </div>
   );
 };

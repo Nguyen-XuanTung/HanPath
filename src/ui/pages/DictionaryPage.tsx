@@ -7,6 +7,7 @@ import { lookupWordGrammarUsages } from "@domain/grammar/grammarContextDetector"
 import { normalizePinyinQuery, numberedSyllableToMarked } from "@domain/pinyin/pinyinEngine";
 import { ChineseSegmenter, isCjk } from "@domain/segmentation/segmenter";
 import { loadGrammarWordUsageIndex } from "@infra/data/grammarLoader";
+import { loadVocabById } from "@infra/data/vocabLoader";
 import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
 import type { GrammarWordUsageEntry, HanziEntry, HskLevel, VocabEntry } from "@domain/schemas";
 
@@ -57,12 +58,30 @@ export const DictionaryPage: React.FC = () => {
       setExtDict(ext);
       setCustomWords(cust);
       setWordUsageIndex(wu);
-      if (v[0]) setSelectedWord(v[0]);
+      if (v[0]) {
+        setSelectedWord(v[0]);
+        void loadVocabById(v[0].id, v[0].hskLevel).then((rich) => {
+          if (active && rich) setSelectedWord(rich);
+        });
+      }
     });
     return () => {
       active = false;
     };
   }, []);
+
+  useEffect(() => {
+    if (!selectedWord || selectedWord.compoundAnalysis) return;
+    let active = true;
+    void loadVocabById(selectedWord.id, selectedWord.hskLevel).then((rich) => {
+      if (active && rich) {
+        setSelectedWord((cur) => (cur?.id === rich.id ? rich : cur));
+      }
+    });
+    return () => {
+      active = false;
+    };
+  }, [selectedWord?.id, selectedWord?.hskLevel, selectedWord?.compoundAnalysis]);
 
   const vocabBySimp = useMemo(() => {
     const map = new Map<string, VocabEntry[]>();
@@ -445,6 +464,18 @@ export const DictionaryPage: React.FC = () => {
                   </div>
                 )}
 
+                {selectedWord.compoundAnalysis && (
+                  <div className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 text-xs">
+                    <p className="font-semibold text-[var(--text-primary)]">Cấu tạo từ ghép</p>
+                    <p className="mt-1 text-[var(--text-secondary)]">{selectedWord.compoundAnalysis.summaryVi}</p>
+                    {selectedWord.memoryTipVi && (
+                      <p className="mt-1 text-amber-700 dark:text-amber-300">
+                        Mẹo nhớ: {selectedWord.memoryTipVi}
+                      </p>
+                    )}
+                  </div>
+                )}
+
                 {selectedWord.hanViet && (
                   <div className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 text-xs">
                     <p className="font-medium text-[var(--text-primary)]">
@@ -460,11 +491,21 @@ export const DictionaryPage: React.FC = () => {
                   </div>
                 )}
 
-                <div className="text-xs text-[var(--text-muted)]">
-                  Chữ cấu thành:{" "}
-                  <span className="font-hanzi text-sm text-[var(--text-primary)]">
-                    {selectedWord.componentChars.join(" · ")}
+                <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--text-muted)]">
+                  <span>
+                    Chữ cấu thành:{" "}
+                    <span className="font-hanzi text-sm text-[var(--text-primary)]">
+                      {selectedWord.componentChars.join(" · ")}
+                    </span>
                   </span>
+                  {selectedWord.lessonId && (
+                    <Link
+                      to={`/lessons/${selectedWord.lessonId}`}
+                      className="font-medium text-[var(--brand-jade)] hover:underline"
+                    >
+                      Mở bài học {selectedWord.lessonId}
+                    </Link>
+                  )}
                 </div>
 
                 <div className="border-t border-[var(--border-subtle)] pt-2 text-[11px] text-[var(--text-muted)]">

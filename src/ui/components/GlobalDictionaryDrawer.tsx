@@ -24,6 +24,7 @@ export const GlobalDictionaryDrawer: React.FC = () => {
   const [query, setQuery] = useState("");
   const [kindFilter, setKindFilter] = useState<SearchFilterTab>("all");
   const [vocabPool, setVocabPool] = useState<VocabEntry[]>([]);
+  const [hydratedById, setHydratedById] = useState<Record<string, VocabEntry>>({});
   const [coreIndex, setCoreIndex] = useState<SearchIndexItem[]>([]);
   const [mediaIndex, setMediaIndex] = useState<SearchIndexItem[]>([]);
   const [wordUsageIndex, setWordUsageIndex] = useState<GrammarWordUsageEntry[]>([]);
@@ -45,7 +46,13 @@ export const GlobalDictionaryDrawer: React.FC = () => {
       loadGrammarWordUsageIndex().catch(() => [] as GrammarWordUsageEntry[])
     ]).then(([levelVocab, core, media, wordUsages]) => {
       if (!active) return;
-      if (levelVocab.length > 0) setVocabPool(levelVocab);
+      if (levelVocab.length > 0) {
+        setVocabPool(levelVocab);
+        setHydratedById((prev) => ({
+          ...prev,
+          ...Object.fromEntries(levelVocab.map((v) => [v.id, v]))
+        }));
+      }
       setCoreIndex(core);
       setMediaIndex(media);
       setWordUsageIndex(wordUsages);
@@ -94,6 +101,31 @@ export const GlobalDictionaryDrawer: React.FC = () => {
       }),
     [query, combinedItems, kindFilter, prefs.currentEstimatedLevel]
   );
+
+  useEffect(() => {
+    if (!dictOpen || matches.length === 0) return;
+    const neededLevels = new Set<1 | 2 | 3 | 4 | 5 | 6>();
+    for (const m of matches) {
+      if (m.kind === "vocab" && !hydratedById[m.id]?.compoundAnalysis && m.hsk >= 1 && m.hsk <= 6) {
+        neededLevels.add(m.hsk as 1 | 2 | 3 | 4 | 5 | 6);
+      }
+    }
+    if (neededLevels.size === 0) return;
+    let active = true;
+    void Promise.all(Array.from(neededLevels).map((lv) => loadVocabForLevel(lv))).then((shards) => {
+      if (!active) return;
+      const merged: Record<string, VocabEntry> = {};
+      for (const list of shards) {
+        for (const v of list) merged[v.id] = v;
+      }
+      if (Object.keys(merged).length > 0) {
+        setHydratedById((prev) => ({ ...prev, ...merged }));
+      }
+    });
+    return () => {
+      active = false;
+    };
+  }, [dictOpen, matches, hydratedById]);
 
   const wordGrammarUsages = useMemo(() => {
     const q = query.trim();
@@ -243,7 +275,7 @@ export const GlobalDictionaryDrawer: React.FC = () => {
             </div>
           )}
           {matches.map((item) => {
-            const vocabObj = item.kind === "vocab" ? vocabById.get(item.id) : undefined;
+            const vocabObj = item.kind === "vocab" ? (hydratedById[item.id] ?? vocabById.get(item.id)) : undefined;
             const headword = vocabObj
               ? prefs.scriptVariant === "traditional"
                 ? vocabObj.traditional
@@ -274,6 +306,16 @@ export const GlobalDictionaryDrawer: React.FC = () => {
                       <PinyinText pinyin={vocabObj ? vocabObj.pinyinDisplay : item.py} className="mt-0.5 block text-xs font-semibold" />
                     )}
                     <p className="mt-1 text-xs text-[var(--text-secondary)]">{item.sub}</p>
+                    {vocabObj?.compoundAnalysis?.summaryVi && (
+                      <p className="mt-0.5 text-[11px] text-[var(--text-secondary)]">
+                        Ghép từ: {vocabObj.compoundAnalysis.summaryVi}
+                      </p>
+                    )}
+                    {vocabObj?.memoryTipVi && (
+                      <p className="mt-0.5 text-[11px] text-amber-700 dark:text-amber-300">
+                        Mẹo nhớ: {vocabObj.memoryTipVi}
+                      </p>
+                    )}
                     {vocabObj?.hanViet && (
                       <p className="mt-0.5 text-[11px] text-[var(--text-muted)]">
                         Hán Việt: {vocabObj.hanViet}
