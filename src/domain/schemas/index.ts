@@ -136,6 +136,43 @@ export const StrokeCharDataSchema = z.object({
 });
 export type StrokeCharData = z.infer<typeof StrokeCharDataSchema>;
 
+export const GrammarFunctionalGroupSchema = z.enum([
+  "word_order",
+  "pronouns_questions",
+  "numbers_measure",
+  "time_frequency",
+  "degree",
+  "negation",
+  "particles",
+  "modal_verbs",
+  "comparison",
+  "complements",
+  "special_sentences",
+  "clause_relations",
+  "phrases_register"
+]);
+export type GrammarFunctionalGroup = z.infer<typeof GrammarFunctionalGroupSchema>;
+
+export const GRAMMAR_FUNCTIONAL_GROUPS: Array<{
+  id: GrammarFunctionalGroup;
+  labelVi: string;
+  descriptionVi: string;
+}> = [
+  { id: "word_order", labelVi: "Trật tự từ", descriptionVi: "Vị trí chủ ngữ, thời gian, địa điểm, trạng ngữ, định ngữ và câu chủ đề" },
+  { id: "pronouns_questions", labelVi: "Đại từ và từ nghi vấn", descriptionVi: "Đại từ nhân xưng, chỉ định, câu hỏi và cách dùng phi nghi vấn" },
+  { id: "numbers_measure", labelVi: "Số lượng và lượng từ", descriptionVi: "二 và 两, lượng từ cốt lõi, 每, 都, số lượng ước chừng" },
+  { id: "time_frequency", labelVi: "Thời gian và tần suất", descriptionVi: "已经, 正在, 刚, 刚才, 一直, 总是, 经常, 就, 才, 又, 再, 还" },
+  { id: "degree", labelVi: "Mức độ", descriptionVi: "很, 太, 非常, 特别, 稍微, 有点儿, 一点儿, 极了, 死了, 越来越" },
+  { id: "negation", labelVi: "Phủ định", descriptionVi: "不, 没, 没有, 别, 不要, 不再, 从来不, 还没, 不一定, 不得不" },
+  { id: "particles", labelVi: "Trợ từ", descriptionVi: "的, 地, 得, 了, 着, 过 và trợ từ ngữ khí 吗, 呢, 吧, 啊, 嘛" },
+  { id: "modal_verbs", labelVi: "Động từ năng nguyện", descriptionVi: "会, 能, 可以, 要, 想, 应该, 必须, 得(děi), 愿意, 敢, 可能" },
+  { id: "comparison", labelVi: "So sánh", descriptionVi: "比, 没有, 不如, 跟……一样, 差不多, 越……越" },
+  { id: "complements", labelVi: "Bổ ngữ", descriptionVi: "Kết quả, xu hướng, khả năng, mức độ, thời lượng, số lần, trạng thái" },
+  { id: "special_sentences", labelVi: "Các kiểu câu đặc biệt", descriptionVi: "把, 被, 是……的, tồn hiện, liên động, kiêm ngữ, 有, 让, 叫, 给, 对" },
+  { id: "clause_relations", labelVi: "Quan hệ giữa các mệnh đề", descriptionVi: "Nhân quả, chuyển ngoặt, điều kiện, nhượng bộ, song song, mục đích" },
+  { id: "phrases_register", labelVi: "Cụm từ cố định và cấu trúc biểu đạt", descriptionVi: "Kết hợp từ, cụm cố định và cấu trúc văn phong nói/viết" }
+];
+
 export const GrammarComparisonSchema = z.object({
   targetPattern: z.string(),
   differenceVi: z.string(),
@@ -150,15 +187,30 @@ export const GrammarComparisonSchema = z.object({
 export const GrammarPointSchema = z.object({
   id: z.string().min(1),
   hskLevel: HskLevelSchema,
+  introLevel: HskLevelSchema.optional(),
+  extendedLevels: z.array(HskLevelSchema).default([]),
+  legacyHsk2Level: z.number().int().min(1).max(6).nullable().default(null),
+  syllabusStandard: z.enum(["hsk-3.0-2025-11", "hanpath_estimated", "hsk-2.0-2012"]).default("hsk-3.0-2025-11"),
+  syllabusNoteVi: z.string().default(""),
+  functionalGroup: GrammarFunctionalGroupSchema.optional(),
+  functionalGroupLabelVi: z.string().default(""),
   category: z.string().min(1),
   subcategory: z.string().default(""),
+  hanziHeadword: z.string().default(""),
+  pinyin: z.string().default(""),
   title: z.string().min(1),
   pattern: z.string().min(1),
   prerequisites: z.array(z.string()).default([]),
+  parentSyllabusIds: z.array(z.string()).default([]),
+  childGrammarIds: z.array(z.string()).default([]),
+  comparisonIds: z.array(z.string()).default([]),
+  thinkInChineseIds: z.array(z.string()).default([]),
+  keywords: z.array(z.string()).default([]),
   simpleMeaningVi: z.string().min(1),
   whenToUseVi: z.string().min(1),
   whenNotToUseVi: z.string().min(1),
   structureFormula: z.string().min(1),
+  quickMemoryVi: z.array(z.string()).default([]),
   easyExamples: z.array(ExampleSentenceSchema).min(1),
   advancedExamples: z.array(ExampleSentenceSchema).default([]),
   commonErrors: z
@@ -176,9 +228,311 @@ export const GrammarPointSchema = z.object({
     .default([]),
   vietnameseComparisonVi: z.string().default(""),
   similarStructureComparison: z.array(GrammarComparisonSchema).default([]),
+  usagesCount: z.number().int().nonnegative().default(1),
+  examplesCount: z.number().int().nonnegative().default(1),
+  exercisesCount: z.number().int().nonnegative().default(0),
+  contentRevision: z.number().int().positive().optional(),
   provenance: ProvenanceSchema
 });
 export type GrammarPoint = z.infer<typeof GrammarPointSchema>;
+
+export const GrammarFormulaPartSchema = z.object({
+  text: z.string().min(1),
+  role: z.enum(["fixed", "required", "optional"])
+});
+export type GrammarFormulaPart = z.infer<typeof GrammarFormulaPartSchema>;
+
+export const GrammarFormulaSchema = z.object({
+  id: z.string().min(1),
+  labelVi: z.string().min(1),
+  formulaText: z.string().min(1),
+  parts: z.array(GrammarFormulaPartSchema).min(1),
+  conditionNoteVi: z.string().default("")
+});
+export type GrammarFormula = z.infer<typeof GrammarFormulaSchema>;
+
+export const GrammarExampleRichSchema = z.object({
+  id: z.string().min(1),
+  zh: z.string().min(1),
+  pinyin: z.string().min(1),
+  vi: z.string().min(1),
+  highlightTokens: z.array(z.string()).default([]),
+  sentenceForm: z.enum(["affirmative", "negative", "interrogative", "dialogue", "contrast"]).default("affirmative"),
+  contextVi: z.string().optional(),
+  topicTag: z.string().default("daily_life"),
+  level: HskLevelSchema,
+  register: z.enum(["spoken", "neutral", "written"]).default("neutral"),
+  vocabNotes: z
+    .array(
+      z.object({
+        word: z.string().min(1),
+        pinyin: z.string().min(1),
+        vi: z.string().min(1),
+        wordHskLevel: HskLevelSchema.optional()
+      })
+    )
+    .default([]),
+  audioType: z.enum(["tts", "human"]).default("tts")
+});
+export type GrammarExampleRich = z.infer<typeof GrammarExampleRichSchema>;
+
+export const GrammarUsageSchema = z.object({
+  id: z.string().min(1),
+  usageNumber: z.number().int().positive(),
+  titleVi: z.string().min(1),
+  meaningVi: z.string().min(1),
+  situationVi: z.string().min(1),
+  hskLevel: HskLevelSchema,
+  formula: GrammarFormulaSchema,
+  conditionsVi: z.string().min(1),
+  specialNoteVi: z.string().default(""),
+  examples: z.array(GrammarExampleRichSchema).min(1)
+});
+export type GrammarUsage = z.infer<typeof GrammarUsageSchema>;
+
+export const GrammarDialogueSchema = z.object({
+  id: z.string().min(1),
+  titleVi: z.string().min(1),
+  contextVi: z.string().min(1),
+  hskLevel: HskLevelSchema,
+  lines: z
+    .array(
+      z.object({
+        speaker: z.string().min(1),
+        zh: z.string().min(1),
+        pinyin: z.string().min(1),
+        vi: z.string().min(1),
+        highlightTokens: z.array(z.string()).default([])
+      })
+    )
+    .min(2)
+});
+export type GrammarDialogue = z.infer<typeof GrammarDialogueSchema>;
+
+export const SlotTypeSchema = z.enum([
+  "subject",
+  "verb_phrase",
+  "object",
+  "time",
+  "place",
+  "measure_noun",
+  "adjective",
+  "reason",
+  "result",
+  "condition",
+  "topic"
+]);
+export type SlotType = z.infer<typeof SlotTypeSchema>;
+
+export const TemplateSlotSuggestionSchema = z.object({
+  zh: z.string().min(1),
+  pinyin: z.string().min(1),
+  vi: z.string().min(1),
+  hskLevel: HskLevelSchema,
+  compatibleTags: z.array(z.string()).default([])
+});
+
+export const TemplateSlotSchema = z.object({
+  slotKey: z.string().min(1),
+  labelVi: z.string().min(1),
+  slotType: SlotTypeSchema,
+  suggestions: z.array(TemplateSlotSuggestionSchema).min(1)
+});
+export type TemplateSlot = z.infer<typeof TemplateSlotSchema>;
+
+export const GrammarSelfApplyFrameSchema = z.object({
+  id: z.string().min(1),
+  titleVi: z.string().min(1),
+  patternZh: z.string().min(1),
+  frameZh: z.string().min(1),
+  framePinyin: z.string().min(1),
+  frameVi: z.string().min(1),
+  slots: z.array(TemplateSlotSchema).default([])
+});
+export type GrammarSelfApplyFrame = z.infer<typeof GrammarSelfApplyFrameSchema>;
+
+export const GrammarHandbookDetailSchema = z.object({
+  id: z.string().min(1),
+  hskLevel: HskLevelSchema,
+  introLevel: HskLevelSchema,
+  extendedLevels: z.array(HskLevelSchema).default([]),
+  legacyHsk2Level: z.number().int().min(1).max(6).nullable().default(null),
+  syllabusStandard: z.enum(["hsk-3.0-2025-11", "hanpath_estimated", "hsk-2.0-2012"]).default("hsk-3.0-2025-11"),
+  syllabusNoteVi: z.string().default(""),
+  functionalGroup: GrammarFunctionalGroupSchema,
+  functionalGroupLabelVi: z.string().min(1),
+  hanziHeadword: z.string().min(1),
+  pinyin: z.string().default(""),
+  titleVi: z.string().min(1),
+  pattern: z.string().min(1),
+  quickUnderstandingVi: z.string().min(1),
+  usages: z.array(GrammarUsageSchema).min(1),
+  formulas: z.array(GrammarFormulaSchema).min(1),
+  notes: z.object({
+    commonCasesVi: z.array(z.string()).default([]),
+    inappropriateCasesVi: z.array(z.string()).default([]),
+    nuanceAndRegisterVi: z.string().default(""),
+    importantExceptionsVi: z.array(z.string()).default([]),
+    vietnameseTrapsVi: z.array(z.string()).default([])
+  }),
+  commonErrors: z
+    .array(
+      z.object({
+        wrongZh: z.string().min(1),
+        wrongPinyin: z.string().min(1),
+        wrongVi: z.string().min(1),
+        correctZh: z.string().min(1),
+        correctPinyin: z.string().min(1),
+        correctVi: z.string().min(1),
+        whyWrongVi: z.string().min(1)
+      })
+    )
+    .default([]),
+  comparisons: z.array(GrammarComparisonSchema).default([]),
+  comparisonIds: z.array(z.string()).default([]),
+  thinkInChineseIds: z.array(z.string()).default([]),
+  diagramId: z.string().optional(),
+  diagramPath: z.string().optional(),
+  dialogues: z.array(GrammarDialogueSchema).default([]),
+  selfApplyFrames: z.array(GrammarSelfApplyFrameSchema).default([]),
+  quickMemoryVi: z.array(z.string()).min(1),
+  prerequisites: z.array(z.string()).default([]),
+  parentSyllabusIds: z.array(z.string()).default([]),
+  childGrammarIds: z.array(z.string()).default([]),
+  contentRevision: z.number().int().positive().default(1),
+  provenance: ProvenanceSchema
+});
+export type GrammarHandbookDetail = z.infer<typeof GrammarHandbookDetailSchema>;
+
+export const GrammarExerciseTypeSchema = z.enum([
+  "choose_structure",
+  "fill_blank",
+  "word_order",
+  "find_error",
+  "fix_sentence",
+  "choose_situation",
+  "read_choose_image",
+  "compare_expressions",
+  "affirm_to_neg",
+  "rewrite_sentence",
+  "complete_dialogue",
+  "make_sentence_image",
+  "make_sentence_situation",
+  "translate_context",
+  "listen_identify_structure",
+  "mini_story_prompt"
+]);
+export type GrammarExerciseType = z.infer<typeof GrammarExerciseTypeSchema>;
+
+export const GrammarExerciseSchema = z.object({
+  id: z.string().min(1),
+  grammarId: z.string().min(1),
+  usageId: z.string().optional(),
+  hskLevel: HskLevelSchema,
+  functionalGroup: GrammarFunctionalGroupSchema,
+  exerciseType: GrammarExerciseTypeSchema,
+  audioFirst: z.boolean().default(false),
+  diagramPath: z.string().optional(),
+  promptVi: z.string().min(1),
+  promptZh: z.string().optional(),
+  promptPinyin: z.string().optional(),
+  promptZhVi: z.string().optional(),
+  stimulusZh: z.string().optional(),
+  stimulusPinyin: z.string().optional(),
+  stimulusVi: z.string().optional(),
+  options: z.array(z.string()).optional(),
+  optionsMeta: z.array(AnnotatedOptionSchema).optional(),
+  wordTiles: z.array(z.string()).optional(),
+  correctIndex: z.number().int().nonnegative().optional(),
+  answer: z.union([z.string(), z.array(z.string())]),
+  answerPinyin: z.string().optional(),
+  answerVi: z.string().optional(),
+  acceptedVariants: z.array(z.string()).default([]),
+  requiredTokens: z.array(z.string()).default([]),
+  fullSentenceZh: z.string().min(1),
+  fullSentencePinyin: z.string().min(1),
+  fullSentenceVi: z.string().min(1),
+  ruleToRememberVi: z.string().min(1),
+  explanationVi: z.string().min(1),
+  contextValidityNoteVi: z.string().optional(),
+  similarExample: AnnotatedSentenceSchema,
+  provenance: ProvenanceSchema
+});
+export type GrammarExercise = z.infer<typeof GrammarExerciseSchema>;
+
+export const GrammarComparisonGroupSchema = z.object({
+  id: z.string().min(1),
+  hskLevel: HskLevelSchema,
+  functionalGroup: GrammarFunctionalGroupSchema,
+  isPriorityGroup: z.boolean().default(false),
+  items: z.array(z.string()).min(2),
+  titleVi: z.string().min(1),
+  relatedGrammarIds: z.array(z.string()).default([]),
+  diagramPath: z.string().optional(),
+  similarityVi: z.string().min(1),
+  differencesVi: z.string().min(1),
+  usageConditionsVi: z.array(z.object({ item: z.string().min(1), conditionVi: z.string().min(1) })).min(2),
+  wordOrderComparisonVi: z.string().min(1),
+  nuanceAndRegisterVi: z.string().min(1),
+  contrastPairs: z
+    .array(
+      z.object({
+        contextVi: z.string().min(1),
+        sentences: z.array(AnnotatedSentenceSchema).min(2),
+        noteVi: z.string().min(1)
+      })
+    )
+    .min(2),
+  interchangeableCasesVi: z.string().min(1),
+  nonInterchangeableCasesVi: z.string().min(1),
+  exceptionsNoteVi: z.string().default(""),
+  drills: z
+    .array(
+      z.object({
+        id: z.string().min(1),
+        promptVi: z.string().min(1),
+        sentenceWithBlank: z.string().min(1),
+        sentencePinyin: z.string().min(1),
+        sentenceVi: z.string().min(1),
+        options: z.array(z.string()).min(2),
+        optionsMeta: z.array(AnnotatedOptionSchema).min(2),
+        correctIndex: z.number().int().nonnegative(),
+        answer: z.string().min(1),
+        answerPinyin: z.string().min(1),
+        answerVi: z.string().min(1),
+        fullSentenceZh: z.string().min(1),
+        fullSentencePinyin: z.string().min(1),
+        fullSentenceVi: z.string().min(1),
+        ruleToRememberVi: z.string().min(1),
+        explanationVi: z.string().min(1),
+        similarExample: AnnotatedSentenceSchema
+      })
+    )
+    .min(2),
+  provenance: ProvenanceSchema
+});
+export type GrammarComparisonGroup = z.infer<typeof GrammarComparisonGroupSchema>;
+
+export const GrammarWordUsageEntrySchema = z.object({
+  word: z.string().min(1),
+  pinyin: z.string().min(1),
+  hskLevel: HskLevelSchema,
+  primaryGrammarId: z.string().min(1),
+  relatedGrammarIds: z.array(z.string()).default([]),
+  comparisonIds: z.array(z.string()).default([]),
+  quickSummaryVi: z.string().min(1),
+  usages: z.array(
+    z.object({
+      usageTitleVi: z.string().min(1),
+      hskLevel: HskLevelSchema,
+      formulaText: z.string().min(1),
+      exampleZh: z.string().min(1),
+      examplePinyin: z.string().min(1),
+      exampleVi: z.string().min(1)
+    })
+  ).min(1)
+});
+export type GrammarWordUsageEntry = z.infer<typeof GrammarWordUsageEntrySchema>;
 
 export const ConfusableGroupSchema = z.object({
   id: z.string().min(1),
@@ -874,37 +1228,6 @@ export const SupportPresetSchema = z.enum([
   "independent_practice"
 ]);
 export type SupportPreset = z.infer<typeof SupportPresetSchema>;
-
-export const SlotTypeSchema = z.enum([
-  "subject",
-  "verb_phrase",
-  "object",
-  "time",
-  "place",
-  "measure_noun",
-  "adjective",
-  "reason",
-  "result",
-  "condition",
-  "topic"
-]);
-export type SlotType = z.infer<typeof SlotTypeSchema>;
-
-export const TemplateSlotSuggestionSchema = z.object({
-  zh: z.string().min(1),
-  pinyin: z.string().min(1),
-  vi: z.string().min(1),
-  hskLevel: HskLevelSchema,
-  compatibleTags: z.array(z.string()).default([])
-});
-
-export const TemplateSlotSchema = z.object({
-  slotKey: z.string().min(1),
-  labelVi: z.string().min(1),
-  slotType: SlotTypeSchema,
-  suggestions: z.array(TemplateSlotSuggestionSchema).min(1)
-});
-export type TemplateSlot = z.infer<typeof TemplateSlotSchema>;
 
 export const PlaybookTierVariantSchema = z.object({
   tier: z.union([z.literal(1), z.literal(2), z.literal(3)]),

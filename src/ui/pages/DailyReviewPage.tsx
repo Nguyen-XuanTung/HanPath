@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from "react";
+import { Link } from "react-router-dom";
 import { CheckCircle2, Filter, GitBranch, Layers } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import { useAppState } from "@ui/context/AppStateContext";
@@ -19,6 +20,7 @@ import type {
   ContextualChunk,
   ErrorEntry,
   FSRSCardState,
+  GrammarPoint,
   HanziEntry,
   ReadingPassage,
   SentencePlaybookGroup,
@@ -26,11 +28,12 @@ import type {
   TranslationItem,
   VocabEntry
 } from "@domain/schemas";
+import { loadGrammarIndex } from "@infra/data/grammarLoader";
 import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
 import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { HanziStrokePad } from "@ui/components/HanziStrokePad";
 import { KnowledgeMapDrawer } from "@ui/components/KnowledgeMapDrawer";
-import { AudioButton, Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
+import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
 import { VisualAssetFigure } from "@ui/components/VisualAssetFigure";
 
 type ReviewDeckFilter =
@@ -72,6 +75,7 @@ export const DailyReviewPage: React.FC = () => {
   const [readings, setReadings] = useState<ReadingPassage[]>([]);
   const [chunkMap, setChunkMap] = useState<Map<string, ContextualChunk>>(new Map());
   const [playbookMap, setPlaybookMap] = useState<Map<string, SentencePlaybookGroup>>(new Map());
+  const [grammarMap, setGrammarMap] = useState<Map<string, GrammarPoint>>(new Map());
   const [errors, setErrors] = useState<ErrorEntry[]>([]);
   const [recallInput, setRecallInput] = useState("");
   const [selectedOption, setSelectedOption] = useState("");
@@ -101,8 +105,9 @@ export const DailyReviewPage: React.FC = () => {
         .catch(() => [] as ContextualChunk[]),
       fetch("/data/playbook/sentence-playbook.json")
         .then((r) => (r.ok ? (r.json() as Promise<SentencePlaybookGroup[]>) : []))
-        .catch(() => [] as SentencePlaybookGroup[])
-    ]).then(([c, errs, vocabs, hanzis, confs, trans, rds, chs, pbs]) => {
+        .catch(() => [] as SentencePlaybookGroup[]),
+      loadGrammarIndex().catch(() => [] as GrammarPoint[])
+    ]).then(([c, errs, vocabs, hanzis, confs, trans, rds, chs, pbs, grams]) => {
       setCards(c);
       setErrors(errs);
       setVocabMap(new Map(vocabs.map((v) => [v.id, v])));
@@ -112,6 +117,7 @@ export const DailyReviewPage: React.FC = () => {
       setReadings(rds);
       setChunkMap(new Map(chs.map((ch) => [ch.id, ch])));
       setPlaybookMap(new Map(pbs.map((pb) => [pb.id, pb])));
+      setGrammarMap(new Map(grams.map((g) => [g.id, g])));
     });
   }, []);
 
@@ -201,6 +207,8 @@ export const DailyReviewPage: React.FC = () => {
     currentCard && currentCard.entityType === "chunk" ? chunkMap.get(currentCard.entityId) : undefined;
   const currentPlaybook =
     currentCard && currentCard.entityType === "playbook" ? playbookMap.get(currentCard.entityId) : undefined;
+  const currentGrammar =
+    currentCard && currentCard.entityType === "grammar" ? grammarMap.get(currentCard.entityId) : undefined;
 
   const vocabPool = useMemo(() => Array.from(vocabMap.values()), [vocabMap]);
 
@@ -441,6 +449,27 @@ export const DailyReviewPage: React.FC = () => {
             <p className="text-base font-semibold">{currentPlaybook.titleVi}</p>
           ) : (
             <p className="font-hanzi text-2xl font-semibold">{t1.patternZh}</p>
+          )}
+        </div>
+      );
+    }
+
+    if (!currentVocab && currentGrammar) {
+      return (
+        <div className="space-y-2 text-center">
+          <Badge tone="jade">Ngữ pháp: {currentGrammar.functionalGroupLabelVi ?? currentGrammar.category}</Badge>
+          <p className="text-xs text-[var(--text-muted)]">
+            {currentCard.dimension === "meaning_recall"
+              ? "Nhớ lại cấu trúc & công thức diễn đạt ý sau:"
+              : "Nhớ lại cách dùng, sắc thái và đặt ví dụ cho cấu trúc:"}
+          </p>
+          {currentCard.dimension === "meaning_recall" ? (
+            <p className="text-base font-semibold">{currentGrammar.simpleMeaningVi}</p>
+          ) : (
+            <>
+              <p className="font-hanzi text-3xl font-bold">{currentGrammar.hanziHeadword ?? currentGrammar.pattern}</p>
+              {currentGrammar.pinyin && <PinyinText pinyin={currentGrammar.pinyin} className="block text-sm font-semibold" />}
+            </>
           )}
         </div>
       );
@@ -726,7 +755,7 @@ export const DailyReviewPage: React.FC = () => {
         ))}
       </Card>
 
-      {currentCard && (currentVocab || currentHanzi || currentChunk || currentPlaybook) ? (
+      {currentCard && (currentVocab || currentHanzi || currentChunk || currentPlaybook || currentGrammar) ? (
         <Card className="mx-auto max-w-2xl space-y-5">
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border-subtle)] pb-3">
             <div className="flex flex-wrap items-center gap-2">
@@ -896,6 +925,36 @@ export const DailyReviewPage: React.FC = () => {
                   <p className="text-xs text-[var(--text-secondary)]">
                     Khung: <span className="font-hanzi font-semibold">{currentPlaybook.tiers[0].patternZh}</span>. {currentPlaybook.coreRuleVi}
                   </p>
+                </div>
+              ) : currentGrammar ? (
+                <div className="space-y-3 rounded-lg bg-[var(--bg-canvas)] p-4">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <span className="font-hanzi text-lg font-bold text-[var(--brand-jade)]">
+                      {currentGrammar.hanziHeadword ?? currentGrammar.pattern}
+                    </span>
+                    <Link
+                      to={`/grammar?id=${currentGrammar.id}`}
+                      className="text-xs font-semibold text-[var(--brand-jade)] hover:underline"
+                    >
+                      Mở bài đầy đủ trong Cẩm nang
+                    </Link>
+                  </div>
+                  <p className="text-xs font-medium text-[var(--text-primary)]">{currentGrammar.simpleMeaningVi}</p>
+                  <p className="font-mono-code rounded bg-[var(--bg-surface)] px-2.5 py-1.5 text-xs text-[var(--brand-jade)]">
+                    {currentGrammar.structureFormula}
+                  </p>
+                  {currentGrammar.easyExamples[0] && (
+                    <ChineseTextBlock
+                      label="Ví dụ tiêu biểu"
+                      zh={currentGrammar.easyExamples[0].zh}
+                      pinyin={currentGrammar.easyExamples[0].pinyin}
+                      vi={currentGrammar.easyExamples[0].vi}
+                      mode="full"
+                      allowModeToggle
+                      showAudio
+                      size="sm"
+                    />
+                  )}
                 </div>
               ) : (
                 currentHanzi && (

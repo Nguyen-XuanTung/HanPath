@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-grammar-id="gh-2-existential-cunxian" data-family="flow_existential" viewBox="0 0 640 460" width="640" height="460">
+  <rect width="640" height="460" fill="#F7F5EF"/>
+  <rect x="20" y="16" width="600" height="428" rx="16" fill="#FFFFFF" stroke="#DED9CC" stroke-width="2"/>
+  <rect x="38" y="28" width="564" height="44" rx="10" fill="#F0F7F5"/>
+  <text x="52" y="54.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="13.0" font-weight="700" fill="#1B5E53"><tspan x="52" dy="0">HSK 2 | 存现句 (处所 + 有/着/了 + 名词) [cúnxiànjù]</tspan></text>
+  <rect x="38" y="80" width="135" height="46" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="105" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#92400E"><tspan x="105" dy="0">Nơi chốn (处所)</tspan></text>
+  <text x="105" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Bắt buộc</text>
+  <rect x="181" y="80" width="135" height="46" rx="8" fill="#E6F2EF" stroke="#1B5E53" stroke-width="1.5"/>
+  <text x="248" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1B5E53"><tspan x="248" dy="0">有 / 没有</tspan></text>
+  <text x="248" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Cố định</text>
+  <rect x="324" y="80" width="135" height="46" rx="8" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="391" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#475569"><tspan x="391" dy="0">Số từ + Lượng từ</tspan></text>
+  <text x="391" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Tùy chọn</text>
+  <rect x="467" y="80" width="135" height="46" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="534" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#92400E"><tspan x="534" dy="0">Danh từ chưa xác định</tspan></text>
+  <text x="534" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Bắt buộc</text>
+  <rect x="42" y="154" width="170" height="148" rx="12" fill="#E6F2EF" stroke="#1B5E53" stroke-width="2"/>
+  <text x="127" y="206.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="700" fill="#1B5E53"><tspan x="127" dy="0">Vị trí / Nơi chốn</tspan></text>
+  <text x="127" y="250.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#475569"><tspan x="127" dy="0">Trên bàn / Trong lớp</tspan></text>
+  <path d="M 216 228 L 226 228" stroke="#1E293B" stroke-width="3"/>
+  <polygon points="232,228 220,221 220,235" fill="#1E293B"/>
+  <rect x="234" y="154" width="170" height="148" rx="12" fill="#FDF2F0" stroke="#B63A2E" stroke-width="2"/>
+  <text x="319" y="206.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="700" fill="#B63A2E"><tspan x="319" dy="0">Động từ (+ 着/了)</tspan></text>
+  <text x="319" y="250.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#475569"><tspan x="319" dy="0">Tồn tại / Xuất hiện</tspan></text>
+  <path d="M 408 228 L 418 228" stroke="#1E293B" stroke-width="3"/>
+  <polygon points="424,228 412,221 412,235" fill="#1E293B"/>
+  <rect x="426" y="154" width="170" height="148" rx="12" fill="#E6F2EF" stroke="#1B5E53" stroke-width="2"/>
+  <text x="511" y="206.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="700" fill="#1B5E53"><tspan x="511" dy="0">Số lượng + Danh từ</tspan></text>
+  <text x="511" y="250.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#475569"><tspan x="511" dy="0">Đối tượng chưa xác định</tspan></text>
+  <rect x="38" y="344" width="564" height="90" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="52" y="365.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1E293B"><tspan x="52" dy="0">会议室里有三台电脑。 (Huìyìshì lǐ yǒu sān tái diànnǎo.)</tspan></text>
+  <text x="52" y="396.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#475569"><tspan x="52" dy="0">Trong phòng họp có ba chiếc máy tính.</tspan></text>
+  <text x="52" y="420.1" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="400" fill="#64748B"><tspan x="52" dy="0">Câu tồn hiện dùng để giới thiệu sự tồn tại, trạng thái hiện diện, hoặc sự xuất hiện và biến mất của người hay sự vật tại</tspan><tspan x="52" dy="11.0">một nơi chốn cụ thể.</tspan></text>
+</svg>

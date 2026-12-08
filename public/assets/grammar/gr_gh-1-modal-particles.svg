@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-grammar-id="gh-1-modal-particles" data-family="blueprint_particles" viewBox="0 0 640 460" width="640" height="460">
+  <rect width="640" height="460" fill="#F7F5EF"/>
+  <rect x="20" y="16" width="600" height="428" rx="16" fill="#FFFFFF" stroke="#DED9CC" stroke-width="2"/>
+  <rect x="38" y="28" width="564" height="44" rx="10" fill="#F0F7F5"/>
+  <text x="52" y="54.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="13.0" font-weight="700" fill="#1B5E53"><tspan x="52" dy="0">HSK 1 | 吗、呢、吧、啊、嘛 [ma, ne, ba, a, ma]</tspan></text>
+  <rect x="158" y="80" width="158" height="46" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="237" y="93.8" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#92400E"><tspan x="237" dy="0">Câu trần thuật (khẳng</tspan><tspan x="237" dy="12">định/phủ định)</tspan></text>
+  <text x="237" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Bắt buộc</text>
+  <rect x="324" y="80" width="158" height="46" rx="8" fill="#E6F2EF" stroke="#1B5E53" stroke-width="1.5"/>
+  <text x="403" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1B5E53"><tspan x="403" dy="0">吗？</tspan></text>
+  <text x="403" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Cố định</text>
+  <rect x="42" y="154" width="272" height="148" rx="10" fill="#E6F2EF" stroke="#1B5E53" stroke-width="2"/>
+  <text x="178" y="214.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="700" fill="#1B5E53"><tspan x="178" dy="0">Câu trần thuật (khẳng định/phủ định)</tspan></text>
+  <text x="178" y="276" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="10.5" fill="#475569">Vị trí 1</text>
+  <rect x="326" y="154" width="272" height="148" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+  <text x="462" y="214.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="700" fill="#B45309"><tspan x="462" dy="0">吗？</tspan></text>
+  <text x="462" y="276" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="10.5" fill="#475569">Vị trí 2</text>
+  <rect x="38" y="344" width="564" height="90" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="52" y="365.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1E293B"><tspan x="52" dy="0">你今天早上喝牛奶了吗？ (Nǐ jīntiān zǎoshang hē niúnǎi le ma?)</tspan></text>
+  <text x="52" y="396.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#475569"><tspan x="52" dy="0">Sáng nay bạn đã uống sữa chưa?</tspan></text>
+  <text x="52" y="424.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="400" fill="#64748B"><tspan x="52" dy="0">吗、呢、吧、啊、嘛: Các trợ từ ngữ khí cuối câu thông dụng (hỏi, suy đoán, đề nghị, cảm thán, hiển nhiên)</tspan></text>
+</svg>

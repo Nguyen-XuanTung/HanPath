@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-grammar-id="gh-2-comp-duration-freq" data-family="complement_matrix" viewBox="0 0 640 460" width="640" height="460">
+  <rect width="640" height="460" fill="#F7F5EF"/>
+  <rect x="20" y="16" width="600" height="428" rx="16" fill="#FFFFFF" stroke="#DED9CC" stroke-width="2"/>
+  <rect x="38" y="28" width="564" height="44" rx="10" fill="#F0F7F5"/>
+  <text x="52" y="54.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="13.0" font-weight="700" fill="#1B5E53"><tspan x="52" dy="0">HSK 2 | 时量补语与动量补语 [shíliàng bǔyǔ yǔ dòngliàng bǔyǔ]</tspan></text>
+  <rect x="38" y="80" width="135" height="46" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="105" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#92400E"><tspan x="105" dy="0">Chủ ngữ</tspan></text>
+  <text x="105" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Bắt buộc</text>
+  <rect x="181" y="80" width="135" height="46" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="248" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#92400E"><tspan x="248" dy="0">Động từ</tspan></text>
+  <text x="248" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Bắt buộc</text>
+  <rect x="324" y="80" width="135" height="46" rx="8" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="391" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#475569"><tspan x="391" dy="0">了</tspan></text>
+  <text x="391" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Tùy chọn</text>
+  <rect x="467" y="80" width="135" height="46" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="534" y="93.8" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#92400E"><tspan x="534" dy="0">Thời lượng</tspan><tspan x="534" dy="12">(分钟/小时/天)</tspan></text>
+  <text x="534" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Bắt buộc</text>
+  <rect x="42" y="142" width="272" height="86" rx="10" fill="#E6F2EF" stroke="#1B5E53" stroke-width="2"/>
+  <text x="56" y="166.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="700" fill="#1B5E53"><tspan x="56" dy="0">1. Bổ ngữ kết quả</tspan></text>
+  <text x="56" y="186.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="600" fill="#475569"><tspan x="56" dy="0">V + 完 / 懂 / 好 / 到</tspan></text>
+  <text x="56" y="208.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1E293B"><tspan x="56" dy="0">做完作业 / 听懂了</tspan></text>
+  <rect x="326" y="142" width="272" height="86" rx="10" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+  <text x="340" y="166.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="700" fill="#1D4ED8"><tspan x="340" dy="0">2. Bổ ngữ xu hướng</tspan></text>
+  <text x="340" y="186.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="600" fill="#475569"><tspan x="340" dy="0">V + 来 / 去 / 上 / 出</tspan></text>
+  <text x="340" y="208.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1E293B"><tspan x="340" dy="0">走进去 / 拿出来</tspan></text>
+  <rect x="42" y="238" width="272" height="86" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+  <text x="56" y="262.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="700" fill="#B45309"><tspan x="56" dy="0">3. Bổ ngữ khả năng</tspan></text>
+  <text x="56" y="282.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="600" fill="#475569"><tspan x="56" dy="0">V + 得 / 不 + Bổ ngữ</tspan></text>
+  <text x="56" y="304.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1E293B"><tspan x="56" dy="0">看得懂 / 买不到</tspan></text>
+  <rect x="326" y="238" width="272" height="86" rx="10" fill="#FDF2F0" stroke="#B63A2E" stroke-width="2"/>
+  <text x="340" y="262.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="700" fill="#B63A2E"><tspan x="340" dy="0">4. Mức độ &amp; Thời lượng</tspan></text>
+  <text x="340" y="282.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="600" fill="#475569"><tspan x="340" dy="0">V + 得 + TT / V + Thời gian</tspan></text>
+  <text x="340" y="304.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1E293B"><tspan x="340" dy="0">说得很好 / 等了半天</tspan></text>
+  <rect x="38" y="344" width="564" height="90" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="52" y="365.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1E293B"><tspan x="52" dy="0">爷爷每天早上在公园锻炼四十分钟。 (Yéye měitiān zǎoshang zài gōngyuán duànliàn sìshí fēnzhōng.)</tspan></text>
+  <text x="52" y="396.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#475569"><tspan x="52" dy="0">Ông nội mỗi sáng tập thể dục ở công viên bốn mươi phút.</tspan></text>
+  <text x="52" y="424.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="400" fill="#64748B"><tspan x="52" dy="0">Bổ ngữ thời lượng cho biết hành động kéo dài bao lâu, còn bổ ngữ số lần cho biết hành động xảy ra mấy lần hoặc mấy lượt.</tspan></text>
+</svg>

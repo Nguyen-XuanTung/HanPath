@@ -12,8 +12,10 @@ Báo cáo này được sinh tự động bằng mã kiểm toán `scripts/gener
 | Dữ liệu nét vẽ chữ Hán offline | 1,940 | Khớp đủ 1940 chữ nhận diện |
 | Mục đồng hình tách nghĩa riêng | 61 | Giữ đúng chỉ số `homographIndex` |
 | Từ điển mở rộng ngoài HSK | 30,000 | Nguồn CC BY-SA 4.0 |
-| Điểm ngữ pháp HSK 1 đến 6 | 465 | Trích từ bảng đề cương 11/2025 |
-| Nhóm từ và cấu trúc dễ nhầm | 520 | Kèm 1,020 bài tập phân biệt |
+| Điểm ngữ pháp HSK 1 đến 6 (Học viện ngữ pháp) | 571 | 465 từ đề cương 11/2025 + 106 chuyên đề thực dụng `gh-*`, 1.167 cách dùng, 4.770 ví dụ, 1.717 bài luyện 16 dạng |
+| Bảng phân biệt cấu trúc dễ nhầm | 131 | Kèm 524 bài tập phân biệt chi tiết sắc thái và ngoại lệ |
+| Sơ đồ SVG ngữ pháp trực quan | 361 | 28 họ sơ đồ ngữ nghĩa duy nhất, tích hợp từ khóa & ví dụ thực tế |
+| Nhóm từ dễ nhầm (Vocabulary) | 520 | Kèm 1.020 bài tập phân biệt |
 | Bài học 10 bước có cấu trúc | 300 | 50 bài mỗi cấp từ HSK 1 đến 6 |
 | Bài đọc hiểu văn xuôi và thực dụng | 408 | Đủ thể loại: tin nhắn, thư, nhật ký, truyện, báo chí |
 | Hội thoại theo ngữ cảnh | 324 | 300 trong bài học + 24 trong Reading Studio |

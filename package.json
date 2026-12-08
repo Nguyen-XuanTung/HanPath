@@ -25,8 +25,9 @@
     "validate:annotations": "python scripts/validate_pedagogical_annotations.py",
     "validate:discovery": "python scripts/validate_discovery_and_playbook.py",
     "validate:quality-gate": "python scripts/validate_content_quality_gate.py",
+    "validate:grammar": "python scripts/validate_grammar_academy.py --all",
     "audit:reports": "tsx scripts/generate_audit_reports.ts",
-    "validate:all": "npm run typecheck && npm run validate:no-slop && npm run validate:content && npm run validate:pinyin && npm run validate:annotations && npm run validate:discovery && npm run validate:quality-gate && npm run validate:assets && npm test"
+    "validate:all": "npm run typecheck && npm run validate:no-slop && npm run validate:content && npm run validate:pinyin && npm run validate:annotations && npm run validate:discovery && npm run validate:quality-gate && npm run validate:grammar && npm run validate:assets && npm test"
   },
   "dependencies": {
     "@hono/node-server": "^1.13.8",

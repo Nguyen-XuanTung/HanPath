@@ -137,7 +137,17 @@ export const PrintableWorkbookPage: React.FC = () => {
       <PageHeader
         title="Xuất bài tập in khổ A4 hai mặt"
         subtitle="Thiết kế riêng cho in hai mặt lật cạnh dài: mọi trang lẻ là đề bài và ô chữ điền (không lộ đáp án), mọi trang chẵn kế tiếp là đáp án và giải thích."
-        actions={<Badge tone="jade">12 dạng bài tập in</Badge>}
+        actions={
+          <div className="flex flex-wrap items-center gap-2">
+            <Badge tone="jade">12 dạng bài tập in</Badge>
+            <a
+              href="/grammar?tab=export"
+              className="rounded-lg border border-[var(--brand-jade)]/45 bg-[var(--brand-jade-soft)]/30 px-2.5 py-1 text-xs font-semibold text-[var(--brand-jade)]"
+            >
+              Xuất Cẩm nang Ngữ pháp A4
+            </a>
+          </div>
+        }
       />
 
       <div className="grid gap-6 lg:grid-cols-[380px_1fr]">

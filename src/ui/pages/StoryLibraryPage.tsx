@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from "react";
-import { useNavigate, useParams } from "react-router-dom";
+import { Link, useNavigate, useParams } from "react-router-dom";
 import {
   Bookmark,
   BookOpen,
@@ -15,13 +15,16 @@ import {
 import { db, type ContentStateRecord } from "@db/hanpathDb";
 import { reconcileContentRevision } from "@domain/sync/contentRevisionGuard";
 import { seedEntityDimensions } from "@domain/fsrs/fsrsEngine";
+import { detectGrammarInText } from "@domain/grammar/grammarContextDetector";
 import type {
+  GrammarPoint,
   HskLevel,
   ReadingPassage,
   SerialStoryBible,
   StoryItem,
   StorySentence
 } from "@domain/schemas";
+import { loadGrammarIndex } from "@infra/data/grammarLoader";
 import { useAppState } from "@ui/context/AppStateContext";
 import { ChineseSupportBar } from "@ui/components/ChineseSupportBar";
 import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
@@ -41,6 +44,7 @@ export const StoryLibraryPage: React.FC = () => {
 
   const [shortStories, setShortStories] = useState<StoryItem[]>([]);
   const [serialBundle, setSerialBundle] = useState<SerialBundle>({ seriesBibles: [], chapters: [] });
+  const [grammarIndex, setGrammarIndex] = useState<GrammarPoint[]>([]);
   const [legacyReadings, setLegacyReadings] = useState<ReadingPassage[]>([]);
   const [includeLegacy, setIncludeLegacy] = useState(false);
 
@@ -64,6 +68,14 @@ export const StoryLibraryPage: React.FC = () => {
     vi: string;
     noteVi?: string;
   } | null>(null);
+  const [selectedSentenceGrammar, setSelectedSentenceGrammar] = useState<{
+    zh: string;
+    grammarId: string;
+    hskLevel: HskLevel;
+    pattern: string;
+    simpleMeaningVi: string;
+    structureFormula: string;
+  } | null>(null);
   const [quizAnswers, setQuizAnswers] = useState<Record<string, number>>({});
   const [savedChunkMap, setSavedChunkMap] = useState<Record<string, boolean>>({});
   const [statusNotice, setStatusNotice] = useState("");
@@ -75,12 +87,14 @@ export const StoryLibraryPage: React.FC = () => {
       fetch("/data/discovery/stories-serial.json").then((r) =>
         r.ok ? (r.json() as Promise<SerialBundle>) : { seriesBibles: [], chapters: [] }
       ),
-      db.contentStates.toArray()
-    ]).then(([shorts, serials, states]) => {
+      db.contentStates.toArray(),
+      loadGrammarIndex().catch(() => [] as GrammarPoint[])
+    ]).then(([shorts, serials, states, grams]) => {
       if (!active) return;
       setShortStories(shorts);
       setSerialBundle(serials);
       setContentStates(new Map(states.map((s) => [s.key, s])));
+      setGrammarIndex(grams);
     });
     return () => {
       active = false;
@@ -371,6 +385,15 @@ export const StoryLibraryPage: React.FC = () => {
             {activeSentences.map((s) => {
               const sentencePyOpen = showPinyin || Boolean(revealedSentencePy[s.index]);
               const sentenceViOpen = showVi || Boolean(revealedSentenceVi[s.index]);
+              const sentenceGrammars =
+                !justReadMode && grammarIndex.length > 0
+                  ? detectGrammarInText(
+                      s.zh,
+                      grammarIndex,
+                      Math.min(6, activeStory.hskLevel + 1) as HskLevel,
+                      3
+                    )
+                  : [];
               return (
                 <div key={s.index} className="space-y-1.5 rounded-xl border border-transparent p-2 hover:border-[var(--border-subtle)]">
                   <p className={`font-hanzi font-medium leading-loose ${hanziSize}`}>{s.zh}</p>
@@ -410,6 +433,25 @@ export const StoryLibraryPage: React.FC = () => {
                           {ch.zh}
                         </button>
                       ))}
+                      {sentenceGrammars.map((m) => (
+                        <button
+                          key={`${s.index}-${m.grammarId}`}
+                          type="button"
+                          onClick={() =>
+                            setSelectedSentenceGrammar({
+                              zh: s.zh,
+                              grammarId: m.grammarId,
+                              hskLevel: m.hskLevel,
+                              pattern: m.pattern,
+                              simpleMeaningVi: m.simpleMeaningVi,
+                              structureFormula: m.structureFormula
+                            })
+                          }
+                          className="cursor-pointer rounded border border-[var(--accent-amber)]/50 bg-[var(--bg-surface)] px-2 py-0.5 font-medium text-[var(--text-primary)] hover:border-[var(--brand-jade)]"
+                        >
+                          Ngữ pháp: <span className="font-hanzi font-semibold">{m.matchedText}</span>
+                        </button>
+                      ))}
                     </div>
                   )}
                 </div>
@@ -443,8 +485,45 @@ export const StoryLibraryPage: React.FC = () => {
           )}
         </article>
 
+        {/* Bottom-sheet Giải thích ngữ pháp trong câu (ẩn hoàn toàn ở Just Read mode) */}
+        {!justReadMode && selectedSentenceGrammar && (
+          <Card className="sticky bottom-16 z-20 space-y-2 border-[var(--brand-jade)] shadow-lg lg:bottom-4">
+            <div className="flex items-center justify-between gap-2">
+              <div className="flex items-center gap-2">
+                <span className="text-xs font-bold text-[var(--brand-jade)]">Giải thích ngữ pháp trong câu</span>
+                <Badge tone="jade">HSK {selectedSentenceGrammar.hskLevel}</Badge>
+              </div>
+              <button
+                type="button"
+                onClick={() => setSelectedSentenceGrammar(null)}
+                className="cursor-pointer text-xs font-semibold underline"
+              >
+                Đóng
+              </button>
+            </div>
+            <p className="font-hanzi rounded bg-[var(--bg-canvas)] px-2.5 py-1.5 text-sm">{selectedSentenceGrammar.zh}</p>
+            <div className="space-y-1 text-xs">
+              <p className="font-semibold text-[var(--text-primary)]">
+                <span className="font-hanzi text-[var(--brand-jade)]">
+                  {selectedSentenceGrammar.pattern}
+                </span>{" "}
+                - {selectedSentenceGrammar.simpleMeaningVi}
+              </p>
+              <p className="font-mono-code text-[11px] text-[var(--text-secondary)]">
+                Công thức: {selectedSentenceGrammar.structureFormula}
+              </p>
+            </div>
+            <Link
+              to={`/grammar?id=${selectedSentenceGrammar.grammarId}`}
+              className="inline-flex items-center rounded-md bg-[var(--brand-jade)] px-3 py-1.5 text-xs font-semibold text-white"
+            >
+              Mở bài chi tiết trong Cẩm nang
+            </Link>
+          </Card>
+        )}
+
         {/* Bottom-sheet / Card tra nhanh cụm từ không làm mất vị trí đọc */}
-        {tappedChunk && (
+        {!justReadMode && tappedChunk && (
           <Card className="sticky bottom-16 z-20 space-y-2 border-[var(--brand-jade)] shadow-lg lg:bottom-4">
             <div className="flex items-center justify-between">
               <span className="text-xs font-bold text-[var(--brand-jade)]">Giải thích cụm từ ngữ cảnh</span>
@@ -474,9 +553,42 @@ export const StoryLibraryPage: React.FC = () => {
           </Card>
         )}
 
-        {/* Cụm từ đáng chú ý & Đọc hiểu / Kể lại TÙY CHỌN */}
+        {/* Cụm từ đáng chú ý, Ngữ pháp xuất hiện & Đọc hiểu / Kể lại TÙY CHỌN */}
         {!justReadMode && (
           <Card className="space-y-3">
+            {grammarIndex.length > 0 && (() => {
+              const storyMatches = detectGrammarInText(
+                activeSentences.map((s) => s.zh).join(" "),
+                grammarIndex,
+                Math.min(6, activeStory.hskLevel + 1) as HskLevel,
+                8
+              );
+              if (storyMatches.length === 0) return null;
+              return (
+                <details className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 text-xs">
+                  <summary className="cursor-pointer font-bold text-[var(--brand-jade)]">
+                    Ngữ pháp xuất hiện trong truyện ({storyMatches.length} cấu trúc)
+                  </summary>
+                  <div className="mt-2.5 grid gap-2 sm:grid-cols-2">
+                    {storyMatches.map((m) => (
+                      <Link
+                        key={m.grammarId}
+                        to={`/grammar?id=${m.grammarId}`}
+                        className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-2 hover:border-[var(--brand-jade)]"
+                      >
+                        <div className="flex items-center justify-between gap-2">
+                          <span className="font-hanzi font-bold text-[var(--text-primary)]">
+                            {m.pattern}
+                          </span>
+                          <Badge tone="neutral">HSK {m.hskLevel}</Badge>
+                        </div>
+                        <p className="mt-0.5 text-[var(--text-secondary)]">{m.simpleMeaningVi}</p>
+                      </Link>
+                    ))}
+                  </div>
+                </details>
+              );
+            })()}
             <h2 className="text-sm font-bold">Cụm từ quan trọng & Luyện thêm (tùy chọn)</h2>
             <div className="grid gap-2.5 sm:grid-cols-2">
               {activeStory.keyChunks.map((kc) => (

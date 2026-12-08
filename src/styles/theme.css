@@ -146,6 +146,11 @@ body {
   border: 1.5px solid var(--border-strong);
 }
 
+@page {
+  size: A4;
+  margin: 14mm;
+}
+
 @media print {
   body {
     background: #ffffff;
@@ -153,5 +158,9 @@ body {
   }
   .no-print {
     display: none !important;
+  }
+  .break-inside-avoid {
+    break-inside: avoid;
+    page-break-inside: avoid;
   }
 }

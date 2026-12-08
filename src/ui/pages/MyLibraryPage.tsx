@@ -31,6 +31,23 @@ interface OfflinePackCatalogItem {
 
 const OFFLINE_PACK_CATALOG: OfflinePackCatalogItem[] = [
   {
+    packId: "pack-grammar-handbook",
+    titleVi: "Gói Cẩm nang ngữ pháp HSK 1-6 & Phân biệt (571 mục + 131 bảng so sánh)",
+    kind: "grammar",
+    urls: [
+      "/data/grammar/hsk1-6.json",
+      "/data/grammar/comparisons.json",
+      "/data/grammar/word-usage-index.json",
+      "/data/grammar/handbook-hsk1.json",
+      "/data/grammar/handbook-hsk2.json",
+      "/data/grammar/handbook-hsk3.json",
+      "/data/grammar/handbook-hsk4.json",
+      "/data/grammar/handbook-hsk5.json",
+      "/data/grammar/handbook-hsk6.json"
+    ],
+    estimatedKB: 2800
+  },
+  {
     packId: "pack-playbook-core",
     titleVi: "Gói Playbook cá nhân (Khung câu, Story Bank, Hội thoại, Cứu nguy)",
     kind: "playbook",

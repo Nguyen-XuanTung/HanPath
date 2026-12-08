@@ -37,19 +37,39 @@ def main():
     core = []
     media = []
 
-    # 1. Grammar (465)
+    # 1. Grammar (unified HSK 1-6 index)
     for g in json.loads((DATA_DIR / "grammar" / "hsk1-6.json").read_text(encoding="utf-8")):
+        head_py = g.get("pinyin") or (g["easyExamples"][0]["pinyin"] if g.get("easyExamples") else "")
+        kw_extra = " ".join(g.get("keywords", []))
+        fg_label = g.get("functionalGroupLabelVi") or g.get("category", "")
         core.append({
             "id": g["id"],
             "kind": "grammar",
             "title": clean_vi(g["title"]),
             "sub": clean_vi(g["simpleMeaningVi"]),
-            "zh": g["pattern"],
-            "py": g["easyExamples"][0]["pinyin"] if g.get("easyExamples") else "",
+            "zh": g.get("hanziHeadword") or g["pattern"],
+            "py": head_py,
             "hsk": g["hskLevel"],
-            "to": "/grammar",
-            "kw": clean_vi(f"{g['title']} {g['simpleMeaningVi']} {g['category']} {g.get('vietnameseComparisonVi', '')} ngữ pháp"),
+            "to": f"/grammar?id={g['id']}",
+            "kw": clean_vi(f"{g['title']} {g['pattern']} {g['simpleMeaningVi']} {fg_label} {kw_extra} {g.get('vietnameseComparisonVi', '')} ngữ pháp HSK {g['hskLevel']}"),
         })
+
+    # 1b. Grammar Comparison Groups
+    cmp_path = DATA_DIR / "grammar" / "comparisons.json"
+    if cmp_path.exists():
+        for cmp_g in json.loads(cmp_path.read_text(encoding="utf-8")):
+            items_txt = " ".join(cmp_g.get("items", []))
+            core.append({
+                "id": cmp_g["id"],
+                "kind": "grammar",
+                "title": clean_vi(cmp_g["titleVi"]),
+                "sub": clean_vi(cmp_g["differencesVi"][:160]),
+                "zh": items_txt,
+                "py": "",
+                "hsk": cmp_g["hskLevel"],
+                "to": f"/grammar?tab=comparisons&cmp={cmp_g['id']}",
+                "kw": clean_vi(f"{cmp_g['titleVi']} {items_txt} phân biệt so sánh dễ nhầm ngữ pháp HSK {cmp_g['hskLevel']}"),
+            })
 
     # 2. Lessons (300)
     for l in json.loads((DATA_DIR / "lessons.json").read_text(encoding="utf-8")):

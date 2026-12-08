@@ -3,13 +3,15 @@ import { Link, useNavigate } from "react-router-dom";
 import { Check, ExternalLink, Plus, Search, X } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import { seedEntityDimensions } from "@domain/fsrs/fsrsEngine";
-import type { VocabEntry } from "@domain/schemas";
+import { lookupWordGrammarUsages } from "@domain/grammar/grammarContextDetector";
+import type { GrammarWordUsageEntry, VocabEntry } from "@domain/schemas";
 import {
   SEARCH_KIND_LABELS_VI,
   searchHanPathItems,
   vocabToSearchItem,
   type SearchIndexItem
 } from "@domain/search/globalSearchEngine";
+import { loadGrammarWordUsageIndex } from "@infra/data/grammarLoader";
 import { loadAllVocabCached, loadVocabForLevel } from "@infra/data/vocabLoader";
 import { useAppState } from "@ui/context/AppStateContext";
 import { AudioButton, Badge, PinyinText } from "./Primitives";
@@ -24,6 +26,7 @@ export const GlobalDictionaryDrawer: React.FC = () => {
   const [vocabPool, setVocabPool] = useState<VocabEntry[]>([]);
   const [coreIndex, setCoreIndex] = useState<SearchIndexItem[]>([]);
   const [mediaIndex, setMediaIndex] = useState<SearchIndexItem[]>([]);
+  const [wordUsageIndex, setWordUsageIndex] = useState<GrammarWordUsageEntry[]>([]);
   const [loading, setLoading] = useState(false);
   const [savedIds, setSavedIds] = useState<Record<string, boolean>>({});
 
@@ -38,12 +41,14 @@ export const GlobalDictionaryDrawer: React.FC = () => {
         .catch(() => [] as SearchIndexItem[]),
       fetch("/data/search/index-media.json")
         .then((r) => (r.ok ? (r.json() as Promise<SearchIndexItem[]>) : []))
-        .catch(() => [] as SearchIndexItem[])
-    ]).then(([levelVocab, core, media]) => {
+        .catch(() => [] as SearchIndexItem[]),
+      loadGrammarWordUsageIndex().catch(() => [] as GrammarWordUsageEntry[])
+    ]).then(([levelVocab, core, media, wordUsages]) => {
       if (!active) return;
       if (levelVocab.length > 0) setVocabPool(levelVocab);
       setCoreIndex(core);
       setMediaIndex(media);
+      setWordUsageIndex(wordUsages);
       setLoading(false);
       void loadAllVocabCached().then((allData) => {
         if (active && allData.length > 0) setVocabPool(allData);
@@ -84,10 +89,20 @@ export const GlobalDictionaryDrawer: React.FC = () => {
         query,
         items: combinedItems,
         kindFilter,
+        userHskLevel: prefs.currentEstimatedLevel,
         limit: 24
       }),
-    [query, combinedItems, kindFilter]
+    [query, combinedItems, kindFilter, prefs.currentEstimatedLevel]
   );
+
+  const wordGrammarUsages = useMemo(() => {
+    const q = query.trim();
+    if (!q || wordUsageIndex.length === 0) return [];
+    const direct = lookupWordGrammarUsages(q, wordUsageIndex);
+    if (direct.length > 0) return direct;
+    const topZh = matches[0]?.zh;
+    return topZh ? lookupWordGrammarUsages(topZh, wordUsageIndex) : [];
+  }, [query, matches, wordUsageIndex]);
 
   if (!dictOpen) return null;
 
@@ -174,6 +189,58 @@ export const GlobalDictionaryDrawer: React.FC = () => {
             <p className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-3 text-xs text-[var(--text-secondary)]">
               Chưa thấy mục khớp từ khóa "{query}". Hãy thử đổi từ khóa ngắn hơn (ví dụ: 了, ba3, so thich, truyen HSK 2).
             </p>
+          )}
+          {!loading && wordGrammarUsages.length > 0 && (
+            <div className="space-y-2 rounded-lg border border-[var(--brand-jade)]/45 bg-[var(--brand-jade-soft)]/30 p-3">
+              <div className="flex items-center justify-between gap-2">
+                <p className="text-xs font-bold text-[var(--brand-jade)]">Cách dùng và ngữ pháp</p>
+                <Badge tone="jade">{wordGrammarUsages.length} mục liên quan</Badge>
+              </div>
+              {wordGrammarUsages.slice(0, 2).map((wu) => (
+                <div key={`${wu.primaryGrammarId}-${wu.word}`} className="space-y-1.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-2.5 text-xs">
+                  <div className="flex flex-wrap items-center justify-between gap-1.5">
+                    <div className="flex items-center gap-1.5">
+                      <span className="font-hanzi text-base font-bold text-[var(--text-primary)]">{wu.word}</span>
+                      <PinyinText pinyin={wu.pinyin} className="text-xs font-semibold" />
+                      <Badge tone="neutral">HSK {wu.hskLevel}</Badge>
+                    </div>
+                    <div className="flex items-center gap-1.5">
+                      {wu.comparisonIds[0] && (
+                        <button
+                          type="button"
+                          onClick={() => {
+                            setDictOpen(false);
+                            navigate(`/grammar?tab=comparisons&cmp=${wu.comparisonIds[0]}`);
+                          }}
+                          className="cursor-pointer rounded border border-[var(--border-strong)] px-2 py-0.5 text-[11px] font-medium hover:border-[var(--brand-jade)]"
+                        >
+                          Phân biệt
+                        </button>
+                      )}
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setDictOpen(false);
+                          navigate(`/grammar?id=${wu.primaryGrammarId}`);
+                        }}
+                        className="cursor-pointer rounded bg-[var(--brand-jade)] px-2 py-0.5 text-[11px] font-semibold text-white"
+                      >
+                        Mở cẩm nang
+                      </button>
+                    </div>
+                  </div>
+                  <p className="text-[var(--text-secondary)]">{wu.quickSummaryVi}</p>
+                  {wu.usages.slice(0, 2).map((u, idx) => (
+                    <div key={`${wu.word}-u-${idx}`} className="rounded bg-[var(--bg-canvas)] px-2 py-1">
+                      <p className="font-medium text-[var(--text-primary)]">
+                        {u.usageTitleVi} · <span className="font-mono-code text-[11px] text-[var(--brand-jade)]">{u.formulaText}</span>
+                      </p>
+                      <p className="font-hanzi text-xs">{u.exampleZh} <span className="text-[var(--text-muted)]">({u.exampleVi})</span></p>
+                    </div>
+                  ))}
+                </div>
+              ))}
+            </div>
           )}
           {matches.map((item) => {
             const vocabObj = item.kind === "vocab" ? vocabById.get(item.id) : undefined;

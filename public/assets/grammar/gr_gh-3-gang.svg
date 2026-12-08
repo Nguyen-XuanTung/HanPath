@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-grammar-id="gh-3-gang" data-family="timeline_point" viewBox="0 0 640 460" width="640" height="460">
+  <rect width="640" height="460" fill="#F7F5EF"/>
+  <rect x="20" y="16" width="600" height="428" rx="16" fill="#FFFFFF" stroke="#DED9CC" stroke-width="2"/>
+  <rect x="38" y="28" width="564" height="44" rx="10" fill="#F0F7F5"/>
+  <text x="52" y="54.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="13.0" font-weight="700" fill="#1B5E53"><tspan x="52" dy="0">HSK 3 | 刚 [gāng]</tspan></text>
+  <rect x="38" y="80" width="135" height="46" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="105" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#92400E"><tspan x="105" dy="0">Chủ ngữ</tspan></text>
+  <text x="105" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Bắt buộc</text>
+  <rect x="181" y="80" width="135" height="46" rx="8" fill="#E6F2EF" stroke="#1B5E53" stroke-width="1.5"/>
+  <text x="248" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1B5E53"><tspan x="248" dy="0">刚</tspan></text>
+  <text x="248" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Cố định</text>
+  <rect x="324" y="80" width="135" height="46" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="391" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#92400E"><tspan x="391" dy="0">Động từ</tspan></text>
+  <text x="391" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Bắt buộc</text>
+  <rect x="467" y="80" width="135" height="46" rx="8" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="534" y="93.8" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#475569"><tspan x="534" dy="0">Tân ngữ / Thời lượng /</tspan><tspan x="534" dy="12">了</tspan></text>
+  <text x="534" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Tùy chọn</text>
+  <line x1="64" y1="228" x2="576" y2="228" stroke="#64748B" stroke-width="3"/>
+  <line x1="340" y1="146" x2="340" y2="314" stroke="#B63A2E" stroke-width="2.5" stroke-dasharray="5,4"/>
+  <text x="340" y="162.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#B63A2E"><tspan x="340" dy="0">Mốc thời gian (现在 / 某时)</tspan></text>
+  <circle cx="176" cy="228" r="11" fill="#1B5E53"/>
+  <path d="M 176 212 Q 258 172 332 212" fill="none" stroke="#1B5E53" stroke-width="2.5"/>
+  <text x="176" y="268.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#1B5E53"><tspan x="176" dy="0">刚 (Trước / Sớm)</tspan></text>
+  <rect x="468" y="218" width="20" height="20" rx="5" fill="#1D4ED8"/>
+  <text x="478" y="268.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#1D4ED8"><tspan x="478" dy="0">Sau mốc / Muộn hơn</tspan></text>
+  <rect x="38" y="344" width="564" height="90" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="52" y="360.3" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1E293B"><tspan x="52" dy="0">经理刚发来一份项目日程表，请大家查收。 (Jīnglǐ gāng fālái yí fèn xiàngmù rìchéngbiǎo, qǐng dàjiā</tspan><tspan x="52" dy="13.5">cháshōu.)</tspan></text>
+  <text x="52" y="396.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#475569"><tspan x="52" dy="0">Quản lý vừa mới gửi đến một bản lịch trình dự án, mọi người vui lòng kiểm tra nhé.</tspan></text>
+  <text x="52" y="424.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="400" fill="#64748B"><tspan x="52" dy="0">刚: Phó từ 刚 diễn tả hành động vừa mới xảy ra</tspan></text>
+</svg>

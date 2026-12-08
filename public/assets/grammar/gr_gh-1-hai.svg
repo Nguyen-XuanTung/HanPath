@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-grammar-id="gh-1-hai" data-family="repetition_continuation" viewBox="0 0 640 460" width="640" height="460">
+  <rect width="640" height="460" fill="#F7F5EF"/>
+  <rect x="20" y="16" width="600" height="428" rx="16" fill="#FFFFFF" stroke="#DED9CC" stroke-width="2"/>
+  <rect x="38" y="28" width="564" height="44" rx="10" fill="#F0F7F5"/>
+  <text x="52" y="54.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="13.0" font-weight="700" fill="#1B5E53"><tspan x="52" dy="0">HSK 1 | 还 [hái]</tspan></text>
+  <rect x="39" y="80" width="106" height="46" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="92" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#92400E"><tspan x="92" dy="0">Chủ ngữ</tspan></text>
+  <text x="92" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Bắt buộc</text>
+  <rect x="153" y="80" width="106" height="46" rx="8" fill="#E6F2EF" stroke="#1B5E53" stroke-width="1.5"/>
+  <text x="206" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1B5E53"><tspan x="206" dy="0">还</tspan></text>
+  <text x="206" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Cố định</text>
+  <rect x="267" y="80" width="106" height="46" rx="8" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="320" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#475569"><tspan x="320" dy="0">在 / 是</tspan></text>
+  <text x="320" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Tùy chọn</text>
+  <rect x="381" y="80" width="106" height="46" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="434" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#92400E"><tspan x="434" dy="0">Động từ / Tính từ</tspan></text>
+  <text x="434" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Bắt buộc</text>
+  <rect x="495" y="80" width="106" height="46" rx="8" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="548" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#475569"><tspan x="548" dy="0">着 / 呢</tspan></text>
+  <text x="548" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Tùy chọn</text>
+  <rect x="42" y="142" width="176" height="186" rx="12" fill="#E6F2EF" stroke="#1B5E53" stroke-width="2"/>
+  <text x="130" y="174.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="700" fill="#1B5E53"><tspan x="130" dy="0">Tiếp diễn trạng thái</tspan></text>
+  <text x="130" y="212.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#475569"><tspan x="130" dy="0">还在 / 还没</tspan></text>
+  <rect x="52" y="246" width="156" height="68" rx="8" fill="#FFFFFF" stroke="#1B5E53" stroke-width="1"/>
+  <text x="130" y="272.9" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1E293B"><tspan x="130" dy="0">外面的雨还在下，我们等雨</tspan><tspan x="130" dy="14.5">停了再打车去车站吧。</tspan></text>
+  <rect x="232" y="142" width="176" height="186" rx="12" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+  <text x="320" y="174.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="700" fill="#B45309"><tspan x="320" dy="0">Bổ sung thêm ý</tspan></text>
+  <text x="320" y="212.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#475569"><tspan x="320" dy="0">还有 / 还要</tspan></text>
+  <rect x="242" y="246" width="156" height="68" rx="8" fill="#FFFFFF" stroke="#B45309" stroke-width="1"/>
+  <text x="320" y="273.4" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.0" font-weight="700" fill="#1E293B"><tspan x="320" dy="0">快十点了，自习室的灯还亮着，</tspan><tspan x="320" dy="13.2">不少同学在准备期末论文。</tspan></text>
+  <rect x="422" y="142" width="176" height="186" rx="12" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+  <text x="510" y="174.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="700" fill="#1D4ED8"><tspan x="510" dy="0">Hơn nữa / Chấp nhận được</tspan></text>
+  <text x="510" y="212.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#475569"><tspan x="510" dy="0">还行 / 比...还...</tspan></text>
+  <rect x="432" y="246" width="156" height="68" rx="8" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1"/>
+  <text x="510" y="273.1" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1E293B"><tspan x="510" dy="0">搬进新小区三年了，爷爷还是</tspan><tspan x="510" dy="13.9">习惯每天清晨在阳台听广播。</tspan></text>
+  <rect x="38" y="344" width="564" height="90" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="52" y="360.3" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1E293B"><tspan x="52" dy="0">外面的雨还在下，我们等雨停了再打车去车站吧。 (Wàimiàn de yǔ hái zài xià, wǒmen děng yǔ tíng le zài</tspan><tspan x="52" dy="13.5">dǎchē qù chēzhàn ba.)</tspan></text>
+  <text x="52" y="396.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#475569"><tspan x="52" dy="0">Ngoài trời mưa vẫn đang rơi, chúng ta đợi tạnh mưa rồi bắt xe ra ga nhé.</tspan></text>
+  <text x="52" y="424.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="400" fill="#64748B"><tspan x="52" dy="0">还: Các cách dùng của 还 (vẫn còn, thêm nữa, cũng tạm được, nhấn mạnh ngạc nhiên)</tspan></text>
+</svg>

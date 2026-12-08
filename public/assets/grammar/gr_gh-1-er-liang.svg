@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-grammar-id="gh-1-er-liang" data-family="contrast_columns" viewBox="0 0 640 460" width="640" height="460">
+  <rect width="640" height="460" fill="#F7F5EF"/>
+  <rect x="20" y="16" width="600" height="428" rx="16" fill="#FFFFFF" stroke="#DED9CC" stroke-width="2"/>
+  <rect x="38" y="28" width="564" height="44" rx="10" fill="#F0F7F5"/>
+  <text x="52" y="54.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="13.0" font-weight="700" fill="#1B5E53"><tspan x="52" dy="0">HSK 1 | 二 / 两 [èr / liǎng]</tspan></text>
+  <rect x="75" y="80" width="158" height="46" rx="8" fill="#E6F2EF" stroke="#1B5E53" stroke-width="1.5"/>
+  <text x="154" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1B5E53"><tspan x="154" dy="0">两</tspan></text>
+  <text x="154" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Cố định</text>
+  <rect x="241" y="80" width="158" height="46" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="320" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#92400E"><tspan x="320" dy="0">Lượng từ / 点 / 天 / 千 / 万</tspan></text>
+  <text x="320" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Bắt buộc</text>
+  <rect x="407" y="80" width="158" height="46" rx="8" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="486" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#475569"><tspan x="486" dy="0">Danh từ</tspan></text>
+  <text x="486" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Tùy chọn</text>
+  <rect x="42" y="142" width="272" height="186" rx="12" fill="#E6F2EF" stroke="#1B5E53" stroke-width="2"/>
+  <text x="178" y="174.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#1B5E53"><tspan x="178" dy="0">二 (èr)</tspan></text>
+  <text x="178" y="218.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="400" fill="#475569"><tspan x="178" dy="0">Số đếm, thứ tự, ngày tháng</tspan></text>
+  <rect x="54" y="256" width="248" height="56" rx="8" fill="#FFFFFF" stroke="#1B5E53" stroke-width="1"/>
+  <text x="178" y="286.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1E293B"><tspan x="178" dy="0">第二, 二月, 十二</tspan></text>
+  <rect x="326" y="142" width="272" height="186" rx="12" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+  <text x="462" y="174.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#B45309"><tspan x="462" dy="0">两 (liǎng)</tspan></text>
+  <text x="462" y="218.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="400" fill="#475569"><tspan x="462" dy="0">Số lượng trước lượng từ</tspan></text>
+  <rect x="338" y="256" width="248" height="56" rx="8" fill="#FFFFFF" stroke="#B45309" stroke-width="1"/>
+  <text x="462" y="286.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1E293B"><tspan x="462" dy="0">两个人, 两本书, 两点</tspan></text>
+  <rect x="38" y="344" width="564" height="90" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="52" y="360.3" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1E293B"><tspan x="52" dy="0">服务员，麻烦给我们上两碗牛肉面和两杯冰绿茶。 (Fúwùyuán, máfan gěi wǒmen shàng liǎng wǎn niúròumiàn</tspan><tspan x="52" dy="13.5">hé liǎng bēi bīng lǜchá.)</tspan></text>
+  <text x="52" y="396.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#475569"><tspan x="52" dy="0">Nhân viên ơi, làm ơn mang cho chúng tôi hai bát mì bò và hai cốc trà xanh đá.</tspan></text>
+  <text x="52" y="424.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="400" fill="#64748B"><tspan x="52" dy="0">二 và 两 đều có nghĩa là số &quot;hai&quot;, nhưng khác nhau ở vị trí đứng trong cụm từ và con số.</tspan></text>
+</svg>

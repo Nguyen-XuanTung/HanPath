@@ -1,22 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
-  <rect width="640" height="420" fill="#F7F5EF"/>
-  <rect x="24" y="22" width="592" height="376" rx="16" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="2"/>
-  <rect x="44" y="38" width="552" height="40" rx="8" fill="#F0F7F5"/>
-  <text x="58" y="63" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#1B5E53">HSK 5 | 副词 - 程度副词: 12 过于、相当、较、可、格外、极其</text>
-  
-  <rect x="46" y="96" width="548" height="170" rx="12" fill="#FAF8F3" stroke="#CBD5E1"/>
-  <line x1="80" y1="186" x2="560" y2="186" stroke="#181C1A" stroke-width="3"/>
-  <polygon points="568,186 552,178 552,194" fill="#181C1A"/>
-  <circle cx="170" cy="186" r="14" fill="#0369A1"/>
-  <text x="170" y="148" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#0369A1">过 (Đã từng)</text>
-  <rect x="260" y="174" width="110" height="24" rx="12" fill="#1B5E53"/>
-  <text x="315" y="148" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#1B5E53">着 (Đang duy trì)</text>
-  <circle cx="465" cy="186" r="16" fill="#B63A2E"/>
-  <text x="465" y="148" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#B63A2E">了 (Hoàn tất / Đổi)</text>
-  <text x="320" y="236" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#5B615E">Quá khứ -------- Trạng thái kéo dài -------- Thời điểm mốc / Hiện tại</text>
-
-  <rect x="44" y="286" width="552" height="88" rx="10" fill="#FAF8F3" stroke="#E2DFD7"/>
-  <text x="60" y="314" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#181C1A">Ý nghĩa sử dụng:</text>
-  <text x="60" y="340" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#334155">Mục ngữ pháp chính thức HSK 5 thuộc nhóm 词类 (副词): 12 过于、相当、较、可、格外、极其.</text>
-  <text x="60" y="360" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#5B615E">Khung cấu trúc #198: 12 过于、相当、较、可、格外、极其</text>
+<svg xmlns="http://www.w3.org/2000/svg" data-grammar-id="syl-g-5-337" data-family="degree_ladder" viewBox="0 0 640 460" width="640" height="460">
+  <rect width="640" height="460" fill="#F7F5EF"/>
+  <rect x="20" y="16" width="600" height="428" rx="16" fill="#FFFFFF" stroke="#DED9CC" stroke-width="2"/>
+  <rect x="38" y="28" width="564" height="44" rx="10" fill="#F0F7F5"/>
+  <text x="52" y="54.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="13.0" font-weight="700" fill="#1B5E53"><tspan x="52" dy="0">HSK 5 | 过于 [guòyú]</tspan></text>
+  <rect x="75" y="80" width="158" height="46" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="154" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#92400E"><tspan x="154" dy="0">主语</tspan></text>
+  <text x="154" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Bắt buộc</text>
+  <rect x="241" y="80" width="158" height="46" rx="8" fill="#E6F2EF" stroke="#1B5E53" stroke-width="1.5"/>
+  <text x="320" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1B5E53"><tspan x="320" dy="0">过于 / 极其 / 格外 / 相当</tspan></text>
+  <text x="320" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Cố định</text>
+  <rect x="407" y="80" width="158" height="46" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="486" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#92400E"><tspan x="486" dy="0">形容词 / 心理动词</tspan></text>
+  <text x="486" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Bắt buộc</text>
+  <line x1="52" y1="310" x2="588" y2="310" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="58" y="262" width="118" height="46" rx="10" fill="#F1F5F9" stroke="#64748B" stroke-width="1.2"/>
+  <text x="117" y="285.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#64748B"><tspan x="117" dy="0">Nhẹ / Giảm nhẹ</tspan></text>
+  <text x="117" y="326.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="400" fill="#475569"><tspan x="117" dy="0">有点儿 / 一点儿 / 稍微</tspan></text>
+  <rect x="194" y="228" width="118" height="80" rx="10" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.2"/>
+  <text x="253" y="254.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1D4ED8"><tspan x="253" dy="0">Tương đối / Khá</tspan></text>
+  <text x="253" y="326.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="400" fill="#475569"><tspan x="253" dy="0">比较 / 挺</tspan></text>
+  <rect x="330" y="192" width="118" height="116" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="2.5"/>
+  <text x="389" y="180.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="700" fill="#B45309"><tspan x="389" dy="0">过于</tspan></text>
+  <text x="389" y="218.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#B45309"><tspan x="389" dy="0">Mức độ cao</tspan></text>
+  <text x="389" y="326.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="400" fill="#475569"><tspan x="389" dy="0">很 / 非常 / 特别</tspan></text>
+  <rect x="466" y="154" width="118" height="154" rx="10" fill="#FDF2F0" stroke="#B63A2E" stroke-width="1.2"/>
+  <text x="525" y="180.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#B63A2E"><tspan x="525" dy="0">Cực độ / Tột bậc</tspan></text>
+  <text x="525" y="326.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="400" fill="#475569"><tspan x="525" dy="0">太...了 / 极了 / 最</tspan></text>
+  <rect x="38" y="344" width="564" height="90" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="52" y="360.3" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1E293B"><tspan x="52" dy="0">这家公司对实习生的要求过于严格，大家压力都很大。 (Zhè jiā gōngsī duì shíxíshēng de yāoqiú guòyú</tspan><tspan x="52" dy="13.5">yángé, dàjiā yālì dōu hěn dà.)</tspan></text>
+  <text x="52" y="396.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#475569"><tspan x="52" dy="0">Công ty này đặt ra yêu cầu quá khắt khe đối với thực tập sinh, ai nấy đều áp lực nặng nề.</tspan></text>
+  <text x="52" y="420.1" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="400" fill="#64748B"><tspan x="52" dy="0">Đây là nhóm phó từ chỉ mức độ ở trình độ HSK 5 giúp bạn diễn đạt sắc thái từ &quot;tương đối&quot;, &quot;khá cao&quot;, &quot;hơn hẳn bình thường&quot;</tspan><tspan x="52" dy="11.0">cho tới &quot;cực kỳ&quot; hoặc &quot;quá mức&quot;.</tspan></text>
 </svg>

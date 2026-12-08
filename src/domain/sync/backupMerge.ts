@@ -221,6 +221,29 @@ export function mergeBackups(local: BackupPayload, remote: BackupPayload): Backu
     (a, b) => (parseTimeMs(b.downloadedAt) >= parseTimeMs(a.downloadedAt) ? b : a)
   );
 
+  const grammarProgress = mergeByKey(
+    local.data.grammarProgress ?? [],
+    remote.data.grammarProgress ?? [],
+    (g) => g.grammarId,
+    (a, b) => {
+      const winner = parseTimeMs(b.updatedAt) >= parseTimeMs(a.updatedAt) ? b : a;
+      return {
+        ...winner,
+        saved: a.saved || b.saved,
+        practiceAttempts: Math.max(a.practiceAttempts, b.practiceAttempts),
+        practiceCorrect: Math.max(a.practiceCorrect, b.practiceCorrect),
+        competencies: {
+          recognized: a.competencies.recognized || b.competencies.recognized,
+          understoodMeaning: a.competencies.understoodMeaning || b.competencies.understoodMeaning,
+          choseUsageCorrectly: a.competencies.choseUsageCorrectly || b.competencies.choseUsageCorrectly,
+          builtOwnSentence: a.competencies.builtOwnSentence || b.competencies.builtOwnSentence,
+          distinguishedSimilar: a.competencies.distinguishedSimilar || b.competencies.distinguishedSimilar,
+          usedInDialogue: a.competencies.usedInDialogue || b.competencies.usedInDialogue
+        }
+      };
+    }
+  );
+
   return {
     schemaVersion: 1,
     exportedAt: new Date().toISOString(),
@@ -243,7 +266,8 @@ export function mergeBackups(local: BackupPayload, remote: BackupPayload): Backu
       ...(speakingSessions.length > 0 ? { speakingSessions } : {}),
       ...(userTemplates.length > 0 ? { userTemplates } : {}),
       ...(contentStates.length > 0 ? { contentStates } : {}),
-      ...(offlinePacks.length > 0 ? { offlinePacks } : {})
+      ...(offlinePacks.length > 0 ? { offlinePacks } : {}),
+      ...(grammarProgress.length > 0 ? { grammarProgress } : {})
     }
   };
 }

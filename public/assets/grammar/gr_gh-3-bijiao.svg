@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-grammar-id="gh-3-bijiao" data-family="degree_ladder" viewBox="0 0 640 460" width="640" height="460">
+  <rect width="640" height="460" fill="#F7F5EF"/>
+  <rect x="20" y="16" width="600" height="428" rx="16" fill="#FFFFFF" stroke="#DED9CC" stroke-width="2"/>
+  <rect x="38" y="28" width="564" height="44" rx="10" fill="#F0F7F5"/>
+  <text x="52" y="54.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="13.0" font-weight="700" fill="#1B5E53"><tspan x="52" dy="0">HSK 3 | 比较 [bǐjiào]</tspan></text>
+  <rect x="75" y="80" width="158" height="46" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="154" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#92400E"><tspan x="154" dy="0">Chủ ngữ</tspan></text>
+  <text x="154" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Bắt buộc</text>
+  <rect x="241" y="80" width="158" height="46" rx="8" fill="#E6F2EF" stroke="#1B5E53" stroke-width="1.5"/>
+  <text x="320" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1B5E53"><tspan x="320" dy="0">比较</tspan></text>
+  <text x="320" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Cố định</text>
+  <rect x="407" y="80" width="158" height="46" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="486" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#92400E"><tspan x="486" dy="0">Tính từ / Động từ tâm lý</tspan></text>
+  <text x="486" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Bắt buộc</text>
+  <line x1="52" y1="310" x2="588" y2="310" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="58" y="262" width="118" height="46" rx="10" fill="#F1F5F9" stroke="#64748B" stroke-width="1.2"/>
+  <text x="117" y="285.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#64748B"><tspan x="117" dy="0">Nhẹ / Giảm nhẹ</tspan></text>
+  <text x="117" y="326.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="400" fill="#475569"><tspan x="117" dy="0">有点儿 / 一点儿 / 稍微</tspan></text>
+  <rect x="194" y="228" width="118" height="80" rx="10" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2.5"/>
+  <text x="253" y="216.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="700" fill="#1D4ED8"><tspan x="253" dy="0">比较</tspan></text>
+  <text x="253" y="254.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1D4ED8"><tspan x="253" dy="0">Tương đối / Khá</tspan></text>
+  <text x="253" y="326.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="400" fill="#475569"><tspan x="253" dy="0">比较 / 挺</tspan></text>
+  <rect x="330" y="192" width="118" height="116" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="1.2"/>
+  <text x="389" y="218.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#B45309"><tspan x="389" dy="0">Mức độ cao</tspan></text>
+  <text x="389" y="326.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="400" fill="#475569"><tspan x="389" dy="0">很 / 非常 / 特别</tspan></text>
+  <rect x="466" y="154" width="118" height="154" rx="10" fill="#FDF2F0" stroke="#B63A2E" stroke-width="1.2"/>
+  <text x="525" y="180.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#B63A2E"><tspan x="525" dy="0">Cực độ / Tột bậc</tspan></text>
+  <text x="525" y="326.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="400" fill="#475569"><tspan x="525" dy="0">太...了 / 极了 / 最</tspan></text>
+  <rect x="38" y="344" width="564" height="90" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="52" y="360.3" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1E293B"><tspan x="52" dy="0">新款笔记本电脑重量比较轻，出差带着不会觉得累。 (Xīnkuǎn bǐjìběn diànnǎo zhòngliàng bǐjiào qīng,</tspan><tspan x="52" dy="13.5">chūchāi dài zhe bú huì juéde lèi.)</tspan></text>
+  <text x="52" y="396.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#475569"><tspan x="52" dy="0">Mẫu laptop mới có trọng lượng tương đối nhẹ, mang theo khi đi công tác sẽ không thấy mệt.</tspan></text>
+  <text x="52" y="424.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="400" fill="#64748B"><tspan x="52" dy="0">比较: Phó từ mức độ 比较 (&#x27;tương đối, khá&#x27;) so với động từ so sánh 比较</tspan></text>
+</svg>

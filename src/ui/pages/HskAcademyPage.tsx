@@ -104,8 +104,8 @@ export const HskAcademyPage: React.FC = () => {
           <Link to="/hanzi-lab">
             <Button size="sm" variant="secondary">Luyện {levelHanzi.length} chữ Hán</Button>
           </Link>
-          <Link to="/grammar">
-            <Button size="sm" variant="secondary">Học {levelGrammar.length} điểm ngữ pháp</Button>
+          <Link to={`/grammar?level=${hskLevel}`}>
+            <Button size="sm" variant="secondary">Học {levelGrammar.length} điểm ngữ pháp HSK {hskLevel}</Button>
           </Link>
           <Link to="/reading">
             <Button size="sm" variant="secondary">Bài đọc HSK {hskLevel}</Button>

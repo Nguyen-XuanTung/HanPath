@@ -61,6 +61,15 @@ jobs:
       - name: Discovery & Playbook bilingual validation
         run: npm run validate:discovery
 
+      - name: Pedagogical annotations validation
+        run: npm run validate:annotations
+
+      - name: Content quality gate validation
+        run: npm run validate:quality-gate
+
+      - name: Grammar Academy validation
+        run: npm run validate:grammar
+
       - name: Run unit tests
         run: npm test
 

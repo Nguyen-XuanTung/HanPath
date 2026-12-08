@@ -6,8 +6,9 @@
     "patternFormula": "Định ngữ + 的 + Danh từ | Trạng ngữ + 地 + Động từ | Động từ + 得 + Bổ ngữ",
     "hskLevel": 2,
     "relatedGrammarIds": [
-      "gram-2-particles-de",
-      "gram-2-aspects-le-zhe-guo"
+      "gh-1-particle-de",
+      "gh-2-particle-di-de",
+      "gram-2-particles-de"
     ],
     "situationVi": "Khi muốn miêu tả rõ danh từ mang đặc điểm gì, cách thức thực hiện hành động ra sao, hoặc đánh giá kết quả và mức độ của hành động trong giao tiếp hàng ngày lẫn công việc.",
     "memorableFrameZh": "认真的小王悄悄地走进教室，把黑板擦得干干净净。",
@@ -70,8 +71,8 @@
     "patternFormula": "Chủ ngữ + Động từ + 了 (+ Số lượng) + Tân ngữ | Chủ ngữ + Tính từ/Mệnh đề + 了",
     "hskLevel": 1,
     "relatedGrammarIds": [
-      "gram-1-negation-bu-mei",
-      "gram-1-questions"
+      "gh-1-particle-le",
+      "gram-2-aspects-le-zhe-guo"
     ],
     "situationVi": "Khi báo rằng một hành động đã hoàn thành xong, nêu số lượng cụ thể đã thực hiện, hoặc thông báo một sự thay đổi trạng thái mới xuất hiện ngay tại thời điểm nói.",
     "memorableFrameZh": "雨停了，我顺路买了一束向日葵带回家。",
@@ -134,8 +135,9 @@
     "patternFormula": "Động từ + 着 / Động từ + 过",
     "hskLevel": 2,
     "relatedGrammarIds": [
-      "gram-2-compare-bi",
-      "syl-g-2-67"
+      "gh-2-particle-zhe",
+      "gh-2-particle-guo",
+      "gram-2-aspects-le-zhe-guo"
     ],
     "situationVi": "Khi miêu tả một trạng thái tĩnh đang duy trì (cửa đang mở, mặc trang phục gì, treo vật gì) hoặc khi kể lại một trải nghiệm từng thực hiện ít nhất một lần trong quá khứ.",
     "memorableFrameZh": "桌上摆着一盘热气腾腾的点心，这种点心我小时候只在西安吃过。",
@@ -197,8 +199,8 @@
     "patternFormula": "是 + [Thời gian / Nơi chốn / Cách thức] + Động từ + 的",
     "hskLevel": 2,
     "relatedGrammarIds": [
-      "syl-g-2-67",
-      "syl-g-2-68"
+      "gh-2-shi-de",
+      "gram-3-shi-de"
     ],
     "situationVi": "Khi hai người đều biết sự việc đã hoàn thành trong quá khứ và người nói muốn hỏi hoặc nhấn mạnh một thông tin cụ thể đi kèm như thời điểm, địa điểm, phương tiện, cách thức hay người thực hiện.",
     "memorableFrameZh": "这件蓝染衬衫是我上个月在贵州亲手染的。",
@@ -261,8 +263,8 @@
     "patternFormula": "Chủ ngữ + 把 + Tân ngữ xác định + Động từ + Thành phần khác",
     "hskLevel": 3,
     "relatedGrammarIds": [
-      "syl-g-3-143",
-      "syl-g-3-144"
+      "gh-3-ba-sentence",
+      "gram-3-ba-sentence"
     ],
     "situationVi": "Khi muốn nhấn mạnh tác động chủ động làm thay đổi vị trí, trạng thái hoặc kết quả xử lý hoàn chỉnh đối với một sự vật hay đối tượng đã xác định rõ.",
     "memorableFrameZh": "阿姨把阳台上的湿衣服一件一件收进了客厅。",
@@ -324,8 +326,8 @@
     "patternFormula": "Chủ thể chịu tác động + 被 (+ Tác nhân) + Động từ + Kết quả",
     "hskLevel": 3,
     "relatedGrammarIds": [
-      "gram-3-ba-sentence",
-      "gram-3-shi-de"
+      "gh-3-bei-sentence",
+      "gram-4-bei-passive"
     ],
     "situationVi": "Khi nhấn mạnh đối tượng chịu tác động (thường mang sắc thái không mong muốn, mất mát, hư hỏng hoặc bất ngờ), hoặc khi không rõ và không cần nêu danh người gây ra hành động.",
     "memorableFrameZh": "我刚烤好的曲奇饼干被家里的橘猫偷吃了一半。",
@@ -388,7 +390,7 @@
     "patternFormula": "A + 比 + B + Tính từ (+ Mức chênh lệch / 得多)",
     "hskLevel": 2,
     "relatedGrammarIds": [
-      "gram-2-aspects-le-zhe-guo",
+      "gh-2-compare-bi-meiyou",
       "gram-2-compare-bi"
     ],
     "situationVi": "Khi so sánh sự chênh lệch về giá cả, thời tiết, tốc độ, trình độ hoặc cảm nhận giữa hai người, hai sự vật hay hai mốc thời gian khác nhau.",
@@ -452,8 +454,8 @@
     "patternFormula": "Chủ ngữ + 越来越 + Tính từ / Động từ tâm lý",
     "hskLevel": 2,
     "relatedGrammarIds": [
-      "gram-2-compare-bi",
-      "syl-g-2-67"
+      "gh-3-yuelaiyue",
+      "syl-g-3-180"
     ],
     "situationVi": "Khi miêu tả một tính chất hoặc cảm xúc tâm lý biến đổi tăng dần theo thời gian, chẳng hạn thời tiết đổi mùa, kỹ năng tiến bộ lên hay giá cả leo thang.",
     "memorableFrameZh": "秋风一起，早晚的空气就越来越凉爽了。",
@@ -515,8 +517,8 @@
     "patternFormula": "Chủ ngữ + 一边 + Hành động 1，一边 + Hành động 2",
     "hskLevel": 2,
     "relatedGrammarIds": [
-      "syl-g-2-67",
-      "syl-g-2-68"
+      "gh-3-yibian-yibian",
+      "syl-g-3-227"
     ],
     "situationVi": "Khi một chủ thể thực hiện đồng thời hai hành động kéo dài song song trong cùng một khoảng thời gian (như vừa ăn vừa xem, vừa đi dạo vừa trò chuyện).",
     "memorableFrameZh": "外婆戴着草帽，一边给花浇水，一边轻声哼着老歌。",
@@ -578,8 +580,8 @@
     "patternFormula": "Chủ ngữ 1 + 一 + Hành động 1，(Chủ ngữ 2) + 就 + Hành động 2",
     "hskLevel": 2,
     "relatedGrammarIds": [
-      "syl-g-2-68",
-      "syl-g-2-69"
+      "gh-3-yi-jiu",
+      "syl-g-3-235"
     ],
     "situationVi": "Khi diễn tả hai hành động nối tiếp nhau sát nút trong nháy mắt (vừa xảy ra việc A là lập tức đến việc B), hoặc diễn tả quy luật, phản xạ thói quen (hễ A là liền B).",
     "memorableFrameZh": "小狗一听见门口的钥匙声，就摇着尾巴冲了过来。",
@@ -642,8 +644,8 @@
     "patternFormula": "因为 + Nguyên nhân，所以 + Kết quả",
     "hskLevel": 2,
     "relatedGrammarIds": [
-      "gram-2-particles-de",
-      "gram-2-aspects-le-zhe-guo"
+      "gh-2-yinwei-suoyi",
+      "syl-g-2-95"
     ],
     "situationVi": "Khi trình bày rõ ràng quan hệ nhân quả trong giao tiếp hàng ngày, giải thích lý do trễ hẹn, hủy kế hoạch hoặc rút ra kết luận hợp lý.",
     "memorableFrameZh": "因为早市的新鲜竹笋卖光了，所以我临时改买了一把青菜。",
@@ -706,8 +708,8 @@
     "patternFormula": "虽然 + Nhượng bộ，但是 + Thực tế đối lập",
     "hskLevel": 2,
     "relatedGrammarIds": [
-      "gram-2-aspects-le-zhe-guo",
-      "gram-2-compare-bi"
+      "gh-2-suiran-danshi",
+      "syl-g-2-132"
     ],
     "situationVi": "Khi thừa nhận một sự thật hoặc ưu nhược điểm ở vế đầu, rồi chuyển sang một thực tế đối lập ở vế sau để nhận xét khách quan hoặc thể hiện sự bất ngờ.",
     "memorableFrameZh": "这间老书店虽然面积很小，但是藏书却丰富得惊人。",
@@ -770,8 +772,8 @@
     "patternFormula": "如果 + Điều kiện/Giả thiết，就 + Kết quả",
     "hskLevel": 2,
     "relatedGrammarIds": [
-      "gram-2-compare-bi",
-      "syl-g-2-67"
+      "gh-3-ruguo-jiu",
+      "syl-g-3-230"
     ],
     "situationVi": "Khi đặt ra giả thiết cho tương lai, đề xuất phương án xử lý dự phòng, thương lượng điều kiện hoặc đưa ra lời khuyên thực tế.",
     "memorableFrameZh": "如果明天早上不下雾，我们就一起骑车去湖边看日出。",
@@ -834,8 +836,8 @@
     "patternFormula": "Chủ ngữ + 不但 + A，而且 + B",
     "hskLevel": 3,
     "relatedGrammarIds": [
-      "syl-g-3-142",
-      "syl-g-3-143"
+      "gh-3-budan-erqie",
+      "syl-g-3-228"
     ],
     "situationVi": "Khi muốn nhấn mạnh tầng nghĩa tăng tiến, bổ sung một điểm đáng chú ý hơn, nổi bật hơn hoặc nghiêm trọng hơn phía sau điểm ban đầu.",
     "memorableFrameZh": "这家社区图书馆不但环境安静，而且还免费提供热水和充电插座。",
@@ -898,8 +900,9 @@
     "patternFormula": "只要 + A，就 + B | 只有 + A，才 + B",
     "hskLevel": 3,
     "relatedGrammarIds": [
-      "syl-g-3-143",
-      "syl-g-3-144"
+      "gh-3-zhiyao-jiu",
+      "gh-3-zhiyou-cai",
+      "gram-4-complex-conjunctions"
     ],
     "situationVi": "Khi cần phân biệt dứt khoát hai kiểu điều kiện: một bên là điều kiện đủ dễ thực hiện (chỉ cần A là liền B) và một bên là điều kiện bắt buộc duy nhất (chỉ có A mới được B).",
     "memorableFrameZh": "只要你按时交稿就行，但只有内容足够扎实，才能登上首页推荐。",
@@ -962,8 +965,8 @@
     "patternFormula": "即使 + Giả thiết cực đoan，也 + Kết quả không đổi",
     "hskLevel": 4,
     "relatedGrammarIds": [
-      "gram-4-bei-passive",
-      "gram-4-complex-conjunctions"
+      "gh-4-jishi-ye",
+      "syl-g-4-326"
     ],
     "situationVi": "Khi muốn bày tỏ quyết tâm, sự bền bỉ hoặc khẳng định một sự thật không hề thay đổi ngay cả trong tình huống giả định bất lợi hay cực đoan nhất.",
     "memorableFrameZh": "即使外面的风雪再大，老邮递员每天早上也照常准时出发。",
@@ -1026,8 +1029,8 @@
     "patternFormula": "除了 + Thành phần (+ 以外)，还 / 都……",
     "hskLevel": 3,
     "relatedGrammarIds": [
-      "gram-3-shi-de",
-      "gram-3-complements-suite"
+      "gh-3-chule-yiwai",
+      "syl-g-3-185"
     ],
     "situationVi": "Khi muốn bổ sung thêm hạng mục mới vào danh sách sẵn có (ngoài A ra còn có thêm B) hoặc tách một đối tượng ngoại lệ ra khỏi tập thể (trừ A ra thì tất cả đều như nhau).",
     "memorableFrameZh": "除了每周三下午要开例会以外，其余时间我都待在实验室。",
@@ -1090,8 +1093,8 @@
     "patternFormula": "无论 + Từ nghi vấn / Lựa chọn，都 + Kết quả",
     "hskLevel": 4,
     "relatedGrammarIds": [
-      "syl-g-4-238",
-      "syl-g-4-239"
+      "gh-4-wulun-buguan-dou",
+      "syl-g-4-322"
     ],
     "situationVi": "Khi khẳng định kết quả, nguyên tắc hoặc thái độ hoàn toàn không thay đổi trong mọi hoàn cảnh, mọi đối tượng, bất kể chọn phương án nào hay điều kiện biến đổi ra sao.",
     "memorableFrameZh": "无论晴天还是雨天，公园长椅上总能看见那位看报的老人。",
@@ -1154,8 +1157,8 @@
     "patternFormula": "Động từ + 完 / 好 / 懂 / 见 / 到",
     "hskLevel": 2,
     "relatedGrammarIds": [
-      "syl-g-2-67",
-      "syl-g-2-68"
+      "gh-2-comp-resultative",
+      "gram-3-complements-suite"
     ],
     "situationVi": "Khi cần nói rõ hành động không chỉ xảy ra mà còn đạt được kết quả cụ thể: làm hết (完), hoàn thiện chỉn chu (好), hiểu ra (懂), nghe hay nhìn thấy (见), hoặc đạt được và chạm tới (到).",
     "memorableFrameZh": "我刚听懂那段方言，结果列车已经开到下一站了。",
@@ -1217,8 +1220,8 @@
     "patternFormula": "Động từ + Xu hướng (+ 来 / 去)",
     "hskLevel": 3,
     "relatedGrammarIds": [
-      "syl-g-3-143",
-      "syl-g-3-144"
+      "gh-2-comp-directional",
+      "syl-g-2-112"
     ],
     "situationVi": "Khi miêu tả hướng di chuyển thực tế của người hoặc vật so với vị trí người nói (gần lại dùng 来, đi ra xa dùng 去), hoặc dùng nghĩa bóng mở rộng như nhận ra (看出来), tiếp tục làm (坚持下去), bắt đầu hay nhớ lại (想起来).",
     "memorableFrameZh": "院子里突然跑进来一只雪白的小兔子，孩子们高兴得赶紧捧出胡萝卜来喂它。",
@@ -1280,8 +1283,8 @@
     "patternFormula": "Động từ + 得/不 + Kết quả/Xu hướng",
     "hskLevel": 3,
     "relatedGrammarIds": [
-      "gram-3-ba-sentence",
-      "gram-3-shi-de"
+      "gh-3-comp-potential",
+      "syl-g-3-202"
     ],
     "situationVi": "Dùng khi muốn đánh giá xem điều kiện khách quan hoặc năng lực cá nhân có cho phép đạt được một kết quả cụ thể hay không, đặc biệt phổ biến ở dạng phủ định khi gặp trở ngại thực tế.",
     "memorableFrameZh": "声音太小了，我听不清楚你在说什么。",
@@ -1343,8 +1346,8 @@
     "patternFormula": "(V + Tân ngữ) + Động từ + 得 + 很 / 非常 + Tính từ",
     "hskLevel": 2,
     "relatedGrammarIds": [
-      "gram-2-aspects-le-zhe-guo",
-      "gram-2-compare-bi"
+      "gh-2-comp-degree-state",
+      "syl-g-2-115"
     ],
     "situationVi": "Dùng khi bạn muốn miêu tả, khen ngợi hoặc chê trách trình độ, phong độ hay trạng thái kết quả của một hành động diễn ra thường xuyên hoặc đã thực hiện xong.",
     "memorableFrameZh": "张阿姨做饭做得特别香。",
@@ -1407,8 +1410,8 @@
     "patternFormula": "Chủ ngữ + Thời gian + Nơi chốn + Động từ + Tân ngữ",
     "hskLevel": 1,
     "relatedGrammarIds": [
-      "gram-1-questions",
-      "syl-g-1-1"
+      "gh-1-time-place-order",
+      "gram-1-word-order"
     ],
     "situationVi": "Dùng trong mọi câu kể hoặc hẹn lịch có nhắc đến thời gian và địa điểm diễn ra hoạt động, giúp câu nói đi đúng mạch khung cảnh trước rồi mới đến hành động.",
     "memorableFrameZh": "我明天早上在学校门口等你。",
@@ -1471,8 +1474,8 @@
     "patternFormula": "Số từ / 这 / 那 + Lượng từ + Danh từ",
     "hskLevel": 1,
     "relatedGrammarIds": [
-      "syl-g-1-1",
-      "syl-g-1-2"
+      "gh-1-core-measure-words",
+      "gh-1-er-liang"
     ],
     "situationVi": "Dùng mỗi khi bạn đếm số lượng người, đồ vật, động vật hoặc chỉ định cụ thể đối tượng nào đó bằng \"这\" (này), \"那\" (kia), \"哪\" (nào) khi mua sắm và giao tiếp hằng ngày.",
     "memorableFrameZh": "请给我两杯热茶和三碗米饭。",
@@ -1533,8 +1536,8 @@
     "patternFormula": "Câu trần thuật + 吗 / 吧 / 啊 | Danh từ / Câu hỏi + 呢",
     "hskLevel": 1,
     "relatedGrammarIds": [
-      "syl-g-1-2",
-      "syl-g-1-3"
+      "gh-1-modal-particles",
+      "syl-g-1-26"
     ],
     "situationVi": "Dùng ở cuối câu để thể hiện đúng sắc thái giao tiếp: hỏi xác nhận Có hay Không (吗), hỏi vặn lại hoặc hỏi vị trí (呢), rủ rê đề nghị hay đoán nhẹ (吧), hoặc cảm thán thân mật (啊).",
     "memorableFrameZh": "时间不早了，我们走吧！",
@@ -1595,8 +1598,9 @@
     "patternFormula": "Chủ ngữ + 能 / 会 / 可以 / 应该 + Động từ",
     "hskLevel": 1,
     "relatedGrammarIds": [
-      "gram-1-word-order",
-      "gram-1-negation-bu-mei"
+      "gh-1-modal-hui",
+      "gh-1-modal-neng",
+      "gh-1-modal-keyi"
     ],
     "situationVi": "Dùng trước động từ chính để diễn đạt đúng sắc thái giữa kỹ năng học được (会), năng lực hay điều kiện cho phép (能), sự xin phép lịch sự (可以) và lời khuyên hay nghĩa vụ (应该).",
     "memorableFrameZh": "他会开车，不过今天太累了，不能开。",
@@ -1657,8 +1661,8 @@
     "patternFormula": "V + V | V + 一 + V | AABB",
     "hskLevel": 2,
     "relatedGrammarIds": [
-      "gram-2-aspects-le-zhe-guo",
-      "gram-2-compare-bi"
+      "syl-g-2-69",
+      "syl-g-2-75"
     ],
     "situationVi": "Dùng khi muốn làm mềm câu nhờ vả, gợi ý thử một hành động trong thời gian ngắn cho tự nhiên thân thiện (lặp động từ), hoặc miêu tả sinh động trạng thái hành động (lặp tính từ dạng AABB).",
     "memorableFrameZh": "别着急，你先试一试这件外套合不合适。",
@@ -1719,8 +1723,8 @@
     "patternFormula": "[Chủ đề]，（Chủ ngữ）+ Bình luận (nhận xét / kết quả)",
     "hskLevel": 3,
     "relatedGrammarIds": [
-      "gram-3-complements-suite",
-      "syl-g-3-142"
+      "gh-3-topic-comment",
+      "gh-2-pivotal-jianyu"
     ],
     "situationVi": "Dùng rất nhiều trong hội thoại bản xứ khi hai người đang nhắc đến một món đồ hay sự việc cụ thể đã xác định từ trước, bạn đưa thẳng nó lên đầu câu làm chủ đề rồi mới đưa ra bình luận hay cập nhật tình trạng.",
     "memorableFrameZh": "那份工作报告，我昨天晚上就已经发给经理了。",
@@ -1783,8 +1787,9 @@
     "patternFormula": "Định ngữ + 的 + Danh từ | Trạng ngữ + 地 + Động từ | Động từ + 得 + Bổ ngữ",
     "hskLevel": 4,
     "relatedGrammarIds": [
-      "syl-g-4-239",
-      "syl-g-4-240"
+      "gh-1-particle-de",
+      "gh-2-particle-di-de",
+      "gram-2-particles-de"
     ],
     "situationVi": "Dùng trong các câu văn phức hợp hoặc mô tả chi tiết ở trình độ trung cao cấp, giúp phân tách rành mạch phần bổ nghĩa cho danh từ (的), thái độ thực hiện hành động (地) và kết quả hay mức độ đạt được sau hành động (得).",
     "memorableFrameZh": "他认真地修改着刚写好的演讲稿，希望这次能讲得打动人心。",
@@ -1846,8 +1851,8 @@
     "patternFormula": "Chủ ngữ + Động từ + 了 (+ Số lượng) + Tân ngữ",
     "hskLevel": 3,
     "relatedGrammarIds": [
-      "syl-g-3-143",
-      "syl-g-3-144"
+      "gh-1-particle-le",
+      "gram-2-aspects-le-zhe-guo"
     ],
     "situationVi": "Dùng ở HSK 3 để phân biệt rõ ba cách dùng cốt lõi: đánh dấu một hành động đã hoàn tất (thường kèm số lượng cụ thể hoặc nối tiếp vế sau), báo hiệu biến đổi trạng thái mới, và dùng cặp \"了……了\" chỉ hành động kéo dài từ quá khứ tới hiện tại vẫn tiếp diễn.",
     "memorableFrameZh": "我在这家公司工作了三年了，对周围的环境已经非常熟悉。",
@@ -1910,8 +1915,9 @@
     "patternFormula": "Động từ + 着 / Động từ + 过",
     "hskLevel": 4,
     "relatedGrammarIds": [
-      "gram-4-bei-passive",
-      "gram-4-complex-conjunctions"
+      "gh-2-particle-zhe",
+      "gh-2-particle-guo",
+      "gram-2-aspects-le-zhe-guo"
     ],
     "situationVi": "Dùng để miêu tả trạng thái tĩnh duy trì liên tục, động tác phụ đi kèm hành động chính (着), hoặc hồi tưởng lại trải nghiệm từng có trong đời làm nền cho câu chuyện hiện tại (过).",
     "memorableFrameZh": "客厅墙上挂着一幅水墨画，我以前在画展上也见过类似的。",
@@ -1973,8 +1979,8 @@
     "patternFormula": "是 + [Thời gian / Nơi chốn / Cách thức] + Động từ + 的",
     "hskLevel": 4,
     "relatedGrammarIds": [
-      "gram-4-complex-conjunctions",
-      "syl-g-4-238"
+      "gh-2-shi-de",
+      "gram-3-shi-de"
     ],
     "situationVi": "Dùng khi bản thân sự việc trong quá khứ đã rõ ràng với cả người nói lẫn người nghe, bạn muốn xoáy sâu để làm rõ hoặc đính chính chi tiết thời gian, địa điểm, phương thức hay người thực hiện.",
     "memorableFrameZh": "这辆二手自行车是我上周在网上找同学买的。",
@@ -2036,8 +2042,8 @@
     "patternFormula": "Chủ ngữ + 把 + Tân ngữ xác định + Động từ + Thành phần khác",
     "hskLevel": 5,
     "relatedGrammarIds": [
-      "syl-g-5-334",
-      "syl-g-5-335"
+      "gh-3-ba-sentence",
+      "gram-3-ba-sentence"
     ],
     "situationVi": "Dùng ở trình độ cao hơn không chỉ với đồ vật hữu hình mà còn để xử lý các đối tượng trừu tượng như cảm xúc, cơ hội, hiểu lầm, trọng tâm công việc hoặc dữ liệu, biến đổi chúng sang kết quả rõ rệt.",
     "memorableFrameZh": "与其一直抱怨，不如把这次失误当作改进流程的好机会。",
@@ -2099,8 +2105,8 @@
     "patternFormula": "Chủ thể chịu tác động + 被 (+ Tác nhân) + Động từ + Kết quả",
     "hskLevel": 5,
     "relatedGrammarIds": [
-      "syl-g-5-335",
-      "syl-g-5-336"
+      "gh-3-bei-sentence",
+      "gram-4-bei-passive"
     ],
     "situationVi": "Dùng khi muốn đặt đối tượng chịu tác động lên làm chủ ngữ, từ việc bị ảnh hưởng ngoài ý muốn trong sinh hoạt đến cách diễn đạt trang trọng, khách quan trong báo chí hay công việc (được công nhận, bình chọn, phê duyệt).",
     "memorableFrameZh": "那条百年老街被列入了城市重点保护名单，差点儿就被拆掉了。",
@@ -2162,8 +2168,8 @@
     "patternFormula": "A + 比 + B + Tính từ (+ Mức chênh lệch cụ thể / 得多)",
     "hskLevel": 4,
     "relatedGrammarIds": [
-      "syl-g-4-240",
-      "syl-g-4-241"
+      "gh-2-compare-bi-meiyou",
+      "gram-2-compare-bi"
     ],
     "situationVi": "Dùng để so sánh sự chênh lệch giữa hai đối tượng hoặc hai thời điểm theo hướng cụ thể hóa con số chênh lệch hay độ chênh lệch lớn nhỏ sau tính từ.",
     "memorableFrameZh": "坐地铁比打车便宜多了，高峰期还快二十分钟呢。",
@@ -2225,8 +2231,8 @@
     "patternFormula": "Chủ ngữ + 越来越 + Tính từ / Động từ tâm lý",
     "hskLevel": 4,
     "relatedGrammarIds": [
-      "gram-4-bei-passive",
-      "gram-4-complex-conjunctions"
+      "gh-3-yuelaiyue",
+      "syl-g-3-180"
     ],
     "situationVi": "Dùng khi muốn diễn tả sự biến chuyển tăng tiến liên tục theo thời gian về tính chất, cảm xúc, năng lực hoặc quy mô số lượng người và sự vật.",
     "memorableFrameZh": "在成都待久了，我不仅越来越能吃辣，连说话也带上了当地口音。",
@@ -2288,8 +2294,8 @@
     "patternFormula": "Chủ ngữ + 一边 + Hành động 1，一边 + Hành động 2",
     "hskLevel": 4,
     "relatedGrammarIds": [
-      "gram-4-complex-conjunctions",
-      "syl-g-4-238"
+      "gh-3-yibian-yibian",
+      "syl-g-3-227"
     ],
     "situationVi": "Dùng khi muốn tả hai hành động chủ động diễn ra đồng thời trong cùng một khoảng thời gian bởi cùng một người thực hiện.",
     "memorableFrameZh": "爷爷每天早上都一边浇花，一边听广播里的新闻。",
@@ -2350,8 +2356,8 @@
     "patternFormula": "Chủ ngữ 1 + 一 + Hành động 1，(Chủ ngữ 2) + 就 + Hành động 2",
     "hskLevel": 4,
     "relatedGrammarIds": [
-      "syl-g-4-238",
-      "syl-g-4-239"
+      "gh-3-yi-jiu",
+      "syl-g-3-235"
     ],
     "situationVi": "Dùng để diễn tả hai phản ứng nối đuôi nhau trong tích tắc (vừa xong việc một thì việc hai xảy ra liền) hoặc một quy luật điều kiện lặp đi lặp lại trong đời sống (hễ đụng đến tình huống này là kết quả kia tự động xuất hiện).",
     "memorableFrameZh": "我一紧张就容易忘词，得先深呼吸两下。",
@@ -2412,8 +2418,8 @@
     "patternFormula": "因为 + Nguyên nhân，所以 + Kết quả",
     "hskLevel": 4,
     "relatedGrammarIds": [
-      "syl-g-4-239",
-      "syl-g-4-240"
+      "gh-2-yinwei-suoyi",
+      "syl-g-2-95"
     ],
     "situationVi": "Dùng để trình bày mạch lạc quan hệ nhân quả trong giao tiếp đời sống, giải thích công việc và thông báo chính thức. Ở trình độ trung cấp, người nói có thể dùng đủ cặp hoặc lược một vế tùy độ trang trọng.",
     "memorableFrameZh": "因为临时接到加班通知，所以今晚的聚餐我就不去了。",
@@ -2474,8 +2480,8 @@
     "patternFormula": "虽然 + Nhượng bộ，但是 + Thực tế đối lập",
     "hskLevel": 4,
     "relatedGrammarIds": [
-      "syl-g-4-240",
-      "syl-g-4-241"
+      "gh-2-suiran-danshi",
+      "syl-g-2-132"
     ],
     "situationVi": "Dùng khi bạn muốn đánh giá khách quan hai mặt của một vấn đề (công nhận điểm hạn chế hoặc hoàn cảnh trái chiều ở vế trước, rồi khẳng định thực tế tích cực hoặc quyết định ngược lại ở vế sau).",
     "memorableFrameZh": "那把人体工学椅虽然价格不低，但坐着腰真的不累，买得很值。",
@@ -2536,8 +2542,8 @@
     "patternFormula": "如果 + Điều kiện/Giả thiết，就 + Kết quả",
     "hskLevel": 4,
     "relatedGrammarIds": [
-      "gram-4-bei-passive",
-      "gram-4-complex-conjunctions"
+      "gh-3-ruguo-jiu",
+      "syl-g-3-230"
     ],
     "situationVi": "Ở trình độ HSK 4, cặp 如果……就…… không chỉ đặt điều kiện đơn giản mà còn giúp bạn đàm phán phương án dự phòng trong công việc, điều chỉnh kế hoạch di chuyển hoặc đưa ra gợi ý khéo léo tùy theo phản ứng của đối phương.",
     "memorableFrameZh": "如果明天上午客户不改期，我们就按原计划十点开会。",
@@ -2600,8 +2606,8 @@
     "patternFormula": "Chủ ngữ + 不但 + A，而且 + B",
     "hskLevel": 5,
     "relatedGrammarIds": [
-      "syl-g-5-333",
-      "syl-g-5-334"
+      "gh-3-budan-erqie",
+      "syl-g-3-228"
     ],
     "situationVi": "Lên HSK 5, 不但……而且…… trở thành công cụ lập luận thuyết phục khi đánh giá nhà cửa, nhân sự hoặc trình bày đề xuất dự án, đặc biệt quan trọng ở quy tắc đảo vị trí chủ ngữ khi hai vế nói về hai đối tượng khác nhau.",
     "memorableFrameZh": "这套老洋房不但地段安静，而且采光和通风都特别理想。",
@@ -2664,8 +2670,9 @@
     "patternFormula": "只要 + A，就 + B | 只有 + A，才 + B",
     "hskLevel": 5,
     "relatedGrammarIds": [
-      "syl-g-5-334",
-      "syl-g-5-335"
+      "gh-3-zhiyao-jiu",
+      "gh-3-zhiyou-cai",
+      "gram-4-complex-conjunctions"
     ],
     "situationVi": "Cặp đôi điều kiện này là điểm phân biệt lập luận cốt lõi ở HSK 5: dùng 只要……就…… khi muốn hạ thấp ngưỡng yêu cầu để khích lệ hoặc chốt giải pháp nhanh, còn dùng 只有……才…… khi muốn nhấn mạnh rào cản bắt buộc hoặc điều kiện tiên quyết không thể thay thế.",
     "memorableFrameZh": "只要每天坚持练二十分钟，口语就会慢慢变好；但只有真正开口交流，才能彻底克服紧张。",
@@ -2728,8 +2735,8 @@
     "patternFormula": "即使 + Giả thiết cực đoan，也 + Kết quả không đổi",
     "hskLevel": 6,
     "relatedGrammarIds": [
-      "syl-g-6-405",
-      "syl-g-6-406"
+      "gh-4-jishi-ye",
+      "syl-g-4-326"
     ],
     "situationVi": "Ở HSK 6, 即使……也…… là cấu trúc nhượng bộ mang tính khẳng định bản lĩnh và tầm nhìn dài hạn: người nói chủ động đẩy kịch bản lên mức xấu nhất hoặc khó nhất để chứng minh quyết tâm hay kết luận ở vế sau không hề lay chuyển.",
     "memorableFrameZh": "即使前方山路泥泞难行，救援队也绝不会放慢搜救的脚步。",
@@ -2792,8 +2799,8 @@
     "patternFormula": "除了 + Thành phần (+ 以外)，还 / 都……",
     "hskLevel": 5,
     "relatedGrammarIds": [
-      "syl-g-5-336",
-      "syl-g-5-337"
+      "gh-3-chule-yiwai",
+      "syl-g-3-185"
     ],
     "situationVi": "Điểm then chốt của 除了……以外 ở HSK 5 là kiểm soát chính xác hai chiều nghĩa hoàn toàn đối lập nhau chỉ dựa vào phó từ ở vế sau: dùng 还 / 也 để mở rộng phạm vi (ngoài A còn có B), và dùng 都 để khoanh vùng ngoại lệ (trừ A ra tất cả đều B).",
     "memorableFrameZh": "除了香菜以外，桌上的每道菜他都吃得津津有味。",
@@ -2856,8 +2863,8 @@
     "patternFormula": "无论 + Từ nghi vấn / Lựa chọn，都 + Kết quả",
     "hskLevel": 6,
     "relatedGrammarIds": [
-      "gram-6-formal-register",
-      "syl-g-6-403"
+      "gh-4-wulun-buguan-dou",
+      "syl-g-4-322"
     ],
     "situationVi": "Ở cấp độ HSK 6, 无论……都…… giúp bạn bao quát toàn bộ các khả năng hoặc thiết lập nguyên tắc bất biến trong diễn thuyết, hợp đồng và tranh luận học thuật bằng cách lồng từ nghi vấn hoặc cặp lựa chọn đối lập vào vế điều kiện.",
     "memorableFrameZh": "无论人生处在顺境还是逆境，保持清醒的判断力都至关重要。",
@@ -2920,8 +2927,8 @@
     "patternFormula": "Động từ + 完 / 好 / 懂 / 见 / 到",
     "hskLevel": 4,
     "relatedGrammarIds": [
-      "gram-4-complex-conjunctions",
-      "syl-g-4-238"
+      "gh-2-comp-resultative",
+      "gram-3-complements-suite"
     ],
     "situationVi": "Khác với tiếng Việt thường tách động từ và kết quả ra hai cụm riêng, tiếng Trung HSK 4 gộp chặt hành động và kết quả thành một khối (Động từ + 完/好/懂/见/到) để xác nhận việc đã hoàn tất, sẵn sàng, hiểu thấu hay chạm tới đích.",
     "memorableFrameZh": "我已经把合同条款全部看懂，行李也收拾好了，随时可以出发。",
@@ -2984,8 +2991,8 @@
     "patternFormula": "Động từ + Xu hướng (+ 来 / 去)",
     "hskLevel": 5,
     "relatedGrammarIds": [
-      "syl-g-5-334",
-      "syl-g-5-335"
+      "gh-2-comp-directional",
+      "syl-g-2-112"
     ],
     "situationVi": "Lên HSK 5, bổ ngữ xu hướng không còn chỉ mô tả bước lên hay đi ra khỏi phòng nữa mà chuyển mình thành cách diễn đạt tự nhiên nhất cho nghĩa trừu tượng: nghĩ ra (想出来), nhận ra (看出来), tiếp tục bền bỉ (坚持下去) hay vượt qua giai đoạn khó (挺过来).",
     "memorableFrameZh": "只要你沉下心坚持下去，迟早能把这组实验数据算出来。",
@@ -3047,8 +3054,8 @@
     "patternFormula": "Động từ + 得/不 + Kết quả/Xu hướng",
     "hskLevel": 5,
     "relatedGrammarIds": [
-      "syl-g-5-335",
-      "syl-g-5-336"
+      "gh-3-comp-potential",
+      "syl-g-3-202"
     ],
     "situationVi": "Bổ ngữ khả năng là cách người bản xứ nén cả chữ \"có thể / không thể\" vào giữa động từ và kết quả, đặc biệt phổ biến ở HSK 5 trong các tình huống đánh giá sức chịu đựng, khả năng tài chính, độ kịp giờ hay mức độ thấu hiểu vấn đề.",
     "memorableFrameZh": "这班高铁虽然票价贵了点，但只有坐这趟才赶得上早上的开幕式。",
@@ -3110,8 +3117,8 @@
     "patternFormula": "(V + Tân ngữ) + Động từ + 得 + 很 / 非常 + Tính từ",
     "hskLevel": 4,
     "relatedGrammarIds": [
-      "syl-g-4-240",
-      "syl-g-4-241"
+      "gh-2-comp-degree-state",
+      "syl-g-2-115"
     ],
     "situationVi": "Tại HSK 4, bổ ngữ mức độ với 得 là cấu trúc bắt buộc mỗi khi bạn muốn khen, chê hay mô tả mức độ của một kỹ năng, thói quen hay diễn biến sự việc, đòi hỏi xử lý chuẩn xác quy tắc lặp động từ khi đi kèm tân ngữ.",
     "memorableFrameZh": "她平时性格比较安静，可一上台演讲却讲得条理清晰、很有感染力。",
@@ -3174,8 +3181,8 @@
     "patternFormula": "Chủ ngữ + Thời gian + Nơi chốn + Động từ + Tân ngữ",
     "hskLevel": 3,
     "relatedGrammarIds": [
-      "gram-3-ba-sentence",
-      "gram-3-shi-de"
+      "gh-1-time-place-order",
+      "gram-1-word-order"
     ],
     "situationVi": "Trật tự câu tiếng Trung đặt bối cảnh trước rồi mới tới hành động, hoàn toàn ngược với tiếng Việt. Ở HSK 3, ngoài việc sắp xếp đúng Chủ ngữ + Thời gian + Nơi chốn + Động từ, bạn cần phân biệt rõ khi nào cụm 在 + Nơi chốn phải lùi ra sau động từ.",
     "memorableFrameZh": "每周六上午九点，爷爷都会准时在公园凉亭里和老朋友们下象棋。",
@@ -3238,8 +3245,8 @@
     "patternFormula": "Số từ / 这 / 那 + Lượng từ + Danh từ",
     "hskLevel": 3,
     "relatedGrammarIds": [
-      "gram-3-shi-de",
-      "gram-3-complements-suite"
+      "gh-1-core-measure-words",
+      "gh-1-er-liang"
     ],
     "situationVi": "Ở mức HSK 3, nắm lượng từ không chỉ là nhớ thêm 个 vào sau số đếm, mà là chọn đúng từ phân loại theo hình khối vật lý (张, 条, 件), bộ đôi (双, 套), sự kiện (场), bữa ăn (顿) hay lượt đi lại (趟, 次).",
     "memorableFrameZh": "我买了一张高铁票，带了两件厚外套和一双舒服的运动鞋去北方出差。",
@@ -3301,8 +3308,8 @@
     "patternFormula": "Câu / Cụm từ + 吗 / 呢 / 吧 / 啊",
     "hskLevel": 3,
     "relatedGrammarIds": [
-      "gram-3-complements-suite",
-      "syl-g-3-142"
+      "gh-1-modal-particles",
+      "syl-g-1-26"
     ],
     "situationVi": "Bốn trợ từ ngữ khí cuối câu ở HSK 3 đóng vai trò như biểu cảm giọng nói trong giao tiếp tiếng Trung: 吗 để hỏi xác nhận, 呢 để hỏi ngược lại hoặc thể hiện sự đang tiếp diễn, 吧 để đoán chừng hay rủ rê mềm mỏng, và 啊 để cảm thán hoặc nhắc nhở thân tình.",
     "memorableFrameZh": "外面风这么大啊，你赶紧多穿件外套吧，别一会儿着凉了。",
@@ -3365,8 +3372,9 @@
     "patternFormula": "Chủ ngữ + 能 / 会 / 可以 / 应该 + Động từ",
     "hskLevel": 3,
     "relatedGrammarIds": [
-      "syl-g-3-142",
-      "syl-g-3-143"
+      "gh-1-modal-hui",
+      "gh-1-modal-neng",
+      "gh-1-modal-keyi"
     ],
     "situationVi": "Tiếng Việt thường gom nhiều nghĩa vào hai từ \"có thể\" và \"biết\", nên ở HSK 3 bạn cần rạch ròi bốn động từ năng nguyện: 会 (kỹ năng rèn luyện hoặc dự đoán tương lai), 能 (năng lực thực tế hoặc quy định cấm đoán), 可以 (cho phép, hợp lý, khá ổn) và 应该 (trách nhiệm, khuyên nhủ hoặc suy đoán có cơ sở).",
     "memorableFrameZh": "小周不仅会修电脑，遇到问题时也能冷静处理，我们应该多向他学习。",
@@ -3429,8 +3437,8 @@
     "patternFormula": "V + V | V + 一 + V | AABB",
     "hskLevel": 4,
     "relatedGrammarIds": [
-      "syl-g-4-240",
-      "syl-g-4-241"
+      "syl-g-2-69",
+      "syl-g-2-75"
     ],
     "situationVi": "HSK 4 mở rộng phép lặp từ theo hai sắc thái khác nhau: lặp động từ (看看, 试一试, 商量商量) giúp hành động trở nên nhẹ nhàng, ngắn gọn và lịch sự như \"xem qua, thử chút\"; còn lặp tính từ (慢慢地, 高高兴兴地) lại khuếch đại độ sinh động của trạng thái hoặc động tác.",
     "memorableFrameZh": "天气这么暖和，咱们晚饭后去河边慢慢地散散步、聊聊天吧。",
@@ -3492,8 +3500,8 @@
     "patternFormula": "[Chủ đề / Đối tượng]，+ [Chủ ngữ + Động từ / Bình luận]",
     "hskLevel": 5,
     "relatedGrammarIds": [
-      "gram-5-written-structures",
-      "syl-g-5-333"
+      "gh-3-topic-comment",
+      "gh-2-pivotal-jianyu"
     ],
     "situationVi": "Tiếng Trung là ngôn ngữ ưu tiên chủ đề: thay vì luôn bắt đầu bằng chủ ngữ hành động hay dùng câu bị động 被 gượng gạo, người bản xứ ở trình độ HSK 5 thường đưa thẳng món đồ, tài liệu hay vấn đề đang bàn lên đầu câu, rồi mới nối phần bình luận hoặc kết quả xử lý ở phía sau.",
     "memorableFrameZh": "这只祖传的机械怀表，修表老师傅花了一整天功夫才完全调准。",
@@ -3556,8 +3564,9 @@
     "patternFormula": "Định ngữ + 的 + Danh từ | Trạng ngữ + 地 + Động từ | Động từ + 得 + Bổ ngữ",
     "hskLevel": 6,
     "relatedGrammarIds": [
-      "syl-g-6-403",
-      "syl-g-6-404"
+      "gh-1-particle-de",
+      "gh-2-particle-di-de",
+      "gram-2-particles-de"
     ],
     "situationVi": "Dù đều phát âm nhẹ là \"de\", ở bậc HSK 6 yêu cầu đọc hiểu và viết chuẩn mực đòi hỏi bạn phân tách rành mạch chức năng cú pháp của cả ba: 的 nối định ngữ với danh từ, 地 nối trạng ngữ với động từ, còn 得 mở ra bổ ngữ đánh giá ngay sau động từ hoặc tính từ.",
     "memorableFrameZh": "那位经验丰富的老匠人总是全神贯注地雕刻着木料，手艺精湛得令人赞叹。",
@@ -3620,8 +3629,8 @@
     "patternFormula": "Chủ ngữ + Động từ + 了 (+ Số lượng) + Tân ngữ (+ 了)",
     "hskLevel": 5,
     "relatedGrammarIds": [
-      "syl-g-5-334",
-      "syl-g-5-335"
+      "gh-1-particle-le",
+      "gram-2-aspects-le-zhe-guo"
     ],
     "situationVi": "Trợ từ 了 là thử thách lớn nhất ở HSK 5 vì nó đảm nhận hai vai cùng lúc: 了 động thái đứng ngay sau động từ đánh dấu hành động đã xong (thường đi với số lượng cụ thể hoặc kết nối vế sau), và 了 ngữ khí đứng cuối câu báo hiệu trạng thái thay đổi; ghép cả hai tạo thành cấu trúc \"đã diễn ra ngần ấy thời gian và vẫn đang tiếp tục\".",
     "memorableFrameZh": "他在北京学了三年中医，现在已经能独立给病人开方子了。",
@@ -3683,8 +3692,9 @@
     "patternFormula": "Động từ + 着 / Động từ + 过",
     "hskLevel": 6,
     "relatedGrammarIds": [
-      "syl-g-6-405",
-      "syl-g-6-406"
+      "gh-2-particle-zhe",
+      "gh-2-particle-guo",
+      "gram-2-aspects-le-zhe-guo"
     ],
     "situationVi": "Ở trình độ HSK 6, 着 và 过 là cặp trợ từ thể hiện sự tinh tế trong miêu tả cảnh vật và dòng thời gian: 着 giữ lại trạng thái tồn tại hoặc tư thế kèm theo khi làm việc khác (V1着V2), còn 过 nhấn mạnh sự đứt quãng giữa trải nghiệm quá khứ và tình trạng hiện tại.",
     "memorableFrameZh": "展厅正中央挂着一幅水墨长卷，那位老画师曾拿着放大镜仔细临摹过很多遍。",
@@ -3746,8 +3756,8 @@
     "patternFormula": "是 + [Thời gian / Nơi chốn / Cách thức] + Động từ + 的",
     "hskLevel": 6,
     "relatedGrammarIds": [
-      "syl-g-6-406",
-      "syl-g-6-407"
+      "gh-2-shi-de",
+      "gram-3-shi-de"
     ],
     "situationVi": "Lên HSK 6, 是……的 vượt ra khỏi bài học hỏi đường cơ bản để trở thành công cụ nhấn mạnh sắc bén trong điều tra, đính chính thông tin và giải thích nguyên nhân: bạn bỏ chữ 是 (trong câu khẳng định) vẫn đúng, nhưng trọng tâm đặt ngay sau vị trí của 是 thì không thể sai lệch.",
     "memorableFrameZh": "这批珍贵的古籍资料，当年是几位老教授自费跑遍全国才搜集到的。",

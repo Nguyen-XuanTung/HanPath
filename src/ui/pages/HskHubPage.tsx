@@ -119,11 +119,11 @@ export const HskHubPage: React.FC = () => {
               <span>Chữ Hán & Nét viết</span>
             </Link>
             <Link
-              to="/grammar"
+              to={`/grammar?level=${selectedLevel}`}
               className="flex min-h-[46px] items-center gap-2 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-3 py-2 text-xs font-semibold hover:border-[var(--brand-jade)]"
             >
               <BookText className="h-4 w-4 shrink-0 text-[var(--brand-jade)]" />
-              <span>Ngữ pháp trọng tâm</span>
+              <span>Cẩm nang ngữ pháp HSK {selectedLevel}</span>
             </Link>
             <Link
               to="/sentence-builder"

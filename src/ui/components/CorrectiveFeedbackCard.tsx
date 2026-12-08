@@ -29,6 +29,8 @@ export interface CorrectiveFeedbackCardProps {
   fullSentencePinyin?: string;
   fullSentenceVi?: string;
   explanationVi: string;
+  ruleToRememberVi?: string;
+  contextValidityNoteVi?: string;
   evidenceQuote?: AnnotatedSentence;
   optionsMeta?: AnnotatedOption[];
   similarExamples?: AnnotatedSentence[];
@@ -60,6 +62,8 @@ export const CorrectiveFeedbackCard: React.FC<CorrectiveFeedbackCardProps> = ({
   fullSentencePinyin,
   fullSentenceVi,
   explanationVi,
+  ruleToRememberVi,
+  contextValidityNoteVi,
   evidenceQuote,
   optionsMeta,
   similarExamples,
@@ -242,6 +246,16 @@ export const CorrectiveFeedbackCard: React.FC<CorrectiveFeedbackCardProps> = ({
           </p>
         )}
         <p className="leading-relaxed text-[var(--text-primary)]">{explanationVi}</p>
+        {ruleToRememberVi && (
+          <p className="rounded-md bg-[var(--brand-jade-soft)]/35 px-2.5 py-1.5 text-xs font-medium text-[var(--brand-jade)]">
+            Quy tắc cần nhớ: {ruleToRememberVi}
+          </p>
+        )}
+        {contextValidityNoteVi && (
+          <p className="text-[11px] text-[var(--text-secondary)]">
+            Lưu ý ngữ cảnh hợp lệ khác: {contextValidityNoteVi}
+          </p>
+        )}
 
         {hasDeeperDetails && (
           <details className="pt-1">

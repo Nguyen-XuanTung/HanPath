@@ -176,6 +176,7 @@ export interface UserTemplateRecord {
   sourceTemplateId: string;
   category:
     | "sentence"
+    | "grammar"
     | "speaking"
     | "writing"
     | "hskk"
@@ -233,10 +234,31 @@ export interface ContentStateRecord {
 export interface OfflinePackRecord {
   packId: string;
   titleVi: string;
-  kind: "stories" | "world" | "playbook" | "chunks";
+  kind: "stories" | "world" | "playbook" | "chunks" | "grammar";
   urls: string[];
   bytes: number;
   downloadedAt: string;
+}
+
+export interface GrammarProgressRecord {
+  grammarId: string;
+  hskLevel: HskLevel;
+  status: "unseen" | "studying" | "understood" | "practiced" | "needs_review";
+  saved: boolean;
+  competencies: {
+    recognized: boolean;
+    understoodMeaning: boolean;
+    choseUsageCorrectly: boolean;
+    builtOwnSentence: boolean;
+    distinguishedSimilar: boolean;
+    usedInDialogue: boolean;
+  };
+  practiceAttempts: number;
+  practiceCorrect: number;
+  manualOverrideStatus?: boolean;
+  seenContentRevision?: number;
+  lastVisitedAt: string;
+  updatedAt: string;
 }
 
 export interface StudySessionLog {
@@ -268,6 +290,7 @@ export class HanPathDatabase extends Dexie {
   userTemplates!: Table<UserTemplateRecord, string>;
   contentStates!: Table<ContentStateRecord, string>;
   offlinePacks!: Table<OfflinePackRecord, string>;
+  grammarProgress!: Table<GrammarProgressRecord, string>;
 
   constructor(name = "hanpath_db") {
     super(name);
@@ -307,6 +330,27 @@ export class HanPathDatabase extends Dexie {
       userTemplates: "id, sourceTemplateId, category, hskLevel, isFavorite, isFallback, archived, updatedAt",
       contentStates: "key, contentType, contentId, consumptionStatus, bookmarked, wantRevisit, updatedAt",
       offlinePacks: "packId, kind, downloadedAt"
+    });
+    this.version(3).stores({
+      preferences: "id",
+      fsrsCards: "key, entityType, entityId, dimension, hskLevel, state, dueAt",
+      errors: "id, module, category, hskLevel, status, nextReviewAt, detectedAt",
+      placements: "id, takenAt",
+      lessonProgress: "lessonId, hskLevel, completedAt",
+      hanziPractice: "++id, char, mode, practicedAt",
+      writingSubmissions: "id, taskId, hskLevel, createdAt",
+      speakingSessions: "id, taskId, hskLevel, createdAt",
+      readingHistory: "passageId, hskLevel, lastReadAt",
+      examAttempts: "id, examId, hskLevel, takenAt",
+      externalListening: "id, hskLevel, recordedAt",
+      customDictionary: "id, simplified, pinyin",
+      notes: "id, entityType, entityId, updatedAt",
+      bookmarks: "id, entityType, entityId, collection",
+      studyLogs: "++id, dateKey, module",
+      userTemplates: "id, sourceTemplateId, category, hskLevel, isFavorite, isFallback, archived, updatedAt",
+      contentStates: "key, contentType, contentId, consumptionStatus, bookmarked, wantRevisit, updatedAt",
+      offlinePacks: "packId, kind, downloadedAt",
+      grammarProgress: "grammarId, status, hskLevel, saved, updatedAt"
     });
   }
 }

@@ -1,11 +1,14 @@
 import React, { useEffect, useMemo, useState } from "react";
-import { Bookmark, Plus, Search, Trash2 } from "lucide-react";
+import { Link } from "react-router-dom";
+import { Bookmark, BookOpen, Plus, Search, Trash2 } from "lucide-react";
 import { db, type CustomDictionaryRecord } from "@db/hanpathDb";
 import { useAppState } from "@ui/context/AppStateContext";
+import { lookupWordGrammarUsages } from "@domain/grammar/grammarContextDetector";
 import { normalizePinyinQuery, numberedSyllableToMarked } from "@domain/pinyin/pinyinEngine";
 import { ChineseSegmenter, isCjk } from "@domain/segmentation/segmenter";
+import { loadGrammarWordUsageIndex } from "@infra/data/grammarLoader";
 import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
-import type { HanziEntry, HskLevel, VocabEntry } from "@domain/schemas";
+import type { GrammarWordUsageEntry, HanziEntry, HskLevel, VocabEntry } from "@domain/schemas";
 
 interface ExtendedDictRow {
   s: string;
@@ -26,6 +29,7 @@ export const DictionaryPage: React.FC = () => {
   const [vocab, setVocab] = useState<VocabEntry[]>([]);
   const [hanzi, setHanzi] = useState<HanziEntry[]>([]);
   const [extDict, setExtDict] = useState<ExtendedDictRow[]>([]);
+  const [wordUsageIndex, setWordUsageIndex] = useState<GrammarWordUsageEntry[]>([]);
   const [customWords, setCustomWords] = useState<CustomDictionaryRecord[]>([]);
   const [selectedWord, setSelectedWord] = useState<VocabEntry | null>(null);
   const [sentenceInput, setSentenceInput] = useState("我每天早上坐公共汽车去学校学习汉语。");
@@ -44,13 +48,15 @@ export const DictionaryPage: React.FC = () => {
       fetch("/data/vocab/hsk-all.json").then((r) => r.json() as Promise<VocabEntry[]>),
       fetch("/data/hanzi/hsk-all.json").then((r) => r.json() as Promise<HanziEntry[]>),
       fetch("/data/dict/cedict-vi-extended.json").then((r) => r.json() as Promise<ExtendedDictRow[]>),
-      db.customDictionary.toArray()
-    ]).then(([v, h, ext, cust]) => {
+      db.customDictionary.toArray(),
+      loadGrammarWordUsageIndex().catch(() => [] as GrammarWordUsageEntry[])
+    ]).then(([v, h, ext, cust, wu]) => {
       if (!active) return;
       setVocab(v);
       setHanzi(h);
       setExtDict(ext);
       setCustomWords(cust);
+      setWordUsageIndex(wu);
       if (v[0]) setSelectedWord(v[0]);
     });
     return () => {
@@ -75,6 +81,11 @@ export const DictionaryPage: React.FC = () => {
     }
     return map;
   }, [extDict]);
+
+  const selectedGrammarUsages = useMemo(() => {
+    if (!selectedWord || wordUsageIndex.length === 0) return [];
+    return lookupWordGrammarUsages(selectedWord.simplified, wordUsageIndex);
+  }, [selectedWord, wordUsageIndex]);
 
   const segmenter = useMemo(() => {
     const allWords: string[] = [];
@@ -392,6 +403,47 @@ export const DictionaryPage: React.FC = () => {
                     </div>
                   ))}
                 </div>
+
+                {selectedGrammarUsages.length > 0 && (
+                  <div className="space-y-2 border-t border-[var(--border-subtle)] pt-3">
+                    <h3 className="flex items-center gap-1.5 text-xs font-semibold text-[var(--brand-jade)]">
+                      <BookOpen className="h-3.5 w-3.5" />
+                      Cách dùng và ngữ pháp
+                    </h3>
+                    {selectedGrammarUsages.slice(0, 2).map((wu) => (
+                      <div key={wu.primaryGrammarId} className="space-y-1.5 rounded-lg border border-[var(--brand-jade)]/35 bg-[var(--brand-jade-soft)]/25 p-2.5 text-xs">
+                        <p className="text-[var(--text-secondary)]">{wu.quickSummaryVi}</p>
+                        {wu.usages.slice(0, 3).map((u, idx) => (
+                          <div key={`${wu.word}-d-${idx}`} className="rounded bg-[var(--bg-surface)] px-2.5 py-1.5">
+                            <div className="flex items-center justify-between gap-2">
+                              <span className="font-semibold text-[var(--text-primary)]">{u.usageTitleVi}</span>
+                              <Badge tone="neutral">HSK {u.hskLevel}</Badge>
+                            </div>
+                            <p className="font-mono-code mt-0.5 text-[11px] text-[var(--brand-jade)]">{u.formulaText}</p>
+                            <p className="font-hanzi mt-0.5 text-xs">{u.exampleZh} ({u.examplePinyin})</p>
+                            <p className="text-[11px] text-[var(--text-secondary)]">{u.exampleVi}</p>
+                          </div>
+                        ))}
+                        <div className="flex flex-wrap gap-2 pt-1">
+                          <Link
+                            to={`/grammar?id=${wu.primaryGrammarId}`}
+                            className="inline-flex items-center rounded-md bg-[var(--brand-jade)] px-2.5 py-1 text-[11px] font-semibold text-white"
+                          >
+                            Xem chi tiết trong Cẩm nang
+                          </Link>
+                          {wu.comparisonIds[0] && (
+                            <Link
+                              to={`/grammar?tab=comparisons&cmp=${wu.comparisonIds[0]}`}
+                              className="inline-flex items-center rounded-md border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1 text-[11px] font-medium"
+                            >
+                              So sánh cấu trúc gần nghĩa
+                            </Link>
+                          )}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                )}
 
                 {selectedWord.hanViet && (
                   <div className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 text-xs">

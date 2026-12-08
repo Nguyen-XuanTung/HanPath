@@ -504,6 +504,33 @@ def run_fixture_or_dir(target_dir: Path) -> tuple[list[str], dict[str, Any]]:
         if len(pbd) >= 20 and len(idx_c) < 2:
             errors.append(f"[MCQ_IMBALANCE] playbook-drills: single correctIndex {dict(idx_c)}")
 
+    gram_dir = target_dir / "grammar" if (target_dir / "grammar").exists() else target_dir
+    for lv in range(1, 7):
+        hp = gram_dir / f"handbook-hsk{lv}.json"
+        if hp.exists():
+            hbs = json.loads(hp.read_text(encoding="utf-8"))
+            bodies = []
+            for hb in hbs:
+                for u in hb.get("usages", []):
+                    for ex in u.get("examples", []):
+                        check_text_purity(ex.get("id", "?"), ex.get("zh"), ex.get("pinyin"), ex.get("vi"), errors)
+                        bodies.append((ex.get("id", "?"), ex.get("zh", "")))
+            if bodies:
+                summary[f"grammar-hb-hsk{lv}"] = check_exact_and_near_duplicates(f"grammar-hb-hsk{lv}", bodies, errors, check_masked=False)
+        ep = gram_dir / f"exercises-hsk{lv}.json"
+        if ep.exists():
+            exs = json.loads(ep.read_text(encoding="utf-8"))
+            for gex in exs:
+                check_text_purity(gex.get("id", "?"), gex.get("fullSentenceZh"), gex.get("fullSentencePinyin"), gex.get("fullSentenceVi"), errors)
+
+    if (gram_dir / "comparisons.json").exists():
+        cmps = json.loads((gram_dir / "comparisons.json").read_text(encoding="utf-8"))
+        for cmp_g in cmps:
+            for cp in cmp_g.get("contrastPairs", []):
+                for sent in cp.get("sentences", []):
+                    check_text_purity(cmp_g.get("id", "?"), sent.get("zh"), sent.get("pinyin"), sent.get("vi"), errors)
+        summary["grammar-comparisons"] = {"count": len(cmps)}
+
     if target_dir == DATA_DIR:
         summary["context-svgs"] = audit_svgs(ROOT / "public" / "assets" / "context", errors)
     elif (target_dir / "context").exists():

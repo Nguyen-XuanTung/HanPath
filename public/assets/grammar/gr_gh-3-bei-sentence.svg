@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-grammar-id="gh-3-bei-sentence" data-family="flow_bei" viewBox="0 0 640 460" width="640" height="460">
+  <rect width="640" height="460" fill="#F7F5EF"/>
+  <rect x="20" y="16" width="600" height="428" rx="16" fill="#FFFFFF" stroke="#DED9CC" stroke-width="2"/>
+  <rect x="38" y="28" width="564" height="44" rx="10" fill="#F0F7F5"/>
+  <text x="52" y="54.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="13.0" font-weight="700" fill="#1B5E53"><tspan x="52" dy="0">HSK 3 | 被 / 叫 / 让 (被动句) [bèi / jiào / ràng]</tspan></text>
+  <rect x="38" y="80" width="135" height="46" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="105" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#92400E"><tspan x="105" dy="0">Chủ ngữ chịu tác động</tspan></text>
+  <text x="105" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Bắt buộc</text>
+  <rect x="181" y="80" width="135" height="46" rx="8" fill="#E6F2EF" stroke="#1B5E53" stroke-width="1.5"/>
+  <text x="248" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1B5E53"><tspan x="248" dy="0">被 / 叫 / 让</tspan></text>
+  <text x="248" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Cố định</text>
+  <rect x="324" y="80" width="135" height="46" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="391" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#92400E"><tspan x="391" dy="0">Tác nhân gây ra</tspan></text>
+  <text x="391" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Bắt buộc</text>
+  <rect x="467" y="80" width="135" height="46" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="534" y="93.8" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#92400E"><tspan x="534" dy="0">Động từ + Bổ ngữ / 了 /</tspan><tspan x="534" dy="12">过</tspan></text>
+  <text x="534" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Bắt buộc</text>
+  <rect x="42" y="154" width="170" height="148" rx="12" fill="#E6F2EF" stroke="#1B5E53" stroke-width="2"/>
+  <text x="127" y="206.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="700" fill="#1B5E53"><tspan x="127" dy="0">Đối tượng (O)</tspan></text>
+  <text x="127" y="250.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#475569"><tspan x="127" dy="0">Chịu tác động</tspan></text>
+  <path d="M 216 228 L 226 228" stroke="#1E293B" stroke-width="3"/>
+  <polygon points="232,228 220,221 220,235" fill="#1E293B"/>
+  <rect x="234" y="154" width="170" height="148" rx="12" fill="#FDF2F0" stroke="#B63A2E" stroke-width="2"/>
+  <text x="319" y="206.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="700" fill="#B63A2E"><tspan x="319" dy="0">被/叫/让 + Tác nhân</tspan></text>
+  <text x="319" y="250.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#475569"><tspan x="319" dy="0">Bên gây ra hành động</tspan></text>
+  <path d="M 408 228 L 418 228" stroke="#1E293B" stroke-width="3"/>
+  <polygon points="424,228 412,221 412,235" fill="#1E293B"/>
+  <rect x="426" y="154" width="170" height="148" rx="12" fill="#E6F2EF" stroke="#1B5E53" stroke-width="2"/>
+  <text x="511" y="206.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="700" fill="#1B5E53"><tspan x="511" dy="0">Động từ + Kết cục</tspan></text>
+  <text x="511" y="250.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#475569"><tspan x="511" dy="0">Thường kèm kết quả rõ</tspan></text>
+  <rect x="38" y="344" width="564" height="90" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="52" y="360.3" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1E293B"><tspan x="52" dy="0">我的词典被同桌借走了，明天才能还给我。 (Wǒ de cídiǎn bèi tóngzhuō jièzǒu le, míngtiān cái néng huán</tspan><tspan x="52" dy="13.5">gěi wǒ.)</tspan></text>
+  <text x="52" y="396.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#475569"><tspan x="52" dy="0">Từ điển của tôi bị bạn cùng bàn mượn mất rồi, ngày mai mới trả lại cho tôi được.</tspan></text>
+  <text x="52" y="420.1" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="400" fill="#64748B"><tspan x="52" dy="0">Câu bị động với 被 / 叫 / 让 dùng để đưa người hoặc vật chịu tác động lên làm chủ ngữ, nhằm nhấn mạnh đối tượng đó bị xử</tspan><tspan x="52" dy="11.0">lý hoặc gặp phải tác động gì từ một tác nhân khác.</tspan></text>
+</svg>

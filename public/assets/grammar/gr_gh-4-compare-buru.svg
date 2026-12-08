@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-grammar-id="gh-4-compare-buru" data-family="scale_comparison" viewBox="0 0 640 460" width="640" height="460">
+  <rect width="640" height="460" fill="#F7F5EF"/>
+  <rect x="20" y="16" width="600" height="428" rx="16" fill="#FFFFFF" stroke="#DED9CC" stroke-width="2"/>
+  <rect x="38" y="28" width="564" height="44" rx="10" fill="#F0F7F5"/>
+  <text x="52" y="54.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="13.0" font-weight="700" fill="#1B5E53"><tspan x="52" dy="0">HSK 4 | 不如 [bùrú]</tspan></text>
+  <rect x="38" y="80" width="135" height="46" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="105" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#92400E"><tspan x="105" dy="0">A</tspan></text>
+  <text x="105" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Bắt buộc</text>
+  <rect x="181" y="80" width="135" height="46" rx="8" fill="#E6F2EF" stroke="#1B5E53" stroke-width="1.5"/>
+  <text x="248" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1B5E53"><tspan x="248" dy="0">不如</tspan></text>
+  <text x="248" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Cố định</text>
+  <rect x="324" y="80" width="135" height="46" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="391" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#92400E"><tspan x="391" dy="0">B</tspan></text>
+  <text x="391" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Bắt buộc</text>
+  <rect x="467" y="80" width="135" height="46" rx="8" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="534" y="93.8" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#475569"><tspan x="534" dy="0">(这么/那么 + Tính</tspan><tspan x="534" dy="12">từ/Động từ tâm lý)</tspan></text>
+  <text x="534" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Tùy chọn</text>
+  <rect x="122" y="152" width="120" height="146" rx="10" fill="#1B5E53"/>
+  <text x="182" y="230" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Đối tượng A</text>
+  <text x="320" y="224.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="14.0" font-weight="700" fill="#B63A2E"><tspan x="320" dy="0">不如</tspan></text>
+  <rect x="398" y="198" width="120" height="100" rx="10" fill="#B45309"/>
+  <text x="458" y="252" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Đối tượng B</text>
+  <line x1="88" y1="300" x2="552" y2="300" stroke="#64748B" stroke-width="2"/>
+  <line x1="250" y1="156" x2="390" y2="198" stroke="#B63A2E" stroke-width="2.5" stroke-dasharray="5,4"/>
+  <rect x="38" y="344" width="564" height="90" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="52" y="360.3" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1E293B"><tspan x="52" dy="0">这家新开的川菜馆味道不如学校对面那家地道。 (Zhè jiā xīn kāi de Chuāncàiguǎn wèidao bùrú xuéxiào</tspan><tspan x="52" dy="13.5">duìmiàn nà jiā dìdao.)</tspan></text>
+  <text x="52" y="396.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#475569"><tspan x="52" dy="0">Hương vị của quán món Tứ Xuyên mới mở này không đậm đà chuẩn vị bằng quán đối diện trường học.</tspan></text>
+  <text x="52" y="420.1" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="400" fill="#64748B"><tspan x="52" dy="0">不如 dùng trong hai tình huống chính: so sánh đối tượng A kém hơn đối tượng B (&#x27;không bằng&#x27;) và đưa ra gợi ý chọn giải</tspan><tspan x="52" dy="11.0">pháp tối ưu hơn (&#x27;chi bằng, thà... còn hơn&#x27;).</tspan></text>
+</svg>

@@ -204,6 +204,94 @@ export function evaluateChineseWriting(
     corrected = fixed;
   }
 
+  // 5b. Lỗi ngữ pháp nâng cao thường gặp ở người Việt (không phủ định tuyệt đối ngoại lệ)
+  if (/(昨天|刚才|去年|上个月)[^。，！？]{0,6}我不(去|来|买|吃|喝|看|做|学)/.test(corrected)) {
+    const fixed = corrected.replace(
+      /(昨天|刚才|去年|上个月)([^。，！？]{0,6})我不(去|来|买|吃|喝|看|做|学)/g,
+      "$1$2我没$3"
+    );
+    diagnostics.push({
+      category: "grammar_rule",
+      categoryLabelVi: "Lỗi chọn 不 và 没 trong ngữ cảnh quá khứ",
+      original: corrected,
+      minimalFix: fixed,
+      explanationVi:
+        "Khi muốn kể sự việc trong quá khứ thực tế đã không xảy ra, tiếng Trung dùng 没(有) thay cho 不. Lưu ý ngữ pháp: 不 vẫn có thể xuất hiện ở quá khứ khi diễn đạt ý từ chối chủ quan hoặc thói quen cũ (như 'lúc đó tôi nhất định không chịu đi').",
+      naturalAlternative: fixed,
+      similarExample: "昨天我没去学校。",
+      similarExamplePinyin: "Zuótiān wǒ méi qù xuéxiào.",
+      similarExampleVi: "Hôm qua tôi không đến trường.",
+      remediationDrill: "Phân biệt '昨天我没去学校' (thực tế hôm qua không đi) và '我平时不去那家店' (thói quen không đi)."
+    });
+    corrected = fixed;
+  }
+
+  if (/只有[^。！？]{1,18}就/.test(corrected)) {
+    const fixed = corrected.replace(/(只有[^。！？]{1,18})就/g, "$1才");
+    diagnostics.push({
+      category: "grammar_rule",
+      categoryLabelVi: "Lỗi ghép cặp 只有……才……",
+      original: corrected,
+      minimalFix: fixed,
+      explanationVi: "Cấu trúc điều kiện duy nhất 只有…… phải đi với phó từ 才 ở vế sau, không ghép với 就.",
+      naturalAlternative: fixed,
+      similarExample: "只有多练习，才能说得流利。",
+      similarExamplePinyin: "Zhǐyǒu duō liànxí, cái néng shuō de liúlì.",
+      similarExampleVi: "Chỉ có luyện tập nhiều mới có thể nói trôi chảy.",
+      remediationDrill: "Phân biệt 只要……就…… (chỉ cần) và 只有……才…… (chỉ có)."
+    });
+    corrected = fixed;
+  }
+
+  if (/只要[^。！？]{1,18}才/.test(corrected)) {
+    const fixed = corrected.replace(/(只要[^。！？]{1,18})才/g, "$1就");
+    diagnostics.push({
+      category: "grammar_rule",
+      categoryLabelVi: "Lỗi ghép cặp 只要……就……",
+      original: corrected,
+      minimalFix: fixed,
+      explanationVi: "Cấu trúc điều kiện đủ 只要…… đi cặp với 就 ở vế kết quả, không dùng 才.",
+      naturalAlternative: fixed,
+      similarExample: "只要坚持复习，成绩就会提高。",
+      similarExamplePinyin: "Zhǐyào jiānchí fùxí, chéngjì jiù huì tígāo.",
+      similarExampleVi: "Chỉ cần kiên trì ôn tập thì thành tích sẽ tiến bộ.",
+      remediationDrill: "Đặt một câu với 只要……就…… về thói quen học tiếng Trung."
+    });
+    corrected = fixed;
+  }
+
+  if (/把[^。，！？]{0,12}(喜欢|知道|看见|听见|有|是)/.test(corrected)) {
+    diagnostics.push({
+      category: "grammar_rule",
+      categoryLabelVi: "Lỗi dùng 把 với động từ không tạo tác động",
+      original: corrected,
+      minimalFix: corrected,
+      explanationVi: "Câu chữ 把 yêu cầu động từ mang tính tác động làm đổi trạng thái hoặc vị trí đối tượng; không dùng với động từ tâm lý, cảm giác hay sở hữu thuần túy như 喜欢, 知道, 看见, 有, 是.",
+      naturalAlternative: "Bỏ 把 và đặt câu theo trật tự Chủ ngữ + Động từ + Tân ngữ.",
+      similarExample: "我很喜欢这本词典。",
+      similarExamplePinyin: "Wǒ hěn xǐhuan zhè běn cídiǎn.",
+      similarExampleVi: "Tôi rất thích quyển từ điển này.",
+      remediationDrill: "Viết lại câu không dùng 把 khi động từ là 喜欢 hoặc 知道."
+    });
+  }
+
+  if (/(很|非常|太)[\u4e00-\u9fff]{1,3}(极了|死了)/.test(corrected) || /越来越很/.test(corrected)) {
+    const fixed = corrected.replace(/越来越很/g, "越来越").replace(/(很|非常|太)([\u4e00-\u9fff]{1,3})(极了|死了)/g, "$2$3");
+    diagnostics.push({
+      category: "grammar_rule",
+      categoryLabelVi: "Lỗi chồng chéo phó từ mức độ",
+      original: corrected,
+      minimalFix: fixed,
+      explanationVi: "Khi đã dùng 越来越 hoặc bổ ngữ mức độ 极了/死了, không ghép thêm 很, 非常, 太 ngay trước tính từ để tránh dư thừa mức độ.",
+      naturalAlternative: fixed,
+      similarExample: "今天天气冷极了。",
+      similarExamplePinyin: "Jīntiān tiānqì lěng jíle.",
+      similarExampleVi: "Hôm nay thời tiết lạnh cực kỳ.",
+      remediationDrill: "Chọn một cách biểu đạt mức độ duy nhất: 很冷 hoặc 冷极了."
+    });
+    corrected = fixed;
+  }
+
   // 6. Lỗi dấu câu trong văn bản tiếng Trung
   if (trimmed.length >= 6 && (/[,.!?]$/.test(trimmed) || !/[。！？]/.test(trimmed))) {
     const fixed = corrected.replace(/\.$/, "。").replace(/\?$/, "？").replace(/!$/, "！");

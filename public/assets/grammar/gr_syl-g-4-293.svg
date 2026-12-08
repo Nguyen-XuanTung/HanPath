@@ -1,25 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
-  <rect width="640" height="420" fill="#F7F5EF"/>
-  <rect x="24" y="22" width="592" height="376" rx="16" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="2"/>
-  <rect x="44" y="38" width="552" height="40" rx="8" fill="#F0F7F5"/>
-  <text x="58" y="63" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#1B5E53">HSK 4 | 特殊句型 - “把”字句2: （2）主语+把+宾语+动词+了</text>
-  
-  <rect x="46" y="96" width="218" height="170" rx="12" fill="#FDF7F5" stroke="#B63A2E" stroke-width="2"/>
-  <text x="155" y="124" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#B63A2E">TRƯỚC KHI TÁC ĐỘNG</text>
-  <rect x="92" y="146" width="126" height="44" rx="8" fill="#FFFFFF" stroke="#B63A2E" stroke-width="2"/>
-  <text x="155" y="173" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#181C1A">Đối tượng (门 / 书)</text>
-  <text x="155" y="232" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#5B615E">Đang mở / Đang cầm trên tay</text>
-  <path d="M 274 180 L 354 180" stroke="#1B5E53" stroke-width="4"/>
-  <polygon points="366,180 348,170 348,190" fill="#1B5E53"/>
-  <text x="320" y="162" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#1B5E53">把 + V + Kết quả</text>
-  <rect x="376" y="96" width="218" height="170" rx="12" fill="#E6F2EF" stroke="#1B5E53" stroke-width="2"/>
-  <text x="485" y="124" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#1B5E53">KẾT QUẢ THAY ĐỔI</text>
-  <rect x="422" y="146" width="126" height="44" rx="8" fill="#1B5E53"/>
-  <text x="485" y="173" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Trạng thái mới</text>
-  <text x="485" y="232" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#181C1A">Đã đóng lại / Nằm trên bàn</text>
-
-  <rect x="44" y="286" width="552" height="88" rx="10" fill="#FAF8F3" stroke="#E2DFD7"/>
-  <text x="60" y="314" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#181C1A">Ý nghĩa sử dụng:</text>
-  <text x="60" y="340" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#334155">Mục ngữ pháp chính thức HSK 4 thuộc nhóm 句子成分 (特殊句型): （2）主语+把+宾语+动词+了.</text>
-  <text x="60" y="360" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#5B615E">Khung cấu trúc #176: （2）主语+把+宾语+动词+了</text>
+<svg xmlns="http://www.w3.org/2000/svg" data-grammar-id="syl-g-4-293" data-family="flow_ba" viewBox="0 0 640 460" width="640" height="460">
+  <rect width="640" height="460" fill="#F7F5EF"/>
+  <rect x="20" y="16" width="600" height="428" rx="16" fill="#FFFFFF" stroke="#DED9CC" stroke-width="2"/>
+  <rect x="38" y="28" width="564" height="44" rx="10" fill="#F0F7F5"/>
+  <text x="52" y="54.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="13.0" font-weight="700" fill="#1B5E53"><tspan x="52" dy="0">HSK 4 | （2）主语+把+宾语+动词+了 [zhǔyǔ + bǎ + bīnyǔ + dòngcí + le]</tspan></text>
+  <rect x="39" y="80" width="106" height="46" rx="8" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="92" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#475569"><tspan x="92" dy="0">主语</tspan></text>
+  <text x="92" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Tùy chọn</text>
+  <rect x="153" y="80" width="106" height="46" rx="8" fill="#E6F2EF" stroke="#1B5E53" stroke-width="1.5"/>
+  <text x="206" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1B5E53"><tspan x="206" dy="0">把</tspan></text>
+  <text x="206" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Cố định</text>
+  <rect x="267" y="80" width="106" height="46" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="320" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#92400E"><tspan x="320" dy="0">确定宾语</tspan></text>
+  <text x="320" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Bắt buộc</text>
+  <rect x="381" y="80" width="106" height="46" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="434" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#92400E"><tspan x="434" dy="0">终结性动词</tspan></text>
+  <text x="434" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Bắt buộc</text>
+  <rect x="495" y="80" width="106" height="46" rx="8" fill="#E6F2EF" stroke="#1B5E53" stroke-width="1.5"/>
+  <text x="548" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1B5E53"><tspan x="548" dy="0">了</tspan></text>
+  <text x="548" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Cố định</text>
+  <rect x="42" y="154" width="170" height="148" rx="12" fill="#E6F2EF" stroke="#1B5E53" stroke-width="2"/>
+  <text x="127" y="206.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="700" fill="#1B5E53"><tspan x="127" dy="0">Chủ thể (S)</tspan></text>
+  <text x="127" y="250.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#475569"><tspan x="127" dy="0">Người tác động</tspan></text>
+  <path d="M 216 228 L 226 228" stroke="#1E293B" stroke-width="3"/>
+  <polygon points="232,228 220,221 220,235" fill="#1E293B"/>
+  <rect x="234" y="154" width="170" height="148" rx="12" fill="#FDF2F0" stroke="#B63A2E" stroke-width="2"/>
+  <text x="319" y="206.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="700" fill="#B63A2E"><tspan x="319" dy="0">把 + Tân ngữ xác định</tspan></text>
+  <text x="319" y="250.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#475569"><tspan x="319" dy="0">Đưa ra trước động từ</tspan></text>
+  <path d="M 408 228 L 418 228" stroke="#1E293B" stroke-width="3"/>
+  <polygon points="424,228 412,221 412,235" fill="#1E293B"/>
+  <rect x="426" y="154" width="170" height="148" rx="12" fill="#E6F2EF" stroke="#1B5E53" stroke-width="2"/>
+  <text x="511" y="206.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="700" fill="#1B5E53"><tspan x="511" dy="0">Động từ + Kết quả</tspan></text>
+  <text x="511" y="250.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#475569"><tspan x="511" dy="0">Bắt buộc có thành phần sau</tspan></text>
+  <rect x="38" y="344" width="564" height="90" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="52" y="365.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1E293B"><tspan x="52" dy="0">不小心按错键，他把刚写的文档删了。 (Bù xiǎoxīn àn cuò jiàn, tā bǎ gāng xiě de wéndàng shān le.)</tspan></text>
+  <text x="52" y="396.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#475569"><tspan x="52" dy="0">Không cẩn thận bấm nhầm phím, anh ấy đã xóa mất tài liệu vừa viết rồi.</tspan></text>
+  <text x="52" y="424.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="400" fill="#64748B"><tspan x="52" dy="0">Câu chữ 把 với động từ theo sau bởi 了: 主语+把+宾语+动词+了</tspan></text>
 </svg>

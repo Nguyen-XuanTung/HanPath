@@ -72,6 +72,7 @@ export const VocabularyAcademyPage: React.FC = () => {
   const [userResp, setUserResp] = useState("");
   const [drillChecked, setDrillChecked] = useState<boolean | null>(null);
   const [confAnswers, setConfAnswers] = useState<Record<string, { choice: string; ok: boolean }>>({});
+  const [confLimit, setConfLimit] = useState<number>(25);
   const [expandedCards, setExpandedCards] = useState<Record<string, boolean>>({});
   const [statusMsg, setStatusMsg] = useState("");
 
@@ -464,6 +465,16 @@ export const VocabularyAcademyPage: React.FC = () => {
               </Card>
             );
           })}
+          {confusables.length > confLimit && (
+            <div className="flex justify-center pt-2">
+              <Button
+                variant="secondary"
+                onClick={() => setConfLimit((prev) => prev + 25)}
+              >
+                Xem thêm 25 nhóm từ gần nghĩa (còn {confusables.length - confLimit} nhóm)
+              </Button>
+            </div>
+          )}
         </div>
       )}
 
@@ -696,7 +707,7 @@ export const VocabularyAcademyPage: React.FC = () => {
 
       {tab === "confusables" && (
         <div className="space-y-4">
-          {confusables.map((grp) => {
+          {confusables.slice(0, confLimit).map((grp) => {
             const drill = grp.drills[0];
             const ansState = confAnswers[grp.id];
             return (
@@ -834,6 +845,16 @@ export const VocabularyAcademyPage: React.FC = () => {
               </Card>
             );
           })}
+          {confusables.length > confLimit && (
+            <div className="flex justify-center pt-2">
+              <Button
+                variant="secondary"
+                onClick={() => setConfLimit((prev) => prev + 25)}
+              >
+                Xem thêm 25 nhóm từ gần nghĩa (còn {confusables.length - confLimit} nhóm)
+              </Button>
+            </div>
+          )}
         </div>
       )}
     </div>

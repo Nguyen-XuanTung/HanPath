@@ -1,0 +1,2148 @@
+{
+  "schemaVersion": 1,
+  "notesVi": "Ánh xạ thống nhất 465 ID cũ với các điểm ngữ pháp tách chuyên sâu và các chuẩn HSK 3.0 / HSK 2.0.",
+  "preservedIds": [
+    "gram-1-word-order",
+    "gram-1-negation-bu-mei",
+    "gram-1-questions",
+    "gram-2-particles-de",
+    "gram-2-aspects-le-zhe-guo",
+    "gram-2-compare-bi",
+    "gram-3-ba-sentence",
+    "gram-3-shi-de",
+    "gram-3-complements-suite",
+    "gram-4-bei-passive",
+    "gram-4-complex-conjunctions",
+    "gram-5-written-structures",
+    "gram-6-formal-register",
+    "syl-g-1-1",
+    "syl-g-1-2",
+    "syl-g-1-3",
+    "syl-g-1-4",
+    "syl-g-1-5",
+    "syl-g-1-6",
+    "syl-g-1-7",
+    "syl-g-1-8",
+    "syl-g-1-9",
+    "syl-g-1-10",
+    "syl-g-1-11",
+    "syl-g-1-12",
+    "syl-g-1-13",
+    "syl-g-1-14",
+    "syl-g-1-15",
+    "syl-g-1-16",
+    "syl-g-1-17",
+    "syl-g-1-18",
+    "syl-g-1-19",
+    "syl-g-1-20",
+    "syl-g-1-21",
+    "syl-g-1-22",
+    "syl-g-1-23",
+    "syl-g-1-24",
+    "syl-g-1-25",
+    "syl-g-1-26",
+    "syl-g-1-27",
+    "syl-g-1-28",
+    "syl-g-1-29",
+    "syl-g-1-30",
+    "syl-g-1-31",
+    "syl-g-1-32",
+    "syl-g-1-33",
+    "syl-g-1-34",
+    "syl-g-1-35",
+    "syl-g-1-36",
+    "syl-g-1-37",
+    "syl-g-1-38",
+    "syl-g-1-39",
+    "syl-g-1-40",
+    "syl-g-1-41",
+    "syl-g-1-42",
+    "syl-g-1-43",
+    "syl-g-1-44",
+    "syl-g-1-45",
+    "syl-g-1-46",
+    "syl-g-1-47",
+    "syl-g-1-48",
+    "syl-g-1-49",
+    "syl-g-1-50",
+    "syl-g-1-51",
+    "syl-g-1-52",
+    "syl-g-1-53",
+    "syl-g-1-54",
+    "syl-g-1-55",
+    "syl-g-1-56",
+    "syl-g-1-57",
+    "syl-g-1-58",
+    "syl-g-1-59",
+    "syl-g-1-60",
+    "syl-g-1-61",
+    "syl-g-1-62",
+    "syl-g-1-63",
+    "syl-g-1-64",
+    "syl-g-1-65",
+    "syl-g-1-66",
+    "syl-g-2-67",
+    "syl-g-2-68",
+    "syl-g-2-69",
+    "syl-g-2-70",
+    "syl-g-2-71",
+    "syl-g-2-72",
+    "syl-g-2-73",
+    "syl-g-2-74",
+    "syl-g-2-75",
+    "syl-g-2-76",
+    "syl-g-2-77",
+    "syl-g-2-78",
+    "syl-g-2-79",
+    "syl-g-2-80",
+    "syl-g-2-81",
+    "syl-g-2-82",
+    "syl-g-2-83",
+    "syl-g-2-84",
+    "syl-g-2-85",
+    "syl-g-2-86",
+    "syl-g-2-87",
+    "syl-g-2-88",
+    "syl-g-2-89",
+    "syl-g-2-90",
+    "syl-g-2-91",
+    "syl-g-2-92",
+    "syl-g-2-93",
+    "syl-g-2-94",
+    "syl-g-2-95",
+    "syl-g-2-96",
+    "syl-g-2-97",
+    "syl-g-2-98",
+    "syl-g-2-99",
+    "syl-g-2-100",
+    "syl-g-2-101",
+    "syl-g-2-102",
+    "syl-g-2-103",
+    "syl-g-2-104",
+    "syl-g-2-105",
+    "syl-g-2-106",
+    "syl-g-2-107",
+    "syl-g-2-108",
+    "syl-g-2-109",
+    "syl-g-2-110",
+    "syl-g-2-111",
+    "syl-g-2-112",
+    "syl-g-2-113",
+    "syl-g-2-114",
+    "syl-g-2-115",
+    "syl-g-2-116",
+    "syl-g-2-117",
+    "syl-g-2-118",
+    "syl-g-2-119",
+    "syl-g-2-120",
+    "syl-g-2-121",
+    "syl-g-2-122",
+    "syl-g-2-123",
+    "syl-g-2-124",
+    "syl-g-2-125",
+    "syl-g-2-126",
+    "syl-g-2-127",
+    "syl-g-2-128",
+    "syl-g-2-129",
+    "syl-g-2-130",
+    "syl-g-2-131",
+    "syl-g-2-132",
+    "syl-g-2-133",
+    "syl-g-2-134",
+    "syl-g-2-135",
+    "syl-g-2-136",
+    "syl-g-2-137",
+    "syl-g-2-138",
+    "syl-g-2-139",
+    "syl-g-2-140",
+    "syl-g-2-141",
+    "syl-g-3-142",
+    "syl-g-3-143",
+    "syl-g-3-144",
+    "syl-g-3-145",
+    "syl-g-3-146",
+    "syl-g-3-147",
+    "syl-g-3-148",
+    "syl-g-3-149",
+    "syl-g-3-150",
+    "syl-g-3-151",
+    "syl-g-3-152",
+    "syl-g-3-153",
+    "syl-g-3-154",
+    "syl-g-3-155",
+    "syl-g-3-156",
+    "syl-g-3-157",
+    "syl-g-3-158",
+    "syl-g-3-159",
+    "syl-g-3-160",
+    "syl-g-3-161",
+    "syl-g-3-162",
+    "syl-g-3-163",
+    "syl-g-3-164",
+    "syl-g-3-165",
+    "syl-g-3-166",
+    "syl-g-3-167",
+    "syl-g-3-168",
+    "syl-g-3-169",
+    "syl-g-3-170",
+    "syl-g-3-171",
+    "syl-g-3-172",
+    "syl-g-3-173",
+    "syl-g-3-174",
+    "syl-g-3-175",
+    "syl-g-3-176",
+    "syl-g-3-177",
+    "syl-g-3-178",
+    "syl-g-3-179",
+    "syl-g-3-180",
+    "syl-g-3-181",
+    "syl-g-3-182",
+    "syl-g-3-183",
+    "syl-g-3-184",
+    "syl-g-3-185",
+    "syl-g-3-186",
+    "syl-g-3-187",
+    "syl-g-3-188",
+    "syl-g-3-189",
+    "syl-g-3-190",
+    "syl-g-3-191",
+    "syl-g-3-192",
+    "syl-g-3-193",
+    "syl-g-3-194",
+    "syl-g-3-195",
+    "syl-g-3-196",
+    "syl-g-3-197",
+    "syl-g-3-198",
+    "syl-g-3-199",
+    "syl-g-3-200",
+    "syl-g-3-201",
+    "syl-g-3-202",
+    "syl-g-3-203",
+    "syl-g-3-204",
+    "syl-g-3-205",
+    "syl-g-3-206",
+    "syl-g-3-207",
+    "syl-g-3-208",
+    "syl-g-3-209",
+    "syl-g-3-210",
+    "syl-g-3-211",
+    "syl-g-3-212",
+    "syl-g-3-213",
+    "syl-g-3-214",
+    "syl-g-3-215",
+    "syl-g-3-216",
+    "syl-g-3-217",
+    "syl-g-3-218",
+    "syl-g-3-219",
+    "syl-g-3-220",
+    "syl-g-3-221",
+    "syl-g-3-222",
+    "syl-g-3-223",
+    "syl-g-3-224",
+    "syl-g-3-225",
+    "syl-g-3-226",
+    "syl-g-3-227",
+    "syl-g-3-228",
+    "syl-g-3-229",
+    "syl-g-3-230",
+    "syl-g-3-231",
+    "syl-g-3-232",
+    "syl-g-3-233",
+    "syl-g-3-234",
+    "syl-g-3-235",
+    "syl-g-3-236",
+    "syl-g-3-237",
+    "syl-g-4-238",
+    "syl-g-4-239",
+    "syl-g-4-240",
+    "syl-g-4-241",
+    "syl-g-4-242",
+    "syl-g-4-243",
+    "syl-g-4-244",
+    "syl-g-4-245",
+    "syl-g-4-246",
+    "syl-g-4-247",
+    "syl-g-4-248",
+    "syl-g-4-249",
+    "syl-g-4-250",
+    "syl-g-4-251",
+    "syl-g-4-252",
+    "syl-g-4-253",
+    "syl-g-4-254",
+    "syl-g-4-255",
+    "syl-g-4-256",
+    "syl-g-4-257",
+    "syl-g-4-258",
+    "syl-g-4-259",
+    "syl-g-4-260",
+    "syl-g-4-261",
+    "syl-g-4-262",
+    "syl-g-4-263",
+    "syl-g-4-264",
+    "syl-g-4-265",
+    "syl-g-4-266",
+    "syl-g-4-267",
+    "syl-g-4-268",
+    "syl-g-4-269",
+    "syl-g-4-270",
+    "syl-g-4-271",
+    "syl-g-4-272",
+    "syl-g-4-273",
+    "syl-g-4-274",
+    "syl-g-4-275",
+    "syl-g-4-276",
+    "syl-g-4-277",
+    "syl-g-4-278",
+    "syl-g-4-279",
+    "syl-g-4-280",
+    "syl-g-4-281",
+    "syl-g-4-282",
+    "syl-g-4-283",
+    "syl-g-4-284",
+    "syl-g-4-285",
+    "syl-g-4-286",
+    "syl-g-4-287",
+    "syl-g-4-288",
+    "syl-g-4-289",
+    "syl-g-4-290",
+    "syl-g-4-291",
+    "syl-g-4-292",
+    "syl-g-4-293",
+    "syl-g-4-294",
+    "syl-g-4-295",
+    "syl-g-4-296",
+    "syl-g-4-297",
+    "syl-g-4-298",
+    "syl-g-4-299",
+    "syl-g-4-300",
+    "syl-g-4-301",
+    "syl-g-4-302",
+    "syl-g-4-303",
+    "syl-g-4-304",
+    "syl-g-4-305",
+    "syl-g-4-306",
+    "syl-g-4-307",
+    "syl-g-4-308",
+    "syl-g-4-309",
+    "syl-g-4-310",
+    "syl-g-4-311",
+    "syl-g-4-312",
+    "syl-g-4-313",
+    "syl-g-4-314",
+    "syl-g-4-315",
+    "syl-g-4-316",
+    "syl-g-4-317",
+    "syl-g-4-318",
+    "syl-g-4-319",
+    "syl-g-4-320",
+    "syl-g-4-321",
+    "syl-g-4-322",
+    "syl-g-4-323",
+    "syl-g-4-324",
+    "syl-g-4-325",
+    "syl-g-4-326",
+    "syl-g-4-327",
+    "syl-g-4-328",
+    "syl-g-4-329",
+    "syl-g-4-330",
+    "syl-g-4-331",
+    "syl-g-4-332",
+    "syl-g-5-333",
+    "syl-g-5-334",
+    "syl-g-5-335",
+    "syl-g-5-336",
+    "syl-g-5-337",
+    "syl-g-5-338",
+    "syl-g-5-339",
+    "syl-g-5-340",
+    "syl-g-5-341",
+    "syl-g-5-342",
+    "syl-g-5-343",
+    "syl-g-5-344",
+    "syl-g-5-345",
+    "syl-g-5-346",
+    "syl-g-5-347",
+    "syl-g-5-348",
+    "syl-g-5-349",
+    "syl-g-5-350",
+    "syl-g-5-351",
+    "syl-g-5-352",
+    "syl-g-5-353",
+    "syl-g-5-354",
+    "syl-g-5-355",
+    "syl-g-5-356",
+    "syl-g-5-357",
+    "syl-g-5-358",
+    "syl-g-5-359",
+    "syl-g-5-360",
+    "syl-g-5-361",
+    "syl-g-5-362",
+    "syl-g-5-363",
+    "syl-g-5-364",
+    "syl-g-5-365",
+    "syl-g-5-366",
+    "syl-g-5-367",
+    "syl-g-5-368",
+    "syl-g-5-369",
+    "syl-g-5-370",
+    "syl-g-5-371",
+    "syl-g-5-372",
+    "syl-g-5-373",
+    "syl-g-5-374",
+    "syl-g-5-375",
+    "syl-g-5-376",
+    "syl-g-5-377",
+    "syl-g-5-378",
+    "syl-g-5-379",
+    "syl-g-5-380",
+    "syl-g-5-381",
+    "syl-g-5-382",
+    "syl-g-5-383",
+    "syl-g-5-384",
+    "syl-g-5-385",
+    "syl-g-5-386",
+    "syl-g-5-387",
+    "syl-g-5-388",
+    "syl-g-5-389",
+    "syl-g-5-390",
+    "syl-g-5-391",
+    "syl-g-5-392",
+    "syl-g-5-393",
+    "syl-g-5-394",
+    "syl-g-5-395",
+    "syl-g-5-396",
+    "syl-g-5-397",
+    "syl-g-5-398",
+    "syl-g-5-399",
+    "syl-g-5-400",
+    "syl-g-5-401",
+    "syl-g-5-402",
+    "syl-g-6-403",
+    "syl-g-6-404",
+    "syl-g-6-405",
+    "syl-g-6-406",
+    "syl-g-6-407",
+    "syl-g-6-408",
+    "syl-g-6-409",
+    "syl-g-6-410",
+    "syl-g-6-411",
+    "syl-g-6-412",
+    "syl-g-6-413",
+    "syl-g-6-414",
+    "syl-g-6-415",
+    "syl-g-6-416",
+    "syl-g-6-417",
+    "syl-g-6-418",
+    "syl-g-6-419",
+    "syl-g-6-420",
+    "syl-g-6-421",
+    "syl-g-6-422",
+    "syl-g-6-423",
+    "syl-g-6-424",
+    "syl-g-6-425",
+    "syl-g-6-426",
+    "syl-g-6-427",
+    "syl-g-6-428",
+    "syl-g-6-429",
+    "syl-g-6-430",
+    "syl-g-6-431",
+    "syl-g-6-432",
+    "syl-g-6-433",
+    "syl-g-6-434",
+    "syl-g-6-435",
+    "syl-g-6-436",
+    "syl-g-6-437",
+    "syl-g-6-438",
+    "syl-g-6-439",
+    "syl-g-6-440",
+    "syl-g-6-441",
+    "syl-g-6-442",
+    "syl-g-6-443",
+    "syl-g-6-444",
+    "syl-g-6-445",
+    "syl-g-6-446",
+    "syl-g-6-447",
+    "syl-g-6-448",
+    "syl-g-6-449",
+    "syl-g-6-450",
+    "syl-g-6-451",
+    "syl-g-6-452"
+  ],
+  "splitMappings": [
+    {
+      "parentId": "gram-1-negation-bu-mei",
+      "childIds": [
+        "gh-1-neg-bu",
+        "gh-1-neg-mei"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "gram-1-questions",
+      "childIds": [
+        "gh-1-who-what-where"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "gram-1-word-order",
+      "childIds": [
+        "gh-1-time-place-order"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "gram-2-aspects-le-zhe-guo",
+      "childIds": [
+        "gh-1-particle-le",
+        "gh-2-particle-guo"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "gram-2-compare-bi",
+      "childIds": [
+        "gh-2-compare-bi-meiyou"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "gram-2-particles-de",
+      "childIds": [
+        "gh-1-particle-de",
+        "gh-2-particle-di-de"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "gram-3-ba-sentence",
+      "childIds": [
+        "gh-3-ba-sentence"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "gram-3-complements-suite",
+      "childIds": [
+        "gh-2-comp-resultative"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "gram-3-shi-de",
+      "childIds": [
+        "gh-2-shi-de"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "gram-4-bei-passive",
+      "childIds": [
+        "gh-3-bei-sentence"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "gram-4-complex-conjunctions",
+      "childIds": [
+        "gh-3-zhiyao-jiu",
+        "gh-3-zhiyou-cai",
+        "gh-4-jishi-ye",
+        "gh-4-jiran-jiu"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "gram-5-written-structures",
+      "childIds": [
+        "gh-5-yuqi-buru",
+        "gh-5-zhisuoyi-shiyinwei",
+        "gh-5-ningke-yebu"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-10",
+      "childIds": [
+        "gh-1-demonstratives",
+        "gh-1-yixie"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-11",
+      "childIds": [
+        "gh-1-er-liang"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-12",
+      "childIds": [
+        "gh-1-core-measure-words"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-13",
+      "childIds": [
+        "gh-1-core-measure-words"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-15",
+      "childIds": [
+        "gh-1-hen",
+        "gh-1-tai",
+        "gh-1-feichang",
+        "gh-1-zhen",
+        "gh-1-youdianr",
+        "gh-2-yidianr"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-16",
+      "childIds": [
+        "gh-2-mei-dou",
+        "gh-1-du"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-17",
+      "childIds": [
+        "gh-1-zhengzai-zheng-zai"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-18",
+      "childIds": [
+        "gh-1-zai"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-19",
+      "childIds": [
+        "gh-1-hai",
+        "gh-2-haimei"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-2",
+      "childIds": [
+        "gh-1-personal-pronouns"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-20",
+      "childIds": [
+        "gh-1-neg-bu",
+        "gh-1-neg-mei",
+        "gh-2-bie-buyao"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-22",
+      "childIds": [
+        "gh-2-gei-dui-sentences"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-24",
+      "childIds": [
+        "gh-1-attributive-order",
+        "gh-1-particle-de"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-25",
+      "childIds": [
+        "gh-1-particle-le"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-26",
+      "childIds": [
+        "gh-1-particle-le",
+        "gh-1-modal-particles"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-39",
+      "childIds": [
+        "gh-1-attributive-order"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-4",
+      "childIds": [
+        "gh-1-modal-hui",
+        "gh-1-modal-neng"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-40",
+      "childIds": [
+        "gh-1-time-place-order",
+        "gh-2-adverbial-order"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-41",
+      "childIds": [
+        "gh-2-comp-duration-freq"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-43",
+      "childIds": [
+        "gh-1-hen"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-5",
+      "childIds": [
+        "gh-1-modal-yao-xiang"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-50",
+      "childIds": [
+        "gh-1-you-sentence"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-51",
+      "childIds": [
+        "gh-2-existential-cunxian"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-52",
+      "childIds": [
+        "gh-2-existential-cunxian"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-53",
+      "childIds": [
+        "gh-1-serial-verb"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-54",
+      "childIds": [
+        "gh-1-serial-verb"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-58",
+      "childIds": [
+        "gh-1-particle-le"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-59",
+      "childIds": [
+        "gh-1-particle-le"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-6",
+      "childIds": [
+        "gh-1-modal-keyi"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-60",
+      "childIds": [
+        "gh-1-zhengzai-zheng-zai"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-61",
+      "childIds": [
+        "gh-1-zhengzai-zheng-zai"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-8",
+      "childIds": [
+        "gh-1-demonstratives",
+        "gh-1-who-what-where",
+        "gh-1-zenme-zenmeyang",
+        "gh-1-duoshao-ji"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-1-9",
+      "childIds": [
+        "gh-1-personal-pronouns"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-101",
+      "childIds": [
+        "gh-1-particle-de"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-102",
+      "childIds": [
+        "gh-1-serial-verb"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-103",
+      "childIds": [
+        "gh-2-pivotal-jianyu"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-107",
+      "childIds": [
+        "gh-1-du"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-108",
+      "childIds": [
+        "gh-3-inverted-order",
+        "gh-3-topic-comment"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-111",
+      "childIds": [
+        "gh-2-comp-resultative"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-112",
+      "childIds": [
+        "gh-2-comp-directional"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-113",
+      "childIds": [
+        "gh-2-comp-directional"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-114",
+      "childIds": [
+        "gh-2-comp-directional"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-115",
+      "childIds": [
+        "gh-2-comp-degree-state"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-116",
+      "childIds": [
+        "gh-2-comp-duration-freq"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-118",
+      "childIds": [
+        "gh-3-inverted-order",
+        "gh-3-topic-comment"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-120",
+      "childIds": [
+        "gh-2-bie-buyao"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-122",
+      "childIds": [
+        "gh-1-you-sentence"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-123",
+      "childIds": [
+        "gh-2-existential-cunxian"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-124",
+      "childIds": [
+        "gh-2-compare-bi-meiyou"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-125",
+      "childIds": [
+        "gh-2-compare-bi-meiyou"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-126",
+      "childIds": [
+        "gh-2-compare-bi-meiyou"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-128",
+      "childIds": [
+        "gh-2-shi-de"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-129",
+      "childIds": [
+        "gh-2-pivotal-jianyu"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-130",
+      "childIds": [
+        "gh-2-gei-dui-sentences"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-132",
+      "childIds": [
+        "gh-2-suiran-danshi"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-135",
+      "childIds": [
+        "gh-2-particle-zhe"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-136",
+      "childIds": [
+        "gh-2-particle-zhe"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-137",
+      "childIds": [
+        "gh-2-particle-guo"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-139",
+      "childIds": [
+        "gh-2-duo-shao-approx"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-140",
+      "childIds": [
+        "gh-2-duo-shao-approx"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-141",
+      "childIds": [
+        "gh-2-duo-shao-approx"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-70",
+      "childIds": [
+        "gh-3-modal-yuanyi-gan-keneng"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-72",
+      "childIds": [
+        "gh-2-weishenme"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-74",
+      "childIds": [
+        "gh-2-mei-dou"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-76",
+      "childIds": [
+        "gh-2-duo-shao-approx"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-77",
+      "childIds": [
+        "gh-1-core-measure-words"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-79",
+      "childIds": [
+        "gh-2-comp-duration-freq"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-80",
+      "childIds": [
+        "gh-2-zui"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-82",
+      "childIds": [
+        "gh-2-yijing",
+        "gh-1-zhengzai-zheng-zai",
+        "gh-2-youshihou",
+        "gh-1-hai",
+        "gh-2-haimei"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-83",
+      "childIds": [
+        "gh-2-jingchang"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-84",
+      "childIds": [
+        "gh-2-bie-buyao"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-85",
+      "childIds": [
+        "gh-2-jiu",
+        "gh-1-zai"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-86",
+      "childIds": [
+        "gh-1-du",
+        "gh-2-jiu"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-90",
+      "childIds": [
+        "gh-2-gei-dui-sentences"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-93",
+      "childIds": [
+        "gh-2-yinwei-suoyi"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-95",
+      "childIds": [
+        "gh-2-yinwei-suoyi",
+        "gh-2-suiran-danshi"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-96",
+      "childIds": [
+        "gh-2-adverbial-order",
+        "gh-2-particle-di-de"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-97",
+      "childIds": [
+        "gh-2-particle-guo"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-98",
+      "childIds": [
+        "gh-2-particle-zhe"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-2-99",
+      "childIds": [
+        "gh-1-modal-particles"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-145",
+      "childIds": [
+        "gh-3-modal-yinggai-bixu-dei",
+        "gh-3-modal-yuanyi-gan-keneng"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-149",
+      "childIds": [
+        "gh-3-non-interrogative-wh"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-150",
+      "childIds": [
+        "gh-3-non-interrogative-wh"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-153",
+      "childIds": [
+        "gh-1-core-measure-words"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-155",
+      "childIds": [
+        "gh-2-comp-duration-freq"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-157",
+      "childIds": [
+        "gh-1-hai",
+        "gh-3-tebie",
+        "gh-3-geng",
+        "gh-3-ting",
+        "gh-3-bijiao"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-158",
+      "childIds": [
+        "gh-2-jiu"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-159",
+      "childIds": [
+        "gh-3-gang",
+        "gh-3-gangcai",
+        "gh-3-yizhi",
+        "gh-3-mashang",
+        "gh-3-cai"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-160",
+      "childIds": [
+        "gh-3-zongshi",
+        "gh-3-changchang",
+        "gh-3-you"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-161",
+      "childIds": [
+        "gh-3-yibian-yibian"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-162",
+      "childIds": [
+        "gh-3-modal-yinggai-bixu-dei",
+        "gh-3-chabuduo"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-163",
+      "childIds": [
+        "gh-3-cai",
+        "gh-2-jiu"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-171",
+      "childIds": [
+        "gh-3-xian-ranhou"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-180",
+      "childIds": [
+        "gh-3-yuelaiyue"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-185",
+      "childIds": [
+        "gh-3-chule-yiwai"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-189",
+      "childIds": [
+        "gh-2-yidianr"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-190",
+      "childIds": [
+        "gh-3-yue-yue"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-191",
+      "childIds": [
+        "gh-3-yiqian-yihou-houlai"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-198",
+      "childIds": [
+        "gh-2-comp-resultative"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-199",
+      "childIds": [
+        "gh-2-comp-directional"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-200",
+      "childIds": [
+        "gh-2-comp-directional"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-201",
+      "childIds": [
+        "gh-2-comp-directional"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-202",
+      "childIds": [
+        "gh-3-comp-potential"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-203",
+      "childIds": [
+        "gh-3-dehen",
+        "gh-2-comp-degree-state"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-204",
+      "childIds": [
+        "gh-3-jile",
+        "gh-2-comp-degree-state"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-205",
+      "childIds": [
+        "gh-2-comp-duration-freq"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-208",
+      "childIds": [
+        "gh-3-ba-sentence"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-209",
+      "childIds": [
+        "gh-3-ba-sentence"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-210",
+      "childIds": [
+        "gh-3-ba-sentence"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-211",
+      "childIds": [
+        "gh-3-bei-sentence"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-212",
+      "childIds": [
+        "gh-3-bei-sentence"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-213",
+      "childIds": [
+        "gh-2-particle-zhe",
+        "gh-1-serial-verb"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-214",
+      "childIds": [
+        "gh-3-geng"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-215",
+      "childIds": [
+        "gh-3-compare-yiyang"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-216",
+      "childIds": [
+        "gh-3-compare-yiyang"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-219",
+      "childIds": [
+        "gh-2-existential-cunxian"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-220",
+      "childIds": [
+        "gh-2-existential-cunxian"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-221",
+      "childIds": [
+        "gh-2-shi-de"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-223",
+      "childIds": [
+        "gh-1-zai",
+        "gh-3-xian-ranhou"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-226",
+      "childIds": [
+        "gh-3-you"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-227",
+      "childIds": [
+        "gh-3-yibian-yibian"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-228",
+      "childIds": [
+        "gh-3-budan-erqie"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-229",
+      "childIds": [
+        "gh-2-suiran-danshi"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-230",
+      "childIds": [
+        "gh-3-ruguo-jiu"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-231",
+      "childIds": [
+        "gh-3-ruguo-jiu"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-232",
+      "childIds": [
+        "gh-3-zhiyou-cai"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-233",
+      "childIds": [
+        "gh-3-zhiyao-jiu"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-235",
+      "childIds": [
+        "gh-3-yi-jiu"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-236",
+      "childIds": [
+        "gh-2-duo-shao-approx"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-3-237",
+      "childIds": [
+        "gh-2-duo-shao-approx"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-4-238",
+      "childIds": [
+        "gh-3-modal-yuanyi-gan-keneng"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-4-243",
+      "childIds": [
+        "gh-4-shaowei",
+        "gh-4-duome"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-4-245",
+      "childIds": [
+        "gh-4-conglai",
+        "gh-4-conglai-bu-mei"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-4-250",
+      "childIds": [
+        "gh-3-cai",
+        "gh-2-jiu",
+        "gh-1-hai"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-4-254",
+      "childIds": [
+        "gh-2-gei-dui-sentences"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-4-274",
+      "childIds": [
+        "gh-4-buzai"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-4-288",
+      "childIds": [
+        "gh-4-sile"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-4-289",
+      "childIds": [
+        "gh-3-comp-potential"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-4-292",
+      "childIds": [
+        "gh-3-ba-sentence"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-4-296",
+      "childIds": [
+        "gh-3-bei-sentence"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-4-297",
+      "childIds": [
+        "gh-2-pivotal-jianyu"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-4-299",
+      "childIds": [
+        "gh-2-pivotal-jianyu"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-4-300",
+      "childIds": [
+        "gh-4-compare-buru"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-4-302",
+      "childIds": [
+        "gh-4-buyiding-budebu"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-4-310",
+      "childIds": [
+        "gh-3-budan-erqie"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-4-319",
+      "childIds": [
+        "gh-3-ruguo-jiu"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-4-321",
+      "childIds": [
+        "gh-4-wulun-buguan-dou"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-4-322",
+      "childIds": [
+        "gh-4-wulun-buguan-dou"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-4-323",
+      "childIds": [
+        "gh-4-jiran-jiu"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-4-326",
+      "childIds": [
+        "gh-4-jishi-ye"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-5-338",
+      "childIds": [
+        "gh-5-like"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-5-375",
+      "childIds": [
+        "gh-3-comp-potential"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-5-378",
+      "childIds": [
+        "gh-2-comp-degree-state"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-5-381",
+      "childIds": [
+        "gh-1-you-sentence"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    },
+    {
+      "parentId": "syl-g-6-421",
+      "childIds": [
+        "gh-1-modal-particles"
+      ],
+      "noteVi": "Giữ nguyên ID cũ và bổ sung bài chuyên sâu riêng cho từng từ/cấu trúc cốt lõi."
+    }
+  ],
+  "standardDifferences": [
+    {
+      "grammarId": "syl-g-1-6",
+      "headword": "可以",
+      "hsk30Level": 1,
+      "legacyHsk2Level": 2,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 386."
+    },
+    {
+      "grammarId": "syl-g-1-15",
+      "headword": "非常",
+      "hsk30Level": 1,
+      "legacyHsk2Level": 2,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 386."
+    },
+    {
+      "grammarId": "syl-g-1-18",
+      "headword": "再",
+      "hsk30Level": 1,
+      "legacyHsk2Level": 2,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 386."
+    },
+    {
+      "grammarId": "syl-g-1-19",
+      "headword": "还",
+      "hsk30Level": 1,
+      "legacyHsk2Level": 2,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 386."
+    },
+    {
+      "grammarId": "syl-g-1-26",
+      "headword": "吧",
+      "hsk30Level": 1,
+      "legacyHsk2Level": 2,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 386."
+    },
+    {
+      "grammarId": "syl-g-2-71",
+      "headword": "帮忙",
+      "hsk30Level": 2,
+      "legacyHsk2Level": 3,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 389."
+    },
+    {
+      "grammarId": "syl-g-2-72",
+      "headword": "为什么",
+      "hsk30Level": 2,
+      "legacyHsk2Level": 3,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 389."
+    },
+    {
+      "grammarId": "syl-g-2-73",
+      "headword": "自己",
+      "hsk30Level": 2,
+      "legacyHsk2Level": 3,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 389."
+    },
+    {
+      "grammarId": "syl-g-2-76",
+      "headword": "万",
+      "hsk30Level": 2,
+      "legacyHsk2Level": 3,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 389."
+    },
+    {
+      "grammarId": "syl-g-2-77",
+      "headword": "条",
+      "hsk30Level": 2,
+      "legacyHsk2Level": 3,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 389."
+    },
+    {
+      "grammarId": "syl-g-2-78",
+      "headword": "包",
+      "hsk30Level": 2,
+      "legacyHsk2Level": 3,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 389."
+    },
+    {
+      "grammarId": "syl-g-2-80",
+      "headword": "多",
+      "hsk30Level": 2,
+      "legacyHsk2Level": 1,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 389."
+    },
+    {
+      "grammarId": "syl-g-2-86",
+      "headword": "都",
+      "hsk30Level": 2,
+      "legacyHsk2Level": 1,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 389."
+    },
+    {
+      "grammarId": "syl-g-2-88",
+      "headword": "往",
+      "hsk30Level": 2,
+      "legacyHsk2Level": 4,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 389."
+    },
+    {
+      "grammarId": "syl-g-2-92",
+      "headword": "跟",
+      "hsk30Level": 2,
+      "legacyHsk2Level": 3,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 389."
+    },
+    {
+      "grammarId": "syl-g-2-94",
+      "headword": "跟",
+      "hsk30Level": 2,
+      "legacyHsk2Level": 3,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 389."
+    },
+    {
+      "grammarId": "syl-g-2-97",
+      "headword": "过",
+      "hsk30Level": 2,
+      "legacyHsk2Level": 4,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 389."
+    },
+    {
+      "grammarId": "syl-g-2-99",
+      "headword": "呢",
+      "hsk30Level": 2,
+      "legacyHsk2Level": 1,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 389."
+    },
+    {
+      "grammarId": "syl-g-3-158",
+      "headword": "就",
+      "hsk30Level": 3,
+      "legacyHsk2Level": 2,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 392."
+    },
+    {
+      "grammarId": "syl-g-3-162",
+      "headword": "大概",
+      "hsk30Level": 3,
+      "legacyHsk2Level": 4,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 392."
+    },
+    {
+      "grammarId": "syl-g-3-164",
+      "headword": "不必",
+      "hsk30Level": 3,
+      "legacyHsk2Level": 5,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 392."
+    },
+    {
+      "grammarId": "syl-g-3-165",
+      "headword": "为",
+      "hsk30Level": 3,
+      "legacyHsk2Level": 2,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 392."
+    },
+    {
+      "grammarId": "syl-g-3-166",
+      "headword": "向",
+      "hsk30Level": 3,
+      "legacyHsk2Level": 2,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 392."
+    },
+    {
+      "grammarId": "syl-g-3-178",
+      "headword": "看来",
+      "hsk30Level": 3,
+      "legacyHsk2Level": 5,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 393."
+    },
+    {
+      "grammarId": "syl-g-4-238",
+      "headword": "敢",
+      "hsk30Level": 4,
+      "legacyHsk2Level": 3,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 395."
+    },
+    {
+      "grammarId": "syl-g-4-241",
+      "headword": "脸",
+      "hsk30Level": 4,
+      "legacyHsk2Level": 3,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 395."
+    },
+    {
+      "grammarId": "syl-g-4-250",
+      "headword": "才",
+      "hsk30Level": 4,
+      "legacyHsk2Level": 3,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 395."
+    },
+    {
+      "grammarId": "syl-g-4-254",
+      "headword": "对于",
+      "hsk30Level": 4,
+      "legacyHsk2Level": 5,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 395."
+    },
+    {
+      "grammarId": "syl-g-4-255",
+      "headword": "作为",
+      "hsk30Level": 4,
+      "legacyHsk2Level": 5,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 395."
+    },
+    {
+      "grammarId": "syl-g-4-257",
+      "headword": "此外",
+      "hsk30Level": 4,
+      "legacyHsk2Level": 5,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 395."
+    },
+    {
+      "grammarId": "syl-g-4-260",
+      "headword": "啊",
+      "hsk30Level": 4,
+      "legacyHsk2Level": 3,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 395."
+    },
+    {
+      "grammarId": "syl-g-4-267",
+      "headword": "说不定",
+      "hsk30Level": 4,
+      "legacyHsk2Level": 5,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 395."
+    },
+    {
+      "grammarId": "syl-g-5-337",
+      "headword": "过于",
+      "hsk30Level": 5,
+      "legacyHsk2Level": 6,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 398."
+    },
+    {
+      "grammarId": "syl-g-5-349",
+      "headword": "依据",
+      "hsk30Level": 5,
+      "legacyHsk2Level": 6,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 398."
+    },
+    {
+      "grammarId": "syl-g-6-413",
+      "headword": "未必",
+      "hsk30Level": 6,
+      "legacyHsk2Level": 5,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 401."
+    },
+    {
+      "grammarId": "syl-g-6-416",
+      "headword": "至于",
+      "hsk30Level": 6,
+      "legacyHsk2Level": 5,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 401."
+    },
+    {
+      "grammarId": "syl-g-6-418",
+      "headword": "除",
+      "hsk30Level": 6,
+      "legacyHsk2Level": 5,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 401."
+    },
+    {
+      "grammarId": "syl-g-6-420",
+      "headword": "所",
+      "hsk30Level": 6,
+      "legacyHsk2Level": 5,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chính thức trong Đề cương HSK 3.0 (11/2025), trang PDF 401."
+    },
+    {
+      "grammarId": "gh-3-inverted-order",
+      "headword": "语序倒装 / 话题前置",
+      "hsk30Level": 3,
+      "legacyHsk2Level": 4,
+      "syllabusStandard": "hanpath_estimated",
+      "noteVi": "Điểm ngữ pháp chuyên sâu do HanPath hệ thống hóa ở cấp HSK 3 (liên kết syl-g-2-108, syl-g-2-118)."
+    },
+    {
+      "grammarId": "gh-2-jingchang",
+      "headword": "经常",
+      "hsk30Level": 2,
+      "legacyHsk2Level": 3,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chuẩn theo Đề cương HSK 3.0 (11/2025), tách trình bày chuyên sâu từ nhóm syl-g-2-83."
+    },
+    {
+      "grammarId": "gh-1-zai",
+      "headword": "再",
+      "hsk30Level": 1,
+      "legacyHsk2Level": 2,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chuẩn theo Đề cương HSK 3.0 (11/2025), tách trình bày chuyên sâu từ nhóm syl-g-1-18, syl-g-2-85, syl-g-3-223."
+    },
+    {
+      "grammarId": "gh-1-hai",
+      "headword": "还",
+      "hsk30Level": 1,
+      "legacyHsk2Level": 2,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chuẩn theo Đề cương HSK 3.0 (11/2025), tách trình bày chuyên sâu từ nhóm syl-g-1-19, syl-g-2-82, syl-g-3-157, syl-g-4-250."
+    },
+    {
+      "grammarId": "gh-1-feichang",
+      "headword": "非常",
+      "hsk30Level": 1,
+      "legacyHsk2Level": 2,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chuẩn theo Đề cương HSK 3.0 (11/2025), tách trình bày chuyên sâu từ nhóm syl-g-1-15."
+    },
+    {
+      "grammarId": "gh-1-zhen",
+      "headword": "真",
+      "hsk30Level": 1,
+      "legacyHsk2Level": 2,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chuẩn theo Đề cương HSK 3.0 (11/2025), tách trình bày chuyên sâu từ nhóm syl-g-1-15."
+    },
+    {
+      "grammarId": "gh-3-ting",
+      "headword": "挺……(的)",
+      "hsk30Level": 3,
+      "legacyHsk2Level": 4,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chuẩn theo Đề cương HSK 3.0 (11/2025), tách trình bày chuyên sâu từ nhóm syl-g-3-157."
+    },
+    {
+      "grammarId": "gh-1-youdianr",
+      "headword": "有点儿 / 有一点儿",
+      "hsk30Level": 1,
+      "legacyHsk2Level": 2,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chuẩn theo Đề cương HSK 3.0 (11/2025), tách trình bày chuyên sâu từ nhóm syl-g-1-15."
+    },
+    {
+      "grammarId": "gh-2-yidianr",
+      "headword": "一点儿",
+      "hsk30Level": 2,
+      "legacyHsk2Level": 1,
+      "syllabusStandard": "hanpath_estimated",
+      "noteVi": "Điểm ngữ pháp chuyên sâu do HanPath hệ thống hóa ở cấp HSK 2 (liên kết syl-g-3-189, syl-g-1-15)."
+    },
+    {
+      "grammarId": "gh-3-dehen",
+      "headword": "……得很",
+      "hsk30Level": 3,
+      "legacyHsk2Level": 4,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chuẩn theo Đề cương HSK 3.0 (11/2025), tách trình bày chuyên sâu từ nhóm syl-g-3-203."
+    },
+    {
+      "grammarId": "gh-4-duome",
+      "headword": "多么",
+      "hsk30Level": 4,
+      "legacyHsk2Level": 3,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chuẩn theo Đề cương HSK 3.0 (11/2025), tách trình bày chuyên sâu từ nhóm syl-g-4-243."
+    },
+    {
+      "grammarId": "gh-1-modal-keyi",
+      "headword": "可以",
+      "hsk30Level": 1,
+      "legacyHsk2Level": 2,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chuẩn theo Đề cương HSK 3.0 (11/2025), tách trình bày chuyên sâu từ nhóm syl-g-1-6."
+    },
+    {
+      "grammarId": "gh-4-compare-buru",
+      "headword": "不如",
+      "hsk30Level": 4,
+      "legacyHsk2Level": 5,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chuẩn theo Đề cương HSK 3.0 (11/2025), tách trình bày chuyên sâu từ nhóm syl-g-4-300."
+    },
+    {
+      "grammarId": "gh-3-chabuduo",
+      "headword": "差不多",
+      "hsk30Level": 3,
+      "legacyHsk2Level": 4,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chuẩn theo Đề cương HSK 3.0 (11/2025), tách trình bày chuyên sâu từ nhóm syl-g-3-162."
+    },
+    {
+      "grammarId": "gh-2-suiran-danshi",
+      "headword": "虽然……，但是……",
+      "hsk30Level": 2,
+      "legacyHsk2Level": 3,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chuẩn theo Đề cương HSK 3.0 (11/2025), tách trình bày chuyên sâu từ nhóm syl-g-2-132, syl-g-2-95, syl-g-3-229."
+    },
+    {
+      "grammarId": "gh-3-zhiyao-jiu",
+      "headword": "只要……，就……",
+      "hsk30Level": 3,
+      "legacyHsk2Level": 4,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chuẩn theo Đề cương HSK 3.0 (11/2025), tách trình bày chuyên sâu từ nhóm syl-g-3-233, gram-4-complex-conjunctions."
+    },
+    {
+      "grammarId": "gh-3-zhiyou-cai",
+      "headword": "只有……，才……",
+      "hsk30Level": 3,
+      "legacyHsk2Level": 4,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chuẩn theo Đề cương HSK 3.0 (11/2025), tách trình bày chuyên sâu từ nhóm syl-g-3-232, gram-4-complex-conjunctions."
+    },
+    {
+      "grammarId": "gh-3-budan-erqie",
+      "headword": "不但……，而且……",
+      "hsk30Level": 3,
+      "legacyHsk2Level": 4,
+      "syllabusStandard": "hsk-3.0-2025-11",
+      "noteVi": "Mục chuẩn theo Đề cương HSK 3.0 (11/2025), tách trình bày chuyên sâu từ nhóm syl-g-3-228, syl-g-4-310."
+    }
+  ]
+}

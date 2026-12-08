@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from "react";
+import { Link } from "react-router-dom";
 import {
   Archive,
   BookMarked,
@@ -756,6 +757,19 @@ export const PlaybookPage: React.FC = () => {
                   <p>
                     <strong>So sánh ({g.comparison.vsPattern}):</strong> {g.comparison.diffVi}
                   </p>
+                  {g.relatedGrammarIds && g.relatedGrammarIds.length > 0 && (
+                    <div className="flex flex-wrap gap-1.5 pt-1">
+                      {g.relatedGrammarIds.map((gid) => (
+                        <Link
+                          key={gid}
+                          to={`/grammar?id=${gid}`}
+                          className="inline-flex items-center rounded border border-[var(--brand-jade)]/45 bg-[var(--bg-surface)] px-2 py-0.5 text-[11px] font-semibold text-[var(--brand-jade)] hover:bg-[var(--brand-jade-soft)]/30"
+                        >
+                          Mở trong Cẩm nang ngữ pháp ({gid})
+                        </Link>
+                      ))}
+                    </div>
+                  )}
                 </div>
               </details>
             </Card>
@@ -1270,8 +1284,17 @@ export const PlaybookPage: React.FC = () => {
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <div className="flex items-center gap-1.5">
                         {tpl.isFallback && <Badge tone="jade">Khung dự phòng mặc định</Badge>}
+                        {tpl.category === "grammar" && <Badge tone="amber">Cẩm nang ngữ pháp</Badge>}
                         <Badge tone="neutral">HSK {tpl.hskLevel}</Badge>
                         <span className="font-bold text-sm">{tpl.titleVi}</span>
+                        {tpl.category === "grammar" && tpl.sourceTemplateId && (
+                          <Link
+                            to={`/grammar?id=${tpl.sourceTemplateId}`}
+                            className="text-[11px] font-semibold text-[var(--brand-jade)] hover:underline"
+                          >
+                            Mở bài ngữ pháp
+                          </Link>
+                        )}
                       </div>
                       <div className="flex flex-wrap gap-1.5">
                         <Button

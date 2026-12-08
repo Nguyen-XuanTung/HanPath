@@ -14,7 +14,9 @@ import {
 } from "lucide-react";
 import { db, type ContentStateRecord } from "@db/hanpathDb";
 import { seedEntityDimensions } from "@domain/fsrs/fsrsEngine";
-import type { CuratedVideo, HskLevel, ShadowingToneItem } from "@domain/schemas";
+import { detectGrammarInText } from "@domain/grammar/grammarContextDetector";
+import type { CuratedVideo, GrammarPoint, HskLevel, ShadowingToneItem } from "@domain/schemas";
+import { loadGrammarIndex } from "@infra/data/grammarLoader";
 import { useAppState } from "@ui/context/AppStateContext";
 import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
 import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
@@ -49,6 +51,7 @@ export const WatchAndSpeakPage: React.FC = () => {
 
   const [videos, setVideos] = useState<CuratedVideo[]>([]);
   const [shadowingPool, setShadowingPool] = useState<ShadowingToneItem[]>([]);
+  const [grammarIndex, setGrammarIndex] = useState<GrammarPoint[]>([]);
   const [states, setStates] = useState<Map<string, ContentStateRecord>>(new Map());
 
   const [levelFilter, setLevelFilter] = useState<number>(0);
@@ -76,12 +79,14 @@ export const WatchAndSpeakPage: React.FC = () => {
       fetch("/data/discovery/shadowing-retell.json").then((r) =>
         r.ok ? (r.json() as Promise<ShadowingToneItem[]>) : []
       ),
-      db.contentStates.toArray()
-    ]).then(([vids, shd, stRows]) => {
+      db.contentStates.toArray(),
+      loadGrammarIndex().catch(() => [] as GrammarPoint[])
+    ]).then(([vids, shd, stRows, grams]) => {
       if (!active) return;
       setVideos(vids);
       setShadowingPool(shd);
       setStates(new Map(stRows.map((s) => [s.key, s])));
+      setGrammarIndex(grams);
     });
     return () => {
       active = false;
@@ -359,6 +364,42 @@ export const WatchAndSpeakPage: React.FC = () => {
               </div>
             ))}
           </div>
+          {grammarIndex.length > 0 && (() => {
+            const sampleZh = `${activeVideo.scaffoldSummary.zh} ${activeVideo.keyChunks.map((k) => k.zh).join(" ")}`;
+            const detected = detectGrammarInText(
+              sampleZh,
+              grammarIndex,
+              Math.min(6, activeVideo.hskLevel + 1) as HskLevel,
+              6
+            );
+            if (detected.length === 0) return null;
+            return (
+              <div className="space-y-1.5 border-t border-[var(--border-subtle)] pt-3 text-xs">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <p className="font-semibold text-[var(--brand-jade)]">
+                    {activeVideo.verificationLevel === "content_verified"
+                      ? "Cấu trúc ngữ pháp liên quan nội dung đã xác minh"
+                      : "Cấu trúc bổ trợ theo chủ đề (không phải trích thoại video)"}
+                  </p>
+                  <Badge tone={activeVideo.verificationLevel === "content_verified" ? "jade" : "neutral"}>
+                    {activeVideo.verificationLevel === "content_verified" ? "Nội dung đã kiểm định" : "Ngữ liệu bổ trợ"}
+                  </Badge>
+                </div>
+                <div className="flex flex-wrap gap-1.5">
+                  {detected.map((m) => (
+                    <Link
+                      key={m.grammarId}
+                      to={`/grammar?id=${m.grammarId}`}
+                      className="inline-flex items-center gap-1 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-2.5 py-1 hover:border-[var(--brand-jade)]"
+                    >
+                      <span className="font-hanzi font-bold">{m.pattern}</span>
+                      <span className="text-[var(--text-muted)]">· HSK {m.hskLevel}</span>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            );
+          })()}
         </Card>
 
         {studyMode === "learn" && activeVideo.comprehensionQuestions[0] && (

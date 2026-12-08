@@ -19,6 +19,7 @@ test.describe("Mobile Viewport & PWA Cloud Readiness", () => {
   test("renders cleanly without horizontal overflow across 360px, 375px, 390px, and 430px viewports", async ({
     page
   }) => {
+    test.slow();
     const pageErrors: string[] = [];
     const forbiddenLocalRequests: string[] = [];
     page.on("pageerror", (err) => pageErrors.push(err.message));

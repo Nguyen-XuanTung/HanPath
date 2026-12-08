@@ -17,6 +17,11 @@ import sys
 from pathlib import Path
 from typing import Any
 
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+if hasattr(sys.stderr, "reconfigure"):
+    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "public" / "data"
 
@@ -94,6 +99,14 @@ def main() -> None:
         "visual/picture-writing.json",
         "visual/culture.json",
     ]
+    for opt_rel in [
+        "grammar/comparisons.json",
+        "grammar/word-usage-index.json",
+        *[f"grammar/handbook-hsk{lv}.json" for lv in range(1, 7)],
+        *[f"grammar/exercises-hsk{lv}.json" for lv in range(1, 7)],
+    ]:
+        if (DATA / opt_rel).exists():
+            datasets.append(opt_rel)
 
     # 1. Global CEDICT leak + tone-number display leak + polyphone check
     for rel in datasets:
@@ -110,7 +123,11 @@ def main() -> None:
             if isinstance(x, dict):
                 for k, v in x.items():
                     if k != "pinyinNumbered" and "pinyin" in k.lower() and isinstance(v, str):
-                        if TONE_NUM_RE.search(v):
+                        check_val = v
+                        if k == "framePinyin":
+                            # Strip interactive slot placeholders like {action1}, [V1], S2 before tone-number scan
+                            check_val = re.sub(r"\{[^}]+\}|\[[^\]]+\]|\b[SVNOAC][1-5]\b", "", check_val)
+                        if TONE_NUM_RE.search(check_val):
                             errors.append(f"[tone-num] {rel} {idx_hint}.{k}: '{v}'")
                 for zk, pk in [
                     ("zh", "pinyin"),
@@ -123,6 +140,9 @@ def main() -> None:
                     ("sampleAnswerZh", "samplePinyin"),
                     ("promptZh", "promptPinyin"),
                     ("fullSentenceZh", "fullSentencePinyin"),
+                    ("wrongZh", "wrongPinyin"),
+                    ("correctZh", "correctPinyin"),
+                    ("exampleZh", "examplePinyin"),
                 ]:
                     if zk in x and pk in x and isinstance(x[zk], str) and isinstance(x[pk], str):
                         check_poly(f"{rel}:{idx_hint}", x[zk], x[pk], errors)

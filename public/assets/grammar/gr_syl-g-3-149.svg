@@ -1,22 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
-  <rect width="640" height="420" fill="#F7F5EF"/>
-  <rect x="24" y="22" width="592" height="376" rx="16" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="2"/>
-  <rect x="44" y="38" width="552" height="40" rx="8" fill="#F0F7F5"/>
-  <text x="58" y="63" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#1B5E53">HSK 3 | 代词 - 疑问代词: 疑问代词的非疑问用法： （1）任指用法：①疑问代词+都…… ②疑问代词+疑问代词</text>
-  
-  <rect x="44" y="102" width="122" height="68" rx="10" fill="#E6F2EF" stroke="#1B5E53" stroke-width="2"/>
-  <text x="105" y="141" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#1B5E53">1. Chủ ngữ</text>
-  <rect x="180" y="102" width="136" height="68" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
-  <text x="248" y="141" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#B45309">2. Thời gian / Nơi</text>
-  <rect x="330" y="102" width="126" height="68" rx="10" fill="#FDF7F5" stroke="#B63A2E" stroke-width="2"/>
-  <text x="393" y="141" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#B63A2E">3. Động từ + Bổ</text>
-  <rect x="470" y="102" width="124" height="68" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
-  <text x="532" y="141" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#1D4ED8">4. Tân ngữ</text>
-  <rect x="86" y="198" width="468" height="44" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
-  <text x="320" y="225" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" fill="#B63A2E">Lưu ý Việt-Trung: Không đưa địa điểm hay định ngữ dài ra cuối câu</text>
-
-  <rect x="44" y="286" width="552" height="88" rx="10" fill="#FAF8F3" stroke="#E2DFD7"/>
-  <text x="60" y="314" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#181C1A">Ý nghĩa sử dụng:</text>
-  <text x="60" y="340" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#334155">Mục ngữ pháp chính thức HSK 3 thuộc nhóm 词类 (代词): 疑问代词的非疑问用法： （1）任指用法：①疑问代词+都…</text>
-  <text x="60" y="360" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#5B615E">Khung cấu trúc #104: 疑问代词的非疑问用法： （1）任指用法：①疑问代词+都…… ②疑问代词+疑问代词</text>
+<svg xmlns="http://www.w3.org/2000/svg" data-grammar-id="syl-g-3-149" data-family="blueprint_pronouns_questions" viewBox="0 0 640 460" width="640" height="460">
+  <rect width="640" height="460" fill="#F7F5EF"/>
+  <rect x="20" y="16" width="600" height="428" rx="16" fill="#FFFFFF" stroke="#DED9CC" stroke-width="2"/>
+  <rect x="38" y="28" width="564" height="44" rx="10" fill="#F0F7F5"/>
+  <text x="52" y="48.9" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="13.0" font-weight="700" fill="#1B5E53"><tspan x="52" dy="0">HSK 3 | ①疑问代词+都…… ②疑问代词+疑问代词 [yíwèn dàicí + dōu ... / yíwèn dàicí + yíwèn</tspan><tspan x="52" dy="14.5">dàicí]</tspan></text>
+  <rect x="38" y="80" width="135" height="46" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="105" y="93.8" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="8.0" font-weight="700" fill="#92400E"><tspan x="105" dy="0">Đại từ nghi vấn</tspan><tspan x="105" dy="12">(谁/什么/哪儿/什么时候/怎么...)</tspan></text>
+  <text x="105" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Bắt buộc</text>
+  <rect x="181" y="80" width="135" height="46" rx="8" fill="#E6F2EF" stroke="#1B5E53" stroke-width="1.5"/>
+  <text x="248" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1B5E53"><tspan x="248" dy="0">都 / 也</tspan></text>
+  <text x="248" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Cố định</text>
+  <rect x="324" y="80" width="135" height="46" rx="8" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="391" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#475569"><tspan x="391" dy="0">不 / 没</tspan></text>
+  <text x="391" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Tùy chọn</text>
+  <rect x="467" y="80" width="135" height="46" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="534" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#92400E"><tspan x="534" dy="0">Động từ / Tính từ</tspan></text>
+  <text x="534" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Bắt buộc</text>
+  <rect x="42" y="154" width="130" height="148" rx="10" fill="#E6F2EF" stroke="#1B5E53" stroke-width="2"/>
+  <text x="107" y="210.2" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="8.2" font-weight="700" fill="#1B5E53"><tspan x="107" dy="0">Đại từ nghi vấn</tspan><tspan x="107" dy="10.8">(谁/什么/哪儿/什么时候/怎么...)</tspan></text>
+  <text x="107" y="276" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="10.5" fill="#475569">Vị trí 1</text>
+  <rect x="184" y="154" width="130" height="148" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+  <text x="249" y="214.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="700" fill="#B45309"><tspan x="249" dy="0">都 / 也</tspan></text>
+  <text x="249" y="276" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="10.5" fill="#475569">Vị trí 2</text>
+  <rect x="326" y="154" width="130" height="148" rx="10" fill="#E6F2EF" stroke="#1B5E53" stroke-width="2"/>
+  <text x="391" y="214.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="700" fill="#1B5E53"><tspan x="391" dy="0">不 / 没</tspan></text>
+  <text x="391" y="276" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="10.5" fill="#475569">Vị trí 3</text>
+  <rect x="468" y="154" width="130" height="148" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+  <text x="533" y="214.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="700" fill="#B45309"><tspan x="533" dy="0">Động từ / Tính từ</tspan></text>
+  <text x="533" y="276" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="10.5" fill="#475569">Vị trí 4</text>
+  <rect x="38" y="344" width="564" height="90" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="52" y="360.3" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1E293B"><tspan x="52" dy="0">这道算法题太复杂了，班里谁都算不出来最终的结果。 (Zhè dào suànfǎtí tài fùzá le, bānli shuí dōu suàn</tspan><tspan x="52" dy="13.5">bu chūlái zuìzhōng de jiéguǒ.)</tspan></text>
+  <text x="52" y="396.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#475569"><tspan x="52" dy="0">Bài toán thuật toán này phức tạp quá, trong lớp ai cũng không tính ra nổi kết quả cuối cùng.</tspan></text>
+  <text x="52" y="420.1" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="400" fill="#64748B"><tspan x="52" dy="0">Đại từ nghi vấn (谁, 什么, 哪儿, 怎么, 什么时候...) không chỉ dùng để đặt câu hỏi mà còn có cách dùng phiếm chỉ</tspan><tspan x="52" dy="11.0">(任指用法), tức chỉ bất kỳ ai, vật gì, nơi nào trong phạm vi được nói tới.</tspan></text>
 </svg>

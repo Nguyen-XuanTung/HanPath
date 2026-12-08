@@ -1,22 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
-  <rect width="640" height="420" fill="#F7F5EF"/>
-  <rect x="24" y="22" width="592" height="376" rx="16" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="2"/>
-  <rect x="44" y="38" width="552" height="40" rx="8" fill="#F0F7F5"/>
-  <text x="58" y="63" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#1B5E53">HSK 3 | 复句 - 并列复句: 一边……，一边……</text>
-  
-  <rect x="44" y="102" width="122" height="68" rx="10" fill="#E6F2EF" stroke="#1B5E53" stroke-width="2"/>
-  <text x="105" y="141" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#1B5E53">1. Chủ ngữ</text>
-  <rect x="180" y="102" width="136" height="68" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
-  <text x="248" y="141" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#B45309">2. Thời gian / Nơi</text>
-  <rect x="330" y="102" width="126" height="68" rx="10" fill="#FDF7F5" stroke="#B63A2E" stroke-width="2"/>
-  <text x="393" y="141" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#B63A2E">3. Động từ + Bổ</text>
-  <rect x="470" y="102" width="124" height="68" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
-  <text x="532" y="141" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#1D4ED8">4. Tân ngữ</text>
-  <rect x="86" y="198" width="468" height="44" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
-  <text x="320" y="225" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" fill="#B63A2E">Lưu ý Việt-Trung: Không đưa địa điểm hay định ngữ dài ra cuối câu</text>
-
-  <rect x="44" y="286" width="552" height="88" rx="10" fill="#FAF8F3" stroke="#E2DFD7"/>
-  <text x="60" y="314" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#181C1A">Ý nghĩa sử dụng:</text>
-  <text x="60" y="340" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#334155">Mục ngữ pháp chính thức HSK 3 thuộc nhóm 句子的类型 (复句): 一边……，一边…….</text>
-  <text x="60" y="360" font-family="Noto Sans, Arial, sans-serif" font-size="12" fill="#5B615E">Khung cấu trúc #143: 一边……，一边……</text>
+<svg xmlns="http://www.w3.org/2000/svg" data-grammar-id="syl-g-3-227" data-family="logic_parallel" viewBox="0 0 640 460" width="640" height="460">
+  <rect width="640" height="460" fill="#F7F5EF"/>
+  <rect x="20" y="16" width="600" height="428" rx="16" fill="#FFFFFF" stroke="#DED9CC" stroke-width="2"/>
+  <rect x="38" y="28" width="564" height="44" rx="10" fill="#F0F7F5"/>
+  <text x="52" y="54.0" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="13.0" font-weight="700" fill="#1B5E53"><tspan x="52" dy="0">HSK 3 | 一边……，一边…… [yìbiān..., yìbiān...]</tspan></text>
+  <rect x="39" y="80" width="106" height="46" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="92" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#92400E"><tspan x="92" dy="0">Chủ ngữ</tspan></text>
+  <text x="92" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Bắt buộc</text>
+  <rect x="153" y="80" width="106" height="46" rx="8" fill="#E6F2EF" stroke="#1B5E53" stroke-width="1.5"/>
+  <text x="206" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1B5E53"><tspan x="206" dy="0">一边</tspan></text>
+  <text x="206" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Cố định</text>
+  <rect x="267" y="80" width="106" height="46" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="320" y="93.8" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#92400E"><tspan x="320" dy="0">Động từ / Cụm</tspan><tspan x="320" dy="12">động từ 1</tspan></text>
+  <text x="320" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Bắt buộc</text>
+  <rect x="381" y="80" width="106" height="46" rx="8" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="434" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#475569"><tspan x="434" dy="0">，</tspan></text>
+  <text x="434" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Tùy chọn</text>
+  <rect x="495" y="80" width="106" height="46" rx="8" fill="#E6F2EF" stroke="#1B5E53" stroke-width="1.5"/>
+  <text x="548" y="98.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1B5E53"><tspan x="548" dy="0">一边</tspan></text>
+  <text x="548" y="119" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="8.5" fill="#64748B">Cố định</text>
+  <rect x="44" y="150" width="194" height="142" rx="12" fill="#E6F2EF" stroke="#1B5E53" stroke-width="2"/>
+  <text x="141" y="198.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="700" fill="#1B5E53"><tspan x="141" dy="0">Vế 1 (Cơ sở)</tspan></text>
+  <text x="141" y="236.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#475569"><tspan x="141" dy="0">一边……，一边……</tspan></text>
+  <polygon points="320,162 372,221 320,280 268,221" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+  <text x="320" y="224.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#92400E"><tspan x="320" dy="0">而且 / 又 / 就</tspan></text>
+  <line x1="240" y1="221" x2="266" y2="221" stroke="#1B5E53" stroke-width="3"/>
+  <line x1="374" y1="221" x2="400" y2="221" stroke="#1B5E53" stroke-width="3"/>
+  <rect x="402" y="150" width="194" height="142" rx="12" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+  <text x="499" y="198.0" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="700" fill="#1D4ED8"><tspan x="499" dy="0">Vế 2 (Tăng tiến / Kế tiếp)</tspan></text>
+  <text x="499" y="230.3" text-anchor="middle" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#475569"><tspan x="499" dy="0">Chủ ngữ + 一边 + Động từ / Cụm</tspan><tspan x="499" dy="13.9">động từ 1 + (，) + 一边 + Động từ /</tspan><tspan x="499" dy="13.9">Cụm động từ 2</tspan></text>
+  <rect x="38" y="344" width="564" height="90" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="52" y="360.3" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="11.0" font-weight="700" fill="#1E293B"><tspan x="52" dy="0">坐地铁上班的时候，很多人喜欢一边戴耳机听播客，一边刷手机新闻。 (Zuò dìtiě shàngbān de shíhou, hěn</tspan><tspan x="52" dy="13.5">duō rén xǐhuan yìbiān dài ěrjī tīng bōkè, yìbiān shuā shǒujī xīnwén.)</tspan></text>
+  <text x="52" y="391.6" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#475569"><tspan x="52" dy="0">Lúc đi tàu điện ngầm đến chỗ làm, nhiều người thích vừa đeo tai nghe nghe podcast vừa lướt tin tức trên điện</tspan><tspan x="52" dy="12.5">thoại.</tspan></text>
+  <text x="52" y="420.1" text-anchor="start" font-family="Noto Sans, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="400" fill="#64748B"><tspan x="52" dy="0">Dùng để diễn tả hai hành động do cùng một chủ ngữ thực hiện đồng thời trong cùng một lúc hoặc song hành trong một giai</tspan><tspan x="52" dy="11.0">đoạn, tương đương &quot;vừa... vừa...&quot; trong tiếng Việt.</tspan></text>
 </svg>

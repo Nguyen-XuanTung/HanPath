@@ -1,4 +1,4 @@
-import type { VocabEntry } from "@domain/schemas";
+import type { HskLevel, VocabEntry } from "@domain/schemas";
 
 export interface SearchIndexItem {
   id: string;
@@ -128,6 +128,71 @@ const INTENT_RULES: IntentRule[] = [
     preferKinds: ["story", "serial"]
   },
   {
+    triggers: ["luon luon", "thuong xuyen", "luc nao cung"],
+    boostTerms: ["总是", "一直", "经常", "常常"],
+    preferKinds: ["grammar", "vocab"]
+  },
+  {
+    triggers: ["da xong", "da roi", "chu da"],
+    boostTerms: ["已经", "了"],
+    preferKinds: ["grammar", "playbook"]
+  },
+  {
+    triggers: ["phu dinh", "khong va chua", "dung lam", "khuyen ngan"],
+    boostTerms: ["不", "没", "别"],
+    preferKinds: ["grammar"]
+  },
+  {
+    triggers: ["so sanh", "hon kem", "khong bang", "giong nhau"],
+    boostTerms: ["比", "没有", "不如", "一样", "跟"],
+    preferKinds: ["grammar", "playbook"]
+  },
+  {
+    triggers: ["cau chu ba", "chu ba", "ba3"],
+    boostTerms: ["把", "把字句"],
+    preferKinds: ["grammar", "playbook"]
+  },
+  {
+    triggers: ["bi dong", "cau chu bi", "chu bei"],
+    boostTerms: ["被", "叫", "让"],
+    preferKinds: ["grammar", "playbook"]
+  },
+  {
+    triggers: ["bo ngu", "bo ngu ket qua", "bo ngu xu huong", "bo ngu kha nang", "bo ngu thoi luong"],
+    boostTerms: ["补语", "结果", "趋向", "可能", "得"],
+    preferKinds: ["grammar"]
+  },
+  {
+    triggers: ["gan nhu", "xap xi", "tuong duong"],
+    boostTerms: ["差不多"],
+    preferKinds: ["grammar", "vocab"]
+  },
+  {
+    triggers: ["chi can", "chi co", "dieu kien duy nhat", "cho du"],
+    boostTerms: ["只要", "只有", "无论", "即使"],
+    preferKinds: ["grammar", "playbook"]
+  },
+  {
+    triggers: ["cang ngay cang", "cang ngay"],
+    boostTerms: ["越来越", "越"],
+    preferKinds: ["grammar", "playbook"]
+  },
+  {
+    triggers: ["dang dien ra", "hanh dong dang"],
+    boostTerms: ["正在", "着"],
+    preferKinds: ["grammar"]
+  },
+  {
+    triggers: ["vua moi", "vua nay"],
+    boostTerms: ["刚", "刚才"],
+    preferKinds: ["grammar", "vocab"]
+  },
+  {
+    triggers: ["phan biet", "de nham", "khac gi"],
+    boostTerms: ["Phân biệt", "phân biệt"],
+    preferKinds: ["grammar"]
+  },
+  {
     triggers: ["video giao tiep", "video luyen nghe"],
     boostTerms: ["language_life", "video"],
     preferKinds: ["video"]
@@ -152,6 +217,7 @@ export function searchHanPathItems(params: {
   query: string;
   items: SearchIndexItem[];
   kindFilter?: "all" | "vocab_chunk" | "playbook_grammar" | "story" | "video" | "knowledge";
+  userHskLevel?: HskLevel;
   limit?: number;
 }): SearchIndexItem[] {
   const raw = params.query.trim();
@@ -242,6 +308,8 @@ export function searchHanPathItems(params: {
     if (score > 0 && targetHsk !== null) {
       if (item.hsk === targetHsk) score += 45;
       else score -= 15;
+    } else if (score > 0 && params.userHskLevel) {
+      if (item.hsk === params.userHskLevel) score += 20;
     }
 
     if (score > 0) {

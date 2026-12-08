@@ -1,11 +1,13 @@
 import React, { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { ArrowLeft, ArrowRight, BookMarked, CheckCircle2, GitBranch } from "lucide-react";
+import { ArrowLeft, ArrowRight, BookMarked, BookOpen, CheckCircle2, GitBranch } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import { useAppState } from "@ui/context/AppStateContext";
 import { checkExerciseAnswer, LESSON_STEPS_META } from "@domain/curriculum/lessonEngine";
 import { seedEntityDimensions } from "@domain/fsrs/fsrsEngine";
-import type { HskLevel, Lesson, VocabEntry } from "@domain/schemas";
+import { detectGrammarInText } from "@domain/grammar/grammarContextDetector";
+import type { GrammarPoint, HskLevel, Lesson, VocabEntry } from "@domain/schemas";
+import { loadGrammarIndex } from "@infra/data/grammarLoader";
 import { loadVocabForLevels } from "@infra/data/vocabLoader";
 import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { KnowledgeMapDrawer } from "@ui/components/KnowledgeMapDrawer";
@@ -18,6 +20,8 @@ export const LessonPlayerPage: React.FC = () => {
   const { lessonId } = useParams();
   const [lesson, setLesson] = useState<Lesson | null>(null);
   const [vocabMap, setVocabMap] = useState<Map<string, VocabEntry>>(new Map());
+  const [grammarMap, setGrammarMap] = useState<Map<string, GrammarPoint>>(new Map());
+  const [grammarList, setGrammarList] = useState<GrammarPoint[]>([]);
   const [step, setStep] = useState(1);
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [checked, setChecked] = useState<Record<string, boolean>>({});
@@ -41,9 +45,12 @@ export const LessonPlayerPage: React.FC = () => {
         ? Array.from(new Set<HskLevel>([1, found.hskLevel]))
         : [prefs.currentEstimatedLevel];
       const vocabs = await loadVocabForLevels(levelsNeeded);
+      const grams = await loadGrammarIndex().catch(() => [] as GrammarPoint[]);
       if (!active) return;
       setLesson(found);
       setVocabMap(new Map(vocabs.map((v) => [v.id, v])));
+      setGrammarList(grams);
+      setGrammarMap(new Map(grams.map((g) => [g.id, g])));
       if (savedProgress && found) {
         setStep(Math.min(10, Math.max(1, savedProgress.currentStep)));
         setCompleted(savedProgress.completedAt !== null);
@@ -422,6 +429,78 @@ export const LessonPlayerPage: React.FC = () => {
           </Button>
         </div>
       </Card>
+
+      {/* Ngữ pháp của bài học (tách trọng tâm mới và ôn lại từ hội thoại) */}
+      {(() => {
+        const focusPoints = lesson.newGrammarIds
+          .map((gid) => grammarMap.get(gid))
+          .filter((g): g is GrammarPoint => Boolean(g));
+        const dialogueText = lesson.dialogue?.lines.map((l) => l.zh).join(" ") ?? "";
+        const detected = dialogueText
+          ? detectGrammarInText(dialogueText, grammarList, lesson.hskLevel, 8)
+              .map((m) => grammarMap.get(m.grammarId))
+              .filter((g): g is GrammarPoint => Boolean(g))
+          : [];
+        const focusIdSet = new Set(focusPoints.map((g) => g.id));
+        const reviewPoints = detected.filter(
+          (g) => g.hskLevel < lesson.hskLevel && !focusIdSet.has(g.id)
+        );
+        if (focusPoints.length === 0 && reviewPoints.length === 0) return null;
+        return (
+          <Card className="space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="flex items-center gap-1.5 text-sm font-bold text-[var(--brand-jade)]">
+                <BookOpen className="h-4 w-4" />
+                Ngữ pháp của bài
+              </h2>
+              <Link to={`/grammar?level=${lesson.hskLevel}`} className="text-xs font-medium text-[var(--brand-jade)] hover:underline">
+                Mở toàn bộ Cẩm nang HSK {lesson.hskLevel}
+              </Link>
+            </div>
+            {focusPoints.length > 0 && (
+              <div className="space-y-1.5">
+                <p className="text-xs font-semibold text-[var(--text-primary)]">Cấu trúc trọng tâm của bài:</p>
+                <div className="grid gap-2 sm:grid-cols-2">
+                  {focusPoints.map((gp) => (
+                    <Link
+                      key={gp.id}
+                      to={`/grammar?id=${gp.id}`}
+                      className="rounded-lg border border-[var(--brand-jade)]/40 bg-[var(--brand-jade-soft)]/25 p-2.5 text-xs hover:border-[var(--brand-jade)]"
+                    >
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="font-hanzi font-bold text-[var(--text-primary)]">
+                          {gp.hanziHeadword ?? gp.pattern}
+                        </span>
+                        <Badge tone="jade">HSK {gp.hskLevel}</Badge>
+                      </div>
+                      <p className="mt-0.5 text-[var(--text-secondary)]">{gp.simpleMeaningVi}</p>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            )}
+            {reviewPoints.length > 0 && (
+              <div className="space-y-1.5">
+                <p className="text-xs font-semibold text-[var(--text-muted)]">Cấu trúc cũ xuất hiện trong hội thoại (cần ôn lại):</p>
+                <div className="flex flex-wrap gap-1.5">
+                  {reviewPoints.map((gp) => (
+                    <Link
+                      key={gp.id}
+                      to={`/grammar?id=${gp.id}`}
+                      className="inline-flex items-center gap-1 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-2.5 py-1 text-xs hover:border-[var(--brand-jade)]"
+                    >
+                      <span className="font-hanzi font-semibold text-[var(--text-primary)]">
+                        {gp.hanziHeadword ?? gp.pattern}
+                      </span>
+                      <span className="text-[var(--text-muted)]">(HSK {gp.hskLevel})</span>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            )}
+          </Card>
+        );
+      })()}
 
       {/* Thanh 7 nút Dạy lại kiến thức hoạt động hoàn toàn offline */}
       <Card className="space-y-3">
