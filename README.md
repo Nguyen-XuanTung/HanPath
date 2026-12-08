@@ -107,3 +107,7 @@ Bộ báo cáo nghiệm thu kỹ thuật và chất lượng:
 8. [FINAL_RELEASE_REPORT.md](./FINAL_RELEASE_REPORT.md)
 9. [DEPLOYMENT_GUIDE_VI.md](./DEPLOYMENT_GUIDE_VI.md)
 10. [DEPLOYMENT_REPORT.md](./DEPLOYMENT_REPORT.md)
+
+## Bản thử HanPath 3.0
+
+[Preview và rollback](HANPATH_3_RELEASE.md) · [Phiếu nghiệm thu](HANPATH_3_ACCEPTANCE.md) · [Bảo toàn tiến độ](HANPATH_3_MIGRATION.md). Bản thử trên nhánh riêng, chưa được duyệt phát hành.

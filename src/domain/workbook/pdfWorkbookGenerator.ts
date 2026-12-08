@@ -1,3 +1,5 @@
+import { buildV3PrintBlocks } from "./v3PrintBlocks";
+import type { CurriculumV3Lesson } from "@infra/data/curriculumV3";
 import { PDFDocument, rgb, type PDFFont, type PDFPage } from "pdf-lib";
 import fontkit from "@pdf-lib/fontkit";
 import type { ConfusableGroup, ErrorEntry, GrammarPoint, HanziEntry, HskLevel, LessonRich, ReadingPassage, TranslationItem, VocabEntry } from "@domain/schemas";
@@ -637,6 +639,7 @@ export const HANDBOOK_EXPORT_MODES = [
   { id: "lesson_quick", labelVi: "Cẩm nang ôn nhanh bài học (Từ mới, Mẹo nhớ, Ví dụ trọng tâm)" },
   { id: "lesson_workbook_front_back", labelVi: "Workbook bài học (Bài tập mặt trước, Đáp án mặt sau)" },
   { id: "level_handbook", labelVi: "Cẩm nang tóm tắt cấp độ HSK (Lộ trình bài, Từ vựng & Ngữ pháp cốt lõi)" },
+  { id: "personal_notebook", labelVi: "Sổ tay cá nhân theo cấp HSK" },
   { id: "personal_hard_vocab", labelVi: "Danh sách từ khó nhớ & mẹo cá nhân" }
 ] as const;
 
@@ -646,6 +649,7 @@ export interface GenerateHandbookPdfParams {
   mode: HandbookExportMode;
   hskLevel: HskLevel;
   fonts: WorkbookFontsInput;
+  curriculumV3Lessons?: CurriculumV3Lesson[];
   lesson?: LessonRich;
   lessonsInLevel?: LessonRich[];
   vocabList?: VocabEntry[];
@@ -737,20 +741,28 @@ export async function generateLessonHandbookPdf(
   const grammarById = new Map((params.grammarList ?? []).map((g) => [g.id, g]));
   const personalByKey = new Map((params.personalVocab ?? []).map((p) => [p.entityKey, p]));
 
-  const modeLabel =
-    HANDBOOK_EXPORT_MODES.find((m) => m.id === params.mode)?.id ?? "handbook";
-  const headerTitle = params.lesson
-    ? `HANPATH | ${params.lesson.titleVi} (${params.lesson.titleZh})`
-    : `HANPATH | Cẩm nang HSK ${params.hskLevel} (${modeLabel})`;
+  const selected = params.lesson ?? (params.curriculumV3Lessons?.length === 1 ? params.curriculumV3Lessons[0] : undefined);
+  const headerTitle = selected ? "HanPath | HSK " + params.hskLevel + " | " + selected.titleVi : "HanPath | Cẩm nang HSK " + params.hskLevel;
   const footerText = `HanPath HSK 3.0 | ${params.learnerTag ? params.learnerTag + " | " : ""}Khổ A4 dễ in`;
   const w = new A4FlowWriter(doc, latinRegular, latinBold, cjkFont, headerTitle, footerText);
 
-  if (params.mode === "personal_hard_vocab") {
-    w.heading(`Danh sách từ khó nhớ & Mẹo cá nhân (HSK ${params.hskLevel})`);
+  if (params.curriculumV3Lessons && params.mode !== "personal_hard_vocab" && params.mode !== "personal_notebook") {
+    const blocks = buildV3PrintBlocks(params.mode, params.curriculumV3Lessons, params.vocabList ?? [], params.grammarList ?? [], params.hanziList ?? []);
+    for (const block of blocks) {
+      if (block.kind === "page") w.newPage();
+      else if (block.kind === "heading") { w.gap(4); w.para(block.text, 12, true, 0, COLOR_JADE); }
+      else w.para(block.text);
+    }
+    return doc.save();
+  }
+  if (params.mode === "personal_hard_vocab" || params.mode === "personal_notebook") {
+    w.heading(params.mode === "personal_notebook" ? `Sổ tay cá nhân HSK ${params.hskLevel}` : `Từ khó và mẹo nhớ HSK ${params.hskLevel}`);
     const hardRecords = (params.personalVocab ?? []).filter(
-      (r) => (r.isHard || r.priorityLearn || r.customMnemonic.trim().length > 0) && r.hskLevel <= params.hskLevel
+      (r) => (params.mode === "personal_notebook" || r.isHard || r.priorityLearn || r.customMnemonic.trim().length > 0) && r.hskLevel === params.hskLevel
     );
-    if (hardRecords.length === 0) {
+    if (params.mode === "personal_notebook" && !hardRecords.length) {
+      w.para("Chưa có mục sổ tay nào ở cấp đã chọn.");
+    } else if (hardRecords.length === 0) {
       w.para("Chưa có từ được đánh dấu khó nhớ hoặc mẹo cá nhân ở cấp độ này. Bạn có thể đánh dấu trong Học viện Từ vựng hoặc Phòng luyện chữ Hán.");
     } else {
       for (const rec of hardRecords) {

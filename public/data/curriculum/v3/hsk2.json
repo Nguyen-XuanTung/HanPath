@@ -1,0 +1,5226 @@
+{
+  "version": 3,
+  "level": 2,
+  "lessons": [
+    {
+      "id": "hp3-h2-01",
+      "level": 2,
+      "ordinal": 1,
+      "titleVi": "Hẹn lại khi đến muộn",
+      "titleZh": "我还在路上",
+      "goalVi": "Báo mình đang ở đâu, nói còn bao lâu mới tới và chốt lại giờ gặp.",
+      "newVocabIds": [
+        "v-313",
+        "v-319",
+        "v-334",
+        "v-393",
+        "v-384",
+        "v-397",
+        "v-471",
+        "v-472",
+        "v-376",
+        "v-386",
+        "v-382",
+        "v-491",
+        "v-431"
+      ],
+      "hanziIds": [
+        "意",
+        "思",
+        "门",
+        "等",
+        "路",
+        "快",
+        "慢",
+        "已",
+        "经",
+        "就"
+      ],
+      "grammarIds": [
+        "syl-g-2-70",
+        "syl-g-2-85",
+        "syl-g-2-97",
+        "syl-g-2-99",
+        "syl-g-2-106",
+        "syl-g-2-107",
+        "syl-g-2-116",
+        "gh-2-haimei",
+        "gh-2-yijing"
+      ],
+      "sourceUnitIds": [
+        "c-2-01",
+        "c-2-rev-01",
+        "c-2-06",
+        "c-2-08",
+        "c-2-09",
+        "c-2-10",
+        "c-2-rev-02",
+        "c-2-11",
+        "c-2-14",
+        "c-2-15",
+        "c-2-rev-03",
+        "c-2-bridge"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h2-01-vocabulary",
+          "titleVi": "Từ để dùng trong tình huống này",
+          "references": [
+            "v-313",
+            "v-319",
+            "v-334",
+            "v-393",
+            "v-384",
+            "v-397",
+            "v-471",
+            "v-472",
+            "v-376",
+            "v-386",
+            "v-382",
+            "v-491",
+            "v-431"
+          ],
+          "cards": [
+            {
+              "vocabId": "v-313",
+              "exampleId": "v-313-ex1",
+              "zh": "不好意思",
+              "pinyin": "bù hǎoyìsi",
+              "meaningVi": "cảm thấy ngại, ngượng ngùng, xấu hổ; ngại quá, xin lỗi (lời mở đầu tế nhị khi nhờ vả hoặc xin lỗi nhẹ)",
+              "example": {
+                "zh": "她受到表扬时有点儿不好意思地笑了。",
+                "pinyin": "Tā shòudào biǎoyáng shí yǒudiǎnr bù hǎoyìsi de xiào le.",
+                "vi": "Lúc được khen ngợi, cô ấy hơi ngượng ngùng mỉm cười."
+              }
+            },
+            {
+              "vocabId": "v-319",
+              "exampleId": "v-319-ex1",
+              "zh": "出门",
+              "pinyin": "chūmén",
+              "meaningVi": "ra khỏi nhà, đi ra ngoài",
+              "example": {
+                "zh": "妈妈每天七点半出门。",
+                "pinyin": "Māma měitiān qī diǎn bàn chūmén.",
+                "vi": "Mẹ mỗi ngày bảy giờ rưỡi ra khỏi nhà."
+              }
+            },
+            {
+              "vocabId": "v-334",
+              "exampleId": "v-334-ex1",
+              "zh": "等",
+              "pinyin": "děng",
+              "meaningVi": "đợi, chờ, chờ đợi; đợi đến, chờ tới khi",
+              "example": {
+                "zh": "我在火车站等朋友。",
+                "pinyin": "Wǒ zài huǒchēzhàn děng péngyou.",
+                "vi": "Tôi đợi bạn ở ga tàu hỏa."
+              }
+            },
+            {
+              "vocabId": "v-393",
+              "exampleId": "v-393-ex1",
+              "zh": "路上",
+              "pinyin": "lùshang",
+              "meaningVi": "trên đường, dọc đường",
+              "example": {
+                "zh": "晚上路上人很少。",
+                "pinyin": "Wǎnshang lùshang rén hěn shǎo.",
+                "vi": "Buổi tối trên đường rất ít người."
+              }
+            },
+            {
+              "vocabId": "v-384",
+              "exampleId": "v-384-ex-1",
+              "zh": "快",
+              "pinyin": "kuài",
+              "meaningVi": "nhanh, mau chóng (tính từ); sắp sửa, mau lên (phó từ)",
+              "example": {
+                "zh": "火车开得很快。",
+                "pinyin": "Huǒchē kāi de hěn kuài.",
+                "vi": "Tàu hỏa chạy rất nhanh."
+              }
+            },
+            {
+              "vocabId": "v-397",
+              "exampleId": "v-397-ex1",
+              "zh": "慢",
+              "pinyin": "màn",
+              "meaningVi": "chậm; chậm chạp",
+              "example": {
+                "zh": "这辆公交车开得很慢。",
+                "pinyin": "Zhè liàng gōngjiāochē kāi de hěn màn.",
+                "vi": "Chiếc xe buýt này chạy rất chậm."
+              }
+            },
+            {
+              "vocabId": "v-471",
+              "exampleId": "v-471-ex1",
+              "zh": "一会儿",
+              "pinyin": "yíhuìr",
+              "meaningVi": "một lúc, một lát; lát nữa, chốc nữa",
+              "example": {
+                "zh": "我们走累了，先休息一会儿吧。",
+                "pinyin": "Wǒmen zǒu lèi le, xiān xiūxi yíhuìr ba.",
+                "vi": "Chúng ta đi mệt rồi, nghỉ ngơi một lát trước đi."
+              }
+            },
+            {
+              "vocabId": "v-472",
+              "exampleId": "v-472-ex-1",
+              "zh": "已经",
+              "pinyin": "yǐjīng",
+              "meaningVi": "đã, rồi",
+              "example": {
+                "zh": "现在已经晚上十一点了。",
+                "pinyin": "Xiànzài yǐjīng wǎnshang shíyī diǎn le.",
+                "vi": "Bây giờ đã mười một giờ tối rồi."
+              }
+            },
+            {
+              "vocabId": "v-376",
+              "exampleId": "ex-v376-1",
+              "zh": "就",
+              "pinyin": "jiù",
+              "meaningVi": "thì, liền; đã (sớm); chỉ, chính là; về (giới từ)",
+              "example": {
+                "zh": "我吃完早饭就去学校。",
+                "pinyin": "Wǒ chī wán zǎofàn jiù qù xuéxiào.",
+                "vi": "Tôi ăn sáng xong là đi học ngay."
+              }
+            },
+            {
+              "vocabId": "v-386",
+              "exampleId": "ex-v386-1",
+              "zh": "快要",
+              "pinyin": "kuàiyào",
+              "meaningVi": "sắp; sắp sửa; gần như sắp (làm gì đó)",
+              "example": {
+                "zh": "火车快要到了。",
+                "pinyin": "Huǒchē kuàiyào dào le.",
+                "vi": "Tàu hỏa sắp đến nơi rồi."
+              }
+            },
+            {
+              "vocabId": "v-382",
+              "exampleId": "v-382-ex1",
+              "zh": "可能",
+              "pinyin": "kěnéng",
+              "meaningVi": "có thể, có lẽ (động từ, tính từ); khả năng, xác suất (danh từ)",
+              "example": {
+                "zh": "明天可能会下雪。",
+                "pinyin": "Míngtiān kěnéng huì xiàxuě.",
+                "vi": "Ngày mai có thể sẽ có tuyết rơi."
+              }
+            },
+            {
+              "vocabId": "v-491",
+              "exampleId": "v-491-ex1",
+              "zh": "正",
+              "pinyin": "zhèng",
+              "meaningVi": "đang (làm gì); đúng lúc, vừa hay; thẳng, ngay ngắn",
+              "example": {
+                "zh": "弟弟正洗苹果呢。",
+                "pinyin": "Dìdi zhèng xǐ píngguǒ ne.",
+                "vi": "Em trai đang rửa táo đấy."
+              }
+            },
+            {
+              "vocabId": "v-431",
+              "exampleId": "v-431-ex1",
+              "zh": "时",
+              "pinyin": "shí",
+              "meaningVi": "lúc, khi; giờ, thời gian",
+              "example": {
+                "zh": "吃饭时不要看手机。",
+                "pinyin": "Chīfàn shí búyào kàn shǒujī.",
+                "vi": "Lúc ăn cơm đừng xem điện thoại."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h2-01-grammar",
+          "titleVi": "Mẫu câu dùng ngay",
+          "references": [
+            "syl-g-2-70",
+            "syl-g-2-85",
+            "syl-g-2-97",
+            "syl-g-2-99",
+            "syl-g-2-106",
+            "syl-g-2-107",
+            "syl-g-2-116",
+            "gh-2-haimei",
+            "gh-2-yijing"
+          ],
+          "focusGrammarId": "gh-2-haimei",
+          "pattern": "还没(有)……(呢)",
+          "explanationVi": "还没 + động từ: việc mong đợi vẫn chưa xảy ra. Muốn nói mình đang trên đường, dùng 还在路上.",
+          "example": {
+            "zh": "我还没到。",
+            "vi": "Mình vẫn chưa tới."
+          },
+          "commonMistakeVi": "Đừng nói 我还没到了: 还没 đã cho biết việc chưa xảy ra."
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h2-01-speaking",
+          "titleVi": "我还在路上",
+          "references": [
+            "v-313",
+            "v-334",
+            "v-393"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "你到了吗？",
+              "vi": "Bạn đến chưa?"
+            },
+            {
+              "speaker": "B",
+              "zh": "不好意思，我还在路上。你能等我十分钟吗？",
+              "vi": "Xin lỗi, mình còn đang trên đường. Bạn chờ mình mười phút được không?"
+            },
+            {
+              "speaker": "A",
+              "zh": "可以，我在门口等你。",
+              "vi": "Được, mình đợi ở cổng."
+            }
+          ],
+          "promptVi": "Nếu còn năm phút mới đến, bạn nhắn thế nào?",
+          "sampleAnswerZh": "我还在路上，五分钟后到。"
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h2-01-readingListening",
+          "titleVi": "Đọc và nghe theo câu",
+          "references": [
+            "v-319",
+            "v-472"
+          ],
+          "passage": {
+            "zh": "约好两点见，我两点才出门。朋友已经到了。我告诉他：两点十分见。",
+            "pinyin": "Yuē hǎo liǎng diǎn jiàn, wǒ liǎng diǎn cái chūmén. Péngyou yǐjīng dào le. Wǒ gàosu tā: liǎng diǎn shí fēn jiàn.",
+            "vi": "Hẹn hai giờ gặp mà hai giờ tôi mới ra khỏi nhà. Bạn đã đến rồi. Tôi nhắn: hai giờ mười gặp nhé."
+          },
+          "glossary": [
+            {
+              "zh": "约好",
+              "pinyin": "yuē hǎo",
+              "vi": "đã hẹn với nhau"
+            },
+            {
+              "zh": "才",
+              "pinyin": "cái",
+              "vi": "mãi đến lúc đó mới"
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h2-01-practice",
+          "titleVi": "Thử dùng trong ngữ cảnh",
+          "references": [
+            "v-319",
+            "v-472",
+            "gh-2-haimei"
+          ],
+          "items": [
+            {
+              "type": "readingComprehension",
+              "promptZh": "说话的人几点出门？",
+              "answerZh": "两点。",
+              "feedbackVi": "才 nhấn mạnh rằng mãi hai giờ người kể mới đi, không phải giờ đến."
+            },
+            {
+              "type": "translate",
+              "promptVi": "Mình vẫn chưa tới.",
+              "answerZh": "我还没到。",
+              "feedbackVi": "还没 + động từ: việc mong đợi vẫn chưa xảy ra. Muốn nói mình đang trên đường, dùng 还在路上."
+            },
+            {
+              "type": "speak",
+              "promptVi": "Nếu còn năm phút mới đến, bạn nhắn thế nào?",
+              "sampleAnswerZh": "我还在路上，五分钟后到。",
+              "feedbackVi": "So sánh với câu gợi ý, không cần lặp nguyên văn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h2-02",
+      "level": 2,
+      "ordinal": 2,
+      "titleVi": "Hỏi cửa ra ở ga tàu",
+      "titleZh": "从哪个门出去？",
+      "goalVi": "Hỏi lối ra của ga và làm theo một chỉ dẫn có hai bước.",
+      "newVocabIds": [
+        "v-315",
+        "v-316",
+        "v-335",
+        "v-318",
+        "v-346",
+        "v-356",
+        "v-401",
+        "v-419",
+        "v-427",
+        "v-460",
+        "v-481",
+        "v-482",
+        "v-499",
+        "v-500",
+        "v-486",
+        "v-403"
+      ],
+      "hanziIds": [
+        "站",
+        "地",
+        "铁",
+        "交",
+        "门",
+        "右",
+        "左"
+      ],
+      "grammarIds": [
+        "syl-g-2-67",
+        "syl-g-2-68",
+        "syl-g-2-87",
+        "syl-g-2-88",
+        "syl-g-2-102",
+        "syl-g-2-112",
+        "syl-g-2-113",
+        "syl-g-2-114",
+        "gh-2-comp-directional"
+      ],
+      "sourceUnitIds": [
+        "c-2-01",
+        "c-2-05",
+        "c-2-09",
+        "c-2-10",
+        "c-2-13",
+        "c-2-bridge"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h2-02-vocabulary",
+          "titleVi": "Từ để dùng trong tình huống này",
+          "references": [
+            "v-315",
+            "v-316",
+            "v-335",
+            "v-318",
+            "v-346",
+            "v-356",
+            "v-401",
+            "v-419",
+            "v-427",
+            "v-460",
+            "v-481",
+            "v-482",
+            "v-499",
+            "v-500",
+            "v-486",
+            "v-403"
+          ],
+          "cards": [
+            {
+              "vocabId": "v-315",
+              "exampleId": "v-315-ex1",
+              "zh": "车站",
+              "pinyin": "chēzhàn",
+              "meaningVi": "bến xe; nhà ga; trạm dừng",
+              "example": {
+                "zh": "我在车站等你。",
+                "pinyin": "Wǒ zài chēzhàn děng nǐ.",
+                "vi": "Tôi đang đợi bạn ở bến xe."
+              }
+            },
+            {
+              "vocabId": "v-316",
+              "exampleId": "v-316-ex1",
+              "zh": "出",
+              "pinyin": "chū",
+              "meaningVi": "ra, đi ra; xuất hiện, xảy ra",
+              "example": {
+                "zh": "夏天走路很容易出汗。",
+                "pinyin": "Xiàtiān zǒulù hěn róngyì chū hàn.",
+                "vi": "Mùa hè đi bộ rất dễ ra mồ hôi."
+              }
+            },
+            {
+              "vocabId": "v-335",
+              "exampleId": "v-335-ex1",
+              "zh": "地铁",
+              "pinyin": "dìtiě",
+              "meaningVi": "tàu điện ngầm",
+              "example": {
+                "zh": "我每天坐地铁去公司。",
+                "pinyin": "Wǒ měitiān zuò dìtiě qù gōngsī.",
+                "vi": "Mỗi ngày tôi đi tàu điện ngầm đến công ty."
+              }
+            },
+            {
+              "vocabId": "v-318",
+              "exampleId": "v-318-ex1",
+              "zh": "出来",
+              "pinyin": "chūlái",
+              "meaningVi": "đi ra, ra đây; xuất hiện, lộ ra",
+              "example": {
+                "zh": "猫从房间里出来了。",
+                "pinyin": "Māo cóng fángjiān lǐ chūlái le.",
+                "vi": "Con mèo từ trong phòng đi ra rồi."
+              }
+            },
+            {
+              "vocabId": "v-346",
+              "exampleId": "v-346-ex1",
+              "zh": "公交车",
+              "pinyin": "gōngjiāochē",
+              "meaningVi": "xe buýt; xe buýt công cộng",
+              "example": {
+                "zh": "公交车来了，我们快上去吧。",
+                "pinyin": "Gōngjiāochē lái le, wǒmen kuài shàngqù ba.",
+                "vi": "Xe buýt tới rồi, chúng ta mau lên xe đi."
+              }
+            },
+            {
+              "vocabId": "v-356",
+              "exampleId": "v-356-ex1",
+              "zh": "后面",
+              "pinyin": "hòumiàn",
+              "meaningVi": "phía sau, đằng sau (không gian); phần sau, sau này (thứ tự)",
+              "example": {
+                "zh": "小猫在椅子后面。",
+                "pinyin": "Xiǎo māo zài yǐzi hòumiàn.",
+                "vi": "Con mèo nhỏ đang ở phía sau chiếc ghế."
+              }
+            },
+            {
+              "vocabId": "v-401",
+              "exampleId": "v-401-ex1",
+              "zh": "门口",
+              "pinyin": "ménkǒu",
+              "meaningVi": "cổng, cửa ra vào, trước cửa",
+              "example": {
+                "zh": "学校门口有很多自行车。",
+                "pinyin": "Xuéxiào ménkǒu yǒu hěn duō zìxíngchē.",
+                "vi": "Ở cổng trường có rất nhiều xe đạp."
+              }
+            },
+            {
+              "vocabId": "v-419",
+              "exampleId": "v-419-ex1",
+              "zh": "前面",
+              "pinyin": "qiánmiàn",
+              "meaningVi": "phía trước; đằng trước",
+              "example": {
+                "zh": "地铁站就在前面。",
+                "pinyin": "Dìtiězhàn jiù zài qiánmiàn.",
+                "vi": "Ga tàu điện ngầm ở ngay phía trước."
+              }
+            },
+            {
+              "vocabId": "v-427",
+              "exampleId": "v-427-ex1",
+              "zh": "上去",
+              "pinyin": "shàngqù",
+              "meaningVi": "đi lên; bước lên (hướng ra xa người nói)",
+              "example": {
+                "zh": "你先上去吧，我在楼下等他。",
+                "pinyin": "Nǐ xiān shàngqù ba, wǒ zài lóuxià děng tā.",
+                "vi": "Bạn lên trước đi, tôi ở dưới lầu đợi anh ấy."
+              }
+            },
+            {
+              "vocabId": "v-460",
+              "exampleId": "v-460-ex1",
+              "zh": "下去",
+              "pinyin": "xiàqù",
+              "meaningVi": "đi xuống (ra xa người nói); tiếp tục (làm tiếp)",
+              "example": {
+                "zh": "车到站了，我们快下去吧。",
+                "pinyin": "Chē dào zhàn le, wǒmen kuài xiàqù ba.",
+                "vi": "Xe tới trạm rồi, chúng ta mau xuống đi."
+              }
+            },
+            {
+              "vocabId": "v-481",
+              "exampleId": "v-481-ex1",
+              "zh": "右",
+              "pinyin": "yòu",
+              "meaningVi": "bên phải; phía phải",
+              "example": {
+                "zh": "请往右走。",
+                "pinyin": "Qǐng wǎng yòu zǒu.",
+                "vi": "Xin hãy đi về phía bên phải."
+              }
+            },
+            {
+              "vocabId": "v-482",
+              "exampleId": "v-482-ex1",
+              "zh": "右边",
+              "pinyin": "yòubian",
+              "meaningVi": "bên phải; phía bên phải",
+              "example": {
+                "zh": "医院在银行的右边。",
+                "pinyin": "Yīyuàn zài yínháng de yòubian.",
+                "vi": "Bệnh viện ở bên phải ngân hàng."
+              }
+            },
+            {
+              "vocabId": "v-499",
+              "exampleId": "v-499-ex1",
+              "zh": "左",
+              "pinyin": "zuǒ",
+              "meaningVi": "bên trái; phía trái",
+              "example": {
+                "zh": "出门往左走就是公园。",
+                "pinyin": "Chūmén wǎng zuǒ zǒu jiù shì gōngyuán.",
+                "vi": "Ra khỏi cửa rẽ sang trái là công viên."
+              }
+            },
+            {
+              "vocabId": "v-500",
+              "exampleId": "v-500-ex1",
+              "zh": "左边",
+              "pinyin": "zuǒbian",
+              "meaningVi": "bên trái; phía bên trái",
+              "example": {
+                "zh": "我的书包在桌子的左边。",
+                "pinyin": "Wǒ de shūbāo zài zhuōzi de zuǒbian.",
+                "vi": "Cặp sách của tôi ở bên trái cái bàn."
+              }
+            },
+            {
+              "vocabId": "v-486",
+              "exampleId": "ex-v486-1",
+              "zh": "站",
+              "pinyin": "zhàn",
+              "meaningVi": "trạm; bến; ga",
+              "example": {
+                "zh": "去机场要坐五站。",
+                "pinyin": "Qù jīchǎng yào zuò wǔ zhàn.",
+                "vi": "Đi sân bay phải đi năm trạm."
+              }
+            },
+            {
+              "vocabId": "v-403",
+              "exampleId": "v-403-ex1",
+              "zh": "面",
+              "pinyin": "miàn",
+              "meaningVi": "phía, bên (hậu tố chỉ phương hướng); mặt, bề mặt (danh từ); tấm, bức (lượng từ vật phẳng); hướng về (động từ)",
+              "example": {
+                "zh": "他坐在我前面，我坐在他后面。",
+                "pinyin": "Tā zuò zài wǒ qiánmiàn, wǒ zuò zài tā hòumiàn.",
+                "vi": "Anh ấy ngồi phía trước tôi, tôi ngồi phía sau anh ấy."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h2-02-grammar",
+          "titleVi": "Mẫu câu dùng ngay",
+          "references": [
+            "syl-g-2-67",
+            "syl-g-2-68",
+            "syl-g-2-87",
+            "syl-g-2-88",
+            "syl-g-2-102",
+            "syl-g-2-112",
+            "syl-g-2-113",
+            "syl-g-2-114",
+            "gh-2-comp-directional"
+          ],
+          "focusGrammarId": "syl-g-2-87",
+          "pattern": "从",
+          "explanationVi": "从 đánh dấu điểm xuất phát. Trong 从右边的门出去, người nói chỉ cánh cửa phải đi qua, không chỉ nơi muốn đến.",
+          "example": {
+            "zh": "从右边的门出去。",
+            "vi": "Hãy ra bằng cửa bên phải."
+          },
+          "commonMistakeVi": "Phân biệt 右边的门 (cửa bên phải) với 门的右边 (phía bên phải của cửa)."
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h2-02-speaking",
+          "titleVi": "从哪个门出去？",
+          "references": [
+            "v-315",
+            "v-316",
+            "v-346",
+            "v-481",
+            "v-499",
+            "v-500",
+            "v-486"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "请问，公交车站在哪儿？",
+              "vi": "Cho hỏi trạm xe buýt ở đâu?"
+            },
+            {
+              "speaker": "B",
+              "zh": "从左边的门出去，再往右走。",
+              "vi": "Ra cửa bên trái rồi rẽ phải."
+            },
+            {
+              "speaker": "A",
+              "zh": "好，谢谢！",
+              "vi": "Vâng, cảm ơn!"
+            }
+          ],
+          "promptVi": "Bạn sẽ hỏi thế nào nếu muốn biết ra cửa nào?",
+          "sampleAnswerZh": "请问，我从哪个门出去？"
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h2-02-readingListening",
+          "titleVi": "Đọc và nghe theo câu",
+          "references": [
+            "v-315",
+            "v-316",
+            "v-335",
+            "v-318",
+            "v-346",
+            "v-419",
+            "v-499",
+            "v-500",
+            "v-486",
+            "v-403"
+          ],
+          "passage": {
+            "zh": "小林从地铁站出来。前面有两个门，左边的门开着。他从左边出去，看见了公交车站。",
+            "pinyin": "Xiǎo Lín cóng dìtiězhàn chūlái. Qiánmiàn yǒu liǎng ge mén, zuǒbian de mén kāi zhe. Tā cóng zuǒbian chūqù, kànjiàn le gōngjiāochēzhàn.",
+            "vi": "Lâm ra khỏi ga tàu điện ngầm. Phía trước có hai cửa, cửa bên trái đang mở. Cậu ra lối ấy và thấy trạm xe buýt."
+          },
+          "glossary": [
+            {
+              "zh": "地铁站",
+              "pinyin": "dìtiězhàn",
+              "vi": "ga tàu điện ngầm"
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h2-02-practice",
+          "titleVi": "Thử dùng trong ngữ cảnh",
+          "references": [
+            "v-315",
+            "v-316",
+            "v-335",
+            "v-318",
+            "v-346",
+            "v-419",
+            "v-499",
+            "v-500",
+            "v-486",
+            "v-403",
+            "syl-g-2-87"
+          ],
+          "items": [
+            {
+              "type": "readingComprehension",
+              "promptZh": "小林从哪边出去？",
+              "answerZh": "从左边出去。",
+              "feedbackVi": "Cửa mở là cửa bên trái. Trạm xe buýt là đích đến, không phải hướng rẽ."
+            },
+            {
+              "type": "translate",
+              "promptVi": "Hãy ra bằng cửa bên phải.",
+              "answerZh": "从右边的门出去。",
+              "feedbackVi": "从 đánh dấu điểm xuất phát. Trong 从右边的门出去, người nói chỉ cánh cửa phải đi qua, không chỉ nơi muốn đến."
+            },
+            {
+              "type": "speak",
+              "promptVi": "Bạn sẽ hỏi thế nào nếu muốn biết ra cửa nào?",
+              "sampleAnswerZh": "请问，我从哪个门出去？",
+              "feedbackVi": "So sánh với câu gợi ý, không cần lặp nguyên văn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h2-03",
+      "level": 2,
+      "ordinal": 3,
+      "titleVi": "Thuê xe cho một buổi",
+      "titleZh": "自行车用到几点？",
+      "goalVi": "Hỏi tiền thuê xe đạp nửa ngày, chốt giờ trả và so với việc đi bộ.",
+      "newVocabIds": [
+        "v-324",
+        "v-328",
+        "v-389",
+        "v-392",
+        "v-484",
+        "v-495",
+        "v-496",
+        "v-450",
+        "v-347",
+        "v-350",
+        "v-320",
+        "v-323",
+        "v-362"
+      ],
+      "hanziIds": [
+        "从",
+        "离",
+        "路",
+        "远",
+        "走",
+        "往",
+        "过",
+        "次"
+      ],
+      "grammarIds": [
+        "syl-g-2-79",
+        "syl-g-2-80",
+        "syl-g-2-89",
+        "syl-g-2-117",
+        "syl-g-2-139",
+        "syl-g-2-140",
+        "syl-g-2-141",
+        "gh-2-comp-duration-freq",
+        "gh-2-duo-shao-approx"
+      ],
+      "sourceUnitIds": [
+        "c-2-01",
+        "c-2-10",
+        "c-2-13",
+        "c-2-15",
+        "c-2-rev-03"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h2-03-vocabulary",
+          "titleVi": "Từ để dùng trong tình huống này",
+          "references": [
+            "v-324",
+            "v-328",
+            "v-389",
+            "v-392",
+            "v-484",
+            "v-495",
+            "v-496",
+            "v-450",
+            "v-347",
+            "v-350",
+            "v-320",
+            "v-323",
+            "v-362"
+          ],
+          "cards": [
+            {
+              "vocabId": "v-324",
+              "exampleId": "v-324-ex1",
+              "zh": "从",
+              "pinyin": "cóng",
+              "meaningVi": "từ (địa điểm, thời gian); chưa bao giờ (khi đi với phủ định)",
+              "example": {
+                "zh": "从这儿到饭馆很近。",
+                "pinyin": "Cóng zhèr dào fànguǎn hěn jìn.",
+                "vi": "Từ đây đến quán ăn rất gần."
+              }
+            },
+            {
+              "vocabId": "v-328",
+              "exampleId": "v-328-ex1",
+              "zh": "打车",
+              "pinyin": "dǎchē",
+              "meaningVi": "bắt taxi; gọi xe (trong thành phố)",
+              "example": {
+                "zh": "我们打车去机场吧。",
+                "pinyin": "Wǒmen dǎchē qù jīchǎng ba.",
+                "vi": "Chúng ta bắt taxi ra sân bay đi."
+              }
+            },
+            {
+              "vocabId": "v-389",
+              "exampleId": "v-389-ex1",
+              "zh": "离",
+              "pinyin": "lí",
+              "meaningVi": "cách (khoảng cách, thời gian); rời khỏi",
+              "example": {
+                "zh": "火车站离这儿不远。",
+                "pinyin": "Huǒchēzhàn lí zhèr bù yuǎn.",
+                "vi": "Ga tàu hỏa cách đây không xa."
+              }
+            },
+            {
+              "vocabId": "v-392",
+              "exampleId": "ex-v392-1",
+              "zh": "路",
+              "pinyin": "lù",
+              "meaningVi": "đường; con đường; tuyến (xe buýt)",
+              "example": {
+                "zh": "这条路很长，也很干净。",
+                "pinyin": "Zhè tiáo lù hěn cháng, yě hěn gānjìng.",
+                "vi": "Con đường này rất dài, cũng rất sạch sẽ."
+              }
+            },
+            {
+              "vocabId": "v-484",
+              "exampleId": "ex-v484-1",
+              "zh": "远",
+              "pinyin": "yuǎn",
+              "meaningVi": "xa; xa xôi",
+              "example": {
+                "zh": "学校离我家很远。",
+                "pinyin": "Xuéxiào lí wǒ jiā hěn yuǎn.",
+                "vi": "Trường học cách nhà tôi rất xa."
+              }
+            },
+            {
+              "vocabId": "v-495",
+              "exampleId": "v-495-ex1",
+              "zh": "走",
+              "pinyin": "zǒu",
+              "meaningVi": "đi, bước đi; rời đi, đi khỏi",
+              "example": {
+                "zh": "时间到了，我该走了。",
+                "pinyin": "Shíjiān dào le, wǒ gāi zǒu le.",
+                "vi": "Đến giờ rồi, tôi phải đi đây."
+              }
+            },
+            {
+              "vocabId": "v-496",
+              "exampleId": "v-496-ex1",
+              "zh": "走路",
+              "pinyin": "zǒulù",
+              "meaningVi": "đi bộ",
+              "example": {
+                "zh": "我每天走路去学校。",
+                "pinyin": "Wǒ měitiān zǒulù qù xuéxiào.",
+                "vi": "Tôi mỗi ngày đi bộ đến trường."
+              }
+            },
+            {
+              "vocabId": "v-450",
+              "exampleId": "ex-v450-1",
+              "zh": "往",
+              "pinyin": "wǎng",
+              "meaningVi": "hướng về; đi về phía",
+              "example": {
+                "zh": "一直往前走就是火车站。",
+                "pinyin": "Yīzhí wǎng qián zǒu jiù shì huǒchēzhàn.",
+                "vi": "Đi thẳng về phía trước chính là ga tàu hỏa."
+              }
+            },
+            {
+              "vocabId": "v-347",
+              "exampleId": "v-347-ex-1",
+              "zh": "过",
+              "pinyin": "guò",
+              "meaningVi": "băng qua, đi qua; đón (dịp lễ, sinh nhật); trải qua (thời gian, cuộc sống)",
+              "example": {
+                "zh": "下个星期天是我妈妈的生日，我们一起给她过生日。",
+                "pinyin": "Xià ge xīngqītiān shì wǒ māma de shēngrì, wǒmen yìqǐ gěi tā guò shēngrì.",
+                "vi": "Chủ nhật tuần sau là sinh nhật mẹ tôi, chúng tôi cùng tổ chức sinh nhật cho mẹ."
+              }
+            },
+            {
+              "vocabId": "v-350",
+              "exampleId": "v-350-ex-1",
+              "zh": "过去",
+              "pinyin": "guòqù",
+              "meaningVi": "đi qua, sang bên kia (hướng ra xa người nói); trôi qua, qua đi (thời gian, sự việc)",
+              "example": {
+                "zh": "那件事情已经过去了。",
+                "pinyin": "Nà jiàn shìqing yǐjīng guòqù le.",
+                "vi": "Chuyện đó đã trôi qua rồi."
+              }
+            },
+            {
+              "vocabId": "v-320",
+              "exampleId": "v-320-ex1",
+              "zh": "出去",
+              "pinyin": "chūqù",
+              "meaningVi": "đi ra ngoài",
+              "example": {
+                "zh": "周末我常和朋友出去玩儿。",
+                "pinyin": "Zhōumò wǒ cháng hé péngyou chūqù wánr.",
+                "vi": "Cuối tuần tôi thường đi ra ngoài chơi với bạn bè."
+              }
+            },
+            {
+              "vocabId": "v-323",
+              "exampleId": "v-323-ex-1",
+              "zh": "次",
+              "pinyin": "cì",
+              "meaningVi": "lần, lượt (lượng từ chỉ số lần); kế tiếp, thứ hai (tính từ)",
+              "example": {
+                "zh": "我去过两次上海。",
+                "pinyin": "Wǒ qù guo liǎng cì Shànghǎi.",
+                "vi": "Tôi đã từng đi Thượng Hải hai lần."
+              }
+            },
+            {
+              "vocabId": "v-362",
+              "exampleId": "v-362-ex1",
+              "zh": "回去",
+              "pinyin": "huíqù",
+              "meaningVi": "trở về, quay về",
+              "example": {
+                "zh": "天黑了，大家快回去吧。",
+                "pinyin": "Tiān hēi le, dàjiā kuài huíqù ba.",
+                "vi": "Trời tối rồi, mọi người mau về đi."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h2-03-grammar",
+          "titleVi": "Mẫu câu dùng ngay",
+          "references": [
+            "syl-g-2-79",
+            "syl-g-2-80",
+            "syl-g-2-89",
+            "syl-g-2-117",
+            "syl-g-2-139",
+            "syl-g-2-140",
+            "syl-g-2-141",
+            "gh-2-comp-duration-freq",
+            "gh-2-duo-shao-approx"
+          ],
+          "focusGrammarId": "gh-2-comp-duration-freq",
+          "pattern": "时量补语与动量补语",
+          "explanationVi": "Khoảng thời gian sau động từ cho biết việc kéo dài bao lâu. 骑两个小时 là đạp hai tiếng; 骑两次 là đạp hai lần.",
+          "example": {
+            "zh": "我想骑两个小时。",
+            "vi": "Tôi muốn đi xe hai tiếng."
+          },
+          "commonMistakeVi": "Hai tiếng là 两个小时, hai giờ đúng là 两点."
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h2-03-speaking",
+          "titleVi": "自行车用到几点？",
+          "references": [
+            "gh-2-comp-duration-freq"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "这儿有自行车吗？",
+              "vi": "Ở đây có xe đạp không?"
+            },
+            {
+              "speaker": "B",
+              "zh": "有。一小时五块。",
+              "vi": "Có. Năm tệ một giờ."
+            },
+            {
+              "speaker": "A",
+              "zh": "我用两个小时，四点回来，可以吗？",
+              "vi": "Tôi dùng hai tiếng, bốn giờ quay lại được không?"
+            }
+          ],
+          "promptVi": "Nếu muốn biết chỗ trả xe, bạn hỏi gì?",
+          "sampleAnswerZh": "我在哪儿还车？"
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h2-03-readingListening",
+          "titleVi": "Đọc và nghe theo câu",
+          "references": [
+            "v-324",
+            "v-392",
+            "v-495",
+            "v-496"
+          ],
+          "passage": {
+            "zh": "从车站走路去公园要半个小时。小吴两点来借自行车，打算骑两个小时。车要还到原来的地方。",
+            "pinyin": "Cóng chēzhàn zǒulù qù gōngyuán yào bàn ge xiǎoshí. Xiǎo Wú liǎng diǎn lái jiè zìxíngchē, dǎsuàn qí liǎng ge xiǎoshí. Chē yào huán dào yuánlái de dìfang.",
+            "vi": "Từ ga đi bộ tới công viên mất nửa tiếng. Ngô đến mượn xe đạp lúc hai giờ và định đi hai tiếng. Phải trả xe ở chỗ cũ."
+          },
+          "glossary": [
+            {
+              "zh": "借",
+              "pinyin": "jiè",
+              "vi": "mượn"
+            },
+            {
+              "zh": "还车",
+              "pinyin": "huán chē",
+              "vi": "trả xe"
+            },
+            {
+              "zh": "原来的地方",
+              "pinyin": "yuánlái de dìfang",
+              "vi": "chỗ ban đầu"
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h2-03-practice",
+          "titleVi": "Thử dùng trong ngữ cảnh",
+          "references": [
+            "v-324",
+            "v-392",
+            "v-495",
+            "v-496",
+            "gh-2-comp-duration-freq"
+          ],
+          "items": [
+            {
+              "type": "readingComprehension",
+              "promptZh": "小吴应该几点还车？",
+              "answerZh": "四点。",
+              "feedbackVi": "Lấy xe lúc hai giờ và dùng hai tiếng, nên trả lúc bốn giờ."
+            },
+            {
+              "type": "translate",
+              "promptVi": "Tôi muốn đi xe hai tiếng.",
+              "answerZh": "我想骑两个小时。",
+              "feedbackVi": "Khoảng thời gian sau động từ cho biết việc kéo dài bao lâu. 骑两个小时 là đạp hai tiếng; 骑两次 là đạp hai lần."
+            },
+            {
+              "type": "speak",
+              "promptVi": "Nếu muốn biết chỗ trả xe, bạn hỏi gì?",
+              "sampleAnswerZh": "我在哪儿还车？",
+              "feedbackVi": "So sánh với câu gợi ý, không cần lặp nguyên văn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h2-04",
+      "level": 2,
+      "ordinal": 4,
+      "titleVi": "Chọn mua món quà",
+      "titleZh": "生日送什么？",
+      "goalVi": "Chọn quà theo sở thích và nói rõ món quà dành cho ai.",
+      "newVocabIds": [
+        "v-307",
+        "v-310",
+        "v-358",
+        "v-359",
+        "v-357",
+        "v-430",
+        "v-434",
+        "v-437",
+        "v-424",
+        "v-451",
+        "v-385",
+        "v-308",
+        "v-449"
+      ],
+      "hanziIds": [
+        "笔",
+        "花",
+        "画",
+        "表",
+        "送",
+        "场",
+        "网",
+        "快",
+        "乐",
+        "万"
+      ],
+      "grammarIds": [
+        "syl-g-2-76",
+        "syl-g-2-78",
+        "syl-g-2-90",
+        "syl-g-2-101",
+        "syl-g-2-130",
+        "gh-2-gei-dui-sentences"
+      ],
+      "sourceUnitIds": [
+        "c-2-rev-01",
+        "c-2-06",
+        "c-2-07",
+        "c-2-09",
+        "c-2-11"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h2-04-vocabulary",
+          "titleVi": "Từ để dùng trong tình huống này",
+          "references": [
+            "v-307",
+            "v-310",
+            "v-358",
+            "v-359",
+            "v-357",
+            "v-430",
+            "v-434",
+            "v-437",
+            "v-424",
+            "v-451",
+            "v-385",
+            "v-308",
+            "v-449"
+          ],
+          "cards": [
+            {
+              "vocabId": "v-307",
+              "exampleId": "v-307-ex1",
+              "zh": "包",
+              "pinyin": "bāo",
+              "meaningVi": "túi, túi xách; gói, bọc (động từ); gói, bọc (lượng từ)",
+              "example": {
+                "zh": "这个包很漂亮，也不贵。",
+                "pinyin": "Zhège bāo hěn piàoliang, yě bú guì.",
+                "vi": "Chiếc túi này rất đẹp, mà cũng không đắt."
+              }
+            },
+            {
+              "vocabId": "v-310",
+              "exampleId": "v-310-ex1",
+              "zh": "笔",
+              "pinyin": "bǐ",
+              "meaningVi": "bút, cây bút; khoản (tiền, giao dịch, lượng từ)",
+              "example": {
+                "zh": "我的书包里有两支笔。",
+                "pinyin": "Wǒ de shūbāo lǐ yǒu liǎng zhī bǐ.",
+                "vi": "Trong cặp sách của tôi có hai cây bút."
+              }
+            },
+            {
+              "vocabId": "v-358",
+              "exampleId": "v-358-ex1",
+              "zh": "花",
+              "pinyin": "huā",
+              "meaningVi": "hoa, bông hoa; có hoa văn, sặc sỡ (tính từ)",
+              "example": {
+                "zh": "春天的花非常漂亮。",
+                "pinyin": "Chūntiān de huā fēicháng piàoliang.",
+                "vi": "Hoa mùa xuân vô cùng đẹp."
+              }
+            },
+            {
+              "vocabId": "v-359",
+              "exampleId": "v-359-ex-1",
+              "zh": "画",
+              "pinyin": "huà",
+              "meaningVi": "vẽ, phác họa (động từ); bức tranh, bức họa (danh từ)",
+              "example": {
+                "zh": "妹妹喜欢画画。",
+                "pinyin": "Mèimei xǐhuan huàhuà.",
+                "vi": "Em gái thích vẽ tranh."
+              }
+            },
+            {
+              "vocabId": "v-357",
+              "exampleId": "v-357-ex1",
+              "zh": "花",
+              "pinyin": "huā",
+              "meaningVi": "tiêu, tốn, bỏ ra (tiền bạc, thời gian, công sức)",
+              "example": {
+                "zh": "这块手表花了我两千块钱。",
+                "pinyin": "Zhè kuài shǒubiǎo huāle wǒ liǎngqiān kuài qián.",
+                "vi": "Chiếc đồng hồ đeo tay này đã tốn của tôi hai nghìn tệ."
+              }
+            },
+            {
+              "vocabId": "v-430",
+              "exampleId": "v-430-ex1",
+              "zh": "生日",
+              "pinyin": "shēngrì",
+              "meaningVi": "sinh nhật, ngày sinh",
+              "example": {
+                "zh": "我的生日是十月五号。",
+                "pinyin": "Wǒ de shēngrì shì shí yuè wǔ hào.",
+                "vi": "Sinh nhật của tôi là ngày 5 tháng 10."
+              }
+            },
+            {
+              "vocabId": "v-434",
+              "exampleId": "v-434-ex1",
+              "zh": "手表",
+              "pinyin": "shǒubiǎo",
+              "meaningVi": "đồng hồ đeo tay",
+              "example": {
+                "zh": "爸爸送给我一块新手表。",
+                "pinyin": "Bàba sòng gěi wǒ yí kuài xīn shǒubiǎo.",
+                "vi": "Bố tặng cho tôi một chiếc đồng hồ đeo tay mới."
+              }
+            },
+            {
+              "vocabId": "v-437",
+              "exampleId": "v-437-ex1",
+              "zh": "送",
+              "pinyin": "sòng",
+              "meaningVi": "tặng (quà); tiễn (ai đó); giao, mang đến tận nơi",
+              "example": {
+                "zh": "我送姐姐一件白色的衣服。",
+                "pinyin": "Wǒ sòng jiějie yí jiàn báisè de yīfu.",
+                "vi": "Tôi tặng chị gái một chiếc áo màu trắng."
+              }
+            },
+            {
+              "vocabId": "v-424",
+              "exampleId": "v-424-ex1",
+              "zh": "商场",
+              "pinyin": "shāngchǎng",
+              "meaningVi": "trung tâm thương mại, trung tâm mua sắm, cửa hàng bách hóa",
+              "example": {
+                "zh": "我家附近有一家很大的商场。",
+                "pinyin": "Wǒ jiā fùjìn yǒu yì jiā hěn dà de shāngchǎng.",
+                "vi": "Gần nhà tôi có một trung tâm thương mại rất lớn."
+              }
+            },
+            {
+              "vocabId": "v-451",
+              "exampleId": "v-451-ex1",
+              "zh": "网上",
+              "pinyin": "wǎngshang",
+              "meaningVi": "trên mạng, trực tuyến",
+              "example": {
+                "zh": "现在很多人喜欢在网上买书。",
+                "pinyin": "Xiànzài hěn duō rén xǐhuan zài wǎngshang mǎi shū.",
+                "vi": "Bây giờ rất nhiều người thích mua sách trên mạng."
+              }
+            },
+            {
+              "vocabId": "v-385",
+              "exampleId": "v-385-ex1",
+              "zh": "快乐",
+              "pinyin": "kuàilè",
+              "meaningVi": "vui vẻ, hạnh phúc",
+              "example": {
+                "zh": "姐姐今天非常快乐。",
+                "pinyin": "Jiějie jīntiān fēicháng kuàilè.",
+                "vi": "Hôm nay chị gái vô cùng vui vẻ."
+              }
+            },
+            {
+              "vocabId": "v-308",
+              "exampleId": "v-308-ex1",
+              "zh": "本子",
+              "pinyin": "běnzi",
+              "meaningVi": "quyển vở, cuốn sổ, quyển tập",
+              "example": {
+                "zh": "我在书店买了三本本子。",
+                "pinyin": "Wǒ zài shūdiàn mǎile sān běn běnzi.",
+                "vi": "Tôi đã mua ba quyển vở ở hiệu sách."
+              }
+            },
+            {
+              "vocabId": "v-449",
+              "exampleId": "v-449-ex1",
+              "zh": "万",
+              "pinyin": "wàn",
+              "meaningVi": "vạn, mười nghìn (10.000)",
+              "example": {
+                "zh": "这辆汽车要十万块钱。",
+                "pinyin": "Zhè liàng qìchē yào shí wàn kuài qián.",
+                "vi": "Chiếc ô tô này giá một trăm nghìn tệ."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h2-04-grammar",
+          "titleVi": "Mẫu câu dùng ngay",
+          "references": [
+            "syl-g-2-76",
+            "syl-g-2-78",
+            "syl-g-2-90",
+            "syl-g-2-101",
+            "syl-g-2-130",
+            "gh-2-gei-dui-sentences"
+          ],
+          "focusGrammarId": "gh-2-gei-dui-sentences",
+          "pattern": "给 / 对 / 为",
+          "explanationVi": "给 + người nhận đặt trước động từ trong 给妹妹买花. Cũng có thể nói 把花送给妹妹 khi đã xác định bó hoa.",
+          "example": {
+            "zh": "我想给妹妹买一支笔。",
+            "vi": "Tôi muốn mua cho em gái một cây bút."
+          },
+          "commonMistakeVi": "给妹妹买笔 là mua bút cho em; 妹妹给我买笔 thì em là người mua."
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h2-04-speaking",
+          "titleVi": "生日送什么？",
+          "references": [
+            "v-310",
+            "v-359",
+            "v-437"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "你想送她什么？",
+              "vi": "Bạn định tặng cô ấy gì?"
+            },
+            {
+              "speaker": "B",
+              "zh": "她喜欢画画，我想买一支笔。",
+              "vi": "Cô ấy thích vẽ, mình muốn mua một cây bút."
+            },
+            {
+              "speaker": "A",
+              "zh": "那就选这支吧。",
+              "vi": "Vậy lấy cây này đi."
+            }
+          ],
+          "promptVi": "Bạn sẽ chọn vở hay bút để tặng một người thích viết?",
+          "sampleAnswerZh": "我想给他买一个本子。"
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h2-04-readingListening",
+          "titleVi": "Đọc và nghe theo câu",
+          "references": [
+            "v-310",
+            "v-358",
+            "v-359",
+            "v-357",
+            "v-430",
+            "v-434",
+            "v-424"
+          ],
+          "passage": {
+            "zh": "明天是姐姐的生日。商场里有花，也有手表。姐姐每天画画，我选了一支她喜欢的笔。",
+            "pinyin": "Míngtiān shì jiějie de shēngrì. Shāngchǎng lǐ yǒu huā, yě yǒu shǒubiǎo. Jiějie měitiān huàhuà, wǒ xuǎn le yì zhī tā xǐhuan de bǐ.",
+            "vi": "Ngày mai là sinh nhật chị. Trong trung tâm thương mại có hoa và đồng hồ. Chị vẽ mỗi ngày nên tôi chọn một cây bút chị thích."
+          },
+          "glossary": [
+            {
+              "zh": "选",
+              "pinyin": "xuǎn",
+              "vi": "chọn"
+            },
+            {
+              "zh": "一支笔",
+              "pinyin": "yì zhī bǐ",
+              "vi": "một cây bút"
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h2-04-practice",
+          "titleVi": "Thử dùng trong ngữ cảnh",
+          "references": [
+            "v-310",
+            "v-358",
+            "v-359",
+            "v-357",
+            "v-430",
+            "v-434",
+            "v-424",
+            "gh-2-gei-dui-sentences"
+          ],
+          "items": [
+            {
+              "type": "readingComprehension",
+              "promptZh": "为什么选笔？",
+              "answerZh": "因为姐姐喜欢画画。",
+              "feedbackVi": "Lý do nằm ở sở thích của chị, không phải vì cửa hàng hết hoa."
+            },
+            {
+              "type": "translate",
+              "promptVi": "Tôi muốn mua cho em gái một cây bút.",
+              "answerZh": "我想给妹妹买一支笔。",
+              "feedbackVi": "给 + người nhận đặt trước động từ trong 给妹妹买花. Cũng có thể nói 把花送给妹妹 khi đã xác định bó hoa."
+            },
+            {
+              "type": "speak",
+              "promptVi": "Bạn sẽ chọn vở hay bút để tặng một người thích viết?",
+              "sampleAnswerZh": "我想给他买一个本子。",
+              "feedbackVi": "So sánh với câu gợi ý, không cần lặp nguyên văn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h2-05",
+      "level": 2,
+      "ordinal": 5,
+      "titleVi": "Đổi chiếc áo không vừa",
+      "titleZh": "这件太大了",
+      "goalVi": "Mô tả quần áo không vừa, hỏi đổi màu hoặc cỡ khác.",
+      "newVocabIds": [
+        "v-303",
+        "v-309",
+        "v-314",
+        "v-344",
+        "v-353",
+        "v-355",
+        "v-383",
+        "v-396",
+        "v-406",
+        "v-407",
+        "v-443",
+        "v-466",
+        "v-488",
+        "v-489"
+      ],
+      "hanziIds": [
+        "色",
+        "比",
+        "长",
+        "黑",
+        "红",
+        "裤",
+        "绿",
+        "颜"
+      ],
+      "grammarIds": [
+        "syl-g-2-74",
+        "syl-g-2-77",
+        "syl-g-2-91",
+        "syl-g-2-124",
+        "syl-g-2-125",
+        "syl-g-2-126",
+        "gram-2-compare-bi",
+        "gh-2-compare-bi-meiyou",
+        "gh-2-yidianr"
+      ],
+      "sourceUnitIds": [
+        "c-2-02",
+        "c-2-07",
+        "c-2-14",
+        "c-2-rev-03",
+        "c-2-bridge"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h2-05-vocabulary",
+          "titleVi": "Từ để dùng trong tình huống này",
+          "references": [
+            "v-303",
+            "v-309",
+            "v-314",
+            "v-344",
+            "v-353",
+            "v-355",
+            "v-383",
+            "v-396",
+            "v-406",
+            "v-407",
+            "v-443",
+            "v-466",
+            "v-488",
+            "v-489"
+          ],
+          "cards": [
+            {
+              "vocabId": "v-303",
+              "exampleId": "v-303-ex1",
+              "zh": "白色",
+              "pinyin": "báisè",
+              "meaningVi": "màu trắng",
+              "example": {
+                "zh": "这件白色的衬衫非常干净。",
+                "pinyin": "Zhè jiàn báisè de chènshān fēicháng gānjìng.",
+                "vi": "Chiếc áo sơ mi màu trắng này trông vô cùng sạch sẽ."
+              }
+            },
+            {
+              "vocabId": "v-309",
+              "exampleId": "v-309-ex1",
+              "zh": "比",
+              "pinyin": "bǐ",
+              "meaningVi": "so với (sử dụng ở câu so sánh); so sánh, đối chiếu",
+              "example": {
+                "zh": "今天的苹果比昨天便宜。",
+                "pinyin": "Jīntiān de píngguǒ bǐ zuótiān piányi.",
+                "vi": "Táo hôm nay rẻ hơn hôm qua."
+              }
+            },
+            {
+              "vocabId": "v-314",
+              "exampleId": "v-314-ex1",
+              "zh": "长",
+              "pinyin": "cháng",
+              "meaningVi": "dài (về kích thước không gian hoặc khoảng thời gian)",
+              "example": {
+                "zh": "这条路很长，我们坐车去吧。",
+                "pinyin": "Zhè tiáo lù hěn cháng, wǒmen zuò chē qù ba.",
+                "vi": "Con đường này rất dài, chúng ta đi xe nhé."
+              }
+            },
+            {
+              "vocabId": "v-344",
+              "exampleId": "v-344-ex1",
+              "zh": "个子",
+              "pinyin": "gèzi",
+              "meaningVi": "vóc dáng, chiều cao cơ thể",
+              "example": {
+                "zh": "我姐姐个子很高。",
+                "pinyin": "Wǒ jiějie gèzi hěn gāo.",
+                "vi": "Chị gái tôi dáng người rất cao."
+              }
+            },
+            {
+              "vocabId": "v-353",
+              "exampleId": "v-353-ex1",
+              "zh": "黑色",
+              "pinyin": "hēisè",
+              "meaningVi": "màu đen",
+              "example": {
+                "zh": "我的书包是黑色的。",
+                "pinyin": "Wǒ de shūbāo shì hēisè de.",
+                "vi": "Cặp sách của tôi màu đen."
+              }
+            },
+            {
+              "vocabId": "v-355",
+              "exampleId": "v-355-ex1",
+              "zh": "红色",
+              "pinyin": "hóngsè",
+              "meaningVi": "màu đỏ",
+              "example": {
+                "zh": "妹妹喜欢红色的衣服。",
+                "pinyin": "Mèimei xǐhuan hóngsè de yīfu.",
+                "vi": "Em gái thích quần áo màu đỏ."
+              }
+            },
+            {
+              "vocabId": "v-383",
+              "exampleId": "v-383-ex1",
+              "zh": "裤子",
+              "pinyin": "kùzi",
+              "meaningVi": "quần; quần dài",
+              "example": {
+                "zh": "弟弟穿着一条白色的裤子。",
+                "pinyin": "Dìdi chuānzhe yì tiáo báisè de kùzi.",
+                "vi": "Em trai đang mặc một chiếc quần màu trắng."
+              }
+            },
+            {
+              "vocabId": "v-396",
+              "exampleId": "v-396-ex1",
+              "zh": "绿色",
+              "pinyin": "lǜsè",
+              "meaningVi": "màu xanh lá cây; có màu xanh lá cây",
+              "example": {
+                "zh": "我买了一个绿色的杯子。",
+                "pinyin": "Wǒ mǎile yí gè lǜsè de bēizi.",
+                "vi": "Tôi đã mua một chiếc cốc màu xanh lá cây."
+              }
+            },
+            {
+              "vocabId": "v-406",
+              "exampleId": "ex-v406-1",
+              "zh": "那么",
+              "pinyin": "nàme",
+              "meaningVi": "như vậy, như thế, đến vậy; vậy thì, thế thì",
+              "example": {
+                "zh": "外面怎么那么冷啊！",
+                "pinyin": "Wàimiàn zěnme nàme lěng a!",
+                "vi": "Ngoài trời sao mà lạnh đến thế!"
+              }
+            },
+            {
+              "vocabId": "v-407",
+              "exampleId": "v-407-ex1",
+              "zh": "那样",
+              "pinyin": "nàyàng",
+              "meaningVi": "như thế, như vậy; loại đó, kiểu đó",
+              "example": {
+                "zh": "我想买一条那样的裤子。",
+                "pinyin": "Wǒ xiǎng mǎi yì tiáo nàyàng de kùzi.",
+                "vi": "Tôi muốn mua một chiếc quần kiểu như thế kia."
+              }
+            },
+            {
+              "vocabId": "v-443",
+              "exampleId": "v-443-ex1",
+              "zh": "条",
+              "pinyin": "tiáo",
+              "meaningVi": "chiếc, cái, con, dòng (lượng từ cho vật dài hẹp như quần, váy, cá, đường, sông); điều, mục (danh từ)",
+              "example": {
+                "zh": "桌子上有一条鱼。",
+                "pinyin": "Zhuōzi shàng yǒu yì tiáo yú.",
+                "vi": "Trên bàn có một con cá."
+              }
+            },
+            {
+              "vocabId": "v-466",
+              "exampleId": "v-466-ex1",
+              "zh": "颜色",
+              "pinyin": "yánsè",
+              "meaningVi": "màu sắc",
+              "example": {
+                "zh": "你最喜欢什么颜色？",
+                "pinyin": "Nǐ zuì xǐhuan shénme yánsè?",
+                "vi": "Bạn thích màu sắc nào nhất?"
+              }
+            },
+            {
+              "vocabId": "v-488",
+              "exampleId": "ex-v488-1",
+              "zh": "这么",
+              "pinyin": "zhème",
+              "meaningVi": "như thế này; đến thế này; theo cách này",
+              "example": {
+                "zh": "你怎么来得这么早？",
+                "pinyin": "Nǐ zěnme lái de zhème zǎo?",
+                "vi": "Sao bạn đến sớm thế này?"
+              }
+            },
+            {
+              "vocabId": "v-489",
+              "exampleId": "ex-v489-1",
+              "zh": "这样",
+              "pinyin": "zhèyàng",
+              "meaningVi": "như thế này; như vậy; cách này; loại này",
+              "example": {
+                "zh": "这个汉字要这样写。",
+                "pinyin": "Zhège Hànzì yào zhèyàng xiě.",
+                "vi": "Chữ Hán này phải viết như thế này."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h2-05-grammar",
+          "titleVi": "Mẫu câu dùng ngay",
+          "references": [
+            "syl-g-2-74",
+            "syl-g-2-77",
+            "syl-g-2-91",
+            "syl-g-2-124",
+            "syl-g-2-125",
+            "syl-g-2-126",
+            "gram-2-compare-bi",
+            "gh-2-compare-bi-meiyou",
+            "gh-2-yidianr"
+          ],
+          "focusGrammarId": "gram-2-compare-bi",
+          "pattern": "A + 比 + B + Tính từ (+ Mức độ chênh lệch)",
+          "explanationVi": "A 比 B + tính từ để so sánh hai món. Có thể thêm 一点儿 sau tính từ để nói chênh lệch ít.",
+          "example": {
+            "zh": "这件比那件大一点儿。",
+            "vi": "Chiếc này lớn hơn chiếc kia một chút."
+          },
+          "commonMistakeVi": "Không dùng 很 ngay sau 比 B: nói 比那件大, không phải 比那件很大."
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h2-05-speaking",
+          "titleVi": "这件太大了",
+          "references": [
+            "v-303",
+            "v-466"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "这件衣服太大了，可以换吗？",
+              "vi": "Áo này rộng quá, tôi đổi được không?"
+            },
+            {
+              "speaker": "B",
+              "zh": "可以。你想要什么颜色？",
+              "vi": "Được. Bạn muốn màu gì?"
+            },
+            {
+              "speaker": "A",
+              "zh": "我想要白色的，小一点儿。",
+              "vi": "Tôi muốn chiếc màu trắng, nhỏ hơn một chút."
+            }
+          ],
+          "promptVi": "Bạn muốn đổi chiếc xanh lá sang chiếc đỏ thì nói thế nào?",
+          "sampleAnswerZh": "我想换一件红色的。"
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h2-05-readingListening",
+          "titleVi": "Đọc và nghe theo câu",
+          "references": [
+            "v-314",
+            "v-353",
+            "v-383",
+            "v-443",
+            "v-466"
+          ],
+          "passage": {
+            "zh": "小何买了一条黑色的裤子，回家才发现太长了。她带回商店，想换一条短一点儿的，颜色不换。",
+            "pinyin": "Xiǎo Hé mǎi le yì tiáo hēisè de kùzi, huí jiā cái fāxiàn tài cháng le. Tā dài huí shāngdiàn, xiǎng huàn yì tiáo duǎn yìdiǎnr de, yánsè bú huàn.",
+            "vi": "Hà mua một chiếc quần đen, về nhà mới thấy dài quá. Cô mang ra cửa hàng để đổi chiếc ngắn hơn một chút, vẫn giữ màu cũ."
+          },
+          "glossary": [
+            {
+              "zh": "发现",
+              "pinyin": "fāxiàn",
+              "vi": "phát hiện"
+            },
+            {
+              "zh": "短",
+              "pinyin": "duǎn",
+              "vi": "ngắn"
+            },
+            {
+              "zh": "换",
+              "pinyin": "huàn",
+              "vi": "đổi"
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h2-05-practice",
+          "titleVi": "Thử dùng trong ngữ cảnh",
+          "references": [
+            "v-314",
+            "v-353",
+            "v-383",
+            "v-443",
+            "v-466",
+            "gram-2-compare-bi"
+          ],
+          "items": [
+            {
+              "type": "readingComprehension",
+              "promptZh": "她想换什么样的裤子？",
+              "answerZh": "黑色的，短一点儿的。",
+              "feedbackVi": "Cô đổi độ dài, không đổi màu. 的 thay cho 裤子 đã nhắc tới."
+            },
+            {
+              "type": "translate",
+              "promptVi": "Chiếc này lớn hơn chiếc kia một chút.",
+              "answerZh": "这件比那件大一点儿。",
+              "feedbackVi": "A 比 B + tính từ để so sánh hai món. Có thể thêm 一点儿 sau tính từ để nói chênh lệch ít."
+            },
+            {
+              "type": "speak",
+              "promptVi": "Bạn muốn đổi chiếc xanh lá sang chiếc đỏ thì nói thế nào?",
+              "sampleAnswerZh": "我想换一件红色的。",
+              "feedbackVi": "So sánh với câu gợi ý, không cần lặp nguyên văn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h2-06",
+      "level": 2,
+      "ordinal": 6,
+      "titleVi": "Mô tả căn phòng muốn thuê",
+      "titleZh": "我想找这样的房间",
+      "goalVi": "Hỏi về vị trí, tầng và đồ có sẵn trong phòng.",
+      "newVocabIds": [
+        "v-321",
+        "v-329",
+        "v-366",
+        "v-370",
+        "v-372",
+        "v-373",
+        "v-390",
+        "v-391",
+        "v-400",
+        "v-413",
+        "v-426",
+        "v-459",
+        "v-490"
+      ],
+      "hanziIds": [
+        "进",
+        "楼",
+        "门",
+        "旁",
+        "着"
+      ],
+      "grammarIds": [
+        "syl-g-2-98",
+        "syl-g-2-109",
+        "syl-g-2-123",
+        "syl-g-2-135",
+        "gh-2-existential-cunxian",
+        "gh-2-particle-zhe"
+      ],
+      "sourceUnitIds": [
+        "c-2-02",
+        "c-2-04",
+        "c-2-05"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h2-06-vocabulary",
+          "titleVi": "Từ để dùng trong tình huống này",
+          "references": [
+            "v-321",
+            "v-329",
+            "v-366",
+            "v-370",
+            "v-372",
+            "v-373",
+            "v-390",
+            "v-391",
+            "v-400",
+            "v-413",
+            "v-426",
+            "v-459",
+            "v-490"
+          ],
+          "cards": [
+            {
+              "vocabId": "v-321",
+              "exampleId": "v-321-ex1",
+              "zh": "床",
+              "pinyin": "chuáng",
+              "meaningVi": "giường, giường ngủ",
+              "example": {
+                "zh": "我的房间里有一张大床。",
+                "pinyin": "Wǒ de fángjiān lǐ yǒu yì zhāng dà chuáng.",
+                "vi": "Trong phòng của tôi có một chiếc giường lớn."
+              }
+            },
+            {
+              "vocabId": "v-329",
+              "exampleId": "v-329-ex1",
+              "zh": "打开",
+              "pinyin": "dǎkāi",
+              "meaningVi": "mở, mở ra (cửa, sách, hộp); bật lên (đèn, máy tính)",
+              "example": {
+                "zh": "房间有点儿热，请打开窗户吧。",
+                "pinyin": "Fángjiān yǒudiǎnr rè, qǐng dǎkāi chuānghu ba.",
+                "vi": "Trong phòng hơi nóng, xin hãy mở cửa sổ ra đi."
+              }
+            },
+            {
+              "vocabId": "v-366",
+              "exampleId": "v-366-ex1",
+              "zh": "间",
+              "pinyin": "jiān",
+              "meaningVi": "gian, căn (lượng từ cho phòng ốc); khoảng giữa, gian (danh từ, trong 房间, 时间)",
+              "example": {
+                "zh": "我家有三间房间。",
+                "pinyin": "Wǒ jiā yǒu sān jiān fángjiān.",
+                "vi": "Nhà tôi có ba căn phòng."
+              }
+            },
+            {
+              "vocabId": "v-370",
+              "exampleId": "v-370-ex1",
+              "zh": "进",
+              "pinyin": "jìn",
+              "meaningVi": "vào, đi vào; tiến lên, tiến bộ",
+              "example": {
+                "zh": "请进，快请坐！",
+                "pinyin": "Qǐng jìn, kuài qǐng zuò!",
+                "vi": "Mời vào, mau mời ngồi!"
+              }
+            },
+            {
+              "vocabId": "v-372",
+              "exampleId": "v-372-ex1",
+              "zh": "进来",
+              "pinyin": "jìnlái",
+              "meaningVi": "đi vào, bước vào (hướng về phía người nói ở bên trong)",
+              "example": {
+                "zh": "外面冷，请进来吧。",
+                "pinyin": "Wàimiàn lěng, qǐng jìnlái ba.",
+                "vi": "Bên ngoài lạnh đấy, mời vào trong đi."
+              }
+            },
+            {
+              "vocabId": "v-373",
+              "exampleId": "v-373-ex1",
+              "zh": "进去",
+              "pinyin": "jìnqù",
+              "meaningVi": "đi vào, bước vào (rời xa phía người nói, vào bên trong)",
+              "example": {
+                "zh": "房间里有人，我们别进去了。",
+                "pinyin": "Fángjiān lǐ yǒu rén, wǒmen bié jìnqù le.",
+                "vi": "Trong phòng có người rồi, chúng ta đừng đi vào nữa."
+              }
+            },
+            {
+              "vocabId": "v-390",
+              "exampleId": "v-390-ex1",
+              "zh": "里面",
+              "pinyin": "lǐmiàn",
+              "meaningVi": "bên trong, phía trong",
+              "example": {
+                "zh": "书包里面有很多中文书。",
+                "pinyin": "Shūbāo lǐmiàn yǒu hěn duō Zhōngwén shū.",
+                "vi": "Bên trong cặp sách có rất nhiều sách tiếng Trung."
+              }
+            },
+            {
+              "vocabId": "v-391",
+              "exampleId": "v-391-ex1",
+              "zh": "楼",
+              "pinyin": "lóu",
+              "meaningVi": "tầng, lầu (của tòa nhà); tòa nhà nhiều tầng",
+              "example": {
+                "zh": "我家住在三楼。",
+                "pinyin": "Wǒ jiā zhù zài sānlóu.",
+                "vi": "Nhà tôi ở tầng ba."
+              }
+            },
+            {
+              "vocabId": "v-400",
+              "exampleId": "v-400-ex1",
+              "zh": "门",
+              "pinyin": "mén",
+              "meaningVi": "cửa, cổng, lối ra vào",
+              "example": {
+                "zh": "请帮我开一下门。",
+                "pinyin": "Qǐng bāng wǒ kāi yíxià mén.",
+                "vi": "Làm ơn mở giúp tôi cái cửa một chút."
+              }
+            },
+            {
+              "vocabId": "v-413",
+              "exampleId": "v-413-ex1",
+              "zh": "旁边",
+              "pinyin": "pángbiān",
+              "meaningVi": "bên cạnh, kế bên",
+              "example": {
+                "zh": "门旁边放着一把椅子。",
+                "pinyin": "Mén pángbiān fàng zhe yì bǎ yǐzi.",
+                "vi": "Bên cạnh cửa có đặt một chiếc ghế."
+              }
+            },
+            {
+              "vocabId": "v-426",
+              "exampleId": "v-426-ex1",
+              "zh": "上面",
+              "pinyin": "shàngmiàn",
+              "meaningVi": "bên trên, phía trên (vị trí); phần trên, nội dung nêu trên",
+              "example": {
+                "zh": "桌子上面有一本书。",
+                "pinyin": "Zhuōzi shàngmiàn yǒu yì běn shū.",
+                "vi": "Bên trên mặt bàn có một quyển sách."
+              }
+            },
+            {
+              "vocabId": "v-459",
+              "exampleId": "v-459-ex1",
+              "zh": "下面",
+              "pinyin": "xiàmiàn",
+              "meaningVi": "bên dưới, phía dưới; phần tiếp theo, sau đây",
+              "example": {
+                "zh": "小狗在桌子下面睡觉。",
+                "pinyin": "Xiǎo gǒu zài zhuōzi xiàmiàn shuìjiào.",
+                "vi": "Chú chó nhỏ đang ngủ ở bên dưới bàn."
+              }
+            },
+            {
+              "vocabId": "v-490",
+              "exampleId": "v-490-ex1",
+              "zh": "着",
+              "pinyin": "zhe",
+              "meaningVi": "đang (trợ từ động thái biểu thị hành động đang tiếp diễn hoặc trạng thái đang duy trì)",
+              "example": {
+                "zh": "桌上放着一本书。",
+                "pinyin": "Zhuō shàng fàngzhe yì běn shū.",
+                "vi": "Trên bàn đang đặt một quyển sách."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h2-06-grammar",
+          "titleVi": "Mẫu câu dùng ngay",
+          "references": [
+            "syl-g-2-98",
+            "syl-g-2-109",
+            "syl-g-2-123",
+            "syl-g-2-135",
+            "gh-2-existential-cunxian",
+            "gh-2-particle-zhe"
+          ],
+          "focusGrammarId": "gh-2-existential-cunxian",
+          "pattern": "存现句 (处所 + 有/着/了 + 名词)",
+          "explanationVi": "Nói bên trong có gì bằng nơi chốn + 有 + đồ vật. Nói đồ vật cụ thể ở đâu bằng đồ vật + 在 + nơi chốn.",
+          "example": {
+            "zh": "房间里有一张床。",
+            "vi": "Trong phòng có một chiếc giường."
+          },
+          "commonMistakeVi": "房间在床上 đảo sai quan hệ: cái giường nằm trong phòng chứ không phải ngược lại."
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h2-06-speaking",
+          "titleVi": "我想找这样的房间",
+          "references": [
+            "v-321",
+            "v-366",
+            "v-370",
+            "v-373",
+            "v-391",
+            "v-413"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "这间房在几楼？",
+              "vi": "Phòng này ở tầng mấy?"
+            },
+            {
+              "speaker": "B",
+              "zh": "二楼。床旁边有一张桌子。",
+              "vi": "Tầng hai. Bên giường có một chiếc bàn."
+            },
+            {
+              "speaker": "A",
+              "zh": "我可以进去看看吗？",
+              "vi": "Tôi vào xem được không?"
+            }
+          ],
+          "promptVi": "Bạn muốn hỏi phòng có bàn học không, hãy đặt câu.",
+          "sampleAnswerZh": "房间里有书桌吗？"
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h2-06-readingListening",
+          "titleVi": "Đọc và nghe theo câu",
+          "references": [
+            "v-321",
+            "v-366",
+            "v-390",
+            "v-391",
+            "v-400",
+            "v-413",
+            "v-459",
+            "v-490"
+          ],
+          "passage": {
+            "zh": "房间在三楼。门开着，里面有床也有桌子。桌子在床旁边，桌子下面没有东西。",
+            "pinyin": "Fángjiān zài sān lóu. Mén kāi zhe, lǐmiàn yǒu chuáng yě yǒu zhuōzi. Zhuōzi zài chuáng pángbiān, zhuōzi xiàmiàn méiyǒu dōngxi.",
+            "vi": "Phòng ở tầng ba. Cửa đang mở; trong phòng có giường và bàn. Bàn ở cạnh giường, bên dưới bàn không có gì."
+          },
+          "glossary": [
+            {
+              "zh": "一张",
+              "pinyin": "yì zhāng",
+              "vi": "một chiếc, dùng với bàn hoặc giường"
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h2-06-practice",
+          "titleVi": "Thử dùng trong ngữ cảnh",
+          "references": [
+            "v-321",
+            "v-366",
+            "v-390",
+            "v-391",
+            "v-400",
+            "v-413",
+            "v-459",
+            "v-490",
+            "gh-2-existential-cunxian"
+          ],
+          "items": [
+            {
+              "type": "readingComprehension",
+              "promptZh": "桌子在哪儿？",
+              "answerZh": "在床旁边。",
+              "feedbackVi": "旁边 diễn tả cạnh giường; 下面 nói về khoảng trống dưới bàn."
+            },
+            {
+              "type": "translate",
+              "promptVi": "Trong phòng có một chiếc giường.",
+              "answerZh": "房间里有一张床。",
+              "feedbackVi": "Nói bên trong có gì bằng nơi chốn + 有 + đồ vật. Nói đồ vật cụ thể ở đâu bằng đồ vật + 在 + nơi chốn."
+            },
+            {
+              "type": "speak",
+              "promptVi": "Bạn muốn hỏi phòng có bàn học không, hãy đặt câu.",
+              "sampleAnswerZh": "房间里有书桌吗？",
+              "feedbackVi": "So sánh với câu gợi ý, không cần lặp nguyên văn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h2-07",
+      "level": 2,
+      "ordinal": 7,
+      "titleVi": "Sắp xếp một buổi dọn nhà",
+      "titleZh": "一起收拾房间",
+      "goalVi": "Chia việc cho hai người và báo việc nào đã xong.",
+      "newVocabIds": [
+        "v-305",
+        "v-306",
+        "v-360",
+        "v-405",
+        "v-456",
+        "v-448",
+        "v-418",
+        "v-425",
+        "v-458",
+        "v-494",
+        "v-433",
+        "v-333"
+      ],
+      "hanziIds": [
+        "帮",
+        "坏",
+        "拿",
+        "洗",
+        "完",
+        "自",
+        "己",
+        "地"
+      ],
+      "grammarIds": [
+        "syl-g-2-71",
+        "syl-g-2-73",
+        "syl-g-2-75",
+        "syl-g-2-100",
+        "syl-g-2-111",
+        "gh-2-comp-resultative"
+      ],
+      "sourceUnitIds": [
+        "c-2-01",
+        "c-2-05",
+        "c-2-08",
+        "c-2-09",
+        "c-2-11",
+        "c-2-12",
+        "c-2-14",
+        "c-2-15",
+        "c-2-rev-03",
+        "c-2-bridge"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h2-07-vocabulary",
+          "titleVi": "Từ để dùng trong tình huống này",
+          "references": [
+            "v-305",
+            "v-306",
+            "v-360",
+            "v-405",
+            "v-456",
+            "v-448",
+            "v-418",
+            "v-425",
+            "v-458",
+            "v-494",
+            "v-433",
+            "v-333"
+          ],
+          "cards": [
+            {
+              "vocabId": "v-305",
+              "exampleId": "v-305-ex1",
+              "zh": "帮",
+              "pinyin": "bāng",
+              "meaningVi": "giúp, giúp đỡ (ai đó làm việc gì)",
+              "example": {
+                "zh": "请你帮我打开这个瓶子。",
+                "pinyin": "Qǐng nǐ bāng wǒ dǎkāi zhège píngzi.",
+                "vi": "Nhờ bạn mở giúp tôi cái chai này với."
+              }
+            },
+            {
+              "vocabId": "v-306",
+              "exampleId": "v-306-ex1",
+              "zh": "帮忙",
+              "pinyin": "bāngmáng",
+              "meaningVi": "giúp đỡ, phụ giúp, giúp một tay (động từ ly hợp)",
+              "example": {
+                "zh": "谢谢你今天过来帮忙！",
+                "pinyin": "Xièxie nǐ jīntiān guòlái bāngmáng!",
+                "vi": "Cảm ơn cậu hôm nay đã qua giúp một tay nhé!"
+              }
+            },
+            {
+              "vocabId": "v-360",
+              "exampleId": "v-360-ex1",
+              "zh": "坏",
+              "pinyin": "huài",
+              "meaningVi": "hỏng, hư hỏng (đồ vật); xấu, không tốt (tính chất)",
+              "example": {
+                "zh": "这把椅子坏了。",
+                "pinyin": "Zhè bǎ yǐzi huài le.",
+                "vi": "Chiếc ghế này hỏng rồi."
+              }
+            },
+            {
+              "vocabId": "v-405",
+              "exampleId": "v-405-ex1",
+              "zh": "拿",
+              "pinyin": "ná",
+              "meaningVi": "cầm, lấy, nắm",
+              "example": {
+                "zh": "他手里拿着一杯咖啡。",
+                "pinyin": "Tā shǒu lǐ názhe yì bēi kāfēi.",
+                "vi": "Trong tay anh ấy đang cầm một cốc cà phê."
+              }
+            },
+            {
+              "vocabId": "v-456",
+              "exampleId": "v-456-ex1",
+              "zh": "洗",
+              "pinyin": "xǐ",
+              "meaningVi": "rửa, giặt, gội, tắm",
+              "example": {
+                "zh": "吃饭前要洗手。",
+                "pinyin": "Chīfàn qián yào xǐshǒu.",
+                "vi": "Trước khi ăn cơm phải rửa tay."
+              }
+            },
+            {
+              "vocabId": "v-448",
+              "exampleId": "v-448-ex-1",
+              "zh": "完",
+              "pinyin": "wán",
+              "meaningVi": "xong, hết, hoàn thành, kết thúc",
+              "example": {
+                "zh": "我已经写完今天的汉字了。",
+                "pinyin": "Wǒ yǐjīng xiě wán jīntiān de Hànzì le.",
+                "vi": "Tôi đã viết xong chữ Hán hôm nay rồi."
+              }
+            },
+            {
+              "vocabId": "v-418",
+              "exampleId": "v-418-ex1",
+              "zh": "起来",
+              "pinyin": "qǐlái",
+              "meaningVi": "đứng dậy, ngồi dậy; thức dậy; bắt đầu (làm gì đó)",
+              "example": {
+                "zh": "七点半了，快起来吧！",
+                "pinyin": "Qī diǎn bàn le, kuài qǐlái ba!",
+                "vi": "Bảy giờ rưỡi rồi, mau dậy đi!"
+              }
+            },
+            {
+              "vocabId": "v-425",
+              "exampleId": "v-425-ex1",
+              "zh": "上来",
+              "pinyin": "shànglái",
+              "meaningVi": "đi lên đây, lên đây",
+              "example": {
+                "zh": "弟弟从下面走上来了。",
+                "pinyin": "Dìdi cóng xiàmiàn zǒu shànglái le.",
+                "vi": "Em trai từ bên dưới đi lên đây rồi."
+              }
+            },
+            {
+              "vocabId": "v-458",
+              "exampleId": "v-458-ex1",
+              "zh": "下来",
+              "pinyin": "xiàlái",
+              "meaningVi": "đi xuống đây, xuống đây; xuống (ngồi xuống, ghi lại)",
+              "example": {
+                "zh": "请大家坐下来休息一会儿。",
+                "pinyin": "Qǐng dàjiā zuò xiàlái xiūxi yíhuìr.",
+                "vi": "Mời mọi người ngồi xuống nghỉ ngơi một lát."
+              }
+            },
+            {
+              "vocabId": "v-494",
+              "exampleId": "ex-v494-1",
+              "zh": "自己",
+              "pinyin": "zìjǐ",
+              "meaningVi": "bản thân; tự mình; chính mình",
+              "example": {
+                "zh": "这件事我自己能做。",
+                "pinyin": "Zhè jiàn shì wǒ zìjǐ néng zuò.",
+                "vi": "Việc này tự tôi có thể làm được."
+              }
+            },
+            {
+              "vocabId": "v-433",
+              "exampleId": "ex-v-433-1",
+              "zh": "手",
+              "pinyin": "shǒu",
+              "meaningVi": "tay; bàn tay",
+              "example": {
+                "zh": "吃饭以前要先洗手。",
+                "pinyin": "Chī fàn yǐqián yào xiān xǐ shǒu.",
+                "vi": "Trước khi ăn cơm phải rửa tay trước."
+              }
+            },
+            {
+              "vocabId": "v-333",
+              "exampleId": "ex-v333-1",
+              "zh": "地",
+              "pinyin": "de",
+              "meaningVi": "trợ từ kết cấu đứng sau trạng ngữ để bổ nghĩa cho động từ phía sau",
+              "example": {
+                "zh": "爷爷在公园里慢慢地走着。",
+                "pinyin": "Yéye zài gōngyuán lǐ mànmàn de zǒuzhe.",
+                "vi": "Ông nội đang đi chầm chậm trong công viên."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h2-07-grammar",
+          "titleVi": "Mẫu câu dùng ngay",
+          "references": [
+            "syl-g-2-71",
+            "syl-g-2-73",
+            "syl-g-2-75",
+            "syl-g-2-100",
+            "syl-g-2-111",
+            "gh-2-comp-resultative"
+          ],
+          "focusGrammarId": "gh-2-comp-resultative",
+          "pattern": "结果补语 (完 / 懂 / 到 / 好 / 错 / 住)",
+          "explanationVi": "洗完 gồm hành động 洗 và kết quả 完: rửa hoặc giặt xong. Dùng 还没洗完 khi công việc còn dang dở.",
+          "example": {
+            "zh": "我还没洗完。",
+            "vi": "Tôi vẫn chưa giặt xong."
+          },
+          "commonMistakeVi": "洗了 chỉ nói đã giặt, chưa chắc đã giặt xong. 洗完了 mới nhấn mạnh hoàn tất."
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h2-07-speaking",
+          "titleVi": "一起收拾房间",
+          "references": [
+            "v-305",
+            "v-405",
+            "v-456"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "我来洗杯子，你帮我拿一下水，好吗？",
+              "vi": "Mình rửa cốc, bạn lấy giúp mình chút nước nhé?"
+            },
+            {
+              "speaker": "B",
+              "zh": "好啊。桌子我已经擦好了。",
+              "vi": "Được. Bàn mình lau xong rồi."
+            },
+            {
+              "speaker": "A",
+              "zh": "谢谢，那我们一会儿就能休息了。",
+              "vi": "Cảm ơn, vậy lát nữa mình nghỉ được rồi."
+            }
+          ],
+          "promptVi": "Bạn sẽ xin người khác giúp mang một cái ghế thế nào?",
+          "sampleAnswerZh": "请帮我拿一下椅子，好吗？"
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h2-07-readingListening",
+          "titleVi": "Đọc và nghe theo câu",
+          "references": [
+            "v-305",
+            "v-306",
+            "v-456",
+            "v-448"
+          ],
+          "passage": {
+            "zh": "星期六早上，我们一起收拾房间。我洗衣服，小雨擦桌子。她擦完了，过来问我要不要帮忙。",
+            "pinyin": "Xīngqīliù zǎoshang, wǒmen yìqǐ shōushi fángjiān. Wǒ xǐ yīfu, Xiǎo Yǔ cā zhuōzi. Tā cā wán le, guòlái wèn wǒ yào bu yào bāngmáng.",
+            "vi": "Sáng thứ bảy chúng tôi cùng dọn phòng. Tôi giặt đồ, Vũ lau bàn. Lau xong, bạn ấy tới hỏi tôi có cần giúp không."
+          },
+          "glossary": [
+            {
+              "zh": "收拾",
+              "pinyin": "shōushi",
+              "vi": "thu dọn"
+            },
+            {
+              "zh": "擦",
+              "pinyin": "cā",
+              "vi": "lau"
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h2-07-practice",
+          "titleVi": "Thử dùng trong ngữ cảnh",
+          "references": [
+            "v-305",
+            "v-306",
+            "v-456",
+            "v-448",
+            "gh-2-comp-resultative"
+          ],
+          "items": [
+            {
+              "type": "readingComprehension",
+              "promptZh": "谁先做完了自己的事？",
+              "answerZh": "小雨。",
+              "feedbackVi": "她擦完了 xác nhận Vũ làm xong trước. Người kể vẫn đang giặt."
+            },
+            {
+              "type": "translate",
+              "promptVi": "Tôi vẫn chưa giặt xong.",
+              "answerZh": "我还没洗完。",
+              "feedbackVi": "洗完 gồm hành động 洗 và kết quả 完: rửa hoặc giặt xong. Dùng 还没洗完 khi công việc còn dang dở."
+            },
+            {
+              "type": "speak",
+              "promptVi": "Bạn sẽ xin người khác giúp mang một cái ghế thế nào?",
+              "sampleAnswerZh": "请帮我拿一下椅子，好吗？",
+              "feedbackVi": "So sánh với câu gợi ý, không cần lặp nguyên văn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h2-08",
+      "level": 2,
+      "ordinal": 8,
+      "titleVi": "Kể lại ngày cuối tuần",
+      "titleZh": "周末去了哪儿？",
+      "goalVi": "Kể một chuyến đi và phân biệt việc xảy ra tuần trước với trải nghiệm từng có.",
+      "newVocabIds": [
+        "v-325",
+        "v-349",
+        "v-351",
+        "v-365",
+        "v-409",
+        "v-410",
+        "v-411",
+        "v-412",
+        "v-461",
+        "v-462",
+        "v-463",
+        "v-470",
+        "v-480",
+        "v-479"
+      ],
+      "hanziIds": [
+        "从",
+        "过",
+        "记",
+        "鸟",
+        "笑",
+        "爷",
+        "意",
+        "思"
+      ],
+      "grammarIds": [
+        "syl-g-2-83",
+        "syl-g-2-86",
+        "syl-g-2-137",
+        "gram-2-aspects-le-zhe-guo",
+        "gh-2-particle-guo",
+        "gh-2-youshihou"
+      ],
+      "sourceUnitIds": [
+        "c-2-01",
+        "c-2-02",
+        "c-2-rev-01",
+        "c-2-06",
+        "c-2-08",
+        "c-2-11",
+        "c-2-15",
+        "c-2-bridge"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h2-08-vocabulary",
+          "titleVi": "Từ để dùng trong tình huống này",
+          "references": [
+            "v-325",
+            "v-349",
+            "v-351",
+            "v-365",
+            "v-409",
+            "v-410",
+            "v-411",
+            "v-412",
+            "v-461",
+            "v-462",
+            "v-463",
+            "v-470",
+            "v-480",
+            "v-479"
+          ],
+          "cards": [
+            {
+              "vocabId": "v-325",
+              "exampleId": "v-325-ex-1",
+              "zh": "从小",
+              "pinyin": "cóngxiǎo",
+              "meaningVi": "từ nhỏ, từ bé",
+              "example": {
+                "zh": "弟弟从小就喜欢踢足球。",
+                "pinyin": "Dìdi cóngxiǎo jiù xǐhuan tī zúqiú.",
+                "vi": "Em trai thích đá bóng từ nhỏ."
+              }
+            },
+            {
+              "vocabId": "v-349",
+              "exampleId": "v-349-ex-1",
+              "zh": "过年",
+              "pinyin": "guònián",
+              "meaningVi": "đón Tết, ăn Tết (Tết Nguyên Đán)",
+              "example": {
+                "zh": "今年我想早点儿回家过年。",
+                "pinyin": "Jīnnián wǒ xiǎng zǎodiǎnr huí jiā guònián.",
+                "vi": "Năm nay tôi muốn về nhà ăn Tết sớm một chút."
+              }
+            },
+            {
+              "vocabId": "v-351",
+              "exampleId": "v-351-ex-1",
+              "zh": "过",
+              "pinyin": "guo",
+              "meaningVi": "từng, đã từng (trợ từ động thái đứng sau động từ, chỉ trải nghiệm đã qua)",
+              "example": {
+                "zh": "我以前吃过那个饭店的菜。",
+                "pinyin": "Wǒ yǐqián chī guo nàge fàndiàn de cài.",
+                "vi": "Trước đây tôi từng ăn món ở nhà hàng đó rồi."
+              }
+            },
+            {
+              "vocabId": "v-365",
+              "exampleId": "v-365-ex-1",
+              "zh": "记得",
+              "pinyin": "jìde",
+              "meaningVi": "nhớ, còn nhớ",
+              "example": {
+                "zh": "我还记得他的名字。",
+                "pinyin": "Wǒ hái jìde tā de míngzi.",
+                "vi": "Tôi vẫn còn nhớ tên của anh ấy."
+              }
+            },
+            {
+              "vocabId": "v-409",
+              "exampleId": "v-409-ex-1",
+              "zh": "奶奶",
+              "pinyin": "nǎinai",
+              "meaningVi": "bà nội; bà cụ (cách gọi thân mật phụ nữ lớn tuổi)",
+              "example": {
+                "zh": "我奶奶今年七十岁了。",
+                "pinyin": "Wǒ nǎinai jīnnián qīshí suì le.",
+                "vi": "Bà nội tôi năm nay bảy mươi tuổi rồi."
+              }
+            },
+            {
+              "vocabId": "v-410",
+              "exampleId": "v-410-ex1",
+              "zh": "男孩儿",
+              "pinyin": "nánháir",
+              "meaningVi": "bé trai, cậu bé",
+              "example": {
+                "zh": "那个男孩儿真高。",
+                "pinyin": "Nàge nánháir zhēn gāo.",
+                "vi": "Cậu bé kia cao thật đấy."
+              }
+            },
+            {
+              "vocabId": "v-411",
+              "exampleId": "v-411-ex1",
+              "zh": "鸟",
+              "pinyin": "niǎo",
+              "meaningVi": "chim, con chim",
+              "example": {
+                "zh": "天上有几只鸟在飞。",
+                "pinyin": "Tiānshàng yǒu jǐ zhī niǎo zài fēi.",
+                "vi": "Trên trời có mấy con chim đang bay."
+              }
+            },
+            {
+              "vocabId": "v-412",
+              "exampleId": "v-412-ex1",
+              "zh": "女孩儿",
+              "pinyin": "nǚháir",
+              "meaningVi": "bé gái, cô bé",
+              "example": {
+                "zh": "那个女孩儿是我的妹妹。",
+                "pinyin": "Nàge nǚháir shì wǒ de mèimei.",
+                "vi": "Cô bé kia là em gái của tôi."
+              }
+            },
+            {
+              "vocabId": "v-461",
+              "exampleId": "v-461-ex1",
+              "zh": "小孩儿",
+              "pinyin": "xiǎoháir",
+              "meaningVi": "trẻ nhỏ, trẻ con, em bé",
+              "example": {
+                "zh": "前面有几个小孩儿在玩儿。",
+                "pinyin": "Qiánmiàn yǒu jǐ gè xiǎoháir zài wánr.",
+                "vi": "Phía trước có mấy đứa trẻ đang chơi."
+              }
+            },
+            {
+              "vocabId": "v-462",
+              "exampleId": "v-462-ex-1",
+              "zh": "小时候",
+              "pinyin": "xiǎoshíhou",
+              "meaningVi": "hồi nhỏ, lúc nhỏ, khi còn nhỏ",
+              "example": {
+                "zh": "我小时候非常喜欢喝牛奶。",
+                "pinyin": "Wǒ xiǎoshíhou fēicháng xǐhuan hē niúnǎi.",
+                "vi": "Hồi nhỏ tôi rất thích uống sữa bò."
+              }
+            },
+            {
+              "vocabId": "v-463",
+              "exampleId": "v-463-ex1",
+              "zh": "笑",
+              "pinyin": "xiào",
+              "meaningVi": "cười, mỉm cười; cười nhạo (khi đi trực tiếp với tân ngữ chỉ người)",
+              "example": {
+                "zh": "听到这个好消息，她开心地笑了。",
+                "pinyin": "Tīngdào zhège hǎo xiāoxi, tā kāixīn de xiào le.",
+                "vi": "Nghe thấy tin vui này, cô ấy cười tươi rạng rỡ."
+              }
+            },
+            {
+              "vocabId": "v-470",
+              "exampleId": "v-470-ex-1",
+              "zh": "爷爷",
+              "pinyin": "yéye",
+              "meaningVi": "ông nội; ông cụ (cách gọi thân mật người đàn ông lớn tuổi)",
+              "example": {
+                "zh": "爷爷每天早上都出去跑步。",
+                "pinyin": "Yéye měitiān zǎoshang dōu chūqù pǎobù.",
+                "vi": "Sáng nào ông nội cũng ra ngoài chạy bộ."
+              }
+            },
+            {
+              "vocabId": "v-480",
+              "exampleId": "v-480-ex1",
+              "zh": "有时",
+              "pinyin": "yǒushí",
+              "meaningVi": "đôi khi, thỉnh thoảng, có lúc",
+              "example": {
+                "zh": "爸爸有时走路去上班。",
+                "pinyin": "Bàba yǒushí zǒulù qù shàngbān.",
+                "vi": "Bố thỉnh thoảng đi bộ đi làm."
+              }
+            },
+            {
+              "vocabId": "v-479",
+              "exampleId": "v-479-ex-1",
+              "zh": "有意思",
+              "pinyin": "yǒu yìsi",
+              "meaningVi": "thú vị, hay, có ý nghĩa; vui vẻ",
+              "example": {
+                "zh": "和朋友们一起做饭很有意思。",
+                "pinyin": "Hé péngyoumen yìqǐ zuòfàn hěn yǒu yìsi.",
+                "vi": "Cùng bạn bè nấu ăn rất thú vị."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h2-08-grammar",
+          "titleVi": "Mẫu câu dùng ngay",
+          "references": [
+            "syl-g-2-83",
+            "syl-g-2-86",
+            "syl-g-2-137",
+            "gram-2-aspects-le-zhe-guo",
+            "gh-2-particle-guo",
+            "gh-2-youshihou"
+          ],
+          "focusGrammarId": "gh-2-particle-guo",
+          "pattern": "过",
+          "explanationVi": "过 sau động từ nói về trải nghiệm đã từng có. Khi kể một sự việc cụ thể cuối tuần trước, dùng 去了 rồi kể tiếp.",
+          "example": {
+            "zh": "我去过那个公园。",
+            "vi": "Tôi từng đến công viên ấy."
+          },
+          "commonMistakeVi": "Điều phủ định của 去过 là 没去过, không phải 不去过."
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h2-08-speaking",
+          "titleVi": "周末去了哪儿？",
+          "references": [
+            "v-409",
+            "v-462"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "你周末去了哪儿？",
+              "vi": "Cuối tuần bạn đi đâu?"
+            },
+            {
+              "speaker": "B",
+              "zh": "我去看奶奶了。小时候我常去她家。",
+              "vi": "Mình đến thăm bà nội. Hồi nhỏ mình hay đến nhà bà."
+            },
+            {
+              "speaker": "A",
+              "zh": "你们一起做什么了？",
+              "vi": "Hai bà cháu đã làm gì cùng nhau?"
+            }
+          ],
+          "promptVi": "Kể một nơi bạn từng đến và một nơi chưa từng đến.",
+          "sampleAnswerZh": "我去过北京，没去过上海。"
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h2-08-readingListening",
+          "titleVi": "Đọc và nghe theo câu",
+          "references": [
+            "v-411",
+            "v-461",
+            "v-462",
+            "v-470"
+          ],
+          "passage": {
+            "zh": "小时候我常跟爷爷去公园看鸟。上周末我又去了，那里有很多小孩儿在玩。我看见一只小鸟，想起了爷爷。",
+            "pinyin": "Xiǎoshíhou wǒ cháng gēn yéye qù gōngyuán kàn niǎo. Shàng zhōumò wǒ yòu qù le, nàli yǒu hěn duō xiǎoháir zài wán. Wǒ kànjiàn yì zhī xiǎoniǎo, xiǎngqǐ le yéye.",
+            "vi": "Hồi nhỏ tôi hay theo ông nội ra công viên xem chim. Cuối tuần trước tôi lại ra đó, thấy nhiều trẻ nhỏ đang chơi. Nhìn một con chim nhỏ, tôi nhớ đến ông."
+          },
+          "glossary": [
+            {
+              "zh": "想起",
+              "pinyin": "xiǎngqǐ",
+              "vi": "chợt nhớ tới"
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h2-08-practice",
+          "titleVi": "Thử dùng trong ngữ cảnh",
+          "references": [
+            "v-411",
+            "v-461",
+            "v-462",
+            "v-470",
+            "gh-2-particle-guo"
+          ],
+          "items": [
+            {
+              "type": "readingComprehension",
+              "promptZh": "谁小时候常陪我去公园？",
+              "answerZh": "爷爷。",
+              "feedbackVi": "小时候 nối với ký ức về ông; nhóm trẻ chỉ xuất hiện trong chuyến đi cuối tuần vừa rồi."
+            },
+            {
+              "type": "translate",
+              "promptVi": "Tôi từng đến công viên ấy.",
+              "answerZh": "我去过那个公园。",
+              "feedbackVi": "过 sau động từ nói về trải nghiệm đã từng có. Khi kể một sự việc cụ thể cuối tuần trước, dùng 去了 rồi kể tiếp."
+            },
+            {
+              "type": "speak",
+              "promptVi": "Kể một nơi bạn từng đến và một nơi chưa từng đến.",
+              "sampleAnswerZh": "我去过北京，没去过上海。",
+              "feedbackVi": "So sánh với câu gợi ý, không cần lặp nguyên văn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h2-09",
+      "level": 2,
+      "ordinal": 9,
+      "titleVi": "Gọi điện hỏi thăm",
+      "titleZh": "打个电话问问",
+      "goalVi": "Mở đầu cuộc gọi, hỏi thăm và xin nhắn lại khi người cần gặp vắng mặt.",
+      "newVocabIds": [
+        "v-301",
+        "v-343",
+        "v-345",
+        "v-361",
+        "v-369",
+        "v-374",
+        "v-417",
+        "v-428",
+        "v-432",
+        "v-455",
+        "v-487",
+        "v-492"
+      ],
+      "hanziIds": [
+        "啊",
+        "告",
+        "诉",
+        "跟",
+        "介",
+        "绍",
+        "经",
+        "妻",
+        "网",
+        "情",
+        "希",
+        "望",
+        "丈",
+        "夫",
+        "周"
+      ],
+      "grammarIds": [
+        "syl-g-2-82",
+        "syl-g-2-92",
+        "syl-g-2-94",
+        "syl-g-2-103",
+        "syl-g-2-129",
+        "gh-2-jingchang",
+        "gh-2-pivotal-jianyu"
+      ],
+      "sourceUnitIds": [
+        "c-2-01",
+        "c-2-rev-01",
+        "c-2-08",
+        "c-2-09",
+        "c-2-14"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h2-09-vocabulary",
+          "titleVi": "Từ để dùng trong tình huống này",
+          "references": [
+            "v-301",
+            "v-343",
+            "v-345",
+            "v-361",
+            "v-369",
+            "v-374",
+            "v-417",
+            "v-428",
+            "v-432",
+            "v-455",
+            "v-487",
+            "v-492"
+          ],
+          "cards": [
+            {
+              "vocabId": "v-301",
+              "exampleId": "v-301-ex1",
+              "zh": "啊",
+              "pinyin": "a",
+              "meaningVi": "nhé, nha, đấy, thế, à (trợ từ ngữ khí đứng cuối câu biểu thị cảm thán, khẳng định, nhắc nhở hoặc làm dịu giọng nói)",
+              "example": {
+                "zh": "好啊，我们现在就走吧。",
+                "pinyin": "Hǎo a, wǒmen xiànzài jiù zǒu ba.",
+                "vi": "Được thôi, bây giờ chúng ta đi ngay nhé."
+              }
+            },
+            {
+              "vocabId": "v-343",
+              "exampleId": "v-343-ex1",
+              "zh": "告诉",
+              "pinyin": "gàosu",
+              "meaningVi": "nói cho (ai biết), bảo, cho biết, kể lại",
+              "example": {
+                "zh": "请把你的电话号码告诉我。",
+                "pinyin": "Qǐng bǎ nǐ de diànhuà hàomǎ gàosu wǒ.",
+                "vi": "Hãy cho tôi biết số điện thoại của bạn nhé."
+              }
+            },
+            {
+              "vocabId": "v-345",
+              "exampleId": "v-345-ex1",
+              "zh": "跟",
+              "pinyin": "gēn",
+              "meaningVi": "cùng, với (giới từ); và, với (liên từ); đi theo, theo sát (động từ); gót chân, gót giày (danh từ)",
+              "example": {
+                "zh": "周末我想跟朋友一起去看电影。",
+                "pinyin": "Zhōumò wǒ xiǎng gēn péngyou yìqǐ qù kàn diànyǐng.",
+                "vi": "Cuối tuần mình muốn đi xem phim cùng với bạn bè."
+              }
+            },
+            {
+              "vocabId": "v-361",
+              "exampleId": "v-361-ex1",
+              "zh": "回来",
+              "pinyin": "huílái",
+              "meaningVi": "trở về, quay lại",
+              "example": {
+                "zh": "姐姐下班回来了。",
+                "pinyin": "Jiějie xiàbān huílái le.",
+                "vi": "Chị gái tan làm trở về rồi."
+              }
+            },
+            {
+              "vocabId": "v-369",
+              "exampleId": "v-369-ex1",
+              "zh": "介绍",
+              "pinyin": "jièshào",
+              "meaningVi": "giới thiệu (người, sự vật, thông tin)",
+              "example": {
+                "zh": "我先来介绍一下我的新同事。",
+                "pinyin": "Wǒ xiān lái jièshào yíxià wǒ de xīn tóngshì.",
+                "vi": "Để tôi giới thiệu một chút về đồng nghiệp mới của tôi trước nhé."
+              }
+            },
+            {
+              "vocabId": "v-374",
+              "exampleId": "v-374-ex1",
+              "zh": "经常",
+              "pinyin": "jīngcháng",
+              "meaningVi": "thường xuyên, hay",
+              "example": {
+                "zh": "弟弟经常早上喝牛奶。",
+                "pinyin": "Dìdi jīngcháng zǎoshang hē niúnǎi.",
+                "vi": "Em trai thường xuyên uống sữa vào buổi sáng."
+              }
+            },
+            {
+              "vocabId": "v-417",
+              "exampleId": "v-417-ex1",
+              "zh": "妻子",
+              "pinyin": "qīzi",
+              "meaningVi": "vợ, người vợ",
+              "example": {
+                "zh": "这位是我的妻子，她在医院工作。",
+                "pinyin": "Zhè wèi shì wǒ de qīzi, tā zài yīyuàn gōngzuò.",
+                "vi": "Vị này là vợ của tôi, cô ấy làm việc ở bệnh viện."
+              }
+            },
+            {
+              "vocabId": "v-428",
+              "exampleId": "v-428-ex1",
+              "zh": "上网",
+              "pinyin": "shàngwǎng",
+              "meaningVi": "lên mạng, truy cập Internet",
+              "example": {
+                "zh": "哥哥每天晚上都上网。",
+                "pinyin": "Gēge měitiān wǎnshang dōu shàngwǎng.",
+                "vi": "Anh trai mỗi tối đều lên mạng."
+              }
+            },
+            {
+              "vocabId": "v-432",
+              "exampleId": "v-432-ex1",
+              "zh": "事情",
+              "pinyin": "shìqing",
+              "meaningVi": "sự việc, việc, chuyện, công chuyện",
+              "example": {
+                "zh": "我现在有点儿事情，等会儿再给你回电话。",
+                "pinyin": "Wǒ xiànzài yǒudiǎnr shìqing, děng huìr zài gěi nǐ huí diànhuà.",
+                "vi": "Bây giờ tôi đang có chút việc, lát nữa gọi lại cho bạn nhé."
+              }
+            },
+            {
+              "vocabId": "v-455",
+              "exampleId": "ex-v455-1",
+              "zh": "希望",
+              "pinyin": "xīwàng",
+              "meaningVi": "hy vọng; mong; mong muốn",
+              "example": {
+                "zh": "我希望明年能去中国学习。",
+                "pinyin": "Wǒ xīwàng míngnián néng qù Zhōngguó xuéxí.",
+                "vi": "Tôi hy vọng năm sau có thể sang Trung Quốc học tập."
+              }
+            },
+            {
+              "vocabId": "v-487",
+              "exampleId": "v-487-ex1",
+              "zh": "丈夫",
+              "pinyin": "zhàngfu",
+              "meaningVi": "chồng, người chồng",
+              "example": {
+                "zh": "我的丈夫在一家银行工作。",
+                "pinyin": "Wǒ de zhàngfu zài yì jiā yínháng gōngzuò.",
+                "vi": "Chồng của tôi làm việc ở một ngân hàng."
+              }
+            },
+            {
+              "vocabId": "v-492",
+              "exampleId": "v-492-ex1",
+              "zh": "周",
+              "pinyin": "zhōu",
+              "meaningVi": "tuần, tuần lễ; tuần, vòng",
+              "example": {
+                "zh": "我这周很忙，没有时间看电影。",
+                "pinyin": "Wǒ zhè zhōu hěn máng, méiyǒu shíjiān kàn diànyǐng.",
+                "vi": "Tuần này tôi rất bận, không có thời gian xem phim."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h2-09-grammar",
+          "titleVi": "Mẫu câu dùng ngay",
+          "references": [
+            "syl-g-2-82",
+            "syl-g-2-92",
+            "syl-g-2-94",
+            "syl-g-2-103",
+            "syl-g-2-129",
+            "gh-2-jingchang",
+            "gh-2-pivotal-jianyu"
+          ],
+          "focusGrammarId": "gh-2-jingchang",
+          "pattern": "经常",
+          "explanationVi": "经常 đứng trước động từ để nói về thói quen. 刚 hoặc 刚刚 lại chỉ một việc rất gần thời điểm nói.",
+          "example": {
+            "zh": "我经常给奶奶打电话。",
+            "vi": "Tôi thường gọi cho bà nội."
+          },
+          "commonMistakeVi": "Muốn nói vừa gọi một cuộc thì không dùng 经常."
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h2-09-speaking",
+          "titleVi": "打个电话问问",
+          "references": [
+            "v-343",
+            "v-361"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "喂，小张在吗？",
+              "vi": "A lô, Tiểu Trương có đó không?"
+            },
+            {
+              "speaker": "B",
+              "zh": "他出去了。你有什么事吗？",
+              "vi": "Anh ấy ra ngoài rồi. Bạn có việc gì không?"
+            },
+            {
+              "speaker": "A",
+              "zh": "他回来以后，请告诉他我打过电话。",
+              "vi": "Khi anh ấy về, nhờ bạn nhắn là mình đã gọi."
+            }
+          ],
+          "promptVi": "Bạn nhờ người nghe báo rằng bạn sẽ gọi lại tối nay thế nào?",
+          "sampleAnswerZh": "请告诉他，我今天晚上再打电话。"
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h2-09-readingListening",
+          "titleVi": "Đọc và nghe theo câu",
+          "references": [
+            "v-361",
+            "v-492"
+          ],
+          "passage": {
+            "zh": "小林这周没来学校。我给她打电话，她说自己已经好多了，下周就回来。我听了很高兴。",
+            "pinyin": "Xiǎo Lín zhè zhōu méi lái xuéxiào. Wǒ gěi tā dǎ diànhuà, tā shuō zìjǐ yǐjīng hǎo duō le, xià zhōu jiù huílái. Wǒ tīng le hěn gāoxìng.",
+            "vi": "Tuần này Lâm không đến trường. Tôi gọi cho bạn, bạn bảo mình đã đỡ nhiều, tuần sau sẽ quay lại. Tôi nghe vậy rất vui."
+          },
+          "glossary": [
+            {
+              "zh": "好多了",
+              "pinyin": "hǎo duō le",
+              "vi": "đỡ hơn nhiều"
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h2-09-practice",
+          "titleVi": "Thử dùng trong ngữ cảnh",
+          "references": [
+            "v-361",
+            "v-492",
+            "gh-2-jingchang"
+          ],
+          "items": [
+            {
+              "type": "readingComprehension",
+              "promptZh": "小林什么时候回来？",
+              "answerZh": "下周。",
+              "feedbackVi": "这周 nói về thời gian vắng mặt, còn 下周 là lúc quay lại."
+            },
+            {
+              "type": "translate",
+              "promptVi": "Tôi thường gọi cho bà nội.",
+              "answerZh": "我经常给奶奶打电话。",
+              "feedbackVi": "经常 đứng trước động từ để nói về thói quen. 刚 hoặc 刚刚 lại chỉ một việc rất gần thời điểm nói."
+            },
+            {
+              "type": "speak",
+              "promptVi": "Bạn nhờ người nghe báo rằng bạn sẽ gọi lại tối nay thế nào?",
+              "sampleAnswerZh": "请告诉他，我今天晚上再打电话。",
+              "feedbackVi": "So sánh với câu gợi ý, không cần lặp nguyên văn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h2-10",
+      "level": 2,
+      "ordinal": 10,
+      "titleVi": "Đăng ký lớp thể thao",
+      "titleZh": "我想学打球",
+      "goalVi": "Chọn một môn, nói khả năng hiện tại và hỏi giờ bắt đầu lớp.",
+      "newVocabIds": [
+        "v-302",
+        "v-327",
+        "v-332",
+        "v-378",
+        "v-387",
+        "v-414",
+        "v-415",
+        "v-421",
+        "v-441",
+        "v-444",
+        "v-477",
+        "v-478",
+        "v-485",
+        "v-497"
+      ],
+      "hanziIds": [
+        "始",
+        "篮",
+        "球",
+        "跑",
+        "步",
+        "踢",
+        "跳",
+        "舞",
+        "游",
+        "泳",
+        "运",
+        "动",
+        "足"
+      ],
+      "grammarIds": [
+        "syl-g-2-96",
+        "syl-g-2-115",
+        "syl-g-2-127",
+        "gram-2-particles-de",
+        "gh-2-comp-degree-state",
+        "gh-2-particle-di-de"
+      ],
+      "sourceUnitIds": [
+        "c-2-06",
+        "c-2-rev-02",
+        "c-2-11",
+        "c-2-12",
+        "c-2-14",
+        "c-2-bridge"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h2-10-vocabulary",
+          "titleVi": "Từ để dùng trong tình huống này",
+          "references": [
+            "v-302",
+            "v-327",
+            "v-332",
+            "v-378",
+            "v-387",
+            "v-414",
+            "v-415",
+            "v-421",
+            "v-441",
+            "v-444",
+            "v-477",
+            "v-478",
+            "v-485",
+            "v-497"
+          ],
+          "cards": [
+            {
+              "vocabId": "v-302",
+              "exampleId": "v-302-ex-1",
+              "zh": "爱好",
+              "pinyin": "àihào",
+              "meaningVi": "sở thích (danh từ); yêu thích, say mê làm việc gì đó (động từ)",
+              "example": {
+                "zh": "我有很多爱好。",
+                "pinyin": "Wǒ yǒu hěn duō àihào.",
+                "vi": "Tôi có rất nhiều sở thích."
+              }
+            },
+            {
+              "vocabId": "v-327",
+              "exampleId": "v-327-ex-1",
+              "zh": "打",
+              "pinyin": "dǎ",
+              "meaningVi": "chơi (các môn thể thao dùng tay như bóng rổ, cầu lông); gọi (điện thoại); bắt (xe); đánh, gõ",
+              "example": {
+                "zh": "他每天下午都打篮球。",
+                "pinyin": "Tā měitiān xiàwǔ dōu dǎ lánqiú.",
+                "vi": "Mỗi buổi chiều cậu ấy đều chơi bóng rổ."
+              }
+            },
+            {
+              "vocabId": "v-332",
+              "exampleId": "v-332-ex-1",
+              "zh": "得",
+              "pinyin": "de",
+              "meaningVi": "trợ từ kết cấu đứng sau động từ hoặc tính từ để nối với bổ ngữ chỉ trạng thái, mức độ hoặc kết quả",
+              "example": {
+                "zh": "他跑得很快。",
+                "pinyin": "Tā pǎo de hěn kuài.",
+                "vi": "Cậu ấy chạy rất nhanh."
+              }
+            },
+            {
+              "vocabId": "v-378",
+              "exampleId": "ex-v378-1",
+              "zh": "开始",
+              "pinyin": "kāishǐ",
+              "meaningVi": "bắt đầu; sự khởi đầu, lúc đầu",
+              "example": {
+                "zh": "电影八点半开始。",
+                "pinyin": "Diànyǐng bā diǎn bàn kāishǐ.",
+                "vi": "Bộ phim bắt đầu lúc tám giờ rưỡi."
+              }
+            },
+            {
+              "vocabId": "v-387",
+              "exampleId": "v-387-ex-1",
+              "zh": "篮球",
+              "pinyin": "lánqiú",
+              "meaningVi": "bóng rổ (môn thể thao); quả bóng rổ",
+              "example": {
+                "zh": "哥哥喜欢打篮球。",
+                "pinyin": "Gēge xǐhuan dǎ lánqiú.",
+                "vi": "Anh trai thích chơi bóng rổ."
+              }
+            },
+            {
+              "vocabId": "v-414",
+              "exampleId": "ex-v-414-1",
+              "zh": "跑",
+              "pinyin": "pǎo",
+              "meaningVi": "chạy; chạy bộ; chạy đi (làm việc gì)",
+              "example": {
+                "zh": "弟弟在外面跑得很快。",
+                "pinyin": "Dìdi zài wàimiàn pǎo de hěn kuài.",
+                "vi": "Em trai chạy rất nhanh ở bên ngoài."
+              }
+            },
+            {
+              "vocabId": "v-415",
+              "exampleId": "v-415-ex-1",
+              "zh": "跑步",
+              "pinyin": "pǎobù",
+              "meaningVi": "chạy bộ (tập thể dục, rèn luyện sức khỏe)",
+              "example": {
+                "zh": "爸爸每天早上都去跑步。",
+                "pinyin": "Bàba měitiān zǎoshang dōu qù pǎobù.",
+                "vi": "Mỗi sáng bố đều đi chạy bộ."
+              }
+            },
+            {
+              "vocabId": "v-421",
+              "exampleId": "v-421-ex-1",
+              "zh": "球",
+              "pinyin": "qiú",
+              "meaningVi": "quả bóng, vật hình cầu; môn thể thao dùng bóng",
+              "example": {
+                "zh": "弟弟手里拿着一个球。",
+                "pinyin": "Dìdi shǒulǐ názhe yí ge qiú.",
+                "vi": "Trong tay em trai đang cầm một quả bóng."
+              }
+            },
+            {
+              "vocabId": "v-441",
+              "exampleId": "v-441-ex-1",
+              "zh": "踢",
+              "pinyin": "tī",
+              "meaningVi": "đá (dùng chân tác động lên vật gì); chơi (bóng đá, đá cầu)",
+              "example": {
+                "zh": "弟弟正在踢足球。",
+                "pinyin": "Dìdi zhèngzài tī zúqiú.",
+                "vi": "Em trai đang chơi bóng đá."
+              }
+            },
+            {
+              "vocabId": "v-444",
+              "exampleId": "v-444-ex-1",
+              "zh": "跳舞",
+              "pinyin": "tiàowǔ",
+              "meaningVi": "nhảy múa, khiêu vũ",
+              "example": {
+                "zh": "姐姐非常喜欢跳舞。",
+                "pinyin": "Jiějie fēicháng xǐhuan tiàowǔ.",
+                "vi": "Chị gái cực kỳ thích nhảy múa."
+              }
+            },
+            {
+              "vocabId": "v-477",
+              "exampleId": "v-477-ex1",
+              "zh": "游",
+              "pinyin": "yóu",
+              "meaningVi": "bơi, bơi lội; du ngoạn, dạo chơi",
+              "example": {
+                "zh": "水里的鱼游得很快。",
+                "pinyin": "Shuǐ lǐ de yú yóu de hěn kuài.",
+                "vi": "Cá dưới nước bơi rất nhanh."
+              }
+            },
+            {
+              "vocabId": "v-478",
+              "exampleId": "v-478-ex1",
+              "zh": "游泳",
+              "pinyin": "yóuyǒng",
+              "meaningVi": "bơi lội, bơi",
+              "example": {
+                "zh": "夏天的时候，我常常去游泳。",
+                "pinyin": "Xiàtiān de shíhou, wǒ chángcháng qù yóuyǒng.",
+                "vi": "Vào mùa hè, tôi thường xuyên đi bơi."
+              }
+            },
+            {
+              "vocabId": "v-485",
+              "exampleId": "v-485-ex-1",
+              "zh": "运动",
+              "pinyin": "yùndòng",
+              "meaningVi": "tập thể dục, vận động cơ thể (động từ); thể thao, môn thể thao (danh từ)",
+              "example": {
+                "zh": "多运动对身体好。",
+                "pinyin": "Duō yùndòng duì shēntǐ hǎo.",
+                "vi": "Vận động nhiều rất tốt cho sức khỏe."
+              }
+            },
+            {
+              "vocabId": "v-497",
+              "exampleId": "v-497-ex-1",
+              "zh": "足球",
+              "pinyin": "zúqiú",
+              "meaningVi": "bóng đá (môn thể thao); quả bóng đá",
+              "example": {
+                "zh": "哥哥买了一个新足球。",
+                "pinyin": "Gēge mǎi le yí ge xīn zúqiú.",
+                "vi": "Anh trai đã mua một quả bóng đá mới."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h2-10-grammar",
+          "titleVi": "Mẫu câu dùng ngay",
+          "references": [
+            "syl-g-2-96",
+            "syl-g-2-115",
+            "syl-g-2-127",
+            "gram-2-particles-de",
+            "gh-2-comp-degree-state",
+            "gh-2-particle-di-de"
+          ],
+          "focusGrammarId": "gh-2-comp-degree-state",
+          "pattern": "程度补语与状态补语 (说得很好)",
+          "explanationVi": "Dùng 得 để mô tả làm một việc như thế nào. Với 打篮球, có thể đưa 篮球 lên đầu rồi nói 打得怎么样.",
+          "example": {
+            "zh": "他跑得很快。",
+            "vi": "Anh ấy chạy rất nhanh."
+          },
+          "commonMistakeVi": "快 ở đây là cách chạy, vì vậy 得 đứng giữa 跑 và 快."
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h2-10-speaking",
+          "titleVi": "我想学打球",
+          "references": [
+            "v-327",
+            "v-332",
+            "v-387",
+            "v-421"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "我想学打篮球，星期几有课？",
+              "vi": "Mình muốn học bóng rổ. Lớp học vào thứ mấy?"
+            },
+            {
+              "speaker": "B",
+              "zh": "星期六早上。你以前打过吗？",
+              "vi": "Sáng thứ bảy. Bạn từng chơi chưa?"
+            },
+            {
+              "speaker": "A",
+              "zh": "打过，不过打得不太好。",
+              "vi": "Mình từng chơi, nhưng chưa giỏi lắm."
+            }
+          ],
+          "promptVi": "Bạn chơi môn gì rồi và còn muốn học môn nào?",
+          "sampleAnswerZh": "我会打篮球，还想学游泳。"
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h2-10-readingListening",
+          "titleVi": "Đọc và nghe theo câu",
+          "references": [
+            "v-332",
+            "v-421",
+            "v-441",
+            "v-477",
+            "v-478",
+            "v-485",
+            "v-497"
+          ],
+          "passage": {
+            "zh": "小周喜欢运动。他足球踢得很好，可是还不会游泳。星期天下午有游泳课，他想去学。",
+            "pinyin": "Xiǎo Zhōu xǐhuan yùndòng. Tā zúqiú tī de hěn hǎo, kěshì hái bú huì yóuyǒng. Xīngqītiān xiàwǔ yǒu yóuyǒngkè, tā xiǎng qù xué.",
+            "vi": "Chu thích thể thao. Cậu đá bóng giỏi nhưng chưa biết bơi. Chiều chủ nhật có lớp bơi nên cậu muốn đi học."
+          },
+          "glossary": [
+            {
+              "zh": "游泳课",
+              "pinyin": "yóuyǒngkè",
+              "vi": "lớp bơi"
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h2-10-practice",
+          "titleVi": "Thử dùng trong ngữ cảnh",
+          "references": [
+            "v-332",
+            "v-421",
+            "v-441",
+            "v-477",
+            "v-478",
+            "v-485",
+            "v-497",
+            "gh-2-comp-degree-state"
+          ],
+          "items": [
+            {
+              "type": "readingComprehension",
+              "promptZh": "小周想上什么课？",
+              "answerZh": "游泳课。",
+              "feedbackVi": "会踢足球 là điều cậu đã biết; 还不会游泳 cho biết lý do chọn lớp."
+            },
+            {
+              "type": "translate",
+              "promptVi": "Anh ấy chạy rất nhanh.",
+              "answerZh": "他跑得很快。",
+              "feedbackVi": "Dùng 得 để mô tả làm một việc như thế nào. Với 打篮球, có thể đưa 篮球 lên đầu rồi nói 打得怎么样."
+            },
+            {
+              "type": "speak",
+              "promptVi": "Bạn chơi môn gì rồi và còn muốn học môn nào?",
+              "sampleAnswerZh": "我会打篮球，还想学游泳。",
+              "feedbackVi": "So sánh với câu gợi ý, không cần lặp nguyên văn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h2-11",
+      "level": 2,
+      "ordinal": 11,
+      "titleVi": "Nói mình đang khó chịu ở đâu",
+      "titleZh": "我有点儿不舒服",
+      "goalVi": "Nêu chỗ đau và hiểu khi người nghe khuyên nghỉ ngơi hoặc đi khám.",
+      "newVocabIds": [
+        "v-311",
+        "v-338",
+        "v-388",
+        "v-429",
+        "v-436",
+        "v-440",
+        "v-445",
+        "v-467",
+        "v-468",
+        "v-469",
+        "v-454"
+      ],
+      "hanziIds": [
+        "别",
+        "动",
+        "累",
+        "身",
+        "体",
+        "舒",
+        "疼",
+        "头",
+        "眼",
+        "睛",
+        "药",
+        "为"
+      ],
+      "grammarIds": [
+        "syl-g-2-84",
+        "syl-g-2-118",
+        "syl-g-2-120",
+        "gh-2-bie-buyao"
+      ],
+      "sourceUnitIds": [
+        "c-2-12",
+        "c-2-14"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h2-11-vocabulary",
+          "titleVi": "Từ để dùng trong tình huống này",
+          "references": [
+            "v-311",
+            "v-338",
+            "v-388",
+            "v-429",
+            "v-436",
+            "v-440",
+            "v-445",
+            "v-467",
+            "v-468",
+            "v-469",
+            "v-454"
+          ],
+          "cards": [
+            {
+              "vocabId": "v-311",
+              "exampleId": "ex-v-311-1",
+              "zh": "别",
+              "pinyin": "bié",
+              "meaningVi": "đừng; chớ (dùng để khuyên ngăn hoặc cấm)",
+              "example": {
+                "zh": "上课的时候别说话。",
+                "pinyin": "Shàngkè de shíhou bié shuōhuà.",
+                "vi": "Lúc vào học đừng nói chuyện."
+              }
+            },
+            {
+              "vocabId": "v-338",
+              "exampleId": "ex-v-338-1",
+              "zh": "动",
+              "pinyin": "dòng",
+              "meaningVi": "cử động; di chuyển; chạm vào; động lòng",
+              "example": {
+                "zh": "手太疼了，动不了。",
+                "pinyin": "Shǒu tài téng le, dòng bù liǎo.",
+                "vi": "Tay đau quá, không cử động được."
+              }
+            },
+            {
+              "vocabId": "v-388",
+              "exampleId": "ex-v-388-1",
+              "zh": "累",
+              "pinyin": "lèi",
+              "meaningVi": "mệt; mệt mỏi; làm cho mệt",
+              "example": {
+                "zh": "我今天工作太累了。",
+                "pinyin": "Wǒ jīntiān gōngzuò tài lèi le.",
+                "vi": "Hôm nay tôi làm việc mệt quá rồi."
+              }
+            },
+            {
+              "vocabId": "v-429",
+              "exampleId": "ex-v-429-1",
+              "zh": "身体",
+              "pinyin": "shēntǐ",
+              "meaningVi": "cơ thể; thân thể; sức khỏe",
+              "example": {
+                "zh": "爸爸每天跑步，身体很好。",
+                "pinyin": "Bàba měitiān pǎobù, shēntǐ hěn hǎo.",
+                "vi": "Bố ngày nào cũng chạy bộ, sức khỏe rất tốt."
+              }
+            },
+            {
+              "vocabId": "v-436",
+              "exampleId": "ex-v-436-1",
+              "zh": "舒服",
+              "pinyin": "shūfu",
+              "meaningVi": "thoải mái; dễ chịu; khỏe khoắn",
+              "example": {
+                "zh": "今天不冷也不热，真舒服！",
+                "pinyin": "Jīntiān bù lěng yě bú rè, zhēn shūfu!",
+                "vi": "Hôm nay không lạnh cũng không nóng, thật dễ chịu!"
+              }
+            },
+            {
+              "vocabId": "v-440",
+              "exampleId": "ex-v-440-1",
+              "zh": "疼",
+              "pinyin": "téng",
+              "meaningVi": "đau; nhức; thương yêu (hết mực)",
+              "example": {
+                "zh": "我的眼睛有点儿疼。",
+                "pinyin": "Wǒ de yǎnjing yǒudiǎnr téng.",
+                "vi": "Mắt tôi hơi đau một chút."
+              }
+            },
+            {
+              "vocabId": "v-445",
+              "exampleId": "ex-v-445-1",
+              "zh": "头",
+              "pinyin": "tóu",
+              "meaningVi": "đầu; phần đầu; con (lượng từ gia súc); đầu tiên (tính từ)",
+              "example": {
+                "zh": "我今天头很疼，不想出门。",
+                "pinyin": "Wǒ jīntiān tóu hěn téng, bù xiǎng chūmén.",
+                "vi": "Hôm nay đầu tôi rất đau, không muốn ra khỏi nhà."
+              }
+            },
+            {
+              "vocabId": "v-467",
+              "exampleId": "ex-v-467-1",
+              "zh": "眼睛",
+              "pinyin": "yǎnjing",
+              "meaningVi": "mắt; đôi mắt",
+              "example": {
+                "zh": "妹妹有一双大眼睛。",
+                "pinyin": "Mèimei yǒu yì shuāng dà yǎnjing.",
+                "vi": "Em gái có một đôi mắt to."
+              }
+            },
+            {
+              "vocabId": "v-468",
+              "exampleId": "ex-v-468-1",
+              "zh": "药",
+              "pinyin": "yào",
+              "meaningVi": "thuốc; dược phẩm",
+              "example": {
+                "zh": "每天晚上睡觉以前吃药。",
+                "pinyin": "Měitiān wǎnshang shuìjiào yǐqián chī yào.",
+                "vi": "Mỗi tối trước khi đi ngủ hãy uống thuốc."
+              }
+            },
+            {
+              "vocabId": "v-469",
+              "exampleId": "ex-v-469-1",
+              "zh": "药店",
+              "pinyin": "yàodiàn",
+              "meaningVi": "nhà thuốc; hiệu thuốc",
+              "example": {
+                "zh": "医院旁边有一家药店。",
+                "pinyin": "Yīyuàn pángbiān yǒu yì jiā yàodiàn.",
+                "vi": "Bên cạnh bệnh viện có một hiệu thuốc."
+              }
+            },
+            {
+              "vocabId": "v-454",
+              "exampleId": "ex-v454-1",
+              "zh": "为什么",
+              "pinyin": "wèi shénme",
+              "meaningVi": "tại sao; vì sao; vì lý do gì",
+              "example": {
+                "zh": "你今天为什么没去上班？",
+                "pinyin": "Nǐ jīntiān wèi shénme méi qù shàngbān?",
+                "vi": "Tại sao hôm nay bạn không đi làm?"
+              }
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h2-11-grammar",
+          "titleVi": "Mẫu câu dùng ngay",
+          "references": [
+            "syl-g-2-84",
+            "syl-g-2-118",
+            "syl-g-2-120",
+            "gh-2-bie-buyao"
+          ],
+          "focusGrammarId": "gh-2-bie-buyao",
+          "pattern": "别 / 不要",
+          "explanationVi": "别 + động từ dùng để khuyên không làm việc gì. Giọng nói và ngữ cảnh giúp phân biệt lời nhắc nhẹ với mệnh lệnh.",
+          "example": {
+            "zh": "别跑了，坐一会儿吧。",
+            "vi": "Đừng chạy nữa, ngồi một lát đi."
+          },
+          "commonMistakeVi": "Để nói bản thân không chạy, dùng 我不跑, không dùng 我别跑."
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h2-11-speaking",
+          "titleVi": "我有点儿不舒服",
+          "references": [
+            "v-440",
+            "v-445",
+            "v-467"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "你怎么了？",
+              "vi": "Bạn sao thế?"
+            },
+            {
+              "speaker": "B",
+              "zh": "我头疼，眼睛也有点儿疼。",
+              "vi": "Mình đau đầu, mắt cũng hơi đau."
+            },
+            {
+              "speaker": "A",
+              "zh": "那你先坐一会儿吧。",
+              "vi": "Vậy bạn ngồi nghỉ một chút nhé."
+            }
+          ],
+          "promptVi": "Bạn hỏi bạn mình đau đầu hay đau mắt như thế nào?",
+          "sampleAnswerZh": "你头疼还是眼睛疼？"
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h2-11-readingListening",
+          "titleVi": "Đọc và nghe theo câu",
+          "references": [
+            "v-388",
+            "v-429",
+            "v-436",
+            "v-440",
+            "v-445"
+          ],
+          "passage": {
+            "zh": "我今天身体不太舒服，走了几分钟就累了。朋友问我哪里疼。我告诉他是头疼，不是手疼。",
+            "pinyin": "Wǒ jīntiān shēntǐ bú tài shūfu, zǒu le jǐ fēnzhōng jiù lèi le. Péngyou wèn wǒ nǎli téng. Wǒ gàosu tā shì tóu téng, bú shì shǒu téng.",
+            "vi": "Hôm nay tôi không được khỏe, đi được vài phút đã mệt. Bạn hỏi tôi đau chỗ nào. Tôi nói mình đau đầu chứ không đau tay."
+          },
+          "glossary": [
+            {
+              "zh": "几分钟",
+              "pinyin": "jǐ fēnzhōng",
+              "vi": "vài phút"
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h2-11-practice",
+          "titleVi": "Thử dùng trong ngữ cảnh",
+          "references": [
+            "v-388",
+            "v-429",
+            "v-436",
+            "v-440",
+            "v-445",
+            "gh-2-bie-buyao"
+          ],
+          "items": [
+            {
+              "type": "readingComprehension",
+              "promptZh": "哪里疼？",
+              "answerZh": "头疼。",
+              "feedbackVi": "Ở câu cuối, 不是手疼 loại trừ đau tay."
+            },
+            {
+              "type": "translate",
+              "promptVi": "Đừng chạy nữa, ngồi một lát đi.",
+              "answerZh": "别跑了，坐一会儿吧。",
+              "feedbackVi": "别 + động từ dùng để khuyên không làm việc gì. Giọng nói và ngữ cảnh giúp phân biệt lời nhắc nhẹ với mệnh lệnh."
+            },
+            {
+              "type": "speak",
+              "promptVi": "Bạn hỏi bạn mình đau đầu hay đau mắt như thế nào?",
+              "sampleAnswerZh": "你头疼还是眼睛疼？",
+              "feedbackVi": "So sánh với câu gợi ý, không cần lặp nguyên văn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h2-12",
+      "level": 2,
+      "ordinal": 12,
+      "titleVi": "Xin nghỉ một buổi học",
+      "titleZh": "今天能请假吗？",
+      "goalVi": "Viết tin nhắn xin nghỉ một buổi, hỏi phần bài cần học bù.",
+      "newVocabIds": [
+        "v-304",
+        "v-322",
+        "v-326",
+        "v-337",
+        "v-342",
+        "v-367",
+        "v-368",
+        "v-379",
+        "v-380",
+        "v-381",
+        "v-435",
+        "v-442",
+        "v-452",
+        "v-422",
+        "v-474"
+      ],
+      "hanziIds": [
+        "词",
+        "错",
+        "懂",
+        "教",
+        "室",
+        "考",
+        "试",
+        "忘",
+        "让",
+        "意",
+        "思"
+      ],
+      "grammarIds": [
+        "syl-g-2-72",
+        "syl-g-2-93",
+        "syl-g-2-108",
+        "syl-g-2-128",
+        "syl-g-2-133",
+        "gh-2-yinwei-suoyi",
+        "gh-2-weishenme",
+        "gh-2-shi-de"
+      ],
+      "sourceUnitIds": [
+        "c-2-03",
+        "c-2-08"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h2-12-vocabulary",
+          "titleVi": "Từ để dùng trong tình huống này",
+          "references": [
+            "v-304",
+            "v-322",
+            "v-326",
+            "v-337",
+            "v-342",
+            "v-367",
+            "v-368",
+            "v-379",
+            "v-380",
+            "v-381",
+            "v-435",
+            "v-442",
+            "v-452",
+            "v-422",
+            "v-474"
+          ],
+          "cards": [
+            {
+              "vocabId": "v-304",
+              "exampleId": "ex-304-1",
+              "zh": "班",
+              "pinyin": "bān",
+              "meaningVi": "lớp học, nhóm học sinh; ca làm việc; (lượng từ) chuyến (xe), kíp, nhóm",
+              "example": {
+                "zh": "我们班有十八个学生。",
+                "pinyin": "Wǒmen bān yǒu shíbā ge xuésheng.",
+                "vi": "Lớp chúng tôi có mười tám học sinh."
+              }
+            },
+            {
+              "vocabId": "v-322",
+              "exampleId": "ex-322-1",
+              "zh": "词",
+              "pinyin": "cí",
+              "meaningVi": "từ, từ ngữ; lời bài hát",
+              "example": {
+                "zh": "今天的课文里有很多新词。",
+                "pinyin": "Jīntiān de kèwén lǐ yǒu hěn duō xīn cí.",
+                "vi": "Trong bài khóa hôm nay có rất nhiều từ mới."
+              }
+            },
+            {
+              "vocabId": "v-326",
+              "exampleId": "ex-326-1",
+              "zh": "错",
+              "pinyin": "cuò",
+              "meaningVi": "sai, nhầm, không đúng; (trong 不错) khá, tốt",
+              "example": {
+                "zh": "我看错了，这不是我的书。",
+                "pinyin": "Wǒ kàncuò le, zhè bú shì wǒ de shū.",
+                "vi": "Tôi nhìn nhầm rồi, đây không phải sách của tôi."
+              }
+            },
+            {
+              "vocabId": "v-337",
+              "exampleId": "ex-337-1",
+              "zh": "懂",
+              "pinyin": "dǒng",
+              "meaningVi": "hiểu, nắm được, biết rõ",
+              "example": {
+                "zh": "这个问题我还没懂。",
+                "pinyin": "Zhège wèntí wǒ hái méi dǒng.",
+                "vi": "Vấn đề này tôi vẫn chưa hiểu."
+              }
+            },
+            {
+              "vocabId": "v-342",
+              "exampleId": "ex-342-1",
+              "zh": "高中",
+              "pinyin": "gāozhōng",
+              "meaningVi": "trường trung học phổ thông, cấp ba",
+              "example": {
+                "zh": "我弟弟今年上高中了。",
+                "pinyin": "Wǒ dìdi jīnnián shàng gāozhōng le.",
+                "vi": "Em trai tôi năm nay đã lên học cấp ba rồi."
+              }
+            },
+            {
+              "vocabId": "v-367",
+              "exampleId": "ex-367-1",
+              "zh": "教",
+              "pinyin": "jiāo",
+              "meaningVi": "dạy, giảng dạy, hướng dẫn",
+              "example": {
+                "zh": "王老师教我们汉语。",
+                "pinyin": "Wáng lǎoshī jiāo wǒmen Hànyǔ.",
+                "vi": "Thầy Vương dạy chúng tôi tiếng Trung."
+              }
+            },
+            {
+              "vocabId": "v-368",
+              "exampleId": "ex-368-1",
+              "zh": "教室",
+              "pinyin": "jiàoshì",
+              "meaningVi": "phòng học",
+              "example": {
+                "zh": "现在教室里没有人。",
+                "pinyin": "Xiànzài jiàoshì lǐ méiyǒu rén.",
+                "vi": "Bây giờ trong phòng học không có ai cả."
+              }
+            },
+            {
+              "vocabId": "v-379",
+              "exampleId": "ex-379-1",
+              "zh": "开学",
+              "pinyin": "kāixué",
+              "meaningVi": "khai giảng, bắt đầu năm học hoặc học kỳ mới",
+              "example": {
+                "zh": "我们学校九月开学。",
+                "pinyin": "Wǒmen xuéxiào jiǔ yuè kāixué.",
+                "vi": "Trường chúng tôi tháng chín mới khai giảng."
+              }
+            },
+            {
+              "vocabId": "v-380",
+              "exampleId": "ex-380-1",
+              "zh": "考",
+              "pinyin": "kǎo",
+              "meaningVi": "thi, dự thi, kiểm tra; thi vào (một trường hoặc chứng chỉ)",
+              "example": {
+                "zh": "下周二我们考汉语。",
+                "pinyin": "Xià zhōu'èr wǒmen kǎo Hànyǔ.",
+                "vi": "Thứ ba tuần sau chúng tôi thi tiếng Trung."
+              }
+            },
+            {
+              "vocabId": "v-381",
+              "exampleId": "ex-381-1",
+              "zh": "考试",
+              "pinyin": "kǎoshì",
+              "meaningVi": "thi, dự thi; kỳ thi, bài thi",
+              "example": {
+                "zh": "这次考试不太难。",
+                "pinyin": "Zhè cì kǎoshì bú tài nán.",
+                "vi": "Kỳ thi lần này không khó lắm."
+              }
+            },
+            {
+              "vocabId": "v-435",
+              "exampleId": "ex-435-1",
+              "zh": "书包",
+              "pinyin": "shūbāo",
+              "meaningVi": "cặp sách, ba lô đi học",
+              "example": {
+                "zh": "我的书包里有三本书。",
+                "pinyin": "Wǒ de shūbāo lǐ yǒu sān běn shū.",
+                "vi": "Trong cặp sách của tôi có ba quyển sách."
+              }
+            },
+            {
+              "vocabId": "v-442",
+              "exampleId": "ex-442-1",
+              "zh": "题",
+              "pinyin": "tí",
+              "meaningVi": "câu hỏi, đề bài, bài tập; chủ đề",
+              "example": {
+                "zh": "今天的考试题不太难。",
+                "pinyin": "Jīntiān de kǎoshì tí bú tài nán.",
+                "vi": "Đề thi hôm nay không khó lắm."
+              }
+            },
+            {
+              "vocabId": "v-452",
+              "exampleId": "ex-452-1",
+              "zh": "忘",
+              "pinyin": "wàng",
+              "meaningVi": "quên, quên mất, bỏ sót",
+              "example": {
+                "zh": "出门的时候我忘了带手机。",
+                "pinyin": "Chūmén de shíhou wǒ wàng le dài shǒujī.",
+                "vi": "Lúc ra khỏi nhà tôi quên mang điện thoại rồi."
+              }
+            },
+            {
+              "vocabId": "v-422",
+              "exampleId": "v-422-ex1",
+              "zh": "让",
+              "pinyin": "ràng",
+              "meaningVi": "nhường, nhường nhịn; cho phép, để, bảo, khiến cho (động từ); bị, được (giới từ trong câu bị động khẩu ngữ)",
+              "example": {
+                "zh": "坐公共汽车时，我们应该给老人让座位。",
+                "pinyin": "Zuò gōnggòng qìchē shí, wǒmen yīnggāi gěi lǎorén ràng zuòwèi.",
+                "vi": "Khi đi xe buýt, chúng ta nên nhường chỗ ngồi cho người lớn tuổi."
+              }
+            },
+            {
+              "vocabId": "v-474",
+              "exampleId": "ex-474-1",
+              "zh": "意思",
+              "pinyin": "yìsi",
+              "meaningVi": "ý nghĩa, nghĩa của từ; ý định, ý muốn; thú vị (trong 有意思)",
+              "example": {
+                "zh": "这本书很有意思。",
+                "pinyin": "Zhè běn shū hěn yǒu yìsi.",
+                "vi": "Quyển sách này rất thú vị."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h2-12-grammar",
+          "titleVi": "Mẫu câu dùng ngay",
+          "references": [
+            "syl-g-2-72",
+            "syl-g-2-93",
+            "syl-g-2-108",
+            "syl-g-2-128",
+            "syl-g-2-133",
+            "gh-2-yinwei-suoyi",
+            "gh-2-weishenme",
+            "gh-2-shi-de"
+          ],
+          "focusGrammarId": "gh-2-yinwei-suoyi",
+          "pattern": "因为……，所以……",
+          "explanationVi": "因为 nêu lý do, 所以 nêu kết quả. Khi lý do đã rõ, có thể nói thẳng kết quả mà không lặp đủ hai vế.",
+          "example": {
+            "zh": "因为我不舒服，所以今天不能去上课。",
+            "vi": "Vì không khỏe nên hôm nay em không đến lớp được."
+          },
+          "commonMistakeVi": "Muốn hỏi lý do thì dùng 为什么; trong lời giải thích dùng 因为."
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h2-12-speaking",
+          "titleVi": "今天能请假吗？",
+          "references": [
+            "v-322"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "老师，我今天不舒服，能请假吗？",
+              "vi": "Thưa cô, hôm nay em không khỏe, em xin nghỉ được không ạ?"
+            },
+            {
+              "speaker": "B",
+              "zh": "可以。今天我们学五个新词。",
+              "vi": "Được. Hôm nay lớp học năm từ mới."
+            },
+            {
+              "speaker": "A",
+              "zh": "谢谢老师，我在家看看。",
+              "vi": "Em cảm ơn cô. Em sẽ xem ở nhà."
+            }
+          ],
+          "promptVi": "Hãy hỏi bạn cùng lớp buổi học hôm nay có bài tập gì.",
+          "sampleAnswerZh": "今天有什么作业？"
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h2-12-readingListening",
+          "titleVi": "Đọc và nghe theo câu",
+          "references": [
+            "v-322",
+            "v-337",
+            "v-380",
+            "v-381",
+            "v-442"
+          ],
+          "passage": {
+            "zh": "快考试了，可是今天我不能去上课。我请同学把今天的题发给我。有一个词我不懂，打算明天问老师。",
+            "pinyin": "Kuài kǎoshì le, kěshì jīntiān wǒ bù néng qù shàngkè. Wǒ qǐng tóngxué bǎ jīntiān de tí fā gěi wǒ. Yǒu yí ge cí wǒ bù dǒng, dǎsuàn míngtiān wèn lǎoshī.",
+            "vi": "Sắp thi nhưng hôm nay tôi không thể đến lớp. Tôi nhờ bạn gửi đề bài hôm nay. Có một từ tôi chưa hiểu, tôi định ngày mai hỏi cô."
+          },
+          "glossary": [
+            {
+              "zh": "打算",
+              "pinyin": "dǎsuàn",
+              "vi": "dự định"
+            },
+            {
+              "zh": "发给我",
+              "pinyin": "fā gěi wǒ",
+              "vi": "gửi cho tôi"
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h2-12-practice",
+          "titleVi": "Thử dùng trong ngữ cảnh",
+          "references": [
+            "v-322",
+            "v-337",
+            "v-380",
+            "v-381",
+            "v-442",
+            "gh-2-yinwei-suoyi"
+          ],
+          "items": [
+            {
+              "type": "readingComprehension",
+              "promptZh": "明天我想问老师什么？",
+              "answerZh": "一个词的意思。",
+              "feedbackVi": "Điều chưa hiểu là nghĩa của một từ, không phải ngày thi."
+            },
+            {
+              "type": "translate",
+              "promptVi": "Vì không khỏe nên hôm nay em không đến lớp được.",
+              "answerZh": "因为我不舒服，所以今天不能去上课。",
+              "feedbackVi": "因为 nêu lý do, 所以 nêu kết quả. Khi lý do đã rõ, có thể nói thẳng kết quả mà không lặp đủ hai vế."
+            },
+            {
+              "type": "speak",
+              "promptVi": "Hãy hỏi bạn cùng lớp buổi học hôm nay có bài tập gì.",
+              "sampleAnswerZh": "今天有什么作业？",
+              "feedbackVi": "So sánh với câu gợi ý, không cần lặp nguyên văn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h2-13",
+      "level": 2,
+      "ordinal": 13,
+      "titleVi": "Xem thực đơn và chia phần",
+      "titleZh": "这条鱼一起吃吧",
+      "goalVi": "Gọi phần ăn chung và hỏi lựa chọn thức uống của từng người.",
+      "newVocabIds": [
+        "v-336",
+        "v-339",
+        "v-352",
+        "v-354",
+        "v-377",
+        "v-395",
+        "v-408",
+        "v-423",
+        "v-453",
+        "v-457",
+        "v-483",
+        "v-473"
+      ],
+      "hanziIds": [
+        "馆",
+        "红",
+        "咖",
+        "啡",
+        "绿",
+        "肉",
+        "位",
+        "洗",
+        "鱼"
+      ],
+      "grammarIds": [
+        "syl-g-2-81",
+        "syl-g-2-104",
+        "syl-g-2-119",
+        "syl-g-2-131",
+        "syl-g-2-138"
+      ],
+      "sourceUnitIds": [
+        "c-2-04",
+        "c-2-rev-01",
+        "c-2-09"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h2-13-vocabulary",
+          "titleVi": "Từ để dùng trong tình huống này",
+          "references": [
+            "v-336",
+            "v-339",
+            "v-352",
+            "v-354",
+            "v-377",
+            "v-395",
+            "v-408",
+            "v-423",
+            "v-453",
+            "v-457",
+            "v-483",
+            "v-473"
+          ],
+          "cards": [
+            {
+              "vocabId": "v-336",
+              "exampleId": "v-336-ex1",
+              "zh": "点",
+              "pinyin": "diǎn",
+              "meaningVi": "gọi (món ăn, đồ uống), chọn; giờ; dấu chấm, điểm",
+              "example": {
+                "zh": "我们点两个菜吧。",
+                "pinyin": "Wǒmen diǎn liǎng gè cài ba.",
+                "vi": "Chúng ta gọi hai món ăn nhé."
+              }
+            },
+            {
+              "vocabId": "v-339",
+              "exampleId": "v-339-ex1",
+              "zh": "饭馆",
+              "pinyin": "fànguǎn",
+              "meaningVi": "quán ăn, nhà hàng",
+              "example": {
+                "zh": "学校旁边有一家饭馆。",
+                "pinyin": "Xuéxiào pángbiān yǒu yī jiā fànguǎn.",
+                "vi": "Bên cạnh trường học có một quán ăn."
+              }
+            },
+            {
+              "vocabId": "v-352",
+              "exampleId": "v-352-ex1",
+              "zh": "还是",
+              "pinyin": "háishi",
+              "meaningVi": "hay là (trong câu hỏi lựa chọn); vẫn, vẫn còn; vẫn nên, tốt hơn là",
+              "example": {
+                "zh": "你喝茶还是喝咖啡？",
+                "pinyin": "Nǐ hē chá háishi hē kāfēi?",
+                "vi": "Bạn uống trà hay uống cà phê?"
+              }
+            },
+            {
+              "vocabId": "v-354",
+              "exampleId": "v-354-ex1",
+              "zh": "红茶",
+              "pinyin": "hóngchá",
+              "meaningVi": "trà đen, hồng trà",
+              "example": {
+                "zh": "爷爷喜欢喝热红茶。",
+                "pinyin": "Yéye xǐhuan hē rè hóngchá.",
+                "vi": "Ông nội thích uống hồng trà nóng."
+              }
+            },
+            {
+              "vocabId": "v-377",
+              "exampleId": "v-377-ex1",
+              "zh": "咖啡",
+              "pinyin": "kāfēi",
+              "meaningVi": "cà phê",
+              "example": {
+                "zh": "桌子上有一杯咖啡。",
+                "pinyin": "Zhuōzi shàng yǒu yī bēi kāfēi.",
+                "vi": "Trên bàn có một ly cà phê."
+              }
+            },
+            {
+              "vocabId": "v-395",
+              "exampleId": "v-395-ex1",
+              "zh": "绿茶",
+              "pinyin": "lǜchá",
+              "meaningVi": "trà xanh, lục trà",
+              "example": {
+                "zh": "姐姐平时爱喝绿茶。",
+                "pinyin": "Jiějie píngshí ài hē lǜchá.",
+                "vi": "Chị gái bình thường thích uống trà xanh."
+              }
+            },
+            {
+              "vocabId": "v-408",
+              "exampleId": "v-408-ex1",
+              "zh": "奶茶",
+              "pinyin": "nǎichá",
+              "meaningVi": "trà sữa",
+              "example": {
+                "zh": "妹妹手里拿着一杯奶茶。",
+                "pinyin": "Mèimei shǒu lǐ názhe yī bēi nǎichá.",
+                "vi": "Em gái đang cầm một ly trà sữa trên tay."
+              }
+            },
+            {
+              "vocabId": "v-423",
+              "exampleId": "v-423-ex1",
+              "zh": "肉",
+              "pinyin": "ròu",
+              "meaningVi": "thịt; phần thịt quả",
+              "example": {
+                "zh": "小狗很喜欢吃肉。",
+                "pinyin": "Xiǎogǒu hěn xǐhuan chī ròu.",
+                "vi": "Chú chó nhỏ rất thích ăn thịt."
+              }
+            },
+            {
+              "vocabId": "v-453",
+              "exampleId": "v-453-ex1",
+              "zh": "位",
+              "pinyin": "wèi",
+              "meaningVi": "vị (lượng từ chỉ người một cách lịch sự, trang trọng)",
+              "example": {
+                "zh": "这位是我的汉语老师。",
+                "pinyin": "Zhè wèi shì wǒ de Hànyǔ lǎoshī.",
+                "vi": "Vị này là giáo viên tiếng Hán của tôi."
+              }
+            },
+            {
+              "vocabId": "v-457",
+              "exampleId": "v-457-ex1",
+              "zh": "洗手间",
+              "pinyin": "xǐshǒujiān",
+              "meaningVi": "nhà vệ sinh, phòng vệ sinh",
+              "example": {
+                "zh": "洗手间在二楼右边。",
+                "pinyin": "Xǐshǒujiān zài èr lóu yòubiān.",
+                "vi": "Nhà vệ sinh ở bên phải tầng hai."
+              }
+            },
+            {
+              "vocabId": "v-483",
+              "exampleId": "v-483-ex1",
+              "zh": "鱼",
+              "pinyin": "yú",
+              "meaningVi": "cá, con cá; món cá",
+              "example": {
+                "zh": "河里有很多小鱼。",
+                "pinyin": "Hé lǐ yǒu hěn duō xiǎo yú.",
+                "vi": "Trong sông có rất nhiều cá nhỏ."
+              }
+            },
+            {
+              "vocabId": "v-473",
+              "exampleId": "v-473-ex1",
+              "zh": "一起",
+              "pinyin": "yìqǐ",
+              "meaningVi": "cùng nhau, cùng (làm việc gì hoặc ở cùng một nơi)",
+              "example": {
+                "zh": "下课以后，我和同学一起去买书。",
+                "pinyin": "Xiàkè yǐhòu, wǒ hé tóngxué yìqǐ qù mǎi shū.",
+                "vi": "Sau khi tan học, tôi và bạn học cùng đi mua sách."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h2-13-grammar",
+          "titleVi": "Mẫu câu dùng ngay",
+          "references": [
+            "syl-g-2-81",
+            "syl-g-2-104",
+            "syl-g-2-119",
+            "syl-g-2-131",
+            "syl-g-2-138"
+          ],
+          "focusGrammarId": "syl-g-2-119",
+          "pattern": "用“还是”连接的选择问句",
+          "explanationVi": "Dùng 还是 nối hai lựa chọn trong câu hỏi. Khi trả lời, nhắc lại lựa chọn của mình.",
+          "example": {
+            "zh": "你喝红茶还是绿茶？",
+            "vi": "Bạn uống hồng trà hay trà xanh?"
+          },
+          "commonMistakeVi": "Không thêm 吗 sau câu hỏi lựa chọn với 还是."
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h2-13-speaking",
+          "titleVi": "这条鱼一起吃吧",
+          "references": [
+            "v-354",
+            "v-395",
+            "v-453",
+            "v-483",
+            "v-473"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "两位喝什么？",
+              "vi": "Hai vị dùng đồ uống gì?"
+            },
+            {
+              "speaker": "B",
+              "zh": "我要红茶，她要绿茶。",
+              "vi": "Tôi dùng hồng trà, cô ấy dùng trà xanh."
+            },
+            {
+              "speaker": "A",
+              "zh": "我们还要一条鱼，一起吃。",
+              "vi": "Chúng tôi muốn gọi thêm một con cá để ăn chung."
+            }
+          ],
+          "promptVi": "Nếu muốn gọi hai cốc trà sữa, bạn nói gì?",
+          "sampleAnswerZh": "我们要两杯奶茶。"
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h2-13-readingListening",
+          "titleVi": "Đọc và nghe theo câu",
+          "references": [
+            "v-336",
+            "v-339",
+            "v-377",
+            "v-423",
+            "v-483",
+            "v-473"
+          ],
+          "passage": {
+            "zh": "三个人去饭馆。两个人喝茶，一个人喝咖啡。他们点了一条鱼一起吃，没有再点肉。",
+            "pinyin": "Sān ge rén qù fànguǎn. Liǎng ge rén hē chá, yí ge rén hē kāfēi. Tāmen diǎn le yì tiáo yú yìqǐ chī, méiyǒu zài diǎn ròu.",
+            "vi": "Ba người đến quán ăn. Hai người uống trà, một người uống cà phê. Họ gọi một con cá ăn chung, không gọi thêm thịt."
+          },
+          "glossary": [
+            {
+              "zh": "一条鱼",
+              "pinyin": "yì tiáo yú",
+              "vi": "một con cá"
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h2-13-practice",
+          "titleVi": "Thử dùng trong ngữ cảnh",
+          "references": [
+            "v-336",
+            "v-339",
+            "v-377",
+            "v-423",
+            "v-483",
+            "v-473",
+            "syl-g-2-119"
+          ],
+          "items": [
+            {
+              "type": "readingComprehension",
+              "promptZh": "他们点了几条鱼？",
+              "answerZh": "一条。",
+              "feedbackVi": "三个人 là số người; 一条鱼 là một con cá để cả ba cùng ăn."
+            },
+            {
+              "type": "translate",
+              "promptVi": "Bạn uống hồng trà hay trà xanh?",
+              "answerZh": "你喝红茶还是绿茶？",
+              "feedbackVi": "Dùng 还是 nối hai lựa chọn trong câu hỏi. Khi trả lời, nhắc lại lựa chọn của mình."
+            },
+            {
+              "type": "speak",
+              "promptVi": "Nếu muốn gọi hai cốc trà sữa, bạn nói gì?",
+              "sampleAnswerZh": "我们要两杯奶茶。",
+              "feedbackVi": "So sánh với câu gợi ý, không cần lặp nguyên văn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h2-14",
+      "level": 2,
+      "ordinal": 14,
+      "titleVi": "So sánh hai địa điểm gặp",
+      "titleZh": "在哪儿见面更好？",
+      "goalVi": "Đề xuất nơi gặp và giải thích lựa chọn khi đường xa hoặc thời tiết không thuận.",
+      "newVocabIds": [
+        "v-312",
+        "v-330",
+        "v-331",
+        "v-341",
+        "v-371",
+        "v-398",
+        "v-420",
+        "v-438",
+        "v-439",
+        "v-447",
+        "v-475",
+        "v-476",
+        "v-498"
+      ],
+      "hanziIds": [
+        "错",
+        "但",
+        "近",
+        "意",
+        "思",
+        "晴",
+        "虽",
+        "然",
+        "所",
+        "阴",
+        "因",
+        "为",
+        "最"
+      ],
+      "grammarIds": [
+        "syl-g-2-95",
+        "syl-g-2-105",
+        "syl-g-2-121",
+        "syl-g-2-132",
+        "gh-2-zui",
+        "gh-2-suiran-danshi"
+      ],
+      "sourceUnitIds": [
+        "c-2-02",
+        "c-2-04",
+        "c-2-07",
+        "c-2-08",
+        "c-2-10",
+        "c-2-rev-02",
+        "c-2-11",
+        "c-2-14",
+        "c-2-rev-03"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h2-14-vocabulary",
+          "titleVi": "Từ để dùng trong tình huống này",
+          "references": [
+            "v-312",
+            "v-330",
+            "v-331",
+            "v-341",
+            "v-371",
+            "v-398",
+            "v-420",
+            "v-438",
+            "v-439",
+            "v-447",
+            "v-475",
+            "v-476",
+            "v-498"
+          ],
+          "cards": [
+            {
+              "vocabId": "v-312",
+              "exampleId": "v-312-ex1",
+              "zh": "不错",
+              "pinyin": "búcuò",
+              "meaningVi": "khá tốt, không tồi, hay, ngon; đúng, chính xác",
+              "example": {
+                "zh": "这家饭馆的菜不错。",
+                "pinyin": "Zhè jiā fànguǎn de cài búcuò.",
+                "vi": "Món ăn của quán này khá ngon."
+              }
+            },
+            {
+              "vocabId": "v-330",
+              "exampleId": "ex-v330-1",
+              "zh": "但",
+              "pinyin": "dàn",
+              "meaningVi": "nhưng; tuy nhiên; chỉ là",
+              "example": {
+                "zh": "周末我想去公园，但今天下雨了。",
+                "pinyin": "Zhōumò wǒ xiǎng qù gōngyuán, dàn jīntiān xiàyǔ le.",
+                "vi": "Cuối tuần tôi muốn đi công viên, nhưng hôm nay trời lại mưa rồi."
+              }
+            },
+            {
+              "vocabId": "v-331",
+              "exampleId": "v-331-ex1",
+              "zh": "但是",
+              "pinyin": "dànshì",
+              "meaningVi": "nhưng, nhưng mà, tuy nhiên",
+              "example": {
+                "zh": "这件衣服很漂亮，但是有点儿小。",
+                "pinyin": "Zhè jiàn yīfu hěn piàoliang, dànshì yǒudiǎnr xiǎo.",
+                "vi": "Chiếc áo này rất đẹp, nhưng hơi nhỏ một chút."
+              }
+            },
+            {
+              "vocabId": "v-341",
+              "exampleId": "v-341-ex1",
+              "zh": "高",
+              "pinyin": "gāo",
+              "meaningVi": "cao (về chiều cao, độ cao, mức độ, giá cả); chiều cao, độ cao",
+              "example": {
+                "zh": "哥哥比我高一点儿。",
+                "pinyin": "Gēge bǐ wǒ gāo yìdiǎnr.",
+                "vi": "Anh trai cao hơn tôi một chút."
+              }
+            },
+            {
+              "vocabId": "v-371",
+              "exampleId": "v-371-ex1",
+              "zh": "近",
+              "pinyin": "jìn",
+              "meaningVi": "gần; sát (về khoảng cách hoặc thời gian)",
+              "example": {
+                "zh": "我家离学校很近。",
+                "pinyin": "Wǒ jiā lí xuéxiào hěn jìn.",
+                "vi": "Nhà tôi cách trường học rất gần."
+              }
+            },
+            {
+              "vocabId": "v-398",
+              "exampleId": "v-398-ex1",
+              "zh": "没意思",
+              "pinyin": "méi yìsi",
+              "meaningVi": "nhàm chán, vô vị, tẻ nhạt, không thú vị",
+              "example": {
+                "zh": "一个人吃饭真没意思，我们一起去吧。",
+                "pinyin": "Yígè rén chīfàn zhēn méi yìsi, wǒmen yìqǐ qù ba.",
+                "vi": "Ăn cơm một mình chán thật đấy, chúng ta đi ăn chung đi."
+              }
+            },
+            {
+              "vocabId": "v-420",
+              "exampleId": "v-420-ex1",
+              "zh": "晴",
+              "pinyin": "qíng",
+              "meaningVi": "nắng ráo, quang đãng, trời tạnh (thời tiết)",
+              "example": {
+                "zh": "今天是晴天，我们可以出去玩。",
+                "pinyin": "Jīntiān shì qíngtiān, wǒmen kěyǐ chūqù wán.",
+                "vi": "Hôm nay là ngày nắng đẹp, chúng ta có thể ra ngoài chơi."
+              }
+            },
+            {
+              "vocabId": "v-438",
+              "exampleId": "ex-v438-1",
+              "zh": "虽然",
+              "pinyin": "suīrán",
+              "meaningVi": "mặc dù; tuy; cho dù",
+              "example": {
+                "zh": "虽然今天下雨了，但是天气不太冷。",
+                "pinyin": "Suīrán jīntiān xiàyǔ le, dànshì tiānqì bù tài lěng.",
+                "vi": "Mặc dù hôm nay trời mưa nhưng thời tiết không lạnh lắm."
+              }
+            },
+            {
+              "vocabId": "v-439",
+              "exampleId": "ex-v439-1",
+              "zh": "所以",
+              "pinyin": "suǒyǐ",
+              "meaningVi": "vì vậy; cho nên; do đó; nên",
+              "example": {
+                "zh": "今天下雨，所以我没去跑步。",
+                "pinyin": "Jīntiān xiàyǔ, suǒyǐ wǒ méi qù pǎobù.",
+                "vi": "Hôm nay trời mưa, cho nên tôi không đi chạy bộ."
+              }
+            },
+            {
+              "vocabId": "v-447",
+              "exampleId": "v-447-ex1",
+              "zh": "外面",
+              "pinyin": "wàimiàn",
+              "meaningVi": "bên ngoài, phía ngoài",
+              "example": {
+                "zh": "外面的风很大。",
+                "pinyin": "Wàimiàn de fēng hěn dà.",
+                "vi": "Gió bên ngoài rất lớn."
+              }
+            },
+            {
+              "vocabId": "v-475",
+              "exampleId": "v-475-ex1",
+              "zh": "阴",
+              "pinyin": "yīn",
+              "meaningVi": "u ám, râm mát, nhiều mây (thời tiết)",
+              "example": {
+                "zh": "今天是阴天，没有太阳。",
+                "pinyin": "Jīntiān shì yīntiān, méiyǒu tàiyáng.",
+                "vi": "Hôm nay trời âm u, không có mặt trời."
+              }
+            },
+            {
+              "vocabId": "v-476",
+              "exampleId": "ex-v476-1",
+              "zh": "因为",
+              "pinyin": "yīnwèi",
+              "meaningVi": "bởi vì; do; vì",
+              "example": {
+                "zh": "因为生病了，他今天没来上课。",
+                "pinyin": "Yīnwèi shēngbìng le, tā jīntiān méi lái shàngkè.",
+                "vi": "Vì bị ốm nên hôm nay anh ấy không đến lớp."
+              }
+            },
+            {
+              "vocabId": "v-498",
+              "exampleId": "v-498-ex1",
+              "zh": "最",
+              "pinyin": "zuì",
+              "meaningVi": "nhất, bậc nhất",
+              "example": {
+                "zh": "一年里，一月是最冷的时候。",
+                "pinyin": "Yì nián lǐ, yīyuè shì zuì lěng de shíhou.",
+                "vi": "Trong một năm, tháng Một là lúc lạnh nhất."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h2-14-grammar",
+          "titleVi": "Mẫu câu dùng ngay",
+          "references": [
+            "syl-g-2-95",
+            "syl-g-2-105",
+            "syl-g-2-121",
+            "syl-g-2-132",
+            "gh-2-zui",
+            "gh-2-suiran-danshi"
+          ],
+          "focusGrammarId": "gh-2-suiran-danshi",
+          "pattern": "虽然……，但是……",
+          "explanationVi": "虽然 nêu một điểm bất lợi, 但是 chuyển sang điều khiến người nói vẫn chọn phương án đó.",
+          "example": {
+            "zh": "虽然有点儿远，但是那里很安静。",
+            "vi": "Tuy hơi xa nhưng ở đó rất yên tĩnh."
+          },
+          "commonMistakeVi": "Đừng nối 虽然 với 所以. Một bên là nhượng bộ, một bên là kết quả."
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h2-14-speaking",
+          "titleVi": "在哪儿见面更好？",
+          "references": [
+            "v-371",
+            "v-447"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "在公园见，还是在学校旁边的店里见？",
+              "vi": "Mình gặp ở công viên hay ở quán cạnh trường?"
+            },
+            {
+              "speaker": "B",
+              "zh": "外面有点儿冷，我们去店里吧。",
+              "vi": "Ngoài trời hơi lạnh. Mình vào quán nhé."
+            },
+            {
+              "speaker": "A",
+              "zh": "好，那家店离学校近。",
+              "vi": "Được, quán ấy gần trường."
+            }
+          ],
+          "promptVi": "Bạn thích gặp ở ngoài trời hay trong nhà? Hãy nói một lý do.",
+          "sampleAnswerZh": "我喜欢在家见，因为家里安静。"
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h2-14-readingListening",
+          "titleVi": "Đọc và nghe theo câu",
+          "references": [
+            "v-330",
+            "v-331",
+            "v-371",
+            "v-447"
+          ],
+          "passage": {
+            "zh": "公园很大，也很漂亮，但是离车站远。小店离车站近，外面又在下雨。我们决定在店里见。",
+            "pinyin": "Gōngyuán hěn dà, yě hěn piàoliang, dànshì lí chēzhàn yuǎn. Xiǎodiàn lí chēzhàn jìn, wàimiàn yòu zài xiàyǔ. Wǒmen juédìng zài diàn lǐ jiàn.",
+            "vi": "Công viên rộng, đẹp nhưng xa ga. Quán nhỏ gần ga, bên ngoài lại đang mưa. Chúng tôi quyết định gặp trong quán."
+          },
+          "glossary": [
+            {
+              "zh": "决定",
+              "pinyin": "juédìng",
+              "vi": "quyết định"
+            },
+            {
+              "zh": "安静",
+              "pinyin": "ānjìng",
+              "vi": "yên tĩnh"
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h2-14-practice",
+          "titleVi": "Thử dùng trong ngữ cảnh",
+          "references": [
+            "v-330",
+            "v-331",
+            "v-371",
+            "v-447",
+            "gh-2-suiran-danshi"
+          ],
+          "items": [
+            {
+              "type": "readingComprehension",
+              "promptZh": "为什么在小店见？",
+              "answerZh": "因为小店离车站近，外面又在下雨。",
+              "feedbackVi": "Nêu hai lý do trong bài: khoảng cách và thời tiết."
+            },
+            {
+              "type": "translate",
+              "promptVi": "Tuy hơi xa nhưng ở đó rất yên tĩnh.",
+              "answerZh": "虽然有点儿远，但是那里很安静。",
+              "feedbackVi": "虽然 nêu một điểm bất lợi, 但是 chuyển sang điều khiến người nói vẫn chọn phương án đó."
+            },
+            {
+              "type": "speak",
+              "promptVi": "Bạn thích gặp ở ngoài trời hay trong nhà? Hãy nói một lý do.",
+              "sampleAnswerZh": "我喜欢在家见，因为家里安静。",
+              "feedbackVi": "So sánh với câu gợi ý, không cần lặp nguyên văn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h2-15",
+      "level": 2,
+      "ordinal": 15,
+      "titleVi": "Lên lịch một ngày tham quan",
+      "titleZh": "明天先去哪儿？",
+      "goalVi": "Nói trình tự một chuyến tham quan, hỏi vé và chọn chỗ gặp.",
+      "newVocabIds": [
+        "v-317",
+        "v-340",
+        "v-348",
+        "v-363",
+        "v-364",
+        "v-375",
+        "v-394",
+        "v-399",
+        "v-402",
+        "v-404",
+        "v-416",
+        "v-446",
+        "v-464",
+        "v-465",
+        "v-493"
+      ],
+      "hanziIds": [
+        "过",
+        "场",
+        "票",
+        "酒",
+        "旅",
+        "游",
+        "每",
+        "门",
+        "姓",
+        "准",
+        "备"
+      ],
+      "grammarIds": [
+        "syl-g-2-69",
+        "syl-g-2-110",
+        "syl-g-2-122",
+        "syl-g-2-134",
+        "syl-g-2-136",
+        "gh-2-mei-dou",
+        "gh-2-adverbial-order",
+        "gh-2-jiu"
+      ],
+      "sourceUnitIds": [
+        "c-2-08",
+        "c-2-09",
+        "c-2-rev-02",
+        "c-2-11",
+        "c-2-13",
+        "c-2-rev-03",
+        "c-2-bridge"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h2-15-vocabulary",
+          "titleVi": "Từ để dùng trong tình huống này",
+          "references": [
+            "v-317",
+            "v-340",
+            "v-348",
+            "v-363",
+            "v-364",
+            "v-375",
+            "v-394",
+            "v-399",
+            "v-402",
+            "v-404",
+            "v-416",
+            "v-446",
+            "v-464",
+            "v-465",
+            "v-493"
+          ],
+          "cards": [
+            {
+              "vocabId": "v-317",
+              "exampleId": "ex-v317-1",
+              "zh": "出国",
+              "pinyin": "chūguó",
+              "meaningVi": "ra nước ngoài; xuất ngoại",
+              "example": {
+                "zh": "明年我想出国。",
+                "pinyin": "Míngnián wǒ xiǎng chūguó.",
+                "vi": "Sang năm tôi muốn ra nước ngoài."
+              }
+            },
+            {
+              "vocabId": "v-340",
+              "exampleId": "v-340-ex1",
+              "zh": "飞",
+              "pinyin": "fēi",
+              "meaningVi": "bay; đi nhanh như bay",
+              "example": {
+                "zh": "飞机飞得很高。",
+                "pinyin": "Fēijī fēi de hěn gāo.",
+                "vi": "Máy bay bay rất cao."
+              }
+            },
+            {
+              "vocabId": "v-348",
+              "exampleId": "v-348-ex1",
+              "zh": "过来",
+              "pinyin": "guòlái",
+              "meaningVi": "sang đây, qua đây, lại đây",
+              "example": {
+                "zh": "小狗向我跑过来了。",
+                "pinyin": "Xiǎogǒu xiàng wǒ pǎo guòlái le.",
+                "vi": "Chú chó con chạy lại phía tôi rồi."
+              }
+            },
+            {
+              "vocabId": "v-363",
+              "exampleId": "ex-v363-1",
+              "zh": "机场",
+              "pinyin": "jīchǎng",
+              "meaningVi": "sân bay; phi trường",
+              "example": {
+                "zh": "我家离机场不太远。",
+                "pinyin": "Wǒ jiā lí jīchǎng bú tài yuǎn.",
+                "vi": "Nhà tôi cách sân bay không quá xa."
+              }
+            },
+            {
+              "vocabId": "v-364",
+              "exampleId": "ex-v364-1",
+              "zh": "机票",
+              "pinyin": "jīpiào",
+              "meaningVi": "vé máy bay",
+              "example": {
+                "zh": "这张机票一千多块钱。",
+                "pinyin": "Zhè zhāng jīpiào yīqiān duō kuài qián.",
+                "vi": "Tấm vé máy bay này hơn một nghìn tệ."
+              }
+            },
+            {
+              "vocabId": "v-375",
+              "exampleId": "ex-v375-1",
+              "zh": "酒店",
+              "pinyin": "jiǔdiàn",
+              "meaningVi": "khách sạn",
+              "example": {
+                "zh": "这家酒店的房间很干净。",
+                "pinyin": "Zhè jiā jiǔdiàn de fángjiān hěn gānjìng.",
+                "vi": "Phòng của khách sạn này rất sạch sẽ."
+              }
+            },
+            {
+              "vocabId": "v-394",
+              "exampleId": "ex-v394-1",
+              "zh": "旅游",
+              "pinyin": "lǚyóu",
+              "meaningVi": "du lịch; đi du lịch",
+              "example": {
+                "zh": "我哥哥非常喜欢旅游。",
+                "pinyin": "Wǒ gēge fēicháng xǐhuan lǚyóu.",
+                "vi": "Anh trai tôi rất thích đi du lịch."
+              }
+            },
+            {
+              "vocabId": "v-399",
+              "exampleId": "v-399-ex1",
+              "zh": "每",
+              "pinyin": "měi",
+              "meaningVi": "mỗi, mọi, từng",
+              "example": {
+                "zh": "每个季节都有不同的天气。",
+                "pinyin": "Měi gè jìjié dōu yǒu bùtóng de tiānqì.",
+                "vi": "Mỗi mùa đều có thời tiết khác nhau."
+              }
+            },
+            {
+              "vocabId": "v-402",
+              "exampleId": "ex-v402-1",
+              "zh": "门票",
+              "pinyin": "ménpiào",
+              "meaningVi": "vé vào cửa; vé tham quan",
+              "example": {
+                "zh": "这个公园不要门票。",
+                "pinyin": "Zhège gōngyuán bú yào ménpiào.",
+                "vi": "Công viên này không cần vé vào cửa."
+              }
+            },
+            {
+              "vocabId": "v-404",
+              "exampleId": "v-404-ex1",
+              "zh": "名",
+              "pinyin": "míng",
+              "meaningVi": "tên, tên gọi, danh tiếng, thứ hạng (danh từ); người, vị (lượng từ trang trọng cho người có nghề nghiệp, thân phận)",
+              "example": {
+                "zh": "我们班有二十名学生和两位老师。",
+                "pinyin": "Wǒmen bān yǒu èrshí míng xuésheng hé liǎng wèi lǎoshī.",
+                "vi": "Lớp chúng tôi có hai mươi học sinh và hai thầy cô giáo."
+              }
+            },
+            {
+              "vocabId": "v-416",
+              "exampleId": "ex-v416-1",
+              "zh": "票",
+              "pinyin": "piào",
+              "meaningVi": "vé; phiếu",
+              "example": {
+                "zh": "我现在去车站买票。",
+                "pinyin": "Wǒ xiànzài qù chēzhàn mǎi piào.",
+                "vi": "Bây giờ tôi ra nhà ga mua vé."
+              }
+            },
+            {
+              "vocabId": "v-446",
+              "exampleId": "ex-v446-1",
+              "zh": "外国",
+              "pinyin": "wàiguó",
+              "meaningVi": "nước ngoài",
+              "example": {
+                "zh": "我认识很多外国朋友。",
+                "pinyin": "Wǒ rènshi hěn duō wàiguó péngyou.",
+                "vi": "Tôi quen rất nhiều bạn nước ngoài."
+              }
+            },
+            {
+              "vocabId": "v-464",
+              "exampleId": "v-464-ex1",
+              "zh": "姓",
+              "pinyin": "xìng",
+              "meaningVi": "họ, dòng họ (danh từ); mang họ, có họ là (động từ)",
+              "example": {
+                "zh": "我的汉语老师姓李，她人很好。",
+                "pinyin": "Wǒ de Hànyǔ lǎoshī xìng Lǐ, tā rén hěn hǎo.",
+                "vi": "Giáo viên tiếng Trung của tôi họ Lý, cô ấy rất tốt bụng."
+              }
+            },
+            {
+              "vocabId": "v-465",
+              "exampleId": "ex-v465-1",
+              "zh": "姓名",
+              "pinyin": "xìngmíng",
+              "meaningVi": "họ và tên; họ tên",
+              "example": {
+                "zh": "请在这里写你的姓名。",
+                "pinyin": "Qǐng zài zhèlǐ xiě nǐ de xìngmíng.",
+                "vi": "Xin vui lòng viết họ và tên của bạn ở đây."
+              }
+            },
+            {
+              "vocabId": "v-493",
+              "exampleId": "ex-v493-1",
+              "zh": "准备",
+              "pinyin": "zhǔnbèi",
+              "meaningVi": "chuẩn bị; dự định",
+              "example": {
+                "zh": "我已经准备好了。",
+                "pinyin": "Wǒ yǐjīng zhǔnbèi hǎo le.",
+                "vi": "Tôi đã chuẩn bị xong rồi."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h2-15-grammar",
+          "titleVi": "Mẫu câu dùng ngay",
+          "references": [
+            "syl-g-2-69",
+            "syl-g-2-110",
+            "syl-g-2-122",
+            "syl-g-2-134",
+            "syl-g-2-136",
+            "gh-2-mei-dou",
+            "gh-2-adverbial-order",
+            "gh-2-jiu"
+          ],
+          "focusGrammarId": "gh-2-jiu",
+          "pattern": "就",
+          "explanationVi": "Khi kể lịch trình, 一…就… cho biết việc sau diễn ra ngay khi việc trước kết thúc. Dùng 先…再… nếu chỉ muốn kể thứ tự.",
+          "example": {
+            "zh": "我们一到公园就买门票。",
+            "vi": "Vừa đến công viên chúng tôi liền mua vé vào cửa."
+          },
+          "commonMistakeVi": "门票 dùng để vào điểm tham quan; 机票 là vé máy bay."
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h2-15-speaking",
+          "titleVi": "明天先去哪儿？",
+          "references": [
+            "v-375",
+            "v-402",
+            "v-416"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "明天我们在哪儿见？",
+              "vi": "Ngày mai mình gặp ở đâu?"
+            },
+            {
+              "speaker": "B",
+              "zh": "早上八点在酒店门口见，再一起去公园。",
+              "vi": "Tám giờ sáng gặp ở cổng khách sạn rồi cùng đi công viên."
+            },
+            {
+              "speaker": "A",
+              "zh": "好，门票我来买。",
+              "vi": "Được, vé vào cửa để mình mua."
+            }
+          ],
+          "promptVi": "Hẹn bạn ở một chỗ cụ thể rồi nói hoạt động tiếp theo.",
+          "sampleAnswerZh": "我们九点在车站见，再一起去公园。"
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h2-15-readingListening",
+          "titleVi": "Đọc và nghe theo câu",
+          "references": [
+            "v-363",
+            "v-375",
+            "v-394",
+            "v-493"
+          ],
+          "passage": {
+            "zh": "我们准备明天去旅游。八点在酒店门口见，九点到公园，中午回酒店吃饭。下午朋友要去机场，我们就不一起玩了。",
+            "pinyin": "Wǒmen zhǔnbèi míngtiān qù lǚyóu. Bā diǎn zài jiǔdiàn ménkǒu jiàn, jiǔ diǎn dào gōngyuán, zhōngwǔ huí jiǔdiàn chī fàn. Xiàwǔ péngyou yào qù jīchǎng, wǒmen jiù bù yìqǐ wán le.",
+            "vi": "Chúng tôi chuẩn bị đi tham quan vào ngày mai. Tám giờ gặp ở cổng khách sạn, chín giờ đến công viên, trưa về khách sạn ăn. Chiều bạn tôi phải ra sân bay nên chúng tôi không đi chơi cùng nữa."
+          },
+          "glossary": [
+            {
+              "zh": "中午",
+              "pinyin": "zhōngwǔ",
+              "vi": "buổi trưa"
+            },
+            {
+              "zh": "门口",
+              "pinyin": "ménkǒu",
+              "vi": "ngay cửa, trước cổng"
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h2-15-practice",
+          "titleVi": "Thử dùng trong ngữ cảnh",
+          "references": [
+            "v-363",
+            "v-375",
+            "v-394",
+            "v-493",
+            "gh-2-jiu"
+          ],
+          "items": [
+            {
+              "type": "readingComprehension",
+              "promptZh": "为什么下午不一起玩？",
+              "answerZh": "因为朋友要去机场。",
+              "feedbackVi": "Chuyến ra sân bay là lý do buổi chiều không còn trong lịch đi chung."
+            },
+            {
+              "type": "translate",
+              "promptVi": "Vừa đến công viên chúng tôi liền mua vé vào cửa.",
+              "answerZh": "我们一到公园就买门票。",
+              "feedbackVi": "Khi kể lịch trình, 一…就… cho biết việc sau diễn ra ngay khi việc trước kết thúc. Dùng 先…再… nếu chỉ muốn kể thứ tự."
+            },
+            {
+              "type": "speak",
+              "promptVi": "Hẹn bạn ở một chỗ cụ thể rồi nói hoạt động tiếp theo.",
+              "sampleAnswerZh": "我们九点在车站见，再一起去公园。",
+              "feedbackVi": "So sánh với câu gợi ý, không cần lặp nguyên văn."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

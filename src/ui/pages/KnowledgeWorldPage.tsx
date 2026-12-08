@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from "react";
-import { Link, useSearchParams } from "react-router-dom";
+import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { Check, CheckCircle2, Globe, HelpCircle, Plus, Sparkles } from "lucide-react";
 import { db, type ContentStateRecord } from "@db/hanpathDb";
 import { reconcileContentRevision } from "@domain/sync/contentRevisionGuard";
@@ -7,6 +7,7 @@ import { seedEntityDimensions } from "@domain/fsrs/fsrsEngine";
 import type { HskLevel, KnowledgeArticle } from "@domain/schemas";
 import { useAppState } from "@ui/context/AppStateContext";
 import { ChineseSupportBar } from "@ui/components/ChineseSupportBar";
+import { InteractiveReader } from "@ui/components/reader/InteractiveReader";
 import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
 import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
 import { VisualAssetFigure } from "@ui/components/VisualAssetFigure";
@@ -15,15 +16,82 @@ interface KnowledgeWorldPageProps {
   defaultCollection: "world" | "what_if";
 }
 
+const collectionUrls = {
+  world: "/data/discovery/world-articles.json",
+  what_if: "/data/discovery/what-if.json",
+  culture_discovery: "/data/discovery/culture-discovery.json"
+} as const;
+
+type Collection = keyof typeof collectionUrls;
+type CollectionResult =
+  | { collection: Collection; articles: KnowledgeArticle[] }
+  | { collection: Collection; error: true };
+
+export function toggleKnowledgeRead(art: Pick<KnowledgeArticle, "id" | "collection" | "hskLevel" | "domainTag"> & {contentRevision?:number}, database = db) {
+  return database.transaction("rw", database.contentStates, async () => {
+    const rawRev = (art as KnowledgeArticle & { contentRevision?: number }).contentRevision ?? 1;
+    const key = `${art.collection === "what_if" ? "what_if" : art.collection === "world" ? "world" : "culture"}:${art.id}`;
+    const prev = await database.contentStates.get(key);
+    const reconciled = reconcileContentRevision({ existing: prev, nextRevision: rawRev });
+    const next: ContentStateRecord = {
+      key,
+      contentType: art.collection === "what_if" ? "what_if" : art.collection === "world" ? "world" : "culture",
+      contentId: art.id,
+      hskLevel: art.hskLevel,
+      consumptionStatus: reconciled.consumptionStatus === "read" ? "reading" : "read",
+      practiceStatus: prev?.practiceStatus ?? "none",
+      bookmarked: prev?.bookmarked ?? false,
+      wantRevisit: prev?.wantRevisit ?? false,
+      collection: art.domainTag,
+      seenContentRevision: rawRev,
+      lastPosition: prev?.lastPosition ?? {},
+      updatedAt: new Date().toISOString()
+    };
+    await database.contentStates.put(next);
+    return next;
+  });
+}
+
 export const KnowledgeWorldPage: React.FC<KnowledgeWorldPageProps> = ({ defaultCollection }) => {
-  const [searchParams] = useSearchParams();
+  const [searchParams, setSearchParams] = useSearchParams();
+  const navigate = useNavigate();
   const { prefs } = useAppState();
-  const [collection, setCollection] = useState<"world" | "what_if" | "culture_discovery">(defaultCollection);
-  const [worldItems, setWorldItems] = useState<KnowledgeArticle[]>([]);
-  const [whatIfItems, setWhatIfItems] = useState<KnowledgeArticle[]>([]);
-  const [cultureItems, setCultureItems] = useState<KnowledgeArticle[]>([]);
-  const [selectedId, setSelectedId] = useState<string>(searchParams.get("id") ?? "");
-  const [levelFilter, setLevelFilter] = useState<number>(0);
+  const collection: Collection =
+    defaultCollection === "world" && searchParams.get("collection") === "culture"
+      ? "culture_discovery"
+      : defaultCollection;
+  const selectedId = searchParams.get("id");
+  const levelParam = searchParams.get("level") ?? "";
+  const levelFilter = /^[1-6]$/.test(levelParam) ? Number(levelParam) : 0;
+  const [result, setResult] = useState<CollectionResult | null>(null);
+  const [attempt, setAttempt] = useState(0);
+  const [progressUnavailable, setProgressUnavailable] = useState(false);
+
+  function selectArticle(id: string | null) {
+    setSearchParams((previous) => {
+      const next = new URLSearchParams(previous);
+      if (id) next.set("id", id);
+      else next.delete("id");
+      return next;
+    }, { preventScrollReset: true });
+  }
+
+  function filterLevel(level: number) {
+    if (level === levelFilter) return;
+    setSearchParams((previous) => {
+      const next = new URLSearchParams(previous);
+      next.delete("id");
+      if (level) next.set("level", String(level));
+      else next.delete("level");
+      return next;
+    }, { preventScrollReset: true });
+  }
+
+  function selectCollection(next: Collection) {
+    if (next !== collection) {
+      navigate(next === "what_if" ? "/what-if" : next === "world" ? "/world" : "/world?collection=culture");
+    }
+  }
 
   const [showPinyin, setShowPinyin] = useState(prefs.showPinyinDefault ?? true);
   const [showVi, setShowVi] = useState(prefs.showViDefault ?? true);
@@ -32,59 +100,41 @@ export const KnowledgeWorldPage: React.FC<KnowledgeWorldPageProps> = ({ defaultC
   const [states, setStates] = useState<Map<string, ContentStateRecord>>(new Map());
 
   useEffect(() => {
-    setCollection(defaultCollection);
-  }, [defaultCollection]);
+    const controller = new AbortController();
+    void (async () => {
+      try {
+        const response = await fetch(collectionUrls[collection], { signal: controller.signal });
+        if (!response.ok) throw new Error("Article data unavailable");
+        const articles: unknown = await response.json();
+        if (!Array.isArray(articles)) throw new Error("Invalid article collection");
+        if (!controller.signal.aborted) setResult({ collection, articles: articles as KnowledgeArticle[] });
+      } catch {
+        if (!controller.signal.aborted) setResult({ collection, error: true });
+      }
+    })();
+    return () => controller.abort();
+  }, [collection, attempt]);
 
   useEffect(() => {
     let active = true;
-    void Promise.all([
-      fetch("/data/discovery/world-articles.json").then((r) => (r.ok ? (r.json() as Promise<KnowledgeArticle[]>) : [])),
-      fetch("/data/discovery/what-if.json").then((r) => (r.ok ? (r.json() as Promise<KnowledgeArticle[]>) : [])),
-      fetch("/data/discovery/culture-discovery.json").then((r) => (r.ok ? (r.json() as Promise<KnowledgeArticle[]>) : [])),
-      db.contentStates.toArray()
-    ]).then(([wd, wi, cu, stRows]) => {
-      if (!active) return;
-      setWorldItems(wd);
-      setWhatIfItems(wi);
-      setCultureItems(cu);
-      setStates(new Map(stRows.map((s) => [s.key, s])));
+    void db.contentStates.toArray().then((rows) => {
+      if (active) setStates(new Map(rows.map((row) => [row.key, row])));
+    }).catch(() => {
+      if (active) setProgressUnavailable(true);
     });
-    return () => {
-      active = false;
-    };
+    return () => { active = false; };
   }, []);
 
+  const activeResult = result?.collection === collection ? result : null;
   const pool = useMemo(() => {
-    const base =
-      collection === "world" ? worldItems : collection === "what_if" ? whatIfItems : cultureItems;
-    return levelFilter > 0 ? base.filter((x) => x.hskLevel === levelFilter) : base;
-  }, [collection, worldItems, whatIfItems, cultureItems, levelFilter]);
-
-  const current = useMemo(
-    () => pool.find((x) => x.id === selectedId) ?? pool[0] ?? null,
-    [pool, selectedId]
-  );
+    if (!activeResult || !("articles" in activeResult)) return [];
+    return levelFilter ? activeResult.articles.filter((x) => x.hskLevel === levelFilter) : activeResult.articles;
+  }, [activeResult, levelFilter]);
+  const current = selectedId ? pool.find((x) => x.id === selectedId) : pool[0];
 
   const toggleRead = async (art: KnowledgeArticle) => {
-    const rawRev = (art as KnowledgeArticle & { contentRevision?: number }).contentRevision ?? 1;
-    const key = `${art.collection === "what_if" ? "what_if" : art.collection === "world" ? "world" : "culture"}:${art.id}`;
-    const prev = states.get(key);
-    const reconciled = reconcileContentRevision({ existing: prev, nextRevision: rawRev });
-    const next: ContentStateRecord = {
-      key,
-      contentType: art.collection === "what_if" ? "what_if" : art.collection === "world" ? "world" : "culture",
-      contentId: art.id,
-      hskLevel: art.hskLevel,
-      consumptionStatus: reconciled.consumptionStatus === "read" ? "reading" : "read",
-      practiceStatus: "none",
-      bookmarked: prev?.bookmarked ?? false,
-      wantRevisit: prev?.wantRevisit ?? false,
-      collection: art.domainTag,
-      seenContentRevision: rawRev,
-      lastPosition: {},
-      updatedAt: new Date().toISOString()
-    };
-    await db.contentStates.put(next);
+    const next = await toggleKnowledgeRead(art);
+    const key = next.key;
     setStates((m) => new Map(m).set(key, next));
   };
 
@@ -121,32 +171,23 @@ export const KnowledgeWorldPage: React.FC<KnowledgeWorldPageProps> = ({ defaultC
         <Button
           size="sm"
           variant={collection === "world" ? "primary" : "secondary"}
-          onClick={() => {
-            setCollection("world");
-            setSelectedId("");
-          }}
+          onClick={() => selectCollection("world")}
         >
-          <Globe className="h-3.5 w-3.5" /> Discover the World ({worldItems.length})
+          <Globe className="h-3.5 w-3.5" /> Discover the World
         </Button>
         <Button
           size="sm"
           variant={collection === "what_if" ? "primary" : "secondary"}
-          onClick={() => {
-            setCollection("what_if");
-            setSelectedId("");
-          }}
+          onClick={() => selectCollection("what_if")}
         >
-          <HelpCircle className="h-3.5 w-3.5" /> What If? 如果……会怎么样 ({whatIfItems.length})
+          <HelpCircle className="h-3.5 w-3.5" /> What If? 如果……会怎么样
         </Button>
         <Button
           size="sm"
           variant={collection === "culture_discovery" ? "primary" : "secondary"}
-          onClick={() => {
-            setCollection("culture_discovery");
-            setSelectedId("");
-          }}
+          onClick={() => selectCollection("culture_discovery")}
         >
-          <Sparkles className="h-3.5 w-3.5" /> Culture Discovery ({cultureItems.length})
+          <Sparkles className="h-3.5 w-3.5" /> Culture Discovery
         </Button>
       </div>
 
@@ -160,12 +201,12 @@ export const KnowledgeWorldPage: React.FC<KnowledgeWorldPageProps> = ({ defaultC
       />
 
       <div className="flex flex-wrap gap-1.5">
-        {[0, 2, 3, 4, 5].map((lv) => (
+        {[0, 1, 2, 3, 4, 5, 6].map((lv) => (
           <Button
             key={lv}
             size="sm"
             variant={levelFilter === lv ? "primary" : "secondary"}
-            onClick={() => setLevelFilter(lv)}
+            onClick={() => filterLevel(lv)}
           >
             {lv === 0 ? "Mọi cấp" : `HSK ${lv}`}
           </Button>
@@ -174,11 +215,13 @@ export const KnowledgeWorldPage: React.FC<KnowledgeWorldPageProps> = ({ defaultC
 
       <div className="grid gap-5 lg:grid-cols-12">
         <div className="max-h-[540px] space-y-2 overflow-y-auto pr-1 lg:col-span-4">
-          {pool.slice(0, 60).map((item) => (
+          {pool.map((item) => (
             <button
               key={item.id}
               type="button"
-              onClick={() => setSelectedId(item.id)}
+              data-article-id={item.id}
+              aria-current={current?.id === item.id ? "true" : undefined}
+              onClick={() => { if (selectedId !== item.id) selectArticle(item.id); }}
               className={`w-full cursor-pointer rounded-xl border p-3 text-left transition-colors ${
                 current?.id === item.id
                   ? "border-[var(--brand-jade)] bg-[var(--brand-jade-soft)]/35"
@@ -196,6 +239,22 @@ export const KnowledgeWorldPage: React.FC<KnowledgeWorldPageProps> = ({ defaultC
         </div>
 
         <div className="space-y-4 lg:col-span-8">
+          {!activeResult && <p role="status">Đang tải bài đọc…</p>}
+          {activeResult && "error" in activeResult && (
+            <div role="alert">
+              <p>Chưa tải được bài đọc. Hãy kiểm tra kết nối hoặc thử lại.</p>
+              <Button size="sm" variant="secondary" onClick={() => { setResult(null); setAttempt((n) => n + 1); }}>
+                Thử lại
+              </Button>
+            </div>
+          )}
+          {activeResult && "articles" in activeResult && !current && (
+            <div role="status">
+              <p>{selectedId ? "Không tìm thấy bài đọc này." : "Chưa có bài ở cấp độ này."}</p>
+              {selectedId && <Button size="sm" variant="secondary" onClick={() => selectArticle(null)}>Về danh sách bài</Button>}
+            </div>
+          )}
+          {progressUnavailable && <p role="status">Bạn vẫn có thể đọc, nhưng hiện không thể lưu tiến độ trên thiết bị này.</p>}
           {current && (
             <Card className="space-y-4">
               <div className="flex flex-wrap items-start justify-between gap-2 border-b border-[var(--border-subtle)] pb-3">
@@ -217,7 +276,7 @@ export const KnowledgeWorldPage: React.FC<KnowledgeWorldPageProps> = ({ defaultC
                     textZh={current.coreSentences.map((s) => s.zh).join(" ")}
                     label="Nghe cả bài"
                   />
-                  <Button size="sm" variant="secondary" onClick={() => void toggleRead(current)}>
+                  <Button size="sm" variant="secondary" disabled={progressUnavailable} onClick={() => void toggleRead(current)}>
                     <CheckCircle2 className="h-3.5 w-3.5" />
                     {states.get(
                       `${current.collection === "what_if" ? "what_if" : current.collection === "world" ? "world" : "culture"}:${current.id}`
@@ -235,25 +294,16 @@ export const KnowledgeWorldPage: React.FC<KnowledgeWorldPageProps> = ({ defaultC
               )}
 
               <div className="space-y-3">
-                {current.coreSentences.map((s) => (
-                  <ChineseTextBlock
-                    key={s.index}
-                    zh={s.zh}
-                    pinyin={s.pinyin}
-                    vi={s.vi}
-                    mode={
-                      showPinyin && showVi
-                        ? "full"
-                        : showPinyin
-                        ? "hanzi_pinyin"
-                        : showVi
-                        ? "hanzi_vi"
-                        : "hanzi_only"
-                    }
-                    showAudio
-                    size="md"
-                  />
-                ))}
+                <InteractiveReader
+                  sourceId={collection + ":" + current.id}
+                  sourceTitle={current.titleVi}
+                  level={current.hskLevel}
+                  passages={current.coreSentences.map((line) => ({ id:String(line.index), zh:line.zh, pinyin:line.pinyin, vi:line.vi }))}
+                  glossary={current.keyChunks}
+                  showPinyin={showPinyin}
+                  showVi={showVi}
+                  includeListening={prefs.includeListening}
+                />
                 {showSimpleZh && current.coreSentences[0]?.simpleZh && (
                   <p className="font-hanzi rounded-lg bg-[var(--brand-jade-soft)]/30 px-3 py-2 text-xs font-medium text-[var(--brand-jade)]">
                     Diễn đạt ngắn hơn: {current.coreSentences[0].simpleZh} ({current.coreSentences[0].simplePinyin})
@@ -287,6 +337,7 @@ export const KnowledgeWorldPage: React.FC<KnowledgeWorldPageProps> = ({ defaultC
                       <Button
                         size="sm"
                         variant="secondary"
+                        disabled={progressUnavailable}
                         onClick={() => void saveChunkToFsrs(kc.zh, current.hskLevel)}
                       >
                         {savedChunks[kc.zh] ? <Check className="h-3.5 w-3.5" /> : <Plus className="h-3.5 w-3.5" />}

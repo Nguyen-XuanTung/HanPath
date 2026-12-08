@@ -1,22 +1,59 @@
-import React, { useEffect, useMemo, useState } from "react";
+import React, { lazy, Suspense, useEffect, useMemo, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import {
-  BookOpen,
-  Compass,
-  Filter,
-  Globe,
-  HelpCircle,
-  LayoutGrid,
-  List,
-  Shuffle,
-  Sparkles,
-  Video
-} from "lucide-react";
+import { Filter, LayoutGrid, List, Shuffle } from "lucide-react";
 import { db, type ContentStateRecord } from "@db/hanpathDb";
-import type { CuratedVideo, KnowledgeArticle, StoryItem } from "@domain/schemas";
+import type { CuratedVideo, HskLevel, KnowledgeArticle, StoryItem } from "@domain/schemas";
 import { useAppState } from "@ui/context/AppStateContext";
 import { Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
 
+const InteractiveReader = lazy(() => import("@ui/components/reader/InteractiveReader").then(m => ({ default: m.InteractiveReader })));
+const MAX_TEXT_BYTES = 96 * 1024;
+
+function PersonalReader({ level }: { level: HskLevel }) {
+  const [draft, setDraft] = useState("");
+  const [open, setOpen] = useState(false);
+  const [article, setArticle] = useState<{ id: string; passages: { id: string; zh: string }[] }>();
+  const [error, setError] = useState("");
+  async function read() {
+    setError("");
+    const input = draft.trim();
+    const bytes = new TextEncoder().encode(input);
+    if (!input || bytes.length > MAX_TEXT_BYTES) {
+      setError("Hãy nhập một đoạn văn có dung lượng tối đa 96 KB.");
+      return;
+    }
+    try {
+      const digest = await crypto.subtle.digest("SHA-256", bytes);
+      const key = Array.from(new Uint8Array(digest), b => b.toString(16).padStart(2, "0")).join("");
+      setArticle({ id: "local-text:" + key, passages: input.split(/\r?\n+/).map(t => t.trim()).filter(Boolean).map((zh, i) => ({ id: String(i + 1), zh })) });
+    } catch { setError("Trình duyệt chưa thể mở văn bản này. Hãy thử trên HTTPS hoặc localhost."); }
+  }
+  return <section id="van-ban-ca-nhan" aria-label="Đọc văn bản của bạn" className="border-y border-[var(--border-subtle)] py-4">
+    <button type="button" aria-expanded={open} aria-controls="discover-import" onClick={() => setOpen(v => !v)} className="min-h-11 text-left font-semibold text-[var(--brand-jade)] underline underline-offset-4">Đọc văn bản của bạn</button>
+    {open && <div id="discover-import" className="max-w-prose space-y-3">
+      <p className="text-sm text-[var(--text-secondary)]">Dán một đoạn tiếng Trung hoặc chọn tệp TXT. Văn bản chỉ được mở trên thiết bị này.</p>
+      <label className="block text-sm">Đoạn văn tiếng Trung<textarea className="mt-1 block w-full rounded border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-2" rows={4} value={draft} maxLength={MAX_TEXT_BYTES} onChange={e => setDraft(e.target.value)} /></label>
+      <label className="block text-sm">Chọn tệp TXT <input type="file" accept=".txt,text/plain" onChange={async e => {
+        const file = e.currentTarget.files?.[0]; e.currentTarget.value = ""; if (!file) return;
+        if (file.size > MAX_TEXT_BYTES || !/\.txt$/i.test(file.name)) { setError("Hãy chọn tệp TXT tối đa 96 KB."); return; }
+        try { setDraft(await file.text()); setError(""); } catch { setError("Không đọc được tệp trên thiết bị."); }
+      }} /></label>
+      <Button variant="secondary" onClick={() => { void read(); }}>Mở đoạn văn</Button>
+      {error && <p role="alert">{error}</p>}
+      {article && <Suspense fallback={<p role="status">Đang mở trang đọc…</p>}><InteractiveReader key={article.id} sourceId={article.id} sourceTitle="Văn bản của tôi" level={level} passages={article.passages} /></Suspense>}
+    </div>}
+  </section>;
+}
+
+const paths = [
+  ["/stories", "Thư viện truyện", "Đọc một truyện ngắn hoặc theo nhân vật qua nhiều chương."],
+  ["/cinema", "HanPath Cinema", "Xem theo tập, luyện nghe từng câu hoặc mở video và phụ đề của bạn."],
+  ["/what-if", "What If?", "Đọc một câu hỏi khoa học bằng tiếng Trung, chạm từ ngay trong bài."],
+  ["/picture-dictionary", "Từ điển hình ảnh", "Chạm vào đồ vật trong tranh để xem chữ, cách đọc và nghĩa."],
+  ["/conversations", "Hội thoại", "Luyện một tình huống giao tiếp trước khi tự trả lời."],
+  ["/culture", "Văn hóa Trung Quốc", "Tìm hiểu món ăn, lễ hội và những thói quen thường ngày."],
+  ["/world", "Kiến thức thường thức", "Đọc các bài giải thích về thế giới quanh mình."],
+] as const;
 interface DiscoveryEntryCard {
   key: string;
   contentType: "story" | "video" | "world" | "what_if" | "culture";
@@ -73,14 +110,24 @@ export const DiscoverHubPage: React.FC = () => {
   const [statusFilter, setStatusFilter] = useState<"all" | "unread" | "saved">("all");
   const [page, setPage] = useState(1);
 
+  const [catalogAttempt, setCatalogAttempt] = useState(0);
+  const [catalogStatus, setCatalogStatus] = useState<"idle" | "loading" | "ready" | "error">("idle");
+  const loadCatalog = () => { setCatalogStatus("loading"); setCatalogAttempt(n => n + 1); };
   useEffect(() => {
+    if (!catalogAttempt) return;
     let active = true;
+    const controller = new AbortController();
+    const rows = async <T,>(name: string): Promise<T[]> => {
+      const res = await fetch("/data/discovery/" + name + ".json", { signal: controller.signal });
+      if (!res.ok) throw new Error("Không tải được mục lục");
+      const data: unknown = await res.json();
+      if (!Array.isArray(data)) throw new Error("Mục lục không đúng định dạng");
+      return data as T[];
+    };
     void Promise.all([
-      fetch("/data/discovery/stories-short.json").then((r) => (r.ok ? (r.json() as Promise<StoryItem[]>) : [])),
-      fetch("/data/discovery/videos.json").then((r) => (r.ok ? (r.json() as Promise<CuratedVideo[]>) : [])),
-      fetch("/data/discovery/world-articles.json").then((r) => (r.ok ? (r.json() as Promise<KnowledgeArticle[]>) : [])),
-      fetch("/data/discovery/what-if.json").then((r) => (r.ok ? (r.json() as Promise<KnowledgeArticle[]>) : [])),
-      db.contentStates.toArray()
+      rows<StoryItem>("stories-short"), rows<CuratedVideo>("videos"),
+      rows<KnowledgeArticle>("world-articles"), rows<KnowledgeArticle>("what-if"),
+      db.contentStates.toArray().catch((): ContentStateRecord[] => [])
     ]).then(([st, vd, wd, wi, stRows]) => {
       if (!active) return;
       setStories(st);
@@ -88,11 +135,10 @@ export const DiscoverHubPage: React.FC = () => {
       setWorlds(wd);
       setWhatIfs(wi);
       setStates(new Map(stRows.map((s) => [s.key, s])));
-    });
-    return () => {
-      active = false;
-    };
-  }, []);
+      setCatalogStatus("ready");
+    }).catch(() => { if (active) setCatalogStatus("error"); });
+    return () => { active = false; controller.abort(); };
+  }, [catalogAttempt]);
 
   const allEntries = useMemo<DiscoveryEntryCard[]>(() => {
     const out: DiscoveryEntryCard[] = [];
@@ -195,90 +241,18 @@ export const DiscoverHubPage: React.FC = () => {
 
   return (
     <div className="space-y-5">
-      <PageHeader
-        title="Khám phá bằng tiếng Trung"
-        subtitle="Đọc truyện, xem video thú vị, tìm hiểu khoa học & What If?, và hiểu trực tiếp theo ngữ cảnh (không bắt buộc làm quiz sau mỗi bài)."
-        actions={
-          <Button size="sm" variant="secondary" onClick={openRandomUnseen}>
-            <Shuffle className="h-3.5 w-3.5" />
-            Khám phá ngẫu nhiên bài chưa xem
-          </Button>
-        }
-      />
-
-      {/* 3 lối vào chính */}
-      <div className="grid gap-3.5 sm:grid-cols-3">
-        <Link
-          to="/watch"
-          className="flex flex-col justify-between gap-2 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 transition-colors hover:border-[var(--brand-jade)]"
-        >
-          <div className="flex items-center justify-between">
-            <Video className="h-5 w-5 text-[var(--brand-jade)]" />
-            <Badge tone="jade">{videos.length} video</Badge>
-          </div>
-          <div>
-            <h2 className="text-base font-bold">Xem video (Watch & Speak)</h2>
-            <p className="mt-1 text-xs text-[var(--text-secondary)]">
-              Khoa học, đời sống, văn hóa, công nghệ, Shadowing và tập kể lại.
-            </p>
-          </div>
-        </Link>
-
-        <Link
-          to="/stories"
-          className="flex flex-col justify-between gap-2 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 transition-colors hover:border-[var(--brand-jade)]"
-        >
-          <div className="flex items-center justify-between">
-            <BookOpen className="h-5 w-5 text-[var(--brand-jade)]" />
-            <Badge tone="jade">{stories.length} truyện ngắn + 18 bộ dài</Badge>
-          </div>
-          <div>
-            <h2 className="text-base font-bold">Thư viện truyện tiếng Trung</h2>
-            <p className="mt-1 text-xs text-[var(--text-secondary)]">
-              Chế độ Just Read, chuyển độ khó ngay trong bài, bật tắt Pinyin và nghĩa Việt độc lập.
-            </p>
-          </div>
-        </Link>
-
-        <Link
-          to="/world"
-          className="flex flex-col justify-between gap-2 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 transition-colors hover:border-[var(--brand-jade)]"
-        >
-          <div className="flex items-center justify-between">
-            <Globe className="h-5 w-5 text-[var(--brand-jade)]" />
-            <Badge tone="amber">{worlds.length + whatIfs.length} bài khám phá</Badge>
-          </div>
-          <div>
-            <h2 className="text-base font-bold">Khám phá thế giới & What If?</h2>
-            <p className="mt-1 text-xs text-[var(--text-secondary)]">
-              Vì sao bầu trời xanh? Nếu Mặt Trăng biến mất? Giải thích ngắn gọn cho HSK 2-3.
-            </p>
-          </div>
-        </Link>
-      </div>
-
-      {/* Lối vào nhanh Think in Chinese, What If & Văn hóa */}
-      <div className="flex flex-wrap gap-2">
-        <Link to="/think-in-chinese">
-          <Button size="sm" variant="secondary">
-            <Sparkles className="h-3.5 w-3.5" />
-            Think in Chinese (7 lớp & 5.000 cụm từ)
-          </Button>
-        </Link>
-        <Link to="/what-if">
-          <Button size="sm" variant="secondary">
-            <HelpCircle className="h-3.5 w-3.5" />
-            What If? Tiếng Trung ({whatIfs.length} bài)
-          </Button>
-        </Link>
-        <Link to="/culture">
-          <Button size="sm" variant="secondary">
-            <Compass className="h-3.5 w-3.5" />
-            Thư viện ảnh Văn hóa (211 bài ảnh thật)
-          </Button>
-        </Link>
-      </div>
-
+      <PageHeader title="Khám phá bằng tiếng Trung" subtitle="Chọn một câu chuyện để đọc, một tập phim để nghe hoặc một bức tranh để tra từ." />
+      <nav aria-label="Chuyên mục Khám phá"><ul className="grid gap-x-8 sm:grid-cols-2">
+        {paths.map(([to, title, description]) => <li key={to} className="border-t border-[var(--border-subtle)]">
+          <Link to={to} className="block py-3 focus-visible:outline-2 focus-visible:outline-[var(--brand-jade)]">
+            <span className="font-semibold text-[var(--brand-jade)]">{title}</span>
+            <span className="mt-1 block text-sm text-[var(--text-secondary)]">{description}</span>
+          </Link></li>)}
+      </ul></nav>
+      <PersonalReader level={prefs.currentEstimatedLevel} />
+      <nav aria-label="Xưởng luyện tập" className="flex flex-wrap gap-x-5 text-sm text-[var(--brand-jade)]">
+        {([["/reading","Xưởng đọc hiểu"],["/hanzi-lab","Phòng chữ Hán"],["/watch","Watch & Speak"],["/think-in-chinese","Think in Chinese"]] as const).map(([to,label]) => <Link key={to} to={to} className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4">{label}</Link>)}
+      </nav>
       {/* Tiếp tục đọc / đang xem */}
       {inProgressEntries.length > 0 && (
         <Card className="space-y-3">
@@ -328,8 +302,10 @@ export const DiscoverHubPage: React.FC = () => {
         </div>
       </Card>
 
+      {catalogStatus !== "ready" && <section aria-label="Mục lục chung" className="space-y-2 border-t border-[var(--border-subtle)] py-4"><h2 className="text-lg font-semibold">Tìm theo cấp độ và chủ đề</h2><p className="text-sm text-[var(--text-secondary)]">Mục lục tổng hợp truyện, video và bài đọc. Chỉ tải khi bạn muốn lọc toàn bộ thư viện.</p>{catalogStatus === "error" && <p role="alert">Chưa tải được mục lục. Bạn vẫn có thể mở từng chuyên mục ở trên.</p>}<Button variant="secondary" disabled={catalogStatus === "loading"} onClick={loadCatalog}>{catalogStatus === "error" ? "Thử tải lại" : catalogStatus === "loading" ? "Đang tải mục lục…" : "Mở mục lục đầy đủ"}</Button></section>}
       {/* Bộ lọc thu gọn thân thiện mobile + danh sách phân trang (không infinite scroll) */}
-      <Card className="space-y-3">
+      {catalogStatus === "ready" && <Card className="space-y-3">
+        <Button variant="secondary" onClick={openRandomUnseen}><Shuffle aria-hidden="true" className="h-4 w-4" />Chọn ngẫu nhiên một bài chưa học</Button>
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-2">
             <Button size="sm" variant="secondary" onClick={() => setShowFilters((s) => !s)}>
@@ -488,7 +464,7 @@ export const DiscoverHubPage: React.FC = () => {
             </Button>
           </div>
         )}
-      </Card>
+      </Card>}
     </div>
   );
 };

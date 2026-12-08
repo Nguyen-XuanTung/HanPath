@@ -1,3 +1,4 @@
+import { CourseLesson, LegacyCourseLinks } from '@ui/components/curriculumV3/CourseLesson';
 import React, { useEffect, useMemo, useState } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import {
@@ -46,6 +47,11 @@ import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/co
 type StudyMode = "full" | "quick" | "review";
 
 export const LessonPlayerPage: React.FC = () => {
+  const { lessonId = "" } = useParams();
+  if (lessonId.startsWith("hp3-")) return <CourseLesson key={lessonId} id={lessonId}/>;
+  return <><LegacyCourseLinks id={lessonId}/><LegacyLessonPlayer key={lessonId}/></>;
+};
+const LegacyLessonPlayer: React.FC = () => {
   const { prefs } = useAppState();
   const { lessonId } = useParams();
   const [searchParams] = useSearchParams();

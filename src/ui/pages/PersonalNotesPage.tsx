@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+import { cinemaNoteLink } from "./notebookResume";
 import React, { useEffect, useMemo, useState } from "react";
 import { Plus, Search, Trash2 } from "lucide-react";
 import { db, type PersonalNoteRecord } from "@db/hanpathDb";
@@ -269,14 +271,15 @@ export const PersonalNotesPage: React.FC = () => {
                       <div className="flex flex-wrap items-center gap-1.5">
                         <Badge tone="jade">{ENTITY_LABELS[n.entityType]}</Badge>
                         <Badge tone="neutral">{n.entityId}</Badge>
-                        {n.tags.map((tag) => (
+                        {n.tags.some(tag => /^cinema:local-[a-z0-9]+-[0-9]+$/.test(tag)) && <span>Chọn lại video trên thiết bị để xem tiếp.</span>}
+                        {n.tags.map((tag) => { const source = cinemaNoteLink(tag); return source ? <Link key={tag} className="underline" to={source.href}>Xem lại {source.title} tại {source.seconds}s</Link> : (
                           <span
                             key={tag}
                             className="rounded bg-[var(--bg-subtle)] px-1.5 py-0.5 text-[11px] text-[var(--text-muted)]"
                           >
                             #{tag}
                           </span>
-                        ))}
+                        ); })}
                       </div>
                       <h3 className="text-sm font-semibold">{n.title}</h3>
                     </div>

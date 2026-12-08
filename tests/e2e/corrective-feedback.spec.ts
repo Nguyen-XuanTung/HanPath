@@ -1,21 +1,4 @@
 import { expect, test } from "@playwright/test";
-import fs from "node:fs";
-import path from "node:path";
-
-const ARTIFACT_SCREENSHOTS = path.join(
-  "C:",
-  "Users",
-  "LaptopK1",
-  ".gemini",
-  "antigravity",
-  "brain",
-  "b7a94428-63e4-43f5-ac72-7bd1e4367bae",
-  "screenshots"
-);
-
-test.beforeAll(() => {
-  fs.mkdirSync(ARTIFACT_SCREENSHOTS, { recursive: true });
-});
 
 test.describe("Corrective Feedback, Pinyin & Vietnamese Translations (v1.2)", () => {
   test("Exam Mode hides Pinyin/Vi/answers before submit and reveals full corrective card + retry after grading", async ({
@@ -53,7 +36,7 @@ test.describe("Corrective Feedback, Pinyin & Vietnamese Translations (v1.2)", ()
 
     await page.waitForTimeout(200);
     await page.screenshot({
-      path: path.join(ARTIFACT_SCREENSHOTS, "01-mobile-exam-corrective-390.png")
+      path: test.info().outputPath("01-mobile-exam-corrective-390.png")
     });
 
     // Trigger inline retry on first question
@@ -71,7 +54,7 @@ test.describe("Corrective Feedback, Pinyin & Vietnamese Translations (v1.2)", ()
     await expect(page.getByText(/3 câu luyện chuyển hóa/i)).toBeVisible();
 
     await page.screenshot({
-      path: path.join(ARTIFACT_SCREENSHOTS, "02-mobile-error-notebook-390.png")
+      path: test.info().outputPath("02-mobile-error-notebook-390.png")
     });
 
     expect(pageErrors).toEqual([]);
@@ -94,7 +77,7 @@ test.describe("Corrective Feedback, Pinyin & Vietnamese Translations (v1.2)", ()
     await expect(page.getByText(/Chưa đúng, xem phần chữa chi tiết/i)).toBeVisible();
     await expect(page.getByText(/wǒ zài jiā kànshū|wǒ kànshū zài jiā/i).first()).toBeVisible();
     await page.screenshot({
-      path: path.join(ARTIFACT_SCREENSHOTS, "03-mobile-grammar-corrective-390.png")
+      path: test.info().outputPath("03-mobile-grammar-corrective-390.png")
     });
 
     // Expand deeper grammar theory -> check commonErrors show Pinyin + Vi
@@ -131,7 +114,7 @@ test.describe("Corrective Feedback, Pinyin & Vietnamese Translations (v1.2)", ()
     await expect(page.getByText("Câu dẫn chứng trong bài").first()).toBeVisible();
 
     await page.screenshot({
-      path: path.join(ARTIFACT_SCREENSHOTS, "04-mobile-reading-evidence-390.png")
+      path: test.info().outputPath("04-mobile-reading-evidence-390.png")
     });
 
     expect(pageErrors).toEqual([]);
@@ -155,7 +138,7 @@ test.describe("Corrective Feedback, Pinyin & Vietnamese Translations (v1.2)", ()
     await expect(page.getByText("C. Đáp án đúng và câu hoàn chỉnh")).toBeVisible();
 
     await page.screenshot({
-      path: path.join(ARTIFACT_SCREENSHOTS, "05-mobile-translation-corrective-390.png")
+      path: test.info().outputPath("05-mobile-translation-corrective-390.png")
     });
 
     // 2. Listening Studio Exam Mode hides transcript until submit

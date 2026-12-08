@@ -20,7 +20,6 @@ import type {
   GrammarPoint,
   HskLevel,
   ReadingPassage,
-  SerialStoryBible,
   StoryItem,
   StorySentence
 } from "@domain/schemas";
@@ -32,18 +31,23 @@ import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
 import { VisualAssetFigure } from "@ui/components/VisualAssetFigure";
 
-interface SerialBundle {
-  seriesBibles: SerialStoryBible[];
-  chapters: StoryItem[];
-}
+import { loadStoryById, loadStoryCatalogue, type StoryCatalogue } from "@infra/data/storyV3";
+import { InteractiveReader } from "@ui/components/reader/InteractiveReader";
 
 export const StoryLibraryPage: React.FC = () => {
   const { storyId } = useParams();
   const navigate = useNavigate();
   const { prefs, updatePrefs } = useAppState();
 
-  const [shortStories, setShortStories] = useState<StoryItem[]>([]);
-  const [serialBundle, setSerialBundle] = useState<SerialBundle>({ seriesBibles: [], chapters: [] });
+  const [catalogue, setCatalogue] = useState<StoryCatalogue | null>(null);
+  const [story, setStory] = useState<StoryItem | null>(null);
+  const [loadError, setLoadError] = useState("");
+  const [retry, setRetry] = useState(0);
+  const [limit, setLimit] = useState(36);
+  const [sentenceTools, setSentenceTools] = useState(false);
+  const activeStory = story?.id === storyId ? story : null;
+  const shortStories = useMemo(() => catalogue?.entries.filter(s => !s.seriesId) ?? [], [catalogue]);
+  const serialBundle = useMemo(() => ({seriesBibles: catalogue?.seriesBibles ?? [], chapters: catalogue?.entries.filter(s => s.seriesId) ?? []}), [catalogue]);
   const [grammarIndex, setGrammarIndex] = useState<GrammarPoint[]>([]);
   const [legacyReadings, setLegacyReadings] = useState<ReadingPassage[]>([]);
   const [includeLegacy, setIncludeLegacy] = useState(false);
@@ -82,43 +86,44 @@ export const StoryLibraryPage: React.FC = () => {
 
   useEffect(() => {
     let active = true;
-    void Promise.all([
-      fetch("/data/discovery/stories-short.json").then((r) => (r.ok ? (r.json() as Promise<StoryItem[]>) : [])),
-      fetch("/data/discovery/stories-serial.json").then((r) =>
-        r.ok ? (r.json() as Promise<SerialBundle>) : { seriesBibles: [], chapters: [] }
-      ),
-      db.contentStates.toArray(),
-      loadGrammarIndex().catch(() => [] as GrammarPoint[])
-    ]).then(([shorts, serials, states, grams]) => {
-      if (!active) return;
-      setShortStories(shorts);
-      setSerialBundle(serials);
-      setContentStates(new Map(states.map((s) => [s.key, s])));
-      setGrammarIndex(grams);
-    });
-    return () => {
-      active = false;
-    };
-  }, []);
+    setLoadError("");
+    void loadStoryCatalogue().then(m => {
+      if(active) setCatalogue(m);
+    }).catch(() => {if(active) setLoadError("Chưa tải được thư viện truyện. Hãy kiểm tra kết nối hoặc thử lại.");});
+    return () => {active = false;};
+  }, [retry]);
 
+  useEffect(() => {
+    let active = true;
+    setLoadError("");
+    if (catalogue && storyId) {
+      void loadStoryById(storyId, catalogue).then(found => {
+        if (!active) return;
+        setStory(found);
+        if (!found) setLoadError("Không tìm thấy truyện theo liên kết này.");
+      }).catch(() => {if(active) setLoadError("Chưa tải được nội dung truyện. Nếu đang ngoại tuyến, hãy thử lại khi có mạng.");});
+    }
+    return () => {active = false;};
+  }, [catalogue, storyId, retry]);
+  useEffect(() => {
+    let active = true;
+    void db.contentStates.where("contentType").equals("story").toArray().then(rows => {
+      if(active) setContentStates(current => new Map([...rows.map(s => [s.key,s] as const), ...current]));
+    }).catch(() => { /* Reading remains available without personal storage. */ });
+    return () => {active = false;};
+  }, []);
+  useEffect(() => {
+    if(!activeStory) return;
+    let active = true;
+    void loadGrammarIndex().then(g => { if(active) setGrammarIndex(g); }).catch(() => undefined);
+    return () => {active = false;};
+  },[activeStory]);
   useEffect(() => {
     if (!includeLegacy || legacyReadings.length > 0) return;
     void fetch("/data/readings.json")
       .then((r) => (r.ok ? (r.json() as Promise<ReadingPassage[]>) : []))
       .then(setLegacyReadings);
   }, [includeLegacy, legacyReadings.length]);
-
-  const allStoryItems = useMemo(
-    () => [...shortStories, ...serialBundle.chapters],
-    [shortStories, serialBundle.chapters]
-  );
-
-  const activeStory = useMemo(() => {
-    if (storyId) {
-      return allStoryItems.find((s) => s.id === storyId) ?? null;
-    }
-    return null;
-  }, [allStoryItems, storyId]);
 
   const activeBible = useMemo(() => {
     if (!activeStory?.seriesId) return null;
@@ -136,6 +141,8 @@ export const StoryLibraryPage: React.FC = () => {
   useEffect(() => {
     if (!activeStory) return;
     setTappedChunk(null);
+    setSentenceTools(false);
+    setStatusNotice("");
     setQuizAnswers({});
     setRevealedSentencePy({});
     setRevealedSentenceVi({});
@@ -143,7 +150,8 @@ export const StoryLibraryPage: React.FC = () => {
 
     const stKey = `story:${activeStory.id}`;
     const storyRev = (activeStory as StoryItem & { contentRevision?: number }).contentRevision ?? 1;
-    void db.contentStates.get(stKey).then(async (existing) => {
+    void db.transaction("rw", db.contentStates, async () => {
+      const existing = await db.contentStates.get(stKey);
       const reconciled = reconcileContentRevision({ existing, nextRevision: storyRev });
       const next: ContentStateRecord = existing
         ? {
@@ -169,7 +177,7 @@ export const StoryLibraryPage: React.FC = () => {
           };
       await db.contentStates.put(next);
       setContentStates((prev) => new Map(prev).set(stKey, next));
-    });
+    }).catch(() => setStatusNotice("Không thể lưu tiến độ trên thiết bị này. Bạn vẫn có thể đọc."));
   }, [activeStory]);
 
   const activeSentences: StorySentence[] = useMemo(() => {
@@ -184,25 +192,23 @@ export const StoryLibraryPage: React.FC = () => {
   const updateStoryState = async (patch: Partial<ContentStateRecord>) => {
     if (!activeStory) return;
     const key = `story:${activeStory.id}`;
-    const existing = contentStates.get(key);
-    const storyRev = (activeStory as StoryItem & { contentRevision?: number }).contentRevision ?? 1;
-    const next: ContentStateRecord = {
-      key,
-      contentType: "story",
-      contentId: activeStory.id,
-      hskLevel: activeStory.hskLevel,
-      consumptionStatus: existing?.consumptionStatus ?? "reading",
-      practiceStatus: existing?.practiceStatus ?? "none",
-      bookmarked: existing?.bookmarked ?? false,
-      wantRevisit: existing?.wantRevisit ?? false,
-      collection: existing?.collection ?? activeStory.genre,
-      seenContentRevision: storyRev,
-      lastPosition: existing?.lastPosition ?? {},
-      ...patch,
-      updatedAt: new Date().toISOString()
-    };
-    await db.contentStates.put(next);
-    setContentStates((prev) => new Map(prev).set(key, next));
+    try {
+      const next = await db.transaction("rw", db.contentStates, async () => {
+        const existing = await db.contentStates.get(key);
+        const row: ContentStateRecord = {
+          key, contentType: "story", contentId: activeStory.id, hskLevel: activeStory.hskLevel,
+          consumptionStatus: "reading", practiceStatus: "none", bookmarked: false, wantRevisit: false,
+          collection: activeStory.genre, seenContentRevision: (activeStory as StoryItem & {contentRevision?:number}).contentRevision ?? 1,
+          lastPosition: {sentenceIndex:0, chapterNumber:activeStory.chapterNumber},
+          ...existing, ...patch, updatedAt: new Date().toISOString()
+        };
+        await db.contentStates.put(row);
+        return row;
+      });
+      setContentStates(prev => new Map(prev).set(key, next));
+    } catch {
+      setStatusNotice("Chưa lưu được thay đổi. Dữ liệu đã lưu trước đó không bị thay thế.");
+    }
   };
 
   const handleSaveKeyChunkToFsrs = async (zh: string, level: HskLevel) => {
@@ -222,6 +228,13 @@ export const StoryLibraryPage: React.FC = () => {
     setStatusNotice(`Đã lưu cụm "${zh}" vào hàng đợi ôn tập FSRS.`);
   };
 
+  const readerPassages = useMemo(() => activeSentences.map(s => ({
+    id: String(s.index), zh: s.zh, pinyin: s.pinyin, vi: s.vi
+  })), [activeSentences]);
+  const readerGlossary = useMemo(() => activeStory?.keyChunks.map(c => ({zh:c.zh, vi:c.vi, pinyin:c.pinyin})) ?? [], [activeStory]);
+
+  if (loadError) return <div role="alert" className="space-y-3"><p>{loadError}</p><Button onClick={() => setRetry(n => n+1)}>Thử lại</Button> <Link to="/stories">Về thư viện truyện</Link></div>;
+  if (!catalogue || (storyId && !activeStory)) return <p role="status">Đang mở thư viện truyện…</p>;
   // READER VIEW WHEN STORY SELECTED
   if (activeStory) {
     const st = contentStates.get(`story:${activeStory.id}`);
@@ -381,7 +394,13 @@ export const StoryLibraryPage: React.FC = () => {
             </div>
           )}
 
-          <div className="space-y-4 leading-relaxed">
+          <InteractiveReader sourceId={"story:"+activeStory.id+(gradedBand === "default" ? "" : ":"+gradedBand)}
+            sourceTitle={activeStory.titleVi} level={activeStory.hskLevel} passages={readerPassages} glossary={readerGlossary}
+            showPinyin={showPinyin} showVi={showVi} includeListening={prefs.includeListening} />
+          {!justReadMode && <Button size="sm" variant="secondary" onClick={() => setSentenceTools(v => !v)} aria-expanded={sentenceTools}>
+            {sentenceTools ? "Đóng phần phân tích câu" : "Xem cách nói đơn giản và ngữ pháp từng câu"}
+          </Button>}
+          {!justReadMode && sentenceTools && <div className="space-y-4 leading-relaxed">
             {activeSentences.map((s) => {
               const sentencePyOpen = showPinyin || Boolean(revealedSentencePy[s.index]);
               const sentenceViOpen = showVi || Boolean(revealedSentenceVi[s.index]);
@@ -457,7 +476,7 @@ export const StoryLibraryPage: React.FC = () => {
                 </div>
               );
             })}
-          </div>
+          </div>}
 
           {activeStory.seriesId && (
             <div className="flex items-center justify-between border-t border-[var(--border-subtle)] pt-3">
@@ -661,7 +680,7 @@ export const StoryLibraryPage: React.FC = () => {
 
   // LIBRARY BROWSER VIEW
   const visibleShort = shortStories.filter((s) => {
-    if (tab === "graded" && (!s.gradedEditions || s.gradedEditions.length === 0)) return false;
+    if (tab === "graded" && !s.graded) return false;
     if (levelFilter > 0 && s.hskLevel !== levelFilter) return false;
     if (genreFilter !== "all" && s.genre !== genreFilter) return false;
     return true;
@@ -686,7 +705,7 @@ export const StoryLibraryPage: React.FC = () => {
           Truyện nhiều chương ({serialBundle.seriesBibles.length})
         </Button>
         <Button size="sm" variant={tab === "graded" ? "primary" : "secondary"} onClick={() => setTab("graded")}>
-          <Sparkles className="h-3.5 w-3.5" /> Truyện đa cấp độ (24)
+          <Sparkles className="h-3.5 w-3.5" /> Truyện đa cấp độ ({shortStories.filter(s => s.graded).length})
         </Button>
 
         <Button
@@ -717,7 +736,7 @@ export const StoryLibraryPage: React.FC = () => {
             onChange={(e) => setGenreFilter(e.target.value)}
             className="rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1.5"
           >
-            <option value="all">Tất cả 20 thể loại</option>
+            <option value="all">Tất cả thể loại</option>
             {Array.from(new Set(shortStories.map((s) => s.genre))).map((g) => (
               <option key={g} value={g}>
                 {g}
@@ -747,7 +766,7 @@ export const StoryLibraryPage: React.FC = () => {
         </div>
       ) : (
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {visibleShort.slice(0, 60).map((st) => {
+          {visibleShort.slice(0, limit).map((st) => {
             const state = contentStates.get(`story:${st.id}`);
             return (
               <Card key={st.id} className="flex flex-col justify-between gap-2.5">
@@ -764,7 +783,6 @@ export const StoryLibraryPage: React.FC = () => {
                   </div>
                   <h2 className="font-hanzi text-lg font-bold">{st.titleZh}</h2>
                   <p className="text-sm font-semibold text-[var(--brand-jade)]">{st.titleVi}</p>
-                  <p className="line-clamp-2 text-xs text-[var(--text-secondary)]">{st.introVi}</p>
                 </div>
                 <Button size="sm" variant="secondary" onClick={() => navigate(`/stories/${st.id}`)}>
                   Đọc truyện
@@ -774,6 +792,8 @@ export const StoryLibraryPage: React.FC = () => {
           })}
         </div>
       )}
+
+      {tab !== "serial" && visibleShort.length > limit && <Button variant="secondary" onClick={() => setLimit(n => n+36)}>Xem thêm truyện</Button>}
 
       {includeLegacy && legacyReadings.length > 0 && (
         <Card className="space-y-2 text-xs">

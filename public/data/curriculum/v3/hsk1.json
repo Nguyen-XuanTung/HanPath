@@ -1,0 +1,4197 @@
+{
+  "version": 3,
+  "level": 1,
+  "lessons": [
+    {
+      "id": "hp3-h1-01",
+      "level": 1,
+      "ordinal": 1,
+      "titleVi": "Chào một người bạn mới",
+      "titleZh": "第一次见面",
+      "goalVi": "Chào bạn cùng lớp, đổi sang cách chào lễ phép khi gặp giáo viên.",
+      "newVocabIds": [
+        "v-147",
+        "v-146",
+        "v-150",
+        "v-221",
+        "v-71",
+        "v-115",
+        "v-144",
+        "v-148",
+        "v-26",
+        "v-124",
+        "v-222",
+        "v-211",
+        "v-107",
+        "v-156",
+        "v-241",
+        "v-14",
+        "v-45",
+        "v-120",
+        "v-272",
+        "v-219",
+        "v-13",
+        "v-44"
+      ],
+      "hanziIds": [
+        "不",
+        "们",
+        "你",
+        "关",
+        "再",
+        "同",
+        "吗",
+        "呢",
+        "大",
+        "好",
+        "客",
+        "对",
+        "师",
+        "您",
+        "我",
+        "气",
+        "没",
+        "系",
+        "老",
+        "谢",
+        "起",
+        "问"
+      ],
+      "grammarIds": [
+        "syl-g-1-9",
+        "syl-g-1-26",
+        "syl-g-1-35",
+        "syl-g-1-45",
+        "syl-g-1-46",
+        "syl-g-1-48",
+        "gh-1-modal-particles",
+        "gh-1-personal-pronouns",
+        "gram-1-questions"
+      ],
+      "sourceUnitIds": [
+        "c-1-01",
+        "c-1-02",
+        "c-1-03",
+        "c-1-rev-01",
+        "c-1-09",
+        "c-1-12",
+        "c-1-13",
+        "c-1-14",
+        "c-1-15",
+        "c-1-17",
+        "c-1-19",
+        "c-1-20",
+        "c-1-21",
+        "c-1-23",
+        "c-1-24",
+        "c-1-25",
+        "c-1-bridge"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h1-01-vocabulary",
+          "titleVi": "Từ trong tình huống",
+          "references": [
+            "v-147",
+            "v-146",
+            "v-150",
+            "v-221",
+            "v-71",
+            "v-115",
+            "v-144",
+            "v-148",
+            "v-26",
+            "v-124",
+            "v-222",
+            "v-211",
+            "v-107",
+            "v-156",
+            "v-241",
+            "v-14",
+            "v-45",
+            "v-120",
+            "v-272",
+            "v-219",
+            "v-13",
+            "v-44"
+          ],
+          "noteVi": "Dùng 您 với người lớn hoặc thầy cô. Khi đáp lại lời cảm ơn, nói 不客气; khi người kia xin lỗi, nói 没关系.",
+          "exampleRefs": [
+            "v-147-ex1",
+            "v-146-ex1",
+            "v-150-ex1",
+            "v-221-ex1",
+            "v-71-ex1",
+            "v-115-ex1",
+            "v-144-ex1",
+            "v-148-ex1",
+            "v-26-ex-1",
+            "ex-v-124-1",
+            "v-222-ex1",
+            "v-211-ex-1",
+            "v-107-ex-1",
+            "v-156-ex-1",
+            "v-241-ex-1",
+            "v-14-ex1",
+            "v-45-ex1",
+            "v-120-ex1",
+            "v-272-ex-1",
+            "v-219-ex-1",
+            "v-13-ex1",
+            "v-44-ex1"
+          ],
+          "examples": [
+            {
+              "id": "v-147-ex1",
+              "zh": "你好，我叫明月。",
+              "pinyin": "Nǐ hǎo, wǒ jiào Míngyuè.",
+              "vi": "Xin chào, tôi tên là Minh Nguyệt.",
+              "level": 1,
+              "register": "neutral"
+            },
+            {
+              "id": "v-146-ex1",
+              "zh": "你叫什么名字？",
+              "pinyin": "Nǐ jiào shénme míngzi?",
+              "vi": "Bạn tên là gì?",
+              "level": 1,
+              "register": "neutral"
+            },
+            {
+              "id": "v-150-ex1",
+              "zh": "王老师，您好！",
+              "pinyin": "Wáng lǎoshī, nín hǎo!",
+              "vi": "Chào thầy Vương ạ!",
+              "level": 1,
+              "register": "neutral"
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h1-01-grammar",
+          "titleVi": "Nói đúng ý",
+          "references": [
+            "syl-g-1-9",
+            "syl-g-1-26",
+            "syl-g-1-35",
+            "syl-g-1-45",
+            "syl-g-1-46",
+            "syl-g-1-48",
+            "gh-1-modal-particles",
+            "gh-1-personal-pronouns",
+            "gram-1-questions"
+          ],
+          "explanationVi": "Thêm 吗 sau một câu kể để hỏi có hay không. Nếu câu đã có từ để hỏi thì không cần 吗.",
+          "example": {
+            "zh": "你是学生吗？",
+            "vi": "Bạn là học sinh à?"
+          }
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h1-01-speaking",
+          "titleVi": "Đổi vai và nói",
+          "references": [
+            "v-147",
+            "v-146",
+            "v-150",
+            "v-221",
+            "v-71",
+            "v-115",
+            "v-144",
+            "v-148",
+            "v-26",
+            "v-124",
+            "v-222",
+            "v-211",
+            "v-107",
+            "v-156",
+            "v-241",
+            "v-14",
+            "v-45",
+            "v-120",
+            "v-272",
+            "v-219",
+            "v-13",
+            "v-44"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "老师，您好！",
+              "vi": "Em chào cô ạ!"
+            },
+            {
+              "speaker": "B",
+              "zh": "你好！你是新同学吗？",
+              "vi": "Chào em! Em là học sinh mới à?"
+            },
+            {
+              "speaker": "A",
+              "zh": "是的。老师，再见！",
+              "vi": "Vâng ạ. Em chào cô!"
+            }
+          ],
+          "promptVi": "Chào bạn cùng lớp, đổi sang cách chào lễ phép khi gặp giáo viên."
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h1-01-readingListening",
+          "titleVi": "Đọc rồi nghe lại",
+          "references": [
+            "v-147",
+            "v-146",
+            "v-150",
+            "v-221",
+            "v-71",
+            "v-115",
+            "v-144",
+            "v-148",
+            "v-26",
+            "v-124",
+            "v-222",
+            "v-211",
+            "v-107",
+            "v-156",
+            "v-241",
+            "v-14",
+            "v-45",
+            "v-120",
+            "v-272",
+            "v-219",
+            "v-13",
+            "v-44"
+          ],
+          "passages": [
+            {
+              "zh": "老师问：“你是新同学吗？”我说：“是的。”",
+              "vi": "Cô hỏi: “Em là học sinh mới à?” Tôi đáp: “Vâng ạ.”"
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h1-01-practice",
+          "titleVi": "Thử không nhìn mẫu",
+          "references": [
+            "v-147",
+            "v-146",
+            "v-150",
+            "v-221",
+            "v-71",
+            "v-115",
+            "v-144",
+            "v-148",
+            "v-26",
+            "v-124",
+            "v-222",
+            "v-211",
+            "v-107",
+            "v-156",
+            "v-241",
+            "v-14",
+            "v-45",
+            "v-120",
+            "v-272",
+            "v-219",
+            "v-13",
+            "v-44"
+          ],
+          "items": [
+            {
+              "promptVi": "Thầy nói 谢谢. Đáp 不客气 hay 没关系?",
+              "answer": "不客气。",
+              "feedbackVi": "Đó là lời đáp cho 谢谢. 没关系 dùng khi nhận lời xin lỗi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h1-02",
+      "level": 1,
+      "ordinal": 2,
+      "titleVi": "Giới thiệu tên và quê",
+      "titleZh": "你叫什么名字？",
+      "goalVi": "Hỏi tên người đối diện và giới thiệu tên, quê của mình.",
+      "newVocabIds": [
+        "v-130",
+        "v-91",
+        "v-182",
+        "v-131",
+        "v-66",
+        "v-289",
+        "v-290",
+        "v-69",
+        "v-170",
+        "v-171",
+        "v-188",
+        "v-253",
+        "v-200",
+        "v-202",
+        "v-231",
+        "v-155",
+        "v-142",
+        "v-152",
+        "v-28",
+        "v-248"
+      ],
+      "hanziIds": [
+        "中",
+        "么",
+        "也",
+        "人",
+        "什",
+        "他",
+        "先",
+        "叫",
+        "名",
+        "国",
+        "士",
+        "女",
+        "她",
+        "文",
+        "是",
+        "汉",
+        "生",
+        "男",
+        "认",
+        "识",
+        "语"
+      ],
+      "grammarIds": [
+        "syl-g-1-8",
+        "syl-g-1-31",
+        "syl-g-1-44",
+        "syl-g-1-47",
+        "syl-g-1-49",
+        "gh-1-who-what-where"
+      ],
+      "sourceUnitIds": [
+        "c-1-01",
+        "c-1-02",
+        "c-1-05",
+        "c-1-rev-01",
+        "c-1-08",
+        "c-1-09",
+        "c-1-11",
+        "c-1-14",
+        "c-1-15",
+        "c-1-16",
+        "c-1-17",
+        "c-1-21",
+        "c-1-22",
+        "c-1-25"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h1-02-vocabulary",
+          "titleVi": "Từ trong tình huống",
+          "references": [
+            "v-130",
+            "v-91",
+            "v-182",
+            "v-131",
+            "v-66",
+            "v-289",
+            "v-290",
+            "v-69",
+            "v-170",
+            "v-171",
+            "v-188",
+            "v-253",
+            "v-200",
+            "v-202",
+            "v-231",
+            "v-155",
+            "v-142",
+            "v-152",
+            "v-28",
+            "v-248"
+          ],
+          "noteVi": "Đáp câu hỏi 叫什么名字 bằng 我叫… Khi hỏi quê quán, 哪 đứng trước 国.",
+          "exampleRefs": [
+            "ex-v-130-1",
+            "v-91-ex1",
+            "v-182-ex1",
+            "ex-v-131-1",
+            "ex-v-66-1",
+            "ex-v-289-1",
+            "v-290-ex1",
+            "v-69-ex1",
+            "ex-v-170-1",
+            "ex-v-171-1",
+            "ex-v-188-1",
+            "v-253-ex1",
+            "ex-v-200-1",
+            "v-202-ex-1",
+            "v-231-ex-1",
+            "v-155-ex1",
+            "ex-v-142-1",
+            "ex-v-152-1",
+            "v-28-ex-1",
+            "v-248-ex1"
+          ],
+          "examples": [
+            {
+              "id": "ex-v-130-1",
+              "zh": "请在这儿写你的名字。",
+              "pinyin": "Qǐng zài zhèr xiě nǐ de míngzi.",
+              "vi": "Xin hãy viết tên của bạn ở đây.",
+              "level": 1,
+              "register": "neutral"
+            },
+            {
+              "id": "v-91-ex1",
+              "zh": "这道菜叫什么名字？",
+              "pinyin": "Zhè dào cài jiào shénme míngzi?",
+              "vi": "Món ăn này tên là gì vậy?",
+              "level": 1,
+              "register": "spoken"
+            },
+            {
+              "id": "v-182-ex1",
+              "zh": "你在写什么？",
+              "pinyin": "Nǐ zài xiě shénme?",
+              "vi": "Bạn đang viết gì thế?",
+              "level": 1,
+              "register": "spoken"
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h1-02-grammar",
+          "titleVi": "Nói đúng ý",
+          "references": [
+            "syl-g-1-8",
+            "syl-g-1-31",
+            "syl-g-1-44",
+            "syl-g-1-47",
+            "syl-g-1-49",
+            "gh-1-who-what-where"
+          ],
+          "explanationVi": "Giữ từ hỏi ở đúng vị trí của thông tin còn thiếu: 我叫小安 chuyển thành 你叫什么名字？",
+          "example": {
+            "zh": "他是哪国人？",
+            "vi": "Anh ấy là người nước nào?"
+          }
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h1-02-speaking",
+          "titleVi": "Đổi vai và nói",
+          "references": [
+            "v-130",
+            "v-91",
+            "v-182",
+            "v-131",
+            "v-66",
+            "v-289",
+            "v-290",
+            "v-69",
+            "v-170",
+            "v-171",
+            "v-188",
+            "v-253",
+            "v-200",
+            "v-202",
+            "v-231",
+            "v-155",
+            "v-142",
+            "v-152",
+            "v-28",
+            "v-248"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "你好！我叫小安。你叫什么名字？",
+              "vi": "Chào bạn! Mình là An. Bạn tên gì?"
+            },
+            {
+              "speaker": "B",
+              "zh": "我叫小林。你是哪国人？",
+              "vi": "Mình là Lâm. Bạn là người nước nào?"
+            },
+            {
+              "speaker": "A",
+              "zh": "我是越南人。",
+              "vi": "Mình là người Việt Nam."
+            }
+          ],
+          "promptVi": "Hỏi tên người đối diện và giới thiệu tên, quê của mình."
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h1-02-readingListening",
+          "titleVi": "Đọc rồi nghe lại",
+          "references": [
+            "v-130",
+            "v-91",
+            "v-182",
+            "v-131",
+            "v-66",
+            "v-289",
+            "v-290",
+            "v-69",
+            "v-170",
+            "v-171",
+            "v-188",
+            "v-253",
+            "v-200",
+            "v-202",
+            "v-231",
+            "v-155",
+            "v-142",
+            "v-152",
+            "v-28",
+            "v-248"
+          ],
+          "passages": [
+            {
+              "zh": "小安是越南人，小林是中国人。他们是朋友。",
+              "vi": "An là người Việt Nam, Lâm là người Trung Quốc. Họ là bạn."
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h1-02-practice",
+          "titleVi": "Thử không nhìn mẫu",
+          "references": [
+            "v-130",
+            "v-91",
+            "v-182",
+            "v-131",
+            "v-66",
+            "v-289",
+            "v-290",
+            "v-69",
+            "v-170",
+            "v-171",
+            "v-188",
+            "v-253",
+            "v-200",
+            "v-202",
+            "v-231",
+            "v-155",
+            "v-142",
+            "v-152",
+            "v-28",
+            "v-248"
+          ],
+          "items": [
+            {
+              "promptVi": "Hỏi quê của Lâm bằng một câu với 哪.",
+              "answer": "你是哪国人？",
+              "feedbackVi": "哪 thay cho tên nước. Câu đã có từ hỏi nên không thêm 吗."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h1-03",
+      "level": 1,
+      "ordinal": 3,
+      "titleVi": "Nhận diện đồ dùng trong lớp",
+      "titleZh": "这是谁的书？",
+      "goalVi": "Chỉ đúng đồ vật trong lớp và hỏi món đó của ai.",
+      "newVocabIds": [
+        "v-190",
+        "v-10",
+        "v-36",
+        "v-295",
+        "v-260",
+        "v-296",
+        "v-70",
+        "v-240",
+        "v-42",
+        "v-247",
+        "v-103",
+        "v-220",
+        "v-132",
+        "v-279",
+        "v-136",
+        "v-281",
+        "v-138",
+        "v-284",
+        "v-141",
+        "v-242",
+        "v-31"
+      ],
+      "hanziIds": [
+        "个",
+        "书",
+        "些",
+        "写",
+        "子",
+        "字",
+        "新",
+        "本",
+        "桌",
+        "椅",
+        "第",
+        "脑",
+        "读",
+        "这",
+        "那",
+        "题"
+      ],
+      "grammarIds": [
+        "syl-g-1-1",
+        "syl-g-1-10",
+        "syl-g-1-12",
+        "syl-g-1-38",
+        "syl-g-1-64",
+        "gh-1-demonstratives",
+        "gh-1-core-measure-words"
+      ],
+      "sourceUnitIds": [
+        "c-1-02",
+        "c-1-03",
+        "c-1-04",
+        "c-1-05",
+        "c-1-08",
+        "c-1-09",
+        "c-1-10",
+        "c-1-12",
+        "c-1-rev-02",
+        "c-1-13",
+        "c-1-15",
+        "c-1-16",
+        "c-1-17",
+        "c-1-19",
+        "c-1-rev-03",
+        "c-1-bridge"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h1-03-vocabulary",
+          "titleVi": "Từ trong tình huống",
+          "references": [
+            "v-190",
+            "v-10",
+            "v-36",
+            "v-295",
+            "v-260",
+            "v-296",
+            "v-70",
+            "v-240",
+            "v-42",
+            "v-247",
+            "v-103",
+            "v-220",
+            "v-132",
+            "v-279",
+            "v-136",
+            "v-281",
+            "v-138",
+            "v-284",
+            "v-141",
+            "v-242",
+            "v-31"
+          ],
+          "noteVi": "这 chỉ vật ở gần người nói; 那 chỉ vật được coi là xa hơn. Khi đếm sách dùng 本.",
+          "exampleRefs": [
+            "v-190-ex-1",
+            "v-10-ex-1",
+            "ex-v-36-1",
+            "v-295-ex-1",
+            "v-260-ex-1",
+            "v-296-ex1",
+            "v-70-ex1",
+            "v-240-ex1",
+            "v-42-ex1",
+            "v-247-ex1",
+            "v-103-ex-1",
+            "v-220-ex1",
+            "v-132-ex1",
+            "ex-v-279-1",
+            "ex-v-136-1",
+            "v-281-ex1",
+            "ex-v-138-1",
+            "v-284-ex-1",
+            "ex-v-141-1",
+            "v-242-ex1",
+            "v-31-ex1"
+          ],
+          "examples": [
+            {
+              "id": "v-190-ex-1",
+              "zh": "我喜欢晚上在家里看书。",
+              "pinyin": "Wǒ xǐhuan wǎnshang zài jiā lǐ kànshū.",
+              "vi": "Tôi thích đọc sách ở nhà vào buổi tối.",
+              "level": 1,
+              "register": "neutral"
+            },
+            {
+              "id": "v-10-ex-1",
+              "zh": "我有一本汉语书。",
+              "pinyin": "Wǒ yǒu yì běn Hànyǔ shū.",
+              "vi": "Tôi có một cuốn sách tiếng Trung.",
+              "level": 1,
+              "register": "neutral"
+            },
+            {
+              "id": "ex-v-36-1",
+              "zh": "这是我爸爸的电脑。",
+              "pinyin": "Zhè shì wǒ bàba de diànnǎo.",
+              "vi": "Đây là máy tính của bố tôi.",
+              "level": 1,
+              "register": "neutral"
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h1-03-grammar",
+          "titleVi": "Nói đúng ý",
+          "references": [
+            "syl-g-1-1",
+            "syl-g-1-10",
+            "syl-g-1-12",
+            "syl-g-1-38",
+            "syl-g-1-64",
+            "gh-1-demonstratives",
+            "gh-1-core-measure-words"
+          ],
+          "explanationVi": "Dùng 这/那 + lượng từ + danh từ khi chỉ một món cụ thể: 这本书, 那本书.",
+          "example": {
+            "zh": "这本书是谁的？",
+            "vi": "Quyển sách này của ai?"
+          }
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h1-03-speaking",
+          "titleVi": "Đổi vai và nói",
+          "references": [
+            "v-190",
+            "v-10",
+            "v-36",
+            "v-295",
+            "v-260",
+            "v-296",
+            "v-70",
+            "v-240",
+            "v-42",
+            "v-247",
+            "v-103",
+            "v-220",
+            "v-132",
+            "v-279",
+            "v-136",
+            "v-281",
+            "v-138",
+            "v-284",
+            "v-141",
+            "v-242",
+            "v-31"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "这是你的书吗？",
+              "vi": "Đây có phải sách của bạn không?"
+            },
+            {
+              "speaker": "B",
+              "zh": "不是。我的书在桌子上。",
+              "vi": "Không. Sách của mình ở trên bàn."
+            },
+            {
+              "speaker": "A",
+              "zh": "那本书呢？",
+              "vi": "Thế còn quyển sách kia?"
+            }
+          ],
+          "promptVi": "Chỉ đúng đồ vật trong lớp và hỏi món đó của ai."
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h1-03-readingListening",
+          "titleVi": "Đọc rồi nghe lại",
+          "references": [
+            "v-190",
+            "v-10",
+            "v-36",
+            "v-295",
+            "v-260",
+            "v-296",
+            "v-70",
+            "v-240",
+            "v-42",
+            "v-247",
+            "v-103",
+            "v-220",
+            "v-132",
+            "v-279",
+            "v-136",
+            "v-281",
+            "v-138",
+            "v-284",
+            "v-141",
+            "v-242",
+            "v-31"
+          ],
+          "passages": [
+            {
+              "zh": "桌子上有一本书。书里有一个新汉字。老师写，我读。",
+              "vi": "Trên bàn có một quyển sách. Trong sách có một chữ Hán mới. Cô viết, tôi đọc."
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h1-03-practice",
+          "titleVi": "Thử không nhìn mẫu",
+          "references": [
+            "v-190",
+            "v-10",
+            "v-36",
+            "v-295",
+            "v-260",
+            "v-296",
+            "v-70",
+            "v-240",
+            "v-42",
+            "v-247",
+            "v-103",
+            "v-220",
+            "v-132",
+            "v-279",
+            "v-136",
+            "v-281",
+            "v-138",
+            "v-284",
+            "v-141",
+            "v-242",
+            "v-31"
+          ],
+          "items": [
+            {
+              "promptVi": "Điền lượng từ: 那___书是我的。",
+              "answer": "本",
+              "feedbackVi": "本 dùng với sách; không dùng 个 ở chỗ này."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h1-04",
+      "level": 1,
+      "ordinal": 4,
+      "titleVi": "Nói về người thân",
+      "titleZh": "这是我姐姐",
+      "goalVi": "Giới thiệu người thân và nói trong nhà có những ai.",
+      "newVocabIds": [
+        "v-87",
+        "v-3",
+        "v-114",
+        "v-59",
+        "v-32",
+        "v-92",
+        "v-123",
+        "v-48",
+        "v-153",
+        "v-68",
+        "v-235",
+        "v-181",
+        "v-199",
+        "v-1",
+        "v-78",
+        "v-30",
+        "v-41",
+        "v-203",
+        "v-205",
+        "v-86"
+      ],
+      "hanziIds": [
+        "和",
+        "哥",
+        "妈",
+        "妹",
+        "姐",
+        "孩",
+        "家",
+        "岁",
+        "弟",
+        "爱",
+        "爸",
+        "的",
+        "谁",
+        "都"
+      ],
+      "grammarIds": [
+        "syl-g-1-16",
+        "syl-g-1-22",
+        "syl-g-1-23",
+        "syl-g-1-24",
+        "syl-g-1-28",
+        "syl-g-1-39",
+        "syl-g-1-50",
+        "gh-1-du",
+        "gh-1-particle-de",
+        "gh-1-attributive-order",
+        "gh-1-neg-mei"
+      ],
+      "sourceUnitIds": [
+        "c-1-02",
+        "c-1-03",
+        "c-1-04",
+        "c-1-09",
+        "c-1-15",
+        "c-1-16",
+        "c-1-17",
+        "c-1-21",
+        "c-1-22"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h1-04-vocabulary",
+          "titleVi": "Từ trong tình huống",
+          "references": [
+            "v-87",
+            "v-3",
+            "v-114",
+            "v-59",
+            "v-32",
+            "v-92",
+            "v-123",
+            "v-48",
+            "v-153",
+            "v-68",
+            "v-235",
+            "v-181",
+            "v-199",
+            "v-1",
+            "v-78",
+            "v-30",
+            "v-41",
+            "v-203",
+            "v-205",
+            "v-86"
+          ],
+          "noteVi": "哥哥 và 弟弟 đều là anh em trai, nhưng cho biết người đó lớn hay nhỏ tuổi hơn mình.",
+          "exampleRefs": [
+            "v-87-ex-1",
+            "v-3-ex1",
+            "v-114-ex1",
+            "v-59-ex1",
+            "v-32-ex1",
+            "v-92-ex1",
+            "v-123-ex1",
+            "v-48-ex1",
+            "v-153-ex1",
+            "v-68-ex1",
+            "v-235-ex-1",
+            "ex-v-181-1",
+            "v-199-ex1",
+            "v-1-ex-1",
+            "v-78-ex-1",
+            "v-30-ex1",
+            "v-41-ex-1",
+            "v-203-ex1",
+            "v-205-ex1",
+            "v-86-ex-1"
+          ],
+          "examples": [
+            {
+              "id": "v-87-ex-1",
+              "zh": "我很想我的家人。",
+              "pinyin": "Wǒ hěn xiǎng wǒ de jiārén.",
+              "vi": "Tôi rất nhớ người nhà của mình.",
+              "level": 1,
+              "register": "neutral"
+            },
+            {
+              "id": "v-3-ex1",
+              "zh": "我爸爸是医生。",
+              "pinyin": "Wǒ bàba shì yīshēng.",
+              "vi": "Bố tôi là bác sĩ.",
+              "level": 1,
+              "register": "neutral"
+            },
+            {
+              "id": "v-114-ex1",
+              "zh": "妈妈很喜欢吃水果。",
+              "pinyin": "Māma hěn xǐhuan chī shuǐguǒ.",
+              "vi": "Mẹ rất thích ăn hoa quả.",
+              "level": 1,
+              "register": "neutral"
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h1-04-grammar",
+          "titleVi": "Nói đúng ý",
+          "references": [
+            "syl-g-1-16",
+            "syl-g-1-22",
+            "syl-g-1-23",
+            "syl-g-1-24",
+            "syl-g-1-28",
+            "syl-g-1-39",
+            "syl-g-1-50",
+            "gh-1-du",
+            "gh-1-particle-de",
+            "gh-1-attributive-order",
+            "gh-1-neg-mei"
+          ],
+          "explanationVi": "有 diễn đạt có; dạng phủ định là 没有. Với quan hệ thân thiết, 我姐姐 tự nhiên như 我的姐姐.",
+          "example": {
+            "zh": "我没有妹妹。",
+            "vi": "Tôi không có em gái."
+          }
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h1-04-speaking",
+          "titleVi": "Đổi vai và nói",
+          "references": [
+            "v-87",
+            "v-3",
+            "v-114",
+            "v-59",
+            "v-32",
+            "v-92",
+            "v-123",
+            "v-48",
+            "v-153",
+            "v-68",
+            "v-235",
+            "v-181",
+            "v-199",
+            "v-1",
+            "v-78",
+            "v-30",
+            "v-41",
+            "v-203",
+            "v-205",
+            "v-86"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "她是谁？",
+              "vi": "Chị ấy là ai?"
+            },
+            {
+              "speaker": "B",
+              "zh": "她是我姐姐。你有姐姐吗？",
+              "vi": "Chị ấy là chị gái mình. Bạn có chị gái không?"
+            },
+            {
+              "speaker": "A",
+              "zh": "没有，我有一个弟弟。",
+              "vi": "Không, mình có một em trai."
+            }
+          ],
+          "promptVi": "Giới thiệu người thân và nói trong nhà có những ai."
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h1-04-readingListening",
+          "titleVi": "Đọc rồi nghe lại",
+          "references": [
+            "v-87",
+            "v-3",
+            "v-114",
+            "v-59",
+            "v-32",
+            "v-92",
+            "v-123",
+            "v-48",
+            "v-153",
+            "v-68",
+            "v-235",
+            "v-181",
+            "v-199",
+            "v-1",
+            "v-78",
+            "v-30",
+            "v-41",
+            "v-203",
+            "v-205",
+            "v-86"
+          ],
+          "passages": [
+            {
+              "zh": "我家有四口人：爸爸、妈妈、姐姐和我。我们都爱看书。",
+              "vi": "Nhà tôi có bốn người: bố, mẹ, chị gái và tôi. Chúng tôi đều thích đọc sách."
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h1-04-practice",
+          "titleVi": "Thử không nhìn mẫu",
+          "references": [
+            "v-87",
+            "v-3",
+            "v-114",
+            "v-59",
+            "v-32",
+            "v-92",
+            "v-123",
+            "v-48",
+            "v-153",
+            "v-68",
+            "v-235",
+            "v-181",
+            "v-199",
+            "v-1",
+            "v-78",
+            "v-30",
+            "v-41",
+            "v-203",
+            "v-205",
+            "v-86"
+          ],
+          "items": [
+            {
+              "promptVi": "Nói “Tôi không có em trai”.",
+              "answer": "我没有弟弟。",
+              "feedbackVi": "Để phủ định 有, dùng 没有 chứ không dùng 不有."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h1-05",
+      "level": 1,
+      "ordinal": 5,
+      "titleVi": "Hẹn nhau theo ngày và giờ",
+      "titleZh": "星期几见？",
+      "goalVi": "Chốt ngày và giờ cho một cuộc hẹn, phân biệt 几点 với 星期几.",
+      "newVocabIds": [
+        "v-94",
+        "v-129",
+        "v-297",
+        "v-243",
+        "v-244",
+        "v-245",
+        "v-172",
+        "v-269",
+        "v-149",
+        "v-93",
+        "v-128",
+        "v-168",
+        "v-76",
+        "v-33",
+        "v-7",
+        "v-55",
+        "v-56",
+        "v-186",
+        "v-178",
+        "v-230",
+        "v-85",
+        "v-236"
+      ],
+      "hanziIds": [
+        "今",
+        "几",
+        "分",
+        "午",
+        "半",
+        "去",
+        "号",
+        "天",
+        "年",
+        "日",
+        "时",
+        "明",
+        "星",
+        "昨",
+        "月",
+        "期",
+        "点",
+        "钟",
+        "间"
+      ],
+      "grammarIds": [
+        "syl-g-1-14",
+        "syl-g-1-65",
+        "syl-g-1-66",
+        "gh-1-duoshao-ji"
+      ],
+      "sourceUnitIds": [
+        "c-1-04",
+        "c-1-05",
+        "c-1-06",
+        "c-1-07",
+        "c-1-20",
+        "c-1-21",
+        "c-1-23",
+        "c-1-rev-04"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h1-05-vocabulary",
+          "titleVi": "Từ trong tình huống",
+          "references": [
+            "v-94",
+            "v-129",
+            "v-297",
+            "v-243",
+            "v-244",
+            "v-245",
+            "v-172",
+            "v-269",
+            "v-149",
+            "v-93",
+            "v-128",
+            "v-168",
+            "v-76",
+            "v-33",
+            "v-7",
+            "v-55",
+            "v-56",
+            "v-186",
+            "v-178",
+            "v-230",
+            "v-85",
+            "v-236"
+          ],
+          "noteVi": "几点 hỏi giờ, 星期几 hỏi thứ. Trong tiếng Trung, thứ/ngày nói trước buổi và giờ.",
+          "exampleRefs": [
+            "v-94-ex1",
+            "v-129-ex1",
+            "v-297-ex1",
+            "v-243-ex1",
+            "v-244-ex1",
+            "v-245-ex1",
+            "v-172-ex1",
+            "v-269-ex1",
+            "v-149-ex1",
+            "v-93-ex1",
+            "v-128-ex1",
+            "v-168-ex1",
+            "v-76-ex1",
+            "v-33-ex-1",
+            "v-7-ex-1",
+            "v-55-ex1",
+            "v-56-ex-1",
+            "v-186-ex-1",
+            "v-178-ex-1",
+            "v-230-ex-1",
+            "v-85-ex1",
+            "v-236-ex-1"
+          ],
+          "examples": [
+            {
+              "id": "v-94-ex1",
+              "zh": "今天是星期五。",
+              "pinyin": "Jīntiān shì xīngqīwǔ.",
+              "vi": "Hôm nay là thứ Sáu.",
+              "level": 1,
+              "register": "neutral"
+            },
+            {
+              "id": "v-129-ex1",
+              "zh": "明天是星期五。",
+              "pinyin": "Míngtiān shì xīngqīwǔ.",
+              "vi": "Ngày mai là thứ Sáu.",
+              "level": 1,
+              "register": "neutral"
+            },
+            {
+              "id": "v-297-ex1",
+              "zh": "昨天天气很冷。",
+              "pinyin": "Zuótiān tiānqì hěn lěng.",
+              "vi": "Thời tiết hôm qua rất lạnh.",
+              "level": 1,
+              "register": "neutral"
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h1-05-grammar",
+          "titleVi": "Nói đúng ý",
+          "references": [
+            "syl-g-1-14",
+            "syl-g-1-65",
+            "syl-g-1-66",
+            "gh-1-duoshao-ji"
+          ],
+          "explanationVi": "Đọc 2 giờ là 两点. Đặt 半 sau 点 để nói rưỡi.",
+          "example": {
+            "zh": "下午两点半",
+            "vi": "Hai giờ rưỡi chiều"
+          }
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h1-05-speaking",
+          "titleVi": "Đổi vai và nói",
+          "references": [
+            "v-94",
+            "v-129",
+            "v-297",
+            "v-243",
+            "v-244",
+            "v-245",
+            "v-172",
+            "v-269",
+            "v-149",
+            "v-93",
+            "v-128",
+            "v-168",
+            "v-76",
+            "v-33",
+            "v-7",
+            "v-55",
+            "v-56",
+            "v-186",
+            "v-178",
+            "v-230",
+            "v-85",
+            "v-236"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "明天下午你有时间吗？",
+              "vi": "Chiều mai bạn có rảnh không?"
+            },
+            {
+              "speaker": "B",
+              "zh": "有。几点见？",
+              "vi": "Có. Mấy giờ gặp?"
+            },
+            {
+              "speaker": "A",
+              "zh": "两点半见。",
+              "vi": "Hai giờ rưỡi gặp nhé."
+            }
+          ],
+          "promptVi": "Chốt ngày và giờ cho một cuộc hẹn, phân biệt 几点 với 星期几."
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h1-05-readingListening",
+          "titleVi": "Đọc rồi nghe lại",
+          "references": [
+            "v-94",
+            "v-129",
+            "v-297",
+            "v-243",
+            "v-244",
+            "v-245",
+            "v-172",
+            "v-269",
+            "v-149",
+            "v-93",
+            "v-128",
+            "v-168",
+            "v-76",
+            "v-33",
+            "v-7",
+            "v-55",
+            "v-56",
+            "v-186",
+            "v-178",
+            "v-230",
+            "v-85",
+            "v-236"
+          ],
+          "passages": [
+            {
+              "zh": "今天星期六。我们明天下午两点半见。明天是星期天。",
+              "vi": "Hôm nay là thứ Bảy. Chiều mai chúng tôi gặp lúc hai giờ rưỡi. Mai là Chủ nhật."
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h1-05-practice",
+          "titleVi": "Thử không nhìn mẫu",
+          "references": [
+            "v-94",
+            "v-129",
+            "v-297",
+            "v-243",
+            "v-244",
+            "v-245",
+            "v-172",
+            "v-269",
+            "v-149",
+            "v-93",
+            "v-128",
+            "v-168",
+            "v-76",
+            "v-33",
+            "v-7",
+            "v-55",
+            "v-56",
+            "v-186",
+            "v-178",
+            "v-230",
+            "v-85",
+            "v-236"
+          ],
+          "items": [
+            {
+              "promptVi": "Hẹn lúc 2 giờ rưỡi chiều; chọn 下午两点半 hay 下午半两点.",
+              "answer": "下午两点半。",
+              "feedbackVi": "Thứ tự là buổi, giờ, rồi 半."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h1-06",
+      "level": 1,
+      "ordinal": 6,
+      "titleVi": "Kể một buổi sáng",
+      "titleZh": "我的早上",
+      "goalVi": "Kể theo thứ tự giờ thức dậy, ăn sáng và đến lớp.",
+      "newVocabIds": [
+        "v-273",
+        "v-275",
+        "v-161",
+        "v-274",
+        "v-194",
+        "v-195",
+        "v-179",
+        "v-177",
+        "v-229",
+        "v-176",
+        "v-228",
+        "v-5",
+        "v-215",
+        "v-217",
+        "v-185",
+        "v-291",
+        "v-108",
+        "v-80",
+        "v-163",
+        "v-62"
+      ],
+      "hanziIds": [
+        "上",
+        "下",
+        "了",
+        "候",
+        "公",
+        "前",
+        "司",
+        "后",
+        "床",
+        "早",
+        "晚",
+        "班",
+        "白",
+        "睡",
+        "觉",
+        "课"
+      ],
+      "grammarIds": [
+        "syl-g-1-7",
+        "syl-g-1-25",
+        "syl-g-1-30",
+        "syl-g-1-40",
+        "syl-g-1-42",
+        "syl-g-1-58",
+        "gh-1-particle-le",
+        "gram-1-word-order"
+      ],
+      "sourceUnitIds": [
+        "c-1-03",
+        "c-1-07",
+        "c-1-09",
+        "c-1-10",
+        "c-1-12",
+        "c-1-rev-02",
+        "c-1-15",
+        "c-1-17",
+        "c-1-18",
+        "c-1-20",
+        "c-1-24",
+        "c-1-rev-04",
+        "c-1-bridge"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h1-06-vocabulary",
+          "titleVi": "Từ trong tình huống",
+          "references": [
+            "v-273",
+            "v-275",
+            "v-161",
+            "v-274",
+            "v-194",
+            "v-195",
+            "v-179",
+            "v-177",
+            "v-229",
+            "v-176",
+            "v-228",
+            "v-5",
+            "v-215",
+            "v-217",
+            "v-185",
+            "v-291",
+            "v-108",
+            "v-80",
+            "v-163",
+            "v-62"
+          ],
+          "noteVi": "起床 là ra khỏi giường. 睡觉 là ngủ, không dùng cho hành động vừa thức dậy.",
+          "exampleRefs": [
+            "v-273-ex-1",
+            "v-275-ex-1",
+            "v-161-ex-1",
+            "v-274-ex-1",
+            "v-194-ex-1",
+            "v-195-ex-1",
+            "v-179-ex-1",
+            "v-177-ex-1",
+            "v-229-ex-1",
+            "v-176-ex1",
+            "v-228-ex1",
+            "v-5-ex-1",
+            "v-215-ex-1",
+            "v-217-ex-1",
+            "v-185-ex-1",
+            "v-291-ex-1",
+            "v-108-ex-1",
+            "v-80-ex-1",
+            "v-163-ex-1",
+            "v-62-ex1"
+          ],
+          "examples": [
+            {
+              "id": "v-273-ex-1",
+              "zh": "现在很早，饭店里没有人。",
+              "pinyin": "Xiànzài hěn zǎo, fàndiàn lǐ méiyǒu rén.",
+              "vi": "Bây giờ còn sớm, trong nhà hàng chưa có ai cả.",
+              "level": 1,
+              "register": "neutral"
+            },
+            {
+              "id": "v-275-ex-1",
+              "zh": "早上七点我喝一杯茶。",
+              "pinyin": "Zǎoshang qī diǎn wǒ hē yì bēi chá.",
+              "vi": "7 giờ sáng tôi uống một cốc trà.",
+              "level": 1,
+              "register": "neutral"
+            },
+            {
+              "id": "v-161-ex-1",
+              "zh": "妹妹每天六点半起床。",
+              "pinyin": "Mèimei měitiān liù diǎn bàn qǐchuáng.",
+              "vi": "Em gái mỗi ngày thức dậy lúc sáu giờ rưỡi.",
+              "level": 1,
+              "register": "neutral"
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h1-06-grammar",
+          "titleVi": "Nói đúng ý",
+          "references": [
+            "syl-g-1-7",
+            "syl-g-1-25",
+            "syl-g-1-30",
+            "syl-g-1-40",
+            "syl-g-1-42",
+            "syl-g-1-58",
+            "gh-1-particle-le",
+            "gram-1-word-order"
+          ],
+          "explanationVi": "Thời gian đứng trước động từ. Có thể kể nhiều việc cùng chủ ngữ mà không nhắc lại 我 mỗi lần.",
+          "example": {
+            "zh": "我八点上课。",
+            "vi": "Tôi học lúc tám giờ."
+          }
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h1-06-speaking",
+          "titleVi": "Đổi vai và nói",
+          "references": [
+            "v-273",
+            "v-275",
+            "v-161",
+            "v-274",
+            "v-194",
+            "v-195",
+            "v-179",
+            "v-177",
+            "v-229",
+            "v-176",
+            "v-228",
+            "v-5",
+            "v-215",
+            "v-217",
+            "v-185",
+            "v-291",
+            "v-108",
+            "v-80",
+            "v-163",
+            "v-62"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "你早上几点起床？",
+              "vi": "Buổi sáng bạn dậy mấy giờ?"
+            },
+            {
+              "speaker": "B",
+              "zh": "我六点半起床。你呢？",
+              "vi": "Mình dậy lúc sáu rưỡi. Còn bạn?"
+            },
+            {
+              "speaker": "A",
+              "zh": "我七点起床，八点上课。",
+              "vi": "Mình dậy lúc bảy giờ, tám giờ vào học."
+            }
+          ],
+          "promptVi": "Kể theo thứ tự giờ thức dậy, ăn sáng và đến lớp."
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h1-06-readingListening",
+          "titleVi": "Đọc rồi nghe lại",
+          "references": [
+            "v-273",
+            "v-275",
+            "v-161",
+            "v-274",
+            "v-194",
+            "v-195",
+            "v-179",
+            "v-177",
+            "v-229",
+            "v-176",
+            "v-228",
+            "v-5",
+            "v-215",
+            "v-217",
+            "v-185",
+            "v-291",
+            "v-108",
+            "v-80",
+            "v-163",
+            "v-62"
+          ],
+          "passages": [
+            {
+              "zh": "我七点起床，吃早饭，八点去上学。中午下课，我回家吃饭。",
+              "vi": "Tôi dậy lúc bảy giờ, ăn sáng rồi tám giờ đi học. Trưa tan học, tôi về nhà ăn cơm."
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h1-06-practice",
+          "titleVi": "Thử không nhìn mẫu",
+          "references": [
+            "v-273",
+            "v-275",
+            "v-161",
+            "v-274",
+            "v-194",
+            "v-195",
+            "v-179",
+            "v-177",
+            "v-229",
+            "v-176",
+            "v-228",
+            "v-5",
+            "v-215",
+            "v-217",
+            "v-185",
+            "v-291",
+            "v-108",
+            "v-80",
+            "v-163",
+            "v-62"
+          ],
+          "items": [
+            {
+              "promptVi": "Sắp xếp: 起床 / 七点 / 我。",
+              "answer": "我七点起床。",
+              "feedbackVi": "Đặt 七点 trước hành động 起床."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h1-07",
+      "level": 1,
+      "ordinal": 7,
+      "titleVi": "Chọn đồ ăn sáng",
+      "titleZh": "早饭吃什么？",
+      "goalVi": "Chọn đồ ăn sáng, gọi lượng vừa đủ và nói mình thích gì.",
+      "newVocabIds": [
+        "v-8",
+        "v-84",
+        "v-151",
+        "v-126",
+        "v-159",
+        "v-17",
+        "v-192",
+        "v-193",
+        "v-77",
+        "v-21",
+        "v-72",
+        "v-225",
+        "v-111",
+        "v-60",
+        "v-9",
+        "v-261",
+        "v-262",
+        "v-239"
+      ],
+      "hanziIds": [
+        "一",
+        "两",
+        "包",
+        "吃",
+        "喜",
+        "喝",
+        "奶",
+        "杯",
+        "果",
+        "欢",
+        "水",
+        "牛",
+        "苹",
+        "茶",
+        "蛋",
+        "面",
+        "鸡"
+      ],
+      "grammarIds": [
+        "syl-g-1-13",
+        "syl-g-1-32",
+        "gh-1-er-liang",
+        "gh-1-yixie"
+      ],
+      "sourceUnitIds": [
+        "c-1-05",
+        "c-1-08",
+        "c-1-09",
+        "c-1-11",
+        "c-1-12",
+        "c-1-14",
+        "c-1-22"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h1-07-vocabulary",
+          "titleVi": "Từ trong tình huống",
+          "references": [
+            "v-8",
+            "v-84",
+            "v-151",
+            "v-126",
+            "v-159",
+            "v-17",
+            "v-192",
+            "v-193",
+            "v-77",
+            "v-21",
+            "v-72",
+            "v-225",
+            "v-111",
+            "v-60",
+            "v-9",
+            "v-261",
+            "v-262",
+            "v-239"
+          ],
+          "noteVi": "Một chiếc bánh bao là 一个包子. Nói 一杯牛奶 để chỉ một cốc sữa, khác với 杯子 là chiếc cốc.",
+          "exampleRefs": [
+            "v-8-ex1",
+            "v-84-ex1",
+            "v-151-ex1",
+            "v-126-ex1",
+            "v-159-ex-1",
+            "v-17-ex1",
+            "v-192-ex1",
+            "v-193-ex-1",
+            "v-77-ex1",
+            "v-21-ex1",
+            "v-72-ex1",
+            "v-225-ex-1",
+            "v-111-ex1",
+            "ex-v-60-1",
+            "ex-v-9-1",
+            "v-261-ex1",
+            "v-262-ex-1",
+            "v-239-ex-1"
+          ],
+          "examples": [
+            {
+              "id": "v-8-ex1",
+              "zh": "妈妈做了包子。",
+              "pinyin": "Māma zuò le bāozi.",
+              "vi": "Mẹ đã làm bánh bao.",
+              "level": 1,
+              "register": "neutral"
+            },
+            {
+              "id": "v-84-ex1",
+              "zh": "我上午吃了一个鸡蛋。",
+              "pinyin": "Wǒ shàngwǔ chī le yí gè jīdàn.",
+              "vi": "Buổi sáng tôi đã ăn một quả trứng gà.",
+              "level": 1,
+              "register": "neutral"
+            },
+            {
+              "id": "v-151-ex1",
+              "zh": "杯子里有热牛奶。",
+              "pinyin": "Bēizi lǐ yǒu rè niúnǎi.",
+              "vi": "Trong cốc có sữa nóng.",
+              "level": 1,
+              "register": "neutral"
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h1-07-grammar",
+          "titleVi": "Nói đúng ý",
+          "references": [
+            "syl-g-1-13",
+            "syl-g-1-32",
+            "gh-1-er-liang",
+            "gh-1-yixie"
+          ],
+          "explanationVi": "Trước lượng từ dùng 两 khi nói hai món. 想吃 nói điều mình muốn ăn, không nhất thiết là một đơn đặt món.",
+          "example": {
+            "zh": "我想喝一杯水。",
+            "vi": "Tôi muốn uống một cốc nước."
+          }
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h1-07-speaking",
+          "titleVi": "Đổi vai và nói",
+          "references": [
+            "v-8",
+            "v-84",
+            "v-151",
+            "v-126",
+            "v-159",
+            "v-17",
+            "v-192",
+            "v-193",
+            "v-77",
+            "v-21",
+            "v-72",
+            "v-225",
+            "v-111",
+            "v-60",
+            "v-9",
+            "v-261",
+            "v-262",
+            "v-239"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "你早饭想吃什么？",
+              "vi": "Sáng nay bạn muốn ăn gì?"
+            },
+            {
+              "speaker": "B",
+              "zh": "我想吃两个包子。你呢？",
+              "vi": "Mình muốn ăn hai chiếc bánh bao. Còn bạn?"
+            },
+            {
+              "speaker": "A",
+              "zh": "我喝牛奶，吃面包。",
+              "vi": "Mình uống sữa và ăn bánh mì."
+            }
+          ],
+          "promptVi": "Chọn đồ ăn sáng, gọi lượng vừa đủ và nói mình thích gì."
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h1-07-readingListening",
+          "titleVi": "Đọc rồi nghe lại",
+          "references": [
+            "v-8",
+            "v-84",
+            "v-151",
+            "v-126",
+            "v-159",
+            "v-17",
+            "v-192",
+            "v-193",
+            "v-77",
+            "v-21",
+            "v-72",
+            "v-225",
+            "v-111",
+            "v-60",
+            "v-9",
+            "v-261",
+            "v-262",
+            "v-239"
+          ],
+          "passages": [
+            {
+              "zh": "桌子上有两个包子、一个鸡蛋和一杯牛奶。小安吃包子，不吃鸡蛋。",
+              "vi": "Trên bàn có hai chiếc bánh bao, một quả trứng và một cốc sữa. An ăn bánh bao, không ăn trứng."
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h1-07-practice",
+          "titleVi": "Thử không nhìn mẫu",
+          "references": [
+            "v-8",
+            "v-84",
+            "v-151",
+            "v-126",
+            "v-159",
+            "v-17",
+            "v-192",
+            "v-193",
+            "v-77",
+            "v-21",
+            "v-72",
+            "v-225",
+            "v-111",
+            "v-60",
+            "v-9",
+            "v-261",
+            "v-262",
+            "v-239"
+          ],
+          "items": [
+            {
+              "promptVi": "Nói “hai chiếc bánh bao” bằng 两 và 个.",
+              "answer": "两个包子",
+              "feedbackVi": "Thứ tự là số lượng, lượng từ, rồi danh từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h1-08",
+      "level": 1,
+      "ordinal": 8,
+      "titleVi": "Gọi món cho hai người",
+      "titleZh": "我们要两碗面",
+      "goalVi": "Gọi món cho hai người, hỏi người kia muốn ăn gì và từ chối lịch sự.",
+      "newVocabIds": [
+        "v-16",
+        "v-50",
+        "v-125",
+        "v-90",
+        "v-127",
+        "v-224",
+        "v-216",
+        "v-51",
+        "v-258",
+        "v-252",
+        "v-15",
+        "v-104",
+        "v-165",
+        "v-61",
+        "v-270",
+        "v-206",
+        "v-67",
+        "v-46",
+        "v-180"
+      ],
+      "hanziIds": [
+        "口",
+        "多",
+        "太",
+        "少",
+        "条",
+        "米",
+        "给",
+        "菜",
+        "要",
+        "请",
+        "还",
+        "饭",
+        "饺"
+      ],
+      "grammarIds": [
+        "syl-g-1-5",
+        "syl-g-1-18",
+        "syl-g-1-19",
+        "syl-g-1-55",
+        "syl-g-1-57",
+        "gh-1-hai",
+        "gh-1-zai",
+        "gh-1-modal-yao-xiang"
+      ],
+      "sourceUnitIds": [
+        "c-1-05",
+        "c-1-09",
+        "c-1-11",
+        "c-1-12",
+        "c-1-14",
+        "c-1-rev-03",
+        "c-1-20",
+        "c-1-21",
+        "c-1-24",
+        "c-1-25",
+        "c-1-rev-04",
+        "c-1-bridge"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h1-08-vocabulary",
+          "titleVi": "Từ trong tình huống",
+          "references": [
+            "v-16",
+            "v-50",
+            "v-125",
+            "v-90",
+            "v-127",
+            "v-224",
+            "v-216",
+            "v-51",
+            "v-258",
+            "v-252",
+            "v-15",
+            "v-104",
+            "v-165",
+            "v-61",
+            "v-270",
+            "v-206",
+            "v-67",
+            "v-46",
+            "v-180"
+          ],
+          "noteVi": "要 dùng khi chốt món. Nếu không muốn gọi thêm, 不要了，谢谢 nghe mềm hơn chỉ nói 不要.",
+          "exampleRefs": [
+            "v-16-ex-1",
+            "v-50-ex1",
+            "v-125-ex1",
+            "v-90-ex1",
+            "v-127-ex1",
+            "v-224-ex-1",
+            "v-216-ex-1",
+            "v-51-ex1",
+            "v-258-ex-1",
+            "v-252-ex1",
+            "v-15-ex1",
+            "v-104-ex1",
+            "v-165-ex1",
+            "v-61-ex-1",
+            "v-270-ex-1",
+            "v-206-ex1",
+            "v-67-ex1",
+            "v-46-ex1",
+            "v-180-ex1"
+          ],
+          "examples": [
+            {
+              "id": "v-16-ex-1",
+              "zh": "妈妈去买菜了。",
+              "pinyin": "Māma qù mǎi cài le.",
+              "vi": "Mẹ đi mua rau rồi.",
+              "level": 1,
+              "register": "spoken"
+            },
+            {
+              "id": "v-50-ex1",
+              "zh": "爸爸在家里做饭。",
+              "pinyin": "Bàba zài jiāli zuò fàn.",
+              "vi": "Bố đang nấu cơm ở nhà.",
+              "level": 1,
+              "register": "neutral"
+            },
+            {
+              "id": "v-125-ex1",
+              "zh": "我中午不吃米饭。",
+              "pinyin": "Wǒ zhōngwǔ bù chī mǐfàn.",
+              "vi": "Buổi trưa tôi không ăn cơm trắng.",
+              "level": 1,
+              "register": "neutral"
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h1-08-grammar",
+          "titleVi": "Nói đúng ý",
+          "references": [
+            "syl-g-1-5",
+            "syl-g-1-18",
+            "syl-g-1-19",
+            "syl-g-1-55",
+            "syl-g-1-57",
+            "gh-1-hai",
+            "gh-1-zai",
+            "gh-1-modal-yao-xiang"
+          ],
+          "explanationVi": "还要… thêm một món vào yêu cầu đã nói. 和 nối hai danh từ, không dùng thay cho mọi chữ “và” giữa hai hành động.",
+          "example": {
+            "zh": "我要饺子，还要一杯茶。",
+            "vi": "Tôi gọi sủi cảo, thêm một cốc trà nữa."
+          }
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h1-08-speaking",
+          "titleVi": "Đổi vai và nói",
+          "references": [
+            "v-16",
+            "v-50",
+            "v-125",
+            "v-90",
+            "v-127",
+            "v-224",
+            "v-216",
+            "v-51",
+            "v-258",
+            "v-252",
+            "v-15",
+            "v-104",
+            "v-165",
+            "v-61",
+            "v-270",
+            "v-206",
+            "v-67",
+            "v-46",
+            "v-180"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "你想吃米饭还是面条儿？",
+              "vi": "Bạn muốn ăn cơm hay mì?"
+            },
+            {
+              "speaker": "B",
+              "zh": "我想吃面条儿。你呢？",
+              "vi": "Mình muốn ăn mì. Còn bạn?"
+            },
+            {
+              "speaker": "A",
+              "zh": "我也吃面条儿。我们要两碗面，谢谢！",
+              "vi": "Mình cũng ăn mì. Cho hai bát mì nhé, cảm ơn!"
+            }
+          ],
+          "promptVi": "Gọi món cho hai người, hỏi người kia muốn ăn gì và từ chối lịch sự."
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h1-08-readingListening",
+          "titleVi": "Đọc rồi nghe lại",
+          "references": [
+            "v-16",
+            "v-50",
+            "v-125",
+            "v-90",
+            "v-127",
+            "v-224",
+            "v-216",
+            "v-51",
+            "v-258",
+            "v-252",
+            "v-15",
+            "v-104",
+            "v-165",
+            "v-61",
+            "v-270",
+            "v-206",
+            "v-67",
+            "v-46",
+            "v-180"
+          ],
+          "passages": [
+            {
+              "zh": "中午，我和姐姐去饭店。姐姐要米饭，我要饺子。我们还要一杯茶。",
+              "vi": "Buổi trưa tôi và chị gái đến quán ăn. Chị gọi cơm, tôi gọi sủi cảo. Chúng tôi còn gọi một cốc trà."
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h1-08-practice",
+          "titleVi": "Thử không nhìn mẫu",
+          "references": [
+            "v-16",
+            "v-50",
+            "v-125",
+            "v-90",
+            "v-127",
+            "v-224",
+            "v-216",
+            "v-51",
+            "v-258",
+            "v-252",
+            "v-15",
+            "v-104",
+            "v-165",
+            "v-61",
+            "v-270",
+            "v-206",
+            "v-67",
+            "v-46",
+            "v-180"
+          ],
+          "items": [
+            {
+              "promptVi": "Trong đoạn đọc, ai gọi cơm? Hãy trả lời một câu.",
+              "answer": "姐姐要米饭。",
+              "feedbackVi": "姐姐 đứng trước 要米饭; còn người kể gọi 饺子."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h1-09",
+      "level": 1,
+      "ordinal": 9,
+      "titleVi": "Hỏi giá và số lượng",
+      "titleZh": "这个多少钱？",
+      "goalVi": "Hỏi giá, hiểu số tiền người bán nói và chọn số lượng cần mua.",
+      "newVocabIds": [
+        "v-116",
+        "v-117",
+        "v-164",
+        "v-65",
+        "v-157",
+        "v-268",
+        "v-105",
+        "v-47",
+        "v-19",
+        "v-174",
+        "v-34",
+        "v-2",
+        "v-6",
+        "v-162",
+        "v-160",
+        "v-95",
+        "v-173",
+        "v-184",
+        "v-112",
+        "v-49",
+        "v-223",
+        "v-113",
+        "v-198",
+        "v-254"
+      ],
+      "hanziIds": [
+        "七",
+        "三",
+        "九",
+        "买",
+        "二",
+        "五",
+        "便",
+        "元",
+        "八",
+        "六",
+        "十",
+        "千",
+        "卖",
+        "商",
+        "四",
+        "块",
+        "宜",
+        "市",
+        "店",
+        "百",
+        "贵",
+        "超",
+        "钱",
+        "零"
+      ],
+      "grammarIds": [
+        "syl-g-1-11",
+        "syl-g-1-36",
+        "syl-g-1-63"
+      ],
+      "sourceUnitIds": [
+        "c-1-04",
+        "c-1-05",
+        "c-1-12",
+        "c-1-13",
+        "c-1-18",
+        "c-1-rev-03"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h1-09-vocabulary",
+          "titleVi": "Từ trong tình huống",
+          "references": [
+            "v-116",
+            "v-117",
+            "v-164",
+            "v-65",
+            "v-157",
+            "v-268",
+            "v-105",
+            "v-47",
+            "v-19",
+            "v-174",
+            "v-34",
+            "v-2",
+            "v-6",
+            "v-162",
+            "v-160",
+            "v-95",
+            "v-173",
+            "v-184",
+            "v-112",
+            "v-49",
+            "v-223",
+            "v-113",
+            "v-198",
+            "v-254"
+          ],
+          "noteVi": "元 thường thấy trên bảng giá. Khi nói, 块 cũng chỉ đơn vị ấy. 多少 hỏi một con số chưa biết.",
+          "exampleRefs": [
+            "v-116-ex-1",
+            "v-117-ex-1",
+            "v-164-ex1",
+            "v-65-ex1",
+            "v-157-ex1",
+            "v-268-ex1",
+            "v-105-ex1",
+            "v-47-ex1",
+            "v-19-ex-1",
+            "v-174-ex-1",
+            "v-34-ex-1",
+            "v-2-ex1",
+            "v-6-ex1",
+            "v-162-ex1",
+            "v-160-ex1",
+            "v-95-ex1",
+            "v-173-ex1",
+            "v-184-ex1",
+            "v-112-ex1",
+            "v-49-ex1",
+            "v-223-ex1",
+            "v-113-ex1",
+            "v-198-ex1",
+            "v-254-ex1"
+          ],
+          "examples": [
+            {
+              "id": "v-116-ex-1",
+              "zh": "姐姐去买衣服了。",
+              "pinyin": "Jiějie qù mǎi yīfu le.",
+              "vi": "Chị gái đi mua quần áo rồi.",
+              "level": 1,
+              "register": "spoken"
+            },
+            {
+              "id": "v-117-ex-1",
+              "zh": "这个商店卖水果。",
+              "pinyin": "Zhège shāngdiàn mài shuǐguǒ.",
+              "vi": "Cửa hàng này bán trái cây.",
+              "level": 1,
+              "register": "neutral"
+            },
+            {
+              "id": "v-164-ex1",
+              "zh": "我今天没带钱。",
+              "pinyin": "Wǒ jīntiān méi dài qián.",
+              "vi": "Hôm nay tôi không mang tiền theo.",
+              "level": 1,
+              "register": "spoken"
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h1-09-grammar",
+          "titleVi": "Nói đúng ý",
+          "references": [
+            "syl-g-1-11",
+            "syl-g-1-36",
+            "syl-g-1-63"
+          ],
+          "explanationVi": "Đặt 多少 ngay trước 钱 để hỏi giá. 几 đi với lượng từ để hỏi số món.",
+          "example": {
+            "zh": "这本书多少钱？",
+            "vi": "Quyển sách này giá bao nhiêu?"
+          }
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h1-09-speaking",
+          "titleVi": "Đổi vai và nói",
+          "references": [
+            "v-116",
+            "v-117",
+            "v-164",
+            "v-65",
+            "v-157",
+            "v-268",
+            "v-105",
+            "v-47",
+            "v-19",
+            "v-174",
+            "v-34",
+            "v-2",
+            "v-6",
+            "v-162",
+            "v-160",
+            "v-95",
+            "v-173",
+            "v-184",
+            "v-112",
+            "v-49",
+            "v-223",
+            "v-113",
+            "v-198",
+            "v-254"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "请问，这个多少钱？",
+              "vi": "Cho hỏi món này bao nhiêu tiền?"
+            },
+            {
+              "speaker": "B",
+              "zh": "五块一个。你要几个？",
+              "vi": "Năm tệ một cái. Bạn lấy mấy cái?"
+            },
+            {
+              "speaker": "A",
+              "zh": "我要两个。",
+              "vi": "Tôi lấy hai cái."
+            }
+          ],
+          "promptVi": "Hỏi giá, hiểu số tiền người bán nói và chọn số lượng cần mua."
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h1-09-readingListening",
+          "titleVi": "Đọc rồi nghe lại",
+          "references": [
+            "v-116",
+            "v-117",
+            "v-164",
+            "v-65",
+            "v-157",
+            "v-268",
+            "v-105",
+            "v-47",
+            "v-19",
+            "v-174",
+            "v-34",
+            "v-2",
+            "v-6",
+            "v-162",
+            "v-160",
+            "v-95",
+            "v-173",
+            "v-184",
+            "v-112",
+            "v-49",
+            "v-223",
+            "v-113",
+            "v-198",
+            "v-254"
+          ],
+          "passages": [
+            {
+              "zh": "苹果三块一个。小林买两个苹果，给了六块钱。",
+              "vi": "Táo ba tệ một quả. Lâm mua hai quả và trả sáu tệ."
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h1-09-practice",
+          "titleVi": "Thử không nhìn mẫu",
+          "references": [
+            "v-116",
+            "v-117",
+            "v-164",
+            "v-65",
+            "v-157",
+            "v-268",
+            "v-105",
+            "v-47",
+            "v-19",
+            "v-174",
+            "v-34",
+            "v-2",
+            "v-6",
+            "v-162",
+            "v-160",
+            "v-95",
+            "v-173",
+            "v-184",
+            "v-112",
+            "v-49",
+            "v-223",
+            "v-113",
+            "v-198",
+            "v-254"
+          ],
+          "items": [
+            {
+              "promptVi": "Một quả táo 3 tệ. Mua hai quả hết mấy tệ?",
+              "answer": "六块钱。",
+              "feedbackVi": "三块 là giá một quả, 两个苹果 là hai quả."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h1-10",
+      "level": 1,
+      "ordinal": 10,
+      "titleVi": "Tìm đường về nhà",
+      "titleZh": "我家在哪儿？",
+      "goalVi": "Hỏi nơi ở và dùng một mốc dễ nhận để chỉ vị trí.",
+      "newVocabIds": [
+        "v-133",
+        "v-134",
+        "v-137",
+        "v-139",
+        "v-140",
+        "v-280",
+        "v-282",
+        "v-283",
+        "v-11",
+        "v-110",
+        "v-212",
+        "v-213",
+        "v-278",
+        "v-166",
+        "v-81",
+        "v-29",
+        "v-167",
+        "v-106",
+        "v-276",
+        "v-288",
+        "v-256",
+        "v-257",
+        "v-100",
+        "v-12",
+        "v-183"
+      ],
+      "hanziIds": [
+        "儿",
+        "到",
+        "医",
+        "哪",
+        "回",
+        "外",
+        "怎",
+        "找",
+        "来",
+        "病",
+        "知",
+        "边",
+        "道",
+        "里",
+        "院"
+      ],
+      "grammarIds": [
+        "syl-g-1-3",
+        "syl-g-1-21",
+        "syl-g-1-33",
+        "syl-g-1-34",
+        "syl-g-1-41",
+        "gh-1-time-place-order"
+      ],
+      "sourceUnitIds": [
+        "c-1-02",
+        "c-1-03",
+        "c-1-10",
+        "c-1-11",
+        "c-1-17",
+        "c-1-18",
+        "c-1-19",
+        "c-1-20",
+        "c-1-21",
+        "c-1-22",
+        "c-1-23",
+        "c-1-24",
+        "c-1-bridge"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h1-10-vocabulary",
+          "titleVi": "Từ trong tình huống",
+          "references": [
+            "v-133",
+            "v-134",
+            "v-137",
+            "v-139",
+            "v-140",
+            "v-280",
+            "v-282",
+            "v-283",
+            "v-11",
+            "v-110",
+            "v-212",
+            "v-213",
+            "v-278",
+            "v-166",
+            "v-81",
+            "v-29",
+            "v-167",
+            "v-106",
+            "v-276",
+            "v-288",
+            "v-256",
+            "v-257",
+            "v-100",
+            "v-12",
+            "v-183"
+          ],
+          "noteVi": "这边 là phía này, 那边 là phía kia. 里 chỉ bên trong, chẳng hạn 在学校里.",
+          "exampleRefs": [
+            "v-133-ex-1",
+            "v-134-ex-1",
+            "v-137-ex-1",
+            "v-139-ex-1",
+            "v-140-ex-1",
+            "v-280-ex-1",
+            "v-282-ex-1",
+            "v-283-ex-1",
+            "v-11-ex-1",
+            "v-110-ex-1",
+            "v-212-ex-1",
+            "v-213-ex1",
+            "v-278-ex-1",
+            "v-166-ex-1",
+            "v-81-ex-1",
+            "ex-v29-1",
+            "ex-v167-1",
+            "ex-v106-1",
+            "v-276-ex-1",
+            "v-288-ex-1",
+            "v-256-ex1",
+            "v-257-ex1",
+            "v-100-ex1",
+            "v-12-ex1",
+            "v-183-ex1"
+          ],
+          "examples": [
+            {
+              "id": "v-133-ex-1",
+              "zh": "爸爸现在在哪里？",
+              "pinyin": "Bàba xiànzài zài nǎlǐ?",
+              "vi": "Bố bây giờ đang ở đâu?",
+              "level": 1,
+              "register": "neutral"
+            },
+            {
+              "id": "v-134-ex-1",
+              "zh": "王先生住在哪儿？",
+              "pinyin": "Wáng xiānsheng zhù zài nǎr?",
+              "vi": "Ông Vương sống ở đâu?",
+              "level": 1,
+              "register": "spoken"
+            },
+            {
+              "id": "v-137-ex-1",
+              "zh": "火车站在那边。",
+              "pinyin": "Huǒchēzhàn zài nàbiān.",
+              "vi": "Ga tàu hỏa ở đằng kia.",
+              "level": 1,
+              "register": "neutral"
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h1-10-grammar",
+          "titleVi": "Nói đúng ý",
+          "references": [
+            "syl-g-1-3",
+            "syl-g-1-21",
+            "syl-g-1-33",
+            "syl-g-1-34",
+            "syl-g-1-41",
+            "gh-1-time-place-order"
+          ],
+          "explanationVi": "Nói mốc trước, vị trí sau: 学校后边 là phía sau trường. 在 đứng trước cả cụm chỉ nơi chốn.",
+          "example": {
+            "zh": "她在书店里。",
+            "vi": "Cô ấy đang ở trong hiệu sách."
+          }
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h1-10-speaking",
+          "titleVi": "Đổi vai và nói",
+          "references": [
+            "v-133",
+            "v-134",
+            "v-137",
+            "v-139",
+            "v-140",
+            "v-280",
+            "v-282",
+            "v-283",
+            "v-11",
+            "v-110",
+            "v-212",
+            "v-213",
+            "v-278",
+            "v-166",
+            "v-81",
+            "v-29",
+            "v-167",
+            "v-106",
+            "v-276",
+            "v-288",
+            "v-256",
+            "v-257",
+            "v-100",
+            "v-12",
+            "v-183"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "请问，书店在哪儿？",
+              "vi": "Cho hỏi hiệu sách ở đâu?"
+            },
+            {
+              "speaker": "B",
+              "zh": "在学校那边。你去书店吗？",
+              "vi": "Ở phía trường học. Bạn đi hiệu sách à?"
+            },
+            {
+              "speaker": "A",
+              "zh": "不，我回家。我家在书店后边。",
+              "vi": "Không, mình về nhà. Nhà mình ở phía sau hiệu sách."
+            }
+          ],
+          "promptVi": "Hỏi nơi ở và dùng một mốc dễ nhận để chỉ vị trí."
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h1-10-readingListening",
+          "titleVi": "Đọc rồi nghe lại",
+          "references": [
+            "v-133",
+            "v-134",
+            "v-137",
+            "v-139",
+            "v-140",
+            "v-280",
+            "v-282",
+            "v-283",
+            "v-11",
+            "v-110",
+            "v-212",
+            "v-213",
+            "v-278",
+            "v-166",
+            "v-81",
+            "v-29",
+            "v-167",
+            "v-106",
+            "v-276",
+            "v-288",
+            "v-256",
+            "v-257",
+            "v-100",
+            "v-12",
+            "v-183"
+          ],
+          "passages": [
+            {
+              "zh": "我家在学校后边。学校前边有一家书店。朋友在书店里等我。",
+              "vi": "Nhà tôi ở sau trường. Trước trường có một hiệu sách. Bạn tôi đợi tôi trong hiệu sách."
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h1-10-practice",
+          "titleVi": "Thử không nhìn mẫu",
+          "references": [
+            "v-133",
+            "v-134",
+            "v-137",
+            "v-139",
+            "v-140",
+            "v-280",
+            "v-282",
+            "v-283",
+            "v-11",
+            "v-110",
+            "v-212",
+            "v-213",
+            "v-278",
+            "v-166",
+            "v-81",
+            "v-29",
+            "v-167",
+            "v-106",
+            "v-276",
+            "v-288",
+            "v-256",
+            "v-257",
+            "v-100",
+            "v-12",
+            "v-183"
+          ],
+          "items": [
+            {
+              "promptVi": "Theo đoạn đọc, bạn của người kể đang ở đâu?",
+              "answer": "在书店里。",
+              "feedbackVi": "里 cho biết người bạn ở bên trong, không phải đứng trước cửa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h1-11",
+      "level": 1,
+      "ordinal": 11,
+      "titleVi": "Chọn cách đi đến trường",
+      "titleZh": "你怎么去学校？",
+      "goalVi": "Hỏi phương tiện và nói mình đến trường bằng cách nào.",
+      "newVocabIds": [
+        "v-20",
+        "v-22",
+        "v-83",
+        "v-54",
+        "v-98",
+        "v-97",
+        "v-298",
+        "v-27",
+        "v-237",
+        "v-292",
+        "v-250",
+        "v-238",
+        "v-293",
+        "v-191",
+        "v-175",
+        "v-226",
+        "v-271",
+        "v-145",
+        "v-82"
+      ],
+      "hanziIds": [
+        "会",
+        "出",
+        "坐",
+        "学",
+        "小",
+        "开",
+        "机",
+        "校",
+        "火",
+        "租",
+        "能",
+        "车",
+        "飞"
+      ],
+      "grammarIds": [
+        "syl-g-1-4",
+        "syl-g-1-53",
+        "syl-g-1-54",
+        "gh-1-modal-hui",
+        "gh-1-modal-neng",
+        "gh-1-serial-verb",
+        "gh-1-zenme-zenmeyang"
+      ],
+      "sourceUnitIds": [
+        "c-1-07",
+        "c-1-08",
+        "c-1-10",
+        "c-1-12",
+        "c-1-rev-02",
+        "c-1-15",
+        "c-1-16",
+        "c-1-17",
+        "c-1-18",
+        "c-1-19",
+        "c-1-20",
+        "c-1-21",
+        "c-1-23",
+        "c-1-rev-04",
+        "c-1-bridge"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h1-11-vocabulary",
+          "titleVi": "Từ trong tình huống",
+          "references": [
+            "v-20",
+            "v-22",
+            "v-83",
+            "v-54",
+            "v-98",
+            "v-97",
+            "v-298",
+            "v-27",
+            "v-237",
+            "v-292",
+            "v-250",
+            "v-238",
+            "v-293",
+            "v-191",
+            "v-175",
+            "v-226",
+            "v-271",
+            "v-145",
+            "v-82"
+          ],
+          "noteVi": "坐车 là đi xe với tư cách hành khách; 开车 là tự lái xe. Đừng dùng 开车 khi chỉ ngồi trên taxi.",
+          "exampleRefs": [
+            "ex-v20-1",
+            "ex-v22-1",
+            "ex-v83-1",
+            "ex-v54-1",
+            "ex-v98-1",
+            "ex-v97-1",
+            "ex-v298-1",
+            "v-27-ex-1",
+            "v-237-ex-1",
+            "v-292-ex-1",
+            "v-250-ex-1",
+            "v-238-ex-1",
+            "v-293-ex1",
+            "v-191-ex-1",
+            "v-175-ex-1",
+            "v-226-ex-1",
+            "v-271-ex-1",
+            "v-145-ex-1",
+            "v-82-ex1"
+          ],
+          "examples": [
+            {
+              "id": "ex-v20-1",
+              "zh": "学校前面有很多车。",
+              "pinyin": "Xuéxiào qiánmiàn yǒu hěn duō chē.",
+              "vi": "Phía trước trường học có rất nhiều xe.",
+              "level": 1,
+              "register": "neutral"
+            },
+            {
+              "id": "ex-v22-1",
+              "zh": "王老师坐出租车去火车站。",
+              "pinyin": "Wáng lǎoshī zuò chūzūchē qù huǒchēzhàn.",
+              "vi": "Thầy Vương đi taxi đến ga tàu hỏa.",
+              "level": 1,
+              "register": "neutral"
+            },
+            {
+              "id": "ex-v83-1",
+              "zh": "火车上午八点开。",
+              "pinyin": "Huǒchē shàngwǔ bā diǎn kāi.",
+              "vi": "Tàu hỏa khởi hành lúc tám giờ sáng.",
+              "level": 1,
+              "register": "neutral"
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h1-11-grammar",
+          "titleVi": "Nói đúng ý",
+          "references": [
+            "syl-g-1-4",
+            "syl-g-1-53",
+            "syl-g-1-54",
+            "gh-1-modal-hui",
+            "gh-1-modal-neng",
+            "gh-1-serial-verb",
+            "gh-1-zenme-zenmeyang"
+          ],
+          "explanationVi": "坐 + phương tiện + 去 + nơi đến: hành động trước cho biết cách thực hiện hành động sau.",
+          "example": {
+            "zh": "我坐出租车去学校。",
+            "vi": "Tôi đi taxi đến trường."
+          }
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h1-11-speaking",
+          "titleVi": "Đổi vai và nói",
+          "references": [
+            "v-20",
+            "v-22",
+            "v-83",
+            "v-54",
+            "v-98",
+            "v-97",
+            "v-298",
+            "v-27",
+            "v-237",
+            "v-292",
+            "v-250",
+            "v-238",
+            "v-293",
+            "v-191",
+            "v-175",
+            "v-226",
+            "v-271",
+            "v-145",
+            "v-82"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "你怎么去学校？",
+              "vi": "Bạn đi đến trường bằng gì?"
+            },
+            {
+              "speaker": "B",
+              "zh": "我坐车去。你呢？",
+              "vi": "Mình đi xe. Còn bạn?"
+            },
+            {
+              "speaker": "A",
+              "zh": "我爸爸开车送我去。",
+              "vi": "Bố mình lái xe đưa mình đi."
+            }
+          ],
+          "promptVi": "Hỏi phương tiện và nói mình đến trường bằng cách nào."
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h1-11-readingListening",
+          "titleVi": "Đọc rồi nghe lại",
+          "references": [
+            "v-20",
+            "v-22",
+            "v-83",
+            "v-54",
+            "v-98",
+            "v-97",
+            "v-298",
+            "v-27",
+            "v-237",
+            "v-292",
+            "v-250",
+            "v-238",
+            "v-293",
+            "v-191",
+            "v-175",
+            "v-226",
+            "v-271",
+            "v-145",
+            "v-82"
+          ],
+          "passages": [
+            {
+              "zh": "我家离学校不远。我坐车去上学。哥哥在大学学习，他有时候坐火车回家。",
+              "vi": "Nhà tôi không xa trường. Tôi đi xe đến trường. Anh trai học đại học, thỉnh thoảng anh đi tàu về nhà."
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h1-11-practice",
+          "titleVi": "Thử không nhìn mẫu",
+          "references": [
+            "v-20",
+            "v-22",
+            "v-83",
+            "v-54",
+            "v-98",
+            "v-97",
+            "v-298",
+            "v-27",
+            "v-237",
+            "v-292",
+            "v-250",
+            "v-238",
+            "v-293",
+            "v-191",
+            "v-175",
+            "v-226",
+            "v-271",
+            "v-145",
+            "v-82"
+          ],
+          "items": [
+            {
+              "promptVi": "Tôi đi taxi nhưng không lái. Chọn 坐 hay 开 trước 出租车?",
+              "answer": "坐出租车。",
+              "feedbackVi": "坐 diễn tả hành khách đi xe, còn 开 là điều khiển xe."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h1-12",
+      "level": 1,
+      "ordinal": 12,
+      "titleVi": "Chọn quần áo theo thời tiết",
+      "titleZh": "今天穿什么？",
+      "goalVi": "Hỏi thời tiết rồi chọn quần áo phù hợp và giải thích lựa chọn.",
+      "newVocabIds": [
+        "v-255",
+        "v-23",
+        "v-89",
+        "v-158",
+        "v-73",
+        "v-208",
+        "v-109",
+        "v-169",
+        "v-251",
+        "v-227",
+        "v-267",
+        "v-207",
+        "v-265",
+        "v-277",
+        "v-96",
+        "v-25",
+        "v-234",
+        "v-53",
+        "v-285",
+        "v-79"
+      ],
+      "hanziIds": [
+        "亮",
+        "件",
+        "冷",
+        "常",
+        "很",
+        "得",
+        "服",
+        "样",
+        "漂",
+        "热",
+        "真",
+        "穿",
+        "衣",
+        "雨",
+        "雪",
+        "非"
+      ],
+      "grammarIds": [
+        "syl-g-1-15",
+        "syl-g-1-29",
+        "syl-g-1-37",
+        "syl-g-1-43",
+        "syl-g-1-59",
+        "gh-1-feichang",
+        "gh-1-hen",
+        "gh-1-tai",
+        "gh-1-youdianr",
+        "gh-1-zhen"
+      ],
+      "sourceUnitIds": [
+        "c-1-05",
+        "c-1-06",
+        "c-1-13",
+        "c-1-14",
+        "c-1-rev-03",
+        "c-1-21",
+        "c-1-22",
+        "c-1-23",
+        "c-1-24",
+        "c-1-25"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h1-12-vocabulary",
+          "titleVi": "Từ trong tình huống",
+          "references": [
+            "v-255",
+            "v-23",
+            "v-89",
+            "v-158",
+            "v-73",
+            "v-208",
+            "v-109",
+            "v-169",
+            "v-251",
+            "v-227",
+            "v-267",
+            "v-207",
+            "v-265",
+            "v-277",
+            "v-96",
+            "v-25",
+            "v-234",
+            "v-53",
+            "v-285",
+            "v-79"
+          ],
+          "noteVi": "冷 và 热 mô tả cảm giác hoặc thời tiết. 件 là lượng từ cho áo và nhiều loại quần áo.",
+          "exampleRefs": [
+            "v-255-ex1",
+            "v-23-ex1",
+            "v-89-ex1",
+            "v-158-ex1",
+            "v-73-ex1",
+            "v-208-ex1",
+            "v-109-ex1",
+            "v-169-ex1",
+            "v-251-ex1",
+            "v-227-ex1",
+            "v-267-ex1",
+            "v-207-ex1",
+            "v-265-ex1",
+            "v-277-ex1",
+            "v-96-ex1",
+            "v-25-ex1",
+            "v-234-ex1",
+            "v-53-ex1",
+            "v-285-ex1",
+            "v-79-ex1"
+          ],
+          "examples": [
+            {
+              "id": "v-255-ex1",
+              "zh": "妈妈在商店买衣服。",
+              "pinyin": "Māma zài shāngdiàn mǎi yīfu.",
+              "vi": "Mẹ đang mua quần áo ở cửa hàng.",
+              "level": 1,
+              "register": "neutral"
+            },
+            {
+              "id": "v-23-ex1",
+              "zh": "今天很冷，多穿衣服。",
+              "pinyin": "Jīntiān hěn lěng, duō chuān yīfu.",
+              "vi": "Hôm nay rất lạnh, mặc thêm quần áo vào nhé.",
+              "level": 1,
+              "register": "neutral"
+            },
+            {
+              "id": "v-89-ex1",
+              "zh": "桌子上有一件新衣服。",
+              "pinyin": "Zhuōzi shàng yǒu yí jiàn xīn yīfu.",
+              "vi": "Trên bàn có một chiếc áo mới.",
+              "level": 1,
+              "register": "neutral"
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h1-12-grammar",
+          "titleVi": "Nói đúng ý",
+          "references": [
+            "syl-g-1-15",
+            "syl-g-1-29",
+            "syl-g-1-37",
+            "syl-g-1-43",
+            "syl-g-1-59",
+            "gh-1-feichang",
+            "gh-1-hen",
+            "gh-1-tai",
+            "gh-1-youdianr",
+            "gh-1-zhen"
+          ],
+          "explanationVi": "有点儿 thường báo một điều không như mong muốn. 很 nối chủ ngữ với tính từ trong câu nhận xét trung tính.",
+          "example": {
+            "zh": "今天有点儿冷。",
+            "vi": "Hôm nay trời hơi lạnh."
+          }
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h1-12-speaking",
+          "titleVi": "Đổi vai và nói",
+          "references": [
+            "v-255",
+            "v-23",
+            "v-89",
+            "v-158",
+            "v-73",
+            "v-208",
+            "v-109",
+            "v-169",
+            "v-251",
+            "v-227",
+            "v-267",
+            "v-207",
+            "v-265",
+            "v-277",
+            "v-96",
+            "v-25",
+            "v-234",
+            "v-53",
+            "v-285",
+            "v-79"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "今天天气怎么样？",
+              "vi": "Hôm nay thời tiết thế nào?"
+            },
+            {
+              "speaker": "B",
+              "zh": "有点儿冷，还下雨。",
+              "vi": "Hơi lạnh, còn mưa nữa."
+            },
+            {
+              "speaker": "A",
+              "zh": "那我穿这件衣服。",
+              "vi": "Vậy mình mặc chiếc áo này."
+            }
+          ],
+          "promptVi": "Hỏi thời tiết rồi chọn quần áo phù hợp và giải thích lựa chọn."
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h1-12-readingListening",
+          "titleVi": "Đọc rồi nghe lại",
+          "references": [
+            "v-255",
+            "v-23",
+            "v-89",
+            "v-158",
+            "v-73",
+            "v-208",
+            "v-109",
+            "v-169",
+            "v-251",
+            "v-227",
+            "v-267",
+            "v-207",
+            "v-265",
+            "v-277",
+            "v-96",
+            "v-25",
+            "v-234",
+            "v-53",
+            "v-285",
+            "v-79"
+          ],
+          "passages": [
+            {
+              "zh": "昨天很热，今天下雨了，有点儿冷。小安穿了一件新衣服。",
+              "vi": "Hôm qua trời nóng. Hôm nay trời đổ mưa, hơi lạnh. An mặc một chiếc áo mới."
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h1-12-practice",
+          "titleVi": "Thử không nhìn mẫu",
+          "references": [
+            "v-255",
+            "v-23",
+            "v-89",
+            "v-158",
+            "v-73",
+            "v-208",
+            "v-109",
+            "v-169",
+            "v-251",
+            "v-227",
+            "v-267",
+            "v-207",
+            "v-265",
+            "v-277",
+            "v-96",
+            "v-25",
+            "v-234",
+            "v-53",
+            "v-285",
+            "v-79"
+          ],
+          "items": [
+            {
+              "promptVi": "Điền lượng từ: 这___衣服很好看。",
+              "answer": "件",
+              "feedbackVi": "件 đi với 衣服 khi đếm hoặc chỉ một chiếc."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h1-13",
+      "level": 1,
+      "ordinal": 13,
+      "titleVi": "Kể việc đang làm",
+      "titleZh": "你正在做什么？",
+      "goalVi": "Trả lời điện thoại và nói việc mình đang làm ngay lúc ấy.",
+      "newVocabIds": [
+        "v-232",
+        "v-286",
+        "v-24",
+        "v-35",
+        "v-189",
+        "v-218",
+        "v-99",
+        "v-209",
+        "v-210",
+        "v-196",
+        "v-197",
+        "v-43",
+        "v-249",
+        "v-299",
+        "v-300",
+        "v-63",
+        "v-118",
+        "v-101",
+        "v-37"
+      ],
+      "hanziIds": [
+        "习",
+        "作",
+        "做",
+        "听",
+        "喂",
+        "在",
+        "工",
+        "忙",
+        "手",
+        "打",
+        "正",
+        "现",
+        "电",
+        "看",
+        "见",
+        "视",
+        "话",
+        "说"
+      ],
+      "grammarIds": [
+        "syl-g-1-17",
+        "syl-g-1-27",
+        "syl-g-1-60",
+        "syl-g-1-61",
+        "syl-g-1-62",
+        "gh-1-zhengzai-zheng-zai"
+      ],
+      "sourceUnitIds": [
+        "c-1-07",
+        "c-1-08",
+        "c-1-09",
+        "c-1-10",
+        "c-1-rev-02",
+        "c-1-15",
+        "c-1-16",
+        "c-1-17",
+        "c-1-20",
+        "c-1-21",
+        "c-1-22",
+        "c-1-rev-04"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h1-13-vocabulary",
+          "titleVi": "Từ trong tình huống",
+          "references": [
+            "v-232",
+            "v-286",
+            "v-24",
+            "v-35",
+            "v-189",
+            "v-218",
+            "v-99",
+            "v-209",
+            "v-210",
+            "v-196",
+            "v-197",
+            "v-43",
+            "v-249",
+            "v-299",
+            "v-300",
+            "v-63",
+            "v-118",
+            "v-101",
+            "v-37"
+          ],
+          "noteVi": "喂 dùng khi bắt máy. 正在 nhấn mạnh việc đang diễn ra chứ không kể lịch sinh hoạt thường ngày.",
+          "exampleRefs": [
+            "v-232-ex-1",
+            "v-286-ex-1",
+            "v-24-ex-1",
+            "v-35-ex-1",
+            "ex-v-189-1",
+            "v-218-ex-1",
+            "v-99-ex-1",
+            "v-209-ex1",
+            "v-210-ex1",
+            "v-196-ex1",
+            "v-197-ex1",
+            "v-43-ex1",
+            "v-249-ex1",
+            "v-299-ex1",
+            "v-300-ex-1",
+            "v-63-ex1",
+            "v-118-ex1",
+            "v-101-ex-1",
+            "v-37-ex-1"
+          ],
+          "examples": [
+            {
+              "id": "v-232-ex-1",
+              "zh": "我现在在北京学汉语。",
+              "pinyin": "Wǒ xiànzài zài Běijīng xué Hànyǔ.",
+              "vi": "Bây giờ tôi đang học tiếng Trung ở Bắc Kinh.",
+              "level": 1,
+              "register": "neutral"
+            },
+            {
+              "id": "v-286-ex-1",
+              "zh": "妈妈正在家里看电视。",
+              "pinyin": "Māma zhèngzài jiā lǐ kàn diànshì.",
+              "vi": "Mẹ đang xem ti vi ở nhà.",
+              "level": 1,
+              "register": "neutral"
+            },
+            {
+              "id": "v-24-ex-1",
+              "zh": "我想给老师打电话。",
+              "pinyin": "Wǒ xiǎng gěi lǎoshī dǎ diànhuà.",
+              "vi": "Tôi muốn gọi điện thoại cho thầy giáo.",
+              "level": 1,
+              "register": "neutral"
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h1-13-grammar",
+          "titleVi": "Nói đúng ý",
+          "references": [
+            "syl-g-1-17",
+            "syl-g-1-27",
+            "syl-g-1-60",
+            "syl-g-1-61",
+            "syl-g-1-62",
+            "gh-1-zhengzai-zheng-zai"
+          ],
+          "explanationVi": "正在 đứng trước động từ. Có thể rút thành 在 khi ngữ cảnh rõ.",
+          "example": {
+            "zh": "妈妈在看电视。",
+            "vi": "Mẹ đang xem tivi."
+          }
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h1-13-speaking",
+          "titleVi": "Đổi vai và nói",
+          "references": [
+            "v-232",
+            "v-286",
+            "v-24",
+            "v-35",
+            "v-189",
+            "v-218",
+            "v-99",
+            "v-209",
+            "v-210",
+            "v-196",
+            "v-197",
+            "v-43",
+            "v-249",
+            "v-299",
+            "v-300",
+            "v-63",
+            "v-118",
+            "v-101",
+            "v-37"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "喂，你现在在做什么？",
+              "vi": "A lô, bây giờ bạn đang làm gì?"
+            },
+            {
+              "speaker": "B",
+              "zh": "我在看书。你呢？",
+              "vi": "Mình đang đọc sách. Còn bạn?"
+            },
+            {
+              "speaker": "A",
+              "zh": "我正在做饭。",
+              "vi": "Mình đang nấu cơm."
+            }
+          ],
+          "promptVi": "Trả lời điện thoại và nói việc mình đang làm ngay lúc ấy."
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h1-13-readingListening",
+          "titleVi": "Đọc rồi nghe lại",
+          "references": [
+            "v-232",
+            "v-286",
+            "v-24",
+            "v-35",
+            "v-189",
+            "v-218",
+            "v-99",
+            "v-209",
+            "v-210",
+            "v-196",
+            "v-197",
+            "v-43",
+            "v-249",
+            "v-299",
+            "v-300",
+            "v-63",
+            "v-118",
+            "v-101",
+            "v-37"
+          ],
+          "passages": [
+            {
+              "zh": "晚上，小林给姐姐打电话。姐姐正在做饭，妈妈在看电视。",
+              "vi": "Tối đến, Lâm gọi cho chị. Chị đang nấu cơm, mẹ đang xem tivi."
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h1-13-practice",
+          "titleVi": "Thử không nhìn mẫu",
+          "references": [
+            "v-232",
+            "v-286",
+            "v-24",
+            "v-35",
+            "v-189",
+            "v-218",
+            "v-99",
+            "v-209",
+            "v-210",
+            "v-196",
+            "v-197",
+            "v-43",
+            "v-249",
+            "v-299",
+            "v-300",
+            "v-63",
+            "v-118",
+            "v-101",
+            "v-37"
+          ],
+          "items": [
+            {
+              "promptVi": "Theo đoạn đọc, người đang nấu cơm là ai?",
+              "answer": "姐姐正在做饭。",
+              "feedbackVi": "Đừng nhầm với 妈妈: mẹ đang xem tivi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h1-14",
+      "level": 1,
+      "ordinal": 14,
+      "titleVi": "Rủ bạn cùng đi chơi",
+      "titleZh": "一起去看电影吧",
+      "goalVi": "Rủ bạn đi xem phim, từ chối khi bận và đề nghị giờ khác.",
+      "newVocabIds": [
+        "v-38",
+        "v-39",
+        "v-18",
+        "v-58",
+        "v-74",
+        "v-75",
+        "v-214",
+        "v-233",
+        "v-102",
+        "v-4",
+        "v-57",
+        "v-246",
+        "v-88",
+        "v-187",
+        "v-121",
+        "v-143",
+        "v-154"
+      ],
+      "hanziIds": [
+        "事",
+        "以",
+        "休",
+        "兴",
+        "友",
+        "可",
+        "吧",
+        "唱",
+        "影",
+        "息",
+        "想",
+        "朋",
+        "歌",
+        "玩",
+        "高"
+      ],
+      "grammarIds": [
+        "syl-g-1-6",
+        "syl-g-1-20",
+        "syl-g-1-56",
+        "gh-1-modal-keyi",
+        "gh-1-neg-bu",
+        "gram-1-negation-bu-mei"
+      ],
+      "sourceUnitIds": [
+        "c-1-01",
+        "c-1-02",
+        "c-1-rev-01",
+        "c-1-10",
+        "c-1-14",
+        "c-1-17",
+        "c-1-rev-03",
+        "c-1-21",
+        "c-1-22",
+        "c-1-24",
+        "c-1-25",
+        "c-1-bridge"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h1-14-vocabulary",
+          "titleVi": "Từ trong tình huống",
+          "references": [
+            "v-38",
+            "v-39",
+            "v-18",
+            "v-58",
+            "v-74",
+            "v-75",
+            "v-214",
+            "v-233",
+            "v-102",
+            "v-4",
+            "v-57",
+            "v-246",
+            "v-88",
+            "v-187",
+            "v-121",
+            "v-143",
+            "v-154"
+          ],
+          "noteVi": "吧 ở cuối câu làm lời rủ nhẹ nhàng hơn. 没时间 là không có thời gian, khác 不想去 là không muốn đi.",
+          "exampleRefs": [
+            "v-38-ex-1",
+            "v-39-ex-1",
+            "v-18-ex-1",
+            "v-58-ex-1",
+            "v-74-ex-1",
+            "v-75-ex-1",
+            "v-214-ex-1",
+            "v-233-ex1",
+            "v-102-ex1",
+            "v-4-ex1",
+            "v-57-ex1",
+            "v-246-ex1",
+            "v-88-ex-1",
+            "v-187-ex1",
+            "v-121-ex1",
+            "ex-v-143-1",
+            "ex-v-154-1"
+          ],
+          "examples": [
+            {
+              "id": "v-38-ex-1",
+              "zh": "我喜欢看中国电影。",
+              "pinyin": "Wǒ xǐhuan kàn Zhōngguó diànyǐng.",
+              "vi": "Tôi thích xem phim Trung Quốc.",
+              "level": 1,
+              "register": "neutral"
+            },
+            {
+              "id": "v-39-ex-1",
+              "zh": "学校前面有一个电影院。",
+              "pinyin": "Xuéxiào qiánmiàn yǒu yí ge diànyǐngyuàn.",
+              "vi": "Phía trước trường học có một rạp chiếu phim.",
+              "level": 1,
+              "register": "neutral"
+            },
+            {
+              "id": "v-18-ex-1",
+              "zh": "她会唱中国歌。",
+              "pinyin": "Tā huì chàng Zhōngguó gē.",
+              "vi": "Cô ấy biết hát bài hát Trung Quốc.",
+              "level": 1,
+              "register": "neutral"
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h1-14-grammar",
+          "titleVi": "Nói đúng ý",
+          "references": [
+            "syl-g-1-6",
+            "syl-g-1-20",
+            "syl-g-1-56",
+            "gh-1-modal-keyi",
+            "gh-1-neg-bu",
+            "gram-1-negation-bu-mei"
+          ],
+          "explanationVi": "想 + động từ nói mong muốn; 可以吗 hỏi phương án người nói đưa ra có được không.",
+          "example": {
+            "zh": "我们下午去，可以吗？",
+            "vi": "Chiều chúng mình đi, được không?"
+          }
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h1-14-speaking",
+          "titleVi": "Đổi vai và nói",
+          "references": [
+            "v-38",
+            "v-39",
+            "v-18",
+            "v-58",
+            "v-74",
+            "v-75",
+            "v-214",
+            "v-233",
+            "v-102",
+            "v-4",
+            "v-57",
+            "v-246",
+            "v-88",
+            "v-187",
+            "v-121",
+            "v-143",
+            "v-154"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "明天一起去看电影吧！",
+              "vi": "Mai cùng đi xem phim nhé!"
+            },
+            {
+              "speaker": "B",
+              "zh": "上午我没时间。下午可以吗？",
+              "vi": "Buổi sáng mình không rảnh. Buổi chiều được không?"
+            },
+            {
+              "speaker": "A",
+              "zh": "可以，下午三点见。",
+              "vi": "Được, ba giờ chiều gặp nhé."
+            }
+          ],
+          "promptVi": "Rủ bạn đi xem phim, từ chối khi bận và đề nghị giờ khác."
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h1-14-readingListening",
+          "titleVi": "Đọc rồi nghe lại",
+          "references": [
+            "v-38",
+            "v-39",
+            "v-18",
+            "v-58",
+            "v-74",
+            "v-75",
+            "v-214",
+            "v-233",
+            "v-102",
+            "v-4",
+            "v-57",
+            "v-246",
+            "v-88",
+            "v-187",
+            "v-121",
+            "v-143",
+            "v-154"
+          ],
+          "passages": [
+            {
+              "zh": "星期天，小安想去看电影。小林上午要学习，下午有时间。两个人下午在电影院见。",
+              "vi": "Chủ nhật An muốn đi xem phim. Lâm phải học buổi sáng, chiều mới rảnh. Hai bạn gặp nhau ở rạp vào buổi chiều."
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h1-14-practice",
+          "titleVi": "Thử không nhìn mẫu",
+          "references": [
+            "v-38",
+            "v-39",
+            "v-18",
+            "v-58",
+            "v-74",
+            "v-75",
+            "v-214",
+            "v-233",
+            "v-102",
+            "v-4",
+            "v-57",
+            "v-246",
+            "v-88",
+            "v-187",
+            "v-121",
+            "v-143",
+            "v-154"
+          ],
+          "items": [
+            {
+              "promptVi": "Bạn bận buổi sáng. Đề nghị dời lịch sang buổi chiều bằng một câu ngắn.",
+              "answer": "下午可以吗？",
+              "feedbackVi": "Đưa thời gian muốn đổi lên trước 可以吗."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hp3-h1-15",
+      "level": 1,
+      "ordinal": 15,
+      "titleVi": "Đón khách đến thăm nhà",
+      "titleZh": "欢迎来我家",
+      "goalVi": "Đón bạn vào nhà, mời ngồi và giới thiệu những gì trong phòng.",
+      "newVocabIds": [
+        "v-52",
+        "v-294",
+        "v-40",
+        "v-64",
+        "v-119",
+        "v-201",
+        "v-204",
+        "v-287",
+        "v-263",
+        "v-122",
+        "v-264",
+        "v-266",
+        "v-135",
+        "v-259"
+      ],
+      "hanziIds": [
+        "东",
+        "住",
+        "只",
+        "它",
+        "房",
+        "有",
+        "狗",
+        "猫",
+        "西"
+      ],
+      "grammarIds": [
+        "syl-g-1-2",
+        "syl-g-1-51",
+        "syl-g-1-52",
+        "gh-1-you-sentence"
+      ],
+      "sourceUnitIds": [
+        "c-1-03",
+        "c-1-05",
+        "c-1-06",
+        "c-1-08",
+        "c-1-09",
+        "c-1-13",
+        "c-1-14",
+        "c-1-18",
+        "c-1-22",
+        "c-1-25",
+        "c-1-bridge"
+      ],
+      "sections": [
+        {
+          "kind": "vocabulary",
+          "id": "hp3-h1-15-vocabulary",
+          "titleVi": "Từ trong tình huống",
+          "references": [
+            "v-52",
+            "v-294",
+            "v-40",
+            "v-64",
+            "v-119",
+            "v-201",
+            "v-204",
+            "v-287",
+            "v-263",
+            "v-122",
+            "v-264",
+            "v-266",
+            "v-135",
+            "v-259"
+          ],
+          "noteVi": "请坐 là lời mời ngồi. 一只猫 nói một con mèo; 桌子上 có nghĩa là trên bàn.",
+          "exampleRefs": [
+            "v-52-ex-1",
+            "v-294-ex-1",
+            "ex-v-40-1",
+            "v-64-ex-1",
+            "v-119-ex-1",
+            "ex-v-201-1",
+            "ex-v-204-1",
+            "v-287-ex1",
+            "v-263-ex-1",
+            "v-122-ex1",
+            "v-264-ex1",
+            "v-266-ex1",
+            "ex-v-135-1",
+            "v-259-ex1"
+          ],
+          "examples": [
+            {
+              "id": "v-52-ex-1",
+              "zh": "这个房间很漂亮。",
+              "pinyin": "Zhège fángjiān hěn piàoliang.",
+              "vi": "Căn phòng này rất đẹp.",
+              "level": 1,
+              "register": "neutral"
+            },
+            {
+              "id": "v-294-ex-1",
+              "zh": "我住在河内。",
+              "pinyin": "Wǒ zhù zài Hénèi.",
+              "vi": "Tôi sống ở Hà Nội.",
+              "level": 1,
+              "register": "neutral"
+            },
+            {
+              "id": "ex-v-40-1",
+              "zh": "商店里有很多东西。",
+              "pinyin": "Shāngdiàn lǐ yǒu hěn duō dōngxi.",
+              "vi": "Trong cửa hàng có rất nhiều đồ đạc.",
+              "level": 1,
+              "register": "neutral"
+            }
+          ]
+        },
+        {
+          "kind": "grammar",
+          "id": "hp3-h1-15-grammar",
+          "titleVi": "Nói đúng ý",
+          "references": [
+            "syl-g-1-2",
+            "syl-g-1-51",
+            "syl-g-1-52",
+            "gh-1-you-sentence"
+          ],
+          "explanationVi": "Đặt nơi chốn trước 有 để giới thiệu thứ có ở đó. 只 là lượng từ thích hợp cho 猫, 本 dành cho 书.",
+          "example": {
+            "zh": "房间里有一只猫。",
+            "vi": "Trong phòng có một con mèo."
+          }
+        },
+        {
+          "kind": "speaking",
+          "id": "hp3-h1-15-speaking",
+          "titleVi": "Đổi vai và nói",
+          "references": [
+            "v-52",
+            "v-294",
+            "v-40",
+            "v-64",
+            "v-119",
+            "v-201",
+            "v-204",
+            "v-287",
+            "v-263",
+            "v-122",
+            "v-264",
+            "v-266",
+            "v-135",
+            "v-259"
+          ],
+          "turns": [
+            {
+              "speaker": "A",
+              "zh": "请进，请坐！喝水吗？",
+              "vi": "Mời bạn vào, mời ngồi! Bạn uống nước không?"
+            },
+            {
+              "speaker": "B",
+              "zh": "谢谢！这是你的猫吗？",
+              "vi": "Cảm ơn! Đây là mèo của bạn à?"
+            },
+            {
+              "speaker": "A",
+              "zh": "是的。它喜欢坐在那把椅子上。",
+              "vi": "Đúng rồi. Nó thích ngồi trên chiếc ghế kia."
+            }
+          ],
+          "promptVi": "Đón bạn vào nhà, mời ngồi và giới thiệu những gì trong phòng."
+        },
+        {
+          "kind": "readingListening",
+          "id": "hp3-h1-15-readingListening",
+          "titleVi": "Đọc rồi nghe lại",
+          "references": [
+            "v-52",
+            "v-294",
+            "v-40",
+            "v-64",
+            "v-119",
+            "v-201",
+            "v-204",
+            "v-287",
+            "v-263",
+            "v-122",
+            "v-264",
+            "v-266",
+            "v-135",
+            "v-259"
+          ],
+          "passages": [
+            {
+              "zh": "朋友来我家。我请她坐下，给她一杯水。房间里有一只猫，桌子上有两本书。",
+              "vi": "Bạn đến nhà tôi. Tôi mời bạn ngồi và đưa một cốc nước. Trong phòng có một con mèo, trên bàn có hai quyển sách."
+            }
+          ]
+        },
+        {
+          "kind": "practice",
+          "id": "hp3-h1-15-practice",
+          "titleVi": "Thử không nhìn mẫu",
+          "references": [
+            "v-52",
+            "v-294",
+            "v-40",
+            "v-64",
+            "v-119",
+            "v-201",
+            "v-204",
+            "v-287",
+            "v-263",
+            "v-122",
+            "v-264",
+            "v-266",
+            "v-135",
+            "v-259"
+          ],
+          "items": [
+            {
+              "promptVi": "Dựa vào đoạn đọc, trả lời 桌子上有什么？",
+              "answer": "桌子上有两本书。",
+              "feedbackVi": "Câu hỏi nhắm tới trên bàn, không phải toàn bộ căn phòng."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

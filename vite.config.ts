@@ -4,7 +4,10 @@ import tailwindcss from "@tailwindcss/vite";
 import { VitePWA } from "vite-plugin-pwa";
 import path from "node:path";
 
+import { buildOfflineManifest } from "./src/infrastructure/data/offlineV3Manifest";
+const offline = buildOfflineManifest(process.cwd());
 export default defineConfig({
+  define: {__HANPATH_OFFLINE__:JSON.stringify(offline)},
   plugins: [
     react(),
     tailwindcss(),
@@ -49,13 +52,18 @@ export default defineConfig({
       workbox: {
         maximumFileSizeToCacheInBytes: 15 * 1024 * 1024,
         globPatterns: ["**/*.{js,css,html,webmanifest}", "icons/*.{svg,png}"],
-        navigateFallbackDenylist: [/^\/api\//],
+        navigateFallbackDenylist: [/^\/api\//,/^\/data\//],
         runtimeCaching: [
+          ...Object.entries(offline.assets).map(([url,asset])=>({
+            urlPattern:new RegExp(url.replaceAll(".","\\.")+"$"),
+            handler:"CacheFirst" as const,
+            options:{cacheName:offline.cacheName,fetchOptions:{mode:"same-origin" as const,integrity:asset.integrity}}
+          })),
           {
             urlPattern: /\/data\/.*\.json$/,
-            handler: "CacheFirst",
+            handler: "NetworkFirst",
             options: {
-              cacheName: "hanpath-curriculum-data",
+              cacheName: "hanpath-data-runtime-"+offline.version,
               expiration: { maxEntries: 250, maxAgeSeconds: 60 * 60 * 24 * 90 }
             }
           },

@@ -1,13 +1,4 @@
 import { expect, test } from "@playwright/test";
-import fs from "node:fs";
-import path from "node:path";
-
-const SCREENSHOTS_DIR =
-  "C:\\Users\\LaptopK1\\.gemini\\antigravity\\brain\\10a81375-40fd-4404-8e37-fb00566ea142\\scratch\\e2e-screenshots";
-
-test.beforeAll(() => {
-  fs.mkdirSync(SCREENSHOTS_DIR, { recursive: true });
-});
 
 async function assertNoHorizontalOverflow(page: import("@playwright/test").Page, label: string) {
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
@@ -15,7 +6,7 @@ async function assertNoHorizontalOverflow(page: import("@playwright/test").Page,
 }
 
 test.describe("HanPath HSK 1-6 Vocabulary & Curriculum Reconstruction (VC19)", () => {
-  test("displays accurate HSK 1-6 roadmap unit counts (295 units = 258 core + 37 review/bridge)", async ({ page }) => {
+  test("displays accurate HSK 1-6 roadmap unit counts (95 v3 lessons; 295 legacy units)", async ({ page }) => {
     const errors: string[] = [];
     page.on("pageerror", (e) => errors.push(e.message));
 
@@ -29,16 +20,26 @@ test.describe("HanPath HSK 1-6 Vocabulary & Curriculum Reconstruction (VC19)", (
     ];
 
     await page.setViewportSize({ width: 1280, height: 860 });
+    const response = await page.request.get("/data/lessons.json");
+    expect(response.ok()).toBe(true);
+    const legacy: { hskLevel: number; unitKind: string }[] = await response.json();
+    expect(legacy).toHaveLength(295);
     for (const [lv, vocabCount, totalUnits, coreCount, revCount] of expected) {
       await page.goto(`/hsk/${lv}`);
-      await expect(page.getByRole("heading", { name: `Học viện HSK ${lv}` })).toBeVisible({ timeout: 15000 });
-      await expect(page.getByText(`${vocabCount} từ`, { exact: true }).first()).toBeVisible();
-      await expect(page.getByRole("button", { name: `Tất cả (${totalUnits})` })).toBeVisible();
-      await expect(page.getByRole("button", { name: `Bài học chủ đề (${coreCount})` })).toBeVisible();
-      await expect(page.getByRole("button", { name: `Ôn tích lũy & Chuyển tiếp (${revCount})` })).toBeVisible();
+      const catalog = page.getByRole("region", { name: `Giáo trình HSK ${lv}` });
+      const count = lv === 6 ? 20 : 15;
+      await expect(catalog.getByText(`${count} bài · ${vocabCount.toLocaleString("vi-VN")} từ mới`)).toBeVisible();
+      const links = catalog.getByRole("link");
+      await expect(links).toHaveCount(count);
+      expect(await links.evaluateAll(items => items.map(item => item.getAttribute("href")))).toEqual(
+        Array.from({ length: count }, (_, i) => `/lessons/hp3-h${lv}-${String(i+1).padStart(2,"0")}`));
+      const oldUnits = legacy.filter(unit => unit.hskLevel === lv);
+      expect(oldUnits).toHaveLength(totalUnits);
+      expect(oldUnits.filter(unit => unit.unitKind === "core")).toHaveLength(coreCount);
+      expect(oldUnits.filter(unit => ["cumulative_review", "level_bridge"].includes(unit.unitKind))).toHaveLength(revCount);
     }
 
-    await page.screenshot({ path: path.join(SCREENSHOTS_DIR, "01-hsk6-roadmap-desktop.png") });
+    await page.screenshot({ path: test.info().outputPath("01-hsk6-roadmap-desktop.png") });
     expect(errors).toEqual([]);
   });
 
@@ -78,14 +79,14 @@ test.describe("HanPath HSK 1-6 Vocabulary & Curriculum Reconstruction (VC19)", (
     });
 
     await page.goto("/hsk/2");
-    await expect(page.getByRole("heading", { name: "Học viện HSK 2" })).toBeVisible({ timeout: 15000 });
+    await expect(page.getByRole("heading", { name: "Giáo trình HSK 2" })).toBeVisible({ timeout: 15000 });
 
     // Wait briefly for AppStateProvider safe migration to populate canonical c-* progress
     await expect
       .poll(
         async () =>
           await page.evaluate(async () => {
-            return await new Promise<{ hasLegacy: boolean; migratedFrom: string[] }>((resolve, reject) => {
+            return await new Promise<{ hasLegacy: boolean; falseCompletions: number; migratedFrom: string[] }>((resolve, reject) => {
               const req = indexedDB.open("hanpath_db");
               req.onerror = () => reject(req.error);
               req.onsuccess = () => {
@@ -94,18 +95,18 @@ test.describe("HanPath HSK 1-6 Vocabulary & Curriculum Reconstruction (VC19)", (
                 const store = tx.objectStore("lessonProgress");
                 const allReq = store.getAll();
                 allReq.onsuccess = () => {
-                  const rows = allReq.result as Array<{ lessonId: string; migratedFromLegacyIds?: string[] }>;
-                  const hasLegacy = rows.some((r) => r.lessonId === "l-2-01");
+                  const rows = allReq.result as Array<{ lessonId: string; completedAt?: string; score?: number; migratedFromLegacyIds?: string[] }>;
+                  const hasLegacy = rows.some((r) => r.lessonId === "l-2-01" && r.score === 92);
                   const migrated = rows.find((r) => (r.migratedFromLegacyIds ?? []).includes("l-2-01"));
                   db.close();
-                  resolve({ hasLegacy, migratedFrom: migrated?.migratedFromLegacyIds ?? [] });
+                  resolve({ hasLegacy, falseCompletions: rows.filter(r => r.lessonId.startsWith("hp3-") && r.completedAt).length, migratedFrom: migrated?.migratedFromLegacyIds ?? [] });
                 };
               };
             });
           }),
         { timeout: 10000 }
       )
-      .toEqual({ hasLegacy: true, migratedFrom: ["l-2-01"] });
+      .toEqual({ hasLegacy: true, falseCompletions: 0, migratedFrom: ["l-2-01"] });
 
     // Verify legacy /lessons/l-1-01 & /lessons/l-2-01 resolve seamlessly
     await page.goto("/lessons/l-1-01");
@@ -153,7 +154,7 @@ test.describe("HanPath HSK 1-6 Vocabulary & Curriculum Reconstruction (VC19)", (
     // Section 8 (Đọc đoạn văn) + Reading comprehension click
     await page.getByRole("button", { name: /^8\./ }).click();
     await expect(page.getByRole("heading", { name: /Câu hỏi đọc hiểu nội dung/i })).toBeVisible();
-    await page.screenshot({ path: path.join(SCREENSHOTS_DIR, "02-lesson-reading-hsk2.png") });
+    await page.screenshot({ path: test.info().outputPath("02-lesson-reading-hsk2.png") });
 
     // Section 9 (Viết câu) & Section 10 (Bài tập)
     await page.getByRole("button", { name: /^9\./ }).click();
@@ -195,7 +196,7 @@ test.describe("HanPath HSK 1-6 Vocabulary & Curriculum Reconstruction (VC19)", (
     await expect(page.getByText("Mẹo riêng của bạn:").first()).toBeVisible({ timeout: 15000 });
     await expect(page.getByText(customStory)).toBeVisible();
 
-    await page.screenshot({ path: path.join(SCREENSHOTS_DIR, "03-hanzi-lab-breakdown.png") });
+    await page.screenshot({ path: test.info().outputPath("03-hanzi-lab-breakdown.png") });
 
     // Switch to Nhóm chữ hình thanh & check 青 family
     await page.getByRole("button", { name: "Nhóm chữ hình thanh" }).click();
@@ -280,7 +281,7 @@ test.describe("HanPath HSK 1-6 Vocabulary & Curriculum Reconstruction (VC19)", (
     await page.setViewportSize({ width: 375, height: 812 });
     await page.goto("/vocabulary");
     await expect(page.getByRole("heading").first()).toBeVisible({ timeout: 15000 });
-    await page.screenshot({ path: path.join(SCREENSHOTS_DIR, "04-vocab-mobile-light-375.png") });
+    await page.screenshot({ path: test.info().outputPath("04-vocab-mobile-light-375.png") });
 
     // Toggle Dark Theme via UI header button and capture mobile 390px + desktop 1280px dark screenshots
     await page.setViewportSize({ width: 390, height: 844 });
@@ -289,14 +290,14 @@ test.describe("HanPath HSK 1-6 Vocabulary & Curriculum Reconstruction (VC19)", (
     await page.getByLabel("Chuyển giao diện sáng hoặc tối").click();
     await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
     await assertNoHorizontalOverflow(page, "dark 390px /hanzi-lab");
-    await page.screenshot({ path: path.join(SCREENSHOTS_DIR, "05-hanzi-lab-dark-390.png") });
+    await page.screenshot({ path: test.info().outputPath("05-hanzi-lab-dark-390.png") });
 
     await page.setViewportSize({ width: 1280, height: 860 });
     await page.goto("/lessons/c-6-06");
     await expect(page.getByRole("heading").first()).toBeVisible({ timeout: 15000 });
     await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
     await assertNoHorizontalOverflow(page, "dark 1280px /lessons/c-6-06");
-    await page.screenshot({ path: path.join(SCREENSHOTS_DIR, "06-lesson-hsk6-dark-1280.png") });
+    await page.screenshot({ path: test.info().outputPath("06-lesson-hsk6-dark-1280.png") });
 
     // Toggle back to light cleanly
     await page.getByLabel("Chuyển giao diện sáng hoặc tối").click();
