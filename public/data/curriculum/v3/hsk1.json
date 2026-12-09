@@ -116,7 +116,7 @@
             "v-13",
             "v-44"
           ],
-          "noteVi": "Dùng 您 với người lớn hoặc thầy cô. Khi đáp lại lời cảm ơn, nói 不客气; khi người kia xin lỗi, nói 没关系.",
+          "noteVi": "你 và 您 có thể cùng dịch là “bạn”, nhưng với thầy cô hãy dùng 您. 你好 là lời chào; 再见 dùng lúc chia tay.",
           "exampleRefs": [
             "v-147-ex1",
             "v-146-ex1",
@@ -230,8 +230,8 @@
             },
             {
               "speaker": "A",
-              "zh": "是的。老师，再见！",
-              "vi": "Vâng ạ. Em chào cô!"
+              "zh": "是的。老师，我叫小安。",
+              "vi": "Vâng ạ. Thưa cô, em tên là An."
             }
           ],
           "promptVi": "Chào bạn cùng lớp, đổi sang cách chào lễ phép khi gặp giáo viên."
@@ -304,6 +304,11 @@
               "promptVi": "Thầy nói 谢谢. Đáp 不客气 hay 没关系?",
               "answer": "不客气。",
               "feedbackVi": "Đó là lời đáp cho 谢谢. 没关系 dùng khi nhận lời xin lỗi."
+            },
+            {
+              "promptVi": "Gặp cô giáo, em chào thế nào?",
+              "answer": "老师，您好！",
+              "feedbackVi": "Gọi 老师 rồi chào bằng 您好."
             }
           ]
         }
@@ -315,7 +320,7 @@
       "ordinal": 2,
       "titleVi": "Giới thiệu tên và quê",
       "titleZh": "你叫什么名字？",
-      "goalVi": "Hỏi tên người đối diện và giới thiệu tên, quê của mình.",
+      "goalVi": "Hỏi tên và giới thiệu mình là người nước nào.",
       "newVocabIds": [
         "v-130",
         "v-91",
@@ -412,7 +417,7 @@
             "v-28",
             "v-248"
           ],
-          "noteVi": "Đáp câu hỏi 叫什么名字 bằng 我叫… Khi hỏi quê quán, 哪 đứng trước 国.",
+          "noteVi": "哪国人 hỏi người nước nào, không hỏi thành phố quê mình. 越南 là tên nước Việt Nam.",
           "exampleRefs": [
             "ex-v-130-1",
             "v-91-ex1",
@@ -523,7 +528,7 @@
               "vi": "Mình là người Việt Nam."
             }
           ],
-          "promptVi": "Hỏi tên người đối diện và giới thiệu tên, quê của mình."
+          "promptVi": "Hỏi tên và giới thiệu mình là người nước nào."
         },
         {
           "kind": "readingListening",
@@ -586,9 +591,14 @@
           ],
           "items": [
             {
-              "promptVi": "Hỏi quê của Lâm bằng một câu với 哪.",
+              "promptVi": "Hỏi Lâm là người nước nào bằng một câu với 哪.",
               "answer": "你是哪国人？",
               "feedbackVi": "哪 thay cho tên nước. Câu đã có từ hỏi nên không thêm 吗."
+            },
+            {
+              "promptVi": "Đáp 你是哪国人？ nếu bạn là người Việt Nam.",
+              "answer": "我是越南人。",
+              "feedbackVi": "Đặt tên nước trước 人."
             }
           ]
         }
@@ -697,7 +707,7 @@
             "v-242",
             "v-31"
           ],
-          "noteVi": "这 chỉ vật ở gần người nói; 那 chỉ vật được coi là xa hơn. Khi đếm sách dùng 本.",
+          "noteVi": "Muốn chỉ một quyển sách ở xa, dùng 那本书; khi cầm sách trên tay, dùng 这本书.",
           "exampleRefs": [
             "v-190-ex-1",
             "v-10-ex-1",
@@ -879,6 +889,11 @@
               "promptVi": "Điền lượng từ: 那___书是我的。",
               "answer": "本",
               "feedbackVi": "本 dùng với sách; không dùng 个 ở chỗ này."
+            },
+            {
+              "promptVi": "Nói “Đây là sách của mình”, khi bạn đang cầm quyển sách.",
+              "answer": "这是我的书。",
+              "feedbackVi": "这 chỉ vật gần; 我的书 là sách của mình."
             }
           ]
         }
@@ -980,7 +995,7 @@
             "v-205",
             "v-86"
           ],
-          "noteVi": "哥哥 và 弟弟 đều là anh em trai, nhưng cho biết người đó lớn hay nhỏ tuổi hơn mình.",
+          "noteVi": "哥哥 là anh trai, 弟弟 là em trai. Trong 四口人, 口 (kǒu) là lượng từ đếm người trong gia đình.",
           "exampleRefs": [
             "v-87-ex-1",
             "v-3-ex1",
@@ -1162,6 +1177,11 @@
               "promptVi": "Nói “Tôi không có em trai”.",
               "answer": "我没有弟弟。",
               "feedbackVi": "Để phủ định 有, dùng 没有 chứ không dùng 不有."
+            },
+            {
+              "promptVi": "Đọc lại và kể tên bốn người trong nhà người kể.",
+              "answer": "爸爸、妈妈、姐姐和我。",
+              "feedbackVi": "Nhớ tính cả người kể là 我."
             }
           ]
         }
@@ -1264,7 +1284,7 @@
             "v-85",
             "v-236"
           ],
-          "noteVi": "几点 hỏi giờ, 星期几 hỏi thứ. Trong tiếng Trung, thứ/ngày nói trước buổi và giờ.",
+          "noteVi": "Hai ví dụ đầu là hai tình huống riêng, không phải hai ngày liên tiếp. 几点 hỏi giờ; 星期几 hỏi thứ.",
           "exampleRefs": [
             "v-94-ex1",
             "v-129-ex1",
@@ -1447,6 +1467,11 @@
               "promptVi": "Hẹn lúc 2 giờ rưỡi chiều; chọn 下午两点半 hay 下午半两点.",
               "answer": "下午两点半。",
               "feedbackVi": "Thứ tự là buổi, giờ, rồi 半."
+            },
+            {
+              "promptVi": "Bạn biết giờ hẹn nhưng chưa biết thứ. Hỏi “Hôm nay thứ mấy?”",
+              "answer": "今天星期几？",
+              "feedbackVi": "Có thể nói 今天是星期几？ Không dùng 几点 để hỏi thứ."
             }
           ]
         }
@@ -1551,7 +1576,7 @@
             "v-163",
             "v-62"
           ],
-          "noteVi": "起床 là ra khỏi giường. 睡觉 là ngủ, không dùng cho hành động vừa thức dậy.",
+          "noteVi": "起床 là rời giường; 睡觉 là ngủ. Có thể nói 我七点起床 hoặc 七点我起床; thời gian đều đứng trước hành động.",
           "exampleRefs": [
             "v-273-ex-1",
             "v-275-ex-1",
@@ -1730,6 +1755,11 @@
               "promptVi": "Sắp xếp: 起床 / 七点 / 我。",
               "answer": "我七点起床。",
               "feedbackVi": "Đặt 七点 trước hành động 起床."
+            },
+            {
+              "promptVi": "Nói “Tôi đi học lúc tám giờ”.",
+              "answer": "我八点去上学。",
+              "feedbackVi": "八点我去上学 cũng đúng. 去上学 là đi học, khác với 上课 là vào học."
             }
           ]
         }
@@ -1821,7 +1851,7 @@
             "v-262",
             "v-239"
           ],
-          "noteVi": "Một chiếc bánh bao là 一个包子. Nói 一杯牛奶 để chỉ một cốc sữa, khác với 杯子 là chiếc cốc.",
+          "noteVi": "一个包子 là một chiếc bánh bao, 两个包子 là hai chiếc. Chữ 一 chỉ có một nét ngang; có thể nhìn nét ấy để nhớ số một.",
           "exampleRefs": [
             "v-8-ex1",
             "v-84-ex1",
@@ -1988,6 +2018,11 @@
               "promptVi": "Nói “hai chiếc bánh bao” bằng 两 và 个.",
               "answer": "两个包子",
               "feedbackVi": "Thứ tự là số lượng, lượng từ, rồi danh từ."
+            },
+            {
+              "promptVi": "Bạn lấy một cốc sữa, không phải một chiếc cốc. Nói thế nào?",
+              "answer": "我要一杯牛奶。",
+              "feedbackVi": "杯 đứng giữa số và đồ uống; 杯子 mới là tên đồ vật."
             }
           ]
         }
@@ -2086,7 +2121,7 @@
             "v-46",
             "v-180"
           ],
-          "noteVi": "要 dùng khi chốt món. Nếu không muốn gọi thêm, 不要了，谢谢 nghe mềm hơn chỉ nói 不要.",
+          "noteVi": "要 dùng khi chốt món. Khi đã gọi đủ, có thể nói 不要了，谢谢. 碗 (wǎn) là bát, như trong 两碗面.",
           "exampleRefs": [
             "v-16-ex-1",
             "v-50-ex1",
@@ -2261,6 +2296,11 @@
               "promptVi": "Trong đoạn đọc, ai gọi cơm? Hãy trả lời một câu.",
               "answer": "姐姐要米饭。",
               "feedbackVi": "姐姐 đứng trước 要米饭; còn người kể gọi 饺子."
+            },
+            {
+              "promptVi": "Nhân viên hỏi 还要茶吗？ Bạn đã gọi đủ. Hãy từ chối lịch sự.",
+              "answer": "不要了，谢谢。",
+              "feedbackVi": "Không cần lặp lại tên món. 不用了，谢谢 cũng tự nhiên."
             }
           ]
         }
@@ -2369,7 +2409,7 @@
             "v-198",
             "v-254"
           ],
-          "noteVi": "元 thường thấy trên bảng giá. Khi nói, 块 cũng chỉ đơn vị ấy. 多少 hỏi một con số chưa biết.",
+          "noteVi": "元 thường thấy trên bảng giá; 块 thường dùng khi nói. Để nhớ mặt số: 二 có hai nét ngang, 十 trông như dấu cộng. Đây là mẹo nhìn hình.",
           "exampleRefs": [
             "v-116-ex-1",
             "v-117-ex-1",
@@ -2559,6 +2599,11 @@
               "promptVi": "Một quả táo 3 tệ. Mua hai quả hết mấy tệ?",
               "answer": "六块钱。",
               "feedbackVi": "三块 là giá một quả, 两个苹果 là hai quả."
+            },
+            {
+              "promptVi": "Người bán hỏi 你要几个？ Bạn muốn hai quả táo.",
+              "answer": "我要两个苹果。",
+              "feedbackVi": "Hỏi 几个 là hỏi số lượng, không hỏi giá."
             }
           ]
         }
@@ -2670,7 +2715,7 @@
             "v-12",
             "v-183"
           ],
-          "noteVi": "这边 là phía này, 那边 là phía kia. 里 chỉ bên trong, chẳng hạn 在学校里.",
+          "noteVi": "这边 là phía này, 那边 là phía kia. 后边 (hòubian) là phía sau; 前边 (qiánbian) là phía trước.",
           "exampleRefs": [
             "v-133-ex-1",
             "v-134-ex-1",
@@ -2867,6 +2912,11 @@
               "promptVi": "Theo đoạn đọc, bạn của người kể đang ở đâu?",
               "answer": "在书店里。",
               "feedbackVi": "里 cho biết người bạn ở bên trong, không phải đứng trước cửa."
+            },
+            {
+              "promptVi": "Theo đoạn đọc, nhà người kể ở phía trước hay phía sau trường?",
+              "answer": "在学校后边。",
+              "feedbackVi": "Mốc 学校 đứng trước từ chỉ vị trí 后边."
             }
           ]
         }
@@ -2967,7 +3017,7 @@
             "v-145",
             "v-82"
           ],
-          "noteVi": "坐车 là đi xe với tư cách hành khách; 开车 là tự lái xe. Đừng dùng 开车 khi chỉ ngồi trên taxi.",
+          "noteVi": "坐车 là đi xe như một hành khách, 开车 là lái xe. Trong 火车八点开, chủ ngữ là đoàn tàu nên 开 nghĩa là khởi hành.",
           "exampleRefs": [
             "ex-v20-1",
             "ex-v22-1",
@@ -3141,6 +3191,11 @@
               "promptVi": "Tôi đi taxi nhưng không lái. Chọn 坐 hay 开 trước 出租车?",
               "answer": "坐出租车。",
               "feedbackVi": "坐 diễn tả hành khách đi xe, còn 开 là điều khiển xe."
+            },
+            {
+              "promptVi": "Khởi hành lúc mấy giờ trong câu 火车上午八点开？",
+              "answer": "上午八点。",
+              "feedbackVi": "Đề hỏi giờ tàu chạy, không hỏi ai lái tàu."
             }
           ]
         }
@@ -3244,7 +3299,7 @@
             "v-285",
             "v-79"
           ],
-          "noteVi": "冷 và 热 mô tả cảm giác hoặc thời tiết. 件 là lượng từ cho áo và nhiều loại quần áo.",
+          "noteVi": "冷 và 热 dùng để tả thời tiết. 件 là lượng từ trong 一件衣服; không dùng 件 cho mọi loại quần áo.",
           "exampleRefs": [
             "v-255-ex1",
             "v-23-ex1",
@@ -3310,7 +3365,7 @@
             "gh-1-youdianr",
             "gh-1-zhen"
           ],
-          "explanationVi": "有点儿 thường báo một điều không như mong muốn. 很 nối chủ ngữ với tính từ trong câu nhận xét trung tính.",
+          "explanationVi": "有点儿 thường diễn tả mức độ nhẹ mà người nói không mong muốn. 很 trước tính từ không phải lúc nào cũng nhấn mạnh nghĩa “rất”.",
           "example": {
             "zh": "今天有点儿冷。",
             "vi": "Hôm nay trời hơi lạnh."
@@ -3425,6 +3480,11 @@
               "promptVi": "Điền lượng từ: 这___衣服很好看。",
               "answer": "件",
               "feedbackVi": "件 đi với 衣服 khi đếm hoặc chỉ một chiếc."
+            },
+            {
+              "promptVi": "Bạn thấy hơi lạnh. Nói lý do trước rồi nói mình chọn chiếc áo này.",
+              "answer": "今天有点儿冷，我穿这件衣服。",
+              "feedbackVi": "有点儿冷 giải thích vì sao bạn muốn mặc áo."
             }
           ]
         }
@@ -3526,7 +3586,7 @@
             "v-101",
             "v-37"
           ],
-          "noteVi": "喂 dùng khi bắt máy. 正在 nhấn mạnh việc đang diễn ra chứ không kể lịch sinh hoạt thường ngày.",
+          "noteVi": "Trong 在北京学汉语, 北京 là nơi học. Trong 在看书, sau 在 là hành động đang diễn ra. 喂 là tiếng bắt máy.",
           "exampleRefs": [
             "v-232-ex-1",
             "v-286-ex-1",
@@ -3699,6 +3759,11 @@
               "promptVi": "Theo đoạn đọc, người đang nấu cơm là ai?",
               "answer": "姐姐正在做饭。",
               "feedbackVi": "Đừng nhầm với 妈妈: mẹ đang xem tivi."
+            },
+            {
+              "promptVi": "Khi có điện thoại, đáp “A lô, mình đang đọc sách”.",
+              "answer": "喂，我在看书。",
+              "feedbackVi": "我正在看书 cũng được. Đừng thêm tên địa điểm nếu không cần."
             }
           ]
         }
@@ -3793,7 +3858,7 @@
             "v-143",
             "v-154"
           ],
-          "noteVi": "吧 ở cuối câu làm lời rủ nhẹ nhàng hơn. 没时间 là không có thời gian, khác 不想去 là không muốn đi.",
+          "noteVi": "吧 làm lời rủ nhẹ hơn. 没时间 nghĩa là không rảnh, không đồng nghĩa với 不想去 là không muốn đi.",
           "exampleRefs": [
             "v-38-ex-1",
             "v-39-ex-1",
@@ -3958,6 +4023,11 @@
               "promptVi": "Bạn bận buổi sáng. Đề nghị dời lịch sang buổi chiều bằng một câu ngắn.",
               "answer": "下午可以吗？",
               "feedbackVi": "Đưa thời gian muốn đổi lên trước 可以吗."
+            },
+            {
+              "promptVi": "Hai bạn đã hẹn ba giờ chiều. Nói câu chốt giờ gặp.",
+              "answer": "下午三点见。",
+              "feedbackVi": "Đặt thời điểm trước 见."
             }
           ]
         }
@@ -4037,7 +4107,7 @@
             "v-135",
             "v-259"
           ],
-          "noteVi": "请坐 là lời mời ngồi. 一只猫 nói một con mèo; 桌子上 có nghĩa là trên bàn.",
+          "noteVi": "请坐 là lời mời ngồi. 一只猫 đọc là yì zhī māo; 只 ở đây là lượng từ, không đọc zhǐ như trong nghĩa “chỉ”.",
           "exampleRefs": [
             "v-52-ex-1",
             "v-294-ex-1",
@@ -4188,6 +4258,11 @@
               "promptVi": "Dựa vào đoạn đọc, trả lời 桌子上有什么？",
               "answer": "桌子上有两本书。",
               "feedbackVi": "Câu hỏi nhắm tới trên bàn, không phải toàn bộ căn phòng."
+            },
+            {
+              "promptVi": "Sau khi bạn vào nhà, mời bạn ấy ngồi rồi mời uống nước.",
+              "answer": "请坐！喝水吗？",
+              "feedbackVi": "请坐 mời ngồi; thêm 吗 để hỏi bạn có muốn uống nước không."
             }
           ]
         }

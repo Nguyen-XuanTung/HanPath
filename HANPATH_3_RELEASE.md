@@ -4,7 +4,11 @@ Chỉ phát triển trên feature/hanpath-3.0. Điểm khôi phục mã nguồn:
 
 ## Trạng thái release gate
 
-Build, bộ kiểm tra dữ liệu, 150/150 kiểm thử đơn vị và tích hợp, 33/33 E2E đã đạt ở Wave 10. Preview frontend tại http://127.0.0.1:43194/ đã trả HTTP 200 khớp bản dist được thử. Không có thay đổi production. Chờ chủ dự án duyệt; xem phần giới hạn trong HANPATH_3_ACCEPTANCE.md. Không lấy phiên bản Cloudflare lịch sử làm bằng chứng live.
+Wave 24: build index-CuhpC621.js; 213/213 kiểm thử đơn vị và tích hợp, 37/37 E2E. Preview đúng dist tại http://127.0.0.1:43194/ trên máy Windows. Có thể khởi động lại bằng lệnh node ở dưới nếu dist đã tồn tại. [Phiếu nghiệm thu](HANPATH_3_ACCEPTANCE.md) ghi rõ phần chưa được chứng nhận trên thiết bị thật và với nguồn phim ngoài.
+
+Điểm khôi phục ban đầu 2bd19bb; checkpoint phát triển trước đó 16f9b8a. Chưa ghi nhận hash mới cho lần bàn giao này. Wave 16 đối chiếu nội dung của 3.231 SVG đã được theo dõi với index khi đó: không có chênh lệch nội dung. Số 2.287 từng ghi ở đợt xử lý xuống dòng không phải số tệp thay đổi hiện tại. Đối chiếu lại Git diff ở checkpoint cuối, bao gồm đường dẫn mới.
+
+Không phát hành staging hoặc production. Dừng trước merge, push main hay deploy để chủ dự án duyệt.
 
 ## Xem bản thử trên máy
 

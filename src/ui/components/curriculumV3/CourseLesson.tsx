@@ -12,7 +12,8 @@ import { PicturePractice, VocabularyVisual } from "@ui/components/visualLearning
 import { AudioButton } from "@ui/components/Primitives";
 import { useAppState } from "@ui/context/AppStateContext";
 
-const button="min-h-11 rounded-md border border-[var(--border-subtle)] px-4 py-2 disabled:opacity-50";
+const touchControls="[&_button]:min-h-11 [&_button]:min-w-11 [&_button]:max-w-full [&_button]:whitespace-normal [&_button]:break-words [&_button:focus-visible]:outline [&_button:focus-visible]:outline-2 [&_button:focus-visible]:outline-offset-2";
+const button="min-w-11 min-h-11 rounded-md border border-[var(--border-subtle)] px-4 py-2 disabled:opacity-50";
 const clamp=(n:number,max:number)=>Number.isFinite(n)?Math.max(0,Math.min(Math.trunc(n),Math.max(0,max))):0;
 const val=(s:CurriculumV3Section,...keys:string[])=>keys.map(k=>s.content[k]).find((v):v is string=>typeof v==="string" && v.length>0);
 function ReorderExercise({pieces, order, onChange}:{
@@ -42,8 +43,8 @@ export function LegacyCourseLinks({id}:{id:string}) {
       const targets=new Set(ids); if(live)setLinks(index.lessons.filter(l=>targets.has(l.id)));
     }).catch(()=>{});return()=>{live=false;};},[id]);
   return links.length ? <aside className="mb-5 rounded-md border border-[var(--border-subtle)] p-4">
-    <details><summary className="cursor-pointer">Bài này thuộc giáo trình cũ. Xem phần tương ứng trong giáo trình mới</summary>
-      <ul>{links.map(l=><li key={l.id}><Link className="block py-2 underline" to={'/lessons/'+l.id}>{l.titleVi}</Link></li>)}</ul>
+    <details><summary className="min-h-11 cursor-pointer py-2.5">Bài này thuộc giáo trình cũ. Xem phần tương ứng trong giáo trình mới</summary>
+      <ul>{links.map(l=><li key={l.id}><Link className="flex min-h-11 items-center py-2 underline" to={'/lessons/'+l.id}>{l.titleVi}</Link></li>)}</ul>
     </details></aside>:null;
 }
 export function CourseLesson({id}:{id:string}) {
@@ -56,9 +57,9 @@ export function CourseLesson({id}:{id:string}) {
       if(active){setRecord(p);setData(lesson);}
     }).catch(()=>{if(active)setFailed(true);});return()=>{active=false;};
   },[id,retry]);
-  if(failed)return <p role="alert">Không tải được bài học. <button type="button" onClick={()=>setRetry(v=>v+1)}>Thử lại</button></p>;
+  if(failed)return <p role="alert">Không tải được bài học. <button type="button" className={button} onClick={()=>setRetry(v=>v+1)}>Thử lại</button></p>;
   if(data===undefined)return <p role="status">Đang mở bài…</p>;
-  if(!data)return <p>Không tìm thấy bài này. <Link to="/hsk-hub">Mở giáo trình</Link></p>;
+  if(!data)return <p>Không tìm thấy bài này. <Link className="inline-flex min-h-11 items-center underline" to="/hsk-hub">Mở giáo trình</Link></p>;
   return <Chapter key={data.id} lesson={data} initial={record}/>;
 }
 
@@ -112,10 +113,10 @@ function Chapter({lesson,initial}:{lesson:CurriculumV3Lesson;initial?:LessonProg
   const question=val(section,"promptVi","promptZh","questionZh","taskVi");
   const response=val(section,"modelAnswerZh","sampleAnswerZh","basicAnswerZh","shortAnswerZh","answerZh");
   const passages=section.lines.map((l,i)=>({...l,id:section.id+":"+i}));
-  return <main className="mx-auto max-w-3xl space-y-6 pb-12">
-    <Link className="text-sm underline" to={'/hsk/'+level}>Mục lục HSK {level}</Link>
+  return <section aria-labelledby="course-lesson-title" className="mx-auto max-w-3xl space-y-6 pb-12">
+    <Link className="inline-flex min-h-11 items-center text-sm underline" to={'/hsk/'+level}>Mục lục HSK {level}</Link>
     <header><p className="text-sm text-[var(--brand-jade)]">HSK {level} · Bài {lesson.ordinal}</p>
-      <h1 className="mt-1 text-3xl font-semibold">{lesson.titleVi}</h1><p lang="zh-Hans" className="my-1 text-xl">{lesson.titleZh}</p><p>{lesson.goalVi}</p></header>
+      <h1 id="course-lesson-title" className="mt-1 text-3xl font-semibold">{lesson.titleVi}</h1><p lang="zh-Hans" className="my-1 text-xl">{lesson.titleZh}</p><p>{lesson.goalVi}</p></header>
     <label className="block">Cách học <select className={button} value={mode} onChange={e=>void move(e.target.value==="quick"?0:step,session,word,[],e.target.value as typeof mode)}>
       <option value="full">Học đầy đủ</option><option value="quick">Học nhanh một nhóm từ</option><option value="review">Đọc tự do</option>
     </select></label>
@@ -127,26 +128,26 @@ function Chapter({lesson,initial}:{lesson:CurriculumV3Lesson;initial?:LessonProg
       {item?<section key={item.id} className="space-y-3">
         <VocabularyVisual level={level} vocabId={item.id}/>
         <h3 lang="zh-Hans" className="text-4xl">{item.simplified}</h3><p>{item.pinyinDisplay} · {item.posVi}</p><p className="text-lg">{item.viMeaning}</p>
-        <AudioButton textZh={item.simplified} label="Nghe từ"/>
-        {item.basicExample&&<blockquote className="border-l-2 border-[var(--brand-jade)] pl-3"><p lang="zh-Hans">{item.basicExample.zh}</p><p>{item.basicExample.pinyin}</p><p>{item.basicExample.vi}</p><AudioButton textZh={item.basicExample.zh} label="Nghe câu"/></blockquote>}
-        <details><summary>Ghi nhớ và cách dùng</summary>
+        <div className={touchControls}><AudioButton textZh={item.simplified} label="Nghe từ"/></div>
+        {item.basicExample&&<blockquote className="border-l-2 border-[var(--brand-jade)] pl-3"><p lang="zh-Hans">{item.basicExample.zh}</p><p>{item.basicExample.pinyin}</p><p>{item.basicExample.vi}</p><div className={touchControls}><AudioButton textZh={item.basicExample.zh} label="Nghe câu"/></div></blockquote>}
+        <details><summary className="min-h-11 cursor-pointer py-2.5">Ghi nhớ và cách dùng</summary>
           <WordComponents key={item.id} word={item.simplified}/>{item.compoundAnalysis&&<p>{item.compoundAnalysis.summaryVi}</p>}
           {item.memoryTipVi&&<p>Mẹo liên tưởng: {item.memoryTipVi}</p>}
           {!!item.collocations?.length&&<p>Cụm thường gặp: {item.collocations.join(" · ")}</p>}
           {item.commonMistake&&<p>Lưu ý: {item.commonMistake}</p>}
-          <Link className="underline" to={'/vocabulary?q='+encodeURIComponent(item.simplified)}>Mở từ điển</Link>
+          <Link className="inline-flex min-h-11 items-center underline" to={'/vocabulary?q='+encodeURIComponent(item.simplified)}>Mở từ điển</Link>
         </details><button type="button" className={button} onClick={()=>void saveWord(item)}>Lưu từ để ôn</button>
-      </section>:wordState==="loading"?<p>Đang mở từ vựng…</p>:<p role="alert">Chưa tải được từ vựng. <button onClick={()=>setWordTry(n=>n+1)}>Thử lại</button></p>}
+      </section>:wordState==="loading"?<p>Đang mở từ vựng…</p>:<p role="alert">Chưa tải được từ vựng. <button type="button" className={button} onClick={()=>setWordTry(n=>n+1)}>Thử lại</button></p>}
       <div className="flex flex-wrap gap-2"><button type="button" className={button} disabled={word===0} onClick={()=>void move(0,session,word-1)}>Từ trước</button>
         <button type="button" className={button} disabled={word===group.vocabIds.length-1} onClick={()=>void move(0,session,word+1)}>Từ tiếp</button></div>
-      {mode==="full"&&<details><summary>Luyện bằng hình ảnh</summary><PicturePractice level={level} vocabIds={group.vocabIds}/></details>}
+      {mode==="full"&&<details><summary className="min-h-11 cursor-pointer py-2.5">Luyện bằng hình ảnh</summary><div className={touchControls+" [&_button]:m-1 [&_button]:rounded-md [&_button]:border [&_button]:px-3"}><PicturePractice level={level} vocabIds={group.vocabIds}/></div></details>}
       {mode!=="review"&&<button type="button" className={button} disabled={!item||done.includes(group.id)} onClick={()=>void move(0,session,word,[group.id])}>{done.includes(group.id)?"Đã học nhóm từ này":"Tôi đã học nhóm từ này"}</button>}
     </>}
     {step===1&&<><p lang="zh-Hans" className="text-xl">{val(section,"pattern","patternZh")}</p><p>{val(section,"explanationVi")}</p>
-      {section.lines.map((l,i)=><blockquote key={i}><p lang="zh-Hans">{l.zh}</p><p>{l.vi}</p><AudioButton textZh={l.zh}/></blockquote>)}
-      <ChapterGrammar ids={lesson.grammarIds}/>{val(section,"commonMistakeVi")&&<p>Lỗi thường gặp: {val(section,"commonMistakeVi")}</p>}<Link className="underline" to={'/grammar?level='+level}>Đọc thêm ngữ pháp HSK {level}</Link></>}
+      {section.lines.map((l,i)=><blockquote key={i}><p lang="zh-Hans">{l.zh}</p><p>{l.vi}</p><div className={touchControls}><AudioButton textZh={l.zh}/></div></blockquote>)}
+      <ChapterGrammar ids={lesson.grammarIds}/>{val(section,"commonMistakeVi")&&<p>Lỗi thường gặp: {val(section,"commonMistakeVi")}</p>}<Link className="inline-flex min-h-11 items-center underline" to={'/grammar?level='+level}>Đọc thêm ngữ pháp HSK {level}</Link></>}
     {(step===2||step===3)&&<><InteractiveReader sourceId={section.id} sourceTitle={lesson.titleVi} level={level} passages={passages} includeListening={prefs.includeListening}/>
-      {question&&<p>{question}</p>}{response&&<details><summary>Xem một cách trả lời</summary><p lang="zh-Hans">{response}</p></details>}</>}
+      {question&&<p>{question}</p>}{response&&<details><summary className="min-h-11 cursor-pointer py-2.5">Xem một cách trả lời</summary><p lang="zh-Hans">{response}</p></details>}</>}
     {step===4&&section.exercises.map((ex,i)=>{
       const order=orders[i]??[];
       const ready=ex.pieces ? order.length===ex.pieces.length : !!attempts[i]?.trim();
@@ -163,5 +164,5 @@ function Chapter({lesson,initial}:{lesson:CurriculumV3Lesson;initial?:LessonProg
     })}
     {step>0&&mode!=="review"&&<button type="button" className={button} disabled={done.includes(section.id)||(step===4&&!section.exercises.every((_,i)=>revealed[i]))} onClick={()=>void move(step,session,word,[section.id])}>{done.includes(section.id)?"Đã học phần này":"Tôi đã học phần này"}</button>}
     </article><p role="status">{notice}</p>
-  </main>;
+  </section>;
 }

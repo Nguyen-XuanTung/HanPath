@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { activeCue, MAX_TRANSCRIPT_BYTES, parseTranscript, timeLabel } from "../../src/domain/cinema/transcript";
 import { cinemaSeries, episodeById, episodeHref } from "../../src/domain/cinema/catalog";
-import { studioChapters } from "../../src/domain/cinema/studio";
+import { studioChapters, studioSeasons } from "../../src/domain/cinema/studio";
 
 describe("Cinema transcript", () => {
   it("reads SRT commas, cue ids, BOM and multiline text", () => {
@@ -58,7 +58,10 @@ describe("Cinema sources", () => {
     expect(episode && episodeHref(episode)).toBe("https://www.youtube.com/watch?v=vhsG3GQSPCs");
   });
   it("keeps original illustrated chapters untimed and bilingual", () => {
-    expect(studioChapters).toHaveLength(3);
+    expect(studioSeasons.map(s => s.chapters.length)).toEqual([3, 3]);
+    expect(studioSeasons.flatMap(s => s.chapters)).toEqual(studioChapters);
+    expect(new Set(studioChapters.map(c => c.id)).size).toBe(6);
+    expect(new Set(studioChapters.flatMap(c => c.cues.map(q => q.zh))).size).toBe(30);
     for (const chapter of studioChapters) {
       expect(chapter.cues).toHaveLength(5);
       expect(chapter.cues.every(cue => cue.zh && cue.pinyin && cue.vi && cue.start === null && cue.end === null)).toBe(true);

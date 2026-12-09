@@ -953,17 +953,17 @@
             },
             {
               "speaker": "B",
-              "zh": "如果只看起薪，我会选销售；可维修岗位能跟老师傅学两年，这正合我的长处。",
-              "vi": "Nếu chỉ nhìn lương khởi điểm, mình sẽ chọn bán hàng; nhưng công việc sửa chữa cho mình hai năm học với thợ cả, đúng sở trường hơn."
+              "zh": "如果只看起薪，我会选销售；可我擅长跟客户沟通，还不会修机器。维修岗位能让我跟老师傅学两年，补上这门技能。",
+              "vi": "Nếu chỉ xét lương khởi điểm, mình sẽ chọn bán hàng. Mình giỏi giao tiếp với khách nhưng chưa biết sửa máy. Ở vị trí sửa chữa, mình được học với thợ lành nghề hai năm để bù kỹ năng còn thiếu."
             }
           ],
           "promptZh": "两份工作的待遇差不多，你怎么选？",
-          "modelAnswerZh": "如果只看起薪，我会选销售；可维修岗位能跟老师傅学两年，这正合我的长处。",
-          "modelAnswerVi": "Nếu chỉ nhìn lương khởi điểm, mình sẽ chọn bán hàng; nhưng công việc sửa chữa cho mình hai năm học với thợ cả, đúng sở trường hơn.",
+          "modelAnswerZh": "如果只看起薪，我会选销售；可我擅长跟客户沟通，还不会修机器。维修岗位能让我跟老师傅学两年，补上这门技能。",
+          "modelAnswerVi": "Nếu chỉ xét lương khởi điểm, mình sẽ chọn bán hàng. Mình giỏi giao tiếp với khách nhưng chưa biết sửa máy. Ở vị trí sửa chữa, mình được học với thợ lành nghề hai năm để bù kỹ năng còn thiếu.",
           "extendedListeningRef": "c-5-27-dlg-1",
           "followupQuestionZh": "两份工作差在哪里？",
           "simpleAnswerZh": "一份重视收入，另一份提供培训。",
-          "expandedAnswerZh": "如果只看起薪，我会选销售；可维修岗位能跟老师傅学两年，这正合我的长处。"
+          "expandedAnswerZh": "如果只看起薪，我会选销售；可我擅长跟客户沟通，还不会修机器。维修岗位能让我跟老师傅学两年，补上这门技能。"
         },
         {
           "kind": "readingListening",
@@ -2306,21 +2306,21 @@
           "dialogue": [
             {
               "speaker": "A",
-              "zh": "你是不是觉得我根本没准备？"
+              "zh": "我说报告第二页不够清楚。你听懂我的意思了吗？"
             },
             {
               "speaker": "B",
-              "zh": "我先确认一下：你是说我举的例子太少，不是说我的结论一定错，对吗？",
-              "vi": "Cho mình hỏi lại: ý bạn là mình đưa quá ít ví dụ chứ không phải kết luận của mình chắc chắn sai, đúng không?"
+              "zh": "我先确认一下：你不是说我没准备，而是觉得这个词在两行里意思不同，对吗？",
+              "vi": "Cho mình hỏi lại: ý bạn không phải là mình thiếu chuẩn bị, mà là cùng một từ ở hai dòng lại mang hai nghĩa, đúng không?"
             }
           ],
-          "promptZh": "你是不是觉得我根本没准备？",
-          "modelAnswerZh": "我先确认一下：你是说我举的例子太少，不是说我的结论一定错，对吗？",
-          "modelAnswerVi": "Cho mình hỏi lại: ý bạn là mình đưa quá ít ví dụ chứ không phải kết luận của mình chắc chắn sai, đúng không?",
+          "promptZh": "我说报告第二页不够清楚。你听懂我的意思了吗？",
+          "modelAnswerZh": "我先确认一下：你不是说我没准备，而是觉得这个词在两行里意思不同，对吗？",
+          "modelAnswerVi": "Cho mình hỏi lại: ý bạn không phải là mình thiếu chuẩn bị, mà là cùng một từ ở hai dòng lại mang hai nghĩa, đúng không?",
           "extendedListeningRef": "dlg-1",
           "followupQuestionZh": "对方希望你改什么？",
-          "simpleAnswerZh": "他希望我把数字的来源说清楚。",
-          "expandedAnswerZh": "我先确认一下：你是说我举的例子太少，不是说我的结论一定错，对吗？"
+          "simpleAnswerZh": "同事希望我把这个词在两处的意思说清楚。",
+          "expandedAnswerZh": "我先确认一下：你不是说我没准备，而是觉得这个词在两行里意思不同，对吗？"
         },
         {
           "kind": "readingListening",
@@ -3298,7 +3298,7 @@
             "syl-g-5-348"
           ],
           "exampleVi": "Nhiều lượt chia sẻ chỉ cho thấy tin lan rộng, không chứng minh nội dung đã được xác minh.",
-          "commonMistakeVi": "Đừng dùng 说明 ngay sau 不能 rồi lặp lại dấu hiệu ở vế trước; vế sau cần là kết luận chưa đủ căn cứ."
+          "commonMistakeVi": "不能说明 không phủ nhận rằng tin lan rộng. Nó chỉ bác bỏ suy luận rằng một tin được chia sẻ nhiều thì hẳn đã được kiểm chứng."
         },
         {
           "kind": "speaking",
@@ -3801,17 +3801,17 @@
             },
             {
               "speaker": "B",
-              "zh": "先说谁需要预约，再说预约的时间。楼里有几层不是这次通知的重点。",
-              "vi": "Hãy nói ai cần đặt lịch trước, rồi nêu thời gian đặt. Tòa nhà mấy tầng không phải trọng tâm lần này."
+              "zh": "先告诉初诊的人去哪儿：先在一楼登记，再到二楼挂号。复诊的人带原来的卡就行，不用重新登记。",
+              "vi": "Người khám lần đầu cần biết đi đâu: tới tầng một đăng ký hồ sơ rồi lên tầng hai đăng ký khám. Người tái khám mang thẻ cũ, không cần khai lại hồ sơ."
             }
           ],
           "promptZh": "通知这么长，第一次来的家长最需要知道什么？",
-          "modelAnswerZh": "先说谁需要预约，再说预约的时间。楼里有几层不是这次通知的重点。",
-          "modelAnswerVi": "Hãy nói ai cần đặt lịch trước, rồi nêu thời gian đặt. Tòa nhà mấy tầng không phải trọng tâm lần này.",
+          "modelAnswerZh": "先告诉初诊的人去哪儿：先在一楼登记，再到二楼挂号。复诊的人带原来的卡就行，不用重新登记。",
+          "modelAnswerVi": "Người khám lần đầu cần biết đi đâu: tới tầng một đăng ký hồ sơ rồi lên tầng hai đăng ký khám. Người tái khám mang thẻ cũ, không cần khai lại hồ sơ.",
           "extendedListeningRef": "c-5-15-dlg-1",
           "followupQuestionZh": "初诊的人先去哪儿？",
           "simpleAnswerZh": "先去一楼登记。",
-          "expandedAnswerZh": "先说谁需要预约，再说预约的时间。楼里有几层不是这次通知的重点。"
+          "expandedAnswerZh": "先告诉初诊的人去哪儿：先在一楼登记，再到二楼挂号。复诊的人带原来的卡就行，不用重新登记。"
         },
         {
           "kind": "readingListening",
@@ -4399,12 +4399,12 @@
             {
               "speaker": "B",
               "zh": "便宜的是每斤的价格。如果我只吃得完半袋，花的钱反而更多。",
-              "vi": "Rẻ hơn là giá mỗi cân. Nếu mình chỉ ăn hết nửa túi thì số tiền bỏ ra thực ra lại nhiều hơn."
+              "vi": "Rẻ hơn là giá mỗi nửa ký. Nếu mình chỉ ăn hết nửa túi thì số tiền bỏ ra thực ra lại nhiều hơn."
             }
           ],
           "promptZh": "一大袋比两小袋便宜，你为什么还买小袋？",
           "modelAnswerZh": "便宜的是每斤的价格。如果我只吃得完半袋，花的钱反而更多。",
-          "modelAnswerVi": "Rẻ hơn là giá mỗi cân. Nếu mình chỉ ăn hết nửa túi thì số tiền bỏ ra thực ra lại nhiều hơn.",
+          "modelAnswerVi": "Rẻ hơn là giá mỗi nửa ký. Nếu mình chỉ ăn hết nửa túi thì số tiền bỏ ra thực ra lại nhiều hơn.",
           "extendedListeningRef": "c-5-08-dlg-1",
           "followupQuestionZh": "你为什么选小袋？",
           "simpleAnswerZh": "因为我这个月很少在家做饭。",
@@ -4420,7 +4420,7 @@
           ],
           "titleZh": "厨房里的账",
           "textZh": "超市的大包装写着“每斤便宜两元”。阿春算出自己一个月只做三次饭，大袋打开后未必吃得完。她拿起小袋，又看了看保质期。她并不反对买大包装，只是把“买了多少”换成“真正用了多少”来比较。\n\n一位富有经验的店员告诉阿春：“家里人多，买大包装当然合理。可冰箱已经满了，再便宜也是负担。”阿春笑了：“我家并不富，买生活必需品更得算实际能用掉多少。”",
-          "translationVi": "Bao lớn ở siêu thị ghi “mỗi cân rẻ hơn hai tệ”. A Xuân tính mình chỉ nấu ăn ba lần một tháng, mở bao lớn chưa chắc dùng hết. Cô cầm bao nhỏ lên rồi xem hạn dùng. Cô không phản đối bao lớn mà đổi cách so: không phải “đã mua bao nhiêu” mà là “thực sự dùng bao nhiêu”.\n\nMột nhân viên bán hàng giàu kinh nghiệm nói với A Xuân: “Nhà đông người thì mua gói lớn là hợp lý. Nhưng nếu tủ lạnh đã đầy thì có rẻ nữa cũng thành gánh nặng.” Cô cười: “Nhà tôi chẳng giàu, mua nhu yếu phẩm lại càng phải tính xem thực sự dùng hết được bao nhiêu.”",
+          "translationVi": "Bao lớn ở siêu thị ghi “mỗi nửa ký rẻ hơn hai tệ”. A Xuân tính mình chỉ nấu ăn ba lần một tháng, mở bao lớn chưa chắc dùng hết. Cô cầm bao nhỏ lên rồi xem hạn dùng. Cô không phản đối bao lớn mà đổi cách so: không phải “đã mua bao nhiêu” mà là “thực sự dùng bao nhiêu”.\n\nMột nhân viên bán hàng giàu kinh nghiệm nói với A Xuân: “Nhà đông người thì mua gói lớn là hợp lý. Nhưng nếu tủ lạnh đã đầy thì có rẻ nữa cũng thành gánh nặng.” Cô cười: “Nhà tôi chẳng giàu, mua nhu yếu phẩm lại càng phải tính xem thực sự dùng hết được bao nhiêu.”",
           "ttsTextZh": "超市的大包装写着“每斤便宜两元”。阿春算出自己一个月只做三次饭，大袋打开后未必吃得完。她拿起小袋，又看了看保质期。她并不反对买大包装，只是把“买了多少”换成“真正用了多少”来比较。\n\n一位富有经验的店员告诉阿春：“家里人多，买大包装当然合理。可冰箱已经满了，再便宜也是负担。”阿春笑了：“我家并不富，买生活必需品更得算实际能用掉多少。”",
           "promptZh": "她拒绝大包装的理由是质量差吗？"
         },
@@ -5757,7 +5757,7 @@
               "collocation": {
                 "zh": "镇馆之宝",
                 "pinyin": "zhènguǎn zhī bǎo",
-                "vi": "bảo vật trấn giữ bảo tàng"
+                "vi": "báu vật tiêu biểu nhất của bảo tàng"
               }
             },
             {
@@ -6267,17 +6267,17 @@
             },
             {
               "speaker": "B",
-              "zh": "前面写他回头看了孩子两次，我觉得他是故意把伞留给孩子的。",
-              "vi": "Đoạn trước nói anh ngoái lại nhìn đứa trẻ hai lần. Mình nghĩ anh cố ý để ô lại cho em."
+              "zh": "我觉得是故意的。老人本来可以拿伞，却把伞挂了回去。孩子喊他时，他只指了指画纸。",
+              "vi": "Mình nghĩ ông cố ý. Ông có thể lấy ô nhưng lại treo nó về chỗ cũ. Khi em bé gọi, ông chỉ tay về phía xấp giấy vẽ."
             }
           ],
           "promptZh": "他把伞留下，是因为忘了，还是故意的？",
-          "modelAnswerZh": "前面写他回头看了孩子两次，我觉得他是故意把伞留给孩子的。",
-          "modelAnswerVi": "Đoạn trước nói anh ngoái lại nhìn đứa trẻ hai lần. Mình nghĩ anh cố ý để ô lại cho em.",
+          "modelAnswerZh": "我觉得是故意的。老人本来可以拿伞，却把伞挂了回去。孩子喊他时，他只指了指画纸。",
+          "modelAnswerVi": "Mình nghĩ ông cố ý. Ông có thể lấy ô nhưng lại treo nó về chỗ cũ. Khi em bé gọi, ông chỉ tay về phía xấp giấy vẽ.",
           "extendedListeningRef": "dlg-1",
           "followupQuestionZh": "你觉得老人为什么把伞挂回去？",
           "simpleAnswerZh": "他想让孩子用伞护住画。",
-          "expandedAnswerZh": "前面写他回头看了孩子两次，我觉得他是故意把伞留给孩子的。"
+          "expandedAnswerZh": "我觉得是故意的。老人本来可以拿伞，却把伞挂了回去。孩子喊他时，他只指了指画纸。"
         },
         {
           "kind": "readingListening",
@@ -7233,9 +7233,9 @@
             "lis-5-69-1"
           ],
           "titleZh": "窗口前的队伍",
-          "textZh": "服务站试着把填表的地方移到窗口外。三个上午的记录显示，等候时间缩短了，但记录里没有周末的数据。汇报时，小易没有说“问题已经解决”，而是建议周末再试两天，并问工作人员是否增加了负担。\n\n一位听众问：“三个上午都快了，证据还不够充分吗？”小易答：“这些记录的确表明上午的队伍短了，我想保留这个做法。但毕竟没测过周末，不知道带孩子来办事的人会不会在填表处排起另一条队。”",
-          "translationVi": "Điểm dịch vụ thử chuyển chỗ điền mẫu ra ngoài quầy. Ghi chép ba buổi sáng cho thấy thời gian chờ đã giảm, nhưng không có số liệu cuối tuần. Khi báo cáo, Tiểu Dịch không nói “đã giải quyết xong” mà đề nghị thử thêm hai ngày cuối tuần và hỏi nhân viên có vất vả hơn không.\n\nMột người nghe hỏi: “Cả ba buổi sáng đều nhanh hơn, bằng chứng còn chưa đủ sao?” Tiểu Dịch đáp: “Số liệu quả thực cho thấy hàng đợi buổi sáng ngắn lại, tôi muốn giữ cách này. Nhưng suy cho cùng ta chưa đo cuối tuần, chưa biết người đưa con đi làm thủ tục có phải xếp một hàng khác ở chỗ điền phiếu không.”",
-          "ttsTextZh": "服务站试着把填表的地方移到窗口外。三个上午的记录显示，等候时间缩短了，但记录里没有周末的数据。汇报时，小易没有说“问题已经解决”，而是建议周末再试两天，并问工作人员是否增加了负担。\n\n一位听众问：“三个上午都快了，证据还不够充分吗？”小易答：“这些记录的确表明上午的队伍短了，我想保留这个做法。但毕竟没测过周末，不知道带孩子来办事的人会不会在填表处排起另一条队。”",
+          "textZh": "服务站试着把填表的地方移到窗口外。三个上午的记录显示，等候时间缩短了，但记录里没有周末的数据。汇报时，小易没有说“问题已经解决”，而是建议周末再试两天，并问工作人员是否增加了负担。\n\n一位听众问：“三个上午都快了，证据还不够充分吗？”小易答：“这些记录的确表明这三个上午的等候时间缩短了，我想保留这个做法。但毕竟没测过周末，不知道带孩子来办事的人会不会在填表处排起另一条队。”",
+          "translationVi": "Điểm dịch vụ thử chuyển chỗ điền mẫu ra ngoài quầy. Ghi chép ba buổi sáng cho thấy thời gian chờ đã giảm, nhưng không có số liệu cuối tuần. Khi báo cáo, Tiểu Dịch không nói “đã giải quyết xong” mà đề nghị thử thêm hai ngày cuối tuần và hỏi nhân viên có vất vả hơn không.\n\nMột người nghe hỏi: “Cả ba buổi sáng đều nhanh hơn, bằng chứng còn chưa đủ sao?” Tiểu Dịch đáp: “Số liệu quả thực cho thấy thời gian chờ trong ba buổi sáng đó đã giảm, tôi muốn giữ cách này. Nhưng suy cho cùng ta chưa đo cuối tuần, chưa biết người đưa con đi làm thủ tục có phải xếp một hàng khác ở chỗ điền phiếu không.”",
+          "ttsTextZh": "服务站试着把填表的地方移到窗口外。三个上午的记录显示，等候时间缩短了，但记录里没有周末的数据。汇报时，小易没有说“问题已经解决”，而是建议周末再试两天，并问工作人员是否增加了负担。\n\n一位听众问：“三个上午都快了，证据还不够充分吗？”小易答：“这些记录的确表明这三个上午的等候时间缩短了，我想保留这个做法。但毕竟没测过周末，不知道带孩子来办事的人会不会在填表处排起另一条队。”",
           "promptZh": "用一句话复述小易的结论，不能把建议说成定论。"
         },
         {
@@ -7262,7 +7262,7 @@
             },
             {
               "promptZh": "怎样既承认改动有效，又不把结论说得过满？",
-              "answerZh": "记录表明这三个上午的队伍缩短了。要判断周末是否也有效，还得在同样的时段再测。",
+              "answerZh": "记录表明这三个上午的等候时间缩短了。要判断周末是否也有效，还得在同样的时段再测。",
               "feedbackVi": "Giữ phạm vi kết luận đúng với thời gian đã đo; không đánh đồng thiếu dữ liệu với thất bại."
             }
           ]

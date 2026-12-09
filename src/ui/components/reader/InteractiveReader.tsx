@@ -10,6 +10,7 @@ import "./reader.css";
 const EMPTY_GLOSSARY: ReaderGloss[] = [];
 const EMPTY_LEXICON: ReaderLexicon = new Map();
 export interface InteractiveReaderProps {
+  studioReview?: "original-studio";
   sourceId: string;
   sourceTitle: string;
   cinemaPosition?: {episodeId:string;seconds:number};
@@ -28,7 +29,7 @@ export function InteractiveReader(props: InteractiveReaderProps) {
   return <ReaderDocument key={props.sourceId} {...props} />;
 }
 
-function ReaderDocument({sourceId,sourceTitle,cinemaPosition,level,passages,glossary=EMPTY_GLOSSARY,showPinyin,showVi,includeListening=true,onLookupChange}:InteractiveReaderProps) {
+function ReaderDocument({sourceId,sourceTitle,cinemaPosition,studioReview,level,passages,glossary=EMPTY_GLOSSARY,showPinyin,showVi,includeListening=true,onLookupChange}:InteractiveReaderProps) {
   const [lexicon,setLexicon] = useState<ReaderLexicon>(EMPTY_LEXICON);
   const [dictStatus,setDictStatus] = useState<"loading"|"ready"|"error">("loading");
   const [retry,setRetry] = useState(0);
@@ -152,7 +153,7 @@ function ReaderDocument({sourceId,sourceTitle,cinemaPosition,level,passages,glos
     if(!chosen||!answer||busy)return;
     setBusy(true);setSaveStatus("saving");
     try {
-      await saveReadingEncounter({sourceId,sourceTitle,cinemaPosition,level,includeListening,passage:chosen.p,text:chosen.text,sense,meaning:sense?.vi??answer.context?.vi,pinyin:sense?.pinyin??answer.context?.pinyin});
+      await saveReadingEncounter({sourceId,sourceTitle,cinemaPosition,level,includeListening,passage:chosen.p,text:chosen.text,sense,reviewEvidence: !sense && studioReview === "original-studio" && chosen.text === chosen.p.zh && chosen.p.vi && answer.context?.vi === chosen.p.vi ? "passage" : !sense && (target || /^hp3-h[1-6]-\d{2}-(speaking|readingListening)$/.test(sourceId)) && answer.context ? (chosen.text === chosen.p.zh && chosen.p.vi ? "passage" : "glossary") : undefined,meaning:sense?.vi??answer.context?.vi??answer.phrase?.vi,pinyin:sense?.pinyin??answer.context?.pinyin??answer.phrase?.pinyin});
       setSaveStatus("saved");
     } catch {setSaveStatus("error");} finally {setBusy(false);}
   }
@@ -186,10 +187,10 @@ function ReaderDocument({sourceId,sourceTitle,cinemaPosition,level,passages,glos
     </article>)}
     <dialog ref={panel} className="hp-reader-dialog" aria-label="Tra từ trong bài" onCancel={()=>setChosen(null)} onClose={()=>setChosen(null)}>
       {chosen&&answer&&<div><div className="hp-reader-head"><strong lang="zh-Hans">{chosen.text}</strong><button type="button" autoFocus onClick={()=>setChosen(null)}>Đóng</button></div>
-        {answer.context && <p><b>Nghĩa trong bài:</b> {answer.context.vi}</p>}
+        {answer.phrase && <p><b>{answer.phrase.label}:</b> {answer.phrase.pattern && <span lang="zh-Hans">{answer.phrase.pattern}: </span>}{answer.phrase.vi}{answer.phrase.pinyin && <small> · {answer.phrase.pinyin}</small>}</p>}{answer.context && <p><b>Nghĩa trong bài:</b> {answer.context.vi}</p>}
         {answer.context?.pinyin&&<p>{answer.context.pinyin}</p>}
         {answer.senses.length>0&&<fieldset><legend>Nghĩa từ điển</legend>{answer.senses.map(v=><label key={v.id} className="hp-reader-sense"><input type="radio" name="reader-sense" checked={sense?.id===v.id} onChange={()=>{setSenseId(v.id);setSaveStatus("idle");}}/> <span>{v.pinyin} · {v.vi} (HSK {v.level})</span></label>)}</fieldset>}
-        {!answer.context&&!answer.senses.length&&<p>{dictStatus==="loading"?"Đang tải từ điển.":"Chưa có nghĩa đã kiểm chứng cho lựa chọn này. Bạn có thể lưu nguyên văn và câu gốc."}</p>}
+        {!answer.context&&!answer.phrase&&!answer.senses.length&&<p>{dictStatus==="loading"?"Đang tải từ điển.":"Chưa có nghĩa đã kiểm chứng cho lựa chọn này. Bạn có thể lưu nguyên văn và câu gốc."}</p>}
         <p className="hp-reader-source" lang="zh-Hans">{chosen.p.zh}</p>{hasMandarin&&<AudioButton textZh={chosen.text} label="Nghe lựa chọn" />}
         <button type="button" className="hp-reader-save" disabled={busy || saveStatus==="saved" || (answer.senses.length>1&&!sense)} onClick={()=>void save()}>{saveStatus==="saved"?"Đã lưu":saveStatus==="saving"?"Đang lưu":"Lưu vào sổ tay"}</button>
         {answer.senses.length>1&&!sense&&<p>Chọn nghĩa bạn gặp trong câu trước khi lưu.</p>}

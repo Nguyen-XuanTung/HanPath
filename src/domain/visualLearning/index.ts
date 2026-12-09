@@ -1,7 +1,21 @@
+import { hsk1GapScenes } from './hsk1GapScenes';
+import { hsk2GapScenes } from './hsk2GapScenes';
+import { hsk1ContextScenes } from './hsk1ContextScenes';
+import { hsk2ContextEven } from './hsk2ContextEven';
+import { hsk2ContextOdd } from './hsk2ContextOdd';
+import { hsk1ScenesEven } from './hsk1ScenesEven';
+import { hsk1ScenesOdd } from './hsk1ScenesOdd';
+import { hsk2Scenes } from './hsk2Scenes';
+import { upperScenes } from './upperScenes';
+import { hsk1Expansion } from './hsk1Expansion';
+import { hsk2Expansion } from './hsk2Expansion';
+import { beginnerSupplement } from './beginnerSupplement';
+import { beginnerCoverageVisuals } from './beginnerCoverage';
+import { upperCoverage } from './upperCoverage';
 import { beginnerDiagrams } from './beginnerDiagrams';
 import { conceptDiagrams } from './conceptDiagrams';
 import { photos } from './photos';
-export interface VisualWord { id:string; zh:string; pinyin:string; vi:string; level:number; path:string; topic:string; sourceUrl?:string; author?:string; license?:string; note?:string; attribution?:string }
+export interface VisualWord { id:string; zh:string; pinyin:string; vi:string; level:number; path:string; topic:string; captionRequired?:boolean; assetPath?:string; sourceUrl?:string; author?:string; license?:string; note?:string; attribution?:string }
 // Original line drawings in a 64 x 64 viewport. No third-party drawing data.
 const lines: [string,string,string,string,number,string,string][]=[
 ['v-308','本子','běnzi','quyển vở',2,'Góc học','M15 8 H50 V55 H15 Z M21 8 V55 M27 22 H43 M27 30 H43 M12 15 H18 M12 24 H18 M12 33 H18 M12 42 H18'],
@@ -24,5 +38,16 @@ const lines: [string,string,string,string,number,string,string][]=[
 ['v-849','太阳','tàiyáng','mặt trời',3,'Ngoài trời','M18 32 A14 14 0 1 0 46 32 A14 14 0 1 0 18 32 M32 4 V12 M32 52 V60 M4 32 H12 M52 32 H60 M12 12 L18 18 M46 46 L52 52 M12 52 L18 46 M46 18 L52 12']
 ];
 export const visuals:VisualWord[]=lines.map(([id,zh,pinyin,vi,level,topic,path])=>({id,zh,pinyin,vi,level,topic,path})).concat(conceptDiagrams, beginnerDiagrams);
-export async function loadVisualLevel(level:number){return [...visuals,...photos].filter(w=>w.level===level)}
+// These scenes were accepted only with their teaching captions, not as standalone quiz prompts.
+const approvedGapIds = new Set([
+  11,14,31,47,53,59,66,71,73,74,75,82,85,87,89,91,96,103,120,121,123,131,135,147,149,155,165,166,179,185,199,207,211,219,220,225,231,237,239,241,249,261,287,289,299,
+  1,3,27,45,51,63,69,79,105,133,142,143,152,153,154,156,158,163,187,215,233,235,247,265,293,
+  304,342,398,404,410,412,436,
+  302,306,312,328,336,340,382,388,394,406,414,418,422,428,432,440,452,456,462,474,488,494,496,
+].map(id => 'v-' + id));
+const approvedGapScenes = [...hsk1GapScenes, ...hsk2GapScenes]
+  .filter(w => approvedGapIds.has(w.id))
+  .map(w => ({ ...w, captionRequired: true }));
+export const visualCatalog: readonly VisualWord[] = [...visuals, ...photos, ...beginnerCoverageVisuals, ...beginnerSupplement, ...upperCoverage, ...hsk1Expansion, ...hsk2Expansion, ...hsk1ScenesEven, ...hsk1ScenesOdd, ...hsk2Scenes, ...upperScenes, ...hsk1ContextScenes, ...hsk2ContextEven, ...hsk2ContextOdd, ...approvedGapScenes];
+export async function loadVisualLevel(level:number){return visualCatalog.filter(w=>w.level===level)}
 export function choicesFor(word:VisualWord,pool:VisualWord[]){const unique=[word,...pool.filter(w=>w.id!==word.id)].filter((w,i,a)=>a.findIndex(x=>x.zh===w.zh)===i).slice(0,3);const n=Number(word.id.slice(2))%unique.length;return [...unique.slice(n),...unique.slice(0,n)]}

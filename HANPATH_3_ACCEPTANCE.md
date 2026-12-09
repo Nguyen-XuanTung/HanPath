@@ -1,32 +1,24 @@
-# Nghiệm thu kỹ thuật HanPath 3.0
+# Nghiệm thu HanPath 3.0: bản Wave 24
 
-Wave 10 đã kiểm thử bản build dùng cho preview. Kết quả kỹ thuật đạt; còn các điều kiện nghiệm thu nội dung và thiết bị. Production chưa thay đổi. Chưa được phép merge hoặc deploy.
+Bản frontend đã qua kiểm thử kỹ thuật. Chưa phát hành staging hay production. Các giới hạn về phim, thiết bị và học liệu dưới đây không được coi là đã đạt.
 
-| Kiểm tra cuối | Kết quả |
+| Kiểm tra trên Windows | Kết quả |
 | --- | --- |
-| Build và dữ liệu | npm run build, npm run validate:all và bộ kiểm tra nghiêm ngặt chương trình 3.0 đều trả mã 0 |
-| Đơn vị và tích hợp | 150/150 trong 45 tệp, 15,53 giây |
-| E2E trên trình duyệt | 33/33, không bỏ qua, 2,8 phút |
-| Tài nguyên và ngoại tuyến | 3.815/3.815 tài nguyên đạt; đối chiếu SHA thành công cho 150/150 URL ngoại tuyến với dist |
-| Chương trình | 95 chương, 5.400 từ, 1.940 chữ, 571 mục ngữ pháp học liệu; ánh xạ đủ 595 mã cũ |
-| Hình đã duyệt | 50 hình, HSK 1 đến 6 lần lượt 16/16/6/4/4/4; không đại diện cho toàn bộ vốn từ |
-| Preview | http://127.0.0.1:43194/ trả HTTP 200, nội dung khớp dist đã thử. Địa chỉ cục bộ, chỉ dùng khi tiến trình còn chạy |
+| Build, validate:all, typecheck, kiểm tra nghiêm ngặt chương trình | Mã thoát 0; tệp chính index-CuhpC621.js |
+| Đơn vị và tích hợp | 213/213 trong 58 tệp, 20,63 giây |
+| E2E trình duyệt | 37/37 trong 3,2 phút |
+| Tài nguyên | Đối chiếu SHA cho 3.815 tài nguyên và 150 URL ngoại tuyến |
+| Preview | http://127.0.0.1:43194/ phục vụ đúng dist; 6/6 kiểm tra HTTP đạt, gồm xác nhận hình v410 và v412 là bản mới |
+| Bố cục | Wave 23: 112/112 ca ở 7 độ rộng; Wave 24: 16/16 ở 390 px. Đợt trước có 224 tổ hợp trang, độ rộng và giao diện sáng/tối, ảnh chụp và video demo 21,88 giây |
 
-Chưa kiểm chứng trên iPhone vật lý hoặc xác nhận phát video bên thứ ba tại Việt Nam. Không có phụ đề bên ngoài đã được cấp phép để phân phối lại. Chưa có rà soát ngôn ngữ bởi biên tập viên bản ngữ trên toàn bộ học liệu; kiểm tra tệp tự động không thay thế bước này. Kiểm tra ánh xạ tiến độ dùng dữ liệu tổng hợp, không dùng dữ liệu người học thật. Preview chỉ phục vụ frontend.
+**Học liệu.** Đã đọc thân bài của 95 chương trong sáu báo cáo HSK và kiểm tra độc lập bằng mẫu phân tầng. Chương trình tham chiếu 5.400 từ, 1.940 chữ, 571 mục ngữ pháp và 595 mã bài cũ. Không phải cả 5.400 từ đã được biên tập viên bản ngữ duyệt. Mười bài What If đầu đã có minh họa; chưa thẩm định khoa học trọn bộ 200 bài.
 
-## Lịch sử trước lần kiểm thử cuối
+**Hình học từ.** [Kiểm kê theo ID](HANPATH_3_VISUAL_COVERAGE_FINAL.md) ghi 496 hình, HSK 1 đến 6 lần lượt 258/183/16/12/13/14. Trong 500 từ đầu: 441 có hình, 59 không cần hình riêng, 0 còn trống theo phân loại này. Cả 100 thẻ ngữ cảnh bổ sung đã được xem trên bản render và cần lời dẫn, không dùng cho bài đoán từ chỉ qua hình. Không suy ra cả 496 hình đã được con người thẩm định ngữ nghĩa riêng lẻ.
 
-Bảng dưới ghi nhận tình hình ở Wave 7, không phải số liệu hiện tại.
+**Cinema.** Có 2 mùa tự biên, 6 chương và 30 đoạn song ngữ: đây là hội thoại minh họa, không phải phim hoạt hình. Ba kiểm thử E2E dùng tệp WebM cục bộ hợp pháp, gồm luồng học và lưu ôn FSRS. Số tập của bên thứ ba đã chứng minh phát được là **0**. CCTV dẫn ra trang nguồn. Khi thử Peppa, bấm phát không làm thời gian video tăng. Các nguồn tham khảo như [Peppa](https://www.youtube.com/watch?v=RT1yYLfqNhU) và [Little Fox](https://www.youtube.com/watch?v=vhsG3GQSPCs) không phải chứng cứ về quyền phân phối. Chưa có transcript bên ngoài được xác minh có quyền tái bản.
 
-| Phạm vi | Bằng chứng | Phần còn mở |
-| --- | --- | --- |
-| Trước loạt sửa lỗi | Build thành công; 123/123 kiểm thử đơn vị và tích hợp; E2E toàn bộ đạt 26/31, 5 lỗi; E2E trọng điểm đạt 9/9 | Chạy lại toàn bộ trên cùng bản build sau sửa |
-| Điều hướng và lưu | 9 ca trọng điểm gồm What If, tiếp tục HSK 6, liên kết Stories và luồng Cinema/Reader; 15/15 ca hẹp sau sửa về tiếp tục xem, lưu từ và phụ đề | Không dùng kết quả chọn lọc thay cho E2E toàn bộ |
-| Ngoại tuyến | 6/6 ca hẹp kiểm tra gói, mã băm, trạng thái thiếu cache và lỗi | Kiểm tra trình duyệt đóng/mở lại khi ngắt mạng |
-| Học liệu | 95 chương, 475 phần, 5.400 từ; đủ tham chiếu 595 mã cũ. Stories có 600 truyện ngắn và 30 bộ với 300 chương; What If có 200 bài | Kiểm tra dữ liệu tự động không chứng nhận chất lượng biên tập của từng chương |
-| Hình ảnh | Kiểm tra cấu trúc/tệp đạt 3.815/3.815. Đợt duyệt có 22 hình, phân bổ 8/8/6/0/0/0 theo cấp | Không suy ra độ phủ hình đúng nghĩa, có quyền sử dụng cho toàn bộ từ; cập nhật sau đợt duyệt tiếp |
-| Cinema | 3 chương minh họa tự biên, 15 đoạn phụ đề song ngữ; 3 video ứng viên thuộc 2 bộ từ nhà cung cấp | Chưa xác minh phát ngoài thực tế tại Việt Nam, trên iPhone hay quyền tái bản phim/phụ đề. Không tính ứng viên thành tập đã xem được |
-| Thiết bị | Đã kiểm tra khung nhìn từ 320 đến 1.440 px, không thấy tràn ngang trong mẫu | Không phải xác nhận trên iPhone vật lý |
-| Dữ liệu cũ | Ánh xạ chỉ phục vụ điều hướng; 4/4 ca tổng hợp | Không khẳng định đã kiểm thử dữ liệu cá nhân |
+**Giới hạn thiết bị.** Chưa nghiệm thu trên iPhone vật lý, giọng studio, hành vi trên thiết bị thực sự không có giọng TTS, hoặc backend live. Preview là frontend cục bộ.
 
-Để chốt: lưu mã commit hoặc nhận dạng chính xác của bản được thử, số đạt/trượt/bỏ qua từng bộ, lỗi còn lại và kết luận audit độc lập. Kiểm tra cài PWA, ngoại tuyến, tiếp tục bài, nhập dữ liệu thử và đường dẫn sâu. Nếu không xác minh được phát phim hoặc quyền sử dụng, giữ trạng thái chưa xác minh, không phân phối bản sao phim hay phụ đề bên thứ ba.
+## Lịch sử kiểm tra
+
+Wave 7 trước sửa: 123/123 đơn vị và tích hợp, 26/31 E2E toàn bộ và 9/9 E2E trọng điểm. Wave 10: 150/150 đơn vị và tích hợp, 33/33 E2E. Không cộng các lần chạy với nhau. Kiểm tra khôi phục lặp lại dùng dữ liệu tổng hợp; [bảo toàn tiến độ](HANPATH_3_MIGRATION.md) không cần xóa hoặc thay hồ sơ đang học.

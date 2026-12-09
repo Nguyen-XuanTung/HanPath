@@ -127,7 +127,7 @@
             "v-759"
           ],
           "content": {
-            "instructionVi": "Đọc lời thoại, thử đoán nghĩa từ câu, rồi mở hồ sơ từ để đối chiếu.",
+            "instructionVi": "Mỗi lần chọn một nhóm tối đa 12 từ. Đọc câu mẫu, che nghĩa tiếng Việt rồi thử nói một câu về tình huống của mình.",
             "focus": [
               {
                 "vocabId": "v-504",
@@ -286,9 +286,9 @@
                 "vi": "Mình là Tiểu An. Va li của bạn có thể để cạnh cửa."
               }
             ],
-            "questionZh": "你好，你也住这间屋子吗？",
-            "sampleAnswerZh": "对，我刚搬来。我叫小林，你呢？",
-            "transferVi": "Đổi một chi tiết trong tình huống rồi đáp lại để người nghe biết bạn muốn gì."
+            "questionZh": "你刚搬来，想把箱子放在桌子旁边。怎么问室友？",
+            "sampleAnswerZh": "我可以把箱子放在桌子旁边吗？",
+            "transferVi": "Nếu bạn cùng phòng cần dùng bàn, hãy đề nghị một chỗ khác."
           }
         },
         {
@@ -521,7 +521,7 @@
             "v-693"
           ],
           "content": {
-            "instructionVi": "Đọc lời thoại, thử đoán nghĩa từ câu, rồi mở hồ sơ từ để đối chiếu.",
+            "instructionVi": "Mỗi lần chọn một nhóm tối đa 12 từ. Đọc câu mẫu, che nghĩa tiếng Việt rồi thử nói một câu về tình huống của mình.",
             "focus": [
               {
                 "vocabId": "v-627",
@@ -655,13 +655,13 @@
               "vi": "Chúng mình học toán trước, sau đó ôn bài đọc."
             },
             "commonError": {
-              "correctPinyin": "Zuótiān wǒ xiān qù le túshūguǎn, ránhòu huí jiā zuòfàn.",
-              "correctVi": "Hôm qua tôi đến thư viện trước, sau đó về nhà nấu cơm.",
-              "correctZh": "昨天我先去了图书馆，然后回家做饭。",
-              "whyWrongVi": "Phó từ 再 dùng cho hành động lặp lại hoặc chưa xảy ra (kế hoạch, đề nghị, giả định tương lai). Với chuỗi hành động đã hoàn thành xong trong quá khứ, phải dùng 然后 chứ không dùng 再.",
-              "wrongPinyin": "Zuótiān wǒ xiān qù le túshūguǎn, zài huí jiā zuòfàn.",
-              "wrongVi": "Hôm qua tôi đến thư viện trước, rồi về nhà nấu cơm.",
-              "wrongZh": "昨天我先去了图书馆，再回家做饭。"
+              "correctPinyin": "Wǒmen xiān shàng shùxué kè, ránhòu fùxí kèwén.",
+              "correctVi": "Chúng mình học toán trước, sau đó ôn bài đọc.",
+              "correctZh": "我们先上数学课，然后复习课文。",
+              "whyWrongVi": "Khi kể hai việc theo thứ tự, đặt 先 trước việc đầu và 然后 trước việc sau. 再 cũng có thể nối bước tiếp theo; không phải cứ kể chuyện quá khứ là cấm dùng 再.",
+              "wrongPinyin": "Wǒmen ránhòu fùxí kèwén, xiān shàng shùxué kè.",
+              "wrongVi": "Muốn nói học toán trước nhưng lại đặt 然后 ở đầu câu.",
+              "wrongZh": "我们然后复习课文，先上数学课。"
             }
           }
         },
@@ -695,9 +695,9 @@
                 "vi": "Ba giờ mình tan học rồi. Bốn giờ chúng mình ôn cùng nhé."
               }
             ],
-            "questionZh": "你周二有几节课？",
-            "sampleAnswerZh": "上午两节，下午一节。你呢？",
-            "transferVi": "Đổi một chi tiết trong tình huống rồi đáp lại để người nghe biết bạn muốn gì."
+            "questionZh": "你三点放学，可是朋友四点才有空。你们几点复习？",
+            "sampleAnswerZh": "那我们四点在图书馆一起复习吧。",
+            "transferVi": "Đổi giờ rảnh và hẹn một địa điểm mới."
           }
         },
         {
@@ -930,7 +930,7 @@
             "v-968"
           ],
           "content": {
-            "instructionVi": "Đọc lời thoại, thử đoán nghĩa từ câu, rồi mở hồ sơ từ để đối chiếu.",
+            "instructionVi": "Mỗi lần chọn một nhóm tối đa 12 từ. Đọc câu mẫu, che nghĩa tiếng Việt rồi thử nói một câu về tình huống của mình. 长 trong 长大 đọc zhǎng (lớn lên); khi tả áo dài, đọc cháng.",
             "focus": [
               {
                 "vocabId": "v-546",
@@ -1065,7 +1065,7 @@
               "correctPinyin": "Chúle Xiǎo Wáng yǐwài, wǒmen bān de tóngxué dōu tōngguò le kǎoshì.",
               "correctVi": "Trừ Tiểu Vương ra, các bạn học trong lớp chúng tôi đều đã vượt qua kỳ thi.",
               "correctZh": "除了小王以外，我们班的同学都通过了考试。",
-              "whyWrongVi": "Khi muốn diễn tả nghĩa loại trừ (\"trừ A ra, tất cả những người/vật còn lại đều...\") với chủ ngữ số nhiều như 我们班的同学, vế sau cần dùng phó từ 都 (trong một số câu phủ định hoặc giới hạn đặc biệt có thể gặp 没/没有 hoặc 只有). Không dùng 还 ở đây vì 还 diễn tả việc làm thêm của cùng một chủ ngữ, không mang nghĩa loại trừ và cũng không dùng để đổi chủ ngữ ngang hàng.",
+              "whyWrongVi": "Muốn nói riêng Tiểu Vương không đỗ, dùng 都 để gom những người còn lại. 还 không nói được ý “tất cả những người còn lại” ở đây.",
               "wrongPinyin": "Chúle Xiǎo Wáng yǐwài, wǒmen bān de tóngxué hái tōngguò le kǎoshì.",
               "wrongVi": "Ngoài Tiểu Vương ra, các bạn học trong lớp chúng tôi còn đỗ kỳ thi.",
               "wrongZh": "除了小王以外，我们班的同学还通过了考试。"
@@ -1102,9 +1102,9 @@
                 "vi": "Không sao, thứ Sáu mình tập cùng nhau nhé."
               }
             ],
-            "questionZh": "你想参加音乐活动还是去打球？",
-            "sampleAnswerZh": "我对羽毛球更感兴趣，可是我打得不太好。",
-            "transferVi": "Đổi một chi tiết trong tình huống rồi đáp lại để người nghe biết bạn muốn gì."
+            "questionZh": "周五有音乐会和羽毛球活动。你想选哪个？为什么？",
+            "sampleAnswerZh": "我想去打羽毛球，因为我想多运动。",
+            "transferVi": "Đổi sang hoạt động còn lại và nêu lý do của bạn."
           }
         },
         {
@@ -1374,7 +1374,7 @@
             "v-919"
           ],
           "content": {
-            "instructionVi": "Đọc lời thoại, thử đoán nghĩa từ câu, rồi mở hồ sơ từ để đối chiếu.",
+            "instructionVi": "Mỗi lần chọn một nhóm tối đa 12 từ. Đọc câu mẫu, che nghĩa tiếng Việt rồi thử nói một câu về tình huống của mình.",
             "focus": [
               {
                 "vocabId": "v-557",
@@ -1545,9 +1545,9 @@
                 "vi": "Mình cũng thử xem, bắt đầu từ một tầng thôi."
               }
             ],
-            "questionZh": "你最近怎么不坐电梯了？",
-            "sampleAnswerZh": "我想多运动，每天都走楼梯。",
-            "transferVi": "Đổi một chi tiết trong tình huống rồi đáp lại để người nghe biết bạn muốn gì."
+            "questionZh": "你以前睡得很晚。现在有什么变化？",
+            "sampleAnswerZh": "现在我十点就睡，早上也起得来了。",
+            "transferVi": "Kể về một thay đổi bạn đã thử, không chỉ một dự định."
           }
         },
         {
@@ -1801,7 +1801,7 @@
             "v-931"
           ],
           "content": {
-            "instructionVi": "Đọc lời thoại, thử đoán nghĩa từ câu, rồi mở hồ sơ từ để đối chiếu.",
+            "instructionVi": "Mỗi lần chọn một nhóm tối đa 12 từ. Đọc câu mẫu, che nghĩa tiếng Việt rồi thử nói một câu về tình huống của mình. 站 trong 请站起来 là động từ “đứng”; trong 到站 lại là danh từ “ga, trạm”.",
             "focus": [
               {
                 "vocabId": "v-644",
@@ -1966,9 +1966,9 @@
                 "vi": "Vậy cho tôi hai vé buổi sáng. Kiểm tra vé ở đâu ạ?"
               }
             ],
-            "questionZh": "请问，周六去南京的高铁还有票吗？",
-            "sampleAnswerZh": "上午八点的还有两张，下午的没有了。",
-            "transferVi": "Đổi một chi tiết trong tình huống rồi đáp lại để người nghe biết bạn muốn gì."
+            "questionZh": "下午的票卖完了，上午八点还有票。你怎么办？",
+            "sampleAnswerZh": "那我要一张上午八点的票。请问在哪儿检票？",
+            "transferVi": "Thử mua hai vé hoặc hỏi chuyến ngày hôm sau."
           }
         },
         {
@@ -2188,7 +2188,7 @@
             "v-767"
           ],
           "content": {
-            "instructionVi": "Đọc lời thoại, thử đoán nghĩa từ câu, rồi mở hồ sơ từ để đối chiếu.",
+            "instructionVi": "Mỗi lần chọn một nhóm tối đa 12 từ. Đọc câu mẫu, che nghĩa tiếng Việt rồi thử nói một câu về tình huống của mình.",
             "focus": [
               {
                 "vocabId": "v-533",
@@ -2295,7 +2295,7 @@
               "correctPinyin": "Jīntiān tiānqì bú tài lěng.",
               "correctVi": "Hôm nay thời tiết không lạnh lắm.",
               "correctZh": "今天天气不太冷。",
-              "whyWrongVi": "Phó từ mức độ 挺 không thể phủ định bằng cách đặt 不 đứng trước (*不挺). Để diễn đạt \"không ... lắm\", cần dùng 不太; hoặc muốn giữ 挺 thì phải đặt 不 vào giữa theo mẫu 挺 + 不 + Tính từ + 的 (ví dụ: 今天挺不暖和的).",
+              "whyWrongVi": "Để nói “không lạnh lắm”, dùng 不太冷. 挺冷的 lại có nghĩa là “khá lạnh”; đặt 不 trước 挺 không cho nghĩa mong muốn.",
               "wrongPinyin": "Jīntiān tiānqì bù tǐng lěng de.",
               "wrongVi": "Hôm nay thời tiết không khá lạnh.",
               "wrongZh": "今天天气不挺冷的。"
@@ -2331,9 +2331,9 @@
                 "vi": "Có. Cho tôi hỏi thang máy ở đâu ạ?"
               }
             ],
-            "questionZh": "您好，我订了一间房，住两个晚上。",
-            "sampleAnswerZh": "请给我看一下您的护照。您带行李了吗？",
-            "transferVi": "Đổi một chi tiết trong tình huống rồi đáp lại để người nghe biết bạn muốn gì."
+            "questionZh": "你只订了一晚，现在想住两晚。你怎么问前台？",
+            "sampleAnswerZh": "请问，我可以再住一晚吗？",
+            "transferVi": "Nếu hết phòng, hỏi nơi có thể gửi hành lý."
           }
         },
         {
@@ -2537,7 +2537,7 @@
             "v-730"
           ],
           "content": {
-            "instructionVi": "Đọc lời thoại, thử đoán nghĩa từ câu, rồi mở hồ sơ từ để đối chiếu.",
+            "instructionVi": "Mỗi lần chọn một nhóm tối đa 12 từ. Đọc câu mẫu, che nghĩa tiếng Việt rồi thử nói một câu về tình huống của mình. 地 trong 地上 đọc dì (mặt đất), khác trợ từ de trong 慢慢地走.",
             "focus": [
               {
                 "vocabId": "v-670",
@@ -2656,13 +2656,13 @@
             "explanationVi": "一直往前走 nghĩa là cứ đi thẳng; 到……再…… đánh dấu nơi bắt đầu đổi hướng.",
             "example": {
               "zh": "一直往前走，到了路口再向右走。",
-              "vi": "Cứ đi thẳng, đến ngã tư thì rẽ phải."
+              "vi": "Cứ đi thẳng, đến chỗ giao nhau thì rẽ phải."
             },
             "commonError": {
               "correctPinyin": "Tā měi zhōuliù zǎoshang zǒngshì qù gōngyuán dǎ tàijíquán, zhōurì cái zài jiā xiūxi.",
               "correctVi": "Mỗi sáng thứ Bảy anh ấy lúc nào cũng ra công viên tập thái cực quyền, Chủ nhật mới nghỉ ở nhà.",
               "correctZh": "他每周六早上总是去公园打太极拳，周日才在家休息。",
-              "whyWrongVi": "Mỗi sáng thứ Bảy mới tập một lần là thói quen lặp lại theo chu kỳ có khoảng nghỉ, không phải tập liên tục không ngừng cả tuần; cần dùng 总是 hoặc 经常 thay cho 一直.",
+              "whyWrongVi": "总是 hợp khi nhấn mạnh thói quen lặp lại mỗi thứ Bảy. 一直 nhấn mạnh sự tiếp diễn trong một khoảng thời gian; bản thân từ này không loại trừ mọi hành động lặp lại.",
               "wrongPinyin": "Tā měi zhōuliù zǎoshang yìzhí qù gōngyuán dǎ tàijíquán, zhōurì cái zài jiā xiūxi.",
               "wrongVi": "Mỗi sáng thứ Bảy anh ấy luôn đi công viên tập thái cực quyền, Chủ nhật mới nghỉ ở nhà.",
               "wrongZh": "他每周六早上一直去公园打太极拳，周日才在家休息。"
@@ -2699,9 +2699,9 @@
                 "vi": "Tôi hiểu rồi, rẽ trái ở đèn tín hiệu chứ không phải ở ngân hàng."
               }
             ],
-            "questionZh": "我在银行门口，怎么还没看到宾馆？",
-            "sampleAnswerZh": "你走过路口了，往回走，到红绿灯那儿再向左走。",
-            "transferVi": "Đổi một chi tiết trong tình huống rồi đáp lại để người nghe biết bạn muốn gì."
+            "questionZh": "朋友在银行门口，你让他在哪儿转弯？",
+            "sampleAnswerZh": "请往回走，到了红绿灯再向左转。",
+            "transferVi": "Nhắc lại chỗ rẽ để tránh nhầm ngân hàng với đèn giao thông."
           }
         },
         {
@@ -2748,7 +2748,7 @@
               },
               {
                 "kind": "translate-to-chinese",
-                "promptVi": "Cứ đi thẳng, đến ngã tư thì rẽ phải.",
+                "promptVi": "Cứ đi thẳng, đến chỗ giao nhau thì rẽ phải.",
                 "answerZh": "一直往前走，到了路口再向右走。",
                 "feedbackVi": "一直往前走 nghĩa là cứ đi thẳng; 到……再…… đánh dấu nơi bắt đầu đổi hướng."
               },
@@ -2945,7 +2945,7 @@
             "v-820"
           ],
           "content": {
-            "instructionVi": "Đọc lời thoại, thử đoán nghĩa từ câu, rồi mở hồ sơ từ để đối chiếu.",
+            "instructionVi": "Mỗi lần chọn một nhóm tối đa 12 từ. Đọc câu mẫu, che nghĩa tiếng Việt rồi thử nói một câu về tình huống của mình. 把耳机还给我: 还 đọc huán (trả). 耳机还在桌上: 还 đọc hái (vẫn).",
             "focus": [
               {
                 "vocabId": "v-539",
@@ -3109,9 +3109,9 @@
                 "vi": "Màu xanh lam, trên hộp có hình con mèo nhỏ."
               }
             ],
-            "questionZh": "请问，有人把一副耳机送到这儿吗？",
-            "sampleAnswerZh": "有。你记得它是什么颜色的吗？",
-            "transferVi": "Đổi một chi tiết trong tình huống rồi đáp lại để người nghe biết bạn muốn gì."
+            "questionZh": "你丢了耳机。怎么让工作人员知道哪一副是你的？",
+            "sampleAnswerZh": "我的是蓝色的，盒子上有一只小猫。",
+            "transferVi": "Đổi màu hoặc mô tả dấu hiệu trên hộp của bạn."
           }
         },
         {
@@ -3354,7 +3354,7 @@
             "v-947"
           ],
           "content": {
-            "instructionVi": "Đọc lời thoại, thử đoán nghĩa từ câu, rồi mở hồ sơ từ để đối chiếu.",
+            "instructionVi": "Mỗi lần chọn một nhóm tối đa 12 từ. Đọc câu mẫu, che nghĩa tiếng Việt rồi thử nói một câu về tình huống của mình.",
             "focus": [
               {
                 "vocabId": "v-545",
@@ -3472,7 +3472,7 @@
               "correctPinyin": "Rúguǒ míngtiān xiàyǔ, wǒ jiù bú qù le.",
               "correctVi": "Nếu ngày mai trời mưa thì tôi không đi nữa.",
               "correctZh": "如果明天下雨，我就不去了。",
-              "whyWrongVi": "Trong tiếng Việt nói \"thì tôi...\", từ \"thì\" đứng trước chủ ngữ, nhưng trong tiếng Trung phó từ \"就\" bắt buộc phải đứng SAU chủ ngữ và TRƯỚC vị ngữ (động từ, tính từ hoặc phó từ đi kèm).",
+              "whyWrongVi": "Nếu 就 có nghĩa “thì”, đặt sau 我: 我就不去了. Đặt trước 我 dễ làm câu mang nghĩa “chỉ có tôi không đi”.",
               "wrongPinyin": "Rúguǒ míngtiān xiàyǔ, jiù wǒ bú qù le.",
               "wrongVi": "Nếu ngày mai trời mưa, thì tôi không đi nữa.",
               "wrongZh": "如果明天下雨，就我不去了。"
@@ -3508,9 +3508,9 @@
                 "vi": "Cảm ơn. Nếu có lạc, tôi sẽ gọi món khác."
               }
             ],
-            "questionZh": "这道菜里有花生吗？我对花生过敏。",
-            "sampleAnswerZh": "我去厨房问清楚。您先别吃。",
-            "transferVi": "Đổi một chi tiết trong tình huống rồi đáp lại để người nghe biết bạn muốn gì."
+            "questionZh": "你对花生过敏，菜单上没写用什么油。你怎么问？",
+            "sampleAnswerZh": "我对花生过敏。能帮我问问厨房，这道菜用的是不是花生油？",
+            "transferVi": "Nếu nhân viên chưa biết, hãy nhờ họ hỏi bếp trước khi gọi món."
           }
         },
         {
@@ -3769,7 +3769,7 @@
             "v-791"
           ],
           "content": {
-            "instructionVi": "Đọc lời thoại, thử đoán nghĩa từ câu, rồi mở hồ sơ từ để đối chiếu.",
+            "instructionVi": "Mỗi lần chọn một nhóm tối đa 12 từ. Đọc câu mẫu, che nghĩa tiếng Việt rồi thử nói một câu về tình huống của mình. 我只买一件: 只 đọc zhǐ (chỉ); 一只猫 đọc zhī (lượng từ).",
             "focus": [
               {
                 "vocabId": "v-521",
@@ -3912,8 +3912,8 @@
             "focusGrammarId": "gh-3-compare-yiyang",
             "explanationVi": "A 跟 B 一样 + tính từ để nói hai món giống nhau ở đúng một đặc điểm, không phải giống hệt nhau.",
             "example": {
-              "zh": "这两件衬衫一样长，可是这件比较便宜。",
-              "vi": "Hai chiếc sơ mi dài như nhau, nhưng chiếc này rẻ hơn."
+              "zh": "这件衬衫跟那件一样长，可是这件便宜一点儿。",
+              "vi": "Chiếc sơ mi này dài bằng chiếc kia, nhưng rẻ hơn một chút."
             },
             "commonError": {
               "correctPinyin": "Wǒ de kànfǎ gēn nǐ yíyàng.",
@@ -3956,9 +3956,9 @@
                 "vi": "Chiếc này vừa vặn, tôi lấy chiếc này."
               }
             ],
-            "questionZh": "这件上衣有点儿短，有长一点儿的吗？",
-            "sampleAnswerZh": "您试试蓝色的吧，大小差不多，但是长两厘米。",
-            "transferVi": "Đổi một chi tiết trong tình huống rồi đáp lại để người nghe biết bạn muốn gì."
+            "questionZh": "你试的上衣袖子太短了。你怎么跟店员说？",
+            "sampleAnswerZh": "这件的袖子有点儿短，有袖子长一点儿的吗？",
+            "transferVi": "Thay vấn đề tay áo ngắn bằng một chi tiết về cỡ áo."
           }
         },
         {
@@ -4005,8 +4005,8 @@
               },
               {
                 "kind": "translate-to-chinese",
-                "promptVi": "Hai chiếc sơ mi dài như nhau, nhưng chiếc này rẻ hơn.",
-                "answerZh": "这两件衬衫一样长，可是这件比较便宜。",
+                "promptVi": "Chiếc sơ mi này dài bằng chiếc kia, nhưng rẻ hơn một chút.",
+                "answerZh": "这件衬衫跟那件一样长，可是这件便宜一点儿。",
                 "feedbackVi": "A 跟 B 一样 + tính từ để nói hai món giống nhau ở đúng một đặc điểm, không phải giống hệt nhau."
               },
               {
@@ -4196,7 +4196,7 @@
             "v-996"
           ],
           "content": {
-            "instructionVi": "Đọc lời thoại, thử đoán nghĩa từ câu, rồi mở hồ sơ từ để đối chiếu.",
+            "instructionVi": "Mỗi lần chọn một nhóm tối đa 12 từ. Đọc câu mẫu, che nghĩa tiếng Việt rồi thử nói một câu về tình huống của mình. 得了感冒 đọc dé (mắc); 得去医院 đọc děi (phải); 说得好 đọc de (trợ từ).",
             "focus": [
               {
                 "vocabId": "v-615",
@@ -4349,9 +4349,9 @@
                 "vi": "Tối qua tôi bắt đầu sốt, hôm nay còn đau đầu."
               }
             ],
-            "questionZh": "你好，我想约明天上午的时间。",
-            "sampleAnswerZh": "您哪里不舒服？从什么时候开始的？",
-            "transferVi": "Đổi một chi tiết trong tình huống rồi đáp lại để người nghe biết bạn muốn gì."
+            "questionZh": "护士问你哪里不舒服，是什么时候开始的。你怎么说？",
+            "sampleAnswerZh": "我从昨天晚上开始牙疼，今天吃东西也疼。",
+            "transferVi": "Đổi vị trí bị đau và thời điểm bắt đầu."
           }
         },
         {
@@ -4569,7 +4569,7 @@
             "v-952"
           ],
           "content": {
-            "instructionVi": "Đọc lời thoại, thử đoán nghĩa từ câu, rồi mở hồ sơ từ để đối chiếu.",
+            "instructionVi": "Mỗi lần chọn một nhóm tối đa 12 từ. Đọc câu mẫu, che nghĩa tiếng Việt rồi thử nói một câu về tình huống của mình. 开会 là họp; 会 trong 我会写 là biết làm. Hai nghĩa cùng đọc huì.",
             "focus": [
               {
                 "vocabId": "v-718",
@@ -4722,9 +4722,9 @@
                 "vi": "Được chứ, mình báo quản lý ngay."
               }
             ],
-            "questionZh": "我周六家里有事，能跟你换班吗？",
-            "sampleAnswerZh": "周六可以。那你能替我上周一的班吗？",
-            "transferVi": "Đổi một chi tiết trong tình huống rồi đáp lại để người nghe biết bạn muốn gì."
+            "questionZh": "你周六不能上班，同事周一想休息。怎么商量？",
+            "sampleAnswerZh": "你能替我上周六的班吗？我可以替你上周一的班。",
+            "transferVi": "Chốt lại hai người sẽ làm ngày nào."
           }
         },
         {
@@ -4956,7 +4956,7 @@
             "v-602"
           ],
           "content": {
-            "instructionVi": "Đọc lời thoại, thử đoán nghĩa từ câu, rồi mở hồ sơ từ để đối chiếu.",
+            "instructionVi": "Mỗi lần chọn một nhóm tối đa 12 từ. Đọc câu mẫu, che nghĩa tiếng Việt rồi thử nói một câu về tình huống của mình.",
             "focus": [
               {
                 "vocabId": "v-538",
@@ -5088,7 +5088,7 @@
               "correctPinyin": "Búdàn tā xǐhuan hē lǜchá, érqiě tā de jiārén yě hěn xǐhuan.",
               "correctVi": "Không những anh ấy thích uống trà xanh mà người nhà anh ấy cũng rất thích.",
               "correctZh": "不但他喜欢喝绿茶，而且他的家人也很喜欢。",
-              "whyWrongVi": "Khi hai vế khác chủ ngữ (他 và 他的家人), 不但 bắt buộc phải đặt TRƯỚC chủ ngữ 1 (不但他……), không được đặt sau chủ ngữ 1 theo thói quen tiếng Việt.",
+              "whyWrongVi": "Khi muốn nhấn cả hai người đều thích trà, mở đầu bằng 不但他 để người nghe chờ chủ ngữ thứ hai. Đây là cách diễn đạt rõ nghĩa hơn, không phải cứ đổi chủ ngữ là câu kia luôn sai.",
               "wrongPinyin": "Tā búdàn xǐhuan hē lǜchá, érqiě tā de jiārén yě hěn xǐhuan.",
               "wrongVi": "*Anh ấy không những thích uống trà xanh mà người nhà anh ấy cũng rất thích.",
               "wrongZh": "他不但喜欢喝绿茶，而且他的家人也很喜欢。"
@@ -5125,9 +5125,9 @@
                 "vi": "Được, cuối buổi mỗi người kể lại một lần bằng lời của mình."
               }
             ],
-            "questionZh": "这篇课文有几句我不懂。我们怎么分工？",
-            "sampleAnswerZh": "你查词典，我找例句。十分钟后我们再讨论。",
-            "transferVi": "Đổi một chi tiết trong tình huống rồi đáp lại để người nghe biết bạn muốn gì."
+            "questionZh": "你们只有十分钟准备课文。怎么分工？",
+            "sampleAnswerZh": "你查生词，我找例句。十分钟后我们再一起说一遍。",
+            "transferVi": "Giao thêm một việc cụ thể cho bạn thứ ba."
           }
         },
         {
@@ -5383,7 +5383,7 @@
             "v-970"
           ],
           "content": {
-            "instructionVi": "Đọc lời thoại, thử đoán nghĩa từ câu, rồi mở hồ sơ từ để đối chiếu.",
+            "instructionVi": "Mỗi lần chọn một nhóm tối đa 12 từ. Đọc câu mẫu, che nghĩa tiếng Việt rồi thử nói một câu về tình huống của mình. 过去 trong 过去的事 đọc guòqù (quá khứ); 走过去 là đi sang phía kia.",
             "focus": [
               {
                 "vocabId": "v-561",
@@ -5551,11 +5551,16 @@
                 "speaker": "A",
                 "zh": "后来雨停了吗？",
                 "vi": "Rồi sau đó mưa tạnh không?"
+              },
+              {
+                "speaker": "B",
+                "zh": "停了。可我等了十分钟，所以还是迟到了。",
+                "vi": "Có tạnh. Nhưng mình đã đợi mười phút nên vẫn đến muộn."
               }
             ],
-            "questionZh": "你昨天怎么迟到了？",
-            "sampleAnswerZh": "路上突然下大雨，我只好在店门口等。",
-            "transferVi": "Đổi một chi tiết trong tình huống rồi đáp lại để người nghe biết bạn muốn gì."
+            "questionZh": "你以为比赛停了，后来呢？",
+            "sampleAnswerZh": "后来小王告诉我，他们换了地方，在体育馆里继续打。",
+            "transferVi": "Kể một chuyện khác: lúc đầu bạn tưởng gì, sau đó mới biết gì?"
           }
         },
         {
@@ -5571,12 +5576,12 @@
           "content": {
             "paragraphs": [
               {
-                "zh": "昨天我去球场找小王，路上突然下起了雨。我以为比赛一定停了。后来他给我打电话，我才知道大家已经进了体育馆。",
-                "vi": "Hôm qua trên đường đến sân gặp Tiểu Vương thì trời bỗng đổ mưa. Mình tưởng trận đấu chắc đã dừng. Mãi khi bạn ấy gọi mình mới biết mọi người đã vào nhà thi đấu."
+                "zh": "昨天我去球场找小王，路上突然下起了雨。我以为比赛一定停了。后来他给我打电话，我才知道大家已经进了体育馆，比赛还在继续。",
+                "vi": "Hôm qua trên đường đến sân gặp Tiểu Vương thì trời bỗng đổ mưa. Mình tưởng trận đấu chắc đã dừng. Mãi khi bạn ấy gọi mình mới biết mọi người đã chuyển vào nhà thi đấu và trận đấu vẫn tiếp tục."
               }
             ],
             "questionZh": "事情和他原来想的一样吗？",
-            "answerZh": "不一样，大家进了体育馆。",
+            "answerZh": "不一样，比赛没有停，大家在体育馆里继续打。",
             "explanationVi": "Trời mưa là sự thật; trận đấu dừng chỉ là điều người kể phỏng đoán."
           }
         },
@@ -5595,7 +5600,7 @@
               {
                 "kind": "reading-comprehension",
                 "promptZh": "事情和他原来想的一样吗？",
-                "answerZh": "不一样，大家进了体育馆。",
+                "answerZh": "不一样，比赛没有停，大家在体育馆里继续打。",
                 "feedbackVi": "Trời mưa là sự thật; trận đấu dừng chỉ là điều người kể phỏng đoán."
               },
               {
@@ -5794,7 +5799,7 @@
             "v-973"
           ],
           "content": {
-            "instructionVi": "Đọc lời thoại, thử đoán nghĩa từ câu, rồi mở hồ sơ từ để đối chiếu.",
+            "instructionVi": "Mỗi lần chọn một nhóm tối đa 12 từ. Đọc câu mẫu, che nghĩa tiếng Việt rồi thử nói một câu về tình huống của mình.",
             "focus": [
               {
                 "vocabId": "v-814",
@@ -5947,9 +5952,9 @@
                 "vi": "Được chứ! Vừa đến dưới nhà thì gọi mình nhé."
               }
             ],
-            "questionZh": "周六晚上来我家做客吧！六点开饭。",
-            "sampleAnswerZh": "谢谢你这么热情！我带点儿水果，好吗？",
-            "transferVi": "Đổi một chi tiết trong tình huống rồi đáp lại để người nghe biết bạn muốn gì."
+            "questionZh": "你下课后才能去朋友家。你怎么回复邀请？",
+            "sampleAnswerZh": "谢谢你！我下课就过去。要不要带点儿水果？",
+            "transferVi": "Nhắc lại giờ hẹn và hỏi nên mang món gì."
           }
         },
         {

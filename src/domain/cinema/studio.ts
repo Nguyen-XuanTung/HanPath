@@ -5,7 +5,7 @@ export interface StudioChapter {
   id: string;
   titleZh: string;
   titleVi: string;
-  stop: "dorm" | "station" | "museum";
+  stop: "dorm" | "station" | "museum" | "photo" | "crossing" | "bridge";
   sceneVi: string;
   sceneZh: string;
   cues: CinemaCue[];
@@ -34,5 +34,30 @@ export const studioChapters: readonly StudioChapter[] = [
     ["给您。小林，你最想看什么？", "Gěi nín. Xiǎo Lín, nǐ zuì xiǎng kàn shénme?", "Thẻ của em đây ạ. Tiểu Lâm, cậu muốn xem gì nhất?"],
     ["我想先看老照片。我们四点在门口见，好吗？", "Wǒ xiǎng xiān kàn lǎo zhàopiàn. Wǒmen sì diǎn zài ménkǒu jiàn, hǎo ma?", "Tớ muốn xem ảnh xưa trước. Bốn giờ gặp nhau ở cửa nhé?"],
     ["好，四点见！", "Hǎo, sì diǎn jiàn!", "Ừ, bốn giờ gặp nhé!"]
+  ])},
+  { id: "studio-photo", stop: "photo", titleZh: "照片里的桥", titleVi: "Cây cầu trong ảnh", sceneZh: "老照片", sceneVi: "Trong phòng ảnh, Mai chú ý đến một cây cầu. Tiểu Lâm nhận ra nơi bà từng ở.", cues: lines([
+    ["这座桥怎么没有名字？", "Zhè zuò qiáo zěnme méiyǒu míngzi?", "Sao cây cầu này không có tên nhỉ?"],
+    ["你看照片下面，那里有一行小字。", "Nǐ kàn zhàopiàn xiàmian, nàli yǒu yì háng xiǎozì.", "Nhìn bên dưới tấm ảnh kìa, có một dòng chữ nhỏ."],
+    ["原来叫月亮桥！你去过吗？", "Yuánlái jiào Yuèliang Qiáo! Nǐ qùguo ma?", "Thì ra nó tên là cầu Mặt Trăng! Cậu từng đến chưa?"],
+    ["我小时候常跟奶奶去。以前桥边有家书店。", "Wǒ xiǎoshíhou cháng gēn nǎinai qù. Yǐqián qiáobiān yǒu jiā shūdiàn.", "Hồi nhỏ tớ hay đi với bà. Ngày trước cạnh cầu có một hiệu sách."],
+    ["那我们明天去找找吧。", "Nà wǒmen míngtiān qù zhǎozhao ba.", "Thế mai mình đi tìm thử nhé."]
+  ])},
+  { id: "studio-detour", stop: "crossing", titleZh: "桥在哪一边？", titleVi: "Cầu ở phía nào?", sceneZh: "站牌", sceneVi: "Sáng hôm sau, hai bạn xuống xe. Bên này đường là một công viên chứ không phải dòng sông trong bức ảnh.", cues: lines([
+    ["地图上明明有条河，我怎么只看见公园？", "Dìtú shang míngmíng yǒu tiáo hé, wǒ zěnme zhǐ kànjiàn gōngyuán?", "Trên bản đồ rõ ràng có con sông, sao tớ chỉ thấy công viên?"],
+    ["别急，我问问路。阿姨，请问月亮桥怎么走？", "Bié jí, wǒ wènwen lù. Āyí, qǐngwèn Yuèliang Qiáo zěnme zǒu?", "Đừng vội, để tớ hỏi đường. Cô ơi, cho cháu hỏi đường đến cầu Mặt Trăng ạ?"],
+    ["过马路，沿着公园的围墙往前走。", "Guò mǎlù, yánzhe gōngyuán de wéiqiáng wǎng qián zǒu.", "Qua đường rồi cứ đi thẳng men theo tường rào công viên."],
+    ["到红绿灯那里要转弯吗？", "Dào hónglǜdēng nàli yào zhuǎnwān ma?", "Đến chỗ đèn giao thông thì có cần rẽ không ạ?"],
+    ["不用。过了路口就能看见桥。", "Bú yòng. Guòle lùkǒu jiù néng kànjiàn qiáo.", "Không cần đâu. Qua ngã tư là sẽ thấy cầu."]
+  ])},
+  { id: "studio-postcard", stop: "bridge", titleZh: "寄给奶奶的明信片", titleVi: "Tấm bưu thiếp gửi bà", sceneZh: "月亮桥", sceneVi: "Trên cầu, hai bạn nhìn xuống mái hiệu sách cũ. Nó vẫn còn đó, nhưng bên trong nay là bưu điện.", cues: lines([
+    ["是这儿！窗户跟照片里的一模一样。", "Shì zhèr! Chuānghu gēn zhàopiàn lǐ de yìmúyíyàng.", "Đúng chỗ này rồi! Mấy ô cửa sổ giống hệt trong ảnh."],
+    ["不过门口写着“邮局”，不是书店了。", "Búguò ménkǒu xiězhe “yóujú”, bú shì shūdiàn le.", "Nhưng trước cửa ghi “bưu điện”, không còn là hiệu sách nữa."],
+    ["我想寄张明信片给奶奶。你帮我拍张照，好吗？", "Wǒ xiǎng jì zhāng míngxìnpiàn gěi nǎinai. Nǐ bāng wǒ pāi zhāng zhào, hǎo ma?", "Tớ muốn gửi cho bà một tấm bưu thiếp. Cậu chụp giúp tớ một tấm ảnh nhé?"],
+    ["往左站一点，这样桥也在照片里。", "Wǎng zuǒ zhàn yìdiǎn, zhèyàng qiáo yě zài zhàopiàn lǐ.", "Đứng sang trái một chút để cây cầu cũng lọt vào ảnh."],
+    ["我要写：奶奶，我找到你说的地方了。", "Wǒ yào xiě: Nǎinai, wǒ zhǎodào nǐ shuō de dìfang le.", "Tớ sẽ viết: Bà ơi, cháu tìm thấy nơi bà kể rồi."]
   ])}
 ];
+export const studioSeasons = [
+  { title: "Một buổi ở bảo tàng", chapters: studioChapters.slice(0, 3) },
+  { title: "Theo dấu bức ảnh cũ", chapters: studioChapters.slice(3) }
+] as const;

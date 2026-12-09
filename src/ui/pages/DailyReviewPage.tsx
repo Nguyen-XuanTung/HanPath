@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { CheckCircle2, Filter, GitBranch, Layers } from "lucide-react";
+import { readerCardContent } from "@domain/reader/readerReviewCard";
 import { db } from "@db/hanpathDb";
 import { useAppState } from "@ui/context/AppStateContext";
 import {
@@ -205,6 +206,7 @@ export const DailyReviewPage: React.FC = () => {
       : undefined;
   const currentChunk =
     currentCard && currentCard.entityType === "chunk" ? chunkMap.get(currentCard.entityId) : undefined;
+  const readerCard = currentCard?.entityType === "chunk" ? readerCardContent(currentCard.entityId) : undefined;
   const currentPlaybook =
     currentCard && currentCard.entityType === "playbook" ? playbookMap.get(currentCard.entityId) : undefined;
   const currentGrammar =
@@ -278,7 +280,7 @@ export const DailyReviewPage: React.FC = () => {
   }, [currentVocab, vocabPool]);
 
   const verifyCurrentDimensionInput = () => {
-    if (!currentCard || (!currentVocab && !currentChunk && !currentPlaybook && !currentHanzi)) return;
+    if (!currentCard || (!currentVocab && !readerCard && !currentChunk && !currentPlaybook && !currentHanzi)) return;
     if (!currentVocab) {
       setRevealed(true);
       return;
@@ -417,6 +419,7 @@ export const DailyReviewPage: React.FC = () => {
 
   const renderCardBody = () => {
     if (!currentCard) return null;
+    if (readerCard) return <div className="space-y-2 text-center"><p>Nhớ lại nghĩa tiếng Việt của đoạn đã lưu:</p><p lang="zh-Hans" className="font-hanzi text-2xl">{readerCard.zh}</p></div>;
     if (!currentVocab && currentChunk) {
       return (
         <div className="space-y-2 text-center">
@@ -755,7 +758,7 @@ export const DailyReviewPage: React.FC = () => {
         ))}
       </Card>
 
-      {currentCard && (currentVocab || currentHanzi || currentChunk || currentPlaybook || currentGrammar) ? (
+      {currentCard && (currentVocab || currentHanzi || readerCard || currentChunk || currentPlaybook || currentGrammar) ? (
         <Card className="mx-auto max-w-2xl space-y-5">
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border-subtle)] pb-3">
             <div className="flex flex-wrap items-center gap-2">
@@ -883,7 +886,7 @@ export const DailyReviewPage: React.FC = () => {
                     />
                   )}
                 </div>
-              ) : currentChunk ? (
+              ) : readerCard ? (<p lang="vi" className="rounded-lg p-4">{readerCard.vi}</p>) : currentChunk ? (
                 <div className="space-y-3 rounded-lg bg-[var(--bg-canvas)] p-4">
                   <ChineseTextBlock
                     label="Cụm từ ngữ cảnh"

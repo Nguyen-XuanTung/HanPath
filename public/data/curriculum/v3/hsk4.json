@@ -209,7 +209,7 @@
             "v-1857"
           ],
           "content": {
-            "instructionVi": "Đọc câu, tìm từ làm thay đổi ý của người nói rồi thử thay từ đó bằng một từ đã học.",
+            "instructionVi": "Kể một lần bạn giúp khách: dùng 耐心 để nói về cách làm, 表现 để nhận xét kết quả. 鼻子 là từ mở rộng, không phải từ khóa phỏng vấn. Mỗi lượt chỉ học một nhóm từ; các nhóm còn lại để buổi sau.",
             "sessions": [
               {
                 "id": "hp3-h4-01-v01",
@@ -833,7 +833,7 @@
             "v-1938"
           ],
           "content": {
-            "instructionVi": "Đọc câu, tìm từ làm thay đổi ý của người nói rồi thử thay từ đó bằng một từ đã học.",
+            "instructionVi": "Đọc 重做 là chóngzuò (làm lại), khác 重点 zhòngdiǎn. 背书包 là bēi (đeo cặp), còn 背课文 là bèi (học thuộc bài). Mỗi lượt chỉ học một nhóm từ; các nhóm còn lại để buổi sau.",
             "sessions": [
               {
                 "id": "hp3-h4-02-v01",
@@ -1403,7 +1403,7 @@
             "v-1886"
           ],
           "content": {
-            "instructionVi": "Đọc câu, tìm từ làm thay đổi ý của người nói rồi thử thay từ đó bằng một từ đã học.",
+            "instructionVi": "Trong 活动一下, 活动 là động từ “vận động”; trong 旧书交换活动, nó là danh từ “hoạt động”. Hãy phân công một người liên hệ và một người kiểm tra. Mỗi lượt chỉ học một nhóm từ; các nhóm còn lại để buổi sau.",
             "sessions": [
               {
                 "id": "hp3-h4-03-v01",
@@ -1705,13 +1705,13 @@
               },
               {
                 "kind": "sentenceReorder",
-                "promptVi": "Sắp xếp hai vế sau theo đúng ý của người nói.",
+                "promptVi": "Ghép các mảnh thành một câu phù hợp với tình huống.",
                 "pieces": [
-                  "海报由你来做",
-                  "资料由我整理"
+                  "我们再发海报",
+                  "先核对地址"
                 ],
-                "answerZh": "资料由我整理，海报由你来做。",
-                "explanationVi": "Dùng 由 để làm rõ người chịu trách nhiệm; không nhầm người làm với người nhận."
+                "answerZh": "先核对地址，我们再发海报。",
+                "explanationVi": "先 rồi 再: kiểm tra địa chỉ trước khi gửi áp phích."
               }
             ]
           }
@@ -1849,7 +1849,7 @@
             "v-1935"
           ],
           "content": {
-            "instructionVi": "Đọc câu, tìm từ làm thay đổi ý của người nói rồi thử thay từ đó bằng một từ đã học.",
+            "instructionVi": "Nói cụ thể hai bước (步): phần nào nộp ngay, phần nào cần kiểm tra lại. Chỉ dùng 保证 cho thời hạn bạn thật sự cam kết. Mỗi lượt chỉ học một nhóm từ; các nhóm còn lại để buổi sau.",
             "sessions": [
               {
                 "id": "hp3-h4-04-v01",
@@ -2281,7 +2281,7 @@
             "v-1050"
           ],
           "content": {
-            "instructionVi": "Đọc câu, tìm từ làm thay đổi ý của người nói rồi thử thay từ đó bằng một từ đã học.",
+            "instructionVi": "查看短信 là mở tin để kiểm tra; 打通电话 là gọi được cho đầu dây bên kia. Hãy hỏi lại một thông tin còn thiếu. Mỗi lượt chỉ học một nhóm từ; các nhóm còn lại để buổi sau.",
             "sessions": [
               {
                 "id": "hp3-h4-05-v01",
@@ -2812,7 +2812,7 @@
             "v-1645"
           ],
           "content": {
-            "instructionVi": "Đọc câu, tìm từ làm thay đổi ý của người nói rồi thử thay từ đó bằng một từ đã học.",
+            "instructionVi": "So sánh tiền 租房 với chi phí 交通. 并不便宜 không phải “và không rẻ” mà là bác lại nhận định “rẻ”. Mỗi lượt chỉ học một nhóm từ; các nhóm còn lại để buổi sau.",
             "sessions": [
               {
                 "id": "hp3-h4-06-v01",
@@ -3368,7 +3368,7 @@
             "v-1446"
           ],
           "content": {
-            "instructionVi": "Đọc câu, tìm từ làm thay đổi ý của người nói rồi thử thay từ đó bằng một từ đã học.",
+            "instructionVi": "Kể điều bạn quan sát được bằng 停, sau đó hẹn giờ bằng 麻烦您…… Đừng đoán linh kiện hỏng khi chưa biết. Mỗi lượt chỉ học một nhóm từ; các nhóm còn lại để buổi sau.",
             "sessions": [
               {
                 "id": "hp3-h4-07-v01",
@@ -3922,7 +3922,7 @@
             "v-1382"
           ],
           "content": {
-            "instructionVi": "Đọc câu, tìm từ làm thay đổi ý của người nói rồi thử thay từ đó bằng một từ đã học.",
+            "instructionVi": "Phân biệt 晚点 (trễ) với 取消 (hủy). Nói rõ 出口 nào; dùng 赶不上 nếu lo không kịp chuyến tiếp theo. Mỗi lượt chỉ học một nhóm từ; các nhóm còn lại để buổi sau.",
             "sessions": [
               {
                 "id": "hp3-h4-08-v01",
@@ -4460,7 +4460,7 @@
             "v-1713"
           ],
           "content": {
-            "instructionVi": "Đọc câu, tìm từ làm thay đổi ý của người nói rồi thử thay từ đó bằng một từ đã học.",
+            "instructionVi": "先算总数，再看还剩多少：算 nói về phép tính, 剩 chỉ số tiền còn lại. Đừng tính tiền dự phòng hai lần. Mỗi lượt chỉ học một nhóm từ; các nhóm còn lại để buổi sau.",
             "sessions": [
               {
                 "id": "hp3-h4-09-v01",
@@ -5054,7 +5054,7 @@
             "v-1918"
           ],
           "content": {
-            "instructionVi": "Đọc câu, tìm từ làm thay đổi ý của người nói rồi thử thay từ đó bằng một từ đã học.",
+            "instructionVi": "两份饭 là hai suất ăn; 五两茶 là 250 g trà theo đơn vị hiện dùng ở Trung Quốc đại lục. Đừng đọc 两 trong hai cụm theo hai cách khác nhau. Mỗi lượt chỉ học một nhóm từ; các nhóm còn lại để buổi sau.",
             "sessions": [
               {
                 "id": "hp3-h4-10-v01",
@@ -5221,7 +5221,7 @@
                   "id": "ex-v-1473-1",
                   "zh": "这袋高级绿茶一共重五两。",
                   "pinyin": "Zhè dài gāojí lǜchá yígòng zhòng wǔ liǎng.",
-                  "vi": "Túi trà xanh cao cấp này nặng tổng cộng năm lạng (tức 250 gam).",
+                  "vi": "Túi trà xanh cao cấp này nặng 250 gam (五两 theo đơn vị của Trung Quốc đại lục).",
                   "level": 4,
                   "register": "neutral"
                 },
@@ -5667,7 +5667,7 @@
             "v-1859"
           ],
           "content": {
-            "instructionVi": "Đọc câu, tìm từ làm thay đổi ý của người nói rồi thử thay từ đó bằng một từ đã học.",
+            "instructionVi": "猜 là đoán, không phải biết chắc. Hãy thay một lời trách bằng một câu hỏi trước khi bày tỏ 不满. Mỗi lượt chỉ học một nhóm từ; các nhóm còn lại để buổi sau.",
             "sessions": [
               {
                 "id": "hp3-h4-11-v01",
@@ -5980,7 +5980,7 @@
           ],
           "content": {
             "zh": "阿杰在群里没得到回答，就猜朋友不想参加聚会。第二天才知道，朋友换了手机，还没登录。阿杰向朋友道歉，也在群里把自己昨天的话解释清楚了。",
-            "vi": "Kiệt không thấy ai trả lời tin nhắn nên đoán bạn không muốn đến buổi gặp. Hôm sau anh mới biết bạn đổi điện thoại, chưa đăng nhập. Anh xin lỗi bạn và đính chính lời mình đã nói trong nhóm.",
+            "vi": "Kiệt không thấy người bạn trả lời trong nhóm nên đoán bạn không muốn đến buổi gặp. Hôm sau anh mới biết bạn đổi điện thoại, chưa đăng nhập. Anh xin lỗi bạn và đính chính lời mình đã nói trong nhóm.",
             "questionZh": "除了道歉，阿杰还做了什么？",
             "answerZh": "他在群里解释了自己昨天的话。",
             "whyVi": "Vì lời nhận xét đã nói trước mọi người, việc đính chính cũng diễn ra trong nhóm."
@@ -6213,7 +6213,7 @@
             "v-1887"
           ],
           "content": {
-            "instructionVi": "Đọc câu, tìm từ làm thay đổi ý của người nói rồi thử thay từ đó bằng một từ đã học.",
+            "instructionVi": "睡着了 đọc shuìzháo le, nghĩa là đã ngủ thiếp đi; 看着 đọc kànzhe, chỉ trạng thái đang nhìn. Chọn một thói quen để thử trong một tuần. Mỗi lượt chỉ học một nhóm từ; các nhóm còn lại để buổi sau.",
             "sessions": [
               {
                 "id": "hp3-h4-12-v01",
@@ -6485,10 +6485,10 @@
             "c-4-14"
           ],
           "content": {
-            "zh": "小周本来想每天跑步一小时，又要早睡，还想学画画。试了两天，他发现安排得太满。于是他先把晚上的视频少看二十分钟，睡前把手机放到门外。",
-            "vi": "Chu định mỗi ngày chạy một giờ, đi ngủ sớm và học vẽ. Sau hai ngày anh nhận ra lịch quá dày. Anh bắt đầu bằng việc xem video ít hơn hai mươi phút rồi để điện thoại ngoài cửa trước lúc ngủ.",
+            "zh": "小周本来想每天去操场跑一个小时，又想早睡，还想学画画。试了两天，他发现安排得太满。于是他决定晚上少看二十分钟视频，睡前把手机放到卧室门外。",
+            "vi": "Chu định mỗi ngày ra sân tập chạy một tiếng, đi ngủ sớm và học vẽ. Sau hai ngày, anh thấy lịch quá dày. Anh quyết định buổi tối bớt hai mươi phút xem video và trước khi ngủ thì để điện thoại ngoài cửa phòng ngủ.",
             "questionZh": "小周先改了哪两件具体的事？",
-            "answerZh": "少看二十分钟视频，睡前把手机放到门外。",
+            "answerZh": "晚上少看二十分钟视频，睡前把手机放到卧室门外。",
             "whyVi": "Câu trả lời cần hành động đo được chứ không chỉ nói sống lành mạnh hơn."
           }
         },
@@ -6506,7 +6506,7 @@
               {
                 "kind": "readingComprehension",
                 "promptZh": "小周先改了哪两件具体的事？",
-                "answerZh": "少看二十分钟视频，睡前把手机放到门外。",
+                "answerZh": "晚上少看二十分钟视频，睡前把手机放到卧室门外。",
                 "explanationVi": "Câu trả lời cần hành động đo được chứ không chỉ nói sống lành mạnh hơn."
               },
               {
@@ -6770,7 +6770,7 @@
             "v-1851"
           ],
           "content": {
-            "instructionVi": "Đọc câu, tìm từ làm thay đổi ý của người nói rồi thử thay từ đó bằng một từ đã học.",
+            "instructionVi": "一道菜 là một món ăn; 材料 là nguyên liệu trong ngữ cảnh nấu nướng. Dùng 我们家 để nói về nhà mình, không khái quát cho mọi gia đình. Mỗi lượt chỉ học một nhóm từ; các nhóm còn lại để buổi sau.",
             "sessions": [
               {
                 "id": "hp3-h4-13-v01",
@@ -7149,14 +7149,13 @@
               },
               {
                 "kind": "sentenceReorder",
-                "promptVi": "Sắp xếp hai vế sau theo đúng ý của người nói.",
+                "promptVi": "Ghép các mảnh thành một câu phù hợp với tình huống.",
                 "pieces": [
-                  "大家都会一起包饺子",
-                  "每到春节",
-                  "在我家"
+                  "然后全家一起包饺子",
+                  "奶奶先准备好面和馅"
                 ],
-                "answerZh": "在我家，每到春节，大家都会一起包饺子。",
-                "explanationVi": "Dùng một mốc lặp lại và nói rõ đây là thói quen nhà mình."
+                "answerZh": "奶奶先准备好面和馅，然后全家一起包饺子。",
+                "explanationVi": "先 chỉ việc chuẩn bị bột và nhân; 然后 giới thiệu bước gói chung."
               }
             ]
           }
@@ -7334,7 +7333,7 @@
             "v-1045"
           ],
           "content": {
-            "instructionVi": "Đọc câu, tìm từ làm thay đổi ý của người nói rồi thử thay từ đó bằng một từ đã học.",
+            "instructionVi": "打针 là tiêm, không phải chỉ chung việc đến bệnh viện. Khi 鼓励 một người bạn, hãy hỏi họ muốn được giúp gì. Mỗi lượt chỉ học một nhóm từ; các nhóm còn lại để buổi sau.",
             "sessions": [
               {
                 "id": "hp3-h4-14-v01",
@@ -7859,7 +7858,7 @@
             "v-1985"
           ],
           "content": {
-            "instructionVi": "Đọc câu, tìm từ làm thay đổi ý của người nói rồi thử thay từ đó bằng một từ đã học.",
+            "instructionVi": "不如……吧 mở đầu một đề xuất; A不如B好 là so sánh. Khi đề nghị tái sử dụng giấy, nêu ai phụ trách và bao giờ xem lại kết quả. Mỗi lượt chỉ học một nhóm từ; các nhóm còn lại để buổi sau.",
             "sessions": [
               {
                 "id": "hp3-h4-15-v01",
@@ -7992,7 +7991,7 @@
                 "example": {
                   "id": "v-1354-ex-1",
                   "zh": "医生建议他多喝水，好好休息。",
-                  "pinyin": "Yīshēng jiànyì tā duō hē shuǐ, hǎohāo xiūxi.",
+                  "pinyin": "Yīshēng jiànyì tā duō hē shuǐ, hǎohǎo xiūxi.",
                   "vi": "Bác sĩ khuyên anh ấy uống nhiều nước và nghỉ ngơi cho tốt.",
                   "level": 4,
                   "register": "neutral"
@@ -8012,7 +8011,7 @@
                   "id": "v-1670-ex-1",
                   "zh": "请告诉我你是否同意这个时间。",
                   "pinyin": "Qǐng gàosu wǒ nǐ shìfǒu tóngyì zhège shíjiān.",
-                  "vi": "Hãy cho tôi biết bạn có đồng ý thời gian này hay không.",
+                  "vi": "Hãy cho tôi biết bạn có đồng ý với giờ hẹn này không.",
                   "level": 4,
                   "register": "neutral"
                 },

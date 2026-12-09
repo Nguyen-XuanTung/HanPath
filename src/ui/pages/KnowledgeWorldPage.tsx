@@ -27,6 +27,19 @@ type CollectionResult =
   | { collection: Collection; articles: KnowledgeArticle[] }
   | { collection: Collection; error: true };
 
+const diagramDescriptions: Record<string, string> = {
+  "whatif-001": "Ở nửa khoảng cách, cùng một mét vuông vuông góc với tia sáng nhận công suất gấp bốn.",
+  "whatif-002": "Ong mang phấn từ nhị của hoa này tới đầu nhụy của hoa khác. Một số cây lại nhờ gió.",
+  "whatif-003": "Tổn thương vẫn xảy ra ngay cả khi người bị thương không cảm thấy đau.",
+  "whatif-004": "Nếu mặt đất dừng tức thì, vật chưa bị hãm vẫn chuyển động theo hướng cũ.",
+  "whatif-005": "Nếu phần thể tích oxy tăng từ khoảng 21% lên 42%, oxy vẫn không chiếm một nửa hỗn hợp.",
+  "whatif-006": "Băng nổi đã chiếm chỗ trong nước. Băng trên đất liền tan và chảy ra biển bổ sung nước cho biển.",
+  "whatif-007": "Một người có thể nghĩ “Mệt quá” nhưng nói “Để mai nhé”. Nghe ý nghĩ là giả định của truyện.",
+  "whatif-008": "Từ trường làm lệch đường đi của nhiều hạt mang điện. Khí quyển là một lớp bảo vệ khác.",
+  "whatif-009": "Khi độ nghiêng bằng 0°, góc chiếu theo mùa không còn dao động do trục nghiêng.",
+  "whatif-010": "Một vật trên Mặt Trăng có trọng lượng khoảng một phần sáu trên Trái Đất. Khối lượng không đổi."
+};
+
 export function toggleKnowledgeRead(art: Pick<KnowledgeArticle, "id" | "collection" | "hskLevel" | "domainTag"> & {contentRevision?:number}, database = db) {
   return database.transaction("rw", database.contentStates, async () => {
     const rawRev = (art as KnowledgeArticle & { contentRevision?: number }).contentRevision ?? 1;
@@ -156,12 +169,12 @@ export const KnowledgeWorldPage: React.FC<KnowledgeWorldPageProps> = ({ defaultC
   return (
     <div className="space-y-5">
       <PageHeader
-        title="Học tiếng Trung qua Khoa học, What If? & Văn hóa"
-        subtitle="Giải thích chủ đề thú vị bằng tiếng Trung rõ ràng cho cấp độ sơ trung cấp (ưu tiên HSK 2-3), kiểm chứng logic khoa học và không bắt làm bài kiểm tra sau mỗi bài."
+        title={collection === "what_if" ? "Nếu như…" : collection === "world" ? "Khám phá thế giới" : "Khám phá văn hóa"}
+        subtitle="Đọc bằng tiếng Trung, nghe từng câu và lưu cụm từ."
         actions={
           <Link to="/culture">
             <Button size="sm" variant="secondary">
-              Mở 211 bài ảnh thật Culture Explorer
+              Xem văn hóa qua ảnh
             </Button>
           </Link>
         }
@@ -173,34 +186,41 @@ export const KnowledgeWorldPage: React.FC<KnowledgeWorldPageProps> = ({ defaultC
           variant={collection === "world" ? "primary" : "secondary"}
           onClick={() => selectCollection("world")}
         >
-          <Globe className="h-3.5 w-3.5" /> Discover the World
+          <Globe className="h-3.5 w-3.5" /> Thế giới
         </Button>
         <Button
           size="sm"
           variant={collection === "what_if" ? "primary" : "secondary"}
           onClick={() => selectCollection("what_if")}
         >
-          <HelpCircle className="h-3.5 w-3.5" /> What If? 如果……会怎么样
+          <HelpCircle className="h-3.5 w-3.5" /> Nếu như…
         </Button>
         <Button
           size="sm"
           variant={collection === "culture_discovery" ? "primary" : "secondary"}
           onClick={() => selectCollection("culture_discovery")}
         >
-          <Sparkles className="h-3.5 w-3.5" /> Culture Discovery
+          <Sparkles className="h-3.5 w-3.5" /> Văn hóa
         </Button>
       </div>
 
-      <ChineseSupportBar
+      <details className="rounded-xl border border-[var(--border-subtle)] px-3 py-2">
+        <summary className="cursor-pointer text-sm font-semibold">Tùy chọn hiển thị</summary>
+        <ChineseSupportBar
         showPinyin={showPinyin}
         showVi={showVi}
         onTogglePinyin={setShowPinyin}
         onToggleVi={setShowVi}
         showSimpleChinese={showSimpleZh}
         onToggleSimpleChinese={setShowSimpleZh}
-      />
+        />
+      </details>
 
-      <div className="flex flex-wrap gap-1.5">
+      <button type="button" className="text-sm font-semibold underline lg:hidden" onClick={() => document.getElementById("knowledge-index")?.focus()}>Chọn bài khác hoặc lọc HSK ↓</button>
+      <div className="grid gap-5 lg:grid-cols-12">
+        <aside id="knowledge-index" tabIndex={-1} className="order-2 min-w-0 space-y-2 lg:order-1 lg:col-span-4">
+          <h2 className="text-base font-semibold">Chọn bài đọc</h2>
+          <div className="flex flex-wrap gap-1.5">
         {[0, 1, 2, 3, 4, 5, 6].map((lv) => (
           <Button
             key={lv}
@@ -212,16 +232,14 @@ export const KnowledgeWorldPage: React.FC<KnowledgeWorldPageProps> = ({ defaultC
           </Button>
         ))}
       </div>
-
-      <div className="grid gap-5 lg:grid-cols-12">
-        <div className="max-h-[540px] space-y-2 overflow-y-auto pr-1 lg:col-span-4">
+          <div className="max-h-[540px] space-y-2 overflow-y-auto pr-1">
           {pool.map((item) => (
             <button
               key={item.id}
               type="button"
               data-article-id={item.id}
               aria-current={current?.id === item.id ? "true" : undefined}
-              onClick={() => { if (selectedId !== item.id) selectArticle(item.id); }}
+              onClick={() => { if (selectedId !== item.id) selectArticle(item.id); if (window.matchMedia("(max-width: 1023px)").matches) document.getElementById("knowledge-reading")?.focus(); }}
               className={`w-full cursor-pointer rounded-xl border p-3 text-left transition-colors ${
                 current?.id === item.id
                   ? "border-[var(--brand-jade)] bg-[var(--brand-jade-soft)]/35"
@@ -238,7 +256,8 @@ export const KnowledgeWorldPage: React.FC<KnowledgeWorldPageProps> = ({ defaultC
           ))}
         </div>
 
-        <div className="space-y-4 lg:col-span-8">
+        </aside>
+        <div id="knowledge-reading" tabIndex={-1} className="order-1 min-w-0 space-y-4 lg:order-2 lg:col-span-8">
           {!activeResult && <p role="status">Đang tải bài đọc…</p>}
           {activeResult && "error" in activeResult && (
             <div role="alert">
@@ -289,7 +308,7 @@ export const KnowledgeWorldPage: React.FC<KnowledgeWorldPageProps> = ({ defaultC
 
               {current.assetPath && (
                 <div className="max-w-md">
-                  <VisualAssetFigure assetPath={current.assetPath} altVi={current.titleVi} aspectClass="aspect-[16/10]" />
+                  <VisualAssetFigure key={current.assetPath} assetPath={current.assetPath} altVi={diagramDescriptions[current.id] ?? current.titleVi} captionVi={diagramDescriptions[current.id]} aspectClass={diagramDescriptions[current.id] ? "aspect-[21/8]" : "aspect-[16/10]"} />
                 </div>
               )}
 

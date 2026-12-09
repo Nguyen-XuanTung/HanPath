@@ -324,11 +324,12 @@
               }
             ],
             "focusVocabIds": [
-              "v-4115",
-              "v-5208"
+              "v-4934",
+              "v-4835",
+              "v-5038"
             ],
             "taskVi": "Nêu được hai giả thuyết cạnh tranh và một phép quan sát giúp phân biệt chúng.",
-            "contextZh": "与其争论天气是不是唯一原因，不如先采集两处池塘的水样。"
+            "contextZh": "先看刚翻过的土壤是否与进水沟相连，再顺着水流观察泥水有没有进入池塘。"
           }
         },
         {
@@ -340,7 +341,7 @@
           ],
           "content": {
             "patternZh": "与其……不如……",
-            "explanationVi": "Đặt hai cách xử lý cạnh nhau, rồi chọn cách thứ hai; không dùng mẫu này để khẳng định nguyên nhân.",
+            "explanationVi": "Đặt hai cách xử lý cạnh nhau, rồi chọn cách thứ hai; không dùng mẫu này để khẳng định nguyên nhân.\n明明两个池塘的气温差不多，为什么只有一个变绿了？ 明明 nhấn mạnh dữ kiện trái với dự đoán.",
             "exampleZh": "与其争论天气是不是唯一原因，不如先采集两处池塘的水样。",
             "grammarPointIds": [
               "syl-g-6-414"
@@ -352,8 +353,9 @@
           "kind": "speaking",
           "titleVi": "Trao đổi về tình huống",
           "references": [
-            "v-4115",
-            "v-5208"
+            "v-4934",
+            "v-4835",
+            "v-5038"
           ],
           "content": {
             "dialogue": [
@@ -365,6 +367,10 @@
                 "speaker": "B",
                 "zh": "两个池塘的气温几乎一样，雨后却只有一个变绿。",
                 "vi": "Nhiệt độ ở hai ao gần như nhau, nhưng sau mưa chỉ một ao đổi sang màu xanh."
+              },
+              {
+                "speaker": "A",
+                "zh": "那你会先比较什么？"
               },
               {
                 "speaker": "B",
@@ -383,8 +389,9 @@
           "kind": "readingListening",
           "titleVi": "池塘变绿以后",
           "references": [
-            "v-4115",
-            "v-5208"
+            "v-4934",
+            "v-4835",
+            "v-5038"
           ],
           "content": {
             "zh": "一场暴雨过后，校园里的两个池塘只有一个变绿了。有人说是天气太热，可两个池塘的气温几乎一样。小陈注意到，变绿的池塘旁边刚翻过土。她建议先比较雨后流进两处池塘的水，再谈原因。",
@@ -406,8 +413,9 @@
           "kind": "practice",
           "titleVi": "Tự trả lời rồi đối chiếu",
           "references": [
-            "v-4115",
-            "v-5208"
+            "v-4934",
+            "v-4835",
+            "v-5038"
           ],
           "content": {
             "items": [
@@ -724,12 +732,12 @@
               }
             ],
             "focusVocabIds": [
+              "v-3693",
               "v-5291",
-              "v-5300",
               "v-5394"
             ],
             "taskVi": "Tách chi tiết nhìn thấy trong ảnh khỏi suy đoán về thời gian và địa điểm.",
-            "contextZh": "照片只能说明街面当时有水，并不意味着今天的车站也在积水。"
+            "contextZh": "认出店名足以缩小查找范围，却不能证实照片是今天拍的；拍摄日期仍是猜测。"
           }
         },
         {
@@ -742,7 +750,7 @@
           ],
           "content": {
             "patternZh": "只能说明……并不意味着……",
-            "explanationVi": "Giới hạn điều bằng chứng cho thấy ở vế đầu; vế sau bác bỏ suy diễn mạnh hơn.",
+            "explanationVi": "Giới hạn điều bằng chứng cho thấy ở vế đầu; vế sau bác bỏ suy diễn mạnh hơn.\n群里一时说是车站，一时又说是商场。先别急着转发。 一时……一时…… diễn tả hai cách đồn đoán thay nhau xuất hiện.",
             "exampleZh": "照片只能说明街面当时有水，并不意味着今天的车站也在积水。",
             "grammarPointIds": [
               "syl-g-6-442",
@@ -755,8 +763,8 @@
           "kind": "speaking",
           "titleVi": "Trao đổi về tình huống",
           "references": [
+            "v-3693",
             "v-5291",
-            "v-5300",
             "v-5394"
           ],
           "content": {
@@ -768,6 +776,10 @@
               {
                 "speaker": "B",
                 "zh": "能看出路上有积水，不能断定这是今天的车站。"
+              },
+              {
+                "speaker": "A",
+                "zh": "如果要核实拍摄时间呢？"
               },
               {
                 "speaker": "B",
@@ -785,8 +797,8 @@
           "kind": "readingListening",
           "titleVi": "一张照片能证明什么",
           "references": [
+            "v-3693",
             "v-5291",
-            "v-5300",
             "v-5394"
           ],
           "content": {
@@ -808,8 +820,8 @@
           "kind": "practice",
           "titleVi": "Tự trả lời rồi đối chiếu",
           "references": [
+            "v-3693",
             "v-5291",
-            "v-5300",
             "v-5394"
           ],
           "content": {
@@ -1177,11 +1189,12 @@
               }
             ],
             "focusVocabIds": [
-              "v-5203",
-              "v-5319"
+              "v-4478",
+              "v-3718",
+              "v-5259"
             ],
             "taskVi": "Giải thích thiên lệch chọn mẫu bằng một ví dụ cụ thể.",
-            "contextZh": "就公园里的受访者而言，每天散步是件乐事。"
+            "contextZh": "再发两百份也未必能提高轮椅使用者的占比。应当走访没来公园的人，再比较两组的差异。"
           }
         },
         {
@@ -1195,7 +1208,7 @@
           ],
           "content": {
             "patternZh": "就……而言",
-            "explanationVi": "Khoanh phạm vi phát biểu vào nhóm thực sự được quan sát.",
+            "explanationVi": "Khoanh phạm vi phát biểu vào nhóm thực sự được quan sát.\n人数归人数，代表性归代表性；在原地多问两百人也解决不了取样的问题。 X归X，Y归Y tách cỡ mẫu khỏi tính đại diện.",
             "exampleZh": "就公园里的受访者而言，每天散步是件乐事。",
             "grammarPointIds": [
               "syl-g-6-424",
@@ -1209,8 +1222,9 @@
           "kind": "speaking",
           "titleVi": "Trao đổi về tình huống",
           "references": [
-            "v-5203",
-            "v-5319"
+            "v-4478",
+            "v-3718",
+            "v-5259"
           ],
           "content": {
             "dialogue": [
@@ -1221,6 +1235,10 @@
               {
                 "speaker": "B",
                 "zh": "还要问平时不来公园的人。"
+              },
+              {
+                "speaker": "A",
+                "zh": "怎么把调查结论说得更严谨？"
               },
               {
                 "speaker": "B",
@@ -1238,8 +1256,9 @@
           "kind": "readingListening",
           "titleVi": "问卷没有问到的人",
           "references": [
-            "v-5203",
-            "v-5319"
+            "v-4478",
+            "v-3718",
+            "v-5259"
           ],
           "content": {
             "zh": "公园出口的问卷显示，多数受访者愿意每天散步。组织者准备据此推断全区居民的习惯。林老师提醒，调查只遇到了已经走进公园的人，行动不便的居民几乎没有机会回答。",
@@ -1260,8 +1279,9 @@
           "kind": "practice",
           "titleVi": "Tự trả lời rồi đối chiếu",
           "references": [
-            "v-5203",
-            "v-5319"
+            "v-4478",
+            "v-3718",
+            "v-5259"
           ],
           "content": {
             "items": [
@@ -1274,8 +1294,8 @@
               {
                 "type": "spoken_response",
                 "promptZh": "如果要了解全区居民，还缺哪一组人的意见？",
-                "answerZh": "就这批受访者而言，散步很受欢迎；至于全区居民，还得另外取样。",
-                "feedbackVi": "Khoanh phạm vi phát biểu vào nhóm thực sự được quan sát."
+                "answerZh": "还缺平时不来公园的居民的意见，尤其是那些行动不便、很难到这个出入口来的人。",
+                "feedbackVi": "Phiếu chỉ phát ở lối ra nên bỏ sót cư dân thường không đến công viên, nhất là người đi lại khó khăn. Chỉ nói “cần lấy thêm mẫu” chưa trả lời câu hỏi thiếu ý kiến của ai."
               },
               {
                 "type": "short_answer",
@@ -1567,11 +1587,12 @@
               }
             ],
             "focusVocabIds": [
+              "v-4673",
               "v-4156",
               "v-4639"
             ],
             "taskVi": "Tóm lược hai nguồn trái chiều mà không tự nhận bên nào sai.",
-            "contextZh": "前者统计柜台发出去的袋子，后者调查家庭另外买的袋子。"
+            "contextZh": "前者记作柜台发袋量，后者记作家庭购袋量。先区分来源，再调查这些袋子最后怎么用。"
           }
         },
         {
@@ -1583,7 +1604,7 @@
           ],
           "content": {
             "patternZh": "前者……后者……",
-            "explanationVi": "Danh từ của hai đối tượng phải xuất hiện trước thì người đọc mới biết hai từ này trỏ về đâu.",
+            "explanationVi": "Danh từ của hai đối tượng phải xuất hiện trước thì người đọc mới biết hai từ này trỏ về đâu.\n柜台发出去的塑料袋少了一半，这还不算“无塑料袋购物”。 无 trong 无塑料袋购物 có nghĩa là mua sắm không dùng túi nhựa; giảm một nửa chưa phải là không dùng.",
             "exampleZh": "前者统计柜台发出去的袋子，后者调查家庭另外买的袋子。",
             "grammarPointIds": [
               "syl-g-6-403"
@@ -1595,6 +1616,7 @@
           "kind": "speaking",
           "titleVi": "Trao đổi về tình huống",
           "references": [
+            "v-4673",
             "v-4156",
             "v-4639"
           ],
@@ -1607,6 +1629,10 @@
               {
                 "speaker": "B",
                 "zh": "前者记录发袋量，后者记录购买量。"
+              },
+              {
+                "speaker": "A",
+                "zh": "这两个数字能直接相减吗？"
               },
               {
                 "speaker": "B",
@@ -1624,6 +1650,7 @@
           "kind": "readingListening",
           "titleVi": "两个结论都没说全",
           "references": [
+            "v-4673",
             "v-4156",
             "v-4639"
           ],
@@ -1646,6 +1673,7 @@
           "kind": "practice",
           "titleVi": "Tự trả lời rồi đối chiếu",
           "references": [
+            "v-4673",
             "v-4156",
             "v-4639"
           ],
@@ -1983,9 +2011,13 @@
                 ]
               }
             ],
-            "focusVocabIds": [],
+            "focusVocabIds": [
+              "v-3984",
+              "v-3966",
+              "v-4454"
+            ],
             "taskVi": "Chủ trì cuộc họp bằng cách nhắc đúng câu hỏi cần quyết định.",
-            "contextZh": "我们先确定开放时段，再讨论设备怎么添置。"
+            "contextZh": "先听夜班居民对关门时间的反馈。设备问题不删，记下来，会后再分工核实。这样既守住今天的议事流程，也没漏掉大家的意见。"
           }
         },
         {
@@ -1999,7 +2031,7 @@
           ],
           "content": {
             "patternZh": "先……再……",
-            "explanationVi": "Sắp thứ tự thảo luận thay vì dùng giọng phủ nhận ý kiến.",
+            "explanationVi": "Sắp thứ tự thảo luận thay vì dùng giọng phủ nhận ý kiến.\n除关门时间外，其他议题留到下次讨论。 除……外 khoanh rõ việc nào được giữ lại hôm nay.",
             "exampleZh": "我们先确定开放时段，再讨论设备怎么添置。",
             "grammarPointIds": [
               "syl-g-6-418",
@@ -2013,9 +2045,9 @@
           "kind": "speaking",
           "titleVi": "Trao đổi về tình huống",
           "references": [
-            "c-6-12",
-            "c-6-18",
-            "c-6-20"
+            "v-3984",
+            "v-3966",
+            "v-4454"
           ],
           "content": {
             "dialogue": [
@@ -2026,6 +2058,10 @@
               {
                 "speaker": "B",
                 "zh": "我先记下设备的问题，我们回到关门时间，好吗？"
+              },
+              {
+                "speaker": "A",
+                "zh": "你会怎样把讨论拉回来？"
               },
               {
                 "speaker": "B",
@@ -2043,9 +2079,9 @@
           "kind": "readingListening",
           "titleVi": "把会议拉回议题",
           "references": [
-            "c-6-12",
-            "c-6-18",
-            "c-6-20"
+            "v-3984",
+            "v-3966",
+            "v-4454"
           ],
           "content": {
             "zh": "社区开会讨论活动室周末几点关门。有人谈设备，有人提经费，十分钟过去，关门时间还没谈。主持人把其他建议记在白板一角，请夜班居民先说说他们最晚几点能到。",
@@ -2066,9 +2102,9 @@
           "kind": "practice",
           "titleVi": "Tự trả lời rồi đối chiếu",
           "references": [
-            "c-6-12",
-            "c-6-18",
-            "c-6-20"
+            "v-3984",
+            "v-3966",
+            "v-4454"
           ],
           "content": {
             "items": [
@@ -2489,12 +2525,12 @@
               }
             ],
             "focusVocabIds": [
-              "v-4308",
-              "v-4616",
+              "v-5235",
+              "v-3709",
               "v-5198"
             ],
             "taskVi": "Đàm phán bằng phương án trao đổi cụ thể thay vì chỉ đòi nhượng bộ.",
-            "contextZh": "只要第一批零件按时送到，生产线就能先开工。"
+            "contextZh": "仓库里已检验合格的零件优先运送给周一开工的生产线，剩下的等检验结束再发。"
           }
         },
         {
@@ -2509,7 +2545,7 @@
           ],
           "content": {
             "patternZh": "只要……就……",
-            "explanationVi": "Nêu điều kiện đủ cho một nhượng bộ cụ thể, không hứa giao toàn bộ vô điều kiện.",
+            "explanationVi": "Nêu điều kiện đủ cho một nhượng bộ cụ thể, không hứa giao toàn bộ vô điều kiện.\n就算月底能交齐，也不能省掉检查。 就算……也…… cho thấy điều không thể nhượng bộ ngay cả khi đạt hạn giao hàng.",
             "exampleZh": "只要第一批零件按时送到，生产线就能先开工。",
             "grammarPointIds": [
               "syl-g-6-435",
@@ -2524,8 +2560,8 @@
           "kind": "speaking",
           "titleVi": "Trao đổi về tình huống",
           "references": [
-            "v-4308",
-            "v-4616",
+            "v-5235",
+            "v-3709",
             "v-5198"
           ],
           "content": {
@@ -2537,6 +2573,10 @@
               {
                 "speaker": "B",
                 "zh": "一方怕停工，另一方怕检查不充分。"
+              },
+              {
+                "speaker": "A",
+                "zh": "怎样安排交货？"
               },
               {
                 "speaker": "B",
@@ -2554,8 +2594,8 @@
           "kind": "readingListening",
           "titleVi": "交货期还能动吗",
           "references": [
-            "v-4308",
-            "v-4616",
+            "v-5235",
+            "v-3709",
             "v-5198"
           ],
           "content": {
@@ -2577,8 +2617,8 @@
           "kind": "practice",
           "titleVi": "Tự trả lời rồi đối chiếu",
           "references": [
-            "v-4308",
-            "v-4616",
+            "v-5235",
+            "v-3709",
             "v-5198"
           ],
           "content": {
@@ -2904,10 +2944,12 @@
               }
             ],
             "focusVocabIds": [
-              "v-3655"
+              "v-3655",
+              "v-4039",
+              "v-5081"
             ],
             "taskVi": "Chỉ ra lựa chọn từ ngữ trong tiêu đề khiến người đọc hiểu khác cùng một số liệu.",
-            "contextZh": "与去年同期相比，这个小区的租金仍然偏低。"
+            "contextZh": "编辑可把稿件标题修订为“本月租金比上月涨百分之一，仍比去年同期低百分之三”。"
           }
         },
         {
@@ -2920,7 +2962,7 @@
           ],
           "content": {
             "patternZh": "与……相比",
-            "explanationVi": "Gọi tên mốc so sánh; đừng để phần trăm đứng một mình.",
+            "explanationVi": "Gọi tên mốc so sánh; đừng để phần trăm đứng một mình.\n这也不查，那也不核实，怎么能说租金又涨了？ 这也不……那也不…… là lời chê bỏ qua cả hai bước; không dùng làm tiêu đề trung tính.",
             "exampleZh": "与去年同期相比，这个小区的租金仍然偏低。",
             "grammarPointIds": [
               "syl-g-6-439",
@@ -2933,7 +2975,9 @@
           "kind": "speaking",
           "titleVi": "Trao đổi về tình huống",
           "references": [
-            "v-3655"
+            "v-3655",
+            "v-4039",
+            "v-5081"
           ],
           "content": {
             "dialogue": [
@@ -2943,7 +2987,11 @@
               },
               {
                 "speaker": "B",
-                "zh": "“又”强调近期上涨，“仍”强调和去年相比的位置。"
+                "zh": "“又”让人以为此前也涨过，但数据只证实本月比上月涨；“仍”说的是租金低于去年同期。"
+              },
+              {
+                "speaker": "A",
+                "zh": "如果不用“又”，标题怎么写？"
               },
               {
                 "speaker": "B",
@@ -2951,7 +2999,7 @@
               }
             ],
             "questionZh": "“又”和“仍”分别把人带向哪个比较对象？",
-            "shortAnswerZh": "“又”强调近期上涨，“仍”强调和去年相比的位置。",
+            "shortAnswerZh": "“又”让人以为此前也涨过，但数据只证实本月比上月涨；“仍”说的是租金低于去年同期。",
             "extendedAnswerZh": "与上月相比租金略涨，但仍低于去年同期。",
             "taskVi": "Chỉ ra lựa chọn từ ngữ trong tiêu đề khiến người đọc hiểu khác cùng một số liệu."
           }
@@ -2961,19 +3009,21 @@
           "kind": "readingListening",
           "titleVi": "同一组数字，两种标题",
           "references": [
-            "v-3655"
+            "v-3655",
+            "v-4039",
+            "v-5081"
           ],
           "content": {
-            "zh": "编辑拿到一组租金数据：本月比上月涨了百分之一，比去年同期低了百分之三。有人拟题为“租金又涨了”，有人写“租金仍低于去年”。两行字都能找到数字支持，却把读者的目光引向不同的时间段。",
-            "vi": "Biên tập viên nhận số liệu tiền thuê nhà: tháng này tăng 1% so với tháng trước, nhưng thấp hơn 3% so với cùng kỳ năm ngoái. Một tiêu đề viết “Tiền thuê lại tăng”, tiêu đề kia viết “Tiền thuê vẫn thấp hơn năm ngoái”. Cả hai có số liệu hậu thuẫn, nhưng hướng người đọc về hai mốc thời gian khác nhau.",
+            "zh": "编辑拿到一组租金数据：本月比上月涨了百分之一，比去年同期低了百分之三。有人拟题为“租金又涨了”，有人写“租金仍低于去年”。数据支持的是本月环比上涨、同比下降；“又”却暗示以前也涨过，这一点还得查看更早的数据。",
+            "vi": "Biên tập viên nhận số liệu tiền thuê nhà: tháng này tăng 1% so với tháng trước, nhưng thấp hơn 3% so với cùng kỳ năm ngoái. Một tiêu đề viết “Tiền thuê lại tăng”, tiêu đề kia viết “Tiền thuê vẫn thấp hơn năm ngoái”. Số liệu cho thấy tháng này tăng so với tháng trước nhưng giảm so với cùng kỳ. Chữ “lại” còn ngụ ý đã từng tăng, điều phải kiểm tra ở các tháng trước nữa.",
             "sentencesZh": [
               "编辑拿到一组租金数据：本月比上月涨了百分之一，比去年同期低了百分之三。",
               "有人拟题为“租金又涨了”，有人写“租金仍低于去年”。",
-              "两行字都能找到数字支持，却把读者的目光引向不同的时间段。"
+              "数据支持的是本月环比上涨、同比下降；“又”却暗示以前也涨过，这一点还得查看更早的数据。"
             ],
             "comprehension": {
               "promptZh": "“又”和“仍”分别把人带向哪个比较对象？",
-              "answerZh": "“又”强调近期上涨，“仍”强调和去年相比的位置。"
+              "answerZh": "“又”让人以为此前也涨过，但数据只证实本月比上月涨；“仍”说的是租金低于去年同期。"
             }
           }
         },
@@ -2982,7 +3032,9 @@
           "kind": "practice",
           "titleVi": "Tự trả lời rồi đối chiếu",
           "references": [
-            "v-3655"
+            "v-3655",
+            "v-4039",
+            "v-5081"
           ],
           "content": {
             "items": [
@@ -3325,11 +3377,12 @@
               }
             ],
             "focusVocabIds": [
-              "v-3655",
-              "v-5208"
+              "v-5083",
+              "v-4296",
+              "v-4928"
             ],
             "taskVi": "Biên tập lời dẫn bằng một chi tiết người mới có thể tự quan sát.",
-            "contextZh": "一件把补丁藏了起来，另一件却把它当成最醒目的装饰。"
+            "contextZh": "请先看两件衣服的袖子：一件从外面几乎看不见补丁，另一件却把补丁排成了图案。解说到这里，不妨让观众自己找找针脚。"
           }
         },
         {
@@ -3343,7 +3396,7 @@
           ],
           "content": {
             "patternZh": "一件……另一件……",
-            "explanationVi": "Đối chiếu hai vật bằng cùng một đặc điểm người xem nhận ra được.",
+            "explanationVi": "Đối chiếu hai vật bằng cùng một đặc điểm người xem nhận ra được.\n看完这番解说，再比较两处补丁。 番 đếm một lượt giải thích tương đối trọn vẹn, không đếm từng từ.",
             "exampleZh": "一件把补丁藏了起来，另一件却把它当成最醒目的装饰。",
             "grammarPointIds": [
               "syl-g-6-408",
@@ -3357,8 +3410,9 @@
           "kind": "speaking",
           "titleVi": "Trao đổi về tình huống",
           "references": [
-            "v-3655",
-            "v-5208"
+            "v-5083",
+            "v-4296",
+            "v-4928"
           ],
           "content": {
             "dialogue": [
@@ -3369,6 +3423,10 @@
               {
                 "speaker": "B",
                 "zh": "补丁的位置不同。"
+              },
+              {
+                "speaker": "A",
+                "zh": "怎样让第一次看展的人自己发现区别？"
               },
               {
                 "speaker": "B",
@@ -3386,8 +3444,9 @@
           "kind": "readingListening",
           "titleVi": "给第一次看展的人写导语",
           "references": [
-            "v-3655",
-            "v-5208"
+            "v-5083",
+            "v-4296",
+            "v-4928"
           ],
           "content": {
             "zh": "展览说明写着“作品实现了形式语言的转向”。第一次来看展的学生读完还是不知道该看什么。编辑删去这句话，请他们先看两件旧衣：一件把补丁藏在里层，另一件故意把补丁缝在最显眼的位置。",
@@ -3408,8 +3467,9 @@
           "kind": "practice",
           "titleVi": "Tự trả lời rồi đối chiếu",
           "references": [
-            "v-3655",
-            "v-5208"
+            "v-5083",
+            "v-4296",
+            "v-4928"
           ],
           "content": {
             "items": [
@@ -3749,13 +3809,12 @@
               }
             ],
             "focusVocabIds": [
+              "v-3791",
               "v-3704",
-              "v-3875",
-              "v-4783",
-              "v-5195"
+              "v-3830"
             ],
             "taskVi": "Nêu mục đích thu thập dữ liệu và đặt một câu hỏi về lựa chọn thay thế.",
-            "contextZh": "即使能缩短排队时间，也不能忽略读者的选择。"
+            "contextZh": "你们采集的人脸图像存储多久？如果我在意隐私，能不能只出示借书证？"
           }
         },
         {
@@ -3767,7 +3826,7 @@
           ],
           "content": {
             "patternZh": "即使……也……",
-            "explanationVi": "Thừa nhận một lợi ích giả định nhưng giữ lại yêu cầu độc lập.",
+            "explanationVi": "Thừa nhận một lợi ích giả định nhưng giữ lại yêu cầu độc lập.\n请说明照片会存多久，以免读者误以为没有别的选择。 以免 giới thiệu điều muốn tránh.",
             "exampleZh": "即使能缩短排队时间，也不能忽略读者的选择。",
             "grammarPointIds": [
               "gram-6-formal-register"
@@ -3779,10 +3838,9 @@
           "kind": "speaking",
           "titleVi": "Trao đổi về tình huống",
           "references": [
+            "v-3791",
             "v-3704",
-            "v-3875",
-            "v-4783",
-            "v-5195"
+            "v-3830"
           ],
           "content": {
             "dialogue": [
@@ -3793,6 +3851,10 @@
               {
                 "speaker": "B",
                 "zh": "漏掉了读者能否选择别的入馆方式。"
+              },
+              {
+                "speaker": "A",
+                "zh": "如果新系统真的更快呢？"
               },
               {
                 "speaker": "B",
@@ -3810,10 +3872,9 @@
           "kind": "readingListening",
           "titleVi": "刷脸还是刷卡",
           "references": [
+            "v-3791",
             "v-3704",
-            "v-3875",
-            "v-4783",
-            "v-5195"
+            "v-3830"
           ],
           "content": {
             "zh": "图书馆想用人脸识别缩短入馆排队时间。试用当天，一位读者问：“如果我只借一次书，也得留下人脸信息吗？”工作人员回答说系统很快，却没有回答能不能继续用旧借书证。",
@@ -3833,10 +3894,9 @@
           "kind": "practice",
           "titleVi": "Tự trả lời rồi đối chiếu",
           "references": [
+            "v-3791",
             "v-3704",
-            "v-3875",
-            "v-4783",
-            "v-5195"
+            "v-3830"
           ],
           "content": {
             "items": [
@@ -4272,10 +4332,12 @@
               }
             ],
             "focusVocabIds": [
+              "v-5092",
+              "v-4798",
               "v-4149"
             ],
             "taskVi": "Đề xuất hai tiêu chí đánh giá không trùng nhau cho một lớp học.",
-            "contextZh": "评估这门课不仅要听学生念范文，还要听他们怎样接话。"
+            "contextZh": "老师先示范怎么追问，再请学员跟陌生搭档交谈，用对方临时换话题后能否接着聊来衡量进步。"
           }
         },
         {
@@ -4289,7 +4351,7 @@
           ],
           "content": {
             "patternZh": "不仅……还……",
-            "explanationVi": "Hai vế thêm hai tiêu chí khác nhau; không diễn đạt hai lần cùng một ý.",
+            "explanationVi": "Hai vế thêm hai tiêu chí khác nhau; không diễn đạt hai lần cùng một ý.\n到期末为止，老师收集了三次即兴对话的录音。 到……为止 giới hạn thời gian thu bằng chứng.",
             "exampleZh": "评估这门课不仅要听学生念范文，还要听他们怎样接话。",
             "grammarPointIds": [
               "syl-g-6-426",
@@ -4303,6 +4365,8 @@
           "kind": "speaking",
           "titleVi": "Trao đổi về tình huống",
           "references": [
+            "v-5092",
+            "v-4798",
             "v-4149"
           ],
           "content": {
@@ -4314,6 +4378,10 @@
               {
                 "speaker": "B",
                 "zh": "可以临时换一个话题，请他接着说。"
+              },
+              {
+                "speaker": "A",
+                "zh": "除了能不能接话，还要听什么？"
               },
               {
                 "speaker": "B",
@@ -4331,6 +4399,8 @@
           "kind": "readingListening",
           "titleVi": "分数之外的变化",
           "references": [
+            "v-5092",
+            "v-4798",
             "v-4149"
           ],
           "content": {
@@ -4352,6 +4422,8 @@
           "kind": "practice",
           "titleVi": "Tự trả lời rồi đối chiếu",
           "references": [
+            "v-5092",
+            "v-4798",
             "v-4149"
           ],
           "content": {
@@ -4788,12 +4860,12 @@
               }
             ],
             "focusVocabIds": [
-              "v-5146",
-              "v-3892",
-              "v-4978"
+              "v-4646",
+              "v-4903",
+              "v-4034"
             ],
             "taskVi": "Giải thích vì sao cùng một công trình lại tạo hai trải nghiệm khác nhau.",
-            "contextZh": "对护士来说，过河少花十分钟就意味着上班不用那么赶。"
+            "contextZh": "在上下班高峰分别记录经过桥梁入口和旧渡口通道的人数，再问修鞋匠当天接了几单。"
           }
         },
         {
@@ -4807,8 +4879,8 @@
           ],
           "content": {
             "patternZh": "对……来说",
-            "explanationVi": "Đổi người được dùng làm điểm nhìn, giữ nguyên sự kiện đang bàn.",
-            "exampleZh": "对护士来说，过河少花十分钟就意味着上班不用那么赶。",
+            "explanationVi": "Đổi người được dùng làm điểm nhìn, giữ nguyên sự kiện đang bàn.\n对护士来说，要么绕去渡口，要么直接过桥；对摊主来说，这两条路经过的地方可不一样。 要么……要么…… đặt ra hai lựa chọn đường đi.",
+            "exampleZh": "对护士来说，过桥能少绕两站路，上班就不用那么赶。",
             "grammarPointIds": [
               "syl-g-6-404",
               "syl-g-6-423",
@@ -4821,9 +4893,9 @@
           "kind": "speaking",
           "titleVi": "Trao đổi về tình huống",
           "references": [
-            "v-5146",
-            "v-3892",
-            "v-4978"
+            "v-4646",
+            "v-4903",
+            "v-4034"
           ],
           "content": {
             "dialogue": [
@@ -4834,6 +4906,10 @@
               {
                 "speaker": "B",
                 "zh": "护士省了时间，摊主少了路过的客人。"
+              },
+              {
+                "speaker": "A",
+                "zh": "为什么同一座桥带来的影响不同？"
               },
               {
                 "speaker": "B",
@@ -4851,9 +4927,9 @@
           "kind": "readingListening",
           "titleVi": "一座桥改变了谁的路",
           "references": [
-            "v-5146",
-            "v-3892",
-            "v-4978"
+            "v-4646",
+            "v-4903",
+            "v-4034"
           ],
           "content": {
             "zh": "新桥通车后，住在河东的护士上班少绕了两站路。河西的修鞋匠却发现，原来在渡口排队的人不再经过他的摊位。地图上只是多了一座桥，居民每天经过的地方却重新排了次序。",
@@ -4874,9 +4950,9 @@
           "kind": "practice",
           "titleVi": "Tự trả lời rồi đối chiếu",
           "references": [
-            "v-5146",
-            "v-3892",
-            "v-4978"
+            "v-4646",
+            "v-4903",
+            "v-4034"
           ],
           "content": {
             "items": [
@@ -5228,16 +5304,12 @@
               }
             ],
             "focusVocabIds": [
-              "v-4752",
-              "v-4978",
-              "v-5089",
-              "v-5285",
-              "v-4156",
-              "v-4282",
-              "v-4639"
+              "v-4519",
+              "v-4601",
+              "v-4919"
             ],
             "taskVi": "So sánh hai phương án văn hóa theo mục tiêu, người hưởng lợi và thời gian.",
-            "contextZh": "讨论的并不只是戏票卖了多少，还包括谁获得了学戏的机会。"
+            "contextZh": "投票前先说清怎么评估：演民间戏看三晚来了多少观众，开课则看三个月后有多少孩子还愿意学。"
           }
         },
         {
@@ -5251,7 +5323,7 @@
           ],
           "content": {
             "patternZh": "并不只是……还包括……",
-            "explanationVi": "Mở rộng tiêu chí mà không phủ nhận chi phí cũng quan trọng.",
+            "explanationVi": "Mở rộng tiêu chí mà không phủ nhận chi phí cũng quan trọng.\n戏班虽只能演三晚，却能让居民马上看到演出。 虽……却…… thừa nhận hạn chế trước khi nêu lợi ích.",
             "exampleZh": "讨论的并不只是戏票卖了多少，还包括谁获得了学戏的机会。",
             "grammarPointIds": [
               "syl-g-6-429",
@@ -5265,13 +5337,9 @@
           "kind": "speaking",
           "titleVi": "Trao đổi về tình huống",
           "references": [
-            "v-4752",
-            "v-4978",
-            "v-5089",
-            "v-5285",
-            "v-4156",
-            "v-4282",
-            "v-4639"
+            "v-4519",
+            "v-4601",
+            "v-4919"
           ],
           "content": {
             "dialogue": [
@@ -5282,6 +5350,10 @@
               {
                 "speaker": "B",
                 "zh": "看孩子能否独立唱完一段，而不是只数观众。"
+              },
+              {
+                "speaker": "A",
+                "zh": "如果关心学习机会能否持续，又该记录什么？"
               },
               {
                 "speaker": "B",
@@ -5299,13 +5371,9 @@
           "kind": "readingListening",
           "titleVi": "把经费花在舞台还是教室",
           "references": [
-            "v-4752",
-            "v-4978",
-            "v-5089",
-            "v-5285",
-            "v-4156",
-            "v-4282",
-            "v-4639"
+            "v-4519",
+            "v-4601",
+            "v-4919"
           ],
           "content": {
             "zh": "镇里只有一笔文化经费。甲方案请戏班来演三晚，乙方案请老师每周教孩子学戏。前者马上就有观众，后者短期内未必能上台。居民争论的并不只是花多少钱，还包括想让谁在什么时候得到什么。",
@@ -5327,13 +5395,9 @@
           "kind": "practice",
           "titleVi": "Tự trả lời rồi đối chiếu",
           "references": [
-            "v-4752",
-            "v-4978",
-            "v-5089",
-            "v-5285",
-            "v-4156",
-            "v-4282",
-            "v-4639"
+            "v-4519",
+            "v-4601",
+            "v-4919"
           ],
           "content": {
             "items": [
@@ -5665,9 +5729,13 @@
                 ]
               }
             ],
-            "focusVocabIds": [],
+            "focusVocabIds": [
+              "v-4173",
+              "v-4230",
+              "v-4851"
+            ],
             "taskVi": "Thuật lại một sự kiện từ hai điểm nhìn mà không gán cho ai lời họ chưa nói.",
-            "contextZh": "一个记得旧街的木柜，另一个记得新家的水龙头。"
+            "contextZh": "同一张搬家照，祖母怀念的是守着木柜过的岁月，孙女记得的却是有了自来水，做顿家常饭不用再提水。"
           }
         },
         {
@@ -5680,7 +5748,7 @@
           ],
           "content": {
             "patternZh": "一个……另一个……",
-            "explanationVi": "Nêu rõ ai nhìn thấy điều gì trước khi khái quát ý nghĩa.",
+            "explanationVi": "Nêu rõ ai nhìn thấy điều gì trước khi khái quát ý nghĩa.\n凡是谈到搬家的家人，都可以留下自己的回忆。 凡是……都…… xác định ai cũng được kể nếu thuộc nhóm đã nêu.",
             "exampleZh": "一个记得旧街的木柜，另一个记得新家的水龙头。",
             "grammarPointIds": [
               "syl-g-6-448",
@@ -5693,9 +5761,9 @@
           "kind": "speaking",
           "titleVi": "Trao đổi về tình huống",
           "references": [
-            "c-6-32",
-            "c-6-33",
-            "c-6-66"
+            "v-4173",
+            "v-4230",
+            "v-4851"
           ],
           "content": {
             "dialogue": [
@@ -5706,6 +5774,10 @@
               {
                 "speaker": "B",
                 "zh": "一个记得带走的东西，另一个记得新家的变化。"
+              },
+              {
+                "speaker": "A",
+                "zh": "写家史的人应该怎么处理这两段回忆？"
               },
               {
                 "speaker": "B",
@@ -5723,9 +5795,9 @@
           "kind": "readingListening",
           "titleVi": "同一次搬家，两段记忆",
           "references": [
-            "c-6-32",
-            "c-6-33",
-            "c-6-66"
+            "v-4173",
+            "v-4230",
+            "v-4851"
           ],
           "content": {
             "zh": "祖母记得搬离旧街那天，最后一趟车装的是祖父做的木柜。孙女记得的却是楼下第一次有了不用提水的水龙头。写家史的人把两段回忆并列保留，没有用其中一段去否定另一段。",
@@ -5746,9 +5818,9 @@
           "kind": "practice",
           "titleVi": "Tự trả lời rồi đối chiếu",
           "references": [
-            "c-6-32",
-            "c-6-33",
-            "c-6-66"
+            "v-4173",
+            "v-4230",
+            "v-4851"
           ],
           "content": {
             "items": [
@@ -6156,12 +6228,11 @@
             ],
             "focusVocabIds": [
               "v-3731",
-              "v-4116",
-              "v-4386",
-              "v-5347"
+              "v-5347",
+              "v-3604"
             ],
             "taskVi": "Giải thích hai cách hiểu của cùng một lời đáp và hỏi lại lịch sự.",
-            "contextZh": "主管不是说方案不能做，而是希望我们把日期想清楚。"
+            "contextZh": "您刚才说时间上再想想，是暗示下周太赶，还是希望我再比较两个日期？等您确认，我再订场地，也免得其他同事误解主管的意思。"
           }
         },
         {
@@ -6177,7 +6248,7 @@
           ],
           "content": {
             "patternZh": "不是说……而是……",
-            "explanationVi": "Tách việc chưa chốt ngày khỏi việc bác bỏ cả phương án.",
+            "explanationVi": "Tách việc chưa chốt ngày khỏi việc bác bỏ cả phương án.\n同事再三提醒小何先确认日期，再订场地。 再三 là nhắc nhiều lần, không phải đúng ba lần.",
             "exampleZh": "主管不是说方案不能做，而是希望我们把日期想清楚。",
             "grammarPointIds": [
               "syl-g-6-430",
@@ -6194,9 +6265,8 @@
           "titleVi": "Trao đổi về tình huống",
           "references": [
             "v-3731",
-            "v-4116",
-            "v-4386",
-            "v-5347"
+            "v-5347",
+            "v-3604"
           ],
           "content": {
             "dialogue": [
@@ -6207,6 +6277,10 @@
               {
                 "speaker": "B",
                 "zh": "您的意思是方案可以继续，但日期还没定，对吗？"
+              },
+              {
+                "speaker": "A",
+                "zh": "如果你是小何，会怎样当面确认？"
               },
               {
                 "speaker": "B",
@@ -6225,9 +6299,8 @@
           "titleVi": "“再想想”是同意吗",
           "references": [
             "v-3731",
-            "v-4116",
-            "v-4386",
-            "v-5347"
+            "v-5347",
+            "v-3604"
           ],
           "content": {
             "zh": "会上，小何提出下周就推出新方案。主管没有说不行，只说“时间上再想想”。小何把这句话当作同意，立即去订场地。同事提醒他，主管也可能是在委婉地表示日期太紧。",
@@ -6250,9 +6323,8 @@
           "titleVi": "Tự trả lời rồi đối chiếu",
           "references": [
             "v-3731",
-            "v-4116",
-            "v-4386",
-            "v-5347"
+            "v-5347",
+            "v-3604"
           ],
           "content": {
             "items": [
@@ -6619,12 +6691,12 @@
               }
             ],
             "focusVocabIds": [
-              "v-3795",
-              "v-4704",
-              "v-5032"
+              "v-4800",
+              "v-5032",
+              "v-4704"
             ],
             "taskVi": "Đối chiếu lời kể với mốc thời gian mà không vội quy kết nhân vật.",
-            "contextZh": "除非先查清广播时间，否则这两句话还谈不上矛盾。"
+            "contextZh": "广播声只是一条线索。事后核对才知道广播先响，不能据此认定林青在车开走时还站在门口。"
           }
         },
         {
@@ -6638,7 +6710,7 @@
           ],
           "content": {
             "patternZh": "除非……否则……",
-            "explanationVi": "Nêu điều kiện cần để có thể đưa ra kết luận mạnh hơn.",
+            "explanationVi": "Nêu điều kiện cần để có thể đưa ra kết luận mạnh hơn.\n门卫以为广播和发车同时，不料广播早了十分钟。 不料 báo hiệu thông tin mới trái với điều người kể dự đoán.",
             "exampleZh": "除非先查清广播时间，否则这两句话还谈不上矛盾。",
             "grammarPointIds": [
               "syl-g-6-419",
@@ -6652,9 +6724,9 @@
           "kind": "speaking",
           "titleVi": "Trao đổi về tình huống",
           "references": [
-            "v-3795",
-            "v-4704",
-            "v-5032"
+            "v-4800",
+            "v-5032",
+            "v-4704"
           ],
           "content": {
             "dialogue": [
@@ -6665,6 +6737,10 @@
               {
                 "speaker": "B",
                 "zh": "广播和发车并不同步。"
+              },
+              {
+                "speaker": "A",
+                "zh": "现在就能认定有人说谎吗？"
               },
               {
                 "speaker": "B",
@@ -6682,9 +6758,9 @@
           "kind": "readingListening",
           "titleVi": "谁看见了最后一班车",
           "references": [
-            "v-3795",
-            "v-4704",
-            "v-5032"
+            "v-4800",
+            "v-5032",
+            "v-4704"
           ],
           "content": {
             "zh": "推理小说里，门卫说末班车开走时，他看见林青站在门口。林青说自己听见了广播，但没看表。侦探查到那晚广播比车早响了十分钟。两人说的可能根本不是同一刻。",
@@ -6706,9 +6782,9 @@
           "kind": "practice",
           "titleVi": "Tự trả lời rồi đối chiếu",
           "references": [
-            "v-3795",
-            "v-4704",
-            "v-5032"
+            "v-4800",
+            "v-5032",
+            "v-4704"
           ],
           "content": {
             "items": [
@@ -7203,10 +7279,12 @@
               }
             ],
             "focusVocabIds": [
-              "v-3871"
+              "v-3871",
+              "v-3766",
+              "v-4373"
             ],
             "taskVi": "Bình giá lựa chọn của nhân vật bằng hai chi tiết trái chiều trong truyện.",
-            "contextZh": "阿岚既不愿意含糊其词，也不愿意替朋友决定。"
+            "contextZh": "她约朋友当面谈，也许正因为既看重友情，又不愿牺牲诚信。信还没寄，不能就说她不肯帮忙。"
           }
         },
         {
@@ -7218,7 +7296,7 @@
           ],
           "content": {
             "patternZh": "既不……也不……",
-            "explanationVi": "Hai phủ định làm rõ hai giới hạn mà nhân vật tự đặt ra.",
+            "explanationVi": "Hai phủ định làm rõ hai giới hạn mà nhân vật tự đặt ra.\n她所担心的，也许是好友还没准备好谈那次失误。 所担心的 danh từ hóa điều nhân vật lo; 也许 giữ sắc thái suy đoán.",
             "exampleZh": "阿岚既不愿意含糊其词，也不愿意替朋友决定。",
             "grammarPointIds": [
               "syl-g-6-420"
@@ -7230,7 +7308,9 @@
           "kind": "speaking",
           "titleVi": "Trao đổi về tình huống",
           "references": [
-            "v-3871"
+            "v-3871",
+            "v-3766",
+            "v-4373"
           ],
           "content": {
             "dialogue": [
@@ -7243,13 +7323,17 @@
                 "zh": "她暂时没寄信，但主动约朋友谈。"
               },
               {
+                "speaker": "A",
+                "zh": "从她的犹豫还能读出什么？"
+              },
+              {
                 "speaker": "B",
-                "zh": "她既不愿隐瞒，也不想越过朋友替他作决定。"
+                "zh": "她也许既不愿隐瞒，也不想越过朋友替他作决定。"
               }
             ],
             "questionZh": "哪两个动作让人物的选择更复杂？",
             "shortAnswerZh": "她暂时没寄信，但主动约朋友谈。",
-            "extendedAnswerZh": "她既不愿隐瞒，也不想越过朋友替他作决定。",
+            "extendedAnswerZh": "她也许既不愿隐瞒，也不想越过朋友替他作决定。",
             "taskVi": "Bình giá lựa chọn của nhân vật bằng hai chi tiết trái chiều trong truyện."
           }
         },
@@ -7258,13 +7342,15 @@
           "kind": "readingListening",
           "titleVi": "没寄出的推荐信",
           "references": [
-            "v-3871"
+            "v-3871",
+            "v-3766",
+            "v-4373"
           ],
           "content": {
-            "zh": "小说里的阿岚替好友写好推荐信，却在寄出前发现对方漏写过一次失误。她没有替朋友补上，也没有把信撕掉，而是约他当面谈。读者若只看“没寄”两个字，很容易把犹豫误读成冷漠。",
-            "vi": "Trong truyện, A Lam đã viết xong thư giới thiệu cho bạn thì phát hiện bạn mình bỏ qua một sai sót cũ. Cô không tự thêm chuyện ấy vào thư, cũng không xé thư, mà hẹn bạn nói trực tiếp. Chỉ nhìn hai chữ “chưa gửi”, người đọc dễ hiểu sự đắn đo thành lạnh lùng.",
+            "zh": "小说里的阿岚替好友写好推荐信，寄出前却发现好友在给她的材料里没提一次工作失误。她没有替朋友补上，也没有把信撕掉，而是约他当面谈。读者若只看“没寄”两个字，很容易把犹豫误读成冷漠。",
+            "vi": "Trong truyện, A Lam đã viết xong thư giới thiệu cho bạn thì phát hiện trong tài liệu gửi cô, người bạn không nhắc đến một sai sót trong công việc. Cô không tự thêm chuyện ấy vào thư, cũng không xé thư, mà hẹn bạn nói trực tiếp. Chỉ nhìn hai chữ “chưa gửi”, người đọc dễ hiểu sự đắn đo thành lạnh lùng.",
             "sentencesZh": [
-              "小说里的阿岚替好友写好推荐信，却在寄出前发现对方漏写过一次失误。",
+              "小说里的阿岚替好友写好推荐信，寄出前却发现好友在给她的材料里没提一次工作失误。",
               "她没有替朋友补上，也没有把信撕掉，而是约他当面谈。",
               "读者若只看“没寄”两个字，很容易把犹豫误读成冷漠。"
             ],
@@ -7279,7 +7365,9 @@
           "kind": "practice",
           "titleVi": "Tự trả lời rồi đối chiếu",
           "references": [
-            "v-3871"
+            "v-3871",
+            "v-3766",
+            "v-4373"
           ],
           "content": {
             "items": [
@@ -7292,12 +7380,12 @@
               {
                 "type": "spoken_response",
                 "promptZh": "哪两个动作让人物的选择更复杂？",
-                "answerZh": "她既不愿隐瞒，也不想越过朋友替他作决定。",
+                "answerZh": "她也许既不愿隐瞒，也不想越过朋友替他作决定。",
                 "feedbackVi": "Hai phủ định làm rõ hai giới hạn mà nhân vật tự đặt ra."
               },
               {
                 "type": "short_answer",
-                "promptVi": "Viết một câu bảo vệ A Lan khỏi lời chê vô tình mà không khẳng định chắc động cơ của cô.",
+                "promptVi": "Viết một câu bảo vệ A Lam khỏi lời chê vô tình mà không khẳng định chắc động cơ của cô.",
                 "answerZh": "她约朋友当面谈，也许正因为既看重友情，又不愿牺牲诚信。信还没寄，不能就说她不肯帮忙。",
                 "feedbackVi": "也许 đánh dấu cách đọc có căn cứ, không biến suy đoán thành lời kể chắc chắn."
               }
@@ -7680,11 +7768,11 @@
             ],
             "focusVocabIds": [
               "v-3713",
-              "v-3892",
-              "v-4282"
+              "v-4314",
+              "v-5152"
             ],
             "taskVi": "Viết một đề cương ngắn phân biệt câu hỏi, cách đo và yếu tố cần kiểm soát.",
-            "contextZh": "为了让两组记录可以比较，我们将统一测量的时段。"
+            "contextZh": "先把两台仪器放在同一处测量，记下读数差。显示到小数点后一位，并不代表结果就精确。"
           }
         },
         {
@@ -7698,7 +7786,7 @@
           ],
           "content": {
             "patternZh": "为了……将……",
-            "explanationVi": "Tách mục đích ở đầu câu khỏi thao tác cụ thể ở vế chính.",
+            "explanationVi": "Tách mục đích ở đầu câu khỏi thao tác cụ thể ở vế chính.\n先统一测量时段；至于测哪几个点，要把位置画在图上。 至于 chuyển riêng sang vấn đề vị trí đo.",
             "exampleZh": "为了让两组记录可以比较，我们将统一测量的时段。",
             "grammarPointIds": [
               "syl-g-6-432",
@@ -7713,8 +7801,8 @@
           "titleVi": "Trao đổi về tình huống",
           "references": [
             "v-3713",
-            "v-3892",
-            "v-4282"
+            "v-4314",
+            "v-5152"
           ],
           "content": {
             "dialogue": [
@@ -7725,6 +7813,10 @@
               {
                 "speaker": "B",
                 "zh": "它没有写清测量的位置和条件。"
+              },
+              {
+                "speaker": "A",
+                "zh": "那怎样改写测量计划？"
               },
               {
                 "speaker": "B",
@@ -7743,8 +7835,8 @@
           "titleVi": "给校园屋顶做一次观察",
           "references": [
             "v-3713",
-            "v-3892",
-            "v-4282"
+            "v-4314",
+            "v-5152"
           ],
           "content": {
             "zh": "小组想比较两种屋顶表面的温度。初稿只写了“中午测一下”，却没交代测哪几个点。一位同学建议先画出阴影范围，再在相同时间测量，并把每次的天气记在表里。",
@@ -7766,8 +7858,8 @@
           "titleVi": "Tự trả lời rồi đối chiếu",
           "references": [
             "v-3713",
-            "v-3892",
-            "v-4282"
+            "v-4314",
+            "v-5152"
           ],
           "content": {
             "items": [
@@ -8336,15 +8428,12 @@
               }
             ],
             "focusVocabIds": [
-              "v-3646",
-              "v-3697",
-              "v-3857",
-              "v-4215",
-              "v-5192",
+              "v-5237",
+              "v-4811",
               "v-5297"
             ],
             "taskVi": "Phản biện một công thức tính chi phí bằng cách nêu giả định bị bỏ quên.",
-            "contextZh": "午间的人力成本会随着排队人数的增加而上升。"
+            "contextZh": "把兑券支出和增派人手的运营成本分开列，再分别估算高峰和空闲时段新增订单能带来的收益。"
           }
         },
         {
@@ -8360,7 +8449,7 @@
           ],
           "content": {
             "patternZh": "随着……而……",
-            "explanationVi": "Nêu đại lượng có khả năng thay đổi theo đại lượng khác; không khẳng định chúng tăng cùng tỷ lệ.",
+            "explanationVi": "Nêu đại lượng có khả năng thay đổi theo đại lượng khác; không khẳng định chúng tăng cùng tỷ lệ.\n除非算上增派人手的开支，否则不能判断餐券值不值得发。 除非……否则…… nêu điều kiện cần trước khi kết luận.",
             "exampleZh": "午间的人力成本会随着排队人数的增加而上升。",
             "grammarPointIds": [
               "syl-g-6-406",
@@ -8376,11 +8465,8 @@
           "kind": "speaking",
           "titleVi": "Trao đổi về tình huống",
           "references": [
-            "v-3646",
-            "v-3697",
-            "v-3857",
-            "v-4215",
-            "v-5192",
+            "v-5237",
+            "v-4811",
             "v-5297"
           ],
           "content": {
@@ -8392,6 +8478,10 @@
               {
                 "speaker": "B",
                 "zh": "午餐时段需要的人手可能增加。"
+              },
+              {
+                "speaker": "A",
+                "zh": "如果餐券面值一直不变呢？"
               },
               {
                 "speaker": "B",
@@ -8409,11 +8499,8 @@
           "kind": "readingListening",
           "titleVi": "一张餐券的代价",
           "references": [
-            "v-3646",
-            "v-3697",
-            "v-3857",
-            "v-4215",
-            "v-5192",
+            "v-5237",
+            "v-4811",
             "v-5297"
           ],
           "content": {
@@ -8435,11 +8522,8 @@
           "kind": "practice",
           "titleVi": "Tự trả lời rồi đối chiếu",
           "references": [
-            "v-3646",
-            "v-3697",
-            "v-3857",
-            "v-4215",
-            "v-5192",
+            "v-5237",
+            "v-4811",
             "v-5297"
           ],
           "content": {
@@ -8801,11 +8885,11 @@
             ],
             "focusVocabIds": [
               "v-4659",
-              "v-5236",
-              "v-5251"
+              "v-5251",
+              "v-4437"
             ],
             "taskVi": "Điều phối tranh luận bằng câu hỏi trung tính và tóm tắt hai lập trường công bằng.",
-            "contextZh": "一方关心夜间锻炼的机会，另一方关心休息时的安静。"
+            "contextZh": "先不问您支持哪种立场：如果公园晚关一小时，清扫会推迟到几点？设备的噪声会不会影响附近住户？"
           }
         },
         {
@@ -8817,7 +8901,7 @@
           ],
           "content": {
             "patternZh": "一方……另一方……",
-            "explanationVi": "Trình bày hai lợi ích với cấu trúc song song, tránh gắn đánh giá bất lợi cho một phía.",
+            "explanationVi": "Trình bày hai lợi ích với cấu trúc song song, tránh gắn đánh giá bất lợi cho một phía.\n争议的关键在于晚关门会不会打乱清扫安排。 在于 chỉ ra mấu chốt, không phải giới từ chỉ nơi chốn.",
             "exampleZh": "一方关心夜间锻炼的机会，另一方关心休息时的安静。",
             "grammarPointIds": [
               "syl-g-6-415"
@@ -8830,8 +8914,8 @@
           "titleVi": "Trao đổi về tình huống",
           "references": [
             "v-4659",
-            "v-5236",
-            "v-5251"
+            "v-5251",
+            "v-4437"
           ],
           "content": {
             "dialogue": [
@@ -8842,6 +8926,10 @@
               {
                 "speaker": "B",
                 "zh": "补充了公园实际运行的时间条件。"
+              },
+              {
+                "speaker": "A",
+                "zh": "那双方该先谈什么？"
               },
               {
                 "speaker": "B",
@@ -8860,8 +8948,8 @@
           "titleVi": "让没有发言的人也能开口",
           "references": [
             "v-4659",
-            "v-5236",
-            "v-5251"
+            "v-5251",
+            "v-4437"
           ],
           "content": {
             "zh": "公园是否应该延长开放时间？赞成者谈夜间锻炼，附近住户担心噪声。主持人没有立即举行表决，而是请双方先说出能接受的最早或最晚时段，再邀请尚未发言的保洁员说明清扫安排。",
@@ -8883,8 +8971,8 @@
           "titleVi": "Tự trả lời rồi đối chiếu",
           "references": [
             "v-4659",
-            "v-5236",
-            "v-5251"
+            "v-5251",
+            "v-4437"
           ],
           "content": {
             "items": [
@@ -9315,12 +9403,12 @@
               }
             ],
             "focusVocabIds": [
-              "v-3776",
-              "v-4883",
-              "v-4920"
+              "v-4920",
+              "v-3765",
+              "v-4345"
             ],
             "taskVi": "Bảo vệ một đề xuất có điều kiện và nêu trước tiêu chí dừng thử nghiệm.",
-            "contextZh": "是否推广这个方案，取决于它能否帮助乘客少坐错车。"
+            "contextZh": "一条线路的结果有局限。要判断新提示的成效，先把投诉按原因分开，再看不熟悉路线的人是否真的少误车了。"
           }
         },
         {
@@ -9333,8 +9421,8 @@
           ],
           "content": {
             "patternZh": "是否……取决于……",
-            "explanationVi": "Quyết định ở đầu câu phải phụ thuộc vào một điều kiện có thể kiểm tra ở cuối.",
-            "exampleZh": "是否推广这个方案，取决于它能否帮助乘客少坐错车。",
+            "explanationVi": "Quyết định ở đầu câu phải phụ thuộc vào một điều kiện có thể kiểm tra ở cuối.\n满意度提高了，试点却未必成功。 未必 bác bỏ tính chắc chắn, không kết luận thử nghiệm đã thất bại.",
+            "exampleZh": "是否推广这个方案，取决于它能否减少乘客因换乘提示不清而误车的情况。",
             "grammarPointIds": [
               "syl-g-6-413",
               "syl-g-6-422"
@@ -9346,9 +9434,9 @@
           "kind": "speaking",
           "titleVi": "Trao đổi về tình huống",
           "references": [
-            "v-3776",
-            "v-4883",
-            "v-4920"
+            "v-4920",
+            "v-3765",
+            "v-4345"
           ],
           "content": {
             "dialogue": [
@@ -9360,6 +9448,10 @@
                 "speaker": "B",
                 "zh": "因为满意度和投诉同时上升，只看其中一项就可能误判。",
                 "vi": "Cả mức hài lòng lẫn số khiếu nại đều tăng. Chỉ nhìn một chỉ số thì dễ đánh giá sai."
+              },
+              {
+                "speaker": "A",
+                "zh": "那小组怎样判断改提示有没有用？"
               },
               {
                 "speaker": "B",
@@ -9378,13 +9470,13 @@
           "kind": "readingListening",
           "titleVi": "为试行方案作最后陈述",
           "references": [
-            "v-3776",
-            "v-4883",
-            "v-4920"
+            "v-4920",
+            "v-3765",
+            "v-4345"
           ],
           "content": {
             "zh": "答辩会上，小组提出先在一条公交线上试用新的换乘提示。评委问：“满意度提高了，投诉也增加了，算成功吗？”组长没有只挑好看的数字，而是说明要分别查看误车人数、投诉原因和不同乘客的使用体验。",
-            "vi": "Trong buổi bảo vệ, nhóm đề xuất thử bảng hướng dẫn chuyển tuyến trên một tuyến xe buýt. Giám khảo hỏi: “Mức hài lòng tăng nhưng khiếu nại cũng tăng thì có tính là thành công không?” Trưởng nhóm không chọn riêng số liệu có lợi mà muốn xem từng nhóm: số người lỡ xe, lý do khiếu nại và trải nghiệm của các hành khách khác nhau.",
+            "vi": "Trong buổi bảo vệ, nhóm đề xuất thử bảng hướng dẫn chuyển tuyến trên một tuyến xe buýt. Giám khảo hỏi: “Mức hài lòng tăng nhưng khiếu nại cũng tăng thì có tính là thành công không?” Trưởng nhóm không chỉ chọn số liệu có lợi: cần xem riêng số người lỡ xe, lý do khiếu nại và trải nghiệm của từng nhóm hành khách.",
             "sentencesZh": [
               "答辩会上，小组提出先在一条公交线上试用新的换乘提示。",
               "评委问：“满意度提高了，投诉也增加了，算成功吗？”组长没有只挑好看的数字，而是说明要分别查看误车人数、投诉原因和不同乘客的使用体验。"
@@ -9400,9 +9492,9 @@
           "kind": "practice",
           "titleVi": "Tự trả lời rồi đối chiếu",
           "references": [
-            "v-3776",
-            "v-4883",
-            "v-4920"
+            "v-4920",
+            "v-3765",
+            "v-4345"
           ],
           "content": {
             "items": [

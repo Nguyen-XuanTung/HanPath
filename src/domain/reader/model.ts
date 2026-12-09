@@ -1,3 +1,4 @@
+import { readerPhrase } from "./phrases";
 import { ChineseSegmenter } from "@domain/segmentation/segmenter";
 import type { HskLevel } from "@domain/schemas";
 
@@ -40,5 +41,5 @@ export function selectRange(tokens: readonly string[], from: number, to: number)
 
 export function lookupReaderText(text: string, sentence: ReaderPassage, glossary: readonly ReaderGloss[], lexicon: ReaderLexicon) {
   const context = sentence.zh === text && sentence.vi ? { zh: text, vi: sentence.vi, pinyin: sentence.pinyin } : glossary.find((entry) => entry.zh === text);
-  return { context, senses: lexicon.get(text) ?? [] };
+  return { context, phrase: readerPhrase(text), senses: lexicon.get(text) ?? [] };
 }

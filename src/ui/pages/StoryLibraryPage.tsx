@@ -698,13 +698,13 @@ export const StoryLibraryPage: React.FC = () => {
       />
 
       <div className="flex flex-wrap items-center gap-2">
-        <Button size="sm" variant={tab === "short" ? "primary" : "secondary"} onClick={() => setTab("short")}>
+        <Button size="sm" className="min-h-11" variant={tab === "short" ? "primary" : "secondary"} onClick={() => setTab("short")}>
           <BookOpen className="h-3.5 w-3.5" /> Truyện ngắn ({shortStories.length})
         </Button>
-        <Button size="sm" variant={tab === "serial" ? "primary" : "secondary"} onClick={() => setTab("serial")}>
+        <Button size="sm" className="min-h-11" variant={tab === "serial" ? "primary" : "secondary"} onClick={() => setTab("serial")}>
           Truyện nhiều chương ({serialBundle.seriesBibles.length})
         </Button>
-        <Button size="sm" variant={tab === "graded" ? "primary" : "secondary"} onClick={() => setTab("graded")}>
+        <Button size="sm" className="min-h-11" variant={tab === "graded" ? "primary" : "secondary"} onClick={() => setTab("graded")}>
           <Sparkles className="h-3.5 w-3.5" /> Truyện đa cấp độ ({shortStories.filter(s => s.graded).length})
         </Button>
 
@@ -712,7 +712,7 @@ export const StoryLibraryPage: React.FC = () => {
           size="sm"
           variant={includeLegacy ? "primary" : "secondary"}
           onClick={() => setIncludeLegacy((v) => !v)}
-          className="ml-auto"
+          className="ml-auto min-h-11"
         >
           {includeLegacy ? "Ẩn kho Đọc hiểu HSK cũ" : "Hiện thêm 432 bài Đọc hiểu HSK"}
         </Button>
@@ -721,7 +721,7 @@ export const StoryLibraryPage: React.FC = () => {
       <div className="flex flex-wrap gap-1.5 text-xs">
         {[0, 1, 2, 3, 4, 5, 6].map((lv) => (
           <Button
-            key={lv}
+            key={lv} className="min-h-11"
             size="sm"
             variant={levelFilter === lv ? "primary" : "secondary"}
             onClick={() => setLevelFilter(lv)}
@@ -734,7 +734,7 @@ export const StoryLibraryPage: React.FC = () => {
             aria-label="Lọc thể loại truyện"
             value={genreFilter}
             onChange={(e) => setGenreFilter(e.target.value)}
-            className="rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1.5"
+            className="min-h-11 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1.5"
           >
             <option value="all">Tất cả thể loại</option>
             {Array.from(new Set(shortStories.map((s) => s.genre))).map((g) => (
@@ -758,7 +758,7 @@ export const StoryLibraryPage: React.FC = () => {
               <PinyinText pinyin={sb.titlePinyin} className="block text-xs font-semibold" />
               <p className="text-sm font-semibold text-[var(--brand-jade)]">{sb.titleVi}</p>
               <p className="text-xs text-[var(--text-secondary)]">{sb.premiseVi}</p>
-              <Button size="sm" onClick={() => navigate(`/stories/${sb.chapterIds[0]}`)}>
+              <Button size="sm" className="min-h-11" onClick={() => navigate(`/stories/${sb.chapterIds[0]}`)}>
                 Đọc từ Chương 1
               </Button>
             </Card>
@@ -784,7 +784,7 @@ export const StoryLibraryPage: React.FC = () => {
                   <h2 className="font-hanzi text-lg font-bold">{st.titleZh}</h2>
                   <p className="text-sm font-semibold text-[var(--brand-jade)]">{st.titleVi}</p>
                 </div>
-                <Button size="sm" variant="secondary" onClick={() => navigate(`/stories/${st.id}`)}>
+                <Button size="sm" className="min-h-11" variant="secondary" onClick={() => navigate(`/stories/${st.id}`)}>
                   Đọc truyện
                 </Button>
               </Card>
@@ -793,14 +793,14 @@ export const StoryLibraryPage: React.FC = () => {
         </div>
       )}
 
-      {tab !== "serial" && visibleShort.length > limit && <Button variant="secondary" onClick={() => setLimit(n => n+36)}>Xem thêm truyện</Button>}
+      {tab !== "serial" && visibleShort.length > limit && <Button className="min-h-11" variant="secondary" onClick={() => setLimit(n => n+36)}>Xem thêm truyện</Button>}
 
       {includeLegacy && legacyReadings.length > 0 && (
         <Card className="space-y-2 text-xs">
           <p className="font-bold">Kho bài đọc HSK hiện có (Reading Studio cũ - {legacyReadings.length} bài)</p>
           <p className="text-[var(--text-secondary)]">
             Để làm bài đọc hiểu theo định dạng HSK, mở trực tiếp{" "}
-            <button type="button" onClick={() => navigate("/reading")} className="cursor-pointer font-semibold text-[var(--brand-jade)] underline">
+            <button type="button" onClick={() => navigate("/reading")} className="min-h-11 cursor-pointer font-semibold text-[var(--brand-jade)] underline">
               Phòng luyện đọc hiểu HSK (/reading)
             </button>
             .

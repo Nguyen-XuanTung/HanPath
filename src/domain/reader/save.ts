@@ -1,6 +1,7 @@
 import { db, type HanPathDatabase } from "@db/hanpathDb";
 import { episodeById } from "@domain/cinema/catalog";
-import { seedEntityDimensions } from "@domain/fsrs/fsrsEngine";
+import { eligibleReaderReview } from "./readerReviewCard";
+import { createInitialCard, seedEntityDimensions } from "@domain/fsrs/fsrsEngine";
 import type { HskLevel } from "@domain/schemas";
 import type { ReaderPassage, ReaderSense } from "./model";
 
@@ -40,6 +41,7 @@ export interface ReadingEncounter {
   pinyin?: string;
   sense?: ReaderSense;
   level: HskLevel;
+  reviewEvidence?: "passage" | "glossary";
   includeListening: boolean;
   cinemaPosition?: {episodeId:string;seconds:number};
 }
@@ -65,6 +67,10 @@ export async function saveReadingEncounter(input: ReadingEncounter, database: Ha
         entityKey:key, entityType:"vocab", entityId:sense.id, hskLevel:sense.level, isHard:false, priorityLearn:false, customMnemonic:"", personalNote:"", savedExampleIds:[], customTags:[], ...old,
         ownSentences:[...previous,{id:source,zh:passage.zh,pinyin:passage.pinyin,vi:passage.vi,createdAt:now}], updatedAt:now
       });
+    }
+    if (eligibleReaderReview(input)) {
+      const card = createInitialCard({entityType:"chunk",entityId,dimension:"hanzi_recognition",hskLevel:input.level,nowIso:now});
+      if (!(await database.fsrsCards.get(card.key))) await database.fsrsCards.add(card);
     }
     // Unknown expressions still belong in the notebook but do not create unusable review cards.
     if (sense) {

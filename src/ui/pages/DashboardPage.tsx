@@ -86,7 +86,7 @@ export const DashboardPage: React.FC = () => {
 
     <section aria-labelledby="today-lesson" className="grid gap-5 border-l-4 border-[var(--brand-jade)] pl-4 sm:grid-cols-[1.3fr_1fr] sm:gap-8 sm:pl-6">
       <div>
-        <p className="mb-2 text-sm text-[var(--text-secondary)]">Bài đang học dở</p>
+        <p className="mb-2 text-sm text-[var(--text-secondary)]">{saved || lesson ? "Bài đang học dở" : snapshot ? "Bắt đầu học" : "Giáo trình của bạn"}</p>
         <h2 id="today-lesson" className={sectionTitle}>{saved ? saved.stepTitleVi : lesson ? lessonLabel(lesson) : `Giáo trình HSK ${level}`}</h2>
         <p className="mt-2 text-sm text-[var(--text-secondary)]">{saved ? `Phiên ${saved.durationMins} phút, bước ${saved.stepIdx + 1} trong ${saved.totalSteps}.` : lesson ? "Mở lại bài tại vị trí đã lưu." : snapshot ? "Chọn bài bạn muốn bắt đầu. Lần tới có thể quay lại từ đây." : status}</p>
         <Link className={textLink} to={resume}>{saved || lesson ? "Tiếp tục học" : "Mở giáo trình"} <ArrowRight size={16} aria-hidden="true" /></Link>

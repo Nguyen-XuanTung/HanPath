@@ -1,0 +1,121 @@
+import type { VisualWord } from './index';
+
+export const hsk1ContextScenes: VisualWord[] = [
+  {
+    "id": "v-171",
+    "zh": "认识",
+    "pinyin": "rènshi",
+    "vi": "quen biết; biết; nhận ra",
+    "level": 1,
+    "path": "/data/visual-learning/hsk1-context-scenes/v-171.svg",
+    "topic": "Từ trong tình huống",
+    "note": "我认识她，她是小林。 Tôi quen cô ấy, cô ấy là Tiểu Lâm. Ảnh cũ cho thấy hai người từng gặp; nay một người nhận ra người bạn trong ảnh.",
+    "author": "HanPath",
+    "license": "Minh họa gốc của dự án HanPath",
+    "attribution": "HanPath · minh họa gốc"
+  },
+  {
+    "id": "v-288",
+    "zh": "知道",
+    "pinyin": "zhīdào",
+    "vi": "biết; hiểu rõ (một thông tin hoặc sự việc)",
+    "level": 1,
+    "path": "/data/visual-learning/hsk1-context-scenes/v-288.svg",
+    "topic": "Từ trong tình huống",
+    "note": "我知道几点上课：九点。 Tôi biết mấy giờ vào lớp: chín giờ. Bạn học hỏi giờ. Người trả lời đưa ra thông tin cụ thể từ thời khóa biểu, không phải nhận ra một người quen.",
+    "author": "HanPath",
+    "license": "Minh họa gốc của dự án HanPath",
+    "attribution": "HanPath · minh họa gốc"
+  },
+  {
+    "id": "v-99",
+    "zh": "看",
+    "pinyin": "kàn",
+    "vi": "nhìn, xem; đọc (sách, báo); thăm, đi khám",
+    "level": 1,
+    "path": "/data/visual-learning/hsk1-context-scenes/v-99.svg",
+    "topic": "Từ trong tình huống",
+    "note": "他在看鸟，可是没看见。 Bạn ấy đang nhìn tìm chim nhưng chưa thấy. Ống nhòm hướng về bên phải, còn chim đậu sau lưng. 看 là hành động nhìn, chưa nói kết quả.",
+    "author": "HanPath",
+    "license": "Minh họa gốc của dự án HanPath",
+    "attribution": "HanPath · minh họa gốc"
+  },
+  {
+    "id": "v-101",
+    "zh": "看见",
+    "pinyin": "kànjiàn",
+    "vi": "nhìn thấy, trông thấy",
+    "level": 1,
+    "path": "/data/visual-learning/hsk1-context-scenes/v-101.svg",
+    "topic": "Từ trong tình huống",
+    "note": "我看见树上的鸟了。 Tôi đã nhìn thấy con chim trên cây. Đường nhìn kết thúc tại đúng con chim trên cành. 看见 nói kết quả đã nhìn thấy.",
+    "author": "HanPath",
+    "license": "Minh họa gốc của dự án HanPath",
+    "attribution": "HanPath · minh họa gốc"
+  },
+  {
+    "id": "v-167",
+    "zh": "去",
+    "pinyin": "qù",
+    "vi": "đi, đi đến (một nơi rời xa vị trí người nói)",
+    "level": 1,
+    "path": "/data/visual-learning/hsk1-context-scenes/v-167.svg",
+    "topic": "Từ trong tình huống",
+    "note": "我去学校。 Tôi đi đến trường. Người còn ở gần nhà; mũi tên hướng ra xa điểm xuất phát, về phía trường.",
+    "author": "HanPath",
+    "license": "Minh họa gốc của dự án HanPath",
+    "attribution": "HanPath · minh họa gốc"
+  },
+  {
+    "id": "v-29",
+    "zh": "到",
+    "pinyin": "dào",
+    "vi": "đến, tới (một địa điểm hoặc một mốc thời gian)",
+    "level": 1,
+    "path": "/data/visual-learning/hsk1-context-scenes/v-29.svg",
+    "topic": "Từ trong tình huống",
+    "note": "我到学校了。 Tôi đã đến trường. Đường đi đã kết thúc: người đứng ngay trước cửa trường ở đích, không còn ở gần nhà.",
+    "author": "HanPath",
+    "license": "Minh họa gốc của dự án HanPath",
+    "attribution": "HanPath · minh họa gốc"
+  },
+  {
+    "id": "v-81",
+    "zh": "回",
+    "pinyin": "huí",
+    "vi": "về, trở về, quay lại; lần (lượng từ chỉ số lần)",
+    "level": 1,
+    "path": "/data/visual-learning/hsk1-context-scenes/v-81.svg",
+    "topic": "Từ trong tình huống",
+    "note": "我从学校回家。 Tôi từ trường trở về nhà. Đường quay về kết thúc ở ngôi nhà; trường nằm ở đầu kia của hành trình.",
+    "author": "HanPath",
+    "license": "Minh họa gốc của dự án HanPath",
+    "attribution": "HanPath · minh họa gốc"
+  },
+  {
+    "id": "v-177",
+    "zh": "上课",
+    "pinyin": "shàngkè",
+    "vi": "vào học, lên lớp; dạy một tiết học",
+    "level": 1,
+    "path": "/data/visual-learning/hsk1-context-scenes/v-177.svg",
+    "topic": "Từ trong tình huống",
+    "note": "老师在上课。 Giáo viên đang dạy một tiết học. Giáo viên chỉ lên tam giác trên bảng, hai học sinh ngồi trước bàn hướng về bảng.",
+    "author": "HanPath",
+    "license": "Minh họa gốc của dự án HanPath",
+    "attribution": "HanPath · minh họa gốc"
+  },
+  {
+    "id": "v-229",
+    "zh": "下课",
+    "pinyin": "xiàkè",
+    "vi": "tan học, hết tiết học, ra khỏi lớp",
+    "level": 1,
+    "path": "/data/visual-learning/hsk1-context-scenes/v-229.svg",
+    "topic": "Từ trong tình huống",
+    "note": "下课了，我们走吧。 Hết tiết rồi, mình đi thôi. Bàn học đã trống. Hai học sinh rời lớp qua cửa khi chuông reo.",
+    "author": "HanPath",
+    "license": "Minh họa gốc của dự án HanPath",
+    "attribution": "HanPath · minh họa gốc"
+  }
+];

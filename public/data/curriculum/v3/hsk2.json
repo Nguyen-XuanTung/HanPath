@@ -304,7 +304,7 @@
           "passage": {
             "zh": "约好两点见，我两点才出门。朋友已经到了。我告诉他：两点十分见。",
             "pinyin": "Yuē hǎo liǎng diǎn jiàn, wǒ liǎng diǎn cái chūmén. Péngyou yǐjīng dào le. Wǒ gàosu tā: liǎng diǎn shí fēn jiàn.",
-            "vi": "Hẹn hai giờ gặp mà hai giờ tôi mới ra khỏi nhà. Bạn đã đến rồi. Tôi nhắn: hai giờ mười gặp nhé."
+            "vi": "Hẹn hai giờ gặp mà hai giờ tôi mới ra khỏi nhà. Bạn đã đến rồi. Tôi nói với bạn: hai giờ mười gặp nhé."
           },
           "glossary": [
             {
@@ -696,9 +696,9 @@
             "v-403"
           ],
           "passage": {
-            "zh": "小林从地铁站出来。前面有两个门，左边的门开着。他从左边出去，看见了公交车站。",
-            "pinyin": "Xiǎo Lín cóng dìtiězhàn chūlái. Qiánmiàn yǒu liǎng ge mén, zuǒbian de mén kāi zhe. Tā cóng zuǒbian chūqù, kànjiàn le gōngjiāochēzhàn.",
-            "vi": "Lâm ra khỏi ga tàu điện ngầm. Phía trước có hai cửa, cửa bên trái đang mở. Cậu ra lối ấy và thấy trạm xe buýt."
+            "zh": "小林在地铁站里。前面有两个门，左边的门开着。他从左边出去，看见了公交车站。",
+            "pinyin": "Xiǎo Lín zài dìtiězhàn lǐ. Qiánmiàn yǒu liǎng ge mén, zuǒbian de mén kāi zhe. Tā cóng zuǒbian chūqù, kànjiàn le gōngjiāochēzhàn.",
+            "vi": "Lâm đang ở trong ga tàu điện ngầm. Phía trước có hai cửa, cửa bên trái đang mở. Cậu ra lối ấy và thấy trạm xe buýt."
           },
           "glossary": [
             {
@@ -754,7 +754,7 @@
       "ordinal": 3,
       "titleVi": "Thuê xe cho một buổi",
       "titleZh": "自行车用到几点？",
-      "goalVi": "Hỏi tiền thuê xe đạp nửa ngày, chốt giờ trả và so với việc đi bộ.",
+      "goalVi": "Hỏi giá thuê xe đạp theo giờ, tính giờ trả và hỏi nơi trả xe.",
       "newVocabIds": [
         "v-324",
         "v-328",
@@ -1058,6 +1058,11 @@
               "zh": "原来的地方",
               "pinyin": "yuánlái de dìfang",
               "vi": "chỗ ban đầu"
+            },
+            {
+              "zh": "打算",
+              "pinyin": "dǎsuàn",
+              "vi": "định, dự tính"
             }
           ]
         },
@@ -1421,9 +1426,9 @@
           "items": [
             {
               "type": "readingComprehension",
-              "promptZh": "为什么选笔？",
-              "answerZh": "因为姐姐喜欢画画。",
-              "feedbackVi": "Lý do nằm ở sở thích của chị, không phải vì cửa hàng hết hoa."
+              "promptZh": "姐姐每天做什么？",
+              "answerZh": "她每天画画。",
+              "feedbackVi": "每天画画 cho biết chị làm gì hằng ngày. Đoạn đọc không nói chị vẽ vào giờ nào."
             },
             {
               "type": "translate",
@@ -1734,7 +1739,7 @@
             }
           ],
           "promptVi": "Bạn muốn đổi chiếc xanh lá sang chiếc đỏ thì nói thế nào?",
-          "sampleAnswerZh": "我想换一件红色的。"
+          "sampleAnswerZh": "这件绿色的我不想要了，可以换一件红色的吗？"
         },
         {
           "kind": "readingListening",
@@ -1798,7 +1803,7 @@
             {
               "type": "speak",
               "promptVi": "Bạn muốn đổi chiếc xanh lá sang chiếc đỏ thì nói thế nào?",
-              "sampleAnswerZh": "我想换一件红色的。",
+              "sampleAnswerZh": "这件绿色的我不想要了，可以换一件红色的吗？",
               "feedbackVi": "So sánh với câu gợi ý, không cần lặp nguyên văn."
             }
           ]
@@ -2039,7 +2044,7 @@
             "gh-2-particle-zhe"
           ],
           "focusGrammarId": "gh-2-existential-cunxian",
-          "pattern": "存现句 (处所 + 有/着/了 + 名词)",
+          "pattern": "处所 + 有 + 人或事物",
           "explanationVi": "Nói bên trong có gì bằng nơi chốn + 有 + đồ vật. Nói đồ vật cụ thể ở đâu bằng đồ vật + 在 + nơi chốn.",
           "example": {
             "zh": "房间里有一张床。",
@@ -2453,9 +2458,9 @@
           "items": [
             {
               "type": "readingComprehension",
-              "promptZh": "谁先做完了自己的事？",
-              "answerZh": "小雨。",
-              "feedbackVi": "她擦完了 xác nhận Vũ làm xong trước. Người kể vẫn đang giặt."
+              "promptZh": "小雨做完了什么事？",
+              "answerZh": "她擦完了桌子。",
+              "feedbackVi": "她 ở đây là Tiểu Vũ. 擦完了 cho biết bạn ấy đã lau xong, còn bài không nói người kể giặt xong lúc nào."
             },
             {
               "type": "translate",
@@ -2735,7 +2740,7 @@
             "zh": "我去过那个公园。",
             "vi": "Tôi từng đến công viên ấy."
           },
-          "commonMistakeVi": "Điều phủ định của 去过 là 没去过, không phải 不去过."
+          "commonMistakeVi": "Dạng phủ định của 去过 là 没去过, không phải 不去过."
         },
         {
           "kind": "speaking",
@@ -2802,7 +2807,7 @@
           "items": [
             {
               "type": "readingComprehension",
-              "promptZh": "谁小时候常陪我去公园？",
+              "promptZh": "我小时候常跟谁一起去公园？",
               "answerZh": "爷爷。",
               "feedbackVi": "小时候 nối với ký ức về ông; nhóm trẻ chỉ xuất hiện trong chuyến đi cuối tuần vừa rồi."
             },
@@ -3425,13 +3430,13 @@
           "turns": [
             {
               "speaker": "A",
-              "zh": "我想学打篮球，星期几有课？",
-              "vi": "Mình muốn học bóng rổ. Lớp học vào thứ mấy?"
+              "zh": "我想学打篮球，星期六几点上课？",
+              "vi": "Mình muốn học bóng rổ. Thứ bảy lớp bắt đầu mấy giờ?"
             },
             {
               "speaker": "B",
-              "zh": "星期六早上。你以前打过吗？",
-              "vi": "Sáng thứ bảy. Bạn từng chơi chưa?"
+              "zh": "早上九点。你以前打过吗？",
+              "vi": "Chín giờ sáng. Bạn từng chơi chưa?"
             },
             {
               "speaker": "A",
@@ -3511,7 +3516,7 @@
       "ordinal": 11,
       "titleVi": "Nói mình đang khó chịu ở đâu",
       "titleZh": "我有点儿不舒服",
-      "goalVi": "Nêu chỗ đau và hiểu khi người nghe khuyên nghỉ ngơi hoặc đi khám.",
+      "goalVi": "Nói rõ chỗ đau, hỏi bạn đau ở đâu và hiểu lời khuyên nghỉ ngơi.",
       "newVocabIds": [
         "v-311",
         "v-338",
@@ -4141,6 +4146,11 @@
               "zh": "发给我",
               "pinyin": "fā gěi wǒ",
               "vi": "gửi cho tôi"
+            },
+            {
+              "zh": "请假",
+              "pinyin": "qǐngjià",
+              "vi": "xin phép nghỉ học hoặc nghỉ làm"
             }
           ]
         },
@@ -4432,7 +4442,7 @@
               "vi": "Tôi dùng hồng trà, cô ấy dùng trà xanh."
             },
             {
-              "speaker": "A",
+              "speaker": "C",
               "zh": "我们还要一条鱼，一起吃。",
               "vi": "Chúng tôi muốn gọi thêm một con cá để ăn chung."
             }
@@ -4750,7 +4760,7 @@
           ],
           "focusGrammarId": "gh-2-suiran-danshi",
           "pattern": "虽然……，但是……",
-          "explanationVi": "虽然 nêu một điểm bất lợi, 但是 chuyển sang điều khiến người nói vẫn chọn phương án đó.",
+          "explanationVi": "虽然 nêu một sự thật; 但是 dẫn sang điều trái với dự đoán từ sự thật đó. Ở đây, dù xa, nơi gặp vẫn được chọn vì yên tĩnh.",
           "example": {
             "zh": "虽然有点儿远，但是那里很安静。",
             "vi": "Tuy hơi xa nhưng ở đó rất yên tĩnh."
@@ -4835,7 +4845,7 @@
               "type": "translate",
               "promptVi": "Tuy hơi xa nhưng ở đó rất yên tĩnh.",
               "answerZh": "虽然有点儿远，但是那里很安静。",
-              "feedbackVi": "虽然 nêu một điểm bất lợi, 但是 chuyển sang điều khiến người nói vẫn chọn phương án đó."
+              "feedbackVi": "虽然 nêu một sự thật; 但是 dẫn sang điều trái với dự đoán từ sự thật đó. Ở đây, dù xa, nơi gặp vẫn được chọn vì yên tĩnh."
             },
             {
               "type": "speak",
@@ -5155,6 +5165,16 @@
               "speaker": "A",
               "zh": "好，门票我来买。",
               "vi": "Được, vé vào cửa để mình mua."
+            },
+            {
+              "speaker": "B",
+              "zh": "门票多少钱一张？",
+              "vi": "Một vé vào cửa bao nhiêu tiền?"
+            },
+            {
+              "speaker": "A",
+              "zh": "一张十块。",
+              "vi": "Mười tệ một vé."
             }
           ],
           "promptVi": "Hẹn bạn ở một chỗ cụ thể rồi nói hoạt động tiếp theo.",

@@ -28,3 +28,7 @@ Cập nhật Wave 2: bản sửa URL What If đã ghi vào worktree, chưa chạ
 ## Wave 11: bàn giao nghiệm thu
 
 Wave 10 đã chạy lại build, validate, 150/150 kiểm thử đơn vị và tích hợp, 33/33 E2E. Phiếu HANPATH_3_ACCEPTANCE.md có số liệu cuối và giới hạn thực tế. Preview cục bộ đã xác minh. Chờ chủ dự án quyết định; không merge hoặc deploy.
+
+## Bàn giao Wave 24
+
+213/213 kiểm thử đơn vị và tích hợp, 37/37 E2E; preview đúng dist. Xem HANPATH_3_ACCEPTANCE.md và HANPATH_3_RELEASE.md để kiểm tra giới hạn trước khi duyệt. Chưa merge hoặc deploy.

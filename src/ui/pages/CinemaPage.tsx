@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { cinemaSeries, episodeById } from "@domain/cinema/catalog";
-import { studioChapters } from "@domain/cinema/studio";
+import { studioChapters, studioSeasons } from "@domain/cinema/studio";
 import { CinemaSession, sourceKey, type CinemaSource } from "@ui/components/cinema/CinemaSession";
 
 const lastEpisodeKey = "hanpath:cinema:last-selection";
@@ -33,7 +33,7 @@ export function CinemaPage() {
     if (id !== "local") { try { localStorage.setItem(lastEpisodeKey, id); } catch { /* Selection remains available in URL. */ } }
     setError(""); setParams({ episode: id });
   }
-  const sequence = episode ? cinemaSeries.find(s => s.episodes.some(e => e.id === episode.id))?.episodes : chapter ? studioChapters : undefined;
+  const sequence = episode ? cinemaSeries.find(s => s.episodes.some(e => e.id === episode.id))?.episodes : chapter ? studioSeasons.find(s => s.chapters.some(c => c.id === chapter.id))?.chapters : undefined;
   const index = sequence?.findIndex(x => x.id === requested) ?? -1;
   return <main className="mx-auto max-w-6xl space-y-7 px-1 pb-8">
     <header className="space-y-2 border-b border-[var(--border-subtle)] pb-5">
@@ -58,9 +58,9 @@ export function CinemaPage() {
       </section>)}
     </section>
     <section className="space-y-2" aria-labelledby="studio-title">
-      <h2 id="studio-title" className="text-xl font-semibold">Một buổi ở bảo tàng</h2>
-      <p>Hội thoại minh họa nguyên bản của HanPath. Ba chương kể một chuyến đi; đây là truyện tranh học tiếng, không phải phim hoạt hình.</p>
-      <ol>{studioChapters.map((c, i) => <li key={c.id}><button type="button" className="min-h-11 text-left underline" onClick={() => select(c.id)} aria-current={requested === c.id ? "true" : undefined}>{i + 1}. <span lang="zh-CN">{c.titleZh}</span> · {c.titleVi}</button></li>)}</ol>
+      <h2 id="studio-title" className="text-xl font-semibold">Chuyện của Mai và Tiểu Lâm</h2>
+      <p>Hội thoại minh họa nguyên bản của HanPath. Đây là truyện học tiếng, không phải phim hoạt hình. Có thể nghe từng câu khi thiết bị có giọng đọc tiếng Trung phổ thông.</p>
+      {studioSeasons.map((s, season) => <div key={s.title}><h3 className="font-semibold">Mùa {season + 1}: {s.title}</h3><ol>{s.chapters.map((c, i) => <li key={c.id}><button type="button" className="min-h-11 text-left underline" onClick={() => select(c.id)} aria-current={requested === c.id ? "true" : undefined}>{i + 1}. <span lang="zh-CN">{c.titleZh}</span> · {c.titleVi}</button></li>)}</ol></div>)}
     </section>
     <section className="space-y-2" aria-labelledby="own-video">
       <h2 id="own-video" className="text-xl font-semibold">Video của bạn</h2>

@@ -84,11 +84,11 @@ export function CinemaSession({ source, start }: { source: CinemaSource; start?:
     setLoop(cue); loopRef.current = cue;
     if (cue?.start != null && controls.current) { controls.current.seek(cue.start); controls.current.play(); }
   };
-  const lookup = (opened: boolean) => {
+  const lookup = useCallback((opened: boolean) => {
     if (!pauseLookup || !controls.current) return;
     if (opened) { wasPlaying.current = controls.current.isPlaying(); controls.current.pause(); }
     else if (wasPlaying.current) { wasPlaying.current = false; controls.current.play(); }
-  };
+  }, [pauseLookup]);
   const importFile = async (selected: File) => {
     const token = ++generation.current;
     setError("");
@@ -116,7 +116,7 @@ export function CinemaSession({ source, start }: { source: CinemaSource; start?:
             setControls({ seek: t => { if (Number.isFinite(t) && Number.isFinite(v.duration)) v.currentTime = Math.min(v.duration, Math.max(0, t)); },
               isPlaying: () => !v.paused && !v.ended, pause: () => v.pause(), play: () => { void v.play().catch(() => setError("Hãy bấm nút phát trên video để tiếp tục.")); } });
           }} onTimeUpdate={e => { if (!e.currentTarget.paused) save(e.currentTarget.currentTime, false); }}
-          onPause={e => save(e.currentTarget.currentTime, true)} onEnded={e => save(e.currentTarget.currentTime, true)}
+          onSeeked={e => save(e.currentTarget.currentTime, true)} onPause={e => save(e.currentTarget.currentTime, true)} onEnded={e => save(e.currentTarget.currentTime, true)}
           onError={() => { setControls(null); setError("Trình duyệt không phát được định dạng của tệp này."); }} />}
         {source.kind !== "studio" && <>
           <p className="text-sm text-[var(--text-secondary)]">{source.kind === "publisher" ? "Phụ đề của nhà phát hành chỉ hiển thị trong trình phát khi có. HanPath không sao chép lời thoại của tập này." : "Video phát ngay trên thiết bị. Lần tới, chọn lại cùng tệp để tiếp tục."}</p>
@@ -136,8 +136,8 @@ export function CinemaSession({ source, start }: { source: CinemaSource; start?:
           <button className="min-h-11 underline" type="button" aria-expanded={transcriptOpen} onClick={() => setTranscriptOpen(value => !value)}>{transcriptOpen ? "Ẩn phần học" : "Mở phần học"}</button>
           {transcriptOpen && <>{fileLabel && <p className="break-all text-sm">Phụ đề đã chọn: {fileLabel}</p>}
             {source.kind !== "studio" && <label className="block"><input type="checkbox" checked={pauseLookup} onChange={e => setPauseLookup(e.target.checked)} /> Tạm dừng khi tra từ</label>}
-            <TranscriptPanel key={id + ":" + fileLabel} cues={cues} episodeId={publisher ? id : undefined} sourceId={"cinema:" + id} sourceTitle={title} level={prefs.currentEstimatedLevel}
-              position={position} canSeek={canSeek} onSeek={t => controls.current?.seek(t)} onLookup={lookup} onLoop={doLoop} loopId={loop?.id} />
+            <TranscriptPanel key={id + ":" + fileLabel} cues={cues} studioReview={source.kind === "studio" ? "original-studio" : undefined} episodeId={publisher ? id : undefined} sourceId={"cinema:" + id} sourceTitle={title} level={prefs.currentEstimatedLevel}
+              position={position} canSeek={canSeek} onReplay={t => { controls.current?.seek(t); controls.current?.play(); }} onSeek={t => controls.current?.seek(t)} onLookup={lookup} onLoop={doLoop} loopId={loop?.id} />
           </>}
         </> : <p>Chưa có bản lời thoại dùng trong HanPath cho phần này. Bạn vẫn có thể xem video bình thường.</p>}
       </aside>

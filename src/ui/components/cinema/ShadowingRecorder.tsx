@@ -51,6 +51,8 @@ export function ShadowingRecorder({ onStart }: { onStart: () => void }) {
       release(); if (mounted.current) { setState("idle"); setError("Không ghi được âm thanh. Hãy kiểm tra quyền micro của trang."); }
     }
   }
+  const supported = typeof navigator !== "undefined" && Boolean(navigator.mediaDevices?.getUserMedia) && typeof MediaRecorder !== "undefined";
+  if (!supported) return <p className="text-sm">Thiết bị này không hỗ trợ ghi âm tại đây. Bạn vẫn có thể nghe và tự nhắc lại.</p>;
   return <details className="border-t border-[var(--border-subtle)] pt-3"><summary className="min-h-11">Luyện nhắc lại bằng giọng của bạn</summary>
     <p className="text-sm">Chỉ bật micro khi bạn bấm ghi. Bản ghi tối đa 45 giây, chỉ nghe lại trên thiết bị và không được lưu sau khi rời tập.</p>
     {state === "recording" ? <button type="button" className="min-h-11 underline" onClick={() => recorder.current?.stop()}>Dừng ghi</button> :
