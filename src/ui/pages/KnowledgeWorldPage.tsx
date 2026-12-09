@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from "react";
+import { WhatIfBook } from "./WhatIfBook";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { Check, CheckCircle2, Globe, HelpCircle, Plus, Sparkles } from "lucide-react";
 import { db, type ContentStateRecord } from "@db/hanpathDb";
@@ -165,6 +166,12 @@ export const KnowledgeWorldPage: React.FC<KnowledgeWorldPageProps> = ({ defaultC
     }
     setSavedChunks((p) => ({ ...p, [zh]: true }));
   };
+
+  const editorial = defaultCollection === "what_if";
+  if (editorial) return <WhatIfBook pool={pool} current={current} selectedId={selectedId} level={levelFilter} states={states}
+    captions={diagramDescriptions} savedChunks={savedChunks} loading={!activeResult} failed={Boolean(activeResult && "error" in activeResult)}
+    progressUnavailable={progressUnavailable} includeListening={prefs.includeListening} select={selectArticle} filter={filterLevel}
+    retry={()=>{setResult(null);setAttempt((n)=>n+1);}} toggleRead={toggleRead} saveChunk={saveChunkToFsrs}/>;
 
   return (
     <div className="space-y-5">

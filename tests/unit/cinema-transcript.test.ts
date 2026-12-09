@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { describe, expect, it } from "vitest";
 import { activeCue, MAX_TRANSCRIPT_BYTES, parseTranscript, timeLabel } from "../../src/domain/cinema/transcript";
 import { cinemaSeries, episodeById, episodeHref } from "../../src/domain/cinema/catalog";
@@ -61,9 +62,14 @@ describe("Cinema sources", () => {
     expect(studioSeasons.map(s => s.chapters.length)).toEqual([3, 3]);
     expect(studioSeasons.flatMap(s => s.chapters)).toEqual(studioChapters);
     expect(new Set(studioChapters.map(c => c.id)).size).toBe(6);
-    expect(new Set(studioChapters.flatMap(c => c.cues.map(q => q.zh))).size).toBe(30);
+    const core = studioChapters.flatMap(ch => ch.cues.filter(q => /^line-[1-5]$/.test(q.id)).map(q => [ch.id, q.id, q.zh, q.pinyin, q.vi]));
+    expect(core).toHaveLength(30);
+    // From cc717de: older FSRS cards identify these original sentences by text and translation.
+    expect(createHash("sha256").update(JSON.stringify(core)).digest("hex")).toBe("668cb969834654c64df0c79d981dd2bf47cb2ce369f1ae0018f4510183634efa");
+    expect(studioChapters.map(c => c.cues.at(-1)?.id)).toEqual(["photo-back","ticket-stub","three-windows","bridge-name","stone-arch","home-address"]);
+    expect(new Set(studioChapters.flatMap(c => c.cues.map(q => q.zh))).size).toBe(36);
     for (const chapter of studioChapters) {
-      expect(chapter.cues).toHaveLength(5);
+      expect(chapter.cues).toHaveLength(6);
       expect(chapter.cues.every(cue => cue.zh && cue.pinyin && cue.vi && cue.start === null && cue.end === null)).toBe(true);
     }
   });

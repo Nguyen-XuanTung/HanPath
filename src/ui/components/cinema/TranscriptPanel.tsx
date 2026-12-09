@@ -1,4 +1,6 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { readStudioCue, saveStudioPlace } from "@domain/cinema/studioResume";
+import { studioSpeaker } from "@domain/cinema/studio";
 import type { HskLevel } from "@domain/schemas";
 import { activeCue, timeLabel, type CinemaCue } from "@domain/cinema/transcript";
 import { InteractiveReader } from "@ui/components/reader/InteractiveReader";
@@ -12,7 +14,25 @@ interface Props {
 }
 export function TranscriptPanel({ cues, sourceId, sourceTitle, episodeId, studioReview, level, position, onSeek, onReplay, canSeek, onLookup, onLoop, loopId }: Props) {
   const active = useMemo(() => activeCue(cues, position), [cues, position]);
+  const anchorKey = "hanpath:studio:cue:" + sourceId;
   const [chosen, setChosen] = useState("");
+  const acted = useRef(false);
+  const chapter = studioReview && sourceId.startsWith("cinema:") ? sourceId.slice(7) : undefined;
+  useEffect(() => {
+    if (!chapter) return;
+    let active=true;
+    const restore=(cue?:string)=>{
+      if(!active || acted.current) return;
+      let old:string|null=null;
+      try { old=localStorage.getItem(anchorKey); } catch { /* optional legacy pointer */ }
+      const id=cue??old;
+      if(!id || !cues.some(c=>c.id===id)) return;
+      setChosen(id);
+      if(!cue) void saveStudioPlace(chapter,id).catch(()=>{});
+    };
+    void readStudioCue(chapter).then(restore).catch(()=>restore());
+    return ()=>{active=false;};
+  },[chapter,anchorKey,cues]);
   const [mode, setMode] = useState<"learn" | "listen" | "translate">("learn");
   const [reveal, setReveal] = useState(false);
   const [pinyin, setPinyin] = useState(true);
@@ -50,6 +70,7 @@ export function TranscriptPanel({ cues, sourceId, sourceTitle, episodeId, studio
     {mode !== "learn" && <button type="button" className="min-h-11 underline" onClick={() => setReveal(!reveal)}>{reveal ? "Ẩn gợi ý" : mode === "listen" ? "Hiện câu đang nghe" : "Đối chiếu bản dịch"}</button>}
     {gap && <p>Không có lời thoại ở thời điểm này.</p>}
     {!gap && (selected.provenance || selected.license) && <p className="text-sm">Thông tin do người nhập cung cấp, chưa xác minh: {[selected.provenance, selected.license].filter(Boolean).join(" · ")}</p>}
+    {!gap && studioReview && <p className="hp-folio">{studioSpeaker(sourceId, selected.id)} · Câu {cues.indexOf(selected) + 1} / {cues.length}</p>}
     {!gap && showChinese && <InteractiveReader studioReview={studioReview} sourceId={sourceId + ":" + selected.id} sourceTitle={sourceTitle + (selected.start !== null ? " · " + timeLabel(selected.start) : "")}
       cinemaPosition={episodeId && selected.start !== null ? {episodeId,seconds:selected.start} : undefined}
       level={level} passages={[{ id: selected.id, zh: selected.zh, pinyin: selected.pinyin, vi: showTranslation ? selected.vi : undefined }]}
@@ -64,7 +85,10 @@ export function TranscriptPanel({ cues, sourceId, sourceTitle, episodeId, studio
     <ol className="divide-y divide-[var(--border-subtle)]">{matches.slice(usablePage * 20, usablePage * 20 + 20).map((cue, i) =>
       <li key={cue.id}><button type="button" aria-current={!gap && cue.id === selected.id ? "true" : undefined}
         className="flex min-h-11 w-full items-center gap-3 py-2 text-left aria-[current=true]:font-bold" onClick={() => {
-          setChosen(cue.id); setFollow(false); onLoop(null); if (canSeek && cue.start !== null) onSeek(cue.start);
+          acted.current=true; setChosen(cue.id);
+          if(chapter) void saveStudioPlace(chapter,cue.id).catch(()=>{ /* local pointer still available */ });
+          if (studioReview) { try { localStorage.setItem(anchorKey, cue.id); } catch { /* Still readable for this session. */ } }
+          setFollow(false); onLoop(null); if (canSeek && cue.start !== null) onSeek(cue.start);
         }}>
         <span className="text-xs text-[var(--text-secondary)]">{cue.start !== null ? timeLabel(cue.start) : usablePage * 20 + i + 1}</span>
         <span lang="zh-CN">{(!chinese || mode === "listen") && !(reveal && selected.id === cue.id) ? "Lời thoại ẩn" : cue.zh}</span>

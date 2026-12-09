@@ -4,95 +4,95 @@
     "collection": "what_if",
     "domainTag": "astronomy",
     "domainLabelVi": "Thiên văn",
-    "hskLevel": 2,
+    "hskLevel": 5,
     "titleZh": "如果地球离太阳近一半，会怎么样？",
     "titlePinyin": "rúguǒ dìqiú lí tàiyang jìn yíbàn, huì zěnmeyàng?",
     "titleVi": "Nếu khoảng cách từ Trái Đất đến Mặt Trời chỉ còn một nửa thì sao?",
-    "premiseVi": "Giả sử Trái Đất quay quanh Mặt Trời ở khoảng cách bằng một nửa hiện nay. Ánh nắng mạnh lên bao nhiêu, và điều đó có ý nghĩa gì với nước trên bề mặt?",
+    "premiseVi": "Nếu quỹ đạo co còn một nửa, một ô nắng nhỏ sẽ nhận được bao nhiêu ánh sáng? Có một con số ta tính được, và một con số thì không.",
     "coreSentences": [
       {
         "index": 0,
-        "zh": "如果地球到太阳的距离突然缩短一半，我们每天接收到的太阳热量会一下子变成原来的四倍。",
-        "pinyin": "rúguǒ dìqiú dào tàiyang de jùlí tūrán suōduǎn yíbàn, wǒmen měi tiān jiēshōu dào de tàiyang rèliàng huì yíxià zi biànchéng yuánlái de sì bèi.",
-        "vi": "Nếu khoảng cách từ Trái Đất tới Mặt Trời đột nhiên rút ngắn một nửa, lượng nhiệt Mặt Trời chúng ta nhận mỗi ngày sẽ lập tức tăng lên gấp bốn lần ban đầu.",
-        "simpleZh": "地球离太阳近一半时，阳光热量会变成四倍。",
-        "simplePinyin": "dìqiú lí tàiyang jìn yíbàn shí, yángguāng rèliàng huì biànchéng sì bèi."
+        "zh": "设想地球在一条更小的圆形轨道上运行，到太阳的距离只有现在的一半。",
+        "pinyin": "Shèxiǎng Dìqiú zài yì tiáo gèng xiǎo de yuánxíng guǐdào shàng yùnxíng, dào Tàiyáng de jùlí zhǐ yǒu xiànzài de yíbàn.",
+        "vi": "Hãy hình dung Trái Đất chuyển động trên một quỹ đạo tròn nhỏ hơn, cách Mặt Trời chỉ bằng nửa khoảng cách hiện tại.",
+        "simpleZh": "如果地球离太阳更近，阳光会更强。",
+        "simplePinyin": "Rúguǒ Dìqiú lí Tàiyáng gèng jìn, yángguāng huì gèng qiáng."
       },
       {
         "index": 1,
-        "zh": "随着地表变暖，更多的水可能变成水蒸气。",
-        "pinyin": "suízhe dìbiǎo biàn nuǎn, gèng duō de shuǐ kěnéng biànchéng shuǐzhēngqì.",
-        "vi": "Khi mặt đất ấm lên, nhiều nước hơn có thể chuyển thành hơi."
+        "zh": "同一束阳光照得越远，就铺得越开。距离加倍，光照到的面积就变成原来的四倍。",
+        "pinyin": "Tóng yí shù yángguāng zhào de yuè yuǎn, jiù pū de yuè kāi. Jùlí jiābèi, guāng zhào dào de miànjī jiù biànchéng yuánlái de sì bèi.",
+        "vi": "Càng đi xa, cùng một chùm tia sáng càng trải rộng. Khi khoảng cách gấp đôi, diện tích chùm tia bao phủ lớn gấp bốn."
       },
       {
         "index": 2,
-        "zh": "这些厚厚的水汽把热量死死锁在里面，地面会变得越来越烫，就像永远关不掉火的大蒸笼。",
-        "pinyin": "zhèxiē hòu hòu de shuǐ qì bǎ rèliàng sǐ sǐ suǒ zài lǐmiàn, dìmiàn huì biàn dé yuè lái yuè tàng, jiù xiàng yǒngyuǎn guān bù diào huǒ de dà zhēng lóng.",
-        "vi": "Lớp hơi nước dày đặc này khóa chặt nhiệt lượng ở bên trong, mặt đất sẽ ngày càng nóng rát, giống như một chiếc nồi hấp khổng lồ không bao giờ tắt lửa."
+        "zh": "在大气层外，把一块一平方米的板正对着太阳。距离减半，它收到的太阳辐射功率就变成原来的四倍。",
+        "pinyin": "Zài dàqìcéng wài, bǎ yí kuài yì píngfāngmǐ de bǎn zhèng duìzhe Tàiyáng. Jùlí jiǎnbàn, tā shōudào de tàiyáng fúshè gōnglǜ jiù biànchéng yuánlái de sì bèi.",
+        "vi": "Đặt một tấm thu rộng một mét vuông ngoài khí quyển, hướng thẳng về phía Mặt Trời. Khi khoảng cách giảm một nửa, công suất bức xạ tấm thu nhận được tăng gấp bốn."
       },
       {
         "index": 3,
-        "zh": "金星今天很热，但我们还不知道它过去有没有海洋。",
-        "pinyin": "jīnxīng jīntiān hěn rè, dàn wǒmen hái bù zhīdào tā guòqù yǒu méiyǒu hǎiyáng.",
-        "vi": "Sao Kim ngày nay rất nóng, nhưng ta chưa biết nó từng có đại dương hay không."
+        "zh": "这并不等于地面温度变成四倍。云层能反射阳光，水蒸气能吸收地面放出的红外辐射。只知道距离，还算不出地面有多热。",
+        "pinyin": "Zhè bìng bù děngyú dìmiàn wēndù biànchéng sì bèi. Yúncéng néng fǎnshè yángguāng, shuǐzhēngqì néng xīshōu dìmiàn fàngchū de hóngwài fúshè. Zhǐ zhīdào jùlí, hái suàn bu chū dìmiàn yǒu duō rè.",
+        "vi": "Điều đó không có nghĩa nhiệt độ mặt đất tăng gấp bốn. Mây phản xạ ánh sáng; hơi nước hấp thụ bức xạ hồng ngoại từ mặt đất. Chỉ biết khoảng cách thì chưa tính được mặt đất nóng đến đâu."
       }
     ],
     "deeperScienceOrContextVi": "Ánh sáng tỏa ra trên một mặt cầu. Khi bán kính giảm một nửa, diện tích mặt cầu chỉ còn một phần tư: một mét vuông vuông góc với tia sáng bên ngoài khí quyển nhận công suất gấp bốn, khoảng 5.440 W/m² thay vì 1.360 W/m². Đây không phải là nhiệt độ tăng gấp bốn. Nước bốc hơi nhiều hơn có thể khuếch đại sự nóng lên vì hơi nước hấp thụ bức xạ hồng ngoại. Chỉ từ hệ số bốn, ta không thể tính thời điểm đại dương cạn. Sao Kim ngày nay rất nóng, nhưng việc nó từng có đại dương hay không vẫn còn tranh luận.",
     "keyChunks": [
       {
-        "zh": "缩短一半",
-        "pinyin": "suōduǎn yíbàn",
-        "vi": "rút ngắn một nửa"
+        "zh": "距离减半",
+        "pinyin": "jùlí jiǎnbàn",
+        "vi": "khoảng cách giảm một nửa"
       },
       {
-        "zh": "变成水蒸气",
-        "pinyin": "biànchéng shuǐzhēngqì",
-        "vi": "chuyển thành hơi nước"
+        "zh": "变成原来的四倍",
+        "pinyin": "biànchéng yuánlái de sì bèi",
+        "vi": "trở thành gấp bốn lần ban đầu"
       },
       {
-        "zh": "越来越烫",
-        "pinyin": "yuè lái yuè tàng",
-        "vi": "ngày càng nóng rát"
+        "zh": "并不等于",
+        "pinyin": "bìng bù děngyú",
+        "vi": "không có nghĩa là"
       }
     ],
-    "sourceLabel": "NASA Science, Venus Facts (science.nasa.gov/venus/venus-facts/); Turbet và cộng sự, Nature (2021), doi:10.1038/s41586-021-03873-w",
+    "sourceLabel": "NASA Earth Observatory · Climate and Earth’s Energy Budget; NASA Science · The Earth's Radiation Budget",
     "discussionPrompt": {
-      "zh": "你看，地球现在的位置是不是刚好不冷也不热？你觉得最舒服的天气是多少度？",
-      "pinyin": "nǐ kàn, dìqiú xiànzài de wèizhì shì bú shì gānghǎo bù lěng yě bù rè? nǐ juéde zuì shūfu de tiānqì shì duōshao dù?",
-      "vi": "Bạn thấy vị trí hiện tại của Trái Đất có đúng kiểu vừa vặn không quá lạnh cũng không quá nóng không? Với bạn thời tiết dễ chịu nhất là bao nhiêu độ?"
+      "zh": "离太阳更近时，哪一个量变成四倍？我们还需要知道什么，才能估计地面温度？",
+      "pinyin": "Lí Tàiyáng gèng jìn shí, nǎ yí ge liàng biànchéng sì bèi? Wǒmen hái xūyào zhīdào shénme, cáinéng gūjì dìmiàn wēndù?",
+      "vi": "Khi lại gần Mặt Trời, đại lượng nào tăng gấp bốn? Muốn ước tính nhiệt độ mặt đất, ta cần biết thêm gì?"
     },
     "optionalQuestions": [
       {
         "id": "pq-11",
         "questionType": "inference",
-        "promptVi": "Lớp hơi nước dày đặc bốc lên từ đại dương sẽ gây ra hậu quả gì cho Trái Đất?",
+        "promptVi": "Khi khoảng cách còn một nửa, điều gì suy ra được mà chưa cần biết khí quyển thay đổi ra sao?",
         "options": [
-          "Che hết nắng Mặt Trời làm Trái Đất đóng băng lạnh hơn trước",
-          "Khóa chặt nhiệt lượng bên trong khiến mặt đất ngày càng nóng như nồi hấp",
-          "Nhanh chóng rơi xuống thành mưa mát mẻ để hạ nhiệt cho Sao Kim"
+          "Nhiệt độ mặt đất tăng gấp bốn.",
+          "Công suất bức xạ tới cùng một tấm thu tăng gấp bốn.",
+          "Mây phản xạ toàn bộ ánh sáng."
         ],
         "optionsMeta": [
           {
-            "text": "Che hết nắng Mặt Trời làm Trái Đất đóng băng lạnh hơn trước",
-            "whyWrongVi": "Sai cơ chế"
+            "text": "Nhiệt độ mặt đất tăng gấp bốn.",
+            "whyWrongVi": "Thông lượng không phải nhiệt độ."
           },
           {
-            "text": "Khóa chặt nhiệt lượng bên trong khiến mặt đất ngày càng nóng như nồi hấp"
+            "text": "Công suất bức xạ tới cùng một tấm thu tăng gấp bốn."
           },
           {
-            "text": "Nhanh chóng rơi xuống thành mưa mát mẻ để hạ nhiệt cho Sao Kim",
-            "whyWrongVi": "Không khớp bài"
+            "text": "Mây phản xạ toàn bộ ánh sáng.",
+            "whyWrongVi": "Khoảng cách không quyết định mây phản xạ bao nhiêu ánh sáng."
           }
         ],
         "correctIndex": 1,
-        "explanationVi": "Đáp án đúng khớp với câu thứ ba: hơi nước dày khóa chặt nhiệt bên trong khiến mặt đất ngày càng nóng như chiếc nồi hấp lớn. Phương án 'che hết nắng làm Trái Đất đóng băng' sai vì bài nêu hơi nước giữ nhiệt làm nóng rát lên chứ không làm lạnh đi; phương án 'hạ nhiệt cho Sao Kim' sai vì hơi nước bốc lên bao bọc Trái Đất và bài chỉ nói Trái Đất sẽ trở nên nóng giống Sao Kim.",
+        "explanationVi": "Tấm thu giữ nguyên diện tích và hướng, đặt ngoài khí quyển. Thông lượng ở nửa khoảng cách gấp bốn; chưa đủ dữ kiện để tính nhiệt độ mặt đất.",
         "evidenceSentenceIndex": 2,
-        "evidenceQuoteZh": "这些厚厚的水汽把热量死死锁在里面，地面会变得越来越烫，就像永远关不掉火的大蒸笼。",
-        "evidenceQuotePinyin": "zhèxiē hòu hòu de shuǐ qì bǎ rèliàng sǐ sǐ suǒ zài lǐmiàn, dìmiàn huì biàn dé yuè lái yuè tàng, jiù xiàng yǒngyuǎn guān bù diào huǒ de dà zhēng lóng.",
-        "evidenceQuoteVi": "Lớp hơi nước dày đặc này khóa chặt nhiệt lượng ở bên trong, mặt đất sẽ ngày càng nóng rát, giống như một chiếc nồi hấp khổng lồ không bao giờ tắt lửa."
+        "evidenceQuoteZh": "在大气层外，把一块一平方米的板正对着太阳。距离减半，它收到的太阳辐射功率就变成原来的四倍。",
+        "evidenceQuotePinyin": "Zài dàqìcéng wài, bǎ yí kuài yì píngfāngmǐ de bǎn zhèng duìzhe Tàiyáng. Jùlí jiǎnbàn, tā shōudào de tàiyáng fúshè gōnglǜ jiù biànchéng yuánlái de sì bèi.",
+        "evidenceQuoteVi": "Đặt một tấm thu rộng một mét vuông ngoài khí quyển, hướng thẳng về phía Mặt Trời. Khi khoảng cách giảm một nửa, công suất bức xạ tấm thu nhận được tăng gấp bốn."
       }
     ],
-    "contentRevision": 3,
+    "contentRevision": 4,
     "provenance": {
       "sourceId": "hanpath-pilot-reviewed-v2",
       "sourceVersion": "2026-12",
@@ -101,31 +101,31 @@
     "optionalQuestion": {
       "id": "pq-11",
       "questionType": "inference",
-      "promptVi": "Lớp hơi nước dày đặc bốc lên từ đại dương sẽ gây ra hậu quả gì cho Trái Đất?",
+      "promptVi": "Khi khoảng cách còn một nửa, điều gì suy ra được mà chưa cần biết khí quyển thay đổi ra sao?",
       "options": [
-        "Che hết nắng Mặt Trời làm Trái Đất đóng băng lạnh hơn trước",
-        "Khóa chặt nhiệt lượng bên trong khiến mặt đất ngày càng nóng như nồi hấp",
-        "Nhanh chóng rơi xuống thành mưa mát mẻ để hạ nhiệt cho Sao Kim"
+        "Nhiệt độ mặt đất tăng gấp bốn.",
+        "Công suất bức xạ tới cùng một tấm thu tăng gấp bốn.",
+        "Mây phản xạ toàn bộ ánh sáng."
       ],
       "optionsMeta": [
         {
-          "text": "Che hết nắng Mặt Trời làm Trái Đất đóng băng lạnh hơn trước",
-          "whyWrongVi": "Sai cơ chế"
+          "text": "Nhiệt độ mặt đất tăng gấp bốn.",
+          "whyWrongVi": "Thông lượng không phải nhiệt độ."
         },
         {
-          "text": "Khóa chặt nhiệt lượng bên trong khiến mặt đất ngày càng nóng như nồi hấp"
+          "text": "Công suất bức xạ tới cùng một tấm thu tăng gấp bốn."
         },
         {
-          "text": "Nhanh chóng rơi xuống thành mưa mát mẻ để hạ nhiệt cho Sao Kim",
-          "whyWrongVi": "Không khớp bài"
+          "text": "Mây phản xạ toàn bộ ánh sáng.",
+          "whyWrongVi": "Khoảng cách không quyết định mây phản xạ bao nhiêu ánh sáng."
         }
       ],
       "correctIndex": 1,
-      "explanationVi": "Đáp án đúng khớp với câu thứ ba: hơi nước dày khóa chặt nhiệt bên trong khiến mặt đất ngày càng nóng như chiếc nồi hấp lớn. Phương án 'che hết nắng làm Trái Đất đóng băng' sai vì bài nêu hơi nước giữ nhiệt làm nóng rát lên chứ không làm lạnh đi; phương án 'hạ nhiệt cho Sao Kim' sai vì hơi nước bốc lên bao bọc Trái Đất và bài chỉ nói Trái Đất sẽ trở nên nóng giống Sao Kim.",
+      "explanationVi": "Tấm thu giữ nguyên diện tích và hướng, đặt ngoài khí quyển. Thông lượng ở nửa khoảng cách gấp bốn; chưa đủ dữ kiện để tính nhiệt độ mặt đất.",
       "evidenceSentenceIndex": 2,
-      "evidenceQuoteZh": "这些厚厚的水汽把热量死死锁在里面，地面会变得越来越烫，就像永远关不掉火的大蒸笼。",
-      "evidenceQuotePinyin": "zhèxiē hòu hòu de shuǐ qì bǎ rèliàng sǐ sǐ suǒ zài lǐmiàn, dìmiàn huì biàn dé yuè lái yuè tàng, jiù xiàng yǒngyuǎn guān bù diào huǒ de dà zhēng lóng.",
-      "evidenceQuoteVi": "Lớp hơi nước dày đặc này khóa chặt nhiệt lượng ở bên trong, mặt đất sẽ ngày càng nóng rát, giống như một chiếc nồi hấp khổng lồ không bao giờ tắt lửa."
+      "evidenceQuoteZh": "在大气层外，把一块一平方米的板正对着太阳。距离减半，它收到的太阳辐射功率就变成原来的四倍。",
+      "evidenceQuotePinyin": "Zài dàqìcéng wài, bǎ yí kuài yì píngfāngmǐ de bǎn zhèng duìzhe Tàiyáng. Jùlí jiǎnbàn, tā shōudào de tàiyáng fúshè gōnglǜ jiù biànchéng yuánlái de sì bèi.",
+      "evidenceQuoteVi": "Đặt một tấm thu rộng một mét vuông ngoài khí quyển, hướng thẳng về phía Mặt Trời. Khi khoảng cách giảm một nửa, công suất bức xạ tấm thu nhận được tăng gấp bốn."
     },
     "assetPath": "/assets/what-if-original/whatif-001.svg"
   },

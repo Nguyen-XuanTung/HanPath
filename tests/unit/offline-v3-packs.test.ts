@@ -1,4 +1,5 @@
 import { expect,it } from "vitest";
+import { readFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { buildOfflineManifest } from "../../src/infrastructure/data/offlineV3Manifest";
 import { fetchPack,priorCacheNames,readyIds,type OfflineManifest,type OfflinePack } from "../../src/infrastructure/data/offlineV3";
@@ -10,7 +11,12 @@ const cache=()=>{const map=new Map<string,Response>();return {map,match:async(ke
 it("checks every file and counts only verified bytes",async()=>{const c=cache();expect(await fetchPack(pack,manifest,c,async()=>new Response(ok))).toBe(4);expect(await fetchPack(pack,manifest,c,async()=>{throw Error("network");})).toBe(4);});
 it.each([new Response("!!"),new Response("<html>fallback</html>"),new Response("",{status:404})])("rejects missing or corrupted files without returning completion",async(bad)=>{const c=cache();await expect(fetchPack(pack,manifest,c,async(url)=>String(url).startsWith("/a?")?new Response(ok):bad)).rejects.toThrow();expect([...c.map.keys()]).toEqual(["/a"]);});
 it("restored metadata without cache is never installed",async()=>{expect((await readyIds([{...pack,downloadedAt:"now"}],manifest,undefined)).size).toBe(0);});
-it("pins six curricula, legacy aliases and all current story shards",()=>{const m=buildOfflineManifest(process.cwd());expect(m.packs.filter(p=>p.packId.startsWith("curriculum-"))).toHaveLength(6);const stories=m.packs.find(p=>p.kind==="stories")!;expect(stories.urls.length).toBeGreaterThan(2);expect(stories.urls.every(u=>u.startsWith("/data/stories-v3/"))).toBe(true);for(const p of m.packs){expect(p.packId.endsWith("@"+m.version)).toBe(true);expect(p.bytes).toBe(p.urls.reduce((n,u)=>n+m.assets[u]!.bytes,0));}});
+it("pins six curricula, legacy aliases and all current story shards",()=>{const m=buildOfflineManifest(process.cwd());expect(m.packs.filter(p=>p.packId.startsWith("curriculum-"))).toHaveLength(6);const stories=m.packs.find(p=>p.kind==="stories")!;const catalogue="/data/stories-v3/catalogue-v1.json";
+  const shards=JSON.parse(readFileSync("public"+catalogue,"utf8")).packs as string[];
+  expect(new Set(shards).size).toBe(90);
+  expect(shards.every(s=>/^pack-[0-9a-f]{16}\.json$/.test(s))).toBe(true);
+  expect([...stories.urls].sort()).toEqual([catalogue,...shards.map(s=>"/data/stories-v3/"+s),"/assets/stories/editorial/mural.svg","/assets/stories/editorial/booth.svg"].sort());
+  for(const p of m.packs){expect(p.packId.endsWith("@"+m.version)).toBe(true);expect(p.bytes).toBe(p.urls.reduce((n,u)=>n+m.assets[u]!.bytes,0));}});
 
 it("reuses only identical bytes on N+1 and never licenses changed old content offline",async()=>{
   const oldVersion="a".repeat(24),newVersion="b".repeat(24);

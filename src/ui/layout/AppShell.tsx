@@ -190,16 +190,14 @@ export const AppShell: React.FC = () => {
               onClick={() => { dialog.current?.showModal(); setOpen(true); }}>
               <Menu className="h-5 w-5" aria-hidden="true" />
             </button>
-            <Link to="/" aria-label="HanPath, trang chủ" className="hidden min-h-11 items-center gap-2 px-1 font-serif text-xl font-semibold sm:flex">
-              <img alt="" src="/icons/hanpath-icon.svg" className="h-7 w-7" />HanPath
+            <Link to="/" aria-label="HanPath, trang chủ" className="hp-wordmark inline-flex min-h-11 items-center gap-2 px-1 text-xl font-semibold">
+              <img alt="" src="/icons/hanpath-icon.svg" className="hidden h-7 w-7 sm:block" />HanPath
             </Link>
           </div>
           <MainNavigation path={pathname} />
           <div className="flex items-center">
             <button type="button" className={toolButton} title="Tìm & Từ điển" aria-label="Tìm & Từ điển" onClick={() => setDictOpen(true)}><Search className="h-5 w-5" /></button>
-            <button type="button" className={toolButton} title="Học nhanh" aria-label="Mở phiên học nhanh" onClick={() => setQuickSessionOpen(true)}><Timer className="h-5 w-5" /></button>
             <button type="button" className={toolButton} aria-pressed={prefs.includeListening} aria-label={prefs.includeListening ? "Nghe: Bật" : "Nghe: Tắt"} title="Bật hoặc tắt phần nghe" onClick={() => void updatePrefs({ includeListening: !prefs.includeListening })}><Headphones className="h-5 w-5" /></button>
-            <button type="button" className={toolButton} title="Đổi hệ chữ" aria-label={prefs.scriptVariant === "simplified" ? "Chuyển sang chữ phồn thể" : "Chuyển sang chữ giản thể"} onClick={() => void updatePrefs({ scriptVariant: prefs.scriptVariant === "simplified" ? "traditional" : "simplified" })}><Languages className="h-5 w-5" /></button>
             <button type="button" className={toolButton} aria-label="Chuyển giao diện sáng hoặc tối" title="Đổi giao diện sáng, tối" onClick={() => void updatePrefs({ themeMode: document.documentElement.classList.contains("dark") || (document.documentElement.dataset.theme ?? prefs.themeMode) === "dark" ? "light" : "dark" })}>{prefs.themeMode === "dark" ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}</button>
           </div>
         </div>
@@ -213,6 +211,7 @@ export const AppShell: React.FC = () => {
             <button type="button" className={toolButton} aria-label="Đóng mục lục" onClick={close}><X className="h-5 w-5" /></button>
           </div>
           <nav aria-label="Tất cả công cụ" className="overflow-y-auto overscroll-contain px-4 pb-10">
+            <div className="flex flex-wrap gap-2 border-b border-[var(--rule)] py-2"><button type="button" className="inline-flex min-h-11 items-center gap-2 px-2" title="Học nhanh" aria-label="Mở phiên học nhanh" onClick={() => { close(); setQuickSessionOpen(true); }}><Timer className="h-5 w-5" /> Học nhanh</button><button type="button" className="inline-flex min-h-11 items-center gap-2 px-2" title="Đổi hệ chữ" aria-label={prefs.scriptVariant === "simplified" ? "Chuyển sang chữ phồn thể" : "Chuyển sang chữ giản thể"} onClick={() => void updatePrefs({ scriptVariant: prefs.scriptVariant === "simplified" ? "traditional" : "simplified" })}><Languages className="h-5 w-5" /> Đổi hệ chữ</button></div>
             {NAV_GROUPS.map((group) => <section key={group.label} className="border-b border-[var(--border-subtle)] py-4">
               <h3 className="mb-2 font-serif text-lg">{group.label}</h3>
               <ul>{group.items.map(({ to, label, icon: Icon }) => <li key={to}><NavLink end={to === "/"} to={to} onClick={close} className={({ isActive }) => `flex min-h-11 items-center gap-3 rounded-md px-2 text-sm hover:bg-[var(--bg-subtle)] ${isActive ? "font-semibold text-[var(--brand-jade)]" : "text-[var(--text-secondary)]"}`}><Icon className="h-4 w-4" aria-hidden="true" />{label}</NavLink></li>)}</ul>

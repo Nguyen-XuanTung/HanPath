@@ -143,3 +143,27 @@ test("illustrated seasons with independent subtitle layers",async({page})=>{
   await page.getByRole("button",{name:"Phần tiếp"}).click();
   await expect(page.getByRole("heading",{name:"Cầu ở phía nào?"})).toBeVisible();
 });
+
+test("unverified publisher is outbound-only, including on direct entry", async ({page}) => {
+  const providerRequests: string[] = [];
+  page.on("request", r => { if (/(youtube|ytimg|googlevideo)/i.test(new URL(r.url()).hostname)) providerRequests.push(r.url()); });
+  await page.goto("/cinema?episode=fox-journey-1-4");
+  const outbound = page.getByRole("link", {name:"Mở tại nhà phát hành", exact:true});
+  await expect(outbound).toHaveAttribute("href", "https://www.youtube.com/watch?v=vhsG3GQSPCs");
+  await expect(outbound).toHaveAttribute("rel", /noopener/);
+  await expect(page.locator("iframe,video")).toHaveCount(0);
+  expect(providerRequests).toEqual([]);
+});
+
+test("Studio remembers a particular cue and continues into the next season", async ({page}) => {
+  await page.goto("/cinema?episode=studio-ticket");
+  const panel = page.getByRole("region", {name:"Lời thoại", exact:true});
+  const clue = panel.getByRole("button", {name:/海报上也有这三扇窗/});
+  await clue.click();
+  await expect(clue).toHaveAttribute("aria-current", "true");
+  await page.reload();
+  await expect(clue).toHaveAttribute("aria-current", "true");
+  await page.getByRole("button", {name:"Phần tiếp", exact:true}).click();
+  await expect(page).toHaveURL(/episode=studio-photo/);
+  await expect(page.getByRole("heading", {name:"Cây cầu trong ảnh"})).toBeVisible();
+});

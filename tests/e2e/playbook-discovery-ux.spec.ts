@@ -76,10 +76,12 @@ test.describe("Playbook, Story/Watch Discovery, Think in Chinese & UX E2E", () =
     await page.getByRole("button", { name: /Truyện đa cấp độ/i }).click();
     await page.getByRole("button", { name: "Đọc truyện" }).first().click();
 
-    await expect(page.getByRole("button", { name: /Just Read/i })).toBeVisible({ timeout: 15000 });
+    const studyTools = page.getByRole("button", { name: "Công cụ học thêm" });
+    await expect(studyTools).toBeVisible({ timeout: 15000 });
     await page.screenshot({ path: test.info().outputPath("hc-03-story-reader-mobile-390.png") });
 
     // Switch graded band + mark read
+    await studyTools.click();
     await page.getByRole("button", { name: "HSK3-4" }).first().click();
     await page.getByRole("button", { name: /Đánh dấu đã đọc/i }).click();
     await expect(page.getByRole("button", { name: "Đã đọc" })).toBeVisible();

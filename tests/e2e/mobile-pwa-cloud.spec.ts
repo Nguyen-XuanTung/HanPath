@@ -72,9 +72,9 @@ test.describe("Mobile Viewport & PWA Cloud Readiness", () => {
     await page.goto("/");
     await expect(page.getByRole("heading", { name: "Học hôm nay" })).toBeVisible();
     await expect(page.getByText("Nội dung cần ôn hôm nay")).toBeVisible();
-    await expect(page.getByRole("heading", { name: "Giáo trình HSK 2" })).toBeVisible();
+    await expect(page.getByRole("link", { name: "Mở bài đầu tiên" })).toHaveAttribute("href", "/lessons/hp3-h2-01");
     await expect(page.getByRole("link", { name: "Mở giáo trình" })).toHaveAttribute("href", "/hsk/2");
-    await expect(page.getByText("Bài đang học dở", { exact: true })).toHaveCount(0);
+    await expect(page.getByText("Phiên học đang dở", { exact: true })).toHaveCount(0);
     await expect(page.getByText("Kiến thức đang yếu cần khắc phục")).toBeVisible();
     await page.getByRole("button", { name: "5 phút", exact: true }).click();
     await page.waitForTimeout(150);
@@ -94,7 +94,7 @@ test.describe("Mobile Viewport & PWA Cloud Readiness", () => {
     await expect(page.getByText("Đã khôi phục tiến độ hôm nay")).toBeVisible();
 
     await page.goto("/");
-    await expect(page.getByText("Bài đang học dở", { exact: true })).toBeVisible();
+    await expect(page.getByText("Phiên học đang dở", { exact: true })).toBeVisible();
     await expect(page.getByText("Phiên 5 phút, bước 2 trong 3.")).toBeVisible();
     const resume = page.getByRole("link", { name: "Tiếp tục học", exact: true });
     await expect(resume).toHaveAttribute("href", "/study-plan?mode=daily&mins=5");

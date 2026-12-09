@@ -19,3 +19,7 @@
 @media(min-width:48rem){.hp-reader-dialog{inset:50% 1rem auto auto;transform:translateY(-50%);max-width:25rem;border-radius:.8rem}}
 .hp-reader-token[data-study]{text-decoration-line:underline;text-underline-offset:.22em}
 .hp-reader-token[data-study=saved]{text-decoration-style:dotted}.hp-reader-token[data-study=reviewed]{text-decoration-style:double}.hp-reader-token[data-study=due]{text-decoration-thickness:.13em}
+
+.hp-reader{background:transparent}.hp-reader.hp-reader-paper{background:var(--hp-paper,var(--bg-surface))}.hp-reader-paragraph{border-bottom:0}.hp-reader-dialog{max-height:54dvh;overscroll-behavior:contain}.hp-reader-head{position:sticky;top:-1rem;background:var(--bg-surface);padding-block:.45rem;z-index:1}.hp-reader-py{color:var(--hp-caption,var(--text-secondary))}.hp-reader-save,.hp-reader-head button{min-height:44px}
+.hp-reader-actions summary{cursor:pointer;font-size:.82rem;color:var(--text-secondary);padding-block:.5rem}.hp-reader-actions[open]{display:block}.hp-reader-actions:not([open]){display:block}.hp-reader-actions>button{margin-inline-end:.5rem}
+@media(min-width:48rem){.hp-reader-dialog{max-height:65dvh}}

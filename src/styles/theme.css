@@ -164,3 +164,52 @@ body {
     page-break-inside: avoid;
   }
 }
+
+/* Folio: shared reading surfaces, independent of application navigation. */
+:root {
+  --font-editorial: var(--font-ui);
+  --hp-font-hanzi: var(--font-hanzi);
+  --paper: var(--bg-canvas);
+  --ink: var(--text-primary);
+  --caption: var(--text-secondary);
+  --action: var(--brand-jade);
+  --on-action: #fff;
+  --rule: var(--border-subtle);
+  --measure: 62ch;
+  --page-gutter: clamp(1rem, 4vw, 3rem);
+  --scene-ratio: 3 / 2;
+}
+[data-theme="dark"] { --on-action: #10221d; }
+.hp-folio { max-width: 69rem; margin-inline: auto; color: var(--ink); }
+.hp-folio h1, .hp-folio h2, .hp-folio h3, .hp-wordmark { font-family: var(--font-editorial); }
+.hp-folio-head { display:flex; gap:1rem; justify-content:space-between; align-items:baseline; padding-block:.15rem .65rem; border-bottom:1px solid var(--rule); }
+.hp-folio-head h1 { font-size:clamp(1.2rem,2vw,1.65rem); font-weight:600; }
+.hp-folio-head time, .hp-folio-note, .hp-plate-caption { color:var(--caption); font-size:.84rem; }
+.hp-folio-spread { display:grid; grid-template-areas:"copy" "plate"; gap:1.3rem; padding-block:1.5rem; }
+.hp-folio-copy { grid-area:copy; align-self:center; }
+.hp-folio-kicker { font-size:.83rem; color:var(--action); font-weight:700; }
+.hp-folio-copy h2 { font-size:clamp(2.25rem,5vw,4.4rem); line-height:1.09; letter-spacing:-.015em; max-width:17ch; margin:.4rem 0 .65rem; text-wrap:balance; }
+.hp-folio-zh { font-family:var(--font-hanzi); color:var(--caption); font-size:clamp(1.25rem,2.2vw,1.9rem); }
+.hp-folio-summary { font-size:1rem; line-height:1.65; max-width:47ch; margin:.65rem 0 1.15rem; }
+.hp-folio-cta { display:inline-flex; gap:.65rem; align-items:center; justify-content:center; min-height:46px; padding:.5rem 1.2rem; color:var(--on-action); background:var(--action); border-radius:.3rem; font-weight:700; }
+.hp-folio-cta:hover { background:var(--brand-jade-hover); }
+.hp-folio a:focus-visible, .hp-folio button:focus-visible { outline:2px solid var(--action); outline-offset:3px; }
+.hp-folio-plate { grid-area:plate; align-self:center; min-width:0; }
+.hp-folio-plate svg { display:block; width:100%; height:auto; }
+.hp-folio-plate .wash { fill:#ece8d7; } .hp-folio-plate .hill {fill:#bdccbc;} .hp-folio-plate .far{fill:#91ada1;} .hp-folio-plate .water{fill:#cadaCF;} .hp-folio-plate .ink{fill:#294c45;} .hp-folio-plate .umber{fill:#ab684c;} .hp-folio-plate .wood{fill:#c29971;} .hp-folio-plate .page{fill:#faf0cf;} .hp-folio-plate .inkline{stroke:#36594e;} .hp-folio-plate .lightline{stroke:#9da791;}
+[data-theme="dark"] .hp-folio-plate .wash{fill:#24332d;} [data-theme="dark"] .hp-folio-plate .hill{fill:#394e43;} [data-theme="dark"] .hp-folio-plate .far{fill:#547264;} [data-theme="dark"] .hp-folio-plate .water{fill:#425f54;} [data-theme="dark"] .hp-folio-plate .ink{fill:#132b25;} [data-theme="dark"] .hp-folio-plate .wood{fill:#9c7859;} [data-theme="dark"] .hp-folio-plate .page{fill:#d8c9a2;} [data-theme="dark"] .hp-folio-plate .lightline{stroke:#788d77;}
+.hp-plate-caption { display:flex; align-items:baseline; gap:.65rem; padding-top:.4rem; } .hp-plate-caption [lang]{font-family:var(--font-hanzi);font-size:1.1rem;color:var(--ink);}
+.hp-folio-time { display:flex; align-items:baseline; flex-wrap:wrap; gap:.25rem 1.3rem; padding-block:.65rem; border-block:1px solid var(--rule); }
+.hp-folio-time h3 {font-size:1.13rem;} .hp-folio-time button {min-width:46px;min-height:44px;padding-inline:.4rem;} .hp-folio-time button[aria-pressed="true"] { color:var(--action);font-weight:700;text-decoration:underline;text-underline-offset:.35rem; }
+.hp-folio-link { color:var(--action); display:inline-flex; align-items:center; gap:.45rem; min-height:44px; font-weight:600; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:.25rem; }
+.hp-folio-lower {display:grid; gap:1.4rem; padding-block:1.5rem; } .hp-folio-lower h2 {font-size:clamp(1.45rem,2.5vw,2.1rem);line-height:1.2; margin-bottom:.5rem;} .hp-folio-lower h3 {font-size:1.12rem;} .hp-folio-lower p{line-height:1.6;} .hp-folio-reading [lang]{font-family:var(--font-hanzi);font-size:1.8rem;line-height:1.5;} .hp-folio-footer {border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:0 1.3rem;}
+@media(min-width: 48rem) { .hp-folio-spread {grid-template-columns:1fr 1.12fr;grid-template-areas:"copy plate";gap:clamp(1.8rem,4vw,4rem);padding-block:2.6rem;} .hp-folio-lower{grid-template-columns:1.25fr 1fr;gap:3rem;padding-block:2rem;} .hp-folio-time .hp-folio-link{margin-inline-start:auto;} }
+
+/* Vietnamese folios use the bundled, offline Noto face. Keep Chinese learning text in WenKai. */
+#hanpath-menu .font-serif,
+.hp-chapter .hp-chapter-head h1,
+.hp-chapter .hp-chapter-running h2,
+.hp-chapter .hp-chapter-notes h4 {font-family:var(--font-editorial);}
+.hp-chapter .hp-chapter-subtitle:lang(zh),
+.hp-chapter .hp-chapter-definition h3:lang(zh),
+.hp-chapter .hp-chapter-notes blockquote p:lang(zh) {font-family:var(--font-hanzi);}

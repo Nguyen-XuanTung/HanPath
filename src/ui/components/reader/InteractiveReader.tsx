@@ -183,7 +183,7 @@ function ReaderDocument({sourceId,sourceTitle,cinemaPosition,studioReview,level,
       {visibleVi&&p.vi&&<p lang="vi">{p.vi}</p>}
       {!visibleVi&&p.vi&&<button type="button" className="hp-reader-subtle" aria-expanded={tap===p.id} onClick={()=>setTap(tap===p.id?null:p.id)}>{tap===p.id?"Ẩn nghĩa":"Xem nghĩa câu"}</button>}
       {!visibleVi&&tap===p.id&&<p lang="vi">{p.vi}</p>}
-      <div className="hp-reader-actions"><button type="button" onClick={e=>openLookup(p.zh,p,e.currentTarget)}>Tra cả câu</button>{hasMandarin?<AudioButton textZh={p.zh} label="Nghe câu" />:null}</div>
+      {sourceId.startsWith("story:") ? <details className="hp-reader-actions"><summary>Công cụ của câu</summary><button type="button" onClick={e=>openLookup(p.zh,p,e.currentTarget)}>Tra cả câu</button>{hasMandarin?<AudioButton textZh={p.zh} label="Nghe câu" />:null}</details> : <div className="hp-reader-actions"><button type="button" onClick={e=>openLookup(p.zh,p,e.currentTarget)}>Tra cả câu</button>{hasMandarin?<AudioButton textZh={p.zh} label="Nghe câu" />:null}</div>}
     </article>)}
     <dialog ref={panel} className="hp-reader-dialog" aria-label="Tra từ trong bài" onCancel={()=>setChosen(null)} onClose={()=>setChosen(null)}>
       {chosen&&answer&&<div><div className="hp-reader-head"><strong lang="zh-Hans">{chosen.text}</strong><button type="button" autoFocus onClick={()=>setChosen(null)}>Đóng</button></div>

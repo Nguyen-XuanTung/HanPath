@@ -9,6 +9,13 @@ test("article selection survives sharing, reload and browser back", async ({ pag
   const firstTitle = await first.locator("p").first().innerText();
   const secondTitle = await second.locator("p").first().innerText();
   await expect(page.getByRole("heading", { name: firstTitle, exact: true })).toBeVisible();
+  const aided = page.getByRole("button", {name:"Bản có trợ giúp"});
+  await aided.click();
+  await expect(aided).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator('[data-reader-passage="intro-2"]')).toContainText("阳光更强");
+  await page.getByRole("button", {name:"Bản đầy đủ"}).click();
+  await expect(page.locator('[data-reader-passage="intro-2"]')).toHaveCount(0);
+  await expect(page.getByRole("link", {name:"Cân bằng năng lượng"})).toHaveAttribute("href", /^https:\/\/science\.nasa\.gov\//);
   await second.click();
   await expect(page).toHaveURL((url) => url.searchParams.get("id") === "whatif-002" && url.searchParams.get("ref") === "book");
   await expect(page.getByRole("heading", { name: secondTitle, exact: true })).toBeVisible();

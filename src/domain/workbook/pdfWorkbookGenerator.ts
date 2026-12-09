@@ -80,11 +80,13 @@ interface TextSegment {
   isCjk: boolean;
 }
 
+// Keep Vietnamese accents precomposed. PDF text operators cannot place the
+// detached marks that OpenType ccmp emits for some Noto Sans glyphs.
 function splitMixedSegments(text: string): TextSegment[] {
   const segs: TextSegment[] = [];
   let cur = "";
   let curCjk = false;
-  for (const ch of text) {
+  for (const ch of text.normalize("NFC")) {
     const cjk = isCjkOrFullwidth(ch);
     if (cur.length === 0) {
       cur = ch;
@@ -433,8 +435,8 @@ export async function generateDuplexWorkbookPdf(
   const doc = await PDFDocument.create();
   doc.registerFontkit(fontkit);
 
-  const latinRegular = await doc.embedFont(params.fonts.latinRegularBytes);
-  const latinBold = await doc.embedFont(params.fonts.latinBoldBytes);
+  const latinRegular = await doc.embedFont(params.fonts.latinRegularBytes, { features: { ccmp: false } });
+  const latinBold = await doc.embedFont(params.fonts.latinBoldBytes, { features: { ccmp: false } });
   const cjkFont = await doc.embedFont(params.fonts.cjkFontBytes);
 
   const items = buildWorkbookItems(params);
@@ -732,8 +734,8 @@ export async function generateLessonHandbookPdf(
 ): Promise<Uint8Array> {
   const doc = await PDFDocument.create();
   doc.registerFontkit(fontkit);
-  const latinRegular = await doc.embedFont(params.fonts.latinRegularBytes);
-  const latinBold = await doc.embedFont(params.fonts.latinBoldBytes);
+  const latinRegular = await doc.embedFont(params.fonts.latinRegularBytes, { features: { ccmp: false } });
+  const latinBold = await doc.embedFont(params.fonts.latinBoldBytes, { features: { ccmp: false } });
   const cjkFont = await doc.embedFont(params.fonts.cjkFontBytes);
 
   const vocabById = new Map((params.vocabList ?? []).map((v) => [v.id, v]));

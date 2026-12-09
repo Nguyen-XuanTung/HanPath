@@ -1,6 +1,8 @@
 export interface CinemaEpisode {
   id: string;
   videoId: string;
+  /** Missing verification always means an official external link, never a player. */
+  verifiedEmbed?: { rightsEvidence: string; playbackEvidence: string; verifiedOn: string };
   titleZh: string;
   titleVi: string;
 }
