@@ -1,7 +1,9 @@
+/// <reference types="vite/client" />
 import { buildV3PrintBlocks } from "./v3PrintBlocks";
 import type { CurriculumV3Lesson } from "@infra/data/curriculumV3";
-import { PDFDocument, rgb, type PDFFont, type PDFPage } from "pdf-lib";
+import { PDFDocument, concatTransformationMatrix, popGraphicsState, pushGraphicsState, rgb, type PDFFont, type PDFPage } from "pdf-lib";
 import fontkit from "@pdf-lib/fontkit";
+import strokeLicense from "../../../public/licenses/ARPHICPL.TXT?raw";
 import type { ConfusableGroup, ErrorEntry, GrammarPoint, HanziEntry, HskLevel, LessonRich, ReadingPassage, TranslationItem, VocabEntry } from "@domain/schemas";
 import type { PersonalVocabRecord } from "@db/hanpathDb";
 
@@ -46,6 +48,8 @@ export interface GenerateWorkbookParams {
   fonts: WorkbookFontsInput;
   vocabList?: VocabEntry[];
   hanziList?: HanziEntry[];
+  /** Optional local outlines, e.g. for exporting without a browser. */
+  strokeData?: Record<string, { strokes: string[] }>;
   confusables?: ConfusableGroup[];
   translations?: TranslationItem[];
   readings?: ReadingPassage[];
@@ -70,6 +74,7 @@ function isCjkOrFullwidth(ch: string): boolean {
   return (
     (code >= 0x4e00 && code <= 0x9fff) ||
     (code >= 0x3400 && code <= 0x4dbf) ||
+    (code >= 0x2e80 && code <= 0x2fff) ||
     (code >= 0x3000 && code <= 0x303f) ||
     (code >= 0xff00 && code <= 0xffef)
   );
@@ -197,7 +202,8 @@ function drawTianzigeBox(
   yBottom: number,
   size: number,
   traceChar: string | undefined,
-  cjkFont: PDFFont
+  cjkFont: PDFFont,
+  model = false
 ): void {
   page.drawRectangle({
     x,
@@ -233,7 +239,7 @@ function drawTianzigeBox(
         y: yBottom + size * 0.24,
         size: fontSize,
         font: cjkFont,
-        color: COLOR_TRACE
+        color: model ? COLOR_INK : COLOR_TRACE
       });
     } catch {
       // Ký tự không có trong font CJK
@@ -429,6 +435,37 @@ export function buildWorkbookItems(params: GenerateWorkbookParams): WorkbookItem
   return items;
 }
 
+type StrokeMap = Record<string, { strokes: string[] }>;
+
+async function localWorkbookStrokes(params: GenerateWorkbookParams, items: WorkbookItem[]): Promise<StrokeMap> {
+  if (params.strokeData) return params.strokeData;
+  if (typeof window === "undefined" || params.worksheetType !== "hanzi_writing") return {};
+  const needed = new Set(items.map(item => item.hanziChar));
+  const levels = new Set(params.hanziList?.filter(entry => needed.has(entry.char)).map(entry => entry.recognitionLevel));
+  const result: StrokeMap = {};
+  await Promise.all([...levels].map(async level => {
+    try {
+      const response = await fetch(`/data/strokes/hsk${level}.json`);
+      if (!response.ok) return;
+      const pack = await response.json() as StrokeMap;
+      for (const char of needed) if (char && pack[char]) result[char] = pack[char];
+    } catch { /* Offline without a downloaded pack: keep the model and ghost letters. */ }
+  }));
+  return result;
+}
+
+function drawOpeningStrokes(page: PDFPage, paths: string[], stage: number, x: number, bottom: number, box: number) {
+  // Source uses Hanzi Writer's 1024-unit canvas, with a descending origin at 900.
+  // pdf-lib flips SVG y internally; invert it once more to keep Chinese glyphs upright.
+  const scale = box * 0.87 / 1024;
+  page.pushOperators(pushGraphicsState(), concatTransformationMatrix(scale, 0, 0, -scale,
+    x + box * 0.065, bottom + box * 0.065 + 124 * scale));
+  for (let i = 0; i <= stage; i++) {
+    page.drawSvgPath(paths[i]!, { color: i === stage ? COLOR_INK : COLOR_TRACE });
+  }
+  page.pushOperators(popGraphicsState());
+}
+
 export async function generateDuplexWorkbookPdf(
   params: GenerateWorkbookParams
 ): Promise<Uint8Array> {
@@ -440,6 +477,8 @@ export async function generateDuplexWorkbookPdf(
   const cjkFont = await doc.embedFont(params.fonts.cjkFontBytes);
 
   const items = buildWorkbookItems(params);
+  const strokes = await localWorkbookStrokes(params, items);
+  const charCounts = new Map(params.hanziList?.map(entry => [entry.char, entry.strokeCount]));
   const typeMeta =
     WORKSHEET_TYPES.find((t) => t.id === params.worksheetType)?.labelVi ??
     "Phiếu luyện tập tiếng Trung";
@@ -451,6 +490,13 @@ export async function generateDuplexWorkbookPdf(
           params.worksheetType === "guided_writing"
         ? 4
         : 6;
+
+  const hasOutlines = Object.keys(strokes).length > 0;
+  if (hasOutlines) {
+    await doc.attach(Uint8Array.from(new TextEncoder().encode(strokeLicense)), "ARPHICPL.TXT", {
+      mimeType: "text/plain", description: "Arphic Public License for the stroke outlines"
+    });
+  }
 
   // Chia trang theo từng tờ 2 mặt (mặt trước lẻ = đề bài, mặt sau chẵn = đáp án)
   const sheets: WorkbookItem[][] = [];
@@ -512,21 +558,28 @@ export async function generateDuplexWorkbookPdf(
           drawMixedLine(front, item.tianzigeMeta, MARGIN_X, y, 8.5, latinRegular, cjkFont, COLOR_MUTED);
           y -= 12;
         }
-        const boxSize = 44;
-        const boxGap = 6;
-        const boxCount = 10;
-        const rowBottom = y - boxSize + 4;
-        for (let b = 0; b < boxCount; b++) {
-          drawTianzigeBox(
-            front,
-            MARGIN_X + b * (boxSize + boxGap),
-            rowBottom,
-            boxSize,
-            b === 0 ? item.hanziChar : undefined,
-            cjkFont
-          );
+        const char = item.hanziChar;
+        const paths = char ? strokes[char]?.strokes : undefined;
+        const verified = paths?.length && paths.length === charCounts.get(char!) &&
+          paths.every(p => typeof p === "string" && /^M[\s\d-]/.test(p)) ? paths : [];
+        const stages = Math.min(3, verified.length);
+        const instructions = stages
+          ? `Mẫu đậm · ${stages} ô kế: nét mới tô đậm · 2 ô tô theo · tự viết`
+          : "Mẫu đậm · 2 ô tô theo · tự viết (không có mẫu thứ tự nét)";
+        drawMixedLine(front, instructions, MARGIN_X, y, 8, latinRegular, cjkFont, COLOR_MUTED);
+        y -= 7;
+        const box = 39, columns = 12, gap = (CONTENT_WIDTH - columns * box) / (columns - 1);
+        const first = y - box;
+        for (let row = 0; row < 2; row++) {
+          for (let col = 0; col < columns; col++) {
+            const x = MARGIN_X + col * (box + gap), bottom = first - row * (box + 3);
+            const model = row === 0 && col === 0;
+            const ghost = row === 0 && col > stages && col <= stages + 2;
+            drawTianzigeBox(front, x, bottom, box, model || ghost ? char : undefined, cjkFont, model);
+            if (row === 0 && col > 0 && col <= stages) drawOpeningStrokes(front, verified, col - 1, x, bottom, box);
+          }
         }
-        y = rowBottom - 20;
+        y = first - (box + 3) - 14;
       } else {
         if (item.zhSubLine) {
           const subLines = wrapMixedText(item.zhSubLine, CONTENT_WIDTH - 10, 12, latinRegular, cjkFont);
@@ -560,6 +613,11 @@ export async function generateDuplexWorkbookPdf(
       cjkFont,
       COLOR_MUTED
     );
+
+    if (hasOutlines) {
+      drawMixedLine(front, "Nét mẫu: Make Me a Hanzi / Arphic Technology Co., Ltd. (1999). Giấy phép trong PDF: ARPHICPL.TXT.",
+        MARGIN_X, 38, 7, latinRegular, cjkFont, COLOR_MUTED);
+    }
 
     // 2. MẶT SAU (TRANG CHẴN): ĐÁP ÁN VÀ GIẢI THÍCH NGẮN GỌN
     const back = doc.addPage([A4_WIDTH, A4_HEIGHT]);
