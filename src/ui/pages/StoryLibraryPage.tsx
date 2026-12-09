@@ -20,7 +20,6 @@ import type {
   GrammarPoint,
   HskLevel,
   ReadingPassage,
-  SerialStoryBible,
   StoryItem,
   StorySentence
 } from "@domain/schemas";
@@ -29,21 +28,35 @@ import { useAppState } from "@ui/context/AppStateContext";
 import { ChineseSupportBar } from "@ui/components/ChineseSupportBar";
 import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
 import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
-import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
+import { AudioButton, Badge, Button, Card, PinyinText } from "@ui/components/Primitives";
 import { VisualAssetFigure } from "@ui/components/VisualAssetFigure";
 
-interface SerialBundle {
-  seriesBibles: SerialStoryBible[];
-  chapters: StoryItem[];
-}
+import { loadStoryById, loadStoryCatalogue, type StoryCatalogue } from "@infra/data/storyV3";
+import { InteractiveReader } from "@ui/components/reader/InteractiveReader";
 
+import storyEditorial from "@infra/data/storyEditorial.json";
+import "./story-editorial.css";
+
+const shelfNotes:Record<string,{cast:string[];setting:string}> = storyEditorial;
+const editorialArt:Record<string,{file:string;alt:string}> = {
+  "ser-07":{file:"mural",alt:"Ba bạn nhỏ nhìn lên bức tranh tường phai màu trong ngõ, bên quán trà của dì Trương."},
+  "ser-30":{file:"booth",alt:"Ba phiên dịch viên ngồi trước micro, tai nghe và bản thảo trong buồng kính của hội trường."}
+};
+const artUrl=(file:string)=>"/assets/stories/editorial/"+file+".svg";
 export const StoryLibraryPage: React.FC = () => {
   const { storyId } = useParams();
   const navigate = useNavigate();
   const { prefs, updatePrefs } = useAppState();
 
-  const [shortStories, setShortStories] = useState<StoryItem[]>([]);
-  const [serialBundle, setSerialBundle] = useState<SerialBundle>({ seriesBibles: [], chapters: [] });
+  const [catalogue, setCatalogue] = useState<StoryCatalogue | null>(null);
+  const [story, setStory] = useState<StoryItem | null>(null);
+  const [loadError, setLoadError] = useState("");
+  const [retry, setRetry] = useState(0);
+  const [limit, setLimit] = useState(36);
+  const [sentenceTools, setSentenceTools] = useState(false);
+  const activeStory = story?.id === storyId ? story : null;
+  const shortStories = useMemo(() => catalogue?.entries.filter(s => !s.seriesId) ?? [], [catalogue]);
+  const serialBundle = useMemo(() => ({seriesBibles: catalogue?.seriesBibles ?? [], chapters: catalogue?.entries.filter(s => s.seriesId) ?? []}), [catalogue]);
   const [grammarIndex, setGrammarIndex] = useState<GrammarPoint[]>([]);
   const [legacyReadings, setLegacyReadings] = useState<ReadingPassage[]>([]);
   const [includeLegacy, setIncludeLegacy] = useState(false);
@@ -54,7 +67,7 @@ export const StoryLibraryPage: React.FC = () => {
   const [contentStates, setContentStates] = useState<Map<string, ContentStateRecord>>(new Map());
 
   // Reader settings
-  const [justReadMode, setJustReadMode] = useState(false);
+  const [justReadMode, setJustReadMode] = useState(true);
   const [showPinyin, setShowPinyin] = useState(prefs.showPinyinDefault ?? true);
   const [showVi, setShowVi] = useState(prefs.showViDefault ?? false);
   const [showSimpleZh, setShowSimpleZh] = useState(false);
@@ -82,43 +95,44 @@ export const StoryLibraryPage: React.FC = () => {
 
   useEffect(() => {
     let active = true;
-    void Promise.all([
-      fetch("/data/discovery/stories-short.json").then((r) => (r.ok ? (r.json() as Promise<StoryItem[]>) : [])),
-      fetch("/data/discovery/stories-serial.json").then((r) =>
-        r.ok ? (r.json() as Promise<SerialBundle>) : { seriesBibles: [], chapters: [] }
-      ),
-      db.contentStates.toArray(),
-      loadGrammarIndex().catch(() => [] as GrammarPoint[])
-    ]).then(([shorts, serials, states, grams]) => {
-      if (!active) return;
-      setShortStories(shorts);
-      setSerialBundle(serials);
-      setContentStates(new Map(states.map((s) => [s.key, s])));
-      setGrammarIndex(grams);
-    });
-    return () => {
-      active = false;
-    };
-  }, []);
+    setLoadError("");
+    void loadStoryCatalogue().then(m => {
+      if(active) setCatalogue(m);
+    }).catch(() => {if(active) setLoadError("Chưa tải được thư viện truyện. Hãy kiểm tra kết nối hoặc thử lại.");});
+    return () => {active = false;};
+  }, [retry]);
 
+  useEffect(() => {
+    let active = true;
+    setLoadError("");
+    if (catalogue && storyId) {
+      void loadStoryById(storyId, catalogue).then(found => {
+        if (!active) return;
+        setStory(found);
+        if (!found) setLoadError("Không tìm thấy truyện theo liên kết này.");
+      }).catch(() => {if(active) setLoadError("Chưa tải được nội dung truyện. Nếu đang ngoại tuyến, hãy thử lại khi có mạng.");});
+    }
+    return () => {active = false;};
+  }, [catalogue, storyId, retry]);
+  useEffect(() => {
+    let active = true;
+    void db.contentStates.where("contentType").equals("story").toArray().then(rows => {
+      if(active) setContentStates(current => new Map([...rows.map(s => [s.key,s] as const), ...current]));
+    }).catch(() => { /* Reading remains available without personal storage. */ });
+    return () => {active = false;};
+  }, []);
+  useEffect(() => {
+    if(!activeStory) return;
+    let active = true;
+    void loadGrammarIndex().then(g => { if(active) setGrammarIndex(g); }).catch(() => undefined);
+    return () => {active = false;};
+  },[activeStory]);
   useEffect(() => {
     if (!includeLegacy || legacyReadings.length > 0) return;
     void fetch("/data/readings.json")
       .then((r) => (r.ok ? (r.json() as Promise<ReadingPassage[]>) : []))
       .then(setLegacyReadings);
   }, [includeLegacy, legacyReadings.length]);
-
-  const allStoryItems = useMemo(
-    () => [...shortStories, ...serialBundle.chapters],
-    [shortStories, serialBundle.chapters]
-  );
-
-  const activeStory = useMemo(() => {
-    if (storyId) {
-      return allStoryItems.find((s) => s.id === storyId) ?? null;
-    }
-    return null;
-  }, [allStoryItems, storyId]);
 
   const activeBible = useMemo(() => {
     if (!activeStory?.seriesId) return null;
@@ -135,15 +149,24 @@ export const StoryLibraryPage: React.FC = () => {
   // Reset transient viewer controls cleanly on story switch & mark state as "reading" (never auto-"read")
   useEffect(() => {
     if (!activeStory) return;
+    let active = true;
     setTappedChunk(null);
+    setSentenceTools(false);
+    setStatusNotice("");
     setQuizAnswers({});
     setRevealedSentencePy({});
     setRevealedSentenceVi({});
     setGradedBand("default");
+    setSelectedSentenceGrammar(null);
 
     const stKey = `story:${activeStory.id}`;
     const storyRev = (activeStory as StoryItem & { contentRevision?: number }).contentRevision ?? 1;
-    void db.contentStates.get(stKey).then(async (existing) => {
+    void db.transaction("rw", db.contentStates, async () => {
+      const existing = await db.contentStates.get(stKey);
+      const restoredBand=activeStory.gradedEditions?.find(g => g.band===existing?.lastPosition.gradedBand)?.band;
+      if (active && restoredBand) {
+        setGradedBand(restoredBand);
+      }
       const reconciled = reconcileContentRevision({ existing, nextRevision: storyRev });
       const next: ContentStateRecord = existing
         ? {
@@ -169,7 +192,8 @@ export const StoryLibraryPage: React.FC = () => {
           };
       await db.contentStates.put(next);
       setContentStates((prev) => new Map(prev).set(stKey, next));
-    });
+    }).catch(() => setStatusNotice("Không thể lưu tiến độ trên thiết bị này. Bạn vẫn có thể đọc."));
+    return () => { active = false; };
   }, [activeStory]);
 
   const activeSentences: StorySentence[] = useMemo(() => {
@@ -184,25 +208,23 @@ export const StoryLibraryPage: React.FC = () => {
   const updateStoryState = async (patch: Partial<ContentStateRecord>) => {
     if (!activeStory) return;
     const key = `story:${activeStory.id}`;
-    const existing = contentStates.get(key);
-    const storyRev = (activeStory as StoryItem & { contentRevision?: number }).contentRevision ?? 1;
-    const next: ContentStateRecord = {
-      key,
-      contentType: "story",
-      contentId: activeStory.id,
-      hskLevel: activeStory.hskLevel,
-      consumptionStatus: existing?.consumptionStatus ?? "reading",
-      practiceStatus: existing?.practiceStatus ?? "none",
-      bookmarked: existing?.bookmarked ?? false,
-      wantRevisit: existing?.wantRevisit ?? false,
-      collection: existing?.collection ?? activeStory.genre,
-      seenContentRevision: storyRev,
-      lastPosition: existing?.lastPosition ?? {},
-      ...patch,
-      updatedAt: new Date().toISOString()
-    };
-    await db.contentStates.put(next);
-    setContentStates((prev) => new Map(prev).set(key, next));
+    try {
+      const next = await db.transaction("rw", db.contentStates, async () => {
+        const existing = await db.contentStates.get(key);
+        const row: ContentStateRecord = {
+          key, contentType: "story", contentId: activeStory.id, hskLevel: activeStory.hskLevel,
+          consumptionStatus: "reading", practiceStatus: "none", bookmarked: false, wantRevisit: false,
+          collection: activeStory.genre, seenContentRevision: (activeStory as StoryItem & {contentRevision?:number}).contentRevision ?? 1,
+          lastPosition: {sentenceIndex:0, chapterNumber:activeStory.chapterNumber},
+          ...existing, ...patch, updatedAt: new Date().toISOString()
+        };
+        await db.contentStates.put(row);
+        return row;
+      });
+      setContentStates(prev => new Map(prev).set(key, next));
+    } catch {
+      setStatusNotice("Chưa lưu được thay đổi. Dữ liệu đã lưu trước đó không bị thay thế.");
+    }
   };
 
   const handleSaveKeyChunkToFsrs = async (zh: string, level: HskLevel) => {
@@ -222,12 +244,20 @@ export const StoryLibraryPage: React.FC = () => {
     setStatusNotice(`Đã lưu cụm "${zh}" vào hàng đợi ôn tập FSRS.`);
   };
 
+  const readerPassages = useMemo(() => activeSentences.map(s => ({
+    id: String(s.index), zh: s.zh, pinyin: s.pinyin, vi: s.vi
+  })), [activeSentences]);
+  const readerGlossary = useMemo(() => activeStory?.keyChunks.map(c => ({zh:c.zh, vi:c.vi, pinyin:c.pinyin})) ?? [], [activeStory]);
+
+  if (loadError) return <div role="alert" className="space-y-3"><p>{loadError}</p><Button onClick={() => setRetry(n => n+1)}>Thử lại</Button> <Link to="/stories">Về thư viện truyện</Link></div>;
+  if (!catalogue || (storyId && !activeStory)) return <p role="status">Đang mở thư viện truyện…</p>;
   // READER VIEW WHEN STORY SELECTED
   if (activeStory) {
     const st = contentStates.get(`story:${activeStory.id}`);
     const chapterIdx = seriesChapters.findIndex((c) => c.id === activeStory.id);
     const prevChapter = chapterIdx > 0 ? seriesChapters[chapterIdx - 1] : null;
     const nextChapter = chapterIdx >= 0 && chapterIdx < seriesChapters.length - 1 ? seriesChapters[chapterIdx + 1] : null;
+    const art = activeStory.seriesId ? editorialArt[activeStory.seriesId] : undefined;
     const readerBgClass =
       prefs.readerBgMode === "sepia"
         ? "bg-[#F4ECD8] text-[#2B251B]"
@@ -238,7 +268,7 @@ export const StoryLibraryPage: React.FC = () => {
       readerScale === "sm" ? "text-lg" : readerScale === "lg" ? "text-2xl sm:text-3xl" : "text-xl sm:text-2xl";
 
     return (
-      <div className="space-y-4">
+      <div className="story-book space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <Button size="sm" variant="secondary" onClick={() => navigate("/stories")}>
             <ChevronLeft className="h-4 w-4" />
@@ -251,7 +281,7 @@ export const StoryLibraryPage: React.FC = () => {
               onClick={() => setJustReadMode((v) => !v)}
             >
               <Eye className="h-3.5 w-3.5" />
-              {justReadMode ? "Thoát Just Read" : "Just Read (chỉ đọc)"}
+              {justReadMode ? "Công cụ học thêm" : "Ẩn công cụ học"}
             </Button>
             <Button
               size="sm"
@@ -352,7 +382,7 @@ export const StoryLibraryPage: React.FC = () => {
               {activeStory.seriesId && <Badge tone="amber">Chương {activeStory.chapterNumber}</Badge>}
             </div>
             <h1 className="font-hanzi text-2xl font-bold sm:text-3xl">{activeStory.titleZh}</h1>
-            {(showPinyin || !justReadMode) && (
+            {(!justReadMode && showPinyin) && (
               <PinyinText pinyin={activeStory.titlePinyin} className="block text-sm font-semibold" />
             )}
             <p className="text-sm font-semibold opacity-85">{activeStory.titleVi}</p>
@@ -375,13 +405,24 @@ export const StoryLibraryPage: React.FC = () => {
             </div>
           )}
 
-          {activeStory.assetPath && !justReadMode && (
+          {art && <figure className="story-frontispiece"><img src={artUrl(art.file)} alt={art.alt} /><figcaption>{art.alt}</figcaption></figure>}
+          {activeBible && <details className="story-contents"><summary>Mục lục · {activeBible.titleVi}</summary>
+            <p>{shelfNotes[activeBible.seriesId]?.cast.join(" · ")}</p>
+            <ol>{seriesChapters.map(c=><li key={c.id}><Link aria-current={activeStory.id===c.id?"page":undefined} to={"/stories/"+c.id}>{c.titleVi}</Link></li>)}</ol>
+          </details>}
+          {activeStory.assetPath && !art && (
             <div className="max-w-md">
               <VisualAssetFigure assetPath={activeStory.assetPath} altVi={activeStory.titleVi} aspectClass="aspect-[16/10]" />
             </div>
           )}
 
-          <div className="space-y-4 leading-relaxed">
+          <InteractiveReader sourceId={"story:"+activeStory.id+(gradedBand === "default" ? "" : ":"+gradedBand)}
+            sourceTitle={activeStory.titleVi} level={activeStory.hskLevel} passages={readerPassages} glossary={readerGlossary}
+            showPinyin={justReadMode ? undefined : showPinyin} showVi={justReadMode ? undefined : showVi} includeListening={prefs.includeListening} />
+          {!justReadMode && <Button size="sm" variant="secondary" onClick={() => setSentenceTools(v => !v)} aria-expanded={sentenceTools}>
+            {sentenceTools ? "Đóng phần phân tích câu" : "Xem cách nói đơn giản và ngữ pháp từng câu"}
+          </Button>}
+          {!justReadMode && sentenceTools && <div className="space-y-4 leading-relaxed">
             {activeSentences.map((s) => {
               const sentencePyOpen = showPinyin || Boolean(revealedSentencePy[s.index]);
               const sentenceViOpen = showVi || Boolean(revealedSentenceVi[s.index]);
@@ -457,7 +498,7 @@ export const StoryLibraryPage: React.FC = () => {
                 </div>
               );
             })}
-          </div>
+          </div>}
 
           {activeStory.seriesId && (
             <div className="flex items-center justify-between border-t border-[var(--border-subtle)] pt-3">
@@ -661,7 +702,7 @@ export const StoryLibraryPage: React.FC = () => {
 
   // LIBRARY BROWSER VIEW
   const visibleShort = shortStories.filter((s) => {
-    if (tab === "graded" && (!s.gradedEditions || s.gradedEditions.length === 0)) return false;
+    if (tab === "graded" && !s.graded) return false;
     if (levelFilter > 0 && s.hskLevel !== levelFilter) return false;
     if (genreFilter !== "all" && s.genre !== genreFilter) return false;
     return true;
@@ -671,29 +712,37 @@ export const StoryLibraryPage: React.FC = () => {
     (b) => levelFilter === 0 || b.primaryHskLevel === levelFilter
   );
 
+  const resume = Array.from(contentStates.values()).filter(row=>row.consumptionStatus==="reading" && catalogue.entries.some(e=>e.id===row.contentId)).sort((a,b)=>b.updatedAt.localeCompare(a.updatedAt))[0];
+  const last = resume && catalogue.entries.find(e=>e.id===resume.contentId);
+  const chapterStart=(chapterIds:string[])=> {
+    const inProgress=chapterIds.map(id=>contentStates.get("story:"+id)).filter((r):r is ContentStateRecord=>Boolean(r && r.consumptionStatus==="reading")).sort((a,b)=>b.updatedAt.localeCompare(a.updatedAt))[0];
+    return inProgress?.contentId ?? chapterIds.find(id=>contentStates.get("story:"+id)?.consumptionStatus!=="read") ?? chapterIds[0];
+  };
   return (
-    <div className="space-y-5">
-      <PageHeader
-        title="Thư viện truyện tiếng Trung"
-        subtitle={`${shortStories.length} truyện ngắn nguyên bản, ${serialBundle.seriesBibles.length} bộ truyện nhiều chương (${serialBundle.chapters.length} chương) và truyện phân tầng độ khó.`}
-      />
-
+    <div className="story-library space-y-5">
+      <header className="story-library-head"><small>HANPATH / TỦ SÁCH</small><h1>Thư viện truyện tiếng Trung</h1><p>Chọn một câu chuyện để theo cùng nhân vật qua từng chương.</p>
+      {last && <Link className="story-resume" to={"/stories/"+last.id}>Đọc tiếp: {last.titleVi} <span aria-hidden="true">→</span></Link>}</header>
+      <section aria-label="Tủ sách chọn lọc" className="story-picks">{["ser-07","ser-30"].map(id=>{
+        const book=serialBundle.seriesBibles.find(b=>b.seriesId===id); if(!book)return null;
+        return <Link className="story-pick" key={id} to={"/stories/"+chapterStart(book.chapterIds)}><img src={artUrl(editorialArt[id]!.file)} alt={editorialArt[id]!.alt}/>
+        <div><small>HSK {book.primaryHskLevel} · {book.totalChapters} chương</small><h2 lang="zh-Hans">{book.titleZh}</h2><h3>{book.titleVi}</h3><p>{book.premiseVi}</p><strong>Mở sách →</strong></div></Link>;
+      })}</section>
       <div className="flex flex-wrap items-center gap-2">
-        <Button size="sm" variant={tab === "short" ? "primary" : "secondary"} onClick={() => setTab("short")}>
+        <Button size="sm" className="min-h-11" variant={tab === "short" ? "primary" : "secondary"} onClick={() => setTab("short")}>
           <BookOpen className="h-3.5 w-3.5" /> Truyện ngắn ({shortStories.length})
         </Button>
-        <Button size="sm" variant={tab === "serial" ? "primary" : "secondary"} onClick={() => setTab("serial")}>
+        <Button size="sm" className="min-h-11" variant={tab === "serial" ? "primary" : "secondary"} onClick={() => setTab("serial")}>
           Truyện nhiều chương ({serialBundle.seriesBibles.length})
         </Button>
-        <Button size="sm" variant={tab === "graded" ? "primary" : "secondary"} onClick={() => setTab("graded")}>
-          <Sparkles className="h-3.5 w-3.5" /> Truyện đa cấp độ (24)
+        <Button size="sm" className="min-h-11" variant={tab === "graded" ? "primary" : "secondary"} onClick={() => setTab("graded")}>
+          <Sparkles className="h-3.5 w-3.5" /> Truyện đa cấp độ ({shortStories.filter(s => s.graded).length})
         </Button>
 
         <Button
           size="sm"
           variant={includeLegacy ? "primary" : "secondary"}
           onClick={() => setIncludeLegacy((v) => !v)}
-          className="ml-auto"
+          className="ml-auto min-h-11"
         >
           {includeLegacy ? "Ẩn kho Đọc hiểu HSK cũ" : "Hiện thêm 432 bài Đọc hiểu HSK"}
         </Button>
@@ -702,7 +751,7 @@ export const StoryLibraryPage: React.FC = () => {
       <div className="flex flex-wrap gap-1.5 text-xs">
         {[0, 1, 2, 3, 4, 5, 6].map((lv) => (
           <Button
-            key={lv}
+            key={lv} className="min-h-11"
             size="sm"
             variant={levelFilter === lv ? "primary" : "secondary"}
             onClick={() => setLevelFilter(lv)}
@@ -715,9 +764,9 @@ export const StoryLibraryPage: React.FC = () => {
             aria-label="Lọc thể loại truyện"
             value={genreFilter}
             onChange={(e) => setGenreFilter(e.target.value)}
-            className="rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1.5"
+            className="min-h-11 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1.5"
           >
-            <option value="all">Tất cả 20 thể loại</option>
+            <option value="all">Tất cả thể loại</option>
             {Array.from(new Set(shortStories.map((s) => s.genre))).map((g) => (
               <option key={g} value={g}>
                 {g}
@@ -730,7 +779,10 @@ export const StoryLibraryPage: React.FC = () => {
       {tab === "serial" ? (
         <div className="grid gap-3 md:grid-cols-2">
           {visibleSerials.map((sb) => (
-            <Card key={sb.seriesId} className="space-y-2">
+            <Card key={sb.seriesId} className="story-shelf-book space-y-2">
+              <div className="story-jacket" aria-hidden="true">{editorialArt[sb.seriesId]
+                ? <img loading="lazy" src={artUrl(editorialArt[sb.seriesId]!.file)} alt=""/>
+                : <><span>HANPATH · TỦ SÁCH</span><b lang="zh-Hans">{sb.titleZh}</b><small>卷 {String(serialBundle.seriesBibles.indexOf(sb)+1).padStart(2,"0")}</small></>}</div>
               <div className="flex items-center justify-between">
                 <Badge tone="jade">HSK {sb.primaryHskLevel}</Badge>
                 <Badge tone="amber">{sb.totalChapters} chương</Badge>
@@ -739,15 +791,18 @@ export const StoryLibraryPage: React.FC = () => {
               <PinyinText pinyin={sb.titlePinyin} className="block text-xs font-semibold" />
               <p className="text-sm font-semibold text-[var(--brand-jade)]">{sb.titleVi}</p>
               <p className="text-xs text-[var(--text-secondary)]">{sb.premiseVi}</p>
-              <Button size="sm" onClick={() => navigate(`/stories/${sb.chapterIds[0]}`)}>
-                Đọc từ Chương 1
+              <p className="text-xs">{shelfNotes[sb.seriesId]?.cast.join(" · ")}</p>
+              <details className="story-contents"><summary>Mục lục và bối cảnh</summary><p>{shelfNotes[sb.seriesId]?.setting}</p><ol>{sb.chapterIds.map((id,i)=><li key={id}><Link to={"/stories/"+id}>{catalogue.entries.find(e=>e.id===id)?.titleVi ?? "Chương "+(i+1)}</Link></li>)}</ol></details>
+              <small>{sb.chapterIds.filter(id=>contentStates.get("story:"+id)?.consumptionStatus==="read").length}/{sb.totalChapters} chương đã đọc</small>
+              <Button size="sm" className="min-h-11" onClick={() => navigate(`/stories/${chapterStart(sb.chapterIds)}`)}>
+                {sb.chapterIds.some(id=>contentStates.has("story:"+id)) ? "Tiếp tục đọc" : "Bắt đầu đọc"}
               </Button>
             </Card>
           ))}
         </div>
       ) : (
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {visibleShort.slice(0, 60).map((st) => {
+          {visibleShort.slice(0, limit).map((st) => {
             const state = contentStates.get(`story:${st.id}`);
             return (
               <Card key={st.id} className="flex flex-col justify-between gap-2.5">
@@ -763,10 +818,9 @@ export const StoryLibraryPage: React.FC = () => {
                     </span>
                   </div>
                   <h2 className="font-hanzi text-lg font-bold">{st.titleZh}</h2>
-                  <p className="text-sm font-semibold text-[var(--brand-jade)]">{st.titleVi}</p>
-                  <p className="line-clamp-2 text-xs text-[var(--text-secondary)]">{st.introVi}</p>
+                  <p className="text-sm font-semibold text-[var(--brand-jade)]">{st.titleVi}</p>{st.id==="story-0173" && <p className="text-xs">Có thêm từ về lập trình và nộp bài.</p>}
                 </div>
-                <Button size="sm" variant="secondary" onClick={() => navigate(`/stories/${st.id}`)}>
+                <Button size="sm" className="min-h-11" variant="secondary" onClick={() => navigate(`/stories/${st.id}`)}>
                   Đọc truyện
                 </Button>
               </Card>
@@ -775,12 +829,14 @@ export const StoryLibraryPage: React.FC = () => {
         </div>
       )}
 
+      {tab !== "serial" && visibleShort.length > limit && <Button className="min-h-11" variant="secondary" onClick={() => setLimit(n => n+36)}>Xem thêm truyện</Button>}
+
       {includeLegacy && legacyReadings.length > 0 && (
         <Card className="space-y-2 text-xs">
           <p className="font-bold">Kho bài đọc HSK hiện có (Reading Studio cũ - {legacyReadings.length} bài)</p>
           <p className="text-[var(--text-secondary)]">
             Để làm bài đọc hiểu theo định dạng HSK, mở trực tiếp{" "}
-            <button type="button" onClick={() => navigate("/reading")} className="cursor-pointer font-semibold text-[var(--brand-jade)] underline">
+            <button type="button" onClick={() => navigate("/reading")} className="min-h-11 cursor-pointer font-semibold text-[var(--brand-jade)] underline">
               Phòng luyện đọc hiểu HSK (/reading)
             </button>
             .

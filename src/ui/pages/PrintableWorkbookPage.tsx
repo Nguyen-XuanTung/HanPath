@@ -7,7 +7,6 @@ import type {
   GrammarPoint,
   HanziEntry,
   HskLevel,
-  LessonRich,
   ReadingPassage,
   TranslationItem,
   VocabEntry
@@ -22,7 +21,7 @@ import {
   type WorksheetType
 } from "@domain/workbook/pdfWorkbookGenerator";
 import { loadGrammarIndex } from "@infra/data/grammarLoader";
-import { loadRichLessonsForLevel } from "@infra/data/lessonLoader";
+import { loadCurriculumV3Level, type CurriculumV3Lesson } from "@infra/data/curriculumV3";
 import { loadVocabForLevel } from "@infra/data/vocabLoader";
 import { Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
 import { useAppState } from "@ui/context/AppStateContext";
@@ -44,31 +43,34 @@ export const PrintableWorkbookPage: React.FC = () => {
   const [translations, setTranslations] = useState<TranslationItem[]>([]);
   const [readings, setReadings] = useState<ReadingPassage[]>([]);
   const [errors, setErrors] = useState<ErrorEntry[]>([]);
-  const [levelLessons, setLevelLessons] = useState<LessonRich[]>([]);
+  const [levelLessons, setLevelLessons] = useState<CurriculumV3Lesson[]>([]);
   const [selectedLessonId, setSelectedLessonId] = useState<string>("");
   const [grammarList, setGrammarList] = useState<GrammarPoint[]>([]);
   const [personalVocab, setPersonalVocab] = useState<PersonalVocabRecord[]>([]);
 
   useEffect(() => {
     let active = true;
+    setLevelLessons([]);
+    setSelectedLessonId("");
+    setStatusMessage(null);
     void Promise.all([
       loadVocabForLevel(hskLevel),
       fetch("/data/hanzi/hsk-all.json")
         .then((r) => (r.ok ? (r.json() as Promise<HanziEntry[]>) : []))
         .catch(() => [] as HanziEntry[]),
-      fetch("/data/confusables.json")
+      exportTab !== "worksheet" ? Promise.resolve([] as ConfusableGroup[]) : fetch("/data/confusables.json")
         .then((r) => (r.ok ? (r.json() as Promise<ConfusableGroup[]>) : []))
         .catch(() => [] as ConfusableGroup[]),
-      fetch("/data/translations.json")
+      exportTab !== "worksheet" ? Promise.resolve([] as TranslationItem[]) : fetch("/data/translations.json")
         .then((r) => (r.ok ? (r.json() as Promise<TranslationItem[]>) : []))
         .catch(() => [] as TranslationItem[]),
-      fetch("/data/readings.json")
+      exportTab !== "worksheet" ? Promise.resolve([] as ReadingPassage[]) : fetch("/data/readings.json")
         .then((r) => (r.ok ? (r.json() as Promise<ReadingPassage[]>) : []))
         .catch(() => [] as ReadingPassage[]),
-      db.errors.where("status").notEqual("resolved").toArray(),
-      loadRichLessonsForLevel(hskLevel),
+      exportTab === "worksheet" ? db.errors.where("status").notEqual("resolved").toArray().catch(() => [] as ErrorEntry[]) : Promise.resolve([] as ErrorEntry[]),
+      exportTab === "handbook" ? loadCurriculumV3Level(hskLevel).then(row => row.lessons) : Promise.resolve([] as CurriculumV3Lesson[]),
       loadGrammarIndex().catch(() => [] as GrammarPoint[]),
-      db.personalVocab.toArray()
+      exportTab === "handbook" ? db.personalVocab.toArray() : Promise.resolve([] as PersonalVocabRecord[])
     ]).then(([v, h, c, t, r, e, ls, gr, pv]) => {
       if (!active) return;
       setVocabList(v);
@@ -81,11 +83,13 @@ export const PrintableWorkbookPage: React.FC = () => {
       if (ls.length > 0) setSelectedLessonId(ls[0]!.id);
       setGrammarList(gr);
       setPersonalVocab(pv);
+    }).catch(() => {
+      if (active) setStatusMessage("Không tải được học liệu đã chọn. Kiểm tra kết nối hoặc gói ngoại tuyến.");
     });
     return () => {
       active = false;
     };
-  }, [hskLevel]);
+  }, [hskLevel, exportTab]);
 
   const previewItems = useMemo(
     () =>
@@ -164,8 +168,7 @@ export const PrintableWorkbookPage: React.FC = () => {
       const pdfBytes = await generateLessonHandbookPdf({
         mode: handbookMode,
         hskLevel,
-        lesson: chosenLesson,
-        lessonsInLevel: levelLessons,
+        curriculumV3Lessons: handbookMode === "level_handbook" ? levelLessons : chosenLesson ? [chosenLesson] : [],
         vocabList,
         hanziList,
         grammarList,
@@ -269,19 +272,19 @@ export const PrintableWorkbookPage: React.FC = () => {
                 id="hb-lesson"
                 value={selectedLessonId}
                 onChange={(e) => setSelectedLessonId(e.target.value)}
-                disabled={handbookMode === "level_handbook" || handbookMode === "personal_hard_vocab"}
+                disabled={handbookMode === "level_handbook" || handbookMode === "personal_hard_vocab" || handbookMode === "personal_notebook"}
                 className="mt-1 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-2 text-xs disabled:opacity-50"
               >
                 {levelLessons.map((ls) => (
                   <option key={ls.id} value={ls.id}>
-                    {ls.order}. {ls.titleVi} ({ls.titleZh})
+                    {ls.ordinal}. {ls.titleVi} ({ls.titleZh})
                   </option>
                 ))}
               </select>
             </div>
           </div>
           <div className="flex flex-wrap items-center gap-3">
-            <Button disabled={generating} onClick={() => void handleDownloadHandbookPdf()}>
+            <Button disabled={generating || !levelLessons.length} onClick={() => void handleDownloadHandbookPdf()}>
               <Download className="h-4 w-4" />
               {generating ? "Đang tạo cẩm nang PDF..." : "Tải Cẩm nang A4 PDF"}
             </Button>

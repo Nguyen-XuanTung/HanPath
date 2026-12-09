@@ -1,3 +1,4 @@
+import { isHanPathCache } from "./cacheOwnership";
 import { z } from "zod";
 import {
   db,
@@ -629,7 +630,7 @@ export async function clearAllLocalData(database: HanPathDatabase = db): Promise
         const names = await window.caches.keys();
         await Promise.all(
           names
-            .filter((name) => name.includes("hanpath") || name.includes("workbox"))
+            .filter(isHanPathCache)
             .map((name) => window.caches.delete(name))
         );
       } catch {

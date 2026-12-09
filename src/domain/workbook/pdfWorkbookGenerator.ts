@@ -1,5 +1,9 @@
-import { PDFDocument, rgb, type PDFFont, type PDFPage } from "pdf-lib";
+/// <reference types="vite/client" />
+import { buildV3PrintBlocks } from "./v3PrintBlocks";
+import type { CurriculumV3Lesson } from "@infra/data/curriculumV3";
+import { PDFDocument, concatTransformationMatrix, popGraphicsState, pushGraphicsState, rgb, type PDFFont, type PDFPage } from "pdf-lib";
 import fontkit from "@pdf-lib/fontkit";
+import strokeLicense from "../../../public/licenses/ARPHICPL.TXT?raw";
 import type { ConfusableGroup, ErrorEntry, GrammarPoint, HanziEntry, HskLevel, LessonRich, ReadingPassage, TranslationItem, VocabEntry } from "@domain/schemas";
 import type { PersonalVocabRecord } from "@db/hanpathDb";
 
@@ -44,6 +48,8 @@ export interface GenerateWorkbookParams {
   fonts: WorkbookFontsInput;
   vocabList?: VocabEntry[];
   hanziList?: HanziEntry[];
+  /** Optional local outlines, e.g. for exporting without a browser. */
+  strokeData?: Record<string, { strokes: string[] }>;
   confusables?: ConfusableGroup[];
   translations?: TranslationItem[];
   readings?: ReadingPassage[];
@@ -68,6 +74,7 @@ function isCjkOrFullwidth(ch: string): boolean {
   return (
     (code >= 0x4e00 && code <= 0x9fff) ||
     (code >= 0x3400 && code <= 0x4dbf) ||
+    (code >= 0x2e80 && code <= 0x2fff) ||
     (code >= 0x3000 && code <= 0x303f) ||
     (code >= 0xff00 && code <= 0xffef)
   );
@@ -78,11 +85,13 @@ interface TextSegment {
   isCjk: boolean;
 }
 
+// Keep Vietnamese accents precomposed. PDF text operators cannot place the
+// detached marks that OpenType ccmp emits for some Noto Sans glyphs.
 function splitMixedSegments(text: string): TextSegment[] {
   const segs: TextSegment[] = [];
   let cur = "";
   let curCjk = false;
-  for (const ch of text) {
+  for (const ch of text.normalize("NFC")) {
     const cjk = isCjkOrFullwidth(ch);
     if (cur.length === 0) {
       cur = ch;
@@ -193,7 +202,8 @@ function drawTianzigeBox(
   yBottom: number,
   size: number,
   traceChar: string | undefined,
-  cjkFont: PDFFont
+  cjkFont: PDFFont,
+  model = false
 ): void {
   page.drawRectangle({
     x,
@@ -229,7 +239,7 @@ function drawTianzigeBox(
         y: yBottom + size * 0.24,
         size: fontSize,
         font: cjkFont,
-        color: COLOR_TRACE
+        color: model ? COLOR_INK : COLOR_TRACE
       });
     } catch {
       // Ký tự không có trong font CJK
@@ -425,17 +435,50 @@ export function buildWorkbookItems(params: GenerateWorkbookParams): WorkbookItem
   return items;
 }
 
+type StrokeMap = Record<string, { strokes: string[] }>;
+
+async function localWorkbookStrokes(params: GenerateWorkbookParams, items: WorkbookItem[]): Promise<StrokeMap> {
+  if (params.strokeData) return params.strokeData;
+  if (typeof window === "undefined" || params.worksheetType !== "hanzi_writing") return {};
+  const needed = new Set(items.map(item => item.hanziChar));
+  const levels = new Set(params.hanziList?.filter(entry => needed.has(entry.char)).map(entry => entry.recognitionLevel));
+  const result: StrokeMap = {};
+  await Promise.all([...levels].map(async level => {
+    try {
+      const response = await fetch(`/data/strokes/hsk${level}.json`);
+      if (!response.ok) return;
+      const pack = await response.json() as StrokeMap;
+      for (const char of needed) if (char && pack[char]) result[char] = pack[char];
+    } catch { /* Offline without a downloaded pack: keep the model and ghost letters. */ }
+  }));
+  return result;
+}
+
+function drawOpeningStrokes(page: PDFPage, paths: string[], stage: number, x: number, bottom: number, box: number) {
+  // Source uses Hanzi Writer's 1024-unit canvas, with a descending origin at 900.
+  // pdf-lib flips SVG y internally; invert it once more to keep Chinese glyphs upright.
+  const scale = box * 0.87 / 1024;
+  page.pushOperators(pushGraphicsState(), concatTransformationMatrix(scale, 0, 0, -scale,
+    x + box * 0.065, bottom + box * 0.065 + 124 * scale));
+  for (let i = 0; i <= stage; i++) {
+    page.drawSvgPath(paths[i]!, { color: i === stage ? COLOR_INK : COLOR_TRACE });
+  }
+  page.pushOperators(popGraphicsState());
+}
+
 export async function generateDuplexWorkbookPdf(
   params: GenerateWorkbookParams
 ): Promise<Uint8Array> {
   const doc = await PDFDocument.create();
   doc.registerFontkit(fontkit);
 
-  const latinRegular = await doc.embedFont(params.fonts.latinRegularBytes);
-  const latinBold = await doc.embedFont(params.fonts.latinBoldBytes);
+  const latinRegular = await doc.embedFont(params.fonts.latinRegularBytes, { features: { ccmp: false } });
+  const latinBold = await doc.embedFont(params.fonts.latinBoldBytes, { features: { ccmp: false } });
   const cjkFont = await doc.embedFont(params.fonts.cjkFontBytes);
 
   const items = buildWorkbookItems(params);
+  const strokes = await localWorkbookStrokes(params, items);
+  const charCounts = new Map(params.hanziList?.map(entry => [entry.char, entry.strokeCount]));
   const typeMeta =
     WORKSHEET_TYPES.find((t) => t.id === params.worksheetType)?.labelVi ??
     "Phiếu luyện tập tiếng Trung";
@@ -447,6 +490,13 @@ export async function generateDuplexWorkbookPdf(
           params.worksheetType === "guided_writing"
         ? 4
         : 6;
+
+  const hasOutlines = Object.keys(strokes).length > 0;
+  if (hasOutlines) {
+    await doc.attach(Uint8Array.from(new TextEncoder().encode(strokeLicense)), "ARPHICPL.TXT", {
+      mimeType: "text/plain", description: "Arphic Public License for the stroke outlines"
+    });
+  }
 
   // Chia trang theo từng tờ 2 mặt (mặt trước lẻ = đề bài, mặt sau chẵn = đáp án)
   const sheets: WorkbookItem[][] = [];
@@ -508,21 +558,28 @@ export async function generateDuplexWorkbookPdf(
           drawMixedLine(front, item.tianzigeMeta, MARGIN_X, y, 8.5, latinRegular, cjkFont, COLOR_MUTED);
           y -= 12;
         }
-        const boxSize = 44;
-        const boxGap = 6;
-        const boxCount = 10;
-        const rowBottom = y - boxSize + 4;
-        for (let b = 0; b < boxCount; b++) {
-          drawTianzigeBox(
-            front,
-            MARGIN_X + b * (boxSize + boxGap),
-            rowBottom,
-            boxSize,
-            b === 0 ? item.hanziChar : undefined,
-            cjkFont
-          );
+        const char = item.hanziChar;
+        const paths = char ? strokes[char]?.strokes : undefined;
+        const verified = paths?.length && paths.length === charCounts.get(char!) &&
+          paths.every(p => typeof p === "string" && /^M[\s\d-]/.test(p)) ? paths : [];
+        const stages = Math.min(3, verified.length);
+        const instructions = stages
+          ? `Mẫu đậm · ${stages} ô kế: nét mới tô đậm · 2 ô tô theo · tự viết`
+          : "Mẫu đậm · 2 ô tô theo · tự viết (không có mẫu thứ tự nét)";
+        drawMixedLine(front, instructions, MARGIN_X, y, 8, latinRegular, cjkFont, COLOR_MUTED);
+        y -= 7;
+        const box = 39, columns = 12, gap = (CONTENT_WIDTH - columns * box) / (columns - 1);
+        const first = y - box;
+        for (let row = 0; row < 2; row++) {
+          for (let col = 0; col < columns; col++) {
+            const x = MARGIN_X + col * (box + gap), bottom = first - row * (box + 3);
+            const model = row === 0 && col === 0;
+            const ghost = row === 0 && col > stages && col <= stages + 2;
+            drawTianzigeBox(front, x, bottom, box, model || ghost ? char : undefined, cjkFont, model);
+            if (row === 0 && col > 0 && col <= stages) drawOpeningStrokes(front, verified, col - 1, x, bottom, box);
+          }
         }
-        y = rowBottom - 20;
+        y = first - (box + 3) - 14;
       } else {
         if (item.zhSubLine) {
           const subLines = wrapMixedText(item.zhSubLine, CONTENT_WIDTH - 10, 12, latinRegular, cjkFont);
@@ -556,6 +613,11 @@ export async function generateDuplexWorkbookPdf(
       cjkFont,
       COLOR_MUTED
     );
+
+    if (hasOutlines) {
+      drawMixedLine(front, "Nét mẫu: Make Me a Hanzi / Arphic Technology Co., Ltd. (1999). Giấy phép trong PDF: ARPHICPL.TXT.",
+        MARGIN_X, 38, 7, latinRegular, cjkFont, COLOR_MUTED);
+    }
 
     // 2. MẶT SAU (TRANG CHẴN): ĐÁP ÁN VÀ GIẢI THÍCH NGẮN GỌN
     const back = doc.addPage([A4_WIDTH, A4_HEIGHT]);
@@ -637,6 +699,7 @@ export const HANDBOOK_EXPORT_MODES = [
   { id: "lesson_quick", labelVi: "Cẩm nang ôn nhanh bài học (Từ mới, Mẹo nhớ, Ví dụ trọng tâm)" },
   { id: "lesson_workbook_front_back", labelVi: "Workbook bài học (Bài tập mặt trước, Đáp án mặt sau)" },
   { id: "level_handbook", labelVi: "Cẩm nang tóm tắt cấp độ HSK (Lộ trình bài, Từ vựng & Ngữ pháp cốt lõi)" },
+  { id: "personal_notebook", labelVi: "Sổ tay cá nhân theo cấp HSK" },
   { id: "personal_hard_vocab", labelVi: "Danh sách từ khó nhớ & mẹo cá nhân" }
 ] as const;
 
@@ -646,6 +709,7 @@ export interface GenerateHandbookPdfParams {
   mode: HandbookExportMode;
   hskLevel: HskLevel;
   fonts: WorkbookFontsInput;
+  curriculumV3Lessons?: CurriculumV3Lesson[];
   lesson?: LessonRich;
   lessonsInLevel?: LessonRich[];
   vocabList?: VocabEntry[];
@@ -728,8 +792,8 @@ export async function generateLessonHandbookPdf(
 ): Promise<Uint8Array> {
   const doc = await PDFDocument.create();
   doc.registerFontkit(fontkit);
-  const latinRegular = await doc.embedFont(params.fonts.latinRegularBytes);
-  const latinBold = await doc.embedFont(params.fonts.latinBoldBytes);
+  const latinRegular = await doc.embedFont(params.fonts.latinRegularBytes, { features: { ccmp: false } });
+  const latinBold = await doc.embedFont(params.fonts.latinBoldBytes, { features: { ccmp: false } });
   const cjkFont = await doc.embedFont(params.fonts.cjkFontBytes);
 
   const vocabById = new Map((params.vocabList ?? []).map((v) => [v.id, v]));
@@ -737,20 +801,28 @@ export async function generateLessonHandbookPdf(
   const grammarById = new Map((params.grammarList ?? []).map((g) => [g.id, g]));
   const personalByKey = new Map((params.personalVocab ?? []).map((p) => [p.entityKey, p]));
 
-  const modeLabel =
-    HANDBOOK_EXPORT_MODES.find((m) => m.id === params.mode)?.id ?? "handbook";
-  const headerTitle = params.lesson
-    ? `HANPATH | ${params.lesson.titleVi} (${params.lesson.titleZh})`
-    : `HANPATH | Cẩm nang HSK ${params.hskLevel} (${modeLabel})`;
+  const selected = params.lesson ?? (params.curriculumV3Lessons?.length === 1 ? params.curriculumV3Lessons[0] : undefined);
+  const headerTitle = selected ? "HanPath | HSK " + params.hskLevel + " | " + selected.titleVi : "HanPath | Cẩm nang HSK " + params.hskLevel;
   const footerText = `HanPath HSK 3.0 | ${params.learnerTag ? params.learnerTag + " | " : ""}Khổ A4 dễ in`;
   const w = new A4FlowWriter(doc, latinRegular, latinBold, cjkFont, headerTitle, footerText);
 
-  if (params.mode === "personal_hard_vocab") {
-    w.heading(`Danh sách từ khó nhớ & Mẹo cá nhân (HSK ${params.hskLevel})`);
+  if (params.curriculumV3Lessons && params.mode !== "personal_hard_vocab" && params.mode !== "personal_notebook") {
+    const blocks = buildV3PrintBlocks(params.mode, params.curriculumV3Lessons, params.vocabList ?? [], params.grammarList ?? [], params.hanziList ?? []);
+    for (const block of blocks) {
+      if (block.kind === "page") w.newPage();
+      else if (block.kind === "heading") { w.gap(4); w.para(block.text, 12, true, 0, COLOR_JADE); }
+      else w.para(block.text);
+    }
+    return doc.save();
+  }
+  if (params.mode === "personal_hard_vocab" || params.mode === "personal_notebook") {
+    w.heading(params.mode === "personal_notebook" ? `Sổ tay cá nhân HSK ${params.hskLevel}` : `Từ khó và mẹo nhớ HSK ${params.hskLevel}`);
     const hardRecords = (params.personalVocab ?? []).filter(
-      (r) => (r.isHard || r.priorityLearn || r.customMnemonic.trim().length > 0) && r.hskLevel <= params.hskLevel
+      (r) => (params.mode === "personal_notebook" || r.isHard || r.priorityLearn || r.customMnemonic.trim().length > 0) && r.hskLevel === params.hskLevel
     );
-    if (hardRecords.length === 0) {
+    if (params.mode === "personal_notebook" && !hardRecords.length) {
+      w.para("Chưa có mục sổ tay nào ở cấp đã chọn.");
+    } else if (hardRecords.length === 0) {
       w.para("Chưa có từ được đánh dấu khó nhớ hoặc mẹo cá nhân ở cấp độ này. Bạn có thể đánh dấu trong Học viện Từ vựng hoặc Phòng luyện chữ Hán.");
     } else {
       for (const rec of hardRecords) {

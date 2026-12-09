@@ -1,0 +1,4 @@
+# Match the original byte streams signed in ASSET_MANIFEST.json on all platforms.
+public/assets/**/*.svg text eol=lf
+public/assets/grammar/*.svg text eol=crlf
+public/assets/context/*.svg text eol=crlf

@@ -59,6 +59,24 @@ describe("Printable Duplex A4 PDF Workbook (M20)", () => {
     expect(items[0]?.mode).toBe("tianzige");
   });
 
+  it("includes licensed real stroke outlines when supplied, but generates practice sheets without them", async () => {
+    const make = async (strokeData: Record<string, { strokes: string[] }>) => {
+      const file = await generateDuplexWorkbookPdf({
+        worksheetType: "hanzi_writing", hskLevel: 2, itemCount: 1, hanziList,
+        fonts: { cjkFontBytes, latinRegularBytes, latinBoldBytes }, strokeData
+      });
+      return PDFDocument.load(file);
+    };
+    const local = JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/data/strokes/hsk1.json"), "utf8"));
+    const char = hanziList[0]!.char;
+    const illustrated = await make({ [char]: local[char] });
+    const offline = await make({});
+    expect(illustrated.getPageCount()).toBe(2);
+    expect(offline.getPageCount()).toBe(2);
+    expect(illustrated.catalog.toString()).toContain("/EmbeddedFiles");
+    expect(offline.catalog.toString()).not.toContain("/EmbeddedFiles");
+  }, 20000);
+
   it("generates valid duplex A4 PDF with even page count for Hanzi Tianzige and Error Notebook", async () => {
     const hanziPdfBytes = await generateDuplexWorkbookPdf({
       worksheetType: "hanzi_writing",

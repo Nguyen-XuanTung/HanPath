@@ -1,8 +1,4 @@
 import { expect, test } from "@playwright/test";
-import fs from "node:fs";
-import path from "node:path";
-
-const SCREENSHOT_DIR = path.join(process.cwd(), "docs", "screenshots");
 
 const MOBILE_VIEWPORTS = [
   { name: "360px", width: 360, height: 800 },
@@ -10,10 +6,6 @@ const MOBILE_VIEWPORTS = [
   { name: "390px", width: 390, height: 844 },
   { name: "430px", width: 430, height: 932 }
 ];
-
-test.beforeAll(() => {
-  fs.mkdirSync(SCREENSHOT_DIR, { recursive: true });
-});
 
 test.describe("Mobile Viewport & PWA Cloud Readiness", () => {
   test("renders cleanly without horizontal overflow across 360px, 375px, 390px, and 430px viewports", async ({
@@ -80,11 +72,13 @@ test.describe("Mobile Viewport & PWA Cloud Readiness", () => {
     await page.goto("/");
     await expect(page.getByRole("heading", { name: "Học hôm nay" })).toBeVisible();
     await expect(page.getByText("Nội dung cần ôn hôm nay")).toBeVisible();
-    await expect(page.getByText("Bài đang học dở")).toBeVisible();
+    await expect(page.getByRole("link", { name: "Mở bài đầu tiên" })).toHaveAttribute("href", "/lessons/hp3-h2-01");
+    await expect(page.getByRole("link", { name: "Mở giáo trình" })).toHaveAttribute("href", "/hsk/2");
+    await expect(page.getByText("Phiên học đang dở", { exact: true })).toHaveCount(0);
     await expect(page.getByText("Kiến thức đang yếu cần khắc phục")).toBeVisible();
     await page.getByRole("button", { name: "5 phút", exact: true }).click();
     await page.waitForTimeout(150);
-    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "26-mobile-today-375.png") });
+    await page.screenshot({ path: test.info().outputPath("26-mobile-today-375.png") });
     await page.getByRole("link", { name: /Bắt đầu học ngay/i }).click();
 
     // 2. Daily Chinese 5m session & auto-resume after reload at 390px
@@ -93,33 +87,42 @@ test.describe("Mobile Viewport & PWA Cloud Readiness", () => {
     await page.getByRole("button", { name: /Bước tiếp theo/i }).click();
     await expect(page.getByText(/Bước 2\/3: Từ vựng mới/i)).toBeVisible();
     await page.waitForTimeout(200);
-    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "27-mobile-daily-5min-390.png") });
+    await page.screenshot({ path: test.info().outputPath("27-mobile-daily-5min-390.png") });
 
     await page.reload();
     await expect(page.getByText(/Bước 2\/3: Từ vựng mới/i)).toBeVisible({ timeout: 15000 });
     await expect(page.getByText("Đã khôi phục tiến độ hôm nay")).toBeVisible();
 
+    await page.goto("/");
+    await expect(page.getByText("Phiên học đang dở", { exact: true })).toBeVisible();
+    await expect(page.getByText("Phiên 5 phút, bước 2 trong 3.")).toBeVisible();
+    const resume = page.getByRole("link", { name: "Tiếp tục học", exact: true });
+    await expect(resume).toHaveAttribute("href", "/study-plan?mode=daily&mins=5");
+    await resume.click();
+    await expect(page.getByText(/Bước 2\/3: Từ vựng mới/i)).toBeVisible();
+
     // Switch cleanly to 15-minute preset (5 steps)
     await page.getByRole("button", { name: "15 phút", exact: true }).click();
     await expect(page.getByText(/Bước 1\/5: Ôn kiến thức cũ/i)).toBeVisible({ timeout: 15000 });
 
-    // 3. Mobile 4-tab bottom nav (Hôm nay / Luyện HSK / Khám phá / Của tôi) & HSK Hub Listening toggle at 360px
+    // 3. Mobile 5-tab bottom nav & HSK Hub Listening toggle at 360px
     await page.setViewportSize({ width: 360, height: 800 });
     const mobileBottomNav = page.getByRole("navigation", { name: "Điều hướng chính trên điện thoại" });
     await expect(mobileBottomNav).toBeVisible();
-    for (const tabLabel of ["Hôm nay", "Luyện HSK", "Khám phá", "Của tôi"]) {
+    for (const tabLabel of ["Hôm nay", "Học HSK", "Khám phá", "Ôn tập", "Cá nhân"]) {
       await expect(mobileBottomNav.getByRole("link", { name: tabLabel })).toBeVisible();
     }
-    await mobileBottomNav.getByRole("link", { name: "Luyện HSK" }).click();
-    await expect(page.getByRole("heading", { name: /^Luyện HSK/i })).toBeVisible({ timeout: 15000 });
-    await expect(page.getByRole("link", { name: /Luyện nghe hiểu/i })).toBeVisible();
+    await mobileBottomNav.getByRole("link", { name: "Học HSK" }).click();
+    await expect(page.getByRole("heading", { name: /^Học HSK$/ })).toBeVisible({ timeout: 15000 });
+    await page.getByText("Luyện riêng từng kỹ năng", { exact: true }).click();
+    await expect(page.getByRole("link", { name: /^Luyện nghe(?: hiểu)?$/i })).toBeVisible();
     await page.waitForTimeout(150);
-    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "28-mobile-learn-hub-360.png") });
+    await page.screenshot({ path: test.info().outputPath("28-mobile-learn-hub-360.png") });
 
     // Toggle Listening off from header & verify /hsk-hub hides Luyện nghe hiểu link
     await page.getByRole("button", { name: "Nghe: Bật" }).click();
     await expect(page.getByRole("button", { name: "Nghe: Tắt" })).toBeVisible();
-    await expect(page.getByRole("link", { name: /Luyện nghe hiểu/i })).toHaveCount(0);
+    await expect(page.getByRole("link", { name: /^Luyện nghe(?: hiểu)?$/i })).toHaveCount(0);
     await expect(page.getByText(/Luyện nghe đang tắt/i)).toBeVisible();
     await page.getByRole("button", { name: "Nghe: Tắt" }).click();
 
@@ -162,7 +165,7 @@ test.describe("Mobile Viewport & PWA Cloud Readiness", () => {
     await page.getByRole("button", { name: /Kiểm tra đáp án và chấm mức nhớ/i }).click();
     await expect(page.getByRole("button", { name: /Nhớ tốt/i })).toBeVisible();
     await page.waitForTimeout(150);
-    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "29-mobile-flashcard-390.png") });
+    await page.screenshot({ path: test.info().outputPath("29-mobile-flashcard-390.png") });
 
     // 7. Exam quick 10-question type drill & remediation links
     await page.goto("/exams");
@@ -182,7 +185,7 @@ test.describe("Mobile Viewport & PWA Cloud Readiness", () => {
     expect(backupDl.suggestedFilename()).toMatch(/\.hanpath\.json$/);
     await page.getByLabel("Chuyển giao diện sáng hoặc tối").click();
     await page.waitForTimeout(200);
-    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "30-mobile-dark-430.png") });
+    await page.screenshot({ path: test.info().outputPath("30-mobile-dark-430.png") });
     await page.getByLabel("Chuyển giao diện sáng hoặc tối").click();
 
     expect(pageErrors).toEqual([]);

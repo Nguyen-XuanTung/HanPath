@@ -21,80 +21,9 @@ import type { HskLevel } from "@domain/schemas";
 import { useAppState } from "@ui/context/AppStateContext";
 import { Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
 
-interface OfflinePackCatalogItem {
-  packId: string;
-  titleVi: string;
-  kind: OfflinePackRecord["kind"];
-  urls: string[];
-  estimatedKB: number;
-}
-
-const OFFLINE_PACK_CATALOG: OfflinePackCatalogItem[] = [
-  {
-    packId: "pack-grammar-handbook",
-    titleVi: "Gói Cẩm nang ngữ pháp HSK 1-6 & Phân biệt (571 mục + 131 bảng so sánh)",
-    kind: "grammar",
-    urls: [
-      "/data/grammar/hsk1-6.json",
-      "/data/grammar/comparisons.json",
-      "/data/grammar/word-usage-index.json",
-      "/data/grammar/handbook-hsk1.json",
-      "/data/grammar/handbook-hsk2.json",
-      "/data/grammar/handbook-hsk3.json",
-      "/data/grammar/handbook-hsk4.json",
-      "/data/grammar/handbook-hsk5.json",
-      "/data/grammar/handbook-hsk6.json"
-    ],
-    estimatedKB: 2800
-  },
-  {
-    packId: "pack-vocab-curriculum-hsk12",
-    titleVi: "Gói Giáo trình & Từ vựng HSK 1-2 (Từ vựng, Chữ Hán, Họ từ & Bài học)",
-    kind: "grammar",
-    urls: [
-      "/data/vocab/hsk1.json",
-      "/data/vocab/hsk2.json",
-      "/data/lessons/hsk1.json",
-      "/data/lessons/hsk2.json",
-      "/data/hanzi/hsk-all.json",
-      "/data/hanzi/component-families.json",
-      "/data/vocab/word-families.json"
-    ],
-    estimatedKB: 4200
-  },
-  {
-    packId: "pack-playbook-core",
-    titleVi: "Gói Playbook cá nhân (Khung câu, Story Bank, Hội thoại, Cứu nguy)",
-    kind: "playbook",
-    urls: [
-      "/data/playbook/sentence-playbook.json",
-      "/data/playbook/grammar-playbook.json",
-      "/data/playbook/personal-story-bank.json",
-      "/data/playbook/conversation-playbook.json",
-      "/data/playbook/speaking-writing-hskk.json"
-    ],
-    estimatedKB: 5140
-  },
-  {
-    packId: "pack-stories-short-serial",
-    titleVi: "Gói Thư viện truyện (120 truyện ngắn + 18 bộ nhiều chương)",
-    kind: "stories",
-    urls: ["/data/discovery/stories-short.json", "/data/discovery/stories-serial.json"],
-    estimatedKB: 1230
-  },
-  {
-    packId: "pack-world-whatif",
-    titleVi: "Gói Kiến thức & What If? (260 bài + 200 Think in Chinese)",
-    kind: "world",
-    urls: [
-      "/data/discovery/world-articles.json",
-      "/data/discovery/what-if.json",
-      "/data/discovery/culture-discovery.json",
-      "/data/discovery/think-in-chinese.json"
-    ],
-    estimatedKB: 1600
-  }
-];
+import { currentOfflineManifest, fetchPack, priorCacheNames, readyIds, type OfflinePack } from "@infra/data/offlineV3";
+const manifest=currentOfflineManifest();
+const OFFLINE_PACK_CATALOG=manifest.packs;
 
 export const MyLibraryPage: React.FC = () => {
   const { prefs, updatePrefs } = useAppState();
@@ -105,6 +34,7 @@ export const MyLibraryPage: React.FC = () => {
   const [openErrorsCount, setOpenErrorsCount] = useState(0);
   const [learnedCount, setLearnedCount] = useState(0);
   const [personalVocabCount, setPersonalVocabCount] = useState(0);
+  const [packHistory,setPackHistory]=useState<OfflinePackRecord[]>([]);
   const [packBusyId, setPackBusyId] = useState<string | null>(null);
   const [profileMsg, setProfileMsg] = useState("");
 
@@ -120,7 +50,9 @@ export const MyLibraryPage: React.FC = () => {
     ]);
     setTemplates(tpls);
     setContentStates(sts.sort((a, b) => b.updatedAt.localeCompare(a.updatedAt)));
-    setOfflinePacks(packs);
+    const ready=await readyIds(packs,manifest,window.caches).catch(()=>new Set<string>());
+    setPackHistory(packs);
+    setOfflinePacks(packs.filter(p=>ready.has(p.packId)));
     setDueFsrsCount(cards.filter((c) => c.dueAt <= nowIso).length);
     setLearnedCount(new Set(cards.filter((c) => c.reps >= 1).map((c) => c.entityId)).size);
     setOpenErrorsCount(errs.filter((e) => e.status !== "resolved").length);
@@ -133,45 +65,37 @@ export const MyLibraryPage: React.FC = () => {
     void loadSnapshot();
   }, []);
 
-  const installOfflinePack = async (pack: OfflinePackCatalogItem) => {
+  const installOfflinePack = async (pack: OfflinePack) => {
     setPackBusyId(pack.packId);
     try {
-      let totalBytes = 0;
-      if ("caches" in window) {
-        const cache = await window.caches.open("hanpath-offline-packs");
-        for (const url of pack.urls) {
-          const res = await fetch(url);
-          if (res.ok) {
-            const clone = res.clone();
-            const buf = await clone.arrayBuffer();
-            totalBytes += buf.byteLength;
-            await cache.put(url, res);
-          }
-        }
+      if(!window.caches || !navigator.serviceWorker?.controller) throw new Error("Hãy mở lại ứng dụng sau khi bộ nhớ ngoại tuyến đã sẵn sàng.");
+      const cache=await window.caches.open(manifest.cacheName);
+      const previous:Cache[]=[];
+      for(const name of priorCacheNames(pack,packHistory)){
+        if(await window.caches.has(name)) previous.push(await window.caches.open(name));
       }
-      await db.offlinePacks.put({
-        packId: pack.packId,
-        titleVi: pack.titleVi,
-        kind: pack.kind,
-        urls: pack.urls,
-        bytes: totalBytes || pack.estimatedKB * 1024,
-        downloadedAt: new Date().toISOString()
-      });
+      const bytes=await fetchPack(pack,manifest,cache,fetch,previous);
+      await db.offlinePacks.put({...pack,bytes,downloadedAt:new Date().toISOString()});
       await loadSnapshot();
-      setProfileMsg(`Đã tải ngoại tuyến: ${pack.titleVi}.`);
-    } finally {
-      setPackBusyId(null);
-    }
+      setProfileMsg("Đã kiểm tra và lưu "+bytes.toLocaleString("vi-VN")+" byte: "+pack.titleVi+".");
+    } catch(e) {setProfileMsg("Chưa cài được gói. "+(e instanceof Error?e.message:"Vui lòng thử lại."));}
+    finally {setPackBusyId(null);}
   };
 
   const removeOfflinePack = async (pack: OfflinePackRecord) => {
-    if ("caches" in window) {
-      const cache = await window.caches.open("hanpath-offline-packs");
-      await Promise.all(pack.urls.map((u) => cache.delete(u)));
-    }
-    await db.offlinePacks.delete(pack.packId);
-    await loadSnapshot();
-    setProfileMsg(`Đã gỡ gói cache "${pack.titleVi}" (vẫn giữ nguyên tiến độ đọc & bookmark của bạn).`);
+    setPackBusyId(pack.packId);
+    try {
+      const cache=await window.caches.open(manifest.cacheName);
+      const installed=await db.offlinePacks.toArray();
+      const keep=new Set(manifest.packs.filter(p=>p.packId!==pack.packId && installed.some(r=>r.packId===p.packId)).flatMap(p=>p.urls));
+      const known=manifest.packs.find(p=>p.packId===pack.packId);
+      if(!known) return;
+      for(const url of known.urls) if(!keep.has(url)) await cache.delete(url);
+      await db.offlinePacks.delete(pack.packId);
+      await loadSnapshot();
+      setProfileMsg("Đã gỡ gói. Tiến độ học và dấu trang vẫn được giữ.");
+    } catch {setProfileMsg("Chưa gỡ được gói. Vui lòng thử lại.");}
+    finally {setPackBusyId(null);}
   };
 
   const readingStates = contentStates.filter((s) => s.contentType === "story");
@@ -282,6 +206,7 @@ export const MyLibraryPage: React.FC = () => {
         <div className="space-y-2 border-t border-[var(--border-subtle)] pt-3 text-xs">
           <p className="font-semibold">Gói đọc & học ngoại tuyến (hiển thị dung lượng trước khi tải):</p>
           {OFFLINE_PACK_CATALOG.map((pack) => {
+            const outdated=priorCacheNames(pack,packHistory).length>0;
             const installed = offlinePacks.find((p) => p.packId === pack.packId);
             return (
               <div
@@ -291,14 +216,15 @@ export const MyLibraryPage: React.FC = () => {
                 <div className="min-w-0 flex-1">
                   <p className="font-semibold">{pack.titleVi}</p>
                   <p className="text-[11px] text-[var(--text-muted)]">
-                    Dung lượng ước tính: {(pack.estimatedKB / 1024).toFixed(1)} MB ·{" "}
-                    {installed ? "Đã lưu ngoại tuyến" : "Chưa tải xuống"}
+                    Dung lượng: {(pack.bytes / (1024*1024)).toFixed(1)} MB ·{" "}
+                    {installed ? "Đã lưu ngoại tuyến" : outdated ? "Đã tải bản cũ. Cần cập nhật gói cho phiên bản này." : "Chưa tải xuống"}
                   </p>
                 </div>
                 {installed ? (
                   <Button
                     size="sm"
                     variant="secondary"
+                    disabled={packBusyId !== null}
                     onClick={() => void removeOfflinePack(installed)}
                   >
                     <Trash2 className="h-3.5 w-3.5" /> Xóa gói cache (giữ tiến độ)
@@ -306,11 +232,11 @@ export const MyLibraryPage: React.FC = () => {
                 ) : (
                   <Button
                     size="sm"
-                    disabled={packBusyId === pack.packId}
+                    disabled={packBusyId !== null}
                     onClick={() => void installOfflinePack(pack)}
                   >
                     <Download className="h-3.5 w-3.5" />
-                    {packBusyId === pack.packId ? "Đang tải..." : "Tải ngoại tuyến"}
+                    {packBusyId === pack.packId ? "Đang tải..." : outdated ? "Cập nhật gói" : "Tải ngoại tuyến"}
                   </Button>
                 )}
               </div>

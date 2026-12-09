@@ -1,22 +1,4 @@
 import { expect, test } from "@playwright/test";
-import fs from "node:fs";
-import path from "node:path";
-
-const SCREENSHOTS_DIR = path.join(
-  "C:",
-  "Users",
-  "LaptopK1",
-  ".gemini",
-  "antigravity",
-  "brain",
-  "d85489b3-f491-47d4-ab68-8e642d14e986",
-  "screenshots",
-  "grammar-academy"
-);
-
-test.beforeAll(() => {
-  fs.mkdirSync(SCREENSHOTS_DIR, { recursive: true });
-});
 
 async function assertNoHorizontalOverflow(page: import("@playwright/test").Page, label: string) {
   const overflow = await page.evaluate(() => {
@@ -131,13 +113,13 @@ test.describe("HanPath Grammar Academy & Cross-Module Integrations (GA14)", () =
       await expect(page.getByRole("heading", { name: /Học viện ngữ pháp/i })).toBeVisible({ timeout: 15000 });
       await expect(page.getByRole("tab", { name: /Cẩm nang \(571\)/i })).toBeVisible({ timeout: 15000 });
       await assertNoHorizontalOverflow(page, `${vp.name}-light`);
-      await page.screenshot({ path: path.join(SCREENSHOTS_DIR, `grammar-${vp.name}-light.png`), fullPage: false });
+      await page.screenshot({ path: test.info().outputPath(`grammar-${vp.name}-light.png`), fullPage: false });
 
       if (vp.width === 390 || vp.width === 1280) {
         await page.getByRole("button", { name: /Chuyển giao diện sáng hoặc tối/i }).click();
         await page.waitForTimeout(150);
         await assertNoHorizontalOverflow(page, `${vp.name}-dark`);
-        await page.screenshot({ path: path.join(SCREENSHOTS_DIR, `grammar-${vp.name}-dark.png`), fullPage: false });
+        await page.screenshot({ path: test.info().outputPath(`grammar-${vp.name}-dark.png`), fullPage: false });
         await page.getByRole("button", { name: /Chuyển giao diện sáng hoặc tối/i }).click();
       }
     }

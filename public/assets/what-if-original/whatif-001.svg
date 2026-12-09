@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="title desc">
+<title id="title">Hai quỹ đạo, cùng một Mặt Trời</title>
+<desc id="desc">Quỹ đạo giả định có bán kính bằng nửa quỹ đạo hiện tại. Cùng một chùm tia phủ diện tích gấp bốn ở quỹ đạo xa: một mét vuông vuông góc với tia sáng ở quỹ đạo gần nhận công suất gấp bốn. Hình không theo tỉ lệ kích thước thiên thể.</desc>
+<defs><pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M1 2h1M5 5h1" stroke="#8d8066" opacity=".2"/></pattern>
+<g id="earth"><circle r="13" fill="#4c8387" stroke="#244c50" stroke-width="1.4"/><path d="M-10-7l6-3 4 3-2 4 3 2-1 4-4 5-3-4 1-5-5-2zM6-7l4 3 1 5-4-1-3-5z" fill="#d3cf9a"/></g></defs>
+<rect width="720" height="380" fill="#f1eddf"/><rect width="720" height="380" fill="url(#grain)"/>
+<g fill="none" stroke="#5d746a"><circle cx="184" cy="179" r="139"/><circle cx="184" cy="179" r="69.5" stroke-dasharray="5 4"/></g>
+<g stroke="#c08a42" fill="none"><path d="M184 179l136-29M184 179l139 1M184 179l136 29" stroke-width="1.5"/></g>
+<circle cx="184" cy="179" r="22" fill="#d6a34e" stroke="#a77539"/><path d="M170 173q13-10 26-2m-25 11q10-5 19-2" fill="none" stroke="#b5803d"/>
+<use href="#earth" transform="translate(253.5 179)"/><use href="#earth" transform="translate(323 179)"/>
+<g fill="none" stroke="#405d52"><path d="M254 196v34h-46M326 198v77h-54"/></g>
+<g font-family="system-ui,sans-serif" fill="#29453d"><text x="197" y="253" font-size="19">0,5 AU</text><text x="263" y="300" font-size="19">1 AU</text><text x="183" y="225" text-anchor="middle" font-size="15">Mặt Trời</text></g>
+<path d="M376 32v307" stroke="#a9ada0"/><g font-family="system-ui,sans-serif" fill="#29453d"><text x="409" y="65" font-size="21">Cùng một chùm tia</text><text x="411" y="173" font-size="17">0,5 AU</text><text x="411" y="284" font-size="17">1 AU</text></g>
+<g fill="#e5c990" stroke="#9b783a"><rect x="545" y="127" width="36" height="36"/><rect x="545" y="222" width="72" height="72"/><path d="M581 222v72m-36-36h72" fill="none"/></g>
+<g fill="#845d32"><circle cx="554" cy="136" r="2.8"/><circle cx="572" cy="136" r="2.8"/><circle cx="554" cy="154" r="2.8"/><circle cx="572" cy="154" r="2.8"/><circle cx="563" cy="240" r="2.8"/><circle cx="599" cy="240" r="2.8"/><circle cx="563" cy="276" r="2.8"/><circle cx="599" cy="276" r="2.8"/></g>
+<text x="36" y="357" font-family="system-ui,sans-serif" font-size="16" fill="#41584c">Mỗi ô: cùng diện tích. Kích thước thiên thể không theo tỉ lệ.</text></svg>

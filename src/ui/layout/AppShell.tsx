@@ -1,5 +1,5 @@
-import React, { useState } from "react";
-import { NavLink, Outlet, useLocation } from "react-router-dom";
+import React, { useRef, useState } from "react";
+import { Link, NavLink, Outlet, useLocation } from "react-router-dom";
 import {
   AlertTriangle,
   BarChart3,
@@ -147,240 +147,81 @@ const ME_ROUTES = [
   "/tutor"
 ];
 
-export const AppShell: React.FC = () => {
-  const { prefs, updatePrefs, setDictOpen, setQuickSessionOpen } = useAppState();
-  const [mobileNavOpen, setMobileNavOpen] = useState(false);
-  const location = useLocation();
 
-  const toggleTheme = () => {
-    const next = prefs.themeMode === "dark" ? "light" : "dark";
-    void updatePrefs({ themeMode: next });
-  };
+const PRIMARY = [
+  { to: "/", label: "Hôm nay", icon: Home, paths: ["/", "/study-plan"] },
+  { to: "/hsk-hub", label: "Học HSK", icon: GraduationCap, paths: HSK_ROUTES.filter((p) => p !== "/study-plan").concat("/lessons") },
+  { to: "/discover", label: "Khám phá", icon: Compass, paths: DISCOVER_ROUTES },
+  { to: "/review", label: "Ôn tập", icon: Brain, paths: ["/review", "/errors"] },
+  { to: "/me", label: "Cá nhân", icon: User, paths: ME_ROUTES.filter((p) => p !== "/review" && p !== "/errors") }
+];
 
-  const toggleScript = () => {
-    const next = prefs.scriptVariant === "simplified" ? "traditional" : "simplified";
-    void updatePrefs({ scriptVariant: next });
-  };
-
-  const toggleListening = () => {
-    void updatePrefs({ includeListening: !prefs.includeListening });
-  };
-
-  const renderNavLinks = (onSelect?: () => void) => (
-    <nav className="space-y-4 px-3 py-4" aria-label="Điều hướng chính">
-      {NAV_GROUPS.map((group) => (
-        <div key={group.label}>
-          <p className="mb-1.5 px-2.5 text-xs font-semibold text-[var(--text-muted)]">
-            {group.label}
-          </p>
-          <ul className="space-y-0.5">
-            {group.items.map((item) => {
-              const Icon = item.icon;
-              return (
-                <li key={item.to}>
-                  <NavLink
-                    to={item.to}
-                    end={item.to === "/"}
-                    onClick={onSelect}
-                    className={({ isActive }) =>
-                      `flex items-center gap-2.5 rounded-lg px-2.5 py-1.5 text-sm transition-colors ${
-                        isActive
-                          ? "bg-[var(--brand-jade-soft)] font-semibold text-[var(--brand-jade)]"
-                          : "text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-primary)]"
-                      }`
-                    }
-                  >
-                    <Icon className="h-4 w-4 shrink-0" />
-                    <span className="truncate">{item.label}</span>
-                  </NavLink>
-                </li>
-              );
-            })}
-          </ul>
-        </div>
-      ))}
+function MainNavigation({ mobile, path }: { mobile?: boolean; path: string }) {
+  return (
+    <nav aria-label={mobile ? "Điều hướng chính trên điện thoại" : "Điều hướng chính"}
+      className={mobile ? "no-print pb-safe fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 border-t border-[var(--border-subtle)] bg-[var(--bg-surface)] lg:hidden" : "hidden items-center gap-1 lg:flex"}>
+      {PRIMARY.map(({ to, label, icon: Icon, paths }) => {
+        const active = paths.some((p) => path === p || (p !== "/" && path.startsWith(p + "/")));
+        return <Link key={to} to={to} aria-current={active ? "page" : undefined}
+          className={`flex min-h-[48px] items-center justify-center gap-1 text-center font-medium focus-visible:outline-2 focus-visible:outline-offset-[-2px] ${mobile ? "min-w-0 flex-col py-1 text-[11px]" : "px-3 text-sm"} ${active ? "text-[var(--brand-jade)] underline decoration-2 underline-offset-4" : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"}`}>
+          <Icon aria-hidden="true" className="h-4 w-4 shrink-0" />{label}
+        </Link>;
+      })}
     </nav>
   );
+}
 
-  const isHskActive = HSK_ROUTES.some((p) => location.pathname.startsWith(p));
-  const isDiscoverActive = DISCOVER_ROUTES.some((p) => location.pathname.startsWith(p));
-  const isMeActive = ME_ROUTES.some((p) => location.pathname.startsWith(p));
+const toolButton = "inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center rounded-md text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] focus-visible:outline-2 focus-visible:outline-[var(--brand-jade)]";
+export const AppShell: React.FC = () => {
+  const { prefs, updatePrefs, setDictOpen, setQuickSessionOpen } = useAppState();
+  const { pathname } = useLocation();
+  const [open, setOpen] = useState(false);
+  const dialog = useRef<HTMLDialogElement>(null);
+  const opener = useRef<HTMLButtonElement>(null);
+  const close = () => dialog.current?.close();
 
   return (
-    <div className="flex min-h-screen bg-[var(--bg-canvas)] text-[var(--text-primary)]">
-      {/* Sidebar desktop */}
-      <aside className="no-print hidden w-64 shrink-0 border-r border-[var(--border-subtle)] bg-[var(--bg-surface)] lg:flex lg:flex-col">
-        <div className="flex items-center gap-2.5 border-b border-[var(--border-subtle)] px-4 py-3.5">
-          <img src="/icons/hanpath-icon.svg" alt="Biểu trưng HanPath" className="h-8 w-8" />
-          <div>
-            <p className="text-sm font-bold tracking-tight">HanPath</p>
-            <p className="font-hanzi text-xs text-[var(--text-muted)]">汉语之路 · HSK 3.0</p>
+    <div className="min-h-screen bg-[var(--bg-canvas)] text-[var(--text-primary)]">
+      <a href="#hanpath-main" className="sr-only focus:not-sr-only focus:fixed focus:left-2 focus:top-1 focus:z-50 focus:bg-[var(--bg-surface)] focus:p-3">Đến nội dung chính</a>
+      <header className="no-print pt-safe sticky top-0 z-30 border-b border-[var(--border-subtle)] bg-[var(--bg-surface)]">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-1 px-2 sm:px-4 lg:px-6">
+          <div className="flex shrink-0 items-center">
+            <button type="button" ref={opener} className={toolButton} aria-label="Mở mục lục" title="Mục lục" aria-expanded={open} aria-controls="hanpath-menu" aria-haspopup="dialog"
+              onClick={() => { dialog.current?.showModal(); setOpen(true); }}>
+              <Menu className="h-5 w-5" aria-hidden="true" />
+            </button>
+            <Link to="/" aria-label="HanPath, trang chủ" className="hp-wordmark inline-flex min-h-11 items-center gap-2 px-1 text-xl font-semibold">
+              <img alt="" src="/icons/hanpath-icon.svg" className="hidden h-7 w-7 sm:block" />HanPath
+            </Link>
+          </div>
+          <MainNavigation path={pathname} />
+          <div className="flex items-center">
+            <button type="button" className={toolButton} title="Tìm & Từ điển" aria-label="Tìm & Từ điển" onClick={() => setDictOpen(true)}><Search className="h-5 w-5" /></button>
+            <button type="button" className={toolButton} aria-pressed={prefs.includeListening} aria-label={prefs.includeListening ? "Nghe: Bật" : "Nghe: Tắt"} title="Bật hoặc tắt phần nghe" onClick={() => void updatePrefs({ includeListening: !prefs.includeListening })}><Headphones className="h-5 w-5" /></button>
+            <button type="button" className={toolButton} aria-label="Chuyển giao diện sáng hoặc tối" title="Đổi giao diện sáng, tối" onClick={() => void updatePrefs({ themeMode: document.documentElement.classList.contains("dark") || (document.documentElement.dataset.theme ?? prefs.themeMode) === "dark" ? "light" : "dark" })}>{prefs.themeMode === "dark" ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}</button>
           </div>
         </div>
-        <div className="flex-1 overflow-y-auto">{renderNavLinks()}</div>
-      </aside>
-
-      {/* Mobile drawer */}
-      {mobileNavOpen && (
-        <div className="fixed inset-0 z-50 flex lg:hidden" role="dialog" aria-modal="true">
-          <div
-            className="fixed inset-0 bg-black/40"
-            onClick={() => setMobileNavOpen(false)}
-            aria-hidden="true"
-          />
-          <aside className="relative z-10 flex h-full w-72 flex-col border-r border-[var(--border-subtle)] bg-[var(--bg-surface)]">
-            <div className="flex items-center justify-between border-b border-[var(--border-subtle)] px-4 py-3">
-              <span className="text-sm font-bold">HanPath</span>
-              <button
-                type="button"
-                onClick={() => setMobileNavOpen(false)}
-                className="cursor-pointer rounded-md p-1.5 text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)]"
-                aria-label="Đóng thanh điều hướng"
-              >
-                <X className="h-5 w-5" />
-              </button>
-            </div>
-            <div className="flex-1 overflow-y-auto">
-              {renderNavLinks(() => setMobileNavOpen(false))}
-            </div>
-          </aside>
+      </header>
+      <dialog id="hanpath-menu" ref={dialog} aria-labelledby="hanpath-menu-title"
+        className="fixed inset-y-0 left-0 m-0 h-dvh max-h-dvh w-80 max-w-[92vw] border-r border-[var(--border-subtle)] bg-[var(--bg-surface)] p-0 text-[var(--text-primary)] backdrop:bg-black/40"
+        onClose={() => { setOpen(false); opener.current?.focus(); }}
+        onClick={(e) => { if (e.target === e.currentTarget) { const b = e.currentTarget.getBoundingClientRect(); if (e.clientX < b.left || e.clientX >= b.right || e.clientY < b.top || e.clientY >= b.bottom) close(); } }}>
+        <div className="flex h-full flex-col">
+          <div className="flex items-center justify-between border-b border-[var(--border-subtle)] px-4 py-2"><h2 id="hanpath-menu-title" className="font-serif text-xl">Mục lục</h2>
+            <button type="button" className={toolButton} aria-label="Đóng mục lục" onClick={close}><X className="h-5 w-5" /></button>
+          </div>
+          <nav aria-label="Tất cả công cụ" className="overflow-y-auto overscroll-contain px-4 pb-10">
+            <div className="flex flex-wrap gap-2 border-b border-[var(--rule)] py-2"><button type="button" className="inline-flex min-h-11 items-center gap-2 px-2" title="Học nhanh" aria-label="Mở phiên học nhanh" onClick={() => { close(); setQuickSessionOpen(true); }}><Timer className="h-5 w-5" /> Học nhanh</button><button type="button" className="inline-flex min-h-11 items-center gap-2 px-2" title="Đổi hệ chữ" aria-label={prefs.scriptVariant === "simplified" ? "Chuyển sang chữ phồn thể" : "Chuyển sang chữ giản thể"} onClick={() => void updatePrefs({ scriptVariant: prefs.scriptVariant === "simplified" ? "traditional" : "simplified" })}><Languages className="h-5 w-5" /> Đổi hệ chữ</button></div>
+            {NAV_GROUPS.map((group) => <section key={group.label} className="border-b border-[var(--border-subtle)] py-4">
+              <h3 className="mb-2 font-serif text-lg">{group.label}</h3>
+              <ul>{group.items.map(({ to, label, icon: Icon }) => <li key={to}><NavLink end={to === "/"} to={to} onClick={close} className={({ isActive }) => `flex min-h-11 items-center gap-3 rounded-md px-2 text-sm hover:bg-[var(--bg-subtle)] ${isActive ? "font-semibold text-[var(--brand-jade)]" : "text-[var(--text-secondary)]"}`}><Icon className="h-4 w-4" aria-hidden="true" />{label}</NavLink></li>)}</ul>
+            </section>)}
+          </nav>
         </div>
-      )}
-
-      {/* Main area */}
-      <div className="flex min-w-0 flex-1 flex-col">
-        <header className="no-print pt-safe sticky top-0 z-30 flex items-center justify-between gap-2 border-b border-[var(--border-subtle)] bg-[var(--bg-surface)]/95 px-3 py-2 backdrop-blur-sm sm:px-4 sm:py-2.5">
-          <div className="flex min-w-0 items-center gap-1.5 sm:gap-2">
-            <button
-              type="button"
-              onClick={() => setMobileNavOpen(true)}
-              className="min-h-[38px] cursor-pointer rounded-lg border border-[var(--border-subtle)] p-2 text-[var(--text-primary)] hover:bg-[var(--bg-subtle)] lg:hidden"
-              aria-label="Mở thanh điều hướng"
-            >
-              <Menu className="h-4 w-4" />
-            </button>
-            <button
-              type="button"
-              onClick={() => setDictOpen(true)}
-              className="inline-flex min-h-[38px] cursor-pointer items-center gap-1.5 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-2.5 py-1.5 text-xs text-[var(--text-secondary)] hover:border-[var(--brand-jade)] sm:gap-2 sm:px-3"
-            >
-              <Search className="h-3.5 w-3.5 shrink-0" />
-              <span className="truncate">Tìm & Từ điển</span>
-              <kbd className="hidden rounded bg-[var(--bg-subtle)] px-1.5 py-0.5 text-[10px] sm:inline">Ctrl+K</kbd>
-            </button>
-          </div>
-
-          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
-            <button
-              type="button"
-              onClick={() => setQuickSessionOpen(true)}
-              className="inline-flex min-h-[38px] cursor-pointer items-center gap-1.5 rounded-lg border border-[var(--brand-jade)] bg-[var(--brand-jade-soft)] px-2.5 py-1.5 text-xs font-medium text-[var(--brand-jade)]"
-              aria-label="Mở phiên học nhanh 5 đến 15 phút"
-            >
-              <Timer className="h-3.5 w-3.5" />
-              <span className="hidden sm:inline">Học nhanh 5-15 phút</span>
-            </button>
-
-            <button
-              type="button"
-              onClick={toggleListening}
-              className={`inline-flex min-h-[38px] cursor-pointer items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium ${
-                prefs.includeListening
-                  ? "border-[var(--border-subtle)] bg-[var(--bg-canvas)] text-[var(--text-primary)]"
-                  : "border-[var(--accent-seal)] bg-[var(--accent-seal-soft)] text-[var(--accent-seal)]"
-              }`}
-              title="Bật hoặc tắt phần Nghe trong kế hoạch học hằng ngày"
-              aria-label={prefs.includeListening ? "Nghe: Bật" : "Nghe: Tắt"}
-            >
-              <Headphones className="h-3.5 w-3.5" />
-              <span className="hidden md:inline">
-                {prefs.includeListening ? "Nghe: Bật" : "Nghe: Tắt"}
-              </span>
-            </button>
-
-            <button
-              type="button"
-              onClick={toggleScript}
-              className="inline-flex min-h-[38px] cursor-pointer items-center gap-1.5 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-2 py-1.5 text-xs font-medium text-[var(--text-primary)] hover:bg-[var(--bg-subtle)] sm:px-2.5"
-              title="Chuyển đổi giữa chữ Giản thể và Phồn thể"
-            >
-              <Languages className="h-3.5 w-3.5" />
-              <span className="hidden xs:inline sm:inline">
-                {prefs.scriptVariant === "simplified" ? "Giản thể" : "Phồn thể"}
-              </span>
-            </button>
-
-            <button
-              type="button"
-              onClick={toggleTheme}
-              className="min-h-[38px] cursor-pointer rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-2 text-[var(--text-primary)] hover:bg-[var(--bg-subtle)]"
-              aria-label="Chuyển giao diện sáng hoặc tối"
-            >
-              {prefs.themeMode === "dark" ? (
-                <Sun className="h-4 w-4" />
-              ) : (
-                <Moon className="h-4 w-4" />
-              )}
-            </button>
-          </div>
-        </header>
-
-        <main className="mx-auto w-full max-w-6xl flex-1 p-3.5 pb-24 sm:p-4 md:p-6 lg:pb-6">
-          <Outlet />
-        </main>
-      </div>
-
-      {/* Thanh điều hướng 4 tab chính trên điện thoại */}
-      <nav
-        aria-label="Điều hướng chính trên điện thoại"
-        className="no-print pb-safe fixed inset-x-0 bottom-0 z-30 grid grid-cols-4 border-t border-[var(--border-subtle)] bg-[var(--bg-surface)]/95 lg:hidden"
-      >
-        <NavLink
-          to="/"
-          end
-          className={({ isActive }) =>
-            `flex min-h-[54px] flex-col items-center justify-center gap-0.5 text-[11px] font-medium ${
-              isActive ? "font-semibold text-[var(--brand-jade)]" : "text-[var(--text-secondary)]"
-            }`
-          }
-        >
-          <Home className="h-4 w-4" />
-          <span>Hôm nay</span>
-        </NavLink>
-
-        <NavLink
-          to="/hsk-hub"
-          className={`flex min-h-[54px] flex-col items-center justify-center gap-0.5 text-[11px] font-medium ${
-            isHskActive ? "font-semibold text-[var(--brand-jade)]" : "text-[var(--text-secondary)]"
-          }`}
-        >
-          <GraduationCap className="h-4 w-4" />
-          <span>Luyện HSK</span>
-        </NavLink>
-
-        <NavLink
-          to="/discover"
-          className={`flex min-h-[54px] flex-col items-center justify-center gap-0.5 text-[11px] font-medium ${
-            isDiscoverActive ? "font-semibold text-[var(--brand-jade)]" : "text-[var(--text-secondary)]"
-          }`}
-        >
-          <Compass className="h-4 w-4" />
-          <span>Khám phá</span>
-        </NavLink>
-
-        <NavLink
-          to="/me"
-          className={`flex min-h-[54px] flex-col items-center justify-center gap-0.5 text-[11px] font-medium ${
-            isMeActive ? "font-semibold text-[var(--brand-jade)]" : "text-[var(--text-secondary)]"
-          }`}
-        >
-          <User className="h-4 w-4" />
-          <span>Của tôi</span>
-        </NavLink>
-      </nav>
-
-      <GlobalDictionaryDrawer />
-      <QuickStudyModal />
+      </dialog>
+      <main id="hanpath-main" tabIndex={-1} className="mx-auto w-full max-w-6xl px-4 pb-24 pt-5 sm:px-6 lg:pb-10 lg:pt-8"><Outlet /></main>
+      <MainNavigation mobile path={pathname} />
+      <GlobalDictionaryDrawer /><QuickStudyModal />
     </div>
   );
 };

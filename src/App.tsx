@@ -98,6 +98,8 @@ const StoryLibraryPage = lazy(() =>
 const WatchAndSpeakPage = lazy(() =>
   import("@ui/pages/WatchAndSpeakPage").then((m) => ({ default: m.WatchAndSpeakPage }))
 );
+const CinemaPage = lazy(() => import("@ui/pages/CinemaPage"));
+const PictureDictionaryPage = lazy(() => import("@ui/pages/PictureDictionaryPage"));
 const KnowledgeWorldPage = lazy(() =>
   import("@ui/pages/KnowledgeWorldPage").then((m) => ({ default: m.KnowledgeWorldPage }))
 );
@@ -109,7 +111,7 @@ const MyLibraryPage = lazy(() =>
 );
 
 const RouteFallback: React.FC = () => (
-  <div className="p-4 text-sm text-[var(--text-secondary)]">Đang mở nội dung học...</div>
+  <div role="status" className="p-4 text-sm text-[var(--text-secondary)]">Đang mở nội dung học...</div>
 );
 
 export const App: React.FC = () => {
@@ -129,6 +131,8 @@ export const App: React.FC = () => {
               <Route path="/discover" element={<DiscoverHubPage />} />
               <Route path="/stories" element={<StoryLibraryPage />} />
               <Route path="/stories/:storyId" element={<StoryLibraryPage />} />
+              <Route path="/cinema" element={<CinemaPage />} />
+              <Route path="/picture-dictionary" element={<PictureDictionaryPage />} />
               <Route path="/watch" element={<WatchAndSpeakPage />} />
               <Route path="/watch/:videoId" element={<WatchAndSpeakPage />} />
               <Route path="/world" element={<KnowledgeWorldPage defaultCollection="world" />} />

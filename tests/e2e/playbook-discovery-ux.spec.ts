@@ -1,8 +1,4 @@
-import path from "node:path";
 import { expect, test } from "@playwright/test";
-
-const SCREENSHOT_DIR =
-  "C:\\Users\\LaptopK1\\.gemini\\antigravity\\brain\\b7a94428-63e4-43f5-ac72-7bd1e4367bae\\screenshots";
 
 test.describe("Playbook, Story/Watch Discovery, Think in Chinese & UX E2E", () => {
   test("verifies Playbook builder + My Templates versioning, PlaybookQuickDrawer exam lock, Stories, Watch & Speak iframe safety, Think in Chinese, What If?, and Global Search", async ({
@@ -16,7 +12,7 @@ test.describe("Playbook, Story/Watch Discovery, Think in Chinese & UX E2E", () =
     await page.goto("/");
     await expect(page.getByRole("heading", { name: "Học hôm nay" })).toBeVisible({ timeout: 15000 });
     await page.waitForTimeout(200);
-    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "hc-01-today-mobile-390.png") });
+    await page.screenshot({ path: test.info().outputPath("hc-01-today-mobile-390.png") });
 
     // Global Search Ctrl+K / button
     await page.getByRole("button", { name: /Tìm & Từ điển/i }).click();
@@ -34,7 +30,7 @@ test.describe("Playbook, Story/Watch Discovery, Think in Chinese & UX E2E", () =
     await expect(page.getByRole("heading", { name: /My Chinese Playbook/i })).toBeVisible({ timeout: 15000 });
     await expect(page.getByRole("button", { name: /Đặt làm khung chính/i }).first()).toBeVisible({ timeout: 15000 });
     await page.waitForTimeout(150);
-    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "hc-02-playbook-mobile-390.png") });
+    await page.screenshot({ path: test.info().outputPath("hc-02-playbook-mobile-390.png") });
 
     await page.getByRole("button", { name: "Lộ trình cốt lõi HSK 2-3 (80 khung)" }).click();
     await expect(page.getByRole("button", { name: /Đặt làm khung chính/i }).first()).toBeVisible();
@@ -80,10 +76,12 @@ test.describe("Playbook, Story/Watch Discovery, Think in Chinese & UX E2E", () =
     await page.getByRole("button", { name: /Truyện đa cấp độ/i }).click();
     await page.getByRole("button", { name: "Đọc truyện" }).first().click();
 
-    await expect(page.getByRole("button", { name: /Just Read/i })).toBeVisible({ timeout: 15000 });
-    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "hc-03-story-reader-mobile-390.png") });
+    const studyTools = page.getByRole("button", { name: "Công cụ học thêm" });
+    await expect(studyTools).toBeVisible({ timeout: 15000 });
+    await page.screenshot({ path: test.info().outputPath("hc-03-story-reader-mobile-390.png") });
 
     // Switch graded band + mark read
+    await studyTools.click();
     await page.getByRole("button", { name: "HSK3-4" }).first().click();
     await page.getByRole("button", { name: /Đánh dấu đã đọc/i }).click();
     await expect(page.getByRole("button", { name: "Đã đọc" })).toBeVisible();
@@ -101,7 +99,7 @@ test.describe("Playbook, Story/Watch Discovery, Think in Chinese & UX E2E", () =
     await expect(ytIframe).toHaveAttribute("src", /^https:\/\/www\.youtube\.com\/embed\/[A-Za-z0-9_-]{11}/);
     await expect(ytIframe).toHaveAttribute("referrerpolicy", "strict-origin-when-cross-origin");
     await page.waitForTimeout(150);
-    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "hc-04-watch-mobile-390.png") });
+    await page.screenshot({ path: test.info().outputPath("hc-04-watch-mobile-390.png") });
 
     await page.goto("/watch/vid-0097");
     await expect(page.getByText("Chỉ xác minh oEmbed · Xem giải trí").first()).toBeVisible({ timeout: 15000 });
@@ -113,7 +111,7 @@ test.describe("Playbook, Story/Watch Discovery, Think in Chinese & UX E2E", () =
     await expect(page.getByText(/Tình huống A:/i).first()).toBeVisible({ timeout: 10000 });
     await expect(page.getByText(/Tình huống B:/i).first()).toBeVisible();
     await page.waitForTimeout(150);
-    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "hc-06-think-mobile-390.png") });
+    await page.screenshot({ path: test.info().outputPath("hc-06-think-mobile-390.png") });
     await page.getByRole("button", { name: /Kho cụm từ theo ngữ cảnh/i }).click();
     await page.getByRole("button", { name: /Lưu cả cụm vào FSRS/i }).first().click();
     await expect(page.getByText(/Đã lưu cả cụm/i)).toBeVisible();
@@ -136,7 +134,7 @@ test.describe("Playbook, Story/Watch Discovery, Think in Chinese & UX E2E", () =
     await page.goto("/discover");
     await page.getByLabel("Chuyển giao diện sáng hoặc tối").click();
     await page.waitForTimeout(200);
-    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "hc-05-discover-dark-390.png") });
+    await page.screenshot({ path: test.info().outputPath("hc-05-discover-dark-390.png") });
     await page.getByLabel("Chuyển giao diện sáng hoặc tối").click();
 
     expect(pageErrors).toEqual([]);

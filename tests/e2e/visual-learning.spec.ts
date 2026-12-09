@@ -1,12 +1,4 @@
 import { expect, test, type Page } from "@playwright/test";
-import fs from "node:fs";
-import path from "node:path";
-
-const SCREENSHOT_DIR = path.join(process.cwd(), "docs", "screenshots");
-
-test.beforeAll(() => {
-  fs.mkdirSync(SCREENSHOT_DIR, { recursive: true });
-});
 
 async function assertAssetImagesLoaded(page: Page) {
   const firstImg = page.locator('img[src*="/assets/"]').first();
@@ -65,31 +57,31 @@ test.describe("Visual Learning & Rescue Tools E2E (M35)", () => {
     await page.goto("/vocabulary");
     await expect(page.getByRole("heading").first()).toBeVisible();
     await assertAssetImagesLoaded(page);
-    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "12-visual-vocab.png") });
+    await page.screenshot({ path: test.info().outputPath("12-visual-vocab.png") });
 
     // 2. Illustrated Hanzi Lab
     await page.goto("/hanzi-lab");
     await expect(page.getByRole("heading").first()).toBeVisible();
     await assertAssetImagesLoaded(page);
-    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "13-illustrated-hanzi.png") });
+    await page.screenshot({ path: test.info().outputPath("13-illustrated-hanzi.png") });
 
     // 3. Visual Grammar Academy
     await page.goto("/grammar");
     await expect(page.getByRole("heading").first()).toBeVisible();
     await assertAssetImagesLoaded(page);
-    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "14-visual-grammar.png") });
+    await page.screenshot({ path: test.info().outputPath("14-visual-grammar.png") });
 
     // 4. Illustrated Conversation Studio (Scenarios & Comics)
     await page.goto("/conversations");
     await expect(page.getByRole("heading").first()).toBeVisible();
     await assertAssetImagesLoaded(page);
-    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "15-conversations-comic.png") });
+    await page.screenshot({ path: test.info().outputPath("15-conversations-comic.png") });
 
     // 5. Picture Speaking Lab
     await page.goto("/speaking");
     await page.getByRole("button", { name: /Luyện nói theo hình ảnh/i }).click();
     await assertAssetImagesLoaded(page);
-    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "16-picture-speaking.png") });
+    await page.screenshot({ path: test.info().outputPath("16-picture-speaking.png") });
 
     // 6. Picture Writing Lab (reference hidden until submit)
     await page.goto("/writing");
@@ -99,7 +91,7 @@ test.describe("Visual Learning & Rescue Tools E2E (M35)", () => {
     await page.locator("textarea").first().fill("今天上午，陈明在图书馆认真学习中文。");
     await page.getByRole("button", { name: /Nộp bài để xem nhận xét và mở khóa bài mẫu/i }).click();
     await expect(page.getByText("Bài mẫu tham khảo (mở khóa sau khi nộp)")).toBeVisible();
-    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "17-picture-writing.png") });
+    await page.screenshot({ path: test.info().outputPath("17-picture-writing.png") });
 
     // 7. Illustrated Graded Readers & 12 Series
     await page.goto("/reading");
@@ -109,13 +101,13 @@ test.describe("Visual Learning & Rescue Tools E2E (M35)", () => {
     await assertAssetImagesLoaded(page);
     await expect(page.getByRole("button", { name: "Ch.2" })).toBeVisible();
     await page.getByRole("button", { name: "Ch.2" }).click();
-    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "18-illustrated-readers.png") });
+    await page.screenshot({ path: test.info().outputPath("18-illustrated-readers.png") });
 
     // 8. Chinese Culture Explorer (Real WebP photos + attribution)
     await page.goto("/culture");
     await expect(page.getByRole("heading").first()).toBeVisible();
     await assertAssetImagesLoaded(page);
-    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "19-culture-explorer.png") });
+    await page.screenshot({ path: test.info().outputPath("19-culture-explorer.png") });
 
     // 9. Lesson Player 7 Offline Rescue Buttons
     await page.goto("/lessons/l-2-01");
@@ -133,7 +125,7 @@ test.describe("Visual Learning & Rescue Tools E2E (M35)", () => {
       await page.getByRole("button", { name: lbl }).click();
       await expect(page.getByText(`Góc dạy lại kiến thức: ${lbl}`)).toBeVisible();
     }
-    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "20-lesson-rescue-tools.png") });
+    await page.screenshot({ path: test.info().outputPath("20-lesson-rescue-tools.png") });
 
     // 10. Mobile 375px layout check
     await page.setViewportSize({ width: 375, height: 812 });
@@ -141,7 +133,7 @@ test.describe("Visual Learning & Rescue Tools E2E (M35)", () => {
     await assertAssetImagesLoaded(page);
     const scrollW = await page.evaluate(() => document.documentElement.scrollWidth);
     expect(scrollW).toBeLessThanOrEqual(395);
-    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "21-visual-mobile-375.png") });
+    await page.screenshot({ path: test.info().outputPath("21-visual-mobile-375.png") });
 
     expect(failedAssets).toEqual([]);
     expect(pageErrors).toEqual([]);
@@ -164,7 +156,7 @@ test.describe("Visual Learning & Rescue Tools E2E (M35)", () => {
     await expect(page.getByText(/Bước 1\/9: Ôn kiến thức cũ/i)).toBeVisible();
     await page.getByRole("button", { name: /Bước tiếp theo/i }).click();
     await expect(page.getByText(/Bước 2\/9: Từ vựng mới/i)).toBeVisible();
-    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "22-daily-chinese-session.png") });
+    await page.screenshot({ path: test.info().outputPath("22-daily-chinese-session.png") });
 
     // 2. 8-Dimension FSRS Review seeded from lesson completion
     await page.goto("/lessons/l-1-01");
@@ -177,14 +169,14 @@ test.describe("Visual Learning & Rescue Tools E2E (M35)", () => {
     await expect(page.getByText(/0\/[1-9]\d*/).first()).toBeVisible({ timeout: 15000 });
     await page.getByRole("button", { name: /Nhớ Pinyin/i }).click();
     await expect(page.getByRole("button", { name: /Kiểm tra đáp án và chấm mức nhớ/i })).toBeVisible({ timeout: 10000 });
-    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "23-fsrs-8dim-review.png") });
+    await page.screenshot({ path: test.info().outputPath("23-fsrs-8dim-review.png") });
 
     // 3. Knowledge Map Prerequisite Backtracking on Reading Studio
     await page.goto("/reading");
     await page.getByRole("button", { name: /Truy ngược tiên quyết/i }).first().click();
     await expect(page.getByRole("dialog", { name: /Bản đồ kiến thức và truy ngược tiên quyết/i })).toBeVisible();
     await expect(page.getByText(/Thứ tự ưu tiên ôn lại kiến thức gốc/i)).toBeVisible();
-    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "24-knowledge-map-prereq.png") });
+    await page.screenshot({ path: test.info().outputPath("24-knowledge-map-prereq.png") });
     await page.getByRole("button", { name: /Đóng bản đồ kiến thức/i }).click();
 
     // 4. Unseen Assessment Exam & Retake Warning on Exam Center
@@ -196,7 +188,7 @@ test.describe("Visual Learning & Rescue Tools E2E (M35)", () => {
     await page.getByRole("button", { name: /Thoát đề/i }).click();
     await page.getByRole("button", { name: /Làm đề đánh giá độc lập/i }).click();
     await expect(page.getByText(/Cảnh báo làm lại đề đã gặp:/i)).toBeVisible();
-    await page.screenshot({ path: path.join(SCREENSHOT_DIR, "25-unseen-assessment-exam.png") });
+    await page.screenshot({ path: test.info().outputPath("25-unseen-assessment-exam.png") });
 
     expect(failedAssets).toEqual([]);
     expect(pageErrors).toEqual([]);
