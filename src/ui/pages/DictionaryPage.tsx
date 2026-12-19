@@ -77,10 +77,14 @@ export const DictionaryPage: React.FC = () => {
     setSelectedWord(match ?? (!requestedId && !requestedText ? vocab[0] : null) ?? null);
   }, [requestedId, requestedText, vocab]);
 
+  // The slim index entry is replaced by the full entry once, when a word is selected.
+  const selectedId = selectedWord?.id;
+  const selectedLevel = selectedWord?.hskLevel;
+  const selectedIsFull = Boolean(selectedWord?.compoundAnalysis);
   useEffect(() => {
-    if (!selectedWord || selectedWord.compoundAnalysis) return;
+    if (!selectedId || !selectedLevel || selectedIsFull) return;
     let active = true;
-    void loadVocabById(selectedWord.id, selectedWord.hskLevel).then((rich) => {
+    void loadVocabById(selectedId, selectedLevel).then((rich) => {
       if (active && rich) {
         setSelectedWord((cur) => (cur?.id === rich.id ? rich : cur));
       }
@@ -88,7 +92,7 @@ export const DictionaryPage: React.FC = () => {
     return () => {
       active = false;
     };
-  }, [selectedWord?.id, selectedWord?.hskLevel, selectedWord?.compoundAnalysis]);
+  }, [selectedId, selectedLevel, selectedIsFull]);
 
   const vocabBySimp = useMemo(() => {
     const map = new Map<string, VocabEntry[]>();
