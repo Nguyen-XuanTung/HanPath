@@ -36,7 +36,7 @@ export async function loadVocabForLevels(levels: HskLevel[]): Promise<VocabEntry
 }
 
 // Per-lesson copies of the entries (vocab/lessons/<lessonId>.json, built with the sentence bank),
-// so a lesson or word page loads about 100–700 KB instead of a whole level file.
+// so a lesson or word page loads about 100 to 700 KB instead of a whole level file.
 let lessonOfWord: Promise<Map<string, string>> | null = null;
 const lessonFiles = new Map<string, Promise<VocabEntry[]>>();
 function wordLessons(): Promise<Map<string, string>> {
