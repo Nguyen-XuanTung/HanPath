@@ -1,0 +1,376 @@
+{
+ "id": "hp3-h1-14",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h1-14; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Đi chơi, xem phim, hát",
+   "vocabIds": [
+    "v-38",
+    "v-39",
+    "v-214",
+    "v-75",
+    "v-18",
+    "v-58",
+    "v-74"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Rủ và trả lời",
+   "vocabIds": [
+    "v-233",
+    "v-102",
+    "v-4",
+    "v-88",
+    "v-187",
+    "v-121"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Bạn trai, bạn gái, vui và nghỉ",
+   "vocabIds": [
+    "v-143",
+    "v-154",
+    "v-57",
+    "v-246"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Rủ đi xem phim",
+   "contextVi": "Tiểu An gọi cho Tiểu Lâm.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "明天我们一起去看电影吧！",
+     "py": "Míngtiān wǒmen yìqǐ qù kàn diànyǐng ba!",
+     "vi": "Mai mình cùng đi xem phim nhé!",
+     "gl": [
+      [
+       "一起",
+       "yìqǐ",
+       "cùng nhau, cùng",
+       2
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "明天上午我有事，不能去。下午可以吗？",
+     "py": "Míngtiān shàngwǔ wǒ yǒu shì, bù néng qù. Xiàwǔ kěyǐ ma?",
+     "vi": "Sáng mai mình có việc, không đi được. Buổi chiều được không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "可以。下午三点在电影院见，怎么样？",
+     "py": "Kěyǐ. Xiàwǔ sān diǎn zài diànyǐngyuàn jiàn, zěnmeyàng?",
+     "vi": "Được. Ba giờ chiều gặp ở rạp chiếu phim, thế nào?"
+    },
+    {
+     "sp": "小林",
+     "zh": "好！看什么电影？",
+     "py": "Hǎo! Kàn shénme diànyǐng?",
+     "vi": "Được! Xem phim gì?"
+    },
+    {
+     "sp": "小安",
+     "zh": "一个中国电影，听说很好玩儿。",
+     "py": "Yí ge Zhōngguó diànyǐng, tīngshuō hěn hǎowánr.",
+     "vi": "Một phim Trung Quốc, nghe nói hay lắm.",
+     "gl": [
+      [
+       "听说",
+       "tīngshuō",
+       "nghe nói",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "太好了。我女朋友也想去，可以吗？",
+     "py": "Tài hǎo le. Wǒ nǚpéngyou yě xiǎng qù, kěyǐ ma?",
+     "vi": "Tuyệt quá. Bạn gái mình cũng muốn đi, được không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "当然可以！",
+     "py": "Dāngrán kěyǐ!",
+     "vi": "Tất nhiên là được!",
+     "gl": [
+      [
+       "当然",
+       "dāngrán",
+       "đương nhiên, tất nhiên, dĩ nhiên",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titleVi": "Từ chối nhẹ nhàng",
+   "contextVi": "Tiểu Lâm rủ đi hát karaoke.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "星期六晚上去唱歌吧？",
+     "py": "Xīngqī liù wǎnshang qù chàng gē ba?",
+     "vi": "Tối thứ bảy đi hát nhé?"
+    },
+    {
+     "sp": "小安",
+     "zh": "对不起，我有点儿累，想在家休息。",
+     "py": "Duìbuqǐ, wǒ yǒudiǎnr lèi, xiǎng zài jiā xiūxi.",
+     "vi": "Xin lỗi, mình hơi mệt, muốn ở nhà nghỉ ngơi.",
+     "gl": [
+      [
+       "累",
+       "lèi",
+       "mệt",
+       2
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "没事。那下个星期吧。",
+     "py": "Méishì. Nà xià ge xīngqī ba.",
+     "vi": "Không sao. Thế để tuần sau nhé."
+    },
+    {
+     "sp": "小安",
+     "zh": "好。你唱歌很好听，我很想听。",
+     "py": "Hǎo. Nǐ chàng gē hěn hǎotīng, wǒ hěn xiǎng tīng.",
+     "vi": "Được. Bạn hát hay lắm, mình rất muốn nghe."
+    },
+    {
+     "sp": "小林",
+     "zh": "谢谢！下个星期见！",
+     "py": "Xièxie! Xià ge xīngqī jiàn!",
+     "vi": "Cảm ơn! Tuần sau gặp nhé!"
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Rủ: mai mình cùng đi xem phim nhé!",
+   "zh": "明天一起去看电影吧！",
+   "py": "Míngtiān yìqǐ qù kàn diànyǐng ba!",
+   "vi": "Mai mình cùng đi xem phim nhé!",
+   "gl": [
+    [
+     "一起",
+     "yìqǐ",
+     "cùng nhau, cùng",
+     2
+    ]
+   ],
+   "noteVi": "吧 cuối câu làm lời rủ mềm hơn."
+  },
+  {
+   "promptVi": "Từ chối: sáng mai tôi có việc.",
+   "zh": "明天上午我有事。",
+   "py": "Míngtiān shàngwǔ wǒ yǒu shì.",
+   "vi": "Sáng mai tôi có việc."
+  },
+  {
+   "promptVi": "Đề xuất: buổi chiều được không?",
+   "zh": "下午可以吗？",
+   "py": "Xiàwǔ kěyǐ ma?",
+   "vi": "Buổi chiều được không?"
+  },
+  {
+   "promptVi": "Hẹn: ba giờ gặp ở rạp chiếu phim.",
+   "zh": "三点在电影院见。",
+   "py": "Sān diǎn zài diànyǐngyuàn jiàn.",
+   "vi": "Ba giờ gặp nhau ở rạp chiếu phim.",
+   "noteVi": "Thời gian + 在 + nơi + 见."
+  },
+  {
+   "promptVi": "Bạn xin lỗi vì bận, bạn đáp: không sao.",
+   "zh": "没事。",
+   "py": "Méishì.",
+   "vi": "Không sao."
+  },
+  {
+   "promptVi": "Nói: tôi hơi mệt, muốn ở nhà nghỉ.",
+   "zh": "我有点儿累，想在家休息。",
+   "py": "Wǒ yǒudiǎnr lèi, xiǎng zài jiā xiūxi.",
+   "vi": "Tôi hơi mệt, muốn ở nhà nghỉ.",
+   "gl": [
+    [
+     "累",
+     "lèi",
+     "mệt",
+     2
+    ]
+   ]
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我们一起去___吧！",
+   "frameVi": "Rủ bạn đi đâu đó.",
+   "slots": [
+    {
+     "zh": "看电影",
+     "py": "Wǒmen yìqǐ qù kàn diànyǐng ba!",
+     "vi": "Chúng ta cùng đi xem phim nhé!",
+     "gl": [
+      [
+       "一起",
+       "yìqǐ",
+       "cùng nhau, cùng",
+       2
+      ]
+     ]
+    },
+    {
+     "zh": "唱歌",
+     "py": "Wǒmen yìqǐ qù chàng gē ba!",
+     "vi": "Chúng ta cùng đi hát nhé!",
+     "gl": [
+      [
+       "一起",
+       "yìqǐ",
+       "cùng nhau, cùng",
+       2
+      ]
+     ]
+    },
+    {
+     "zh": "吃饭",
+     "py": "Wǒmen yìqǐ qù chī fàn ba!",
+     "vi": "Chúng ta cùng đi ăn nhé!",
+     "gl": [
+      [
+       "一起",
+       "yìqǐ",
+       "cùng nhau, cùng",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "frameZh": "___可以吗？",
+   "frameVi": "Đề xuất thời gian rồi hỏi được không.",
+   "slots": [
+    {
+     "zh": "下午",
+     "py": "Xiàwǔ kěyǐ ma?",
+     "vi": "Buổi chiều được không?"
+    },
+    {
+     "zh": "星期六",
+     "py": "Xīngqī liù kěyǐ ma?",
+     "vi": "Thứ bảy được không?"
+    },
+    {
+     "zh": "明天晚上",
+     "py": "Míngtiān wǎnshang kěyǐ ma?",
+     "vi": "Tối mai được không?"
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-1-modal-keyi",
+ "grammarNoteVi": "Rủ: 一起……吧！ Đề xuất rồi hỏi được không: ……可以吗？ Bận thì nói 我有事 hoặc 我不能去. 不 phủ định ý muốn, việc hiện tại; 没 phủ định việc đã xảy ra.",
+ "reading": {
+  "titleVi": "Chủ nhật vui vẻ",
+  "lines": [
+   {
+    "zh": "星期天，小安想去看电影。",
+    "py": "Xīngqītiān, Xiǎo Ān xiǎng qù kàn diànyǐng.",
+    "vi": "Chủ nhật, An muốn đi xem phim."
+   },
+   {
+    "zh": "她给小林打电话：“我们一起去看电影吧！”",
+    "py": "Tā gěi Xiǎo Lín dǎ diànhuà: “Wǒmen yìqǐ qù kàn diànyǐng ba!”",
+    "vi": "Cô gọi điện cho Lâm: “Mình cùng đi xem phim nhé!”",
+    "gl": [
+     [
+      "一起",
+      "yìqǐ",
+      "cùng nhau, cùng",
+      2
+     ]
+    ]
+   },
+   {
+    "zh": "小林说：“上午我要学习，下午可以。”",
+    "py": "Xiǎo Lín shuō: “Shàngwǔ wǒ yào xuéxí, xiàwǔ kěyǐ.”",
+    "vi": "Lâm nói: “Buổi sáng mình phải học, buổi chiều thì được.”"
+   },
+   {
+    "zh": "下午三点，两个人在电影院见了。",
+    "py": "Xiàwǔ sān diǎn, liǎng ge rén zài diànyǐngyuàn jiàn le.",
+    "vi": "Ba giờ chiều, hai người gặp nhau ở rạp chiếu phim."
+   },
+   {
+    "zh": "小林的女朋友也来了，她叫小美。",
+    "py": "Xiǎo Lín de nǚpéngyou yě lái le, tā jiào Xiǎo Měi.",
+    "vi": "Bạn gái của Lâm cũng đến, cô ấy tên là Tiểu Mỹ."
+   },
+   {
+    "zh": "小安问小美：“你男朋友常常请你看电影吗？”",
+    "py": "Xiǎo Ān wèn Xiǎo Měi: “Nǐ nánpéngyou chángcháng qǐng nǐ kàn diànyǐng ma?”",
+    "vi": "An hỏi Tiểu Mỹ: “Bạn trai cậu có hay mời cậu đi xem phim không?”",
+    "gl": [
+     [
+      "常常",
+      "chángcháng",
+      "thường xuyên, hay",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "小美笑了：“不常常，今天是第一次。”",
+    "py": "Xiǎo Měi xiào le: “Bù chángcháng, jīntiān shì dì yī cì.”",
+    "vi": "Tiểu Mỹ cười: “Không hay đâu, hôm nay là lần đầu.”",
+    "gl": [
+     [
+      "笑",
+      "xiào",
+      "cười, mỉm cười",
+      2
+     ],
+     [
+      "常常",
+      "chángcháng",
+      "thường xuyên, hay",
+      3
+     ],
+     [
+      "次",
+      "cì",
+      "lần, lượt",
+      2
+     ]
+    ]
+   },
+   {
+    "zh": "电影很好玩儿，大家都很高兴。",
+    "py": "Diànyǐng hěn hǎowánr, dàjiā dōu hěn gāoxìng.",
+    "vi": "Phim rất hay, mọi người đều rất vui."
+   },
+   {
+    "zh": "看了电影，他们还去唱歌了。小美唱歌非常好听。",
+    "py": "Kàn le diànyǐng, tāmen hái qù chàng gē le. Xiǎo Měi chàng gē fēicháng hǎotīng.",
+    "vi": "Xem phim xong, họ còn đi hát nữa. Tiểu Mỹ hát rất hay."
+   }
+  ]
+ }
+}

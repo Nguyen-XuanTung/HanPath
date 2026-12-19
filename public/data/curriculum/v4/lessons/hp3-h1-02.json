@@ -1,0 +1,280 @@
+{
+ "id": "hp3-h1-02",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h1-02; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Hỏi tên",
+   "vocabIds": [
+    "v-130",
+    "v-91",
+    "v-182",
+    "v-171",
+    "v-188",
+    "v-253"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Quê ở đâu, nói tiếng gì",
+   "vocabIds": [
+    "v-131",
+    "v-66",
+    "v-289",
+    "v-290",
+    "v-69",
+    "v-170"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Người ấy là ai",
+   "vocabIds": [
+    "v-200",
+    "v-202",
+    "v-231",
+    "v-155",
+    "v-142",
+    "v-152",
+    "v-28",
+    "v-248"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Ngày đầu ở lớp tiếng Trung",
+   "contextVi": "Tiểu An gặp một bạn mới ngồi cạnh.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "你好！我叫小安。你叫什么名字？",
+     "py": "Nǐ hǎo! Wǒ jiào Xiǎo Ān. Nǐ jiào shénme míngzi?",
+     "vi": "Chào bạn! Mình tên là An. Bạn tên là gì?"
+    },
+    {
+     "sp": "小林",
+     "zh": "我叫小林。认识你很高兴。",
+     "py": "Wǒ jiào Xiǎo Lín. Rènshi nǐ hěn gāoxìng.",
+     "vi": "Mình tên là Lâm. Rất vui được quen bạn."
+    },
+    {
+     "sp": "小安",
+     "zh": "我也很高兴。你是中国人吗？",
+     "py": "Wǒ yě hěn gāoxìng. Nǐ shì Zhōngguó rén ma?",
+     "vi": "Mình cũng rất vui. Bạn là người Trung Quốc à?"
+    },
+    {
+     "sp": "小林",
+     "zh": "是，我是中国人。你是哪国人？",
+     "py": "Shì, wǒ shì Zhōngguó rén. Nǐ shì nǎ guó rén?",
+     "vi": "Ừ, mình là người Trung Quốc. Bạn là người nước nào?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我是越南人。我是大学生。",
+     "py": "Wǒ shì Yuènán rén. Wǒ shì dàxuéshēng.",
+     "vi": "Mình là người Việt Nam. Mình là sinh viên."
+    },
+    {
+     "sp": "小林",
+     "zh": "我也是大学生。你学汉语吗？",
+     "py": "Wǒ yě shì dàxuéshēng. Nǐ xué Hànyǔ ma?",
+     "vi": "Mình cũng là sinh viên. Bạn học tiếng Trung à?"
+    },
+    {
+     "sp": "小安",
+     "zh": "是的，我学中文。",
+     "py": "Shì de, wǒ xué Zhōngwén.",
+     "vi": "Ừ, mình học tiếng Trung."
+    }
+   ]
+  },
+  {
+   "titleVi": "Hỏi về người khác",
+   "contextVi": "Hai bạn nhìn sang một người đàn ông và một cô gái ở cửa lớp.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "他是谁？",
+     "py": "Tā shì shéi?",
+     "vi": "Anh ấy là ai thế?"
+    },
+    {
+     "sp": "小安",
+     "zh": "他是王先生，是我们的老师。",
+     "py": "Tā shì Wáng xiānsheng, shì wǒmen de lǎoshī.",
+     "vi": "Đó là thầy Vương, là thầy giáo của chúng mình."
+    },
+    {
+     "sp": "小林",
+     "zh": "她呢？她叫什么名字？",
+     "py": "Tā ne? Tā jiào shénme míngzi?",
+     "vi": "Còn cô ấy? Cô ấy tên gì?"
+    },
+    {
+     "sp": "小安",
+     "zh": "她叫玛丽。她不是中国人。",
+     "py": "Tā jiào Mǎlì. Tā bú shì Zhōngguó rén.",
+     "vi": "Cô ấy tên là Mary. Cô ấy không phải người Trung Quốc."
+    },
+    {
+     "sp": "小林",
+     "zh": "她是哪国人？",
+     "py": "Tā shì nǎ guó rén?",
+     "vi": "Cô ấy là người nước nào?"
+    },
+    {
+     "sp": "小安",
+     "zh": "她是美国人，也是学生。",
+     "py": "Tā shì Měiguó rén, yě shì xuésheng.",
+     "vi": "Cô ấy là người Mỹ, cũng là học sinh."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi tên một bạn mới.",
+   "zh": "你叫什么名字？",
+   "py": "Nǐ jiào shénme míngzi?",
+   "vi": "Bạn tên là gì?"
+  },
+  {
+   "promptVi": "Giới thiệu: mình là người Việt Nam.",
+   "zh": "我是越南人。",
+   "py": "Wǒ shì Yuènán rén.",
+   "vi": "Tôi là người Việt Nam."
+  },
+  {
+   "promptVi": "Hỏi bạn là người nước nào.",
+   "zh": "你是哪国人？",
+   "py": "Nǐ shì nǎ guó rén?",
+   "vi": "Bạn là người nước nào?",
+   "noteVi": "哪 đứng ngay trước 国, câu không cần 吗."
+  },
+  {
+   "promptVi": "Nói: rất vui được quen bạn.",
+   "zh": "认识你很高兴。",
+   "py": "Rènshi nǐ hěn gāoxìng.",
+   "vi": "Rất vui được quen bạn."
+  },
+  {
+   "promptVi": "Nói: cô ấy không phải người Trung Quốc.",
+   "zh": "她不是中国人。",
+   "py": "Tā bú shì Zhōngguó rén.",
+   "vi": "Cô ấy không phải người Trung Quốc.",
+   "noteVi": "Phủ định của 是 là 不是."
+  },
+  {
+   "promptVi": "Gọi lịch sự một người đàn ông họ Vương.",
+   "zh": "王先生，您好！",
+   "py": "Wáng xiānsheng, nín hǎo!",
+   "vi": "Chào ông Vương!"
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我是___人。",
+   "frameVi": "Thay tên nước để nói mình là người nước nào.",
+   "slots": [
+    {
+     "zh": "越南",
+     "py": "Wǒ shì Yuènán rén.",
+     "vi": "Tôi là người Việt Nam."
+    },
+    {
+     "zh": "中国",
+     "py": "Wǒ shì Zhōngguó rén.",
+     "vi": "Tôi là người Trung Quốc."
+    },
+    {
+     "zh": "美国",
+     "py": "Wǒ shì Měiguó rén.",
+     "vi": "Tôi là người Mỹ."
+    }
+   ]
+  },
+  {
+   "frameZh": "他是___吗？",
+   "frameVi": "Hỏi có phải không bằng cách thêm 吗 cuối câu.",
+   "slots": [
+    {
+     "zh": "老师",
+     "py": "Tā shì lǎoshī ma?",
+     "vi": "Anh ấy là giáo viên à?"
+    },
+    {
+     "zh": "大学生",
+     "py": "Tā shì dàxuéshēng ma?",
+     "vi": "Anh ấy là sinh viên à?"
+    },
+    {
+     "zh": "你的朋友",
+     "py": "Tā shì nǐ de péngyou ma?",
+     "vi": "Anh ấy là bạn của bạn à?"
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-1-who-what-where",
+ "grammarNoteVi": "Từ hỏi đứng đúng chỗ của thông tin còn thiếu, câu không đảo: 我叫小安 → 你叫什么名字？ 我是越南人 → 你是哪国人？ Câu đã có từ hỏi thì không thêm 吗.",
+ "reading": {
+  "titleVi": "Lớp tiếng Trung của chúng tôi",
+  "lines": [
+   {
+    "zh": "我叫小安，我是越南人。",
+    "py": "Wǒ jiào Xiǎo Ān, wǒ shì Yuènán rén.",
+    "vi": "Tôi tên là An, tôi là người Việt Nam."
+   },
+   {
+    "zh": "我是大学生，我学汉语。",
+    "py": "Wǒ shì dàxuéshēng, wǒ xué Hànyǔ.",
+    "vi": "Tôi là sinh viên, tôi học tiếng Trung."
+   },
+   {
+    "zh": "小林是中国人，他也是大学生。",
+    "py": "Xiǎo Lín shì Zhōngguó rén, tā yě shì dàxuéshēng.",
+    "vi": "Lâm là người Trung Quốc, cậu ấy cũng là sinh viên."
+   },
+   {
+    "zh": "我们的老师是王先生。",
+    "py": "Wǒmen de lǎoshī shì Wáng xiānsheng.",
+    "vi": "Thầy giáo của chúng tôi là thầy Vương."
+   },
+   {
+    "zh": "王先生是中国人，他的汉字很好看。",
+    "py": "Wáng xiānsheng shì Zhōngguó rén, tā de Hànzì hěn hǎokàn.",
+    "vi": "Thầy Vương là người Trung Quốc, chữ Hán của thầy rất đẹp."
+   },
+   {
+    "zh": "玛丽是美国人，她也学中文。",
+    "py": "Mǎlì shì Měiguó rén, tā yě xué Zhōngwén.",
+    "vi": "Mary là người Mỹ, cô ấy cũng học tiếng Trung."
+   },
+   {
+    "zh": "我们班有男学生，也有女学生。",
+    "py": "Wǒmen bān yǒu nán xuésheng, yě yǒu nǚ xuésheng.",
+    "vi": "Lớp chúng tôi có học sinh nam, cũng có học sinh nữ.",
+    "gl": [
+     [
+      "班",
+      "bān",
+      "lớp học, nhóm học sinh",
+      2
+     ]
+    ]
+   },
+   {
+    "zh": "王先生的妈妈也是老师，大家叫她“王女士”。",
+    "py": "Wáng xiānsheng de māma yě shì lǎoshī, dàjiā jiào tā “Wáng nǚshì”.",
+    "vi": "Mẹ thầy Vương cũng là giáo viên, mọi người gọi bà là “bà Vương”."
+   }
+  ]
+ }
+}

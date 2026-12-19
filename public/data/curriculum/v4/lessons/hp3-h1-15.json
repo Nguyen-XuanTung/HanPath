@@ -1,0 +1,368 @@
+{
+ "id": "hp3-h1-15",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h1-15; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Nhà và phòng",
+   "vocabIds": [
+    "v-52",
+    "v-294",
+    "v-40",
+    "v-263",
+    "v-122"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Thú cưng",
+   "vocabIds": [
+    "v-64",
+    "v-119",
+    "v-201",
+    "v-204",
+    "v-287"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Có cái này, cái kia",
+   "vocabIds": [
+    "v-264",
+    "v-266",
+    "v-135",
+    "v-259"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Bạn đến chơi",
+   "contextVi": "Tiểu An lần đầu đến nhà Tiểu Lâm.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "欢迎！请进，请坐。",
+     "py": "Huānyíng! Qǐng jìn, qǐng zuò.",
+     "vi": "Chào mừng! Mời vào, mời ngồi.",
+     "gl": [
+      [
+       "欢迎",
+       "huānyíng",
+       "chào đón, chào mừng, hoan nghênh",
+       3
+      ],
+      [
+       "进",
+       "jìn",
+       "vào, đi vào",
+       2
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "谢谢！你住这儿吗？",
+     "py": "Xièxie! Nǐ zhù zhèr ma?",
+     "vi": "Cảm ơn! Bạn sống ở đây à?"
+    },
+    {
+     "sp": "小林",
+     "zh": "对，我和姐姐住这儿。喝水吗？",
+     "py": "Duì, wǒ hé jiějie zhù zhèr. Hē shuǐ ma?",
+     "vi": "Ừ, mình sống ở đây với chị gái. Uống nước không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "好，谢谢。这是你的猫吗？",
+     "py": "Hǎo, xièxie. Zhè shì nǐ de māo ma?",
+     "vi": "Ừ, cảm ơn. Đây là mèo của bạn à?"
+    },
+    {
+     "sp": "小林",
+     "zh": "是的。我们有两只猫，还有一只狗。",
+     "py": "Shì de. Wǒmen yǒu liǎng zhī māo, hái yǒu yì zhī gǒu.",
+     "vi": "Đúng rồi. Nhà mình có hai con mèo, còn có một con chó."
+    },
+    {
+     "sp": "小安",
+     "zh": "它们叫什么名字？",
+     "py": "Tāmen jiào shénme míngzi?",
+     "vi": "Chúng tên là gì?"
+    },
+    {
+     "sp": "小林",
+     "zh": "白的叫“小白”，黑的叫“小黑”。",
+     "py": "Bái de jiào “Xiǎo Bái”, hēi de jiào “Xiǎo Hēi”.",
+     "vi": "Con màu trắng tên “Tiểu Bạch”, con màu đen tên “Tiểu Hắc”.",
+     "gl": [
+      [
+       "白",
+       "bái",
+       "trắng, trống không",
+       5
+      ],
+      [
+       "黑",
+       "hēi",
+       "đen, màu đen",
+       5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titleVi": "Xem phòng",
+   "contextVi": "Tiểu Lâm dẫn bạn vào phòng mình.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "来，这是我的房间。",
+     "py": "Lái, zhè shì wǒ de fángjiān.",
+     "vi": "Lại đây, đây là phòng của mình."
+    },
+    {
+     "sp": "小安",
+     "zh": "你的书真多！",
+     "py": "Nǐ de shū zhēn duō!",
+     "vi": "Sách của bạn nhiều thật!"
+    },
+    {
+     "sp": "小林",
+     "zh": "这些是我的，那些是我姐姐的。",
+     "py": "Zhèxiē shì wǒ de, nàxiē shì wǒ jiějie de.",
+     "vi": "Những cuốn này là của mình, những cuốn kia là của chị mình."
+    },
+    {
+     "sp": "小安",
+     "zh": "哪些是中文书？",
+     "py": "Nǎxiē shì Zhōngwén shū?",
+     "vi": "Những cuốn nào là sách tiếng Trung?"
+    },
+    {
+     "sp": "小林",
+     "zh": "有的是中文书，有的是英文书。",
+     "py": "Yǒude shì Zhōngwén shū, yǒude shì Yīngwén shū.",
+     "vi": "Có cuốn là sách tiếng Trung, có cuốn là sách tiếng Anh."
+    },
+    {
+     "sp": "小安",
+     "zh": "我可以看一下吗？",
+     "py": "Wǒ kěyǐ kàn yíxià ma?",
+     "vi": "Mình xem một chút được không?"
+    },
+    {
+     "sp": "小林",
+     "zh": "可以，你看吧。",
+     "py": "Kěyǐ, nǐ kàn ba.",
+     "vi": "Được, bạn xem đi."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Mời khách: mời vào, mời ngồi!",
+   "zh": "请进，请坐！",
+   "py": "Qǐng jìn, qǐng zuò!",
+   "vi": "Mời vào, mời ngồi!",
+   "gl": [
+    [
+     "进",
+     "jìn",
+     "vào, đi vào",
+     2
+    ]
+   ]
+  },
+  {
+   "promptVi": "Hỏi: bạn sống ở đây à?",
+   "zh": "你住这儿吗？",
+   "py": "Nǐ zhù zhèr ma?",
+   "vi": "Bạn sống ở đây à?"
+  },
+  {
+   "promptVi": "Nói: trong phòng có một con mèo.",
+   "zh": "房间里有一只猫。",
+   "py": "Fángjiān lǐ yǒu yì zhī māo.",
+   "vi": "Trong phòng có một con mèo.",
+   "noteVi": "Nơi chốn đứng trước 有; mèo, chó dùng lượng từ 只."
+  },
+  {
+   "promptVi": "Nói: nhà tôi không có chó.",
+   "zh": "我家没有狗。",
+   "py": "Wǒ jiā méiyǒu gǒu.",
+   "vi": "Nhà tôi không có chó.",
+   "noteVi": "Phủ định của 有 là 没有, không nói 不有."
+  },
+  {
+   "promptVi": "Hỏi: những cuốn nào là sách tiếng Trung?",
+   "zh": "哪些是中文书？",
+   "py": "Nǎxiē shì Zhōngwén shū?",
+   "vi": "Những cuốn nào là sách tiếng Trung?"
+  },
+  {
+   "promptVi": "Xin phép: tôi xem một chút được không?",
+   "zh": "我可以看一下吗？",
+   "py": "Wǒ kěyǐ kàn yíxià ma?",
+   "vi": "Tôi xem một chút được không?",
+   "noteVi": "一下 sau động từ làm lời nói nhẹ nhàng."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "房间里有___。",
+   "frameVi": "Nơi chốn + 有 + vật.",
+   "slots": [
+    {
+     "zh": "一只猫",
+     "py": "Fángjiān lǐ yǒu yì zhī māo.",
+     "vi": "Trong phòng có một con mèo."
+    },
+    {
+     "zh": "很多书",
+     "py": "Fángjiān lǐ yǒu hěn duō shū.",
+     "vi": "Trong phòng có nhiều sách."
+    },
+    {
+     "zh": "两把椅子",
+     "py": "Fángjiān lǐ yǒu liǎng bǎ yǐzi.",
+     "vi": "Trong phòng có hai cái ghế.",
+     "gl": [
+      [
+       "把",
+       "bǎ",
+       "cái, chiếc, nắm",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "frameZh": "我可以___一下吗？",
+   "frameVi": "Xin phép nhẹ nhàng với 一下.",
+   "slots": [
+    {
+     "zh": "看",
+     "py": "Wǒ kěyǐ kàn yíxià ma?",
+     "vi": "Tôi xem một chút được không?"
+    },
+    {
+     "zh": "坐",
+     "py": "Wǒ kěyǐ zuò yíxià ma?",
+     "vi": "Tôi ngồi một chút được không?"
+    },
+    {
+     "zh": "用",
+     "py": "Wǒ kěyǐ yòng yíxià ma?",
+     "vi": "Tôi dùng một chút được không?",
+     "gl": [
+      [
+       "用",
+       "yòng",
+       "dùng",
+       3
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-1-you-sentence",
+ "grammarNoteVi": "Nơi chốn + 有 + vật: 房间里有一只猫. Phủ định là 没有, không nói 不有. 有的……有的……: có cái thế này, có cái thế kia. 一下 sau động từ làm lời nói nhẹ: 看一下, 坐一下.",
+ "reading": {
+  "titleVi": "Phòng của tôi",
+  "lines": [
+   {
+    "zh": "朋友第一次来我家。",
+    "py": "Péngyou dì yī cì lái wǒ jiā.",
+    "vi": "Bạn tôi đến nhà tôi lần đầu.",
+    "gl": [
+     [
+      "次",
+      "cì",
+      "lần, lượt",
+      2
+     ]
+    ]
+   },
+   {
+    "zh": "我请她坐下，给她一杯水。",
+    "py": "Wǒ qǐng tā zuò xià, gěi tā yì bēi shuǐ.",
+    "vi": "Tôi mời bạn ngồi, đưa bạn một cốc nước."
+   },
+   {
+    "zh": "我的房间不大，东西也不多。",
+    "py": "Wǒ de fángjiān bú dà, dōngxi yě bù duō.",
+    "vi": "Phòng tôi không lớn, đồ đạc cũng không nhiều."
+   },
+   {
+    "zh": "房间里没有电视，可是有一个电脑。",
+    "py": "Fángjiān lǐ méiyǒu diànshì, kěshì yǒu yí ge diànnǎo.",
+    "vi": "Trong phòng không có ti vi, nhưng có một cái máy tính.",
+    "gl": [
+     [
+      "可是",
+      "kěshì",
+      "nhưng",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "房间里有一张桌子、一把椅子和很多书。",
+    "py": "Fángjiān lǐ yǒu yì zhāng zhuōzi, yì bǎ yǐzi hé hěn duō shū.",
+    "vi": "Trong phòng có một cái bàn, một cái ghế và nhiều sách.",
+    "gl": [
+     [
+      "张",
+      "zhāng",
+      "mở ra, há ra",
+      3
+     ],
+     [
+      "把",
+      "bǎ",
+      "cái, chiếc, nắm",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "有些书是我的，有些是我姐姐的。",
+    "py": "Yǒuxiē shū shì wǒ de, yǒuxiē shì wǒ jiějie de.",
+    "vi": "Có những cuốn là của tôi, có những cuốn là của chị tôi."
+   },
+   {
+    "zh": "桌子下边有一只小狗，它在睡觉。",
+    "py": "Zhuōzi xiàbian yǒu yì zhī xiǎo gǒu, tā zài shuìjiào.",
+    "vi": "Dưới bàn có một chú chó nhỏ, nó đang ngủ."
+   },
+   {
+    "zh": "椅子上有两只猫，它们也在睡觉。",
+    "py": "Yǐzi shàng yǒu liǎng zhī māo, tāmen yě zài shuìjiào.",
+    "vi": "Trên ghế có hai con mèo, chúng cũng đang ngủ."
+   },
+   {
+    "zh": "朋友说：“你家的猫和狗都很可爱。”",
+    "py": "Péngyou shuō: “Nǐ jiā de māo hé gǒu dōu hěn kě'ài.”",
+    "vi": "Bạn tôi nói: “Mèo và chó nhà cậu đều đáng yêu quá.”",
+    "gl": [
+     [
+      "可爱",
+      "kě’ài",
+      "đáng yêu, dễ thương, đáng mến",
+      3
+     ]
+    ]
+   }
+  ]
+ }
+}

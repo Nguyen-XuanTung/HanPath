@@ -1,0 +1,395 @@
+{
+ "id": "hp3-h1-08",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h1-08; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Món ở quán",
+   "vocabIds": [
+    "v-51",
+    "v-16",
+    "v-50",
+    "v-125",
+    "v-90",
+    "v-127"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Gọi món",
+   "vocabIds": [
+    "v-252",
+    "v-15",
+    "v-165",
+    "v-61",
+    "v-270",
+    "v-67",
+    "v-104"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Bữa trưa, bữa tối, nhiều ít",
+   "vocabIds": [
+    "v-224",
+    "v-216",
+    "v-258",
+    "v-206",
+    "v-46",
+    "v-180"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Vào quán ăn",
+   "contextVi": "Tiểu Lâm và Tiểu An đi ăn trưa.",
+   "lines": [
+    {
+     "sp": "服务员",
+     "zh": "你们好！请问几位？",
+     "py": "Nǐmen hǎo! Qǐngwèn jǐ wèi?",
+     "vi": "Chào hai bạn! Xin hỏi mấy người ạ?",
+     "gl": [
+      [
+       "位",
+       "wèi",
+       "vị",
+       2
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "两位。",
+     "py": "Liǎng wèi.",
+     "vi": "Hai người.",
+     "gl": [
+      [
+       "位",
+       "wèi",
+       "vị",
+       2
+      ]
+     ]
+    },
+    {
+     "sp": "服务员",
+     "zh": "请坐。你们吃什么？",
+     "py": "Qǐng zuò. Nǐmen chī shénme?",
+     "vi": "Mời ngồi. Hai bạn ăn gì?"
+    },
+    {
+     "sp": "小林",
+     "zh": "小安，你想吃米饭还是面条儿？",
+     "py": "Xiǎo Ān, nǐ xiǎng chī mǐfàn háishi miàntiáor?",
+     "vi": "An ơi, bạn muốn ăn cơm hay ăn mì?",
+     "gl": [
+      [
+       "还是",
+       "háishi",
+       "hay là",
+       2
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "我想吃面条儿。",
+     "py": "Wǒ xiǎng chī miàntiáor.",
+     "vi": "Mình muốn ăn mì."
+    },
+    {
+     "sp": "小林",
+     "zh": "我也吃面条儿。我们要两碗面。",
+     "py": "Wǒ yě chī miàntiáor. Wǒmen yào liǎng wǎn miàn.",
+     "vi": "Mình cũng ăn mì. Cho chúng tôi hai bát mì.",
+     "gl": [
+      [
+       "碗",
+       "wǎn",
+       "cái bát, cái chén",
+       3
+      ],
+      [
+       "面",
+       "miàn",
+       "phía, bên",
+       2
+      ]
+     ]
+    },
+    {
+     "sp": "服务员",
+     "zh": "还要别的吗？",
+     "py": "Hái yào biéde ma?",
+     "vi": "Còn cần gì nữa không ạ?",
+     "gl": [
+      [
+       "别的",
+       "biéde",
+       "khác, cái khác, người khác",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "还要一盘饺子。",
+     "py": "Hái yào yì pán jiǎozi.",
+     "vi": "Thêm một đĩa sủi cảo nữa.",
+     "gl": [
+      [
+       "盘",
+       "pán",
+       "đĩa, mâm, khay",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "服务员",
+     "zh": "好的，请等一下。",
+     "py": "Hǎo de, qǐng děng yíxià.",
+     "vi": "Vâng, xin đợi một chút.",
+     "gl": [
+      [
+       "等",
+       "děng",
+       "đợi, chờ, chờ đợi",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titleVi": "Nhiều quá!",
+   "contextVi": "Đồ ăn được mang ra.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "饺子太多了！",
+     "py": "Jiǎozi tài duō le!",
+     "vi": "Sủi cảo nhiều quá!"
+    },
+    {
+     "sp": "小林",
+     "zh": "没关系，我们一人一半。",
+     "py": "Méi guānxi, wǒmen yì rén yíbàn.",
+     "vi": "Không sao, mỗi người một nửa."
+    },
+    {
+     "sp": "小安",
+     "zh": "好吃！我再吃一口。",
+     "py": "Hǎochī! Wǒ zài chī yì kǒu.",
+     "vi": "Ngon quá! Mình ăn thêm một miếng nữa."
+    },
+    {
+     "sp": "小林",
+     "zh": "你还要面条儿吗？",
+     "py": "Nǐ hái yào miàntiáor ma?",
+     "vi": "Bạn còn ăn mì nữa không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "不要了，谢谢。我吃了很多。",
+     "py": "Búyào le, xièxie. Wǒ chī le hěn duō.",
+     "vi": "Thôi, cảm ơn. Mình ăn nhiều rồi."
+    },
+    {
+     "sp": "小林",
+     "zh": "服务员，请给我们两杯水。",
+     "py": "Fúwùyuán, qǐng gěi wǒmen liǎng bēi shuǐ.",
+     "vi": "Anh ơi, cho chúng tôi hai cốc nước."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Gọi món: cho chúng tôi hai bát mì.",
+   "zh": "我们要两碗面。",
+   "py": "Wǒmen yào liǎng wǎn miàn.",
+   "vi": "Cho chúng tôi hai bát mì.",
+   "gl": [
+    [
+     "碗",
+     "wǎn",
+     "cái bát, cái chén",
+     3
+    ],
+    [
+     "面",
+     "miàn",
+     "phía, bên",
+     2
+    ]
+   ]
+  },
+  {
+   "promptVi": "Hỏi bạn: ăn cơm hay ăn mì?",
+   "zh": "你吃米饭还是面条儿？",
+   "py": "Nǐ chī mǐfàn háishi miàntiáor?",
+   "vi": "Bạn ăn cơm hay ăn mì?",
+   "gl": [
+    [
+     "还是",
+     "háishi",
+     "hay là",
+     2
+    ]
+   ]
+  },
+  {
+   "promptVi": "Gọi thêm một đĩa sủi cảo.",
+   "zh": "还要一盘饺子。",
+   "py": "Hái yào yì pán jiǎozi.",
+   "vi": "Thêm một đĩa sủi cảo nữa.",
+   "gl": [
+    [
+     "盘",
+     "pán",
+     "đĩa, mâm, khay",
+     6
+    ]
+   ],
+   "noteVi": "还要 = cần thêm món nữa."
+  },
+  {
+   "promptVi": "Từ chối lịch sự: thôi, cảm ơn.",
+   "zh": "不要了，谢谢。",
+   "py": "Búyào le, xièxie.",
+   "vi": "Thôi, không cần nữa, cảm ơn."
+  },
+  {
+   "promptVi": "Nhờ: cho chúng tôi hai cốc nước.",
+   "zh": "请给我们两杯水。",
+   "py": "Qǐng gěi wǒmen liǎng bēi shuǐ.",
+   "vi": "Làm ơn cho chúng tôi hai cốc nước.",
+   "noteVi": "给 + người + vật."
+  },
+  {
+   "promptVi": "Nói: ngon quá, tôi ăn thêm một miếng.",
+   "zh": "好吃！我再吃一口。",
+   "py": "Hǎochī! Wǒ zài chī yì kǒu.",
+   "vi": "Ngon quá! Tôi ăn thêm một miếng nữa.",
+   "noteVi": "再 = làm thêm lần nữa."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "请给我___。",
+   "frameVi": "Nhờ người khác đưa món mình cần.",
+   "slots": [
+    {
+     "zh": "一杯茶",
+     "py": "Qǐng gěi wǒ yì bēi chá.",
+     "vi": "Làm ơn cho tôi một cốc trà."
+    },
+    {
+     "zh": "一碗米饭",
+     "py": "Qǐng gěi wǒ yì wǎn mǐfàn.",
+     "vi": "Làm ơn cho tôi một bát cơm.",
+     "gl": [
+      [
+       "碗",
+       "wǎn",
+       "cái bát, cái chén",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "两个包子",
+     "py": "Qǐng gěi wǒ liǎng ge bāozi.",
+     "vi": "Làm ơn cho tôi hai cái bánh bao."
+    }
+   ]
+  },
+  {
+   "frameZh": "___太多了。",
+   "frameVi": "太……了 = quá.",
+   "slots": [
+    {
+     "zh": "菜",
+     "py": "Cài tài duō le.",
+     "vi": "Món ăn nhiều quá."
+    },
+    {
+     "zh": "饭",
+     "py": "Fàn tài duō le.",
+     "vi": "Cơm nhiều quá."
+    },
+    {
+     "zh": "饺子",
+     "py": "Jiǎozi tài duō le.",
+     "vi": "Sủi cảo nhiều quá."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-1-modal-yao-xiang",
+ "grammarNoteVi": "Gọi món dùng 要: 我要米饭. Muốn thêm món dùng 还要; làm thêm lần nữa dùng 再: 再吃一口. Từ chối: 不要了. Chọn một trong hai: A还是B？ 太……了 = quá.",
+ "reading": {
+  "titleVi": "Bữa trưa ở quán",
+  "lines": [
+   {
+    "zh": "中午，我和姐姐去饭店吃午饭。",
+    "py": "Zhōngwǔ, wǒ hé jiějie qù fàndiàn chī wǔfàn.",
+    "vi": "Buổi trưa, tôi và chị gái đi ăn trưa ở quán."
+   },
+   {
+    "zh": "这家饭店的菜很好吃，也不太贵。",
+    "py": "Zhè jiā fàndiàn de cài hěn hǎochī, yě bú tài guì.",
+    "vi": "Món ở quán này rất ngon, lại không đắt lắm."
+   },
+   {
+    "zh": "姐姐要了米饭和一个菜，我要了一盘饺子。",
+    "py": "Jiějie yào le mǐfàn hé yí ge cài, wǒ yào le yì pán jiǎozi.",
+    "vi": "Chị gọi cơm và một món, tôi gọi một đĩa sủi cảo.",
+    "gl": [
+     [
+      "盘",
+      "pán",
+      "đĩa, mâm, khay",
+      6
+     ]
+    ]
+   },
+   {
+    "zh": "饺子太多了，我给了姐姐一半。",
+    "py": "Jiǎozi tài duō le, wǒ gěi le jiějie yíbàn.",
+    "vi": "Sủi cảo nhiều quá, tôi chia cho chị một nửa."
+   },
+   {
+    "zh": "姐姐说：“我吃得少，你多吃一点儿。”",
+    "py": "Jiějie shuō: “Wǒ chī de shǎo, nǐ duō chī yìdiǎnr.”",
+    "vi": "Chị nói: “Chị ăn ít, em ăn nhiều vào.”",
+    "gl": [
+     [
+      "得",
+      "de",
+      "trợ từ kết cấu đứng sau động từ hoặc tín",
+      2
+     ]
+    ]
+   },
+   {
+    "zh": "吃了饭，我们还要了两杯茶。",
+    "py": "Chī le fàn, wǒmen hái yào le liǎng bēi chá.",
+    "vi": "Ăn xong, chúng tôi còn gọi thêm hai cốc trà."
+   },
+   {
+    "zh": "晚饭我们想在家吃面条儿。",
+    "py": "Wǎnfàn wǒmen xiǎng zài jiā chī miàntiáor.",
+    "vi": "Bữa tối chúng tôi định ăn mì ở nhà."
+   }
+  ]
+ }
+}

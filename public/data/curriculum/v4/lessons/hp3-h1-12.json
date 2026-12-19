@@ -1,0 +1,294 @@
+{
+ "id": "hp3-h1-12",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h1-12; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Thời tiết",
+   "vocabIds": [
+    "v-208",
+    "v-207",
+    "v-109",
+    "v-169",
+    "v-227",
+    "v-267",
+    "v-251"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Quần áo",
+   "vocabIds": [
+    "v-255",
+    "v-23",
+    "v-89",
+    "v-158",
+    "v-73",
+    "v-25",
+    "v-234"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Nhận xét",
+   "vocabIds": [
+    "v-277",
+    "v-96",
+    "v-265",
+    "v-79",
+    "v-53",
+    "v-285"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Mặc gì hôm nay?",
+   "contextVi": "Buổi sáng, Tiểu An hỏi mẹ.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "妈妈，今天天气怎么样？",
+     "py": "Māma, jīntiān tiānqì zěnmeyàng?",
+     "vi": "Mẹ ơi, hôm nay thời tiết thế nào?"
+    },
+    {
+     "sp": "妈妈",
+     "zh": "有点儿冷，还下雨。",
+     "py": "Yǒudiǎnr lěng, hái xià yǔ.",
+     "vi": "Hơi lạnh, còn mưa nữa."
+    },
+    {
+     "sp": "小安",
+     "zh": "那我穿哪件衣服？",
+     "py": "Nà wǒ chuān nǎ jiàn yīfu?",
+     "vi": "Thế con mặc áo nào ạ?"
+    },
+    {
+     "sp": "妈妈",
+     "zh": "穿这件吧，这件很暖和。",
+     "py": "Chuān zhè jiàn ba, zhè jiàn hěn nuǎnhuo.",
+     "vi": "Mặc chiếc này đi, chiếc này ấm lắm.",
+     "gl": [
+      [
+       "暖和",
+       "nuǎnhuo",
+       "ấm, ấm áp",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "这件有点儿小。",
+     "py": "Zhè jiàn yǒudiǎnr xiǎo.",
+     "vi": "Chiếc này hơi chật."
+    },
+    {
+     "sp": "妈妈",
+     "zh": "那穿我的吧，我的大一点儿。",
+     "py": "Nà chuān wǒ de ba, wǒ de dà yìdiǎnr.",
+     "vi": "Thế mặc của mẹ đi, của mẹ rộng hơn một chút."
+    }
+   ]
+  },
+  {
+   "titleVi": "Ở cửa hàng quần áo",
+   "contextVi": "Tiểu Lâm thử một chiếc áo.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "你觉得这件衣服怎么样？",
+     "py": "Nǐ juéde zhè jiàn yīfu zěnmeyàng?",
+     "vi": "Bạn thấy chiếc áo này thế nào?"
+    },
+    {
+     "sp": "小安",
+     "zh": "非常漂亮！你穿很好看。",
+     "py": "Fēicháng piàoliang! Nǐ chuān hěn hǎokàn.",
+     "vi": "Đẹp lắm! Bạn mặc rất hợp."
+    },
+    {
+     "sp": "小林",
+     "zh": "是吗？我觉得有点儿大。",
+     "py": "Shì ma? Wǒ juéde yǒudiǎnr dà.",
+     "vi": "Thế à? Mình thấy hơi rộng."
+    },
+    {
+     "sp": "小安",
+     "zh": "不大，真的很好看。",
+     "py": "Bú dà, zhēn de hěn hǎokàn.",
+     "vi": "Không rộng đâu, thật sự rất đẹp."
+    },
+    {
+     "sp": "小林",
+     "zh": "好，那我买这件。",
+     "py": "Hǎo, nà wǒ mǎi zhè jiàn.",
+     "vi": "Được, thế mình mua chiếc này."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi: hôm nay thời tiết thế nào?",
+   "zh": "今天天气怎么样？",
+   "py": "Jīntiān tiānqì zěnmeyàng?",
+   "vi": "Hôm nay thời tiết thế nào?"
+  },
+  {
+   "promptVi": "Nói: hơi lạnh.",
+   "zh": "有点儿冷。",
+   "py": "Yǒudiǎnr lěng.",
+   "vi": "Hơi lạnh.",
+   "noteVi": "有点儿 + tính từ, thường là điều mình không thích."
+  },
+  {
+   "promptVi": "Khen: chiếc áo này đẹp thật!",
+   "zh": "这件衣服真漂亮！",
+   "py": "Zhè jiàn yīfu zhēn piàoliang!",
+   "vi": "Chiếc áo này đẹp thật!",
+   "noteVi": "Khen thì dùng 真, 很, 非常; không dùng 有点儿."
+  },
+  {
+   "promptVi": "Hỏi ý kiến: bạn thấy chiếc này thế nào?",
+   "zh": "你觉得这件怎么样？",
+   "py": "Nǐ juéde zhè jiàn zěnmeyàng?",
+   "vi": "Bạn thấy chiếc này thế nào?"
+  },
+  {
+   "promptVi": "Nói: trời mưa rồi.",
+   "zh": "下雨了。",
+   "py": "Xià yǔ le.",
+   "vi": "Trời mưa rồi.",
+   "noteVi": "了 báo thay đổi: trời vừa bắt đầu mưa."
+  },
+  {
+   "promptVi": "Nói: chiếc này hơi rộng.",
+   "zh": "这件有点儿大。",
+   "py": "Zhè jiàn yǒudiǎnr dà.",
+   "vi": "Chiếc này hơi rộng."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "今天有点儿___。",
+   "frameVi": "Hơi + tính từ.",
+   "slots": [
+    {
+     "zh": "冷",
+     "py": "Jīntiān yǒudiǎnr lěng.",
+     "vi": "Hôm nay hơi lạnh."
+    },
+    {
+     "zh": "热",
+     "py": "Jīntiān yǒudiǎnr rè.",
+     "vi": "Hôm nay hơi nóng."
+    },
+    {
+     "zh": "忙",
+     "py": "Jīntiān yǒudiǎnr máng.",
+     "vi": "Hôm nay hơi bận."
+    }
+   ]
+  },
+  {
+   "frameZh": "这件衣服真___！",
+   "frameVi": "Khen bằng 真.",
+   "slots": [
+    {
+     "zh": "漂亮",
+     "py": "Zhè jiàn yīfu zhēn piàoliang!",
+     "vi": "Chiếc áo này đẹp thật!"
+    },
+    {
+     "zh": "好看",
+     "py": "Zhè jiàn yīfu zhēn hǎokàn!",
+     "vi": "Chiếc áo này trông đẹp thật!"
+    },
+    {
+     "zh": "便宜",
+     "py": "Zhè jiàn yīfu zhēn piányi!",
+     "vi": "Chiếc áo này rẻ thật!"
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-1-youdianr",
+ "grammarNoteVi": "有点儿 + tính từ: hơi, thường là điều mình không thích (有点儿冷, 有点儿大). Khen thì dùng 很, 非常, 真: 真漂亮. 很 trước tính từ nhiều khi chỉ để câu tròn, nghĩa nhẹ hơn “rất”.",
+ "reading": {
+  "titleVi": "Hai thành phố, hai kiểu thời tiết",
+  "lines": [
+   {
+    "zh": "北京的冬天非常冷，有时候下雪。",
+    "py": "Běijīng de dōngtiān fēicháng lěng, yǒu shíhou xià xuě.",
+    "vi": "Mùa đông ở Bắc Kinh rất lạnh, có khi có tuyết.",
+    "gl": [
+     [
+      "冬天",
+      "dōngtiān",
+      "mùa đông",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "河内的冬天不太冷，常常下小雨。",
+    "py": "Hénèi de dōngtiān bú tài lěng, chángcháng xià xiǎo yǔ.",
+    "vi": "Mùa đông ở Hà Nội không lạnh lắm, hay có mưa phùn.",
+    "gl": [
+     [
+      "冬天",
+      "dōngtiān",
+      "mùa đông",
+      3
+     ],
+     [
+      "常常",
+      "chángcháng",
+      "thường xuyên, hay",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "夏天，北京很热，河内也很热。",
+    "py": "Xiàtiān, Běijīng hěn rè, Hénèi yě hěn rè.",
+    "vi": "Mùa hè, Bắc Kinh nóng, Hà Nội cũng nóng.",
+    "gl": [
+     [
+      "夏天",
+      "xiàtiān",
+      "mùa hè",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "这几天天气不好，天天下雨。",
+    "py": "Zhè jǐ tiān tiānqì bù hǎo, tiān tiān xià yǔ.",
+    "vi": "Mấy hôm nay thời tiết không tốt, ngày nào cũng mưa."
+   },
+   {
+    "zh": "今天下雨了，有点儿冷。",
+    "py": "Jīntiān xià yǔ le, yǒudiǎnr lěng.",
+    "vi": "Hôm nay trời mưa, hơi lạnh."
+   },
+   {
+    "zh": "小安穿了一件新衣服，大家都说：“真漂亮！”",
+    "py": "Xiǎo Ān chuān le yí jiàn xīn yīfu, dàjiā dōu shuō: “Zhēn piàoliang!”",
+    "vi": "An mặc một chiếc áo mới, mọi người đều nói: “Đẹp thật!”"
+   },
+   {
+    "zh": "她觉得很高兴。",
+    "py": "Tā juéde hěn gāoxìng.",
+    "vi": "Cô thấy rất vui."
+   }
+  ]
+ }
+}

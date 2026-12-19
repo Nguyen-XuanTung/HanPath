@@ -1,0 +1,357 @@
+{
+ "id": "hp3-h1-11",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h1-11; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Xe cộ",
+   "vocabIds": [
+    "v-20",
+    "v-22",
+    "v-83",
+    "v-54",
+    "v-298",
+    "v-98",
+    "v-97"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Trường các cấp",
+   "vocabIds": [
+    "v-250",
+    "v-27",
+    "v-292",
+    "v-237",
+    "v-238",
+    "v-293",
+    "v-191"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Ở đâu, biết, có thể",
+   "vocabIds": [
+    "v-175",
+    "v-226",
+    "v-271",
+    "v-145",
+    "v-82"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Đến trường bằng gì?",
+   "contextVi": "Hai bạn gặp nhau ở cổng trường.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "你怎么去学校？",
+     "py": "Nǐ zěnme qù xuéxiào?",
+     "vi": "Bạn đến trường bằng gì?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我坐车去。你呢？",
+     "py": "Wǒ zuò chē qù. Nǐ ne?",
+     "vi": "Mình đi xe buýt. Còn bạn?"
+    },
+    {
+     "sp": "小林",
+     "zh": "我爸爸开车送我去。",
+     "py": "Wǒ bàba kāichē sòng wǒ qù.",
+     "vi": "Bố mình lái xe đưa mình đi.",
+     "gl": [
+      [
+       "送",
+       "sòng",
+       "tặng",
+       2
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "你会开车吗？",
+     "py": "Nǐ huì kāichē ma?",
+     "vi": "Bạn biết lái xe không?"
+    },
+    {
+     "sp": "小林",
+     "zh": "会，可是我没有车。",
+     "py": "Huì, kěshì wǒ méiyǒu chē.",
+     "vi": "Biết, nhưng mình không có xe.",
+     "gl": [
+      [
+       "可是",
+       "kěshì",
+       "nhưng",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "我也想学开车。",
+     "py": "Wǒ yě xiǎng xué kāichē.",
+     "vi": "Mình cũng muốn học lái xe."
+    }
+   ]
+  },
+  {
+   "titleVi": "Cuối tuần về quê",
+   "contextVi": "Tiểu Lâm sắp về nhà ở Thượng Hải.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "这个星期六你回家吗？",
+     "py": "Zhège xīngqī liù nǐ huí jiā ma?",
+     "vi": "Thứ bảy này bạn về nhà không?"
+    },
+    {
+     "sp": "小林",
+     "zh": "回。我家在上海，我坐火车回去。",
+     "py": "Huí. Wǒ jiā zài Shànghǎi, wǒ zuò huǒchē huíqu.",
+     "vi": "Có. Nhà mình ở Thượng Hải, mình đi tàu hỏa về.",
+     "gl": [
+      [
+       "回去",
+       "huíqu",
+       "trở về, quay về",
+       2
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "坐火车要几个小时？",
+     "py": "Zuò huǒchē yào jǐ ge xiǎoshí?",
+     "vi": "Đi tàu hỏa mất mấy tiếng?"
+    },
+    {
+     "sp": "小林",
+     "zh": "五个小时。坐飞机一个小时，可是太贵了。",
+     "py": "Wǔ ge xiǎoshí. Zuò fēijī yí ge xiǎoshí, kěshì tài guì le.",
+     "vi": "Năm tiếng. Đi máy bay một tiếng, nhưng đắt quá.",
+     "gl": [
+      [
+       "可是",
+       "kěshì",
+       "nhưng",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "下了火车，你怎么回家？",
+     "py": "Xià le huǒchē, nǐ zěnme huí jiā?",
+     "vi": "Xuống tàu rồi bạn về nhà bằng gì?"
+    },
+    {
+     "sp": "小林",
+     "zh": "我坐出租车。",
+     "py": "Wǒ zuò chūzūchē.",
+     "vi": "Mình đi taxi."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi: bạn đến trường bằng gì?",
+   "zh": "你怎么去学校？",
+   "py": "Nǐ zěnme qù xuéxiào?",
+   "vi": "Bạn đến trường bằng gì?",
+   "noteVi": "怎么 + động từ: hỏi cách làm."
+  },
+  {
+   "promptVi": "Nói: tôi đi taxi đến đó.",
+   "zh": "我坐出租车去。",
+   "py": "Wǒ zuò chūzūchē qù.",
+   "vi": "Tôi đi taxi đến đó.",
+   "noteVi": "坐 + phương tiện + 去."
+  },
+  {
+   "promptVi": "Hỏi: bạn biết lái xe không?",
+   "zh": "你会开车吗？",
+   "py": "Nǐ huì kāichē ma?",
+   "vi": "Bạn biết lái xe không?",
+   "noteVi": "会 = biết làm nhờ đã học."
+  },
+  {
+   "promptVi": "Nói: hôm nay tôi không đi được.",
+   "zh": "今天我不能去。",
+   "py": "Jīntiān wǒ bù néng qù.",
+   "vi": "Hôm nay tôi không đi được.",
+   "noteVi": "能 = đủ điều kiện; có việc bận thì nói 不能."
+  },
+  {
+   "promptVi": "Nói: tôi đi tàu hỏa về nhà.",
+   "zh": "我坐火车回家。",
+   "py": "Wǒ zuò huǒchē huí jiā.",
+   "vi": "Tôi đi tàu hỏa về nhà."
+  },
+  {
+   "promptVi": "Nói: em gái tôi là học sinh tiểu học.",
+   "zh": "我妹妹是小学生。",
+   "py": "Wǒ mèimei shì xiǎoxuéshēng.",
+   "vi": "Em gái tôi là học sinh tiểu học."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我坐___去北京。",
+   "frameVi": "Phương tiện đứng giữa 坐 và 去.",
+   "slots": [
+    {
+     "zh": "火车",
+     "py": "Wǒ zuò huǒchē qù Běijīng.",
+     "vi": "Tôi đi tàu hỏa đến Bắc Kinh."
+    },
+    {
+     "zh": "飞机",
+     "py": "Wǒ zuò fēijī qù Běijīng.",
+     "vi": "Tôi đi máy bay đến Bắc Kinh."
+    },
+    {
+     "zh": "出租车",
+     "py": "Wǒ zuò chūzūchē qù Běijīng.",
+     "vi": "Tôi đi taxi đến Bắc Kinh."
+    }
+   ]
+  },
+  {
+   "frameZh": "你会___吗？",
+   "frameVi": "Hỏi một kỹ năng.",
+   "slots": [
+    {
+     "zh": "开车",
+     "py": "Nǐ huì kāichē ma?",
+     "vi": "Bạn biết lái xe không?"
+    },
+    {
+     "zh": "说汉语",
+     "py": "Nǐ huì shuō Hànyǔ ma?",
+     "vi": "Bạn biết nói tiếng Trung không?"
+    },
+    {
+     "zh": "写汉字",
+     "py": "Nǐ huì xiě Hànzì ma?",
+     "vi": "Bạn biết viết chữ Hán không?"
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-1-serial-verb",
+ "grammarNoteVi": "Đi bằng gì: 坐 + phương tiện + 去 + nơi đến (我坐火车去北京). Tự lái: 开车去. 会 = biết làm nhờ đã học (会开车); 能 = đủ điều kiện để làm (今天不能去).",
+ "reading": {
+  "titleVi": "Cả nhà đi học, đi làm",
+  "lines": [
+   {
+    "zh": "我妹妹是小学生，她的小学在我家前边。",
+    "py": "Wǒ mèimei shì xiǎoxuéshēng, tā de xiǎoxué zài wǒ jiā qiánbian.",
+    "vi": "Em gái tôi là học sinh tiểu học, trường tiểu học của em ở trước nhà tôi."
+   },
+   {
+    "zh": "我弟弟是中学生，他每天坐车去中学。",
+    "py": "Wǒ dìdi shì zhōngxuéshēng, tā měi tiān zuò chē qù zhōngxué.",
+    "vi": "Em trai tôi là học sinh trung học, ngày nào em cũng đi xe đến trường.",
+    "gl": [
+     [
+      "每",
+      "měi",
+      "mỗi, mọi, từng",
+      2
+     ]
+    ]
+   },
+   {
+    "zh": "我在大学学习，我的大学在北京。",
+    "py": "Wǒ zài dàxué xuéxí, wǒ de dàxué zài Běijīng.",
+    "vi": "Tôi học đại học, trường đại học của tôi ở Bắc Kinh."
+   },
+   {
+    "zh": "我会开车，可是在北京我不开车。",
+    "py": "Wǒ huì kāichē, kěshì zài Běijīng wǒ bù kāichē.",
+    "vi": "Tôi biết lái xe, nhưng ở Bắc Kinh tôi không lái.",
+    "gl": [
+     [
+      "可是",
+      "kěshì",
+      "nhưng",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "上车以后，我能在车上看一会儿书。",
+    "py": "Shàng chē yǐhòu, wǒ néng zài chē shàng kàn yíhuìr shū.",
+    "vi": "Lên xe rồi, tôi có thể đọc sách một lúc trên xe.",
+    "gl": [
+     [
+      "以后",
+      "yǐhòu",
+      "sau này",
+      3
+     ],
+     [
+      "一会儿",
+      "yíhuìr",
+      "một lúc, một lát",
+      2
+     ]
+    ]
+   },
+   {
+    "zh": "下车以后，走五分钟就到学校了。",
+    "py": "Xià chē yǐhòu, zǒu wǔ fēnzhōng jiù dào xuéxiào le.",
+    "vi": "Xuống xe, đi bộ năm phút là đến trường.",
+    "gl": [
+     [
+      "以后",
+      "yǐhòu",
+      "sau này",
+      3
+     ],
+     [
+      "走",
+      "zǒu",
+      "đi, bước đi",
+      2
+     ],
+     [
+      "就",
+      "jiù",
+      "thì, liền",
+      2
+     ]
+    ]
+   },
+   {
+    "zh": "学校里有一家书店，我常常在那儿看书。",
+    "py": "Xuéxiào lǐ yǒu yì jiā shūdiàn, wǒ chángcháng zài nàr kàn shū.",
+    "vi": "Trong trường có một hiệu sách, tôi hay đọc sách ở đó.",
+    "gl": [
+     [
+      "常常",
+      "chángcháng",
+      "thường xuyên, hay",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "我哥哥在上海工作，他有时候坐飞机回家。",
+    "py": "Wǒ gēge zài Shànghǎi gōngzuò, tā yǒu shíhou zuò fēijī huí jiā.",
+    "vi": "Anh trai tôi làm việc ở Thượng Hải, thỉnh thoảng anh ấy đi máy bay về nhà."
+   }
+  ]
+ }
+}

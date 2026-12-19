@@ -1,0 +1,327 @@
+{
+ "id": "hp3-h1-05",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h1-05; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Hôm qua, hôm nay, ngày mai",
+   "vocabIds": [
+    "v-297",
+    "v-94",
+    "v-129",
+    "v-168",
+    "v-93",
+    "v-128",
+    "v-149"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Ngày tháng và thứ",
+   "vocabIds": [
+    "v-269",
+    "v-76",
+    "v-172",
+    "v-243",
+    "v-244",
+    "v-245",
+    "v-85"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Giờ giấc",
+   "vocabIds": [
+    "v-33",
+    "v-7",
+    "v-55",
+    "v-56",
+    "v-236",
+    "v-186",
+    "v-178",
+    "v-230"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Hẹn đi thư viện",
+   "contextVi": "Tiểu An muốn hẹn Tiểu Lâm cùng học.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "小林，明天你有时间吗？",
+     "py": "Xiǎo Lín, míngtiān nǐ yǒu shíjiān ma?",
+     "vi": "Lâm ơi, mai bạn có rảnh không?"
+    },
+    {
+     "sp": "小林",
+     "zh": "明天上午没有，下午有。",
+     "py": "Míngtiān shàngwǔ méiyǒu, xiàwǔ yǒu.",
+     "vi": "Sáng mai thì không, chiều thì có."
+    },
+    {
+     "sp": "小安",
+     "zh": "下午几点？",
+     "py": "Xiàwǔ jǐ diǎn?",
+     "vi": "Chiều mấy giờ?"
+    },
+    {
+     "sp": "小林",
+     "zh": "两点半，可以吗？",
+     "py": "Liǎng diǎn bàn, kěyǐ ma?",
+     "vi": "Hai rưỡi, được không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "可以。我们在图书馆见。",
+     "py": "Kěyǐ. Wǒmen zài túshūguǎn jiàn.",
+     "vi": "Được. Mình gặp nhau ở thư viện nhé.",
+     "gl": [
+      [
+       "图书馆",
+       "túshūguǎn",
+       "thư viện",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "好，明天见！",
+     "py": "Hǎo, míngtiān jiàn!",
+     "vi": "Ừ, mai gặp nhé!"
+    }
+   ]
+  },
+  {
+   "titleVi": "Hôm nay thứ mấy?",
+   "contextVi": "Hai bạn nói chuyện ở cửa lớp.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "今天星期几？",
+     "py": "Jīntiān xīngqī jǐ?",
+     "vi": "Hôm nay thứ mấy?"
+    },
+    {
+     "sp": "小林",
+     "zh": "今天星期五。",
+     "py": "Jīntiān xīngqī wǔ.",
+     "vi": "Hôm nay thứ sáu."
+    },
+    {
+     "sp": "小安",
+     "zh": "今天几号？",
+     "py": "Jīntiān jǐ hào?",
+     "vi": "Hôm nay ngày mấy?"
+    },
+    {
+     "sp": "小林",
+     "zh": "今天十月十八号。明天是我的生日！",
+     "py": "Jīntiān shí yuè shíbā hào. Míngtiān shì wǒ de shēngrì!",
+     "vi": "Hôm nay ngày mười tám tháng mười. Mai là sinh nhật mình!",
+     "gl": [
+      [
+       "生日",
+       "shēngrì",
+       "sinh nhật, ngày sinh",
+       2
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "是吗？你今年多大？",
+     "py": "Shì ma? Nǐ jīnnián duō dà?",
+     "vi": "Thế à? Năm nay bạn bao nhiêu tuổi?"
+    },
+    {
+     "sp": "小林",
+     "zh": "我今年十九岁，明年二十岁。",
+     "py": "Wǒ jīnnián shíjiǔ suì, míngnián èrshí suì.",
+     "vi": "Năm nay mình mười chín tuổi, sang năm hai mươi."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi: hôm nay thứ mấy?",
+   "zh": "今天星期几？",
+   "py": "Jīntiān xīngqī jǐ?",
+   "vi": "Hôm nay thứ mấy?"
+  },
+  {
+   "promptVi": "Hỏi bạn mai có rảnh không.",
+   "zh": "明天你有时间吗？",
+   "py": "Míngtiān nǐ yǒu shíjiān ma?",
+   "vi": "Ngày mai bạn có thời gian không?"
+  },
+  {
+   "promptVi": "Nói: hai giờ rưỡi chiều gặp nhau.",
+   "zh": "下午两点半见。",
+   "py": "Xiàwǔ liǎng diǎn bàn jiàn.",
+   "vi": "Hai giờ rưỡi chiều gặp nhau.",
+   "noteVi": "Giờ đứng trước động từ 见; 2 giờ là 两点."
+  },
+  {
+   "promptVi": "Hỏi: hôm nay ngày mấy?",
+   "zh": "今天几号？",
+   "py": "Jīntiān jǐ hào?",
+   "vi": "Hôm nay ngày mấy?",
+   "noteVi": "Nói ngày thường dùng 号; 日 thiên về văn viết."
+  },
+  {
+   "promptVi": "Nói: một tiết học bốn mươi lăm phút.",
+   "zh": "一节课四十五分钟。",
+   "py": "Yì jié kè sìshíwǔ fēnzhōng.",
+   "vi": "Một tiết học bốn mươi lăm phút.",
+   "gl": [
+    [
+     "节",
+     "jié",
+     "tiết",
+     3
+    ]
+   ]
+  },
+  {
+   "promptVi": "Nói: tôi học hai tiếng đồng hồ.",
+   "zh": "我学了两个小时。",
+   "py": "Wǒ xué le liǎng ge xiǎoshí.",
+   "vi": "Tôi đã học hai tiếng.",
+   "noteVi": "小时 là khoảng thời gian; 点 là thời điểm trên đồng hồ."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我们___见。",
+   "frameVi": "Đặt thời gian trước 见.",
+   "slots": [
+    {
+     "zh": "明天上午",
+     "py": "Wǒmen míngtiān shàngwǔ jiàn.",
+     "vi": "Sáng mai chúng ta gặp nhau."
+    },
+    {
+     "zh": "星期六下午",
+     "py": "Wǒmen xīngqī liù xiàwǔ jiàn.",
+     "vi": "Chiều thứ bảy chúng ta gặp nhau."
+    },
+    {
+     "zh": "晚上七点",
+     "py": "Wǒmen wǎnshang qī diǎn jiàn.",
+     "vi": "Bảy giờ tối chúng ta gặp nhau."
+    }
+   ]
+  },
+  {
+   "frameZh": "今天是___。",
+   "frameVi": "Nói ngày, từ lớn đến nhỏ.",
+   "slots": [
+    {
+     "zh": "星期三",
+     "py": "Jīntiān shì xīngqī sān.",
+     "vi": "Hôm nay là thứ tư."
+    },
+    {
+     "zh": "五月一号",
+     "py": "Jīntiān shì wǔ yuè yī hào.",
+     "vi": "Hôm nay là ngày mùng một tháng năm."
+    },
+    {
+     "zh": "我的生日",
+     "py": "Jīntiān shì wǒ de shēngrì.",
+     "vi": "Hôm nay là sinh nhật tôi.",
+     "gl": [
+      [
+       "生日",
+       "shēngrì",
+       "sinh nhật, ngày sinh",
+       2
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-1-duoshao-ji",
+ "grammarNoteVi": "Thời gian xếp từ lớn đến nhỏ: 年 → 月 → 号 → 星期 → 上午/下午 → 点. Hỏi giờ dùng 几点, hỏi thứ dùng 星期几, hỏi ngày dùng 几号. 2 giờ nói 两点, không nói 二点.",
+ "reading": {
+  "titleVi": "Một ngày của tôi",
+  "lines": [
+   {
+    "zh": "昨天是星期日，我在家休息。",
+    "py": "Zuótiān shì xīngqīrì, wǒ zài jiā xiūxi.",
+    "vi": "Hôm qua là chủ nhật, tôi nghỉ ở nhà."
+   },
+   {
+    "zh": "今天是星期一，九月三号。",
+    "py": "Jīntiān shì xīngqī yī, jiǔ yuè sān hào.",
+    "vi": "Hôm nay là thứ hai, ngày ba tháng chín."
+   },
+   {
+    "zh": "上午八点，我去学校上课。",
+    "py": "Shàngwǔ bā diǎn, wǒ qù xuéxiào shàngkè.",
+    "vi": "Tám giờ sáng, tôi đến trường học."
+   },
+   {
+    "zh": "一节课四十五分钟。",
+    "py": "Yì jié kè sìshíwǔ fēnzhōng.",
+    "vi": "Một tiết học bốn mươi lăm phút.",
+    "gl": [
+     [
+      "节",
+      "jié",
+      "tiết",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "中午十二点，我和朋友吃饭。",
+    "py": "Zhōngwǔ shí'èr diǎn, wǒ hé péngyou chī fàn.",
+    "vi": "Mười hai giờ trưa, tôi ăn cơm với bạn."
+   },
+   {
+    "zh": "下午我在图书馆看两个小时书。",
+    "py": "Xiàwǔ wǒ zài túshūguǎn kàn liǎng ge xiǎoshí shū.",
+    "vi": "Buổi chiều tôi đọc sách ở thư viện hai tiếng.",
+    "gl": [
+     [
+      "图书馆",
+      "túshūguǎn",
+      "thư viện",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "晚上我在家写汉字。",
+    "py": "Wǎnshang wǒ zài jiā xiě Hànzì.",
+    "vi": "Buổi tối tôi ở nhà viết chữ Hán."
+   },
+   {
+    "zh": "明天是星期二，我也有汉语课。",
+    "py": "Míngtiān shì xīngqī èr, wǒ yě yǒu Hànyǔ kè.",
+    "vi": "Ngày mai là thứ ba, tôi cũng có tiết tiếng Trung."
+   },
+   {
+    "zh": "去年我不会说汉语，今年我会说一点儿了。",
+    "py": "Qùnián wǒ bú huì shuō Hànyǔ, jīnnián wǒ huì shuō yìdiǎnr le.",
+    "vi": "Năm ngoái tôi chưa biết nói tiếng Trung, năm nay tôi đã nói được một chút rồi."
+   },
+   {
+    "zh": "这个星期天，我想和朋友去看电影。",
+    "py": "Zhège xīngqītiān, wǒ xiǎng hé péngyou qù kàn diànyǐng.",
+    "vi": "Chủ nhật tuần này, tôi muốn đi xem phim với bạn."
+   }
+  ]
+ }
+}

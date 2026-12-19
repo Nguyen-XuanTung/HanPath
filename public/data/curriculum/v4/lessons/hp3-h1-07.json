@@ -1,0 +1,305 @@
+{
+ "id": "hp3-h1-07",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h1-07; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Món ăn sáng",
+   "vocabIds": [
+    "v-8",
+    "v-84",
+    "v-126",
+    "v-159",
+    "v-193",
+    "v-21",
+    "v-72"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Đồ uống",
+   "vocabIds": [
+    "v-151",
+    "v-17",
+    "v-192",
+    "v-77",
+    "v-9"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Thích, bao nhiêu",
+   "vocabIds": [
+    "v-225",
+    "v-111",
+    "v-60",
+    "v-261",
+    "v-262",
+    "v-239"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Bữa sáng ở nhà",
+   "contextVi": "Mẹ hỏi Tiểu An muốn ăn gì.",
+   "lines": [
+    {
+     "sp": "妈妈",
+     "zh": "小安，早饭想吃什么？",
+     "py": "Xiǎo Ān, zǎofàn xiǎng chī shénme?",
+     "vi": "An ơi, bữa sáng con muốn ăn gì?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我想吃包子。有包子吗？",
+     "py": "Wǒ xiǎng chī bāozi. Yǒu bāozi ma?",
+     "vi": "Con muốn ăn bánh bao. Có bánh bao không mẹ?"
+    },
+    {
+     "sp": "妈妈",
+     "zh": "有。你要几个？",
+     "py": "Yǒu. Nǐ yào jǐ ge?",
+     "vi": "Có. Con lấy mấy cái?"
+    },
+    {
+     "sp": "小安",
+     "zh": "两个。",
+     "py": "Liǎng ge.",
+     "vi": "Hai cái ạ."
+    },
+    {
+     "sp": "妈妈",
+     "zh": "再吃一个鸡蛋吧。",
+     "py": "Zài chī yí ge jīdàn ba.",
+     "vi": "Ăn thêm một quả trứng nhé."
+    },
+    {
+     "sp": "小安",
+     "zh": "好。妈妈，我还想喝一杯牛奶。",
+     "py": "Hǎo. Māma, wǒ hái xiǎng hē yì bēi niúnǎi.",
+     "vi": "Vâng. Mẹ ơi, con còn muốn uống một cốc sữa."
+    },
+    {
+     "sp": "妈妈",
+     "zh": "牛奶在桌子上。",
+     "py": "Niúnǎi zài zhuōzi shàng.",
+     "vi": "Sữa ở trên bàn."
+    }
+   ]
+  },
+  {
+   "titleVi": "Trà hay nước?",
+   "contextVi": "Ở căng tin, Tiểu Lâm mời Tiểu An.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "你喝茶还是喝水？",
+     "py": "Nǐ hē chá háishi hē shuǐ?",
+     "vi": "Bạn uống trà hay uống nước?",
+     "gl": [
+      [
+       "还是",
+       "háishi",
+       "hay là",
+       2
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "我喝水。我不太喜欢喝茶。",
+     "py": "Wǒ hē shuǐ. Wǒ bú tài xǐhuan hē chá.",
+     "vi": "Mình uống nước. Mình không thích uống trà lắm."
+    },
+    {
+     "sp": "小林",
+     "zh": "这个面包很好吃，你吃一点儿吧。",
+     "py": "Zhège miànbāo hěn hǎochī, nǐ chī yìdiǎnr ba.",
+     "vi": "Bánh mì này ngon lắm, bạn ăn một chút đi."
+    },
+    {
+     "sp": "小安",
+     "zh": "谢谢。你喜欢吃水果吗？",
+     "py": "Xièxie. Nǐ xǐhuan chī shuǐguǒ ma?",
+     "vi": "Cảm ơn. Bạn thích ăn trái cây không?"
+    },
+    {
+     "sp": "小林",
+     "zh": "喜欢，我每天都吃一些水果。",
+     "py": "Xǐhuan, wǒ měi tiān dōu chī yìxiē shuǐguǒ.",
+     "vi": "Thích, ngày nào mình cũng ăn chút trái cây.",
+     "gl": [
+      [
+       "每",
+       "měi",
+       "mỗi, mọi, từng",
+       2
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "我买了一些苹果，给你两个。",
+     "py": "Wǒ mǎi le yìxiē píngguǒ, gěi nǐ liǎng ge.",
+     "vi": "Mình mua mấy quả táo, cho bạn hai quả."
+    },
+    {
+     "sp": "小林",
+     "zh": "太好了，谢谢！",
+     "py": "Tài hǎo le, xièxie!",
+     "vi": "Tuyệt quá, cảm ơn nhé!"
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi: bữa sáng bạn muốn ăn gì?",
+   "zh": "早饭你想吃什么？",
+   "py": "Zǎofàn nǐ xiǎng chī shénme?",
+   "vi": "Bữa sáng bạn muốn ăn gì?"
+  },
+  {
+   "promptVi": "Nói: tôi lấy hai cái bánh bao.",
+   "zh": "我要两个包子。",
+   "py": "Wǒ yào liǎng ge bāozi.",
+   "vi": "Tôi lấy hai cái bánh bao.",
+   "noteVi": "Trước lượng từ dùng 两, không dùng 二."
+  },
+  {
+   "promptVi": "Hỏi: bạn uống trà hay uống nước?",
+   "zh": "你喝茶还是喝水？",
+   "py": "Nǐ hē chá háishi hē shuǐ?",
+   "vi": "Bạn uống trà hay uống nước?",
+   "gl": [
+    [
+     "还是",
+     "háishi",
+     "hay là",
+     2
+    ]
+   ],
+   "noteVi": "还是 dùng trong câu hỏi chọn một trong hai."
+  },
+  {
+   "promptVi": "Mời bạn ăn một chút.",
+   "zh": "你吃一点儿吧。",
+   "py": "Nǐ chī yìdiǎnr ba.",
+   "vi": "Bạn ăn một chút đi.",
+   "noteVi": "一点儿 đứng sau động từ."
+  },
+  {
+   "promptVi": "Nói: tôi không thích uống sữa lắm.",
+   "zh": "我不太喜欢喝牛奶。",
+   "py": "Wǒ bú tài xǐhuan hē niúnǎi.",
+   "vi": "Tôi không thích uống sữa lắm.",
+   "noteVi": "不太 = không ... lắm, nhẹ hơn 不."
+  },
+  {
+   "promptVi": "Khen: bánh mì này rất ngon.",
+   "zh": "这个面包很好吃。",
+   "py": "Zhège miànbāo hěn hǎochī.",
+   "vi": "Bánh mì này rất ngon."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我要两___。",
+   "frameVi": "Hai món: 两 + lượng từ + danh từ.",
+   "slots": [
+    {
+     "zh": "个包子",
+     "py": "Wǒ yào liǎng ge bāozi.",
+     "vi": "Tôi lấy hai cái bánh bao."
+    },
+    {
+     "zh": "杯牛奶",
+     "py": "Wǒ yào liǎng bēi niúnǎi.",
+     "vi": "Tôi lấy hai cốc sữa."
+    },
+    {
+     "zh": "个苹果",
+     "py": "Wǒ yào liǎng ge píngguǒ.",
+     "vi": "Tôi lấy hai quả táo."
+    }
+   ]
+  },
+  {
+   "frameZh": "我喜欢___。",
+   "frameVi": "Nói điều mình thích.",
+   "slots": [
+    {
+     "zh": "吃水果",
+     "py": "Wǒ xǐhuan chī shuǐguǒ.",
+     "vi": "Tôi thích ăn trái cây."
+    },
+    {
+     "zh": "喝茶",
+     "py": "Wǒ xǐhuan hē chá.",
+     "vi": "Tôi thích uống trà."
+    },
+    {
+     "zh": "吃面包",
+     "py": "Wǒ xǐhuan chī miànbāo.",
+     "vi": "Tôi thích ăn bánh mì."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-1-er-liang",
+ "grammarNoteVi": "Trước lượng từ, “hai” nói là 两: 两个包子, 两杯茶. Khi đếm số, đọc số điện thoại hay số thứ tự thì dùng 二: 二, 十二, 第二. 一点儿 đứng sau động từ (吃一点儿), 一些 đứng trước danh từ (一些水果).",
+ "reading": {
+  "titleVi": "Bữa sáng của Tiểu An",
+  "lines": [
+   {
+    "zh": "小安早上喜欢吃包子。",
+    "py": "Xiǎo Ān zǎoshang xǐhuan chī bāozi.",
+    "vi": "Buổi sáng An thích ăn bánh bao."
+   },
+   {
+    "zh": "今天桌子上有两个包子、一个鸡蛋和一杯牛奶。",
+    "py": "Jīntiān zhuōzi shàng yǒu liǎng ge bāozi, yí ge jīdàn hé yì bēi niúnǎi.",
+    "vi": "Hôm nay trên bàn có hai cái bánh bao, một quả trứng và một cốc sữa."
+   },
+   {
+    "zh": "她吃了两个包子，没吃鸡蛋。",
+    "py": "Tā chī le liǎng ge bāozi, méi chī jīdàn.",
+    "vi": "Cô ăn hai cái bánh bao, không ăn trứng."
+   },
+   {
+    "zh": "妈妈说：“鸡蛋也很好吃，你吃一点儿吧。”",
+    "py": "Māma shuō: “Jīdàn yě hěn hǎochī, nǐ chī yìdiǎnr ba.”",
+    "vi": "Mẹ nói: “Trứng cũng ngon lắm, con ăn một chút đi.”"
+   },
+   {
+    "zh": "小安喝了牛奶，也吃了半个鸡蛋。",
+    "py": "Xiǎo Ān hē le niúnǎi, yě chī le bàn ge jīdàn.",
+    "vi": "An uống sữa, cũng ăn nửa quả trứng."
+   },
+   {
+    "zh": "她的杯子里还有一些水。",
+    "py": "Tā de bēizi lǐ hái yǒu yìxiē shuǐ.",
+    "vi": "Trong cốc của cô vẫn còn ít nước."
+   },
+   {
+    "zh": "上学前，她还拿了一个苹果。",
+    "py": "Shàngxué qián, tā hái ná le yí ge píngguǒ.",
+    "vi": "Trước khi đi học, cô còn cầm theo một quả táo.",
+    "gl": [
+     [
+      "拿",
+      "ná",
+      "cầm, lấy, nắm",
+      2
+     ]
+    ]
+   }
+  ]
+ }
+}

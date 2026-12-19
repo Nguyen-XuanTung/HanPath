@@ -1,0 +1,410 @@
+{
+ "id": "hp3-h1-10",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h1-10; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Ở đâu, ở đây, ở kia",
+   "vocabIds": [
+    "v-134",
+    "v-133",
+    "v-283",
+    "v-282",
+    "v-140",
+    "v-139"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Bên này, bên kia, trong ngoài",
+   "vocabIds": [
+    "v-280",
+    "v-137",
+    "v-11",
+    "v-110",
+    "v-212",
+    "v-213"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Hỏi đường và đi lại",
+   "vocabIds": [
+    "v-166",
+    "v-278",
+    "v-276",
+    "v-288",
+    "v-167",
+    "v-106",
+    "v-81",
+    "v-29"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Ốm và đi khám",
+   "vocabIds": [
+    "v-183",
+    "v-12",
+    "v-100",
+    "v-256",
+    "v-257"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Hỏi đường đến bệnh viện",
+   "contextVi": "Tiểu An hỏi một người đi đường.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "请问，医院在哪儿？",
+     "py": "Qǐngwèn, yīyuàn zài nǎr?",
+     "vi": "Xin hỏi, bệnh viện ở đâu ạ?"
+    },
+    {
+     "sp": "路人",
+     "zh": "你找哪个医院？",
+     "py": "Nǐ zhǎo nǎge yīyuàn?",
+     "vi": "Cậu tìm bệnh viện nào?"
+    },
+    {
+     "sp": "小安",
+     "zh": "第一医院。我朋友生病了，我去看他。",
+     "py": "Dì yī yīyuàn. Wǒ péngyou shēngbìng le, wǒ qù kàn tā.",
+     "vi": "Bệnh viện Số Một ạ. Bạn cháu bị ốm, cháu đến thăm bạn ấy."
+    },
+    {
+     "sp": "路人",
+     "zh": "第一医院在那边，学校外边。",
+     "py": "Dì yī yīyuàn zài nàbiān, xuéxiào wàibian.",
+     "vi": "Bệnh viện Số Một ở bên kia, bên ngoài trường học."
+    },
+    {
+     "sp": "小安",
+     "zh": "怎么去？远吗？",
+     "py": "Zěnme qù? Yuǎn ma?",
+     "vi": "Đi thế nào ạ? Có xa không ạ?",
+     "gl": [
+      [
+       "远",
+       "yuǎn",
+       "xa",
+       2
+      ]
+     ]
+    },
+    {
+     "sp": "路人",
+     "zh": "不远，走路五分钟就到了。",
+     "py": "Bù yuǎn, zǒulù wǔ fēnzhōng jiù dào le.",
+     "vi": "Không xa, đi bộ năm phút là tới.",
+     "gl": [
+      [
+       "远",
+       "yuǎn",
+       "xa",
+       2
+      ],
+      [
+       "走路",
+       "zǒulù",
+       "đi bộ",
+       2
+      ],
+      [
+       "就",
+       "jiù",
+       "thì, liền",
+       2
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "谢谢您！",
+     "py": "Xièxie nín!",
+     "vi": "Cảm ơn bác!"
+    },
+    {
+     "sp": "路人",
+     "zh": "不客气。",
+     "py": "Bú kèqi.",
+     "vi": "Không có gì."
+    }
+   ]
+  },
+  {
+   "titleVi": "Đi khám",
+   "contextVi": "Tiểu Lâm bị ốm, Tiểu An đưa đi khám.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "小林，你怎么了？",
+     "py": "Xiǎo Lín, nǐ zěnme le?",
+     "vi": "Lâm ơi, bạn sao thế?"
+    },
+    {
+     "sp": "小林",
+     "zh": "我生病了，不想吃饭。",
+     "py": "Wǒ shēngbìng le, bù xiǎng chī fàn.",
+     "vi": "Mình bị ốm, không muốn ăn gì."
+    },
+    {
+     "sp": "小安",
+     "zh": "你去看病了吗？",
+     "py": "Nǐ qù kànbìng le ma?",
+     "vi": "Bạn đi khám chưa?"
+    },
+    {
+     "sp": "小林",
+     "zh": "没去。我不知道医院在哪里。",
+     "py": "Méi qù. Wǒ bù zhīdào yīyuàn zài nǎlǐ.",
+     "vi": "Chưa. Mình không biết bệnh viện ở đâu."
+    },
+    {
+     "sp": "小安",
+     "zh": "医院就在学校外边。我们一起去吧。",
+     "py": "Yīyuàn jiù zài xuéxiào wàibian. Wǒmen yìqǐ qù ba.",
+     "vi": "Bệnh viện ở ngay ngoài trường. Mình đi cùng nhau nhé.",
+     "gl": [
+      [
+       "就",
+       "jiù",
+       "thì, liền",
+       2
+      ],
+      [
+       "一起",
+       "yìqǐ",
+       "cùng nhau, cùng",
+       2
+      ]
+     ]
+    },
+    {
+     "sp": "医生",
+     "zh": "请进来。你哪里不好？",
+     "py": "Qǐng jìnlai. Nǐ nǎlǐ bù hǎo?",
+     "vi": "Mời vào. Cháu thấy không ổn ở đâu?",
+     "gl": [
+      [
+       "进来",
+       "jìnlai",
+       "đi vào, bước vào",
+       2
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "医生，我很累，也不想吃饭。",
+     "py": "Yīshēng, wǒ hěn lèi, yě bù xiǎng chī fàn.",
+     "vi": "Thưa bác sĩ, cháu rất mệt, cũng không muốn ăn.",
+     "gl": [
+      [
+       "累",
+       "lèi",
+       "mệt",
+       2
+      ]
+     ]
+    },
+    {
+     "sp": "医生",
+     "zh": "不是大病。回家多喝水，多睡觉。",
+     "py": "Bú shì dà bìng. Huí jiā duō hē shuǐ, duō shuìjiào.",
+     "vi": "Không phải bệnh nặng. Về nhà uống nhiều nước, ngủ nhiều vào."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi đường: xin hỏi, bệnh viện ở đâu?",
+   "zh": "请问，医院在哪儿？",
+   "py": "Qǐngwèn, yīyuàn zài nǎr?",
+   "vi": "Xin hỏi, bệnh viện ở đâu?"
+  },
+  {
+   "promptVi": "Chỉ đường: ở bên kia.",
+   "zh": "在那边。",
+   "py": "Zài nàbiān.",
+   "vi": "Ở bên kia."
+  },
+  {
+   "promptVi": "Hỏi: đi thế nào?",
+   "zh": "怎么去？",
+   "py": "Zěnme qù?",
+   "vi": "Đi thế nào?",
+   "noteVi": "怎么 + động từ: hỏi cách làm."
+  },
+  {
+   "promptVi": "Nói: tôi không biết.",
+   "zh": "我不知道。",
+   "py": "Wǒ bù zhīdào.",
+   "vi": "Tôi không biết."
+  },
+  {
+   "promptVi": "Nói: bạn tôi bị ốm.",
+   "zh": "我朋友生病了。",
+   "py": "Wǒ péngyou shēngbìng le.",
+   "vi": "Bạn tôi bị ốm."
+  },
+  {
+   "promptVi": "Báo mẹ: con về đến nhà rồi.",
+   "zh": "我到家了。",
+   "py": "Wǒ dào jiā le.",
+   "vi": "Con về đến nhà rồi.",
+   "noteVi": "到 = tới nơi; 回 = quay về."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "___在哪儿？",
+   "frameVi": "Hỏi một nơi ở đâu.",
+   "slots": [
+    {
+     "zh": "医院",
+     "py": "Yīyuàn zài nǎr?",
+     "vi": "Bệnh viện ở đâu?"
+    },
+    {
+     "zh": "超市",
+     "py": "Chāoshì zài nǎr?",
+     "vi": "Siêu thị ở đâu?"
+    },
+    {
+     "zh": "你的学校",
+     "py": "Nǐ de xuéxiào zài nǎr?",
+     "vi": "Trường của bạn ở đâu?"
+    }
+   ]
+  },
+  {
+   "frameZh": "我在___等你。",
+   "frameVi": "在 + nơi + động từ.",
+   "slots": [
+    {
+     "zh": "这儿",
+     "py": "Wǒ zài zhèr děng nǐ.",
+     "vi": "Tôi đợi bạn ở đây.",
+     "gl": [
+      [
+       "等",
+       "děng",
+       "đợi, chờ, chờ đợi",
+       2
+      ]
+     ]
+    },
+    {
+     "zh": "学校外边",
+     "py": "Wǒ zài xuéxiào wàibian děng nǐ.",
+     "vi": "Tôi đợi bạn ở bên ngoài trường.",
+     "gl": [
+      [
+       "等",
+       "děng",
+       "đợi, chờ, chờ đợi",
+       2
+      ]
+     ]
+    },
+    {
+     "zh": "医院那边",
+     "py": "Wǒ zài yīyuàn nàbiān děng nǐ.",
+     "vi": "Tôi đợi bạn ở phía bệnh viện.",
+     "gl": [
+      [
+       "等",
+       "děng",
+       "đợi, chờ, chờ đợi",
+       2
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-1-time-place-order",
+ "grammarNoteVi": "Hỏi nơi chốn: ……在哪儿？ Trả lời: 在 + mốc + vị trí: 在学校外边, 在那边. Làm việc ở đâu: 在 + nơi + động từ: 我在这儿等你. 哪儿 dùng nhiều ở miền Bắc Trung Quốc, 哪里 trung tính hơn; nghĩa như nhau.",
+ "reading": {
+  "titleVi": "Từ nhà đến trường",
+  "lines": [
+   {
+    "zh": "这儿是我家，那儿是我的学校。",
+    "py": "Zhèr shì wǒ jiā, nàr shì wǒ de xuéxiào.",
+    "vi": "Đây là nhà tôi, kia là trường tôi."
+   },
+   {
+    "zh": "我家这里没有超市，学校那里有。",
+    "py": "Wǒ jiā zhèlǐ méiyǒu chāoshì, xuéxiào nàlǐ yǒu.",
+    "vi": "Chỗ nhà tôi không có siêu thị, chỗ trường thì có."
+   },
+   {
+    "zh": "我家在学校后边，走路十分钟。",
+    "py": "Wǒ jiā zài xuéxiào hòubian, zǒulù shí fēnzhōng.",
+    "vi": "Nhà tôi ở phía sau trường, đi bộ mười phút.",
+    "gl": [
+     [
+      "走路",
+      "zǒulù",
+      "đi bộ",
+      2
+     ]
+    ]
+   },
+   {
+    "zh": "学校里有一家书店，书店这边是超市。",
+    "py": "Xuéxiào lǐ yǒu yì jiā shūdiàn, shūdiàn zhèbiān shì chāoshì.",
+    "vi": "Trong trường có một hiệu sách, phía bên này hiệu sách là siêu thị."
+   },
+   {
+    "zh": "学校外边有一个医院。",
+    "py": "Xuéxiào wàibian yǒu yí ge yīyuàn.",
+    "vi": "Bên ngoài trường có một bệnh viện."
+   },
+   {
+    "zh": "昨天我朋友生病了，我和他去医院看病。",
+    "py": "Zuótiān wǒ péngyou shēngbìng le, wǒ hé tā qù yīyuàn kànbìng.",
+    "vi": "Hôm qua bạn tôi bị ốm, tôi đưa bạn ấy đến bệnh viện khám."
+   },
+   {
+    "zh": "医生说：“不是大病，回家多休息。”",
+    "py": "Yīshēng shuō: “Bú shì dà bìng, huí jiā duō xiūxi.”",
+    "vi": "Bác sĩ nói: “Không phải bệnh nặng, về nhà nghỉ ngơi nhiều vào.”"
+   },
+   {
+    "zh": "从医院出来，我们去超市买了一些水果。",
+    "py": "Cóng yīyuàn chūlai, wǒmen qù chāoshì mǎi le yìxiē shuǐguǒ.",
+    "vi": "Ra khỏi bệnh viện, chúng tôi đến siêu thị mua ít trái cây.",
+    "gl": [
+     [
+      "从",
+      "cóng",
+      "từ",
+      2
+     ],
+     [
+      "出来",
+      "chūlai",
+      "đi ra, ra đây",
+      2
+     ]
+    ]
+   },
+   {
+    "zh": "回到家，我给妈妈打电话：“我到家了。”",
+    "py": "Huí dào jiā, wǒ gěi māma dǎ diànhuà: “Wǒ dào jiā le.”",
+    "vi": "Về đến nhà, tôi gọi điện cho mẹ: “Con về đến nhà rồi.”"
+   }
+  ]
+ }
+}

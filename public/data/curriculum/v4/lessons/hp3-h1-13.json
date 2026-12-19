@@ -1,0 +1,310 @@
+{
+ "id": "hp3-h1-13",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h1-13; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Gọi điện",
+   "vocabIds": [
+    "v-24",
+    "v-35",
+    "v-189",
+    "v-218",
+    "v-210",
+    "v-197"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Đang làm gì",
+   "vocabIds": [
+    "v-232",
+    "v-286",
+    "v-299",
+    "v-300",
+    "v-63",
+    "v-118",
+    "v-249"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Xem, nghe, nói",
+   "vocabIds": [
+    "v-99",
+    "v-101",
+    "v-37",
+    "v-209",
+    "v-196",
+    "v-43"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Gọi rủ ăn tối",
+   "contextVi": "Tiểu Lâm gọi điện cho Tiểu An.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "喂，小安，你现在在做什么？",
+     "py": "Wèi, Xiǎo Ān, nǐ xiànzài zài zuò shénme?",
+     "vi": "A lô, An ơi, bây giờ bạn đang làm gì thế?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我在看书呢。你呢？",
+     "py": "Wǒ zài kàn shū ne. Nǐ ne?",
+     "vi": "Mình đang đọc sách. Còn bạn?"
+    },
+    {
+     "sp": "小林",
+     "zh": "我正在做饭。你来我家吃饭吧！",
+     "py": "Wǒ zhèngzài zuò fàn. Nǐ lái wǒ jiā chī fàn ba!",
+     "vi": "Mình đang nấu cơm. Bạn đến nhà mình ăn cơm đi!"
+    },
+    {
+     "sp": "小安",
+     "zh": "好啊！你做什么菜？",
+     "py": "Hǎo a! Nǐ zuò shénme cài?",
+     "vi": "Hay quá! Bạn nấu món gì?",
+     "gl": [
+      [
+       "啊",
+       "a",
+       "nhé, nha, đấy, thế, à",
+       2
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "我做饺子。",
+     "py": "Wǒ zuò jiǎozi.",
+     "vi": "Mình làm sủi cảo."
+    },
+    {
+     "sp": "小安",
+     "zh": "喂？你说什么？我没听见。",
+     "py": "Wèi? Nǐ shuō shénme? Wǒ méi tīngjiàn.",
+     "vi": "A lô? Bạn nói gì? Mình không nghe thấy."
+    },
+    {
+     "sp": "小林",
+     "zh": "我说，我做饺子！",
+     "py": "Wǒ shuō, wǒ zuò jiǎozi!",
+     "vi": "Mình nói là mình làm sủi cảo!"
+    },
+    {
+     "sp": "小安",
+     "zh": "好，我现在就去。",
+     "py": "Hǎo, wǒ xiànzài jiù qù.",
+     "vi": "Được, mình đi ngay đây.",
+     "gl": [
+      [
+       "就",
+       "jiù",
+       "thì, liền",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titleVi": "Điện thoại đâu rồi?",
+   "contextVi": "Mẹ tìm điện thoại.",
+   "lines": [
+    {
+     "sp": "妈妈",
+     "zh": "小林，你看见我的手机了吗？",
+     "py": "Xiǎo Lín, nǐ kànjiàn wǒ de shǒujī le ma?",
+     "vi": "Lâm ơi, con có thấy điện thoại của mẹ không?"
+    },
+    {
+     "sp": "小林",
+     "zh": "没看见。我给你打电话吧。",
+     "py": "Méi kànjiàn. Wǒ gěi nǐ dǎ diànhuà ba.",
+     "vi": "Con không thấy. Để con gọi cho mẹ."
+    },
+    {
+     "sp": "妈妈",
+     "zh": "好。你听，你听见了吗？",
+     "py": "Hǎo. Nǐ tīng, nǐ tīngjiàn le ma?",
+     "vi": "Ừ. Con nghe xem, con có nghe thấy không?"
+    },
+    {
+     "sp": "小林",
+     "zh": "听见了，在电视那边。",
+     "py": "Tīngjiàn le, zài diànshì nàbiān.",
+     "vi": "Nghe thấy rồi, ở chỗ ti vi."
+    },
+    {
+     "sp": "妈妈",
+     "zh": "我现在很忙，你给我拿一下。",
+     "py": "Wǒ xiànzài hěn máng, nǐ gěi wǒ ná yíxià.",
+     "vi": "Mẹ đang bận, con lấy giúp mẹ với.",
+     "gl": [
+      [
+       "拿",
+       "ná",
+       "cầm, lấy, nắm",
+       2
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "好的。妈妈，你在忙什么？",
+     "py": "Hǎo de. Māma, nǐ zài máng shénme?",
+     "vi": "Vâng. Mẹ đang bận gì thế?"
+    },
+    {
+     "sp": "妈妈",
+     "zh": "我在工作呢。",
+     "py": "Wǒ zài gōngzuò ne.",
+     "vi": "Mẹ đang làm việc."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Nghe máy: a lô, chào bạn!",
+   "zh": "喂，你好！",
+   "py": "Wèi, nǐ hǎo!",
+   "vi": "A lô, chào bạn!"
+  },
+  {
+   "promptVi": "Hỏi: bây giờ bạn đang làm gì?",
+   "zh": "你现在在做什么？",
+   "py": "Nǐ xiànzài zài zuò shénme?",
+   "vi": "Bây giờ bạn đang làm gì?",
+   "noteVi": "在 trước động từ nghĩa là đang."
+  },
+  {
+   "promptVi": "Nói: tôi đang nấu cơm.",
+   "zh": "我正在做饭。",
+   "py": "Wǒ zhèngzài zuò fàn.",
+   "vi": "Tôi đang nấu cơm."
+  },
+  {
+   "promptVi": "Nói: tôi không nghe thấy.",
+   "zh": "我没听见。",
+   "py": "Wǒ méi tīngjiàn.",
+   "vi": "Tôi không nghe thấy.",
+   "noteVi": "听 là nghe; 听见 là nghe được. Không nghe được thì dùng 没."
+  },
+  {
+   "promptVi": "Hỏi: bạn có thấy điện thoại của tôi không?",
+   "zh": "你看见我的手机了吗？",
+   "py": "Nǐ kànjiàn wǒ de shǒujī le ma?",
+   "vi": "Bạn có thấy điện thoại của tôi không?"
+  },
+  {
+   "promptVi": "Nói: bây giờ tôi đang bận.",
+   "zh": "我现在很忙。",
+   "py": "Wǒ xiànzài hěn máng.",
+   "vi": "Bây giờ tôi đang bận."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我在___呢。",
+   "frameVi": "Đang làm gì: 在 + động từ + 呢.",
+   "slots": [
+    {
+     "zh": "看电视",
+     "py": "Wǒ zài kàn diànshì ne.",
+     "vi": "Tôi đang xem ti vi."
+    },
+    {
+     "zh": "学习",
+     "py": "Wǒ zài xuéxí ne.",
+     "vi": "Tôi đang học."
+    },
+    {
+     "zh": "打电话",
+     "py": "Wǒ zài dǎ diànhuà ne.",
+     "vi": "Tôi đang gọi điện thoại."
+    }
+   ]
+  },
+  {
+   "frameZh": "你看见___了吗？",
+   "frameVi": "Hỏi có nhìn thấy không.",
+   "slots": [
+    {
+     "zh": "我的手机",
+     "py": "Nǐ kànjiàn wǒ de shǒujī le ma?",
+     "vi": "Bạn có thấy điện thoại của tôi không?"
+    },
+    {
+     "zh": "小林",
+     "py": "Nǐ kànjiàn Xiǎo Lín le ma?",
+     "vi": "Bạn có thấy Lâm không?"
+    },
+    {
+     "zh": "我的书",
+     "py": "Nǐ kànjiàn wǒ de shū le ma?",
+     "vi": "Bạn có thấy sách của tôi không?"
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-1-zhengzai-zheng-zai",
+ "grammarNoteVi": "Đang làm: 正在 / 在 + động từ, cuối câu có thể thêm 呢 (我在看书呢). 看 là nhìn, xem; 看见 là nhìn thấy. 听 là nghe; 听见 là nghe thấy. Chưa thấy, chưa nghe thì dùng 没.",
+ "reading": {
+  "titleVi": "Bảy giờ tối",
+  "lines": [
+   {
+    "zh": "晚上七点，我给姐姐打电话。",
+    "py": "Wǎnshang qī diǎn, wǒ gěi jiějie dǎ diànhuà.",
+    "vi": "Bảy giờ tối, tôi gọi điện cho chị gái."
+   },
+   {
+    "zh": "姐姐正在做饭，妈妈在看电视。",
+    "py": "Jiějie zhèngzài zuò fàn, māma zài kàn diànshì.",
+    "vi": "Chị đang nấu cơm, mẹ đang xem ti vi."
+   },
+   {
+    "zh": "爸爸不在家，他还在公司工作。",
+    "py": "Bàba bú zài jiā, tā hái zài gōngsī gōngzuò.",
+    "vi": "Bố không có nhà, bố vẫn đang làm việc ở công ty."
+   },
+   {
+    "zh": "弟弟在房间里学习，他说他很忙。",
+    "py": "Dìdi zài fángjiān lǐ xuéxí, tā shuō tā hěn máng.",
+    "vi": "Em trai đang học trong phòng, nó nói nó rất bận."
+   },
+   {
+    "zh": "我问：“爷爷呢？”姐姐说：“爷爷在读书。”",
+    "py": "Wǒ wèn: “Yéye ne?” Jiějie shuō: “Yéye zài dúshū.”",
+    "vi": "Tôi hỏi: “Ông đâu?” Chị nói: “Ông đang đọc sách.”",
+    "gl": [
+     [
+      "爷爷",
+      "yéye",
+      "ông nội",
+      2
+     ]
+    ]
+   },
+   {
+    "zh": "我们说话的时候，我听见妹妹在唱歌。",
+    "py": "Wǒmen shuōhuà de shíhou, wǒ tīngjiàn mèimei zài chàng gē.",
+    "vi": "Lúc chúng tôi nói chuyện, tôi nghe thấy em gái đang hát."
+   },
+   {
+    "zh": "大家都在家，我真想回家。",
+    "py": "Dàjiā dōu zài jiā, wǒ zhēn xiǎng huí jiā.",
+    "vi": "Mọi người đều ở nhà, tôi thật muốn về nhà."
+   }
+  ]
+ }
+}

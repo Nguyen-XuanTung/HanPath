@@ -1,0 +1,302 @@
+{
+ "id": "hp3-h1-06",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h1-06; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Sáng, trưa, tối",
+   "vocabIds": [
+    "v-273",
+    "v-275",
+    "v-291",
+    "v-5",
+    "v-215",
+    "v-217",
+    "v-185"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Ngủ dậy và ăn sáng",
+   "vocabIds": [
+    "v-161",
+    "v-274",
+    "v-194",
+    "v-195",
+    "v-108",
+    "v-163",
+    "v-80"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Đi học, đi làm",
+   "vocabIds": [
+    "v-179",
+    "v-177",
+    "v-229",
+    "v-176",
+    "v-228",
+    "v-62"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Mấy giờ dậy?",
+   "contextVi": "Trước giờ học, hai bạn nói chuyện.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "你早上几点起床？",
+     "py": "Nǐ zǎoshang jǐ diǎn qǐchuáng?",
+     "vi": "Sáng bạn mấy giờ dậy?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我六点半起床。你呢？",
+     "py": "Wǒ liù diǎn bàn qǐchuáng. Nǐ ne?",
+     "vi": "Mình dậy lúc sáu rưỡi. Còn bạn?"
+    },
+    {
+     "sp": "小林",
+     "zh": "我七点半起床。今天我起晚了。",
+     "py": "Wǒ qī diǎn bàn qǐchuáng. Jīntiān wǒ qǐ wǎn le.",
+     "vi": "Mình dậy lúc bảy rưỡi. Hôm nay mình dậy muộn.",
+     "gl": [
+      [
+       "起",
+       "qǐ",
+       "dậy, thức dậy",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "你吃早饭了吗？",
+     "py": "Nǐ chī zǎofàn le ma?",
+     "vi": "Bạn ăn sáng chưa?"
+    },
+    {
+     "sp": "小林",
+     "zh": "还没吃。八点上课，没有时间。",
+     "py": "Hái méi chī. Bā diǎn shàngkè, méiyǒu shíjiān.",
+     "vi": "Chưa ăn. Tám giờ vào học, không có thời gian."
+    },
+    {
+     "sp": "小安",
+     "zh": "不吃早饭不好。这个面包给你。",
+     "py": "Bù chī zǎofàn bù hǎo. Zhège miànbāo gěi nǐ.",
+     "vi": "Không ăn sáng không tốt đâu. Cái bánh mì này cho bạn."
+    },
+    {
+     "sp": "小林",
+     "zh": "谢谢你！",
+     "py": "Xièxie nǐ!",
+     "vi": "Cảm ơn bạn!"
+    }
+   ]
+  },
+  {
+   "titleVi": "Bố đi làm lúc nào?",
+   "contextVi": "Tiểu An hỏi về bố của Tiểu Lâm.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "你爸爸几点上班？",
+     "py": "Nǐ bàba jǐ diǎn shàngbān?",
+     "vi": "Bố bạn mấy giờ đi làm?"
+    },
+    {
+     "sp": "小林",
+     "zh": "他八点上班，下午五点下班。",
+     "py": "Tā bā diǎn shàngbān, xiàwǔ wǔ diǎn xiàbān.",
+     "vi": "Bố mình tám giờ đi làm, năm giờ chiều tan làm."
+    },
+    {
+     "sp": "小安",
+     "zh": "他的公司在哪儿？",
+     "py": "Tā de gōngsī zài nǎr?",
+     "vi": "Công ty của bố bạn ở đâu?"
+    },
+    {
+     "sp": "小林",
+     "zh": "在我们学校前边。",
+     "py": "Zài wǒmen xuéxiào qiánbian.",
+     "vi": "Ở phía trước trường mình."
+    },
+    {
+     "sp": "小安",
+     "zh": "他中午回家吗？",
+     "py": "Tā zhōngwǔ huí jiā ma?",
+     "vi": "Buổi trưa bố bạn có về nhà không?"
+    },
+    {
+     "sp": "小林",
+     "zh": "不回家，他在公司吃午饭。",
+     "py": "Bù huí jiā, tā zài gōngsī chī wǔfàn.",
+     "vi": "Không về, bố ăn trưa ở công ty."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi bạn sáng mấy giờ dậy.",
+   "zh": "你早上几点起床？",
+   "py": "Nǐ zǎoshang jǐ diǎn qǐchuáng?",
+   "vi": "Sáng bạn mấy giờ dậy?"
+  },
+  {
+   "promptVi": "Nói: tôi ăn sáng rồi.",
+   "zh": "我吃早饭了。",
+   "py": "Wǒ chī zǎofàn le.",
+   "vi": "Tôi ăn sáng rồi.",
+   "noteVi": "了 cuối câu cho biết việc đã xảy ra."
+  },
+  {
+   "promptVi": "Nói: tôi vẫn chưa ăn.",
+   "zh": "我还没吃。",
+   "py": "Wǒ hái méi chī.",
+   "vi": "Tôi vẫn chưa ăn.",
+   "noteVi": "Chưa xảy ra thì dùng 没, không dùng 了."
+  },
+  {
+   "promptVi": "Nói: hôm nay tôi dậy muộn.",
+   "zh": "今天我起晚了。",
+   "py": "Jīntiān wǒ qǐ wǎn le.",
+   "vi": "Hôm nay tôi dậy muộn.",
+   "gl": [
+    [
+     "起",
+     "qǐ",
+     "dậy, thức dậy",
+     3
+    ]
+   ]
+  },
+  {
+   "promptVi": "Hỏi: bố bạn mấy giờ tan làm?",
+   "zh": "你爸爸几点下班？",
+   "py": "Nǐ bàba jǐ diǎn xiàbān?",
+   "vi": "Bố bạn mấy giờ tan làm?"
+  },
+  {
+   "promptVi": "Nói: trước khi ngủ tôi đọc sách.",
+   "zh": "睡觉前我看书。",
+   "py": "Shuìjiào qián wǒ kàn shū.",
+   "vi": "Trước khi ngủ tôi đọc sách.",
+   "noteVi": "前 đứng sau việc làm: 睡觉前, 上课前."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我___起床。",
+   "frameVi": "Đặt giờ trước động từ.",
+   "slots": [
+    {
+     "zh": "六点",
+     "py": "Wǒ liù diǎn qǐchuáng.",
+     "vi": "Tôi dậy lúc sáu giờ."
+    },
+    {
+     "zh": "七点半",
+     "py": "Wǒ qī diǎn bàn qǐchuáng.",
+     "vi": "Tôi dậy lúc bảy rưỡi."
+    },
+    {
+     "zh": "早上六点",
+     "py": "Wǒ zǎoshang liù diǎn qǐchuáng.",
+     "vi": "Tôi dậy lúc sáu giờ sáng."
+    }
+   ]
+  },
+  {
+   "frameZh": "你___了吗？",
+   "frameVi": "Hỏi một việc đã làm chưa.",
+   "slots": [
+    {
+     "zh": "吃早饭",
+     "py": "Nǐ chī zǎofàn le ma?",
+     "vi": "Bạn ăn sáng chưa?"
+    },
+    {
+     "zh": "起床",
+     "py": "Nǐ qǐchuáng le ma?",
+     "vi": "Bạn dậy chưa?"
+    },
+    {
+     "zh": "下课",
+     "py": "Nǐ xiàkè le ma?",
+     "vi": "Bạn tan học chưa?"
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-1-particle-le",
+ "grammarNoteVi": "Thời gian đứng trước động từ: 我七点起床. 了 cuối câu báo một việc đã xảy ra hoặc đã đổi: 我吃早饭了. Chưa xảy ra thì dùng 没(有) và bỏ 了: 我还没吃. 睡觉前 = trước khi ngủ, 起床后 = sau khi dậy.",
+ "reading": {
+  "titleVi": "Một ngày bình thường",
+  "lines": [
+   {
+    "zh": "早上六点半，我起床了。",
+    "py": "Zǎoshang liù diǎn bàn, wǒ qǐchuáng le.",
+    "vi": "Sáu rưỡi sáng, tôi dậy."
+   },
+   {
+    "zh": "起床后，我先喝一杯水。",
+    "py": "Qǐchuáng hòu, wǒ xiān hē yì bēi shuǐ.",
+    "vi": "Dậy xong, tôi uống một cốc nước trước.",
+    "gl": [
+     [
+      "先",
+      "xiān",
+      "trước, trước tiên",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "我吃早饭的时候，妈妈去上班了。",
+    "py": "Wǒ chī zǎofàn de shíhou, māma qù shàngbān le.",
+    "vi": "Lúc tôi ăn sáng thì mẹ đã đi làm rồi."
+   },
+   {
+    "zh": "七点半，我去上学。",
+    "py": "Qī diǎn bàn, wǒ qù shàngxué.",
+    "vi": "Bảy rưỡi, tôi đi học."
+   },
+   {
+    "zh": "八点上课，中午十二点下课。",
+    "py": "Bā diǎn shàngkè, zhōngwǔ shí'èr diǎn xiàkè.",
+    "vi": "Tám giờ vào học, mười hai giờ trưa tan học."
+   },
+   {
+    "zh": "白天我在学校，晚上我在家看书。",
+    "py": "Báitiān wǒ zài xuéxiào, wǎnshang wǒ zài jiā kàn shū.",
+    "vi": "Ban ngày tôi ở trường, buổi tối tôi ở nhà đọc sách."
+   },
+   {
+    "zh": "下午五点，爸爸妈妈都下班了。",
+    "py": "Xiàwǔ wǔ diǎn, bàba māma dōu xiàbān le.",
+    "vi": "Năm giờ chiều, bố mẹ đều tan làm."
+   },
+   {
+    "zh": "晚上十点，我睡觉了。",
+    "py": "Wǎnshang shí diǎn, wǒ shuìjiào le.",
+    "vi": "Mười giờ tối, tôi đi ngủ."
+   },
+   {
+    "zh": "睡觉前，妈妈说：“明天早点儿起床！”",
+    "py": "Shuìjiào qián, māma shuō: “Míngtiān zǎo diǎnr qǐchuáng!”",
+    "vi": "Trước khi ngủ, mẹ nói: “Mai dậy sớm một chút nhé!”"
+   }
+  ]
+ }
+}

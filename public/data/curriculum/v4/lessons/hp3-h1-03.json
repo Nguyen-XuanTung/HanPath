@@ -1,0 +1,289 @@
+{
+ "id": "hp3-h1-03",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h1-03; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Đồ trong lớp",
+   "vocabIds": [
+    "v-190",
+    "v-10",
+    "v-36",
+    "v-295",
+    "v-260",
+    "v-242"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Chữ, bài và câu hỏi",
+   "vocabIds": [
+    "v-296",
+    "v-70",
+    "v-240",
+    "v-42",
+    "v-247",
+    "v-103",
+    "v-220"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Cái này, cái kia, cái nào",
+   "vocabIds": [
+    "v-279",
+    "v-136",
+    "v-281",
+    "v-138",
+    "v-284",
+    "v-141",
+    "v-132",
+    "v-31"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Sách của ai?",
+   "contextVi": "Giờ ra chơi, Tiểu Lâm thấy một cuốn sách trên bàn.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "这是谁的书？",
+     "py": "Zhè shì shéi de shū?",
+     "vi": "Đây là sách của ai?"
+    },
+    {
+     "sp": "小安",
+     "zh": "这本书是我的。",
+     "py": "Zhè běn shū shì wǒ de.",
+     "vi": "Cuốn sách này là của mình."
+    },
+    {
+     "sp": "小林",
+     "zh": "那本呢？",
+     "py": "Nà běn ne?",
+     "vi": "Còn cuốn kia?"
+    },
+    {
+     "sp": "小安",
+     "zh": "那本是王老师的。",
+     "py": "Nà běn shì Wáng lǎoshī de.",
+     "vi": "Cuốn kia là của thầy Vương."
+    },
+    {
+     "sp": "小林",
+     "zh": "这个电脑也是你的吗？",
+     "py": "Zhège diànnǎo yě shì nǐ de ma?",
+     "vi": "Cái máy tính này cũng là của bạn à?"
+    },
+    {
+     "sp": "小安",
+     "zh": "不是，这个电脑是学校的。",
+     "py": "Bú shì, zhège diànnǎo shì xuéxiào de.",
+     "vi": "Không, máy tính này là của trường."
+    }
+   ]
+  },
+  {
+   "titleVi": "Chữ này đọc thế nào?",
+   "contextVi": "Trong giờ học, Tiểu An hỏi cô giáo.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "老师，这个字怎么读？",
+     "py": "Lǎoshī, zhège zì zěnme dú?",
+     "vi": "Thưa cô, chữ này đọc thế nào ạ?"
+    },
+    {
+     "sp": "李老师",
+     "zh": "这个字读“书”。",
+     "py": "Zhège zì dú “shū”.",
+     "vi": "Chữ này đọc là “shū”."
+    },
+    {
+     "sp": "小安",
+     "zh": "那个字呢？",
+     "py": "Nàge zì ne?",
+     "vi": "Còn chữ kia ạ?"
+    },
+    {
+     "sp": "李老师",
+     "zh": "哪个？这个吗？",
+     "py": "Nǎge? Zhège ma?",
+     "vi": "Chữ nào? Chữ này à?"
+    },
+    {
+     "sp": "小安",
+     "zh": "不是，是第三个字。",
+     "py": "Bú shì, shì dì sān ge zì.",
+     "vi": "Không ạ, là chữ thứ ba ạ."
+    },
+    {
+     "sp": "李老师",
+     "zh": "第三个字是“新”。你写一下。",
+     "py": "Dì sān ge zì shì “xīn”. Nǐ xiě yíxià.",
+     "vi": "Chữ thứ ba là “xīn” (mới). Em viết thử xem."
+    },
+    {
+     "sp": "小安",
+     "zh": "好的。老师，我还有一个问题。",
+     "py": "Hǎo de. Lǎoshī, wǒ hái yǒu yí ge wèntí.",
+     "vi": "Vâng ạ. Thưa cô, em còn một câu hỏi nữa."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi: đây là sách của ai?",
+   "zh": "这是谁的书？",
+   "py": "Zhè shì shéi de shū?",
+   "vi": "Đây là sách của ai?"
+  },
+  {
+   "promptVi": "Nói: cuốn sách này là của tôi.",
+   "zh": "这本书是我的。",
+   "py": "Zhè běn shū shì wǒ de.",
+   "vi": "Cuốn sách này là của tôi.",
+   "noteVi": "Thêm lượng từ 本 giữa 这 và 书."
+  },
+  {
+   "promptVi": "Hỏi cô giáo chữ này đọc thế nào.",
+   "zh": "老师，这个字怎么读？",
+   "py": "Lǎoshī, zhège zì zěnme dú?",
+   "vi": "Thưa cô, chữ này đọc thế nào ạ?"
+  },
+  {
+   "promptVi": "Hỏi: bạn muốn cái nào?",
+   "zh": "你要哪个？",
+   "py": "Nǐ yào nǎge?",
+   "vi": "Bạn muốn cái nào?"
+  },
+  {
+   "promptVi": "Nói: những cái ghế kia đều là ghế mới.",
+   "zh": "那些椅子都是新的。",
+   "py": "Nàxiē yǐzi dōu shì xīn de.",
+   "vi": "Những cái ghế kia đều là ghế mới.",
+   "noteVi": "那些 đã chỉ số nhiều, không thêm 个."
+  },
+  {
+   "promptVi": "Nói: tôi có một câu hỏi.",
+   "zh": "我有一个问题。",
+   "py": "Wǒ yǒu yí ge wèntí.",
+   "vi": "Tôi có một câu hỏi."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "这是谁的___？",
+   "frameVi": "Hỏi món đồ của ai.",
+   "slots": [
+    {
+     "zh": "书",
+     "py": "Zhè shì shéi de shū?",
+     "vi": "Đây là sách của ai?"
+    },
+    {
+     "zh": "电脑",
+     "py": "Zhè shì shéi de diànnǎo?",
+     "vi": "Đây là máy tính của ai?"
+    },
+    {
+     "zh": "椅子",
+     "py": "Zhè shì shéi de yǐzi?",
+     "vi": "Đây là ghế của ai?"
+    }
+   ]
+  },
+  {
+   "frameZh": "第___个字是什么？",
+   "frameVi": "Số thứ tự: 第 + số.",
+   "slots": [
+    {
+     "zh": "一",
+     "py": "Dì yí ge zì shì shénme?",
+     "vi": "Chữ thứ nhất là chữ gì?"
+    },
+    {
+     "zh": "二",
+     "py": "Dì èr ge zì shì shénme?",
+     "vi": "Chữ thứ hai là chữ gì?"
+    },
+    {
+     "zh": "五",
+     "py": "Dì wǔ ge zì shì shénme?",
+     "vi": "Chữ thứ năm là chữ gì?"
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-1-demonstratives",
+ "grammarNoteVi": "这 (gần), 那 (xa), 哪 (hỏi cái nào). Khi chỉ một món cụ thể, thêm lượng từ: 这本书, 那个人, 哪个字. 这些/那些 cho nhiều món, không dùng thêm lượng từ.",
+ "reading": {
+  "titleVi": "Bài học đầu tiên",
+  "lines": [
+   {
+    "zh": "今天是第一节汉语课。",
+    "py": "Jīntiān shì dì yī jié Hànyǔ kè.",
+    "vi": "Hôm nay là tiết tiếng Trung đầu tiên.",
+    "gl": [
+     [
+      "节",
+      "jié",
+      "tiết",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "桌子上有书，也有电脑。",
+    "py": "Zhuōzi shàng yǒu shū, yě yǒu diànnǎo.",
+    "vi": "Trên bàn có sách, cũng có máy tính."
+   },
+   {
+    "zh": "那些椅子也是新的。",
+    "py": "Nàxiē yǐzi yě shì xīn de.",
+    "vi": "Những chiếc ghế kia cũng là ghế mới."
+   },
+   {
+    "zh": "这些书都是新书。",
+    "py": "Zhèxiē shū dōu shì xīn shū.",
+    "vi": "Những cuốn sách này đều là sách mới."
+   },
+   {
+    "zh": "老师写汉字，我们读。",
+    "py": "Lǎoshī xiě Hànzì, wǒmen dú.",
+    "vi": "Cô viết chữ Hán, chúng tôi đọc."
+   },
+   {
+    "zh": "第一个字是“人”，第二个字是“大”。",
+    "py": "Dì yí ge zì shì “rén”, dì èr ge zì shì “dà”.",
+    "vi": "Chữ thứ nhất là “người”, chữ thứ hai là “lớn”."
+   },
+   {
+    "zh": "这两个字不难。",
+    "py": "Zhè liǎng ge zì bù nán.",
+    "vi": "Hai chữ này không khó.",
+    "gl": [
+     [
+      "难",
+      "nán",
+      "khó",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "我有很多问题，老师都说“很好”。",
+    "py": "Wǒ yǒu hěn duō wèntí, lǎoshī dōu shuō “hěn hǎo”.",
+    "vi": "Tôi có nhiều câu hỏi, cô đều nói “rất tốt”."
+   }
+  ]
+ }
+}

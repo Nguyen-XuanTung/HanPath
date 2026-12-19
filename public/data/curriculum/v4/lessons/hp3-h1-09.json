@@ -1,0 +1,330 @@
+{
+ "id": "hp3-h1-09",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h1-09; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Mua và bán",
+   "vocabIds": [
+    "v-116",
+    "v-117",
+    "v-174",
+    "v-34",
+    "v-19",
+    "v-164",
+    "v-47"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Giá đắt hay rẻ",
+   "vocabIds": [
+    "v-65",
+    "v-157",
+    "v-268",
+    "v-105",
+    "v-6",
+    "v-162",
+    "v-112"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Số một đến năm",
+   "vocabIds": [
+    "v-254",
+    "v-49",
+    "v-173",
+    "v-198",
+    "v-223"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Số sáu đến mười",
+   "vocabIds": [
+    "v-113",
+    "v-160",
+    "v-2",
+    "v-95",
+    "v-184"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Ở sạp trái cây",
+   "contextVi": "Tiểu Lâm muốn mua táo.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "请问，苹果多少钱一个？",
+     "py": "Qǐngwèn, píngguǒ duōshao qián yí ge?",
+     "vi": "Cho hỏi, táo bao nhiêu tiền một quả?"
+    },
+    {
+     "sp": "老板",
+     "zh": "三块一个。",
+     "py": "Sān kuài yí ge.",
+     "vi": "Ba đồng một quả."
+    },
+    {
+     "sp": "小林",
+     "zh": "太贵了！便宜一点儿，可以吗？",
+     "py": "Tài guì le! Piányi yìdiǎnr, kěyǐ ma?",
+     "vi": "Đắt quá! Rẻ một chút được không?"
+    },
+    {
+     "sp": "老板",
+     "zh": "两块五一个。你要几个？",
+     "py": "Liǎng kuài wǔyí ge. Nǐ yào jǐ ge?",
+     "vi": "Hai đồng rưỡi một quả. Cậu lấy mấy quả?"
+    },
+    {
+     "sp": "小林",
+     "zh": "我要四个。",
+     "py": "Wǒ yào sì ge.",
+     "vi": "Tôi lấy bốn quả."
+    },
+    {
+     "sp": "老板",
+     "zh": "四个十块钱。",
+     "py": "Sì ge shí kuài qián.",
+     "vi": "Bốn quả mười đồng."
+    },
+    {
+     "sp": "小林",
+     "zh": "好，给你十块。",
+     "py": "Hǎo, gěi nǐ shí kuài.",
+     "vi": "Được, gửi chị mười đồng."
+    }
+   ]
+  },
+  {
+   "titleVi": "Ở siêu thị",
+   "contextVi": "Tiểu Lâm chọn một cái cốc.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "这个杯子多少钱？",
+     "py": "Zhège bēizi duōshao qián?",
+     "vi": "Cái cốc này bao nhiêu tiền?"
+    },
+    {
+     "sp": "小安",
+     "zh": "二十八块。",
+     "py": "Èrshíbā kuài.",
+     "vi": "Hai mươi tám đồng."
+    },
+    {
+     "sp": "小林",
+     "zh": "太贵了。那个呢？",
+     "py": "Tài guì le. Nàge ne?",
+     "vi": "Đắt quá. Còn cái kia?"
+    },
+    {
+     "sp": "小安",
+     "zh": "那个九块九。",
+     "py": "Nàge jiǔ kuài jiǔ.",
+     "vi": "Cái kia chín đồng chín."
+    },
+    {
+     "sp": "小林",
+     "zh": "那个便宜，我买那个。",
+     "py": "Nàge piányi, wǒ mǎi nàge.",
+     "vi": "Cái kia rẻ, mình mua cái đó."
+    },
+    {
+     "sp": "小安",
+     "zh": "我也买两个，一个给我妈妈。",
+     "py": "Wǒ yě mǎi liǎng ge, yí ge gěi wǒ māma.",
+     "vi": "Mình cũng mua hai cái, một cái tặng mẹ."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi giá: cái này bao nhiêu tiền?",
+   "zh": "这个多少钱？",
+   "py": "Zhège duōshao qián?",
+   "vi": "Cái này bao nhiêu tiền?"
+  },
+  {
+   "promptVi": "Mặc cả: rẻ một chút được không?",
+   "zh": "便宜一点儿，可以吗？",
+   "py": "Piányi yìdiǎnr, kěyǐ ma?",
+   "vi": "Rẻ một chút được không?"
+  },
+  {
+   "promptVi": "Nói: hai đồng một cái.",
+   "zh": "两块一个。",
+   "py": "Liǎng kuài yí ge.",
+   "vi": "Hai đồng một cái.",
+   "noteVi": "Hai đồng nói 两块, không nói 二块."
+  },
+  {
+   "promptVi": "Đọc giá: một trăm linh năm đồng.",
+   "zh": "一百零五块。",
+   "py": "Yìbǎilíngwǔ kuài.",
+   "vi": "Một trăm linh năm đồng.",
+   "noteVi": "Số 0 ở giữa đọc là 零."
+  },
+  {
+   "promptVi": "Nói: tôi lấy bốn cái.",
+   "zh": "我要四个。",
+   "py": "Wǒ yào sì ge.",
+   "vi": "Tôi lấy bốn cái."
+  },
+  {
+   "promptVi": "Nói: đắt quá!",
+   "zh": "太贵了！",
+   "py": "Tài guì le!",
+   "vi": "Đắt quá!"
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "这个___多少钱？",
+   "frameVi": "Hỏi giá một món.",
+   "slots": [
+    {
+     "zh": "杯子",
+     "py": "Zhège bēizi duōshao qián?",
+     "vi": "Cái cốc này bao nhiêu tiền?"
+    },
+    {
+     "zh": "苹果",
+     "py": "Zhège píngguǒ duōshao qián?",
+     "vi": "Quả táo này bao nhiêu tiền?"
+    },
+    {
+     "zh": "电脑",
+     "py": "Zhège diànnǎo duōshao qián?",
+     "vi": "Cái máy tính này bao nhiêu tiền?"
+    }
+   ]
+  },
+  {
+   "frameZh": "___块一个。",
+   "frameVi": "Nói giá một món.",
+   "slots": [
+    {
+     "zh": "三",
+     "py": "Sān kuài yí ge.",
+     "vi": "Ba đồng một cái."
+    },
+    {
+     "zh": "两",
+     "py": "Liǎng kuài yí ge.",
+     "vi": "Hai đồng một cái."
+    },
+    {
+     "zh": "十",
+     "py": "Shí kuài yí ge.",
+     "vi": "Mười đồng một cái."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-1-63",
+ "grammarNoteVi": "Hỏi giá: 多少钱？ hoặc ……多少钱一个？ Nói tiền: 块 trong khẩu ngữ, 元 trên giá niêm yết. 2 đồng là 两块. Số có 0 ở giữa đọc 零: 一百零五. Hỏi số món ít thì dùng 几: 你要几个？",
+ "reading": {
+  "titleVi": "Đi siêu thị",
+  "lines": [
+   {
+    "zh": "学校外边有一家超市，东西不贵。",
+    "py": "Xuéxiào wàibian yǒu yì jiā chāoshì, dōngxi bú guì.",
+    "vi": "Bên ngoài trường có một siêu thị, đồ không đắt."
+   },
+   {
+    "zh": "超市里卖水果、牛奶和面包，也卖杯子。",
+    "py": "Chāoshì lǐ mài shuǐguǒ, niúnǎi huó miànbāo, yě mài bēizi.",
+    "vi": "Trong siêu thị bán trái cây, sữa và bánh mì, cũng bán cả cốc."
+   },
+   {
+    "zh": "今天我去超市买东西。",
+    "py": "Jīntiān wǒ qù chāoshì mǎi dōngxi.",
+    "vi": "Hôm nay tôi đi siêu thị mua đồ."
+   },
+   {
+    "zh": "我买了三个苹果、一杯牛奶和一个面包。",
+    "py": "Wǒ mǎi le sān ge píngguǒ, yì bēi niúnǎi hé yí ge miànbāo.",
+    "vi": "Tôi mua ba quả táo, một cốc sữa và một cái bánh mì."
+   },
+   {
+    "zh": "苹果两块一个，牛奶五块，面包七块。",
+    "py": "Píngguǒ liǎng kuài yí ge, niúnǎi wǔ kuài, miànbāo qī kuài.",
+    "vi": "Táo hai đồng một quả, sữa năm đồng, bánh mì bảy đồng."
+   },
+   {
+    "zh": "一共十八块钱。",
+    "py": "Yígòng shíbā kuài qián.",
+    "vi": "Tổng cộng mười tám đồng.",
+    "gl": [
+     [
+      "一共",
+      "yígòng",
+      "tổng cộng, tất cả là",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "我给了二十块，店员找给我两块。",
+    "py": "Wǒ gěi le èrshí kuài, diànyuán zhǎo gěi wǒ liǎng kuài.",
+    "vi": "Tôi đưa hai mươi đồng, nhân viên trả lại tôi hai đồng."
+   },
+   {
+    "zh": "超市旁边有一家电脑商店，那里的电脑六千多元。",
+    "py": "Chāoshì pángbiān yǒu yì jiā diànnǎo shāngdiàn, nàlǐ de diànnǎo liù qiān duō yuán.",
+    "vi": "Cạnh siêu thị có một cửa hàng máy tính, máy tính ở đó hơn sáu nghìn tệ.",
+    "gl": [
+     [
+      "旁边",
+      "pángbiān",
+      "bên cạnh, kế bên",
+      2
+     ]
+    ]
+   },
+   {
+    "zh": "有一个电脑便宜一点儿，四千零八十元，可是我也没有那么多钱。",
+    "py": "Yǒu yí ge diànnǎo piányi yìdiǎnr, sì qiān língbāshí yuán, kěshì wǒ yě méiyǒu nàme duō qián.",
+    "vi": "Có một cái rẻ hơn một chút, bốn nghìn không trăm tám mươi tệ, nhưng tôi cũng không có nhiều tiền như thế.",
+    "gl": [
+     [
+      "可是",
+      "kěshì",
+      "nhưng",
+      3
+     ],
+     [
+      "那么",
+      "nàme",
+      "như vậy, như thế, đến vậy",
+      2
+     ]
+    ]
+   },
+   {
+    "zh": "我看了看，还是去超市吧。超市的东西便宜，一百块能买很多。",
+    "py": "Wǒ kàn le kàn, háishi qù chāoshì ba. Chāoshì de dōngxi piányi, yìbǎi kuài néng mǎi hěn duō.",
+    "vi": "Tôi xem qua rồi, thôi về siêu thị vậy. Đồ siêu thị rẻ, một trăm đồng mua được nhiều thứ.",
+    "gl": [
+     [
+      "还是",
+      "háishi",
+      "hay là",
+      2
+     ]
+    ]
+   }
+  ]
+ }
+}

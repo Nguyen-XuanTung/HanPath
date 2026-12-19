@@ -1,0 +1,285 @@
+{
+ "id": "hp3-h1-04",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h1-04; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Bố mẹ, anh chị em",
+   "vocabIds": [
+    "v-3",
+    "v-114",
+    "v-59",
+    "v-92",
+    "v-32",
+    "v-123"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Con cái và trẻ nhỏ",
+   "vocabIds": [
+    "v-48",
+    "v-153",
+    "v-68",
+    "v-235",
+    "v-199"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Nói về cả nhà",
+   "vocabIds": [
+    "v-87",
+    "v-86",
+    "v-181",
+    "v-78",
+    "v-30",
+    "v-41",
+    "v-203",
+    "v-205",
+    "v-1"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Xem ảnh gia đình",
+   "contextVi": "Tiểu Lâm cho Tiểu An xem một tấm ảnh.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "这是你的家人吗？",
+     "py": "Zhè shì nǐ de jiārén ma?",
+     "vi": "Đây là gia đình bạn à?"
+    },
+    {
+     "sp": "小林",
+     "zh": "是。这是我爸爸，这是我妈妈。",
+     "py": "Shì. Zhè shì wǒ bàba, zhè shì wǒ māma.",
+     "vi": "Ừ. Đây là bố mình, đây là mẹ mình."
+    },
+    {
+     "sp": "小安",
+     "zh": "她是谁？",
+     "py": "Tā shì shéi?",
+     "vi": "Cô ấy là ai?"
+    },
+    {
+     "sp": "小林",
+     "zh": "她是我姐姐。她二十五岁。",
+     "py": "Tā shì wǒ jiějie. Tā èrshíwǔ suì.",
+     "vi": "Đó là chị gái mình. Chị ấy hai mươi lăm tuổi."
+    },
+    {
+     "sp": "小安",
+     "zh": "你有哥哥吗？",
+     "py": "Nǐ yǒu gēge ma?",
+     "vi": "Bạn có anh trai không?"
+    },
+    {
+     "sp": "小林",
+     "zh": "没有。我有一个弟弟和一个妹妹。",
+     "py": "Méiyǒu. Wǒ yǒu yí ge dìdi hé yí ge mèimei.",
+     "vi": "Không. Mình có một em trai và một em gái."
+    },
+    {
+     "sp": "小安",
+     "zh": "你家有几口人？",
+     "py": "Nǐ jiā yǒu jǐ kǒu rén?",
+     "vi": "Nhà bạn có mấy người?"
+    },
+    {
+     "sp": "小林",
+     "zh": "我家有六口人。",
+     "py": "Wǒ jiā yǒu liù kǒu rén.",
+     "vi": "Nhà mình có sáu người."
+    }
+   ]
+  },
+  {
+   "titleVi": "Hai đứa nhỏ",
+   "contextVi": "Cô Vương kể với hàng xóm về các con.",
+   "lines": [
+    {
+     "sp": "张阿姨",
+     "zh": "王老师，这两个孩子是谁？",
+     "py": "Wáng lǎoshī, zhè liǎng ge háizi shì shéi?",
+     "vi": "Cô Vương ơi, hai đứa nhỏ này là ai thế?"
+    },
+    {
+     "sp": "王老师",
+     "zh": "他们是我的孩子。这是我儿子，那是我女儿。",
+     "py": "Tāmen shì wǒ de háizi. Zhè shì wǒ érzi, nà shì wǒ nǚ'ér.",
+     "vi": "Chúng là con tôi. Đây là con trai tôi, kia là con gái tôi."
+    },
+    {
+     "sp": "张阿姨",
+     "zh": "你儿子几岁？",
+     "py": "Nǐ érzi jǐ suì?",
+     "vi": "Con trai cô mấy tuổi?"
+    },
+    {
+     "sp": "王老师",
+     "zh": "他八岁，我女儿五岁。",
+     "py": "Tā bā suì, wǒ nǚ'ér wǔ suì.",
+     "vi": "Cháu tám tuổi, con gái tôi năm tuổi."
+    },
+    {
+     "sp": "张阿姨",
+     "zh": "他们都很爱看书。",
+     "py": "Tāmen dōu hěn ài kàn shū.",
+     "vi": "Hai đứa đều rất thích đọc sách."
+    },
+    {
+     "sp": "王老师",
+     "zh": "是啊，这两个小朋友都爱书。",
+     "py": "Shì a, zhè liǎng ge xiǎopéngyou dōu ài shū.",
+     "vi": "Đúng thế, hai bạn nhỏ này đều mê sách.",
+     "gl": [
+      [
+       "啊",
+       "a",
+       "nhé, nha, đấy, thế, à",
+       2
+      ]
+     ]
+    },
+    {
+     "sp": "张阿姨",
+     "zh": "我有两个女儿，她们也爱看书。",
+     "py": "Wǒ yǒu liǎng ge nǚ'ér, tāmen yě ài kàn shū.",
+     "vi": "Tôi có hai đứa con gái, chúng cũng mê đọc sách."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi: cô ấy là ai?",
+   "zh": "她是谁？",
+   "py": "Tā shì shéi?",
+   "vi": "Cô ấy là ai?"
+  },
+  {
+   "promptVi": "Giới thiệu: đây là mẹ tôi.",
+   "zh": "这是我妈妈。",
+   "py": "Zhè shì wǒ māma.",
+   "vi": "Đây là mẹ tôi.",
+   "noteVi": "Với người thân, 我妈妈 tự nhiên hơn 我的妈妈."
+  },
+  {
+   "promptVi": "Hỏi nhà bạn có mấy người.",
+   "zh": "你家有几口人？",
+   "py": "Nǐ jiā yǒu jǐ kǒu rén?",
+   "vi": "Nhà bạn có mấy người?",
+   "noteVi": "Đếm người trong nhà dùng lượng từ 口."
+  },
+  {
+   "promptVi": "Nói: tôi có một anh trai và một em gái.",
+   "zh": "我有一个哥哥和一个妹妹。",
+   "py": "Wǒ yǒu yí ge gēge hé yí ge mèimei.",
+   "vi": "Tôi có một anh trai và một em gái.",
+   "noteVi": "和 nối hai danh từ, không nối hai câu."
+  },
+  {
+   "promptVi": "Hỏi: con trai cô mấy tuổi?",
+   "zh": "你儿子几岁？",
+   "py": "Nǐ érzi jǐ suì?",
+   "vi": "Con trai cô mấy tuổi?",
+   "noteVi": "Hỏi tuổi trẻ nhỏ dùng 几岁."
+  },
+  {
+   "promptVi": "Nói: chúng tôi đều thích đọc sách.",
+   "zh": "我们都爱看书。",
+   "py": "Wǒmen dōu ài kàn shū.",
+   "vi": "Chúng tôi đều thích đọc sách.",
+   "noteVi": "都 đứng trước động từ, sau chủ ngữ."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "这是我___。",
+   "frameVi": "Giới thiệu người thân, không cần 的.",
+   "slots": [
+    {
+     "zh": "爸爸",
+     "py": "Zhè shì wǒ bàba.",
+     "vi": "Đây là bố tôi."
+    },
+    {
+     "zh": "姐姐",
+     "py": "Zhè shì wǒ jiějie.",
+     "vi": "Đây là chị gái tôi."
+    },
+    {
+     "zh": "弟弟",
+     "py": "Zhè shì wǒ dìdi.",
+     "vi": "Đây là em trai tôi."
+    }
+   ]
+  },
+  {
+   "frameZh": "我家有___口人。",
+   "frameVi": "Nói số người trong nhà.",
+   "slots": [
+    {
+     "zh": "三",
+     "py": "Wǒ jiā yǒu sān kǒu rén.",
+     "vi": "Nhà tôi có ba người."
+    },
+    {
+     "zh": "四",
+     "py": "Wǒ jiā yǒu sì kǒu rén.",
+     "vi": "Nhà tôi có bốn người."
+    },
+    {
+     "zh": "五",
+     "py": "Wǒ jiā yǒu wǔ kǒu rén.",
+     "vi": "Nhà tôi có năm người."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-1-particle-de",
+ "grammarNoteVi": "的 nối người sở hữu với vật: 我的书. Với người thân, người quen thì thường bỏ 的: 我妈妈, 我们老师. Hỏi người: 他是谁？ Gom tất cả: 我们都……; 都 đứng sau chủ ngữ, trước động từ.",
+ "reading": {
+  "titleVi": "Nhà tôi",
+  "lines": [
+   {
+    "zh": "我家有五口人：爸爸、妈妈、哥哥、妹妹和我。",
+    "py": "Wǒ jiā yǒu wǔ kǒu rén: bàba, māma, gēge, mèimei hé wǒ.",
+    "vi": "Nhà tôi có năm người: bố, mẹ, anh trai, em gái và tôi."
+   },
+   {
+    "zh": "爸爸是老师，妈妈是医生。",
+    "py": "Bàba shì lǎoshī, māma shì yīshēng.",
+    "vi": "Bố là giáo viên, mẹ là bác sĩ."
+   },
+   {
+    "zh": "哥哥是大学生，他二十岁。",
+    "py": "Gēge shì dàxuéshēng, tā èrshí suì.",
+    "vi": "Anh trai là sinh viên, anh ấy hai mươi tuổi."
+   },
+   {
+    "zh": "妹妹是小学生，她九岁。",
+    "py": "Mèimei shì xiǎoxuéshēng, tā jiǔ suì.",
+    "vi": "Em gái là học sinh tiểu học, em ấy chín tuổi."
+   },
+   {
+    "zh": "我们都爱我们的家。",
+    "py": "Wǒmen dōu ài wǒmen de jiā.",
+    "vi": "Chúng tôi đều yêu gia đình mình."
+   },
+   {
+    "zh": "妈妈说：“你们都是我的好孩子。”",
+    "py": "Māma shuō: “Nǐmen dōu shì wǒ de hǎo háizi.”",
+    "vi": "Mẹ nói: “Các con đều là những đứa con ngoan của mẹ.”"
+   }
+  ]
+ }
+}
