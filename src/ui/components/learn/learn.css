@@ -25,6 +25,12 @@
 .hp-chip[aria-pressed="true"], .hp-chip.is-on { background: var(--brand-jade-soft); color: var(--brand-jade); border-color: var(--brand-jade); }
 .hp-chip.is-rec { background: var(--accent-seal-soft); color: var(--accent-seal); border-color: var(--accent-seal); }
 .hp-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.5rem 0; }
+/* Long group lists (HSK 4-6 lessons have up to 20 groups) become one sideways row on phones. */
+.hp-chips-row { position: relative; }
+@media (max-width: 640px) {
+  .hp-chips-row { flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; padding-bottom: 0.3rem; }
+  .hp-chips-row > .hp-chip { flex: 0 0 auto; white-space: nowrap; }
+}
 .hp-icon-btn {
   display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; flex: none;
   border-radius: 999px; border: 0; background: transparent; color: var(--text-secondary); cursor: pointer; vertical-align: middle;

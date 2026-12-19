@@ -107,6 +107,12 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
   const [done,setDone]=useState<string[]>(initial?.completedSections??[]);
   const [mode,setMode]=useState<"quick"|"full"|"review">(initial?.studyMode??"full");
   const moveLock=useRef(false);
+  // On a phone the group row scrolls sideways; keep the current group in view.
+  const groupRow=useRef<HTMLDivElement>(null);
+  useEffect(()=>{
+    const row=groupRow.current, on=row?.querySelector<HTMLElement>('[aria-pressed="true"]');
+    if(row&&on&&row.scrollWidth>row.clientWidth) row.scrollLeft=Math.max(0,on.offsetLeft-16);
+  },[session,step]);
   const [saving,setSaving]=useState(false);
   const [notice,setNotice]=useState("");
   const [groupDone,setGroupDone]=useState<{title:string;added:number;index:number}|null>(null);
@@ -193,7 +199,7 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
         <button type="button" className="hp-btn-ghost" onClick={()=>setGroupDone(null)}>Đóng</button></p>
     </div>}
     {step===0&&<>
-      <div className="hp-chips" role="group" aria-label="Nhóm từ">{groups.map((g,i)=><button key={g.id} type="button" className="hp-chip" aria-pressed={i===session} onClick={()=>{setGroupDone(null);void move(0,i,0);}}>
+      <div ref={groupRow} className="hp-chips hp-chips-row" role="group" aria-label="Nhóm từ">{groups.map((g,i)=><button key={g.id} type="button" className="hp-chip" aria-pressed={i===session} onClick={()=>{setGroupDone(null);void move(0,i,0);}}>
         {i+1}. {g.titleVi}{done.includes(g.id)?" (đã xong)":""}</button>)}</div>
       <div className="hp-group-list" role="group" aria-label={"Các từ trong nhóm "+group.titleVi}>{group.vocabIds.map((id,i)=><button key={id} type="button" className="hp-chip" lang="zh-Hans" aria-pressed={i===word} aria-label={(vocab.get(id)?.simplified??id)+", từ "+(i+1)} onClick={()=>void move(0,session,i)}>{vocab.get(id)?.simplified??"…"}</button>)}</div>
       <p aria-live="polite" className="hp-muted">Từ {word+1} trong {group.vocabIds.length}{wordRole?" · "+wordRole:""}</p>
