@@ -503,10 +503,10 @@ reflex: Hỏi bạn: bạn uống cà phê hay trà sữa? | 你喝咖啡还是�
 reflex: Trả lời: cho tôi một cốc hồng trà. | 我要一杯红茶。 | Cho tôi một cốc hồng trà.
 reflex: Hỏi: xin hỏi nhà vệ sinh ở đâu? | 请问，洗手间在哪儿？ | Xin hỏi, nhà vệ sinh ở đâu?
 reflex: Mời: hôm nay tôi mời! | 今天我请客！ | Hôm nay tôi mời!
-frame: 你喝___还是___？ | Hỏi lựa chọn với 还是.
-- 红茶 / 绿茶 | Bạn uống hồng trà hay trà xanh?
-- 咖啡 / 奶茶 | Bạn uống cà phê hay trà sữa?
-- 水 / 果汁 | Bạn uống nước lọc hay nước hoa quả?
+frame: 你喝咖啡还是___？ | Hỏi lựa chọn với 还是.
+- 奶茶 | Bạn uống cà phê hay trà sữa?
+- 红茶 | Bạn uống cà phê hay hồng trà?
+- 绿茶 | Bạn uống cà phê hay trà xanh?
 frame: 我们点___，一起吃吧。 | Gọi món ăn chung.
 - 一条鱼 | Chúng ta gọi một con cá ăn chung nhé.
 - 两个肉菜 | Chúng ta gọi hai món thịt ăn chung nhé.

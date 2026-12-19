@@ -134,7 +134,10 @@ EXTRA = {
     "星期五": "xīngqīwǔ", "星期六": "xīngqīliù", "河边": "hébiān", "海边": "hǎibiān", "路边": "lùbiān",
     "楼下": "lóuxià", "楼上": "lóushàng", "班长": "bānzhǎng", "睡不着": "shuì bu zháo",
     "咖啡馆": "kāfēiguǎn", "阴天": "yīntiān", "晴天": "qíngtiān", "牛肉": "niúròu", "羊肉": "yángròu",
-    "肉菜": "ròucài", "你好好": "nǐ hǎohǎo", "外国人": "wàiguórén", "爬不上去": "pá bu shàngqu", "上去": "shàngqu", "下去": "xiàqu",
+    "肉菜": "ròucài", "你好好": "nǐ hǎohǎo", "外国人": "wàiguórén", "爬不上去": "pá bu shàngqu",
+    "我得": "wǒ děi", "你得": "nǐ děi", "他得": "tā děi", "她得": "tā děi", "我们得": "wǒmen děi",
+    "咱们得": "zánmen děi", "你们得": "nǐmen děi", "园子": "yuánzi", "脏": "zāng", "睡着了": "shuì zháo le",
+    "慢慢": "mànmàn", "上去": "shàngqu", "下去": "xiàqu",
 }
 EXTRA.pop("觉", None)  # a lone 觉 is ambiguous; 睡觉 and 觉得 are listed above
 DICT: dict[str, str] = {}
@@ -179,6 +182,9 @@ def _best(run: str) -> list[str]:
                 continue
             if len(w) > 1 and w[0] == "个" and i > 0 and run[i - 1] in "零一二三四五六七八九十两几这那每哪":
                 continue
+            # 一点/一下… right after a numeral belong to the number (十一点 = 11 o'clock).
+            if len(w) > 1 and w[0] in "一二" and i > 0 and run[i - 1] in "零十百千万":
+                continue
             cost = (1.0 if len(w) > 1 else 1.2) + 0.15 * LEVEL.get(w, 1)
             if best[i] + cost < best[j]:
                 best[j], back[j] = best[i] + cost, i
@@ -218,6 +224,8 @@ def char_reading(tokens, k: int) -> str:
     w = tokens[k][0]
     prev = tokens[k - 1][0] if k > 0 else ""
     nxt = tokens[k + 1][0] if k + 1 < len(tokens) else ""
+    if w in EXTRA:
+        return EXTRA[w]
     if w in "的吗呢吧啊呀嘛":
         return {"的": "de", "吗": "ma", "呢": "ne", "吧": "ba", "啊": "a", "呀": "ya", "嘛": "ma"}[w]
     if w == "了":
@@ -238,6 +246,10 @@ def char_reading(tokens, k: int) -> str:
         return "bu"
     if w == "一" and prev and nxt and prev == nxt:
         return "yi"
+    if w == "一":
+        return "yī"  # citation tone; finalize.ts applies the spoken 一 tone
+    if w == "不":
+        return "bù"
     if w == "们":
         return "men"
     if w == "谁":
@@ -424,6 +436,8 @@ def compile_block(b, path):
         elif line.startswith("frame:"):
             fz, _, fv = line.split(":", 1)[1].partition("|")
             target = {"frameZh": fz.strip(), "frameVi": fv.strip(), "slots": []}
+            if target["frameZh"].count("___") != 1:
+                report["errors"].append(f"frame needs exactly one ___: {target['frameZh']}")
             o["frames"].append(target)
             mode = "frame"
         elif line.startswith("- ") and mode == "frame":

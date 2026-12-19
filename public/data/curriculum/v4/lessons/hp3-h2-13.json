@@ -208,31 +208,23 @@
  ],
  "frames": [
   {
-   "frameZh": "你喝___还是___？",
+   "frameZh": "你喝咖啡还是___？",
    "frameVi": "Hỏi lựa chọn với 还是.",
    "slots": [
     {
-     "zh": "红茶 / 绿茶",
-     "py": "Nǐ hē hóngchá / lǜchá háishi hóngchá / lǜchá?",
-     "vi": "Bạn uống hồng trà hay trà xanh?"
-    },
-    {
-     "zh": "咖啡 / 奶茶",
-     "py": "Nǐ hē kāfēi / nǎichá háishi kāfēi / nǎichá?",
+     "zh": "奶茶",
+     "py": "Nǐ hē kāfēi háishi nǎichá?",
      "vi": "Bạn uống cà phê hay trà sữa?"
     },
     {
-     "zh": "水 / 果汁",
-     "py": "Nǐ hē shuǐ / guǒzhī háishi shuǐ / guǒzhī?",
-     "vi": "Bạn uống nước lọc hay nước hoa quả?",
-     "gl": [
-      [
-       "果汁",
-       "guǒzhī",
-       "nước ép trái cây",
-       4
-      ]
-     ]
+     "zh": "红茶",
+     "py": "Nǐ hē kāfēi háishi hóngchá?",
+     "vi": "Bạn uống cà phê hay hồng trà?"
+    },
+    {
+     "zh": "绿茶",
+     "py": "Nǐ hē kāfēi háishi lǜchá?",
+     "vi": "Bạn uống cà phê hay trà xanh?"
     }
    ]
   },

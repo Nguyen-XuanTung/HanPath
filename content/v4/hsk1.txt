@@ -330,7 +330,7 @@ dialogue: Ở sạp trái cây | Tiểu Lâm muốn mua táo.
 小林: 请问，苹果多少钱一个？ | Cho hỏi, táo bao nhiêu tiền một quả?
 老板: 三块一个。 | Ba đồng một quả.
 小林: 太贵了！便宜一点儿，可以吗？ | Đắt quá! Rẻ một chút được không?
-老板: 两块五一个。你要几个？ | Hai đồng rưỡi một quả. Cậu lấy mấy quả?
+老板: 两块五一个。你要几个？ | Hai đồng rưỡi một quả. Cậu lấy mấy quả? || Liǎng kuài wǔ yí ge. Nǐ yào jǐ ge?
 小林: 我要四个。 | Tôi lấy bốn quả.
 老板: 四个十块钱。 | Bốn quả mười đồng.
 小林: 好，给你十块。 | Được, gửi chị mười đồng.

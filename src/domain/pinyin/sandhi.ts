@@ -125,6 +125,9 @@ export function normalizeYiBu(zh: string, pinyin: string): string {
   const aligned = alignHanziPinyin(zh, pinyin);
   if (!aligned) return pinyin;
   const { chars, sylls, map } = aligned;
+  // Position of each Han character in zh: neighbours across punctuation do not affect each other.
+  const at: number[] = [];
+  Array.from(zh).forEach((c, i) => { if (HAN.test(c)) at.push(i); });
   const edits: Array<[number, number, string]> = [];
   for (let c = 0; c < chars.length; c++) {
     const ch = chars[c];
@@ -137,8 +140,9 @@ export function normalizeYiBu(zh: string, pinyin: string): string {
     const nextIdx = map[c + 1];
     // The next character must belong to the next syllable (not the same erhua syllable).
     if (nextIdx === undefined || nextIdx === map[c]) continue;
+    if (at[c + 1] !== at[c]! + 1) continue;
     const nextChar = chars[c + 1]!;
-    const prevChar = c > 0 ? chars[c - 1]! : "";
+    const prevChar = c > 0 && at[c - 1] === at[c]! - 1 ? chars[c - 1]! : "";
     const nextTone = syllableTone(sylls[nextIdx]!.text);
     let target = tone;
     if (ch === "不") {

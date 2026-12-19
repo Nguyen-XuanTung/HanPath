@@ -21,8 +21,14 @@ describe("一 and 不 tone change", () => {
     ["不好", "bú hǎo", "bù hǎo"],
     ["不会冷", "bù huì lěng", "bú huì lěng"],
     ["一样大", "yīyàng dà", "yíyàng dà"],
+    ["我买两个，一个给妈妈。", "Wǒ mǎi liǎng ge, yī ge gěi māma.", "Wǒ mǎi liǎng ge, yí ge gěi māma."],
   ];
   it.each(cases)("%s", (zh, before, after) => expect(normalizeYiBu(zh, before)).toBe(after));
+
+  it("does not change a tone across punctuation", () => {
+    expect(normalizeYiBu("不，谢谢。", "Bù, xièxie.")).toBe("Bù, xièxie.");
+    expect(normalizeYiBu("第一，去银行。", "Dì yī, qù yínháng.")).toBe("Dì yī, qù yínháng.");
+  });
 
   it("keeps ordinals, dates, numbers and neutral readings", () => {
     expect(normalizeYiBu("第一天", "dì-yī tiān")).toBe("dì-yī tiān");
