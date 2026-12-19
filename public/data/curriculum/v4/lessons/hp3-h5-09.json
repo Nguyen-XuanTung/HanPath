@@ -1,0 +1,429 @@
+{
+ "id": "hp3-h5-09",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h5-09; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 成分、橙子、大米",
+   "vocabIds": [
+    "v-2139",
+    "v-2153",
+    "v-2223",
+    "v-2293",
+    "v-2294",
+    "v-2381",
+    "v-2449",
+    "v-2653"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 热量、鸭子、饮食",
+   "vocabIds": [
+    "v-2914",
+    "v-3323",
+    "v-3375",
+    "v-3380",
+    "v-2041",
+    "v-2067",
+    "v-2090",
+    "v-2102"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 当地、点心、海鲜",
+   "vocabIds": [
+    "v-2245",
+    "v-2276",
+    "v-2462",
+    "v-2516",
+    "v-2627",
+    "v-2675",
+    "v-2759",
+    "v-2968"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 特产、甜品、西餐",
+   "vocabIds": [
+    "v-3107",
+    "v-3127",
+    "v-3221",
+    "v-3269",
+    "v-3343",
+    "v-3407",
+    "v-3546",
+    "v-3536"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 产品、长度、功能",
+   "vocabIds": [
+    "v-2106",
+    "v-2109",
+    "v-2411",
+    "v-2725",
+    "v-2756",
+    "v-2774",
+    "v-2833",
+    "v-2834"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Danh từ · 外观、外形、样式",
+   "vocabIds": [
+    "v-3169",
+    "v-3171",
+    "v-3334",
+    "v-3395",
+    "v-2281",
+    "v-2469",
+    "v-2958",
+    "v-3054"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Danh từ · 折扣、牛仔裤、服装",
+   "vocabIds": [
+    "v-3479",
+    "v-2802",
+    "v-2368",
+    "v-2498",
+    "v-2563",
+    "v-3285",
+    "v-2047",
+    "v-2105"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Danh từ · 产业、成本、工业",
+   "vocabIds": [
+    "v-2107",
+    "v-2136",
+    "v-2415",
+    "v-2506",
+    "v-2512",
+    "v-2540",
+    "v-2708",
+    "v-2961"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Danh từ · 税、物价、销量",
+   "vocabIds": [
+    "v-3072",
+    "v-3216",
+    "v-3266",
+    "v-3292",
+    "v-3304",
+    "v-2718",
+    "v-3563"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Động từ · 补充、炒、冲",
+   "vocabIds": [
+    "v-2076",
+    "v-2123",
+    "v-2158",
+    "v-2448",
+    "v-2553",
+    "v-2819",
+    "v-2941",
+    "v-2967"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Động từ · 消化、炸、光临",
+   "vocabIds": [
+    "v-3264",
+    "v-3460",
+    "v-2436",
+    "v-2596",
+    "v-3423",
+    "v-3595",
+    "v-2018",
+    "v-2175"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Động từ · 合、讲究、摸",
+   "vocabIds": [
+    "v-2474",
+    "v-2582",
+    "v-2781",
+    "v-3128",
+    "v-3129",
+    "v-2078",
+    "v-2162",
+    "v-2206"
+   ]
+  },
+  {
+   "id": "g13",
+   "titleVi": "Động từ · 抢、请求、退",
+   "vocabIds": [
+    "v-2874",
+    "v-2893",
+    "v-3162",
+    "v-3164",
+    "v-3470",
+    "v-3459",
+    "v-3458",
+    "v-2054"
+   ]
+  },
+  {
+   "id": "g14",
+   "titleVi": "Động từ · 负担、花费、计算",
+   "vocabIds": [
+    "v-2372",
+    "v-2494",
+    "v-2547",
+    "v-2604",
+    "v-2868",
+    "v-2971",
+    "v-2998",
+    "v-3262"
+   ]
+  },
+  {
+   "id": "g15",
+   "titleVi": "Động từ · 满足、舍不得、统计",
+   "vocabIds": [
+    "v-2750",
+    "v-2970",
+    "v-3144",
+    "v-3063",
+    "v-2118",
+    "v-2235",
+    "v-2590",
+    "v-2615"
+   ]
+  },
+  {
+   "id": "g16",
+   "titleVi": "Động từ · 上涨、涨、涨价",
+   "vocabIds": [
+    "v-2966",
+    "v-3471",
+    "v-3472",
+    "v-3455"
+   ]
+  },
+  {
+   "id": "g17",
+   "titleVi": "Tính từ · 淡、浓、亲切",
+   "vocabIds": [
+    "v-2244",
+    "v-2803",
+    "v-2881",
+    "v-2314",
+    "v-2387",
+    "v-2938"
+   ]
+  },
+  {
+   "id": "g18",
+   "titleVi": "Tính từ · 优良、优质、超级",
+   "vocabIds": [
+    "v-3398",
+    "v-3401",
+    "v-2119",
+    "v-2668",
+    "v-3396",
+    "v-2370"
+   ]
+  },
+  {
+   "id": "g19",
+   "titleVi": "Tính từ · 富有、合理、穷",
+   "vocabIds": [
+    "v-2374",
+    "v-2477",
+    "v-2894",
+    "v-3412",
+    "v-2329",
+    "v-3201"
+   ]
+  },
+  {
+   "id": "g20",
+   "titleVi": "Từ khác · 伙、副、总共",
+   "vocabIds": [
+    "v-2514",
+    "v-2369",
+    "v-3582"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Mua nhiều có rẻ không?",
+   "contextVi": "Tiểu Lâm khoe đồ mua đợt giảm giá.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "你看，这些都是商家打折的时候抢的，折扣特别大！",
+     "py": "Nǐ kàn, zhèxiē dōu shì shāngjiā dǎzhé de shíhou qiǎng de, zhékòu tèbié dà!",
+     "vi": "Bạn xem, đống này đều giành được lúc cửa hàng giảm giá, chiết khấu rất lớn!"
+    },
+    {
+     "sp": "小安",
+     "zh": "你计算过总共花了多少钱吗？",
+     "py": "Nǐ jìsuàn guo zǒnggòng huā le duōshao qián ma?",
+     "vi": "Bạn đã tính tổng cộng tiêu bao nhiêu tiền chưa?"
+    },
+    {
+     "sp": "小林",
+     "zh": "十瓶洗发水，六条牛仔裤，大概一千多块吧。",
+     "py": "Shí píng xǐfàshuǐ, liù tiáo niúzǎikù, dàgài yì qiān duō kuài ba.",
+     "vi": "Mười chai dầu gội, sáu cái quần bò, chắc hơn một nghìn tệ."
+    },
+    {
+     "sp": "小安",
+     "zh": "洗发水有保质期，十瓶你一年用得完吗？牛仔裤你平时穿几条？",
+     "py": "Xǐfàshuǐ yǒu bǎozhìqī, shí píng nǐ yì nián yòng de wán ma? Niúzǎikù nǐ píngshí chuān jǐ tiáo?",
+     "vi": "Dầu gội có hạn sử dụng, mười chai một năm bạn dùng hết không? Quần bò bình thường bạn mặc mấy cái?"
+    },
+    {
+     "sp": "小林",
+     "zh": "好像只穿两条。",
+     "py": "Hǎoxiàng zhǐ chuān liǎng tiáo.",
+     "vi": "Hình như chỉ mặc hai cái."
+    },
+    {
+     "sp": "小安",
+     "zh": "那剩下的就是浪费了。单价便宜，总共算下来并没有节省多少。",
+     "py": "Nà shèngxià de jiùshì làngfèi le. Dānjià piányi, zǒnggòng suàn xiàlai bìng méiyǒu jiéshěng duōshao.",
+     "vi": "Thế phần còn lại là lãng phí rồi. Đơn giá rẻ, nhưng tính tổng cộng thì chẳng tiết kiệm được bao nhiêu."
+    },
+    {
+     "sp": "小林",
+     "zh": "你说得对。可是一看到折扣，我就舍不得错过。",
+     "py": "Nǐ shuō de duì. Kěshì yí kàn dào zhékòu, wǒ jiù shěbude cuòguò.",
+     "vi": "Bạn nói đúng. Nhưng cứ thấy chiết khấu là mình không nỡ bỏ lỡ."
+    },
+    {
+     "sp": "小安",
+     "zh": "一旦养成看见打折就买的习惯，就很难控制了。合理消费，买以前先想想自己是不是真的需要。",
+     "py": "Yídàn yǎngchéng kànjiàn dǎzhé jiù mǎi de xíguàn, jiù hěn nán kòngzhì le. Hélǐ xiāofèi, mǎi yǐqián xiān xiǎngxiang zìjǐ shì bu shì zhēn de xūyào.",
+     "vi": "Một khi đã quen thấy giảm giá là mua, thì rất khó kiểm soát. Tiêu dùng hợp lý, trước khi mua hãy nghĩ xem mình có thật sự cần không."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi: bạn đã tính tổng cộng tiêu bao nhiêu tiền chưa?",
+   "zh": "你计算过总共花了多少钱吗？",
+   "py": "Nǐ jìsuàn guo zǒnggòng huā le duōshao qián ma?",
+   "vi": "Bạn đã tính tổng cộng tiêu bao nhiêu tiền chưa?"
+  },
+  {
+   "promptVi": "Hỏi: mười chai, một năm bạn dùng hết không?",
+   "zh": "十瓶你一年用得完吗？",
+   "py": "Shí píng nǐ yì nián yòng de wán ma?",
+   "vi": "Mười chai, một năm bạn dùng hết không?"
+  },
+  {
+   "promptVi": "Lập luận: đơn giá rẻ, nhưng tính tổng chẳng tiết kiệm được bao nhiêu.",
+   "zh": "单价便宜，算下来并没有节省多少。",
+   "py": "Dānjià piányi, suàn xiàlai bìng méiyǒu jiéshěng duōshao.",
+   "vi": "Đơn giá rẻ, nhưng tính tổng chẳng tiết kiệm được bao nhiêu."
+  },
+  {
+   "promptVi": "Cảnh báo: một khi đã quen, sẽ rất khó bỏ.",
+   "zh": "一旦习惯了，就很难改。",
+   "py": "Yídàn xíguàn le, jiù hěn nán gǎi.",
+   "vi": "Một khi đã quen, sẽ rất khó bỏ.",
+   "noteVi": "一旦……就……"
+  },
+  {
+   "promptVi": "Khuyên: trước khi mua, nghĩ xem có thật sự cần không.",
+   "zh": "买以前，先想想是不是真的需要。",
+   "py": "Mǎi yǐqián, xiān xiǎngxiang shì bu shì zhēn de xūyào.",
+   "vi": "Trước khi mua, nghĩ xem có thật sự cần không."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "一旦___，就很难改了。",
+   "frameVi": "Một khi... thì...",
+   "slots": [
+    {
+     "zh": "养成坏习惯",
+     "py": "Yídàn yǎngchéng huài xíguàn, jiù hěn nán gǎi le.",
+     "vi": "Một khi đã có thói quen xấu, thì rất khó sửa."
+    },
+    {
+     "zh": "习惯了网购",
+     "py": "Yídàn xíguàn le wǎnggòu, jiù hěn nán gǎi le.",
+     "vi": "Một khi đã quen mua sắm trên mạng, thì rất khó bỏ."
+    },
+    {
+     "zh": "签了合同",
+     "py": "Yídàn qiān le hétóng, jiù hěn nán gǎi le.",
+     "vi": "Một khi đã ký hợp đồng, thì rất khó thay đổi."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-5-390",
+ "grammarNoteVi": "一旦 A，就 B: một khi A (thường là việc chưa xảy ra hoặc khó đảo ngược) thì B. So sánh thói quen tiêu dùng bằng tổng chi phí (总共花了多少) và lượng thực sự dùng hết, không chỉ nhìn giá một lần.",
+ "reading": {
+  "titleVi": "Hai cách đi chợ",
+  "lines": [
+   {
+    "zh": "我和妈妈的消费习惯很不一样。",
+    "py": "Wǒ hé māma de xiāofèi xíguàn hěn bù yíyàng.",
+    "vi": "Tôi và mẹ có thói quen tiêu dùng rất khác nhau."
+   },
+   {
+    "zh": "妈妈喜欢去当地的市场，每次只买两三天的蔬菜、豆腐和肉，从来不多买。",
+    "py": "Māma xǐhuan qù dāngdì de shìchǎng, měi cì zhǐ mǎi liǎng sān tiān de shūcài, dòufu hé ròu, cónglái bù duō mǎi.",
+    "vi": "Mẹ thích đi chợ ở địa phương, mỗi lần chỉ mua rau, đậu phụ và thịt cho hai ba ngày, không bao giờ mua nhiều."
+   },
+   {
+    "zh": "我喜欢在网上买，看到商家的优惠就一次买很多。",
+    "py": "Wǒ xǐhuan zài wǎngshang mǎi, kàn dào shāngjiā de yōuhuì jiù yí cì mǎi hěn duō.",
+    "vi": "Tôi thích mua trên mạng, thấy cửa hàng ưu đãi là mua một lần thật nhiều."
+   },
+   {
+    "zh": "有一个月，我计算了一下：我总共花了一千二，妈妈只花了八百。",
+    "py": "Yǒu yí ge yuè, wǒ jìsuàn le yíxià: wǒ zǒnggòng huā le yì qiān èr, māma zhǐ huā le bābǎi.",
+    "vi": "Có một tháng, tôi tính thử: tổng cộng tôi tiêu một nghìn hai, mẹ chỉ tiêu tám trăm."
+   },
+   {
+    "zh": "原因很简单，我买的东西有三分之一过期了，最后只好扔掉。",
+    "py": "Yuányīn hěn jiǎndān, wǒ mǎi de dōngxi yǒu sān fēn zhī yī guòqī le, zuìhòu zhǐhǎo rēng diào.",
+    "vi": "Nguyên nhân rất đơn giản, đồ tôi mua có một phần ba bị hết hạn, cuối cùng đành vứt đi."
+   },
+   {
+    "zh": "妈妈说：“东西的价值不在价格，而在你用了多少。”",
+    "py": "Māma shuō: “Dōngxi de jiàzhí bú zài jiàgé, ér zài nǐ yòng le duōshao.”",
+    "vi": "Mẹ nói: “Giá trị của món đồ không nằm ở giá, mà ở chỗ con dùng được bao nhiêu.”"
+   },
+   {
+    "zh": "从那以后，我买东西前都会算一算，这样既节省了钱，也减少了浪费。",
+    "py": "Cóng nà yǐhòu, wǒ mǎi dōngxi qián dōu huì suàn yi suàn, zhèyàng jì jiéshěng le qián, yě jiǎnshǎo le làngfèi.",
+    "vi": "Từ đó, trước khi mua đồ tôi đều tính toán, như vậy vừa tiết kiệm tiền, vừa giảm lãng phí."
+   }
+  ]
+ }
+}

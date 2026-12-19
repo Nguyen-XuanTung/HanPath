@@ -1,0 +1,392 @@
+{
+ "id": "hp3-h5-06",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h5-06; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 处、贵姓、人民币",
+   "vocabIds": [
+    "v-2182",
+    "v-2446",
+    "v-2924",
+    "v-2930",
+    "v-3052",
+    "v-3283",
+    "v-3404",
+    "v-3406"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 运费、重量、住址",
+   "vocabIds": [
+    "v-3438",
+    "v-3533",
+    "v-3552",
+    "v-2702",
+    "v-3218",
+    "v-2518",
+    "v-2719",
+    "v-2173"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 短期、方案、风险",
+   "vocabIds": [
+    "v-2302",
+    "v-2339",
+    "v-2362",
+    "v-2515",
+    "v-2749",
+    "v-3258",
+    "v-3568",
+    "v-2797"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 租金、中期、运气",
+   "vocabIds": [
+    "v-3587",
+    "v-3524",
+    "v-3439",
+    "v-2444",
+    "v-2502",
+    "v-2670",
+    "v-2685",
+    "v-2795"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 企业、商人、商务",
+   "vocabIds": [
+    "v-2856",
+    "v-2959",
+    "v-2960",
+    "v-3272",
+    "v-3344",
+    "v-3581",
+    "v-2479",
+    "v-2558"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Danh từ · 劳动、权利、双方",
+   "vocabIds": [
+    "v-2683",
+    "v-2899",
+    "v-3070",
+    "v-3361",
+    "v-3444",
+    "v-2337"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 处理、存款、到期",
+   "vocabIds": [
+    "v-2180",
+    "v-2209",
+    "v-2258",
+    "v-2261",
+    "v-2264",
+    "v-2286",
+    "v-2728",
+    "v-2827"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 凭、签名、签字",
+   "vocabIds": [
+    "v-2839",
+    "v-2861",
+    "v-2862",
+    "v-3316",
+    "v-3427",
+    "v-3570",
+    "v-2015",
+    "v-2103"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 称、打包、递",
+   "vocabIds": [
+    "v-2132",
+    "v-2214",
+    "v-2269",
+    "v-2821",
+    "v-3093",
+    "v-3136",
+    "v-3403",
+    "v-3437"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Động từ · 运输、结、系",
+   "vocabIds": [
+    "v-3440",
+    "v-2600",
+    "v-2539",
+    "v-2011",
+    "v-2142",
+    "v-2191",
+    "v-2575",
+    "v-2655"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Động từ · 亏、损失、投入",
+   "vocabIds": [
+    "v-2679",
+    "v-3095",
+    "v-3148",
+    "v-3510",
+    "v-3589",
+    "v-2104",
+    "v-2377",
+    "v-2481"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Động từ · 经营、扩大、联合",
+   "vocabIds": [
+    "v-2625",
+    "v-2681",
+    "v-2711",
+    "v-2990",
+    "v-3284",
+    "v-3518",
+    "v-2212",
+    "v-2815"
+   ]
+  },
+  {
+   "id": "g13",
+   "titleVi": "Động từ · 签、签订、损害",
+   "vocabIds": [
+    "v-2859",
+    "v-2860",
+    "v-3094",
+    "v-3210",
+    "v-3274",
+    "v-3436",
+    "v-2906",
+    "v-3489"
+   ]
+  },
+  {
+   "id": "g14",
+   "titleVi": "Tính từ · 单、确定、具体",
+   "vocabIds": [
+    "v-2238",
+    "v-2907",
+    "v-2642",
+    "v-3270",
+    "v-3175"
+   ]
+  },
+  {
+   "id": "g15",
+   "titleVi": "Tính từ · 知名、方、合法",
+   "vocabIds": [
+    "v-3500",
+    "v-2338",
+    "v-2475",
+    "v-3042"
+   ]
+  },
+  {
+   "id": "g16",
+   "titleVi": "Từ khác · 本、本人、亲自",
+   "vocabIds": [
+    "v-2040",
+    "v-2043",
+    "v-2884",
+    "v-2825"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Thương lượng thời hạn giao hàng",
+   "contextVi": "Tiểu An đại diện công ty bàn với đối tác.",
+   "lines": [
+    {
+     "sp": "客户",
+     "zh": "合同上写的是三十天交货，能不能缩短到二十天？",
+     "py": "Hétóng shàng xiě de shì sānshí tiān jiāo huò, néng bu néng suōduǎn dào èrshí tiān?",
+     "vi": "Hợp đồng ghi ba mươi ngày giao hàng, có thể rút xuống hai mươi ngày không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "可以确定的是，第一批货物二十五天内一定能送到。",
+     "py": "Kěyǐ quèdìng de shì, dì yī pī huòwù èrshíwǔ tiān nèi yídìng néng sòng dào.",
+     "vi": "Điều có thể chắc chắn là lô hàng đầu tiên nhất định giao được trong vòng hai mươi lăm ngày."
+    },
+    {
+     "sp": "客户",
+     "zh": "剩下的呢？",
+     "py": "Shèngxià de ne?",
+     "vi": "Phần còn lại thì sao?"
+    },
+    {
+     "sp": "小安",
+     "zh": "剩下的要看工厂的生产情况，我还需要跟总部确认，明天给您具体的答复。",
+     "py": "Shèngxià de yào kàn gōngchǎng de shēngchǎn qíngkuàng, wǒ hái xūyào gēn zǒngbù quèrèn, míngtiān gěi nín jùtǐ de dáfù.",
+     "vi": "Phần còn lại phải xem tình hình sản xuất của nhà máy, tôi còn cần xác nhận với trụ sở chính, ngày mai sẽ trả lời anh cụ thể.",
+     "gl": [
+      [
+       "答复",
+       "dáfù",
+       "trả lời",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "客户",
+     "zh": "如果晚了，损失由谁承担？",
+     "py": "Rúguǒ wǎn le, sǔnshī yóu shéi chéngdān?",
+     "vi": "Nếu chậm, tổn thất do ai chịu?"
+    },
+    {
+     "sp": "小安",
+     "zh": "按照协议，如果是我方的原因，我们会赔偿。不过我们宁可晚几天，也不能降低质量。",
+     "py": "Ànzhào xiéyì, rúguǒ shì wǒ fāng de yuányīn, wǒmen huì péicháng. Búguò wǒmen nìngkě wǎn jǐ tiān, yě bù néng jiàngdī zhìliàng.",
+     "vi": "Theo thỏa thuận, nếu là lỗi bên tôi, chúng tôi sẽ bồi thường. Nhưng chúng tôi thà chậm vài ngày, chứ không thể hạ chất lượng.",
+     "gl": [
+      [
+       "赔偿",
+       "péicháng",
+       "bồi thường, đền bù",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "客户",
+     "zh": "我理解。双方都希望长期合作，那就把这一条写进补充协议吧。",
+     "py": "Wǒ lǐjiě. Shuāngfāng dōu xīwàng chángqī hézuò, nà jiù bǎ zhè yì tiáo xiě jìn bǔchōng xiéyì ba.",
+     "vi": "Tôi hiểu. Hai bên đều mong hợp tác lâu dài, vậy thì ghi điều này vào thỏa thuận bổ sung nhé."
+    },
+    {
+     "sp": "小安",
+     "zh": "好的，我们会尽快把新的方案发给您。",
+     "py": "Hǎo de, wǒmen huì jǐnkuài bǎ xīn de fāng'àn fā gěi nín.",
+     "vi": "Vâng, chúng tôi sẽ gửi phương án mới cho anh sớm nhất có thể."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Cam kết chắc chắn: điều có thể chắc chắn là lô đầu tiên giao trong hai mươi lăm ngày.",
+   "zh": "可以确定的是，第一批货二十五天内能送到。",
+   "py": "Kěyǐ quèdìng de shì, dì yī pī huò èrshíwǔ tiān nèi néng sòng dào.",
+   "vi": "Điều có thể chắc chắn là lô đầu tiên giao trong hai mươi lăm ngày."
+  },
+  {
+   "promptVi": "Phần chưa chắc: phần này tôi còn cần xác nhận với trụ sở.",
+   "zh": "这部分我还需要跟总部确认。",
+   "py": "Zhè bùfen wǒ hái xūyào gēn zǒngbù quèrèn.",
+   "vi": "Phần này tôi còn cần xác nhận với trụ sở."
+  },
+  {
+   "promptVi": "Lập trường: chúng tôi thà chậm vài ngày, chứ không hạ chất lượng.",
+   "zh": "我们宁可晚几天，也不降低质量。",
+   "py": "Wǒmen nìngkě wǎn jǐ tiān, yě bú jiàngdī zhìliàng.",
+   "vi": "Chúng tôi thà chậm vài ngày, chứ không hạ chất lượng.",
+   "noteVi": "宁可……也不……"
+  },
+  {
+   "promptVi": "Hỏi trách nhiệm: nếu chậm, tổn thất do ai chịu?",
+   "zh": "如果晚了，损失由谁承担？",
+   "py": "Rúguǒ wǎn le, sǔnshī yóu shéi chéngdān?",
+   "vi": "Nếu chậm, tổn thất do ai chịu?"
+  },
+  {
+   "promptVi": "Đề nghị: ghi điều này vào hợp đồng nhé.",
+   "zh": "把这一条写进合同吧。",
+   "py": "Bǎ zhè yì tiáo xiě jìn hétóng ba.",
+   "vi": "Ghi điều này vào hợp đồng nhé."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我们宁可___，也不降低质量。",
+   "frameVi": "Thà... chứ không...",
+   "slots": [
+    {
+     "zh": "晚几天交货",
+     "py": "Wǒmen nìngkě wǎn jǐ tiān jiāo huò, yě bú jiàngdī zhìliàng.",
+     "vi": "Chúng tôi thà giao chậm vài ngày, chứ không hạ chất lượng."
+    },
+    {
+     "zh": "少赚一点儿",
+     "py": "Wǒmen nìngkě shǎo zhuàn yìdiǎnr, yě bú jiàngdī zhìliàng.",
+     "vi": "Chúng tôi thà kiếm ít đi một chút, chứ không hạ chất lượng."
+    },
+    {
+     "zh": "多花点儿成本",
+     "py": "Wǒmen nìngkě duō huā diǎnr chéngběn, yě bú jiàngdī zhìliàng.",
+     "vi": "Chúng tôi thà tốn thêm chút chi phí, chứ không hạ chất lượng."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-5-ningke-yebu",
+ "grammarNoteVi": "宁可 A，也不 B: thà A còn hơn B, thể hiện lập trường kiên quyết (宁可晚几天，也不能降低质量). Trong đàm phán, tách điều chắc chắn (可以确定的是……) khỏi điều còn chờ xác nhận (还需要……确认).",
+ "reading": {
+  "titleVi": "Khởi nghiệp nhỏ",
+  "lines": [
+   {
+    "zh": "大学毕业后，我和两个伙伴决定一起创业，开一家小型网店。",
+    "py": "Dàxué bìyè hòu, wǒ hé liǎng ge huǒbàn juédìng yìqǐ chuàngyè, kāi yì jiā xiǎoxíng wǎngdiàn.",
+    "vi": "Tốt nghiệp đại học xong, tôi và hai người bạn quyết định cùng khởi nghiệp, mở một cửa hàng trực tuyến nhỏ."
+   },
+   {
+    "zh": "初期我们的资金很少，租金和运费几乎花光了所有的存款。",
+    "py": "Chūqī wǒmen de zījīn hěn shǎo, zūjīn hé yùnfèi jīhū huā guāng le suǒyǒu de cúnkuǎn.",
+    "vi": "Giai đoạn đầu vốn của chúng tôi rất ít, tiền thuê và phí vận chuyển gần như tiêu hết toàn bộ tiền tiết kiệm."
+   },
+   {
+    "zh": "为了降低风险，我们先制订了一个短期方案，只卖几种手工产品。",
+    "py": "Wèile jiàngdī fēngxiǎn, wǒmen xiān zhìdìng le yí ge duǎnqī fāng'àn, zhǐ mài jǐ zhǒng shǒugōng chǎnpǐn.",
+    "vi": "Để giảm rủi ro, chúng tôi lập trước một phương án ngắn hạn, chỉ bán vài loại sản phẩm thủ công."
+   },
+   {
+    "zh": "每一个包裹都是我们亲自打包、贴好标签再送到邮局的。",
+    "py": "Měi yí ge bāoguǒ dōu shì wǒmen qīnzì dǎbāo, tiē hǎo biāo qiān zài sòng dào yóujú de.",
+    "vi": "Mỗi bưu kiện đều do chúng tôi tự tay đóng gói, dán nhãn rồi mang ra bưu điện."
+   },
+   {
+    "zh": "第一年我们亏了一点儿钱，但是建立了一批信任我们的客户。",
+    "py": "Dì yī nián wǒmen kuī le yìdiǎnr qián, dànshì jiànlì le yì pī xìnrèn wǒmen de kèhù.",
+    "vi": "Năm đầu chúng tôi lỗ một ít tiền, nhưng đã xây dựng được một nhóm khách hàng tin tưởng chúng tôi."
+   },
+   {
+    "zh": "第二年，一家知名企业找我们合作，双方签订了一份正式合同。",
+    "py": "Dì èr nián, yì jiā zhīmíng qǐyè zhǎo wǒmen hézuò, shuāngfāng qiāndìng le yí fèn zhèngshì hétóng.",
+    "vi": "Năm thứ hai, một doanh nghiệp nổi tiếng tìm chúng tôi hợp tác, hai bên ký kết một hợp đồng chính thức."
+   },
+   {
+    "zh": "现在我们的规模扩大了，可是我们仍然坚持一个原则：宁可少赚一点儿，也不卖质量不好的东西。",
+    "py": "Xiànzài wǒmen de guīmó kuòdà le, kěshì wǒmen réngrán jiānchí yí ge yuánzé: nìngkě shǎo zhuàn yìdiǎnr, yě bú mài zhìliàng bù hǎo de dōngxi.",
+    "vi": "Bây giờ quy mô của chúng tôi đã mở rộng, nhưng chúng tôi vẫn giữ một nguyên tắc: thà kiếm ít đi một chút, chứ không bán hàng kém chất lượng."
+   }
+  ]
+ }
+}

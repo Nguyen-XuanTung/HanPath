@@ -1,0 +1,374 @@
+{
+ "id": "hp3-h5-10",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h5-10; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 傍晚、池、洞",
+   "vocabIds": [
+    "v-2014",
+    "v-2154",
+    "v-2289",
+    "v-2489",
+    "v-2493",
+    "v-2591",
+    "v-2691",
+    "v-2742"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 沙子、石头、天空",
+   "vocabIds": [
+    "v-2945",
+    "v-3018",
+    "v-3124",
+    "v-3257",
+    "v-2112",
+    "v-2270",
+    "v-2388",
+    "v-2501"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 理论、力、实验室",
+   "vocabIds": [
+    "v-2701",
+    "v-2704",
+    "v-3023",
+    "v-3125",
+    "v-3217",
+    "v-3220",
+    "v-3243",
+    "v-2443"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 大脑、奇迹、人体",
+   "vocabIds": [
+    "v-2224",
+    "v-2854",
+    "v-2926",
+    "v-3341",
+    "v-3350",
+    "v-3556",
+    "v-3340",
+    "v-3050"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 种子、成果、生物",
+   "vocabIds": [
+    "v-3530",
+    "v-2140",
+    "v-2995",
+    "v-2034",
+    "v-2211",
+    "v-3215",
+    "v-3418"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 登、合影、划",
+   "vocabIds": [
+    "v-2259",
+    "v-2480",
+    "v-2496",
+    "v-2977",
+    "v-3255",
+    "v-3297",
+    "v-3302",
+    "v-2095"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 沉、反应、观察",
+   "vocabIds": [
+    "v-2130",
+    "v-2334",
+    "v-2432",
+    "v-3022",
+    "v-3039",
+    "v-2352",
+    "v-2663",
+    "v-3326"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 研制、预防、治疗",
+   "vocabIds": [
+    "v-3329",
+    "v-3424",
+    "v-3515",
+    "v-3486",
+    "v-3348",
+    "v-3593",
+    "v-3590",
+    "v-2086"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 倒、地震、冻",
+   "vocabIds": [
+    "v-2253",
+    "v-2275",
+    "v-2288",
+    "v-2312",
+    "v-2586",
+    "v-2994",
+    "v-3421",
+    "v-3454"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Tính từ · 静、闲、业余",
+   "vocabIds": [
+    "v-2626",
+    "v-3233",
+    "v-3345",
+    "v-2473",
+    "v-2988",
+    "v-3208"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Tính từ · 无限、不得了、可怕",
+   "vocabIds": [
+    "v-3209",
+    "v-2077",
+    "v-2666",
+    "v-2873",
+    "v-3004"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Từ khác · 朵、格外、沿",
+   "vocabIds": [
+    "v-2311",
+    "v-2397",
+    "v-3325",
+    "v-2662",
+    "v-2699"
+   ]
+  },
+  {
+   "id": "g13",
+   "titleVi": "Từ khác · 度、果然、阵",
+   "vocabIds": [
+    "v-2300",
+    "v-2452",
+    "v-3487",
+    "v-2531"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Vì sao đá trong hồ lại nổi?",
+   "contextVi": "Hai bạn đi dã ngoại, thấy hiện tượng lạ.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "你看，湖边那块石头居然浮在水上！",
+     "py": "Nǐ kàn, hú biān nà kuài shítou jūrán fú zài shuǐ shàng!",
+     "vi": "Bạn xem, hòn đá bên hồ vậy mà lại nổi trên mặt nước!",
+     "gl": [
+      [
+       "浮",
+       "fú",
+       "nổi",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "真奇怪。我观察了一下，它上面有很多小洞，似乎特别轻。",
+     "py": "Zhēn qíguài. Wǒ guānchá le yíxià, tā shàngmiàn yǒu hěn duō xiǎo dòng, sìhū tèbié qīng.",
+     "vi": "Lạ thật. Mình quan sát rồi, trên nó có rất nhiều lỗ nhỏ, dường như đặc biệt nhẹ."
+    },
+    {
+     "sp": "小林",
+     "zh": "是不是因为洞里有空气？",
+     "py": "Shì bu shì yīnwèi dòng lǐ yǒu kōngqì?",
+     "vi": "Có phải vì trong lỗ có không khí không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "有可能。不过现在还不能下结论。",
+     "py": "Yǒu kěnéng. Búguò xiànzài hái bù néng xià jiélùn.",
+     "vi": "Có thể. Nhưng bây giờ chưa thể kết luận."
+    },
+    {
+     "sp": "小林",
+     "zh": "那怎么检查呢？",
+     "py": "Nà zěnme jiǎnchá ne?",
+     "vi": "Thế kiểm tra thế nào?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我们可以带一块回实验室，把它放进水里，看它能浮多长时间；再把它压碎，看碎块会不会沉下去。",
+     "py": "Wǒmen kěyǐ dài yí kuài huí shíyànshì, bǎ tā fàng jìn shuǐ lǐ, kàn tā néng fú duō cháng shíjiān; zài bǎ tā yā suì, kàn suì kuài huì bu huì chén xiàqu.",
+     "vi": "Chúng ta có thể mang một hòn về phòng thí nghiệm, thả vào nước, xem nó nổi được bao lâu; rồi đập vụn nó, xem mảnh vụn có chìm xuống không.",
+     "gl": [
+      [
+       "浮",
+       "fú",
+       "nổi",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "如果碎块沉了，就说明是洞里的空气让它浮起来的。",
+     "py": "Rúguǒ suì kuài chén le, jiù shuōmíng shì dòng lǐ de kōngqì ràng tā fú qǐlai de.",
+     "vi": "Nếu mảnh vụn chìm, thì chứng tỏ không khí trong lỗ làm nó nổi lên.",
+     "gl": [
+      [
+       "浮",
+       "fú",
+       "nổi",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "对，这就是科学的方法：先观察，再假设，最后用实验证明。",
+     "py": "Duì, zhè jiùshì kēxué de fāngfǎ: xiān guānchá, zài jiǎshè, zuìhòu yòng shíyàn zhèngmíng.",
+     "vi": "Đúng, đây chính là phương pháp khoa học: quan sát trước, rồi giả thuyết, cuối cùng dùng thí nghiệm chứng minh.",
+     "gl": [
+      [
+       "假设",
+       "jiǎshè",
+       "giả sử, đặt giả thiết",
+       6
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Mô tả quan sát: tôi quan sát thấy trên nó có nhiều lỗ nhỏ.",
+   "zh": "我观察到它上面有很多小洞。",
+   "py": "Wǒ guānchá dào tā shàngmiàn yǒu hěn duō xiǎo dòng.",
+   "vi": "Tôi quan sát thấy trên nó có nhiều lỗ nhỏ."
+  },
+  {
+   "promptVi": "Giả thuyết: dường như có liên quan đến nhiệt độ.",
+   "zh": "似乎和温度有关系。",
+   "py": "Sìhū hé wēndù yǒu guānxi.",
+   "vi": "Dường như có liên quan đến nhiệt độ.",
+   "noteVi": "似乎: nhận định chưa chắc."
+  },
+  {
+   "promptVi": "Thận trọng: bây giờ chưa thể kết luận.",
+   "zh": "现在还不能下结论。",
+   "py": "Xiànzài hái bù néng xià jiélùn.",
+   "vi": "Bây giờ chưa thể kết luận."
+  },
+  {
+   "promptVi": "Đề xuất kiểm tra: chúng ta có thể làm một thí nghiệm.",
+   "zh": "我们可以做个实验。",
+   "py": "Wǒmen kěyǐ zuò ge shíyàn.",
+   "vi": "Chúng ta có thể làm một thí nghiệm."
+  },
+  {
+   "promptVi": "Kết luận có điều kiện: nếu chìm thì chứng tỏ là do không khí.",
+   "zh": "如果沉下去，就说明是空气的原因。",
+   "py": "Rúguǒ chén xiàqu, jiù shuōmíng shì kōngqì de yuányīn.",
+   "vi": "Nếu chìm xuống thì chứng tỏ là do không khí."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "这种现象似乎跟___有关。",
+   "frameVi": "Nêu giả thuyết.",
+   "slots": [
+    {
+     "zh": "温度",
+     "py": "Zhè zhǒng xiànxiàng sìhū gēn wēndù yǒuguān.",
+     "vi": "Hiện tượng này dường như liên quan đến nhiệt độ."
+    },
+    {
+     "zh": "空气",
+     "py": "Zhè zhǒng xiànxiàng sìhū gēn kōngqì yǒuguān.",
+     "vi": "Hiện tượng này dường như liên quan đến không khí."
+    },
+    {
+     "zh": "季节",
+     "py": "Zhè zhǒng xiànxiàng sìhū gēn jìjié yǒuguān.",
+     "vi": "Hiện tượng này dường như liên quan đến mùa."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-5-342",
+ "grammarNoteVi": "似乎 / 仿佛: dường như, hình như; dùng khi nêu nhận định chưa chắc chắn (似乎和温度有关). Trình bày khoa học: quan sát (我观察到……), giả thuyết (可能是因为……), cách kiểm tra (我们可以做个实验……).",
+ "reading": {
+  "titleVi": "Sương mù buổi sáng",
+  "lines": [
+   {
+    "zh": "傍晚的时候，天空还很晴，第二天早上却起了大雾。",
+    "py": "Bàngwǎn de shíhou, tiānkōng hái hěn qíng, dì èr tiān zǎoshang què qǐ le dà wù.",
+    "vi": "Lúc chiều tối, bầu trời còn rất quang, sáng hôm sau lại nổi sương mù dày."
+   },
+   {
+    "zh": "我很好奇：雾到底是怎么形成的？",
+    "py": "Wǒ hěn hàoqí: wù dàodǐ shì zěnme xíngchéng de?",
+    "vi": "Tôi rất tò mò: rốt cuộc sương mù hình thành thế nào?"
+   },
+   {
+    "zh": "我查了一些地理和物理的常识，发现雾似乎和温度的变化有密切的关系。",
+    "py": "Wǒ chá le yìxiē dìlǐ hé wùlǐ de chángshí, fāxiàn wù sìhū hé wēndù de biànhuà yǒu mìqiè de guānxi.",
+    "vi": "Tôi tra cứu một số kiến thức phổ thông về địa lý và vật lý, phát hiện sương mù dường như có liên quan mật thiết với sự thay đổi nhiệt độ."
+   },
+   {
+    "zh": "晚上地面的温度降得很快，空气里的水分遇冷，就变成了无数小水滴。",
+    "py": "Wǎnshang dìmiàn de wēndù jiàng de hěn kuài, kōngqì lǐ de shuǐfèn yù lěng, jiù biànchéng le wúshù xiǎo shuǐ dī.",
+    "vi": "Ban đêm nhiệt độ mặt đất giảm rất nhanh, hơi nước trong không khí gặp lạnh thì biến thành vô số giọt nước nhỏ.",
+    "gl": [
+     [
+      "滴",
+      "dī",
+      "nhỏ giọt, rỏ xuống",
+      6
+     ]
+    ]
+   },
+   {
+    "zh": "为了证明这个理论，我做了一个小实验：往一个冷的玻璃杯里倒热水，杯子上果然出现了一层雾。",
+    "py": "Wèile zhèngmíng zhège lǐlùn, wǒ zuò le yí ge xiǎo shíyàn: wǎng yí ge lěng de bōli bēi lǐ dào rè shuǐ, bēizi shàng guǒrán chūxiàn le yī céng wù.",
+    "vi": "Để chứng minh lý thuyết này, tôi làm một thí nghiệm nhỏ: rót nước nóng vào một cốc thủy tinh lạnh, trên cốc quả nhiên xuất hiện một lớp sương mờ."
+   },
+   {
+    "zh": "虽然这个实验很简单，但是让我明白了一个规律。",
+    "py": "Suīrán zhège shíyàn hěn jiǎndān, dànshì ràng wǒ míngbai le yí ge guīlǜ.",
+    "vi": "Tuy thí nghiệm này rất đơn giản, nhưng giúp tôi hiểu ra một quy luật."
+   },
+   {
+    "zh": "自然界里有很多神秘的现象，只要认真观察，就能发现其中的乐趣。",
+    "py": "Zìrán jiè lǐ yǒu hěn duō shénmì de xiànxiàng, zhǐyào rènzhēn guānchá, jiù néng fāxiàn qízhōng de lèqù.",
+    "vi": "Thế giới tự nhiên có rất nhiều hiện tượng bí ẩn, chỉ cần quan sát kỹ là sẽ phát hiện ra niềm vui trong đó."
+   }
+  ]
+ }
+}

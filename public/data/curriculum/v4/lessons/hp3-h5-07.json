@@ -1,0 +1,407 @@
+{
+ "id": "hp3-h5-07",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h5-07; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 救护车、口袋、路人",
+   "vocabIds": [
+    "v-2630",
+    "v-2674",
+    "v-2741",
+    "v-2779",
+    "v-2813",
+    "v-3081",
+    "v-2227",
+    "v-2606"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 近期、近日、媒体",
+   "vocabIds": [
+    "v-2618",
+    "v-2619",
+    "v-2757",
+    "v-3032",
+    "v-3238",
+    "v-2792",
+    "v-2500",
+    "v-2847"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 网络、标题、魅力",
+   "vocabIds": [
+    "v-3179",
+    "v-2060",
+    "v-2760",
+    "v-2232",
+    "v-2682",
+    "v-3035",
+    "v-3071",
+    "v-2037"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 个人、私人、账号",
+   "vocabIds": [
+    "v-2400",
+    "v-3078",
+    "v-3475",
+    "v-3476",
+    "v-3392",
+    "v-2982",
+    "v-3048"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Động từ · 报警、拨打、丢失",
+   "vocabIds": [
+    "v-2033",
+    "v-2070",
+    "v-2287",
+    "v-2535",
+    "v-2629",
+    "v-2763",
+    "v-3069",
+    "v-3317"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 在场、抓、追",
+   "vocabIds": [
+    "v-3442",
+    "v-3554",
+    "v-3565",
+    "v-2366",
+    "v-2031",
+    "v-2085",
+    "v-2133",
+    "v-2171"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 发表、发布、访问",
+   "vocabIds": [
+    "v-2316",
+    "v-2317",
+    "v-2344",
+    "v-2407",
+    "v-3376",
+    "v-3306",
+    "v-2985",
+    "v-2277"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 分享、浏览、留言",
+   "vocabIds": [
+    "v-2356",
+    "v-2734",
+    "v-2735",
+    "v-3045",
+    "v-3084",
+    "v-3416",
+    "v-3502",
+    "v-3085"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 删、上传、传",
+   "vocabIds": [
+    "v-2948",
+    "v-2963",
+    "v-2183",
+    "v-2184",
+    "v-2322",
+    "v-2364",
+    "v-2641",
+    "v-2957"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Động từ · 骂、确认、登录",
+   "vocabIds": [
+    "v-2748",
+    "v-2908",
+    "v-2262",
+    "v-2340",
+    "v-2829",
+    "v-3549",
+    "v-2737",
+    "v-2051"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Động từ · 删除、防止、设置",
+   "vocabIds": [
+    "v-2950",
+    "v-2342",
+    "v-2978",
+    "v-3461"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Tính từ · 紧急、意外、糟糕",
+   "vocabIds": [
+    "v-2608",
+    "v-3367",
+    "v-3449",
+    "v-3448",
+    "v-3484",
+    "v-3531",
+    "v-2360",
+    "v-2483"
+   ]
+  },
+  {
+   "id": "g13",
+   "titleVi": "Tính từ · 纷纷、广泛、可靠",
+   "vocabIds": [
+    "v-2350",
+    "v-2442",
+    "v-2665",
+    "v-3319",
+    "v-2079",
+    "v-3265",
+    "v-2612",
+    "v-2764"
+   ]
+  },
+  {
+   "id": "g14",
+   "titleVi": "Từ khác · 尽快、立即、立刻",
+   "vocabIds": [
+    "v-2609",
+    "v-2705",
+    "v-2706",
+    "v-3047",
+    "v-3089"
+   ]
+  },
+  {
+   "id": "g15",
+   "titleVi": "Từ khác · 群、哈、某",
+   "vocabIds": [
+    "v-2909",
+    "v-2459",
+    "v-2785",
+    "v-2713"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Một tin gây sốt",
+   "contextVi": "Tiểu Lâm gửi cho Tiểu An một đường link.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "你看这条消息！说咱们学校附近有人迷路，在山里找了两天还没找到。",
+     "py": "Nǐ kàn zhè tiáo xiāoxi! Shuō zánmen xuéxiào fùjìn yǒu rén mílù, zài shān lǐ zhǎo le liǎng tiān hái méi zhǎo dào.",
+     "vi": "Bạn xem tin này! Nói gần trường mình có người lạc đường, tìm trong núi hai ngày vẫn chưa thấy."
+    },
+    {
+     "sp": "小安",
+     "zh": "先别着急转发。来源是哪儿？",
+     "py": "Xiān bié zháojí zhuǎnfā. Láiyuán shì nǎr?",
+     "vi": "Đừng vội chia sẻ. Nguồn ở đâu?"
+    },
+    {
+     "sp": "小林",
+     "zh": "一个群里有人分享的，已经有一万多人点赞了。",
+     "py": "Yí ge qún lǐ yǒu rén fēnxiǎng de, yǐjīng yǒu yí wàn duō rén diǎnzàn le.",
+     "vi": "Có người chia sẻ trong một nhóm, đã có hơn một vạn lượt thích rồi."
+    },
+    {
+     "sp": "小安",
+     "zh": "点赞多不代表是真的。你看发布时间，是三年前的。",
+     "py": "Diǎnzàn duō bú dàibiǎo shì zhēn de. Nǐ kàn fābù shíjiān, shì sān nián qián de.",
+     "vi": "Lượt thích nhiều không có nghĩa là thật. Bạn xem thời gian đăng, là ba năm trước."
+    },
+    {
+     "sp": "小林",
+     "zh": "啊，真的！可是标题写的是“今日”。",
+     "py": "A, zhēn de! Kěshì biāotí xiě de shì “jīnrì”.",
+     "vi": "Ồ, thật! Nhưng tiêu đề ghi là “hôm nay”."
+    },
+    {
+     "sp": "小安",
+     "zh": "很多账号为了点击量，会把旧新闻换个标题再上传。我们去搜索一下官方媒体的报道。",
+     "py": "Hěn duō zhànghào wèile diǎnjī liàng, huì bǎ jiù xīnwén huàn ge biāotí zài shàngchuán. Wǒmen qù sōusuǒ yíxià guānfāng méitǐ de bàodào.",
+     "vi": "Nhiều tài khoản vì lượt xem sẽ đổi tiêu đề tin cũ rồi đăng lại. Mình thử tìm bài đưa tin của truyền thông chính thống xem.",
+     "gl": [
+      [
+       "点击",
+       "diǎnjī",
+       "nhấp chuột, nhấn vào, bấm chọn",
+       6
+      ],
+      [
+       "官方",
+       "guānfāng",
+       "chính phủ, cơ quan chức năng, phía nhà n",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "搜到了，当时那个人第二天就被救出来了。",
+     "py": "Sōu dào le, dāngshí nàge rén dì èr tiān jiù bèi jiù chūlai le.",
+     "vi": "Tìm được rồi, lúc đó người ấy ngày hôm sau đã được cứu ra."
+    },
+    {
+     "sp": "小安",
+     "zh": "你看，如果我们立刻转发，就会让更多人相信不真实的消息。",
+     "py": "Nǐ kàn, rúguǒ wǒmen lìkè zhuǎnfā, jiù huì ràng gèng duō rén xiāngxìn bù zhēnshí de xiāoxi.",
+     "vi": "Bạn thấy chưa, nếu chúng mình chia sẻ ngay, sẽ khiến nhiều người tin vào tin không đúng sự thật hơn."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Nhắc: đừng vội chia sẻ, nguồn ở đâu?",
+   "zh": "先别转发，来源是哪儿？",
+   "py": "Xiān bié zhuǎnfā, láiyuán shì nǎr?",
+   "vi": "Đừng vội chia sẻ, nguồn ở đâu?"
+  },
+  {
+   "promptVi": "Lập luận: lượt thích nhiều không có nghĩa là thật.",
+   "zh": "点赞多不代表是真的。",
+   "py": "Diǎnzàn duō bú dàibiǎo shì zhēn de.",
+   "vi": "Lượt thích nhiều không có nghĩa là thật."
+  },
+  {
+   "promptVi": "Kiểm tra: bạn xem thời gian đăng đi.",
+   "zh": "你看看发布时间。",
+   "py": "Nǐ kànkan fābù shíjiān.",
+   "vi": "Bạn xem thời gian đăng đi."
+  },
+  {
+   "promptVi": "Cảnh báo: nếu chia sẻ ngay, sẽ khiến nhiều người tin tin sai.",
+   "zh": "如果立刻转发，会让更多人相信假消息。",
+   "py": "Rúguǒ lìkè zhuǎnfā, huì ràng gèng duō rén xiāngxìn jiǎ xiāoxi.",
+   "vi": "Nếu chia sẻ ngay, sẽ khiến nhiều người tin tin sai hơn.",
+   "noteVi": "立刻: ngay lập tức."
+  },
+  {
+   "promptVi": "Đề nghị: chúng ta tìm bài đưa tin chính thống xem.",
+   "zh": "我们搜一下官方媒体的报道。",
+   "py": "Wǒmen sōu yíxià guānfāng méitǐ de bàodào.",
+   "vi": "Chúng ta tìm bài đưa tin của truyền thông chính thống xem.",
+   "gl": [
+    [
+     "官方",
+     "guānfāng",
+     "chính phủ, cơ quan chức năng, phía nhà n",
+     6
+    ]
+   ]
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "看到这种消息，别立刻___。",
+   "frameVi": "Đừng vội...",
+   "slots": [
+    {
+     "zh": "转发",
+     "py": "Kàn dào zhè zhǒng xiāoxi, bié lìkè zhuǎnfā.",
+     "vi": "Thấy tin kiểu này, đừng vội chia sẻ."
+    },
+    {
+     "zh": "相信",
+     "py": "Kàn dào zhè zhǒng xiāoxi, bié lìkè xiāngxìn.",
+     "vi": "Thấy tin kiểu này, đừng vội tin."
+    },
+    {
+     "zh": "留言",
+     "py": "Kàn dào zhè zhǒng xiāoxi, bié lìkè liúyán.",
+     "vi": "Thấy tin kiểu này, đừng vội bình luận."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-5-like",
+ "grammarNoteVi": "立刻/立即 + động từ: ngay lập tức, nhấn mạnh phản ứng tức thì (看到消息，别立刻转发). Kiểm tra tin: nguồn (来源) là ai, ngày đăng (发布时间) khi nào, câu có bị cắt khỏi ngữ cảnh không.",
+ "reading": {
+  "titleVi": "Đừng vội tin",
+  "lines": [
+   {
+    "zh": "近年来，网络让信息传播得越来越迅速。",
+    "py": "Jìnnián lái, wǎngluò ràng xìnxī chuánbō de yuè lái yuè xùnsù.",
+    "vi": "Những năm gần đây, mạng Internet khiến thông tin lan truyền ngày càng nhanh."
+   },
+   {
+    "zh": "一条消息发布以后，几分钟内就会被成千上万的用户浏览和分享。",
+    "py": "Yì tiáo xiāoxi fābù yǐhòu, jǐ fēnzhōng nèi jiù huì bèi chéngqiān-shàngwàn de yònghù liúlǎn hé fēnxiǎng.",
+    "vi": "Một tin được đăng lên, trong vòng vài phút đã được hàng nghìn hàng vạn người dùng xem và chia sẻ.",
+    "gl": [
+     [
+      "成千上万",
+      "chéngqiān-shàngwàn",
+      "hàng ngàn hàng vạn, vô số, số lượng cực ",
+      6
+     ]
+    ]
+   },
+   {
+    "zh": "然而，并不是所有的消息都可靠。有的消息只说了事实的一部分，有的干脆是编出来的。",
+    "py": "Rán'ér, bìng bú shì suǒyǒu de xiāoxi dōu kěkào. Yǒude xiāoxi zhǐ shuō le shìshí de yí bùfen, yǒude gāncuì shì biān chūlai de.",
+    "vi": "Tuy nhiên, không phải tin nào cũng đáng tin cậy. Có tin chỉ nói một phần sự thật, có tin hoàn toàn là bịa ra.",
+    "gl": [
+     [
+      "干脆",
+      "gāncuì",
+      "dứt khoát, thẳng thắn, gọn lẹ",
+      6
+     ],
+     [
+      "编",
+      "biān",
+      "biên soạn, biên tập",
+      6
+     ]
+    ]
+   },
+   {
+    "zh": "据说有一位男子在网上看到“某地发生重大事件”，立即转发到了十几个群里。",
+    "py": "Jùshuō yǒu yí wèi nánzǐ zài wǎngshang kàn dào “mǒu dì fāshēng zhòngdà shìjiàn”, lìjí zhuǎnfā dào le shí jǐ ge qún lǐ.",
+    "vi": "Nghe nói có một người đàn ông thấy trên mạng tin “ở nơi nọ xảy ra sự kiện trọng đại”, lập tức chia sẻ vào hơn mười nhóm."
+   },
+   {
+    "zh": "后来当地媒体公布了真实情况，否认了这条消息，他连忙把它删除了。",
+    "py": "Hòulái dāngdì méitǐ gōngbù le zhēnshí qíngkuàng, fǒurèn le zhè tiáo xiāoxi, tā liánmáng bǎ tā shānchú le.",
+    "vi": "Sau đó truyền thông địa phương công bố tình hình thực tế, phủ nhận tin này, anh ta vội vàng xóa nó đi."
+   },
+   {
+    "zh": "专家提醒，看到让人吃惊的消息，应该先确认来源，避免伤害他人。",
+    "py": "Zhuānjiā tíxǐng, kàn dào ràng rén chījīng de xiāoxi, yīnggāi xiān quèrèn láiyuán, bìmiǎn shānghài tārén.",
+    "vi": "Chuyên gia nhắc nhở, khi thấy tin gây sốc, nên xác nhận nguồn trước, tránh làm tổn hại người khác."
+   },
+   {
+    "zh": "同时，也要谨慎保护个人信息，不要随便登录不认识的网站，防止账号被骗。",
+    "py": "Tóngshí, yě yào jǐnshèn bǎohù gèrén xìnxī, búyào suíbiàn dēnglù bú rènshi de wǎngzhàn, fángzhǐ zhànghào bèi piàn.",
+    "vi": "Đồng thời cũng phải cẩn trọng bảo vệ thông tin cá nhân, đừng tùy tiện đăng nhập trang web không quen, đề phòng tài khoản bị lừa."
+   }
+  ]
+ }
+}

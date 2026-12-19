@@ -1,0 +1,363 @@
+{
+ "id": "hp3-h5-14",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h5-14; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 宠物、胡同、设施",
+   "vocabIds": [
+    "v-2166",
+    "v-2491",
+    "v-2976",
+    "v-3099",
+    "v-3219",
+    "v-3517",
+    "v-3062",
+    "v-2902"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 大力、吸管、灰",
+   "vocabIds": [
+    "v-2221",
+    "v-3222",
+    "v-2507",
+    "v-2464",
+    "v-2157",
+    "v-2165",
+    "v-2228",
+    "v-2403"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 果实、河流、猴子",
+   "vocabIds": [
+    "v-2453",
+    "v-2478",
+    "v-2484",
+    "v-2490",
+    "v-2680",
+    "v-2739",
+    "v-2835",
+    "v-2944"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 蛇、树木、土地",
+   "vocabIds": [
+    "v-2969",
+    "v-3068",
+    "v-3153",
+    "v-3155",
+    "v-3192",
+    "v-3539",
+    "v-2111",
+    "v-2805"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 人类、一代、光明",
+   "vocabIds": [
+    "v-2921",
+    "v-3353",
+    "v-2437",
+    "v-2709"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 爱护、保、保安",
+   "vocabIds": [
+    "v-2004",
+    "v-2021",
+    "v-2022",
+    "v-2566",
+    "v-2587",
+    "v-3046",
+    "v-3185",
+    "v-2657"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 增强、居住、召开",
+   "vocabIds": [
+    "v-3457",
+    "v-2634",
+    "v-3478",
+    "v-3534",
+    "v-2351",
+    "v-3183",
+    "v-2321",
+    "v-2511"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 控制、利用、燃烧",
+   "vocabIds": [
+    "v-2673",
+    "v-2710",
+    "v-2911",
+    "v-3113",
+    "v-3180",
+    "v-3288",
+    "v-2304",
+    "v-3509"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 开发、破坏、缺乏",
+   "vocabIds": [
+    "v-2649",
+    "v-2848",
+    "v-2905",
+    "v-2997",
+    "v-3182",
+    "v-2155",
+    "v-3558",
+    "v-2371"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Động từ · 推进、实现、促进",
+   "vocabIds": [
+    "v-3161",
+    "v-3020",
+    "v-2204",
+    "v-2991",
+    "v-3485"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Tính từ · 整齐、臭、一次性",
+   "vocabIds": [
+    "v-3490",
+    "v-2169",
+    "v-3352",
+    "v-2129",
+    "v-2110"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Tính từ · 长远、未来、深远",
+   "vocabIds": [
+    "v-2115",
+    "v-3196",
+    "v-2986",
+    "v-3411"
+   ]
+  },
+  {
+   "id": "g13",
+   "titleVi": "Từ khác · 吨、尽量、随手",
+   "vocabIds": [
+    "v-2310",
+    "v-2610",
+    "v-3091",
+    "v-3409",
+    "v-2828",
+    "v-3537",
+    "v-3538"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Họp cư dân về phân loại rác",
+   "contextVi": "Ban quản lý tòa nhà triệu tập cư dân.",
+   "lines": [
+    {
+     "sp": "物业",
+     "zh": "今天召开全体居民大会，讨论垃圾分类的方案。",
+     "py": "Jīntiān zhàokāi quántǐ jūmín dàhuì, tǎolùn lājī fēnlèi de fāng'àn.",
+     "vi": "Hôm nay triệu tập đại hội toàn thể cư dân, thảo luận phương án phân loại rác."
+    },
+    {
+     "sp": "小安",
+     "zh": "我先介绍一下隔壁小区的做法。他们每栋楼都有志愿者，亲自教居民怎么分类，半年后垃圾少了三分之一。",
+     "py": "Wǒ xiān jièshào yíxià gébì xiǎoqū de zuòfǎ. Tāmen měi dòng lóu dōu yǒu zhìyuànzhě, qīnzì jiāo jūmín zěnme fēnlèi, bàn nián hòu lājī shǎo le sān fēn zhī yī.",
+     "vi": "Tôi xin giới thiệu trước cách làm của khu bên cạnh. Mỗi tòa nhà của họ đều có tình nguyện viên tự mình hướng dẫn cư dân cách phân loại, sau nửa năm rác giảm một phần ba.",
+     "gl": [
+      [
+       "隔壁",
+       "gébì",
+       "nhà bên cạnh, phòng bên cạnh, hàng xóm s",
+       6
+      ],
+      [
+       "栋",
+       "dòng",
+       "tòa, căn",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "居民",
+     "zh": "听起来不错，可是需要花多少钱？",
+     "py": "Tīng qǐlai búcuò, kěshì xūyào huā duōshao qián?",
+     "vi": "Nghe thì hay, nhưng cần tốn bao nhiêu tiền?"
+    },
+    {
+     "sp": "小安",
+     "zh": "志愿者不要钱，但是买分类垃圾桶和回收设施要花一笔钱。",
+     "py": "Zhìyuànzhě búyào qián, dànshì mǎi fēnlèi lājītǒng hé huíshōu shèshī yào huā yì bǐ qián.",
+     "vi": "Tình nguyện viên không lấy tiền, nhưng mua thùng rác phân loại và thiết bị thu hồi thì tốn một khoản."
+    },
+    {
+     "sp": "居民",
+     "zh": "这笔钱谁出？物业还是居民？",
+     "py": "Zhè bǐ qián shéi chū? Wùyè háishi jūmín?",
+     "vi": "Khoản tiền này ai chi? Ban quản lý hay cư dân?"
+    },
+    {
+     "sp": "物业",
+     "zh": "设施的费用由物业承担，以后的维修费可能需要大家一起分担。",
+     "py": "Shèshī de fèiyong yóu wùyè chéngdān, yǐhòu de wéixiū fèi kěnéng xūyào dàjiā yìqǐ fēndān.",
+     "vi": "Chi phí thiết bị do ban quản lý chịu, phí sửa chữa sau này có thể cần mọi người cùng chia sẻ."
+    },
+    {
+     "sp": "居民",
+     "zh": "只要费用公开，我赞成。我们自己也应该尽量少用一次性的东西，比如塑料袋和吸管。",
+     "py": "Zhǐyào fèiyong gōngkāi, wǒ zànchéng. Wǒmen zìjǐ yě yīnggāi jǐnliàng shǎo yòng yícìxìng de dōngxi, bǐrú sùliàodài hé xīguǎn.",
+     "vi": "Chỉ cần chi phí công khai là tôi tán thành. Bản thân chúng ta cũng nên cố gắng dùng ít đồ dùng một lần, ví dụ túi ni lông và ống hút.",
+     "gl": [
+      [
+       "公开",
+       "gōngkāi",
+       "công khai, minh bạch, rộng mở",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "对，少产生垃圾，比产生以后再处理更有效。",
+     "py": "Duì, shǎo chǎnshēng lājī, bǐ chǎnshēng yǐhòu zài chǔlǐ gèng yǒuxiào.",
+     "vi": "Đúng, tạo ra ít rác hiệu quả hơn là tạo ra rồi mới xử lý."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Mở đầu: tôi xin giới thiệu trước cách làm của khu bên cạnh.",
+   "zh": "我先介绍一下隔壁小区的做法。",
+   "py": "Wǒ xiān jièshào yíxià gébì xiǎoqū de zuòfǎ.",
+   "vi": "Tôi xin giới thiệu trước cách làm của khu bên cạnh.",
+   "gl": [
+    [
+     "隔壁",
+     "gébì",
+     "nhà bên cạnh, phòng bên cạnh, hàng xóm s",
+     6
+    ]
+   ]
+  },
+  {
+   "promptVi": "Nêu kết quả: sau nửa năm rác giảm một phần ba.",
+   "zh": "半年后垃圾少了三分之一。",
+   "py": "Bàn nián hòu lājī shǎo le sān fēn zhī yī.",
+   "vi": "Sau nửa năm rác giảm một phần ba."
+  },
+  {
+   "promptVi": "Hỏi chi phí: khoản tiền này ai chi?",
+   "zh": "这笔钱谁出？",
+   "py": "Zhè bǐ qián shéi chū?",
+   "vi": "Khoản tiền này ai chi?"
+  },
+  {
+   "promptVi": "Đề nghị: chúng ta nên cố gắng dùng ít đồ dùng một lần.",
+   "zh": "我们应该尽量少用一次性的东西。",
+   "py": "Wǒmen yīnggāi jǐnliàng shǎo yòng yícìxìng de dōngxi.",
+   "vi": "Chúng ta nên cố gắng dùng ít đồ dùng một lần.",
+   "noteVi": "尽量: cố hết mức."
+  },
+  {
+   "promptVi": "Mô tả: tình nguyện viên tự mình hướng dẫn cư dân phân loại.",
+   "zh": "志愿者亲自教居民分类。",
+   "py": "Zhìyuànzhě qīnzì jiāo jūmín fēnlèi.",
+   "vi": "Tình nguyện viên tự mình hướng dẫn cư dân phân loại.",
+   "noteVi": "亲自: tự mình làm."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我们应该尽量___。",
+   "frameVi": "Cố gắng hết mức.",
+   "slots": [
+    {
+     "zh": "少用塑料袋",
+     "py": "Wǒmen yīnggāi jǐnliàng shǎo yòng sùliàodài.",
+     "vi": "Chúng ta nên cố gắng dùng ít túi ni lông."
+    },
+    {
+     "zh": "自己带水杯",
+     "py": "Wǒmen yīnggāi jǐnliàng zìjǐ dài shuǐ bēi.",
+     "vi": "Chúng ta nên cố gắng tự mang cốc nước."
+    },
+    {
+     "zh": "把垃圾分好类",
+     "py": "Wǒmen yīnggāi jǐnliàng bǎ lājī fēn hǎo lèi.",
+     "vi": "Chúng ta nên cố gắng phân loại rác cho tốt."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-5-340",
+ "grammarNoteVi": "尽量 + động từ: cố gắng hết mức có thể (尽量少用一次性的东西); 亲自 + động từ: tự mình làm, không nhờ người khác (志愿者亲自教居民分类). Khi so sánh hai phương án, nói rõ kết quả đo được và ai chịu chi phí.",
+ "reading": {
+  "titleVi": "Từ cát thành rừng",
+  "lines": [
+   {
+    "zh": "我的故乡在中国西北，离沙漠不远。",
+    "py": "Wǒ de gùxiāng zài Zhōngguó xīběi, lí shāmò bù yuǎn.",
+    "vi": "Quê tôi ở Tây Bắc Trung Quốc, cách sa mạc không xa."
+   },
+   {
+    "zh": "爷爷小时候，这里的树木很少，每年春天都会刮起大风沙。",
+    "py": "Yéye xiǎoshíhou, zhèlǐ de shùmù hěn shǎo, měi nián chūntiān dōu huì guā qǐ dà fēngshā.",
+    "vi": "Hồi ông nội tôi còn nhỏ, ở đây rất ít cây cối, mùa xuân năm nào cũng nổi gió cát lớn."
+   },
+   {
+    "zh": "由于长期过度开发，土地缺乏水分，很多农民只好离开家乡。",
+    "py": "Yóuyú chángqī guòdù kāifā, tǔdì quēfá shuǐfèn, hěn duō nóngmín zhǐhǎo líkāi jiāxiāng.",
+    "vi": "Do khai thác quá mức trong thời gian dài, đất thiếu nước, nhiều nông dân đành rời quê hương."
+   },
+   {
+    "zh": "后来，政府和村民一起种植了大量的树和草。",
+    "py": "Hòulái, zhèngfǔ hé cūn mín yìqǐ zhòngzhí le dàliàng de shù hé cǎo.",
+    "vi": "Về sau, chính quyền và dân làng cùng nhau trồng rất nhiều cây và cỏ."
+   },
+   {
+    "zh": "开始的几年非常困难，种下去的小树经常被风沙破坏。",
+    "py": "Kāishǐ de jǐ nián fēicháng kùnnan, zhòng xiàqu de xiǎo shù jīngcháng bèi fēngshā pòhuài.",
+    "vi": "Mấy năm đầu cực kỳ khó khăn, những cây non trồng xuống thường bị gió cát phá hỏng."
+   },
+   {
+    "zh": "大家没有放弃，一代一代地坚持，沙地才逐渐变成了绿地。",
+    "py": "Dàjiā méiyǒu fàngqì, yídài yídài de jiānchí, shādì cái zhújiàn biànchéng le lǜdì.",
+    "vi": "Mọi người không bỏ cuộc, kiên trì hết thế hệ này đến thế hệ khác, đất cát mới dần biến thành đất xanh."
+   },
+   {
+    "zh": "如今，这里的农业慢慢恢复了，人们也更明白：保护环境是为了人类长远的生存。",
+    "py": "Rújīn, zhèlǐ de nóngyè mànmàn huīfù le, rénmen yě gèng míngbai: bǎohù huánjìng shì wèile rénlèi chángyuǎn de shēngcún.",
+    "vi": "Ngày nay, nông nghiệp ở đây dần hồi phục, người ta cũng hiểu rõ hơn: bảo vệ môi trường là vì sự sinh tồn lâu dài của loài người."
+   }
+  ]
+ }
+}

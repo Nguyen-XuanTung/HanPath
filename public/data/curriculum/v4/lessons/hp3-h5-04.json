@@ -1,0 +1,419 @@
+{
+ "id": "hp3-h5-04",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h5-04; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 安全带、车祸、车辆",
+   "vocabIds": [
+    "v-2006",
+    "v-2124",
+    "v-2126",
+    "v-2128",
+    "v-2562",
+    "v-2858",
+    "v-3031"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 行人、车厢、乘务员",
+   "vocabIds": [
+    "v-3289",
+    "v-2127",
+    "v-2149",
+    "v-2346",
+    "v-2460",
+    "v-2672",
+    "v-2721"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 旅行社、时差、铁路",
+   "vocabIds": [
+    "v-2745",
+    "v-3010",
+    "v-3137",
+    "v-3241",
+    "v-3286",
+    "v-3357",
+    "v-2766"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 名片、团队、先后",
+   "vocabIds": [
+    "v-2775",
+    "v-3157",
+    "v-3231",
+    "v-3279",
+    "v-3432",
+    "v-3504",
+    "v-3545"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 后果、轻重、事先",
+   "vocabIds": [
+    "v-2486",
+    "v-2888",
+    "v-3038",
+    "v-3177",
+    "v-3451"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 挡、堵、罚款",
+   "vocabIds": [
+    "v-2249",
+    "v-2299",
+    "v-2325",
+    "v-2538",
+    "v-2556",
+    "v-2561",
+    "v-2660",
+    "v-2823"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 通行、行驶、止",
+   "vocabIds": [
+    "v-3140",
+    "v-3293",
+    "v-3506",
+    "v-3562",
+    "v-2208",
+    "v-2256",
+    "v-2263",
+    "v-2333"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 飞行、前往、缩短",
+   "vocabIds": [
+    "v-2345",
+    "v-2866",
+    "v-3096",
+    "v-3138",
+    "v-3178",
+    "v-2032",
+    "v-2207",
+    "v-2240"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 当、分配、搞",
+   "vocabIds": [
+    "v-2250",
+    "v-2353",
+    "v-2392",
+    "v-2727",
+    "v-2826",
+    "v-2937",
+    "v-3008",
+    "v-3114"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Động từ · 替、主持、转告",
+   "vocabIds": [
+    "v-3123",
+    "v-3541",
+    "v-3559",
+    "v-3075",
+    "v-3592",
+    "v-3303",
+    "v-2255"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Tính từ · 安、平安、弯",
+   "vocabIds": [
+    "v-2005",
+    "v-2840",
+    "v-3172",
+    "v-3501",
+    "v-2114",
+    "v-2385",
+    "v-3360"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Tính từ · 主动、必然、必要",
+   "vocabIds": [
+    "v-3542",
+    "v-2053",
+    "v-2055",
+    "v-2809",
+    "v-2887",
+    "v-3191"
+   ]
+  },
+  {
+   "id": "g13",
+   "titleVi": "Từ khác · 急忙、一路顺风、各自",
+   "vocabIds": [
+    "v-2532",
+    "v-3358",
+    "v-2402",
+    "v-2049",
+    "v-2080",
+    "v-2517"
+   ]
+  },
+  {
+   "id": "g14",
+   "titleVi": "Từ khác · 或许、假如、哪怕",
+   "vocabIds": [
+    "v-2519",
+    "v-2559",
+    "v-2788",
+    "v-3338",
+    "v-3339",
+    "v-3354"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Vì sao đổi phương án",
+   "contextVi": "Chủ nhiệm hỏi nhóm của Tiểu An.",
+   "lines": [
+    {
+     "sp": "主任",
+     "zh": "你们上周说开车去，为什么现在改成坐火车了？",
+     "py": "Nǐmen shàng zhōu shuō kāichē qù, wèi shénme xiànzài gǎi chéng zuò huǒchē le?",
+     "vi": "Tuần trước các em nói lái xe đi, sao giờ lại đổi thành đi tàu?",
+     "gl": [
+      [
+       "成",
+       "chéng",
+       "phần mười",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "我们之所以改了主意，是因为看到了新的数据。",
+     "py": "Wǒmen zhīsuǒyǐ gǎi le zhǔyi, shì yīnwèi kàn dào le xīn de shùjù.",
+     "vi": "Chúng em sở dĩ đổi ý là vì thấy dữ liệu mới.",
+     "gl": [
+      [
+       "之所以",
+       "zhīsuǒyǐ",
+       "sở dĩ...",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "主任",
+     "zh": "什么数据？",
+     "py": "Shénme shùjù?",
+     "vi": "Dữ liệu gì?"
+    },
+    {
+     "sp": "小安",
+     "zh": "那条高速公路最近在修，事故比平时多了一倍，周末还经常堵车。",
+     "py": "Nà tiáo gāosù gōnglù zuìjìn zài xiū, shìgù bǐ píngshí duō le yí bèi, zhōumò hái jīngcháng dǔchē.",
+     "vi": "Con đường cao tốc đó dạo này đang sửa, tai nạn nhiều gấp đôi bình thường, cuối tuần còn thường xuyên kẹt xe."
+    },
+    {
+     "sp": "小王",
+     "zh": "另外，我们团队里只有一个人有驾照，长途驾驶太累，万一出了问题，后果很严重。",
+     "py": "Lìngwài, wǒmen tuánduì lǐ zhǐyǒu yí ge rén yǒu jiàzhào, chángtú jiàshǐ tài lèi, wànyī chū le wèntí, hòuguǒ hěn yánzhòng.",
+     "vi": "Ngoài ra, nhóm chúng em chỉ có một người có bằng lái, lái đường dài quá mệt, nhỡ có chuyện gì, hậu quả rất nghiêm trọng."
+    },
+    {
+     "sp": "小安",
+     "zh": "坐火车虽然贵一点儿，但是时间能缩短一个小时，大家也可以在车上准备报告。",
+     "py": "Zuò huǒchē suīrán guì yìdiǎnr, dànshì shíjiān néng suōduǎn yí ge xiǎoshí, dàjiā yě kěyǐ zài chē shàng zhǔnbèi bàogào.",
+     "vi": "Đi tàu tuy đắt hơn một chút, nhưng rút ngắn được một tiếng, mọi người cũng có thể chuẩn bị báo cáo trên tàu."
+    },
+    {
+     "sp": "主任",
+     "zh": "有道理。这是大家一致的意见吗？",
+     "py": "Yǒu dàolǐ. Zhè shì dàjiā yízhì de yìjiàn ma?",
+     "vi": "Có lý. Đây là ý kiến thống nhất của mọi người à?"
+    },
+    {
+     "sp": "小安",
+     "zh": "是的，我们投票决定的。",
+     "py": "Shì de, wǒmen tóupiào juédìng de.",
+     "vi": "Vâng, chúng em bỏ phiếu quyết định.",
+     "gl": [
+      [
+       "投票",
+       "tóupiào",
+       "bỏ phiếu, bầu chọn, bình chọn",
+       6
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Giải thích: chúng tôi sở dĩ đổi ý là vì thấy dữ liệu mới.",
+   "zh": "我们之所以改了主意，是因为看到了新的数据。",
+   "py": "Wǒmen zhīsuǒyǐ gǎi le zhǔyi, shì yīnwèi kàn dào le xīn de shùjù.",
+   "vi": "Chúng tôi sở dĩ đổi ý là vì thấy dữ liệu mới.",
+   "gl": [
+    [
+     "之所以",
+     "zhīsuǒyǐ",
+     "sở dĩ...",
+     6
+    ]
+   ],
+   "noteVi": "之所以……是因为……"
+  },
+  {
+   "promptVi": "Nêu rủi ro: nhỡ có chuyện gì, hậu quả rất nghiêm trọng.",
+   "zh": "万一出了问题，后果很严重。",
+   "py": "Wànyī chū le wèntí, hòuguǒ hěn yánzhòng.",
+   "vi": "Nhỡ có chuyện gì, hậu quả rất nghiêm trọng.",
+   "noteVi": "万一: nhỡ, phòng khi chuyện xấu."
+  },
+  {
+   "promptVi": "Hỏi: đây là ý kiến thống nhất của mọi người à?",
+   "zh": "这是大家一致的意见吗？",
+   "py": "Zhè shì dàjiā yízhì de yìjiàn ma?",
+   "vi": "Đây là ý kiến thống nhất của mọi người à?"
+  },
+  {
+   "promptVi": "Chúc: chúc lên đường bình an!",
+   "zh": "祝你一路顺风！",
+   "py": "Zhù nǐ yílù-shùnfēng!",
+   "vi": "Chúc lên đường bình an!"
+  },
+  {
+   "promptVi": "Đề xuất quy định: trước khi đi, mỗi người phải kiểm tra lại.",
+   "zh": "出发以前，每个人都必须再检查一遍。",
+   "py": "Chūfā yǐqián, měi ge rén dōu bìxū zài jiǎnchá yí biàn.",
+   "vi": "Trước khi đi, mỗi người phải kiểm tra lại một lượt."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我之所以___，是因为时间不够。",
+   "frameVi": "Sở dĩ... là vì...",
+   "slots": [
+    {
+     "zh": "坐飞机",
+     "py": "Wǒ zhīsuǒyǐ zuò fēijī, shì yīnwèi shíjiān búgòu.",
+     "vi": "Tôi sở dĩ đi máy bay là vì không đủ thời gian.",
+     "gl": [
+      [
+       "之所以",
+       "zhīsuǒyǐ",
+       "sở dĩ...",
+       6
+      ]
+     ]
+    },
+    {
+     "zh": "没参加会议",
+     "py": "Wǒ zhīsuǒyǐ méi cānjiā huìyì, shì yīnwèi shíjiān búgòu.",
+     "vi": "Tôi sở dĩ không dự họp là vì không đủ thời gian.",
+     "gl": [
+      [
+       "之所以",
+       "zhīsuǒyǐ",
+       "sở dĩ...",
+       6
+      ]
+     ]
+    },
+    {
+     "zh": "改了计划",
+     "py": "Wǒ zhīsuǒyǐ gǎi le jìhuà, shì yīnwèi shíjiān búgòu.",
+     "vi": "Tôi sở dĩ đổi kế hoạch là vì không đủ thời gian.",
+     "gl": [
+      [
+       "之所以",
+       "zhīsuǒyǐ",
+       "sở dĩ...",
+       6
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-5-zhisuoyi-shiyinwei",
+ "grammarNoteVi": "之所以 A，是因为 B: sở dĩ A là vì B; nêu kết quả trước rồi nhấn mạnh nguyên nhân. Dùng khi giải thích một quyết định đã có: 我们之所以改了主意，是因为…….",
+ "reading": {
+  "titleVi": "Một sơ suất nhỏ",
+  "lines": [
+   {
+    "zh": "上个月，我们部门派三名员工去上海参加一个会议。",
+    "py": "Shàng ge yuè, wǒmen bùmén pài sān míng yuángōng qù Shànghǎi cānjiā yí ge huìyì.",
+    "vi": "Tháng trước, phòng chúng tôi cử ba nhân viên đi Thượng Hải dự một hội nghị."
+   },
+   {
+    "zh": "秘书事先订好了往返的机票，行程也写得很详细。",
+    "py": "Mìshū shìxiān dìng hǎo le wǎngfǎn de jīpiào, xíngchéng yě xiě de hěn xiángxì.",
+    "vi": "Thư ký đã đặt trước vé máy bay khứ hồi, lịch trình cũng viết rất chi tiết."
+   },
+   {
+    "zh": "可是出发前一天，领导偶然发现，会议的日期提前了一天。",
+    "py": "Kěshì chūfā qián yì tiān, lǐngdǎo ǒurán fāxiàn, huìyì de rìqī tíqián le yì tiān.",
+    "vi": "Nhưng một ngày trước khi xuất phát, lãnh đạo tình cờ phát hiện, ngày hội nghị đã dời lên sớm một ngày."
+   },
+   {
+    "zh": "大家急忙重新安排：有的人去改机票，有的人负责转告对方。",
+    "py": "Dàjiā jímáng chóngxīn ānpái: yǒude rén qù gǎi jīpiào, yǒude rén fùzé zhuǎngào duìfāng.",
+    "vi": "Mọi người vội vàng sắp xếp lại: người thì đi đổi vé, người thì phụ trách chuyển lời cho phía bên kia."
+   },
+   {
+    "zh": "最后我们只好坐当天晚上的列车前往，第二天早上才到达。",
+    "py": "Zuìhòu wǒmen zhǐhǎo zuò dàngtiān wǎnshang de lièchē qiánwǎng, dì èr tiān zǎoshang cái dàodá.",
+    "vi": "Cuối cùng chúng tôi đành đi chuyến tàu tối hôm đó, sáng hôm sau mới đến nơi.",
+    "gl": [
+     [
+      "当天",
+      "dàngtiān",
+      "ngay ngày hôm đó",
+      6
+     ]
+    ]
+   },
+   {
+    "zh": "这次失误之所以会发生，是因为没有人主动去确认最新的通知。",
+    "py": "Zhè cì shīwù zhīsuǒyǐ huì fāshēng, shì yīnwèi méiyǒu rén zhǔdòng qù quèrèn zuì xīn de tōngzhī.",
+    "vi": "Sở dĩ sơ suất lần này xảy ra là vì không ai chủ động xác nhận thông báo mới nhất.",
+    "gl": [
+     [
+      "之所以",
+      "zhīsuǒyǐ",
+      "sở dĩ...",
+      6
+     ]
+    ]
+   },
+   {
+    "zh": "从那以后，我们规定：出发以前，每个人都必须再检查一遍。",
+    "py": "Cóng nà yǐhòu, wǒmen guīdìng: chūfā yǐqián, měi ge rén dōu bìxū zài jiǎnchá yí biàn.",
+    "vi": "Từ đó, chúng tôi quy định: trước khi xuất phát, mỗi người đều phải kiểm tra lại một lượt."
+   }
+  ]
+ }
+}

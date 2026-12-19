@@ -1,0 +1,330 @@
+{
+ "id": "hp3-h5-03",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h5-03; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 保质期、便利店、二维码",
+   "vocabIds": [
+    "v-2029",
+    "v-2059",
+    "v-2315",
+    "v-2476",
+    "v-2931",
+    "v-3315",
+    "v-3394",
+    "v-3426"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 土豆、桃、蔬菜",
+   "vocabIds": [
+    "v-3154",
+    "v-3105",
+    "v-3055",
+    "v-2697",
+    "v-2635",
+    "v-2505",
+    "v-2328",
+    "v-3529"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 比分、对手、队伍",
+   "vocabIds": [
+    "v-2046",
+    "v-2307",
+    "v-2308",
+    "v-2435",
+    "v-2466",
+    "v-2534",
+    "v-2542",
+    "v-2707"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 跑道、赛场、实力",
+   "vocabIds": [
+    "v-2814",
+    "v-2942",
+    "v-3015",
+    "v-3308",
+    "v-3295",
+    "v-3202",
+    "v-2061",
+    "v-3277"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 电视台、消费者、周年",
+   "vocabIds": [
+    "v-2282",
+    "v-3263",
+    "v-3535",
+    "v-3469",
+    "v-2101",
+    "v-2138",
+    "v-3067"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 过期、食用、加热",
+   "vocabIds": [
+    "v-2457",
+    "v-3025",
+    "v-2554",
+    "v-3381",
+    "v-2216",
+    "v-2616",
+    "v-2646",
+    "v-2820"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 胜、胜利、跳高",
+   "vocabIds": [
+    "v-3001",
+    "v-3002",
+    "v-3134",
+    "v-3135",
+    "v-3393",
+    "v-2199",
+    "v-3159",
+    "v-3307"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 针对、销售、传递",
+   "vocabIds": [
+    "v-3482",
+    "v-3268",
+    "v-2185",
+    "v-3468",
+    "v-2877",
+    "v-3540",
+    "v-2117",
+    "v-2231"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 等于、调研、对比",
+   "vocabIds": [
+    "v-2265",
+    "v-2285",
+    "v-2305",
+    "v-2349",
+    "v-2598",
+    "v-2845",
+    "v-2964",
+    "v-3044"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Động từ · 显示、相当、小于",
+   "vocabIds": [
+    "v-3236",
+    "v-3249",
+    "v-3271",
+    "v-3422",
+    "v-3425"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Tính từ · 便利、滑、激烈",
+   "vocabIds": [
+    "v-2058",
+    "v-2495",
+    "v-2521",
+    "v-2720",
+    "v-2837",
+    "v-2441"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Tính từ · 众多、真诚、缓慢",
+   "vocabIds": [
+    "v-3532",
+    "v-3481",
+    "v-2504",
+    "v-2640",
+    "v-2777"
+   ]
+  },
+  {
+   "id": "g13",
+   "titleVi": "Từ khác · 品、大多、将近",
+   "vocabIds": [
+    "v-2832",
+    "v-2219",
+    "v-2580",
+    "v-2593",
+    "v-2617",
+    "v-3365"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Báo cáo khảo sát",
+   "contextVi": "Tiểu An trình bày kết quả khảo sát trong lớp.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "我们这次调研针对的是大学生的消费习惯，调查对象由三百名学生组成。",
+     "py": "Wǒmen zhè cì diàoyán zhēnduì de shì dàxuéshēng de xiāofèi xíguàn, diàochá duìxiàng yóu sānbǎi míng xuésheng zǔchéng.",
+     "vi": "Lần khảo sát này của chúng em nhắm vào thói quen tiêu dùng của sinh viên, đối tượng khảo sát gồm ba trăm sinh viên."
+    },
+    {
+     "sp": "老师",
+     "zh": "你们是怎么收集数据的？",
+     "py": "Nǐmen shì zěnme shōují shùjù de?",
+     "vi": "Các em thu thập dữ liệu thế nào?"
+    },
+    {
+     "sp": "小安",
+     "zh": "主要是网上问卷，一共收回了二百八十份。",
+     "py": "Zhǔyào shì wǎngshang wènjuàn, yígòng shōu huí le èrbǎibāshí fèn.",
+     "vi": "Chủ yếu là bảng câu hỏi trên mạng, tổng cộng thu về hai trăm tám mươi bản."
+    },
+    {
+     "sp": "小安",
+     "zh": "数据显示，将近百分之六十的学生每周去便利店三次以上，平均每次花二十块左右。",
+     "py": "Shùjù xiǎnshì, jiāngjìn bǎifēnzhī liùshí de xuésheng měi zhōu qù biànlìdiàn sān cì yǐshàng, píngjūn měi cì huā èrshí kuài zuǒyòu.",
+     "vi": "Dữ liệu cho thấy, gần sáu mươi phần trăm sinh viên mỗi tuần đến cửa hàng tiện lợi trên ba lần, bình quân mỗi lần tiêu khoảng hai mươi tệ."
+    },
+    {
+     "sp": "老师",
+     "zh": "这个结果能代表所有大学生吗？",
+     "py": "Zhège jiéguǒ néng dàibiǎo suǒyǒu dàxuéshēng ma?",
+     "vi": "Kết quả này có đại diện cho tất cả sinh viên không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "不一定。参加问卷的大多是住在城市里的学生，农村学生的比例明显小于实际情况。",
+     "py": "Bù yídìng. Cānjiā wènjuàn de dàduō shì zhù zài chéngshì lǐ de xuésheng, nóngcūn xuésheng de bǐlì míngxiǎn xiǎoyú shíjì qíngkuàng.",
+     "vi": "Chưa chắc ạ. Người tham gia phần lớn là sinh viên sống ở thành phố, tỷ lệ sinh viên nông thôn rõ ràng thấp hơn thực tế."
+    },
+    {
+     "sp": "老师",
+     "zh": "很好，能看到自己数据的不足，说明你们思考得很认真。",
+     "py": "Hěn hǎo, néng kàn dào zìjǐ shùjù de bùzú, shuōmíng nǐmen sīkǎo de hěn rènzhēn.",
+     "vi": "Tốt lắm, nhìn thấy được điểm thiếu sót trong dữ liệu của mình chứng tỏ các em suy nghĩ rất nghiêm túc."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Trình bày: đối tượng khảo sát gồm ba trăm sinh viên.",
+   "zh": "调查对象由三百名学生组成。",
+   "py": "Diàochá duìxiàng yóu sānbǎi míng xuésheng zǔchéng.",
+   "vi": "Đối tượng khảo sát gồm ba trăm sinh viên.",
+   "noteVi": "由……组成: được tạo thành từ."
+  },
+  {
+   "promptVi": "Nêu số liệu: dữ liệu cho thấy gần sáu mươi phần trăm sinh viên…",
+   "zh": "数据显示，将近百分之六十的学生……",
+   "py": "Shùjù xiǎnshì, jiāngjìn bǎifēnzhī liùshí de xuésheng ……",
+   "vi": "Dữ liệu cho thấy gần sáu mươi phần trăm sinh viên…"
+  },
+  {
+   "promptVi": "Nêu giới hạn: kết quả này chưa chắc đại diện cho tất cả sinh viên.",
+   "zh": "这个结果不一定能代表所有学生。",
+   "py": "Zhège jiéguǒ bù yídìng néng dàibiǎo suǒyǒu xuésheng.",
+   "vi": "Kết quả này chưa chắc đại diện cho tất cả sinh viên."
+  },
+  {
+   "promptVi": "Hỏi: các bạn thu thập dữ liệu thế nào?",
+   "zh": "你们是怎么收集数据的？",
+   "py": "Nǐmen shì zěnme shōují shùjù de?",
+   "vi": "Các bạn thu thập dữ liệu thế nào?"
+  },
+  {
+   "promptVi": "So sánh: tỷ lệ này rõ ràng thấp hơn thực tế.",
+   "zh": "这个比例明显小于实际情况。",
+   "py": "Zhège bǐlì míngxiǎn xiǎoyú shíjì qíngkuàng.",
+   "vi": "Tỷ lệ này rõ ràng thấp hơn thực tế."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我们的团队由___组成。",
+   "frameVi": "Được tạo thành từ.",
+   "slots": [
+    {
+     "zh": "五名学生",
+     "py": "Wǒmen de tuánduì yóu wǔ míng xuésheng zǔchéng.",
+     "vi": "Nhóm chúng tôi gồm năm sinh viên."
+    },
+    {
+     "zh": "老师和学生",
+     "py": "Wǒmen de tuánduì yóu lǎoshī hé xuésheng zǔchéng.",
+     "vi": "Nhóm chúng tôi gồm giáo viên và sinh viên."
+    },
+    {
+     "zh": "三个不同专业的人",
+     "py": "Wǒmen de tuánduì yóu sān ge bù tóng zhuānyè de rén zǔchéng.",
+     "vi": "Nhóm chúng tôi gồm ba người khác chuyên ngành."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-5-362",
+ "grammarNoteVi": "由……组成 / 构成: được tạo thành từ (调查对象由三百名大学生组成). Khi trình bày khảo sát, nói rõ đối tượng, số lượng, con số chính, và giới hạn: 这个结果不一定能代表…….",
+ "reading": {
+  "titleVi": "Cửa hàng tiện lợi trong thành phố",
+  "lines": [
+   {
+    "zh": "近年来，便利店在大城市里越来越多。",
+    "py": "Jìnnián lái, biànlìdiàn zài dà chéngshì lǐ yuè lái yuè duō.",
+    "vi": "Những năm gần đây, cửa hàng tiện lợi ở các thành phố lớn ngày càng nhiều."
+   },
+   {
+    "zh": "它们一般二十四小时营业，商品种类也很丰富，从日用品到盒饭、雪糕都有。",
+    "py": "Tāmen yìbān èrshísì xiǎoshí yíngyè, shāngpǐn zhǒnglèi yě hěn fēngfù, cóng rìyòngpǐn dào héfàn, xuěgāo dōu yǒu.",
+    "vi": "Chúng thường mở cửa hai mươi bốn giờ, chủng loại hàng hóa cũng rất phong phú, từ đồ dùng hằng ngày đến cơm hộp, kem que đều có."
+   },
+   {
+    "zh": "顾客只要用手机扫一下二维码就能付钱，非常便利。",
+    "py": "Gùkè zhǐyào yòng shǒujī sǎo yíxià èrwéimǎ jiù néng fù qián, fēicháng biànlì.",
+    "vi": "Khách hàng chỉ cần dùng điện thoại quét mã QR là trả tiền được, vô cùng tiện lợi."
+   },
+   {
+    "zh": "有调查显示，上班族是便利店最主要的消费者，他们大约占了顾客总数的一半。",
+    "py": "Yǒu diàochá xiǎnshì, shàngbān zú shì biànlìdiàn zuì zhǔyào de xiāofèizhě, tāmen dàyuē zhàn le gùkè zǒngshù de yíbàn.",
+    "vi": "Có khảo sát cho thấy, dân văn phòng là người tiêu dùng chủ yếu nhất của cửa hàng tiện lợi, họ chiếm khoảng một nửa tổng số khách."
+   },
+   {
+    "zh": "为了吸引更多年轻人，很多便利店开始推广新鲜的蔬菜和水果，例如黄瓜、番茄和橘子。",
+    "py": "Wèile xīyǐn gèng duō niánqīng rén, hěn duō biànlìdiàn kāishǐ tuīguǎng xīnxiān de shūcài hé shuǐguǒ, lìrú huángguā, fānqié hé júzi.",
+    "vi": "Để thu hút nhiều người trẻ hơn, nhiều cửa hàng tiện lợi bắt đầu quảng bá rau quả tươi, ví dụ dưa chuột, cà chua và quýt."
+   },
+   {
+    "zh": "不过，专家提醒大家，买东西时要注意保质期，过期的食品千万不要食用。",
+    "py": "Búguò, zhuānjiā tíxǐng dàjiā, mǎi dōngxi shí yào zhùyì bǎozhìqī, guòqī de shípǐn qiānwàn búyào shíyòng.",
+    "vi": "Tuy nhiên, chuyên gia nhắc mọi người, khi mua đồ phải chú ý hạn sử dụng, thực phẩm hết hạn tuyệt đối đừng ăn."
+   },
+   {
+    "zh": "据预测，未来几年便利店的数量还会继续上升。",
+    "py": "Jù yùcè, wèilái jǐ nián biànlìdiàn de shùliàng hái huì jìxù shàngshēng.",
+    "vi": "Theo dự báo, vài năm tới số lượng cửa hàng tiện lợi sẽ còn tiếp tục tăng."
+   }
+  ]
+ }
+}

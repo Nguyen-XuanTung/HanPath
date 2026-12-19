@@ -1,0 +1,465 @@
+{
+ "id": "hp3-h5-12",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h5-12; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 被子、玻璃、窗台",
+   "vocabIds": [
+    "v-2039",
+    "v-2071",
+    "v-2188",
+    "v-2271",
+    "v-2438",
+    "v-2447",
+    "v-2485",
+    "v-2557"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 宽度、盆、扇子",
+   "vocabIds": [
+    "v-2678",
+    "v-2822",
+    "v-2955",
+    "v-3058",
+    "v-3106",
+    "v-3166",
+    "v-3188",
+    "v-3204"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 闭幕式、大会、广场",
+   "vocabIds": [
+    "v-2052",
+    "v-2220",
+    "v-2440",
+    "v-2451",
+    "v-2470",
+    "v-2546",
+    "v-2652",
+    "v-2851"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 气球、人群、大厦",
+   "vocabIds": [
+    "v-2857",
+    "v-2925",
+    "v-2226",
+    "v-2272",
+    "v-2274",
+    "v-2408",
+    "v-2428",
+    "v-2804"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 人口、如今、山区",
+   "vocabIds": [
+    "v-2920",
+    "v-2935",
+    "v-2951",
+    "v-2999",
+    "v-3000",
+    "v-3239",
+    "v-3246",
+    "v-3248"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Danh từ · 背景、初、此后",
+   "vocabIds": [
+    "v-2038",
+    "v-2170",
+    "v-2196",
+    "v-2197",
+    "v-2202",
+    "v-2268",
+    "v-2424",
+    "v-2597"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Danh từ · 近代、年代、时代",
+   "vocabIds": [
+    "v-2614",
+    "v-2798",
+    "v-3012",
+    "v-3016",
+    "v-3364",
+    "v-3450",
+    "v-2020",
+    "v-2072"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Danh từ · 工艺、手工、中华",
+   "vocabIds": [
+    "v-2416",
+    "v-3049",
+    "v-3520",
+    "v-2178",
+    "v-2187",
+    "v-2347",
+    "v-2361",
+    "v-2367"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Danh từ · 海外、婚礼、龙",
+   "vocabIds": [
+    "v-2461",
+    "v-2513",
+    "v-2736",
+    "v-2808",
+    "v-2996",
+    "v-3108",
+    "v-3212",
+    "v-3276"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Danh từ · 新娘、压岁钱、中外",
+   "vocabIds": [
+    "v-3278",
+    "v-3322",
+    "v-3525",
+    "v-3431"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Động từ · 藏、关闭、剪",
+   "vocabIds": [
+    "v-2092",
+    "v-2431",
+    "v-2567",
+    "v-2947",
+    "v-2949",
+    "v-3351",
+    "v-2066",
+    "v-2176"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Động từ · 告别、挥、集合",
+   "vocabIds": [
+    "v-2393",
+    "v-2508",
+    "v-2530",
+    "v-2651",
+    "v-2850",
+    "v-3156",
+    "v-2572",
+    "v-2577"
+   ]
+  },
+  {
+   "id": "g13",
+   "titleVi": "Động từ · 建造、开通、修建",
+   "vocabIds": [
+    "v-2578",
+    "v-2654",
+    "v-3301",
+    "v-2376",
+    "v-2550",
+    "v-2731",
+    "v-2962",
+    "v-2025"
+   ]
+  },
+  {
+   "id": "g14",
+   "titleVi": "Động từ · 开放、流传、展出",
+   "vocabIds": [
+    "v-2650",
+    "v-2732",
+    "v-3463",
+    "v-3405",
+    "v-2864",
+    "v-2545",
+    "v-3197",
+    "v-3261"
+   ]
+  },
+  {
+   "id": "g15",
+   "titleVi": "Động từ · 具有、传说、交换",
+   "vocabIds": [
+    "v-2643",
+    "v-2186",
+    "v-2588",
+    "v-2595",
+    "v-3122",
+    "v-3205"
+   ]
+  },
+  {
+   "id": "g16",
+   "titleVi": "Tính từ · 暗、薄、黑",
+   "vocabIds": [
+    "v-2009",
+    "v-2019",
+    "v-2482",
+    "v-2229",
+    "v-2624",
+    "v-2852",
+    "v-2225",
+    "v-2318"
+   ]
+  },
+  {
+   "id": "g17",
+   "titleVi": "Tính từ · 高大、古、久远",
+   "vocabIds": [
+    "v-2386",
+    "v-2422",
+    "v-2628",
+    "v-2870",
+    "v-3193",
+    "v-3397",
+    "v-2425",
+    "v-3176"
+   ]
+  },
+  {
+   "id": "g18",
+   "titleVi": "Tính từ · 原、深厚、珍贵",
+   "vocabIds": [
+    "v-3428",
+    "v-2983",
+    "v-3483",
+    "v-2026",
+    "v-2296",
+    "v-3110"
+   ]
+  },
+  {
+   "id": "g19",
+   "titleVi": "Từ khác · 丰富多彩、届、亲朋好友",
+   "vocabIds": [
+    "v-2358",
+    "v-2605",
+    "v-2880",
+    "v-3066",
+    "v-2497"
+   ]
+  },
+  {
+   "id": "g20",
+   "titleVi": "Từ khác · 曾、至今、原有",
+   "vocabIds": [
+    "v-2097",
+    "v-3514",
+    "v-3430",
+    "v-3521",
+    "v-3588"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Phỏng vấn bà Vương",
+   "contextVi": "Tiểu An ghi lại ký ức về con phố cũ.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "王奶奶，听说您在这条街住了五十多年了？",
+     "py": "Wáng nǎinai, tīngshuō nín zài zhè tiáo jiē zhù le wǔshí duō nián le?",
+     "vi": "Bà Vương ơi, nghe nói bà sống ở con phố này hơn năm mươi năm rồi ạ?"
+    },
+    {
+     "sp": "王奶奶",
+     "zh": "对，我是七十年代初搬来的。那时候这儿还是一片农田，附近只有几户人家。",
+     "py": "Duì, wǒ shì qīshí niándài chū bān lái de. Nà shíhou zhèr háishi yí piàn nóngtián, fùjìn zhǐyǒu jǐ hù rénjia.",
+     "vi": "Đúng, bà chuyển đến đầu những năm bảy mươi. Hồi đó ở đây còn là một vùng ruộng, gần đó chỉ có vài hộ.",
+     "gl": [
+      [
+       "农田",
+       "nóngtián",
+       "ruộng đồng",
+       6
+      ],
+      [
+       "户",
+       "hù",
+       "hộ",
+       6
+      ],
+      [
+       "人家",
+       "rénjia",
+       "người ta",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "那这条路是什么时候修建的？",
+     "py": "Nà zhè tiáo lù shì shénme shíhou xiūjiàn de?",
+     "vi": "Thế con đường này được xây khi nào ạ?"
+    },
+    {
+     "sp": "王奶奶",
+     "zh": "我记得是我儿子上小学那年，大概八五年吧。不过我记性不好，你最好再查一查。",
+     "py": "Wǒ jìde shì wǒ érzi shàng xiǎoxué nà nián, dàgài bāwǔ nián ba. Búguò wǒ jì xìng bù hǎo, nǐ zuì hǎo zài chá yi chá.",
+     "vi": "Bà nhớ là năm con trai bà vào tiểu học, chắc khoảng năm tám lăm. Nhưng trí nhớ bà không tốt, cháu nên tra lại."
+    },
+    {
+     "sp": "小安",
+     "zh": "好的。社区保存的资料里写的是，这条路八六年开通。",
+     "py": "Hǎo de. Shèqū bǎocún de zīliào lǐ xiě de shì, zhè tiáo lù bāliù nián kāitōng.",
+     "vi": "Vâng. Trong tư liệu khu phố lưu giữ ghi là con đường này thông xe năm tám sáu."
+    },
+    {
+     "sp": "王奶奶",
+     "zh": "那就是八六年。路口原来有一棵老树，树下放有一块石头，上面刻有这条街的名字。",
+     "py": "Nà jiùshì bāliù nián. Lùkǒu yuánlái yǒu yì kē lǎo shù, shù xià fàng yǒu yí kuài shítou, shàngmiàn kè yǒu zhè tiáo jiē de míngzi.",
+     "vi": "Vậy là năm tám sáu. Đầu đường vốn có một cây cổ thụ, dưới gốc có đặt một tảng đá, trên đó khắc tên con phố này."
+    },
+    {
+     "sp": "小安",
+     "zh": "那块石头现在还在吗？",
+     "py": "Nà kuài shítou xiànzài hái zài ma?",
+     "vi": "Tảng đá đó bây giờ còn không ạ?"
+    },
+    {
+     "sp": "王奶奶",
+     "zh": "修路的时候移到博物馆去了，如今还在那儿展出呢。",
+     "py": "Xiū lù de shíhou yí dào bówùguǎn qù le, rújīn hái zài nàr zhǎnchū ne.",
+     "vi": "Lúc làm đường người ta chuyển nó vào bảo tàng, giờ vẫn đang trưng bày ở đó."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi mốc: bà chuyển đến đây khi nào ạ?",
+   "zh": "您是什么时候搬来的？",
+   "py": "Nín shì shénme shíhou bān lái de?",
+   "vi": "Bà chuyển đến đây khi nào ạ?"
+  },
+  {
+   "promptVi": "Hỏi tiếp: con đường này được xây khi nào?",
+   "zh": "这条路是什么时候修建的？",
+   "py": "Zhè tiáo lù shì shénme shíhou xiūjiàn de?",
+   "vi": "Con đường này được xây khi nào?"
+  },
+  {
+   "promptVi": "Ký ức cá nhân: đây là bà nhớ thôi, chưa chắc chính xác.",
+   "zh": "这是我自己记得的，不一定准确。",
+   "py": "Zhè shì wǒ zìjǐ jìde de, bù yídìng zhǔnquè.",
+   "vi": "Đây là bà nhớ thôi, chưa chắc chính xác."
+  },
+  {
+   "promptVi": "Đối chiếu: trong tư liệu ghi là năm tám sáu.",
+   "zh": "资料里写的是八六年。",
+   "py": "Zīliào lǐ xiě de shì bāliù nián.",
+   "vi": "Trong tư liệu ghi là năm tám sáu."
+  },
+  {
+   "promptVi": "Miêu tả: trên tảng đá có khắc tên con phố.",
+   "zh": "石头上刻有这条街的名字。",
+   "py": "Shítou shàng kè yǒu zhè tiáo jiē de míngzi.",
+   "vi": "Trên tảng đá có khắc tên con phố.",
+   "noteVi": "Động từ + 有"
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "墙上挂有___。",
+   "frameVi": "Mô tả vật treo.",
+   "slots": [
+    {
+     "zh": "一张老地图",
+     "py": "Qiáng shàng guà yǒu yì zhāng lǎo dìtú.",
+     "vi": "Trên tường có treo một tấm bản đồ cũ."
+    },
+    {
+     "zh": "几张老照片",
+     "py": "Qiáng shàng guà yǒu jǐ zhāng lǎo zhàopiàn.",
+     "vi": "Trên tường có treo mấy tấm ảnh cũ."
+    },
+    {
+     "zh": "一幅国画",
+     "py": "Qiáng shàng guà yǒu yì fú guóhuà.",
+     "vi": "Trên tường có treo một bức tranh quốc họa."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-5-382",
+ "grammarNoteVi": "Động từ + 有 + tân ngữ: diễn tả vật được gắn, khắc, treo trên đâu đó (石头上刻有街名, 墙上挂有地图); thường gặp trong văn viết, lời thuyết minh. Khi phỏng vấn, tách ký ức cá nhân (我记得……) khỏi tư liệu đã ghi lại (资料里写的是……).",
+ "reading": {
+  "titleVi": "Bảo tàng phố cũ",
+  "lines": [
+   {
+    "zh": "上个周末，我去参观了位于老城区的一家小博物馆。",
+    "py": "Shàng ge zhōumò, wǒ qù cānguān le wèiyú lǎo chéngqū de yì jiā xiǎo bówùguǎn.",
+    "vi": "Cuối tuần trước, tôi đi thăm một bảo tàng nhỏ nằm ở khu phố cổ."
+   },
+   {
+    "zh": "博物馆不大，但是保存了很多珍贵的老照片和手工工具。",
+    "py": "Bówùguǎn bú dà, dànshì bǎocún le hěn duō zhēnguì de lǎo zhàopiàn hé shǒugōng gōngjù.",
+    "vi": "Bảo tàng không lớn, nhưng lưu giữ rất nhiều ảnh cũ và dụng cụ thủ công quý giá."
+   },
+   {
+    "zh": "一面墙上挂有一张二十世纪三十年代的地图，上面标有当时的街道和商店。",
+    "py": "Yí miàn qiáng shàng guà yǒu yì zhāng èrshí shìjì sānshí niándài de dìtú, shàngmiàn biāo yǒu dāngshí de jiēdào hé shāngdiàn.",
+    "vi": "Trên một bức tường treo một tấm bản đồ những năm ba mươi của thế kỷ hai mươi, trên đó có đánh dấu đường phố và cửa hàng thời ấy."
+   },
+   {
+    "zh": "讲解员说，据记载，早在古代就有人在这一带居住。",
+    "py": "Jiǎngjiě yuán shuō, jù jìzǎi, zǎo zài gǔdài jiù yǒu rén zài zhè yídài jūzhù.",
+    "vi": "Hướng dẫn viên nói, theo ghi chép, ngay từ thời cổ đại đã có người cư trú ở vùng này.",
+    "gl": [
+     [
+      "讲解",
+      "jiǎngjiě",
+      "giảng giải, giải thích rõ ràng",
+      6
+     ],
+     [
+      "一带",
+      "yídài",
+      "khu vực, vùng, dải đất",
+      6
+     ]
+    ]
+   },
+   {
+    "zh": "近代以来，这里经历了很多变化，原有的老房子大部分都不在了。",
+    "py": "Jìndài yǐlái, zhèlǐ jīnglì le hěn duō biànhuà, yuán yǒude lǎo fángzi dà bùfen dōu bú zài le.",
+    "vi": "Từ thời cận đại đến nay, nơi đây trải qua nhiều thay đổi, phần lớn những ngôi nhà cũ vốn có đều không còn."
+   },
+   {
+    "zh": "幸好有一些居民把家里的老东西捐了出来，让这段记忆完整地保存了下来。",
+    "py": "Xìnghǎo yǒu yìxiē jūmín bǎ jiā lǐ de lǎo dōngxi juān le chūlai, ràng zhè duàn jìyì wánzhěng de bǎocún le xiàlai.",
+    "vi": "May mà có một số cư dân quyên góp đồ cũ trong nhà, giúp đoạn ký ức này được lưu giữ trọn vẹn."
+   },
+   {
+    "zh": "走出博物馆的时候，我想：每一条老街都有自己的故事，值得被记下来。",
+    "py": "Zǒu chū bówùguǎn de shíhou, wǒ xiǎng: měi yì tiáo lǎo jiē dōu yǒu zìjǐ de gùshi, zhíde bèi jì xiàlai.",
+    "vi": "Lúc bước ra khỏi bảo tàng, tôi nghĩ: mỗi con phố cũ đều có câu chuyện riêng, đáng được ghi lại."
+   }
+  ]
+ }
+}

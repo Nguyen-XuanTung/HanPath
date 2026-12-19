@@ -1,0 +1,424 @@
+{
+ "id": "hp3-h5-01",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h5-01; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 车库、单元、房屋",
+   "vocabIds": [
+    "v-2125",
+    "v-2242",
+    "v-2341",
+    "v-2417",
+    "v-2768",
+    "v-2869",
+    "v-3057",
+    "v-3083"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 台阶、位置、押金",
+   "vocabIds": [
+    "v-3102",
+    "v-3198",
+    "v-3321",
+    "v-3333",
+    "v-3544",
+    "v-3550",
+    "v-3086",
+    "v-3226"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 学分、学科、学年",
+   "vocabIds": [
+    "v-3309",
+    "v-3310",
+    "v-3312",
+    "v-3419",
+    "v-3526",
+    "v-2526",
+    "v-3596",
+    "v-2189"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 背、难度、试卷",
+   "vocabIds": [
+    "v-2036",
+    "v-2790",
+    "v-3033",
+    "v-3115",
+    "v-3259",
+    "v-2083",
+    "v-3573",
+    "v-3415"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 个性、肌肉、精力",
+   "vocabIds": [
+    "v-2401",
+    "v-2524",
+    "v-2622",
+    "v-2648",
+    "v-2794",
+    "v-2872",
+    "v-2980",
+    "v-3073"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Danh từ · 体力、夜间、姿势",
+   "vocabIds": [
+    "v-3120",
+    "v-3342",
+    "v-3569"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 步行、朝、打听",
+   "vocabIds": [
+    "v-2081",
+    "v-2121",
+    "v-2217",
+    "v-2378",
+    "v-2637",
+    "v-2661",
+    "v-2770"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 报到、住宿、填",
+   "vocabIds": [
+    "v-2030",
+    "v-3551",
+    "v-3126",
+    "v-3379",
+    "v-3378",
+    "v-3456",
+    "v-2740"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 重复、翻、改正",
+   "vocabIds": [
+    "v-2164",
+    "v-2327",
+    "v-2380",
+    "v-2529",
+    "v-2537",
+    "v-2549",
+    "v-2613"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Động từ · 念、拼音、掌握",
+   "vocabIds": [
+    "v-2801",
+    "v-2831",
+    "v-3474",
+    "v-3555",
+    "v-3223",
+    "v-2541",
+    "v-2113"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Động từ · 称赞、创造、独立",
+   "vocabIds": [
+    "v-2135",
+    "v-2192",
+    "v-2295",
+    "v-2472",
+    "v-2583",
+    "v-2818",
+    "v-3077"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Động từ · 提问、想象、指导",
+   "vocabIds": [
+    "v-3118",
+    "v-3256",
+    "v-3507",
+    "v-3598",
+    "v-2384",
+    "v-2152",
+    "v-3553"
+   ]
+  },
+  {
+   "id": "g13",
+   "titleVi": "Động từ · 熬夜、保持、减肥",
+   "vocabIds": [
+    "v-2010",
+    "v-2024",
+    "v-2569",
+    "v-2714",
+    "v-2979",
+    "v-3006",
+    "v-3414"
+   ]
+  },
+  {
+   "id": "g14",
+   "titleVi": "Tính từ · 充足、宽、舒适",
+   "vocabIds": [
+    "v-2163",
+    "v-2677",
+    "v-3060",
+    "v-3462",
+    "v-2784",
+    "v-2391",
+    "v-2885"
+   ]
+  },
+  {
+   "id": "g15",
+   "titleVi": "Tính từ · 大胆、调皮、过度",
+   "vocabIds": [
+    "v-2218",
+    "v-3131",
+    "v-2454",
+    "v-2717",
+    "v-2940",
+    "v-3029",
+    "v-3413"
+   ]
+  },
+  {
+   "id": "g16",
+   "titleVi": "Từ khác · 陆续、独自、反复",
+   "vocabIds": [
+    "v-2743",
+    "v-2298",
+    "v-2332",
+    "v-3499",
+    "v-2013",
+    "v-3011"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Chọn lớp học",
+   "contextVi": "Tiểu An phân vân giữa hai lớp luyện thi.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "你最后报了哪个班？",
+     "py": "Nǐ zuìhòu bào le nǎge bān?",
+     "vi": "Cuối cùng bạn đăng ký lớp nào?"
+    },
+    {
+     "sp": "小安",
+     "zh": "还在犹豫。离家近的那个班有四十个人，步行五分钟；另一个只有八个人，可是要坐一个小时的车。",
+     "py": "Hái zài yóuyù. Lí jiā jìn de nàge bān yǒu sìshí ge rén, bùxíng wǔ fēnzhōng; lìng yí ge zhǐyǒu bā ge rén, kěshì yào zuò yí ge xiǎoshí de chē.",
+     "vi": "Vẫn đang phân vân. Lớp gần nhà có bốn mươi người, đi bộ năm phút; lớp kia chỉ có tám người, nhưng phải ngồi xe một tiếng."
+    },
+    {
+     "sp": "小林",
+     "zh": "你平时学习习惯怎么样？",
+     "py": "Nǐ píngshí xuéxí xíguàn zěnmeyàng?",
+     "vi": "Thói quen học bình thường của bạn thế nào?"
+    },
+    {
+     "sp": "小安",
+     "zh": "人一多我就很难集中，而且我喜欢大胆提问，大班老师根本顾不过来。",
+     "py": "Rén yì duō wǒ jiù hěn nán jízhōng, érqiě wǒ xǐhuan dàdǎn tíwèn, dà bān lǎoshī gēnběn gù bú guòlai.",
+     "vi": "Đông người là mình rất khó tập trung, hơn nữa mình thích mạnh dạn đặt câu hỏi, lớp đông thầy cô không lo xuể.",
+     "gl": [
+      [
+       "顾",
+       "gù",
+       "chăm lo, quán xuyến, để tâm đến",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "那与其在大班里浪费时间，不如每天多花点儿时间坐车。",
+     "py": "Nà yǔqí zài dà bān lǐ làngfèi shíjiān, bùrú měi tiān duō huā diǎnr shíjiān zuò chē.",
+     "vi": "Thế thì thay vì lãng phí thời gian trong lớp đông, chi bằng mỗi ngày bỏ thêm chút thời gian ngồi xe.",
+     "gl": [
+      [
+       "与其",
+       "yǔqí",
+       "thay vì...",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "我也是这么想的。在车上我还可以背背单词，反复听听力。",
+     "py": "Wǒ yě shì zhème xiǎng de. Zài chē shàng wǒ hái kěyǐ bèibei dāncí, fǎnfù tīng tīnglì.",
+     "vi": "Mình cũng nghĩ thế. Trên xe mình còn có thể học thuộc từ vựng, nghe đi nghe lại bài nghe."
+    },
+    {
+     "sp": "小林",
+     "zh": "对，只要合理利用时间，路远也不一定是坏事。",
+     "py": "Duì, zhǐyào hélǐ lìyòng shíjiān, lù yuǎn yě bù yídìng shì huài shì.",
+     "vi": "Đúng, chỉ cần tận dụng thời gian hợp lý, đường xa chưa chắc đã là chuyện xấu."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Phân vân: tôi vẫn đang do dự.",
+   "zh": "我还在犹豫。",
+   "py": "Wǒ hái zài yóuyù.",
+   "vi": "Tôi vẫn đang do dự."
+  },
+  {
+   "promptVi": "Chọn: thay vì ở lớp đông, chi bằng đi xa một chút.",
+   "zh": "与其在大班里学，不如走远一点儿。",
+   "py": "Yǔqí zài dà bān lǐ xué, bùrú zǒu yuǎn yìdiǎnr.",
+   "vi": "Thay vì học ở lớp đông, chi bằng đi xa một chút.",
+   "gl": [
+    [
+     "与其",
+     "yǔqí",
+     "thay vì...",
+     6
+    ]
+   ],
+   "noteVi": "与其……不如……"
+  },
+  {
+   "promptVi": "Nêu lý do: đông người là tôi khó tập trung.",
+   "zh": "人一多我就很难集中。",
+   "py": "Rén yì duō wǒ jiù hěn nán jízhōng.",
+   "vi": "Đông người là tôi khó tập trung."
+  },
+  {
+   "promptVi": "Nói về thói quen: tôi hay thức khuya, hôm sau không có sức.",
+   "zh": "我常常熬夜，第二天没有精力。",
+   "py": "Wǒ chángcháng áoyè, dì èr tiān méiyǒu jīnglì.",
+   "vi": "Tôi hay thức khuya, hôm sau không có sức."
+  },
+  {
+   "promptVi": "Kết luận: thói quen tốt giúp ích cho việc học.",
+   "zh": "良好的习惯有助于学习。",
+   "py": "Liánghǎo de xíguàn yǒuzhùyú xuéxí.",
+   "vi": "Thói quen tốt giúp ích cho việc học.",
+   "noteVi": "有助于 + việc."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "与其___，不如早点儿睡。",
+   "frameVi": "Thay vì... chi bằng...",
+   "slots": [
+    {
+     "zh": "熬夜复习",
+     "py": "Yǔqí áoyè fùxí, bùrú zǎo diǎnr shuì.",
+     "vi": "Thay vì thức khuya ôn bài, chi bằng ngủ sớm.",
+     "gl": [
+      [
+       "与其",
+       "yǔqí",
+       "thay vì...",
+       6
+      ]
+     ]
+    },
+    {
+     "zh": "躺着看手机",
+     "py": "Yǔqí tǎng zhe kàn shǒujī, bùrú zǎo diǎnr shuì.",
+     "vi": "Thay vì nằm xem điện thoại, chi bằng ngủ sớm.",
+     "gl": [
+      [
+       "与其",
+       "yǔqí",
+       "thay vì...",
+       6
+      ]
+     ]
+    },
+    {
+     "zh": "喝咖啡",
+     "py": "Yǔqí hē kāfēi, bùrú zǎo diǎnr shuì.",
+     "vi": "Thay vì uống cà phê, chi bằng ngủ sớm.",
+     "gl": [
+      [
+       "与其",
+       "yǔqí",
+       "thay vì...",
+       6
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-5-yuqi-buru",
+ "grammarNoteVi": "与其 A，不如 B: thay vì A, chi bằng B; người nói nghiêng về B. Khác với A 不如 B (A không bằng B) chỉ so sánh. Khi nêu lý do chọn, gắn với thói quen của mình: 我习惯……，所以…….",
+ "reading": {
+  "titleVi": "Năm đầu đại học",
+  "lines": [
+   {
+    "zh": "刚来报到的时候，校园里的一切对我来说都很陌生。",
+    "py": "Gāng lái bàodào de shíhou, xiàoyuán lǐ de yíqiè duì wǒ lái shuō dōu hěn mòshēng.",
+    "vi": "Lúc mới đến báo danh, mọi thứ trong trường đối với tôi đều rất lạ lẫm."
+   },
+   {
+    "zh": "宿舍在六楼，房间面积不大，阳台却朝南，阳光很充足。",
+    "py": "Sùshè zài liù lóu, fángjiān miànjī bú dà, yángtái què cháo nán, yángguāng hěn chōngzú.",
+    "vi": "Ký túc xá ở tầng sáu, diện tích phòng không lớn, nhưng ban công hướng nam, ánh nắng rất đầy đủ."
+   },
+   {
+    "zh": "最初的几个星期，我常常熬夜，第二天上课总是没精力。",
+    "py": "Zuìchū de jǐ ge xīngqī, wǒ chángcháng áoyè, dì èr tiān shàngkè zǒngshì méi jīnglì.",
+    "vi": "Mấy tuần đầu, tôi thường thức khuya, hôm sau lên lớp lúc nào cũng thiếu sức."
+   },
+   {
+    "zh": "后来我下定决心改变：每天十一点睡觉，早上让闹钟六点半把我叫醒。",
+    "py": "Hòulái wǒ xià dìng juéxīn gǎibiàn: měi tiān shíyī diǎn shuìjiào, zǎoshang ràng nàozhōng liù diǎn bàn bǎ wǒ jiào xǐng.",
+    "vi": "Sau đó tôi quyết tâm thay đổi: mỗi ngày mười một giờ đi ngủ, sáng để đồng hồ báo thức gọi dậy lúc sáu rưỡi."
+   },
+   {
+    "zh": "我还在书桌前保持正确的姿势，学习一个小时就站起来伸伸胳膊。",
+    "py": "Wǒ hái zài shūzhuō qián bǎochí zhèngquè de zīshì, xuéxí yí ge xiǎoshí jiù zhàn qǐlai shēnshen gēbo.",
+    "vi": "Tôi còn giữ tư thế đúng trước bàn học, học một tiếng thì đứng dậy duỗi tay."
+   },
+   {
+    "zh": "一个学年下来，我的睡眠好多了，成绩也有了明显的进步。",
+    "py": "Yí ge xuénián xiàlai, wǒ de shuìmián hǎo duō le, chéngjì yě yǒu le míngxiǎn de jìnbù.",
+    "vi": "Một năm học trôi qua, giấc ngủ của tôi tốt hơn nhiều, thành tích cũng tiến bộ rõ rệt."
+   },
+   {
+    "zh": "我明白了，良好的习惯不仅有益于身体，也有助于学习。",
+    "py": "Wǒ míngbai le, liánghǎo de xíguàn bùjǐn yǒuyì yú shēntǐ, yě yǒuzhùyú xuéxí.",
+    "vi": "Tôi hiểu ra, thói quen tốt không chỉ có lợi cho sức khỏe mà còn giúp ích cho việc học.",
+    "gl": [
+     [
+      "于",
+      "yú",
+      "ở, tại, vào",
+      6
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -143,7 +143,9 @@ EXTRA = {
     "学生证": "xuéshēngzhèng", "家最近": "jiā zuì jìn",
     "复印件": "fùyìnjiàn", "网店": "wǎngdiàn", "以防": "yǐfáng", "以防万一": "yǐfáng wànyī", "翻译不了": "fānyì bu liǎo", "结果": "jiéguǒ", "打乱": "dǎluàn",
     "场": "chǎng", "又得": "yòu děi", "球赛": "qiúsài", "好地": "hǎo de", "传": "chuán", "聊天": "liáotiān",
-    "聊聊": "liáoliao", "香味": "xiāngwèi", "弹": "tán", "说不出": "shuō bu chū", "落": "luò", "数一数": "shǔ yi shǔ", "垃圾桶": "lājītǒng", "上去": "shàngqu", "下去": "xiàqu",
+    "聊聊": "liáoliao", "香味": "xiāngwèi", "弹": "tán", "说不出": "shuō bu chū", "落": "luò", "数一数": "shǔ yi shǔ", "垃圾桶": "lājītǒng",
+    "背背": "bèibei", "单词": "dāncí", "伸伸": "shēnshen", "书桌": "shūzhuō", "真心": "zhēnxīn",
+    "轻轻地": "qīngqīng de", "轻轻": "qīngqīng", "百分之": "bǎifēnzhī", "宁可": "nìngkě", "报销": "bàoxiāo", "相似": "xiāngsì", "相似的": "xiāngsì de", "要不要": "yào bu yào", "教": "jiāo", "电子": "diànzǐ", "纸质": "zhǐzhì", "小军": "Xiǎojūn", "幸好": "xìnghǎo", "要不然": "yàobùrán", "分担": "fēndān", "风沙": "fēngshā", "沙地": "shādì", "绿地": "lǜdì", "塑料袋": "sùliàodài", "周六": "zhōuliù", "不了": "bu liǎo", "洗发水": "xǐfàshuǐ", "单价": "dānjià", "剩下": "shèngxià", "剩下的": "shèngxià de", "上去": "shàngqu", "下去": "xiàqu",
 }
 EXTRA.pop("觉", None)  # a lone 觉 is ambiguous; 睡觉 and 觉得 are listed above
 DICT: dict[str, str] = {}

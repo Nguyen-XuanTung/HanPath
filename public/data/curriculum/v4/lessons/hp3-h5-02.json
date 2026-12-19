@@ -1,0 +1,405 @@
+{
+ "id": "hp3-h5-02",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h5-02; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 长处、短处、简历",
+   "vocabIds": [
+    "v-2108",
+    "v-2301",
+    "v-2570",
+    "v-2726",
+    "v-3224",
+    "v-3311",
+    "v-3400",
+    "v-3567"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 自身、全力、职场",
+   "vocabIds": [
+    "v-3578",
+    "v-2900",
+    "v-3503",
+    "v-2544",
+    "v-2585",
+    "v-2730",
+    "v-3497",
+    "v-2042"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 待遇、地位、公务员",
+   "vocabIds": [
+    "v-2237",
+    "v-2273",
+    "v-2413",
+    "v-2467",
+    "v-2468",
+    "v-2865",
+    "v-2917",
+    "v-2922"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 事业、嘉宾、中介",
+   "vocabIds": [
+    "v-3040",
+    "v-2551",
+    "v-3523",
+    "v-3245",
+    "v-2895",
+    "v-2141",
+    "v-2246",
+    "v-3014"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 现实、幸运、遗憾",
+   "vocabIds": [
+    "v-3242",
+    "v-3298",
+    "v-3356",
+    "v-3390",
+    "v-3435"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 发挥、具备、聘请",
+   "vocabIds": [
+    "v-2319",
+    "v-2638",
+    "v-2836",
+    "v-2843",
+    "v-2952",
+    "v-2954",
+    "v-3019",
+    "v-3041"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 突出、展示、投",
+   "vocabIds": [
+    "v-3150",
+    "v-3466",
+    "v-3147",
+    "v-2414",
+    "v-2213",
+    "v-2057",
+    "v-2167",
+    "v-2195"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 调、克服、离职",
+   "vocabIds": [
+    "v-2284",
+    "v-2667",
+    "v-2700",
+    "v-2769",
+    "v-2989",
+    "v-3088",
+    "v-3132",
+    "v-3133"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 应对、顺、派",
+   "vocabIds": [
+    "v-3385",
+    "v-3074",
+    "v-2812",
+    "v-3566",
+    "v-2791",
+    "v-2817",
+    "v-3013",
+    "v-3117"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Động từ · 运用、训练、收获",
+   "vocabIds": [
+    "v-3441",
+    "v-3318",
+    "v-3043",
+    "v-2602",
+    "v-3251",
+    "v-2203",
+    "v-2631",
+    "v-3009"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Động từ · 退休、挣、争",
+   "vocabIds": [
+    "v-3165",
+    "v-3493",
+    "v-3488",
+    "v-2148",
+    "v-2266",
+    "v-2357",
+    "v-2863",
+    "v-2897"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Động từ · 提起、向上、拥有",
+   "vocabIds": [
+    "v-3116",
+    "v-3260",
+    "v-3389",
+    "v-3434"
+   ]
+  },
+  {
+   "id": "g13",
+   "titleVi": "Tính từ · 出色、能干、忙碌",
+   "vocabIds": [
+    "v-2174",
+    "v-2796",
+    "v-2751",
+    "v-2841",
+    "v-3408",
+    "v-2607",
+    "v-2172"
+   ]
+  },
+  {
+   "id": "g14",
+   "titleVi": "Tính từ · 熟练、中级、实用",
+   "vocabIds": [
+    "v-3061",
+    "v-3522",
+    "v-3024",
+    "v-2389",
+    "v-3305",
+    "v-3579",
+    "v-2243"
+   ]
+  },
+  {
+   "id": "g15",
+   "titleVi": "Tính từ · 艰苦、坚强、难得",
+   "vocabIds": [
+    "v-2564",
+    "v-2565",
+    "v-2789",
+    "v-2946",
+    "v-2953"
+   ]
+  },
+  {
+   "id": "g16",
+   "titleVi": "Từ khác · 渐渐、临时、整整",
+   "vocabIds": [
+    "v-2574",
+    "v-2722",
+    "v-3492",
+    "v-2399",
+    "v-2098",
+    "v-3349"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Hai lời mời làm việc",
+   "contextVi": "Tiểu Lâm vừa nhận được hai lời mời.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "恭喜你！听说两家公司都想聘请你。",
+     "py": "Gōngxǐ nǐ! Tīngshuō liǎng jiā gōngsī dōu xiǎng pìnqǐng nǐ.",
+     "vi": "Chúc mừng bạn! Nghe nói cả hai công ty đều muốn mời bạn."
+    },
+    {
+     "sp": "小安",
+     "zh": "是啊，可我不知道该选哪个。一家是大公司，待遇好，可是经常加班。",
+     "py": "Shì a, kě wǒ bù zhīdào gāi xuǎn nǎge. Yì jiā shì dà gōngsī, dàiyù hǎo, kěshì jīngcháng jiābān.",
+     "vi": "Ừ, nhưng mình không biết nên chọn bên nào. Một bên là công ty lớn, đãi ngộ tốt, nhưng thường xuyên làm thêm giờ."
+    },
+    {
+     "sp": "小林",
+     "zh": "另一家呢？",
+     "py": "Lìng yì jiā ne?",
+     "vi": "Còn bên kia?"
+    },
+    {
+     "sp": "小安",
+     "zh": "是一家小公司，工资低一些，但是有很多培训机会，时间也比较自由。",
+     "py": "Shì yì jiā xiǎo gōngsī, gōngzī dī yìxiē, dànshì yǒu hěn duō péixùn jīhuì, shíjiān yě bǐjiào zìyóu.",
+     "vi": "Là một công ty nhỏ, lương thấp hơn, nhưng có nhiều cơ hội đào tạo, thời gian cũng khá tự do."
+    },
+    {
+     "sp": "小林",
+     "zh": "你更看重什么？",
+     "py": "Nǐ gèng kànzhòng shénme?",
+     "vi": "Bạn coi trọng điều gì hơn?",
+     "gl": [
+      [
+       "看重",
+       "kànzhòng",
+       "coi trọng, đặt nặng, đánh giá cao",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "现在我更想提升自己的技能，所以倾向于小公司。",
+     "py": "Xiànzài wǒ gèng xiǎng tíshēng zìjǐ de jìnéng, suǒyǐ qīngxiàng yú xiǎo gōngsī.",
+     "vi": "Bây giờ mình muốn nâng cao kỹ năng của bản thân hơn, nên nghiêng về công ty nhỏ.",
+     "gl": [
+      [
+       "倾向",
+       "qīngxiàng",
+       "nghiêng về, có xu hướng thiên về",
+       6
+      ],
+      [
+       "于",
+       "yú",
+       "ở, tại, vào",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "有没有什么情况会让你改变主意？",
+     "py": "Yǒu méiyǒu shénme qíngkuàng huì ràng nǐ gǎibiàn zhǔyi?",
+     "vi": "Có tình huống nào khiến bạn đổi ý không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "假如大公司能保证每周有两天不加班，我就会重新考虑。",
+     "py": "Jiǎrú dà gōngsī néng bǎozhèng měi zhōu yǒu liǎng tiān bù jiābān, wǒ jiù huì chóngxīn kǎolǜ.",
+     "vi": "Nếu công ty lớn có thể bảo đảm mỗi tuần có hai ngày không làm thêm giờ, mình sẽ cân nhắc lại."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Chúc mừng: chúc mừng bạn tìm được việc!",
+   "zh": "恭喜你找到工作！",
+   "py": "Gōngxǐ nǐ zhǎo dào gōngzuò!",
+   "vi": "Chúc mừng bạn tìm được việc!"
+  },
+  {
+   "promptVi": "So sánh: bên này đãi ngộ tốt, nhưng thường làm thêm giờ.",
+   "zh": "这家待遇好，可是经常加班。",
+   "py": "Zhè jiā dàiyù hǎo, kěshì jīngcháng jiābān.",
+   "vi": "Bên này đãi ngộ tốt, nhưng thường làm thêm giờ."
+  },
+  {
+   "promptVi": "Nêu ưu tiên: bây giờ tôi muốn nâng cao kỹ năng hơn.",
+   "zh": "现在我更想提升自己的技能。",
+   "py": "Xiànzài wǒ gèng xiǎng tíshēng zìjǐ de jìnéng.",
+   "vi": "Bây giờ tôi muốn nâng cao kỹ năng hơn."
+  },
+  {
+   "promptVi": "Điều kiện đổi ý: nếu họ tăng lương, tôi sẽ cân nhắc lại.",
+   "zh": "假如他们提高工资，我就会重新考虑。",
+   "py": "Jiǎrú tāmen tígāo gōngzī, wǒ jiù huì chóngxīn kǎolǜ.",
+   "vi": "Nếu họ tăng lương, tôi sẽ cân nhắc lại.",
+   "noteVi": "假如……就……"
+  },
+  {
+   "promptVi": "Hỏi: bạn coi trọng điều gì hơn?",
+   "zh": "你更看重什么？",
+   "py": "Nǐ gèng kànzhòng shénme?",
+   "vi": "Bạn coi trọng điều gì hơn?",
+   "gl": [
+    [
+     "看重",
+     "kànzhòng",
+     "coi trọng, đặt nặng, đánh giá cao",
+     6
+    ]
+   ]
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "假如___，我就会重新考虑。",
+   "frameVi": "Điều kiện khiến mình đổi ý.",
+   "slots": [
+    {
+     "zh": "工资再高一点儿",
+     "py": "Jiǎrú gōngzī zài gāo yìdiǎnr, wǒ jiù huì chóngxīn kǎolǜ.",
+     "vi": "Nếu lương cao hơn chút nữa, tôi sẽ cân nhắc lại."
+    },
+    {
+     "zh": "不用经常加班",
+     "py": "Jiǎrú búyòng jīngcháng jiābān, wǒ jiù huì chóngxīn kǎolǜ.",
+     "vi": "Nếu không phải thường xuyên làm thêm giờ, tôi sẽ cân nhắc lại."
+    },
+    {
+     "zh": "有更多培训机会",
+     "py": "Jiǎrú yǒu gèng duō péixùn jīhuì, wǒ jiù huì chóngxīn kǎolǜ.",
+     "vi": "Nếu có nhiều cơ hội đào tạo hơn, tôi sẽ cân nhắc lại."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-5-391",
+ "grammarNoteVi": "假如 A，(那么) B: nếu giả sử A thì B; trang trọng hơn 如果 một chút. So sánh hai lựa chọn theo từng tiêu chí: 待遇, 培训, 自由时间. Nói điều khiến mình đổi ý: 假如……，我就会重新考虑.",
+ "reading": {
+  "titleVi": "Con đường của bố",
+  "lines": [
+   {
+    "zh": "我父亲年轻的时候是一名公务员，工作稳定，地位也不错。",
+    "py": "Wǒ fùqīn niánqīng de shíhou shì yì míng gōngwùyuán, gōngzuò wěndìng, dìwèi yě búcuò.",
+    "vi": "Bố tôi hồi trẻ là một công chức, công việc ổn định, địa vị cũng không tệ."
+   },
+   {
+    "zh": "可是他一直有一个愿望：开一家自己的小书店。",
+    "py": "Kěshì tā yìzhí yǒu yí ge yuànwàng: kāi yì jiā zìjǐ de xiǎo shūdiàn.",
+    "vi": "Nhưng ông luôn có một nguyện vọng: mở một hiệu sách nhỏ của riêng mình."
+   },
+   {
+    "zh": "四十岁那年，他终于鼓起勇气辞职了，很多人都说他傻。",
+    "py": "Sìshí suì nà nián, tā zhōngyú gǔ qǐ yǒngqì cízhí le, hěn duō rén dōu shuō tā shǎ.",
+    "vi": "Năm bốn mươi tuổi, cuối cùng ông lấy hết dũng khí xin nghỉ việc, nhiều người nói ông ngốc."
+   },
+   {
+    "zh": "开店的头两年非常艰苦，他每天忙碌到半夜，挣的钱也很少。",
+    "py": "Kāi diàn de tóu liǎng nián fēicháng jiānkǔ, tā měi tiān mánglù dào bànyè, zhēng de qián yě hěn shǎo.",
+    "vi": "Hai năm đầu mở hiệu rất gian khổ, ngày nào ông cũng bận rộn đến nửa đêm, tiền kiếm được cũng rất ít."
+   },
+   {
+    "zh": "但是他凭借对书的热爱和对顾客的真诚，渐渐有了一批老顾客。",
+    "py": "Dànshì tā píngjiè duì shū de rè'ài hé duì gùkè de zhēnchéng, jiànjiàn yǒu le yì pī lǎo gùkè.",
+    "vi": "Nhưng dựa vào tình yêu với sách và sự chân thành với khách, dần dần ông có một nhóm khách quen."
+   },
+   {
+    "zh": "现在他已经退休了，提起当年的选择，他说自己一点儿也不遗憾。",
+    "py": "Xiànzài tā yǐjīng tuìxiū le, tíqǐ dāngnián de xuǎnzé, tā shuō zìjǐ yìdiǎnr yě bù yíhàn.",
+    "vi": "Bây giờ ông đã nghỉ hưu, nhắc đến lựa chọn năm xưa, ông nói mình không hề hối tiếc."
+   },
+   {
+    "zh": "他常对我说：“假如你真心喜欢一件事，就值得为它奋斗。”",
+    "py": "Tā cháng duì wǒ shuō: “Jiǎrú nǐ zhēnxīn xǐhuan yí jiàn shì, jiù zhíde wèi tā fèndòu.”",
+    "vi": "Ông thường nói với tôi: “Nếu con thật lòng yêu thích một việc, thì đáng để phấn đấu vì nó.”"
+   }
+  ]
+ }
+}

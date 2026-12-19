@@ -1,0 +1,352 @@
+{
+ "id": "hp3-h5-05",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h5-05; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 宝贝、成员、夫妇",
+   "vocabIds": [
+    "v-2023",
+    "v-2151",
+    "v-2365",
+    "v-2686",
+    "v-2687",
+    "v-2688",
+    "v-2689"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 年夜饭、亲情、亲人",
+   "vocabIds": [
+    "v-2800",
+    "v-2882",
+    "v-2883",
+    "v-2965",
+    "v-3103",
+    "v-3168",
+    "v-3170"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 玩具、大妈、大爷",
+   "vocabIds": [
+    "v-3173",
+    "v-2222",
+    "v-2230",
+    "v-2623",
+    "v-2692",
+    "v-2694",
+    "v-2891"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 心态、眼泪、状态",
+   "vocabIds": [
+    "v-3281",
+    "v-3332",
+    "v-3564",
+    "v-3417",
+    "v-2581"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Động từ · 成年、代、对待",
+   "vocabIds": [
+    "v-2143",
+    "v-2233",
+    "v-2306",
+    "v-2658",
+    "v-2716",
+    "v-2816",
+    "v-3195",
+    "v-3253"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 依靠、抱怨、处",
+   "vocabIds": [
+    "v-3347",
+    "v-2035",
+    "v-2179",
+    "v-2396",
+    "v-2589",
+    "v-2755",
+    "v-2824",
+    "v-2928"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 认、调、同情",
+   "vocabIds": [
+    "v-2929",
+    "v-3130",
+    "v-3142",
+    "v-3207",
+    "v-3247",
+    "v-2007",
+    "v-2131",
+    "v-2147"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 充满、分手、缓解",
+   "vocabIds": [
+    "v-2161",
+    "v-2354",
+    "v-2503",
+    "v-2904",
+    "v-3005",
+    "v-3443",
+    "v-3388",
+    "v-2215"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 沟通、强调、请教",
+   "vocabIds": [
+    "v-2420",
+    "v-2871",
+    "v-2892",
+    "v-3104",
+    "v-3181",
+    "v-2912",
+    "v-2463"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Tính từ · 亲、白、不要紧",
+   "vocabIds": [
+    "v-2878",
+    "v-2012",
+    "v-2075",
+    "v-2122",
+    "v-2430",
+    "v-2793"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Tính từ · 不幸、乐观、敏感",
+   "vocabIds": [
+    "v-2074",
+    "v-2690",
+    "v-2772",
+    "v-2844",
+    "v-3146",
+    "v-3199"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Tính từ · 人际、模糊、亲爱",
+   "vocabIds": [
+    "v-2919",
+    "v-2782",
+    "v-2879",
+    "v-2455",
+    "v-3384"
+   ]
+  },
+  {
+   "id": "g13",
+   "titleVi": "Từ khác · 哎、哎呀、唉",
+   "vocabIds": [
+    "v-2001",
+    "v-2002",
+    "v-2003",
+    "v-2045",
+    "v-2379",
+    "v-2876"
+   ]
+  },
+  {
+   "id": "g14",
+   "titleVi": "Từ khác · 反正、似乎、呀",
+   "vocabIds": [
+    "v-2336",
+    "v-3082",
+    "v-3320",
+    "v-2807",
+    "v-2633"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Nghe góp ý",
+   "contextVi": "Chị gái góp ý về cách Tiểu An nói chuyện với bà ngoại.",
+   "lines": [
+    {
+     "sp": "姐姐",
+     "zh": "昨天姥姥问你工作的事，你的语气有点儿硬。",
+     "py": "Zuótiān lǎolao wèn nǐ gōngzuò de shì, nǐ de yǔqì yǒudiǎnr yìng.",
+     "vi": "Hôm qua bà ngoại hỏi chuyện công việc, giọng em hơi cứng."
+    },
+    {
+     "sp": "小安",
+     "zh": "哎呀，我当时太累了。",
+     "py": "Āiyā, wǒ dāngshí tài lèi le.",
+     "vi": "Ôi, lúc đó em mệt quá."
+    },
+    {
+     "sp": "姐姐",
+     "zh": "我知道你累，可是姥姥毕竟年纪大了，比较敏感。",
+     "py": "Wǒ zhīdào nǐ lèi, kěshì lǎolao bìjìng niánjì dà le, bǐjiào mǐngǎn.",
+     "vi": "Chị biết em mệt, nhưng bà dù sao cũng lớn tuổi rồi, khá nhạy cảm."
+    },
+    {
+     "sp": "小安",
+     "zh": "你的意思是，我说话应该慢一点儿、温和一点儿，对吧？",
+     "py": "Nǐ de yìsi shì, wǒ shuōhuà yīnggāi màn yìdiǎnr, wēnhé yìdiǎnr, duì ba?",
+     "vi": "Ý chị là, em nói chuyện nên chậm hơn, nhẹ nhàng hơn, đúng không?",
+     "gl": [
+      [
+       "温和",
+       "wēnhé",
+       "ôn hòa",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "姐姐",
+     "zh": "对，而且别打断她的话。",
+     "py": "Duì, érqiě bié dǎduàn tā dehuà.",
+     "vi": "Đúng, hơn nữa đừng ngắt lời bà."
+    },
+    {
+     "sp": "小安",
+     "zh": "这一点我同意。不过她每次都问同样的问题，我真不知道该怎么回答。",
+     "py": "Zhè yī diǎn wǒ tóngyì. Búguò tā měi cì dōu wèn tóngyàng de wèntí, wǒ zhēn bù zhīdào gāi zěnme huídá.",
+     "vi": "Điểm này em đồng ý. Nhưng lần nào bà cũng hỏi cùng một câu, em thật không biết nên trả lời thế nào."
+    },
+    {
+     "sp": "姐姐",
+     "zh": "反正她只是想关心你，你简单说说就好，她听了就放心了。",
+     "py": "Fǎnzhèng tā zhǐshì xiǎng guānxīn nǐ, nǐ jiǎndān shuōshuo jiù hǎo, tā tīng le jiù fàngxīn le.",
+     "vi": "Dù sao bà cũng chỉ muốn quan tâm em, em nói đơn giản là được, bà nghe xong sẽ yên tâm."
+    },
+    {
+     "sp": "小安",
+     "zh": "好，改天我去看望她，好好陪她聊聊。",
+     "py": "Hǎo, gǎitiān wǒ qù kànwàng tā, hǎohǎo péi tā liáoliao.",
+     "vi": "Vâng, hôm khác em đến thăm bà, ngồi trò chuyện với bà cho tử tế."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Nhắc lại ý góp ý: ý chị là tôi nên nói chậm hơn, đúng không?",
+   "zh": "你的意思是我应该说得慢一点儿，对吧？",
+   "py": "Nǐ de yìsi shì wǒ yīnggāi shuō de màn yìdiǎnr, duì ba?",
+   "vi": "Ý chị là tôi nên nói chậm hơn, đúng không?"
+  },
+  {
+   "promptVi": "Đồng ý một phần: điểm này tôi đồng ý, nhưng…",
+   "zh": "这一点我同意，不过……",
+   "py": "Zhè yī diǎn wǒ tóngyì, búguò ……",
+   "vi": "Điểm này tôi đồng ý, nhưng…"
+  },
+  {
+   "promptVi": "Giải thích: bà dù sao cũng lớn tuổi rồi.",
+   "zh": "她毕竟年纪大了。",
+   "py": "Tā bìjìng niánjì dà le.",
+   "vi": "Bà dù sao cũng lớn tuổi rồi.",
+   "noteVi": "毕竟: xét cho cùng."
+  },
+  {
+   "promptVi": "Ngạc nhiên: anh ấy vậy mà lại không giận.",
+   "zh": "他居然没有生气。",
+   "py": "Tā jūrán méiyǒu shēngqì.",
+   "vi": "Anh ấy vậy mà lại không giận.",
+   "noteVi": "居然: ngoài dự đoán."
+  },
+  {
+   "promptVi": "An ủi: không sao, dù sao vẫn còn cơ hội.",
+   "zh": "不要紧，反正还有机会。",
+   "py": "Búyàojǐn, fǎnzhèng hái yǒu jīhuì.",
+   "vi": "Không sao, dù sao vẫn còn cơ hội.",
+   "noteVi": "反正: dù sao đi nữa."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "他毕竟___，你别怪他。",
+   "frameVi": "Xét cho cùng.",
+   "slots": [
+    {
+     "zh": "还是个孩子",
+     "py": "Tā bìjìng háishi ge háizi, nǐ bié guài tā.",
+     "vi": "Xét cho cùng nó vẫn là một đứa trẻ, bạn đừng trách nó."
+    },
+    {
+     "zh": "第一次做",
+     "py": "Tā bìjìng dì yī cì zuò, nǐ bié guài tā.",
+     "vi": "Xét cho cùng anh ấy mới làm lần đầu, bạn đừng trách anh ấy."
+    },
+    {
+     "zh": "年纪大了",
+     "py": "Tā bìjìng niánjì dà le, nǐ bié guài tā.",
+     "vi": "Xét cho cùng ông ấy lớn tuổi rồi, bạn đừng trách ông ấy."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-5-343",
+ "grammarNoteVi": "Phó từ ngữ khí: 毕竟 (dù sao thì, xét cho cùng), 居然 (vậy mà, ngoài dự đoán), 反正 (dù sao đi nữa, đằng nào cũng). Khi nhận góp ý: nhắc lại ý người kia trước (你的意思是……), rồi mới đồng ý hoặc nói phần mình thấy khác.",
+ "reading": {
+  "titleVi": "Một cái ôm",
+  "lines": [
+   {
+    "zh": "朋友小美失恋了，整整一个星期都很沉默。",
+    "py": "Péngyou Xiǎo Měi shīliàn le, zhěngzhěng yí ge xīngqī dōu hěn chénmò.",
+    "vi": "Bạn tôi Tiểu Mỹ thất tình, suốt một tuần liền đều im lặng."
+   },
+   {
+    "zh": "我去看她的时候，她眼里含着泪水，却什么也不说。",
+    "py": "Wǒ qù kàn tā de shíhou, tā yǎn lǐ hán zhe lèishuǐ, què shénme yě bù shuō.",
+    "vi": "Lúc tôi đến thăm, mắt cô ấy ngấn nước, nhưng không nói gì cả."
+   },
+   {
+    "zh": "我本来想劝她乐观一点儿，可是又怕说错话，让她更痛苦。",
+    "py": "Wǒ běnlái xiǎng quàn tā lèguān yìdiǎnr, kěshì yòu pà shuō cuò huà, ràng tā gèng tòngkǔ.",
+    "vi": "Tôi vốn định khuyên cô ấy lạc quan hơn, nhưng lại sợ nói sai, khiến cô ấy đau khổ hơn."
+   },
+   {
+    "zh": "最后我什么也没说，只是轻轻地拥抱了她。",
+    "py": "Zuìhòu wǒ shénme yě méi shuō, zhǐshì qīngqīng de yōngbào le tā.",
+    "vi": "Cuối cùng tôi chẳng nói gì, chỉ nhẹ nhàng ôm cô ấy."
+   },
+   {
+    "zh": "没想到，她居然哭了起来，哭完以后，情绪平静了很多。",
+    "py": "Méi xiǎng dào, tā jūrán kū le qǐlai, kū wán yǐhòu, qíngxù píngjìng le hěn duō.",
+    "vi": "Không ngờ, cô ấy lại bật khóc, khóc xong, cảm xúc bình tĩnh lại rất nhiều."
+   },
+   {
+    "zh": "她说：“谢谢你没有问为什么，我只是需要有人在身边。”",
+    "py": "Tā shuō: “Xièxie nǐ méiyǒu wèn wèi shénme, wǒ zhǐshì xūyào yǒu rén zài shēnbiān.”",
+    "vi": "Cô ấy nói: “Cảm ơn cậu đã không hỏi vì sao, mình chỉ cần có người ở bên.”"
+   },
+   {
+    "zh": "我这才明白，安慰别人的时候，陪伴有时比语言更温暖。",
+    "py": "Wǒ zhè cái míngbai, ānwèi biérén de shíhou, péibàn yǒushí bǐ yǔyán gèng wēnnuǎn.",
+    "vi": "Lúc đó tôi mới hiểu, khi an ủi người khác, sự có mặt đôi khi ấm áp hơn lời nói."
+   }
+  ]
+ }
+}

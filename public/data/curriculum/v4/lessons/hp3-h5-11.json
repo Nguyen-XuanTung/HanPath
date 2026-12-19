@@ -1,0 +1,388 @@
+{
+ "id": "hp3-h5-11",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h5-11; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 尺子、电池、电器",
+   "vocabIds": [
+    "v-2156",
+    "v-2278",
+    "v-2280",
+    "v-2410",
+    "v-2552",
+    "v-2568",
+    "v-2723"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 毛病、设备、台灯",
+   "vocabIds": [
+    "v-2753",
+    "v-2972",
+    "v-3101",
+    "v-3051",
+    "v-2787",
+    "v-2560",
+    "v-3254"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 教材、模式、资源",
+   "vocabIds": [
+    "v-2594",
+    "v-2783",
+    "v-3571",
+    "v-3291",
+    "v-3583",
+    "v-2283",
+    "v-2150"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 计算机、键、键盘",
+   "vocabIds": [
+    "v-2548",
+    "v-2573",
+    "v-2576",
+    "v-2676",
+    "v-2846",
+    "v-2939",
+    "v-3064"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 系统、高科技、工程师",
+   "vocabIds": [
+    "v-3229",
+    "v-2390",
+    "v-2409",
+    "v-2522",
+    "v-2523",
+    "v-3516",
+    "v-3386"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 安装、插、动手",
+   "vocabIds": [
+    "v-2008",
+    "v-2099",
+    "v-2292",
+    "v-2303",
+    "v-2405",
+    "v-2427",
+    "v-2830",
+    "v-3190"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 握、共享、互动",
+   "vocabIds": [
+    "v-3203",
+    "v-2419",
+    "v-2492",
+    "v-2849",
+    "v-3097",
+    "v-3445",
+    "v-3230",
+    "v-3508"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 参考、操作、测试",
+   "vocabIds": [
+    "v-2089",
+    "v-2093",
+    "v-2096",
+    "v-2159",
+    "v-2375",
+    "v-2406",
+    "v-2599",
+    "v-2712"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 录、升级、输入",
+   "vocabIds": [
+    "v-2738",
+    "v-2993",
+    "v-3059",
+    "v-3163",
+    "v-3355",
+    "v-2088",
+    "v-2190",
+    "v-2236"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Động từ · 发明、推动、研发",
+   "vocabIds": [
+    "v-2320",
+    "v-3158",
+    "v-3327",
+    "v-3374",
+    "v-3453",
+    "v-2729",
+    "v-3240",
+    "v-3387"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Tính từ · 电动、灵活、专心",
+   "vocabIds": [
+    "v-2279",
+    "v-2724",
+    "v-3557",
+    "v-2903",
+    "v-2918",
+    "v-3232",
+    "v-3282"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Từ khác · 随时、单独、以及",
+   "vocabIds": [
+    "v-3090",
+    "v-2239",
+    "v-3363",
+    "v-3574",
+    "v-3575"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Một trăm ngày học từ",
+   "contextVi": "Tiểu Lâm khoe chuỗi ngày dùng ứng dụng.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "我下载了一个背单词的软件，已经连续用了一百天了！",
+     "py": "Wǒ xiàzài le yí ge bèi dāncí de ruǎnjiàn, yǐjīng liánxù yòng le yìbǎi tiān le!",
+     "vi": "Mình tải một phần mềm học thuộc từ, đã dùng liên tục một trăm ngày rồi!"
+    },
+    {
+     "sp": "小安",
+     "zh": "厉害！那你觉得自己有什么变化？",
+     "py": "Lìhai! Nà nǐ juéde zìjǐ yǒu shénme biànhuà?",
+     "vi": "Giỏi đấy! Thế bạn thấy mình có thay đổi gì?"
+    },
+    {
+     "sp": "小林",
+     "zh": "我每天都打开，应该有进步吧。",
+     "py": "Wǒ měi tiān dōu dǎkāi, yīnggāi yǒu jìnbù ba.",
+     "vi": "Ngày nào mình cũng mở, chắc là có tiến bộ."
+    },
+    {
+     "sp": "小安",
+     "zh": "打开的次数说明不了什么。我们做个测试：这篇短文你能看懂多少？",
+     "py": "Dǎkāi de cìshù shuōmíng bu liǎo shénme. Wǒmen zuò ge cèshì: zhè piān duǎn wén nǐ néng kàn dǒng duōshao?",
+     "vi": "Số lần mở không nói lên được điều gì. Mình làm thử một bài kiểm tra: bài văn ngắn này bạn đọc hiểu được bao nhiêu?",
+     "gl": [
+      [
+       "次数",
+       "cìshù",
+       "số lần",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "有一半的词我认识，可是放在句子里就不明白了。",
+     "py": "Yǒu yíbàn de cí wǒ rènshi, kěshì fàng zài jùzi lǐ jiù bù míngbai le.",
+     "vi": "Một nửa số từ mình biết, nhưng đặt vào câu thì không hiểu."
+    },
+    {
+     "sp": "小安",
+     "zh": "这个软件只让你看单词，没有句子，也没有互动。与其每天刷单词，不如每周读一篇短文，再把不会的词输入进去。",
+     "py": "Zhège ruǎnjiàn zhǐ ràng nǐ kàn dāncí, méiyǒu jùzi, yě méiyǒu hùdòng. Yǔqí měi tiān shuā dāncí, bùrú měi zhōu dú yì piān duǎn wén, zài bǎ bú huì de cí shūrù jìnqu.",
+     "vi": "Phần mềm này chỉ cho bạn xem từ, không có câu, cũng không có tương tác. Thay vì ngày nào cũng lướt từ, chi bằng mỗi tuần đọc một bài văn ngắn, rồi nhập những từ chưa biết vào.",
+     "gl": [
+      [
+       "与其",
+       "yǔqí",
+       "thay vì...",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "有道理。软件可以随时用，但是不能代替真正的阅读。",
+     "py": "Yǒu dàolǐ. Ruǎnjiàn kěyǐ suíshí yòng, dànshì bù néng dàitì zhēnzhèng de yuèdú.",
+     "vi": "Có lý. Phần mềm có thể dùng bất cứ lúc nào, nhưng không thể thay thế việc đọc thật sự."
+    },
+    {
+     "sp": "小安",
+     "zh": "对。一个月以后再测一次，就知道这个方法有没有用了。",
+     "py": "Duì. Yí ge yuè yǐhòu zài cè yí cì, jiù zhīdào zhège fāngfǎ yǒu méi yǒuyòng le.",
+     "vi": "Đúng. Một tháng sau kiểm tra lại một lần, sẽ biết cách này có tác dụng không."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi kết quả: bạn thấy mình có thay đổi gì?",
+   "zh": "你觉得自己有什么变化？",
+   "py": "Nǐ juéde zìjǐ yǒu shénme biànhuà?",
+   "vi": "Bạn thấy mình có thay đổi gì?"
+  },
+  {
+   "promptVi": "Phản biện: số lần mở không nói lên được điều gì.",
+   "zh": "打开的次数说明不了什么。",
+   "py": "Dǎkāi de cìshù shuōmíng bu liǎo shénme.",
+   "vi": "Số lần mở không nói lên được điều gì.",
+   "gl": [
+    [
+     "次数",
+     "cìshù",
+     "số lần",
+     6
+    ]
+   ]
+  },
+  {
+   "promptVi": "Đề xuất: mình làm thử một bài kiểm tra nhé.",
+   "zh": "我们做个测试吧。",
+   "py": "Wǒmen zuò ge cèshì ba.",
+   "vi": "Mình làm thử một bài kiểm tra nhé."
+  },
+  {
+   "promptVi": "Chọn cách: thay vì ngày nào cũng học từ, chi bằng mỗi tuần đọc một bài.",
+   "zh": "与其每天背单词，不如每周读一篇短文。",
+   "py": "Yǔqí měi tiān bèi dāncí, bùrú měi zhōu dú yì piān duǎn wén.",
+   "vi": "Thay vì ngày nào cũng học thuộc từ, chi bằng mỗi tuần đọc một bài văn ngắn.",
+   "gl": [
+    [
+     "与其",
+     "yǔqí",
+     "thay vì...",
+     6
+    ]
+   ],
+   "noteVi": "与其……不如……"
+  },
+  {
+   "promptVi": "Kết luận: phần mềm không thể thay thế việc đọc thật sự.",
+   "zh": "软件不能代替真正的阅读。",
+   "py": "Ruǎnjiàn bù néng dàitì zhēnzhèng de yuèdú.",
+   "vi": "Phần mềm không thể thay thế việc đọc thật sự."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "与其___，不如每周读一篇短文。",
+   "frameVi": "Thay vì... chi bằng...",
+   "slots": [
+    {
+     "zh": "每天刷单词",
+     "py": "Yǔqí měi tiān shuā dāncí, bùrú měi zhōu dú yì piān duǎn wén.",
+     "vi": "Thay vì ngày nào cũng lướt từ, chi bằng mỗi tuần đọc một bài văn ngắn.",
+     "gl": [
+      [
+       "与其",
+       "yǔqí",
+       "thay vì...",
+       6
+      ]
+     ]
+    },
+    {
+     "zh": "只看单词表",
+     "py": "Yǔqí zhǐ kàn dāncí biǎo, bùrú měi zhōu dú yì piān duǎn wén.",
+     "vi": "Thay vì chỉ xem bảng từ, chi bằng mỗi tuần đọc một bài văn ngắn.",
+     "gl": [
+      [
+       "与其",
+       "yǔqí",
+       "thay vì...",
+       6
+      ]
+     ]
+    },
+    {
+     "zh": "一直看视频",
+     "py": "Yǔqí yìzhí kàn shìpín, bùrú měi zhōu dú yì piān duǎn wén.",
+     "vi": "Thay vì xem video suốt, chi bằng mỗi tuần đọc một bài văn ngắn.",
+     "gl": [
+      [
+       "与其",
+       "yǔqí",
+       "thay vì...",
+       6
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-5-yuqi-buru",
+ "grammarNoteVi": "与其 A，不如 B: cân nhắc hai cách và chọn B (与其每天刷单词，不如每周读一篇短文). Đánh giá công cụ học bằng thay đổi đo được (读懂多少、说得出多少), không bằng số lần mở ứng dụng.",
+ "reading": {
+  "titleVi": "Giáo trình điện tử",
+  "lines": [
+   {
+    "zh": "自从学校采用了电子版教材，学生们的书包轻了很多。",
+    "py": "Zìcóng xuéxiào cǎiyòng le diànzǐbǎn jiàocái, xuéshengmen de shūbāo qīng le hěn duō.",
+    "vi": "Từ khi trường áp dụng giáo trình bản điện tử, cặp sách của học sinh nhẹ đi nhiều."
+   },
+   {
+    "zh": "老师可以随时更新内容，还可以把视频、录音等资源共享给大家。",
+    "py": "Lǎoshī kěyǐ suíshí gēngxīn nèiróng, hái kěyǐ bǎ shìpín, lùyīn děng zīyuán gòngxiǎng gěi dàjiā.",
+    "vi": "Giáo viên có thể cập nhật nội dung bất cứ lúc nào, còn có thể chia sẻ tài nguyên như video, bản ghi âm cho mọi người."
+   },
+   {
+    "zh": "可是，也有家长担心孩子看屏幕的时间太长，学习的时候很难专心。",
+    "py": "Kěshì, yě yǒu jiāzhǎng dānxīn háizi kàn píngmù de shíjiān tài cháng, xuéxí de shíhou hěn nán zhuānxīn.",
+    "vi": "Nhưng cũng có phụ huynh lo con nhìn màn hình quá lâu, khi học khó chuyên tâm."
+   },
+   {
+    "zh": "于是，学校做了一个测试：一个班用电子教材，另一个班用纸质教材。",
+    "py": "Yúshì, xuéxiào zuò le yí ge cèshì: yí ge bān yòng diànzǐ jiàocái, lìng yí ge bān yòng zhǐzhì jiàocái.",
+    "vi": "Thế là trường làm một thử nghiệm: một lớp dùng giáo trình điện tử, lớp kia dùng giáo trình giấy."
+   },
+   {
+    "zh": "一个学期以后，两个班的考试成绩差不多，但是用电子教材的班查资料更灵活。",
+    "py": "Yí ge xuéqī yǐhòu, liǎng ge bān de kǎoshì chéngjì chàbuduō, dànshì yòng diànzǐ jiàocái de bān chá zīliào gèng línghuó.",
+    "vi": "Sau một học kỳ, điểm thi của hai lớp gần như nhau, nhưng lớp dùng giáo trình điện tử tra cứu tài liệu linh hoạt hơn."
+   },
+   {
+    "zh": "同时，用纸质教材的学生更愿意在书上写笔记。",
+    "py": "Tóngshí, yòng zhǐzhì jiàocái de xuésheng gèng yuànyì zài shū shàng xiě bǐjì.",
+    "vi": "Đồng thời, học sinh dùng giáo trình giấy thích ghi chú lên sách hơn."
+   },
+   {
+    "zh": "老师们的结论是：工具本身没有好坏，关键在于怎么使用。",
+    "py": "Lǎoshīmen de jiélùn shì: gōngjù běnshēn méiyǒu hǎo huài, guānjiàn zàiyú zěnme shǐyòng.",
+    "vi": "Kết luận của các thầy cô là: bản thân công cụ không có tốt xấu, mấu chốt nằm ở cách sử dụng.",
+    "gl": [
+     [
+      "本身",
+      "běnshēn",
+      "bản thân, tự thân",
+      6
+     ]
+    ]
+   }
+  ]
+ }
+}

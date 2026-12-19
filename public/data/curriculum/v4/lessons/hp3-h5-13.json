@@ -1,0 +1,322 @@
+{
+ "id": "hp3-h5-13",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h5-13; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 表情、动画、画面",
+   "vocabIds": [
+    "v-2065",
+    "v-2290",
+    "v-2499",
+    "v-2543",
+    "v-2647",
+    "v-2778",
+    "v-2890",
+    "v-2927"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 细节、影片、影视",
+   "vocabIds": [
+    "v-3227",
+    "v-3382",
+    "v-3383",
+    "v-3547",
+    "v-2696",
+    "v-2260",
+    "v-2394",
+    "v-2395"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 鼓、剧场、舞蹈",
+   "vocabIds": [
+    "v-2423",
+    "v-2639",
+    "v-3211",
+    "v-3213",
+    "v-3225",
+    "v-3228",
+    "v-3372",
+    "v-3473"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 彩色、风格、国画",
+   "vocabIds": [
+    "v-2087",
+    "v-2359",
+    "v-2450",
+    "v-2510",
+    "v-2671",
+    "v-2752",
+    "v-2758",
+    "v-3056"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 图画、形状、圆",
+   "vocabIds": [
+    "v-3151",
+    "v-3296",
+    "v-3429",
+    "v-2198",
+    "v-2527",
+    "v-2621",
+    "v-3003",
+    "v-3007"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Danh từ · 图书、文学、哲学",
+   "vocabIds": [
+    "v-3152",
+    "v-3200",
+    "v-3480",
+    "v-2780",
+    "v-2987",
+    "v-2257",
+    "v-2889"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 导演、讲述、拍摄",
+   "vocabIds": [
+    "v-2254",
+    "v-2584",
+    "v-2810",
+    "v-3467",
+    "v-3519",
+    "v-2744",
+    "v-2762",
+    "v-2913"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 欣赏、摇、鼓掌",
+   "vocabIds": [
+    "v-3280",
+    "v-3336",
+    "v-2426",
+    "v-3591",
+    "v-2579",
+    "v-2973",
+    "v-3234",
+    "v-3465"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 装饰、出自、创作",
+   "vocabIds": [
+    "v-3560",
+    "v-2177",
+    "v-2193",
+    "v-3275",
+    "v-3119",
+    "v-3160"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Tính từ · 动人、最佳、优美",
+   "vocabIds": [
+    "v-2291",
+    "v-3597",
+    "v-3399",
+    "v-2915",
+    "v-2168",
+    "v-2867"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Tính từ · 青、完美、斜",
+   "vocabIds": [
+    "v-2886",
+    "v-3174",
+    "v-3273",
+    "v-3572",
+    "v-2984"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Từ khác · 五颜六色、便、册",
+   "vocabIds": [
+    "v-3214",
+    "v-2056",
+    "v-2094"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Vì sao ông cụ cho ô?",
+   "contextVi": "Hai bạn bàn về một truyện ngắn.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "这篇小说我看完了，可是不太明白，老人为什么把自己唯一的伞给了一个陌生人？",
+     "py": "Zhè piān xiǎoshuō wǒ kàn wán le, kěshì bú tài míngbai, lǎorén wèi shénme bǎ zìjǐ wéiyī de sǎn gěi le yí ge mòshēng rén?",
+     "vi": "Truyện này mình đọc xong rồi, nhưng không hiểu lắm, sao ông cụ lại đưa chiếc ô duy nhất của mình cho một người lạ?"
+    },
+    {
+     "sp": "小安",
+     "zh": "对这个人物，我觉得有两种理解。一种是他本来就很热心，另一种是他觉得那个人很熟悉。",
+     "py": "Duì zhège rénwù, wǒ juéde yǒu liǎng zhǒng lǐjiě. Yì zhǒng shì tā běnlái jiù hěn rèxīn, lìng yì zhǒng shì tā juéde nàge rén hěn shúxi.",
+     "vi": "Về nhân vật này, mình nghĩ có hai cách hiểu. Một là ông vốn đã nhiệt tình, hai là ông thấy người kia rất quen."
+    },
+    {
+     "sp": "小林",
+     "zh": "熟悉？小说里没说啊。",
+     "py": "Shúxi? Xiǎoshuō lǐ méi shuō a.",
+     "vi": "Quen? Trong truyện đâu có nói."
+    },
+    {
+     "sp": "小安",
+     "zh": "你注意一个细节：老人看了那个年轻人一眼，脸上的表情突然变了。",
+     "py": "Nǐ zhùyì yí ge xìjié: lǎorén kàn le nàge niánqīng rén yì yǎn, liǎn shàng de biǎoqíng tūrán biàn le.",
+     "vi": "Bạn chú ý một chi tiết: ông cụ nhìn chàng trai một cái, nét mặt bỗng thay đổi."
+    },
+    {
+     "sp": "小林",
+     "zh": "对，最后他的日记里还写着：“他长得真像小军。”小军可能是他的儿子。",
+     "py": "Duì, zuìhòu tā de rìjì lǐ hái xiě zhe: “Tā zhǎng de zhēn xiàng Xiǎojūn.” Xiǎojūn kěnéng shì tā de érzi.",
+     "vi": "Đúng rồi, cuối cùng trong nhật ký ông còn viết: “Cậu ấy trông giống Tiểu Quân thật.” Tiểu Quân có lẽ là con trai ông."
+    },
+    {
+     "sp": "小安",
+     "zh": "所以我更赞成第二种理解。他一定想起了自己的儿子，要不然表情不会变化那么大。",
+     "py": "Suǒyǐ wǒ gèng zànchéng dì èr zhǒng lǐjiě. Tā yídìng xiǎng qǐ le zìjǐ de érzi, yàobùrán biǎoqíng bú huì biànhuà nàme dà.",
+     "vi": "Vì vậy mình tán thành cách hiểu thứ hai hơn. Ông chắc chắn đã nhớ đến con trai mình, nếu không thì nét mặt đã không thay đổi nhiều như vậy."
+    },
+    {
+     "sp": "小林",
+     "zh": "作者没有直接写出来，却让读者自己去体会这份情感，难怪大家都推荐这篇小说。",
+     "py": "Zuòzhě méiyǒu zhíjiē xiě chūlai, què ràng dúzhě zìjǐ qù tǐhuì zhè fèn qínggǎn, nán guài dàjiā dōu tuījiàn zhè piān xiǎoshuō.",
+     "vi": "Tác giả không viết thẳng ra, mà để người đọc tự cảm nhận tình cảm ấy, thảo nào ai cũng giới thiệu truyện này."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Nêu hai cách hiểu: mình nghĩ có hai cách hiểu.",
+   "zh": "我觉得有两种理解。",
+   "py": "Wǒ juéde yǒu liǎng zhǒng lǐjiě.",
+   "vi": "Mình nghĩ có hai cách hiểu."
+  },
+  {
+   "promptVi": "Chỉ ra chi tiết: bạn chú ý một chi tiết.",
+   "zh": "你注意一个细节。",
+   "py": "Nǐ zhùyì yí ge xìjié.",
+   "vi": "Bạn chú ý một chi tiết."
+  },
+  {
+   "promptVi": "Chọn cách hiểu: mình tán thành cách hiểu thứ hai hơn.",
+   "zh": "我更赞成第二种理解。",
+   "py": "Wǒ gèng zànchéng dì èr zhǒng lǐjiě.",
+   "vi": "Mình tán thành cách hiểu thứ hai hơn."
+  },
+  {
+   "promptVi": "Suy luận: ông chắc chắn nhớ đến con trai, nếu không thì nét mặt đã không đổi.",
+   "zh": "他一定想起了儿子，要不然表情不会变。",
+   "py": "Tā yídìng xiǎng qǐ le érzi, yàobùrán biǎoqíng bú huì biàn.",
+   "vi": "Ông chắc chắn nhớ đến con trai, nếu không thì nét mặt đã không đổi.",
+   "noteVi": "……，要不然……"
+  },
+  {
+   "promptVi": "Nhận xét: tác giả không viết thẳng ra.",
+   "zh": "作者没有直接写出来。",
+   "py": "Zuòzhě méiyǒu zhíjiē xiě chūlai.",
+   "vi": "Tác giả không viết thẳng ra."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "他一定很在乎她，要不然___。",
+   "frameVi": "Suy luận ngược.",
+   "slots": [
+    {
+     "zh": "不会哭",
+     "py": "Tā yídìng hěn zàihu tā, yàobùrán bú huì kū.",
+     "vi": "Anh ấy chắc chắn rất để tâm đến cô ấy, nếu không thì đã không khóc."
+    },
+    {
+     "zh": "不会等那么久",
+     "py": "Tā yídìng hěn zàihu tā, yàobùrán bú huì děng nàme jiǔ.",
+     "vi": "Anh ấy chắc chắn rất để tâm đến cô ấy, nếu không thì đã không đợi lâu như vậy."
+    },
+    {
+     "zh": "不会每天给她打电话",
+     "py": "Tā yídìng hěn zàihu tā, yàobùrán bú huì měi tiān gěi tā dǎ diànhuà.",
+     "vi": "Anh ấy chắc chắn rất để tâm đến cô ấy, nếu không thì đã không gọi điện cho cô ấy mỗi ngày."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-5-393",
+ "grammarNoteVi": "……，要不然/不然……: nếu không thì; dùng để suy luận ngược từ chi tiết (他一定想起了儿子，要不然表情不会变). Nhận xét nhân vật: nêu hai cách hiểu, rồi chọn cách có chi tiết trong truyện ủng hộ.",
+ "reading": {
+  "titleVi": "Chiếc ô cũ",
+  "lines": [
+   {
+    "zh": "那天傍晚，雨下得很大，车站里挤满了等车的人。",
+    "py": "Nà tiān bàngwǎn, yǔ xià de hěn dà, chēzhàn lǐ jǐ mǎn le děng chē de rén.",
+    "vi": "Chiều tối hôm ấy, mưa rất to, nhà ga chật kín người đợi xe."
+   },
+   {
+    "zh": "一位老人站在角落里，手里拿着一把旧伞。",
+    "py": "Yí wèi lǎorén zhàn zài jiǎoluò lǐ, shǒu lǐ ná zhe yì bǎ jiù sǎn.",
+    "vi": "Một ông cụ đứng trong góc, tay cầm một chiếc ô cũ.",
+    "gl": [
+     [
+      "角落",
+      "jiǎoluò",
+      "góc, góc phòng, góc khuất",
+      6
+     ]
+    ]
+   },
+   {
+    "zh": "一个年轻人跑进来，全身都湿了，显得很着急。",
+    "py": "Yí ge niánqīng rén pǎo jìnlai, quánshēn dōu shī le, xiǎnde hěn zháojí.",
+    "vi": "Một chàng trai chạy vào, ướt hết cả người, trông rất vội."
+   },
+   {
+    "zh": "老人看了他一眼，脸上的表情突然变了。",
+    "py": "Lǎorén kàn le tā yì yǎn, liǎn shàng de biǎoqíng tūrán biàn le.",
+    "vi": "Ông cụ nhìn cậu một cái, nét mặt bỗng thay đổi."
+   },
+   {
+    "zh": "他慢慢走过去，把伞放在年轻人手里，说：“拿去吧，路上小心。”",
+    "py": "Tā mànmàn zǒu guòqu, bǎ sǎn fàng zài niánqīng rén shǒu lǐ, shuō: “Ná qù ba, lùshang xiǎoxīn.”",
+    "vi": "Ông chậm rãi bước tới, đặt chiếc ô vào tay chàng trai, nói: “Cầm lấy đi, đi đường cẩn thận.”"
+   },
+   {
+    "zh": "年轻人还没来得及说谢谢，老人已经走进了雨里。",
+    "py": "Niánqīng rén hái méi láidejí shuō xièxie, lǎorén yǐjīng zǒu jìn le yǔ lǐ.",
+    "vi": "Chàng trai chưa kịp nói cảm ơn, ông cụ đã bước vào màn mưa."
+   },
+   {
+    "zh": "那天晚上，老人在日记里只写了一句话：“他长得真像小军。”",
+    "py": "Nà tiān wǎnshang, lǎorén zài rìjì lǐ zhǐ xiě le yí jù huà: “Tā zhǎng de zhēn xiàng Xiǎojūn.”",
+    "vi": "Tối hôm đó, ông cụ chỉ viết vào nhật ký một câu: “Cậu ấy trông giống Tiểu Quân thật.”"
+   }
+  ]
+ }
+}

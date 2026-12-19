@@ -63,7 +63,7 @@
     {
      "sp": "小安",
      "zh": "今天上课教什么？",
-     "py": "Jīntiān shàngkè jiào shénme?",
+     "py": "Jīntiān shàngkè jiāo shénme?",
      "vi": "Hôm nay lớp học gì ạ?"
     },
     {
@@ -93,7 +93,7 @@
     {
      "sp": "小安",
      "zh": "昨天老师教的词你都懂了吗？",
-     "py": "Zuótiān lǎoshī jiào de cí nǐ dōu dǒng le ma?",
+     "py": "Zuótiān lǎoshī jiāo de cí nǐ dōu dǒng le ma?",
      "vi": "Từ hôm qua thầy dạy bạn hiểu hết chưa?"
     },
     {
@@ -113,7 +113,7 @@
     {
      "sp": "小安",
      "zh": "这道题我做错了，你能教我吗？",
-     "py": "Zhè dào tí wǒ zuò cuò le, nǐ néng jiào wǒ ma?",
+     "py": "Zhè dào tí wǒ zuò cuò le, nǐ néng jiāo wǒ ma?",
      "vi": "Câu này mình làm sai rồi, bạn chỉ mình được không?",
      "gl": [
       [
@@ -362,7 +362,7 @@
    },
    {
     "zh": "因为他很聪明，所以老师教的题他都很快就懂了。",
-    "py": "Yīnwèi tā hěn cōngming, suǒyǐ lǎoshī jiào de tí tā dōu hěn kuài jiù dǒng le.",
+    "py": "Yīnwèi tā hěn cōngming, suǒyǐ lǎoshī jiāo de tí tā dōu hěn kuài jiù dǒng le.",
     "vi": "Vì cậu ấy rất thông minh, nên bài thầy dạy cậu ấy đều hiểu rất nhanh.",
     "gl": [
      [

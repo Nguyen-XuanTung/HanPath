@@ -1,0 +1,425 @@
+{
+ "id": "hp3-h5-15",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h5-15; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 机构、居民、老百姓",
+   "vocabIds": [
+    "v-2520",
+    "v-2632",
+    "v-2684",
+    "v-2910",
+    "v-2975",
+    "v-3513",
+    "v-2799",
+    "v-2313"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 县、代表、城区",
+   "vocabIds": [
+    "v-3237",
+    "v-2234",
+    "v-2144",
+    "v-2896",
+    "v-3034",
+    "v-2326",
+    "v-2373",
+    "v-2806"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 权、人民、政府",
+   "vocabIds": [
+    "v-2898",
+    "v-2923",
+    "v-3494",
+    "v-3495",
+    "v-3498",
+    "v-3512",
+    "v-3585",
+    "v-3548"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 本质、表面、根本",
+   "vocabIds": [
+    "v-2044",
+    "v-2063",
+    "v-2404",
+    "v-2981",
+    "v-3037",
+    "v-3299",
+    "v-3373",
+    "v-2433"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 结论、理由、论文",
+   "vocabIds": [
+    "v-2603",
+    "v-2703",
+    "v-2746",
+    "v-2747",
+    "v-3027",
+    "v-3346",
+    "v-2754",
+    "v-2767"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Danh từ · 学术、学者、疑问",
+   "vocabIds": [
+    "v-3313",
+    "v-3314",
+    "v-3359",
+    "v-3491",
+    "v-3584"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 参与、捐、开展",
+   "vocabIds": [
+    "v-2091",
+    "v-2644",
+    "v-2656",
+    "v-2761",
+    "v-2974",
+    "v-3017",
+    "v-3021"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 违法、制定、离婚",
+   "vocabIds": [
+    "v-3186",
+    "v-3511",
+    "v-2698",
+    "v-3505",
+    "v-2084",
+    "v-2181",
+    "v-2205"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 存在、当前、分析",
+   "vocabIds": [
+    "v-2210",
+    "v-2247",
+    "v-2355",
+    "v-2487",
+    "v-3026",
+    "v-3267",
+    "v-3287"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Động từ · 意味着、在于、保留",
+   "vocabIds": [
+    "v-3368",
+    "v-3446",
+    "v-2027",
+    "v-2064",
+    "v-3036",
+    "v-3076",
+    "v-3189"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Động từ · 演讲、正如、无关",
+   "vocabIds": [
+    "v-3331",
+    "v-3496",
+    "v-3206",
+    "v-2082",
+    "v-2146",
+    "v-2363",
+    "v-2838"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Động từ · 评价、相对、赞成",
+   "vocabIds": [
+    "v-2842",
+    "v-3250",
+    "v-3447",
+    "v-3580",
+    "v-3600",
+    "v-3464"
+   ]
+  },
+  {
+   "id": "g13",
+   "titleVi": "Tính từ · 热心、公平、同一",
+   "vocabIds": [
+    "v-2916",
+    "v-2412",
+    "v-3143",
+    "v-3139",
+    "v-2160",
+    "v-2776",
+    "v-3235"
+   ]
+  },
+  {
+   "id": "g14",
+   "titleVi": "Tính từ · 有力、不利、反",
+   "vocabIds": [
+    "v-3410",
+    "v-2073",
+    "v-2330",
+    "v-2645",
+    "v-2669",
+    "v-2901",
+    "v-3543"
+   ]
+  },
+  {
+   "id": "g15",
+   "titleVi": "Từ khác · 所、从而、进一步",
+   "vocabIds": [
+    "v-3098",
+    "v-2201",
+    "v-2620",
+    "v-2853",
+    "v-2933",
+    "v-2934"
+   ]
+  },
+  {
+   "id": "g16",
+   "titleVi": "Từ khác · 因而、由此、毕竟",
+   "vocabIds": [
+    "v-3371",
+    "v-3402",
+    "v-2050",
+    "v-2267",
+    "v-2636",
+    "v-2664"
+   ]
+  },
+  {
+   "id": "g17",
+   "titleVi": "Từ khác · 以、总之、反而",
+   "vocabIds": [
+    "v-3362",
+    "v-3586",
+    "v-2331",
+    "v-2398",
+    "v-2458"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Đề xuất mở phòng khám sáng thứ bảy",
+   "contextVi": "Tiểu An thuyết trình ở buổi họp khu phố.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "我的建议是：社区门诊周六上午也开放。",
+     "py": "Wǒ de jiànyì shì: shèqū ménzhěn zhōuliù shàngwǔ yě kāifàng.",
+     "vi": "Đề xuất của tôi là: phòng khám khu phố mở cửa cả sáng thứ bảy."
+    },
+    {
+     "sp": "小安",
+     "zh": "我们调查了两百位居民，其中七成表示平时要上班，没时间去看病。",
+     "py": "Wǒmen diàochá le liǎng bǎi wèi jūmín, qízhōng qī chéng biǎoshì píngshí yào shàngbān, méi shíjiān qù kànbìng.",
+     "vi": "Chúng tôi khảo sát hai trăm cư dân, trong đó bảy phần mười cho biết ngày thường phải đi làm, không có thời gian đi khám.",
+     "gl": [
+      [
+       "成",
+       "chéng",
+       "phần mười",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "居民代表",
+     "zh": "这个数据可靠吗？",
+     "py": "Zhège shùjù kěkào ma?",
+     "vi": "Số liệu này có đáng tin không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我必须承认，调查主要在晚上进行，年纪大的居民参与得比较少，这是一个不足。",
+     "py": "Wǒ bìxū chéngrèn, diàochá zhǔyào zài wǎnshang jìnxíng, niánjì dà de jūmín cānyù de bǐjiào shǎo, zhè shì yí ge bùzú.",
+     "vi": "Tôi phải thừa nhận, cuộc khảo sát chủ yếu tiến hành buổi tối, cư dân lớn tuổi tham gia khá ít, đây là một điểm thiếu sót."
+    },
+    {
+     "sp": "居民代表",
+     "zh": "假如周六去的人很少呢？",
+     "py": "Jiǎrú zhōuliù qù de rén hěn shǎo ne?",
+     "vi": "Giả như thứ bảy ít người đến thì sao?"
+    },
+    {
+     "sp": "小安",
+     "zh": "所以我们建议先试三个月，每个月统计一次人数。假如每天平均少于二十人，就停止。",
+     "py": "Suǒyǐ wǒmen jiànyì xiān shì sān ge yuè, měi ge yuè tǒngjì yí cì rénshù. Jiǎrú měi tiān píngjūn shǎo yú èrshí rén, jiù tíngzhǐ.",
+     "vi": "Vì vậy chúng tôi đề nghị thử trước ba tháng, mỗi tháng thống kê số người một lần. Giả như trung bình mỗi ngày dưới hai mươi người thì dừng.",
+     "gl": [
+      [
+       "于",
+       "yú",
+       "ở, tại, vào",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "居民代表",
+     "zh": "有数据，也考虑了风险，我觉得可以试一试。",
+     "py": "Yǒu shùjù, yě kǎolǜ le fēngxiǎn, wǒ juéde kěyǐ shì yi shì.",
+     "vi": "Có số liệu, cũng đã tính đến rủi ro, tôi thấy có thể thử."
+    },
+    {
+     "sp": "小安",
+     "zh": "总之，我们希望用较低的成本解决上班的人看病难的问题，从而让更多居民受益。",
+     "py": "Zǒngzhī, wǒmen xīwàng yòng jiào dī de chéngběn jiějué shàngbān de rén kànbìng nán de wèntí, cóng'ér ràng gèng duō jūmín shòu yì.",
+     "vi": "Tóm lại, chúng tôi mong dùng chi phí thấp để giải quyết chuyện người đi làm khó đi khám, từ đó giúp nhiều cư dân được hưởng lợi hơn."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Nêu đề xuất: đề xuất của tôi là mở cửa cả sáng thứ bảy.",
+   "zh": "我的建议是周六上午也开放。",
+   "py": "Wǒ de jiànyì shì zhōuliù shàngwǔ yě kāifàng.",
+   "vi": "Đề xuất của tôi là mở cửa cả sáng thứ bảy."
+  },
+  {
+   "promptVi": "Dẫn chứng: trong hai trăm cư dân, bảy phần mười nói không có thời gian.",
+   "zh": "两百位居民里，七成说没有时间。",
+   "py": "Liǎng bǎi wèi jūmín lǐ, qī chéng shuō méiyǒu shíjiān.",
+   "vi": "Trong hai trăm cư dân, bảy phần mười nói không có thời gian.",
+   "gl": [
+    [
+     "成",
+     "chéng",
+     "phần mười",
+     6
+    ]
+   ]
+  },
+  {
+   "promptVi": "Thừa nhận: tôi phải thừa nhận, đây là một điểm thiếu sót.",
+   "zh": "我必须承认，这是一个不足。",
+   "py": "Wǒ bìxū chéngrèn, zhè shì yí ge bùzú.",
+   "vi": "Tôi phải thừa nhận, đây là một điểm thiếu sót."
+  },
+  {
+   "promptVi": "Mốc đánh giá: giả như ít người đến thì dừng.",
+   "zh": "假如来的人很少，就停止。",
+   "py": "Jiǎrú lái de rén hěn shǎo, jiù tíngzhǐ.",
+   "vi": "Giả như ít người đến thì dừng.",
+   "noteVi": "假如……就……"
+  },
+  {
+   "promptVi": "Kết luận: tóm lại, chúng tôi muốn thử ba tháng trước.",
+   "zh": "总之，我们想先试三个月。",
+   "py": "Zǒngzhī, wǒmen xiǎng xiān shì sān ge yuè.",
+   "vi": "Tóm lại, chúng tôi muốn thử ba tháng trước.",
+   "noteVi": "总之: tóm lại."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "假如___，我们就停止。",
+   "frameVi": "Giả như... thì...",
+   "slots": [
+    {
+     "zh": "来的人太少",
+     "py": "Jiǎrú lái de rén tài shǎo, wǒmen jiù tíngzhǐ.",
+     "vi": "Giả như người đến quá ít, chúng tôi sẽ dừng."
+    },
+    {
+     "zh": "成本太高",
+     "py": "Jiǎrú chéngběn tài gāo, wǒmen jiù tíngzhǐ.",
+     "vi": "Giả như chi phí quá cao, chúng tôi sẽ dừng."
+    },
+    {
+     "zh": "居民不满意",
+     "py": "Jiǎrú jūmín bù mǎnyì, wǒmen jiù tíngzhǐ.",
+     "vi": "Giả như cư dân không hài lòng, chúng tôi sẽ dừng."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-5-351",
+ "grammarNoteVi": "从而 (nhờ đó, từ đó dẫn đến), 可见 (có thể thấy), 假如 (giả như), 总之 (tóm lại): các liên từ nối ý trong bài thuyết trình. Trình bày giải pháp: đề xuất → dẫn chứng → thừa nhận điểm yếu → mốc đánh giá lại.",
+ "reading": {
+  "titleVi": "Dùng sự thật để nói",
+  "lines": [
+   {
+    "zh": "在讨论问题的时候，很多人喜欢说“我觉得”，却很少拿出证据。",
+    "py": "Zài tǎolùn wèntí de shíhou, hěn duō rén xǐhuan shuō “wǒ juéde”, què hěn shǎo ná chū zhèngjù.",
+    "vi": "Khi thảo luận vấn đề, nhiều người thích nói “tôi thấy”, nhưng hiếm khi đưa ra bằng chứng."
+   },
+   {
+    "zh": "观点本身没有对错，关键在于有没有充分的理由。",
+    "py": "Guāndiǎn běnshēn méiyǒu duì cuò, guānjiàn zàiyú yǒu méiyǒu chōngfèn de lǐyóu.",
+    "vi": "Bản thân quan điểm không có đúng sai, mấu chốt là có lý do đầy đủ hay không.",
+    "gl": [
+     [
+      "本身",
+      "běnshēn",
+      "bản thân, tự thân",
+      6
+     ]
+    ]
+   },
+   {
+    "zh": "一个有说服力的观点，通常包括明确的结论、客观的数据以及合理的分析。",
+    "py": "Yí ge yǒu shuōfú lì de guāndiǎn, tōngcháng bāokuò míngquè de jiélùn, kèguān de shùjù yǐjí hélǐ de fēnxī.",
+    "vi": "Một quan điểm có sức thuyết phục thường gồm kết luận rõ ràng, số liệu khách quan và phân tích hợp lý."
+   },
+   {
+    "zh": "同时，好的演讲者不会忽视别人的疑问，也会承认自己的不足。",
+    "py": "Tóngshí, hǎo de yǎnjiǎng zhě bú huì hūshì biérén de yíwèn, yě huì chéngrèn zìjǐ de bùzú.",
+    "vi": "Đồng thời, người diễn thuyết giỏi sẽ không xem nhẹ thắc mắc của người khác, cũng sẽ thừa nhận chỗ chưa đủ của mình."
+   },
+   {
+    "zh": "这样做不但不会让人看不起，反而更容易说服别人。",
+    "py": "Zhèyàng zuò búdàn bú huì ràng rén kànbuqǐ, fǎn'ér gèng róngyì shuōfú biérén.",
+    "vi": "Làm như vậy không những không khiến người ta coi thường, ngược lại còn dễ thuyết phục người khác hơn.",
+    "gl": [
+     [
+      "看不起",
+      "kànbuqǐ",
+      "coi thường, khinh thường, xem nhẹ",
+      6
+     ]
+    ]
+   },
+   {
+    "zh": "比如学者写论文时，一般会说明哪些结论还需要进一步证明。",
+    "py": "Bǐrú xuézhě xiě lùnwén shí, yìbān huì shuōmíng nǎxiē jiélùn hái xūyào jìnyíbù zhèngmíng.",
+    "vi": "Ví dụ khi học giả viết luận văn, thường sẽ nói rõ những kết luận nào còn cần chứng minh thêm."
+   },
+   {
+    "zh": "总之，用事实说话，比提高音量更能说服人。",
+    "py": "Zǒngzhī, yòng shìshí shuōhuà, bǐ tígāo yīnliàng gèng néng shuōfú rén.",
+    "vi": "Tóm lại, dùng sự thật để nói thì thuyết phục người khác hơn là nói to lên."
+   }
+  ]
+ }
+}

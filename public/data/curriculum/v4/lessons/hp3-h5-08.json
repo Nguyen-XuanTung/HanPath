@@ -1,0 +1,382 @@
+{
+ "id": "hp3-h5-08",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h5-08; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 保险、病房、病情",
+   "vocabIds": [
+    "v-2028",
+    "v-2068",
+    "v-2069",
+    "v-2528",
+    "v-2715",
+    "v-2733",
+    "v-2956"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 手指、胃、牙齿",
+   "vocabIds": [
+    "v-3053",
+    "v-3194",
+    "v-3324",
+    "v-3330",
+    "v-3335",
+    "v-3527",
+    "v-3528"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 嘴巴、场所、规则",
+   "vocabIds": [
+    "v-3594",
+    "v-2116",
+    "v-2445",
+    "v-3294",
+    "v-3369",
+    "v-3433",
+    "v-2194"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 用法、色彩、读音",
+   "vocabIds": [
+    "v-3391",
+    "v-2943",
+    "v-2297",
+    "v-2434",
+    "v-2592",
+    "v-2786",
+    "v-3079"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 思想、语音、字母",
+   "vocabIds": [
+    "v-3080",
+    "v-3420",
+    "v-3577",
+    "v-3370",
+    "v-2601",
+    "v-2383",
+    "v-2100"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Danh từ · 当中、对象、类",
+   "vocabIds": [
+    "v-2248",
+    "v-2309",
+    "v-2693",
+    "v-2773",
+    "v-3111",
+    "v-3167"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 挂号、过敏、好转",
+   "vocabIds": [
+    "v-2429",
+    "v-2456",
+    "v-2471",
+    "v-2488",
+    "v-2509",
+    "v-2536",
+    "v-2875",
+    "v-3337"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 着凉、承担、罚",
+   "vocabIds": [
+    "v-3477",
+    "v-2137",
+    "v-2324",
+    "v-2418",
+    "v-3187",
+    "v-3244",
+    "v-3366",
+    "v-3576"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 遵守、成人、应当",
+   "vocabIds": [
+    "v-3599",
+    "v-2145",
+    "v-3377",
+    "v-2120",
+    "v-2048",
+    "v-2932",
+    "v-2936",
+    "v-3290"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Động từ · 描述、修改、包含",
+   "vocabIds": [
+    "v-2771",
+    "v-3300",
+    "v-2016",
+    "v-2062",
+    "v-3561",
+    "v-2251",
+    "v-2252",
+    "v-2323"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Động từ · 反映、看作、体现",
+   "vocabIds": [
+    "v-2335",
+    "v-2659",
+    "v-3121",
+    "v-2555",
+    "v-2017",
+    "v-2134",
+    "v-2348",
+    "v-2382"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Động từ · 构成、含有、类似",
+   "vocabIds": [
+    "v-2421",
+    "v-2465",
+    "v-2695",
+    "v-2811",
+    "v-3065",
+    "v-3145"
+   ]
+  },
+  {
+   "id": "g13",
+   "titleVi": "Tính từ · 疼痛、随意、严肃",
+   "vocabIds": [
+    "v-3112",
+    "v-3092",
+    "v-3328",
+    "v-2992",
+    "v-3252",
+    "v-3141"
+   ]
+  },
+  {
+   "id": "g14",
+   "titleVi": "Tính từ · 单一、广、紧密",
+   "vocabIds": [
+    "v-2241",
+    "v-2439",
+    "v-2611",
+    "v-2765",
+    "v-3109"
+   ]
+  },
+  {
+   "id": "g15",
+   "titleVi": "Từ khác · 他人、从不、仿佛",
+   "vocabIds": [
+    "v-3100",
+    "v-2200",
+    "v-2343",
+    "v-2533",
+    "v-2571",
+    "v-3030",
+    "v-3149"
+   ]
+  },
+  {
+   "id": "g16",
+   "titleVi": "Từ khác · 酸甜苦辣、早已、及",
+   "vocabIds": [
+    "v-3087",
+    "v-3452",
+    "v-2525",
+    "v-2855",
+    "v-3028",
+    "v-3184"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Rút gọn thông báo",
+   "contextVi": "Tiểu An nhờ Tiểu Lâm xem bản tóm tắt.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "最近流感很严重，医院发了一个很长的通知。我想把它概括成两句话，发到留学生群里。",
+     "py": "Zuìjìn liúgǎn hěn yánzhòng, yīyuàn fā le yí ge hěn cháng de tōngzhī. Wǒ xiǎng bǎ tā gàikuò chéng liǎng jù huà, fā dào liúxuéshēng qún lǐ.",
+     "vi": "Dạo này cúm rất nặng, bệnh viện ra một thông báo rất dài. Mình muốn khái quát nó thành hai câu, gửi vào nhóm du học sinh.",
+     "gl": [
+      [
+       "成",
+       "chéng",
+       "phần mười",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "通知主要说什么？",
+     "py": "Tōngzhī zhǔyào shuō shénme?",
+     "vi": "Thông báo chủ yếu nói gì?"
+    },
+    {
+     "sp": "小安",
+     "zh": "下周一开始，看病必须先在网上挂号；急诊不受限制。",
+     "py": "Xià zhōu yī kāishǐ, kànbìng bìxū xiān zài wǎngshang guàhào; jízhěn bú shòu xiànzhì.",
+     "vi": "Từ thứ hai tuần sau, khám bệnh phải đăng ký số trên mạng trước; cấp cứu thì không bị hạn chế."
+    },
+    {
+     "sp": "小林",
+     "zh": "那你就写：“下周一起，看病请先网上挂号。急诊可直接去。”这样读者一看就懂。",
+     "py": "Nà nǐ jiù xiě: “Xià zhōu yìqǐ, kànbìng qǐng xiān wǎngshang guàhào. Jízhěn kě zhíjiē qù.” Zhèyàng dúzhě yí kàn jiù dǒng.",
+     "vi": "Thế bạn viết: “Từ thứ hai tuần sau, khám bệnh vui lòng đăng ký trên mạng trước. Cấp cứu có thể đến thẳng.” Như vậy người đọc nhìn là hiểu."
+    },
+    {
+     "sp": "小安",
+     "zh": "后面还写了保险怎么报销，要不要也加上？",
+     "py": "Hòumiàn hái xiě le bǎoxiǎn zěnme bàoxiāo, yào bu yào yě jiāshàng?",
+     "vi": "Phía sau còn viết bảo hiểm thanh toán thế nào, có cần thêm vào không?"
+    },
+    {
+     "sp": "小林",
+     "zh": "不用，那是另一件事。放一个链接就行，需要的人自己会看。",
+     "py": "Búyòng, nà shì lìng yí jiàn shì. Fàng yí ge liànjiē jiù xíng, xūyào de rén zìjǐ huì kàn.",
+     "vi": "Không cần, đó là việc khác. Để một đường link là được, ai cần sẽ tự xem.",
+     "gl": [
+      [
+       "链接",
+       "liànjiē",
+       "liên kết, gắn đường dẫn",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "好。大家都很忙，可见越短越清楚越好。",
+     "py": "Hǎo. Dàjiā dōu hěn máng, kějiàn yuè duǎn yuè qīngchu yuè hǎo.",
+     "vi": "Được. Mọi người đều bận, có thể thấy càng ngắn càng rõ càng tốt."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Khái quát: thông báo chủ yếu nói hai điều.",
+   "zh": "通知主要说了两件事。",
+   "py": "Tōngzhī zhǔyào shuō le liǎng jiàn shì.",
+   "vi": "Thông báo chủ yếu nói hai điều."
+  },
+  {
+   "promptVi": "Tóm tắt: từ thứ hai, khám bệnh phải đăng ký trên mạng trước.",
+   "zh": "下周一起，看病要先网上挂号。",
+   "py": "Xià zhōu yìqǐ, kànbìng yào xiān wǎngshang guàhào.",
+   "vi": "Từ thứ hai tuần sau, khám bệnh phải đăng ký trên mạng trước."
+  },
+  {
+   "promptVi": "Bỏ chi tiết: không cần, đó là việc khác.",
+   "zh": "不用，那是另一件事。",
+   "py": "Búyòng, nà shì lìng yí jiàn shì.",
+   "vi": "Không cần, đó là việc khác."
+  },
+  {
+   "promptVi": "Kết luận: có thể thấy càng ngắn càng tốt.",
+   "zh": "可见越短越好。",
+   "py": "Kějiàn yuè duǎn yuè hǎo.",
+   "vi": "Có thể thấy càng ngắn càng tốt.",
+   "noteVi": "……，可见……"
+  },
+  {
+   "promptVi": "Lưu ý: những từ này trông giống nhau, cách dùng lại khác.",
+   "zh": "这些词看起来相似，用法却不同。",
+   "py": "Zhèxiē cí kàn qǐlai xiāngsì, yòngfǎ què bù tóng.",
+   "vi": "Những từ này trông giống nhau, cách dùng lại khác."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "大家都在问，可见___。",
+   "frameVi": "Có thể thấy.",
+   "slots": [
+    {
+     "zh": "通知写得不清楚",
+     "py": "Dàjiā dōu zài wèn, kějiàn tōngzhī xiě de bù qīngchu.",
+     "vi": "Mọi người đều đang hỏi, có thể thấy thông báo viết không rõ."
+    },
+    {
+     "zh": "这件事很重要",
+     "py": "Dàjiā dōu zài wèn, kějiàn zhè jiàn shì hěn zhòngyào.",
+     "vi": "Mọi người đều đang hỏi, có thể thấy chuyện này rất quan trọng."
+    },
+    {
+     "zh": "很多人还不知道",
+     "py": "Dàjiā dōu zài wèn, kějiàn hěn duō rén hái bù zhīdào.",
+     "vi": "Mọi người đều đang hỏi, có thể thấy nhiều người vẫn chưa biết."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-5-395",
+ "grammarNoteVi": "……，可见……: có thể thấy, chứng tỏ; rút kết luận từ dữ kiện vừa nêu. Viết tóm tắt cho người mới: ai, cần làm gì, khi nào; bỏ chi tiết không ảnh hưởng đến hành động.",
+ "reading": {
+  "titleVi": "Ngôn ngữ và cách nghĩ",
+  "lines": [
+   {
+    "zh": "每种语言都有自己的特征，体现了说这种语言的人的思维方式。",
+    "py": "Měi zhǒng yǔyán dōu yǒu zìjǐ de tèzhēng, tǐxiàn le shuō zhè zhǒng yǔyán de rén de sīwéi fāngshì.",
+    "vi": "Mỗi ngôn ngữ đều có đặc trưng riêng, thể hiện cách tư duy của người nói ngôn ngữ đó."
+   },
+   {
+    "zh": "比如汉语里有很多比喻，人们常用“酸甜苦辣”来描述生活中的各种经历。",
+    "py": "Bǐrú Hànyǔ lǐ yǒu hěn duō bǐyù, rénmen cháng yòng “suān-tián-kǔ-là” lái miáoshù shēnghuó zhōng de gèzhǒng jīnglì.",
+    "vi": "Ví dụ tiếng Hán có rất nhiều phép ví von, người ta thường dùng “chua ngọt đắng cay” để miêu tả đủ loại trải nghiệm trong đời."
+   },
+   {
+    "zh": "越南语里也有类似的表达，可见两种文化的观念有相似的地方。",
+    "py": "Yuènányǔ lǐ yě yǒu lèisì de biǎodá, kějiàn liǎng zhǒng wénhuà de guānniàn yǒu xiāngsì de dìfang.",
+    "vi": "Tiếng Việt cũng có cách diễn đạt tương tự, có thể thấy quan niệm của hai nền văn hóa có điểm giống nhau."
+   },
+   {
+    "zh": "不过，两种语言属于不同的语系，语音和结构差别很大。",
+    "py": "Búguò, liǎng zhǒng yǔyán shǔyú bù tóng de yǔ xì, yǔyīn hé jiégòu chābié hěn dà.",
+    "vi": "Tuy nhiên, hai ngôn ngữ thuộc những ngữ hệ khác nhau, ngữ âm và cấu trúc khác nhau rất nhiều."
+   },
+   {
+    "zh": "汉语用汉字写，越南语用拉丁字母写，可是越南语的词汇当中包含大量汉越词，很多词的读音非常接近。",
+    "py": "Hànyǔ yòng Hànzì xiě, Yuènányǔ yòng lā dīng zìmǔ xiě, kěshì Yuènányǔ de cíhuì dāngzhōng bāohán dàliàng hàn yuè cí, hěn duō cí de dúyīn fēicháng jiējìn.",
+    "vi": "Tiếng Hán viết bằng chữ Hán, tiếng Việt viết bằng chữ cái La-tinh, nhưng trong vốn từ tiếng Việt có rất nhiều từ Hán Việt, nhiều từ có âm đọc rất gần nhau."
+   },
+   {
+    "zh": "所以学习汉语的时候，越南学生如果能从这个角度去思考，记词汇就会容易得多。",
+    "py": "Suǒyǐ xuéxí Hànyǔ de shíhou, Yuènán xuésheng rúguǒ néng cóng zhège jiǎodù qù sīkǎo, jì cíhuì jiù huì róngyì de duō.",
+    "vi": "Vì vậy khi học tiếng Hán, học sinh Việt Nam nếu suy nghĩ từ góc độ này, việc nhớ từ vựng sẽ dễ hơn nhiều."
+   },
+   {
+    "zh": "但也要注意，有些词看起来相似，用法和意义却完全不同。",
+    "py": "Dàn yě yào zhùyì, yǒuxiē cí kàn qǐlai xiāngsì, yòngfǎ hé yìyì què wánquán bù tóng.",
+    "vi": "Nhưng cũng phải chú ý, có những từ trông giống nhau, cách dùng và ý nghĩa lại hoàn toàn khác."
+   }
+  ]
+ }
+}
