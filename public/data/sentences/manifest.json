@@ -5,8 +5,15 @@
   "sources": [
     "vocab examples and sense examples",
     "grammar handbook examples, dialogues, corrected sentences",
-    "legacy lesson dialogues"
+    "legacy lesson dialogues",
+    "4.0 lesson overlays (authored, not native reviewed)"
   ],
+  "layout": "curriculum/lesson-words.json maps lesson -> word ids; sentences/lessons/<lessonId>.json holds that lesson's words",
+  "shardBytes": {
+    "count": 95,
+    "max": 246411,
+    "total": 10573593
+  },
   "excluded": [
     "readings.json (templated)",
     "translations.json (slot-filled, some ungrammatical)"
@@ -14,8 +21,8 @@
   "pinyinConvention": "tone marks; 一/不 written with spoken tone when text and pinyin align",
   "words": 5400,
   "ownSentences": 17345,
-  "addedSentences": 20896,
-  "sentenceRowsPerLevel": 29024,
+  "addedSentences": 20897,
+  "sentenceRowsPerLevel": 29038,
   "perWord": {
     "min": 2,
     "median": 6,
@@ -24,6 +31,6 @@
   "rejected": {
     "noPinyinOrVi": 0,
     "placeholder": 4,
-    "length": 617
+    "length": 618
   }
 }

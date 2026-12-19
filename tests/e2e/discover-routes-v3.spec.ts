@@ -7,7 +7,9 @@ test("Discover opens Cinema and Picture Dictionary; Back preserves the hub", asy
   });
   await page.goto("/discover");
   const sections = page.getByRole("navigation", { name: "Chuyên mục Khám phá" });
-  await expect(sections.getByRole("link")).toHaveCount(7);
+  // 7 original sections + Lens, Immersion city and Knowledge map added in 4.0.
+  await expect(sections.getByRole("link")).toHaveCount(10);
+  for (const name of [/Đọc chữ từ ảnh/, /Thành phố tiếng Trung/, /Bản đồ tri thức/]) await expect(sections.getByRole("link", { name })).toBeVisible();
   expect(largeCatalog).toEqual([]);
   await sections.getByRole("link", { name: /HanPath Cinema/ }).click();
   await expect(page.getByRole("heading", { name: "HanPath Cinema" })).toBeVisible();

@@ -4,21 +4,20 @@ import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { db, type LessonProgressRecord } from "@db/hanpathDb";
 import type { HskLevel, VocabEntry } from "@domain/schemas";
-import type { GrammarHandbookDetail } from "@domain/schemas";
 import { scheduleLearnedWords } from "@domain/fsrs/learnedWords";
 import { loadCurriculumV3Lesson, loadCurriculumV3Index, type CurriculumV3Lesson, type CurriculumV3Section } from "@infra/data/curriculumV3";
-import { loadVocabForLevel } from "@infra/data/vocabLoader";
+import { loadVocabForIds } from "@infra/data/vocabLoader";
 import { getCurriculumV3Targets } from "@domain/sync/curriculumV3Migration";
 import { InteractiveReader } from "@ui/components/reader/InteractiveReader";
 import { PicturePractice } from "@ui/components/visualLearning";
 import { useAppState } from "@ui/context/AppStateContext";
-import { loadGrammarHandbookById } from "@infra/data/grammarLoader";
 import { loadLessonOverlay, loadWordNotes, type LessonOverlay, type WordNote } from "@infra/data/learnData";
 import { WordStudy } from "@ui/components/learn/WordStudy";
-import { GrammarFocus } from "@ui/components/learn/GrammarFocus";
+import { GrammarFocus, useLessonGrammar } from "@ui/components/learn/GrammarFocus";
 import { ReadAloud, useSentenceView, ViewToggles } from "@ui/components/learn/ReadAloud";
 import { lessonDialogueLines, lessonGroups, lessonReadingLines } from "@ui/components/learn/practiceSets";
 import { speakOnce } from "@ui/components/learn/speech";
+import { Reflexes } from "@ui/components/learn/Reflexes";
 import { Headphones, Volume2 } from "lucide-react";
 
 const touchControls="[&_button]:min-h-11 [&_button]:min-w-11 [&_button]:max-w-full [&_button]:whitespace-normal [&_button]:break-words [&_button:focus-visible]:outline [&_button:focus-visible]:outline-2 [&_button:focus-visible]:outline-offset-2";
@@ -76,17 +75,6 @@ export function CourseLesson({id}:{id:string}) {
 const STEP_TITLES=["Từ mới","Ngữ pháp","Hội thoại","Bài đọc","Tự nói"];
 
 /** The lesson's main grammar point: the overlay's choice, then the section's, then the first handbook entry found. */
-function useFocusGrammar(lesson:CurriculumV3Lesson,overlay:LessonOverlay|null){
-  const [g,setG]=useState<GrammarHandbookDetail|null|undefined>(undefined);
-  const level=lesson.level as HskLevel;
-  useEffect(()=>{let live=true;
-    const fromSection=lesson.sections[1]?.content.focusGrammarId;
-    const ids=[overlay?.focusGrammarId,typeof fromSection==="string"?fromSection:undefined,...lesson.grammarIds.filter(x=>!x.startsWith("syl-"))].filter((x):x is string=>!!x);
-    void (async()=>{for(const id of ids){const hit=await loadGrammarHandbookById(id,level).catch(()=>null);if(hit){if(live)setG(hit);return;}}if(live)setG(null);})();
-    return()=>{live=false;};},[lesson,overlay,level]);
-  return g;
-}
-
 /** Read with tap-to-look-up, or listen to every line in order with the shadowing bar. */
 function ScenePanel({lesson,sourceId,lines,passages,level,includeListening,setId}:{
   lesson:CurriculumV3Lesson;sourceId:string;lines:ReturnType<typeof lessonDialogueLines>;
@@ -109,17 +97,6 @@ function ScenePanel({lesson,sourceId,lines,passages,level,includeListening,setId
   </div>;
 }
 
-function Reflexes({items}:{items:NonNullable<LessonOverlay["reflexes"]>}){
-  const [open,setOpen]=useState<Record<number,boolean>>({});
-  return <ol className="hp-sent-list">{items.map((r,i)=><li key={r.zh} className="hp-reflex">
-    <p><b>{i+1}.</b> {r.promptVi}</p>
-    {open[i]?<>
-      <p className="hp-sent-zh" lang="zh-Hans">{r.zh} <button type="button" className="hp-icon-btn" aria-label={"Nghe "+r.zh} onClick={()=>speakOnce(r.zh,0.8)}><Volume2 size={18} aria-hidden="true"/></button></p>
-      <p className="hp-sent-py">{r.py}</p>{r.vi&&<p className="hp-sent-vi">{r.vi}</p>}{r.noteVi&&<p className="hp-muted">{r.noteVi}</p>}
-    </>:<button type="button" className="hp-btn-ghost" onClick={()=>{setOpen(o=>({...o,[i]:true}));speakOnce(r.zh,0.8);}}>Nói thành tiếng trước, rồi nghe câu mẫu</button>}
-  </li>)}</ol>;
-}
-
 function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:LessonProgressRecord;overlay:LessonOverlay|null}){
   const level=lesson.level as HskLevel;
   const {prefs}=useAppState();
@@ -140,13 +117,13 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
   const [orders,setOrders]=useState<Record<number,number[]>>({});
   const [attempts,setAttempts]=useState<Record<number,string>>({});
   const [revealed,setRevealed]=useState<Record<number,boolean>>({});
-  const focus=useFocusGrammar(lesson,overlay);
+  const focus=useLessonGrammar(lesson,overlay);
   const section=lesson.sections[step]!;
   const group=groups[session]!;
   const item=vocab.get(group.vocabIds[word]??"");
   useEffect(()=>{let live=true;setWordState("loading");
-    void loadVocabForLevel(level).then(rows=>{if(live){setVocab(new Map(rows.map(x=>[x.id,x])));setWordState(rows.length?"ready":"failed");}}).catch(()=>{if(live)setWordState("failed");});
-    return()=>{live=false;};},[level,wordTry]);
+    void loadVocabForIds(lesson.newVocabIds,level).then(rows=>{if(live){setVocab(new Map(rows.map(x=>[x.id,x])));setWordState(rows.length?"ready":"failed");}}).catch(()=>{if(live)setWordState("failed");});
+    return()=>{live=false;};},[lesson.newVocabIds,level,wordTry]);
   useEffect(()=>{let live=true;void loadWordNotes().then(n=>{if(live)setNotes(n);}).catch(()=>undefined);return()=>{live=false;};},[]);
   useEffect(()=>{ if(step===0) document.querySelector(".hp-chapter-body")?.scrollIntoView({block:"start",behavior:"auto"}); },[step,session,word]);
 

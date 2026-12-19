@@ -5,6 +5,7 @@ import type { GrammarHandbookDetail, HskLevel } from "@domain/schemas";
 import { normalizeYiBu } from "@domain/pinyin/sandhi";
 import { loadGrammarHandbookById } from "@infra/data/grammarLoader";
 import type { BankSentence, LessonOverlay } from "@infra/data/learnData";
+import type { CurriculumV3Lesson } from "@infra/data/curriculumV3";
 import { SentenceRow } from "./SentenceRow";
 import { useSavedSentences, useSentenceView, ViewToggles } from "./ReadAloud";
 import { speakOnce } from "./speech";
@@ -20,6 +21,28 @@ export function useHandbook(id: string | undefined, level: HskLevel) {
     return () => { on = false; };
   }, [id, level]);
   return entry;
+}
+
+/** The handbook entry a lesson centres on: the overlay's focus, then the lesson's own grammar ids. */
+export function useLessonGrammar(lesson: CurriculumV3Lesson | null | undefined, overlay: LessonOverlay | null | undefined) {
+  const [g, setG] = useState<GrammarHandbookDetail | null | undefined>(undefined);
+  useEffect(() => {
+    if (!lesson) { setG(null); return; }
+    let live = true;
+    const level = lesson.level as HskLevel;
+    const fromSection = lesson.sections[1]?.content.focusGrammarId;
+    const ids = [overlay?.focusGrammarId, typeof fromSection === "string" ? fromSection : undefined, ...lesson.grammarIds.filter((x) => !x.startsWith("syl-"))]
+      .filter((x): x is string => !!x);
+    void (async () => {
+      for (const id of ids) {
+        const hit = await loadGrammarHandbookById(id, level).catch(() => null);
+        if (hit) { if (live) setG(hit); return; }
+      }
+      if (live) setG(null);
+    })();
+    return () => { live = false; };
+  }, [lesson, overlay]);
+  return g;
 }
 
 /** Example sentences of a handbook entry as bank sentences, for lists and continuous reading. */

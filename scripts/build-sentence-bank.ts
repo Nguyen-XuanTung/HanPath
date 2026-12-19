@@ -1,16 +1,21 @@
 /**
- * Builds public/data/sentences/hskN.json: for every vocabulary entry, the example
- * sentences already present in the project, gathered, checked and ordered for reading
- * aloud. No sentence is written or translated here.
+ * Builds public/data/sentences/: for every vocabulary entry, the example sentences
+ * already present in the project, gathered, checked and ordered for reading aloud.
+ * Output is split by lesson (sentences/lessons/<lessonId>.json, at most about 250 KB),
+ * and the full vocabulary entries are copied per lesson too (vocab/lessons/<lessonId>.json),
+ * so a lesson or word page loads one small file instead of a 2–11 MB level file.
+ * curriculum/lesson-words.json maps each lesson to its word ids for both.
+ * No sentence is written or translated here.
  *
  * Sources (all existing project data): the entry's own examples and sense examples,
  * Grammar Academy handbook examples, dialogues and corrected sentences, and the dialogue
- * lines of the 295 legacy lessons. readings.json and translations.json are excluded: the
+ * lines of the 295 legacy lessons, and the dialogue, reading and reflex lines written for
+ * the 4.0 lesson overlays (public/data/curriculum/v4). readings.json and translations.json are excluded: the
  * survey of 2026-12-19 found templated and ungrammatical sentences in both.
  *
  * Run: node scripts/build-sentence-bank.ts
  */
-import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { alignHanziPinyin, normalizeYiBu, syllableTone } from "../src/domain/pinyin/sandhi.ts";
 
@@ -19,7 +24,7 @@ type Raw = Record<string, any>;
 const root = new URL("../public/data/", import.meta.url);
 const read = (p: string): Raw => JSON.parse(readFileSync(new URL(p, root), "utf8"));
 
-interface Pooled { zh: string; py: string; vi: string; src: "vocab" | "grammar" | "dialogue"; ref: string; sp?: string; ownerIds: Set<string>; senseOf: Map<string, string>; level: number }
+interface Pooled { zh: string; py: string; vi: string; src: "vocab" | "grammar" | "dialogue" | "lesson"; ref: string; sp?: string; ownerIds: Set<string>; senseOf: Map<string, string>; level: number }
 interface Entry { id: string; w: string; L: number; py: string; pos: string; senses: number; vi: string; raw: Raw }
 
 const HAN = /\p{Script=Han}/u;
@@ -85,6 +90,16 @@ for (let L = 1; L <= 6; L++) {
   }
   for (const l of read(`lessons/hsk${L}.json`) as Raw[]) for (const d of l.dialogues ?? []) for (const x of d.lines ?? []) add(x, "dialogue", l.id, L, undefined, undefined, x.speaker);
 }
+// 4.0 overlays: lines written for one lesson, already in spoken-tone pinyin.
+const overlayIndex = existsSync(new URL("curriculum/v4/index.json", root)) ? read("curriculum/v4/index.json") : { lessons: [] };
+for (const id of overlayIndex.lessons as string[]) {
+  const o = read(`curriculum/v4/lessons/${id}.json`);
+  const L = Number(/^hp3-h(\d)/.exec(id)?.[1] ?? 1);
+  const line = (x: Raw, sp?: string) => add({ zh: x.zh, pinyin: x.py, vi: x.vi }, "lesson", id, L, undefined, undefined, sp);
+  for (const d of o.dialogues ?? []) for (const x of d.lines ?? []) line(x, x.sp);
+  for (const x of o.reading?.lines ?? []) line(x);
+  for (const x of o.reflexes ?? []) if (/\p{Script=Han}{3}/u.test(x.zh)) line(x);
+}
 
 // ---- match words inside sentences, checking the reading of polyphonic characters
 const polyphone = new Set<string>();
@@ -144,8 +159,18 @@ function hardness(key: string, L: number) {
   return above;
 }
 
-const stats = { words: 0, sentences: 0, own: 0, added: 0, bySource: { vocab: 0, grammar: 0, dialogue: 0 } as Record<string, number>, perWord: [] as number[] };
-mkdirSync(new URL("sentences/", root), { recursive: true });
+const stats = { words: 0, sentences: 0, own: 0, added: 0, bySource: { vocab: 0, grammar: 0, dialogue: 0, lesson: 0 } as Record<string, number>, perWord: [] as number[] };
+// Output by lesson. Old per-level files are removed so nothing stale is served.
+const lessonOf = new Map<string, string>();
+const lessonOrder: string[] = [];
+for (let L = 1; L <= 6; L++) for (const l of read(`curriculum/v3/hsk${L}.json`).lessons as Raw[]) {
+  lessonOrder.push(l.id);
+  for (const v of l.newVocabIds as string[]) lessonOf.set(v, l.id);
+}
+rmSync(new URL("sentences/", root), { recursive: true, force: true });
+mkdirSync(new URL("sentences/lessons/", root), { recursive: true });
+const shardIndex: Record<string, string[]> = {};
+const shardBytes: number[] = [];
 for (let L = 1; L <= 6; L++) {
   const sentences: Raw[] = [];
   const index = new Map<string, number>();
@@ -190,7 +215,7 @@ for (let L = 1; L <= 6; L++) {
       chosen.push(c.k); grams.push(g);
       hasQ ||= isQuestion(zh); hasN ||= isNeg(zh);
     }
-    const rank = { vocab: 0, grammar: 1, dialogue: 2 } as const;
+    const rank = { vocab: 0, lesson: 1, grammar: 2, dialogue: 3 } as const;
     const bucket = (n: number) => (n <= 10 ? 0 : n <= 16 ? 1 : 2);
     const ordered = chosen
       .map((k) => ({ k, h: hardness(k, L).size, n: hanCount(pool.get(k)!.zh), r: rank[pool.get(k)!.src] }))
@@ -203,14 +228,41 @@ for (let L = 1; L <= 6; L++) {
     stats.words++; stats.own += own.length; stats.added += chosen.length - own.length; stats.perWord.push(chosen.length);
   }
   stats.sentences += sentences.length;
-  writeFileSync(new URL(`sentences/hsk${L}.json`, root), JSON.stringify({ version: 1, level: L, words, sentences }));
+  const byLesson = new Map<string, string[]>();
+  for (const id of Object.keys(words)) {
+    const lesson = lessonOf.get(id);
+    if (!lesson) throw new Error("word without lesson: " + id);
+    byLesson.set(lesson, [...(byLesson.get(lesson) ?? []), id]);
+  }
+  for (const [lesson, ids] of byLesson) {
+    const local: Raw[] = [], remap = new Map<number, number>();
+    const w: Record<string, Array<number | [number, string]>> = {};
+    for (const id of ids) w[id] = words[id]!.map((ref) => {
+      const [i, sense] = Array.isArray(ref) ? ref : [ref, undefined];
+      if (!remap.has(i)) { remap.set(i, local.length); local.push(sentences[i]!); }
+      return sense ? [remap.get(i)!, sense] : remap.get(i)!;
+    });
+    const body = JSON.stringify({ version: 2, lesson, level: L, words: w, sentences: local });
+    writeFileSync(new URL(`sentences/lessons/${lesson}.json`, root), body);
+    shardIndex[lesson] = ids; shardBytes.push(body.length);
+  }
+}
+const orderedIndex: Record<string, string[]> = Object.fromEntries(lessonOrder.filter((l) => shardIndex[l]).map((l) => [l, shardIndex[l]!]));
+writeFileSync(new URL("curriculum/lesson-words.json", root), JSON.stringify({ version: 1, lessons: orderedIndex }));
+// Full vocabulary entries per lesson, same content as vocab/hskN.json.
+rmSync(new URL("vocab/lessons/", root), { recursive: true, force: true });
+mkdirSync(new URL("vocab/lessons/", root), { recursive: true });
+for (const [lesson, ids] of Object.entries(orderedIndex)) {
+  writeFileSync(new URL(`vocab/lessons/${lesson}.json`, root), JSON.stringify(ids.map((id) => entryById.get(id)!.raw)));
 }
 const per = stats.perWord.sort((a, b) => a - b);
 const manifest = {
   version: 1,
   builtBy: "scripts/build-sentence-bank.ts",
   reviewStatus: "assembled_from_existing_data_not_native_reviewed",
-  sources: ["vocab examples and sense examples", "grammar handbook examples, dialogues, corrected sentences", "legacy lesson dialogues"],
+  sources: ["vocab examples and sense examples", "grammar handbook examples, dialogues, corrected sentences", "legacy lesson dialogues", "4.0 lesson overlays (authored, not native reviewed)"],
+  layout: "curriculum/lesson-words.json maps lesson -> word ids; sentences/lessons/<lessonId>.json holds that lesson's words",
+  shardBytes: { count: shardBytes.length, max: Math.max(...shardBytes), total: shardBytes.reduce((a, b) => a + b, 0) },
   excluded: ["readings.json (templated)", "translations.json (slot-filled, some ungrammatical)"],
   pinyinConvention: "tone marks; 一/不 written with spoken tone when text and pinyin align",
   words: stats.words, ownSentences: stats.own, addedSentences: stats.added, sentenceRowsPerLevel: stats.sentences,
@@ -234,6 +286,11 @@ for (const h of read("hanzi/hsk-all.json") as Raw[]) {
     mn: h.pedagogicalMnemonic ?? null, ms: h.modernSenseNoteVi ?? null
   });
 }
-writeFileSync(new URL("hanzi/slim.json", root), JSON.stringify(slim));
-console.log("hanzi slim", slim.length);
-void entryById;
+// 16 shards by code point so the word page loads one or two small files.
+rmSync(new URL("hanzi/slim.json", root), { force: true });
+rmSync(new URL("hanzi/slim/", root), { recursive: true, force: true });
+mkdirSync(new URL("hanzi/slim/", root), { recursive: true });
+for (let k = 0; k < 16; k++) {
+  writeFileSync(new URL(`hanzi/slim/${k.toString(16)}.json`, root), JSON.stringify(slim.filter((h) => h.c.codePointAt(0)! % 16 === k)));
+}
+console.log("hanzi slim", slim.length, "in 16 shards");

@@ -4,7 +4,7 @@ import { listSavedSentences } from "@domain/sentences/savedSentences";
 import { loadCurriculumV3Lesson, type CurriculumV3Lesson } from "@infra/data/curriculumV3";
 import { loadGrammarHandbookById } from "@infra/data/grammarLoader";
 import { loadLessonOverlay, loadWordSentences, type BankSentence, type LessonOverlay, type LessonOverlayLine } from "@infra/data/learnData";
-import { loadVocabById, loadVocabForLevel } from "@infra/data/vocabLoader";
+import { loadVocabById, loadVocabForIds } from "@infra/data/vocabLoader";
 import { handbookSentences } from "./GrammarFocus";
 
 export interface PracticeSet {
@@ -37,13 +37,7 @@ async function easiest(v: VocabEntry, n: number) {
   return (easy.length >= n ? easy : all).slice(0, n);
 }
 
-async function wordsOf(ids: string[], level: HskLevel) {
-  const list = await loadVocabForLevel(level);
-  const byId = new Map(list.map((v) => [v.id, v]));
-  const out: VocabEntry[] = [];
-  for (const id of ids) { const v = byId.get(id) ?? await loadVocabById(id, level); if (v) out.push(v); }
-  return out;
-}
+const wordsOf = (ids: string[], level: HskLevel) => loadVocabForIds(ids, level);
 
 function addUnique(set: PracticeSet, items: BankSentence[], term?: string) {
   const seen = new Set(set.sentences.map((s) => s.zh));

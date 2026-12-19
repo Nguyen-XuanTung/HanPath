@@ -91,13 +91,15 @@ describe("v4 lesson overlays", () => {
       for (const g of set.groups) for (const id of g.vocabIds) expect(all.has(id), id).toBe(true);
   });
 
-  it("sentence bank lists sentences for every word and keeps ids unique", () => {
-    for (let l = 1; l <= 2; l++) {
-      const file = data(`sentences/hsk${l}.json`) as { words: Record<string, unknown[]>; sentences: Array<{ id: string; zh: string; py: string; vi: string }> };
-      const vocab = data(`vocab/hsk${l}.json`) as Array<{ id: string }>;
-      for (const v of vocab) expect((file.words[v.id] ?? []).length, v.id).toBeGreaterThan(0);
+  it("sentence bank: every word of every level has sentences in its own lesson file", () => {
+    const index = (data("curriculum/lesson-words.json") as { lessons: Record<string, string[]> }).lessons;
+    const seen = new Set<string>();
+    for (const [lesson, ids] of Object.entries(index)) {
+      const file = data(`sentences/lessons/${lesson}.json`) as { words: Record<string, unknown[]>; sentences: Array<{ id: string; zh: string; py: string; vi: string }> };
+      for (const id of ids) { expect((file.words[id] ?? []).length, id).toBeGreaterThan(0); seen.add(id); }
       expect(new Set(file.sentences.map((s) => s.id)).size).toBe(file.sentences.length);
       for (const s of file.sentences) { expect(s.py.length).toBeGreaterThan(0); expect(s.vi.length).toBeGreaterThan(0); }
     }
+    for (let l = 1; l <= 6; l++) for (const v of data(`vocab/hsk${l}.json`) as Array<{ id: string }>) expect(seen.has(v.id), v.id).toBe(true);
   });
 });

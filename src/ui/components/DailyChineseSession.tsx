@@ -9,8 +9,15 @@ import {
   DAILY_DURATION_PRESETS,
   type DailyChinesePlan
 } from "@domain/daily-chinese/dailySessionEngine";
-import { loadVocabForLevels } from "@infra/data/vocabLoader";
-import { evaluateEntityMastery, scheduleFSRSReview, seedEntityDimensions } from "@domain/fsrs/fsrsEngine";
+import { loadVocabForIds, loadVocabForLevels } from "@infra/data/vocabLoader";
+import { loadHanziSlim } from "@infra/data/learnData";
+import { evaluateEntityMastery, scheduleFSRSReview } from "@domain/fsrs/fsrsEngine";
+import { scheduleLearnedWords } from "@domain/fsrs/learnedWords";
+import { findFocusLesson, type FocusLesson } from "@ui/components/learn/focusLesson";
+import { ReadAloud } from "@ui/components/learn/ReadAloud";
+import { GrammarFocus, useLessonGrammar } from "@ui/components/learn/GrammarFocus";
+import { Reflexes } from "@ui/components/learn/Reflexes";
+import { lessonDialogueLines, lessonReadingLines } from "@ui/components/learn/practiceSets";
 import { evaluateChineseWriting } from "@domain/writing-evaluator/writingEvaluator";
 import type {
   ErrorEntry,
@@ -18,6 +25,7 @@ import type {
   GrammarPoint,
   HanziEntry,
   HskLevel,
+  VocabEntry,
   IllustratedConversation,
   Lesson,
   ReadingPassage,
@@ -44,6 +52,48 @@ interface StoredDailyProgress {
   speakingDraft: string;
   exitAnswers: Record<string, string>;
   finished: boolean;
+}
+
+type DailyDatasets = Parameters<typeof buildDailyChineseSession>[0]["datasets"];
+
+/** Lesson words, words due for review and their characters: a few hundred KB. */
+async function lessonDatasets(focus: FocusLesson, cards: FSRSCardState[], level: HskLevel): Promise<DailyDatasets> {
+  const now = new Date().toISOString();
+  const due = cards.filter((c) => c.entityType === "vocab" && c.dueAt <= now).sort((a, b) => a.dueAt.localeCompare(b.dueAt)).map((c) => c.entityId);
+  const vocabs: VocabEntry[] = await loadVocabForIds([...new Set([...focus.lesson.newVocabIds, ...due.slice(0, 40)])], level);
+  const byId = new Map(vocabs.map((v) => [v.id, v]));
+  const chars = [...new Set(focus.newIds.flatMap((id) => byId.get(id)?.componentChars ?? []))];
+  const slim = chars.length ? await loadHanziSlim(chars).catch(() => new Map()) : new Map();
+  const hanzis = [...slim.values()].filter((h) => h.r && h.n).map((h) => ({
+    char: h.c, pinyin: [h.py], radical: h.r, strokeCount: h.n as number, viMeaning: h.vi || h.c, recognitionLevel: level
+  }));
+  return { topics: [], vocabs, hanzis, grammars: [], lessons: [], conversations: [], readings: [], writings: [], speakings: [] };
+}
+
+/** Without any lesson: the original day-theme session from the catalogue files. */
+async function themeDatasets(cards: FSRSCardState[], level: HskLevel): Promise<DailyDatasets> {
+  const neededLevels = new Set<HskLevel>([level]);
+  for (const c of cards) if (c.hskLevel >= 1 && c.hskLevel <= 6) neededLevels.add(c.hskLevel);
+  const [vocabs, topics, hanzis, grammars, lessons, conversations, readings, writings, speakings] = await Promise.all([
+    loadVocabForLevels(Array.from(neededLevels)),
+    fetch("/data/topics.json").then((r) => r.json() as Promise<TopicEntry[]>),
+    fetch("/data/hanzi/hsk-all.json").then((r) => r.json() as Promise<HanziEntry[]>),
+    fetch("/data/grammar/hsk1-6.json").then((r) => r.json() as Promise<GrammarPoint[]>),
+    fetch("/data/lessons.json").then((r) => r.json() as Promise<Lesson[]>),
+    fetch("/data/visual/conversations.json").then((r) => (r.ok ? (r.json() as Promise<IllustratedConversation[]>) : [])).catch(() => [] as IllustratedConversation[]),
+    fetch("/data/readings.json").then((r) => r.json() as Promise<ReadingPassage[]>),
+    fetch("/data/writings.json").then((r) => r.json() as Promise<WritingTask[]>),
+    fetch("/data/speakings.json").then((r) => r.json() as Promise<SpeakingTask[]>)
+  ]);
+  return { topics, vocabs, hanzis, grammars, lessons, conversations, readings, writings, speakings };
+}
+
+/** Grammar step of a lesson-based session: the lesson's own handbook point. */
+function LessonGrammarStep({ focus }: { focus: FocusLesson }) {
+  const g = useLessonGrammar(focus.lesson, focus.overlay);
+  if (g === undefined) return <p className="text-sm text-[var(--text-secondary)]">Đang mở ngữ pháp của bài…</p>;
+  if (!g) return <p className="text-sm">Bài này chưa có mục ngữ pháp trong cẩm nang. <Link className="underline" to={"/lessons/" + focus.lesson.id}>Mở bài học</Link></p>;
+  return <GrammarFocus g={g} level={focus.lesson.level as HskLevel} overlay={focus.overlay} from={"/study-plan?mode=daily"} />;
 }
 
 export const DailyChineseSession: React.FC = () => {
@@ -73,6 +123,7 @@ export const DailyChineseSession: React.FC = () => {
   const [sessionMins, setSessionMins] = useState<number>(initialDuration);
   const [forceAllSteps, setForceAllSteps] = useState(false);
   const [plan, setPlan] = useState<DailyChinesePlan | null>(null);
+  const [focus, setFocus] = useState<FocusLesson | null>(null);
   const [cardsMap, setCardsMap] = useState<Map<string, FSRSCardState[]>>(new Map());
   const [loading, setLoading] = useState(true);
   const [stepIdx, setStepIdx] = useState(0);
@@ -99,38 +150,14 @@ export const DailyChineseSession: React.FC = () => {
     setLoading(true);
     void Promise.all([
       db.fsrsCards.toArray(),
-      db.errors.toArray()
-    ]).then(async ([cards, errors]) => {
-      const neededLevels = new Set<HskLevel>([prefs.currentEstimatedLevel]);
-      for (const c of cards) {
-        if (c.hskLevel >= 1 && c.hskLevel <= 6) {
-          neededLevels.add(c.hskLevel);
-        }
-      }
-      const [
-        vocabs,
-        topics,
-        hanzis,
-        grammars,
-        lessons,
-        conversations,
-        readings,
-        writings,
-        speakings
-      ] = await Promise.all([
-        loadVocabForLevels(Array.from(neededLevels)),
-        fetch("/data/topics.json").then((r) => r.json() as Promise<TopicEntry[]>),
-        fetch("/data/hanzi/hsk-all.json").then((r) => r.json() as Promise<HanziEntry[]>),
-        fetch("/data/grammar/hsk1-6.json").then((r) => r.json() as Promise<GrammarPoint[]>),
-        fetch("/data/lessons.json").then((r) => r.json() as Promise<Lesson[]>),
-        fetch("/data/visual/conversations.json")
-          .then((r) => (r.ok ? (r.json() as Promise<IllustratedConversation[]>) : []))
-          .catch(() => [] as IllustratedConversation[]),
-        fetch("/data/readings.json").then((r) => r.json() as Promise<ReadingPassage[]>),
-        fetch("/data/writings.json").then((r) => r.json() as Promise<WritingTask[]>),
-        fetch("/data/speakings.json").then((r) => r.json() as Promise<SpeakingTask[]>)
-      ]);
+      db.errors.toArray(),
+      findFocusLesson(db, prefs.currentEstimatedLevel).catch(() => null)
+    ]).then(async ([cards, errors, lessonFocus]) => {
+      // With a lesson in progress the session uses that lesson only: its words, the words
+      // due for review, and their characters. No day theme, no large catalogue files.
+      const datasets = lessonFocus ? await lessonDatasets(lessonFocus, cards, prefs.currentEstimatedLevel) : await themeDatasets(cards, prefs.currentEstimatedLevel);
       if (!active) return;
+      setFocus(lessonFocus);
       const grouped = new Map<string, FSRSCardState[]>();
       for (const c of cards) {
         const arr = grouped.get(c.entityId) ?? [];
@@ -146,20 +173,14 @@ export const DailyChineseSession: React.FC = () => {
         includeListening: prefs.includeListening,
         fsrsCards: cards,
         errors,
-        datasets: {
-          topics,
-          vocabs,
-          hanzis,
-          grammars,
-          lessons,
-          conversations,
-          readings,
-          writings,
-          speakings
-        }
+        focus: lessonFocus ? { vocabIds: lessonFocus.newIds } : undefined,
+        datasets
       });
       setPlan(built);
-
+      restoreProgress(built);
+      setLoading(false);
+    });
+    function restoreProgress(built: DailyChinesePlan) {
       try {
         const raw = window.localStorage.getItem(DAILY_PROGRESS_STORAGE_KEY);
         if (raw) {
@@ -183,8 +204,7 @@ export const DailyChineseSession: React.FC = () => {
       } catch {
         // Bỏ qua nếu môi trường chặn localStorage
       }
-      setLoading(false);
-    });
+    }
     return () => {
       active = false;
     };
@@ -248,7 +268,7 @@ export const DailyChineseSession: React.FC = () => {
     const res = evaluateChineseWriting(writingDraft, {
       hskLevel: plan.hskLevel,
       targetWords: plan.sharedTargetWords,
-      minChars: Math.max(8, Math.min(25, plan.writingItem.minChars || 10)),
+      minChars: Math.max(8, Math.min(25, plan.writingItem?.minChars || 10)),
       taskType: "make_sentence"
     });
     setWritingEval(res);
@@ -258,20 +278,8 @@ export const DailyChineseSession: React.FC = () => {
     const now = new Date();
     const nowIso = now.toISOString();
 
-    for (const v of plan.targetVocabs) {
-      const seeded = seedEntityDimensions({
-        entityType: "vocab",
-        entityId: v.id,
-        hskLevel: v.hskLevel,
-        includeListening: plan.includeListening,
-        includeWriting: v.hskLevel >= 2,
-        nowIso
-      });
-      for (const card of seeded) {
-        const exists = await db.fsrsCards.get(card.key);
-        if (!exists) await db.fsrsCards.put(card);
-      }
-    }
+    // One meaning card per new word, never replacing an existing card (same rule as lessons).
+    await scheduleLearnedWords(db, plan.targetVocabs.map((v) => ({ id: v.id, level: v.hskLevel })), nowIso);
 
     let correctExit = 0;
     for (const q of plan.exitQuestions) {
@@ -340,8 +348,13 @@ export const DailyChineseSession: React.FC = () => {
               )}
             </div>
             <h2 className="mt-2 text-lg font-bold">
-              Chủ đề hôm nay: {plan.themeTopic.titleVi} ({plan.themeTopic.titleZh})
+              {focus
+                ? <>Bài đang học: <Link className="underline underline-offset-4" to={"/lessons/" + focus.lesson.id}>{focus.lesson.titleVi}</Link></>
+                : plan.themeTopic ? <>Chủ đề hôm nay: {plan.themeTopic.titleVi} ({plan.themeTopic.titleZh})</> : "Buổi học hôm nay"}
             </h2>
+            {focus && <p className="mt-0.5 text-xs text-[var(--text-secondary)]">
+              {focus.newIds.length ? `Nhóm “${focus.groups[focus.groupIndex]?.titleVi ?? ""}”: ${plan.targetVocabs.length} từ mới hôm nay.` : "Bạn đã có thẻ ôn cho mọi từ của bài này; hôm nay ôn lại và đọc thêm."}
+            </p>}
             <p className="mt-0.5 text-xs text-[var(--text-secondary)]">
               Chế độ gợi ý: {plan.scaffold.stageLabelVi}. Từ khóa: {plan.sharedTargetWords.join(" · ")}.
             </p>
@@ -463,7 +476,7 @@ export const DailyChineseSession: React.FC = () => {
               </div>
             </div>
             <Link to="/review" className="inline-block text-xs font-semibold text-[var(--brand-jade)] hover:underline">
-              Mở phiên ôn chuyên sâu FSRS 8 chiều
+              Mở phiên ôn thẻ đến hạn
             </Link>
           </div>
         )}
@@ -515,21 +528,22 @@ export const DailyChineseSession: React.FC = () => {
           </div>
         )}
 
-        {currentStep.id === "grammar" && (
+        {currentStep.id === "grammar" && focus && <LessonGrammarStep focus={focus} />}
+        {currentStep.id === "grammar" && !focus && plan.targetGrammar && (
           <div className="space-y-3">
             <div className="rounded-lg bg-[var(--bg-canvas)] p-3">
-              <p className="font-semibold">{plan.targetGrammar.title} ({plan.targetGrammar.pattern})</p>
-              <p className="mt-1 text-sm text-[var(--text-secondary)]">{plan.targetGrammar.simpleMeaningVi}</p>
-              <p className="mt-1 font-mono text-xs text-[var(--brand-jade)]">{plan.targetGrammar.structureFormula}</p>
+              <p className="font-semibold">{plan.targetGrammar!.title} ({plan.targetGrammar!.pattern})</p>
+              <p className="mt-1 text-sm text-[var(--text-secondary)]">{plan.targetGrammar!.simpleMeaningVi}</p>
+              <p className="mt-1 font-mono text-xs text-[var(--brand-jade)]">{plan.targetGrammar!.structureFormula}</p>
             </div>
-            {plan.targetGrammar.easyExamples[0] && (
+            {plan.targetGrammar!.easyExamples[0] && (
               <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3">
                 <div>
-                  <p className="font-hanzi text-lg">{plan.targetGrammar.easyExamples[0].zh}</p>
-                  {effectiveShowPinyin && <PinyinText pinyin={plan.targetGrammar.easyExamples[0].pinyin} className="text-xs" />}
-                  {effectiveShowVi && <p className="text-xs text-[var(--text-secondary)]">{plan.targetGrammar.easyExamples[0].vi}</p>}
+                  <p className="font-hanzi text-lg">{plan.targetGrammar!.easyExamples[0].zh}</p>
+                  {effectiveShowPinyin && <PinyinText pinyin={plan.targetGrammar!.easyExamples[0].pinyin} className="text-xs" />}
+                  {effectiveShowVi && <p className="text-xs text-[var(--text-secondary)]">{plan.targetGrammar!.easyExamples[0].vi}</p>}
                 </div>
-                <Button size="sm" variant="secondary" onClick={() => setKnowledgeSentence(plan.targetGrammar.easyExamples[0]!.zh)}>
+                <Button size="sm" variant="secondary" onClick={() => setKnowledgeSentence(plan.targetGrammar!.easyExamples[0]!.zh)}>
                   <GitBranch className="h-3.5 w-3.5" />
                   Truy ngược tiên quyết
                 </Button>
@@ -538,12 +552,16 @@ export const DailyChineseSession: React.FC = () => {
           </div>
         )}
 
-        {currentStep.id === "dialogue" && (
+        {currentStep.id === "dialogue" && focus && (
+          <ReadAloud setId={"lesson:" + focus.lesson.id} title={"Hội thoại: " + focus.lesson.titleVi}
+            sentences={lessonDialogueLines(focus.lesson, focus.overlay)} level={focus.lesson.level as HskLevel} from="/study-plan?mode=daily" />
+        )}
+        {currentStep.id === "dialogue" && !focus && plan.dialogueItem && (
           <div className="space-y-3">
-            <p className="text-sm font-semibold">{plan.dialogueKind === "visual_conversation" ? (plan.dialogueItem as IllustratedConversation).titleVi : (plan.dialogueItem as Lesson).dialogue.titleVi}</p>
+            <p className="text-sm font-semibold">{plan.dialogueKind === "visual_conversation" ? (plan.dialogueItem! as IllustratedConversation).titleVi : (plan.dialogueItem! as Lesson).dialogue.titleVi}</p>
             {(plan.dialogueKind === "visual_conversation"
-              ? (plan.dialogueItem as IllustratedConversation).lines
-              : (plan.dialogueItem as Lesson).dialogue.lines
+              ? (plan.dialogueItem! as IllustratedConversation).lines
+              : (plan.dialogueItem! as Lesson).dialogue.lines
             ).map((ln, idx) => (
               <div key={idx} className="flex flex-col justify-between gap-2 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 sm:flex-row sm:items-center">
                 <div>
@@ -564,14 +582,18 @@ export const DailyChineseSession: React.FC = () => {
           </div>
         )}
 
-        {currentStep.id === "reading" && (
+        {currentStep.id === "reading" && focus && (
+          <ReadAloud setId={"lesson:" + focus.lesson.id} title={"Bài đọc: " + focus.lesson.titleVi}
+            sentences={lessonReadingLines(focus.lesson, focus.overlay)} level={focus.lesson.level as HskLevel} from="/study-plan?mode=daily" />
+        )}
+        {currentStep.id === "reading" && !focus && plan.readingItem && (
           <div className="space-y-3">
             <div className="flex items-center justify-between">
-              <p className="text-sm font-semibold">{plan.readingItem.titleVi} ({plan.readingItem.titleZh})</p>
-              <Badge tone="neutral">{plan.readingItem.charCount} chữ</Badge>
+              <p className="text-sm font-semibold">{plan.readingItem!.titleVi} ({plan.readingItem!.titleZh})</p>
+              <Badge tone="neutral">{plan.readingItem!.charCount} chữ</Badge>
             </div>
             <div className="space-y-2">
-              {plan.readingItem.sentences.slice(0, 6).map((s) => (
+              {plan.readingItem!.sentences.slice(0, 6).map((s) => (
                 <div key={s.index} className="flex flex-col justify-between gap-2 rounded-lg bg-[var(--bg-canvas)] p-3 sm:flex-row sm:items-center">
                   <div>
                     <p className="font-hanzi text-lg">{s.zh}</p>
@@ -590,7 +612,7 @@ export const DailyChineseSession: React.FC = () => {
 
         {currentStep.id === "writing" && (
           <div className="space-y-3">
-            <p className="text-sm">{plan.writingItem.instructionVi}</p>
+            <p className="text-sm">{plan.writingItem?.instructionVi ?? "Viết 1 đến 3 câu ngắn về chính bạn, dùng các từ mới hôm nay."}</p>
             <p className="text-xs text-[var(--brand-jade)]">
               Từ mục tiêu cần dùng: {plan.sharedTargetWords.join(", ")}
             </p>
@@ -620,7 +642,7 @@ export const DailyChineseSession: React.FC = () => {
                   explanationVi={
                     writingEval.diagnostics[0]?.explanationVi ?? writingEval.summaryVi
                   }
-                  similarExamples={[
+                  similarExamples={plan.writingItem ? [
                     {
                       zh: plan.writingItem.referenceAnswerZh,
                       pinyin: plan.writingItem.referencePinyin,
@@ -628,7 +650,7 @@ export const DailyChineseSession: React.FC = () => {
                         plan.writingItem.referenceAnswerVi ??
                         plan.writingItem.referenceNotesVi
                     }
-                  ]}
+                  ] : undefined}
                   onOpenKnowledgeMap={(zh) => setKnowledgeSentence(zh)}
                   onRetry={() => {
                     setWritingDraft("");
@@ -655,14 +677,17 @@ export const DailyChineseSession: React.FC = () => {
           </div>
         )}
 
-        {currentStep.id === "speaking" && (
+        {currentStep.id === "speaking" && focus && (focus.overlay?.reflexes?.length
+          ? <div className="space-y-2"><p className="text-sm">Đọc tình huống, tự nói thành tiếng, rồi mới mở câu mẫu để so.</p><Reflexes items={focus.overlay.reflexes.slice(0, sessionMins <= 30 ? 4 : 8)} /></div>
+          : <p className="text-sm">Bài này chưa có phần tự nói. <Link className="underline" to={"/lessons/" + focus.lesson.id}>Mở bài học</Link></p>)}
+        {currentStep.id === "speaking" && !focus && plan.speakingItem && (
           <div className="space-y-3">
-            <p className="text-sm font-semibold">{plan.speakingItem.titleVi}</p>
-            <p className="text-xs text-[var(--text-secondary)]">{plan.speakingItem.scenarioVi}</p>
+            <p className="text-sm font-semibold">{plan.speakingItem!.titleVi}</p>
+            <p className="text-xs text-[var(--text-secondary)]">{plan.speakingItem!.scenarioVi}</p>
             <div className="rounded-lg bg-[var(--bg-canvas)] p-3">
-              <p className="font-hanzi text-lg">{plan.speakingItem.promptZh}</p>
-              {effectiveShowPinyin && <PinyinText pinyin={plan.speakingItem.promptPinyin} className="text-xs" />}
-              {plan.includeListening && <AudioButton textZh={plan.speakingItem.promptZh} label="Nghe gợi ý nói (TTS)" />}
+              <p className="font-hanzi text-lg">{plan.speakingItem!.promptZh}</p>
+              {effectiveShowPinyin && <PinyinText pinyin={plan.speakingItem!.promptPinyin} className="text-xs" />}
+              {plan.includeListening && <AudioButton textZh={plan.speakingItem!.promptZh} label="Nghe gợi ý nói (TTS)" />}
             </div>
             <textarea
               rows={2}
@@ -739,11 +764,11 @@ export const DailyChineseSession: React.FC = () => {
             {sessionFinished ? (
               <div className="flex items-center gap-2 rounded-lg bg-[var(--brand-jade-soft)]/50 p-3 text-sm font-semibold text-[var(--brand-jade)]">
                 <CheckCircle2 className="h-5 w-5" />
-                Đã hoàn thành buổi học Daily Chinese hôm nay và cập nhật lịch FSRS 8 chiều.
+                Đã xong buổi học hôm nay. Từ mới đã vào lịch ôn.
               </div>
             ) : (
               <Button onClick={() => void handleFinishSession()}>
-                Hoàn thành buổi học Daily Chinese và lưu FSRS
+                Hoàn thành buổi học và đưa từ mới vào lịch ôn
               </Button>
             )}
           </div>

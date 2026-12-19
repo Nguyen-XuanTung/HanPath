@@ -21,7 +21,17 @@ export function buildOfflineManifest(root: string): OfflineManifest {
     }
     packs.push({packId:id,titleVi,kind,urls,bytes:urls.reduce((n,u)=>n+assets[u]!.bytes,0)});
   }
+  // 4.0: sentence files per lesson, lesson overlays, word notes and character cards.
+  const sentenceIndex: { lessons: Record<string, string[]> } = JSON.parse(read("/data/curriculum/lesson-words.json").toString("utf8"));
+  const overlayIndex: { lessons: string[] } = JSON.parse(read("/data/curriculum/v4/index.json").toString("utf8"));
+  const v4ForLevel = (level: number) => [
+    "/data/curriculum/lesson-words.json", "/data/curriculum/v4/index.json", "/data/curriculum/v4/word-notes.json", "/data/curriculum/v4/word-sets.json",
+    ...Array.from({ length: 16 }, (_, k) => "/data/hanzi/slim/" + k.toString(16) + ".json"),
+    ...Object.keys(sentenceIndex.lessons).filter(id => id.startsWith("hp3-h" + level + "-")).flatMap(id => ["/data/sentences/lessons/" + id + ".json", "/data/vocab/lessons/" + id + ".json"]),
+    ...overlayIndex.lessons.filter(id => id.startsWith("hp3-h" + level + "-")).map(id => "/data/curriculum/v4/lessons/" + id + ".json")
+  ];
   for(let level=1;level<=6;level++) pack("curriculum-"+level,"Giáo trình và từ vựng HSK "+level,"grammar",[
+    ...v4ForLevel(level),
     "/data/curriculum/v3/index.json","/data/curriculum/v3/legacy-map.json","/data/curriculum/v3/hsk"+level+".json",
     "/data/vocab/hsk"+level+".json","/data/vocab/hsk-all.json","/data/hanzi/hsk-all.json","/data/hanzi/component-families.json","/data/vocab/word-families.json",
     "/data/lessons/id-mapping.json","/data/lessons/hsk"+level+".json",

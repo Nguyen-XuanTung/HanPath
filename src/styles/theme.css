@@ -16,13 +16,7 @@
   font-display: swap;
 }
 
-@font-face {
-  font-family: "LXGW WenKai HSK";
-  src: url("/fonts/LXGWWenKai-HSK.ttf") format("truetype");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
+/* LXGW WenKai: WOFF2 files split by unicode-range, see wenkai.css (generated). */
 
 @font-face {
   font-family: "JetBrains Mono HanPath";

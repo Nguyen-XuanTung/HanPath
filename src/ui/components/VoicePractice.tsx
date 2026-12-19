@@ -11,6 +11,7 @@ export function VoicePractice() {
   const [voices,setVoices] = useState<SpeechSynthesisVoice[]>([]);
   const [phase,setPhase] = useState<"idle"|"requesting"|"recording"|"analyzing">("idle");
   const [message,setMessage] = useState("");
+  const [problem,setProblem] = useState("");
   const [trace,setTrace] = useState<VoiceTrace | null>(null);
   const [url,setUrl] = useState("");
   const [loop,setLoop] = useState(false);
@@ -35,7 +36,7 @@ export function VoicePractice() {
   async function capture() {
     if(busy.current)return;
     if(!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder==="undefined") {setMessage("Trình duyệt chưa hỗ trợ ghi âm tại đây. Bạn có thể chọn tệp WAV.");return;}
-    busy.current=true;setPhase("requesting");setMessage("");window.speechSynthesis?.cancel();
+    busy.current=true;setPhase("requesting");setMessage("");setProblem("");window.speechSynthesis?.cancel();
     try {
       const mic=await navigator.mediaDevices.getUserMedia({audio:true});
       if(!alive.current || document.hidden){mic.getTracks().forEach(t=>t.stop());finish();return;}
@@ -58,7 +59,9 @@ export function VoicePractice() {
         finally{if(ctx && ctx.state!=="closed")await ctx.close().catch(()=>{});finish();}
       };
       r.start();setPhase("recording");timer.current=window.setTimeout(stop,CLIP_SECONDS*1000);
-    }catch{release();if(alive.current)setMessage("Không mở được micro. Hãy kiểm tra quyền micro hoặc dùng một tệp WAV.");finish();}
+    }catch(e){release();if(alive.current)setProblem(e instanceof DOMException && (e.name==="NotAllowedError"||e.name==="SecurityError")
+      ?"Quyền micro đang bị từ chối. Hãy cho phép micro trong cài đặt trình duyệt, hoặc chọn một tệp WAV."
+      :"Không mở được micro. Hãy kiểm tra thiết bị ghi âm hoặc dùng một tệp WAV.");finish();}
   }
   async function openWav(file?: File) {
     if(!file||busy.current)return;busy.current=true;setPhase("analyzing");setMessage("");
@@ -79,6 +82,7 @@ export function VoicePractice() {
     {phase==="recording"?<button className={control} onClick={stop}>Dừng ghi âm</button>:<button className={control} disabled={phase!=="idle"} onClick={()=>void capture()}>Ghi âm thử</button>}</div>
     {!voices.length && <p className="text-sm">Chưa tìm thấy giọng Quan thoại trên thiết bị này. Bạn vẫn có thể tự đọc và nghe lại.</p>}
     <label className="block text-sm">Hoặc chọn tệp WAV PCM 16 bit, tối đa 15 giây<input className="mt-1 block max-w-full" type="file" accept=".wav,audio/wav,audio/x-wav" disabled={phase!=="idle"} onChange={e=>{const f=e.currentTarget.files?.[0];e.currentTarget.value="";void openWav(f);}} /></label>
+    {problem && <p role="alert" className="text-sm font-semibold text-[var(--brand-red,#b42318)]">{problem}</p>}
     <p role="status" className="text-sm">{message || (phase==="requesting"?"Đang chờ quyền micro.":phase==="recording"?"Đang ghi, tối đa 15 giây.":phase==="analyzing"?"Đang đọc tín hiệu âm thanh trên thiết bị.":"")}</p>
     {url && <div className="space-y-2"><audio aria-label="Nghe lại bản thu" controls loop={loop} src={url} className="max-w-full" /><label><input type="checkbox" checked={loop} onChange={e=>setLoop(e.target.checked)}/> Lặp lại đoạn này</label><button className={control} onClick={forget} disabled={busy.current}>Bỏ bản thu</button></div>}
     {trace && <figure><figcaption>Cao độ tương đối của bản thu</figcaption>

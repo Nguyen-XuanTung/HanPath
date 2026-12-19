@@ -19,8 +19,9 @@ export interface BankSentence {
   note?: string;
 }
 
-interface SentenceLevelFile {
-  version: 1;
+interface SentenceLessonFile {
+  version: 2;
+  lesson: string;
   level: number;
   words: Record<string, Array<number | [number, string]>>;
   sentences: Omit<BankSentence, "sense">[];
@@ -71,21 +72,41 @@ async function json<T>(url: string): Promise<T> {
   return (await r.json()) as T;
 }
 
-const levelFiles = new Map<number, () => Promise<SentenceLevelFile>>();
-function sentenceFile(level: HskLevel) {
-  let get = levelFiles.get(level);
-  if (!get) { get = cached(() => json<SentenceLevelFile>(`/data/sentences/hsk${level}.json`)); levelFiles.set(level, get); }
+/** lesson id -> word ids (about 60 KB); tells which lesson file holds a word's sentences and entry. */
+export const loadLessonWords = cached(async () => {
+  const idx = await json<{ lessons: Record<string, string[]> }>("/data/curriculum/lesson-words.json");
+  const lessonOf = new Map<string, string>();
+  for (const [lesson, ids] of Object.entries(idx.lessons)) for (const id of ids) lessonOf.set(id, lesson);
+  return { lessons: idx.lessons, lessonOf };
+});
+const lessonFiles = new Map<string, () => Promise<SentenceLessonFile>>();
+function sentenceFile(lesson: string) {
+  let get = lessonFiles.get(lesson);
+  if (!get) { get = cached(() => json<SentenceLessonFile>(`/data/sentences/lessons/${lesson}.json`)); lessonFiles.set(lesson, get); }
   return get();
 }
 
 export const loadWordNotes = cached(() => json<Record<string, WordNote>>("/data/curriculum/v4/word-notes.json"));
 export const loadWordSets = cached(() => json<WordSet[]>("/data/curriculum/v4/word-sets.json"));
 const loadOverlayIndex = cached(() => json<{ lessons: string[] }>("/data/curriculum/v4/index.json"));
-export const loadHanziSlim = cached(async () => new Map((await json<SlimHanzi[]>("/data/hanzi/slim.json")).map((h) => [h.c, h])));
+const hanziShards = new Map<string, () => Promise<SlimHanzi[]>>();
+/** Character cards for the given characters only (16 shards by code point, about 70 KB each). */
+export async function loadHanziSlim(chars: string[]): Promise<Map<string, SlimHanzi>> {
+  const keys = [...new Set(chars.map((c) => (c.codePointAt(0)! % 16).toString(16)))];
+  const lists = await Promise.all(keys.map((k) => {
+    let get = hanziShards.get(k);
+    if (!get) { get = cached(() => json<SlimHanzi[]>(`/data/hanzi/slim/${k}.json`)); hanziShards.set(k, get); }
+    return get();
+  }));
+  return new Map(lists.flat().filter((h) => chars.includes(h.c)).map((h) => [h.c, h]));
+}
 
 /** Sentences for one word, easiest first; notes written for HanPath come after the data sentences. */
-export async function loadWordSentences(vocabId: string, level: HskLevel): Promise<BankSentence[]> {
-  const [file, notes] = await Promise.all([sentenceFile(level), loadWordNotes().catch(() => ({} as Record<string, WordNote>))]);
+export async function loadWordSentences(vocabId: string, _level?: HskLevel): Promise<BankSentence[]> {
+  const notesP = loadWordNotes().catch(() => ({} as Record<string, WordNote>));
+  const lesson = (await loadLessonWords()).lessonOf.get(vocabId);
+  if (!lesson) throw new Error("Chưa có câu cho từ " + vocabId);
+  const [file, notes] = await Promise.all([sentenceFile(lesson), notesP]);
   const rows = (file.words[vocabId] ?? []).map((ref) => {
     const [i, sense] = Array.isArray(ref) ? ref : [ref, undefined];
     const s = file.sentences[i];

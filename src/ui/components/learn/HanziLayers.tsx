@@ -13,7 +13,17 @@ export function useHanzi(chars: string[]) {
   const [map, setMap] = useState<Map<string, SlimHanzi> | null>(null);
   const [failed, setFailed] = useState(false);
   const key = chars.join("");
-  useEffect(() => { let on = true; if (!key) return; void loadHanziSlim().then((m) => { if (on) setMap(m); }).catch(() => { if (on) setFailed(true); }); return () => { on = false; }; }, [key]);
+  useEffect(() => {
+    let on = true;
+    if (!key) return;
+    // The characters first, then their components, so part labels can show meaning and sound.
+    void loadHanziSlim(Array.from(key)).then(async (m) => {
+      const parts = [...m.values()].flatMap((h) => [...Array.from(h.d), h.pho ?? ""]).filter((c) => c && !IDS.test(c) && !m.has(c));
+      const more = parts.length ? await loadHanziSlim(parts).catch(() => new Map<string, SlimHanzi>()) : new Map<string, SlimHanzi>();
+      if (on) setMap(new Map([...more, ...m]));
+    }).catch(() => { if (on) setFailed(true); });
+    return () => { on = false; };
+  }, [key]);
   return { map, failed };
 }
 

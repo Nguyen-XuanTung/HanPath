@@ -91,26 +91,30 @@ export interface DailyExitQuestion {
   targetVocabId: string;
 }
 
+/** The character fields a daily session shows; the slim character files provide them. */
+export type DailyHanzi = Pick<HanziEntry, "char" | "pinyin" | "radical" | "strokeCount" | "viMeaning" | "recognitionLevel">;
+
 export interface DailyChinesePlan {
   dateKey: string;
   sessionMinutes: number;
   activeSteps: DailyChineseStepMeta[];
   hskLevel: HskLevel;
   includeListening: boolean;
-  themeTopic: TopicEntry;
+  /** Absent when the session follows the learner's lesson instead of a day theme. */
+  themeTopic?: TopicEntry;
   budget: DailyQueueBudget;
   scaffold: ScaffoldPolicy;
   dueCards: FSRSCardState[];
   dueVocabs: VocabEntry[];
   openErrors: ErrorEntry[];
   targetVocabs: VocabEntry[];
-  targetHanzi: HanziEntry[];
-  targetGrammar: GrammarPoint;
-  dialogueItem: IllustratedConversation | Lesson;
+  targetHanzi: DailyHanzi[];
+  targetGrammar?: GrammarPoint;
+  dialogueItem?: IllustratedConversation | Lesson;
   dialogueKind: "visual_conversation" | "lesson";
-  readingItem: ReadingPassage;
-  writingItem: WritingTask;
-  speakingItem: SpeakingTask;
+  readingItem?: ReadingPassage;
+  writingItem?: WritingTask;
+  speakingItem?: SpeakingTask;
   exitQuestions: DailyExitQuestion[];
   sharedTargetWords: string[];
 }
@@ -168,10 +172,12 @@ export function buildDailyChineseSession(params: {
   includeListening: boolean;
   fsrsCards: FSRSCardState[];
   errors: ErrorEntry[];
+  /** The lesson the learner is on: its next words (in order) and its grammar point. */
+  focus?: { vocabIds: string[]; grammarIds?: string[] };
   datasets: {
     topics: TopicEntry[];
     vocabs: VocabEntry[];
-    hanzis: HanziEntry[];
+    hanzis: DailyHanzi[];
     grammars: GrammarPoint[];
     lessons: Lesson[];
     conversations: IllustratedConversation[];
@@ -180,7 +186,7 @@ export function buildDailyChineseSession(params: {
     speakings: SpeakingTask[];
   };
 }): DailyChinesePlan {
-  const { dateKey, currentLevel, dailyMinutes, includeListening, fsrsCards, errors, datasets } = params;
+  const { dateKey, currentLevel, dailyMinutes, includeListening, fsrsCards, errors, datasets, focus } = params;
   const seed = hashDateKey(dateKey) + currentLevel * 17;
   const nowIso = `${dateKey}T12:00:00.000Z`;
 
@@ -218,8 +224,8 @@ export function buildDailyChineseSession(params: {
     t.levels.some((lv) => lv.hskLevel === currentLevel)
   );
   const topicPool = levelTopics.length > 0 ? levelTopics : datasets.topics;
-  const themeTopic = topicPool[seed % Math.max(1, topicPool.length)]!;
-  const topicLevelBlock = themeTopic.levels.find((lv) => lv.hskLevel === currentLevel) ?? themeTopic.levels[0];
+  const themeTopic = focus ? undefined : topicPool[seed % Math.max(1, topicPool.length)];
+  const topicLevelBlock = themeTopic?.levels.find((lv) => lv.hskLevel === currentLevel) ?? themeTopic?.levels[0];
 
   const vocabById = new Map(datasets.vocabs.map((v) => [v.id, v]));
   const dueVocabs = Array.from(
@@ -252,17 +258,21 @@ export function buildDailyChineseSession(params: {
   const topicVocabs = (topicLevelBlock?.vocabIds ?? [])
     .map((id) => vocabById.get(id))
     .filter((v): v is VocabEntry => Boolean(v));
-  const candidateVocabs = topicVocabs.length >= 3 ? topicVocabs : levelVocabs;
+  const focusVocabs = (focus?.vocabIds ?? [])
+    .map((id) => vocabById.get(id))
+    .filter((v): v is VocabEntry => Boolean(v));
+  const candidateVocabs = focusVocabs.length ? focusVocabs : topicVocabs.length >= 3 ? topicVocabs : levelVocabs;
   const targetVocabs: VocabEntry[] = [];
   const usedVids = new Set<string>();
   for (let i = 0; i < candidateVocabs.length && targetVocabs.length < targetNewCount; i++) {
-    const v = candidateVocabs[(seed + i) % candidateVocabs.length]!;
+    // The lesson's words keep lesson order; without a lesson the day picks from the theme.
+    const v = candidateVocabs[focusVocabs.length ? i : (seed + i) % candidateVocabs.length]!;
     if (!usedVids.has(v.id)) {
       usedVids.add(v.id);
       targetVocabs.push(v);
     }
   }
-  while (targetVocabs.length < targetNewCount && levelVocabs.length > 0) {
+  while (!focusVocabs.length && targetVocabs.length < targetNewCount && levelVocabs.length > 0) {
     const v = levelVocabs[(seed + targetVocabs.length * 7) % levelVocabs.length]!;
     if (!usedVids.has(v.id)) {
       usedVids.add(v.id);
@@ -273,7 +283,7 @@ export function buildDailyChineseSession(params: {
   }
 
   const hanziByChar = new Map(datasets.hanzis.map((h) => [h.char, h]));
-  const targetHanzi: HanziEntry[] = [];
+  const targetHanzi: DailyHanzi[] = [];
   const seenChars = new Set<string>();
   for (const v of targetVocabs) {
     for (const ch of v.componentChars) {
@@ -290,9 +300,10 @@ export function buildDailyChineseSession(params: {
   const levelGrammars = datasets.grammars.filter((g) => g.hskLevel === currentLevel);
   const topicGrammarId = topicLevelBlock?.grammarIds[0];
   const targetGrammar =
+    (focus?.grammarIds ?? []).map((id) => datasets.grammars.find((g) => g.id === id)).find(Boolean) ??
     datasets.grammars.find((g) => g.id === topicGrammarId) ??
     levelGrammars[seed % Math.max(1, levelGrammars.length)] ??
-    datasets.grammars[0]!;
+    datasets.grammars[0];
 
   const sharedWords = targetVocabs.map((v) => v.simplified);
   const levelConvs = datasets.conversations.filter((c) => c.hskLevel === currentLevel);
@@ -300,7 +311,7 @@ export function buildDailyChineseSession(params: {
     levelConvs.find((c) => c.keyVocab.some((kv) => sharedWords.includes(kv.word))) ??
     levelConvs[seed % Math.max(1, levelConvs.length)];
   const levelLessons = datasets.lessons.filter((l) => l.hskLevel === currentLevel);
-  const fallbackLesson = levelLessons[seed % Math.max(1, levelLessons.length)] ?? datasets.lessons[0]!;
+  const fallbackLesson = levelLessons[seed % Math.max(1, levelLessons.length)] ?? datasets.lessons[0];
   const dialogueItem = matchedConv ?? fallbackLesson;
   const dialogueKind = matchedConv ? "visual_conversation" : "lesson";
 
@@ -310,23 +321,23 @@ export function buildDailyChineseSession(params: {
     datasets.readings.find((r) => r.id === topicReadingId) ??
     levelReadings.find((r) => r.keyVocabIds.some((id) => usedVids.has(id))) ??
     levelReadings[seed % Math.max(1, levelReadings.length)] ??
-    datasets.readings[0]!;
+    datasets.readings[0];
 
   const levelWritings = datasets.writings.filter((w) => w.hskLevel === currentLevel);
   const baseWriting =
-    levelWritings.find((w) => w.topicId === themeTopic.id) ??
+    levelWritings.find((w) => w.topicId === themeTopic?.id) ??
     levelWritings[seed % Math.max(1, levelWritings.length)] ??
-    datasets.writings[0]!;
-  const writingItem: WritingTask = {
+    datasets.writings[0];
+  const writingItem: WritingTask | undefined = baseWriting && {
     ...baseWriting,
     targetWords: sharedWords.slice(0, 3).length > 0 ? sharedWords.slice(0, 3) : baseWriting.targetWords
   };
 
   const levelSpeakings = datasets.speakings.filter((s) => s.hskLevel === currentLevel);
   const speakingItem =
-    levelSpeakings.find((s) => s.topicId === themeTopic.id) ??
+    levelSpeakings.find((s) => s.topicId === themeTopic?.id) ??
     levelSpeakings[seed % Math.max(1, levelSpeakings.length)] ??
-    datasets.speakings[0]!;
+    datasets.speakings[0];
 
   // 3 câu kiểm tra cuối buổi gắn trực tiếp với targetVocabs
   const exitQuestions: DailyExitQuestion[] = [];
