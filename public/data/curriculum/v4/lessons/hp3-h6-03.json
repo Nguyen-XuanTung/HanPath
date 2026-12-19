@@ -1,0 +1,320 @@
+{
+ "id": "hp3-h6-03",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h6-03; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 脖子、部位、肠",
+   "vocabIds": [
+    "v-3666",
+    "v-3686",
+    "v-3724",
+    "v-3804",
+    "v-3946",
+    "v-3982",
+    "v-3983"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 肝、患者、口腔",
+   "vocabIds": [
+    "v-4017",
+    "v-4180",
+    "v-4395",
+    "v-4478",
+    "v-4511",
+    "v-4550",
+    "v-4197"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 肩膀、颈椎、清晨",
+   "vocabIds": [
+    "v-4241",
+    "v-4326",
+    "v-4653",
+    "v-4816",
+    "v-5279",
+    "v-5337",
+    "v-4574"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 症状、百分点、比重",
+   "vocabIds": [
+    "v-5293",
+    "v-3610",
+    "v-3650",
+    "v-3718",
+    "v-3821",
+    "v-4001",
+    "v-4016"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 历年、年度、频率",
+   "vocabIds": [
+    "v-4440",
+    "v-4556",
+    "v-4595",
+    "v-4828",
+    "v-5259",
+    "v-4790"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 传染、发病、发炎",
+   "vocabIds": [
+    "v-3803",
+    "v-3949",
+    "v-3957",
+    "v-3974",
+    "v-4004",
+    "v-4174",
+    "v-4178",
+    "v-4374"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 瞧、染、按摩",
+   "vocabIds": [
+    "v-4645",
+    "v-4687",
+    "v-3603",
+    "v-3623",
+    "v-3688",
+    "v-3912",
+    "v-3958",
+    "v-4510"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 洗漱、睁、通风",
+   "vocabIds": [
+    "v-5007",
+    "v-5282",
+    "v-4904",
+    "v-3643",
+    "v-3933",
+    "v-4229",
+    "v-4289",
+    "v-4294"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 倾向、人均、剩余",
+   "vocabIds": [
+    "v-4663",
+    "v-4696",
+    "v-4775",
+    "v-5034",
+    "v-5037",
+    "v-5319"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Tính từ · 有机、不适、恶心",
+   "vocabIds": [
+    "v-5203",
+    "v-3670",
+    "v-3944",
+    "v-4311",
+    "v-4350",
+    "v-3728",
+    "v-3980",
+    "v-4262"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Tính từ · 结实、疲劳、适度",
+   "vocabIds": [
+    "v-4284",
+    "v-4586",
+    "v-4797",
+    "v-4830",
+    "v-4950",
+    "v-5233",
+    "v-5025",
+    "v-5162"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Từ khác · 大幅、率、平方米",
+   "vocabIds": [
+    "v-3849",
+    "v-4473",
+    "v-4600"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Phiếu khảo sát giấc ngủ",
+   "contextVi": "Tiểu Lâm trình bày kết quả, cô giáo hỏi lại.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "我们在网上做了一份问卷，结果显示，百分之八十的大学生每天睡不到六个小时。",
+     "py": "Wǒmen zài wǎngshang zuò le yí fèn wènjuàn, jiéguǒ xiǎnshì, bǎifēnzhī bāshí de dàxuéshēng měi tiān shuì bú dào liù ge xiǎoshí.",
+     "vi": "Chúng em làm một phiếu khảo sát trên mạng, kết quả cho thấy tám mươi phần trăm sinh viên mỗi ngày ngủ không đến sáu tiếng."
+    },
+    {
+     "sp": "老师",
+     "zh": "问卷是怎么发的？",
+     "py": "Wènjuàn shì zěnme fā de?",
+     "vi": "Phiếu khảo sát phát thế nào?"
+    },
+    {
+     "sp": "小林",
+     "zh": "发在学校的论坛和几个学习群里，晚上十一点以后回答的人最多。",
+     "py": "Fā zài xuéxiào de lùntán hé jǐ ge xuéxí qún lǐ, wǎnshang shíyī diǎn yǐhòu huídá de rén zuì duō.",
+     "vi": "Đăng trên diễn đàn trường và vài nhóm học tập, sau mười một giờ đêm người trả lời đông nhất."
+    },
+    {
+     "sp": "老师",
+     "zh": "那就有问题了。愿意半夜填问卷的人，本来就更可能是睡得晚的人。",
+     "py": "Nà jiù yǒu wèntí le. Yuànyì bànyè tián wènjuàn de rén, běnlái jiù gèng kěnéng shì shuì de wǎn de rén.",
+     "vi": "Vậy là có vấn đề rồi. Người sẵn lòng điền phiếu lúc nửa đêm vốn đã dễ là người ngủ muộn hơn."
+    },
+    {
+     "sp": "小林",
+     "zh": "您是说，早睡的同学根本没看到？",
+     "py": "Nín shì shuō, zǎo shuì de tóngxué gēnběn méi kàn dào?",
+     "vi": "Ý cô là các bạn ngủ sớm căn bản không thấy phiếu ạ?"
+    },
+    {
+     "sp": "老师",
+     "zh": "对，这叫样本偏差。数据归数据，你得说清楚这些数据代表的是哪些人。",
+     "py": "Duì, zhè jiào yàngběn piānchā. Shùjù guī shùjù, nǐ děi shuō qīngchu zhèxiē shùjù dàibiǎo de shì nǎxiē rén.",
+     "vi": "Đúng, cái này gọi là thiên lệch mẫu. Số liệu là số liệu, em phải nói rõ số liệu này đại diện cho những ai."
+    },
+    {
+     "sp": "小林",
+     "zh": "那我在报告里加一段，说明调查的范围和局限。",
+     "py": "Nà wǒ zài bàogào lǐ jiā yí duàn, shuōmíng diàochá de fànwéi hé júxiàn.",
+     "vi": "Vậy em thêm một đoạn trong báo cáo, nói rõ phạm vi và giới hạn của cuộc điều tra."
+    },
+    {
+     "sp": "老师",
+     "zh": "很好。下次可以白天在食堂门口随机发问卷，再比较两次的结果。",
+     "py": "Hěn hǎo. Xià cì kěyǐ báitiān zài shítáng ménkǒu suíjī fā wènjuàn, zài bǐjiào liǎng cì de jiéguǒ.",
+     "vi": "Tốt lắm. Lần sau có thể phát phiếu ngẫu nhiên ban ngày ở cửa nhà ăn, rồi so sánh kết quả hai lần."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi cách lấy mẫu: phiếu khảo sát phát thế nào?",
+   "zh": "问卷是怎么发的？",
+   "py": "Wènjuàn shì zěnme fā de?",
+   "vi": "Phiếu khảo sát phát thế nào?"
+  },
+  {
+   "promptVi": "Chỉ ra thiên lệch: người điền phiếu nửa đêm vốn dễ là người ngủ muộn.",
+   "zh": "半夜填问卷的人，本来就更可能睡得晚。",
+   "py": "Bànyè tián wènjuàn de rén, běnlái jiù gèng kěnéng shuì de wǎn.",
+   "vi": "Người điền phiếu nửa đêm vốn dễ là người ngủ muộn hơn."
+  },
+  {
+   "promptVi": "Tách hai chuyện: số liệu là số liệu, còn phải nói rõ nó đại diện cho ai.",
+   "zh": "数据归数据，还得说清楚代表的是哪些人。",
+   "py": "Shùjù guī shùjù, hái děi shuō qīngchu dàibiǎo de shì nǎxiē rén.",
+   "vi": "Số liệu là số liệu, còn phải nói rõ nó đại diện cho những ai.",
+   "noteVi": "X归X，Y归Y"
+  },
+  {
+   "promptVi": "Thừa nhận giới hạn: em sẽ thêm một đoạn nói rõ phạm vi điều tra.",
+   "zh": "我会加一段，说明调查的范围。",
+   "py": "Wǒ huì jiā yí duàn, shuōmíng diàochá de fànwéi.",
+   "vi": "Em sẽ thêm một đoạn nói rõ phạm vi điều tra."
+  },
+  {
+   "promptVi": "Đề xuất: lần sau phát phiếu ngẫu nhiên vào ban ngày.",
+   "zh": "下次白天随机发问卷。",
+   "py": "Xià cì báitiān suíjī fā wènjuàn.",
+   "vi": "Lần sau phát phiếu ngẫu nhiên vào ban ngày."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "数据归数据，___。",
+   "frameVi": "X là X, Y là Y.",
+   "slots": [
+    {
+     "zh": "原因还要再分析",
+     "py": "Shùjù guī shùjù, yuányīn hái yào zài fēnxī.",
+     "vi": "Số liệu là số liệu, nguyên nhân còn phải phân tích thêm."
+    },
+    {
+     "zh": "代表谁也要说清楚",
+     "py": "Shùjù guī shùjù, dàibiǎo shéi yě yào shuō qīngchu.",
+     "vi": "Số liệu là số liệu, đại diện cho ai cũng phải nói rõ."
+    },
+    {
+     "zh": "结论不能下得太早",
+     "py": "Shùjù guī shùjù, jiélùn bù néng xià de tài zǎo.",
+     "vi": "Số liệu là số liệu, không thể kết luận quá sớm."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-6-440",
+ "grammarNoteVi": "X归X，Y归Y (hoặc Y还是Y): X là X, Y là Y; tách hai chuyện, không để cái này che cái kia (数据归数据，代表谁还得说清楚). Trình bày giới hạn nghiên cứu: ai đã được hỏi, ai bị bỏ sót, kết quả vì thế lệch theo hướng nào.",
+ "reading": {
+  "titleVi": "Chạy bộ sáng sớm có giúp ít ốm hơn?",
+  "lines": [
+   {
+    "zh": "有一家报纸报道说，每天清晨跑步的人，生病的概率比不跑步的人低得多。",
+    "py": "Yǒu yì jiā bàozhǐ bàodào shuō, měi tiān qīngchén pǎobù de rén, shēngbìng de gàilǜ bǐ bù pǎobù de rén dī de duō.",
+    "vi": "Có một tờ báo đưa tin, người chạy bộ mỗi sáng sớm có xác suất ốm thấp hơn nhiều so với người không chạy."
+   },
+   {
+    "zh": "很多读者看了以后，第二天就早早起床去跑步了。",
+    "py": "Hěn duō dúzhě kàn le yǐhòu, dì èr tiān jiù zǎo zǎo qǐchuáng qù pǎobù le.",
+    "vi": "Nhiều độc giả đọc xong, hôm sau đã dậy thật sớm đi chạy."
+   },
+   {
+    "zh": "可是仔细想一想，能坚持清晨跑步的人，往往本来身体就比较结实。",
+    "py": "Kěshì zǐxì xiǎng yi xiǎng, néng jiānchí qīngchén pǎobù de rén, wǎngwǎng běnlái shēntǐ jiù bǐjiào jiēshi.",
+    "vi": "Nhưng nghĩ kỹ lại, người kiên trì chạy bộ sáng sớm thường vốn đã khá khỏe mạnh."
+   },
+   {
+    "zh": "身体不好的人，比如颈椎有毛病或者经常疲劳的人，可能根本不会去跑步。",
+    "py": "Shēntǐ bù hǎo de rén, bǐrú jǐngzhuī yǒu máobìng huòzhě jīngcháng píláo de rén, kěnéng gēnběn bú huì qù pǎobù.",
+    "vi": "Người sức khỏe kém, như người bị bệnh đốt sống cổ hoặc thường xuyên mệt mỏi, có thể căn bản không đi chạy."
+   },
+   {
+    "zh": "所以，两组人的差异未必都是跑步造成的。",
+    "py": "Suǒyǐ, liǎng zǔ rén de chāyì wèibì dōu shì pǎobù zàochéng de.",
+    "vi": "Vì vậy, sự khác biệt giữa hai nhóm người chưa chắc đều do chạy bộ gây ra."
+   },
+   {
+    "zh": "这并不是说运动没有用，适度运动对健康有好处，这一点是公认的。",
+    "py": "Zhè bìng bú shì shuō yùndòng méi yǒuyòng, shìdù yùndòng duì jiànkāng yǒu hǎochù, zhè yī diǎn shì gōngrèn de.",
+    "vi": "Điều này không có nghĩa là vận động vô ích, vận động vừa phải có lợi cho sức khỏe, điểm này ai cũng công nhận."
+   },
+   {
+    "zh": "只是在解读数据的时候，我们要先问一句：被调查的是哪些人？",
+    "py": "Zhǐshì zài jiědú shùjù de shíhou, wǒmen yào xiān wèn yí jù: bèi diàochá de shì nǎxiē rén?",
+    "vi": "Chỉ là khi giải đọc số liệu, ta phải hỏi trước một câu: những người được điều tra là ai?"
+   }
+  ]
+ }
+}

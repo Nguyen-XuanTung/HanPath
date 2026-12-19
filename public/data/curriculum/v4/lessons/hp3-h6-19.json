@@ -1,0 +1,323 @@
+{
+ "id": "hp3-h6-19",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h6-19; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 噪声、定义、漏洞",
+   "vocabIds": [
+    "v-5251",
+    "v-3914",
+    "v-4462",
+    "v-4638",
+    "v-4437",
+    "v-4480",
+    "v-4857",
+    "v-4271"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 砖、粽子、道德",
+   "vocabIds": [
+    "v-5358",
+    "v-5391",
+    "v-3880",
+    "v-4492",
+    "v-5292",
+    "v-5336",
+    "v-4836",
+    "v-5096"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 病毒、万物、当下",
+   "vocabIds": [
+    "v-3661",
+    "v-4959",
+    "v-3872",
+    "v-5063",
+    "v-4777",
+    "v-5020",
+    "v-5266",
+    "v-5218"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 野外、原理、远方",
+   "vocabIds": [
+    "v-5133",
+    "v-5217",
+    "v-5227",
+    "v-4901",
+    "v-4753"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Động từ · 清扫、运行、不成",
+   "vocabIds": [
+    "v-4659",
+    "v-5236",
+    "v-3681",
+    "v-4804",
+    "v-4939",
+    "v-4997",
+    "v-4566"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 假设、不至于、认同",
+   "vocabIds": [
+    "v-4238",
+    "v-3671",
+    "v-4706",
+    "v-4861",
+    "v-4865",
+    "v-5111",
+    "v-5247"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 质疑、主张、服",
+   "vocabIds": [
+    "v-5318",
+    "v-5351",
+    "v-3998",
+    "v-4583",
+    "v-4602",
+    "v-4693",
+    "v-3932"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 中奖、造型、给予",
+   "vocabIds": [
+    "v-5331",
+    "v-5252",
+    "v-4046",
+    "v-4089",
+    "v-4092",
+    "v-4351",
+    "v-4352"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 看不起、乐于、看得起",
+   "vocabIds": [
+    "v-4367",
+    "v-4427",
+    "v-4369",
+    "v-4161",
+    "v-5381",
+    "v-3793",
+    "v-5350"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Động từ · 转交、自助、指挥",
+   "vocabIds": [
+    "v-5365",
+    "v-5385",
+    "v-5309",
+    "v-5272",
+    "v-4606",
+    "v-5197",
+    "v-4810"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Tính từ · 清晰、鲜明、高尚",
+   "vocabIds": [
+    "v-4662",
+    "v-5019",
+    "v-4035",
+    "v-4384",
+    "v-4597",
+    "v-4141",
+    "v-4666"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Từ khác · 就算、明明、恰恰",
+   "vocabIds": [
+    "v-4337",
+    "v-4526",
+    "v-4631",
+    "v-4129",
+    "v-4128",
+    "v-3964",
+    "v-5174",
+    "v-5299"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Diễn đàn về giờ mở cửa thư viện",
+   "contextVi": "Người dẫn dắt điều phối một buổi thảo luận của sinh viên.",
+   "lines": [
+    {
+     "sp": "主持人",
+     "zh": "今天的讨论于七点开始，主题是图书馆要不要二十四小时开放。先请两位同学说说各自的立场。",
+     "py": "Jīntiān de tǎolùn yú qī diǎn kāishǐ, zhǔtí shì túshūguǎn yào bu yào èrshísì xiǎoshí kāifàng. Xiān qǐng liǎng wèi tóngxué shuōshuo gèzì de lìchǎng.",
+     "vi": "Buổi thảo luận hôm nay bắt đầu lúc bảy giờ, chủ đề là thư viện có nên mở cửa hai mươi bốn giờ không. Trước tiên mời hai bạn nói lập trường của mình."
+    },
+    {
+     "sp": "小林",
+     "zh": "我赞同全天开放。考试前很多同学需要安静的地方，宿舍里噪声太大。",
+     "py": "Wǒ zàntóng quán tiān kāifàng. Kǎoshì qián hěn duō tóngxué xūyào ānjìng de dìfang, sùshè lǐ zàoshēng tài dà.",
+     "vi": "Mình tán thành mở cả ngày. Trước kỳ thi nhiều bạn cần chỗ yên tĩnh, ký túc xá quá ồn."
+    },
+    {
+     "sp": "小王",
+     "zh": "我质疑这个方案。晚上开放需要人员和电费，而且深夜回宿舍不安全。",
+     "py": "Wǒ zhìyí zhège fāng'àn. Wǎnshang kāifàng xūyào rényuán hé diàn fèi, érqiě shēnyè huí sùshè bù ānquán.",
+     "vi": "Mình chất vấn phương án này. Mở buổi tối cần nhân sự và tiền điện, hơn nữa đêm khuya về ký túc xá không an toàn."
+    },
+    {
+     "sp": "主持人",
+     "zh": "谢谢两位。我来概括一下：一方关心学习的需要，另一方关心成本和安全。这样概括准确吗？",
+     "py": "Xièxie liǎng wèi. Wǒ lái gàikuò yíxià: yì fāng guānxīn xuéxí de xūyào, lìng yì fāng guānxīn chéngběn hé ānquán. Zhèyàng gàikuò zhǔnquè ma?",
+     "vi": "Cảm ơn hai bạn. Tôi xin tóm tắt: một bên quan tâm nhu cầu học tập, bên kia quan tâm chi phí và an toàn. Tóm tắt như vậy có chính xác không?"
+    },
+    {
+     "sp": "小王",
+     "zh": "准确。",
+     "py": "Zhǔnquè.",
+     "vi": "Chính xác."
+    },
+    {
+     "sp": "主持人",
+     "zh": "坐在后面的那位同学，你一直没发言。你晚上一般在哪儿学习？",
+     "py": "Zuò zài hòumiàn de nà wèi tóngxué, nǐ yìzhí méi fāyán. Nǐ wǎnshang yìbān zài nǎr xuéxí?",
+     "vi": "Bạn ngồi phía sau, bạn vẫn chưa phát biểu. Buổi tối bạn thường học ở đâu?"
+    },
+    {
+     "sp": "小陈",
+     "zh": "我一般在宿舍，因为图书馆离我住的地方很远。就算开放二十四小时，我也不会去。",
+     "py": "Wǒ yìbān zài sùshè, yīnwèi túshūguǎn lí wǒ zhù de dìfang hěn yuǎn. Jiùsuàn kāifàng èrshísì xiǎoshí, wǒ yě bú huì qù.",
+     "vi": "Mình thường học ở ký túc xá, vì thư viện cách chỗ mình ở rất xa. Cho dù mở hai mươi bốn giờ, mình cũng sẽ không đến."
+    },
+    {
+     "sp": "主持人",
+     "zh": "这个角度很重要：除了开放时间，距离也是一个因素。下一轮我们讨论有没有别的办法，比如在宿舍区开一间自习室。",
+     "py": "Zhège jiǎodù hěn zhòngyào: chúle kāifàng shíjiān, jùlí yě shì yí ge yīnsù. Xià yì lún wǒmen tǎolùn yǒu méiyǒu biéde bànfǎ, bǐrú zài sùshè qū kāi yì jiān zìxí shì.",
+     "vi": "Góc nhìn này rất quan trọng: ngoài giờ mở cửa, khoảng cách cũng là một yếu tố. Vòng sau chúng ta bàn xem có cách nào khác không, ví dụ mở một phòng tự học trong khu ký túc xá."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Mở đầu trang trọng: buổi thảo luận hôm nay bắt đầu lúc bảy giờ.",
+   "zh": "今天的讨论于七点开始。",
+   "py": "Jīntiān de tǎolùn yú qī diǎn kāishǐ.",
+   "vi": "Buổi thảo luận hôm nay bắt đầu lúc bảy giờ.",
+   "noteVi": "于: vào lúc, tại."
+  },
+  {
+   "promptVi": "Câu hỏi trung tính: mời hai bạn nói lập trường của mình.",
+   "zh": "请两位说说各自的立场。",
+   "py": "Qǐng liǎng wèi shuōshuo gèzì de lìchǎng.",
+   "vi": "Mời hai bạn nói lập trường của mình."
+  },
+  {
+   "promptVi": "Tóm tắt công bằng: một bên quan tâm nhu cầu học tập, bên kia quan tâm chi phí và an toàn.",
+   "zh": "一方关心学习的需要，另一方关心成本和安全。",
+   "py": "Yì fāng guānxīn xuéxí de xūyào, lìng yì fāng guānxīn chéngběn hé ānquán.",
+   "vi": "Một bên quan tâm nhu cầu học tập, bên kia quan tâm chi phí và an toàn."
+  },
+  {
+   "promptVi": "Hỏi lại: tóm tắt như vậy có chính xác không?",
+   "zh": "这样概括准确吗？",
+   "py": "Zhèyàng gàikuò zhǔnquè ma?",
+   "vi": "Tóm tắt như vậy có chính xác không?"
+  },
+  {
+   "promptVi": "Mời người im lặng: bạn ngồi phía sau, bạn vẫn chưa phát biểu.",
+   "zh": "后面的那位同学，你一直没发言。",
+   "py": "Hòumiàn de nà wèi tóngxué, nǐ yìzhí méi fāyán.",
+   "vi": "Bạn ngồi phía sau, bạn vẫn chưa phát biểu."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "会议将于___举行。",
+   "frameVi": "Vào lúc / tại...",
+   "slots": [
+    {
+     "zh": "下周五下午",
+     "py": "Huìyì jiāng yú xià zhōuwǔ xiàwǔ jǔxíng.",
+     "vi": "Cuộc họp sẽ được tổ chức vào chiều thứ sáu tuần sau."
+    },
+    {
+     "zh": "学校礼堂",
+     "py": "Huìyì jiāng yú xuéxiào lǐtáng jǔxíng.",
+     "vi": "Cuộc họp sẽ được tổ chức tại hội trường của trường."
+    },
+    {
+     "zh": "明天上午九点",
+     "py": "Huìyì jiāng yú míngtiān shàngwǔ jiǔ diǎn jǔxíng.",
+     "vi": "Cuộc họp sẽ được tổ chức lúc chín giờ sáng mai."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-6-415",
+ "grammarNoteVi": "于 + thời gian/nơi chốn: vào lúc, tại; dùng trong thông báo, văn trang trọng (讨论于七点开始, 会议将于周五举行). Điều phối tranh luận: hỏi câu trung tính, tóm tắt hai lập trường công bằng rồi hỏi lại hai bên, mời người chưa phát biểu.",
+ "reading": {
+  "titleVi": "Khi tranh luận lạc đề",
+  "lines": [
+   {
+    "zh": "最近，学校论坛上热议的焦点是要不要取消期中考试。",
+    "py": "Zuìjìn, xuéxiào lùntán shàng rèyì de jiāodiǎn shì yào bu yào qǔxiāo qīzhōng kǎoshì.",
+    "vi": "Gần đây, tiêu điểm được bàn tán sôi nổi trên diễn đàn trường là có nên bỏ thi giữa kỳ không."
+   },
+   {
+    "zh": "支持的一方认为，考试太多会让学生只顾背书，缺乏真正的思考。",
+    "py": "Zhīchí de yì fāng rènwéi, kǎoshì tài duō huì ràng xuésheng zhǐgù bèi shū, quēfá zhēnzhèng de sīkǎo.",
+    "vi": "Bên ủng hộ cho rằng, thi quá nhiều khiến học sinh chỉ mải học thuộc, thiếu suy nghĩ thực sự."
+   },
+   {
+    "zh": "反对的一方则主张，期中考试能帮助学生及时发现问题。",
+    "py": "Fǎnduì de yì fāng zé zhǔzhāng, qīzhōng kǎoshì néng bāngzhù xuésheng jíshí fāxiàn wèntí.",
+    "vi": "Bên phản đối thì chủ trương, thi giữa kỳ giúp học sinh kịp thời phát hiện vấn đề."
+   },
+   {
+    "zh": "双方的立场看似对立，其实有一个共同的前提：都希望学生学得更好。",
+    "py": "Shuāngfāng de lìchǎng kànsì duìlì, qíshí yǒu yí ge gòngtóng de qiántí: dōu xīwàng xuésheng xué de gèng hǎo.",
+    "vi": "Lập trường hai bên thoạt nhìn đối lập, thực ra có chung một tiền đề: đều mong học sinh học tốt hơn."
+   },
+   {
+    "zh": "可惜，讨论到后来，不少评论变成了互相攻击，问题本身反而没人谈论了。",
+    "py": "Kěxī, tǎolùn dào hòulái, bù shǎo pínglùn biànchéng le hùxiāng gōngjī, wèntí běnshēn fǎn'ér méi rén tánlùn le.",
+    "vi": "Tiếc là, thảo luận về sau, không ít bình luận biến thành công kích lẫn nhau, bản thân vấn đề ngược lại chẳng ai bàn nữa."
+   },
+   {
+    "zh": "一位老师在帖子下面留言说：质疑别人的观点可以，但是先要把对方的意思理解清楚。",
+    "py": "Yí wèi lǎoshī zài tiě zi xiàmiàn liúyán shuō: zhìyí biérén de guāndiǎn kěyǐ, dànshì xiān yào bǎ duìfāng de yìsi lǐjiě qīngchu.",
+    "vi": "Một thầy giáo để lại bình luận dưới bài: chất vấn quan điểm người khác thì được, nhưng trước hết phải hiểu rõ ý đối phương."
+   },
+   {
+    "zh": "这句话得到了很多人的认同，讨论也慢慢回到了问题本身。",
+    "py": "Zhè jù huà dédào le hěn duō rén de rèntóng, tǎolùn yě mànmàn huí dào le wèntí běnshēn.",
+    "vi": "Câu nói này được nhiều người tán thành, cuộc thảo luận cũng dần quay về bản thân vấn đề."
+   }
+  ]
+ }
+}

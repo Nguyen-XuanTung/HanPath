@@ -1,0 +1,294 @@
+{
+ "id": "hp3-h6-02",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h6-02; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 头脑、真相、旱灾",
+   "vocabIds": [
+    "v-4918",
+    "v-5277",
+    "v-4126",
+    "v-4151",
+    "v-4200",
+    "v-4746",
+    "v-5239"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 灾害、闪电、伤口",
+   "vocabIds": [
+    "v-5240",
+    "v-4741",
+    "v-4744",
+    "v-3716",
+    "v-4142",
+    "v-4430",
+    "v-4549"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 实质、特性、形态",
+   "vocabIds": [
+    "v-4793",
+    "v-4879",
+    "v-5077",
+    "v-5129",
+    "v-4951",
+    "v-4667"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Động từ · 暴露、猜测、公认",
+   "vocabIds": [
+    "v-3631",
+    "v-3693",
+    "v-4060",
+    "v-4157",
+    "v-4194",
+    "v-4463",
+    "v-4736",
+    "v-4844"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Động từ · 疑惑、隐藏、证实",
+   "vocabIds": [
+    "v-5149",
+    "v-5179",
+    "v-5291",
+    "v-5119",
+    "v-4177",
+    "v-3627",
+    "v-3628",
+    "v-3633"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 重建、点燃、警告",
+   "vocabIds": [
+    "v-3778",
+    "v-3898",
+    "v-4323",
+    "v-4338",
+    "v-4340",
+    "v-4487",
+    "v-4517",
+    "v-4608"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 扑灭、伤亡、死亡",
+   "vocabIds": [
+    "v-4610",
+    "v-4745",
+    "v-4841",
+    "v-5047",
+    "v-5101",
+    "v-5102",
+    "v-5368",
+    "v-3764"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 解、看似、透",
+   "vocabIds": [
+    "v-4292",
+    "v-4371",
+    "v-4922",
+    "v-4923",
+    "v-3999",
+    "v-5110",
+    "v-5394",
+    "v-5300"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Tính từ · 片面、杂、清",
+   "vocabIds": [
+    "v-4588",
+    "v-5238",
+    "v-4652",
+    "v-4925",
+    "v-5023",
+    "v-3781",
+    "v-3861"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Từ khác · 再三、局",
+   "vocabIds": [
+    "v-5243",
+    "v-4341"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Một tấm ảnh \"lũ hôm qua\"",
+   "contextVi": "Tiểu Lâm gửi ảnh đang lan truyền.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "你看这张照片，街道全被洪水淹没了，说是昨天咱们市拍的。",
+     "py": "Nǐ kàn zhè zhāng zhàopiàn, jiēdào quán bèi hóngshuǐ yānmò le, shuō shì zuótiān zánmen shì pāi de.",
+     "vi": "Bạn xem tấm ảnh này, đường phố bị lũ nhấn chìm hết, nói là chụp ở thành phố mình hôm qua."
+    },
+    {
+     "sp": "小安",
+     "zh": "先别急着下结论。我们把看到的和猜测的分开。照片里看得见什么？",
+     "py": "Xiān bié jí zhe xià jiélùn. Wǒmen bǎ kàn dào de hé cāicè de fēnkāi. Zhàopiàn lǐ kàn de jiàn shénme?",
+     "vi": "Đừng vội kết luận. Mình tách cái nhìn thấy và cái đoán ra. Trong ảnh nhìn thấy được gì?"
+    },
+    {
+     "sp": "小林",
+     "zh": "水淹到了汽车的窗户，远处有消防车，还有人在救援。",
+     "py": "Shuǐ yān dào le qìchē de chuānghu, yuǎnchù yǒu xiāofángchē, hái yǒu rén zài jiùyuán.",
+     "vi": "Nước ngập đến cửa kính ô tô, phía xa có xe cứu hỏa, còn có người đang cứu hộ."
+    },
+    {
+     "sp": "小安",
+     "zh": "这些是事实。可是“昨天”和“咱们市”都是别人加上去的说法。",
+     "py": "Zhèxiē shì shìshí. Kěshì “zuótiān” hé “zánmen shì” dōu shì biérén jiā shàngqu de shuōfǎ.",
+     "vi": "Đó là sự thật. Nhưng “hôm qua” và “thành phố mình” đều là lời người khác thêm vào."
+    },
+    {
+     "sp": "小林",
+     "zh": "但是你看，左边那个商店的牌子是中文。",
+     "py": "Dànshì nǐ kàn, zuǒbian nàge shāngdiàn de páizi shì Zhōngwén.",
+     "vi": "Nhưng bạn xem, biển hiệu cửa hàng bên trái là chữ Trung."
+    },
+    {
+     "sp": "小安",
+     "zh": "有中文，未必就在咱们市，用中文的城市多得很。你注意没有，树上的叶子都黄了，现在可是五月。",
+     "py": "Yǒu Zhōngwén, wèibì jiù zài zánmen shì, yòng Zhōngwén de chéngshì duō de hěn. Nǐ zhùyì méiyǒu, shù shàng de yèzi dōu huáng le, xiànzài kěshì wǔ yuè.",
+     "vi": "Có chữ Trung chưa chắc đã ở thành phố mình, thành phố dùng chữ Trung nhiều lắm. Bạn có để ý không, lá trên cây đều vàng cả, mà bây giờ là tháng năm."
+    },
+    {
+     "sp": "小林",
+     "zh": "对呀！那这张照片很可能是秋天拍的，不是昨天。",
+     "py": "Duì ya! Nà zhè zhāng zhàopiàn hěn kěnéng shì qiūtiān pāi de, bú shì zuótiān.",
+     "vi": "Đúng thế! Vậy tấm ảnh này rất có thể chụp vào mùa thu, không phải hôm qua."
+    },
+    {
+     "sp": "小安",
+     "zh": "我们可以用图片搜索验证一下，看看它最早是什么时候出现的。",
+     "py": "Wǒmen kěyǐ yòng túpiàn sōusuǒ yànzhèng yíxià, kànkan tā zuì zǎo shì shénme shíhou chūxiàn de.",
+     "vi": "Mình có thể dùng tìm kiếm hình ảnh để kiểm chứng, xem nó xuất hiện sớm nhất khi nào."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Tách bạch: mình tách cái nhìn thấy và cái đoán ra.",
+   "zh": "我们把看到的和猜测的分开。",
+   "py": "Wǒmen bǎ kàn dào de hé cāicè de fēnkāi.",
+   "vi": "Mình tách cái nhìn thấy và cái đoán ra."
+  },
+  {
+   "promptVi": "Hỏi: trong ảnh nhìn thấy được gì?",
+   "zh": "照片里看得见什么？",
+   "py": "Zhàopiàn lǐ kàn de jiàn shénme?",
+   "vi": "Trong ảnh nhìn thấy được gì?"
+  },
+  {
+   "promptVi": "Phản bác nhẹ: có chữ Trung chưa chắc đã ở thành phố mình.",
+   "zh": "有中文，未必就在咱们市。",
+   "py": "Yǒu Zhōngwén, wèibì jiù zài zánmen shì.",
+   "vi": "Có chữ Trung chưa chắc đã ở thành phố mình.",
+   "noteVi": "未必: chưa chắc."
+  },
+  {
+   "promptVi": "Chỉ chi tiết: lá trên cây đều vàng cả rồi.",
+   "zh": "树上的叶子都黄了。",
+   "py": "Shù shàng de yèzi dōu huáng le.",
+   "vi": "Lá trên cây đều vàng cả rồi."
+  },
+  {
+   "promptVi": "Kiểm chứng: dùng tìm kiếm hình ảnh kiểm chứng xem.",
+   "zh": "用图片搜索验证一下。",
+   "py": "Yòng túpiàn sōusuǒ yànzhèng yíxià.",
+   "vi": "Dùng tìm kiếm hình ảnh kiểm chứng xem."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "照片上有雪，未必___。",
+   "frameVi": "Chưa chắc...",
+   "slots": [
+    {
+     "zh": "是冬天拍的",
+     "py": "Zhàopiàn shàng yǒu xuě, wèibì shì dōngtiān pāi de.",
+     "vi": "Trong ảnh có tuyết, chưa chắc đã chụp vào mùa đông."
+    },
+    {
+     "zh": "是在北方拍的",
+     "py": "Zhàopiàn shàng yǒu xuě, wèibì shì zài běifāng pāi de.",
+     "vi": "Trong ảnh có tuyết, chưa chắc đã chụp ở miền Bắc."
+    },
+    {
+     "zh": "是昨天拍的",
+     "py": "Zhàopiàn shàng yǒu xuě, wèibì shì zuótiān pāi de.",
+     "vi": "Trong ảnh có tuyết, chưa chắc đã chụp hôm qua."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-6-413",
+ "grammarNoteVi": "未必: chưa chắc, không hẳn; phủ định nhẹ một suy luận (有中文，未必就在咱们市). Xem ảnh: tách điều nhìn thấy (看得见的) khỏi điều người khác thêm vào hoặc mình đoán (猜测的), rồi tìm cách kiểm chứng.",
+ "reading": {
+  "titleVi": "Đám cháy lúc nửa đêm",
+  "lines": [
+   {
+    "zh": "凌晨两点，一栋居民楼突然发生火灾。",
+    "py": "Língchén liǎng diǎn, yí dòng jūmín lóu tūrán fāshēng huǒzāi.",
+    "vi": "Hai giờ sáng, một tòa nhà dân cư bỗng xảy ra hỏa hoạn."
+   },
+   {
+    "zh": "值班的保安发现后，立刻打电话报警，并叫醒了楼里的居民。",
+    "py": "Zhíbān de bǎo'ān fāxiàn hòu, lìkè dǎ diànhuà bàojǐng, bìng jiào xǐng le lóu lǐ de jūmín.",
+    "vi": "Bảo vệ trực ca phát hiện ra, lập tức gọi điện báo cảnh sát, đồng thời đánh thức cư dân trong tòa nhà."
+   },
+   {
+    "zh": "十分钟后，消防员赶到现场，很快把大火扑灭了。",
+    "py": "Shí fēnzhōng hòu, xiāofáng yuán gǎn dào xiànchǎng, hěn kuài bǎ dà huǒ pūmiè le.",
+    "vi": "Mười phút sau, lính cứu hỏa đến hiện trường, nhanh chóng dập tắt đám cháy lớn."
+   },
+   {
+    "zh": "由于居民转移及时，这次火灾没有造成人员伤亡。",
+    "py": "Yóuyú jūmín zhuǎnyí jíshí, zhè cì huǒzāi méiyǒu zàochéng rényuán shāngwáng.",
+    "vi": "Nhờ cư dân sơ tán kịp thời, vụ cháy lần này không gây thương vong."
+   },
+   {
+    "zh": "第二天，网上出现了各种猜测，有人说是电动车充电引起的，也有人说是有人故意点燃的。",
+    "py": "Dì èr tiān, wǎngshang chūxiàn le gèzhǒng cāicè, yǒu rén shuō shì diàndòngchē chōngdiàn yǐnqǐ de, yě yǒu rén shuō shì yǒu rén gùyì diǎnrán de.",
+    "vi": "Ngày hôm sau, trên mạng xuất hiện đủ loại phỏng đoán, có người nói là do sạc xe điện gây ra, cũng có người nói là có kẻ cố ý châm lửa."
+   },
+   {
+    "zh": "消防部门提醒大家，事故原因还在调查中，真相要等调查结果来证实。",
+    "py": "Xiāofáng bùmén tíxǐng dàjiā, shìgù yuányīn hái zài diàochá zhōng, zhēnxiàng yào děng diàochá jiéguǒ lái zhèngshí.",
+    "vi": "Cơ quan phòng cháy nhắc mọi người, nguyên nhân sự cố vẫn đang điều tra, sự thật phải đợi kết quả điều tra xác nhận."
+   },
+   {
+    "zh": "在结果出来之前，不传播没有根据的说法，也是对受灾居民的尊重。",
+    "py": "Zài jiéguǒ chūlai zhīqián, bù chuánbō méiyǒu gēnjù de shuōfǎ, yě shì duì shòuzāi jūmín de zūnzhòng.",
+    "vi": "Trước khi có kết quả, không lan truyền những lời không có căn cứ cũng là tôn trọng cư dân bị nạn."
+   }
+  ]
+ }
+}

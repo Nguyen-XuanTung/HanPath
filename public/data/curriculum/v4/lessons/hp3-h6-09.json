@@ -1,0 +1,315 @@
+{
+ "id": "hp3-h6-09",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h6-09; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 常规、传真、窗口",
+   "vocabIds": [
+    "v-3726",
+    "v-3807",
+    "v-3810",
+    "v-4009",
+    "v-4300",
+    "v-4342",
+    "v-4614"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 事务、事项、多媒体",
+   "vocabIds": [
+    "v-4805",
+    "v-4806",
+    "v-3938",
+    "v-4456",
+    "v-4715",
+    "v-4932",
+    "v-4961"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 文档、智力、摄像头",
+   "vocabIds": [
+    "v-4986",
+    "v-5314",
+    "v-4762",
+    "v-5029",
+    "v-5183",
+    "v-5268",
+    "v-4737"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 规范、罪、珠宝",
+   "vocabIds": [
+    "v-4100",
+    "v-5400",
+    "v-5342",
+    "v-4755",
+    "v-5018",
+    "v-3875"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Động từ · 查询、撤回、持有",
+   "vocabIds": [
+    "v-3720",
+    "v-3748",
+    "v-3770",
+    "v-3791",
+    "v-3798",
+    "v-3835",
+    "v-3858",
+    "v-3859"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 归还、划、汇",
+   "vocabIds": [
+    "v-4102",
+    "v-4167",
+    "v-4188",
+    "v-4252",
+    "v-4290",
+    "v-4507",
+    "v-5195",
+    "v-4783"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 采集、传输、存储",
+   "vocabIds": [
+    "v-3704",
+    "v-3806",
+    "v-3830",
+    "v-3896",
+    "v-4363",
+    "v-4444",
+    "v-4446",
+    "v-4482"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 模拟、取代、生成",
+   "vocabIds": [
+    "v-4532",
+    "v-4677",
+    "v-4770",
+    "v-4829",
+    "v-4906",
+    "v-5099",
+    "v-5257",
+    "v-5364"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 扫描、依赖、限",
+   "vocabIds": [
+    "v-4732",
+    "v-5137",
+    "v-5026",
+    "v-5254",
+    "v-5046",
+    "v-3668",
+    "v-4924",
+    "v-4049"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Động từ · 专用、中、粘",
+   "vocabIds": [
+    "v-5362",
+    "v-5328",
+    "v-5256"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Tính từ · 快捷、远程、密",
+   "vocabIds": [
+    "v-4404",
+    "v-5226",
+    "v-4502"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Từ khác · 该、高新技术、实时",
+   "vocabIds": [
+    "v-4013",
+    "v-4037",
+    "v-4789",
+    "v-4694"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Quét mặt hay quẹt thẻ?",
+   "contextVi": "Ký túc xá chuẩn bị dùng nhận diện khuôn mặt.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "宿舍下个月要装人脸识别系统，以后进门刷脸，不用刷卡了。",
+     "py": "Sùshè xià ge yuè yào zhuāng rén liǎn shíbié xìtǒng, yǐhòu jìn mén shuā liǎn, búyòng shuā kǎ le.",
+     "vi": "Tháng sau ký túc xá sẽ lắp hệ thống nhận diện khuôn mặt, sau này vào cửa quét mặt, không cần quẹt thẻ nữa."
+    },
+    {
+     "sp": "小安",
+     "zh": "方便是方便，可是学校采集我们的照片是为了什么？存储在哪里？保存多长时间？",
+     "py": "Fāngbiàn shì fāngbiàn, kěshì xuéxiào cǎijí wǒmen de zhàopiàn shì wèile shénme? Cúnchǔ zài nǎlǐ? Bǎocún duō cháng shíjiān?",
+     "vi": "Tiện thì tiện, nhưng trường thu thập ảnh của chúng ta để làm gì? Lưu ở đâu? Giữ bao lâu?"
+    },
+    {
+     "sp": "小林",
+     "zh": "通知上说是为了安全，防止外人进入。",
+     "py": "Tōngzhī shàng shuō shì wèile ānquán, fángzhǐ wài rén jìnrù.",
+     "vi": "Thông báo nói là vì an toàn, ngăn người ngoài vào."
+    },
+    {
+     "sp": "小安",
+     "zh": "这个目的可以理解。可是刷卡也能做到，为什么非用刷脸不可？",
+     "py": "Zhège mùdì kěyǐ lǐjiě. Kěshì shuā kǎ yě néng zuò dào, wèi shénme fēi yòng shuā liǎn bù kě?",
+     "vi": "Mục đích này có thể hiểu được. Nhưng quẹt thẻ cũng làm được, tại sao nhất định phải quét mặt?"
+    },
+    {
+     "sp": "小林",
+     "zh": "也许是因为卡会丢，或者被借给别人。",
+     "py": "Yěxǔ shì yīnwèi kǎ huì diū, huòzhě bèi jiè gěi biérén.",
+     "vi": "Có lẽ vì thẻ có thể mất, hoặc bị cho người khác mượn."
+    },
+    {
+     "sp": "小安",
+     "zh": "那至少应该给大家一个选择：愿意刷脸的刷脸，不愿意的继续刷卡。",
+     "py": "Nà zhìshǎo yīnggāi gěi dàjiā yí ge xuǎnzé: yuànyì shuā liǎn de shuā liǎn, bú yuànyì de jìxù shuā kǎ.",
+     "vi": "Vậy ít nhất nên cho mọi người một lựa chọn: ai muốn quét mặt thì quét mặt, ai không muốn thì tiếp tục quẹt thẻ."
+    },
+    {
+     "sp": "小林",
+     "zh": "我们可以给宿舍管理处写封信，问清楚数据会不会传输给别的公司，以免以后出问题。",
+     "py": "Wǒmen kěyǐ gěi sùshè guǎnlǐ chù xiě fēng xìn, wèn qīngchu shùjù huì bu huì chuánshū gěi biéde gōngsī, yǐmiǎn yǐhòu chū wèntí.",
+     "vi": "Chúng ta có thể viết thư cho ban quản lý ký túc xá, hỏi rõ dữ liệu có bị truyền cho công ty khác không, để tránh sau này xảy ra chuyện."
+    },
+    {
+     "sp": "小安",
+     "zh": "好，信里只问具体问题，不带情绪，这样更容易得到答复。",
+     "py": "Hǎo, xìn lǐ zhǐ wèn jùtǐ wèntí, bú dài qíngxù, zhèyàng gèng róngyì dédào dáfù.",
+     "vi": "Được, trong thư chỉ hỏi vấn đề cụ thể, không kèm cảm xúc, như vậy dễ nhận được trả lời hơn."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi mục đích: trường thu thập ảnh của chúng ta để làm gì?",
+   "zh": "学校采集我们的照片是为了什么？",
+   "py": "Xuéxiào cǎijí wǒmen de zhàopiàn shì wèile shénme?",
+   "vi": "Trường thu thập ảnh của chúng ta để làm gì?"
+  },
+  {
+   "promptVi": "Hỏi lưu trữ: lưu ở đâu, giữ bao lâu?",
+   "zh": "存储在哪里？保存多长时间？",
+   "py": "Cúnchǔ zài nǎlǐ? Bǎocún duō cháng shíjiān?",
+   "vi": "Lưu ở đâu? Giữ bao lâu?"
+  },
+  {
+   "promptVi": "Chất vấn: tại sao nhất định phải quét mặt?",
+   "zh": "为什么非用刷脸不可？",
+   "py": "Wèi shénme fēi yòng shuā liǎn bù kě?",
+   "vi": "Tại sao nhất định phải quét mặt?",
+   "noteVi": "非……不可: nhất định phải."
+  },
+  {
+   "promptVi": "Đề xuất lựa chọn: ít nhất nên cho mọi người một lựa chọn.",
+   "zh": "至少应该给大家一个选择。",
+   "py": "Zhìshǎo yīnggāi gěi dàjiā yí ge xuǎnzé.",
+   "vi": "Ít nhất nên cho mọi người một lựa chọn."
+  },
+  {
+   "promptVi": "Phòng ngừa: hỏi rõ trước, để tránh sau này xảy ra chuyện.",
+   "zh": "先问清楚，以免以后出问题。",
+   "py": "Xiān wèn qīngchu, yǐmiǎn yǐhòu chū wèntí.",
+   "vi": "Hỏi rõ trước, để tránh sau này xảy ra chuyện.",
+   "noteVi": "以免: để tránh."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我们先问清楚，以免___。",
+   "frameVi": "Để tránh...",
+   "slots": [
+    {
+     "zh": "以后出问题",
+     "py": "Wǒmen xiān wèn qīngchu, yǐmiǎn yǐhòu chū wèntí.",
+     "vi": "Chúng ta hỏi rõ trước, để tránh sau này xảy ra chuyện."
+    },
+    {
+     "zh": "信息被泄露",
+     "py": "Wǒmen xiān wèn qīngchu, yǐmiǎn xìnxī bèi xiè lòu.",
+     "vi": "Chúng ta hỏi rõ trước, để tránh thông tin bị rò rỉ."
+    },
+    {
+     "zh": "大家误会",
+     "py": "Wǒmen xiān wèn qīngchu, yǐmiǎn dàjiā wùhuì.",
+     "vi": "Chúng ta hỏi rõ trước, để tránh mọi người hiểu lầm."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gram-6-formal-register",
+ "grammarNoteVi": "Khung văn viết HSK6: 以免 (để tránh), 从而 (nhờ đó), 非……不可 (nhất định phải). Bàn về dữ liệu cá nhân: hỏi thu thập để làm gì, lưu ở đâu, giữ bao lâu, và có lựa chọn thay thế không.",
+ "reading": {
+  "titleVi": "Tiện lợi và quyền riêng tư",
+  "lines": [
+   {
+    "zh": "现在办理很多事务，都不用再去窗口排队了。",
+    "py": "Xiànzài bànlǐ hěn duō shìwù, dōu búyòng zài qù chuāngkǒu páiduì le.",
+    "vi": "Bây giờ làm nhiều thủ tục không cần ra quầy xếp hàng nữa."
+   },
+   {
+    "zh": "查询账单、申请贷款，甚至办理证件，只要在手机上点击几下就能完成。",
+    "py": "Cháxún zhàngdān, shēnqǐng dàikuǎn, shènzhì bànlǐ zhèngjiàn, zhǐyào zài shǒujī shàng diǎnjī jǐ xià jiù néng wánchéng.",
+    "vi": "Tra hóa đơn, xin vay vốn, thậm chí làm giấy tờ, chỉ cần nhấp vài cái trên điện thoại là xong."
+   },
+   {
+    "zh": "需要的材料也可以扫描成文档，作为附件远程提交。",
+    "py": "Xūyào de cáiliào yě kěyǐ sǎomiáo chéng wéndàng, zuòwéi fùjiàn yuǎnchéng tíjiāo.",
+    "vi": "Tài liệu cần thiết cũng có thể quét thành văn bản, nộp từ xa dưới dạng tệp đính kèm."
+   },
+   {
+    "zh": "数字化确实简化了流程，从而节省了大量时间。",
+    "py": "Shùzìhuà quèshí jiǎnhuà le liúchéng, cóng'ér jiéshěng le dàliàng shíjiān.",
+    "vi": "Số hóa quả thật đã đơn giản hóa quy trình, nhờ đó tiết kiệm rất nhiều thời gian."
+   },
+   {
+    "zh": "然而，越方便的服务，往往需要收集越多的个人信息。",
+    "py": "Rán'ér, yuè fāngbiàn de fúwù, wǎngwǎng xūyào shōují yuè duō de gèrén xìnxī.",
+    "vi": "Tuy nhiên, dịch vụ càng tiện lợi thường càng cần thu thập nhiều thông tin cá nhân."
+   },
+   {
+    "zh": "有些应用要求开启摄像头、读取通讯录，其实这些权限和服务本身并没有关系。",
+    "py": "Yǒuxiē yìngyòng yāoqiú kāiqǐ shèxiàngtóu, dú qǔ tōngxùn lù, qíshí zhèxiē quán xiàn hé fúwù běnshēn bìng méiyǒu guānxi.",
+    "vi": "Có ứng dụng yêu cầu bật camera, đọc danh bạ, thực ra những quyền này chẳng liên quan gì đến bản thân dịch vụ."
+   },
+   {
+    "zh": "因此，在享受便利的同时，我们也要注意保护隐私，不要过度依赖一个平台。",
+    "py": "Yīncǐ, zài xiǎngshòu biànlì de tóngshí, wǒmen yě yào zhùyì bǎohù yǐnsī, búyào guòdù yīlài yí ge píngtái.",
+    "vi": "Vì vậy, trong khi tận hưởng sự tiện lợi, chúng ta cũng phải chú ý bảo vệ quyền riêng tư, đừng quá phụ thuộc vào một nền tảng."
+   }
+  ]
+ }
+}

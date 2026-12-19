@@ -1,0 +1,316 @@
+{
+ "id": "hp3-h6-08",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h6-08; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 背心、布、场合",
+   "vocabIds": [
+    "v-3641",
+    "v-3678",
+    "v-3733",
+    "v-3772",
+    "v-3947",
+    "v-4159",
+    "v-4298"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 款式、棉、模特儿",
+   "vocabIds": [
+    "v-4406",
+    "v-4506",
+    "v-4533",
+    "v-4552",
+    "v-5039",
+    "v-5041",
+    "v-5062"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 袖子、一身、羽绒服",
+   "vocabIds": [
+    "v-5083",
+    "v-5169",
+    "v-5209",
+    "v-3696",
+    "v-3852",
+    "v-3919",
+    "v-4162"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 黄、技艺、梅花",
+   "vocabIds": [
+    "v-4181",
+    "v-4227",
+    "v-4497",
+    "v-4675",
+    "v-4678",
+    "v-4801",
+    "v-4819"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 图案、戏曲、艺人",
+   "vocabIds": [
+    "v-4928",
+    "v-5011",
+    "v-5168",
+    "v-5229",
+    "v-5175",
+    "v-5188",
+    "v-4838"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 保暖、搭配、定制",
+   "vocabIds": [
+    "v-3624",
+    "v-3834",
+    "v-3915",
+    "v-4171",
+    "v-4397",
+    "v-4584",
+    "v-4094",
+    "v-4190"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 解说、审美、收藏",
+   "vocabIds": [
+    "v-4296",
+    "v-4768",
+    "v-4808",
+    "v-3939",
+    "v-4445",
+    "v-5202",
+    "v-5136"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Tính từ · 精致、酷、柔软",
+   "vocabIds": [
+    "v-4320",
+    "v-4399",
+    "v-4718",
+    "v-5021",
+    "v-3921",
+    "v-3929"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Tính từ · 高超、古典、尖",
+   "vocabIds": [
+    "v-4031",
+    "v-4075",
+    "v-4240",
+    "v-4313",
+    "v-4501",
+    "v-4398"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Tính từ · 夸张、妙、恰当",
+   "vocabIds": [
+    "v-4402",
+    "v-4516",
+    "v-4629",
+    "v-4647",
+    "v-4321"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Từ khác · 啦、嘛、哇",
+   "vocabIds": [
+    "v-4412",
+    "v-4486",
+    "v-4948",
+    "v-4875",
+    "v-4220",
+    "v-4132"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Từ khác · 番、原本、一口气",
+   "vocabIds": [
+    "v-3962",
+    "v-5215",
+    "v-5165",
+    "v-5157",
+    "v-5156"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Sửa lời dẫn triển lãm",
+   "contextVi": "Tiểu An viết lời dẫn cho triển lãm tranh, Tiểu Lâm góp ý.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "这是我给画展写的导语：“本次展览展现了大师高超的技艺和独特的审美。”",
+     "py": "Zhè shì wǒ gěi huà zhǎn xiě de dǎoyǔ: “Běn cì zhǎnlǎn zhǎnxiàn le dàshī gāochāo de jìyì hé dútè de shěnměi.”",
+     "vi": "Đây là lời dẫn mình viết cho triển lãm tranh: “Triển lãm lần này thể hiện kỹ nghệ cao siêu và thẩm mỹ độc đáo của bậc thầy.”"
+    },
+    {
+     "sp": "小林",
+     "zh": "写得没错，可是第一次看展的人读了，还是不知道该看什么。",
+     "py": "Xiě de méi cuò, kěshì dì yī cì kàn zhǎn de rén dú le, háishi bù zhīdào gāi kàn shénme.",
+     "vi": "Viết không sai, nhưng người lần đầu xem triển lãm đọc xong vẫn không biết nên xem gì."
+    },
+    {
+     "sp": "小安",
+     "zh": "那你觉得应该怎么改？",
+     "py": "Nà nǐ juéde yīnggāi zěnme gǎi?",
+     "vi": "Thế bạn thấy nên sửa thế nào?"
+    },
+    {
+     "sp": "小林",
+     "zh": "给他们一个能自己观察的细节。比如那幅梅花，花朵很小，颜色却异常鲜艳。",
+     "py": "Gěi tāmen yí ge néng zìjǐ guānchá de xìjié. Bǐrú nà fú méihuā, huāduǒ hěn xiǎo, yánsè què yìcháng xiānyàn.",
+     "vi": "Cho họ một chi tiết có thể tự quan sát. Ví dụ bức hoa mai kia, bông hoa rất nhỏ, màu sắc lại tươi rực khác thường."
+    },
+    {
+     "sp": "小安",
+     "zh": "对，还有画上的影子。画家没有画月亮，可是从梅花的影子就能看出是月光下的情景。",
+     "py": "Duì, hái yǒu huà shàng de yǐngzi. Huàjiā méiyǒu huà yuèliang, kěshì cóng méihuā de yǐngzi jiù néng kàn chū shì yuèguāng xià de qíngjǐng.",
+     "vi": "Đúng, còn có cái bóng trong tranh. Họa sĩ không vẽ mặt trăng, nhưng nhìn bóng hoa mai là nhận ra cảnh dưới ánh trăng."
+    },
+    {
+     "sp": "小林",
+     "zh": "这个好！读者站在画前，会自己去找影子，比读一段解说有趣多了。",
+     "py": "Zhège hǎo! Dúzhě zhàn zài huà qián, huì zìjǐ qù zhǎo yǐngzi, bǐ dú yí duàn jiěshuō yǒuqù duō le.",
+     "vi": "Cái này hay! Người xem đứng trước tranh sẽ tự đi tìm cái bóng, thú vị hơn nhiều so với đọc một đoạn thuyết minh."
+    },
+    {
+     "sp": "小安",
+     "zh": "那我把“高超的技艺”这种较为抽象的话删掉，换成这个细节。",
+     "py": "Nà wǒ bǎ “gāochāo de jìyì” zhè zhǒng jiàowéi chōuxiàng dehuà shān diào, huàn chéng zhège xìjié.",
+     "vi": "Vậy mình xóa những câu khá trừu tượng như “kỹ nghệ cao siêu”, thay bằng chi tiết này."
+    },
+    {
+     "sp": "小林",
+     "zh": "对，导语不用长，说清楚一个看点就够了。",
+     "py": "Duì, dǎoyǔ búyòng cháng, shuō qīngchu yí ge kàndiǎn jiù gòu le.",
+     "vi": "Đúng, lời dẫn không cần dài, nói rõ một điểm đáng xem là đủ."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Góp ý: viết không sai, nhưng người mới vẫn không biết nên xem gì.",
+   "zh": "写得没错，可是新手还是不知道该看什么。",
+   "py": "Xiě de méi cuò, kěshì xīn shǒu háishi bù zhīdào gāi kàn shénme.",
+   "vi": "Viết không sai, nhưng người mới vẫn không biết nên xem gì."
+  },
+  {
+   "promptVi": "Gợi ý: cho họ một chi tiết có thể tự quan sát.",
+   "zh": "给他们一个能自己观察的细节。",
+   "py": "Gěi tāmen yí ge néng zìjǐ guānchá de xìjié.",
+   "vi": "Cho họ một chi tiết có thể tự quan sát."
+  },
+  {
+   "promptVi": "Miêu tả: bông hoa rất nhỏ, màu lại tươi rực khác thường.",
+   "zh": "花朵很小，颜色却异常鲜艳。",
+   "py": "Huāduǒ hěn xiǎo, yánsè què yìcháng xiānyàn.",
+   "vi": "Bông hoa rất nhỏ, màu lại tươi rực khác thường.",
+   "noteVi": "异常: khác thường."
+  },
+  {
+   "promptVi": "Biên tập: mình xóa những câu khá trừu tượng này.",
+   "zh": "我把这些较为抽象的话删掉。",
+   "py": "Wǒ bǎ zhèxiē jiàowéi chōuxiàng dehuà shān diào.",
+   "vi": "Mình xóa những câu khá trừu tượng này.",
+   "noteVi": "较为: tương đối (văn viết)."
+  },
+  {
+   "promptVi": "Chốt: lời dẫn không cần dài, nói rõ một điểm đáng xem là đủ.",
+   "zh": "导语不用长，说清楚一个看点就够了。",
+   "py": "Dǎoyǔ búyòng cháng, shuō qīngchu yí ge kàndiǎn jiù gòu le.",
+   "vi": "Lời dẫn không cần dài, nói rõ một điểm đáng xem là đủ."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "这幅画的颜色异常___。",
+   "frameVi": "Khác thường.",
+   "slots": [
+    {
+     "zh": "鲜艳",
+     "py": "Zhè fú huà de yánsè yìcháng xiānyàn.",
+     "vi": "Màu sắc bức tranh này tươi rực khác thường."
+    },
+    {
+     "zh": "柔和",
+     "py": "Zhè fú huà de yánsè yìcháng róu hé.",
+     "vi": "Màu sắc bức tranh này dịu nhẹ khác thường."
+    },
+    {
+     "zh": "丰富",
+     "py": "Zhè fú huà de yánsè yìcháng fēngfù.",
+     "vi": "Màu sắc bức tranh này phong phú khác thường."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-6-408",
+ "grammarNoteVi": "特 (rất, đặc biệt), 异常 (khác thường, cực kỳ), 较为 (tương đối): phó từ mức độ, 异常 và 较为 thiên về văn viết (颜色异常鲜艳, 较为抽象的话). Viết lời dẫn cho người mới: thay lời khen chung chung bằng một chi tiết họ có thể tự quan sát.",
+ "reading": {
+  "titleVi": "Chiếc áo của bà",
+  "lines": [
+   {
+    "zh": "我奶奶年轻时是一名裁缝，邻居们的衣服大都是她做的。",
+    "py": "Wǒ nǎinai niánqīng shí shì yì míng cáifeng, línjūmen de yīfu dàdōu shì tā zuò de.",
+    "vi": "Bà nội tôi hồi trẻ là thợ may, quần áo của hàng xóm phần lớn do bà may."
+   },
+   {
+    "zh": "那时候买不到现成的新款，每件衣服都要先量尺寸，再按客人的要求定制。",
+    "py": "Nà shíhou mǎi bú dào xiànchéng de xīnkuǎn, měi jiàn yīfu dōu yào xiān liàng chǐcùn, zài àn kèrén de yāoqiú dìngzhì.",
+    "vi": "Hồi đó không mua được mẫu mới may sẵn, chiếc áo nào cũng phải đo kích thước trước, rồi may riêng theo yêu cầu của khách."
+   },
+   {
+    "zh": "她特别讲究搭配：参加婚礼穿什么颜色，上班穿什么款式，她都能根据场合给出建议。",
+    "py": "Tā tèbié jiǎngjiu dāpèi: cānjiā hūnlǐ chuān shénme yánsè, shàngbān chuān shénme kuǎnshì, tā dōu néng gēnjù chǎnghé gěi chū jiànyì.",
+    "vi": "Bà rất chú trọng phối đồ: dự đám cưới mặc màu gì, đi làm mặc kiểu gì, bà đều có thể góp ý tùy dịp."
+   },
+   {
+    "zh": "有一年冬天，她用棉布给我做了一件背心，又软又保暖，我穿了好几年。",
+    "py": "Yǒu yì nián dōngtiān, tā yòng mián bù gěi wǒ zuò le yí jiàn bèixīn, yòu ruǎn yòu bǎonuǎn, wǒ chuān le hǎo jǐ nián.",
+    "vi": "Có một mùa đông, bà dùng vải bông may cho tôi một chiếc áo gile, vừa mềm vừa ấm, tôi mặc mấy năm liền."
+   },
+   {
+    "zh": "现在，商场里的衣服又多又便宜，很少有人再找裁缝做衣服了。",
+    "py": "Xiànzài, shāngchǎng lǐ de yīfu yòu duō yòu piányi, hěn shǎo yǒu rén zài zhǎo cáifeng zuò yīfu le.",
+    "vi": "Bây giờ quần áo trong trung tâm thương mại vừa nhiều vừa rẻ, ít ai còn tìm thợ may may đồ nữa."
+   },
+   {
+    "zh": "可是我一直觉得，那件背心比任何一件名牌羽绒服都更精致。",
+    "py": "Kěshì wǒ yìzhí juéde, nà jiàn bèixīn bǐ rènhé yí jiàn míngpái yǔróngfú dōu gèng jīngzhì.",
+    "vi": "Nhưng tôi luôn thấy chiếc áo gile ấy tinh xảo hơn bất kỳ chiếc áo phao hàng hiệu nào."
+   },
+   {
+    "zh": "因为上面的每一针，都是奶奶为我一个人缝的。",
+    "py": "Yīnwèi shàngmiàn de měi yì zhēn, dōu shì nǎinai wèi wǒ yí ge rén féng de.",
+    "vi": "Vì từng mũi kim trên đó đều là bà khâu cho riêng mình tôi."
+   }
+  ]
+ }
+}

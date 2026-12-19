@@ -1,0 +1,373 @@
+{
+ "id": "hp3-h6-20",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h6-20; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 成效、益处、用处",
+   "vocabIds": [
+    "v-3765",
+    "v-5163",
+    "v-5193",
+    "v-4061",
+    "v-4054",
+    "v-3711",
+    "v-3725"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 方方面面、害、极端",
+   "vocabIds": [
+    "v-3969",
+    "v-4122",
+    "v-4216",
+    "v-5290",
+    "v-4448",
+    "v-3815",
+    "v-4635"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 眼光、潮流、时机",
+   "vocabIds": [
+    "v-5115",
+    "v-3743",
+    "v-4787",
+    "v-3714",
+    "v-4210",
+    "v-4433",
+    "v-5071"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 信念、旅程、怀",
+   "vocabIds": [
+    "v-5074",
+    "v-4470",
+    "v-4172",
+    "v-4654",
+    "v-5321",
+    "v-5232",
+    "v-4722"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 当初、缺陷、心底",
+   "vocabIds": [
+    "v-3868",
+    "v-4683",
+    "v-5061",
+    "v-4026",
+    "v-4962",
+    "v-4784"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 投诉、冲突、教训",
+   "vocabIds": [
+    "v-4920",
+    "v-3776",
+    "v-4280",
+    "v-4306",
+    "v-4500",
+    "v-4848",
+    "v-5212",
+    "v-4795"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 出力、丰收、产出",
+   "vocabIds": [
+    "v-3788",
+    "v-3994",
+    "v-3722",
+    "v-3672",
+    "v-4368",
+    "v-4441",
+    "v-5287",
+    "v-5033"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 局限、开创、迈",
+   "vocabIds": [
+    "v-4345",
+    "v-4361",
+    "v-4488",
+    "v-4761",
+    "v-4927",
+    "v-5182",
+    "v-5190",
+    "v-4609"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 拐弯、阻碍、转身",
+   "vocabIds": [
+    "v-4087",
+    "v-5395",
+    "v-5367",
+    "v-4883",
+    "v-3977",
+    "v-3996",
+    "v-4012",
+    "v-4385"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Động từ · 盼望、望、向往",
+   "vocabIds": [
+    "v-4571",
+    "v-4965",
+    "v-5044",
+    "v-4684",
+    "v-3801",
+    "v-4827",
+    "v-3741",
+    "v-3967"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Động từ · 回顾、纠正、启示",
+   "vocabIds": [
+    "v-4186",
+    "v-4331",
+    "v-4622",
+    "v-4703",
+    "v-4707",
+    "v-4749",
+    "v-4187",
+    "v-5002"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Động từ · 后退、历经",
+   "vocabIds": [
+    "v-4155",
+    "v-4439"
+   ]
+  },
+  {
+   "id": "g13",
+   "titleVi": "Tính từ · 好容易、圆满、足",
+   "vocabIds": [
+    "v-4134",
+    "v-5220",
+    "v-5393",
+    "v-4010",
+    "v-4878",
+    "v-5069"
+   ]
+  },
+  {
+   "id": "g14",
+   "titleVi": "Tính từ · 新颖、崭新、宏大",
+   "vocabIds": [
+    "v-5070",
+    "v-5258",
+    "v-4150",
+    "v-4243",
+    "v-4248"
+   ]
+  },
+  {
+   "id": "g15",
+   "titleVi": "Từ khác · 总算、成、倒是",
+   "vocabIds": [
+    "v-5390",
+    "v-3756",
+    "v-3881",
+    "v-4849",
+    "v-5128",
+    "v-5131"
+   ]
+  },
+  {
+   "id": "g16",
+   "titleVi": "Từ khác · 则、率先、自我",
+   "vocabIds": [
+    "v-5253",
+    "v-4832",
+    "v-5382",
+    "v-3824",
+    "v-3680"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Trình bày lần cuối phương án thử nghiệm",
+   "contextVi": "Tiểu An bảo vệ đề xuất trước hội đồng.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "我们的方案是在校园里试行共享自行车，为期一个学期。",
+     "py": "Wǒmen de fāng'àn shì zài xiàoyuán lǐ shìxíng gòngxiǎng zìxíngchē, wéiqī yī ge xuéqī.",
+     "vi": "Phương án của chúng tôi là thử nghiệm xe đạp công cộng trong khuôn viên trường, kéo dài một học kỳ."
+    },
+    {
+     "sp": "评委",
+     "zh": "你们怎么证明这个方案有效？",
+     "py": "Nǐmen zěnme zhèngmíng zhège fāng'àn yǒuxiào?",
+     "vi": "Các bạn chứng minh phương án này hiệu quả thế nào?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我们事先定了三个指标：每天的使用次数、学生上课迟到的比例，还有车辆损坏的数量。",
+     "py": "Wǒmen shìxiān dìng le sān ge zhǐ biāo: měi tiān de shǐyòng cìshù, xuésheng shàngkè chídào de bǐlì, hái yǒu chēliàng sǔnhuài de shùliàng.",
+     "vi": "Chúng tôi định trước ba chỉ số: số lượt sử dụng mỗi ngày, tỷ lệ sinh viên đi học muộn, và số xe bị hỏng."
+    },
+    {
+     "sp": "评委",
+     "zh": "如果效果不好呢？",
+     "py": "Rúguǒ xiàoguǒ bù hǎo ne?",
+     "vi": "Nếu hiệu quả không tốt thì sao?"
+    },
+    {
+     "sp": "小安",
+     "zh": "停止的标准也已经定好了：假如两个月后，每天平均使用不到一百次，或者损坏的车超过两成，就停止试行。",
+     "py": "Tíngzhǐ de biāozhǔn yě yǐjīng dìng hǎo le: jiǎrú liǎng ge yuè hòu, měi tiān píngjūn shǐyòng bú dào yìbǎi cì, huòzhě sǔnhuài de chē chāoguò liǎng chéng, jiù tíngzhǐ shìxíng.",
+     "vi": "Tiêu chí dừng cũng đã định sẵn: giả như sau hai tháng, trung bình mỗi ngày dưới một trăm lượt sử dụng, hoặc xe hỏng vượt quá hai phần mười, thì dừng thử nghiệm."
+    },
+    {
+     "sp": "评委",
+     "zh": "有同学担心车子乱停，影响走路。",
+     "py": "Yǒu tóngxué dānxīn chē zi luàn tíng, yǐngxiǎng zǒulù.",
+     "vi": "Có sinh viên lo xe đỗ bừa bãi, ảnh hưởng việc đi lại."
+    },
+    {
+     "sp": "小安",
+     "zh": "这是一个合理的担心。我们会划出固定的停车区域，并且每周公布一次投诉的数量。",
+     "py": "Zhè shì yí ge hélǐ de dānxīn. Wǒmen huì huà chū gùdìng de tíngchē qūyù, bìngqiě měi zhōu gōngbù yí cì tóusù de shùliàng.",
+     "vi": "Đây là một mối lo hợp lý. Chúng tôi sẽ vạch khu vực đỗ xe cố định, đồng thời mỗi tuần công bố số lượng khiếu nại một lần."
+    },
+    {
+     "sp": "评委",
+     "zh": "最后还有什么要补充的吗？",
+     "py": "Zuìhòu hái yǒu shénme yào bǔchōng de ma?",
+     "vi": "Cuối cùng còn gì cần bổ sung không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "支持也好，反对也好，我们都会把数据全部公开，让大家自己判断。",
+     "py": "Zhīchí yěhǎo, fǎnduì yěhǎo, wǒmen dōu huì bǎ shùjù quánbù gōngkāi, ràng dàjiā zìjǐ pànduàn.",
+     "vi": "Ủng hộ cũng được, phản đối cũng được, chúng tôi đều sẽ công khai toàn bộ số liệu, để mọi người tự đánh giá."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Nêu chỉ số: chúng tôi định trước ba chỉ số.",
+   "zh": "我们事先定了三个指标。",
+   "py": "Wǒmen shìxiān dìng le sān ge zhǐ biāo.",
+   "vi": "Chúng tôi định trước ba chỉ số."
+  },
+  {
+   "promptVi": "Tiêu chí dừng: nếu trung bình mỗi ngày dưới một trăm lượt thì dừng thử nghiệm.",
+   "zh": "假如每天平均不到一百次，就停止试行。",
+   "py": "Jiǎrú měi tiān píngjūn bú dào yìbǎi cì, jiù tíngzhǐ shìxíng.",
+   "vi": "Nếu trung bình mỗi ngày dưới một trăm lượt thì dừng thử nghiệm."
+  },
+  {
+   "promptVi": "Ghi nhận lo ngại: đây là một mối lo hợp lý.",
+   "zh": "这是一个合理的担心。",
+   "py": "Zhè shì yí ge hélǐ de dānxīn.",
+   "vi": "Đây là một mối lo hợp lý."
+  },
+  {
+   "promptVi": "Cam kết: mỗi tuần công bố số khiếu nại một lần.",
+   "zh": "每周公布一次投诉的数量。",
+   "py": "Měi zhōu gōngbù yí cì tóusù de shùliàng.",
+   "vi": "Mỗi tuần công bố số lượng khiếu nại một lần."
+  },
+  {
+   "promptVi": "Kết luận: ủng hộ hay phản đối, chúng tôi đều công khai số liệu.",
+   "zh": "支持也好，反对也好，我们都会公开数据。",
+   "py": "Zhīchí yěhǎo, fǎnduì yěhǎo, wǒmen dōu huì gōngkāi shùjù.",
+   "vi": "Ủng hộ cũng được, phản đối cũng được, chúng tôi đều công khai số liệu.",
+   "noteVi": "……也好，……也好"
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "你去也好，不去也好，___。",
+   "frameVi": "Dù... hay...",
+   "slots": [
+    {
+     "zh": "都要提前告诉我",
+     "py": "Nǐ qù yěhǎo, bú qù yěhǎo, dōu yào tíqián gàosu wǒ.",
+     "vi": "Bạn đi cũng được, không đi cũng được, đều phải báo trước cho tôi."
+    },
+    {
+     "zh": "我都尊重你的决定",
+     "py": "Nǐ qù yěhǎo, bú qù yěhǎo, wǒ dōu zūnzhòng nǐ de juédìng.",
+     "vi": "Bạn đi cũng được, không đi cũng được, tôi đều tôn trọng quyết định của bạn."
+    },
+    {
+     "zh": "都没关系",
+     "py": "Nǐ qù yěhǎo, bú qù yěhǎo, dōu méi guānxi.",
+     "vi": "Bạn đi cũng được, không đi cũng được, đều không sao."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-6-422",
+ "grammarNoteVi": "A 也好，B 也好: dù A hay B (thì kết quả như nhau) (支持也好，反对也好，我们都会公开数据). Bảo vệ một đề xuất có điều kiện: nêu chỉ số đo, tiêu chí dừng thử nghiệm định sẵn, ghi nhận lo ngại hợp lý và cam kết công khai.",
+ "reading": {
+  "titleVi": "Phiên chợ sách cũ lần thứ hai",
+  "lines": [
+   {
+    "zh": "去年，我们社团第一次办旧书交换活动，结果并不理想。",
+    "py": "Qùnián, wǒmen shè tuán dì yī cì bàn jiù shū jiāohuàn huódòng, jiéguǒ bìng bù lǐxiǎng.",
+    "vi": "Năm ngoái, câu lạc bộ chúng tôi lần đầu tổ chức hoạt động trao đổi sách cũ, kết quả không như mong muốn."
+   },
+   {
+    "zh": "因为宣传太晚，来的人很少，准备的场地有一半是空的。",
+    "py": "Yīnwèi xuānchuán tài wǎn, lái de rén hěn shǎo, zhǔnbèi de chǎngdì yǒu yíbàn shì kōng de.",
+    "vi": "Vì quảng bá quá muộn, người đến rất ít, địa điểm chuẩn bị trống một nửa."
+   },
+   {
+    "zh": "大家都很失望，有人甚至说以后别办了。",
+    "py": "Dàjiā dōu hěn shīwàng, yǒu rén shènzhì shuō yǐhòu bié bàn le.",
+    "vi": "Mọi người đều rất thất vọng, có người còn nói sau này đừng tổ chức nữa."
+   },
+   {
+    "zh": "社长却说，这次失败也算是一个教训，至少我们知道了问题在哪儿。",
+    "py": "Shèzhǎng què shuō, zhè cì shībài yě suànshì yí ge jiàoxùn, zhìshǎo wǒmen zhīdào le wèntí zài nǎr.",
+    "vi": "Chủ nhiệm câu lạc bộ lại nói, lần thất bại này cũng coi như một bài học, ít nhất chúng ta biết vấn đề nằm ở đâu."
+   },
+   {
+    "zh": "今年，我们提前一个月开始宣传，还加了一个有创意的环节：每本书里夹一张前主人写的小卡片。",
+    "py": "Jīnnián, wǒmen tíqián yí ge yuè kāishǐ xuānchuán, hái jiā le yí ge yǒu chuàngyì de huánjié: měi běn shū lǐ jiā yì zhāng qián zhǔrén xiě de xiǎo kǎpiàn.",
+    "vi": "Năm nay, chúng tôi bắt đầu quảng bá sớm một tháng, còn thêm một phần đầy sáng tạo: trong mỗi cuốn sách kẹp một tấm thiệp nhỏ do chủ cũ viết."
+   },
+   {
+    "zh": "活动那天来了三百多人，效果远远超出了预期。",
+    "py": "Huódòng nà tiān lái le sānbǎi duō rén, xiàoguǒ yuǎn yuǎn chāochū le yùqī.",
+    "vi": "Hôm diễn ra hoạt động có hơn ba trăm người đến, hiệu quả vượt xa dự tính."
+   },
+   {
+    "zh": "大家忙了一整天，总算弥补了去年的遗憾。",
+    "py": "Dàjiā máng le yì zhěng tiān, zǒngsuàn míbǔ le qùnián de yíhàn.",
+    "vi": "Mọi người bận rộn cả một ngày, cuối cùng cũng bù đắp được tiếc nuối năm ngoái."
+   }
+  ]
+ }
+}

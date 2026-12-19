@@ -145,7 +145,7 @@ EXTRA = {
     "场": "chǎng", "又得": "yòu děi", "球赛": "qiúsài", "好地": "hǎo de", "传": "chuán", "聊天": "liáotiān",
     "聊聊": "liáoliao", "香味": "xiāngwèi", "弹": "tán", "说不出": "shuō bu chū", "落": "luò", "数一数": "shǔ yi shǔ", "垃圾桶": "lājītǒng",
     "背背": "bèibei", "单词": "dāncí", "伸伸": "shēnshen", "书桌": "shūzhuō", "真心": "zhēnxīn",
-    "轻轻地": "qīngqīng de", "轻轻": "qīngqīng", "百分之": "bǎifēnzhī", "宁可": "nìngkě", "报销": "bàoxiāo", "相似": "xiāngsì", "相似的": "xiāngsì de", "要不要": "yào bu yào", "教": "jiāo", "电子": "diànzǐ", "纸质": "zhǐzhì", "小军": "Xiǎojūn", "幸好": "xìnghǎo", "要不然": "yàobùrán", "分担": "fēndān", "风沙": "fēngshā", "沙地": "shādì", "绿地": "lǜdì", "塑料袋": "sùliàodài", "周六": "zhōuliù", "不了": "bu liǎo", "洗发水": "xǐfàshuǐ", "单价": "dānjià", "剩下": "shèngxià", "剩下的": "shèngxià de", "上去": "shàngqu", "下去": "xiàqu",
+    "轻轻地": "qīngqīng de", "轻轻": "qīngqīng", "百分之": "bǎifēnzhī", "宁可": "nìngkě", "报销": "bàoxiāo", "相似": "xiāngsì", "相似的": "xiāngsì de", "要不要": "yào bu yào", "教": "jiāo", "电子": "diànzǐ", "纸质": "zhǐzhì", "小军": "Xiǎojūn", "幸好": "xìnghǎo", "要不然": "yàobùrán", "分担": "fēndān", "风沙": "fēngshā", "沙地": "shādì", "绿地": "lǜdì", "塑料袋": "sùliàodài", "周六": "zhōuliù", "不了": "bu liǎo", "还得说": "hái děi shuō", "还得看": "hái děi kàn", "样本": "yàngběn", "偏差": "piānchā", "随机": "suíjī", "藻类": "zǎolèi", "排水口": "páishuǐkǒu", "远处": "yuǎnchù", "消防车": "xiāofángchē", "游乐场": "yóulèchǎng", "长椅": "chángyǐ", "周五": "zhōuwǔ", "空运": "kōngyùn", "时间长了": "shíjiān cháng le", "不用长": "búyòng cháng", "导语": "dǎoyǔ", "看点": "kàndiǎn", "现成": "xiànchéng", "缝": "féng", "试行": "shìxíng", "元宵节": "Yuánxiāojié", "经费": "jīngfèi", "时间长": "shíjiān cháng", "泥土": "nítǔ", "转述": "zhuǎnshù", "转述的话": "zhuǎnshù de huà", "核实": "héshí", "分辨": "fēnbiàn", "还得继续": "hái děi jìxù", "过桥": "guò qiáo", "当面向": "dāngmiàn xiàng", "失信": "shīxìn", "室友": "shìyǒu", "朝向": "cháoxiàng", "礼堂": "lǐtáng", "社长": "shèzhǎng", "大都": "dàdōu", "大都市": "dà dūshì", "算法": "suànfǎ", "餐券": "cānquàn", "裁缝": "cáifeng", "正文": "zhèngwén", "洗发水": "xǐfàshuǐ", "单价": "dānjià", "剩下": "shèngxià", "剩下的": "shèngxià de", "上去": "shàngqu", "下去": "xiàqu",
 }
 EXTRA.pop("觉", None)  # a lone 觉 is ambiguous; 睡觉 and 觉得 are listed above
 DICT: dict[str, str] = {}
@@ -188,7 +188,7 @@ def _best(run: str) -> list[str]:
             w = run[i:j]
             if len(w) > 1 and w not in DICT:
                 continue
-            if len(w) > 1 and w[0] == "个" and i > 0 and run[i - 1] in "零一二三四五六七八九十两几这那每哪":
+            if len(w) > 1 and w[0] == "个" and i > 0 and run[i - 1] in "零一二三四五六七八九十百千万多两几这那每哪":
                 continue
             # 一点/一下… right after a numeral belong to the number (十一点 = 11 o'clock).
             if len(w) > 1 and w[0] in "一二" and i > 0 and run[i - 1] in "零十百千万":

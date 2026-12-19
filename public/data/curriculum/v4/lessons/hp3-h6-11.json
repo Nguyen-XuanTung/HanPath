@@ -1,0 +1,359 @@
+{
+ "id": "hp3-h6-11",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h6-11; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 材质、插座、电饭锅",
+   "vocabIds": [
+    "v-3700",
+    "v-3719",
+    "v-3900",
+    "v-3903",
+    "v-4183",
+    "v-4199",
+    "v-4233",
+    "v-4270"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 角落、兰花、热水器",
+   "vocabIds": [
+    "v-4277",
+    "v-4418",
+    "v-4691",
+    "v-3808",
+    "v-3992",
+    "v-4205",
+    "v-4276",
+    "v-4465"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 路面、旅途、民宿",
+   "vocabIds": [
+    "v-4466",
+    "v-4471",
+    "v-4521",
+    "v-4528",
+    "v-4646",
+    "v-4680",
+    "v-4903",
+    "v-4910"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 线、游人、残疾",
+   "vocabIds": [
+    "v-5027",
+    "v-5201",
+    "v-3708",
+    "v-3768",
+    "v-3829",
+    "v-3886",
+    "v-3973",
+    "v-4003"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 公益、劳动力、人士",
+   "vocabIds": [
+    "v-4063",
+    "v-4423",
+    "v-4698",
+    "v-5123",
+    "v-5186",
+    "v-4503",
+    "v-5140",
+    "v-3601"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Danh từ · 北美洲、彩虹、草原",
+   "vocabIds": [
+    "v-3638",
+    "v-3703",
+    "v-3710",
+    "v-3846",
+    "v-3876",
+    "v-3893",
+    "v-3895",
+    "v-3970"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Danh từ · 高峰、高原、沟",
+   "vocabIds": [
+    "v-4034",
+    "v-4038",
+    "v-4071",
+    "v-4118",
+    "v-4119",
+    "v-4121",
+    "v-4123",
+    "v-4324"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Danh từ · 雷、南美洲、泥",
+   "vocabIds": [
+    "v-4428",
+    "v-4545",
+    "v-4555",
+    "v-4604",
+    "v-5146"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 摆、摆放、布置",
+   "vocabIds": [
+    "v-3608",
+    "v-3609",
+    "v-3690",
+    "v-3833",
+    "v-3904",
+    "v-4015",
+    "v-4353",
+    "v-4449"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Động từ · 乘、出境、出游",
+   "vocabIds": [
+    "v-3757",
+    "v-3787",
+    "v-3792",
+    "v-3800",
+    "v-4091",
+    "v-4481",
+    "v-4719",
+    "v-4724"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Động từ · 通用、闻名、携带",
+   "vocabIds": [
+    "v-4908",
+    "v-4990",
+    "v-5056",
+    "v-3676",
+    "v-3953",
+    "v-4455",
+    "v-4505",
+    "v-5151"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Động từ · 种地、养老、打雷",
+   "vocabIds": [
+    "v-5329",
+    "v-5122",
+    "v-3841",
+    "v-4008",
+    "v-4591"
+   ]
+  },
+  {
+   "id": "g13",
+   "titleVi": "Tính từ · 潮湿、精心、美观",
+   "vocabIds": [
+    "v-3744",
+    "v-4318",
+    "v-4499",
+    "v-4525",
+    "v-4563",
+    "v-4826"
+   ]
+  },
+  {
+   "id": "g14",
+   "titleVi": "Tính từ · 畅通、富裕、中等",
+   "vocabIds": [
+    "v-3738",
+    "v-4011",
+    "v-5320",
+    "v-3945",
+    "v-4022",
+    "v-4148"
+   ]
+  },
+  {
+   "id": "g15",
+   "titleVi": "Từ khác · 尺、寸",
+   "vocabIds": [
+    "v-3771",
+    "v-3831"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Cây cầu mới",
+   "contextVi": "Tiểu An làm phóng sự về cây cầu vừa thông xe.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "新桥开通以后，我从郊外到市中心只要二十分钟，以前要一个小时。",
+     "py": "Xīn qiáo kāitōng yǐhòu, wǒ cóng jiāowài dào shì zhōngxīn zhǐyào èrshí fēnzhōng, yǐqián yào yí ge xiǎoshí.",
+     "vi": "Từ khi cầu mới thông xe, mình từ ngoại ô vào trung tâm chỉ mất hai mươi phút, trước đây mất một tiếng."
+    },
+    {
+     "sp": "小安",
+     "zh": "以前怎么走？",
+     "py": "Yǐqián zěnme zǒu?",
+     "vi": "Trước đây đi thế nào?"
+    },
+    {
+     "sp": "小林",
+     "zh": "要么绕远路走老桥，要么坐渡船，碰上大雾，船只还会停开。",
+     "py": "Yàome rào yuǎn lù zǒu lǎo qiáo, yàome zuò dù chuán, pèng shàng dà wù, chuánzhī hái huì tíng kāi.",
+     "vi": "Hoặc đi đường vòng qua cầu cũ, hoặc đi đò, gặp sương mù dày thì tàu thuyền còn ngừng chạy."
+    },
+    {
+     "sp": "小安",
+     "zh": "可是我昨天采访了河边卖早点的王阿姨，她的感受完全相反。",
+     "py": "Kěshì wǒ zuótiān cǎifǎng le hébiān mài zǎo diǎn de Wáng āyí, tā de gǎnshòu wánquán xiāngfǎn.",
+     "vi": "Nhưng hôm qua mình phỏng vấn cô Vương bán đồ ăn sáng bên sông, cảm nhận của cô ấy hoàn toàn ngược lại."
+    },
+    {
+     "sp": "小林",
+     "zh": "为什么？",
+     "py": "Wèi shénme?",
+     "vi": "Tại sao?"
+    },
+    {
+     "sp": "小安",
+     "zh": "渡船停了，以前每天下船的几百个人都不从她门前经过了。而且新桥主要是给机动车用的，走路过桥要爬很长的通道。",
+     "py": "Dù chuán tíng le, yǐqián měi tiān xià chuán de jǐ bǎi ge rén dōu bù cóng tā mén qián jīngguò le. Érqiě xīn qiáo zhǔyào shì gěi jīdòngchē yòng de, zǒulù guò qiáo yào pá hěn cháng de tōngdào.",
+     "vi": "Đò ngừng rồi, mấy trăm người mỗi ngày xuống đò trước đây không đi qua trước cửa cô nữa. Hơn nữa cầu mới chủ yếu dành cho xe cơ giới, đi bộ qua cầu phải leo một lối đi rất dài."
+    },
+    {
+     "sp": "小林",
+     "zh": "原来同一座桥，对开车的人是捷径，对走路的人反而成了障碍。",
+     "py": "Yuánlái tóngyí zuò qiáo, duì kāichē de rén shì jié jìng, duì zǒulù de rén fǎn'ér chéng le zhàng'ài.",
+     "vi": "Hóa ra cùng một cây cầu, với người lái xe là lối tắt, với người đi bộ lại thành trở ngại."
+    },
+    {
+     "sp": "小安",
+     "zh": "所以我在报道里打算两边都写，再问问交通部门有没有给行人的方案。",
+     "py": "Suǒyǐ wǒ zài bàodào lǐ dǎsuan liǎng biān dōu xiě, zài wènwen jiāotōng bùmén yǒu méiyǒu gěi xíngrén de fāng'àn.",
+     "vi": "Vì vậy trong bài phóng sự mình định viết cả hai phía, rồi hỏi cơ quan giao thông xem có phương án nào cho người đi bộ không."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "So sánh trước sau: trước đây mất một tiếng, giờ chỉ cần hai mươi phút.",
+   "zh": "以前要一个小时，现在只要二十分钟。",
+   "py": "Yǐqián yào yí ge xiǎoshí, xiànzài zhǐyào èrshí fēnzhōng.",
+   "vi": "Trước đây mất một tiếng, giờ chỉ cần hai mươi phút."
+  },
+  {
+   "promptVi": "Hai lựa chọn: trước đây hoặc đi đường vòng, hoặc đi đò.",
+   "zh": "以前要么绕远路，要么坐渡船。",
+   "py": "Yǐqián yàome rào yuǎn lù, yàome zuò dù chuán.",
+   "vi": "Trước đây hoặc đi đường vòng, hoặc đi đò.",
+   "noteVi": "要么……要么……"
+  },
+  {
+   "promptVi": "Trải nghiệm ngược lại: cảm nhận của cô ấy hoàn toàn ngược lại.",
+   "zh": "她的感受完全相反。",
+   "py": "Tā de gǎnshòu wánquán xiāngfǎn.",
+   "vi": "Cảm nhận của cô ấy hoàn toàn ngược lại."
+  },
+  {
+   "promptVi": "Giải thích: với người lái xe là lối tắt, với người đi bộ lại là trở ngại.",
+   "zh": "对开车的人是捷径，对走路的人反而是障碍。",
+   "py": "Duì kāichē de rén shì jié jìng, duì zǒulù de rén fǎn'ér shì zhàng'ài.",
+   "vi": "Với người lái xe là lối tắt, với người đi bộ lại là trở ngại."
+  },
+  {
+   "promptVi": "Kế hoạch: mình định viết cả hai phía.",
+   "zh": "我打算两边都写。",
+   "py": "Wǒ dǎsuan liǎng biān dōu xiě.",
+   "vi": "Mình định viết cả hai phía."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "以前要么___，要么坐渡船。",
+   "frameVi": "Hoặc... hoặc...",
+   "slots": [
+    {
+     "zh": "绕远路",
+     "py": "Yǐqián yàome rào yuǎn lù, yàome zuò dù chuán.",
+     "vi": "Trước đây hoặc đi đường vòng, hoặc đi đò."
+    },
+    {
+     "zh": "走老桥",
+     "py": "Yǐqián yàome zǒu lǎo qiáo, yàome zuò dù chuán.",
+     "vi": "Trước đây hoặc đi cầu cũ, hoặc đi đò."
+    },
+    {
+     "zh": "骑车过去",
+     "py": "Yǐqián yàome qí chē guòqu, yàome zuò dù chuán.",
+     "vi": "Trước đây hoặc đạp xe qua, hoặc đi đò."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-6-446",
+ "grammarNoteVi": "要么 A，要么 B: hoặc A, hoặc B; liệt kê hai lựa chọn duy nhất (以前要么绕远路，要么坐渡船). Giải thích thay đổi đô thị: cùng một công trình có thể là lối tắt với nhóm này nhưng là trở ngại với nhóm khác; nói rõ với ai, vì sao.",
+ "reading": {
+  "titleVi": "Căn phòng nhỏ",
+  "lines": [
+   {
+    "zh": "毕业后，我在城里租了一间十几平方米的小房子。",
+    "py": "Bìyè hòu, wǒ zài chéng lǐ zū le yì jiān shí jǐ píngfāngmǐ de xiǎo fángzi.",
+    "vi": "Tốt nghiệp xong, tôi thuê một căn phòng nhỏ hơn mười mét vuông trong thành phố."
+   },
+   {
+    "zh": "房间朝北，光线很暗，墙角还有点潮湿。",
+    "py": "Fángjiān cháo běi, guāngxiàn hěn àn, qiáng jiǎo hái yǒu diǎn cháoshī.",
+    "vi": "Phòng hướng bắc, ánh sáng rất tối, góc tường còn hơi ẩm."
+   },
+   {
+    "zh": "我先请房东检查了电源和热水器，又在角落里多装了一个插座。",
+    "py": "Wǒ xiān qǐng fángdōng jiǎnchá le diànyuán hé rèshuǐqì, yòu zài jiǎoluò lǐ duō zhuāng le yí ge chāzuò.",
+    "vi": "Tôi nhờ chủ nhà kiểm tra nguồn điện và máy nước nóng trước, rồi lắp thêm một ổ cắm ở góc phòng."
+   },
+   {
+    "zh": "然后，我精心地重新布置：床靠窗摆放，书桌竖着放在门边，省出了中间的空间。",
+    "py": "Ránhòu, wǒ jīngxīn de chóngxīn bùzhì: chuáng kào chuāng bǎifàng, shūzhuō shù zhe fàng zài mén biān, shěng chū le zhōngjiān de kōngjiān.",
+    "vi": "Sau đó, tôi tỉ mỉ bố trí lại: giường kê sát cửa sổ, bàn học đặt dọc bên cửa ra vào, chừa ra khoảng trống ở giữa."
+   },
+   {
+    "zh": "窗台上放了一盆兰花，墙上挂了几张旅途中拍的风光照片。",
+    "py": "Chuāngtái shàng fàng le yì pén lánhuā, qiáng shàng guà le jǐ zhāng lǚtú zhōng pāi de fēngguāng zhàopiàn.",
+    "vi": "Trên bệ cửa sổ đặt một chậu lan, trên tường treo mấy tấm ảnh phong cảnh chụp trong các chuyến đi."
+   },
+   {
+    "zh": "衣服没有地方晾，我就在阳台上搭了一个小架子。",
+    "py": "Yīfu méiyǒu dìfang liàng, wǒ jiù zài yángtái shàng dā le yí ge xiǎo jià zi.",
+    "vi": "Quần áo không có chỗ phơi, tôi dựng một cái giá nhỏ ngoài ban công."
+   },
+   {
+    "zh": "虽然房子不大，可是改造以后变得明亮又美观，朋友来了都说住着很舒服。",
+    "py": "Suīrán fángzi bú dà, kěshì gǎizào yǐhòu biàn de míngliàng yòu měiguān, péngyou lái le dōu shuō zhù zhe hěn shūfu.",
+    "vi": "Tuy phòng không lớn, nhưng cải tạo xong trở nên sáng sủa lại đẹp mắt, bạn bè đến đều nói ở rất thoải mái."
+   }
+  ]
+ }
+}

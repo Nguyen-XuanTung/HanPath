@@ -1,0 +1,346 @@
+{
+ "id": "hp3-h6-14",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h6-14; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 白领、场次、都市",
+   "vocabIds": [
+    "v-3607",
+    "v-3730",
+    "v-3924",
+    "v-4291",
+    "v-4617",
+    "v-4764",
+    "v-5042",
+    "v-5303"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 钟头、时尚、摩托车",
+   "vocabIds": [
+    "v-5324",
+    "v-4788",
+    "v-4534",
+    "v-4464",
+    "v-4387",
+    "v-3731",
+    "v-3645",
+    "v-3773"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 动机、欲望、脑袋",
+   "vocabIds": [
+    "v-3917",
+    "v-5214",
+    "v-4547",
+    "v-5170",
+    "v-4548",
+    "v-5114",
+    "v-5072",
+    "v-4564"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 举动、气氛、手势",
+   "vocabIds": [
+    "v-4346",
+    "v-4625",
+    "v-4814",
+    "v-5113",
+    "v-4133",
+    "v-3767",
+    "v-5200",
+    "v-4776"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 家家户户、含义、阵雨",
+   "vocabIds": [
+    "v-4231",
+    "v-4124",
+    "v-5281",
+    "v-5095"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 打卡、钓鱼、歇",
+   "vocabIds": [
+    "v-3840",
+    "v-3906",
+    "v-5055",
+    "v-5189",
+    "v-3878",
+    "v-5347",
+    "v-5173"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 自律、拖延、拖",
+   "vocabIds": [
+    "v-5379",
+    "v-4945",
+    "v-4944",
+    "v-5228",
+    "v-4935",
+    "v-5275",
+    "v-3604"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 闭、避、冲",
+   "vocabIds": [
+    "v-3651",
+    "v-3652",
+    "v-3779",
+    "v-3943",
+    "v-4461",
+    "v-3820",
+    "v-3754"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 交际、封闭、比方",
+   "vocabIds": [
+    "v-4272",
+    "v-3991",
+    "v-3649",
+    "v-4705",
+    "v-5307",
+    "v-5370",
+    "v-4116"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Tính từ · 充实、匆匆、匆忙",
+   "vocabIds": [
+    "v-3775",
+    "v-3822",
+    "v-3823",
+    "v-3862",
+    "v-3963",
+    "v-4225",
+    "v-4392",
+    "v-4386"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Tính từ · 急切、理性、赖",
+   "vocabIds": [
+    "v-4218",
+    "v-4434",
+    "v-4415",
+    "v-4664",
+    "v-3639",
+    "v-3855",
+    "v-4019",
+    "v-4970"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Từ khác · 嘿、只顾、不禁",
+   "vocabIds": [
+    "v-4143",
+    "v-5308",
+    "v-3684",
+    "v-4695",
+    "v-4917",
+    "v-4880"
+   ]
+  },
+  {
+   "id": "g13",
+   "titleVi": "Từ khác · 成千上万、大吃一惊、多才多艺",
+   "vocabIds": [
+    "v-3763",
+    "v-3845",
+    "v-3936",
+    "v-4633",
+    "v-4697",
+    "v-5139"
+   ]
+  },
+  {
+   "id": "g14",
+   "titleVi": "Từ khác · 一帆风顺、一模一样、至关重要",
+   "vocabIds": [
+    "v-5164",
+    "v-5167",
+    "v-5313",
+    "v-5334",
+    "v-5383"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "\"Để chị nghĩ thêm\" có phải đồng ý không?",
+   "contextVi": "Tiểu Lâm vừa đề xuất ý tưởng với trưởng nhóm.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "我跟主管说了周末加开一个场次的想法，她说“我再想想”。这是同意了吧？",
+     "py": "Wǒ gēn zhǔguǎn shuō le zhōumò jiā kāi yí ge chǎngcì de xiǎngfǎ, tā shuō “wǒ zài xiǎngxiang”. Zhè shì tóngyì le ba?",
+     "vi": "Mình nói với trưởng nhóm ý tưởng cuối tuần mở thêm một suất, chị ấy nói “để chị nghĩ thêm”. Thế là đồng ý rồi nhỉ?"
+    },
+    {
+     "sp": "小安",
+     "zh": "不一定。“再想想”可能是真的需要时间考虑，也可能是一种客气的拒绝。",
+     "py": "Bù yídìng. “Zài xiǎngxiang” kěnéng shì zhēn de xūyào shíjiān kǎolǜ, yě kěnéng shì yì zhǒng kèqi de jùjué.",
+     "vi": "Chưa chắc. “Nghĩ thêm” có thể là thật sự cần thời gian cân nhắc, cũng có thể là một cách từ chối khéo."
+    },
+    {
+     "sp": "小林",
+     "zh": "那怎么分辨呢？",
+     "py": "Nà zěnme fēnbiàn ne?",
+     "vi": "Thế làm sao phân biệt?"
+    },
+    {
+     "sp": "小安",
+     "zh": "你看她平时的习惯。她一向说话很直接吗？",
+     "py": "Nǐ kàn tā píngshí de xíguàn. Tā yíxiàng shuōhuà hěn zhíjiē ma?",
+     "vi": "Bạn xem thói quen thường ngày của chị ấy. Chị ấy xưa nay nói chuyện thẳng thắn à?"
+    },
+    {
+     "sp": "小林",
+     "zh": "对，她一向是行就行，不行就不行。",
+     "py": "Duì, tā yíxiàng shì xíng jiù xíng, bù xíng jiù bù xíng.",
+     "vi": "Đúng, chị ấy xưa nay được là được, không là không."
+    },
+    {
+     "sp": "小安",
+     "zh": "那这次说“再想想”，可能是她觉得想法不错，但是有些地方还不可行，比如场地或者人手。",
+     "py": "Nà zhè cì shuō “zài xiǎngxiang”, kěnéng shì tā juéde xiǎngfǎ búcuò, dànshì yǒuxiē dìfang hái bù kěxíng, bǐrú chǎngdì huòzhě rén shǒu.",
+     "vi": "Vậy lần này nói “nghĩ thêm”, có thể chị ấy thấy ý tưởng hay, nhưng có chỗ chưa khả thi, ví dụ địa điểm hoặc nhân lực."
+    },
+    {
+     "sp": "小林",
+     "zh": "我总不能一直猜吧？",
+     "py": "Wǒ zǒng bù néng yìzhí cāi ba?",
+     "vi": "Mình đâu thể đoán mãi được?"
+    },
+    {
+     "sp": "小安",
+     "zh": "可以礼貌地问一句：“您主要担心的是哪方面？我可以先准备一个更具体的方案。”这样既不催她，又能知道问题在哪儿。",
+     "py": "Kěyǐ lǐmào de wèn yí jù: “Nín zhǔyào dānxīn de shì nǎ fāngmiàn? Wǒ kěyǐ xiān zhǔnbèi yí ge gèng jùtǐ de fāng'àn.” Zhèyàng jì bù cuī tā, yòu néng zhīdào wèntí zài nǎr.",
+     "vi": "Có thể lịch sự hỏi một câu: “Chị lo nhất về mặt nào ạ? Em có thể chuẩn bị trước một phương án cụ thể hơn.” Như vậy vừa không giục chị ấy, vừa biết được vấn đề nằm ở đâu."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hai cách hiểu: “nghĩ thêm” có thể là cần thời gian, cũng có thể là từ chối khéo.",
+   "zh": "“再想想”可能是需要时间，也可能是客气的拒绝。",
+   "py": "“Zài xiǎngxiang” kěnéng shì xūyào shíjiān, yě kěnéng shì kèqi de jùjué.",
+   "vi": "“Nghĩ thêm” có thể là cần thời gian, cũng có thể là từ chối khéo."
+  },
+  {
+   "promptVi": "Dựa vào thói quen: chị ấy xưa nay nói chuyện thẳng thắn à?",
+   "zh": "她一向说话很直接吗？",
+   "py": "Tā yíxiàng shuōhuà hěn zhíjiē ma?",
+   "vi": "Chị ấy xưa nay nói chuyện thẳng thắn à?",
+   "noteVi": "一向: xưa nay vẫn."
+  },
+  {
+   "promptVi": "Suy luận: có thể chị ấy thấy ý tưởng hay, nhưng có chỗ chưa khả thi.",
+   "zh": "她可能觉得想法不错，但是有些地方还不可行。",
+   "py": "Tā kěnéng juéde xiǎngfǎ búcuò, dànshì yǒuxiē dìfang hái bù kěxíng.",
+   "vi": "Có thể chị ấy thấy ý tưởng hay, nhưng có chỗ chưa khả thi."
+  },
+  {
+   "promptVi": "Hỏi lại lịch sự: chị lo nhất về mặt nào ạ?",
+   "zh": "您主要担心的是哪方面？",
+   "py": "Nín zhǔyào dānxīn de shì nǎ fāngmiàn?",
+   "vi": "Chị lo nhất về mặt nào ạ?"
+  },
+  {
+   "promptVi": "Đề nghị: em có thể chuẩn bị trước một phương án cụ thể hơn.",
+   "zh": "我可以先准备一个更具体的方案。",
+   "py": "Wǒ kěyǐ xiān zhǔnbèi yí ge gèng jùtǐ de fāng'àn.",
+   "vi": "Em có thể chuẩn bị trước một phương án cụ thể hơn."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "他一向___，这次却说再想想。",
+   "frameVi": "Xưa nay vẫn...",
+   "slots": [
+    {
+     "zh": "说话很直接",
+     "py": "Tā yíxiàng shuōhuà hěn zhíjiē, zhè cì què shuō zài xiǎngxiang.",
+     "vi": "Anh ấy xưa nay nói chuyện rất thẳng, lần này lại nói để nghĩ thêm."
+    },
+    {
+     "zh": "做决定很快",
+     "py": "Tā yíxiàng zuò juédìng hěn kuài, zhè cì què shuō zài xiǎngxiang.",
+     "vi": "Anh ấy xưa nay quyết định rất nhanh, lần này lại nói để nghĩ thêm."
+    },
+    {
+     "zh": "很少犹豫",
+     "py": "Tā yíxiàng hěn shǎo yóuyù, zhè cì què shuō zài xiǎngxiang.",
+     "vi": "Anh ấy xưa nay rất ít do dự, lần này lại nói để nghĩ thêm."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-6-410",
+ "grammarNoteVi": "一向 (xưa nay vẫn), 仍旧/依旧 (vẫn như cũ), 一时 (nhất thời), 不时 (thỉnh thoảng): phó từ thời gian (她一向说话很直接). Hiểu ẩn ý: đặt lời đáp cạnh thói quen thường ngày của người nói, nêu hai cách hiểu, rồi hỏi lại một cách lịch sự.",
+ "reading": {
+  "titleVi": "Nhịp sống đô thị",
+  "lines": [
+   {
+    "zh": "在大都市里，很多白领的生活节奏非常快。",
+    "py": "Zài dà dūshì lǐ, hěn duō báilǐng de shēnghuó jiézòu fēicháng kuài.",
+    "vi": "Ở đô thị lớn, nhịp sống của nhiều nhân viên văn phòng rất nhanh."
+   },
+   {
+    "zh": "早上匆匆吃两口早饭，就挤上拥挤的地铁去公司打卡。",
+    "py": "Zǎoshang cōngcōng chī liǎng kǒu zǎofàn, jiù jǐ shàng yōngjǐ de dìtiě qù gōngsī dǎkǎ.",
+    "vi": "Buổi sáng vội vàng ăn vài miếng bữa sáng, rồi chen lên tàu điện ngầm đông đúc đến công ty chấm công."
+   },
+   {
+    "zh": "白天开会、写报告，常常忙到深夜才下班。",
+    "py": "Báitiān kāihuì, xiě bàogào, chángcháng máng dào shēnyè cái xiàbān.",
+    "vi": "Ban ngày họp hành, viết báo cáo, thường bận đến đêm khuya mới tan làm."
+   },
+   {
+    "zh": "周末好不容易有点空闲，很多人只顾躺在家里刷手机，结果越休息越累。",
+    "py": "Zhōumò hǎobù róngyì yǒu diǎn kòngxián, hěn duō rén zhǐgù tǎng zài jiā lǐ shuā shǒujī, jiéguǒ yuè xiūxi yuè lèi.",
+    "vi": "Cuối tuần vất vả lắm mới có chút rảnh, nhiều người chỉ mải nằm nhà lướt điện thoại, kết quả càng nghỉ càng mệt."
+   },
+   {
+    "zh": "我的同事老张却不一样，他每个周末都去郊外钓鱼，或者找邻居下象棋。",
+    "py": "Wǒ de tóngshì Lǎo Zhāng què bù yíyàng, tā měi ge zhōumò dōu qù jiāowài diàoyú, huòzhě zhǎo línjū xià xiàngqí.",
+    "vi": "Đồng nghiệp của tôi là anh Trương thì khác, cuối tuần nào anh cũng ra ngoại ô câu cá, hoặc rủ hàng xóm chơi cờ tướng."
+   },
+   {
+    "zh": "他说，工作日的生活太单调了，周末一定要做点完全不一样的事，让脑子歇一歇。",
+    "py": "Tā shuō, gōngzuòrì de shēnghuó tài dāndiào le, zhōumò yídìng yào zuò diǎn wánquán bù yíyàng de shì, ràng nǎozi xiē yi xiē.",
+    "vi": "Anh nói, cuộc sống ngày làm việc quá đơn điệu, cuối tuần nhất định phải làm chút việc hoàn toàn khác, để đầu óc nghỉ ngơi."
+   },
+   {
+    "zh": "看着他每周一精神饱满的样子，我不禁也想找一个自己的爱好。",
+    "py": "Kàn zhe tā měi zhōu yī jīngshen bǎo mǎn de yàngzi, wǒ bùjīn yě xiǎng zhǎo yí ge zìjǐ de àihào.",
+    "vi": "Nhìn dáng vẻ tràn đầy năng lượng của anh mỗi sáng thứ hai, tôi không khỏi cũng muốn tìm một sở thích cho riêng mình."
+   }
+  ]
+ }
+}

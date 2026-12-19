@@ -1,0 +1,314 @@
+{
+ "id": "hp3-h6-05",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h6-05; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 出入、隔壁、建筑物",
+   "vocabIds": [
+    "v-3790",
+    "v-4043",
+    "v-4263",
+    "v-4285",
+    "v-4391",
+    "v-4417",
+    "v-4460"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 人行道、周边、自来水",
+   "vocabIds": [
+    "v-4701",
+    "v-5338",
+    "v-5378",
+    "v-5392",
+    "v-5356",
+    "v-4641",
+    "v-3897"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 奖品、俱乐部、口号",
+   "vocabIds": [
+    "v-4267",
+    "v-4349",
+    "v-4394",
+    "v-4489",
+    "v-4937",
+    "v-5016",
+    "v-5057"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 银牌、亚军、赛事",
+   "vocabIds": [
+    "v-5177",
+    "v-5100",
+    "v-4725",
+    "v-4301",
+    "v-4266",
+    "v-4223",
+    "v-5230"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 步骤、流程、轮",
+   "vocabIds": [
+    "v-3692",
+    "v-4454",
+    "v-4475",
+    "v-4543",
+    "v-4748",
+    "v-4863"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 拆除、干扰、聚集",
+   "vocabIds": [
+    "v-3721",
+    "v-4021",
+    "v-4348",
+    "v-4580",
+    "v-4899",
+    "v-4933",
+    "v-5274"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 清理、筹备、排练",
+   "vocabIds": [
+    "v-4658",
+    "v-3783",
+    "v-4568",
+    "v-4603",
+    "v-5344",
+    "v-4328",
+    "v-3984"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 承办、策划、演奏",
+   "vocabIds": [
+    "v-3759",
+    "v-3712",
+    "v-5117",
+    "v-3802",
+    "v-3863",
+    "v-3905",
+    "v-3952"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 反馈、妨碍、分期",
+   "vocabIds": [
+    "v-3966",
+    "v-3972",
+    "v-3986",
+    "v-4006",
+    "v-4099",
+    "v-4189",
+    "v-4312"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Động từ · 轮流、命令、配备",
+   "vocabIds": [
+    "v-4477",
+    "v-4529",
+    "v-4578",
+    "v-4620",
+    "v-4642",
+    "v-4728"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Tính từ · 清洁、有序、活跃",
+   "vocabIds": [
+    "v-4657",
+    "v-5205",
+    "v-4198",
+    "v-3784",
+    "v-4483"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Từ khác · 栋、户、扇",
+   "vocabIds": [
+    "v-3916",
+    "v-4160",
+    "v-4742",
+    "v-3850"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Họp chuẩn bị hội thao",
+   "contextVi": "Tiểu An chủ trì cuộc họp câu lạc bộ.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "今天时间有限，我们只需要决定一件事：比赛放在操场还是体育馆。",
+     "py": "Jīntiān shíjiān yǒuxiàn, wǒmen zhǐ xūyào juédìng yí jiàn shì: bǐsài fàng zài cāochǎng háishi tǐyùguǎn.",
+     "vi": "Hôm nay thời gian có hạn, chúng ta chỉ cần quyết định một việc: thi đấu ở sân vận động hay nhà thi đấu."
+    },
+    {
+     "sp": "小王",
+     "zh": "我觉得奖品也很重要，去年的奖牌太普通了，今年能不能换个设计？",
+     "py": "Wǒ juéde jiǎngpǐn yě hěn zhòngyào, qùnián de jiǎngpái tài pǔtōng le, jīnnián néng bu néng huàn ge shèjì?",
+     "vi": "Mình thấy giải thưởng cũng rất quan trọng, huy chương năm ngoái bình thường quá, năm nay có thể đổi thiết kế không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "奖品的事确实要讨论，不过除场地以外，其他问题我们下周再开会。现在先回到场地。",
+     "py": "Jiǎngpǐn de shì quèshí yào tǎolùn, búguò chú chǎngdì yǐwài, qítā wèntí wǒmen xià zhōu zài kāihuì. Xiànzài xiān huí dào chǎngdì.",
+     "vi": "Chuyện giải thưởng đúng là cần bàn, nhưng ngoài địa điểm ra, các vấn đề khác tuần sau chúng ta họp tiếp. Bây giờ quay lại chuyện địa điểm trước."
+    },
+    {
+     "sp": "小李",
+     "zh": "操场大，可是那天可能下雨。体育馆不怕下雨，但是要提前两周申请。",
+     "py": "Cāochǎng dà, kěshì nà tiān kěnéng xià yǔ. Tǐyùguǎn bú pà xià yǔ, dànshì yào tíqián liǎng zhōu shēnqǐng.",
+     "vi": "Sân vận động rộng, nhưng hôm đó có thể mưa. Nhà thi đấu không sợ mưa, nhưng phải đăng ký trước hai tuần."
+    },
+    {
+     "sp": "小王",
+     "zh": "那我们干脆两个都准备，下雨就搬进去。",
+     "py": "Nà wǒmen gāncuì liǎng ge dōu zhǔnbèi, xià yǔ jiù bān jìnqu.",
+     "vi": "Thế chúng ta dứt khoát chuẩn bị cả hai, mưa thì chuyển vào trong."
+    },
+    {
+     "sp": "小安",
+     "zh": "这是个办法。可是两个场地都要人布置，大伙儿忙得过来吗？",
+     "py": "Zhè shì ge bànfǎ. Kěshì liǎng ge chǎngdì dōu yào rén bùzhì, dàhuǒr máng de guòlai ma?",
+     "vi": "Đó là một cách. Nhưng cả hai địa điểm đều cần người bố trí, mọi người có lo xuể không?"
+    },
+    {
+     "sp": "小李",
+     "zh": "如果分工清楚，应该没问题。我可以负责体育馆的申请。",
+     "py": "Rúguǒ fēngōng qīngchu, yīnggāi méi wèntí. Wǒ kěyǐ fùzé tǐyùguǎn de shēnqǐng.",
+     "vi": "Nếu phân công rõ ràng thì chắc không vấn đề gì. Mình có thể phụ trách đăng ký nhà thi đấu."
+    },
+    {
+     "sp": "小安",
+     "zh": "好，那初步决定：以操场为主，体育馆备用。小李负责申请，周五前汇报进展。",
+     "py": "Hǎo, nà chūbù juédìng: yǐ cāochǎng wéi zhǔ, tǐyùguǎn bèiyòng. Xiǎo Lǐ fùzé shēnqǐng, zhōuwǔ qián huìbào jìnzhǎn.",
+     "vi": "Được, vậy quyết định sơ bộ: lấy sân vận động làm chính, nhà thi đấu dự phòng. Tiểu Lý phụ trách đăng ký, trước thứ sáu báo cáo tiến độ."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Nêu câu hỏi cần quyết: hôm nay chúng ta chỉ cần quyết một việc.",
+   "zh": "今天我们只需要决定一件事。",
+   "py": "Jīntiān wǒmen zhǐ xūyào juédìng yí jiàn shì.",
+   "vi": "Hôm nay chúng ta chỉ cần quyết một việc."
+  },
+  {
+   "promptVi": "Kéo về chủ đề: bây giờ quay lại chuyện địa điểm trước.",
+   "zh": "现在先回到场地的问题。",
+   "py": "Xiànzài xiān huí dào chǎngdì de wèntí.",
+   "vi": "Bây giờ quay lại chuyện địa điểm trước."
+  },
+  {
+   "promptVi": "Gác lại: ngoài địa điểm ra, các vấn đề khác tuần sau bàn.",
+   "zh": "除场地以外，其他问题下周再讨论。",
+   "py": "Chú chǎngdì yǐwài, qítā wèntí xià zhōu zài tǎolùn.",
+   "vi": "Ngoài địa điểm ra, các vấn đề khác tuần sau bàn.",
+   "noteVi": "除……以外"
+  },
+  {
+   "promptVi": "Hỏi khả thi: mọi người có lo xuể không?",
+   "zh": "大伙儿忙得过来吗？",
+   "py": "Dàhuǒr máng de guòlai ma?",
+   "vi": "Mọi người có lo xuể không?"
+  },
+  {
+   "promptVi": "Chốt: quyết định sơ bộ, lấy sân vận động làm chính.",
+   "zh": "初步决定：以操场为主。",
+   "py": "Chūbù juédìng: yǐ cāochǎng wéi zhǔ.",
+   "vi": "Quyết định sơ bộ: lấy sân vận động làm chính."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "除___以外，其他问题下周再讨论。",
+   "frameVi": "Ngoài... ra.",
+   "slots": [
+    {
+     "zh": "场地",
+     "py": "Chú chǎngdì yǐwài, qítā wèntí xià zhōu zài tǎolùn.",
+     "vi": "Ngoài địa điểm ra, các vấn đề khác tuần sau bàn tiếp."
+    },
+    {
+     "zh": "时间",
+     "py": "Chú shíjiān yǐwài, qítā wèntí xià zhōu zài tǎolùn.",
+     "vi": "Ngoài thời gian ra, các vấn đề khác tuần sau bàn tiếp."
+    },
+    {
+     "zh": "预算",
+     "py": "Chú yù suàn yǐwài, qítā wèntí xià zhōu zài tǎolùn.",
+     "vi": "Ngoài ngân sách ra, các vấn đề khác tuần sau bàn tiếp."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-6-418",
+ "grammarNoteVi": "除……以外/之外: ngoài... ra; trong văn trang trọng có thể dùng 除 thay 除了 (除场地以外，其他问题下周再讨论). Chủ trì cuộc họp: nêu đúng câu hỏi cần quyết định, kéo mọi người về câu hỏi đó, cuối cùng chốt người phụ trách và thời hạn.",
+ "reading": {
+  "titleVi": "Khu nhà cũ đổi mới",
+  "lines": [
+   {
+    "zh": "我家住的是一个三十多年的老住宅区。",
+    "py": "Wǒ jiā zhù de shì yí ge sānshí duō nián de lǎo zhùzhái qū.",
+    "vi": "Nhà tôi ở trong một khu nhà ở cũ hơn ba mươi năm tuổi."
+   },
+   {
+    "zh": "以前楼道里没有照明，晚上回家只能用手机照路。",
+    "py": "Yǐqián lóudào lǐ méiyǒu zhàomíng, wǎnshang huí jiā zhǐ néng yòng shǒujī zhào lù.",
+    "vi": "Trước đây hành lang không có đèn, tối về nhà chỉ có thể dùng điện thoại soi đường."
+   },
+   {
+    "zh": "去年，社区开始改造，先清理了堆在走廊里的杂物，又在每层楼装上了灯。",
+    "py": "Qùnián, shèqū kāishǐ gǎizào, xiān qīnglǐ le duī zài zǒuláng lǐ de zá wù, yòu zài měi céng lóu zhuāng shàng le dēng.",
+    "vi": "Năm ngoái, khu dân cư bắt đầu cải tạo, trước tiên dọn đồ đạc lặt vặt chất ở hành lang, rồi lắp đèn ở mỗi tầng."
+   },
+   {
+    "zh": "楼下原来有一排乱建的小房子，拆除以后变成了一块空地。",
+    "py": "Lóuxià yuánlái yǒu yì pái luàn jiàn de xiǎo fángzi, chāichú yǐhòu biànchéng le yí kuài kòngdì.",
+    "vi": "Dưới tòa nhà vốn có một dãy nhà nhỏ xây bừa, dỡ bỏ xong thì thành một bãi đất trống."
+   },
+   {
+    "zh": "居民们开会讨论怎么用这块空地，有人想建停车场，有人想建儿童游乐场，争论了好几次。",
+    "py": "Jūmínmen kāihuì tǎolùn zěnme yòng zhè kuài kòngdì, yǒu rén xiǎng jiàn tíngchēchǎng, yǒu rén xiǎng jiàn értóng yóulèchǎng, zhēnglùn le hǎo jǐ cì.",
+    "vi": "Cư dân họp bàn cách dùng bãi đất này, người muốn làm bãi đỗ xe, người muốn làm khu vui chơi trẻ em, tranh luận mấy lần."
+   },
+   {
+    "zh": "最后，大家投票决定建一个小花园，周边再放几把长椅。",
+    "py": "Zuìhòu, dàjiā tóupiào juédìng jiàn yí ge xiǎo huāyuán, zhōubiān zài fàng jǐ bǎ chángyǐ.",
+    "vi": "Cuối cùng, mọi người bỏ phiếu quyết định làm một khu vườn nhỏ, xung quanh đặt thêm mấy chiếc ghế dài."
+   },
+   {
+    "zh": "现在，每天傍晚，老人们在那里聊天，孩子们在旁边玩，小区变得热闹又有序。",
+    "py": "Xiànzài, měi tiān bàngwǎn, lǎorénmen zài nàlǐ liáotiān, háizimen zài pángbiān wán, xiǎoqū biàn de rènao yòu yǒuxù.",
+    "vi": "Bây giờ, chiều tối nào các cụ cũng trò chuyện ở đó, trẻ con chơi bên cạnh, khu nhà trở nên vừa nhộn nhịp vừa trật tự."
+   }
+  ]
+ }
+}

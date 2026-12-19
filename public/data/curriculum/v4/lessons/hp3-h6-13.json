@@ -1,0 +1,306 @@
+{
+ "id": "hp3-h6-13",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h6-13; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 朝代、大臣、当代",
+   "vocabIds": [
+    "v-3742",
+    "v-3844",
+    "v-3869",
+    "v-4065",
+    "v-4068",
+    "v-4078",
+    "v-4113",
+    "v-4145"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 皇帝、剑、箭",
+   "vocabIds": [
+    "v-4182",
+    "v-4257",
+    "v-4258",
+    "v-4278",
+    "v-4325",
+    "v-5398",
+    "v-5158",
+    "v-5144"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 以往、跟前、姑姑",
+   "vocabIds": [
+    "v-5161",
+    "v-4047",
+    "v-4074",
+    "v-4193",
+    "v-4230",
+    "v-4234",
+    "v-4335",
+    "v-4426"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 亲属、青春期、少儿",
+   "vocabIds": [
+    "v-4650",
+    "v-4655",
+    "v-4754",
+    "v-4850",
+    "v-4949",
+    "v-4956",
+    "v-5003",
+    "v-5142"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 侄子、后代、后人",
+   "vocabIds": [
+    "v-5305",
+    "v-4152",
+    "v-4154",
+    "v-4893",
+    "v-4989",
+    "v-4738",
+    "v-5213",
+    "v-4739"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Danh từ · 胸、庄稼、珍珠",
+   "vocabIds": [
+    "v-5080",
+    "v-5372",
+    "v-5278",
+    "v-4851",
+    "v-5326"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 诞生、革命、解放",
+   "vocabIds": [
+    "v-3866",
+    "v-4044",
+    "v-4295",
+    "v-4376",
+    "v-4624",
+    "v-5028",
+    "v-5075",
+    "v-5112"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 挖、订婚、逗",
+   "vocabIds": [
+    "v-4947",
+    "v-3910",
+    "v-3922",
+    "v-4082",
+    "v-4173",
+    "v-4239",
+    "v-4669",
+    "v-4676"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 思念、预定、结",
+   "vocabIds": [
+    "v-4840",
+    "v-5210",
+    "v-4281",
+    "v-5234",
+    "v-5327",
+    "v-4905",
+    "v-5310"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Tính từ · 原始、母、亲密",
+   "vocabIds": [
+    "v-5221",
+    "v-4538",
+    "v-4649",
+    "v-5060",
+    "v-4098",
+    "v-5339"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Từ khác · 样",
+   "vocabIds": [
+    "v-5125"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Hai ký ức về một lần chuyển nhà",
+   "contextVi": "Tiểu An viết bài về lần gia đình chuyển nhà năm xưa.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "我在写一篇文章，讲我们家三十年前从乡下搬到城里的事。我采访了奶奶和舅舅。",
+     "py": "Wǒ zài xiě yì piān wénzhāng, jiǎng wǒmen jiā sānshí nián qián cóng xiāng xià bān dào chéng lǐ de shì. Wǒ cǎifǎng le nǎinai hé jiùjiu.",
+     "vi": "Mình đang viết một bài về chuyện nhà mình ba mươi năm trước chuyển từ quê lên thành phố. Mình đã phỏng vấn bà và cậu."
+    },
+    {
+     "sp": "小林",
+     "zh": "他们说得一样吗？",
+     "py": "Tāmen shuō de yíyàng ma?",
+     "vi": "Họ nói có giống nhau không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "不太一样。奶奶说，那次搬家是因为爷爷在城里找到了工作，她心里一直很怀念老家。",
+     "py": "Bú tài yíyàng. Nǎinai shuō, nà cì bānjiā shì yīnwèi yéye zài chéng lǐ zhǎo dào le gōngzuò, tā xīnlǐ yìzhí hěn huáiniàn lǎojiā.",
+     "vi": "Không giống lắm. Bà nói lần chuyển nhà đó là vì ông tìm được việc trên thành phố, trong lòng bà luôn rất nhớ quê cũ."
+    },
+    {
+     "sp": "小安",
+     "zh": "舅舅那时候才十岁，他只记得坐了一整天的车，第一次看到那么高的楼，觉得特别兴奋。",
+     "py": "Jiùjiu nà shíhou cái shí suì, tā zhǐ jìde zuò le yì zhěng tiān de chē, dì yī cì kàn dào nàme gāo de lóu, juéde tèbié xīngfèn.",
+     "vi": "Cậu hồi đó mới mười tuổi, cậu chỉ nhớ ngồi xe cả một ngày, lần đầu thấy nhà cao như vậy, thấy cực kỳ phấn khích."
+    },
+    {
+     "sp": "小林",
+     "zh": "那你打算怎么写？要不要说奶奶其实不想搬？",
+     "py": "Nà nǐ dǎsuan zěnme xiě? Yào bu yào shuō nǎinai qíshí bù xiǎng bān?",
+     "vi": "Thế bạn định viết thế nào? Có nên nói bà thực ra không muốn chuyển không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "奶奶没这么说过。她只说“很怀念”，我不能替她加上“不想搬”。",
+     "py": "Nǎinai méi zhème shuō guo. Tā zhǐ shuō “hěn huáiniàn”, wǒ bù néng tì tā jiāshàng “bù xiǎng bān”.",
+     "vi": "Bà chưa từng nói vậy. Bà chỉ nói “rất nhớ”, mình không thể thêm “không muốn chuyển” thay bà."
+    },
+    {
+     "sp": "小林",
+     "zh": "有道理。怀念老家，不等于反对搬家。",
+     "py": "Yǒu dàolǐ. Huáiniàn lǎojiā, bù děngyú fǎnduì bānjiā.",
+     "vi": "Có lý. Nhớ quê cũ không có nghĩa là phản đối chuyển nhà."
+    },
+    {
+     "sp": "小安",
+     "zh": "所以我定了一个原则：凡是他们没有亲口说过的话，我都不写进引号里。",
+     "py": "Suǒyǐ wǒ dìng le yí ge yuánzé: fánshì tāmen méiyǒu qīn kǒu shuō guo dehuà, wǒ dōu bù xiě jìn yǐn hào lǐ.",
+     "vi": "Vì vậy mình đặt ra một nguyên tắc: phàm là lời họ chưa tự miệng nói, mình đều không đưa vào ngoặc kép."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hai điểm nhìn: mình đã phỏng vấn bà và cậu.",
+   "zh": "我采访了奶奶和舅舅。",
+   "py": "Wǒ cǎifǎng le nǎinai hé jiùjiu.",
+   "vi": "Mình đã phỏng vấn bà và cậu."
+  },
+  {
+   "promptVi": "Thuật lời thứ nhất: bà nói trong lòng bà luôn nhớ quê cũ.",
+   "zh": "奶奶说她心里一直很怀念老家。",
+   "py": "Nǎinai shuō tā xīnlǐ yìzhí hěn huáiniàn lǎojiā.",
+   "vi": "Bà nói trong lòng bà luôn nhớ quê cũ."
+  },
+  {
+   "promptVi": "Không gán lời: bà chưa từng nói vậy, mình không thể thêm thay bà.",
+   "zh": "奶奶没这么说过，我不能替她加上。",
+   "py": "Nǎinai méi zhème shuō guo, wǒ bù néng tì tā jiāshàng.",
+   "vi": "Bà chưa từng nói vậy, mình không thể thêm thay bà."
+  },
+  {
+   "promptVi": "Phân biệt: nhớ quê không có nghĩa là phản đối chuyển nhà.",
+   "zh": "怀念老家，不等于反对搬家。",
+   "py": "Huáiniàn lǎojiā, bù děngyú fǎnduì bānjiā.",
+   "vi": "Nhớ quê không có nghĩa là phản đối chuyển nhà."
+  },
+  {
+   "promptVi": "Nguyên tắc: phàm là lời họ chưa nói, mình đều không đưa vào ngoặc kép.",
+   "zh": "凡是他们没说过的话，我都不写进引号里。",
+   "py": "Fánshì tāmen méi shuō guo dehuà, wǒ dōu bù xiě jìn yǐn hào lǐ.",
+   "vi": "Phàm là lời họ chưa nói, mình đều không đưa vào ngoặc kép.",
+   "noteVi": "凡是……都……"
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "凡是___，我们都要再核实一遍。",
+   "frameVi": "Phàm là... đều...",
+   "slots": [
+    {
+     "zh": "别人转述的话",
+     "py": "Fánshì biérén zhuǎnshù de huà, wǒmen dōu yào zài héshí yí biàn.",
+     "vi": "Phàm là lời người khác thuật lại, chúng ta đều phải xác minh lại một lần."
+    },
+    {
+     "zh": "没有日期的照片",
+     "py": "Fánshì méiyǒu rìqī de zhàopiàn, wǒmen dōu yào zài héshí yí biàn.",
+     "vi": "Phàm là ảnh không có ngày tháng, chúng ta đều phải xác minh lại một lần."
+    },
+    {
+     "zh": "网上找到的资料",
+     "py": "Fánshì wǎngshang zhǎo dào de zīliào, wǒmen dōu yào zài héshí yí biàn.",
+     "vi": "Phàm là tài liệu tìm trên mạng, chúng ta đều phải xác minh lại một lần."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-6-448",
+ "grammarNoteVi": "凡是……都……: phàm là, hễ là... đều; nêu một quy tắc không có ngoại lệ (凡是他们没说过的话，我都不写进引号里). Kể một sự kiện từ hai điểm nhìn: thuật đúng lời từng người, không gán cho ai điều họ chưa nói.",
+ "reading": {
+  "titleVi": "Di chỉ dưới con đường làng",
+  "lines": [
+   {
+    "zh": "几年前，一个村子在修路的时候，挖出了一些破碎的陶片。",
+    "py": "Jǐ nián qián, yí ge cūnzi zài xiū lù de shíhou, wā chū le yìxiē pò suì de táo piàn.",
+    "vi": "Mấy năm trước, một ngôi làng khi làm đường đã đào được một số mảnh gốm vỡ."
+   },
+   {
+    "zh": "考古人员赶到以后，确认这里是一处古代人类生活的遗址。",
+    "py": "Kǎogǔ rényuán gǎn dào yǐhòu, quèrèn zhèlǐ shì yí chù gǔdài rénlèi shēnghuó de yízhǐ.",
+    "vi": "Nhân viên khảo cổ đến nơi, xác nhận đây là một di chỉ nơi người xưa sinh sống."
+   },
+   {
+    "zh": "他们小心地清理泥土，发现了烧火留下的痕迹，还有一些石头做的工具。",
+    "py": "Tāmen xiǎoxīn de qīnglǐ nítǔ, fāxiàn le shāo huǒ liúxia de hénjì, hái yǒu yìxiē shítou zuò de gōngjù.",
+    "vi": "Họ cẩn thận dọn lớp đất, phát hiện dấu vết đốt lửa để lại, còn có một số công cụ bằng đá."
+   },
+   {
+    "zh": "根据初步鉴定，这些东西距今已经有几千年了。",
+    "py": "Gēnjù chūbù jiàndìng, zhèxiē dōngxi jù jīn yǐjīng yǒu jǐ qiān nián le.",
+    "vi": "Theo giám định sơ bộ, những thứ này cách nay đã mấy nghìn năm."
+   },
+   {
+    "zh": "村里的老人说，他们一直以为祖先是几百年前才搬来的，没想到这片土地上更早就有人生活。",
+    "py": "Cūn lǐ de lǎorén shuō, tāmen yìzhí yǐwéi zǔxiān shì jǐ bǎi nián qián cái bān lái de, méi xiǎng dào zhè piàn tǔ dìshang gèng zǎo jiù yǒu rén shēnghuó.",
+    "vi": "Các cụ trong làng nói, họ vẫn luôn tưởng tổ tiên mới chuyển đến mấy trăm năm trước, không ngờ trên mảnh đất này từ sớm hơn đã có người sinh sống."
+   },
+   {
+    "zh": "如今，遗址旁边建起了一个小小的展览馆，现存的文物都在里面展出。",
+    "py": "Rújīn, yízhǐ pángbiān jiàn qǐ le yí ge xiǎo xiǎo de zhǎnlǎn guǎn, xiàncún de wénwù dōu zài lǐmiàn zhǎnchū.",
+    "vi": "Ngày nay, bên cạnh di chỉ đã xây một nhà trưng bày nho nhỏ, các hiện vật còn lại đều được trưng bày trong đó."
+   },
+   {
+    "zh": "每到周末，很多家长带着孩子来参观，听讲解员讲述祖先的生活。",
+    "py": "Měi dào zhōumò, hěn duō jiāzhǎng dài zhe háizi lái cānguān, tīng jiǎngjiě yuán jiǎngshù zǔxiān de shēnghuó.",
+    "vi": "Mỗi dịp cuối tuần, nhiều phụ huynh dẫn con đến tham quan, nghe hướng dẫn viên kể về cuộc sống của tổ tiên."
+   }
+  ]
+ }
+}

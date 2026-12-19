@@ -1,0 +1,313 @@
+{
+ "id": "hp3-h6-15",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h6-15; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 财物、公安、故障",
+   "vocabIds": [
+    "v-3699",
+    "v-4052",
+    "v-4085",
+    "v-4692",
+    "v-4800",
+    "v-5052",
+    "v-5032",
+    "v-3602"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 财产、法官、法规",
+   "vocabIds": [
+    "v-3694",
+    "v-3960",
+    "v-3961",
+    "v-4330",
+    "v-4396",
+    "v-4681",
+    "v-3874",
+    "v-3630"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 棍、牢、骗子",
+   "vocabIds": [
+    "v-4107",
+    "v-4422",
+    "v-4589",
+    "v-4640",
+    "v-4979",
+    "v-5317"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Động từ · 踩、跌、急救",
+   "vocabIds": [
+    "v-3701",
+    "v-3907",
+    "v-4217",
+    "v-4336",
+    "v-4410",
+    "v-4416",
+    "v-4668",
+    "v-4670"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Động từ · 求助、刹车、闪",
+   "vocabIds": [
+    "v-4672",
+    "v-4734",
+    "v-4740",
+    "v-4916",
+    "v-4926",
+    "v-4999",
+    "v-5013",
+    "v-4869"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 拾、保障、不得",
+   "vocabIds": [
+    "v-4782",
+    "v-3626",
+    "v-3682",
+    "v-3687",
+    "v-3760",
+    "v-3797",
+    "v-4259",
+    "v-4968"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 维护、严禁、追究",
+   "vocabIds": [
+    "v-4969",
+    "v-5106",
+    "v-5373",
+    "v-5084",
+    "v-4976",
+    "v-5312",
+    "v-3648",
+    "v-3673"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 打击、打架、斗争",
+   "vocabIds": [
+    "v-3838",
+    "v-3839",
+    "v-3923",
+    "v-3968",
+    "v-4612",
+    "v-4644",
+    "v-4733",
+    "v-4747"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 逃、逃跑、遭到",
+   "vocabIds": [
+    "v-4870",
+    "v-4871",
+    "v-5248",
+    "v-5280",
+    "v-5374",
+    "v-4086",
+    "v-5255",
+    "v-4704"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Tính từ · 险、法定、公正",
+   "vocabIds": [
+    "v-5024",
+    "v-3959",
+    "v-4066",
+    "v-5103",
+    "v-4146",
+    "v-4196",
+    "v-5107"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Từ khác · 不料、当场、赶忙",
+   "vocabIds": [
+    "v-3669",
+    "v-3867",
+    "v-4024",
+    "v-5150",
+    "v-3795"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Ai đã thấy chuyến xe cuối?",
+   "contextVi": "Hai bạn bàn về một truyện trinh thám.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "这个故事里，保安说他十一点看见王先生上了最后一班车，所以王先生不可能在现场。",
+     "py": "Zhège gùshi lǐ, bǎo'ān shuō tā shíyī diǎn kànjiàn Wáng xiānsheng shàng le zuìhòu yì bān chē, suǒyǐ Wáng xiānsheng bù kěnéng zài xiànchǎng.",
+     "vi": "Trong truyện này, bảo vệ nói lúc mười một giờ anh ta thấy ông Vương lên chuyến xe cuối, nên ông Vương không thể có mặt ở hiện trường."
+    },
+    {
+     "sp": "小安",
+     "zh": "可是你注意到没有？前面写过，那天最后一班车因为故障，十点半就停运了。",
+     "py": "Kěshì nǐ zhùyì dào méiyǒu? Qiánmiàn xiě guo, nà tiān zuìhòu yì bān chē yīnwèi gùzhàng, shí diǎn bàn jiù tíng yùn le.",
+     "vi": "Nhưng bạn có để ý không? Phía trước có viết, hôm đó chuyến xe cuối vì trục trặc nên mười giờ rưỡi đã ngừng chạy."
+    },
+    {
+     "sp": "小林",
+     "zh": "啊，那保安是在说谎吗？",
+     "py": "A, nà bǎo'ān shì zài shuō huǎng ma?",
+     "vi": "Ồ, thế bảo vệ đang nói dối à?"
+    },
+    {
+     "sp": "小安",
+     "zh": "先别下结论。也可能是他记错了时间，或者看到的是别的车。",
+     "py": "Xiān bié xià jiélùn. Yě kěnéng shì tā jì cuò le shíjiān, huòzhě kàn dào de shì biéde chē.",
+     "vi": "Đừng vội kết luận. Cũng có thể anh ta nhớ nhầm giờ, hoặc thấy chiếc xe khác."
+    },
+    {
+     "sp": "小林",
+     "zh": "对，书里说他那天值了一个通宵，很累。",
+     "py": "Duì, shū lǐ shuō tā nà tiān zhí le yí ge tōng xiāo, hěn lèi.",
+     "vi": "Đúng, sách nói hôm đó anh ta trực suốt đêm, rất mệt."
+    },
+    {
+     "sp": "小安",
+     "zh": "所以我们只能说：他的说法和时间表对不上，需要别的证据来核对。",
+     "py": "Suǒyǐ wǒmen zhǐ néng shuō: tā de shuōfǎ hé shíjiānbiǎo duì bú shàng, xūyào biéde zhèngjù lái hé duì.",
+     "vi": "Vì vậy chúng ta chỉ có thể nói: lời anh ta không khớp với lịch chạy xe, cần bằng chứng khác để đối chiếu."
+    },
+    {
+     "sp": "小林",
+     "zh": "下一章他们去查了车站的监控，不料画面里根本没有王先生。",
+     "py": "Xià yì zhāng tāmen qù chá le chēzhàn de jiān kòng, búliào huàmiàn lǐ gēnběn méiyǒu Wáng xiānsheng.",
+     "vi": "Chương sau họ đi kiểm tra camera nhà ga, không ngờ trong hình ảnh hoàn toàn không có ông Vương."
+    },
+    {
+     "sp": "小安",
+     "zh": "那也只能说明他没上那辆车，至于他在哪儿，还得继续找线索。",
+     "py": "Nà yě zhǐ néng shuōmíng tā méi shàng nà liàng chē, zhìyú tā zài nǎr, hái děi jìxù zhǎo xiànsuǒ.",
+     "vi": "Điều đó cũng chỉ cho thấy ông ấy không lên chiếc xe đó, còn ông ấy ở đâu thì phải tiếp tục tìm manh mối."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Đối chiếu: lời anh ta không khớp với lịch chạy xe.",
+   "zh": "他的说法和时间表对不上。",
+   "py": "Tā de shuōfǎ hé shíjiānbiǎo duì bú shàng.",
+   "vi": "Lời anh ta không khớp với lịch chạy xe."
+  },
+  {
+   "promptVi": "Thận trọng: đừng vội kết luận.",
+   "zh": "先别下结论。",
+   "py": "Xiān bié xià jiélùn.",
+   "vi": "Đừng vội kết luận."
+  },
+  {
+   "promptVi": "Khả năng khác: cũng có thể anh ta nhớ nhầm giờ.",
+   "zh": "也可能是他记错了时间。",
+   "py": "Yě kěnéng shì tā jì cuò le shíjiān.",
+   "vi": "Cũng có thể anh ta nhớ nhầm giờ."
+  },
+  {
+   "promptVi": "Diễn biến bất ngờ: không ngờ trong hình ảnh không có ông Vương.",
+   "zh": "不料画面里根本没有王先生。",
+   "py": "Búliào huàmiàn lǐ gēnběn méiyǒu Wáng xiānsheng.",
+   "vi": "Không ngờ trong hình ảnh hoàn toàn không có ông Vương.",
+   "noteVi": "不料: không ngờ."
+  },
+  {
+   "promptVi": "Giới hạn kết luận: điều đó chỉ cho thấy ông ấy không lên chiếc xe đó.",
+   "zh": "那只能说明他没上那辆车。",
+   "py": "Nà zhǐ néng shuōmíng tā méi shàng nà liàng chē.",
+   "vi": "Điều đó chỉ cho thấy ông ấy không lên chiếc xe đó."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我本来以为没问题，不料___。",
+   "frameVi": "Không ngờ...",
+   "slots": [
+    {
+     "zh": "车坏在了半路上",
+     "py": "Wǒ běnlái yǐwéi méi wèntí, búliào chē huài zài le bàn lùshang.",
+     "vi": "Tôi vốn tưởng không có vấn đề gì, không ngờ xe hỏng giữa đường."
+    },
+    {
+     "zh": "下起了大雨",
+     "py": "Wǒ běnlái yǐwéi méi wèntí, búliào xià qǐ le dà yǔ.",
+     "vi": "Tôi vốn tưởng không có vấn đề gì, không ngờ trời đổ mưa to."
+    },
+    {
+     "zh": "钱包丢了",
+     "py": "Wǒ běnlái yǐwéi méi wèntí, búliào qián bāo diū le.",
+     "vi": "Tôi vốn tưởng không có vấn đề gì, không ngờ mất ví."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-6-419",
+ "grammarNoteVi": "不料: không ngờ; nối một diễn biến trái với dự đoán (不料画面里根本没有王先生). Xét lời khai: đối chiếu lời kể với mốc thời gian, nêu chỗ không khớp, xét các khả năng khác trước khi quy kết.",
+ "reading": {
+  "titleVi": "Chiếc ví bỏ quên",
+  "lines": [
+   {
+    "zh": "上个月，我在公交车上把钱包落在了座位上。",
+    "py": "Shàng ge yuè, wǒ zài gōngjiāochē shàng bǎ qián bāo luò zài le zuòwèi shàng.",
+    "vi": "Tháng trước, tôi để quên ví trên ghế xe buýt."
+   },
+   {
+    "zh": "下车以后我才发现，赶忙打电话给公交公司的热线。",
+    "py": "Xià chē yǐhòu wǒ cái fāxiàn, gǎnmáng dǎ diànhuà gěi gōng jiāo gōngsī de rèxiàn.",
+    "vi": "Xuống xe rồi tôi mới phát hiện, vội vàng gọi đường dây nóng của công ty xe buýt."
+   },
+   {
+    "zh": "接电话的工作人员说，司机已经检查过那辆车，没有发现钱包。",
+    "py": "Jiē diànhuà de gōngzuò rényuán shuō, sījī yǐjīng jiǎnchá guo nà liàng chē, méiyǒu fāxiàn qián bāo.",
+    "vi": "Nhân viên nghe máy nói, tài xế đã kiểm tra chiếc xe đó, không thấy ví."
+   },
+   {
+    "zh": "我只好去派出所报案，公安人员详细记录了我丢失的财物。",
+    "py": "Wǒ zhǐhǎo qù pàichūsuǒ bào àn, gōng'ān rényuán xiángxì jìlù le wǒ diūshī de cáiwù.",
+    "vi": "Tôi đành đến đồn công an trình báo, công an ghi chép chi tiết tài sản tôi bị mất."
+   },
+   {
+    "zh": "不料第二天下午，我接到了一个陌生的电话。",
+    "py": "Búliào dì èr tiān xiàwǔ, wǒ jiē dào le yí ge mòshēng de diànhuà.",
+    "vi": "Không ngờ chiều hôm sau, tôi nhận được một cuộc gọi lạ."
+   },
+   {
+    "zh": "原来是一位中学生拾到了我的钱包，他根据里面的学生证找到了学校，学校又联系到了我。",
+    "py": "Yuánlái shì yí wèi zhōngxuéshēng shí dào le wǒ de qián bāo, tā gēnjù lǐmiàn de xuéshēngzhèng zhǎo dào le xuéxiào, xuéxiào yòu liánxì dào le wǒ.",
+    "vi": "Hóa ra là một học sinh trung học nhặt được ví của tôi, cậu dựa vào thẻ sinh viên bên trong tìm đến trường, nhà trường lại liên lạc với tôi."
+   },
+   {
+    "zh": "我想给他一些钱表示感谢，他却笑着说：“这是应该的。”",
+    "py": "Wǒ xiǎng gěi tā yìxiē qián biǎoshì gǎnxiè, tā què xiào zhe shuō: “Zhè shì yīnggāi de.”",
+    "vi": "Tôi muốn đưa cậu một ít tiền để cảm ơn, cậu lại cười nói: “Đây là việc nên làm ạ.”"
+   }
+  ]
+ }
+}

@@ -1,0 +1,361 @@
+{
+ "id": "hp3-h6-06",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h6-06; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 岗位、高层、顾问",
+   "vocabIds": [
+    "v-4029",
+    "v-4030",
+    "v-4084",
+    "v-4101",
+    "v-4403",
+    "v-4557",
+    "v-4619"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 潜力、人事、特长",
+   "vocabIds": [
+    "v-4636",
+    "v-4699",
+    "v-4876",
+    "v-5067",
+    "v-5301",
+    "v-5302",
+    "v-4308"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 博览会、港口、集团",
+   "vocabIds": [
+    "v-3664",
+    "v-4028",
+    "v-4219",
+    "v-4484",
+    "v-4495",
+    "v-4551",
+    "v-4476"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 原材料、仓库、沿海",
+   "vocabIds": [
+    "v-5216",
+    "v-3709",
+    "v-5104",
+    "v-3660",
+    "v-3683",
+    "v-4110",
+    "v-4111"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 基地、将军、局面",
+   "vocabIds": [
+    "v-4204",
+    "v-4264",
+    "v-4344",
+    "v-4357",
+    "v-4358",
+    "v-4447",
+    "v-4796"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Danh từ · 势力、武器、战斗",
+   "vocabIds": [
+    "v-4802",
+    "v-4998",
+    "v-5260",
+    "v-5264",
+    "v-5397",
+    "v-4513"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 从业、兼职、考核",
+   "vocabIds": [
+    "v-3825",
+    "v-4250",
+    "v-4377",
+    "v-4468",
+    "v-4671",
+    "v-5087",
+    "v-5269"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 招收、采购、供给",
+   "vocabIds": [
+    "v-5273",
+    "v-3702",
+    "v-4056",
+    "v-4064",
+    "v-4459",
+    "v-4509",
+    "v-4818"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 输送、运送、占有",
+   "vocabIds": [
+    "v-4822",
+    "v-5235",
+    "v-5263",
+    "v-4942",
+    "v-4946",
+    "v-4963",
+    "v-5261"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Động từ · 中断、打仗、抵抗",
+   "vocabIds": [
+    "v-5322",
+    "v-3843",
+    "v-3890",
+    "v-3931",
+    "v-4057",
+    "v-4191",
+    "v-5049"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Động từ · 装备、阻挡、射击",
+   "vocabIds": [
+    "v-5371",
+    "v-5396",
+    "v-4759",
+    "v-4831",
+    "v-3745",
+    "v-3747",
+    "v-3882"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Động từ · 恨、肯、算了",
+   "vocabIds": [
+    "v-4147",
+    "v-4389",
+    "v-4847",
+    "v-5000",
+    "v-5022",
+    "v-5045",
+    "v-5073"
+   ]
+  },
+  {
+   "id": "g13",
+   "titleVi": "Động từ · 争吵、指责、交谈",
+   "vocabIds": [
+    "v-5283",
+    "v-5311",
+    "v-4275",
+    "v-4902",
+    "v-4936",
+    "v-3856",
+    "v-5198"
+   ]
+  },
+  {
+   "id": "g14",
+   "titleVi": "Tính từ · 齐全、副、助理",
+   "vocabIds": [
+    "v-4616",
+    "v-4007",
+    "v-5353",
+    "v-4572",
+    "v-4109",
+    "v-5058",
+    "v-4508"
+   ]
+  },
+  {
+   "id": "g15",
+   "titleVi": "Từ khác · 业、艘、不耐烦",
+   "vocabIds": [
+    "v-5134",
+    "v-4843",
+    "v-3667"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Đổi điều kiện lấy thời hạn",
+   "contextVi": "Tiểu An bàn với khách hàng về việc giao hàng sớm.",
+   "lines": [
+    {
+     "sp": "客户",
+     "zh": "这批货能不能提前十天交？我们下个月要参加博览会。",
+     "py": "Zhè pī huò néng bu néng tíqián shí tiān jiāo? Wǒmen xià ge yuè yào cānjiā bólǎnhuì.",
+     "vi": "Lô hàng này có thể giao sớm mười ngày không? Tháng sau chúng tôi phải tham gia hội chợ."
+    },
+    {
+     "sp": "小安",
+     "zh": "提前十天很难。原材料要从港口运过来，最近码头很忙，运送的进度比平时慢。",
+     "py": "Tíqián shí tiān hěn nán. Yuáncáiliào yào cóng gǎngkǒu yùn guòlai, zuìjìn mǎtóu hěn máng, yùnsòng de jìndù bǐ píngshí màn.",
+     "vi": "Sớm mười ngày thì rất khó. Nguyên vật liệu phải chở từ cảng sang, gần đây bến tàu rất bận, tiến độ vận chuyển chậm hơn bình thường."
+    },
+    {
+     "sp": "客户",
+     "zh": "我们可以先付一半的货款。",
+     "py": "Wǒmen kěyǐ xiān fù yíbàn de huò kuǎn.",
+     "vi": "Chúng tôi có thể trả trước một nửa tiền hàng."
+    },
+    {
+     "sp": "小安",
+     "zh": "谢谢您的诚意。不过就算提前付款，工厂的生产速度也不会马上变快。",
+     "py": "Xièxie nín de chéng yì. Búguò jiùsuàn tíqián fù kuǎn, gōngchǎng de shēngchǎn sùdù yě bú huì mǎshàng biàn kuài.",
+     "vi": "Cảm ơn thiện chí của anh. Nhưng cho dù trả tiền trước, tốc độ sản xuất của nhà máy cũng không thể nhanh lên ngay."
+    },
+    {
+     "sp": "客户",
+     "zh": "那你们最多能做到什么程度？",
+     "py": "Nà nǐmen zuì duō néng zuò dào shénme chéngdù?",
+     "vi": "Thế các anh tối đa làm được đến mức nào?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我有一个方案：先把博览会需要的两百件空运过去，剩下的按原计划用轮船运。",
+     "py": "Wǒ yǒu yí ge fāng'àn: xiān bǎ bólǎnhuì xūyào de liǎng bǎi jiàn kōngyùn guòqu, shèngxià de àn yuán jìhuà yòng lúnchuán yùn.",
+     "vi": "Tôi có một phương án: trước tiên gửi hai trăm chiếc cần cho hội chợ bằng đường hàng không, phần còn lại vẫn chở bằng tàu thủy theo kế hoạch cũ."
+    },
+    {
+     "sp": "客户",
+     "zh": "空运的费用谁出？",
+     "py": "Kōngyùn de fèiyong shéi chū?",
+     "vi": "Phí vận chuyển hàng không ai chịu?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我们承担一半。作为交换，希望贵公司把明年的采购订单也交给我们。",
+     "py": "Wǒmen chéngdān yíbàn. Zuòwéi jiāohuàn, xīwàng guì gōngsī bǎ míngnián de cǎigòu dìngdān yě jiāo gěi wǒmen.",
+     "vi": "Chúng tôi chịu một nửa. Đổi lại, mong quý công ty giao cả đơn thu mua năm sau cho chúng tôi."
+    },
+    {
+     "sp": "客户",
+     "zh": "这个可以考虑。我回去跟领导商量一下，明天答复你。",
+     "py": "Zhège kěyǐ kǎolǜ. Wǒ huíqu gēn lǐngdǎo shāngliang yíxià, míngtiān dáfù nǐ.",
+     "vi": "Việc này có thể cân nhắc. Tôi về bàn với lãnh đạo, ngày mai trả lời anh."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Nêu khó khăn: nguyên liệu phải chở từ cảng, tiến độ chậm hơn bình thường.",
+   "zh": "原材料要从港口运过来，进度比平时慢。",
+   "py": "Yuáncáiliào yào cóng gǎngkǒu yùn guòlai, jìndù bǐ píngshí màn.",
+   "vi": "Nguyên liệu phải chở từ cảng sang, tiến độ chậm hơn bình thường."
+  },
+  {
+   "promptVi": "Giữ lập trường: cho dù trả trước, sản xuất cũng không nhanh lên ngay.",
+   "zh": "就算提前付款，生产也不会马上变快。",
+   "py": "Jiùsuàn tíqián fù kuǎn, shēngchǎn yě bú huì mǎshàng biàn kuài.",
+   "vi": "Cho dù trả tiền trước, sản xuất cũng không nhanh lên ngay.",
+   "noteVi": "就算……也……"
+  },
+  {
+   "promptVi": "Đưa phương án: tôi có một phương án.",
+   "zh": "我有一个方案。",
+   "py": "Wǒ yǒu yí ge fāng'àn.",
+   "vi": "Tôi có một phương án."
+  },
+  {
+   "promptVi": "Đề nghị trao đổi: đổi lại, mong quý công ty giao đơn năm sau cho chúng tôi.",
+   "zh": "作为交换，希望贵公司把明年的订单交给我们。",
+   "py": "Zuòwéi jiāohuàn, xīwàng guì gōngsī bǎ míngnián de dìngdān jiāo gěi wǒmen.",
+   "vi": "Đổi lại, mong quý công ty giao đơn năm sau cho chúng tôi."
+  },
+  {
+   "promptVi": "Hỏi chi phí: phí vận chuyển hàng không ai chịu?",
+   "zh": "空运的费用谁出？",
+   "py": "Kōngyùn de fèiyong shéi chū?",
+   "vi": "Phí vận chuyển hàng không ai chịu?"
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "就算___，我们也只能提前三天。",
+   "frameVi": "Cho dù... cũng...",
+   "slots": [
+    {
+     "zh": "提前付款",
+     "py": "Jiùsuàn tíqián fù kuǎn, wǒmen yě zhǐ néng tíqián sān tiān.",
+     "vi": "Cho dù trả tiền trước, chúng tôi cũng chỉ có thể sớm ba ngày."
+    },
+    {
+     "zh": "加班生产",
+     "py": "Jiùsuàn jiābān shēngchǎn, wǒmen yě zhǐ néng tíqián sān tiān.",
+     "vi": "Cho dù tăng ca sản xuất, chúng tôi cũng chỉ có thể sớm ba ngày."
+    },
+    {
+     "zh": "换一家工厂",
+     "py": "Jiùsuàn huàn yì jiā gōngchǎng, wǒmen yě zhǐ néng tíqián sān tiān.",
+     "vi": "Cho dù đổi nhà máy khác, chúng tôi cũng chỉ có thể sớm ba ngày."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-6-451",
+ "grammarNoteVi": "就算 A，也 B: cho dù A thì vẫn B; thừa nhận một giả thiết nhưng kết quả không đổi (就算提前付款，生产速度也不会马上变快). Đàm phán: không chỉ đòi bên kia nhượng bộ, mà đưa ra phương án trao đổi cụ thể (作为交换……).",
+ "reading": {
+  "titleVi": "Lần xin việc đầu tiên",
+  "lines": [
+   {
+    "zh": "大学最后一年，我开始求职，投了三十多份简历。",
+    "py": "Dàxué zuìhòu yì nián, wǒ kāishǐ qiúzhí, tóu le sānshí duō fèn jiǎnlì.",
+    "vi": "Năm cuối đại học, tôi bắt đầu tìm việc, gửi hơn ba mươi bộ hồ sơ."
+   },
+   {
+    "zh": "很多岗位要求有工作经验，可是我只做过两份兼职。",
+    "py": "Hěn duō gǎngwèi yāoqiú yǒu gōngzuò jīngyàn, kěshì wǒ zhǐ zuò guo liǎng fèn jiānzhí.",
+    "vi": "Nhiều vị trí yêu cầu có kinh nghiệm làm việc, nhưng tôi chỉ từng làm hai công việc bán thời gian."
+   },
+   {
+    "zh": "有一家贸易公司的人事经理在面试时问我：“你的特长是什么？”",
+    "py": "Yǒu yì jiā màoyì gōngsī de rénshì jīnglǐ zài miànshì shí wèn wǒ: “Nǐ de tècháng shì shénme?”",
+    "vi": "Trưởng phòng nhân sự của một công ty thương mại hỏi tôi khi phỏng vấn: “Sở trường của em là gì?”"
+   },
+   {
+    "zh": "我说我会越南语和汉语，还在港口做过翻译助理。",
+    "py": "Wǒ shuō wǒ huì Yuènányǔ hé Hànyǔ, hái zài gǎngkǒu zuò guo fānyì zhùlǐ.",
+    "vi": "Tôi nói tôi biết tiếng Việt và tiếng Hán, còn từng làm trợ lý phiên dịch ở cảng."
+   },
+   {
+    "zh": "她说，公司正需要了解两国贸易的人，经验不够没关系，他们更看重潜力。",
+    "py": "Tā shuō, gōngsī zhèng xūyào liǎojiě liǎng guó màoyì de rén, jīngyàn búgòu méi guānxi, tāmen gèng kànzhòng qiánlì.",
+    "vi": "Chị ấy nói, công ty đang cần người hiểu thương mại hai nước, thiếu kinh nghiệm không sao, họ coi trọng tiềm năng hơn."
+   },
+   {
+    "zh": "一个星期以后，我收到了录用通知。起点的薪水虽然不高，但是有完整的培训和考核制度。",
+    "py": "Yí ge xīngqī yǐhòu, wǒ shōudào le lùyòng tōngzhī. Qǐdiǎn de xīnshui suīrán bù gāo, dànshì yǒu wánzhěng de péixùn hé kǎohé zhìdù.",
+    "vi": "Một tuần sau, tôi nhận được thông báo tuyển dụng. Lương khởi điểm tuy không cao, nhưng có chế độ đào tạo và đánh giá đầy đủ."
+   },
+   {
+    "zh": "现在回头看，那份兼职看似普通，却成了我找到工作的关键。",
+    "py": "Xiànzài huítóu kàn, nà fèn jiānzhí kànsì pǔtōng, què chéng le wǒ zhǎo dào gōngzuò de guānjiàn.",
+    "vi": "Bây giờ nhìn lại, công việc bán thời gian ấy tưởng như bình thường, lại trở thành chìa khóa giúp tôi tìm được việc."
+   }
+  ]
+ }
+}

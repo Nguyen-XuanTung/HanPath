@@ -1,0 +1,309 @@
+{
+ "id": "hp3-h6-04",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h6-04; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 百货、彩票、厂家",
+   "vocabIds": [
+    "v-3611",
+    "v-3706",
+    "v-3734",
+    "v-3902",
+    "v-3909",
+    "v-3955",
+    "v-4405"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 券、实惠、现货",
+   "vocabIds": [
+    "v-4682",
+    "v-4786",
+    "v-5030",
+    "v-5076",
+    "v-5078",
+    "v-5079",
+    "v-3870"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 联合国、危机、小麦",
+   "vocabIds": [
+    "v-4443",
+    "v-4966",
+    "v-5050",
+    "v-4833",
+    "v-3853",
+    "v-5242",
+    "v-4112"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 大使、灾难、和平",
+   "vocabIds": [
+    "v-3851",
+    "v-5241",
+    "v-4140",
+    "v-4952",
+    "v-4429",
+    "v-5127",
+    "v-5335"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 文献、图表、原先",
+   "vocabIds": [
+    "v-4992",
+    "v-4929",
+    "v-5223",
+    "v-4156",
+    "v-4639"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 保管、保修、备用",
+   "vocabIds": [
+    "v-3622",
+    "v-3625",
+    "v-3642",
+    "v-3674",
+    "v-3780",
+    "v-4372",
+    "v-4493"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 赔偿、损坏、下单",
+   "vocabIds": [
+    "v-4575",
+    "v-4852",
+    "v-5015",
+    "v-3928",
+    "v-5098",
+    "v-4339",
+    "v-4817"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 号召、称作、除",
+   "vocabIds": [
+    "v-4137",
+    "v-3755",
+    "v-3794",
+    "v-3985",
+    "v-4168",
+    "v-4253",
+    "v-4824"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 共计、总计、关联",
+   "vocabIds": [
+    "v-4070",
+    "v-5388",
+    "v-4093",
+    "v-4673",
+    "v-4882",
+    "v-5108"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Tính từ · 昂贵、便捷、贵重",
+   "vocabIds": [
+    "v-3605",
+    "v-3658",
+    "v-4106",
+    "v-4206",
+    "v-4607"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Tính từ · 多元、贫困、大致",
+   "vocabIds": [
+    "v-3940",
+    "v-4594",
+    "v-3854",
+    "v-4815",
+    "v-4913"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Từ khác · 海内外、一一",
+   "vocabIds": [
+    "v-4117",
+    "v-5141"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Hai bài đánh giá trái ngược",
+   "contextVi": "Tiểu An định mua một chiếc máy giặt.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "我看中了这款洗衣机，可是网上两篇评价的说法完全相反。",
+     "py": "Wǒ kànzhòng le zhè kuǎn xǐyījī, kěshì wǎngshang liǎng piān píngjià de shuōfǎ wánquán xiāngfǎn.",
+     "vi": "Mình ưng chiếc máy giặt này, nhưng trên mạng có hai bài đánh giá nói hoàn toàn ngược nhau."
+    },
+    {
+     "sp": "小林",
+     "zh": "怎么相反？",
+     "py": "Zěnme xiāngfǎn?",
+     "vi": "Ngược thế nào?"
+    },
+    {
+     "sp": "小安",
+     "zh": "一篇说它性能好、性价比高，比同类产品便宜三分之一；另一篇说它容易损坏，保修期内修了两次。",
+     "py": "Yì piān shuō tā xìngnéng hǎo, xìngjiàbǐ gāo, bǐ tónglèi chǎnpǐn piányi sān fēn zhī yī; lìng yì piān shuō tā róngyì sǔnhuài, bǎoxiū qī nèi xiū le liǎng cì.",
+     "vi": "Một bài nói nó hiệu năng tốt, đáng đồng tiền, rẻ hơn sản phẩm cùng loại một phần ba; bài kia nói nó dễ hỏng, trong thời gian bảo hành đã sửa hai lần."
+    },
+    {
+     "sp": "小林",
+     "zh": "那你觉得哪篇是对的？",
+     "py": "Nà nǐ juéde nǎ piān shì duì de?",
+     "vi": "Thế bạn thấy bài nào đúng?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我先不判断谁对谁错。前者是买了一个月写的，后者是用了两年写的，说的其实是两个不同的阶段。",
+     "py": "Wǒ xiān bú pànduàn shéi duì shéi cuò. Qiánzhě shì mǎi le yí ge yuè xiě de, hòuzhě shì yòng le liǎng nián xiě de, shuō de qíshí shì liǎng ge bù tóng de jiēduàn.",
+     "vi": "Mình chưa vội phán đoán ai đúng ai sai. Bài trước viết sau khi mua một tháng, bài sau viết sau khi dùng hai năm, thực ra nói về hai giai đoạn khác nhau."
+    },
+    {
+     "sp": "小林",
+     "zh": "有道理。至于质量到底怎么样，还得看更多用户的反馈。",
+     "py": "Yǒu dàolǐ. Zhìyú zhìliàng dàodǐ zěnmeyàng, hái děi kàn gèng duō yònghù de fǎnkuì.",
+     "vi": "Có lý. Còn chất lượng rốt cuộc thế nào, thì phải xem thêm phản hồi của nhiều người dùng."
+    },
+    {
+     "sp": "小安",
+     "zh": "对。我打算再查一查厂家的保修条件，坏了能不能免费换新的。",
+     "py": "Duì. Wǒ dǎsuan zài chá yi chá chǎngjiā de bǎoxiū tiáojiàn, huài le néng bu néng miǎnfèi huàn xīn de.",
+     "vi": "Đúng. Mình định tra thêm điều kiện bảo hành của nhà sản xuất, hỏng rồi có được đổi mới miễn phí không."
+    },
+    {
+     "sp": "小林",
+     "zh": "要是保修可靠，偶尔修一次也能接受。",
+     "py": "Yàoshi bǎoxiū kěkào, ǒu'ěr xiū yí cì yě néng jiēshòu.",
+     "vi": "Nếu bảo hành đáng tin, thỉnh thoảng sửa một lần cũng chấp nhận được."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Giữ trung lập: mình chưa vội phán ai đúng ai sai.",
+   "zh": "我先不判断谁对谁错。",
+   "py": "Wǒ xiān bú pànduàn shéi duì shéi cuò.",
+   "vi": "Mình chưa vội phán ai đúng ai sai."
+  },
+  {
+   "promptVi": "Tóm nguồn thứ nhất: một bài nói nó đáng đồng tiền.",
+   "zh": "一篇说它性价比高。",
+   "py": "Yì piān shuō tā xìngjiàbǐ gāo.",
+   "vi": "Một bài nói nó đáng đồng tiền."
+  },
+  {
+   "promptVi": "Tóm nguồn thứ hai: bài kia nói nó dễ hỏng.",
+   "zh": "另一篇说它容易损坏。",
+   "py": "Lìng yì piān shuō tā róngyì sǔnhuài.",
+   "vi": "Bài kia nói nó dễ hỏng."
+  },
+  {
+   "promptVi": "Chỉ ra điều kiện: thực ra hai bài nói về hai giai đoạn khác nhau.",
+   "zh": "两篇说的其实是两个不同的阶段。",
+   "py": "Liǎng piān shuō de qíshí shì liǎng ge bù tóng de jiēduàn.",
+   "vi": "Thực ra hai bài nói về hai giai đoạn khác nhau."
+  },
+  {
+   "promptVi": "Chuyển ý: còn chất lượng thế nào, phải xem thêm phản hồi.",
+   "zh": "至于质量怎么样，还得看更多反馈。",
+   "py": "Zhìyú zhìliàng zěnmeyàng, hái děi kàn gèng duō fǎnkuì.",
+   "vi": "Còn chất lượng thế nào, phải xem thêm phản hồi.",
+   "noteVi": "至于: còn về."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "至于___，还需要更多资料。",
+   "frameVi": "Còn về...",
+   "slots": [
+    {
+     "zh": "哪个结论更可靠",
+     "py": "Zhìyú nǎge jiélùn gèng kěkào, hái xūyào gèng duō zīliào.",
+     "vi": "Còn kết luận nào đáng tin hơn, thì vẫn cần thêm tài liệu."
+    },
+    {
+     "zh": "原因是什么",
+     "py": "Zhìyú yuányīn shì shénme, hái xūyào gèng duō zīliào.",
+     "vi": "Còn nguyên nhân là gì, thì vẫn cần thêm tài liệu."
+    },
+    {
+     "zh": "以后会怎么发展",
+     "py": "Zhìyú yǐhòu huì zěnme fāzhǎn, hái xūyào gèng duō zīliào.",
+     "vi": "Còn sau này sẽ phát triển ra sao, thì vẫn cần thêm tài liệu."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-6-416",
+ "grammarNoteVi": "至于: còn về, còn như; chuyển sang một vấn đề liên quan nhưng khác (至于质量怎么样，还得看更多反馈). Tóm lược hai nguồn trái chiều: nêu ý chính của từng bên và điều kiện của nó (前者……后者……), chưa vội phán ai sai.",
+ "reading": {
+  "titleVi": "Hai cách nhìn về vấn đề lương thực",
+  "lines": [
+   {
+    "zh": "粮食问题是当今世界面临的首要问题之一。",
+    "py": "Liángshi wèntí shì dāngjīn shìjiè miànlín de shǒuyào wèntí zhī yī.",
+    "vi": "Vấn đề lương thực là một trong những vấn đề hàng đầu thế giới ngày nay phải đối mặt."
+   },
+   {
+    "zh": "一方面，全球粮食的总产量在过去几十年里大致保持增长。",
+    "py": "Yì fāngmiàn, quánqiú liángshi de zǒng chǎnliàng zài guòqu jǐ shí nián lǐ dàzhì bǎochí zēngzhǎng.",
+    "vi": "Một mặt, tổng sản lượng lương thực toàn cầu trong mấy chục năm qua nhìn chung vẫn tăng."
+   },
+   {
+    "zh": "另一方面，仍有不少地区的人们处于饥饿之中，尤其是受灾和贫困的地区。",
+    "py": "Lìng yì fāngmiàn, réng yǒu bù shǎo dìqū de rénmen chǔyú jī'è zhīzhōng, yóuqí shì shòuzāi hé pínkùn de dìqū.",
+    "vi": "Mặt khác, vẫn còn không ít khu vực mà người dân đang chịu đói, nhất là những vùng bị thiên tai và nghèo khó."
+   },
+   {
+    "zh": "有的学者认为，问题的核心在于产量不够；也有学者认为，主要问题是分配不平衡。",
+    "py": "Yǒude xuézhě rènwéi, wèntí de héxīn zàiyú chǎnliàng búgòu; yě yǒu xuézhě rènwéi, zhǔyào wèntí shì fēnpèi bù pínghéng.",
+    "vi": "Có học giả cho rằng cốt lõi vấn đề là sản lượng chưa đủ; cũng có học giả cho rằng vấn đề chính là phân phối không cân bằng."
+   },
+   {
+    "zh": "前者主张发展农业技术，提高水稻、小麦等作物的产量；后者则强调减少浪费，改善运输和保管。",
+    "py": "Qiánzhě zhǔzhāng fāzhǎn nóngyè jìshù, tígāo shuǐdào, xiǎomài děng zuò wù de chǎnliàng; hòuzhě zé qiángdiào jiǎnshǎo làngfèi, gǎishàn yùnshū hé bǎoguǎn.",
+    "vi": "Bên trước chủ trương phát triển kỹ thuật nông nghiệp, nâng sản lượng các loại cây như lúa nước, lúa mì; bên sau thì nhấn mạnh giảm lãng phí, cải thiện vận chuyển và bảo quản."
+   },
+   {
+    "zh": "这两种观点并不完全矛盾，它们关注的是同一个问题的不同层面。",
+    "py": "Zhè liǎng zhǒng guāndiǎn bìng bù wánquán máodùn, tāmen guānzhù de shì tóngyí ge wèntí de bù tóng céngmiàn.",
+    "vi": "Hai quan điểm này không hoàn toàn mâu thuẫn, chúng quan tâm đến những tầng diện khác nhau của cùng một vấn đề."
+   },
+   {
+    "zh": "至于哪种办法更有效，要根据各国的国情来判断。",
+    "py": "Zhìyú nǎ zhǒng bànfǎ gèng yǒuxiào, yào gēnjù gè guó de guóqíng lái pànduàn.",
+    "vi": "Còn cách nào hiệu quả hơn, thì phải căn cứ vào tình hình mỗi nước để phán đoán."
+   }
+  ]
+ }
+}

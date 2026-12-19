@@ -183,7 +183,7 @@
     {
      "sp": "经理",
      "zh": "这个职位竞争很强，有二十多个人来应聘。",
-     "py": "Zhège zhíwèi jìngzhēng hěn qiáng, yǒu èrshí duō gèrén lái yìngpìn.",
+     "py": "Zhège zhíwèi jìngzhēng hěn qiáng, yǒu èrshí duō ge rén lái yìngpìn.",
      "vi": "Vị trí này cạnh tranh rất gắt, có hơn hai mươi người đến ứng tuyển.",
      "gl": [
       [
@@ -191,12 +191,6 @@
        "zhíwèi",
        "vị trí công việc, vị trí tuyển dụng, chứ",
        6
-      ],
-      [
-       "个人",
-       "gèrén",
-       "cá nhân",
-       5
       ]
      ]
     },

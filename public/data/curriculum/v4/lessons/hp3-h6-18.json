@@ -1,0 +1,418 @@
+{
+ "id": "hp3-h6-18",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h6-18; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 叉、串、醋",
+   "vocabIds": [
+    "v-3717",
+    "v-3809",
+    "v-3826",
+    "v-3989",
+    "v-4158",
+    "v-4163",
+    "v-4268",
+    "v-4269"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 酒水、口感、辣椒",
+   "vocabIds": [
+    "v-4333",
+    "v-4393",
+    "v-4411",
+    "v-4792",
+    "v-4866",
+    "v-4867",
+    "v-4874",
+    "v-4983"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 宴会、产地、常温",
+   "vocabIds": [
+    "v-5118",
+    "v-3723",
+    "v-3729",
+    "v-3925",
+    "v-4097",
+    "v-4542",
+    "v-4627",
+    "v-4825"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 维生素、细菌、饮用水",
+   "vocabIds": [
+    "v-4973",
+    "v-5009",
+    "v-5184",
+    "v-5298",
+    "v-4585",
+    "v-5035",
+    "v-4982",
+    "v-4512"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 酒精、才能、厂商",
+   "vocabIds": [
+    "v-4332",
+    "v-3697",
+    "v-3737",
+    "v-4213",
+    "v-4743",
+    "v-5360",
+    "v-4053",
+    "v-4062"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Danh từ · 管道、货车、机械",
+   "vocabIds": [
+    "v-4096",
+    "v-4202",
+    "v-4211",
+    "v-4304",
+    "v-4322",
+    "v-4436",
+    "v-4450",
+    "v-4479"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Danh từ · 木材、农产品、水库",
+   "vocabIds": [
+    "v-4540",
+    "v-4560",
+    "v-4834",
+    "v-4837",
+    "v-4895",
+    "v-4909",
+    "v-3695",
+    "v-3698"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Danh từ · 股票、股市、货币",
+   "vocabIds": [
+    "v-4077",
+    "v-4079",
+    "v-4201",
+    "v-4208",
+    "v-4302",
+    "v-4303",
+    "v-4305",
+    "v-4442"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Danh từ · 收益、银、周期",
+   "vocabIds": [
+    "v-4811",
+    "v-5176",
+    "v-5340",
+    "v-5375",
+    "v-5376",
+    "v-5207",
+    "v-3857"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Động từ · 盛、端、夹",
+   "vocabIds": [
+    "v-3758",
+    "v-3927",
+    "v-4228",
+    "v-4596",
+    "v-4723",
+    "v-4887",
+    "v-3659",
+    "v-3796"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Động từ · 检测、添加、中毒",
+   "vocabIds": [
+    "v-4251",
+    "v-4889",
+    "v-5330",
+    "v-4661",
+    "v-3707",
+    "v-3739",
+    "v-3761",
+    "v-3812"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Động từ · 创建、创立、打造",
+   "vocabIds": [
+    "v-3813",
+    "v-3814",
+    "v-3842",
+    "v-3877",
+    "v-3911",
+    "v-3913",
+    "v-4138",
+    "v-4316"
+   ]
+  },
+  {
+   "id": "g13",
+   "titleVi": "Động từ · 看好、料、冒险",
+   "vocabIds": [
+    "v-4370",
+    "v-4451",
+    "v-4494",
+    "v-4809",
+    "v-4862",
+    "v-4911",
+    "v-4940",
+    "v-5237"
+   ]
+  },
+  {
+   "id": "g14",
+   "titleVi": "Động từ · 争夺、转让、播种",
+   "vocabIds": [
+    "v-5284",
+    "v-5366",
+    "v-3663",
+    "v-4041",
+    "v-4195",
+    "v-4375",
+    "v-4452",
+    "v-4581"
+   ]
+  },
+  {
+   "id": "g15",
+   "titleVi": "Động từ · 炒股、冲击、亏损",
+   "vocabIds": [
+    "v-3746",
+    "v-3774",
+    "v-4407",
+    "v-4431",
+    "v-4458",
+    "v-4897",
+    "v-4921",
+    "v-5297"
+   ]
+  },
+  {
+   "id": "g16",
+   "titleVi": "Động từ · 汇款、上市、用餐",
+   "vocabIds": [
+    "v-4192",
+    "v-4750",
+    "v-5192"
+   ]
+  },
+  {
+   "id": "g17",
+   "titleVi": "Tính từ · 脆、地道、可口",
+   "vocabIds": [
+    "v-3827",
+    "v-3891",
+    "v-4383",
+    "v-3817",
+    "v-4419",
+    "v-4656",
+    "v-4327"
+   ]
+  },
+  {
+   "id": "g18",
+   "titleVi": "Tính từ · 高端、肥、肥沃",
+   "vocabIds": [
+    "v-4033",
+    "v-3979",
+    "v-3981",
+    "v-4245",
+    "v-4249",
+    "v-4359",
+    "v-3987"
+   ]
+  },
+  {
+   "id": "g19",
+   "titleVi": "Từ khác · 盘、本身、即便",
+   "vocabIds": [
+    "v-4570",
+    "v-3646",
+    "v-4215"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Cái giá của phiếu ăn",
+   "contextVi": "Công ty định phát phiếu ăn thay vì sửa nhà ăn.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "公司打算每月给每人发三百块的餐券，说比改造食堂便宜：每人三百，两百个人，一年才七十二万。",
+     "py": "Gōngsī dǎsuan měi yuè gěi měi rén fā sānbǎi kuài de cānquàn, shuō bǐ gǎizào shítáng piányi: měi rén sānbǎi, liǎng bǎi ge rén, yì nián cái qīshí'èr wàn.",
+     "vi": "Công ty định mỗi tháng phát cho mỗi người phiếu ăn ba trăm tệ, nói rẻ hơn cải tạo nhà ăn: mỗi người ba trăm, hai trăm người, một năm mới bảy trăm hai mươi nghìn."
+    },
+    {
+     "sp": "小安",
+     "zh": "这个算法漏了几个前提。第一，它假设每个人都会用完餐券，可是请假、出差的人用不完。",
+     "py": "Zhège suànfǎ lòu le jǐ ge qiántí. Dì yī, tā jiǎshè měi ge rén dōu huì yòng wán cānquàn, kěshì qǐngjià, chūchāi de rén yòng bù wán.",
+     "vi": "Cách tính này bỏ sót vài tiền đề. Thứ nhất, nó giả định ai cũng dùng hết phiếu, nhưng người nghỉ phép, đi công tác thì dùng không hết."
+    },
+    {
+     "sp": "小林",
+     "zh": "那不是更省钱吗？",
+     "py": "Nà bú shì gèng shěng qián ma?",
+     "vi": "Thế chẳng phải càng tiết kiệm sao?"
+    },
+    {
+     "sp": "小安",
+     "zh": "对公司来说是，对员工来说就是少了福利。第二，附近的餐馆只有三家，中午人多，排队至少二十分钟。",
+     "py": "Duì gōngsī lái shuō shì, duì yuángōng lái shuō jiùshì shǎo le fúlì. Dì èr, fùjìn de cān guǎn zhǐyǒu sān jiā, zhōngwǔ rén duō, páiduì zhìshǎo èrshí fēnzhōng.",
+     "vi": "Với công ty thì đúng, với nhân viên là mất bớt phúc lợi. Thứ hai, gần đây chỉ có ba quán ăn, buổi trưa đông người, xếp hàng ít nhất hai mươi phút."
+    },
+    {
+     "sp": "小林",
+     "zh": "时间也是成本。",
+     "py": "Shíjiān yě shì chéngběn.",
+     "vi": "Thời gian cũng là chi phí."
+    },
+    {
+     "sp": "小安",
+     "zh": "没错。第三，有现成的食堂不用，偏要大家走出去吃，食堂的设备就白白浪费了。",
+     "py": "Méi cuò. Dì sān, yǒu xiànchéng de shítáng búyòng, piān yào dàjiā zǒu chūqu chī, shítáng de shèbèi jiù báibái làngfèi le.",
+     "vi": "Chính xác. Thứ ba, có sẵn nhà ăn không dùng, lại bắt mọi người đi ra ngoài ăn, thiết bị nhà ăn coi như lãng phí."
+    },
+    {
+     "sp": "小林",
+     "zh": "那你的建议是什么？",
+     "py": "Nà nǐ de jiànyì shì shénme?",
+     "vi": "Thế đề xuất của bạn là gì?"
+    },
+    {
+     "sp": "小安",
+     "zh": "先调查一下员工的需要，把改造食堂和发餐券的长期费用都算出来，再做决定。",
+     "py": "Xiān diàochá yíxià yuángōng de xūyào, bǎ gǎizào shítáng hé fā cānquàn de chángqī fèiyong dōu suàn chūlai, zài zuò juédìng.",
+     "vi": "Trước tiên khảo sát nhu cầu của nhân viên, tính cả chi phí dài hạn của việc cải tạo nhà ăn và phát phiếu ăn, rồi mới quyết định."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Chỉ ra giả định: cách tính này bỏ sót vài tiền đề.",
+   "zh": "这个算法漏了几个前提。",
+   "py": "Zhège suànfǎ lòu le jǐ ge qiántí.",
+   "vi": "Cách tính này bỏ sót vài tiền đề."
+  },
+  {
+   "promptVi": "Giả định thứ nhất: nó giả định ai cũng dùng hết phiếu.",
+   "zh": "它假设每个人都会用完餐券。",
+   "py": "Tā jiǎshè měi ge rén dōu huì yòng wán cānquàn.",
+   "vi": "Nó giả định ai cũng dùng hết phiếu."
+  },
+  {
+   "promptVi": "Chi phí ẩn: thời gian cũng là chi phí.",
+   "zh": "时间也是成本。",
+   "py": "Shíjiān yě shì chéngběn.",
+   "vi": "Thời gian cũng là chi phí."
+  },
+  {
+   "promptVi": "Phê bình: có sẵn nhà ăn không dùng, lại bắt mọi người ra ngoài ăn.",
+   "zh": "有现成的食堂不用，偏要大家出去吃。",
+   "py": "Yǒu xiànchéng de shítáng búyòng, piān yào dàjiā chūqu chī.",
+   "vi": "Có sẵn nhà ăn không dùng, lại bắt mọi người ra ngoài ăn.",
+   "noteVi": "有 X 不 Y"
+  },
+  {
+   "promptVi": "Đề xuất: tính cả chi phí dài hạn rồi mới quyết.",
+   "zh": "把长期费用都算出来，再做决定。",
+   "py": "Bǎ chángqī fèiyong dōu suàn chūlai, zài zuò juédìng.",
+   "vi": "Tính cả chi phí dài hạn rồi mới quyết định."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "有电梯不坐，___。",
+   "frameVi": "Có sẵn mà không dùng.",
+   "slots": [
+    {
+     "zh": "偏要走楼梯",
+     "py": "Yǒu diàntī bú zuò, piān yào zǒu lóutī.",
+     "vi": "Có thang máy không đi, cứ nhất định đi thang bộ."
+    },
+    {
+     "zh": "非要爬十层楼",
+     "py": "Yǒu diàntī bú zuò, fēi yào pá shí céng lóu.",
+     "vi": "Có thang máy không đi, cứ nhất định leo mười tầng."
+    },
+    {
+     "zh": "真不知道他怎么想的",
+     "py": "Yǒu diàntī bú zuò, zhēn bù zhīdào tā zěnme xiǎng de.",
+     "vi": "Có thang máy không đi, thật không biết anh ấy nghĩ gì."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-6-437",
+ "grammarNoteVi": "有 X 不 Y: có sẵn X mà không dùng, lại chọn cách khác; thường mang ý trách hoặc thấy khó hiểu (有现成的食堂不用，偏要大家出去吃). Phản biện một cách tính chi phí: chỉ ra giả định bị bỏ quên và chi phí không hiện trên giấy (thời gian, phúc lợi, thiết bị bỏ không).",
+ "reading": {
+  "titleVi": "Thức ăn để qua đêm",
+  "lines": [
+   {
+    "zh": "夏天天气炎热，食物特别容易变质。",
+    "py": "Xiàtiān tiānqì yánrè, shíwù tèbié róngyì biànzhì.",
+    "vi": "Mùa hè trời nóng bức, thức ăn đặc biệt dễ biến chất."
+   },
+   {
+    "zh": "很多人以为，剩菜只要闻着没有怪味，就可以放心吃。",
+    "py": "Hěn duō rén yǐwéi, shèng cài zhǐyào wén zhe méiyǒu guài wèi, jiù kěyǐ fàngxīn chī.",
+    "vi": "Nhiều người tưởng, đồ ăn thừa chỉ cần ngửi không thấy mùi lạ là có thể yên tâm ăn."
+   },
+   {
+    "zh": "其实，有些细菌在常温下繁殖得很快，但是不一定会产生明显的气味。",
+    "py": "Qíshí, yǒuxiē xìjūn zài chángwēn xià fánzhí de hěn kuài, dànshì bù yídìng huì chǎnshēng míngxiǎn de qìwèi.",
+    "vi": "Thực ra, có những vi khuẩn sinh sôi rất nhanh ở nhiệt độ phòng, nhưng không nhất thiết tạo ra mùi rõ rệt."
+   },
+   {
+    "zh": "所以，做好的饭菜最好在两个小时之内放进冰箱储存。",
+    "py": "Suǒyǐ, zuò hǎo de fàn cài zuì hǎo zài liǎng ge xiǎoshí zhī nèi fàng jìn bīngxiāng chǔcún.",
+    "vi": "Vì vậy, cơm canh nấu xong tốt nhất nên cho vào tủ lạnh bảo quản trong vòng hai tiếng."
+   },
+   {
+    "zh": "买食品的时候，也要看清楚包装上的产地、保质期和添加成分。",
+    "py": "Mǎi shípǐn de shíhou, yě yào kàn qīngchu bāozhuāng shàng de chǎndì, bǎozhìqī hé tiānjiā chéngfèn.",
+    "vi": "Khi mua thực phẩm, cũng phải xem kỹ nơi sản xuất, hạn sử dụng và thành phần phụ gia trên bao bì."
+   },
+   {
+    "zh": "蔬菜水果在吃之前要清洗干净，但是不要泡太久，以免维生素流失。",
+    "py": "Shūcài shuǐguǒ zài chī zhīqián yào qīngxǐ gānjìng, dànshì búyào pào tài jiǔ, yǐmiǎn wéishēngsù liú shī.",
+    "vi": "Rau quả trước khi ăn phải rửa sạch, nhưng đừng ngâm quá lâu, để tránh mất vitamin."
+   },
+   {
+    "zh": "如果吃了东西以后出现呕吐、肚子疼等中毒症状，应该马上去医院。",
+    "py": "Rúguǒ chī le dōngxi yǐhòu chūxiàn ǒu tù, dùzi téng děng zhòngdú zhèngzhuàng, yīnggāi mǎshàng qù yīyuàn.",
+    "vi": "Nếu ăn xong xuất hiện các triệu chứng ngộ độc như nôn, đau bụng, nên đến bệnh viện ngay."
+   }
+  ]
+ }
+}

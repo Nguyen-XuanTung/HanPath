@@ -1,0 +1,387 @@
+{
+ "id": "hp3-h6-16",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h6-16; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 悲剧、气质、实话",
+   "vocabIds": [
+    "v-3635",
+    "v-4628",
+    "v-4785",
+    "v-4846",
+    "v-4080",
+    "v-4717",
+    "v-3995"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 场景、场面、镜头",
+   "vocabIds": [
+    "v-3735",
+    "v-3736",
+    "v-4329",
+    "v-4347",
+    "v-4380",
+    "v-4498",
+    "v-4537"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 情节、散文、诗歌",
+   "vocabIds": [
+    "v-4665",
+    "v-4727",
+    "v-4779",
+    "v-4813",
+    "v-4881",
+    "v-4912",
+    "v-4960"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 文艺、喜剧、主角",
+   "vocabIds": [
+    "v-4993",
+    "v-5005",
+    "v-5348",
+    "v-5380",
+    "v-5143",
+    "v-3819",
+    "v-5325"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 棕色、制品、中暑",
+   "vocabIds": [
+    "v-5386",
+    "v-5316",
+    "v-5333",
+    "v-4045",
+    "v-4059",
+    "v-5276",
+    "v-5323"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Danh từ · 血管、视力、台球",
+   "vocabIds": [
+    "v-5093",
+    "v-4803",
+    "v-4858",
+    "v-5304",
+    "v-5354",
+    "v-5387",
+    "v-4964"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 摆脱、愁、担忧",
+   "vocabIds": [
+    "v-3612",
+    "v-3782",
+    "v-3864",
+    "v-3950",
+    "v-4356",
+    "v-4660",
+    "v-4731"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 陷入、遭遇、遭受",
+   "vocabIds": [
+    "v-5031",
+    "v-5250",
+    "v-5249",
+    "v-5068",
+    "v-3689",
+    "v-3762",
+    "v-4378"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 佩服、赞赏、扮演",
+   "vocabIds": [
+    "v-4579",
+    "v-5246",
+    "v-3619",
+    "v-3837",
+    "v-4014",
+    "v-4179",
+    "v-4514"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Động từ · 描写、飘、塑造",
+   "vocabIds": [
+    "v-4515",
+    "v-4590",
+    "v-4845",
+    "v-5085",
+    "v-4996",
+    "v-5245",
+    "v-4573"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Động từ · 看重、烫、歌唱",
+   "vocabIds": [
+    "v-4373",
+    "v-4868",
+    "v-4042",
+    "v-4853",
+    "v-5294",
+    "v-4943",
+    "v-5059"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Động từ · 履行、勇于、服从",
+   "vocabIds": [
+    "v-4472",
+    "v-5191",
+    "v-4000",
+    "v-3811",
+    "v-3640",
+    "v-5384",
+    "v-5399"
+   ]
+  },
+  {
+   "id": "g13",
+   "titleVi": "Tính từ · 悲观、悲伤、不安",
+   "vocabIds": [
+    "v-3634",
+    "v-3636",
+    "v-3679",
+    "v-3750",
+    "v-3828",
+    "v-3990",
+    "v-4073",
+    "v-4144"
+   ]
+  },
+  {
+   "id": "g14",
+   "titleVi": "Tính từ · 灰心、焦虑、恐惧",
+   "vocabIds": [
+    "v-4184",
+    "v-4273",
+    "v-4390",
+    "v-4975",
+    "v-4985",
+    "v-3766",
+    "v-4424",
+    "v-4611"
+   ]
+  },
+  {
+   "id": "g15",
+   "titleVi": "Tính từ · 谦虚、勤劳、踏实",
+   "vocabIds": [
+    "v-4634",
+    "v-4651",
+    "v-4855",
+    "v-4915",
+    "v-4958",
+    "v-4984",
+    "v-5051",
+    "v-5148"
+   ]
+  },
+  {
+   "id": "g16",
+   "titleVi": "Tính từ · 用心、天真、干脆",
+   "vocabIds": [
+    "v-5196",
+    "v-4894",
+    "v-4018",
+    "v-4598",
+    "v-4957",
+    "v-4246",
+    "v-5121"
+   ]
+  },
+  {
+   "id": "g17",
+   "titleVi": "Từ khác · 当面、默默、一向",
+   "vocabIds": [
+    "v-3871",
+    "v-4536",
+    "v-5154",
+    "v-5306",
+    "v-3606"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Lá thư giới thiệu không gửi",
+   "contextVi": "Hai bạn bàn về một truyện ngắn.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "陈老师答应给小周写推荐信，信也写好了，最后却没有寄出去。你觉得她做得对吗？",
+     "py": "Chén lǎoshī dāying gěi Xiǎo Zhōu xiě tuījiàn xìn, xìn yě xiě hǎo le, zuìhòu què méiyǒu jì chūqu. Nǐ juéde tā zuò de duì ma?",
+     "vi": "Cô Trần hứa viết thư giới thiệu cho Tiểu Chu, thư cũng viết xong rồi, cuối cùng lại không gửi đi. Bạn thấy cô làm đúng không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我有点矛盾。一方面，她当面向小周承诺过，不寄就是失信。",
+     "py": "Wǒ yǒu diǎn máodùn. Yì fāngmiàn, tā dāngmiàn xiàng Xiǎo Zhōu chéngnuò guo, bú jì jiùshì shīxìn.",
+     "vi": "Mình hơi mâu thuẫn. Một mặt, cô đã hứa trước mặt Tiểu Chu, không gửi là thất hứa."
+    },
+    {
+     "sp": "小林",
+     "zh": "可是另一方面，她发现小周的论文有一部分是抄的。",
+     "py": "Kěshì lìng yì fāngmiàn, tā fāxiàn Xiǎo Zhōu de lùnwén yǒu yí bùfen shì chāo de.",
+     "vi": "Nhưng mặt khác, cô phát hiện luận văn của Tiểu Chu có một phần là chép."
+    },
+    {
+     "sp": "小安",
+     "zh": "对。所以她所担心的，不是自己失信，而是推荐一个不诚实的学生，对别人不公平。",
+     "py": "Duì. Suǒyǐ tā suǒ dānxīn de, bú shì zìjǐ shīxìn, ér shì tuījiàn yí ge bù chéngshí de xuésheng, duì biérén bù gōngpíng.",
+     "vi": "Đúng. Nên điều cô lo không phải là mình thất hứa, mà là giới thiệu một sinh viên không trung thực thì không công bằng với người khác."
+    },
+    {
+     "sp": "小林",
+     "zh": "可是书里也写了，小周家里很困难，这次机会对他特别重要。她默默地在办公室坐了很久。",
+     "py": "Kěshì shū lǐ yě xiě le, Xiǎo Zhōu jiā lǐ hěn kùnnan, zhè cì jīhuì duì tā tèbié zhòngyào. Tā mòmò de zài bàngōngshì zuò le hěn jiǔ.",
+     "vi": "Nhưng trong sách cũng viết, nhà Tiểu Chu rất khó khăn, cơ hội lần này cực kỳ quan trọng với cậu. Cô lặng lẽ ngồi trong văn phòng rất lâu."
+    },
+    {
+     "sp": "小安",
+     "zh": "这个细节说明她并不冷漠，这个决定对她来说也很沉重。",
+     "py": "Zhège xìjié shuōmíng tā bìng bù lěng mò, zhège juédìng duì tā lái shuō yě hěn chénzhòng.",
+     "vi": "Chi tiết này cho thấy cô không hề lạnh lùng, quyết định này với cô cũng rất nặng nề."
+    },
+    {
+     "sp": "小林",
+     "zh": "最后她把小周叫来，说了实话，让他重新写论文，下学期再申请。",
+     "py": "Zuìhòu tā bǎ Xiǎo Zhōu jiào lái, shuō le shíhuà, ràng tā chóngxīn xiě lùnwén, xià xuéqī zài shēnqǐng.",
+     "vi": "Cuối cùng cô gọi Tiểu Chu đến, nói thật, bảo cậu viết lại luận văn, học kỳ sau nộp đơn lại."
+    },
+    {
+     "sp": "小安",
+     "zh": "我觉得这比简单地寄或者不寄都好，她既坚持了原则，也给了小周改正的机会。",
+     "py": "Wǒ juéde zhè bǐ jiǎndān de jì huòzhě bú jì dōu hǎo, tā jì jiānchí le yuánzé, yě gěi le Xiǎo Zhōu gǎizhèng de jīhuì.",
+     "vi": "Mình thấy như vậy tốt hơn cả việc đơn giản gửi hay không gửi, cô vừa giữ nguyên tắc, vừa cho Tiểu Chu cơ hội sửa sai."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Thừa nhận phân vân: mình hơi mâu thuẫn.",
+   "zh": "我有点矛盾。",
+   "py": "Wǒ yǒu diǎn máodùn.",
+   "vi": "Mình hơi mâu thuẫn."
+  },
+  {
+   "promptVi": "Chi tiết thứ nhất: cô đã hứa trước mặt cậu ấy.",
+   "zh": "她当面承诺过。",
+   "py": "Tā dāngmiàn chéngnuò guo.",
+   "vi": "Cô đã hứa trước mặt cậu ấy."
+  },
+  {
+   "promptVi": "Chi tiết thứ hai: cô phát hiện một phần luận văn là chép.",
+   "zh": "她发现论文有一部分是抄的。",
+   "py": "Tā fāxiàn lùnwén yǒu yí bùfen shì chāo de.",
+   "vi": "Cô phát hiện một phần luận văn là chép."
+  },
+  {
+   "promptVi": "Nêu điều nhân vật lo: điều cô lo không phải là mình thất hứa.",
+   "zh": "她所担心的不是自己失信。",
+   "py": "Tā suǒ dānxīn de bú shì zìjǐ shīxìn.",
+   "vi": "Điều cô lo không phải là mình thất hứa.",
+   "noteVi": "所 + động từ + 的"
+  },
+  {
+   "promptVi": "Đánh giá: cô vừa giữ nguyên tắc, vừa cho cậu cơ hội sửa sai.",
+   "zh": "她既坚持了原则，也给了他改正的机会。",
+   "py": "Tā jì jiānchí le yuánzé, yě gěi le tā gǎizhèng de jīhuì.",
+   "vi": "Cô vừa giữ nguyên tắc, vừa cho cậu cơ hội sửa sai."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我所担心的，不是___。",
+   "frameVi": "Điều mà...",
+   "slots": [
+    {
+     "zh": "钱的问题",
+     "py": "Wǒ suǒ dānxīn de, bú shì qián de wèntí.",
+     "vi": "Điều tôi lo không phải là chuyện tiền."
+    },
+    {
+     "zh": "时间够不够",
+     "py": "Wǒ suǒ dānxīn de, bú shì shíjiān gòu búgòu.",
+     "vi": "Điều tôi lo không phải là thời gian có đủ không."
+    },
+    {
+     "zh": "别人怎么看",
+     "py": "Wǒ suǒ dānxīn de, bú shì biérén zěnme kàn.",
+     "vi": "Điều tôi lo không phải là người khác nhìn thế nào."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-6-420",
+ "grammarNoteVi": "所 + động từ (+ 的): điều mà, những gì mà; trang trọng hơn khi đứng trước động từ làm định ngữ (她所担心的不是自己失信). Bình nhân vật trước lựa chọn khó: dùng hai chi tiết trái chiều trong truyện, không chỉ dựa vào một chi tiết.",
+ "reading": {
+  "titleVi": "Người lắng nghe",
+  "lines": [
+   {
+    "zh": "刚到国外留学的时候，我经常感到孤独和焦虑。",
+    "py": "Gāng dào guó wài liúxué de shíhou, wǒ jīngcháng gǎndào gūdú hé jiāolǜ.",
+    "vi": "Hồi mới ra nước ngoài du học, tôi thường cảm thấy cô đơn và lo âu."
+   },
+   {
+    "zh": "语言不通，课听不懂，打电话回家又怕父母担忧，只好什么都不说。",
+    "py": "Yǔyán bù tōng, kè tīng bù dǒng, dǎ diànhuà huí jiā yòu pà fùmǔ dānyōu, zhǐhǎo shénme dōu bù shuō.",
+    "vi": "Ngôn ngữ bất đồng, nghe giảng không hiểu, gọi điện về nhà lại sợ bố mẹ lo, đành chẳng nói gì."
+   },
+   {
+    "zh": "有一次考试没考好，我一个人在宿舍里哭了很久，觉得特别委屈。",
+    "py": "Yǒu yí cì kǎoshì méi kǎo hǎo, wǒ yí ge rén zài sùshè lǐ kū le hěn jiǔ, juéde tèbié wěiqu.",
+    "vi": "Có lần thi không tốt, tôi một mình khóc rất lâu trong ký túc xá, thấy vô cùng ấm ức."
+   },
+   {
+    "zh": "室友发现以后，没有急着安慰我，只是坐在旁边，耐心地倾听。",
+    "py": "Shìyǒu fāxiàn yǐhòu, méiyǒu jí zhe ānwèi wǒ, zhǐshì zuò zài pángbiān, nàixīn de qīngtīng.",
+    "vi": "Bạn cùng phòng phát hiện ra, không vội an ủi tôi, chỉ ngồi bên cạnh, kiên nhẫn lắng nghe."
+   },
+   {
+    "zh": "等我说完，她温柔地说：“刚来的时候，我也是这样。”",
+    "py": "Děng wǒ shuō wán, tā wēnróu de shuō: “Gāng lái de shíhou, wǒ yě shì zhèyàng.”",
+    "vi": "Đợi tôi nói xong, bạn ấy dịu dàng nói: “Hồi mới đến, mình cũng như vậy.”"
+   },
+   {
+    "zh": "那一刻，我心里沉重的东西好像一下子轻了很多。",
+    "py": "Nà yí kè, wǒ xīnlǐ chénzhòng de dōngxi hǎoxiàng yíxià zi qīng le hěn duō.",
+    "vi": "Khoảnh khắc ấy, điều nặng nề trong lòng tôi dường như bỗng nhẹ đi rất nhiều."
+   },
+   {
+    "zh": "从那以后，我慢慢走出了那段灰心的日子，也学会了倾听别人。",
+    "py": "Cóng nà yǐhòu, wǒ mànmàn zǒu chū le nà duàn huīxīn de rìzi, yě xuéhuì le qīngtīng biérén.",
+    "vi": "Từ đó, tôi dần bước ra khỏi những ngày nản lòng ấy, cũng học được cách lắng nghe người khác."
+   }
+  ]
+ }
+}

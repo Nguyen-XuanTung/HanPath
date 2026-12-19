@@ -1,0 +1,352 @@
+{
+ "id": "hp3-h6-10",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h6-10; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 棒球、场馆、称号",
+   "vocabIds": [
+    "v-3621",
+    "v-3732",
+    "v-3753",
+    "v-4036",
+    "v-4679",
+    "v-4812",
+    "v-4884",
+    "v-4896"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 铜牌、导师、科目",
+   "vocabIds": [
+    "v-4914",
+    "v-3879",
+    "v-4381",
+    "v-4432",
+    "v-4524",
+    "v-4886",
+    "v-4988",
+    "v-5090"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 学员、专科、科",
+   "vocabIds": [
+    "v-5092",
+    "v-5359",
+    "v-4379",
+    "v-3620",
+    "v-4778",
+    "v-4888",
+    "v-4930",
+    "v-5065"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 英雄、嗓子、动力",
+   "vocabIds": [
+    "v-5187",
+    "v-4730",
+    "v-3918",
+    "v-4953",
+    "v-5267",
+    "v-4766",
+    "v-3908",
+    "v-4763"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Động từ · 败、奔跑、出场",
+   "vocabIds": [
+    "v-3613",
+    "v-3644",
+    "v-3785",
+    "v-3934",
+    "v-3941",
+    "v-3942",
+    "v-4164",
+    "v-4165"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 滑雪、击败、扭",
+   "vocabIds": [
+    "v-4166",
+    "v-4203",
+    "v-4559",
+    "v-4569",
+    "v-4721",
+    "v-4757",
+    "v-4873",
+    "v-4898"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 补课、讲解、就读",
+   "vocabIds": [
+    "v-3675",
+    "v-4265",
+    "v-4334",
+    "v-4364",
+    "v-4558",
+    "v-4774",
+    "v-5088",
+    "v-5271"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 为期、崇拜、传授",
+   "vocabIds": [
+    "v-4972",
+    "v-3777",
+    "v-3805",
+    "v-4005",
+    "v-4048",
+    "v-4081",
+    "v-4209",
+    "v-4401"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 培育、启发、示范",
+   "vocabIds": [
+    "v-4577",
+    "v-4621",
+    "v-4798",
+    "v-5120",
+    "v-5180",
+    "v-4025",
+    "v-5355",
+    "v-4400"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Động từ · 带领、激发、撑",
+   "vocabIds": [
+    "v-3860",
+    "v-4207",
+    "v-3752",
+    "v-3832",
+    "v-4255",
+    "v-4408",
+    "v-4613",
+    "v-4702"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Động từ · 释放、战胜、支撑",
+   "vocabIds": [
+    "v-4799",
+    "v-5262",
+    "v-5296",
+    "v-4726",
+    "v-3926",
+    "v-5204",
+    "v-4149"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Tính từ · 持久、强壮、必修",
+   "vocabIds": [
+    "v-3769",
+    "v-4643",
+    "v-3653",
+    "v-3786",
+    "v-4032",
+    "v-5199",
+    "v-5289",
+    "v-5138"
+   ]
+  },
+  {
+   "id": "g13",
+   "titleVi": "Tính từ · 杰出、听话、淘气",
+   "vocabIds": [
+    "v-4286",
+    "v-4900",
+    "v-4872",
+    "v-4247",
+    "v-4794",
+    "v-4842",
+    "v-5377"
+   ]
+  },
+  {
+   "id": "g14",
+   "titleVi": "Từ khác · 卷",
+   "vocabIds": [
+    "v-4354"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Lớp học theo dự án có hiệu quả không?",
+   "contextVi": "Hai trợ giảng bàn cách đánh giá.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "我们班试行项目式学习已经一个学期了，可是期末成绩跟别的班差不多。",
+     "py": "Wǒmen bān shìxíng xiàngmù shì xuéxí yǐjīng yí ge xuéqī le, kěshì qīmò chéngjì gēn biéde bān chàbuduō.",
+     "vi": "Lớp mình thử học theo dự án đã một học kỳ, nhưng điểm cuối kỳ gần như các lớp khác."
+    },
+    {
+     "sp": "小安",
+     "zh": "到目前为止，只看分数确实看不出差别。可是分数只是一个方面。",
+     "py": "Dào mùqián wéizhǐ, zhǐ kàn fēnshù quèshí kàn bù chūchāi bié. Kěshì fēnshù zhǐshì yí ge fāngmiàn.",
+     "vi": "Tính đến nay, chỉ nhìn điểm thì quả thật không thấy khác biệt. Nhưng điểm số chỉ là một mặt."
+    },
+    {
+     "sp": "小林",
+     "zh": "那还能看什么？",
+     "py": "Nà hái néng kàn shénme?",
+     "vi": "Thế còn có thể xem gì nữa?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我建议加两个标准。第一，学生能不能独立完成一个小项目，比如做一份调查报告。",
+     "py": "Wǒ jiànyì jiā liǎng ge biāozhǔn. Dì yī, xuésheng néng bu néng dúlì wánchéng yí ge xiǎo xiàngmù, bǐrú zuò yí fèn diàochá bàogào.",
+     "vi": "Mình đề nghị thêm hai tiêu chuẩn. Thứ nhất, học sinh có tự hoàn thành được một dự án nhỏ không, ví dụ làm một bản báo cáo khảo sát."
+    },
+    {
+     "sp": "小林",
+     "zh": "第二呢？",
+     "py": "Dì èr ne?",
+     "vi": "Còn thứ hai?"
+    },
+    {
+     "sp": "小安",
+     "zh": "第二，看学生上课主动提问的次数。这两个标准不重复：一个看做事的能力，一个看思考的主动性。",
+     "py": "Dì èr, kàn xuésheng shàngkè zhǔdòng tíwèn de cìshù. Zhè liǎng ge biāozhǔn bù chóngfù: yí ge kàn zuò shì de nénglì, yí ge kàn sīkǎo de zhǔdòng xìng.",
+     "vi": "Thứ hai, xem số lần học sinh chủ động đặt câu hỏi trong giờ. Hai tiêu chuẩn này không trùng nhau: một cái xem năng lực làm việc, một cái xem tính chủ động suy nghĩ."
+    },
+    {
+     "sp": "小林",
+     "zh": "提问的次数怎么统计？",
+     "py": "Tíwèn de cìshù zěnme tǒngjì?",
+     "vi": "Số lần đặt câu hỏi thống kê thế nào?"
+    },
+    {
+     "sp": "小安",
+     "zh": "每节课让一位同学记录，到学期末为止，再和普通班比较。",
+     "py": "Měi jié kè ràng yí wèi tóngxué jìlù, dào xué qīmò wéizhǐ, zài hé pǔtōng bān bǐjiào.",
+     "vi": "Mỗi tiết cho một bạn ghi lại, tính đến cuối học kỳ, rồi so sánh với lớp thường."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Nhận định: tính đến nay, chỉ nhìn điểm thì không thấy khác biệt.",
+   "zh": "到目前为止，只看分数看不出差别。",
+   "py": "Dào mùqián wéizhǐ, zhǐ kàn fēnshù kàn bù chūchāi bié.",
+   "vi": "Tính đến nay, chỉ nhìn điểm thì không thấy khác biệt.",
+   "noteVi": "到……为止"
+  },
+  {
+   "promptVi": "Tiêu chí thứ nhất: học sinh có tự hoàn thành một dự án nhỏ không.",
+   "zh": "学生能不能独立完成一个小项目。",
+   "py": "Xuésheng néng bu néng dúlì wánchéng yí ge xiǎo xiàngmù.",
+   "vi": "Học sinh có tự hoàn thành được một dự án nhỏ không."
+  },
+  {
+   "promptVi": "Tiêu chí thứ hai: xem số lần học sinh chủ động đặt câu hỏi.",
+   "zh": "看学生主动提问的次数。",
+   "py": "Kàn xuésheng zhǔdòng tíwèn de cìshù.",
+   "vi": "Xem số lần học sinh chủ động đặt câu hỏi."
+  },
+  {
+   "promptVi": "Giải thích: hai tiêu chuẩn này không trùng nhau.",
+   "zh": "这两个标准不重复。",
+   "py": "Zhè liǎng ge biāozhǔn bù chóngfù.",
+   "vi": "Hai tiêu chuẩn này không trùng nhau."
+  },
+  {
+   "promptVi": "Cách đo: ghi lại đến cuối học kỳ rồi so sánh.",
+   "zh": "记录到学期末为止，再比较。",
+   "py": "Jìlù dào xué qīmò wéizhǐ, zài bǐjiào.",
+   "vi": "Ghi lại đến cuối học kỳ, rồi so sánh."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "到___为止，我们还没看到明显的变化。",
+   "frameVi": "Tính đến...",
+   "slots": [
+    {
+     "zh": "目前",
+     "py": "Dào mùqián wéizhǐ, wǒmen hái méi kàn dào míngxiǎn de biànhuà.",
+     "vi": "Tính đến nay, chúng tôi vẫn chưa thấy thay đổi rõ rệt."
+    },
+    {
+     "zh": "上个月",
+     "py": "Dào shàng ge yuè wéizhǐ, wǒmen hái méi kàn dào míngxiǎn de biànhuà.",
+     "vi": "Tính đến tháng trước, chúng tôi vẫn chưa thấy thay đổi rõ rệt."
+    },
+    {
+     "zh": "期中考试",
+     "py": "Dào qīzhōng kǎoshì wéizhǐ, wǒmen hái méi kàn dào míngxiǎn de biànhuà.",
+     "vi": "Tính đến kỳ thi giữa kỳ, chúng tôi vẫn chưa thấy thay đổi rõ rệt."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-6-431",
+ "grammarNoteVi": "到……为止: tính đến... (mốc kết thúc), 到目前为止 = tính đến nay. Đánh giá một mô hình học: đề xuất hai tiêu chí không trùng nhau (một đo năng lực làm việc, một đo sự chủ động suy nghĩ), không chỉ nhìn điểm số.",
+ "reading": {
+  "titleVi": "Người thầy không chỉ nhìn bảng xếp hạng",
+  "lines": [
+   {
+    "zh": "我上中学时参加过学校的田径队。",
+    "py": "Wǒ shàng zhōngxué shí cānjiā guo xuéxiào de tiánjìng duì.",
+    "vi": "Hồi trung học tôi từng tham gia đội điền kinh của trường."
+   },
+   {
+    "zh": "我们的教练常年带队训练，却从来不只看排名。",
+    "py": "Wǒmen de jiàoliàn chángnián dài duì xùnliàn, què cónglái bù zhǐ kàn páimíng.",
+    "vi": "Huấn luyện viên của chúng tôi quanh năm dẫn đội tập luyện, nhưng chưa bao giờ chỉ nhìn thứ hạng."
+   },
+   {
+    "zh": "有一次市里比赛，我在第一轮就被淘汰了，回来以后一句话也不想说。",
+    "py": "Yǒu yí cì shì lǐ bǐsài, wǒ zài dì yī lún jiù bèi táotài le, huílai yǐhòu yí jù huà yě bù xiǎng shuō.",
+    "vi": "Có lần thi đấu cấp thành phố, tôi bị loại ngay vòng đầu, về rồi chẳng muốn nói câu nào."
+   },
+   {
+    "zh": "教练没有批评我，而是拿出我三个月来的成绩记录，告诉我每一次都比上一次快了一点。",
+    "py": "Jiàoliàn méiyǒu pīpíng wǒ, ér shì ná chū wǒ sān ge yuè lái de chéngjì jìlù, gàosu wǒ měi yí cì dōu bǐ shàng yí cì kuài le yī diǎn.",
+    "vi": "Huấn luyện viên không phê bình tôi, mà lấy ra bản ghi thành tích ba tháng qua của tôi, bảo tôi rằng lần nào cũng nhanh hơn lần trước một chút."
+   },
+   {
+    "zh": "他说：“击败别人只是一时的，超越过去的自己才能持久。”",
+    "py": "Tā shuō: “Jībài biérén zhǐshì yìshí de, chāoyuè guòqu de zìjǐ cáinéng chíjiǔ.”",
+    "vi": "Thầy nói: “Đánh bại người khác chỉ là nhất thời, vượt qua bản thân trước đây mới bền lâu.”"
+   },
+   {
+    "zh": "后来我虽然只拿过一块铜牌，但是一直坚持跑步，到现在已经十多年了。",
+    "py": "Hòulái wǒ suīrán zhǐ ná guo yí kuài tóngpái, dànshì yìzhí jiānchí pǎobù, dào xiànzài yǐjīng shí duō nián le.",
+    "vi": "Về sau tuy tôi chỉ từng giành một huy chương đồng, nhưng vẫn luôn kiên trì chạy bộ, đến nay đã hơn mười năm."
+   },
+   {
+    "zh": "在我心里，他是比任何冠军都更值得学习的榜样。",
+    "py": "Zài wǒ xīnlǐ, tā shì bǐ rènhé guànjūn dōu gèng zhíde xuéxí de bǎngyàng.",
+    "vi": "Trong lòng tôi, thầy là tấm gương đáng học hỏi hơn bất kỳ nhà vô địch nào."
+   }
+  ]
+ }
+}

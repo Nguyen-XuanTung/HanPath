@@ -1,0 +1,318 @@
+{
+ "id": "hp3-h6-12",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h6-12; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 灯笼、氛围、夫人",
+   "vocabIds": [
+    "v-3885",
+    "v-3988",
+    "v-3997",
+    "v-4103",
+    "v-5006",
+    "v-5053",
+    "v-5153",
+    "v-5224"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 学会、本土、瓷器",
+   "vocabIds": [
+    "v-5089",
+    "v-3647",
+    "v-3818",
+    "v-3894",
+    "v-3971",
+    "v-4051",
+    "v-4076",
+    "v-4108"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 菊花、民歌、民间",
+   "vocabIds": [
+    "v-4343",
+    "v-4518",
+    "v-4519",
+    "v-4520",
+    "v-4539",
+    "v-4765",
+    "v-4856",
+    "v-4971"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 文物、习俗、相声",
+   "vocabIds": [
+    "v-4991",
+    "v-5004",
+    "v-5043",
+    "v-5219",
+    "v-4088",
+    "v-4090",
+    "v-4095",
+    "v-4214"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 力度、民众、民主",
+   "vocabIds": [
+    "v-4438",
+    "v-4522",
+    "v-4523",
+    "v-4685",
+    "v-5288",
+    "v-5389"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 拜访、拜年、感激",
+   "vocabIds": [
+    "v-3614",
+    "v-3615",
+    "v-4023",
+    "v-4105",
+    "v-4185",
+    "v-4414",
+    "v-4576",
+    "v-4938"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 招待、祝福、继承",
+   "vocabIds": [
+    "v-5270",
+    "v-5352",
+    "v-4222",
+    "v-4605",
+    "v-4713",
+    "v-4716",
+    "v-5036",
+    "v-5082"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 采纳、撤销、当选",
+   "vocabIds": [
+    "v-3705",
+    "v-3749",
+    "v-3873",
+    "v-4055",
+    "v-4244",
+    "v-4355",
+    "v-4435",
+    "v-4601"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 上台、投票、推行",
+   "vocabIds": [
+    "v-4752",
+    "v-4919",
+    "v-4941",
+    "v-5286",
+    "v-5285"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Tính từ · 大方、好客、欢乐",
+   "vocabIds": [
+    "v-3848",
+    "v-4135",
+    "v-4175",
+    "v-4221",
+    "v-4561"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Tính từ · 外来、公、公开",
+   "vocabIds": [
+    "v-4955",
+    "v-4050",
+    "v-4058",
+    "v-4648"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Từ khác · 打交道、特地、一同",
+   "vocabIds": [
+    "v-3836",
+    "v-4877",
+    "v-5171",
+    "v-5147",
+    "v-4978"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Kinh phí cho sân khấu hay lớp học?",
+   "contextVi": "Cuộc họp của hội văn hóa khu phố.",
+   "lines": [
+    {
+     "sp": "主任",
+     "zh": "今年的文化经费只有二十万，有两个方案，请大家比较一下。",
+     "py": "Jīnnián de wénhuà jīngfèi zhǐyǒu èrshí wàn, yǒu liǎng ge fāng'àn, qǐng dàjiā bǐjiào yíxià.",
+     "vi": "Kinh phí văn hóa năm nay chỉ có hai trăm nghìn, có hai phương án, mời mọi người so sánh."
+    },
+    {
+     "sp": "小安",
+     "zh": "方案一是在元宵节办一场大型民俗演出，请民间艺人来表演，一晚上能吸引几千人。",
+     "py": "Fāng'àn yí shì zài Yuánxiāojié bàn yì chǎng dàxíng mínsú yǎnchū, qǐng mínjiān yìrén lái biǎoyǎn, yì wǎnshang néng xīyǐn jǐ qiān rén.",
+     "vi": "Phương án một là tổ chức một buổi diễn dân gian quy mô lớn vào Tết Nguyên Tiêu, mời nghệ nhân dân gian đến biểu diễn, một buổi tối có thể thu hút mấy nghìn người."
+    },
+    {
+     "sp": "小林",
+     "zh": "方案二是请老艺人进学校，每周给孩子们上一节民歌和方言课，为期一年。",
+     "py": "Fāng'àn èr shì qǐng lǎo yìrén jìn xuéxiào, měi zhōu gěi háizimen shàng yì jié míngē hé fāngyán kè, wéiqī yī nián.",
+     "vi": "Phương án hai là mời nghệ nhân lớn tuổi vào trường, mỗi tuần dạy các em một tiết dân ca và phương ngữ, kéo dài một năm."
+    },
+    {
+     "sp": "主任",
+     "zh": "两个方案的目标有什么不同？",
+     "py": "Liǎng ge fāng'àn de mùbiāo yǒu shénme bù tóng?",
+     "vi": "Mục tiêu của hai phương án khác nhau thế nào?"
+    },
+    {
+     "sp": "小安",
+     "zh": "演出是为了让更多人一下子了解本土文化；上课是为了让孩子们真正学会，以便这些民歌能继承下去。",
+     "py": "Yǎnchū shì wèile ràng gèng duō rén yíxià zi liǎojiě běntǔ wénhuà; shàngkè shì wèile ràng háizimen zhēnzhèng xuéhuì, yǐbiàn zhèxiē míngē néng jìchéng xiàqu.",
+     "vi": "Biểu diễn là để nhiều người hơn nhanh chóng biết đến văn hóa bản địa; dạy học là để các em thực sự học được, để những bài dân ca này được kế thừa."
+    },
+    {
+     "sp": "主任",
+     "zh": "受益的人呢？",
+     "py": "Shòu yì de rén ne?",
+     "vi": "Còn người được hưởng lợi?"
+    },
+    {
+     "sp": "小林",
+     "zh": "演出覆盖的人多，但是时间短；上课的人少，只有两三百个学生，可是影响的时间长。",
+     "py": "Yǎnchū fùgài de rén duō, dànshì shíjiān duǎn; shàngkè de rén shǎo, zhǐyǒu liǎng sānbǎi ge xuésheng, kěshì yǐngxiǎng de shíjiān cháng.",
+     "vi": "Biểu diễn đến được với nhiều người, nhưng thời gian ngắn; học thì ít người, chỉ hai ba trăm học sinh, nhưng ảnh hưởng lâu dài."
+    },
+    {
+     "sp": "小安",
+     "zh": "我建议拿出一小部分经费办一场小演出，由学生来表演他们学会的民歌，这样两个目标都能照顾到。",
+     "py": "Wǒ jiànyì ná chū yì xiǎo bùfen jīngfèi bàn yì chǎng xiǎo yǎnchū, yóu xuésheng lái biǎoyǎn tāmen xuéhuì de míngē, zhèyàng liǎng ge mùbiāo dōu néng zhàogù dào.",
+     "vi": "Tôi đề nghị trích một phần nhỏ kinh phí tổ chức một buổi diễn nhỏ, để học sinh biểu diễn những bài dân ca các em đã học, như vậy cả hai mục tiêu đều được lo đến."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi mục tiêu: mục tiêu của hai phương án khác nhau thế nào?",
+   "zh": "两个方案的目标有什么不同？",
+   "py": "Liǎng ge fāng'àn de mùbiāo yǒu shénme bù tóng?",
+   "vi": "Mục tiêu của hai phương án khác nhau thế nào?"
+  },
+  {
+   "promptVi": "Nêu mục đích: dạy học là để dân ca được kế thừa.",
+   "zh": "上课是为了让孩子们学会，以便民歌能继承下去。",
+   "py": "Shàngkè shì wèile ràng háizimen xuéhuì, yǐbiàn míngē néng jìchéng xiàqu.",
+   "vi": "Dạy học là để các em học được, để dân ca được kế thừa.",
+   "noteVi": "以便: để, nhằm."
+  },
+  {
+   "promptVi": "Người hưởng lợi: biểu diễn đến được với nhiều người, nhưng thời gian ngắn.",
+   "zh": "演出覆盖的人多，但是时间短。",
+   "py": "Yǎnchū fùgài de rén duō, dànshì shíjiān duǎn.",
+   "vi": "Biểu diễn đến được với nhiều người, nhưng thời gian ngắn."
+  },
+  {
+   "promptVi": "Thời gian: học thì ít người, nhưng ảnh hưởng lâu dài.",
+   "zh": "上课的人少，可是影响的时间长。",
+   "py": "Shàngkè de rén shǎo, kěshì yǐngxiǎng de shíjiān cháng.",
+   "vi": "Học thì ít người, nhưng ảnh hưởng lâu dài."
+  },
+  {
+   "promptVi": "Kết hợp: như vậy cả hai mục tiêu đều được lo đến.",
+   "zh": "这样两个目标都能照顾到。",
+   "py": "Zhèyàng liǎng ge mùbiāo dōu néng zhàogù dào.",
+   "vi": "Như vậy cả hai mục tiêu đều được lo đến."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我们提前准备材料，以便___。",
+   "frameVi": "Để...",
+   "slots": [
+    {
+     "zh": "老师上课使用",
+     "py": "Wǒmen tíqián zhǔnbèi cáiliào, yǐbiàn lǎoshī shàngkè shǐyòng.",
+     "vi": "Chúng tôi chuẩn bị tài liệu trước, để giáo viên dùng khi dạy."
+    },
+    {
+     "zh": "大家会前阅读",
+     "py": "Wǒmen tíqián zhǔnbèi cáiliào, yǐbiàn dàjiā huì qián yuèdú.",
+     "vi": "Chúng tôi chuẩn bị tài liệu trước, để mọi người đọc trước cuộc họp."
+    },
+    {
+     "zh": "以后查找",
+     "py": "Wǒmen tíqián zhǔnbèi cáiliào, yǐbiàn yǐhòu cházhǎo.",
+     "vi": "Chúng tôi chuẩn bị tài liệu trước, để sau này tra cứu."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-6-452",
+ "grammarNoteVi": "……，以便……: để, nhằm (cho việc sau dễ thực hiện); thường dùng trong văn viết, kế hoạch (以便这些民歌能继承下去). So sánh hai phương án theo ba trục: mục tiêu, người hưởng lợi, thời gian ảnh hưởng.",
+ "reading": {
+  "titleVi": "Lần đầu ăn Tết ở Trung Quốc",
+  "lines": [
+   {
+    "zh": "第一次跟中国朋友回老家过年，我才知道过年有这么多规矩。",
+    "py": "Dì yī cì gēn Zhōngguó péngyou huí lǎojiā guònián, wǒ cái zhīdào guònián yǒu zhème duō guīju.",
+    "vi": "Lần đầu theo bạn Trung Quốc về quê ăn Tết, tôi mới biết Tết có nhiều phép tắc đến thế."
+   },
+   {
+    "zh": "除夕晚上，全家人一同吃团圆饭，门口挂着两个大红灯笼。",
+    "py": "Chúxī wǎnshang, quán jiārén yìtóng chī tuányuán fàn, ménkǒu guà zhe liǎng ge dà hóng dēnglong.",
+    "vi": "Tối giao thừa, cả nhà cùng ăn bữa cơm đoàn viên, trước cửa treo hai chiếc đèn lồng đỏ lớn."
+   },
+   {
+    "zh": "第二天早上，朋友带我去亲戚家拜年。",
+    "py": "Dì èr tiān zǎoshang, péngyou dài wǒ qù qīnqi jiā bàinián.",
+    "vi": "Sáng hôm sau, bạn dẫn tôi đến nhà họ hàng chúc Tết."
+   },
+   {
+    "zh": "每到一家，主人都特别好客，摆出瓜子、糖果和水果招待我们。",
+    "py": "Měi dào yì jiā, zhǔrén dōu tèbié hàokè, bǎi chū guā zi, tángguǒ hé shuǐguǒ zhāodài wǒmen.",
+    "vi": "Đến nhà nào, chủ nhà cũng rất hiếu khách, bày hạt dưa, kẹo và hoa quả ra mời chúng tôi."
+   },
+   {
+    "zh": "朋友提醒我，见到长辈要先说祝福的话，比如“身体健康，万事如意”。",
+    "py": "Péngyou tíxǐng wǒ, jiàn dào zhǎngbèi yào xiān shuō zhùfú dehuà, bǐrú “shēntǐ jiànkāng, wàn shì rú yì”.",
+    "vi": "Bạn nhắc tôi, gặp người lớn tuổi phải nói lời chúc trước, ví dụ “Sức khỏe dồi dào, vạn sự như ý”."
+   },
+   {
+    "zh": "小孩子给长辈拜年以后，会收到红包，大家脸上都是笑容。",
+    "py": "Xiǎo háizi gěi zhǎngbèi bàinián yǐhòu, huì shōudào hóngbāo, dàjiā liǎn shàng dōu shì xiàoróng.",
+    "vi": "Trẻ con chúc Tết người lớn xong sẽ nhận được lì xì, mặt ai cũng rạng rỡ nụ cười."
+   },
+   {
+    "zh": "这种热闹的氛围让我想起了越南的春节，两国的习俗有很多相似的地方。",
+    "py": "Zhè zhǒng rènao de fēnwéi ràng wǒ xiǎng qǐ le Yuènán de Chūn Jié, liǎng guó de xísú yǒu hěn duō xiāngsì de dìfang.",
+    "vi": "Bầu không khí náo nhiệt này làm tôi nhớ đến Tết ở Việt Nam, phong tục hai nước có nhiều điểm giống nhau."
+   }
+  ]
+ }
+}

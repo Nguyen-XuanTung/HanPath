@@ -1,0 +1,345 @@
+{
+ "id": "hp3-h6-17",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h6-17; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 钢笔、纪律、技巧",
+   "vocabIds": [
+    "v-4027",
+    "v-4224",
+    "v-4226",
+    "v-4388",
+    "v-4771",
+    "v-4820",
+    "v-4931",
+    "v-4987"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 学问、卡片、胶水",
+   "vocabIds": [
+    "v-5091",
+    "v-4360",
+    "v-4274",
+    "v-3892",
+    "v-4002",
+    "v-4083",
+    "v-4169",
+    "v-4535"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 平方、气体、体积",
+   "vocabIds": [
+    "v-4599",
+    "v-4626",
+    "v-4885",
+    "v-5124",
+    "v-5135",
+    "v-5152",
+    "v-4104",
+    "v-4212"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 太空、天文、细胞",
+   "vocabIds": [
+    "v-4859",
+    "v-4892",
+    "v-5008",
+    "v-5231",
+    "v-4954",
+    "v-5001",
+    "v-5094",
+    "v-5222"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 蛋白质、层次、典型",
+   "vocabIds": [
+    "v-3865",
+    "v-3715",
+    "v-3899",
+    "v-4839",
+    "v-5361"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 补习、抄、好学",
+   "vocabIds": [
+    "v-3677",
+    "v-3740",
+    "v-4136",
+    "v-4293",
+    "v-4297",
+    "v-4317",
+    "v-4421",
+    "v-4531"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 入门、识、用功",
+   "vocabIds": [
+    "v-4720",
+    "v-4781",
+    "v-5194",
+    "v-3713",
+    "v-3816",
+    "v-3887",
+    "v-3954",
+    "v-3976"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 构造、合成、监测",
+   "vocabIds": [
+    "v-4072",
+    "v-4139",
+    "v-4242",
+    "v-4256",
+    "v-4299",
+    "v-4530",
+    "v-4309",
+    "v-5145"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 转、航空、抵达",
+   "vocabIds": [
+    "v-5369",
+    "v-4127",
+    "v-3889",
+    "v-3930",
+    "v-5086",
+    "v-4864",
+    "v-3965",
+    "v-4282"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Động từ · 加以、结尾、开头",
+   "vocabIds": [
+    "v-4235",
+    "v-4288",
+    "v-4365",
+    "v-4823",
+    "v-4974"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Tính từ · 薄弱、巩固、专注",
+   "vocabIds": [
+    "v-3665",
+    "v-4069",
+    "v-5363",
+    "v-5012",
+    "v-4314",
+    "v-4767"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Tính từ · 遥远、微小、上述",
+   "vocabIds": [
+    "v-5126",
+    "v-4967",
+    "v-4751",
+    "v-5343",
+    "v-4821"
+   ]
+  },
+  {
+   "id": "g13",
+   "titleVi": "Từ khác · 下功夫、毫米、毫升",
+   "vocabIds": [
+    "v-5014",
+    "v-4130",
+    "v-4131",
+    "v-4769",
+    "v-4854",
+    "v-4981"
+   ]
+  },
+  {
+   "id": "g14",
+   "titleVi": "Từ khác · 以便、以免、于",
+   "vocabIds": [
+    "v-5159",
+    "v-5160",
+    "v-5206",
+    "v-4977",
+    "v-4708"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Đề cương quan sát mái nhà",
+   "contextVi": "Tiểu An trình bày với giáo viên hướng dẫn.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "老师，我的课题是：在教学楼屋顶种植物，能不能降低楼里的温度？",
+     "py": "Lǎoshī, wǒ de kètí shì: zài jiàoxué lóu wū dǐng zhòngzhí wù, néng bu néng jiàngdī lóu lǐ de wēndù?",
+     "vi": "Thưa cô, đề tài của em là: trồng cây trên mái tòa nhà học có làm giảm nhiệt độ trong tòa nhà không?"
+    },
+    {
+     "sp": "老师",
+     "zh": "问题很清楚。你打算怎么测量？",
+     "py": "Wèntí hěn qīngchu. Nǐ dǎsuan zěnme cèliáng?",
+     "vi": "Câu hỏi rất rõ. Em định đo thế nào?"
+    },
+    {
+     "sp": "小安",
+     "zh": "在两栋差不多的楼里，各选一间顶层教室，每天中午测一次室内温度。一栋屋顶有植物，一栋没有。",
+     "py": "Zài liǎng dòng chàbuduō de lóu lǐ, gè xuǎn yì jiān dǐng céng jiàoshì, měi tiān zhōngwǔ cè yí cì shì nèi wēndù. Yí dòng wū dǐng yǒu zhíwù, yí dòng méiyǒu.",
+     "vi": "Ở hai tòa nhà gần giống nhau, mỗi tòa chọn một phòng học tầng trên cùng, mỗi trưa đo nhiệt độ trong phòng một lần. Một tòa mái có cây, một tòa không."
+    },
+    {
+     "sp": "老师",
+     "zh": "好。可是温度也会因别的因素而变化，比如窗户的朝向、开不开空调、教室里有多少人。",
+     "py": "Hǎo. Kěshì wēndù yě huì yīn biéde yīnsù ér biànhuà, bǐrú chuānghu de cháoxiàng, kāi bu kāi kōngtiáo, jiàoshì lǐ yǒu duōshao rén.",
+     "vi": "Được. Nhưng nhiệt độ cũng sẽ thay đổi do các yếu tố khác, ví dụ hướng cửa sổ, có bật điều hòa không, trong phòng có bao nhiêu người."
+    },
+    {
+     "sp": "小安",
+     "zh": "那我尽量选朝向一样的教室，测量的时候关上空调，也不安排上课。",
+     "py": "Nà wǒ jǐnliàng xuǎn cháoxiàng yíyàng de jiàoshì, cèliáng de shíhou guān shàng kōngtiáo, yě bù ānpái shàngkè.",
+     "vi": "Vậy em cố gắng chọn phòng cùng hướng, khi đo tắt điều hòa, cũng không xếp giờ học."
+    },
+    {
+     "sp": "老师",
+     "zh": "还要注意测量的位置，温度计离地面多高、离窗户多远，每次都要一样。",
+     "py": "Hái yào zhùyì cèliáng de wèizhì, wēndù jì lí dìmiàn duō gāo, lí chuānghu duō yuǎn, měi cì dōu yào yíyàng.",
+     "vi": "Còn phải chú ý vị trí đo, nhiệt kế cách sàn bao cao, cách cửa sổ bao xa, lần nào cũng phải như nhau."
+    },
+    {
+     "sp": "小安",
+     "zh": "明白。我打算借助学校的监测设备，连续记录四周，再比较两组数据。",
+     "py": "Míngbai. Wǒ dǎsuan jièzhù xuéxiào de jiāncè shèbèi, liánxù jìlù sìzhōu, zài bǐjiào liǎng zǔ shùjù.",
+     "vi": "Em hiểu. Em định nhờ vào thiết bị giám sát của trường, ghi liên tục bốn tuần, rồi so sánh hai nhóm số liệu."
+    },
+    {
+     "sp": "老师",
+     "zh": "很好。最后别忘了写清楚，这个结果只适用于类似的建筑。",
+     "py": "Hěn hǎo. Zuìhòu bié wàng le xiě qīngchu, zhège jiéguǒ zhǐ shì yòngyú lèisì de jiànzhù.",
+     "vi": "Tốt lắm. Cuối cùng đừng quên viết rõ, kết quả này chỉ áp dụng cho các công trình tương tự."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Nêu câu hỏi: đề tài của em là trồng cây trên mái có giảm nhiệt độ không.",
+   "zh": "我的课题是屋顶种植物能不能降低温度。",
+   "py": "Wǒ de kètí shì wū dǐng zhòngzhí wù néng bu néng jiàngdī wēndù.",
+   "vi": "Đề tài của em là trồng cây trên mái có làm giảm nhiệt độ không."
+  },
+  {
+   "promptVi": "Cách đo: mỗi trưa đo nhiệt độ trong phòng một lần.",
+   "zh": "每天中午测一次室内温度。",
+   "py": "Měi tiān zhōngwǔ cè yí cì shì nèi wēndù.",
+   "vi": "Mỗi trưa đo nhiệt độ trong phòng một lần."
+  },
+  {
+   "promptVi": "Yếu tố khác: nhiệt độ cũng thay đổi do các yếu tố khác.",
+   "zh": "温度也会因别的因素而变化。",
+   "py": "Wēndù yě huì yīn biéde yīnsù ér biànhuà.",
+   "vi": "Nhiệt độ cũng thay đổi do các yếu tố khác.",
+   "noteVi": "因……而……"
+  },
+  {
+   "promptVi": "Kiểm soát: chọn phòng cùng hướng, khi đo tắt điều hòa.",
+   "zh": "选朝向一样的教室，测量时关上空调。",
+   "py": "Xuǎn cháoxiàng yíyàng de jiàoshì, cèliáng shí guān shàng kōngtiáo.",
+   "vi": "Chọn phòng cùng hướng, khi đo tắt điều hòa."
+  },
+  {
+   "promptVi": "Giới hạn: kết quả này chỉ áp dụng cho công trình tương tự.",
+   "zh": "这个结果只适用于类似的建筑。",
+   "py": "Zhège jiéguǒ zhǐ shì yòngyú lèisì de jiànzhù.",
+   "vi": "Kết quả này chỉ áp dụng cho công trình tương tự."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "价格会因___而不同。",
+   "frameVi": "Do... mà...",
+   "slots": [
+    {
+     "zh": "季节",
+     "py": "Jiàgé huì yīn jìjié ér bù tóng.",
+     "vi": "Giá cả sẽ khác nhau tùy theo mùa."
+    },
+    {
+     "zh": "地区",
+     "py": "Jiàgé huì yīn dìqū ér bù tóng.",
+     "vi": "Giá cả sẽ khác nhau tùy theo khu vực."
+    },
+    {
+     "zh": "质量",
+     "py": "Jiàgé huì yīn zhìliàng ér bù tóng.",
+     "vi": "Giá cả sẽ khác nhau tùy theo chất lượng."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-6-417",
+ "grammarNoteVi": "因 + nguyên nhân (+ 而 + kết quả): do, vì; văn viết (温度会因别的因素而变化). Đề cương nghiên cứu ngắn: câu hỏi (课题), cách đo (怎么测量), yếu tố cần kiểm soát (控制什么), và phạm vi áp dụng của kết quả.",
+ "reading": {
+  "titleVi": "Học thanh điệu",
+  "lines": [
+   {
+    "zh": "学汉语的人大都觉得声调最难。",
+    "py": "Xué Hànyǔ de rén dàdōu juéde shēngdiào zuì nán.",
+    "vi": "Người học tiếng Hán phần lớn thấy thanh điệu khó nhất."
+   },
+   {
+    "zh": "我刚入门的时候，也常常把四个声调读混。",
+    "py": "Wǒ gāng rùmén de shíhou, yě chángcháng bǎ sì ge shēngdiào dú hùn.",
+    "vi": "Hồi mới nhập môn, tôi cũng hay đọc lẫn bốn thanh."
+   },
+   {
+    "zh": "后来，我借鉴了一位老师的方法：每天模仿录音朗读十分钟。",
+    "py": "Hòulái, wǒ jièjiàn le yí wèi lǎoshī de fāngfǎ: měi tiān mófǎng lùyīn lǎngdú shí fēnzhōng.",
+    "vi": "Về sau, tôi học theo phương pháp của một thầy giáo: mỗi ngày bắt chước bản ghi âm đọc to mười phút."
+   },
+   {
+    "zh": "我先听一句，再跟着读，然后把自己的声音录下来，和原来的录音比较。",
+    "py": "Wǒ xiān tīng yí jù, zài gēn zhe dú, ránhòu bǎ zìjǐ de shēngyīn lù xiàlai, hé yuánlái de lùyīn bǐjiào.",
+    "vi": "Tôi nghe trước một câu, rồi đọc theo, sau đó ghi âm giọng mình lại, so với bản ghi gốc."
+   },
+   {
+    "zh": "遇到总是读错的词，我就写在卡片上，第二天再重点复习，巩固一遍。",
+    "py": "Yùdào zǒngshì dú cuò de cí, wǒ jiù xiě zài kǎpiàn shàng, dì èr tiān zài zhòngdiǎn fùxí, gǒnggù yí biàn.",
+    "vi": "Gặp những từ lần nào cũng đọc sai, tôi viết lên thẻ, hôm sau ôn lại trọng điểm, củng cố thêm một lượt."
+   },
+   {
+    "zh": "这个方法不复杂，关键是每天坚持，而且读的时候要专注。",
+    "py": "Zhège fāngfǎ bú fùzá, guānjiàn shì měi tiān jiānchí, érqiě dú de shíhou yào zhuānzhù.",
+    "vi": "Cách này không phức tạp, mấu chốt là ngày nào cũng kiên trì, và khi đọc phải chuyên chú."
+   },
+   {
+    "zh": "三个月以后，老师说我的发音进步了很多，可见找对方法再下功夫，进步是看得见的。",
+    "py": "Sān ge yuè yǐhòu, lǎoshī shuō wǒ de fāyīn jìnbù le hěn duō, kějiàn zhǎo duì fāngfǎ zài xià gōngfu, jìnbù shì kàn de jiàn de.",
+    "vi": "Ba tháng sau, thầy nói phát âm của tôi tiến bộ nhiều, có thể thấy tìm đúng phương pháp rồi bỏ công sức, tiến bộ là nhìn thấy được."
+   }
+  ]
+ }
+}

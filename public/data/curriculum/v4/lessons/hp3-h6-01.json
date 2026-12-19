@@ -1,0 +1,317 @@
+{
+ "id": "hp3-h6-01",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h6-01; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 家园、狼、老鼠",
+   "vocabIds": [
+    "v-4236",
+    "v-4420",
+    "v-4425",
+    "v-4485",
+    "v-4504",
+    "v-4735",
+    "v-4772"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 生态、狮子、乌龟",
+   "vocabIds": [
+    "v-4773",
+    "v-4780",
+    "v-4994",
+    "v-4995",
+    "v-5295",
+    "v-4934",
+    "v-4562"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 电力、二氧化碳、风力",
+   "vocabIds": [
+    "v-3901",
+    "v-3948",
+    "v-3993",
+    "v-4496",
+    "v-4554",
+    "v-4686",
+    "v-4791"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 太阳能、天然气、新能源",
+   "vocabIds": [
+    "v-4860",
+    "v-4891",
+    "v-5066",
+    "v-4362",
+    "v-4544",
+    "v-4120",
+    "v-3637"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 能量、水流、效应",
+   "vocabIds": [
+    "v-4553",
+    "v-4835",
+    "v-5054",
+    "v-4176",
+    "v-4709",
+    "v-4115"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 砍、绿化、排放",
+   "vocabIds": [
+    "v-4366",
+    "v-4474",
+    "v-4567",
+    "v-5097",
+    "v-5244",
+    "v-3951",
+    "v-4287"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 融化、消耗、治理",
+   "vocabIds": [
+    "v-4714",
+    "v-5048",
+    "v-5315",
+    "v-3618",
+    "v-3883",
+    "v-3937",
+    "v-4232"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 牵、涉及、相连",
+   "vocabIds": [
+    "v-4632",
+    "v-4758",
+    "v-5038",
+    "v-5040",
+    "v-5172",
+    "v-5178",
+    "v-5181"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 预料、源于、加重",
+   "vocabIds": [
+    "v-5211",
+    "v-5225",
+    "v-4237",
+    "v-4283",
+    "v-4254"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Tính từ · 罕见、人为、适宜",
+   "vocabIds": [
+    "v-4125",
+    "v-4700",
+    "v-4807",
+    "v-4890",
+    "v-5130",
+    "v-5132",
+    "v-3888"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Tính từ · 干旱、炎热、严寒",
+   "vocabIds": [
+    "v-4020",
+    "v-5109",
+    "v-5105",
+    "v-4261",
+    "v-4546",
+    "v-5155"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Từ khác · 株、进而、为此",
+   "vocabIds": [
+    "v-5341",
+    "v-4307",
+    "v-4980",
+    "v-4630",
+    "v-5116",
+    "v-5208"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Ao nước chuyển xanh",
+   "contextVi": "Tiểu An và Tiểu Lâm bàn về cái ao trong khu dân cư.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "小区的池塘上个月明明还很清，这几天却突然变绿了。",
+     "py": "Xiǎoqū de chí táng shàng ge yuè míngmíng hái hěn qīng, zhè jǐ tiān què tūrán biàn lǜ le.",
+     "vi": "Cái ao trong khu tháng trước rõ ràng còn rất trong, mấy hôm nay lại bỗng chuyển xanh."
+    },
+    {
+     "sp": "小安",
+     "zh": "水面上有一层绿色的东西，应该是水里的藻类长得太多了。",
+     "py": "Shuǐmiàn shàng yǒu yī céng lǜsè de dōngxi, yīnggāi shì shuǐ lǐ de zǎolèi zhǎng de tài duō le.",
+     "vi": "Trên mặt nước có một lớp màu xanh, chắc là tảo trong nước mọc quá nhiều."
+    },
+    {
+     "sp": "小林",
+     "zh": "会不会是附近那家餐馆往池塘里排放污水？",
+     "py": "Huì bu huì shì fùjìn nà jiā cān guǎn wǎng chí táng lǐ páifàng wūshuǐ?",
+     "vi": "Có phải quán ăn gần đó xả nước thải xuống ao không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "有可能。污水里营养多，藻类容易生长。不过最近接连一个星期都在三十五度以上，天气炎热也会引发这种情况。",
+     "py": "Yǒu kěnéng. Wūshuǐ lǐ yíngyǎng duō, zǎolèi róngyì shēngzhǎng. Búguò zuìjìn jiēlián yí ge xīngqī dōu zài sānshíwǔ dù yǐshàng, tiānqì yánrè yě huì yǐnfā zhè zhǒng qíngkuàng.",
+     "vi": "Có thể. Nước thải nhiều chất dinh dưỡng, tảo dễ phát triển. Nhưng gần đây liên tiếp một tuần đều trên ba mươi lăm độ, trời nóng bức cũng có thể gây ra tình trạng này."
+    },
+    {
+     "sp": "小林",
+     "zh": "那到底是哪一个原因？",
+     "py": "Nà dàodǐ shì nǎ yí ge yuányīn?",
+     "vi": "Thế rốt cuộc là nguyên nhân nào?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我们可以做一个简单的观察：看看排水口附近的水是不是比远处更绿。",
+     "py": "Wǒmen kěyǐ zuò yí ge jiǎndān de guānchá: kànkan páishuǐkǒu fùjìn de shuǐ shì bu shì bǐ yuǎnchù gèng lǜ.",
+     "vi": "Chúng ta có thể làm một quan sát đơn giản: xem nước gần miệng xả có xanh hơn chỗ xa không."
+    },
+    {
+     "sp": "小林",
+     "zh": "对，还可以去看看公园里那个没有污水排进去的池塘。要是那里也变绿了，天气的影响就比较大。",
+     "py": "Duì, hái kěyǐ qù kànkan gōngyuán lǐ nàge méiyǒu wūshuǐ pái jìnqu de chí táng. Yàoshi nàlǐ yě biàn lǜ le, tiānqì de yǐngxiǎng jiù bǐjiào dà.",
+     "vi": "Đúng, còn có thể đi xem cái ao trong công viên không có nước thải chảy vào. Nếu chỗ đó cũng chuyển xanh, thì ảnh hưởng của thời tiết khá lớn."
+    },
+    {
+     "sp": "小安",
+     "zh": "恰好我明天要去公园跑步，顺便拍几张照片回来。",
+     "py": "Qiàhǎo wǒ míngtiān yào qù gōngyuán pǎobù, shùnbiàn pāi jǐ zhāng zhàopiàn huílai.",
+     "vi": "Vừa khéo mai mình đi công viên chạy bộ, tiện chụp mấy tấm ảnh về."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Mô tả hiện tượng: tháng trước ao rõ ràng còn trong, mấy hôm nay lại chuyển xanh.",
+   "zh": "池塘上个月明明还很清，这几天却变绿了。",
+   "py": "Chí táng shàng ge yuè míngmíng hái hěn qīng, zhè jǐ tiān què biàn lǜ le.",
+   "vi": "Tháng trước ao rõ ràng còn trong, mấy hôm nay lại chuyển xanh.",
+   "noteVi": "明明: rõ ràng là... vậy mà."
+  },
+  {
+   "promptVi": "Giả thuyết thứ nhất: có phải có người xả nước thải không?",
+   "zh": "会不会是有人排放污水？",
+   "py": "Huì bu huì shì yǒu rén páifàng wūshuǐ?",
+   "vi": "Có phải có người xả nước thải không?"
+  },
+  {
+   "promptVi": "Giả thuyết thứ hai: trời nóng bức cũng có thể gây ra tình trạng này.",
+   "zh": "天气炎热也可能引发这种情况。",
+   "py": "Tiānqì yánrè yě kěnéng yǐnfā zhè zhǒng qíngkuàng.",
+   "vi": "Trời nóng bức cũng có thể gây ra tình trạng này."
+  },
+  {
+   "promptVi": "Quan sát phân biệt: xem nước gần miệng xả có xanh hơn không.",
+   "zh": "看看排水口附近的水是不是更绿。",
+   "py": "Kànkan páishuǐkǒu fùjìn de shuǐ shì bu shì gèng lǜ.",
+   "vi": "Xem nước gần miệng xả có xanh hơn không."
+  },
+  {
+   "promptVi": "Vừa khéo: vừa khéo mai mình đi công viên.",
+   "zh": "恰好我明天要去公园。",
+   "py": "Qiàhǎo wǒ míngtiān yào qù gōngyuán.",
+   "vi": "Vừa khéo mai mình đi công viên.",
+   "noteVi": "恰好: vừa đúng lúc."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "这个池塘明明___，却突然变绿了。",
+   "frameVi": "Rõ ràng là... vậy mà...",
+   "slots": [
+    {
+     "zh": "上个月还很清",
+     "py": "Zhège chí táng míngmíng shàng ge yuè hái hěn qīng, què tūrán biàn lǜ le.",
+     "vi": "Cái ao này tháng trước rõ ràng còn rất trong, vậy mà bỗng chuyển xanh."
+    },
+    {
+     "zh": "每周都有人清理",
+     "py": "Zhège chí táng míngmíng měi zhōu dōu yǒu rén qīnglǐ, què tūrán biàn lǜ le.",
+     "vi": "Cái ao này rõ ràng tuần nào cũng có người dọn, vậy mà bỗng chuyển xanh."
+    },
+    {
+     "zh": "没有人往里扔垃圾",
+     "py": "Zhège chí táng míngmíng méiyǒu rén wǎng lǐ rēng lājī, què tūrán biàn lǜ le.",
+     "vi": "Cái ao này rõ ràng không ai vứt rác vào, vậy mà bỗng chuyển xanh."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-6-414",
+ "grammarNoteVi": "明明 (rõ ràng là… vậy mà), 恰好 (vừa đúng lúc), 倒是 (thì lại), 总算 (cuối cùng cũng): phó từ ngữ khí cho biết thái độ người nói. Khi giải thích một hiện tượng, nêu hai giả thuyết cạnh tranh và một quan sát giúp phân biệt chúng.",
+ "reading": {
+  "titleVi": "Hòn đảo đổi năng lượng",
+  "lines": [
+   {
+    "zh": "过去，这个小岛上的电力几乎全靠烧煤和石油。",
+    "py": "Guòqu, zhège xiǎo dǎo shàng de diànlì jīhū quán kào shāo méi hé shíyóu.",
+    "vi": "Trước đây, điện trên hòn đảo nhỏ này gần như hoàn toàn dựa vào đốt than và dầu."
+   },
+   {
+    "zh": "燃料要用船从大陆运过来，不但成本高，还会排放大量二氧化碳。",
+    "py": "Ránliào yào yòng chuán cóng dà lù yùn guòlai, búdàn chéngběn gāo, hái huì páifàng dàliàng èryǎnghuàtàn.",
+    "vi": "Nhiên liệu phải chở bằng tàu từ đất liền sang, không những tốn kém, mà còn thải ra lượng lớn khí CO2."
+   },
+   {
+    "zh": "后来，岛上建起了风力发电站，很多家庭也在屋顶装上了太阳能板。",
+    "py": "Hòulái, dǎo shàng jiàn qǐ le fēnglì fādiàn zhàn, hěn duō jiātíng yě zài wū dǐng zhuāng shàng le tàiyángnéng bǎn.",
+    "vi": "Về sau, trên đảo xây trạm phát điện gió, nhiều gia đình cũng lắp tấm năng lượng mặt trời trên mái nhà."
+   },
+   {
+    "zh": "一开始，不少居民担心没有风的时候会停电。",
+    "py": "Yì kāishǐ, bù shǎo jūmín dānxīn méiyǒu fēng de shíhou huì tíng diàn.",
+    "vi": "Lúc đầu, không ít cư dân lo khi không có gió sẽ mất điện."
+   },
+   {
+    "zh": "为此，岛上又建了储能设备，把多余的能量存起来。",
+    "py": "Wèicǐ, dǎo shàng yòu jiàn le chǔ néng shèbèi, bǎ duōyú de néngliàng cún qǐlai.",
+    "vi": "Vì vậy, trên đảo lại xây thiết bị tích trữ năng lượng, giữ phần năng lượng dư lại."
+   },
+   {
+    "zh": "几年下来，岛上用的电并没有减少，烧的煤却少了一大半，空气也明显变好了。",
+    "py": "Jǐ nián xiàlai, dǎo shàng yòng de diàn bìng méiyǒu jiǎnshǎo, shāo de méi què shǎo le yí dà bàn, kōngqì yě míngxiǎn biàn hǎo le.",
+    "vi": "Sau vài năm, điện dùng trên đảo không hề giảm, nhưng than đốt thì giảm hơn một nửa, không khí cũng tốt lên rõ rệt."
+   },
+   {
+    "zh": "这一系列变化说明，发展新能源不仅涉及技术，也需要居民改变习惯。",
+    "py": "Zhè yíxìliè biànhuà shuōmíng, fāzhǎn xīnnéngyuán bùjǐn shèjí jìshù, yě xūyào jūmín gǎibiàn xíguàn.",
+    "vi": "Loạt thay đổi này cho thấy, phát triển năng lượng mới không chỉ liên quan đến kỹ thuật, mà còn cần cư dân thay đổi thói quen."
+   }
+  ]
+ }
+}
