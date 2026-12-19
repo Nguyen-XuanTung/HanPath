@@ -1,0 +1,296 @@
+{
+ "id": "hp3-h4-11",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h4-11; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 孙女、孙子、兄弟",
+   "vocabIds": [
+    "v-1711",
+    "v-1712",
+    "v-1832",
+    "v-1893",
+    "v-1942",
+    "v-1227",
+    "v-1570",
+    "v-1174"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Động từ · 聚会、猜、回信",
+   "vocabIds": [
+    "v-1415",
+    "v-1060",
+    "v-1308",
+    "v-1470",
+    "v-1482",
+    "v-1549",
+    "v-1580"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Động từ · 上门、熟悉、随便",
+   "vocabIds": [
+    "v-1632",
+    "v-1689",
+    "v-1709",
+    "v-1719",
+    "v-1858",
+    "v-1906",
+    "v-1287"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Động từ · 后悔、失望、羡慕",
+   "vocabIds": [
+    "v-1297",
+    "v-1656",
+    "v-1798",
+    "v-1839",
+    "v-1071",
+    "v-1084",
+    "v-1550"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Động từ · 估计、拒绝、恐怕",
+   "vocabIds": [
+    "v-1263",
+    "v-1416",
+    "v-1438",
+    "v-1915",
+    "v-1755"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Tính từ · 不满、友好、激动",
+   "vocabIds": [
+    "v-1056",
+    "v-1889",
+    "v-1322",
+    "v-1429",
+    "v-1459",
+    "v-1724"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Tính từ · 兴奋、得意、不便",
+   "vocabIds": [
+    "v-1825",
+    "v-1145",
+    "v-1044",
+    "v-1948",
+    "v-1664"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Từ khác · 打招呼、啊、互相",
+   "vocabIds": [
+    "v-1115",
+    "v-1001",
+    "v-1301",
+    "v-1468",
+    "v-1224",
+    "v-1047",
+    "v-1180",
+    "v-1407"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Từ khác · 就是、难道、稍",
+   "vocabIds": [
+    "v-1408",
+    "v-1523",
+    "v-1633",
+    "v-1634",
+    "v-1657",
+    "v-1861",
+    "v-1859"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Hiểu lầm sau buổi tụ họp",
+   "contextVi": "Tiểu Lâm thấy Tiểu An có vẻ giận.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "小安，这几天你怎么不回我的信息？难道你生我的气了吗？",
+     "py": "Xiǎo Ān, zhè jǐ tiān nǐ zěnme bù huí wǒ de xìnxī? Nándào nǐ shēng wǒ de qì le ma?",
+     "vi": "An ơi, mấy hôm nay sao bạn không trả lời tin nhắn của mình? Chẳng lẽ bạn giận mình à?"
+    },
+    {
+     "sp": "小安",
+     "zh": "说实在的，有一点儿。上周聚会，你看见我也不打招呼。",
+     "py": "Shuō shízài de, yǒu yìdiǎnr. Shàng zhōu jùhuì, nǐ kànjiàn wǒ yě bù dǎ zhāohu.",
+     "vi": "Nói thật thì có một chút. Buổi tụ họp tuần trước, bạn thấy mình mà cũng không chào."
+    },
+    {
+     "sp": "小林",
+     "zh": "啊？我真的没看见你！那天我没戴眼镜，人又多。",
+     "py": "A? Wǒ zhēn de méi kànjiàn nǐ! Nà tiān wǒ méi dài yǎnjìng, rén yòu duō.",
+     "vi": "Hả? Mình thật sự không thấy bạn! Hôm đó mình không đeo kính, người lại đông."
+    },
+    {
+     "sp": "小安",
+     "zh": "原来是这样。我还以为你对我有什么不满。",
+     "py": "Yuánlái shì zhèyàng. Wǒ hái yǐwéi nǐ duì wǒ yǒu shénme bùmǎn.",
+     "vi": "Hóa ra là vậy. Mình còn tưởng bạn có gì không hài lòng với mình."
+    },
+    {
+     "sp": "小林",
+     "zh": "既然是误会，我们就说清楚吧。不过我也有错，后来应该直接联系你。",
+     "py": "Jìrán shì wùhuì, wǒmen jiù shuō qīngchu ba. Búguò wǒ yě yǒu cuò, hòulái yīnggāi zhíjiē liánxì nǐ.",
+     "vi": "Đã là hiểu lầm thì mình nói rõ với nhau nhé. Nhưng mình cũng có lỗi, sau đó lẽ ra phải liên lạc thẳng với bạn."
+    },
+    {
+     "sp": "小安",
+     "zh": "我也不该随便猜，应该先问问你。",
+     "py": "Wǒ yě bù gāi suíbiàn cāi, yīnggāi xiān wènwen nǐ.",
+     "vi": "Mình cũng không nên đoán bừa, lẽ ra phải hỏi bạn trước."
+    },
+    {
+     "sp": "小林",
+     "zh": "这个周末我请你吃饭，算是道歉，好吗？",
+     "py": "Zhège zhōumò wǒ qǐng nǐ chī fàn, suànshì dàoqiàn, hǎo ma?",
+     "vi": "Cuối tuần này mình mời bạn ăn cơm, coi như xin lỗi, được không?",
+     "gl": [
+      [
+       "算是",
+       "suànshì",
+       "được coi là, tính là",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "好啊！咱们俩之间的友谊可不能因为这点儿小事受影响。",
+     "py": "Hǎo a! Zánmen liǎ zhījiān de yǒuyì kě bù néng yīnwèi zhè diǎnr xiǎo shì shòu yǐngxiǎng.",
+     "vi": "Được thôi! Tình bạn giữa hai đứa mình không thể vì chuyện nhỏ này mà bị ảnh hưởng."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi thẳng: chẳng lẽ bạn giận tôi à?",
+   "zh": "难道你生我的气了吗？",
+   "py": "Nándào nǐ shēng wǒ de qì le ma?",
+   "vi": "Chẳng lẽ bạn giận tôi à?",
+   "noteVi": "难道……吗？: câu hỏi tu từ."
+  },
+  {
+   "promptVi": "Giải thích: tôi thật sự không nhìn thấy bạn.",
+   "zh": "我真的没看见你。",
+   "py": "Wǒ zhēn de méi kànjiàn nǐ.",
+   "vi": "Tôi thật sự không nhìn thấy bạn."
+  },
+  {
+   "promptVi": "Đề nghị: đã là hiểu lầm thì nói rõ đi.",
+   "zh": "既然是误会，就说清楚吧。",
+   "py": "Jìrán shì wùhuì, jiù shuō qīngchu ba.",
+   "vi": "Đã là hiểu lầm thì nói rõ đi.",
+   "noteVi": "既然……就……"
+  },
+  {
+   "promptVi": "Xin lỗi cụ thể: tôi không nên đoán bừa, lẽ ra phải hỏi bạn trước.",
+   "zh": "我不该随便猜，应该先问问你。",
+   "py": "Wǒ bù gāi suíbiàn cāi, yīnggāi xiān wènwen nǐ.",
+   "vi": "Tôi không nên đoán bừa, lẽ ra phải hỏi bạn trước."
+  },
+  {
+   "promptVi": "Mời: cuối tuần tôi mời bạn ăn cơm, coi như xin lỗi.",
+   "zh": "周末我请你吃饭，算是道歉。",
+   "py": "Zhōumò wǒ qǐng nǐ chī fàn, suànshì dàoqiàn.",
+   "vi": "Cuối tuần tôi mời bạn ăn cơm, coi như xin lỗi.",
+   "gl": [
+    [
+     "算是",
+     "suànshì",
+     "được coi là, tính là",
+     6
+    ]
+   ]
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "既然___，就说清楚吧。",
+   "frameVi": "Đã... thì...",
+   "slots": [
+    {
+     "zh": "是误会",
+     "py": "Jìrán shì wùhuì, jiù shuō qīngchu ba.",
+     "vi": "Đã là hiểu lầm thì nói rõ đi."
+    },
+    {
+     "zh": "你不满",
+     "py": "Jìrán nǐ bùmǎn, jiù shuō qīngchu ba.",
+     "vi": "Đã không hài lòng thì nói rõ đi."
+    },
+    {
+     "zh": "大家都在",
+     "py": "Jìrán dàjiā dōu zài, jiù shuō qīngchu ba.",
+     "vi": "Đã có mặt đông đủ thì nói rõ đi."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-4-jiran-jiu",
+ "grammarNoteVi": "既然 A，就 B: đã A (sự thật hai bên đều biết) thì B (既然是误会，就说清楚吧). 难道……吗？: chẳng lẽ, câu hỏi tu từ. Xin lỗi kèm việc cụ thể: 对不起，我不该……，下次我会…….",
+ "reading": {
+  "titleVi": "Hai anh em",
+  "lines": [
+   {
+    "zh": "我和哥哥是兄弟，从小关系就很好。",
+    "py": "Wǒ hé gēge shì xiōngdì, cóngxiǎo guānxi jiù hěn hǎo.",
+    "vi": "Tôi và anh trai là anh em, từ nhỏ đã rất thân."
+   },
+   {
+    "zh": "可是去年他结婚以后，我们之间产生了一些误会。",
+    "py": "Kěshì qùnián tā jiéhūn yǐhòu, wǒmen zhījiān chǎnshēng le yìxiē wùhuì.",
+    "vi": "Nhưng năm ngoái sau khi anh lấy vợ, giữa chúng tôi nảy sinh một số hiểu lầm."
+   },
+   {
+    "zh": "有一次我邀请他来家里吃饭，他直接拒绝了，我觉得十分失望。",
+    "py": "Yǒu yí cì wǒ yāoqǐng tā lái jiā lǐ chī fàn, tā zhíjiē jùjué le, wǒ juéde shífēn shīwàng.",
+    "vi": "Có lần tôi mời anh đến nhà ăn cơm, anh từ chối thẳng, tôi thấy rất thất vọng."
+   },
+   {
+    "zh": "后来妈妈告诉我，那天他的女儿生病了，他恐怕是不方便说。",
+    "py": "Hòulái māma gàosu wǒ, nà tiān tā de nǚ'ér shēngbìng le, tā kǒngpà shì bù fāngbiàn shuō.",
+    "vi": "Sau đó mẹ kể với tôi, hôm đó con gái anh bị ốm, có lẽ anh không tiện nói."
+   },
+   {
+    "zh": "我听了很吃惊，也很后悔，后悔自己没有冷静下来问一问。",
+    "py": "Wǒ tīng le hěn chījīng, yě hěn hòuhuǐ, hòuhuǐ zìjǐ méiyǒu lěngjìng xiàlai wèn yi wèn.",
+    "vi": "Tôi nghe xong rất bất ngờ, cũng rất hối hận, hối hận vì mình đã không bình tĩnh lại hỏi một câu."
+   },
+   {
+    "zh": "第二天我带着水果上门去看他们，哥哥看见我，激动得说不出话来。",
+    "py": "Dì èr tiān wǒ dài zhe shuǐguǒ shàngmén qù kàn tāmen, gēge kànjiàn wǒ, jīdòng de shuō bu chū huà lái.",
+    "vi": "Hôm sau tôi mang hoa quả đến tận nhà thăm họ, anh trai thấy tôi, xúc động đến không nói nên lời."
+   },
+   {
+    "zh": "现在我常常想：家人之间多么需要互相理解啊！",
+    "py": "Xiànzài wǒ chángcháng xiǎng: jiārén zhījiān duōme xūyào hùxiāng lǐjiě a!",
+    "vi": "Bây giờ tôi thường nghĩ: giữa người thân cần thấu hiểu nhau biết bao!"
+   }
+  ]
+ }
+}

@@ -1,0 +1,463 @@
+# HanPath 4.0 · HSK 4 lesson overlays. Written for HanPath, not reviewed by a native speaker.
+# Study groups are made automatically by part of speech (at most 8 words, lesson order kept).
+# Compile: python scripts/v4/compile_overlays.py hsk4
+
+=== hp3-h4-01
+grammar: syl-g-4-304
+note: 既 A 又 B: vừa A vừa B, hai đặc điểm cùng tồn tại (既有耐心，又很细心). Khi trả lời phỏng vấn, nêu ưu điểm rồi đưa một ví dụ có thật: 比如……. 通过 + kỳ thi/phỏng vấn: vượt qua.
+group auto
+dialogue: Buổi phỏng vấn đầu tiên | Tiểu An phỏng vấn vị trí trợ giảng ở một trung tâm ngoại ngữ.
+经理: 请你先介绍一下自己的优点。 | Em giới thiệu ưu điểm của mình trước nhé.
+小安: 我觉得我既有耐心，又比较细心。 | Em nghĩ em vừa có tính kiên nhẫn, vừa khá cẩn thận.
+经理: 能举个例子吗？ | Em có thể nêu một ví dụ không?
+小安: 大学的时候我在一家书店打工，有个孩子每次都来问同一个问题，我每次都认真地回答他。 | Hồi đại học em làm thêm ở một hiệu sách, có một em bé lần nào cũng đến hỏi cùng một câu, lần nào em cũng trả lời em ấy cẩn thận.
+经理: 你有没有教学经验？ | Em có kinh nghiệm giảng dạy không?
+小安: 正式的经验还缺少一些，但是我给邻居的孩子上过半年课。 | Kinh nghiệm chính thức thì em còn thiếu, nhưng em đã dạy con nhà hàng xóm nửa năm.
+经理: 这个职位竞争很强，有二十多个人来应聘。 | Vị trí này cạnh tranh rất gắt, có hơn hai mươi người đến ứng tuyển.
+小安: 我明白。请问通过面试以后，什么时候能开始工作？ | Em hiểu ạ. Cho em hỏi nếu qua phỏng vấn thì khi nào có thể bắt đầu làm việc?
+经理: 下个月一号。你今天的表现很好，给我留下了很深的印象。 | Ngày mùng một tháng sau. Hôm nay em thể hiện rất tốt, để lại cho tôi ấn tượng sâu sắc.
+reading: Hai ứng viên
+上个星期，公司招聘一名新职员，条件是有两年以上的工作经验。 | Tuần trước, công ty tuyển một nhân viên mới, điều kiện là có hai năm kinh nghiệm làm việc trở lên.
+来面试的有一个小伙子和一个姑娘，两个人的能力都很优秀。 | Đến phỏng vấn có một chàng trai và một cô gái, năng lực cả hai đều rất xuất sắc.
+小伙子性格活泼，很幽默，一进门就开了一个玩笑，大家都笑了。 | Chàng trai tính cách hoạt bát, rất hài hước, vừa vào cửa đã nói đùa một câu, mọi người đều bật cười.
+姑娘有点儿害羞，可是回答问题非常诚实，从来不说自己做不到的事。 | Cô gái hơi rụt rè, nhưng trả lời câu hỏi rất thành thật, không bao giờ nói những việc mình không làm được.
+经理问他们：“你们觉得自己有什么缺点？” | Quản lý hỏi họ: “Các bạn thấy mình có khuyết điểm gì?”
+小伙子说：“我有时候比较粗心。”姑娘说：“我的脾气有点儿急。” | Chàng trai nói: “Đôi khi tôi khá cẩu thả.” Cô gái nói: “Tính tôi hơi nóng vội.”
+最后，两个人都进入了公司，因为经理认为，敢说出缺点也是一种能力。 | Cuối cùng, cả hai đều vào công ty, vì quản lý cho rằng dám nói ra khuyết điểm cũng là một loại năng lực.
+reflex: Giới thiệu: tôi vừa kiên nhẫn vừa cẩn thận. | 我既有耐心，又很细心。 | Tôi vừa kiên nhẫn vừa cẩn thận. | 既……又……: hai đặc điểm cùng có.
+reflex: Hỏi lại: khi nào tôi có thể bắt đầu làm việc? | 我什么时候能开始工作？ | Khi nào tôi có thể bắt đầu làm việc?
+reflex: Nói: kinh nghiệm chính thức của tôi còn thiếu. | 我的正式经验还比较缺少。 | Kinh nghiệm chính thức của tôi còn thiếu.
+reflex: Nêu ví dụ: ví dụ, hồi đại học tôi làm thêm ở hiệu sách. | 比如，大学的时候我在书店打过工。 | Ví dụ, hồi đại học tôi làm thêm ở hiệu sách.
+reflex: Nhận xét: anh ấy để lại cho tôi ấn tượng rất tốt. | 他给我留下了很好的印象。 | Anh ấy để lại cho tôi ấn tượng rất tốt.
+frame: 她既___，又很幽默。 | Vừa... vừa...
+- 聪明 | Cô ấy vừa thông minh vừa rất hài hước.
+- 活泼 | Cô ấy vừa hoạt bát vừa rất hài hước.
+- 有耐心 | Cô ấy vừa kiên nhẫn vừa rất hài hước.
+
+=== hp3-h4-02
+grammar: syl-g-4-289
+note: Bổ ngữ khả năng: động từ + 得/不 + kết quả: 听得懂 (nghe hiểu được), 记不住 (không nhớ nổi). Dùng khi nói về khả năng thực tế, không dùng 能 cùng lúc với 不: nói 听不懂, không nói 不能听懂.
+group auto
+dialogue: Chia sẻ cách học | Tiểu Lâm hỏi Tiểu An cách chuẩn bị kỳ thi HSK.
+小林: 你的口语这么流利，是怎么学的？ | Khẩu ngữ của bạn lưu loát thế, bạn học thế nào?
+小安: 我每天看半个小时中文电视剧，开始的时候一句也听不懂。 | Mỗi ngày mình xem nửa tiếng phim truyền hình Trung Quốc, lúc đầu một câu cũng nghe không hiểu.
+小林: 那怎么办？ | Thế làm thế nào?
+小安: 我先看有字幕的，再看没有字幕的。三个月以后，大部分都听得懂了。 | Mình xem có phụ đề trước, rồi mới xem không có phụ đề. Ba tháng sau, phần lớn đều nghe hiểu được.
+小林: 我的问题是词语总是记不住。 | Vấn đề của mình là từ ngữ cứ không nhớ nổi.
+小安: 我以前也这样。后来老师让我把生词放在句子里背，效果好多了。 | Trước mình cũng vậy. Sau đó cô giáo bảo mình học thuộc từ mới trong câu, hiệu quả hơn nhiều.
+小林: 语法呢？期中考试我的语法题错了很多。 | Còn ngữ pháp? Thi giữa kỳ mình sai rất nhiều câu ngữ pháp.
+小安: 每次做完题，把错误写在本子上，考试前再看一遍。积累多了，就不容易错了。 | Mỗi lần làm bài xong, ghi lỗi sai vào vở, trước khi thi xem lại một lượt. Tích lũy nhiều rồi thì sẽ khó sai.
+reading: Thầy Trương nghiêm khắc
+我们的汉语老师张教授对学生非常严格。 | Giáo sư Trương dạy tiếng Hán của chúng tôi rất nghiêm khắc với sinh viên.
+每节课开始以前，他都要点名，然后检查我们的预习情况。 | Trước mỗi tiết học, thầy đều điểm danh, rồi kiểm tra việc chuẩn bị bài của chúng tôi.
+他常说：“基础不好，以后的课程就跟不上。” | Thầy thường nói: “Nền tảng không tốt thì các khóa học sau sẽ không theo kịp.”
+我们写的作文，他都改得很细心，连一个标点也不放过。 | Bài văn chúng tôi viết, thầy đều sửa rất kỹ, đến một dấu câu cũng không bỏ qua.
+期末考试的试题很难，可是我们班的分数都达到了标准。 | Đề thi cuối kỳ rất khó, nhưng điểm số của lớp chúng tôi đều đạt chuẩn.
+有个同学还得了奖学金，张教授在课堂上表扬了他。 | Có một bạn còn được học bổng, giáo sư Trương đã khen bạn ấy trên lớp.
+现在我已经毕业了，可是我还记得他说的话：知识要靠一点一点积累。 | Bây giờ tôi đã tốt nghiệp, nhưng vẫn nhớ lời thầy nói: kiến thức phải tích lũy từng chút một.
+reflex: Nói: lúc đầu tôi nghe không hiểu. | 开始的时候我听不懂。 | Lúc đầu tôi nghe không hiểu. | Động từ + 不 + kết quả: không làm nổi.
+reflex: Hỏi: bạn có nghe hiểu được không? | 你听得懂吗？ | Bạn có nghe hiểu được không?
+reflex: Than: từ mới tôi cứ không nhớ nổi. | 生词我总是记不住。 | Từ mới tôi cứ không nhớ nổi.
+reflex: Khuyên: ghi lỗi sai vào vở, trước khi thi xem lại. | 把错误写在本子上，考试前再看一遍。 | Ghi lỗi sai vào vở, trước khi thi xem lại một lượt.
+reflex: Nhận xét: cách này hiệu quả hơn nhiều. | 这个方法效果好多了。 | Cách này hiệu quả hơn nhiều.
+frame: 这篇文章我___。 | Bổ ngữ khả năng.
+- 看得懂 | Bài viết này tôi đọc hiểu được.
+- 看不懂 | Bài viết này tôi đọc không hiểu.
+- 翻译不了 | Bài viết này tôi không dịch nổi.
+
+=== hp3-h4-03
+grammar: syl-g-4-239
+note: 各 + danh từ: mỗi, các (各部门, 各位). 各位 dùng để gọi trang trọng một nhóm người: 各位同事. 负责 + việc: phụ trách (我负责打印). 作为 + vai trò: với tư cách là.
+group auto
+dialogue: Họp phân công | Đội trưởng Tiểu Lâm chuẩn bị một hoạt động gây quỹ cho trẻ em.
+小林: 各位，下个月我们要举行一次爱心活动，为儿童医院的孩子们买书。今天商量一下怎么分工。 | Thưa các bạn, tháng sau chúng ta tổ chức một hoạt động thiện nguyện, mua sách cho các em ở bệnh viện nhi. Hôm nay bàn xem phân công thế nào.
+小安: 我写东西比较快，可以负责写通知。 | Mình viết khá nhanh, có thể phụ trách viết thông báo.
+小美: 那我负责打印和联系各个部门。 | Thế mình phụ trách in ấn và liên hệ các phòng ban.
+小王: 我年底要出差，时间可能来不及，我做一些网上的工作吧。 | Cuối năm mình phải đi công tác, thời gian có thể không kịp, mình làm một số việc trên mạng nhé.
+小林: 好。最后的检查谁负责？ | Được. Ai phụ trách khâu kiểm tra cuối cùng?
+小安: 作为队长，你最了解详细情况，你来负责吧。 | Là đội trưởng, bạn nắm tình hình chi tiết nhất, bạn phụ trách đi.
+小林: 没问题。如果有任务要提前或者推迟，大家一定要及时通知我。 | Không vấn đề. Nếu có việc phải dời sớm hoặc lùi lại, mọi người nhất định phải báo tôi kịp thời.
+reading: Một hoạt động cảm động
+去年年底，我们单位举行了一次爱心活动。 | Cuối năm ngoái, cơ quan chúng tôi tổ chức một hoạt động thiện nguyện.
+各个部门都积极参加，许多工人和青年职员也加入了进来。 | Các phòng ban đều tích cực tham gia, rất nhiều công nhân và nhân viên trẻ cũng tham gia vào.
+我们分成五个小组，每个组都有自己的任务和责任。 | Chúng tôi chia thành năm nhóm nhỏ, mỗi nhóm đều có nhiệm vụ và trách nhiệm riêng.
+有的组负责去老年中心，有的组去儿童医院，护士们也来帮忙。 | Có nhóm phụ trách đến trung tâm người cao tuổi, có nhóm đến bệnh viện nhi, các y tá cũng đến giúp.
+活动前后一共进行了三天，大家常常加班，可是没有人说累。 | Hoạt động kéo dài tổng cộng khoảng ba ngày, mọi người thường làm thêm giờ, nhưng không ai kêu mệt.
+最让我感动的是一位老师傅，他把自己的奖金都送给了孩子们。 | Điều làm tôi cảm động nhất là một bác thợ cả, bác tặng toàn bộ tiền thưởng của mình cho các em.
+负责人在会上指出：“社会需要大家共同的关心，尤其是对老人和孩子。” | Người phụ trách chỉ ra trong cuộc họp: “Xã hội cần sự quan tâm chung của mọi người, đặc biệt là với người già và trẻ em.”
+reflex: Mở đầu cuộc họp: thưa các vị, hôm nay chúng ta bàn chuyện phân công. | 各位，今天我们商量一下分工。 | Thưa các vị, hôm nay chúng ta bàn chuyện phân công. | 各位: cách gọi trang trọng một nhóm.
+reflex: Nhận việc: tôi phụ trách viết thông báo. | 我负责写通知。 | Tôi phụ trách viết thông báo.
+reflex: Hỏi: khâu kiểm tra cuối ai phụ trách? | 最后的检查谁负责？ | Khâu kiểm tra cuối ai phụ trách?
+reflex: Nói: thời gian của tôi có thể không kịp. | 我的时间可能来不及。 | Thời gian của tôi có thể không kịp.
+reflex: Nhắc: có thay đổi thì nhất định báo tôi kịp thời. | 有变化一定要及时通知我。 | Có thay đổi thì nhất định báo tôi kịp thời.
+frame: 我负责___。 | Nhận phần việc.
+- 打印文件 | Tôi phụ trách in tài liệu.
+- 联系各个部门 | Tôi phụ trách liên hệ các phòng ban.
+- 最后的检查 | Tôi phụ trách khâu kiểm tra cuối cùng.
+
+=== hp3-h4-04
+grammar: gh-4-buyiding-budebu
+note: 不得不 + động từ: buộc phải, không còn cách nào khác (我不得不推迟). 不一定: chưa chắc. 即使 A 也 B: cho dù A thì vẫn B. 既然 A 就 B: đã A thì B.
+group auto
+dialogue: Xin lùi hạn nộp | Tiểu An nói chuyện với quản lý dự án.
+小安: 王经理，关于报告的时间，我想跟您商量一下。 | Anh Vương, về thời hạn nộp báo cáo, em muốn bàn với anh một chút.
+经理: 出现什么问题了？ | Có vấn đề gì xảy ra à?
+小安: 上个星期资料出了错误，我们不得不重新调查了一遍，所以进行得比较慢。 | Tuần trước tài liệu bị sai, chúng em buộc phải điều tra lại một lượt, nên tiến độ khá chậm.
+经理: 那你们到底需要多长时间？ | Vậy rốt cuộc các em cần bao lâu?
+小安: 我考虑了两个时间：如果只改关键部分，星期五可以完成；如果全部检查，需要到下个星期三。 | Em tính hai mốc: nếu chỉ sửa phần mấu chốt thì thứ sáu xong; nếu kiểm tra toàn bộ thì cần đến thứ tư tuần sau.
+经理: 既然资料有问题，就全部检查吧。即使晚几天，也要保证没有错误。 | Đã là tài liệu có vấn đề thì kiểm tra toàn bộ đi. Cho dù muộn vài ngày cũng phải bảo đảm không có sai sót.
+小安: 好的。我会把新的时间表发给您，每完成一步就及时告诉您。 | Vâng ạ. Em sẽ gửi anh lịch trình mới, xong mỗi bước sẽ báo anh kịp thời.
+经理: 很好。否则客户问起来，我也无法说明情况。 | Tốt lắm. Nếu không khách hàng hỏi đến, anh cũng không thể giải thích tình hình.
+reading: Bài học từ một kế hoạch
+做任何事情以前，首先要有一个实际的计划。 | Trước khi làm bất kỳ việc gì, trước tiên phải có một kế hoạch thực tế.
+去年我们组接了一个任务，因为时间太紧，大家没有考虑清楚就开始了。 | Năm ngoái nhóm chúng tôi nhận một nhiệm vụ, vì thời gian quá gấp, mọi người chưa cân nhắc kỹ đã bắt đầu.
+在进行的过程中，往往出现新的问题，引起了很多麻烦。 | Trong quá trình thực hiện, thường xuyên xuất hiện vấn đề mới, gây ra rất nhiều phiền phức.
+由于顺序不对，有些工作做了两次，时间浪费得很严重。 | Do trình tự không đúng, có những việc làm hai lần, thời gian lãng phí rất nghiêm trọng.
+最后我们不得不推迟了一个星期。 | Cuối cùng chúng tôi buộc phải lùi lại một tuần.
+这件事证明，计划能否起到作用，关键要看它是不是符合实际。 | Chuyện này chứng minh, kế hoạch có phát huy tác dụng hay không, mấu chốt là xem nó có sát thực tế không.
+因此，现在不管做什么，我都会先列一个时间表，再按照顺序一步一步地做。 | Vì vậy, bây giờ bất kể làm gì, tôi đều lập một lịch trình trước, rồi làm từng bước theo thứ tự.
+reflex: Mở đầu: về thời hạn, tôi muốn bàn với anh một chút. | 关于时间，我想跟您商量一下。 | Về thời hạn, tôi muốn bàn với anh một chút.
+reflex: Giải thích: chúng tôi buộc phải làm lại một lượt. | 我们不得不重新做了一遍。 | Chúng tôi buộc phải làm lại một lượt. | 不得不: không còn cách nào khác.
+reflex: Đề xuất hai mốc: thứ sáu hoặc thứ tư tuần sau. | 星期五或者下个星期三都可以。 | Thứ sáu hoặc thứ tư tuần sau đều được.
+reflex: Hứa: xong mỗi bước tôi sẽ báo anh kịp thời. | 每完成一步，我就及时告诉您。 | Xong mỗi bước tôi sẽ báo anh kịp thời.
+reflex: Nói: cho dù muộn vài ngày cũng phải bảo đảm chất lượng. | 即使晚几天，也要保证质量。 | Cho dù muộn vài ngày cũng phải bảo đảm chất lượng. | 即使……也……
+frame: 由于___，我们不得不推迟。 | Nêu nguyên nhân rồi kết quả buộc phải.
+- 资料出了错误 | Do tài liệu bị sai, chúng tôi buộc phải lùi lại.
+- 时间太紧 | Do thời gian quá gấp, chúng tôi buộc phải lùi lại.
+- 情况有变化 | Do tình hình thay đổi, chúng tôi buộc phải lùi lại.
+
+=== hp3-h4-05
+grammar: syl-g-4-297
+note: Câu kiêm ngữ: 请/让/提醒 + người + làm gì (提醒大家带好证件). Trong thông báo hay gặp 请各位……, 千万不要…… (tuyệt đối đừng). Phân biệt quy định chung với trường hợp ngoại lệ (除了……以外).
+group auto
+dialogue: Hỏi lại thông báo | Tiểu An nhận được tin nhắn của câu lạc bộ.
+小安: 小林，你收到俱乐部发来的短信了吗？ | Lâm ơi, bạn nhận được tin nhắn câu lạc bộ gửi chưa?
+小林: 收到了，说这次活动暂停一周，下周六再开始。 | Nhận rồi, nói lần hoạt động này tạm dừng một tuần, thứ bảy tuần sau mới bắt đầu lại.
+小安: 我没看懂后面那句。它提醒我们带什么？ | Mình không hiểu câu phía sau. Nó nhắc chúng mình mang gì?
+小林: 让大家带学生证。还说除了会员以外，别人也可以参加。 | Bảo mọi người mang thẻ sinh viên. Còn nói ngoài hội viên ra, người khác cũng tham gia được.
+小安: 可是没写在哪儿见面。我回复问一下吧。 | Nhưng không ghi gặp ở đâu. Mình trả lời hỏi lại nhé.
+小林: 好。对了，最近有很多假短信，你千万别点里面的网址。 | Được. À, dạo này có nhiều tin nhắn giả, bạn tuyệt đối đừng bấm vào địa chỉ web bên trong.
+小安: 我知道。要是让我输入密码，我就会怀疑。 | Mình biết. Nếu bắt mình nhập mật khẩu thì mình sẽ nghi ngờ.
+reading: Thông tin trên mạng
+现在，互联网让我们获取信息变得非常方便。 | Ngày nay, Internet khiến việc thu thập thông tin trở nên rất thuận tiện.
+我们可以在网页上查找资料，在手机上观看视频，收听广播。 | Chúng ta có thể tìm tài liệu trên trang web, xem video trên điện thoại, nghe đài phát thanh.
+可是网上的消息并不都是真的，有的图片和文件是假的。 | Nhưng tin tức trên mạng không phải đều là thật, có những hình ảnh và tệp tin là giả.
+很多网友看到一条消息，没有判断就转发给别人。 | Nhiều cư dân mạng thấy một tin, chưa phán đoán đã chuyển tiếp cho người khác.
+记者提醒大家：看到让人吃惊的消息，先查看一下是从哪儿发出的。 | Phóng viên nhắc mọi người: thấy tin khiến người ta giật mình, trước hết xem nó được phát ra từ đâu.
+网购的时候，也要保护好自己的密码，千万不要把它发送给别人。 | Lúc mua sắm trên mạng cũng phải bảo vệ tốt mật khẩu của mình, tuyệt đối đừng gửi nó cho người khác.
+科技越来越发达，我们使用技术的时候也要越来越小心。 | Khoa học công nghệ ngày càng phát triển, khi sử dụng công nghệ chúng ta cũng phải ngày càng cẩn thận.
+reflex: Hỏi: bạn nhận được tin nhắn chưa? | 你收到短信了吗？ | Bạn nhận được tin nhắn chưa?
+reflex: Nói: thông báo nhắc chúng ta mang thẻ sinh viên. | 通知提醒我们带学生证。 | Thông báo nhắc chúng ta mang thẻ sinh viên. | 提醒 + người + làm gì: câu kiêm ngữ.
+reflex: Hỏi lại: thông báo không ghi gặp ở đâu. | 通知里没写在哪儿见面。 | Thông báo không ghi gặp ở đâu.
+reflex: Dặn: tuyệt đối đừng bấm vào địa chỉ web đó. | 千万别点那个网址。 | Tuyệt đối đừng bấm vào địa chỉ web đó. | 千万别/不要: lời dặn mạnh.
+reflex: Nói: ngoài hội viên ra, người khác cũng tham gia được. | 除了会员以外，别人也可以参加。 | Ngoài hội viên ra, người khác cũng tham gia được.
+frame: 请提醒大家___。 | Câu kiêm ngữ với 提醒.
+- 带学生证 | Nhờ nhắc mọi người mang thẻ sinh viên.
+- 保护好密码 | Nhờ nhắc mọi người bảo vệ tốt mật khẩu.
+- 及时回复短信 | Nhờ nhắc mọi người trả lời tin nhắn kịp thời.
+
+=== hp3-h4-06
+grammar: syl-g-4-310
+note: 不仅/不光 A，而且/还 B: không chỉ A mà còn B. 尽管 A，但是 B: mặc dù A nhưng B. Khi so sánh hai lựa chọn, nêu lần lượt: 首先……其次……此外…….
+group auto
+dialogue: Chọn nhà thuê | Tiểu An và Tiểu Lâm xem hai hợp đồng.
+小安: 这两套房子你更喜欢哪套？ | Hai căn nhà này bạn thích căn nào hơn?
+小林: 市区那套不仅交通方便，而且离公司很近，可是房租比较贵。 | Căn trong nội thành không chỉ giao thông thuận tiện mà còn gần công ty, nhưng tiền thuê khá đắt.
+小安: 郊区那套有院子，客厅也很亮，房租还便宜一半。 | Căn ở ngoại ô có sân, phòng khách cũng rất sáng, tiền thuê còn rẻ một nửa.
+小林: 尽管便宜，但是每天上班要坐一个多小时的车。 | Mặc dù rẻ, nhưng ngày nào đi làm cũng phải ngồi xe hơn một tiếng.
+小安: 你再看看合同。市区的房东要求先交三个月的押金，此外，家具坏了要我们自己修。 | Bạn xem lại hợp đồng đi. Chủ nhà nội thành yêu cầu đóng trước ba tháng tiền cọc, ngoài ra, đồ đạc hỏng thì mình phải tự sửa.
+小林: 郊区那套呢？ | Còn căn ngoại ô?
+小安: 只要一个月押金，坏了的东西房东负责。 | Chỉ cần một tháng tiền cọc, đồ hỏng thì chủ nhà chịu trách nhiệm.
+小林: 这样看来，各有好处和坏处。我们暂时别决定，周末再去看一次吧。 | Xem ra mỗi bên đều có cái lợi cái hại. Tạm thời đừng quyết vội, cuối tuần đi xem lại một lần nữa nhé.
+reading: Ngày dọn vào nhà mới
+上个月我从老家搬到了首都，在郊区租了一套小房子。 | Tháng trước tôi chuyển từ quê lên thủ đô, thuê một căn nhà nhỏ ở ngoại ô.
+入住那天，房东把钥匙交给我，就走了。 | Hôm dọn vào, chủ nhà đưa chìa khóa cho tôi rồi đi.
+整个房子又乱又脏，窗户上的玻璃也破了一块。 | Cả căn nhà vừa bừa bộn vừa bẩn, kính cửa sổ còn vỡ một miếng.
+我先把没用的盒子都扔了，又把家具抬到合适的地方。 | Tôi vứt hết những cái hộp vô dụng trước, rồi khiêng đồ đạc đến chỗ thích hợp.
+然后我擦窗、扫地、整理衣服，一直干活儿干到晚上。 | Sau đó tôi lau cửa sổ, quét nhà, sắp xếp quần áo, làm việc mãi đến tối.
+收拾好以后，客厅里的光很亮，房间看上去更加大了。 | Dọn xong, ánh sáng trong phòng khách rất sáng, căn phòng trông càng rộng hơn.
+尽管离市区有点儿远，但是我觉得在这里能很快适应新的生活。 | Mặc dù cách nội thành hơi xa, nhưng tôi thấy ở đây mình có thể nhanh chóng thích nghi với cuộc sống mới.
+reflex: So sánh: căn này không chỉ rẻ mà còn có sân. | 这套房子不仅便宜，而且有院子。 | Căn này không chỉ rẻ mà còn có sân. | 不仅……而且……
+reflex: Nhượng bộ: mặc dù xa, nhưng giao thông thuận tiện. | 尽管远，但是交通方便。 | Mặc dù xa, nhưng giao thông thuận tiện. | 尽管……但是……
+reflex: Hỏi chủ nhà: phải đóng mấy tháng tiền cọc? | 要交几个月的押金？ | Phải đóng mấy tháng tiền cọc?
+reflex: Hỏi: đồ đạc hỏng thì ai chịu trách nhiệm sửa? | 家具坏了谁负责修？ | Đồ đạc hỏng thì ai chịu trách nhiệm sửa?
+reflex: Kết luận: mỗi bên đều có cái lợi cái hại. | 各有好处和坏处。 | Mỗi bên đều có cái lợi cái hại.
+frame: 这套房子不仅___，而且很安静。 | Không chỉ... mà còn...
+- 交通方便 | Căn nhà này không chỉ giao thông thuận tiện mà còn rất yên tĩnh.
+- 很便宜 | Căn nhà này không chỉ rẻ mà còn rất yên tĩnh.
+- 有院子 | Căn nhà này không chỉ có sân mà còn rất yên tĩnh.
+
+=== hp3-h4-07
+grammar: syl-g-4-245
+note: Phó từ thời gian đứng trước động từ: 按时/准时 (đúng giờ), 赶紧/赶快 (nhanh lên, ngay), 忽然 (bỗng nhiên), 本来 (vốn dĩ). Nhờ vả lịch sự: 麻烦您……; xin lỗi vì làm phiền: 抱歉，打扰了.
+group auto
+dialogue: Báo hỏng | Bình nước nóng nhà Tiểu An bỗng không chạy.
+小安: 您好，麻烦您一下，我家的热水器忽然停了，还有一股烧焦的味道。 | Chào anh, phiền anh một chút, bình nóng lạnh nhà tôi bỗng dưng tắt, còn có mùi khét.
+师傅: 那很危险，请您赶紧把电关了，千万别再用了。 | Thế thì nguy hiểm đấy, chị tắt điện ngay đi, tuyệt đối đừng dùng nữa.
+小安: 已经关了。您今天能来修吗？ | Tắt rồi ạ. Hôm nay anh đến sửa được không?
+师傅: 抱歉，今天的人都排满了。明天上午九点可以吗？ | Xin lỗi, hôm nay kín lịch rồi. Chín giờ sáng mai được không?
+小安: 可以。请您准时来，我十点要出门。 | Được ạ. Anh đến đúng giờ giúp tôi nhé, mười giờ tôi phải ra ngoài.
+师傅: 没问题，我一定按时到。您顺便看看热水器上的牌子和型号，发给我。 | Không vấn đề, tôi nhất định đến đúng giờ. Chị tiện thể xem nhãn hiệu và kiểu máy trên bình, gửi cho tôi.
+小安: 好的。打扰您了，谢谢！ | Vâng. Làm phiền anh rồi, cảm ơn anh!
+师傅: 不必客气。 | Không cần khách sáo.
+reading: Một ngày đi làm giấy tờ
+上周我去办事大厅申请居住证。 | Tuần trước tôi đến sảnh hành chính xin thẻ cư trú.
+本来我想早点儿到，可是路上堵车，停车场也没有车位，我迟到了二十分钟。 | Vốn dĩ tôi định đến sớm, nhưng trên đường kẹt xe, bãi đỗ cũng hết chỗ, tôi đến muộn hai mươi phút.
+排队的人很多，警察在入口提醒大家按照顺序排好。 | Người xếp hàng rất đông, cảnh sát ở lối vào nhắc mọi người xếp theo thứ tự.
+工作人员让我填写一张表格，上面要写国籍、年龄和日期。 | Nhân viên bảo tôi điền một tờ đơn, trên đó phải ghi quốc tịch, tuổi và ngày tháng.
+按照规定，还要提供护照和一份复印件。 | Theo quy định, còn phải cung cấp hộ chiếu và một bản sao.
+我忘了复印，非常抱歉，工作人员却很有礼貌地说：“没关系，大厅里就可以复印。” | Tôi quên phô tô, rất áy náy, nhưng nhân viên rất lịch sự nói: “Không sao, ngay trong sảnh có thể phô tô.”
+交完材料，我向她表示感谢。她答应我两个星期以后就能拿到证件。 | Nộp xong hồ sơ, tôi bày tỏ lời cảm ơn với cô ấy. Cô hứa với tôi hai tuần sau là nhận được giấy tờ.
+reflex: Nhờ: phiền anh một chút, bình nóng lạnh nhà tôi hỏng rồi. | 麻烦您一下，我家的热水器坏了。 | Phiền anh một chút, bình nóng lạnh nhà tôi hỏng rồi.
+reflex: Hẹn: anh đến đúng giờ giúp tôi nhé. | 请您准时来。 | Anh đến đúng giờ giúp tôi nhé. | 准时/按时 đứng trước động từ.
+reflex: Cảnh báo: nguy hiểm, tắt điện ngay đi! | 很危险，赶紧把电关了！ | Nguy hiểm, tắt điện ngay đi! | 赶紧: ngay, nhanh lên.
+reflex: Xin lỗi: xin lỗi, làm phiền anh rồi. | 抱歉，打扰您了。 | Xin lỗi, làm phiền anh rồi.
+reflex: Hỏi: theo quy định cần cung cấp giấy tờ gì? | 按照规定，需要提供什么证件？ | Theo quy định, cần cung cấp giấy tờ gì?
+frame: 请您___来。 | Phó từ thời gian trước động từ.
+- 准时 | Mời anh đến đúng giờ.
+- 赶快 | Mời anh đến nhanh lên.
+- 明天上午 | Mời anh đến vào sáng mai.
+
+=== hp3-h4-08
+grammar: syl-g-4-308
+note: ……，于是……: thế là (việc sau xảy ra do việc trước). 本来 (vốn định) đối lập với điều thực tế: 本来想……，结果/却……. 差点儿 + động từ: suýt nữa (差点儿错过).
+group auto
+dialogue: Tàu trễ | Tiểu An gọi cho Tiểu Lâm, người sẽ đón cô ở ga.
+小安: 喂，小林，我坐的动车晚点了，可能要晚到一个多小时。 | A lô, Lâm ơi, tàu của mình bị trễ, có thể đến muộn hơn một tiếng.
+小林: 啊？本来说好三点到的。前方出什么事了？ | Hả? Vốn hẹn ba giờ đến mà. Phía trước có chuyện gì à?
+小安: 广播说前面一座桥在修，速度很慢。 | Loa thông báo nói phía trước có một cây cầu đang sửa, tốc độ rất chậm.
+小林: 那你到了以后换乘大巴还是地铁？ | Thế đến nơi bạn chuyển sang xe buýt lớn hay tàu điện ngầm?
+小安: 大巴要走高速公路，现在常常堵车，我还是坐地铁吧。 | Xe buýt lớn phải đi đường cao tốc, giờ hay kẹt xe, mình đi tàu điện ngầm thôi.
+小林: 好。那我们别在出口见了，人太多。我在车站对面的加油站等你。 | Được. Thế mình đừng gặp ở cửa ra nữa, đông người lắm. Mình đợi bạn ở trạm xăng đối diện ga.
+小安: 好，对面的加油站，我记住了。 | Được, trạm xăng đối diện, mình nhớ rồi.
+reading: Kỳ nghỉ đông suýt hỏng
+去年寒假，我本来打算坐飞机去南部度假。 | Kỳ nghỉ đông năm ngoái, vốn dĩ tôi định đi máy bay vào miền Nam nghỉ mát.
+可是那天早上忽然下大雪，航班被取消了，于是我只好改坐火车。 | Nhưng sáng hôm đó bỗng tuyết rơi dày, chuyến bay bị hủy, thế là tôi đành đổi sang đi tàu hỏa.
+我提着背包赶到车站，安检的人很多，我差点儿错过了那趟车。 | Tôi xách ba lô vội đến ga, người xếp hàng kiểm tra an ninh rất đông, tôi suýt nữa lỡ chuyến tàu đó.
+火车开了十几个小时，一路上的景色却非常美。 | Tàu chạy hơn mười tiếng, nhưng cảnh sắc suốt dọc đường lại vô cùng đẹp.
+我从来没见过这样的风景：雪山、小河和安静的村子。 | Tôi chưa bao giờ thấy phong cảnh như vậy: núi tuyết, sông nhỏ và những ngôi làng yên tĩnh.
+更巧的是，我在车上竟然遇到了一个小学同学，她也去同一个目的地。 | Trùng hợp hơn nữa là, trên tàu tôi lại gặp một bạn học tiểu học, cô ấy cũng đi đến cùng một điểm đến.
+这次经历让我感受很深：计划被打乱了，结果却不一定不好。 | Trải nghiệm lần này khiến tôi cảm nhận sâu sắc: kế hoạch bị đảo lộn, nhưng kết quả chưa chắc đã không tốt.
+reflex: Báo: tàu của tôi bị trễ, có thể đến muộn một tiếng. | 我的车晚点了，可能要晚到一个小时。 | Tàu của tôi bị trễ, có thể đến muộn một tiếng.
+reflex: Kể: chuyến bay bị hủy, thế là tôi đi tàu hỏa. | 航班取消了，于是我坐了火车。 | Chuyến bay bị hủy, thế là tôi đi tàu hỏa. | 于是: thế là.
+reflex: Kể: tôi suýt nữa lỡ chuyến tàu. | 我差点儿错过了那趟车。 | Tôi suýt nữa lỡ chuyến tàu. | 差点儿 + động từ: suýt.
+reflex: Đổi điểm hẹn: tôi đợi bạn ở trạm xăng đối diện ga. | 我在车站对面的加油站等你。 | Tôi đợi bạn ở trạm xăng đối diện ga.
+reflex: Xác nhận: trạm xăng đối diện, tôi nhớ rồi. | 对面的加油站，我记住了。 | Trạm xăng đối diện, tôi nhớ rồi.
+frame: 我本来想___，结果下雪了。 | Vốn định... nhưng...
+- 坐飞机 | Tôi vốn định đi máy bay, kết quả tuyết rơi.
+- 去南部度假 | Tôi vốn định vào miền Nam nghỉ mát, kết quả tuyết rơi.
+- 早点儿出发 | Tôi vốn định xuất phát sớm, kết quả tuyết rơi.
+
+=== hp3-h4-09
+grammar: syl-g-4-244
+note: Phó từ phạm vi: 至少 (ít nhất), 仅/仅仅 (chỉ), 共/一共 (tổng cộng), 全 (toàn bộ). Con số ước lượng: 左右 hoặc 大约 (五千块左右 / 大约五千块), không dùng cả hai cùng lúc.
+group auto
+dialogue: Tính ngân sách | Tiểu An và Tiểu Lâm tính tiền cho chuyến đi tháng sau.
+小林: 我们一共有多少钱可以用于这次旅行？ | Tổng cộng chúng mình có bao nhiêu tiền để dùng cho chuyến đi này?
+小安: 我算了一下，两个人大约八千块。 | Mình tính rồi, hai người khoảng tám nghìn tệ.
+小林: 机票和酒店是必须付的，至少要五千。 | Vé máy bay và khách sạn là bắt buộc phải trả, ít nhất năm nghìn.
+小安: 吃饭和门票每天三百块左右，五天就是一千五。 | Ăn uống và vé vào cửa mỗi ngày khoảng ba trăm tệ, năm ngày là một nghìn rưỡi.
+小林: 那只剩一千五了。买东西的钱可能不够。 | Thế chỉ còn một nghìn rưỡi. Tiền mua sắm có thể không đủ. || Nà zhǐ shèng yìqiān wǔ le. Mǎi dōngxi de qián kěnéng búgòu.
+小安: 买东西可以少一点儿，但是我们得留五百块，以防有特殊情况。 | Mua sắm có thể bớt đi, nhưng mình phải để lại năm trăm tệ phòng trường hợp đặc biệt.
+小林: 好。我去银行取点儿现金，零钱也带一些。 | Được. Mình đi ngân hàng rút ít tiền mặt, mang theo cả tiền lẻ.
+reading: Chi tiêu của sinh viên
+最近，有人调查了五百名大学生的收入和费用。 | Gần đây, có người khảo sát thu nhập và chi phí của năm trăm sinh viên.
+结果发现，大多数学生的零花钱来自父母，只有少数学生自己打工赚钱。 | Kết quả cho thấy, đa số sinh viên có tiền tiêu vặt từ bố mẹ, chỉ có số ít tự đi làm thêm kiếm tiền.
+他们的费用主要分为三个部分：吃饭、房租和学习用品。 | Chi phí của họ chủ yếu chia thành ba phần: ăn uống, tiền thuê nhà và đồ dùng học tập.
+其中，吃饭的费用占了一半左右。 | Trong đó, tiền ăn chiếm khoảng một nửa.
+调查还发现，女性在衣服上花的钱比男性高，男性在游戏上花的钱是女性的两倍。 | Khảo sát còn phát hiện, nữ chi cho quần áo nhiều hơn nam, nam chi cho trò chơi gấp đôi nữ.
+随着手机支付越来越普遍，很多学生每个月的花费都超过了计划。 | Cùng với việc thanh toán bằng điện thoại ngày càng phổ biến, nhiều sinh viên mỗi tháng đều tiêu vượt kế hoạch.
+所以，专家建议大家每个月存一部分钱，不要浪费。 | Vì vậy, chuyên gia khuyên mọi người mỗi tháng tiết kiệm một phần tiền, đừng lãng phí.
+reflex: Hỏi: tổng cộng chúng ta có bao nhiêu tiền? | 我们一共有多少钱？ | Tổng cộng chúng ta có bao nhiêu tiền?
+reflex: Nói: vé máy bay và khách sạn ít nhất năm nghìn. | 机票和酒店至少要五千。 | Vé máy bay và khách sạn ít nhất năm nghìn. | 至少: ít nhất.
+reflex: Ước lượng: mỗi ngày khoảng ba trăm tệ. | 每天三百块左右。 | Mỗi ngày khoảng ba trăm tệ. | 左右 đứng sau con số.
+reflex: Lo: tiền có thể không đủ. | 钱可能不够。 | Tiền có thể không đủ.
+reflex: Đề nghị: chúng ta phải để lại năm trăm tệ dự phòng. | 我们得留五百块，以防万一。 | Chúng ta phải để lại năm trăm tệ dự phòng.
+frame: 这次旅行至少要___。 | Ít nhất.
+- 五千块 | Chuyến đi này ít nhất cần năm nghìn tệ.
+- 一个星期 | Chuyến đi này ít nhất cần một tuần.
+- 两个人 | Chuyến đi này ít nhất cần hai người.
+
+=== hp3-h4-10
+grammar: gh-4-conglai-bu-mei
+note: 从来不 + động từ: chưa bao giờ, theo thói quen (他从来不吃辣). 从来没(有) + động từ + 过: chưa từng gặp (我从来没遇到过这样的情况). Phản hồi hiệu quả: điều đã đặt, điều đã nhận, mong muốn giải quyết.
+group auto
+dialogue: Gọi cho cửa hàng | Tiểu An nhận được món hàng không giống đơn đặt.
+小安: 你好，我上周在你们的网店订了一件厚外套，今天收到了，可是是一件薄的。 | Chào chị, tuần trước tôi đặt một chiếc áo khoác dày ở cửa hàng trên mạng của chị, hôm nay nhận được nhưng lại là chiếc mỏng.
+客服: 非常抱歉！请问您的订单号码是多少？ | Thành thật xin lỗi! Xin hỏi mã đơn hàng của chị là bao nhiêu?
+小安: 我发给你了。我在你们这儿买过很多次，从来没遇到过这样的问题。 | Tôi gửi cho chị rồi. Tôi mua ở đây nhiều lần, chưa từng gặp vấn đề như thế này.
+客服: 是我们的错。您希望换货还是退钱？ | Là lỗi của chúng tôi. Chị muốn đổi hàng hay hoàn tiền?
+小安: 我想换成厚的，最好这周能寄到，下周我要去北方。 | Tôi muốn đổi sang chiếc dày, tốt nhất tuần này gửi đến được, tuần sau tôi đi miền Bắc.
+客服: 没问题，我们今天就用快递寄出，运费免费。再送您一张打折卡。 | Không vấn đề, hôm nay chúng tôi gửi chuyển phát nhanh luôn, miễn phí vận chuyển. Tặng chị thêm một thẻ giảm giá.
+小安: 谢谢。薄的那件我怎么寄回去？ | Cảm ơn. Chiếc mỏng tôi gửi trả thế nào?
+客服: 快递员送新货的时候会顺便拿走，您不用付钱。 | Lúc nhân viên giao hàng mới sẽ tiện thể lấy đi, chị không phải trả tiền.
+reading: Một lời nhận xét có ích
+上个周末，我们几个同事在一家新开的中餐厅聚餐。 | Cuối tuần trước, mấy đồng nghiệp chúng tôi tụ họp ăn uống ở một nhà hàng món Trung mới mở.
+餐厅的广告说菜的味道很地道，价格也不贵。 | Quảng cáo của nhà hàng nói hương vị món ăn rất chuẩn, giá cũng không đắt.
+我们点了西红柿炒鸡蛋、一条鱼和几个小吃，还要了一瓶葡萄酒。 | Chúng tôi gọi cà chua xào trứng, một con cá và vài món ăn vặt, còn gọi một chai rượu vang.
+鱼很新鲜，可是西红柿炒鸡蛋太酸了，汤也太辣，同事从来不吃辣，一口也没喝。 | Cá rất tươi, nhưng cà chua xào trứng chua quá, canh cũng cay quá, đồng nghiệp tôi chưa bao giờ ăn cay, không uống một ngụm nào.
+结账的时候，我们发现价钱比菜单上的高。 | Lúc thanh toán, chúng tôi phát hiện giá cao hơn trên thực đơn.
+回家以后，我在网上写了一条反馈：哪些菜值得点，哪些需要改，价格的问题也写得很清楚。 | Về nhà, tôi viết một nhận xét trên mạng: món nào đáng gọi, món nào cần sửa, vấn đề giá cả cũng viết rất rõ ràng.
+第二天，餐厅回复说已经请厨师调整了味道，还把多收的钱退给了我们。 | Hôm sau, nhà hàng trả lời rằng đã nhờ đầu bếp điều chỉnh hương vị, còn trả lại số tiền thu thừa cho chúng tôi.
+reflex: Nêu vấn đề: tôi đặt áo dày, nhưng nhận được áo mỏng. | 我订的是厚外套，可是收到的是薄的。 | Tôi đặt áo dày, nhưng nhận được áo mỏng.
+reflex: Nói: tôi chưa từng gặp vấn đề như thế này. | 我从来没遇到过这样的问题。 | Tôi chưa từng gặp vấn đề như thế này. | 从来没 + động từ + 过.
+reflex: Nói: anh ấy chưa bao giờ ăn cay. | 他从来不吃辣。 | Anh ấy chưa bao giờ ăn cay. | 从来不: thói quen, không bao giờ.
+reflex: Đề nghị giải quyết: tôi muốn đổi hàng, tốt nhất tuần này gửi đến. | 我想换货，最好这周能寄到。 | Tôi muốn đổi hàng, tốt nhất tuần này gửi đến.
+reflex: Hỏi: giá này có bao gồm phí vận chuyển không? | 这个价格包括运费吗？ | Giá này có bao gồm phí vận chuyển không?
+frame: 我从来没___过这么好吃的菜。 | Chưa từng.
+- 吃 | Tôi chưa từng ăn món nào ngon như vậy.
+- 见 | Tôi chưa từng thấy món nào ngon như vậy.
+- 做 | Tôi chưa từng nấu món nào ngon như vậy.
+
+=== hp3-h4-11
+grammar: gh-4-jiran-jiu
+note: 既然 A，就 B: đã A (sự thật hai bên đều biết) thì B (既然是误会，就说清楚吧). 难道……吗？: chẳng lẽ, câu hỏi tu từ. Xin lỗi kèm việc cụ thể: 对不起，我不该……，下次我会…….
+group auto
+dialogue: Hiểu lầm sau buổi tụ họp | Tiểu Lâm thấy Tiểu An có vẻ giận.
+小林: 小安，这几天你怎么不回我的信息？难道你生我的气了吗？ | An ơi, mấy hôm nay sao bạn không trả lời tin nhắn của mình? Chẳng lẽ bạn giận mình à?
+小安: 说实在的，有一点儿。上周聚会，你看见我也不打招呼。 | Nói thật thì có một chút. Buổi tụ họp tuần trước, bạn thấy mình mà cũng không chào.
+小林: 啊？我真的没看见你！那天我没戴眼镜，人又多。 | Hả? Mình thật sự không thấy bạn! Hôm đó mình không đeo kính, người lại đông.
+小安: 原来是这样。我还以为你对我有什么不满。 | Hóa ra là vậy. Mình còn tưởng bạn có gì không hài lòng với mình.
+小林: 既然是误会，我们就说清楚吧。不过我也有错，后来应该直接联系你。 | Đã là hiểu lầm thì mình nói rõ với nhau nhé. Nhưng mình cũng có lỗi, sau đó lẽ ra phải liên lạc thẳng với bạn.
+小安: 我也不该随便猜，应该先问问你。 | Mình cũng không nên đoán bừa, lẽ ra phải hỏi bạn trước.
+小林: 这个周末我请你吃饭，算是道歉，好吗？ | Cuối tuần này mình mời bạn ăn cơm, coi như xin lỗi, được không?
+小安: 好啊！咱们俩之间的友谊可不能因为这点儿小事受影响。 | Được thôi! Tình bạn giữa hai đứa mình không thể vì chuyện nhỏ này mà bị ảnh hưởng.
+reading: Hai anh em
+我和哥哥是兄弟，从小关系就很好。 | Tôi và anh trai là anh em, từ nhỏ đã rất thân.
+可是去年他结婚以后，我们之间产生了一些误会。 | Nhưng năm ngoái sau khi anh lấy vợ, giữa chúng tôi nảy sinh một số hiểu lầm.
+有一次我邀请他来家里吃饭，他直接拒绝了，我觉得十分失望。 | Có lần tôi mời anh đến nhà ăn cơm, anh từ chối thẳng, tôi thấy rất thất vọng.
+后来妈妈告诉我，那天他的女儿生病了，他恐怕是不方便说。 | Sau đó mẹ kể với tôi, hôm đó con gái anh bị ốm, có lẽ anh không tiện nói.
+我听了很吃惊，也很后悔，后悔自己没有冷静下来问一问。 | Tôi nghe xong rất bất ngờ, cũng rất hối hận, hối hận vì mình đã không bình tĩnh lại hỏi một câu.
+第二天我带着水果上门去看他们，哥哥看见我，激动得说不出话来。 | Hôm sau tôi mang hoa quả đến tận nhà thăm họ, anh trai thấy tôi, xúc động đến không nói nên lời.
+现在我常常想：家人之间多么需要互相理解啊！ | Bây giờ tôi thường nghĩ: giữa người thân cần thấu hiểu nhau biết bao!
+reflex: Hỏi thẳng: chẳng lẽ bạn giận tôi à? | 难道你生我的气了吗？ | Chẳng lẽ bạn giận tôi à? | 难道……吗？: câu hỏi tu từ.
+reflex: Giải thích: tôi thật sự không nhìn thấy bạn. | 我真的没看见你。 | Tôi thật sự không nhìn thấy bạn.
+reflex: Đề nghị: đã là hiểu lầm thì nói rõ đi. | 既然是误会，就说清楚吧。 | Đã là hiểu lầm thì nói rõ đi. | 既然……就……
+reflex: Xin lỗi cụ thể: tôi không nên đoán bừa, lẽ ra phải hỏi bạn trước. | 我不该随便猜，应该先问问你。 | Tôi không nên đoán bừa, lẽ ra phải hỏi bạn trước.
+reflex: Mời: cuối tuần tôi mời bạn ăn cơm, coi như xin lỗi. | 周末我请你吃饭，算是道歉。 | Cuối tuần tôi mời bạn ăn cơm, coi như xin lỗi.
+frame: 既然___，就说清楚吧。 | Đã... thì...
+- 是误会 | Đã là hiểu lầm thì nói rõ đi.
+- 你不满 | Đã không hài lòng thì nói rõ đi.
+- 大家都在 | Đã có mặt đông đủ thì nói rõ đi.
+
+=== hp3-h4-12
+grammar: syl-g-4-242
+note: Động lượng từ: 一场 (một trận, một buổi: 一场比赛, 一场话剧), 一趟 (một chuyến đi về), 一顿 (một bữa). Thay đổi thói quen nhỏ thì dễ giữ: 先试一个星期，再看效果.
+group auto
+dialogue: Ngủ không đủ | Tiểu Lâm hay ngủ gật trong lớp.
+小安: 你最近怎么老是这么困？ | Dạo này sao bạn cứ buồn ngủ thế?
+小林: 晚上我常常看球赛，看完一场就一点了，早晨七点又得起床。 | Tối mình hay xem bóng đá, xem xong một trận là một giờ sáng, bảy giờ sáng lại phải dậy.
+小安: 这样下去身体会受不了的。你可以把比赛录下来，周末再看。 | Cứ thế này cơ thể sẽ không chịu nổi đâu. Bạn có thể ghi lại trận đấu, cuối tuần xem.
+小林: 可是我是球迷，不看直播就觉得很烦。 | Nhưng mình là fan bóng đá, không xem trực tiếp là thấy bực bội.
+小安: 那就偶尔看重要的比赛，平时早点儿睡。先试一个星期，看看效果。 | Thế thì thỉnh thoảng xem trận quan trọng, bình thường ngủ sớm. Thử một tuần trước, xem hiệu quả thế nào.
+小林: 好吧。早晨我跟你一起去操场散步，怎么样？ | Được rồi. Sáng sớm mình đi dạo sân tập với bạn, thế nào?
+小安: 好啊，出点儿汗，晚上就睡得更好了。 | Được, ra chút mồ hôi, tối sẽ ngủ ngon hơn.
+reading: Cách giảm áp lực
+工作以后，我的压力越来越大，夜里经常醒，有时还做梦。 | Sau khi đi làm, áp lực của tôi ngày càng lớn, đêm thường tỉnh giấc, có khi còn nằm mơ.
+医生说，我需要改变日常的生活方式。 | Bác sĩ nói, tôi cần thay đổi lối sống hằng ngày.
+于是我办了一张健身房的卡，每个星期去三次，教练教我一些简单的动作。 | Thế là tôi làm một thẻ phòng tập, mỗi tuần đi ba lần, huấn luyện viên dạy tôi một số động tác đơn giản.
+开始的时候很辛苦，一点儿力气也没有，可是一个月以后，我的体重减轻了三公斤。 | Lúc đầu rất vất vả, chẳng còn chút sức lực nào, nhưng một tháng sau, cân nặng của tôi giảm ba ki-lô-gam.
+周末我也会去剧院看一场话剧，或者在家弹一会儿钢琴，让自己放松一下。 | Cuối tuần tôi cũng đi nhà hát xem một vở kịch nói, hoặc ở nhà đánh đàn piano một lát, để thư giãn một chút.
+现在我晚上很少紧张，心情也轻松多了。 | Bây giờ buổi tối tôi ít khi căng thẳng, tâm trạng cũng nhẹ nhõm hơn nhiều.
+我发现，重视休息并不是浪费时间，而是为了更好地工作。 | Tôi phát hiện ra, coi trọng nghỉ ngơi không phải là lãng phí thời gian, mà là để làm việc tốt hơn.
+reflex: Hỏi: dạo này sao bạn cứ buồn ngủ thế? | 你最近怎么老是这么困？ | Dạo này sao bạn cứ buồn ngủ thế?
+reflex: Kể: xem xong một trận là một giờ sáng. | 看完一场比赛就一点了。 | Xem xong một trận là một giờ sáng. | 场: lượng từ cho trận đấu, buổi diễn.
+reflex: Cảnh báo: cứ thế này cơ thể sẽ không chịu nổi. | 这样下去身体会受不了的。 | Cứ thế này cơ thể sẽ không chịu nổi.
+reflex: Đề nghị: thử một tuần trước, xem hiệu quả. | 先试一个星期，看看效果。 | Thử một tuần trước, xem hiệu quả.
+reflex: Rủ: sáng sớm cùng đi dạo nhé. | 早晨一起去散步吧。 | Sáng sớm cùng đi dạo nhé.
+frame: 周末我去看了一场___。 | Lượng từ 场.
+- 话剧 | Cuối tuần tôi đi xem một vở kịch nói.
+- 足球比赛 | Cuối tuần tôi đi xem một trận bóng đá.
+- 演出 | Cuối tuần tôi đi xem một buổi biểu diễn.
+
+=== hp3-h4-13
+grammar: gh-4-sile
+note: Tính từ/động từ tâm lý + 死了: cực kỳ, khẩu ngữ, có phần phóng đại (热闹死了, 香死了). Khi kể phong tục, nói rõ phạm vi: 在我们家……, 我们那儿一般……, tránh khẳng định mọi gia đình đều làm vậy.
+group auto
+dialogue: Phong tục Trung thu nhà tôi | Tiểu Lâm hỏi Tiểu An về Trung thu ở Việt Nam.
+小林: 你们家中秋节怎么过？ | Nhà bạn đón Trung thu thế nào?
+小安: 在我们家，晚上全家人聚在院子里，一边吃月饼，一边看月亮。 | Ở nhà mình, buổi tối cả nhà tụ họp ngoài sân, vừa ăn bánh trung thu vừa ngắm trăng.
+小林: 越南的月饼跟中国的一样吗？ | Bánh trung thu Việt Nam có giống của Trung Quốc không?
+小安: 有的差不多，有的不同。我妈妈每年都自己做，厨房里香死了。 | Có loại gần giống, có loại khác. Mẹ mình năm nào cũng tự làm, trong bếp thơm cực kỳ.
+小林: 别的家庭也自己做吗？ | Các gia đình khác cũng tự làm à?
+小安: 不一定，现在很多人去商店买。这只是我们家的习惯。 | Chưa chắc, bây giờ nhiều người ra cửa hàng mua. Đây chỉ là thói quen của nhà mình.
+小林: 孩子们做什么呢？ | Trẻ con làm gì?
+小安: 小孩子提着灯在街上玩儿，热闹死了！ | Trẻ con xách đèn chơi ngoài phố, náo nhiệt cực kỳ!
+reading: Món canh của mẹ
+我的家乡在越南北部，每个家庭都有自己的拿手菜。 | Quê tôi ở miền Bắc Việt Nam, mỗi gia đình đều có món tủ của mình.
+在我们家，过年的时候，母亲一定会做一锅鸡汤。 | Ở nhà tôi, dịp Tết, mẹ nhất định sẽ nấu một nồi canh gà.
+她做的汤材料很简单：一只鸡、几片姜、少量的盐，油也放得很少。 | Canh mẹ nấu nguyên liệu rất đơn giản: một con gà, vài lát gừng, một chút muối, dầu cũng cho rất ít.
+可是汤熬了三个小时以后，还没进厨房就能闻到香味。 | Nhưng canh hầm ba tiếng xong, chưa vào bếp đã ngửi thấy mùi thơm.
+父亲说，这是外婆教给母亲的做法，已经传了好几代。 | Bố nói, đây là cách nấu bà ngoại dạy cho mẹ, đã truyền mấy đời rồi.
+亲戚们来拜年，大家一起喝汤、聊天，给孩子们发红包，家里热闹极了。 | Họ hàng đến chúc Tết, mọi người cùng uống canh, trò chuyện, lì xì cho bọn trẻ, trong nhà náo nhiệt vô cùng.
+我觉得，一道菜里有着一个家庭的感情和回忆。 | Tôi cảm thấy, trong một món ăn chứa đựng tình cảm và kỷ niệm của cả một gia đình.
+reflex: Kể: ở nhà tôi, Trung thu cả nhà cùng ngắm trăng. | 在我们家，中秋节全家人一起看月亮。 | Ở nhà tôi, Trung thu cả nhà cùng ngắm trăng. | Nói rõ phạm vi: 在我们家.
+reflex: Giới hạn: đây chỉ là thói quen của nhà tôi. | 这只是我们家的习惯。 | Đây chỉ là thói quen của nhà tôi.
+reflex: Khen: trong bếp thơm cực kỳ! | 厨房里香死了！ | Trong bếp thơm cực kỳ! | ……死了: khẩu ngữ, phóng đại.
+reflex: Hỏi: quê bạn đón Tết thế nào? | 你们家乡怎么过年？ | Quê bạn đón Tết thế nào?
+reflex: Nói: món canh này mẹ tôi học từ bà ngoại. | 这道汤是我妈妈跟外婆学的。 | Món canh này mẹ tôi học từ bà ngoại.
+frame: 在我们家，过年的时候一定要___。 | Kể phong tục trong phạm vi gia đình.
+- 喝鸡汤 | Ở nhà tôi, dịp Tết nhất định phải uống canh gà.
+- 给孩子发红包 | Ở nhà tôi, dịp Tết nhất định phải lì xì cho trẻ con.
+- 去看亲戚 | Ở nhà tôi, dịp Tết nhất định phải đi thăm họ hàng.
+
+=== hp3-h4-14
+grammar: gh-4-wulun-buguan-dou
+note: 无论/不管 + câu hỏi hoặc hai khả năng, 都 + kết quả: dù thế nào cũng (无论成功还是失败，都……). Khi khuyên: hỏi người nghe cần gì trước, đưa một lựa chọn kèm lý do, để họ tự quyết.
+group auto
+dialogue: Bạn thi trượt | Tiểu Lâm thi phỏng vấn thất bại, tâm trạng không tốt.
+小安: 你这两天心情不太好，是因为面试的事吗？ | Hai hôm nay tâm trạng bạn không tốt lắm, là vì chuyện phỏng vấn à?
+小林: 是啊，我准备了那么久，还是失败了。我都想放弃了。 | Ừ, mình chuẩn bị lâu như thế, vẫn trượt. Mình muốn bỏ cuộc rồi.
+小安: 我能理解你的难受。你现在需要我陪你聊聊，还是想一个人静一静？ | Mình hiểu cảm giác khó chịu của bạn. Bây giờ bạn cần mình ngồi nói chuyện cùng, hay muốn ở một mình cho yên tĩnh?
+小林: 聊聊吧。你觉得我还应该继续吗？ | Nói chuyện đi. Bạn thấy mình có nên tiếp tục không?
+小安: 我的看法是，你可以先问问他们失败的原因。这样下次就知道该改什么。 | Ý mình là, bạn có thể hỏi họ lý do trượt trước. Như vậy lần sau sẽ biết phải sửa gì.
+小林: 有道理。 | Có lý.
+小安: 无论结果怎么样，我都支持你。不过最后还是你自己决定。 | Dù kết quả thế nào, mình cũng ủng hộ bạn. Nhưng cuối cùng vẫn là bạn tự quyết định.
+reading: Không bỏ cuộc
+我表哥从小的梦想是成为一名医生。 | Anh họ tôi từ nhỏ đã mơ ước trở thành bác sĩ.
+可是他第一次考试失败了，他非常伤心，觉得自己永远不能成功。 | Nhưng lần thi đầu tiên anh trượt, anh rất đau lòng, cảm thấy mình mãi mãi không thể thành công.
+那段时间他每天躺在床上，什么都不想做，觉得生活很无聊。 | Thời gian đó ngày nào anh cũng nằm trên giường, không muốn làm gì, thấy cuộc sống thật buồn chán.
+他的老师鼓励他说：“失败不可怕，可怕的是不敢面对失败。” | Thầy giáo động viên anh: “Thất bại không đáng sợ, đáng sợ là không dám đối mặt với thất bại.”
+这句话使他重新有了信心。无论多累，他都坚持每天学习十个小时。 | Câu nói này khiến anh có lại niềm tin. Dù mệt thế nào, anh cũng kiên trì mỗi ngày học mười tiếng.
+第二年，他终于取得了好成绩，考上了医学院。 | Năm thứ hai, cuối cùng anh đạt được thành tích tốt, đỗ vào trường y.
+现在他已经是一名大夫了，他常说：“勇敢地继续走下去，就会看到希望。” | Bây giờ anh đã là một bác sĩ, anh thường nói: “Dũng cảm bước tiếp, sẽ nhìn thấy hy vọng.”
+reflex: Hỏi trước khi khuyên: bạn cần tôi ngồi nói chuyện cùng không? | 你需要我陪你聊聊吗？ | Bạn cần tôi ngồi nói chuyện cùng không?
+reflex: Đưa ý kiến: ý tôi là, bạn có thể hỏi lý do trước. | 我的看法是，你可以先问问原因。 | Ý tôi là, bạn có thể hỏi lý do trước.
+reflex: Ủng hộ: dù kết quả thế nào, tôi cũng ủng hộ bạn. | 无论结果怎么样，我都支持你。 | Dù kết quả thế nào, tôi cũng ủng hộ bạn. | 无论……都……
+reflex: Không áp đặt: cuối cùng vẫn là bạn tự quyết định. | 最后还是你自己决定。 | Cuối cùng vẫn là bạn tự quyết định.
+reflex: Động viên: đừng bỏ cuộc, cố lên! | 别放弃，加油！ | Đừng bỏ cuộc, cố lên!
+frame: 无论___，我都支持你。 | Dù thế nào cũng...
+- 结果怎么样 | Dù kết quả thế nào, tôi cũng ủng hộ bạn.
+- 成功还是失败 | Dù thành công hay thất bại, tôi cũng ủng hộ bạn.
+- 你做什么决定 | Dù bạn quyết định gì, tôi cũng ủng hộ bạn.
+
+=== hp3-h4-15
+grammar: gh-4-compare-buru
+note: A 不如 B (+ tính từ): A không bằng B (坐车不如骑车快). Dùng 不如 + đề xuất: chi bằng (不如我们先试一个月). Trình bày đề xuất: mục tiêu, lợi ích, hạn chế, tiêu chí đánh giá.
+group auto
+dialogue: Đề xuất giảm rác nhựa | Tiểu An trình bày trong cuộc họp lớp.
+小安: 我想提出一个小建议：从下个月开始，我们班不用塑料袋和塑料杯。 | Tôi muốn nêu một đề xuất nhỏ: từ tháng sau, lớp chúng ta không dùng túi nhựa và cốc nhựa.
+小王: 一下子全都不用，恐怕很难做到。 | Bỏ hết ngay một lúc, e là khó làm được.
+小安: 你说得对。所以不如我们先试一个月，看看效果。 | Bạn nói đúng. Nên chi bằng chúng ta thử một tháng trước, xem hiệu quả.
+小美: 有什么好处呢？ | Có lợi ích gì?
+小安: 首先能减少垃圾，其次也能节约钱。当然也有坏处，比如自己带杯子比较麻烦。 | Trước tiên giảm được rác, thứ hai cũng tiết kiệm được tiền. Tất nhiên cũng có hạn chế, ví dụ tự mang cốc khá phiền.
+小王: 那怎么知道成功不成功？ | Thế làm sao biết thành công hay không?
+小安: 我们每周数一数垃圾桶里的塑料，如果比现在减少一半，就继续下去。 | Mỗi tuần chúng ta đếm nhựa trong thùng rác, nếu giảm được một nửa so với hiện tại thì tiếp tục.
+小美: 我同意这个想法，大家讨论一下吧。 | Tôi đồng ý với ý tưởng này, mọi người thảo luận một chút nhé.
+reading: Khu rừng tuổi thơ
+回忆起童年，我最难忘的是家后面的那片树林。 | Nhớ lại thời thơ ấu, điều tôi khó quên nhất là cánh rừng sau nhà.
+那时候，周围的空气很新鲜，阳光从叶子中间落下来，晚上还能看见很多星星。 | Hồi đó, không khí xung quanh rất trong lành, ánh nắng xuyên qua kẽ lá rơi xuống, buổi tối còn nhìn thấy rất nhiều sao.
+后来，附近建了工厂，河水被污染了，树也被砍了很多。 | Về sau, gần đó xây nhà máy, nước sông bị ô nhiễm, cây cũng bị chặt rất nhiều.
+现在的气候也变了，夏天的气温越来越高，冬天却不像以前那么寒冷。 | Khí hậu bây giờ cũng thay đổi, nhiệt độ mùa hè ngày càng cao, mùa đông lại không lạnh như trước.
+对于这些变化，有人觉得没办法，我的看法却相反。 | Đối với những thay đổi này, có người thấy không có cách nào, nhưng quan điểm của tôi thì ngược lại.
+我认为，每个人都可以从眼前的小事做起，比如节约用水，少用塑料，多种几棵树。 | Tôi cho rằng, mỗi người đều có thể bắt đầu từ những việc nhỏ trước mắt, ví dụ tiết kiệm nước, ít dùng nhựa, trồng thêm vài cái cây. || Wǒ rènwéi, měi ge rén dōu kěyǐ cóng yǎnqián de xiǎo shì zuòqǐ, bǐrú jiéyuē yòng shuǐ, shǎo yòng sùliào, duō zhòng jǐ kē shù.
+只有这样，将来我们的孩子才能看到美好的大自然。 | Chỉ có như vậy, sau này con cháu chúng ta mới có thể thấy được thiên nhiên tươi đẹp.
+reflex: Nêu đề xuất: tôi muốn nêu một đề xuất nhỏ. | 我想提出一个小建议。 | Tôi muốn nêu một đề xuất nhỏ.
+reflex: Đề nghị thử: chi bằng chúng ta thử một tháng trước. | 不如我们先试一个月。 | Chi bằng chúng ta thử một tháng trước. | 不如 + đề xuất: chi bằng.
+reflex: So sánh: đi xe buýt không nhanh bằng đi xe đạp. | 坐公交车不如骑自行车快。 | Đi xe buýt không nhanh bằng đi xe đạp. | A 不如 B + tính từ.
+reflex: Nêu lợi ích: trước tiên giảm được rác, thứ hai tiết kiệm được tiền. | 首先能减少垃圾，其次能节约钱。 | Trước tiên giảm được rác, thứ hai tiết kiệm được tiền.
+reflex: Mời góp ý: mọi người có ý kiến gì không? | 大家有什么意见？ | Mọi người có ý kiến gì không?
+frame: 不如我们先___。 | Chi bằng làm thử trước.
+- 试一个月 | Chi bằng chúng ta thử một tháng trước.
+- 讨论一下 | Chi bằng chúng ta thảo luận một chút trước.
+- 从小事做起 | Chi bằng chúng ta bắt đầu từ việc nhỏ trước.

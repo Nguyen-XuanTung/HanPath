@@ -1,0 +1,434 @@
+{
+ "id": "hp3-h4-10",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h4-10; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 味、厂、高价",
+   "vocabIds": [
+    "v-1772",
+    "v-1072",
+    "v-1236",
+    "v-1266",
+    "v-1315",
+    "v-1346",
+    "v-1347",
+    "v-1547"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 商品、说明书、质量",
+   "vocabIds": [
+    "v-1630",
+    "v-1701",
+    "v-1955",
+    "v-1725",
+    "v-1692",
+    "v-1150",
+    "v-1156",
+    "v-1276"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 会员、快递、现金",
+   "vocabIds": [
+    "v-1310",
+    "v-1443",
+    "v-1797",
+    "v-1799",
+    "v-1800",
+    "v-1064",
+    "v-1094",
+    "v-1442"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 美食、食堂、晚餐",
+   "vocabIds": [
+    "v-1504",
+    "v-1662",
+    "v-1764",
+    "v-1785",
+    "v-1957",
+    "v-1954",
+    "v-1812",
+    "v-1997"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 座、白酒、饼干",
+   "vocabIds": [
+    "v-1991",
+    "v-1009",
+    "v-1038",
+    "v-1281",
+    "v-1479",
+    "v-1495",
+    "v-1559",
+    "v-1560"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Danh từ · 汽水、巧克力、食品",
+   "vocabIds": [
+    "v-1572",
+    "v-1583",
+    "v-1661",
+    "v-1663",
+    "v-1707",
+    "v-1773",
+    "v-1789",
+    "v-1918"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 订、打折、购买",
+   "vocabIds": [
+    "v-1163",
+    "v-1121",
+    "v-1261",
+    "v-1277",
+    "v-1671",
+    "v-1757",
+    "v-1835"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 付、购物、寄",
+   "vocabIds": [
+    "v-1209",
+    "v-1262",
+    "v-1328",
+    "v-1364",
+    "v-1508",
+    "v-1627",
+    "v-1940"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 值、值得、干杯",
+   "vocabIds": [
+    "v-1946",
+    "v-1947",
+    "v-1221",
+    "v-1385",
+    "v-1414"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Tính từ · 辣、厚、轻",
+   "vocabIds": [
+    "v-1449",
+    "v-1296",
+    "v-1586",
+    "v-1979",
+    "v-1293"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Tính từ · 满、苦、酸",
+   "vocabIds": [
+    "v-1496",
+    "v-1441",
+    "v-1706",
+    "v-1794"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Từ khác · 两、各种、顿",
+   "vocabIds": [
+    "v-1473",
+    "v-1248",
+    "v-1179",
+    "v-1574"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Gọi cho cửa hàng",
+   "contextVi": "Tiểu An nhận được món hàng không giống đơn đặt.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "你好，我上周在你们的网店订了一件厚外套，今天收到了，可是是一件薄的。",
+     "py": "Nǐ hǎo, wǒ shàng zhōu zài nǐmen de wǎngdiàn dìng le yí jiàn hòu wàitào, jīntiān shōudào le, kěshì shì yí jiàn báo de.",
+     "vi": "Chào chị, tuần trước tôi đặt một chiếc áo khoác dày ở cửa hàng trên mạng của chị, hôm nay nhận được nhưng lại là chiếc mỏng.",
+     "gl": [
+      [
+       "薄",
+       "báo",
+       "mỏng",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "客服",
+     "zh": "非常抱歉！请问您的订单号码是多少？",
+     "py": "Fēicháng bàoqiàn! Qǐngwèn nín de dìngdān hàomǎ shì duōshao?",
+     "vi": "Thành thật xin lỗi! Xin hỏi mã đơn hàng của chị là bao nhiêu?",
+     "gl": [
+      [
+       "订单",
+       "dìngdān",
+       "đơn đặt hàng",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "我发给你了。我在你们这儿买过很多次，从来没遇到过这样的问题。",
+     "py": "Wǒ fā gěi nǐ le. Wǒ zài nǐmen zhèr mǎi guo hěn duō cì, cónglái méi yùdào guo zhèyàng de wèntí.",
+     "vi": "Tôi gửi cho chị rồi. Tôi mua ở đây nhiều lần, chưa từng gặp vấn đề như thế này."
+    },
+    {
+     "sp": "客服",
+     "zh": "是我们的错。您希望换货还是退钱？",
+     "py": "Shì wǒmen de cuò. Nín xīwàng huàn huò háishi tuì qián?",
+     "vi": "Là lỗi của chúng tôi. Chị muốn đổi hàng hay hoàn tiền?",
+     "gl": [
+      [
+       "退",
+       "tuì",
+       "trả lại",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "我想换成厚的，最好这周能寄到，下周我要去北方。",
+     "py": "Wǒ xiǎng huàn chéng hòu de, zuì hǎo zhè zhōu néng jì dào, xià zhōu wǒ yào qù běifāng.",
+     "vi": "Tôi muốn đổi sang chiếc dày, tốt nhất tuần này gửi đến được, tuần sau tôi đi miền Bắc.",
+     "gl": [
+      [
+       "成",
+       "chéng",
+       "phần mười",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "客服",
+     "zh": "没问题，我们今天就用快递寄出，运费免费。再送您一张打折卡。",
+     "py": "Méi wèntí, wǒmen jīntiān jiù yòng kuàidì jì chū, yùnfèi miǎnfèi. Zài sòng nín yì zhāng dǎzhé kǎ.",
+     "vi": "Không vấn đề, hôm nay chúng tôi gửi chuyển phát nhanh luôn, miễn phí vận chuyển. Tặng chị thêm một thẻ giảm giá.",
+     "gl": [
+      [
+       "运费",
+       "yùnfèi",
+       "phí vận chuyển, tiền cước gửi hàng",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "谢谢。薄的那件我怎么寄回去？",
+     "py": "Xièxie. Báo de nà jiàn wǒ zěnme jì huíqu?",
+     "vi": "Cảm ơn. Chiếc mỏng tôi gửi trả thế nào?",
+     "gl": [
+      [
+       "薄",
+       "báo",
+       "mỏng",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "客服",
+     "zh": "快递员送新货的时候会顺便拿走，您不用付钱。",
+     "py": "Kuàidì yuán sòng xīn huò de shíhou huì shùnbiàn ná zǒu, nín búyòng fù qián.",
+     "vi": "Lúc nhân viên giao hàng mới sẽ tiện thể lấy đi, chị không phải trả tiền."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Nêu vấn đề: tôi đặt áo dày, nhưng nhận được áo mỏng.",
+   "zh": "我订的是厚外套，可是收到的是薄的。",
+   "py": "Wǒ dìng de shì hòu wàitào, kěshì shōudào de shì báo de.",
+   "vi": "Tôi đặt áo dày, nhưng nhận được áo mỏng.",
+   "gl": [
+    [
+     "薄",
+     "báo",
+     "mỏng",
+     5
+    ]
+   ]
+  },
+  {
+   "promptVi": "Nói: tôi chưa từng gặp vấn đề như thế này.",
+   "zh": "我从来没遇到过这样的问题。",
+   "py": "Wǒ cónglái méi yùdào guo zhèyàng de wèntí.",
+   "vi": "Tôi chưa từng gặp vấn đề như thế này.",
+   "noteVi": "从来没 + động từ + 过."
+  },
+  {
+   "promptVi": "Nói: anh ấy chưa bao giờ ăn cay.",
+   "zh": "他从来不吃辣。",
+   "py": "Tā cónglái bù chī là.",
+   "vi": "Anh ấy chưa bao giờ ăn cay.",
+   "noteVi": "从来不: thói quen, không bao giờ."
+  },
+  {
+   "promptVi": "Đề nghị giải quyết: tôi muốn đổi hàng, tốt nhất tuần này gửi đến.",
+   "zh": "我想换货，最好这周能寄到。",
+   "py": "Wǒ xiǎng huàn huò, zuì hǎo zhè zhōu néng jì dào.",
+   "vi": "Tôi muốn đổi hàng, tốt nhất tuần này gửi đến."
+  },
+  {
+   "promptVi": "Hỏi: giá này có bao gồm phí vận chuyển không?",
+   "zh": "这个价格包括运费吗？",
+   "py": "Zhège jiàgé bāokuò yùnfèi ma?",
+   "vi": "Giá này có bao gồm phí vận chuyển không?",
+   "gl": [
+    [
+     "包括",
+     "bāokuò",
+     "bao gồm, bao hàm, kể cả",
+     5
+    ],
+    [
+     "运费",
+     "yùnfèi",
+     "phí vận chuyển, tiền cước gửi hàng",
+     5
+    ]
+   ]
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我从来没___过这么好吃的菜。",
+   "frameVi": "Chưa từng.",
+   "slots": [
+    {
+     "zh": "吃",
+     "py": "Wǒ cónglái méi chī guo zhème hǎochī de cài.",
+     "vi": "Tôi chưa từng ăn món nào ngon như vậy."
+    },
+    {
+     "zh": "见",
+     "py": "Wǒ cónglái méi jiàn guo zhème hǎochī de cài.",
+     "vi": "Tôi chưa từng thấy món nào ngon như vậy."
+    },
+    {
+     "zh": "做",
+     "py": "Wǒ cónglái méi zuò guo zhème hǎochī de cài.",
+     "vi": "Tôi chưa từng nấu món nào ngon như vậy."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-4-conglai-bu-mei",
+ "grammarNoteVi": "从来不 + động từ: chưa bao giờ, theo thói quen (他从来不吃辣). 从来没(有) + động từ + 过: chưa từng gặp (我从来没遇到过这样的情况). Phản hồi hiệu quả: điều đã đặt, điều đã nhận, mong muốn giải quyết.",
+ "reading": {
+  "titleVi": "Một lời nhận xét có ích",
+  "lines": [
+   {
+    "zh": "上个周末，我们几个同事在一家新开的中餐厅聚餐。",
+    "py": "Shàng ge zhōumò, wǒmen jǐ ge tóngshì zài yì jiā xīn kāi de zhōngcān tīng jùcān.",
+    "vi": "Cuối tuần trước, mấy đồng nghiệp chúng tôi tụ họp ăn uống ở một nhà hàng món Trung mới mở."
+   },
+   {
+    "zh": "餐厅的广告说菜的味道很地道，价格也不贵。",
+    "py": "Cāntīng de guǎnggào shuō cài de wèidào hěn dìdao, jiàgé yě bú guì.",
+    "vi": "Quảng cáo của nhà hàng nói hương vị món ăn rất chuẩn, giá cũng không đắt.",
+    "gl": [
+     [
+      "地道",
+      "dìdao",
+      "chính gốc, chuẩn vị, thuần túy, đúng chấ",
+      6
+     ]
+    ]
+   },
+   {
+    "zh": "我们点了西红柿炒鸡蛋、一条鱼和几个小吃，还要了一瓶葡萄酒。",
+    "py": "Wǒmen diǎn le xīhóngshì chǎo jīdàn, yì tiáo yú hé jǐ ge xiǎochī, hái yào le yì píng pútaojiǔ.",
+    "vi": "Chúng tôi gọi cà chua xào trứng, một con cá và vài món ăn vặt, còn gọi một chai rượu vang.",
+    "gl": [
+     [
+      "炒",
+      "chǎo",
+      "xào, rang",
+      5
+     ]
+    ]
+   },
+   {
+    "zh": "鱼很新鲜，可是西红柿炒鸡蛋太酸了，汤也太辣，同事从来不吃辣，一口也没喝。",
+    "py": "Yú hěn xīnxiān, kěshì xīhóngshì chǎo jīdàn tài suān le, tāng yě tài là, tóngshì cónglái bù chī là, yì kǒu yě méi hē.",
+    "vi": "Cá rất tươi, nhưng cà chua xào trứng chua quá, canh cũng cay quá, đồng nghiệp tôi chưa bao giờ ăn cay, không uống một ngụm nào.",
+    "gl": [
+     [
+      "炒",
+      "chǎo",
+      "xào, rang",
+      5
+     ]
+    ]
+   },
+   {
+    "zh": "结账的时候，我们发现价钱比菜单上的高。",
+    "py": "Jiézhàng de shíhou, wǒmen fāxiàn jiàqián bǐ càidān shàng de gāo.",
+    "vi": "Lúc thanh toán, chúng tôi phát hiện giá cao hơn trên thực đơn."
+   },
+   {
+    "zh": "回家以后，我在网上写了一条反馈：哪些菜值得点，哪些需要改，价格的问题也写得很清楚。",
+    "py": "Huí jiā yǐhòu, wǒ zài wǎngshang xiě le yì tiáo fǎnkuì: nǎxiē cài zhíde diǎn, nǎxiē xūyào gǎi, jiàgé de wèntí yě xiě de hěn qīngchu.",
+    "vi": "Về nhà, tôi viết một nhận xét trên mạng: món nào đáng gọi, món nào cần sửa, vấn đề giá cả cũng viết rất rõ ràng.",
+    "gl": [
+     [
+      "反馈",
+      "fǎnkuì",
+      "phản hồi",
+      6
+     ]
+    ]
+   },
+   {
+    "zh": "第二天，餐厅回复说已经请厨师调整了味道，还把多收的钱退给了我们。",
+    "py": "Dì èr tiān, cāntīng huífù shuō yǐjīng qǐng chúshī tiáozhěng le wèidào, hái bǎ duō shōu de qián tuì gěi le wǒmen.",
+    "vi": "Hôm sau, nhà hàng trả lời rằng đã nhờ đầu bếp điều chỉnh hương vị, còn trả lại số tiền thu thừa cho chúng tôi.",
+    "gl": [
+     [
+      "调整",
+      "tiáozhěng",
+      "điều chỉnh",
+      5
+     ],
+     [
+      "退",
+      "tuì",
+      "trả lại",
+      5
+     ]
+    ]
+   }
+  ]
+ }
+}

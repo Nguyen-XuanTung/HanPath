@@ -1,0 +1,351 @@
+{
+ "id": "hp3-h4-15",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h4-15; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 袋子、大自然、低温",
+   "vocabIds": [
+    "v-1133",
+    "v-1130",
+    "v-1151",
+    "v-1283",
+    "v-1355",
+    "v-1455",
+    "v-1571"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 气温、森林、树林",
+   "vocabIds": [
+    "v-1573",
+    "v-1628",
+    "v-1693",
+    "v-1826",
+    "v-1833",
+    "v-1855",
+    "v-1864"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 云、周围、自然",
+   "vocabIds": [
+    "v-1911",
+    "v-1963",
+    "v-1981",
+    "v-1305",
+    "v-1448",
+    "v-1705",
+    "v-1749"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 电动车、植物、空气",
+   "vocabIds": [
+    "v-1159",
+    "v-1949",
+    "v-1437",
+    "v-1239",
+    "v-1155",
+    "v-1420",
+    "v-1699"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 态度、想法、意见",
+   "vocabIds": [
+    "v-1717",
+    "v-1809",
+    "v-1868",
+    "v-1357",
+    "v-1387",
+    "v-1513",
+    "v-1517"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Danh từ · 目前、人生、日子",
+   "vocabIds": [
+    "v-1520",
+    "v-1610",
+    "v-1621",
+    "v-1638",
+    "v-1746",
+    "v-1853",
+    "v-1943"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 建议、流、吹",
+   "vocabIds": [
+    "v-1354",
+    "v-1483",
+    "v-1097",
+    "v-1058",
+    "v-1493",
+    "v-1384",
+    "v-1856"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 种、污染、降低",
+   "vocabIds": [
+    "v-1959",
+    "v-1780",
+    "v-1363",
+    "v-1351",
+    "v-1349",
+    "v-1158",
+    "v-1192"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 解释、举例、肯定",
+   "vocabIds": [
+    "v-1386",
+    "v-1411",
+    "v-1435",
+    "v-1594",
+    "v-1723",
+    "v-1727",
+    "v-1771"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Động từ · 相比、成为、改变",
+   "vocabIds": [
+    "v-1803",
+    "v-1082",
+    "v-1219",
+    "v-1309",
+    "v-1526",
+    "v-1985"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Tính từ · 寒冷、凉、暖和",
+   "vocabIds": [
+    "v-1286",
+    "v-1471",
+    "v-1540",
+    "v-1806",
+    "v-1804",
+    "v-1501",
+    "v-1927"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Từ khác · 是否、零下、棵",
+   "vocabIds": [
+    "v-1670",
+    "v-1476",
+    "v-1424",
+    "v-1176",
+    "v-1607"
+   ]
+  },
+  {
+   "id": "g13",
+   "titleVi": "Từ khác · 从此、将、将要",
+   "vocabIds": [
+    "v-1102",
+    "v-1356",
+    "v-1358",
+    "v-1865"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Đề xuất giảm rác nhựa",
+   "contextVi": "Tiểu An trình bày trong cuộc họp lớp.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "我想提出一个小建议：从下个月开始，我们班不用塑料袋和塑料杯。",
+     "py": "Wǒ xiǎng tíchū yí ge xiǎo jiànyì: cóng xià ge yuè kāishǐ, wǒmen bān búyòng sùliào dài hé sùliào bēi.",
+     "vi": "Tôi muốn nêu một đề xuất nhỏ: từ tháng sau, lớp chúng ta không dùng túi nhựa và cốc nhựa."
+    },
+    {
+     "sp": "小王",
+     "zh": "一下子全都不用，恐怕很难做到。",
+     "py": "Yíxià zi quándōu búyòng, kǒngpà hěn nán zuò dào.",
+     "vi": "Bỏ hết ngay một lúc, e là khó làm được."
+    },
+    {
+     "sp": "小安",
+     "zh": "你说得对。所以不如我们先试一个月，看看效果。",
+     "py": "Nǐ shuō de duì. Suǒyǐ bùrú wǒmen xiān shì yí ge yuè, kànkan xiàoguǒ.",
+     "vi": "Bạn nói đúng. Nên chi bằng chúng ta thử một tháng trước, xem hiệu quả."
+    },
+    {
+     "sp": "小美",
+     "zh": "有什么好处呢？",
+     "py": "Yǒu shénme hǎochù ne?",
+     "vi": "Có lợi ích gì?"
+    },
+    {
+     "sp": "小安",
+     "zh": "首先能减少垃圾，其次也能节约钱。当然也有坏处，比如自己带杯子比较麻烦。",
+     "py": "Shǒuxiān néng jiǎnshǎo lājī, qícì yě néng jiéyuē qián. Dāngrán yě yǒu huàichù, bǐrú zìjǐ dài bēizi bǐjiào máfan.",
+     "vi": "Trước tiên giảm được rác, thứ hai cũng tiết kiệm được tiền. Tất nhiên cũng có hạn chế, ví dụ tự mang cốc khá phiền."
+    },
+    {
+     "sp": "小王",
+     "zh": "那怎么知道成功不成功？",
+     "py": "Nà zěnme zhīdào chénggōng bu chénggōng?",
+     "vi": "Thế làm sao biết thành công hay không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我们每周数一数垃圾桶里的塑料，如果比现在减少一半，就继续下去。",
+     "py": "Wǒmen měi zhōu shǔ yi shǔ lājītǒng lǐ de sùliào, rúguǒ bǐ xiànzài jiǎnshǎo yíbàn, jiù jìxù xiàqu.",
+     "vi": "Mỗi tuần chúng ta đếm nhựa trong thùng rác, nếu giảm được một nửa so với hiện tại thì tiếp tục."
+    },
+    {
+     "sp": "小美",
+     "zh": "我同意这个想法，大家讨论一下吧。",
+     "py": "Wǒ tóngyì zhège xiǎngfǎ, dàjiā tǎolùn yíxià ba.",
+     "vi": "Tôi đồng ý với ý tưởng này, mọi người thảo luận một chút nhé."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Nêu đề xuất: tôi muốn nêu một đề xuất nhỏ.",
+   "zh": "我想提出一个小建议。",
+   "py": "Wǒ xiǎng tíchū yí ge xiǎo jiànyì.",
+   "vi": "Tôi muốn nêu một đề xuất nhỏ."
+  },
+  {
+   "promptVi": "Đề nghị thử: chi bằng chúng ta thử một tháng trước.",
+   "zh": "不如我们先试一个月。",
+   "py": "Bùrú wǒmen xiān shì yí ge yuè.",
+   "vi": "Chi bằng chúng ta thử một tháng trước.",
+   "noteVi": "不如 + đề xuất: chi bằng."
+  },
+  {
+   "promptVi": "So sánh: đi xe buýt không nhanh bằng đi xe đạp.",
+   "zh": "坐公交车不如骑自行车快。",
+   "py": "Zuò gōngjiāochē bùrú qí zìxíngchē kuài.",
+   "vi": "Đi xe buýt không nhanh bằng đi xe đạp.",
+   "noteVi": "A 不如 B + tính từ."
+  },
+  {
+   "promptVi": "Nêu lợi ích: trước tiên giảm được rác, thứ hai tiết kiệm được tiền.",
+   "zh": "首先能减少垃圾，其次能节约钱。",
+   "py": "Shǒuxiān néng jiǎnshǎo lājī, qícì néng jiéyuē qián.",
+   "vi": "Trước tiên giảm được rác, thứ hai tiết kiệm được tiền."
+  },
+  {
+   "promptVi": "Mời góp ý: mọi người có ý kiến gì không?",
+   "zh": "大家有什么意见？",
+   "py": "Dàjiā yǒu shénme yìjiàn?",
+   "vi": "Mọi người có ý kiến gì không?"
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "不如我们先___。",
+   "frameVi": "Chi bằng làm thử trước.",
+   "slots": [
+    {
+     "zh": "试一个月",
+     "py": "Bùrú wǒmen xiān shì yí ge yuè.",
+     "vi": "Chi bằng chúng ta thử một tháng trước."
+    },
+    {
+     "zh": "讨论一下",
+     "py": "Bùrú wǒmen xiān tǎolùn yíxià.",
+     "vi": "Chi bằng chúng ta thảo luận một chút trước."
+    },
+    {
+     "zh": "从小事做起",
+     "py": "Bùrú wǒmen xiān cóngxiǎo shì zuò qǐ.",
+     "vi": "Chi bằng chúng ta bắt đầu từ việc nhỏ trước."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-4-compare-buru",
+ "grammarNoteVi": "A 不如 B (+ tính từ): A không bằng B (坐车不如骑车快). Dùng 不如 + đề xuất: chi bằng (不如我们先试一个月). Trình bày đề xuất: mục tiêu, lợi ích, hạn chế, tiêu chí đánh giá.",
+ "reading": {
+  "titleVi": "Khu rừng tuổi thơ",
+  "lines": [
+   {
+    "zh": "回忆起童年，我最难忘的是家后面的那片树林。",
+    "py": "Huíyì qǐ tóngnián, wǒ zuì nánwàng de shì jiā hòumiàn de nà piàn shùlín.",
+    "vi": "Nhớ lại thời thơ ấu, điều tôi khó quên nhất là cánh rừng sau nhà."
+   },
+   {
+    "zh": "那时候，周围的空气很新鲜，阳光从叶子中间落下来，晚上还能看见很多星星。",
+    "py": "Nà shíhou, zhōuwéi de kōngqì hěn xīnxiān, yángguāng cóng yèzi zhōngjiān luò xiàlai, wǎnshang hái néng kànjiàn hěn duō xīngxing.",
+    "vi": "Hồi đó, không khí xung quanh rất trong lành, ánh nắng xuyên qua kẽ lá rơi xuống, buổi tối còn nhìn thấy rất nhiều sao."
+   },
+   {
+    "zh": "后来，附近建了工厂，河水被污染了，树也被砍了很多。",
+    "py": "Hòulái, fùjìn jiàn le gōngchǎng, hé shuǐ bèi wūrǎn le, shù yě bèi kǎn le hěn duō.",
+    "vi": "Về sau, gần đó xây nhà máy, nước sông bị ô nhiễm, cây cũng bị chặt rất nhiều.",
+    "gl": [
+     [
+      "建",
+      "jiàn",
+      "xây dựng, dựng lên, thiết lập",
+      5
+     ],
+     [
+      "砍",
+      "kǎn",
+      "chặt",
+      6
+     ]
+    ]
+   },
+   {
+    "zh": "现在的气候也变了，夏天的气温越来越高，冬天却不像以前那么寒冷。",
+    "py": "Xiànzài de qìhòu yě biàn le, xiàtiān de qìwēn yuè lái yuè gāo, dōngtiān què bú xiàng yǐqián nàme hánlěng.",
+    "vi": "Khí hậu bây giờ cũng thay đổi, nhiệt độ mùa hè ngày càng cao, mùa đông lại không lạnh như trước."
+   },
+   {
+    "zh": "对于这些变化，有人觉得没办法，我的看法却相反。",
+    "py": "Duìyú zhèxiē biànhuà, yǒu rén juéde méi bànfǎ, wǒ de kànfǎ què xiāngfǎn.",
+    "vi": "Đối với những thay đổi này, có người thấy không có cách nào, nhưng quan điểm của tôi thì ngược lại."
+   },
+   {
+    "zh": "我认为，每个人都可以从眼前的小事做起，比如节约用水，少用塑料，多种几棵树。",
+    "py": "Wǒ rènwéi, měi ge rén dōu kěyǐ cóng yǎnqián de xiǎo shì zuòqǐ, bǐrú jiéyuē yòng shuǐ, shǎo yòng sùliào, duō zhòng jǐ kē shù.",
+    "vi": "Tôi cho rằng, mỗi người đều có thể bắt đầu từ những việc nhỏ trước mắt, ví dụ tiết kiệm nước, ít dùng nhựa, trồng thêm vài cái cây."
+   },
+   {
+    "zh": "只有这样，将来我们的孩子才能看到美好的大自然。",
+    "py": "Zhǐyǒu zhèyàng, jiānglái wǒmen de háizi cáinéng kàn dào měihǎo de dàzìrán.",
+    "vi": "Chỉ có như vậy, sau này con cháu chúng ta mới có thể thấy được thiên nhiên tươi đẹp.",
+    "gl": [
+     [
+      "才能",
+      "cáinéng",
+      "tài năng, năng lực",
+      6
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,412 @@
+{
+ "id": "hp3-h4-06",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h4-06; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 交通、城、房东",
+   "vocabIds": [
+    "v-1372",
+    "v-1077",
+    "v-1195",
+    "v-1371",
+    "v-1456",
+    "v-1537",
+    "v-1593"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 市区、首都、院子",
+   "vocabIds": [
+    "v-1674",
+    "v-1682",
+    "v-1905",
+    "v-1860",
+    "v-1650",
+    "v-1165",
+    "v-1107"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 人数、厕所、窗",
+   "vocabIds": [
+    "v-1611",
+    "v-1066",
+    "v-1095",
+    "v-1096",
+    "v-1154",
+    "v-1274",
+    "v-1294"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 家具、客厅、方面",
+   "vocabIds": [
+    "v-1335",
+    "v-1434",
+    "v-1193",
+    "v-1290",
+    "v-1304",
+    "v-1467"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Động từ · 租、擦、并",
+   "vocabIds": [
+    "v-1986",
+    "v-1059",
+    "v-1039",
+    "v-1092",
+    "v-1131",
+    "v-1676"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 距离、入住、掉",
+   "vocabIds": [
+    "v-1417",
+    "v-1625",
+    "v-1161",
+    "v-1234",
+    "v-1538",
+    "v-1558"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 扔、收拾、抬",
+   "vocabIds": [
+    "v-1615",
+    "v-1679",
+    "v-1715",
+    "v-1930",
+    "v-1974",
+    "v-1466"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Tính từ · 快速、暂时、干",
+   "vocabIds": [
+    "v-1444",
+    "v-1916",
+    "v-1220",
+    "v-1436",
+    "v-1474"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Tính từ · 乱、整个、复杂",
+   "vocabIds": [
+    "v-1492",
+    "v-1929",
+    "v-1214",
+    "v-1598"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Từ khác · 台、并且、不光",
+   "vocabIds": [
+    "v-1714",
+    "v-1040",
+    "v-1054",
+    "v-1055",
+    "v-1099",
+    "v-1101",
+    "v-1147",
+    "v-1183"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Từ khác · 更加、既、加上",
+   "vocabIds": [
+    "v-1249",
+    "v-1327",
+    "v-1339",
+    "v-1389",
+    "v-1480",
+    "v-1481",
+    "v-1567",
+    "v-1645"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Chọn nhà thuê",
+   "contextVi": "Tiểu An và Tiểu Lâm xem hai hợp đồng.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "这两套房子你更喜欢哪套？",
+     "py": "Zhè liǎng tào fángzi nǐ gèng xǐhuan nǎ tào?",
+     "vi": "Hai căn nhà này bạn thích căn nào hơn?",
+     "gl": [
+      [
+       "套",
+       "tào",
+       "vỏ bọc, bao",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "市区那套不仅交通方便，而且离公司很近，可是房租比较贵。",
+     "py": "Shìqū nà tào bùjǐn jiāotōng fāngbiàn, érqiě lí gōngsī hěn jìn, kěshì fángzū bǐjiào guì.",
+     "vi": "Căn trong nội thành không chỉ giao thông thuận tiện mà còn gần công ty, nhưng tiền thuê khá đắt.",
+     "gl": [
+      [
+       "套",
+       "tào",
+       "vỏ bọc, bao",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "郊区那套有院子，客厅也很亮，房租还便宜一半。",
+     "py": "Jiāoqū nà tào yǒu yuànzi, kètīng yě hěn liàng, fángzū hái piányi yíbàn.",
+     "vi": "Căn ở ngoại ô có sân, phòng khách cũng rất sáng, tiền thuê còn rẻ một nửa.",
+     "gl": [
+      [
+       "套",
+       "tào",
+       "vỏ bọc, bao",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "尽管便宜，但是每天上班要坐一个多小时的车。",
+     "py": "Jǐnguǎn piányi, dànshì měi tiān shàngbān yào zuò yí ge duō xiǎoshí de chē.",
+     "vi": "Mặc dù rẻ, nhưng ngày nào đi làm cũng phải ngồi xe hơn một tiếng."
+    },
+    {
+     "sp": "小安",
+     "zh": "你再看看合同。市区的房东要求先交三个月的押金，此外，家具坏了要我们自己修。",
+     "py": "Nǐ zài kànkan hétóng. Shìqū de fángdōng yāoqiú xiān jiāo sān ge yuè de yājīn, cǐwài, jiājù huài le yào wǒmen zìjǐ xiū.",
+     "vi": "Bạn xem lại hợp đồng đi. Chủ nhà nội thành yêu cầu đóng trước ba tháng tiền cọc, ngoài ra, đồ đạc hỏng thì mình phải tự sửa.",
+     "gl": [
+      [
+       "合同",
+       "hétóng",
+       "hợp đồng, khế ước",
+       5
+      ],
+      [
+       "押金",
+       "yājīn",
+       "tiền đặt cọc, tiền ký quỹ",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "郊区那套呢？",
+     "py": "Jiāoqū nà tào ne?",
+     "vi": "Còn căn ngoại ô?",
+     "gl": [
+      [
+       "套",
+       "tào",
+       "vỏ bọc, bao",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "只要一个月押金，坏了的东西房东负责。",
+     "py": "Zhǐyào yí ge yuè yājīn, huài le de dōngxi fángdōng fùzé.",
+     "vi": "Chỉ cần một tháng tiền cọc, đồ hỏng thì chủ nhà chịu trách nhiệm.",
+     "gl": [
+      [
+       "押金",
+       "yājīn",
+       "tiền đặt cọc, tiền ký quỹ",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "这样看来，各有好处和坏处。我们暂时别决定，周末再去看一次吧。",
+     "py": "Zhèyàng kànlái, gè yǒu hǎochù hé huàichù. Wǒmen zànshí bié juédìng, zhōumò zài qù kàn yí cì ba.",
+     "vi": "Xem ra mỗi bên đều có cái lợi cái hại. Tạm thời đừng quyết vội, cuối tuần đi xem lại một lần nữa nhé."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "So sánh: căn này không chỉ rẻ mà còn có sân.",
+   "zh": "这套房子不仅便宜，而且有院子。",
+   "py": "Zhè tào fángzi bùjǐn piányi, érqiě yǒu yuànzi.",
+   "vi": "Căn này không chỉ rẻ mà còn có sân.",
+   "gl": [
+    [
+     "套",
+     "tào",
+     "vỏ bọc, bao",
+     5
+    ]
+   ],
+   "noteVi": "不仅……而且……"
+  },
+  {
+   "promptVi": "Nhượng bộ: mặc dù xa, nhưng giao thông thuận tiện.",
+   "zh": "尽管远，但是交通方便。",
+   "py": "Jǐnguǎn yuǎn, dànshì jiāotōng fāngbiàn.",
+   "vi": "Mặc dù xa, nhưng giao thông thuận tiện.",
+   "noteVi": "尽管……但是……"
+  },
+  {
+   "promptVi": "Hỏi chủ nhà: phải đóng mấy tháng tiền cọc?",
+   "zh": "要交几个月的押金？",
+   "py": "Yào jiāo jǐ ge yuè de yājīn?",
+   "vi": "Phải đóng mấy tháng tiền cọc?",
+   "gl": [
+    [
+     "押金",
+     "yājīn",
+     "tiền đặt cọc, tiền ký quỹ",
+     5
+    ]
+   ]
+  },
+  {
+   "promptVi": "Hỏi: đồ đạc hỏng thì ai chịu trách nhiệm sửa?",
+   "zh": "家具坏了谁负责修？",
+   "py": "Jiājù huài le shéi fùzé xiū?",
+   "vi": "Đồ đạc hỏng thì ai chịu trách nhiệm sửa?"
+  },
+  {
+   "promptVi": "Kết luận: mỗi bên đều có cái lợi cái hại.",
+   "zh": "各有好处和坏处。",
+   "py": "Gè yǒu hǎochù hé huàichù.",
+   "vi": "Mỗi bên đều có cái lợi cái hại."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "这套房子不仅___，而且很安静。",
+   "frameVi": "Không chỉ... mà còn...",
+   "slots": [
+    {
+     "zh": "交通方便",
+     "py": "Zhè tào fángzi bùjǐn jiāotōng fāngbiàn, érqiě hěn ānjìng.",
+     "vi": "Căn nhà này không chỉ giao thông thuận tiện mà còn rất yên tĩnh.",
+     "gl": [
+      [
+       "套",
+       "tào",
+       "vỏ bọc, bao",
+       5
+      ]
+     ]
+    },
+    {
+     "zh": "很便宜",
+     "py": "Zhè tào fángzi bùjǐn hěn piányi, érqiě hěn ānjìng.",
+     "vi": "Căn nhà này không chỉ rẻ mà còn rất yên tĩnh.",
+     "gl": [
+      [
+       "套",
+       "tào",
+       "vỏ bọc, bao",
+       5
+      ]
+     ]
+    },
+    {
+     "zh": "有院子",
+     "py": "Zhè tào fángzi bùjǐn yǒu yuànzi, érqiě hěn ānjìng.",
+     "vi": "Căn nhà này không chỉ có sân mà còn rất yên tĩnh.",
+     "gl": [
+      [
+       "套",
+       "tào",
+       "vỏ bọc, bao",
+       5
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-4-310",
+ "grammarNoteVi": "不仅/不光 A，而且/还 B: không chỉ A mà còn B. 尽管 A，但是 B: mặc dù A nhưng B. Khi so sánh hai lựa chọn, nêu lần lượt: 首先……其次……此外…….",
+ "reading": {
+  "titleVi": "Ngày dọn vào nhà mới",
+  "lines": [
+   {
+    "zh": "上个月我从老家搬到了首都，在郊区租了一套小房子。",
+    "py": "Shàng ge yuè wǒ cóng lǎojiā bān dào le shǒudū, zài jiāoqū zū le yí tào xiǎo fángzi.",
+    "vi": "Tháng trước tôi chuyển từ quê lên thủ đô, thuê một căn nhà nhỏ ở ngoại ô.",
+    "gl": [
+     [
+      "套",
+      "tào",
+      "vỏ bọc, bao",
+      5
+     ]
+    ]
+   },
+   {
+    "zh": "入住那天，房东把钥匙交给我，就走了。",
+    "py": "Rùzhù nà tiān, fángdōng bǎ yàoshi jiāo gěi wǒ, jiù zǒu le.",
+    "vi": "Hôm dọn vào, chủ nhà đưa chìa khóa cho tôi rồi đi."
+   },
+   {
+    "zh": "整个房子又乱又脏，窗户上的玻璃也破了一块。",
+    "py": "Zhěnggè fángzi yòu luàn yòu zāng, chuānghu shàng de bōli yě pò le yí kuài.",
+    "vi": "Cả căn nhà vừa bừa bộn vừa bẩn, kính cửa sổ còn vỡ một miếng.",
+    "gl": [
+     [
+      "玻璃",
+      "bōli",
+      "kính, thủy tinh",
+      5
+     ]
+    ]
+   },
+   {
+    "zh": "我先把没用的盒子都扔了，又把家具抬到合适的地方。",
+    "py": "Wǒ xiān bǎ méi yòng de hézi dōu rēng le, yòu bǎ jiājù tái dào héshì de dìfang.",
+    "vi": "Tôi vứt hết những cái hộp vô dụng trước, rồi khiêng đồ đạc đến chỗ thích hợp."
+   },
+   {
+    "zh": "然后我擦窗、扫地、整理衣服，一直干活儿干到晚上。",
+    "py": "Ránhòu wǒ cā chuāng, sǎo dì, zhěnglǐ yīfu, yìzhí gànhuór gàn dào wǎnshang.",
+    "vi": "Sau đó tôi lau cửa sổ, quét nhà, sắp xếp quần áo, làm việc mãi đến tối."
+   },
+   {
+    "zh": "收拾好以后，客厅里的光很亮，房间看上去更加大了。",
+    "py": "Shōushi hǎo yǐhòu, kètīng lǐ de guāng hěn liàng, fángjiān kàn shàngqu gèngjiā dà le.",
+    "vi": "Dọn xong, ánh sáng trong phòng khách rất sáng, căn phòng trông càng rộng hơn."
+   },
+   {
+    "zh": "尽管离市区有点儿远，但是我觉得在这里能很快适应新的生活。",
+    "py": "Jǐnguǎn lí shìqū yǒudiǎnr yuǎn, dànshì wǒ juéde zài zhèlǐ néng hěn kuài shìyìng xīn de shēnghuó.",
+    "vi": "Mặc dù cách nội thành hơi xa, nhưng tôi thấy ở đây mình có thể nhanh chóng thích nghi với cuộc sống mới."
+   }
+  ]
+ }
+}

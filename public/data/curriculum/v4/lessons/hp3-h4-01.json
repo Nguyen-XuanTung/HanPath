@@ -1,0 +1,324 @@
+{
+ "id": "hp3-h4-01",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h4-01; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 优点、鼻子、经验",
+   "vocabIds": [
+    "v-1881",
+    "v-1027",
+    "v-1399",
+    "v-1533",
+    "v-1950",
+    "v-1873",
+    "v-1829"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 条件、姑娘、脾气",
+   "vocabIds": [
+    "v-1736",
+    "v-1264",
+    "v-1552",
+    "v-1813",
+    "v-1817",
+    "v-1958",
+    "v-1241"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 镜子、毛巾、毛衣",
+   "vocabIds": [
+    "v-1406",
+    "v-1497",
+    "v-1498",
+    "v-1499",
+    "v-1524",
+    "v-1551",
+    "v-1553"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 全身、身、袜子",
+   "vocabIds": [
+    "v-1602",
+    "v-1641",
+    "v-1759",
+    "v-1761",
+    "v-1841",
+    "v-1852",
+    "v-1857"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Động từ · 面试、表现、打工",
+   "vocabIds": [
+    "v-1510",
+    "v-1036",
+    "v-1117",
+    "v-1135",
+    "v-1392",
+    "v-1405",
+    "v-1605"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 应聘、招聘、通过",
+   "vocabIds": [
+    "v-1876",
+    "v-1923",
+    "v-1744",
+    "v-1532",
+    "v-1485",
+    "v-1132",
+    "v-1758"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Tính từ · 耐心、笨、正式",
+   "vocabIds": [
+    "v-1521",
+    "v-1026",
+    "v-1937",
+    "v-1579",
+    "v-1883",
+    "v-1081",
+    "v-1106"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Tính từ · 害羞、好笑、活泼",
+   "vocabIds": [
+    "v-1284",
+    "v-1292",
+    "v-1313",
+    "v-1368",
+    "v-1452",
+    "v-1464",
+    "v-1562"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Tính từ · 幽默、粗、美丽",
+   "vocabIds": [
+    "v-1882",
+    "v-1105",
+    "v-1503",
+    "v-1695",
+    "v-1774"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Từ khác · 开玩笑、性",
+   "vocabIds": [
+    "v-1419",
+    "v-1828"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Buổi phỏng vấn đầu tiên",
+   "contextVi": "Tiểu An phỏng vấn vị trí trợ giảng ở một trung tâm ngoại ngữ.",
+   "lines": [
+    {
+     "sp": "经理",
+     "zh": "请你先介绍一下自己的优点。",
+     "py": "Qǐng nǐ xiān jièshào yíxià zìjǐ de yōudiǎn.",
+     "vi": "Em giới thiệu ưu điểm của mình trước nhé."
+    },
+    {
+     "sp": "小安",
+     "zh": "我觉得我既有耐心，又比较细心。",
+     "py": "Wǒ juéde wǒ jì yǒu nàixīn, yòu bǐjiào xìxīn.",
+     "vi": "Em nghĩ em vừa có tính kiên nhẫn, vừa khá cẩn thận."
+    },
+    {
+     "sp": "经理",
+     "zh": "能举个例子吗？",
+     "py": "Néng jǔ ge lìzi ma?",
+     "vi": "Em có thể nêu một ví dụ không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "大学的时候我在一家书店打工，有个孩子每次都来问同一个问题，我每次都认真地回答他。",
+     "py": "Dàxué de shíhou wǒ zài yì jiā shūdiàn dǎgōng, yǒu ge háizi měi cì dōu lái wèn tóngyí ge wèntí, wǒ měi cì dōu rènzhēn de huídá tā.",
+     "vi": "Hồi đại học em làm thêm ở một hiệu sách, có một em bé lần nào cũng đến hỏi cùng một câu, lần nào em cũng trả lời em ấy cẩn thận.",
+     "gl": [
+      [
+       "同一",
+       "tóngyī",
+       "cùng một, đồng nhất",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "经理",
+     "zh": "你有没有教学经验？",
+     "py": "Nǐ yǒu méiyǒu jiàoxué jīngyàn?",
+     "vi": "Em có kinh nghiệm giảng dạy không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "正式的经验还缺少一些，但是我给邻居的孩子上过半年课。",
+     "py": "Zhèngshì de jīngyàn hái quēshǎo yìxiē, dànshì wǒ gěi línjū de háizi shàng guo bàn nián kè.",
+     "vi": "Kinh nghiệm chính thức thì em còn thiếu, nhưng em đã dạy con nhà hàng xóm nửa năm."
+    },
+    {
+     "sp": "经理",
+     "zh": "这个职位竞争很强，有二十多个人来应聘。",
+     "py": "Zhège zhíwèi jìngzhēng hěn qiáng, yǒu èrshí duō gèrén lái yìngpìn.",
+     "vi": "Vị trí này cạnh tranh rất gắt, có hơn hai mươi người đến ứng tuyển.",
+     "gl": [
+      [
+       "职位",
+       "zhíwèi",
+       "vị trí công việc, vị trí tuyển dụng, chứ",
+       6
+      ],
+      [
+       "个人",
+       "gèrén",
+       "cá nhân",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "我明白。请问通过面试以后，什么时候能开始工作？",
+     "py": "Wǒ míngbai. Qǐngwèn tōngguò miànshì yǐhòu, shénme shíhou néng kāishǐ gōngzuò?",
+     "vi": "Em hiểu ạ. Cho em hỏi nếu qua phỏng vấn thì khi nào có thể bắt đầu làm việc?"
+    },
+    {
+     "sp": "经理",
+     "zh": "下个月一号。你今天的表现很好，给我留下了很深的印象。",
+     "py": "Xià ge yuè yī hào. Nǐ jīntiān de biǎoxiàn hěn hǎo, gěi wǒ liúxia le hěn shēn de yìnxiàng.",
+     "vi": "Ngày mùng một tháng sau. Hôm nay em thể hiện rất tốt, để lại cho tôi ấn tượng sâu sắc."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Giới thiệu: tôi vừa kiên nhẫn vừa cẩn thận.",
+   "zh": "我既有耐心，又很细心。",
+   "py": "Wǒ jì yǒu nàixīn, yòu hěn xìxīn.",
+   "vi": "Tôi vừa kiên nhẫn vừa cẩn thận.",
+   "noteVi": "既……又……: hai đặc điểm cùng có."
+  },
+  {
+   "promptVi": "Hỏi lại: khi nào tôi có thể bắt đầu làm việc?",
+   "zh": "我什么时候能开始工作？",
+   "py": "Wǒ shénme shíhou néng kāishǐ gōngzuò?",
+   "vi": "Khi nào tôi có thể bắt đầu làm việc?"
+  },
+  {
+   "promptVi": "Nói: kinh nghiệm chính thức của tôi còn thiếu.",
+   "zh": "我的正式经验还比较缺少。",
+   "py": "Wǒ de zhèngshì jīngyàn hái bǐjiào quēshǎo.",
+   "vi": "Kinh nghiệm chính thức của tôi còn thiếu."
+  },
+  {
+   "promptVi": "Nêu ví dụ: ví dụ, hồi đại học tôi làm thêm ở hiệu sách.",
+   "zh": "比如，大学的时候我在书店打过工。",
+   "py": "Bǐrú, dàxué de shíhou wǒ zài shūdiàn dǎ guo gōng.",
+   "vi": "Ví dụ, hồi đại học tôi làm thêm ở hiệu sách."
+  },
+  {
+   "promptVi": "Nhận xét: anh ấy để lại cho tôi ấn tượng rất tốt.",
+   "zh": "他给我留下了很好的印象。",
+   "py": "Tā gěi wǒ liúxia le hěn hǎo de yìnxiàng.",
+   "vi": "Anh ấy để lại cho tôi ấn tượng rất tốt."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "她既___，又很幽默。",
+   "frameVi": "Vừa... vừa...",
+   "slots": [
+    {
+     "zh": "聪明",
+     "py": "Tā jì cōngming, yòu hěn yōumò.",
+     "vi": "Cô ấy vừa thông minh vừa rất hài hước."
+    },
+    {
+     "zh": "活泼",
+     "py": "Tā jì huópō, yòu hěn yōumò.",
+     "vi": "Cô ấy vừa hoạt bát vừa rất hài hước."
+    },
+    {
+     "zh": "有耐心",
+     "py": "Tā jì yǒu nàixīn, yòu hěn yōumò.",
+     "vi": "Cô ấy vừa kiên nhẫn vừa rất hài hước."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-4-304",
+ "grammarNoteVi": "既 A 又 B: vừa A vừa B, hai đặc điểm cùng tồn tại (既有耐心，又很细心). Khi trả lời phỏng vấn, nêu ưu điểm rồi đưa một ví dụ có thật: 比如……. 通过 + kỳ thi/phỏng vấn: vượt qua.",
+ "reading": {
+  "titleVi": "Hai ứng viên",
+  "lines": [
+   {
+    "zh": "上个星期，公司招聘一名新职员，条件是有两年以上的工作经验。",
+    "py": "Shàng ge xīngqī, gōngsī zhāopìn yì míng xīn zhíyuán, tiáojiàn shì yǒu liǎng nián yǐshàng de gōngzuò jīngyàn.",
+    "vi": "Tuần trước, công ty tuyển một nhân viên mới, điều kiện là có hai năm kinh nghiệm làm việc trở lên.",
+    "gl": [
+     [
+      "职员",
+      "zhíyuán",
+      "nhân viên văn phòng, nhân viên cơ quan",
+      6
+     ]
+    ]
+   },
+   {
+    "zh": "来面试的有一个小伙子和一个姑娘，两个人的能力都很优秀。",
+    "py": "Lái miànshì de yǒu yí ge xiǎohuǒzi hé yí ge gūniang, liǎng ge rén de nénglì dōu hěn yōuxiù.",
+    "vi": "Đến phỏng vấn có một chàng trai và một cô gái, năng lực cả hai đều rất xuất sắc."
+   },
+   {
+    "zh": "小伙子性格活泼，很幽默，一进门就开了一个玩笑，大家都笑了。",
+    "py": "Xiǎohuǒzi xìnggé huópō, hěn yōumò, yí jìn mén jiù kāi le yí ge wán xiào, dàjiā dōu xiào le.",
+    "vi": "Chàng trai tính cách hoạt bát, rất hài hước, vừa vào cửa đã nói đùa một câu, mọi người đều bật cười."
+   },
+   {
+    "zh": "姑娘有点儿害羞，可是回答问题非常诚实，从来不说自己做不到的事。",
+    "py": "Gūniang yǒudiǎnr hàixiū, kěshì huídá wèntí fēicháng chéngshí, cónglái bù shuō zìjǐ zuò bú dào de shì.",
+    "vi": "Cô gái hơi rụt rè, nhưng trả lời câu hỏi rất thành thật, không bao giờ nói những việc mình không làm được."
+   },
+   {
+    "zh": "经理问他们：“你们觉得自己有什么缺点？”",
+    "py": "Jīnglǐ wèn tāmen: “Nǐmen juéde zìjǐ yǒu shénme quēdiǎn?”",
+    "vi": "Quản lý hỏi họ: “Các bạn thấy mình có khuyết điểm gì?”"
+   },
+   {
+    "zh": "小伙子说：“我有时候比较粗心。”姑娘说：“我的脾气有点儿急。”",
+    "py": "Xiǎohuǒzi shuō: “Wǒ yǒu shíhou bǐjiào cūxīn.” Gūniang shuō: “Wǒ de píqi yǒudiǎnr jí.”",
+    "vi": "Chàng trai nói: “Đôi khi tôi khá cẩu thả.” Cô gái nói: “Tính tôi hơi nóng vội.”"
+   },
+   {
+    "zh": "最后，两个人都进入了公司，因为经理认为，敢说出缺点也是一种能力。",
+    "py": "Zuìhòu, liǎng ge rén dōu jìnrù le gōngsī, yīnwèi jīnglǐ rènwéi, gǎn shuō chū quēdiǎn yě shì yì zhǒng nénglì.",
+    "vi": "Cuối cùng, cả hai đều vào công ty, vì quản lý cho rằng dám nói ra khuyết điểm cũng là một loại năng lực."
+   }
+  ]
+ }
+}

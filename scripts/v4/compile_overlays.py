@@ -137,7 +137,13 @@ EXTRA = {
     "肉菜": "ròucài", "你好好": "nǐ hǎohǎo", "外国人": "wàiguórén", "爬不上去": "pá bu shàngqu",
     "我得": "wǒ děi", "你得": "nǐ děi", "他得": "tā děi", "她得": "tā děi", "我们得": "wǒmen děi",
     "咱们得": "zánmen děi", "你们得": "nǐmen děi", "园子": "yuánzi", "脏": "zāng", "睡着了": "shuì zháo le",
-    "慢慢": "mànmàn", "您得": "nín děi", "刮倒": "guā dǎo", "上去": "shàngqu", "下去": "xiàqu",
+    "慢慢": "mànmàn", "您得": "nín děi", "刮倒": "guā dǎo",
+    "一点一点": "yìdiǎn yìdiǎn", "一步一步": "yí bù yí bù", "一步一步地": "yí bù yí bù de", "都": "dōu",
+    "生词": "shēngcí", "标点": "biāodiǎn", "放过": "fàngguò", "得了": "dé le", "说的话": "shuō de huà",
+    "学生证": "xuéshēngzhèng", "家最近": "jiā zuì jìn",
+    "复印件": "fùyìnjiàn", "网店": "wǎngdiàn", "以防": "yǐfáng", "以防万一": "yǐfáng wànyī", "翻译不了": "fānyì bu liǎo", "结果": "jiéguǒ", "打乱": "dǎluàn",
+    "场": "chǎng", "又得": "yòu děi", "球赛": "qiúsài", "好地": "hǎo de", "传": "chuán", "聊天": "liáotiān",
+    "聊聊": "liáoliao", "香味": "xiāngwèi", "弹": "tán", "说不出": "shuō bu chū", "落": "luò", "数一数": "shǔ yi shǔ", "垃圾桶": "lājītǒng", "上去": "shàngqu", "下去": "xiàqu",
 }
 EXTRA.pop("觉", None)  # a lone 觉 is ambiguous; 睡觉 and 觉得 are listed above
 DICT: dict[str, str] = {}
@@ -149,7 +155,7 @@ for _sn, _sp in (("王", "Wáng"), ("李", "Lǐ"), ("张", "Zhāng"), ("刘", "L
                  ("周", "Zhōu"), ("马", "Mǎ"), ("高", "Gāo"), ("黄", "Huáng"), ("杨", "Yáng"), ("赵", "Zhào"), ("阮", "Ruǎn")):
     DICT["姓" + _sn] = "xìng " + _sp
 # Dictionary words that the greedy match finds across a word boundary in our sentences.
-for w in ("多元", "说明天", "上学期", "最近", "最好", "天下"):  # 最近/最好 read as 最 + adjective in our lines
+for w in ("多元", "说明天", "上学期", "最好", "天下"):  # 最近/最好 read as 最 + adjective in our lines
     DICT.pop(w, None)
 MAXLEN = max(len(w) for w in DICT)
 
@@ -374,6 +380,34 @@ def split_py(s: str):
     return s.strip(), None
 
 
+POS_LABEL = {"名": "Danh từ", "动": "Động từ", "形": "Tính từ"}
+
+
+def auto_groups(ids: list[str], start: int) -> list[dict]:
+    """Groups of at most 8 words by part of speech, in the lesson's own order (used for HSK 4-6)."""
+    buckets: dict[str, list[str]] = {}
+    for i in ids:
+        pos = (BY_ID[i].get("pos") or "")[:1]
+        buckets.setdefault(POS_LABEL.get(pos, "Từ khác"), []).append(i)
+    small = [k for k, v in buckets.items() if k != "Từ khác" and len(v) < 3]
+    for k in small:
+        buckets.setdefault("Từ khác", []).extend(buckets.pop(k))
+    out = []
+    for label in ("Danh từ", "Động từ", "Tính từ", "Từ khác"):
+        words = buckets.get(label, [])
+        if not words:
+            continue
+        n = -(-len(words) // 8)
+        size = -(-len(words) // n)
+        for k in range(n):
+            chunk = words[k * size:(k + 1) * size]
+            if not chunk:
+                continue
+            head = "、".join(BY_ID[i]["simplified"] for i in chunk[:3])
+            out.append({"id": f"g{start + len(out) + 1}", "titleVi": f"{label} · {head}", "vocabIds": chunk})
+    return out
+
+
 def compile_block(b, path):
     lid = b["id"]
     lesson = LESSONS.get(lid)
@@ -407,6 +441,8 @@ def compile_block(b, path):
                 report["errors"].append(f"{where} grammar id not in handbook: {o['focusGrammarId']}")
         elif line.startswith("note:"):
             o["grammarNoteVi"] = line.split(":", 1)[1].strip()
+        elif line.strip() == "group auto":
+            o["_auto"] = True
         elif line.startswith("group "):
             head, ids = line[6:].split(":", 1)
             gid, title = head.split(" ", 1)
@@ -462,9 +498,12 @@ def compile_block(b, path):
             target["lines"].append(make_line(zh.strip(), vi.strip(), None, given))
         else:
             report["errors"].append(f"{where} unexpected line: {line[:40]}")
+    want = lesson["newVocabIds"]
+    if o.pop("_auto", False):
+        taken = {i for s in o["sessions"] for i in s["vocabIds"]}
+        o["sessions"].extend(auto_groups([i for i in want if i not in taken], len(o["sessions"])))
     # groups must cover the lesson words exactly once
     ids = [i for s in o["sessions"] for i in s["vocabIds"]]
-    want = lesson["newVocabIds"]
     if sorted(ids) != sorted(want):
         missing = [i for i in want if i not in ids]
         extra = [i for i in ids if i not in want]

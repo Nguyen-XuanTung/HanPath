@@ -1,0 +1,331 @@
+{
+ "id": "hp3-h4-07",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h4-07; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 表、法、表格",
+   "vocabIds": [
+    "v-1033",
+    "v-1187",
+    "v-1034",
+    "v-1128",
+    "v-1279",
+    "v-1536",
+    "v-1620"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 身份证、证、证件",
+   "vocabIds": [
+    "v-1643",
+    "v-1931",
+    "v-1934",
+    "v-1188",
+    "v-1379",
+    "v-1400",
+    "v-1491"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 停车场、入口、交警",
+   "vocabIds": [
+    "v-1741",
+    "v-1623",
+    "v-1369",
+    "v-1076",
+    "v-1075",
+    "v-1462"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Động từ · 停、办事、复印",
+   "vocabIds": [
+    "v-1739",
+    "v-1012",
+    "v-1213",
+    "v-1278",
+    "v-1367",
+    "v-1545",
+    "v-1644"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Động từ · 提供、填写、加强",
+   "vocabIds": [
+    "v-1729",
+    "v-1735",
+    "v-1337",
+    "v-1394",
+    "v-1543",
+    "v-1742",
+    "v-1912"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 停车、堵车、答应",
+   "vocabIds": [
+    "v-1740",
+    "v-1169",
+    "v-1111",
+    "v-1118",
+    "v-1144",
+    "v-1233",
+    "v-1901"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 表示、指、着火",
+   "vocabIds": [
+    "v-1035",
+    "v-1951",
+    "v-1925",
+    "v-1380"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Tính từ · 麻烦、抱歉、准时",
+   "vocabIds": [
+    "v-1494",
+    "v-1019",
+    "v-1977",
+    "v-1252",
+    "v-1770",
+    "v-1432",
+    "v-1446"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Từ khác · 按时、按照、份",
+   "vocabIds": [
+    "v-1007",
+    "v-1008",
+    "v-1203",
+    "v-1810",
+    "v-1665"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Từ khác · 故意、顺便、赶紧",
+   "vocabIds": [
+    "v-1267",
+    "v-1696",
+    "v-1226",
+    "v-1043"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Báo hỏng",
+   "contextVi": "Bình nước nóng nhà Tiểu An bỗng không chạy.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "您好，麻烦您一下，我家的热水器忽然停了，还有一股烧焦的味道。",
+     "py": "Nín hǎo, máfan nín yíxià, wǒ jiā de rèshuǐqì hūrán tíng le, hái yǒu yì gǔ shāo jiāo de wèidào.",
+     "vi": "Chào anh, phiền anh một chút, bình nóng lạnh nhà tôi bỗng dưng tắt, còn có mùi khét.",
+     "gl": [
+      [
+       "热水器",
+       "rèshuǐqì",
+       "máy nước nóng, bình nóng lạnh",
+       6
+      ],
+      [
+       "烧",
+       "shāo",
+       "đun, nấu, kho, om",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "师傅",
+     "zh": "那很危险，请您赶紧把电关了，千万别再用了。",
+     "py": "Nà hěn wēixiǎn, qǐng nín gǎnjǐn bǎ diàn guān le, qiānwàn bié zài yòng le.",
+     "vi": "Thế thì nguy hiểm đấy, chị tắt điện ngay đi, tuyệt đối đừng dùng nữa."
+    },
+    {
+     "sp": "小安",
+     "zh": "已经关了。您今天能来修吗？",
+     "py": "Yǐjīng guān le. Nín jīntiān néng lái xiū ma?",
+     "vi": "Tắt rồi ạ. Hôm nay anh đến sửa được không?"
+    },
+    {
+     "sp": "师傅",
+     "zh": "抱歉，今天的人都排满了。明天上午九点可以吗？",
+     "py": "Bàoqiàn, jīntiān de rén dōu pái mǎn le. Míngtiān shàngwǔ jiǔ diǎn kěyǐ ma?",
+     "vi": "Xin lỗi, hôm nay kín lịch rồi. Chín giờ sáng mai được không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "可以。请您准时来，我十点要出门。",
+     "py": "Kěyǐ. Qǐng nín zhǔnshí lái, wǒ shí diǎn yào chūmén.",
+     "vi": "Được ạ. Anh đến đúng giờ giúp tôi nhé, mười giờ tôi phải ra ngoài."
+    },
+    {
+     "sp": "师傅",
+     "zh": "没问题，我一定按时到。您顺便看看热水器上的牌子和型号，发给我。",
+     "py": "Méi wèntí, wǒ yídìng ànshí dào. Nín shùnbiàn kànkan rèshuǐqì shàng de páizi hé xínghào, fā gěi wǒ.",
+     "vi": "Không vấn đề, tôi nhất định đến đúng giờ. Chị tiện thể xem nhãn hiệu và kiểu máy trên bình, gửi cho tôi.",
+     "gl": [
+      [
+       "热水器",
+       "rèshuǐqì",
+       "máy nước nóng, bình nóng lạnh",
+       6
+      ],
+      [
+       "型号",
+       "xínghào",
+       "mã sản phẩm, dòng máy, mẫu quy cách kỹ t",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "好的。打扰您了，谢谢！",
+     "py": "Hǎo de. Dǎrǎo nín le, xièxie!",
+     "vi": "Vâng. Làm phiền anh rồi, cảm ơn anh!"
+    },
+    {
+     "sp": "师傅",
+     "zh": "不必客气。",
+     "py": "Búbì kèqi.",
+     "vi": "Không cần khách sáo."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Nhờ: phiền anh một chút, bình nóng lạnh nhà tôi hỏng rồi.",
+   "zh": "麻烦您一下，我家的热水器坏了。",
+   "py": "Máfan nín yíxià, wǒ jiā de rèshuǐqì huài le.",
+   "vi": "Phiền anh một chút, bình nóng lạnh nhà tôi hỏng rồi.",
+   "gl": [
+    [
+     "热水器",
+     "rèshuǐqì",
+     "máy nước nóng, bình nóng lạnh",
+     6
+    ]
+   ]
+  },
+  {
+   "promptVi": "Hẹn: anh đến đúng giờ giúp tôi nhé.",
+   "zh": "请您准时来。",
+   "py": "Qǐng nín zhǔnshí lái.",
+   "vi": "Anh đến đúng giờ giúp tôi nhé.",
+   "noteVi": "准时/按时 đứng trước động từ."
+  },
+  {
+   "promptVi": "Cảnh báo: nguy hiểm, tắt điện ngay đi!",
+   "zh": "很危险，赶紧把电关了！",
+   "py": "Hěn wēixiǎn, gǎnjǐn bǎ diàn guān le!",
+   "vi": "Nguy hiểm, tắt điện ngay đi!",
+   "noteVi": "赶紧: ngay, nhanh lên."
+  },
+  {
+   "promptVi": "Xin lỗi: xin lỗi, làm phiền anh rồi.",
+   "zh": "抱歉，打扰您了。",
+   "py": "Bàoqiàn, dǎrǎo nín le.",
+   "vi": "Xin lỗi, làm phiền anh rồi."
+  },
+  {
+   "promptVi": "Hỏi: theo quy định cần cung cấp giấy tờ gì?",
+   "zh": "按照规定，需要提供什么证件？",
+   "py": "Ànzhào guīdìng, xūyào tígōng shénme zhèngjiàn?",
+   "vi": "Theo quy định, cần cung cấp giấy tờ gì?"
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "请您___来。",
+   "frameVi": "Phó từ thời gian trước động từ.",
+   "slots": [
+    {
+     "zh": "准时",
+     "py": "Qǐng nín zhǔnshí lái.",
+     "vi": "Mời anh đến đúng giờ."
+    },
+    {
+     "zh": "赶快",
+     "py": "Qǐng nín gǎnkuài lái.",
+     "vi": "Mời anh đến nhanh lên."
+    },
+    {
+     "zh": "明天上午",
+     "py": "Qǐng nín míngtiān shàngwǔ lái.",
+     "vi": "Mời anh đến vào sáng mai."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-4-245",
+ "grammarNoteVi": "Phó từ thời gian đứng trước động từ: 按时/准时 (đúng giờ), 赶紧/赶快 (nhanh lên, ngay), 忽然 (bỗng nhiên), 本来 (vốn dĩ). Nhờ vả lịch sự: 麻烦您……; xin lỗi vì làm phiền: 抱歉，打扰了.",
+ "reading": {
+  "titleVi": "Một ngày đi làm giấy tờ",
+  "lines": [
+   {
+    "zh": "上周我去办事大厅申请居住证。",
+    "py": "Shàng zhōu wǒ qù bànshì dàtīng shēnqǐng jūzhù zhèng.",
+    "vi": "Tuần trước tôi đến sảnh hành chính xin thẻ cư trú.",
+    "gl": [
+     [
+      "居住",
+      "jūzhù",
+      "cư trú",
+      5
+     ]
+    ]
+   },
+   {
+    "zh": "本来我想早点儿到，可是路上堵车，停车场也没有车位，我迟到了二十分钟。",
+    "py": "Běnlái wǒ xiǎng zǎo diǎnr dào, kěshì lùshang dǔchē, tíngchēchǎng yě méiyǒu chēwèi, wǒ chídào le èrshí fēnzhōng.",
+    "vi": "Vốn dĩ tôi định đến sớm, nhưng trên đường kẹt xe, bãi đỗ cũng hết chỗ, tôi đến muộn hai mươi phút."
+   },
+   {
+    "zh": "排队的人很多，警察在入口提醒大家按照顺序排好。",
+    "py": "Páiduì de rén hěn duō, jǐngchá zài rùkǒu tíxǐng dàjiā ànzhào shùnxù pái hǎo.",
+    "vi": "Người xếp hàng rất đông, cảnh sát ở lối vào nhắc mọi người xếp theo thứ tự."
+   },
+   {
+    "zh": "工作人员让我填写一张表格，上面要写国籍、年龄和日期。",
+    "py": "Gōngzuò rényuán ràng wǒ tiánxiě yì zhāng biǎogé, shàngmiàn yào xiě guójí, niánlíng hé rìqī.",
+    "vi": "Nhân viên bảo tôi điền một tờ đơn, trên đó phải ghi quốc tịch, tuổi và ngày tháng."
+   },
+   {
+    "zh": "按照规定，还要提供护照和一份复印件。",
+    "py": "Ànzhào guīdìng, hái yào tígōng hùzhào hé yí fèn fùyìnjiàn.",
+    "vi": "Theo quy định, còn phải cung cấp hộ chiếu và một bản sao."
+   },
+   {
+    "zh": "我忘了复印，非常抱歉，工作人员却很有礼貌地说：“没关系，大厅里就可以复印。”",
+    "py": "Wǒ wàng le fùyìn, fēicháng bàoqiàn, gōngzuò rényuán què hěn yǒu lǐmào de shuō: “Méi guānxi, dàtīng lǐ jiù kěyǐ fùyìn.”",
+    "vi": "Tôi quên phô tô, rất áy náy, nhưng nhân viên rất lịch sự nói: “Không sao, ngay trong sảnh có thể phô tô.”"
+   },
+   {
+    "zh": "交完材料，我向她表示感谢。她答应我两个星期以后就能拿到证件。",
+    "py": "Jiāo wán cáiliào, wǒ xiàng tā biǎoshì gǎnxiè. Tā dāying wǒ liǎng ge xīngqī yǐhòu jiù néng ná dào zhèngjiàn.",
+    "vi": "Nộp xong hồ sơ, tôi bày tỏ lời cảm ơn với cô ấy. Cô hứa với tôi hai tuần sau là nhận được giấy tờ."
+   }
+  ]
+ }
+}

@@ -1,0 +1,378 @@
+{
+ "id": "hp3-h4-13",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h4-13; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 家庭、道、材料",
+   "vocabIds": [
+    "v-1340",
+    "v-1140",
+    "v-1061",
+    "v-1002",
+    "v-1295",
+    "v-1093",
+    "v-1137",
+    "v-1314"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 片、汤、盐",
+   "vocabIds": [
+    "v-1555",
+    "v-1720",
+    "v-1844",
+    "v-1885",
+    "v-1992",
+    "v-1210",
+    "v-1211",
+    "v-1212"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 父子、感情、家长",
+   "vocabIds": [
+    "v-1217",
+    "v-1229",
+    "v-1344",
+    "v-1514",
+    "v-1515",
+    "v-1516",
+    "v-1795",
+    "v-1830"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 性格、一生、家乡",
+   "vocabIds": [
+    "v-1831",
+    "v-1869",
+    "v-1341",
+    "v-1383",
+    "v-1512",
+    "v-1908",
+    "v-1788",
+    "v-1245"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 土、茶叶、亲戚",
+   "vocabIds": [
+    "v-1754",
+    "v-1068",
+    "v-1584",
+    "v-1251",
+    "v-1397",
+    "v-1672",
+    "v-1870",
+    "v-1995"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Danh từ · 亚洲、景区、景点",
+   "vocabIds": [
+    "v-1842",
+    "v-1402",
+    "v-1401"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 参观、倒、烤",
+   "vocabIds": [
+    "v-1062",
+    "v-1139",
+    "v-1421",
+    "v-1603",
+    "v-1776",
+    "v-1016",
+    "v-1461"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 生、误会、约会",
+   "vocabIds": [
+    "v-1646",
+    "v-1786",
+    "v-1907",
+    "v-1763",
+    "v-1590",
+    "v-1965",
+    "v-1966"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 聚、到来、叫作",
+   "vocabIds": [
+    "v-1413",
+    "v-1142",
+    "v-1378",
+    "v-1460",
+    "v-1370",
+    "v-1410",
+    "v-1790"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Động từ · 有着、尊重、导游",
+   "vocabIds": [
+    "v-1894",
+    "v-1989",
+    "v-1138",
+    "v-1851"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Tính từ · 少量、生、熟",
+   "vocabIds": [
+    "v-1636",
+    "v-1647",
+    "v-1688",
+    "v-1791",
+    "v-1802",
+    "v-1796"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Tính từ · 浪漫、热闹、多样",
+   "vocabIds": [
+    "v-1454",
+    "v-1609",
+    "v-1182",
+    "v-1500",
+    "v-1967",
+    "v-1280"
+   ]
+  },
+  {
+   "id": "g13",
+   "titleVi": "Từ khác · 克、幅",
+   "vocabIds": [
+    "v-1430",
+    "v-1207"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Phong tục Trung thu nhà tôi",
+   "contextVi": "Tiểu Lâm hỏi Tiểu An về Trung thu ở Việt Nam.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "你们家中秋节怎么过？",
+     "py": "Nǐmen jiā Zhōngqiū Jié zěnme guo?",
+     "vi": "Nhà bạn đón Trung thu thế nào?"
+    },
+    {
+     "sp": "小安",
+     "zh": "在我们家，晚上全家人聚在院子里，一边吃月饼，一边看月亮。",
+     "py": "Zài wǒmen jiā, wǎnshang quán jiārén jù zài yuànzi lǐ, yìbiān chī yuèbing, yìbiān kàn yuèliang.",
+     "vi": "Ở nhà mình, buổi tối cả nhà tụ họp ngoài sân, vừa ăn bánh trung thu vừa ngắm trăng."
+    },
+    {
+     "sp": "小林",
+     "zh": "越南的月饼跟中国的一样吗？",
+     "py": "Yuènán de yuèbing gēn Zhōngguó de yíyàng ma?",
+     "vi": "Bánh trung thu Việt Nam có giống của Trung Quốc không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "有的差不多，有的不同。我妈妈每年都自己做，厨房里香死了。",
+     "py": "Yǒude chàbuduō, yǒude bù tóng. Wǒ māma měi nián dōu zìjǐ zuò, chúfáng lǐ xiāng sǐ le.",
+     "vi": "Có loại gần giống, có loại khác. Mẹ mình năm nào cũng tự làm, trong bếp thơm cực kỳ."
+    },
+    {
+     "sp": "小林",
+     "zh": "别的家庭也自己做吗？",
+     "py": "Biéde jiātíng yě zìjǐ zuò ma?",
+     "vi": "Các gia đình khác cũng tự làm à?"
+    },
+    {
+     "sp": "小安",
+     "zh": "不一定，现在很多人去商店买。这只是我们家的习惯。",
+     "py": "Bù yídìng, xiànzài hěn duō rén qù shāngdiàn mǎi. Zhè zhǐshì wǒmen jiā de xíguàn.",
+     "vi": "Chưa chắc, bây giờ nhiều người ra cửa hàng mua. Đây chỉ là thói quen của nhà mình."
+    },
+    {
+     "sp": "小林",
+     "zh": "孩子们做什么呢？",
+     "py": "Háizimen zuò shénme ne?",
+     "vi": "Trẻ con làm gì?"
+    },
+    {
+     "sp": "小安",
+     "zh": "小孩子提着灯在街上玩儿，热闹死了！",
+     "py": "Xiǎo háizi tí zhe dēng zài jiē shàng wánr, rènao sǐ le!",
+     "vi": "Trẻ con xách đèn chơi ngoài phố, náo nhiệt cực kỳ!"
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Kể: ở nhà tôi, Trung thu cả nhà cùng ngắm trăng.",
+   "zh": "在我们家，中秋节全家人一起看月亮。",
+   "py": "Zài wǒmen jiā, Zhōngqiū Jié quán jiārén yìqǐ kàn yuèliang.",
+   "vi": "Ở nhà tôi, Trung thu cả nhà cùng ngắm trăng.",
+   "noteVi": "Nói rõ phạm vi: 在我们家."
+  },
+  {
+   "promptVi": "Giới hạn: đây chỉ là thói quen của nhà tôi.",
+   "zh": "这只是我们家的习惯。",
+   "py": "Zhè zhǐshì wǒmen jiā de xíguàn.",
+   "vi": "Đây chỉ là thói quen của nhà tôi."
+  },
+  {
+   "promptVi": "Khen: trong bếp thơm cực kỳ!",
+   "zh": "厨房里香死了！",
+   "py": "Chúfáng lǐ xiāng sǐ le!",
+   "vi": "Trong bếp thơm cực kỳ!",
+   "noteVi": "……死了: khẩu ngữ, phóng đại."
+  },
+  {
+   "promptVi": "Hỏi: quê bạn đón Tết thế nào?",
+   "zh": "你们家乡怎么过年？",
+   "py": "Nǐmen jiāxiāng zěnme guònián?",
+   "vi": "Quê bạn đón Tết thế nào?"
+  },
+  {
+   "promptVi": "Nói: món canh này mẹ tôi học từ bà ngoại.",
+   "zh": "这道汤是我妈妈跟外婆学的。",
+   "py": "Zhè dào tāng shì wǒ māma gēn wàipó xué de.",
+   "vi": "Món canh này mẹ tôi học từ bà ngoại.",
+   "gl": [
+    [
+     "外婆",
+     "wàipó",
+     "bà ngoại",
+     5
+    ]
+   ]
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "在我们家，过年的时候一定要___。",
+   "frameVi": "Kể phong tục trong phạm vi gia đình.",
+   "slots": [
+    {
+     "zh": "喝鸡汤",
+     "py": "Zài wǒmen jiā, guònián de shíhou yídìng yào hē jī tāng.",
+     "vi": "Ở nhà tôi, dịp Tết nhất định phải uống canh gà."
+    },
+    {
+     "zh": "给孩子发红包",
+     "py": "Zài wǒmen jiā, guònián de shíhou yídìng yào gěi háizi fā hóngbāo.",
+     "vi": "Ở nhà tôi, dịp Tết nhất định phải lì xì cho trẻ con."
+    },
+    {
+     "zh": "去看亲戚",
+     "py": "Zài wǒmen jiā, guònián de shíhou yídìng yào qù kàn qīnqi.",
+     "vi": "Ở nhà tôi, dịp Tết nhất định phải đi thăm họ hàng."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-4-sile",
+ "grammarNoteVi": "Tính từ/động từ tâm lý + 死了: cực kỳ, khẩu ngữ, có phần phóng đại (热闹死了, 香死了). Khi kể phong tục, nói rõ phạm vi: 在我们家……, 我们那儿一般……, tránh khẳng định mọi gia đình đều làm vậy.",
+ "reading": {
+  "titleVi": "Món canh của mẹ",
+  "lines": [
+   {
+    "zh": "我的家乡在越南北部，每个家庭都有自己的拿手菜。",
+    "py": "Wǒ de jiāxiāng zài Yuènán běibù, měi ge jiātíng dōu yǒu zìjǐ de ná shǒu cài.",
+    "vi": "Quê tôi ở miền Bắc Việt Nam, mỗi gia đình đều có món tủ của mình."
+   },
+   {
+    "zh": "在我们家，过年的时候，母亲一定会做一锅鸡汤。",
+    "py": "Zài wǒmen jiā, guònián de shíhou, mǔqīn yídìng huì zuò yì guō jī tāng.",
+    "vi": "Ở nhà tôi, dịp Tết, mẹ nhất định sẽ nấu một nồi canh gà.",
+    "gl": [
+     [
+      "锅",
+      "guō",
+      "nồi, chảo",
+      5
+     ]
+    ]
+   },
+   {
+    "zh": "她做的汤材料很简单：一只鸡、几片姜、少量的盐，油也放得很少。",
+    "py": "Tā zuò de tāng cáiliào hěn jiǎndān: yì zhī jī, jǐ piàn jiāng, shǎoliàng de yán, yóu yě fàng de hěn shǎo.",
+    "vi": "Canh mẹ nấu nguyên liệu rất đơn giản: một con gà, vài lát gừng, một chút muối, dầu cũng cho rất ít."
+   },
+   {
+    "zh": "可是汤熬了三个小时以后，还没进厨房就能闻到香味。",
+    "py": "Kěshì tāng áo le sān ge xiǎoshí yǐhòu, hái méi jìn chúfáng jiù néng wén dào xiāngwèi.",
+    "vi": "Nhưng canh hầm ba tiếng xong, chưa vào bếp đã ngửi thấy mùi thơm."
+   },
+   {
+    "zh": "父亲说，这是外婆教给母亲的做法，已经传了好几代。",
+    "py": "Fùqīn shuō, zhè shì wàipó jiāo gěi mǔqīn de zuòfǎ, yǐjīng chuán le hǎo jǐ dài.",
+    "vi": "Bố nói, đây là cách nấu bà ngoại dạy cho mẹ, đã truyền mấy đời rồi.",
+    "gl": [
+     [
+      "外婆",
+      "wàipó",
+      "bà ngoại",
+      5
+     ],
+     [
+      "传",
+      "chuán",
+      "truyền đạt",
+      5
+     ],
+     [
+      "代",
+      "dài",
+      "thay thế, làm thay",
+      5
+     ]
+    ]
+   },
+   {
+    "zh": "亲戚们来拜年，大家一起喝汤、聊天，给孩子们发红包，家里热闹极了。",
+    "py": "Qīnqimen lái bàinián, dàjiā yìqǐ hē tāng, liáotiān, gěi háizimen fā hóngbāo, jiā lǐ rènao jí le.",
+    "vi": "Họ hàng đến chúc Tết, mọi người cùng uống canh, trò chuyện, lì xì cho bọn trẻ, trong nhà náo nhiệt vô cùng.",
+    "gl": [
+     [
+      "拜年",
+      "bàinián",
+      "đi chúc Tết, chúc mừng năm mới",
+      6
+     ]
+    ]
+   },
+   {
+    "zh": "我觉得，一道菜里有着一个家庭的感情和回忆。",
+    "py": "Wǒ juéde, yídào cài lǐ yǒuzhe yí ge jiātíng de gǎnqíng hé huíyì.",
+    "vi": "Tôi cảm thấy, trong một món ăn chứa đựng tình cảm và kỷ niệm của cả một gia đình.",
+    "gl": [
+     [
+      "一道",
+      "yídào",
+      "cùng, cùng nhau",
+      6
+     ]
+    ]
+   }
+  ]
+ }
+}

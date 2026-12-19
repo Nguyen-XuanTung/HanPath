@@ -94,7 +94,7 @@
     {
      "sp": "小林",
      "zh": "你最近看起来越来越健康了，有什么变化吗？",
-     "py": "Nǐ zuì jìn kàn qǐlai yuè lái yuè jiànkāng le, yǒu shénme biànhuà ma?",
+     "py": "Nǐ zuìjìn kàn qǐlai yuè lái yuè jiànkāng le, yǒu shénme biànhuà ma?",
      "vi": "Dạo này trông bạn ngày càng khỏe, có thay đổi gì vậy?"
     },
     {
@@ -198,7 +198,7 @@
   {
    "promptVi": "Nhận xét: dạo này trông bạn ngày càng khỏe.",
    "zh": "你最近越来越健康了。",
-   "py": "Nǐ zuì jìn yuè lái yuè jiànkāng le.",
+   "py": "Nǐ zuìjìn yuè lái yuè jiànkāng le.",
    "vi": "Dạo này trông bạn ngày càng khỏe.",
    "noteVi": "越来越 + tính từ, không thêm 很."
   },

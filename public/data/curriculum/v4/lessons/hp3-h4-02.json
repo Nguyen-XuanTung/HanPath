@@ -1,0 +1,365 @@
+{
+ "id": "hp3-h4-02",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h4-02; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 重点、词语、功课",
+   "vocabIds": [
+    "v-1961",
+    "v-1098",
+    "v-1253",
+    "v-1321",
+    "v-1374",
+    "v-1376",
+    "v-1431",
+    "v-1433"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 口语、普通话、听力",
+   "vocabIds": [
+    "v-1440",
+    "v-1563",
+    "v-1737",
+    "v-1816",
+    "v-1898",
+    "v-1032",
+    "v-1113",
+    "v-1201"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 期末、期中、试题",
+   "vocabIds": [
+    "v-1565",
+    "v-1566",
+    "v-1675",
+    "v-1024",
+    "v-1030",
+    "v-1042",
+    "v-1361",
+    "v-1375"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 教育、科学、师生",
+   "vocabIds": [
+    "v-1377",
+    "v-1426",
+    "v-1655",
+    "v-1702",
+    "v-1837",
+    "v-1838",
+    "v-1847",
+    "v-1904"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Danh từ · 专业、资料、暑假",
+   "vocabIds": [
+    "v-1969",
+    "v-1978",
+    "v-1690",
+    "v-1423",
+    "v-1237",
+    "v-1168",
+    "v-1529",
+    "v-1554"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Danh từ · 日记、文章、文字",
+   "vocabIds": [
+    "v-1619",
+    "v-1778",
+    "v-1779",
+    "v-1814",
+    "v-1913",
+    "v-1944",
+    "v-1993",
+    "v-2000"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 改、背、翻译",
+   "vocabIds": [
+    "v-1218",
+    "v-1020",
+    "v-1189",
+    "v-1324",
+    "v-1409",
+    "v-1892",
+    "v-1899"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Động từ · 自习、自学、报考",
+   "vocabIds": [
+    "v-1982",
+    "v-1984",
+    "v-1017",
+    "v-1018",
+    "v-1028",
+    "v-1037",
+    "v-1112"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Động từ · 达到、点名、符合",
+   "vocabIds": [
+    "v-1114",
+    "v-1157",
+    "v-1208",
+    "v-1998",
+    "v-1029",
+    "v-1624",
+    "v-1846"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Động từ · 获奖、调查、阅读",
+   "vocabIds": [
+    "v-1317",
+    "v-1162",
+    "v-1909",
+    "v-1164"
+   ]
+  },
+  {
+   "id": "g11",
+   "titleVi": "Tính từ · 准、棒、好好",
+   "vocabIds": [
+    "v-1975",
+    "v-1013",
+    "v-1291",
+    "v-1319",
+    "v-1484",
+    "v-1110"
+   ]
+  },
+  {
+   "id": "g12",
+   "titleVi": "Tính từ · 细心、严格、正确",
+   "vocabIds": [
+    "v-1792",
+    "v-1845",
+    "v-1936",
+    "v-1976",
+    "v-1891"
+   ]
+  },
+  {
+   "id": "g13",
+   "titleVi": "Từ khác · 重、专门、期",
+   "vocabIds": [
+    "v-1086",
+    "v-1968",
+    "v-1564",
+    "v-1681",
+    "v-1926",
+    "v-1938"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Chia sẻ cách học",
+   "contextVi": "Tiểu Lâm hỏi Tiểu An cách chuẩn bị kỳ thi HSK.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "你的口语这么流利，是怎么学的？",
+     "py": "Nǐ de kǒuyǔ zhème liúlì, shì zěnme xué de?",
+     "vi": "Khẩu ngữ của bạn lưu loát thế, bạn học thế nào?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我每天看半个小时中文电视剧，开始的时候一句也听不懂。",
+     "py": "Wǒ měi tiān kàn bàn ge xiǎoshí Zhōngwén diànshìjù, kāishǐ de shíhou yí jù yě tīng bù dǒng.",
+     "vi": "Mỗi ngày mình xem nửa tiếng phim truyền hình Trung Quốc, lúc đầu một câu cũng nghe không hiểu."
+    },
+    {
+     "sp": "小林",
+     "zh": "那怎么办？",
+     "py": "Nà zěnme bàn?",
+     "vi": "Thế làm thế nào?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我先看有字幕的，再看没有字幕的。三个月以后，大部分都听得懂了。",
+     "py": "Wǒ xiān kàn yǒu zìmù de, zài kàn méiyǒu zìmù de. Sān ge yuè yǐhòu, dà bùfen dōu tīng de dǒng le.",
+     "vi": "Mình xem có phụ đề trước, rồi mới xem không có phụ đề. Ba tháng sau, phần lớn đều nghe hiểu được.",
+     "gl": [
+      [
+       "字幕",
+       "zìmù",
+       "phụ đề",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "我的问题是词语总是记不住。",
+     "py": "Wǒ de wèntí shì cíyǔ zǒngshì jì bú zhù.",
+     "vi": "Vấn đề của mình là từ ngữ cứ không nhớ nổi."
+    },
+    {
+     "sp": "小安",
+     "zh": "我以前也这样。后来老师让我把生词放在句子里背，效果好多了。",
+     "py": "Wǒ yǐqián yě zhèyàng. Hòulái lǎoshī ràng wǒ bǎ shēngcí fàng zài jùzi lǐ bèi, xiàoguǒ hǎo duō le.",
+     "vi": "Trước mình cũng vậy. Sau đó cô giáo bảo mình học thuộc từ mới trong câu, hiệu quả hơn nhiều.",
+     "gl": [
+      [
+       "背",
+       "bèi",
+       "học thuộc lòng, quay lưng lại",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "语法呢？期中考试我的语法题错了很多。",
+     "py": "Yǔfǎ ne? Qīzhōng kǎoshì wǒ de yǔfǎ tí cuò le hěn duō.",
+     "vi": "Còn ngữ pháp? Thi giữa kỳ mình sai rất nhiều câu ngữ pháp."
+    },
+    {
+     "sp": "小安",
+     "zh": "每次做完题，把错误写在本子上，考试前再看一遍。积累多了，就不容易错了。",
+     "py": "Měi cì zuò wán tí, bǎ cuòwù xiě zài běnzi shàng, kǎoshì qián zài kàn yí biàn. Jīlěi duō le, jiù bù róngyì cuò le.",
+     "vi": "Mỗi lần làm bài xong, ghi lỗi sai vào vở, trước khi thi xem lại một lượt. Tích lũy nhiều rồi thì sẽ khó sai."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Nói: lúc đầu tôi nghe không hiểu.",
+   "zh": "开始的时候我听不懂。",
+   "py": "Kāishǐ de shíhou wǒ tīng bù dǒng.",
+   "vi": "Lúc đầu tôi nghe không hiểu.",
+   "noteVi": "Động từ + 不 + kết quả: không làm nổi."
+  },
+  {
+   "promptVi": "Hỏi: bạn có nghe hiểu được không?",
+   "zh": "你听得懂吗？",
+   "py": "Nǐ tīng de dǒng ma?",
+   "vi": "Bạn có nghe hiểu được không?"
+  },
+  {
+   "promptVi": "Than: từ mới tôi cứ không nhớ nổi.",
+   "zh": "生词我总是记不住。",
+   "py": "Shēngcí wǒ zǒngshì jì bú zhù.",
+   "vi": "Từ mới tôi cứ không nhớ nổi."
+  },
+  {
+   "promptVi": "Khuyên: ghi lỗi sai vào vở, trước khi thi xem lại.",
+   "zh": "把错误写在本子上，考试前再看一遍。",
+   "py": "Bǎ cuòwù xiě zài běnzi shàng, kǎoshì qián zài kàn yí biàn.",
+   "vi": "Ghi lỗi sai vào vở, trước khi thi xem lại một lượt."
+  },
+  {
+   "promptVi": "Nhận xét: cách này hiệu quả hơn nhiều.",
+   "zh": "这个方法效果好多了。",
+   "py": "Zhège fāngfǎ xiàoguǒ hǎo duō le.",
+   "vi": "Cách này hiệu quả hơn nhiều."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "这篇文章我___。",
+   "frameVi": "Bổ ngữ khả năng.",
+   "slots": [
+    {
+     "zh": "看得懂",
+     "py": "Zhè piān wénzhāng wǒ kàn de dǒng.",
+     "vi": "Bài viết này tôi đọc hiểu được."
+    },
+    {
+     "zh": "看不懂",
+     "py": "Zhè piān wénzhāng wǒ kàn bù dǒng.",
+     "vi": "Bài viết này tôi đọc không hiểu."
+    },
+    {
+     "zh": "翻译不了",
+     "py": "Zhè piān wénzhāng wǒ fānyì bu liǎo.",
+     "vi": "Bài viết này tôi không dịch nổi."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-4-289",
+ "grammarNoteVi": "Bổ ngữ khả năng: động từ + 得/不 + kết quả: 听得懂 (nghe hiểu được), 记不住 (không nhớ nổi). Dùng khi nói về khả năng thực tế, không dùng 能 cùng lúc với 不: nói 听不懂, không nói 不能听懂.",
+ "reading": {
+  "titleVi": "Thầy Trương nghiêm khắc",
+  "lines": [
+   {
+    "zh": "我们的汉语老师张教授对学生非常严格。",
+    "py": "Wǒmen de Hànyǔ lǎoshī Zhāng jiàoshòu duì xuésheng fēicháng yángé.",
+    "vi": "Giáo sư Trương dạy tiếng Hán của chúng tôi rất nghiêm khắc với sinh viên."
+   },
+   {
+    "zh": "每节课开始以前，他都要点名，然后检查我们的预习情况。",
+    "py": "Měi jié kè kāishǐ yǐqián, tā dōu yào diǎnmíng, ránhòu jiǎnchá wǒmen de yùxí qíngkuàng.",
+    "vi": "Trước mỗi tiết học, thầy đều điểm danh, rồi kiểm tra việc chuẩn bị bài của chúng tôi."
+   },
+   {
+    "zh": "他常说：“基础不好，以后的课程就跟不上。”",
+    "py": "Tā cháng shuō: “Jīchǔ bù hǎo, yǐhòu de kèchéng jiù gēn bú shàng.”",
+    "vi": "Thầy thường nói: “Nền tảng không tốt thì các khóa học sau sẽ không theo kịp.”"
+   },
+   {
+    "zh": "我们写的作文，他都改得很细心，连一个标点也不放过。",
+    "py": "Wǒmen xiě de zuòwén, tā dōu gǎi de hěn xìxīn, lián yí ge biāodiǎn yě bú fàngguò.",
+    "vi": "Bài văn chúng tôi viết, thầy đều sửa rất kỹ, đến một dấu câu cũng không bỏ qua."
+   },
+   {
+    "zh": "期末考试的试题很难，可是我们班的分数都达到了标准。",
+    "py": "Qīmò kǎoshì de shìtí hěn nán, kěshì wǒmen bān de fēnshù dōu dádào le biāozhǔn.",
+    "vi": "Đề thi cuối kỳ rất khó, nhưng điểm số của lớp chúng tôi đều đạt chuẩn."
+   },
+   {
+    "zh": "有个同学还得了奖学金，张教授在课堂上表扬了他。",
+    "py": "Yǒu ge tóngxué hái dé le jiǎngxuéjīn, Zhāng jiàoshòu zài kètáng shàng biǎoyáng le tā.",
+    "vi": "Có một bạn còn được học bổng, giáo sư Trương đã khen bạn ấy trên lớp.",
+    "gl": [
+     [
+      "得了",
+      "dé le",
+      "được rồi",
+      6
+     ]
+    ]
+   },
+   {
+    "zh": "现在我已经毕业了，可是我还记得他说的话：知识要靠一点一点积累。",
+    "py": "Xiànzài wǒ yǐjīng bìyè le, kěshì wǒ hái jìde tā shuō de huà: zhīshi yào kào yìdiǎn yìdiǎn jīlěi.",
+    "vi": "Bây giờ tôi đã tốt nghiệp, nhưng vẫn nhớ lời thầy nói: kiến thức phải tích lũy từng chút một.",
+    "gl": [
+     [
+      "靠",
+      "kào",
+      "tấp vào, ghé sát",
+      5
+     ]
+    ]
+   }
+  ]
+ }
+}

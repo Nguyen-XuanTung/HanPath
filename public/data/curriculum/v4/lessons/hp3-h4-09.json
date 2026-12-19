@@ -1,0 +1,321 @@
+{
+ "id": "hp3-h4-09",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h4-09; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 底、部分、房租",
+   "vocabIds": [
+    "v-1153",
+    "v-1052",
+    "v-1196",
+    "v-1477",
+    "v-1478",
+    "v-1910",
+    "v-1867"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 生意、数字、数",
+   "vocabIds": [
+    "v-1649",
+    "v-1694",
+    "v-1691",
+    "v-1669",
+    "v-1199",
+    "v-1200",
+    "v-1396"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 左右、多数、男性",
+   "vocabIds": [
+    "v-1990",
+    "v-1181",
+    "v-1527",
+    "v-1539",
+    "v-1568",
+    "v-1599",
+    "v-1637"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Động từ · 剩、算、存",
+   "vocabIds": [
+    "v-1651",
+    "v-1708",
+    "v-1108",
+    "v-1453",
+    "v-1678",
+    "v-1880",
+    "v-1973"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Động từ · 增加、够、超过",
+   "vocabIds": [
+    "v-1921",
+    "v-1260",
+    "v-1074",
+    "v-1046",
+    "v-1595",
+    "v-1970",
+    "v-1922"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 管理、办理、下降",
+   "vocabIds": [
+    "v-1273",
+    "v-1011",
+    "v-1793",
+    "v-1152",
+    "v-1202",
+    "v-1240",
+    "v-1362"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Tính từ · 整、同样、大量",
+   "vocabIds": [
+    "v-1928",
+    "v-1748",
+    "v-1126",
+    "v-1149",
+    "v-1561",
+    "v-1713"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Từ khác · 共、倍、至少",
+   "vocabIds": [
+    "v-1258",
+    "v-1023",
+    "v-1956",
+    "v-1124",
+    "v-1129",
+    "v-1320"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Từ khác · 仅、仅仅、秒",
+   "vocabIds": [
+    "v-1388",
+    "v-1390",
+    "v-1511",
+    "v-1600",
+    "v-1710"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Tính ngân sách",
+   "contextVi": "Tiểu An và Tiểu Lâm tính tiền cho chuyến đi tháng sau.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "我们一共有多少钱可以用于这次旅行？",
+     "py": "Wǒmen yígòng yǒu duōshao qián kěyǐ yòngyú zhè cì lǚxíng?",
+     "vi": "Tổng cộng chúng mình có bao nhiêu tiền để dùng cho chuyến đi này?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我算了一下，两个人大约八千块。",
+     "py": "Wǒ suànle yíxià, liǎng ge rén dàyuē bā qiān kuài.",
+     "vi": "Mình tính rồi, hai người khoảng tám nghìn tệ.",
+     "gl": [
+      [
+       "算了",
+       "suànle",
+       "thôi vậy",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "机票和酒店是必须付的，至少要五千。",
+     "py": "Jīpiào hé jiǔdiàn shì bìxū fù de, zhìshǎo yào wǔ qiān.",
+     "vi": "Vé máy bay và khách sạn là bắt buộc phải trả, ít nhất năm nghìn."
+    },
+    {
+     "sp": "小安",
+     "zh": "吃饭和门票每天三百块左右，五天就是一千五。",
+     "py": "Chī fàn hé ménpiào měi tiān sānbǎi kuài zuǒyòu, wǔ tiān jiùshì yì qiān wǔ.",
+     "vi": "Ăn uống và vé vào cửa mỗi ngày khoảng ba trăm tệ, năm ngày là một nghìn rưỡi."
+    },
+    {
+     "sp": "小林",
+     "zh": "那只剩一千五了。买东西的钱可能不够。",
+     "py": "Nà zhǐ shèng yìqiān wǔ le. Mǎi dōngxi de qián kěnéng búgòu.",
+     "vi": "Thế chỉ còn một nghìn rưỡi. Tiền mua sắm có thể không đủ."
+    },
+    {
+     "sp": "小安",
+     "zh": "买东西可以少一点儿，但是我们得留五百块，以防有特殊情况。",
+     "py": "Mǎi dōngxi kěyǐ shǎo yìdiǎnr, dànshì wǒmen děi liú wǔbǎi kuài, yǐfáng yǒu tèshū qíngkuàng.",
+     "vi": "Mua sắm có thể bớt đi, nhưng mình phải để lại năm trăm tệ phòng trường hợp đặc biệt.",
+     "gl": [
+      [
+       "特殊",
+       "tèshū",
+       "đặc biệt, đặc thù, khác với thông thường",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "好。我去银行取点儿现金，零钱也带一些。",
+     "py": "Hǎo. Wǒ qù yínháng qǔ diǎnr xiànjīn, língqián yě dài yìxiē.",
+     "vi": "Được. Mình đi ngân hàng rút ít tiền mặt, mang theo cả tiền lẻ."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi: tổng cộng chúng ta có bao nhiêu tiền?",
+   "zh": "我们一共有多少钱？",
+   "py": "Wǒmen yígòng yǒu duōshao qián?",
+   "vi": "Tổng cộng chúng ta có bao nhiêu tiền?"
+  },
+  {
+   "promptVi": "Nói: vé máy bay và khách sạn ít nhất năm nghìn.",
+   "zh": "机票和酒店至少要五千。",
+   "py": "Jīpiào hé jiǔdiàn zhìshǎo yào wǔ qiān.",
+   "vi": "Vé máy bay và khách sạn ít nhất năm nghìn.",
+   "noteVi": "至少: ít nhất."
+  },
+  {
+   "promptVi": "Ước lượng: mỗi ngày khoảng ba trăm tệ.",
+   "zh": "每天三百块左右。",
+   "py": "Měi tiān sānbǎi kuài zuǒyòu.",
+   "vi": "Mỗi ngày khoảng ba trăm tệ.",
+   "noteVi": "左右 đứng sau con số."
+  },
+  {
+   "promptVi": "Lo: tiền có thể không đủ.",
+   "zh": "钱可能不够。",
+   "py": "Qián kěnéng búgòu.",
+   "vi": "Tiền có thể không đủ."
+  },
+  {
+   "promptVi": "Đề nghị: chúng ta phải để lại năm trăm tệ dự phòng.",
+   "zh": "我们得留五百块，以防万一。",
+   "py": "Wǒmen děi liú wǔbǎi kuài, yǐfáng wànyī.",
+   "vi": "Chúng ta phải để lại năm trăm tệ dự phòng."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "这次旅行至少要___。",
+   "frameVi": "Ít nhất.",
+   "slots": [
+    {
+     "zh": "五千块",
+     "py": "Zhè cì lǚxíng zhìshǎo yào wǔ qiān kuài.",
+     "vi": "Chuyến đi này ít nhất cần năm nghìn tệ."
+    },
+    {
+     "zh": "一个星期",
+     "py": "Zhè cì lǚxíng zhìshǎo yào yí ge xīngqī.",
+     "vi": "Chuyến đi này ít nhất cần một tuần."
+    },
+    {
+     "zh": "两个人",
+     "py": "Zhè cì lǚxíng zhìshǎo yào liǎng ge rén.",
+     "vi": "Chuyến đi này ít nhất cần hai người."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-4-244",
+ "grammarNoteVi": "Phó từ phạm vi: 至少 (ít nhất), 仅/仅仅 (chỉ), 共/一共 (tổng cộng), 全 (toàn bộ). Con số ước lượng: 左右 hoặc 大约 (五千块左右 / 大约五千块), không dùng cả hai cùng lúc.",
+ "reading": {
+  "titleVi": "Chi tiêu của sinh viên",
+  "lines": [
+   {
+    "zh": "最近，有人调查了五百名大学生的收入和费用。",
+    "py": "Zuìjìn, yǒu rén diàochá le wǔbǎi míng dàxuéshēng de shōurù hé fèiyong.",
+    "vi": "Gần đây, có người khảo sát thu nhập và chi phí của năm trăm sinh viên."
+   },
+   {
+    "zh": "结果发现，大多数学生的零花钱来自父母，只有少数学生自己打工赚钱。",
+    "py": "Jiéguǒ fāxiàn, dà duōshù xuésheng de línghuāqián láizì fùmǔ, zhǐyǒu shǎoshù xuésheng zìjǐ dǎgōng zhuàn qián.",
+    "vi": "Kết quả cho thấy, đa số sinh viên có tiền tiêu vặt từ bố mẹ, chỉ có số ít tự đi làm thêm kiếm tiền."
+   },
+   {
+    "zh": "他们的费用主要分为三个部分：吃饭、房租和学习用品。",
+    "py": "Tāmen de fèiyong zhǔyào fēnwéi sān ge bùfen: chī fàn, fángzū hé xuéxí yòngpǐn.",
+    "vi": "Chi phí của họ chủ yếu chia thành ba phần: ăn uống, tiền thuê nhà và đồ dùng học tập.",
+    "gl": [
+     [
+      "用品",
+      "yòngpǐn",
+      "đồ dùng",
+      5
+     ]
+    ]
+   },
+   {
+    "zh": "其中，吃饭的费用占了一半左右。",
+    "py": "Qízhōng, chī fàn de fèiyong zhàn le yíbàn zuǒyòu.",
+    "vi": "Trong đó, tiền ăn chiếm khoảng một nửa.",
+    "gl": [
+     [
+      "占",
+      "zhàn",
+      "chiếm",
+      5
+     ]
+    ]
+   },
+   {
+    "zh": "调查还发现，女性在衣服上花的钱比男性高，男性在游戏上花的钱是女性的两倍。",
+    "py": "Diàochá hái fāxiàn, nǚxìng zài yīfu shàng huā de qián bǐ nánxìng gāo, nánxìng zài yóuxì shàng huā de qián shì nǚxìng de liǎng bèi.",
+    "vi": "Khảo sát còn phát hiện, nữ chi cho quần áo nhiều hơn nam, nam chi cho trò chơi gấp đôi nữ."
+   },
+   {
+    "zh": "随着手机支付越来越普遍，很多学生每个月的花费都超过了计划。",
+    "py": "Suízhe shǒujī zhīfù yuè lái yuè pǔbiàn, hěn duō xuésheng měi ge yuè de huāfèi dōu chāoguò le jìhuà.",
+    "vi": "Cùng với việc thanh toán bằng điện thoại ngày càng phổ biến, nhiều sinh viên mỗi tháng đều tiêu vượt kế hoạch.",
+    "gl": [
+     [
+      "花费",
+      "huāfèi",
+      "tiêu tốn",
+      5
+     ]
+    ]
+   },
+   {
+    "zh": "所以，专家建议大家每个月存一部分钱，不要浪费。",
+    "py": "Suǒyǐ, zhuānjiā jiànyì dàjiā měi ge yuè cún yí bùfen qián, búyào làngfèi.",
+    "vi": "Vì vậy, chuyên gia khuyên mọi người mỗi tháng tiết kiệm một phần tiền, đừng lãng phí.",
+    "gl": [
+     [
+      "专家",
+      "zhuānjiā",
+      "chuyên gia",
+      5
+     ]
+    ]
+   }
+  ]
+ }
+}

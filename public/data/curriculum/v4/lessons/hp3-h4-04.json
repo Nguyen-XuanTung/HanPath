@@ -1,0 +1,291 @@
+{
+ "id": "hp3-h4-04",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h4-04; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 步、关键、计划",
+   "vocabIds": [
+    "v-1049",
+    "v-1269",
+    "v-1329",
+    "v-1518",
+    "v-1658"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 时间表、顺序、之后",
+   "vocabIds": [
+    "v-1659",
+    "v-1698",
+    "v-1941",
+    "v-1964",
+    "v-1282"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Động từ · 保证、加快、接着",
+   "vocabIds": [
+    "v-1015",
+    "v-1336",
+    "v-1381",
+    "v-1393",
+    "v-1475",
+    "v-1801",
+    "v-1090"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Động từ · 考虑、起到、说明",
+   "vocabIds": [
+    "v-1422",
+    "v-1569",
+    "v-1700",
+    "v-1781",
+    "v-1782",
+    "v-1872",
+    "v-1935"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Tính từ · 及时、顺利、严重",
+   "vocabIds": [
+    "v-1325",
+    "v-1697",
+    "v-1848"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Từ khác · 不论、重新、等到",
+   "vocabIds": [
+    "v-1048",
+    "v-1087",
+    "v-1148",
+    "v-1228",
+    "v-1683",
+    "v-1914"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Từ khác · 不得不、不管、到底",
+   "vocabIds": [
+    "v-1051",
+    "v-1053",
+    "v-1141",
+    "v-1206",
+    "v-1326",
+    "v-1330"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Từ khác · 能否、任何、往往",
+   "vocabIds": [
+    "v-1531",
+    "v-1613",
+    "v-1766",
+    "v-1871",
+    "v-1884",
+    "v-1888"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Xin lùi hạn nộp",
+   "contextVi": "Tiểu An nói chuyện với quản lý dự án.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "王经理，关于报告的时间，我想跟您商量一下。",
+     "py": "Wáng jīnglǐ, guānyú bàogào de shíjiān, wǒ xiǎng gēn nín shāngliang yíxià.",
+     "vi": "Anh Vương, về thời hạn nộp báo cáo, em muốn bàn với anh một chút.",
+     "gl": [
+      [
+       "报告",
+       "bàogào",
+       "báo cáo, trình bày",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "经理",
+     "zh": "出现什么问题了？",
+     "py": "Chūxiàn shénme wèntí le?",
+     "vi": "Có vấn đề gì xảy ra à?"
+    },
+    {
+     "sp": "小安",
+     "zh": "上个星期资料出了错误，我们不得不重新调查了一遍，所以进行得比较慢。",
+     "py": "Shàng ge xīngqī zīliào chū le cuòwù, wǒmen bùdébù chóngxīn diàochá le yí biàn, suǒyǐ jìnxíng de bǐjiào màn.",
+     "vi": "Tuần trước tài liệu bị sai, chúng em buộc phải điều tra lại một lượt, nên tiến độ khá chậm."
+    },
+    {
+     "sp": "经理",
+     "zh": "那你们到底需要多长时间？",
+     "py": "Nà nǐmen dàodǐ xūyào duō cháng shíjiān?",
+     "vi": "Vậy rốt cuộc các em cần bao lâu?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我考虑了两个时间：如果只改关键部分，星期五可以完成；如果全部检查，需要到下个星期三。",
+     "py": "Wǒ kǎolǜ le liǎng ge shíjiān: rúguǒ zhǐ gǎi guānjiàn bùfen, xīngqīwǔ kěyǐ wánchéng; rúguǒ quánbù jiǎnchá, xūyào dào xià ge xīngqīsān.",
+     "vi": "Em tính hai mốc: nếu chỉ sửa phần mấu chốt thì thứ sáu xong; nếu kiểm tra toàn bộ thì cần đến thứ tư tuần sau."
+    },
+    {
+     "sp": "经理",
+     "zh": "既然资料有问题，就全部检查吧。即使晚几天，也要保证没有错误。",
+     "py": "Jìrán zīliào yǒu wèntí, jiù quánbù jiǎnchá ba. Jíshǐ wǎn jǐ tiān, yě yào bǎozhèng méiyǒu cuòwù.",
+     "vi": "Đã là tài liệu có vấn đề thì kiểm tra toàn bộ đi. Cho dù muộn vài ngày cũng phải bảo đảm không có sai sót."
+    },
+    {
+     "sp": "小安",
+     "zh": "好的。我会把新的时间表发给您，每完成一步就及时告诉您。",
+     "py": "Hǎo de. Wǒ huì bǎ xīn de shíjiānbiǎo fā gěi nín, měi wánchéng yí bù jiù jíshí gàosu nín.",
+     "vi": "Vâng ạ. Em sẽ gửi anh lịch trình mới, xong mỗi bước sẽ báo anh kịp thời."
+    },
+    {
+     "sp": "经理",
+     "zh": "很好。否则客户问起来，我也无法说明情况。",
+     "py": "Hěn hǎo. Fǒuzé kèhù wèn qǐlai, wǒ yě wúfǎ shuōmíng qíngkuàng.",
+     "vi": "Tốt lắm. Nếu không khách hàng hỏi đến, anh cũng không thể giải thích tình hình.",
+     "gl": [
+      [
+       "客户",
+       "kèhù",
+       "khách hàng",
+       5
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Mở đầu: về thời hạn, tôi muốn bàn với anh một chút.",
+   "zh": "关于时间，我想跟您商量一下。",
+   "py": "Guānyú shíjiān, wǒ xiǎng gēn nín shāngliang yíxià.",
+   "vi": "Về thời hạn, tôi muốn bàn với anh một chút."
+  },
+  {
+   "promptVi": "Giải thích: chúng tôi buộc phải làm lại một lượt.",
+   "zh": "我们不得不重新做了一遍。",
+   "py": "Wǒmen bùdébù chóngxīn zuò le yí biàn.",
+   "vi": "Chúng tôi buộc phải làm lại một lượt.",
+   "noteVi": "不得不: không còn cách nào khác."
+  },
+  {
+   "promptVi": "Đề xuất hai mốc: thứ sáu hoặc thứ tư tuần sau.",
+   "zh": "星期五或者下个星期三都可以。",
+   "py": "Xīngqīwǔ huòzhě xià ge xīngqīsān dōu kěyǐ.",
+   "vi": "Thứ sáu hoặc thứ tư tuần sau đều được."
+  },
+  {
+   "promptVi": "Hứa: xong mỗi bước tôi sẽ báo anh kịp thời.",
+   "zh": "每完成一步，我就及时告诉您。",
+   "py": "Měi wánchéng yí bù, wǒ jiù jíshí gàosu nín.",
+   "vi": "Xong mỗi bước tôi sẽ báo anh kịp thời."
+  },
+  {
+   "promptVi": "Nói: cho dù muộn vài ngày cũng phải bảo đảm chất lượng.",
+   "zh": "即使晚几天，也要保证质量。",
+   "py": "Jíshǐ wǎn jǐ tiān, yě yào bǎozhèng zhìliàng.",
+   "vi": "Cho dù muộn vài ngày cũng phải bảo đảm chất lượng.",
+   "noteVi": "即使……也……"
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "由于___，我们不得不推迟。",
+   "frameVi": "Nêu nguyên nhân rồi kết quả buộc phải.",
+   "slots": [
+    {
+     "zh": "资料出了错误",
+     "py": "Yóuyú zīliào chū le cuòwù, wǒmen bùdébù tuīchí.",
+     "vi": "Do tài liệu bị sai, chúng tôi buộc phải lùi lại."
+    },
+    {
+     "zh": "时间太紧",
+     "py": "Yóuyú shíjiān tài jǐn, wǒmen bùdébù tuīchí.",
+     "vi": "Do thời gian quá gấp, chúng tôi buộc phải lùi lại.",
+     "gl": [
+      [
+       "紧",
+       "jǐn",
+       "chặt, chật",
+       5
+      ]
+     ]
+    },
+    {
+     "zh": "情况有变化",
+     "py": "Yóuyú qíngkuàng yǒu biànhuà, wǒmen bùdébù tuīchí.",
+     "vi": "Do tình hình thay đổi, chúng tôi buộc phải lùi lại."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-4-buyiding-budebu",
+ "grammarNoteVi": "不得不 + động từ: buộc phải, không còn cách nào khác (我不得不推迟). 不一定: chưa chắc. 即使 A 也 B: cho dù A thì vẫn B. 既然 A 就 B: đã A thì B.",
+ "reading": {
+  "titleVi": "Bài học từ một kế hoạch",
+  "lines": [
+   {
+    "zh": "做任何事情以前，首先要有一个实际的计划。",
+    "py": "Zuò rènhé shìqing yǐqián, shǒuxiān yào yǒu yí ge shíjì de jìhuà.",
+    "vi": "Trước khi làm bất kỳ việc gì, trước tiên phải có một kế hoạch thực tế."
+   },
+   {
+    "zh": "去年我们组接了一个任务，因为时间太紧，大家没有考虑清楚就开始了。",
+    "py": "Qùnián wǒmen zǔ jiē le yí ge rènwu, yīnwèi shíjiān tài jǐn, dàjiā méiyǒu kǎolǜ qīngchu jiù kāishǐ le.",
+    "vi": "Năm ngoái nhóm chúng tôi nhận một nhiệm vụ, vì thời gian quá gấp, mọi người chưa cân nhắc kỹ đã bắt đầu.",
+    "gl": [
+     [
+      "紧",
+      "jǐn",
+      "chặt, chật",
+      5
+     ]
+    ]
+   },
+   {
+    "zh": "在进行的过程中，往往出现新的问题，引起了很多麻烦。",
+    "py": "Zài jìnxíng de guòchéng zhōng, wǎngwǎng chūxiàn xīn de wèntí, yǐnqǐ le hěn duō máfan.",
+    "vi": "Trong quá trình thực hiện, thường xuyên xuất hiện vấn đề mới, gây ra rất nhiều phiền phức."
+   },
+   {
+    "zh": "由于顺序不对，有些工作做了两次，时间浪费得很严重。",
+    "py": "Yóuyú shùnxù bú duì, yǒuxiē gōngzuò zuò le liǎng cì, shíjiān làngfèi de hěn yánzhòng.",
+    "vi": "Do trình tự không đúng, có những việc làm hai lần, thời gian lãng phí rất nghiêm trọng."
+   },
+   {
+    "zh": "最后我们不得不推迟了一个星期。",
+    "py": "Zuìhòu wǒmen bùdébù tuīchí le yí ge xīngqī.",
+    "vi": "Cuối cùng chúng tôi buộc phải lùi lại một tuần."
+   },
+   {
+    "zh": "这件事证明，计划能否起到作用，关键要看它是不是符合实际。",
+    "py": "Zhè jiàn shì zhèngmíng, jìhuà néng fǒu qǐdào zuòyòng, guānjiàn yào kàn tā shì bu shì fúhé shíjì.",
+    "vi": "Chuyện này chứng minh, kế hoạch có phát huy tác dụng hay không, mấu chốt là xem nó có sát thực tế không."
+   },
+   {
+    "zh": "因此，现在不管做什么，我都会先列一个时间表，再按照顺序一步一步地做。",
+    "py": "Yīncǐ, xiànzài bùguǎn zuò shénme, wǒ dōu huì xiān liè yí ge shíjiānbiǎo, zài ànzhào shùnxù yí bù yí bù de zuò.",
+    "vi": "Vì vậy, bây giờ bất kể làm gì, tôi đều lập một lịch trình trước, rồi làm từng bước theo thứ tự."
+   }
+  ]
+ }
+}

@@ -1,0 +1,286 @@
+{
+ "id": "hp3-h4-05",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h4-05; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 短信、技术、科技",
+   "vocabIds": [
+    "v-1172",
+    "v-1331",
+    "v-1425",
+    "v-1777",
+    "v-1822",
+    "v-1120",
+    "v-1299",
+    "v-1507"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 图片、网页、网友",
+   "vocabIds": [
+    "v-1753",
+    "v-1767",
+    "v-1768",
+    "v-1769",
+    "v-1823",
+    "v-1160",
+    "v-1271",
+    "v-1333"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 视频、听众、消息",
+   "vocabIds": [
+    "v-1673",
+    "v-1738",
+    "v-1811",
+    "v-1854",
+    "v-1601",
+    "v-1242",
+    "v-1243",
+    "v-1050"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Động từ · 通、便于、查看",
+   "vocabIds": [
+    "v-1743",
+    "v-1031",
+    "v-1067",
+    "v-1041",
+    "v-1185",
+    "v-1186",
+    "v-1307"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Động từ · 使用、用来、修",
+   "vocabIds": [
+    "v-1668",
+    "v-1879",
+    "v-1834",
+    "v-1917",
+    "v-1268",
+    "v-1006",
+    "v-1808"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 查找、怀疑、获取",
+   "vocabIds": [
+    "v-1069",
+    "v-1303",
+    "v-1318",
+    "v-1971",
+    "v-1731",
+    "v-1548",
+    "v-1014"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 网购、观看、广播",
+   "vocabIds": [
+    "v-1765",
+    "v-1270",
+    "v-1275",
+    "v-1486",
+    "v-1680",
+    "v-1728"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Từ khác · 千万、此次、假",
+   "vocabIds": [
+    "v-1575",
+    "v-1100",
+    "v-1345"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Hỏi lại thông báo",
+   "contextVi": "Tiểu An nhận được tin nhắn của câu lạc bộ.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "小林，你收到俱乐部发来的短信了吗？",
+     "py": "Xiǎo Lín, nǐ shōudào jùlèbù fā lái de duǎnxìn le ma?",
+     "vi": "Lâm ơi, bạn nhận được tin nhắn câu lạc bộ gửi chưa?",
+     "gl": [
+      [
+       "俱乐部",
+       "jùlèbù",
+       "câu lạc bộ",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "收到了，说这次活动暂停一周，下周六再开始。",
+     "py": "Shōudào le, shuō zhè cì huódòng zàntíng yì zhōu, xià zhōu liù zài kāishǐ.",
+     "vi": "Nhận rồi, nói lần hoạt động này tạm dừng một tuần, thứ bảy tuần sau mới bắt đầu lại."
+    },
+    {
+     "sp": "小安",
+     "zh": "我没看懂后面那句。它提醒我们带什么？",
+     "py": "Wǒ méi kàn dǒng hòumiàn nà jù. Tā tíxǐng wǒmen dài shénme?",
+     "vi": "Mình không hiểu câu phía sau. Nó nhắc chúng mình mang gì?"
+    },
+    {
+     "sp": "小林",
+     "zh": "让大家带学生证。还说除了会员以外，别人也可以参加。",
+     "py": "Ràng dàjiā dài xuéshēngzhèng. Hái shuō chúle huìyuán yǐwài, biérén yě kěyǐ cānjiā.",
+     "vi": "Bảo mọi người mang thẻ sinh viên. Còn nói ngoài hội viên ra, người khác cũng tham gia được."
+    },
+    {
+     "sp": "小安",
+     "zh": "可是没写在哪儿见面。我回复问一下吧。",
+     "py": "Kěshì méi xiě zài nǎr jiànmiàn. Wǒ huífù wèn yíxià ba.",
+     "vi": "Nhưng không ghi gặp ở đâu. Mình trả lời hỏi lại nhé."
+    },
+    {
+     "sp": "小林",
+     "zh": "好。对了，最近有很多假短信，你千万别点里面的网址。",
+     "py": "Hǎo. Duì le, zuìjìn yǒu hěn duō jiǎ duǎnxìn, nǐ qiānwàn bié diǎn lǐmiàn de wǎngzhǐ.",
+     "vi": "Được. À, dạo này có nhiều tin nhắn giả, bạn tuyệt đối đừng bấm vào địa chỉ web bên trong."
+    },
+    {
+     "sp": "小安",
+     "zh": "我知道。要是让我输入密码，我就会怀疑。",
+     "py": "Wǒ zhīdào. Yàoshi ràng wǒ shūrù mìmǎ, wǒ jiù huì huáiyí.",
+     "vi": "Mình biết. Nếu bắt mình nhập mật khẩu thì mình sẽ nghi ngờ.",
+     "gl": [
+      [
+       "输入",
+       "shūrù",
+       "nhập liệu, nhập",
+       5
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi: bạn nhận được tin nhắn chưa?",
+   "zh": "你收到短信了吗？",
+   "py": "Nǐ shōudào duǎnxìn le ma?",
+   "vi": "Bạn nhận được tin nhắn chưa?"
+  },
+  {
+   "promptVi": "Nói: thông báo nhắc chúng ta mang thẻ sinh viên.",
+   "zh": "通知提醒我们带学生证。",
+   "py": "Tōngzhī tíxǐng wǒmen dài xuéshēngzhèng.",
+   "vi": "Thông báo nhắc chúng ta mang thẻ sinh viên.",
+   "noteVi": "提醒 + người + làm gì: câu kiêm ngữ."
+  },
+  {
+   "promptVi": "Hỏi lại: thông báo không ghi gặp ở đâu.",
+   "zh": "通知里没写在哪儿见面。",
+   "py": "Tōngzhī lǐ méi xiě zài nǎr jiànmiàn.",
+   "vi": "Thông báo không ghi gặp ở đâu."
+  },
+  {
+   "promptVi": "Dặn: tuyệt đối đừng bấm vào địa chỉ web đó.",
+   "zh": "千万别点那个网址。",
+   "py": "Qiānwàn bié diǎn nàge wǎngzhǐ.",
+   "vi": "Tuyệt đối đừng bấm vào địa chỉ web đó.",
+   "noteVi": "千万别/不要: lời dặn mạnh."
+  },
+  {
+   "promptVi": "Nói: ngoài hội viên ra, người khác cũng tham gia được.",
+   "zh": "除了会员以外，别人也可以参加。",
+   "py": "Chúle huìyuán yǐwài, biérén yě kěyǐ cānjiā.",
+   "vi": "Ngoài hội viên ra, người khác cũng tham gia được."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "请提醒大家___。",
+   "frameVi": "Câu kiêm ngữ với 提醒.",
+   "slots": [
+    {
+     "zh": "带学生证",
+     "py": "Qǐng tíxǐng dàjiā dài xuéshēngzhèng.",
+     "vi": "Nhờ nhắc mọi người mang thẻ sinh viên."
+    },
+    {
+     "zh": "保护好密码",
+     "py": "Qǐng tíxǐng dàjiā bǎohù hǎo mìmǎ.",
+     "vi": "Nhờ nhắc mọi người bảo vệ tốt mật khẩu."
+    },
+    {
+     "zh": "及时回复短信",
+     "py": "Qǐng tíxǐng dàjiā jíshí huífù duǎnxìn.",
+     "vi": "Nhờ nhắc mọi người trả lời tin nhắn kịp thời."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-4-297",
+ "grammarNoteVi": "Câu kiêm ngữ: 请/让/提醒 + người + làm gì (提醒大家带好证件). Trong thông báo hay gặp 请各位……, 千万不要…… (tuyệt đối đừng). Phân biệt quy định chung với trường hợp ngoại lệ (除了……以外).",
+ "reading": {
+  "titleVi": "Thông tin trên mạng",
+  "lines": [
+   {
+    "zh": "现在，互联网让我们获取信息变得非常方便。",
+    "py": "Xiànzài, hùliánwǎng ràng wǒmen huòqǔ xìnxī biàn de fēicháng fāngbiàn.",
+    "vi": "Ngày nay, Internet khiến việc thu thập thông tin trở nên rất thuận tiện."
+   },
+   {
+    "zh": "我们可以在网页上查找资料，在手机上观看视频，收听广播。",
+    "py": "Wǒmen kěyǐ zài wǎngyè shàng cházhǎo zīliào, zài shǒujī shàng guānkàn shìpín, shōutīng guǎngbō.",
+    "vi": "Chúng ta có thể tìm tài liệu trên trang web, xem video trên điện thoại, nghe đài phát thanh."
+   },
+   {
+    "zh": "可是网上的消息并不都是真的，有的图片和文件是假的。",
+    "py": "Kěshì wǎngshang de xiāoxi bìng bù dōu shì zhēn de, yǒude túpiàn hé wénjiàn shì jiǎ de.",
+    "vi": "Nhưng tin tức trên mạng không phải đều là thật, có những hình ảnh và tệp tin là giả."
+   },
+   {
+    "zh": "很多网友看到一条消息，没有判断就转发给别人。",
+    "py": "Hěn duō wǎngyǒu kàn dào yì tiáo xiāoxi, méiyǒu pànduàn jiù zhuǎnfā gěi biérén.",
+    "vi": "Nhiều cư dân mạng thấy một tin, chưa phán đoán đã chuyển tiếp cho người khác."
+   },
+   {
+    "zh": "记者提醒大家：看到让人吃惊的消息，先查看一下是从哪儿发出的。",
+    "py": "Jìzhě tíxǐng dàjiā: kàn dào ràng rén chījīng de xiāoxi, xiān chákàn yíxià shì cóng nǎr fāchū de.",
+    "vi": "Phóng viên nhắc mọi người: thấy tin khiến người ta giật mình, trước hết xem nó được phát ra từ đâu."
+   },
+   {
+    "zh": "网购的时候，也要保护好自己的密码，千万不要把它发送给别人。",
+    "py": "Wǎnggòu de shíhou, yě yào bǎohù hǎo zìjǐ de mìmǎ, qiānwàn búyào bǎ tā fāsòng gěi biérén.",
+    "vi": "Lúc mua sắm trên mạng cũng phải bảo vệ tốt mật khẩu của mình, tuyệt đối đừng gửi nó cho người khác."
+   },
+   {
+    "zh": "科技越来越发达，我们使用技术的时候也要越来越小心。",
+    "py": "Kējì yuè lái yuè fādá, wǒmen shǐyòng jìshù de shíhou yě yào yuè lái yuè xiǎoxīn.",
+    "vi": "Khoa học công nghệ ngày càng phát triển, khi sử dụng công nghệ chúng ta cũng phải ngày càng cẩn thận.",
+    "gl": [
+     [
+      "发达",
+      "fādá",
+      "phát triển mạnh, thịnh vượng, tiên tiến",
+      5
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,314 @@
+{
+ "id": "hp3-h4-03",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h4-03; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 队、爱心、部门",
+   "vocabIds": [
+    "v-1173",
+    "v-1003",
+    "v-1057",
+    "v-1134",
+    "v-1528",
+    "v-1535",
+    "v-1578",
+    "v-1589"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 任务、队员、队长",
+   "vocabIds": [
+    "v-1614",
+    "v-1177",
+    "v-1178",
+    "v-1216",
+    "v-1250",
+    "v-1256",
+    "v-1257",
+    "v-1360"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 人员、小组、责任",
+   "vocabIds": [
+    "v-1612",
+    "v-1815",
+    "v-1920",
+    "v-1987",
+    "v-1604",
+    "v-1653",
+    "v-1359",
+    "v-1184"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 老年、社会、青年",
+   "vocabIds": [
+    "v-1457",
+    "v-1639",
+    "v-1587",
+    "v-1300",
+    "v-1818",
+    "v-1747"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Động từ · 活动、安排、办公",
+   "vocabIds": [
+    "v-1312",
+    "v-1005",
+    "v-1010",
+    "v-1088",
+    "v-1119",
+    "v-1334"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 举行、提前、通知",
+   "vocabIds": [
+    "v-1412",
+    "v-1730",
+    "v-1745",
+    "v-1756",
+    "v-1451",
+    "v-1215"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 管、商量、作为",
+   "vocabIds": [
+    "v-1272",
+    "v-1629",
+    "v-1996",
+    "v-1952",
+    "v-1338",
+    "v-1622"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Tính từ · 详细、感动、感人",
+   "vocabIds": [
+    "v-1807",
+    "v-1225",
+    "v-1230",
+    "v-1259",
+    "v-1323"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Từ khác · 各、各个、各位",
+   "vocabIds": [
+    "v-1244",
+    "v-1246",
+    "v-1247",
+    "v-1866",
+    "v-1805",
+    "v-1836",
+    "v-1897",
+    "v-1886"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Họp phân công",
+   "contextVi": "Đội trưởng Tiểu Lâm chuẩn bị một hoạt động gây quỹ cho trẻ em.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "各位，下个月我们要举行一次爱心活动，为儿童医院的孩子们买书。今天商量一下怎么分工。",
+     "py": "Gèwèi, xià ge yuè wǒmen yào jǔxíng yí cì àixīn huódòng, wèi értóng yīyuàn de háizimen mǎi shū. Jīntiān shāngliang yíxià zěnme fēngōng.",
+     "vi": "Thưa các bạn, tháng sau chúng ta tổ chức một hoạt động thiện nguyện, mua sách cho các em ở bệnh viện nhi. Hôm nay bàn xem phân công thế nào.",
+     "gl": [
+      [
+       "分工",
+       "fēngōng",
+       "phân công",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "我写东西比较快，可以负责写通知。",
+     "py": "Wǒ xiě dōngxi bǐjiào kuài, kěyǐ fùzé xiě tōngzhī.",
+     "vi": "Mình viết khá nhanh, có thể phụ trách viết thông báo."
+    },
+    {
+     "sp": "小美",
+     "zh": "那我负责打印和联系各个部门。",
+     "py": "Nà wǒ fùzé dǎyìn hé liánxì gègè bùmén.",
+     "vi": "Thế mình phụ trách in ấn và liên hệ các phòng ban."
+    },
+    {
+     "sp": "小王",
+     "zh": "我年底要出差，时间可能来不及，我做一些网上的工作吧。",
+     "py": "Wǒ niándǐ yào chūchāi, shíjiān kěnéng láibují, wǒ zuò yìxiē wǎngshang de gōngzuò ba.",
+     "vi": "Cuối năm mình phải đi công tác, thời gian có thể không kịp, mình làm một số việc trên mạng nhé."
+    },
+    {
+     "sp": "小林",
+     "zh": "好。最后的检查谁负责？",
+     "py": "Hǎo. Zuìhòu de jiǎnchá shéi fùzé?",
+     "vi": "Được. Ai phụ trách khâu kiểm tra cuối cùng?"
+    },
+    {
+     "sp": "小安",
+     "zh": "作为队长，你最了解详细情况，你来负责吧。",
+     "py": "Zuòwéi duìzhǎng, nǐ zuì liǎojiě xiángxì qíngkuàng, nǐ lái fùzé ba.",
+     "vi": "Là đội trưởng, bạn nắm tình hình chi tiết nhất, bạn phụ trách đi."
+    },
+    {
+     "sp": "小林",
+     "zh": "没问题。如果有任务要提前或者推迟，大家一定要及时通知我。",
+     "py": "Méi wèntí. Rúguǒ yǒu rènwu yào tíqián huòzhě tuīchí, dàjiā yídìng yào jíshí tōngzhī wǒ.",
+     "vi": "Không vấn đề. Nếu có việc phải dời sớm hoặc lùi lại, mọi người nhất định phải báo tôi kịp thời."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Mở đầu cuộc họp: thưa các vị, hôm nay chúng ta bàn chuyện phân công.",
+   "zh": "各位，今天我们商量一下分工。",
+   "py": "Gèwèi, jīntiān wǒmen shāngliang yíxià fēngōng.",
+   "vi": "Thưa các vị, hôm nay chúng ta bàn chuyện phân công.",
+   "gl": [
+    [
+     "分工",
+     "fēngōng",
+     "phân công",
+     6
+    ]
+   ],
+   "noteVi": "各位: cách gọi trang trọng một nhóm."
+  },
+  {
+   "promptVi": "Nhận việc: tôi phụ trách viết thông báo.",
+   "zh": "我负责写通知。",
+   "py": "Wǒ fùzé xiě tōngzhī.",
+   "vi": "Tôi phụ trách viết thông báo."
+  },
+  {
+   "promptVi": "Hỏi: khâu kiểm tra cuối ai phụ trách?",
+   "zh": "最后的检查谁负责？",
+   "py": "Zuìhòu de jiǎnchá shéi fùzé?",
+   "vi": "Khâu kiểm tra cuối ai phụ trách?"
+  },
+  {
+   "promptVi": "Nói: thời gian của tôi có thể không kịp.",
+   "zh": "我的时间可能来不及。",
+   "py": "Wǒ de shíjiān kěnéng láibují.",
+   "vi": "Thời gian của tôi có thể không kịp."
+  },
+  {
+   "promptVi": "Nhắc: có thay đổi thì nhất định báo tôi kịp thời.",
+   "zh": "有变化一定要及时通知我。",
+   "py": "Yǒu biànhuà yídìng yào jíshí tōngzhī wǒ.",
+   "vi": "Có thay đổi thì nhất định báo tôi kịp thời."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我负责___。",
+   "frameVi": "Nhận phần việc.",
+   "slots": [
+    {
+     "zh": "打印文件",
+     "py": "Wǒ fùzé dǎyìn wénjiàn.",
+     "vi": "Tôi phụ trách in tài liệu."
+    },
+    {
+     "zh": "联系各个部门",
+     "py": "Wǒ fùzé liánxì gègè bùmén.",
+     "vi": "Tôi phụ trách liên hệ các phòng ban."
+    },
+    {
+     "zh": "最后的检查",
+     "py": "Wǒ fùzé zuìhòu de jiǎnchá.",
+     "vi": "Tôi phụ trách khâu kiểm tra cuối cùng."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-4-239",
+ "grammarNoteVi": "各 + danh từ: mỗi, các (各部门, 各位). 各位 dùng để gọi trang trọng một nhóm người: 各位同事. 负责 + việc: phụ trách (我负责打印). 作为 + vai trò: với tư cách là.",
+ "reading": {
+  "titleVi": "Một hoạt động cảm động",
+  "lines": [
+   {
+    "zh": "去年年底，我们单位举行了一次爱心活动。",
+    "py": "Qùnián niándǐ, wǒmen dānwèi jǔxíng le yí cì àixīn huódòng.",
+    "vi": "Cuối năm ngoái, cơ quan chúng tôi tổ chức một hoạt động thiện nguyện."
+   },
+   {
+    "zh": "各个部门都积极参加，许多工人和青年职员也加入了进来。",
+    "py": "Gègè bùmén dōu jījí cānjiā, xǔduō gōngrén hé qīngnián zhíyuán yě jiārù le jìnlai.",
+    "vi": "Các phòng ban đều tích cực tham gia, rất nhiều công nhân và nhân viên trẻ cũng tham gia vào.",
+    "gl": [
+     [
+      "职员",
+      "zhíyuán",
+      "nhân viên văn phòng, nhân viên cơ quan",
+      6
+     ]
+    ]
+   },
+   {
+    "zh": "我们分成五个小组，每个组都有自己的任务和责任。",
+    "py": "Wǒmen fēn chéng wǔ ge xiǎozǔ, měi ge zǔ dōu yǒu zìjǐ de rènwu hé zérèn.",
+    "vi": "Chúng tôi chia thành năm nhóm nhỏ, mỗi nhóm đều có nhiệm vụ và trách nhiệm riêng.",
+    "gl": [
+     [
+      "成",
+      "chéng",
+      "phần mười",
+      6
+     ]
+    ]
+   },
+   {
+    "zh": "有的组负责去老年中心，有的组去儿童医院，护士们也来帮忙。",
+    "py": "Yǒude zǔ fùzé qù lǎonián zhōngxīn, yǒude zǔ qù értóng yīyuàn, hùshimen yě lái bāngmáng.",
+    "vi": "Có nhóm phụ trách đến trung tâm người cao tuổi, có nhóm đến bệnh viện nhi, các y tá cũng đến giúp.",
+    "gl": [
+     [
+      "中心",
+      "zhōngxīn",
+      "trung tâm",
+      5
+     ]
+    ]
+   },
+   {
+    "zh": "活动前后一共进行了三天，大家常常加班，可是没有人说累。",
+    "py": "Huódòng qiánhòu yígòng jìnxíng le sān tiān, dàjiā chángcháng jiābān, kěshì méiyǒu rén shuō lèi.",
+    "vi": "Hoạt động kéo dài tổng cộng khoảng ba ngày, mọi người thường làm thêm giờ, nhưng không ai kêu mệt."
+   },
+   {
+    "zh": "最让我感动的是一位老师傅，他把自己的奖金都送给了孩子们。",
+    "py": "Zuì ràng wǒ gǎndòng de shì yí wèi lǎoshī fù, tā bǎ zìjǐ de jiǎngjīn dōu sòng gěi le háizimen.",
+    "vi": "Điều làm tôi cảm động nhất là một bác thợ cả, bác tặng toàn bộ tiền thưởng của mình cho các em."
+   },
+   {
+    "zh": "负责人在会上指出：“社会需要大家共同的关心，尤其是对老人和孩子。”",
+    "py": "Fùzérén zài huì shàng zhǐchū: “Shèhuì xūyào dàjiā gòngtóng de guānxīn, yóuqí shì duì lǎorén hé háizi.”",
+    "vi": "Người phụ trách chỉ ra trong cuộc họp: “Xã hội cần sự quan tâm chung của mọi người, đặc biệt là với người già và trẻ em.”"
+   }
+  ]
+ }
+}

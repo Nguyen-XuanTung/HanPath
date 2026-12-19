@@ -1,0 +1,288 @@
+{
+ "id": "hp3-h4-14",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h4-14; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 大夫、肚子、体温",
+   "vocabIds": [
+    "v-1125",
+    "v-1171",
+    "v-1733",
+    "v-1775",
+    "v-1648",
+    "v-1999",
+    "v-1902"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 内心、心情、信心",
+   "vocabIds": [
+    "v-1530",
+    "v-1821",
+    "v-1824",
+    "v-1890",
+    "v-1463",
+    "v-1945"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Động từ · 打针、鼓励、成功",
+   "vocabIds": [
+    "v-1122",
+    "v-1265",
+    "v-1079",
+    "v-1427",
+    "v-1428",
+    "v-1472",
+    "v-1686",
+    "v-1703"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Động từ · 体检、躺、降温",
+   "vocabIds": [
+    "v-1732",
+    "v-1721",
+    "v-1366",
+    "v-1342",
+    "v-1654",
+    "v-1939",
+    "v-1983",
+    "v-1666"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Động từ · 放弃、面对、抬头",
+   "vocabIds": [
+    "v-1197",
+    "v-1509",
+    "v-1716",
+    "v-1116",
+    "v-1223",
+    "v-1332",
+    "v-1506",
+    "v-1652"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 赢得、转机、赢",
+   "vocabIds": [
+    "v-1875",
+    "v-1972",
+    "v-1874",
+    "v-1596",
+    "v-1316",
+    "v-1045"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Tính từ · 头痛、正常、伤心",
+   "vocabIds": [
+    "v-1751",
+    "v-1932",
+    "v-1631",
+    "v-1783",
+    "v-1525",
+    "v-1750",
+    "v-1877"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Từ khác · 摄氏度、嗯、老是",
+   "vocabIds": [
+    "v-1640",
+    "v-1534",
+    "v-1458",
+    "v-1616",
+    "v-1617",
+    "v-1878",
+    "v-1784"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Bạn thi trượt",
+   "contextVi": "Tiểu Lâm thi phỏng vấn thất bại, tâm trạng không tốt.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "你这两天心情不太好，是因为面试的事吗？",
+     "py": "Nǐ zhè liǎng tiān xīnqíng bú tài hǎo, shì yīnwèi miànshì de shì ma?",
+     "vi": "Hai hôm nay tâm trạng bạn không tốt lắm, là vì chuyện phỏng vấn à?"
+    },
+    {
+     "sp": "小林",
+     "zh": "是啊，我准备了那么久，还是失败了。我都想放弃了。",
+     "py": "Shì a, wǒ zhǔnbèi le nàme jiǔ, háishi shībài le. Wǒ dōu xiǎng fàngqì le.",
+     "vi": "Ừ, mình chuẩn bị lâu như thế, vẫn trượt. Mình muốn bỏ cuộc rồi."
+    },
+    {
+     "sp": "小安",
+     "zh": "我能理解你的难受。你现在需要我陪你聊聊，还是想一个人静一静？",
+     "py": "Wǒ néng lǐjiě nǐ de nánshòu. Nǐ xiànzài xūyào wǒ péi nǐ liáoliao, háishi xiǎng yí ge rén jìng yi jìng?",
+     "vi": "Mình hiểu cảm giác khó chịu của bạn. Bây giờ bạn cần mình ngồi nói chuyện cùng, hay muốn ở một mình cho yên tĩnh?",
+     "gl": [
+      [
+       "静",
+       "jìng",
+       "yên tĩnh, tĩnh lặng, không tiếng động",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "聊聊吧。你觉得我还应该继续吗？",
+     "py": "Liáoliao ba. Nǐ juéde wǒ hái yīnggāi jìxù ma?",
+     "vi": "Nói chuyện đi. Bạn thấy mình có nên tiếp tục không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我的看法是，你可以先问问他们失败的原因。这样下次就知道该改什么。",
+     "py": "Wǒ de kànfǎ shì, nǐ kěyǐ xiān wènwen tāmen shībài de yuányīn. Zhèyàng xià cì jiù zhīdào gāi gǎi shénme.",
+     "vi": "Ý mình là, bạn có thể hỏi họ lý do trượt trước. Như vậy lần sau sẽ biết phải sửa gì."
+    },
+    {
+     "sp": "小林",
+     "zh": "有道理。",
+     "py": "Yǒu dàolǐ.",
+     "vi": "Có lý.",
+     "gl": [
+      [
+       "道理",
+       "dàolǐ",
+       "đạo lý, lẽ phải, lý lẽ",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "无论结果怎么样，我都支持你。不过最后还是你自己决定。",
+     "py": "Wúlùn jiéguǒ zěnmeyàng, wǒ dōu zhīchí nǐ. Búguò zuìhòu háishi nǐ zìjǐ juédìng.",
+     "vi": "Dù kết quả thế nào, mình cũng ủng hộ bạn. Nhưng cuối cùng vẫn là bạn tự quyết định."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi trước khi khuyên: bạn cần tôi ngồi nói chuyện cùng không?",
+   "zh": "你需要我陪你聊聊吗？",
+   "py": "Nǐ xūyào wǒ péi nǐ liáoliao ma?",
+   "vi": "Bạn cần tôi ngồi nói chuyện cùng không?"
+  },
+  {
+   "promptVi": "Đưa ý kiến: ý tôi là, bạn có thể hỏi lý do trước.",
+   "zh": "我的看法是，你可以先问问原因。",
+   "py": "Wǒ de kànfǎ shì, nǐ kěyǐ xiān wènwen yuányīn.",
+   "vi": "Ý tôi là, bạn có thể hỏi lý do trước."
+  },
+  {
+   "promptVi": "Ủng hộ: dù kết quả thế nào, tôi cũng ủng hộ bạn.",
+   "zh": "无论结果怎么样，我都支持你。",
+   "py": "Wúlùn jiéguǒ zěnmeyàng, wǒ dōu zhīchí nǐ.",
+   "vi": "Dù kết quả thế nào, tôi cũng ủng hộ bạn.",
+   "noteVi": "无论……都……"
+  },
+  {
+   "promptVi": "Không áp đặt: cuối cùng vẫn là bạn tự quyết định.",
+   "zh": "最后还是你自己决定。",
+   "py": "Zuìhòu háishi nǐ zìjǐ juédìng.",
+   "vi": "Cuối cùng vẫn là bạn tự quyết định."
+  },
+  {
+   "promptVi": "Động viên: đừng bỏ cuộc, cố lên!",
+   "zh": "别放弃，加油！",
+   "py": "Bié fàngqì, jiāyóu!",
+   "vi": "Đừng bỏ cuộc, cố lên!"
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "无论___，我都支持你。",
+   "frameVi": "Dù thế nào cũng...",
+   "slots": [
+    {
+     "zh": "结果怎么样",
+     "py": "Wúlùn jiéguǒ zěnmeyàng, wǒ dōu zhīchí nǐ.",
+     "vi": "Dù kết quả thế nào, tôi cũng ủng hộ bạn."
+    },
+    {
+     "zh": "成功还是失败",
+     "py": "Wúlùn chénggōng háishi shībài, wǒ dōu zhīchí nǐ.",
+     "vi": "Dù thành công hay thất bại, tôi cũng ủng hộ bạn."
+    },
+    {
+     "zh": "你做什么决定",
+     "py": "Wúlùn nǐ zuò shénme juédìng, wǒ dōu zhīchí nǐ.",
+     "vi": "Dù bạn quyết định gì, tôi cũng ủng hộ bạn."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-4-wulun-buguan-dou",
+ "grammarNoteVi": "无论/不管 + câu hỏi hoặc hai khả năng, 都 + kết quả: dù thế nào cũng (无论成功还是失败，都……). Khi khuyên: hỏi người nghe cần gì trước, đưa một lựa chọn kèm lý do, để họ tự quyết.",
+ "reading": {
+  "titleVi": "Không bỏ cuộc",
+  "lines": [
+   {
+    "zh": "我表哥从小的梦想是成为一名医生。",
+    "py": "Wǒ biǎo gē cóngxiǎo de mèngxiǎng shì chéngwéi yì míng yīshēng.",
+    "vi": "Anh họ tôi từ nhỏ đã mơ ước trở thành bác sĩ."
+   },
+   {
+    "zh": "可是他第一次考试失败了，他非常伤心，觉得自己永远不能成功。",
+    "py": "Kěshì tā dì yī cì kǎoshì shībài le, tā fēicháng shāngxīn, juéde zìjǐ yǒngyuǎn bù néng chénggōng.",
+    "vi": "Nhưng lần thi đầu tiên anh trượt, anh rất đau lòng, cảm thấy mình mãi mãi không thể thành công."
+   },
+   {
+    "zh": "那段时间他每天躺在床上，什么都不想做，觉得生活很无聊。",
+    "py": "Nà duàn shíjiān tā měi tiān tǎng zài chuáng shàng, shénme dōu bù xiǎng zuò, juéde shēnghuó hěn wúliáo.",
+    "vi": "Thời gian đó ngày nào anh cũng nằm trên giường, không muốn làm gì, thấy cuộc sống thật buồn chán."
+   },
+   {
+    "zh": "他的老师鼓励他说：“失败不可怕，可怕的是不敢面对失败。”",
+    "py": "Tā de lǎoshī gǔlì tā shuō: “Shībài bù kěpà, kěpà de shì bù gǎn miànduì shībài.”",
+    "vi": "Thầy giáo động viên anh: “Thất bại không đáng sợ, đáng sợ là không dám đối mặt với thất bại.”",
+    "gl": [
+     [
+      "可怕",
+      "kěpà",
+      "đáng sợ",
+      5
+     ]
+    ]
+   },
+   {
+    "zh": "这句话使他重新有了信心。无论多累，他都坚持每天学习十个小时。",
+    "py": "Zhè jù huà shǐ tā chóngxīn yǒu le xìnxīn. Wúlùn duō lèi, tā dōu jiānchí měi tiān xuéxí shí ge xiǎoshí.",
+    "vi": "Câu nói này khiến anh có lại niềm tin. Dù mệt thế nào, anh cũng kiên trì mỗi ngày học mười tiếng."
+   },
+   {
+    "zh": "第二年，他终于取得了好成绩，考上了医学院。",
+    "py": "Dì èr nián, tā zhōngyú qǔdé le hǎo chéngjì, kǎo shàng le yī xuéyuàn.",
+    "vi": "Năm thứ hai, cuối cùng anh đạt được thành tích tốt, đỗ vào trường y."
+   },
+   {
+    "zh": "现在他已经是一名大夫了，他常说：“勇敢地继续走下去，就会看到希望。”",
+    "py": "Xiànzài tā yǐjīng shì yì míng dàifu le, tā cháng shuō: “Yǒnggǎn de jìxù zǒu xiàqu, jiù huì kàn dào xīwàng.”",
+    "vi": "Bây giờ anh đã là một bác sĩ, anh thường nói: “Dũng cảm bước tiếp, sẽ nhìn thấy hy vọng.”"
+   }
+  ]
+ }
+}

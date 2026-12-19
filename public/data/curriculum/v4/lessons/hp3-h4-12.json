@@ -1,0 +1,298 @@
+{
+ "id": "hp3-h4-12",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h4-12; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Danh từ · 操场、动作、方式",
+   "vocabIds": [
+    "v-1065",
+    "v-1167",
+    "v-1194",
+    "v-1288",
+    "v-1353",
+    "v-1373",
+    "v-1465"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh từ · 排球、乒乓球、球队",
+   "vocabIds": [
+    "v-1546",
+    "v-1556",
+    "v-1591",
+    "v-1734",
+    "v-1843",
+    "v-1863",
+    "v-1919"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Danh từ · 重、梦、心",
+   "vocabIds": [
+    "v-1960",
+    "v-1505",
+    "v-1819",
+    "v-1840",
+    "v-1862",
+    "v-1127",
+    "v-1235"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Danh từ · 话剧、假日、剧院",
+   "vocabIds": [
+    "v-1302",
+    "v-1348",
+    "v-1418",
+    "v-1544",
+    "v-1585",
+    "v-1592",
+    "v-1752"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Động từ · 着、参赛、活",
+   "vocabIds": [
+    "v-1924",
+    "v-1063",
+    "v-1311",
+    "v-1626",
+    "v-1787",
+    "v-1903",
+    "v-1962"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Động từ · 放松、减轻、受不了",
+   "vocabIds": [
+    "v-1198",
+    "v-1350",
+    "v-1684",
+    "v-1994",
+    "v-1827",
+    "v-1352",
+    "v-1439"
+   ]
+  },
+  {
+   "id": "g7",
+   "titleVi": "Động từ · 拉、拍、输",
+   "vocabIds": [
+    "v-1447",
+    "v-1542",
+    "v-1687",
+    "v-1718",
+    "v-1849",
+    "v-1850",
+    "v-1887"
+   ]
+  },
+  {
+   "id": "g8",
+   "titleVi": "Tính từ · 烦、困、日常",
+   "vocabIds": [
+    "v-1190",
+    "v-1445",
+    "v-1618",
+    "v-1191",
+    "v-1391",
+    "v-1588"
+   ]
+  },
+  {
+   "id": "g9",
+   "titleVi": "Tính từ · 辛苦、完全、丰富",
+   "vocabIds": [
+    "v-1820",
+    "v-1762",
+    "v-1204",
+    "v-1395",
+    "v-1895"
+   ]
+  },
+  {
+   "id": "g10",
+   "titleVi": "Từ khác · 偶尔、自、场",
+   "vocabIds": [
+    "v-1541",
+    "v-1980",
+    "v-1073"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Ngủ không đủ",
+   "contextVi": "Tiểu Lâm hay ngủ gật trong lớp.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "你最近怎么老是这么困？",
+     "py": "Nǐ zuìjìn zěnme lǎoshi zhème kùn?",
+     "vi": "Dạo này sao bạn cứ buồn ngủ thế?"
+    },
+    {
+     "sp": "小林",
+     "zh": "晚上我常常看球赛，看完一场就一点了，早晨七点又得起床。",
+     "py": "Wǎnshang wǒ chángcháng kàn qiúsài, kàn wán yì chǎng jiù yī diǎn le, zǎochen qī diǎn yòu děi qǐchuáng.",
+     "vi": "Tối mình hay xem bóng đá, xem xong một trận là một giờ sáng, bảy giờ sáng lại phải dậy."
+    },
+    {
+     "sp": "小安",
+     "zh": "这样下去身体会受不了的。你可以把比赛录下来，周末再看。",
+     "py": "Zhèyàng xiàqu shēntǐ huì shòubuliǎo de. Nǐ kěyǐ bǎ bǐsài lù xiàlai, zhōumò zài kàn.",
+     "vi": "Cứ thế này cơ thể sẽ không chịu nổi đâu. Bạn có thể ghi lại trận đấu, cuối tuần xem.",
+     "gl": [
+      [
+       "录",
+       "lù",
+       "ghi lại",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "可是我是球迷，不看直播就觉得很烦。",
+     "py": "Kěshì wǒ shì qiúmí, bú kàn zhíbō jiù juéde hěn fán.",
+     "vi": "Nhưng mình là fan bóng đá, không xem trực tiếp là thấy bực bội.",
+     "gl": [
+      [
+       "直播",
+       "zhíbō",
+       "phát sóng trực tiếp",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "那就偶尔看重要的比赛，平时早点儿睡。先试一个星期，看看效果。",
+     "py": "Nà jiù ǒu'ěr kàn zhòngyào de bǐsài, píngshí zǎo diǎnr shuì. Xiān shì yí ge xīngqī, kànkan xiàoguǒ.",
+     "vi": "Thế thì thỉnh thoảng xem trận quan trọng, bình thường ngủ sớm. Thử một tuần trước, xem hiệu quả thế nào."
+    },
+    {
+     "sp": "小林",
+     "zh": "好吧。早晨我跟你一起去操场散步，怎么样？",
+     "py": "Hǎo ba. Zǎochen wǒ gēn nǐ yìqǐ qù cāochǎng sànbù, zěnmeyàng?",
+     "vi": "Được rồi. Sáng sớm mình đi dạo sân tập với bạn, thế nào?"
+    },
+    {
+     "sp": "小安",
+     "zh": "好啊，出点儿汗，晚上就睡得更好了。",
+     "py": "Hǎo a, chū diǎnr hàn, wǎnshang jiù shuì de gèng hǎo le.",
+     "vi": "Được, ra chút mồ hôi, tối sẽ ngủ ngon hơn."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi: dạo này sao bạn cứ buồn ngủ thế?",
+   "zh": "你最近怎么老是这么困？",
+   "py": "Nǐ zuìjìn zěnme lǎoshi zhème kùn?",
+   "vi": "Dạo này sao bạn cứ buồn ngủ thế?"
+  },
+  {
+   "promptVi": "Kể: xem xong một trận là một giờ sáng.",
+   "zh": "看完一场比赛就一点了。",
+   "py": "Kàn wán yì chǎng bǐsài jiù yī diǎn le.",
+   "vi": "Xem xong một trận là một giờ sáng.",
+   "noteVi": "场: lượng từ cho trận đấu, buổi diễn."
+  },
+  {
+   "promptVi": "Cảnh báo: cứ thế này cơ thể sẽ không chịu nổi.",
+   "zh": "这样下去身体会受不了的。",
+   "py": "Zhèyàng xiàqu shēntǐ huì shòubuliǎo de.",
+   "vi": "Cứ thế này cơ thể sẽ không chịu nổi."
+  },
+  {
+   "promptVi": "Đề nghị: thử một tuần trước, xem hiệu quả.",
+   "zh": "先试一个星期，看看效果。",
+   "py": "Xiān shì yí ge xīngqī, kànkan xiàoguǒ.",
+   "vi": "Thử một tuần trước, xem hiệu quả."
+  },
+  {
+   "promptVi": "Rủ: sáng sớm cùng đi dạo nhé.",
+   "zh": "早晨一起去散步吧。",
+   "py": "Zǎochen yìqǐ qù sànbù ba.",
+   "vi": "Sáng sớm cùng đi dạo nhé."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "周末我去看了一场___。",
+   "frameVi": "Lượng từ 场.",
+   "slots": [
+    {
+     "zh": "话剧",
+     "py": "Zhōumò wǒ qù kàn le yì chǎng huàjù.",
+     "vi": "Cuối tuần tôi đi xem một vở kịch nói."
+    },
+    {
+     "zh": "足球比赛",
+     "py": "Zhōumò wǒ qù kàn le yì chǎng zúqiú bǐsài.",
+     "vi": "Cuối tuần tôi đi xem một trận bóng đá."
+    },
+    {
+     "zh": "演出",
+     "py": "Zhōumò wǒ qù kàn le yì chǎng yǎnchū.",
+     "vi": "Cuối tuần tôi đi xem một buổi biểu diễn."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-4-242",
+ "grammarNoteVi": "Động lượng từ: 一场 (một trận, một buổi: 一场比赛, 一场话剧), 一趟 (một chuyến đi về), 一顿 (một bữa). Thay đổi thói quen nhỏ thì dễ giữ: 先试一个星期，再看效果.",
+ "reading": {
+  "titleVi": "Cách giảm áp lực",
+  "lines": [
+   {
+    "zh": "工作以后，我的压力越来越大，夜里经常醒，有时还做梦。",
+    "py": "Gōngzuò yǐhòu, wǒ de yālì yuè lái yuè dà, yè lǐ jīngcháng xǐng, yǒushí hái zuòmèng.",
+    "vi": "Sau khi đi làm, áp lực của tôi ngày càng lớn, đêm thường tỉnh giấc, có khi còn nằm mơ."
+   },
+   {
+    "zh": "医生说，我需要改变日常的生活方式。",
+    "py": "Yīshēng shuō, wǒ xūyào gǎibiàn rìcháng de shēnghuó fāngshì.",
+    "vi": "Bác sĩ nói, tôi cần thay đổi lối sống hằng ngày."
+   },
+   {
+    "zh": "于是我办了一张健身房的卡，每个星期去三次，教练教我一些简单的动作。",
+    "py": "Yúshì wǒ bàn le yì zhāng jiànshēnfáng de kǎ, měi ge xīngqī qù sān cì, jiàoliàn jiào wǒ yìxiē jiǎndān de dòngzuò.",
+    "vi": "Thế là tôi làm một thẻ phòng tập, mỗi tuần đi ba lần, huấn luyện viên dạy tôi một số động tác đơn giản."
+   },
+   {
+    "zh": "开始的时候很辛苦，一点儿力气也没有，可是一个月以后，我的体重减轻了三公斤。",
+    "py": "Kāishǐ de shíhou hěn xīnkǔ, yìdiǎnr lìqi yě méiyǒu, kěshì yí ge yuè yǐhòu, wǒ de tǐzhòng jiǎnqīng le sān gōngjīn.",
+    "vi": "Lúc đầu rất vất vả, chẳng còn chút sức lực nào, nhưng một tháng sau, cân nặng của tôi giảm ba ki-lô-gam."
+   },
+   {
+    "zh": "周末我也会去剧院看一场话剧，或者在家弹一会儿钢琴，让自己放松一下。",
+    "py": "Zhōumò wǒ yě huì qù jùyuàn kàn yì chǎng huàjù, huòzhě zài jiā tán yíhuìr gāngqín, ràng zìjǐ fàngsōng yíxià.",
+    "vi": "Cuối tuần tôi cũng đi nhà hát xem một vở kịch nói, hoặc ở nhà đánh đàn piano một lát, để thư giãn một chút."
+   },
+   {
+    "zh": "现在我晚上很少紧张，心情也轻松多了。",
+    "py": "Xiànzài wǒ wǎnshang hěn shǎo jǐnzhāng, xīnqíng yě qīngsōng duō le.",
+    "vi": "Bây giờ buổi tối tôi ít khi căng thẳng, tâm trạng cũng nhẹ nhõm hơn nhiều."
+   },
+   {
+    "zh": "我发现，重视休息并不是浪费时间，而是为了更好地工作。",
+    "py": "Wǒ fāxiàn, zhòngshì xiūxi bìng bú shì làngfèi shíjiān, ér shì wèile gèng hǎo de gōngzuò.",
+    "vi": "Tôi phát hiện ra, coi trọng nghỉ ngơi không phải là lãng phí thời gian, mà là để làm việc tốt hơn."
+   }
+  ]
+ }
+}
