@@ -70,6 +70,32 @@ describe("Daily Chinese Mode, Unseen Assessment & Multi-Month Simulation (M40-M4
     expect(computeScaffoldPolicy(4, strongCards).pinyinOpacityMode).toBe("hidden_on_demand");
   });
 
+  it("follows the learner's lesson: its words in lesson order and its grammar point", () => {
+    const datasets = {
+      topics: readJson<TopicEntry[]>("topics.json"),
+      vocabs: readJson<VocabEntry[]>("vocab/hsk-all.json"),
+      hanzis: readJson<HanziEntry[]>("hanzi/hsk-all.json"),
+      grammars: readJson<GrammarPoint[]>("grammar/hsk1-6.json"),
+      lessons: readJson<Lesson[]>("lessons.json"),
+      conversations: readJson<IllustratedConversation[]>("visual/conversations.json"),
+      readings: readJson<ReadingPassage[]>("readings.json"),
+      writings: readJson<WritingTask[]>("writings.json"),
+      speakings: readJson<SpeakingTask[]>("speakings.json")
+    };
+    const lessonWords = readJson<{ lessons: Record<string, string[]> }>("curriculum/lesson-words.json").lessons["hp3-h2-05"]!;
+    const levelTwo = datasets.grammars.filter((g) => g.hskLevel === 2);
+    const grammarId = levelTwo[levelTwo.length - 1]!.id;
+    const focusIds = lessonWords.slice(2, 7);
+    const base = { currentLevel: 2 as const, dailyMinutes: 45, includeListening: false, fsrsCards: [], errors: [], datasets };
+    const a = buildDailyChineseSession({ ...base, dateKey: "2026-12-04", focus: { vocabIds: focusIds, grammarIds: [grammarId] } });
+    const b = buildDailyChineseSession({ ...base, dateKey: "2026-12-05", focus: { vocabIds: focusIds, grammarIds: [grammarId] } });
+    const ids = a.targetVocabs.map((v) => v.id);
+    expect(ids.length).toBeGreaterThan(0);
+    expect(ids).toEqual(focusIds.slice(0, ids.length));
+    expect(b.targetVocabs.map((v) => v.id)).toEqual(ids);
+    expect(a.targetGrammar?.id).toBe(grammarId);
+  });
+
   it("detects exam retakes and composes unseen assessment exams cleanly", () => {
     const unseen = readJson<ExamPoolQuestion[]>("exam-unseen-assessment.json");
     const hsk2Unseen = composeUnseenAssessmentExam(2, unseen);
