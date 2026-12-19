@@ -93,13 +93,17 @@ describe("v4 lesson overlays", () => {
 
   it("sentence bank: every word of every level has sentences in its own lesson file", () => {
     const index = (data("curriculum/lesson-words.json") as { lessons: Record<string, string[]> }).lessons;
+    // Violations are collected and asserted once: one expect per sentence made this test slow under load.
     const seen = new Set<string>();
+    const wordsWithoutSentences: string[] = [], filesWithDuplicateIds: string[] = [], sentencesMissingPinyinOrVi: string[] = [], wordsInNoLesson: string[] = [];
     for (const [lesson, ids] of Object.entries(index)) {
       const file = data(`sentences/lessons/${lesson}.json`) as { words: Record<string, unknown[]>; sentences: Array<{ id: string; zh: string; py: string; vi: string }> };
-      for (const id of ids) { expect((file.words[id] ?? []).length, id).toBeGreaterThan(0); seen.add(id); }
-      expect(new Set(file.sentences.map((s) => s.id)).size).toBe(file.sentences.length);
-      for (const s of file.sentences) { expect(s.py.length).toBeGreaterThan(0); expect(s.vi.length).toBeGreaterThan(0); }
+      for (const id of ids) { if (!(file.words[id] ?? []).length) wordsWithoutSentences.push(`${lesson}:${id}`); seen.add(id); }
+      if (new Set(file.sentences.map((s) => s.id)).size !== file.sentences.length) filesWithDuplicateIds.push(lesson);
+      for (const s of file.sentences) if (!s.py.length || !s.vi.length) sentencesMissingPinyinOrVi.push(`${lesson}:${s.id}`);
     }
-    for (let l = 1; l <= 6; l++) for (const v of data(`vocab/hsk${l}.json`) as Array<{ id: string }>) expect(seen.has(v.id), v.id).toBe(true);
+    for (let l = 1; l <= 6; l++) for (const v of data(`vocab/hsk${l}.json`) as Array<{ id: string }>) if (!seen.has(v.id)) wordsInNoLesson.push(v.id);
+    expect(seen.size).toBeGreaterThan(5000);
+    expect({ wordsWithoutSentences, filesWithDuplicateIds, sentencesMissingPinyinOrVi, wordsInNoLesson }).toEqual({ wordsWithoutSentences: [], filesWithDuplicateIds: [], sentencesMissingPinyinOrVi: [], wordsInNoLesson: [] });
   });
 });
