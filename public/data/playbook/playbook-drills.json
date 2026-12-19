@@ -3643,7 +3643,7 @@
     "explanationVi": "Khi phủ định mức độ động tác trong câu chữ \"得\", chữ \"不\" đặt sau \"得\" (\"关得不太好\", \"睡得也不太安心\"), kết hợp xưng hô \"阿姨您好\" và \"麻烦您……好吗？\" để giữ phép lịch sự.",
     "similarExample": {
       "zh": "最近天气变得越来越热，晚上不开风扇大家睡得也不太舒服。",
-      "pinyin": "zuìjìn tiānqì biàn dé yuè lái yuè rè, wǎnshang bù kāi fēng shàn dàjiā shuì dé yě bù tài shūfu.",
+      "pinyin": "zuìjìn tiānqì biàn de yuè lái yuè rè, wǎnshang bù kāi fēng shàn dàjiā shuì dé yě bù tài shūfu.",
       "vi": "Dạo này thời tiết trở nên ngày càng nóng, buổi tối không bật quạt mọi người ngủ cũng không được thoải mái lắm."
     },
     "contentRevision": 2,
@@ -3685,7 +3685,7 @@
     "explanationVi": "Dùng \"因为……所以……\" giải thích nguyên nhân tạo nên sự thay đổi tích cực. Chú ý \"住得也\" (\"得\" đi liền sau động từ \"住\") và không dùng \"很\" sau \"越来越\".",
     "similarExample": {
       "zh": "如果室友们都能互相体谅，大家的感情就会变得越来越好，日子过得也越来越顺心。",
-      "pinyin": "rúguǒ shì yǒu men dōu néng hùxiāng tǐ liàng, dàjiā de gǎnqíng jiù huì biàn dé yuè lái yuè hǎo, rìzi guò dé yě yuè lái yuè shùn xīn.",
+      "pinyin": "rúguǒ shì yǒu men dōu néng hùxiāng tǐ liàng, dàjiā de gǎnqíng jiù huì biàn de yuè lái yuè hǎo, rìzi guò dé yě yuè lái yuè shùn xīn.",
       "vi": "Nếu các bạn cùng phòng đều có thể thông cảm cho nhau, tình cảm của mọi người sẽ ngày càng tốt đẹp hơn, cuộc sống cũng ngày càng suôn sẻ hơn."
     },
     "contentRevision": 2,
@@ -18158,24 +18158,24 @@
       {
         "text": "一到早上七点半，路学校门口的就变得越来越挤，同学们骑自行车也走得很慢。",
         "whyWrongVi": "Sai vị trí định ngữ: cụm '学校门口的' (trước cổng trường) phải đứng trước danh từ trung tâm '路' (con đường), không thể đặt sau '路' như tiếng Việt.",
-        "pinyin": "yī dào zǎoshang qī diǎn bàn, lù xuéxiào ménkǒu de jiù biàn dé yuè lái yuè jǐ, tóngxué men qí zìxíngchē yě zǒu de hěn màn."
+        "pinyin": "yī dào zǎoshang qī diǎn bàn, lù xuéxiào ménkǒu de jiù biàn de yuè lái yuè jǐ, tóngxué men qí zìxíngchē yě zǒu de hěn màn."
       },
       {
         "text": "一到早上七点半，学校门口的路就变得越来越挤，同学们骑自行车也走得很慢。",
         "vi": "Cứ đến 7 giờ rưỡi sáng, con đường trước cổng trường lại trở nên ngày càng đông đúc, các bạn học sinh đi xe đạp cũng đi rất chậm.",
-        "pinyin": "yī dào zǎoshang qī diǎn bàn, xuéxiào ménkǒu de lù jiù biàn dé yuè lái yuè jǐ, tóngxué men qí zìxíngchē yě zǒu de hěn màn."
+        "pinyin": "yī dào zǎoshang qī diǎn bàn, xuéxiào ménkǒu de lù jiù biàn de yuè lái yuè jǐ, tóngxué men qí zìxíngchē yě zǒu de hěn màn."
       },
       {
         "text": "一到早上七点半，学校门口的路就变得很越来越挤，同学们骑自行车也走得很慢。",
         "whyWrongVi": "Sai kết hợp phó từ mức độ: không dùng '很' trước '越来越挤' vì bản thân '越来越……' đã biểu thị mức độ tăng dần rồi.",
-        "pinyin": "yī dào zǎoshang qī diǎn bàn, xuéxiào ménkǒu de lù jiù biàn dé hěn yuè lái yuè jǐ, tóngxué men qí zìxíngchē yě zǒu de hěn màn."
+        "pinyin": "yī dào zǎoshang qī diǎn bàn, xuéxiào ménkǒu de lù jiù biàn de hěn yuè lái yuè jǐ, tóngxué men qí zìxíngchē yě zǒu de hěn màn."
       }
     ],
     "correctIndex": 1,
     "explanationVi": "Cấu trúc '一到 [thời điểm]，[nơi chốn] 就变得越来越挤' diễn tả hễ đến mốc thời gian đó thì tình trạng đông đúc lại tăng dần lên. Câu này thay chủ ngữ thành '同学们' trong hoàn cảnh đi học buổi sáng và thêm bổ ngữ trạng thái '走得很慢'.",
     "similarExample": {
       "zh": "一到星期五晚上，图书馆旁边的路口就变得越来越热闹，骑车回宿舍的学生很多。",
-      "pinyin": "yī dào xīngqī wǔ wǎnshang, túshūguǎn pángbiān de lùkǒu jiù biàn dé yuè lái yuè rènao, qí chē huí sùshè de xuéshēng hěn duō.",
+      "pinyin": "yī dào xīngqī wǔ wǎnshang, túshūguǎn pángbiān de lùkǒu jiù biàn de yuè lái yuè rènao, qí chē huí sùshè de xuéshēng hěn duō.",
       "vi": "Cứ đến tối thứ Sáu, ngã tư cạnh thư viện lại trở nên ngày càng nhộn nhịp, rất nhiều sinh viên đạp xe về ký túc xá."
     },
     "contentRevision": 2,
@@ -18200,24 +18200,24 @@
       {
         "text": "一到周末下午，车站去市中心的就变得越来越挤。",
         "whyWrongVi": "Đã sửa đúng '越来越挤', nhưng vẫn mắc lỗi đặt định ngữ '去市中心的' sau danh từ trung tâm '车站' theo kiểu tiếng Việt; trật tự đúng là '去市中心的车站'.",
-        "pinyin": "yī dào zhōumò xiàwǔ, chēzhàn qù shì zhōngxīn de jiù biàn dé yuè lái yuè jǐ."
+        "pinyin": "yī dào zhōumò xiàwǔ, chēzhàn qù shì zhōngxīn de jiù biàn de yuè lái yuè jǐ."
       },
       {
         "text": "一到周末下午，去市中心的车站就变得挤越来越。",
         "whyWrongVi": "Đã sửa được vị trí định ngữ '去市中心的车站', nhưng vẫn đặt sai '越来越' sau tính từ '挤'; trật tự đúng là '越来越挤'.",
-        "pinyin": "yī dào zhōumò xiàwǔ, qù shì zhōngxīn de chēzhàn jiù biàn dé jǐ yuè lái yuè."
+        "pinyin": "yī dào zhōumò xiàwǔ, qù shì zhōngxīn de chēzhàn jiù biàn de jǐ yuè lái yuè."
       },
       {
         "text": "一到周末下午，去市中心的车站就变得越来越挤。",
         "vi": "Cứ đến chiều cuối tuần, bến xe đi trung tâm thành phố lại trở nên ngày càng đông đúc.",
-        "pinyin": "yī dào zhōumò xiàwǔ, qù shì zhōngxīn de chēzhàn jiù biàn dé yuè lái yuè jǐ."
+        "pinyin": "yī dào zhōumò xiàwǔ, qù shì zhōngxīn de chēzhàn jiù biàn de yuè lái yuè jǐ."
       }
     ],
     "correctIndex": 2,
     "explanationVi": "Người Việt hay dịch xuôi 'bến xe đi trung tâm' thành '车站去市中心的' và 'đông ngày càng' thành '挤越来越'. Trong tiếng Trung, định ngữ có '的' luôn đứng trước danh từ trung tâm ('去市中心的车站'), còn '越来越' luôn đứng trước tính từ ('越来越挤').",
     "similarExample": {
       "zh": "一到放假前一天，离市中心最近的火车站就变得越来越忙。",
-      "pinyin": "yī dào fàngjià qián yī tiān, lí shì zhōngxīn zuìjìn de huǒchē zhàn jiù biàn dé yuè lái yuè máng.",
+      "pinyin": "yī dào fàngjià qián yī tiān, lí shì zhōngxīn zuìjìn de huǒchē zhàn jiù biàn de yuè lái yuè máng.",
       "vi": "Cứ đến ngày trước kỳ nghỉ lễ, ga tàu gần trung tâm thành phố nhất lại trở nên ngày càng bận rộn."
     },
     "contentRevision": 2,
@@ -18242,24 +18242,24 @@
       {
         "text": "其实一到周六早上，这条路并没有变得越来越挤，您现在出门坐车很方便。",
         "vi": "Thực ra cứ đến sáng thứ Bảy, con đường này không hề trở nên ngày càng đông đúc đâu, bây giờ ngài ra ngoài đi xe rất tiện.",
-        "pinyin": "qíshí yī dào zhōu liù zǎoshang, zhè tiáo lù bìng méiyǒu biàn dé yuè lái yuè jǐ, nín xiànzài chūmén zuò chē hěn fāngbiàn."
+        "pinyin": "qíshí yī dào zhōu liù zǎoshang, zhè tiáo lù bìng méiyǒu biàn de yuè lái yuè jǐ, nín xiànzài chūmén zuò chē hěn fāngbiàn."
       },
       {
         "text": "其实一到周六早上，这条路不变得越来越挤了，你现在出门坐车很方便。",
         "whyWrongVi": "Dùng '不变得……了' sai nghĩa (mang nghĩa 'không còn trở nên... nữa' thay vì phủ định thực tế 'không hề...') và kém tự nhiên, cần dùng '并没有变得……'; ngoài ra '你' kém trang trọng hơn '您'.",
-        "pinyin": "qíshí yī dào zhōu liù zǎoshang, zhè tiáo lù bù biàn dé yuè lái yuè jǐ le, nǐ xiànzài chūmén zuò chē hěn fāngbiàn."
+        "pinyin": "qíshí yī dào zhōu liù zǎoshang, zhè tiáo lù bù biàn de yuè lái yuè jǐ le, nǐ xiànzài chūmén zuò chē hěn fāngbiàn."
       },
       {
         "text": "其实一到周六早上，这条路没有越来变得越挤，您现在出门坐车很方便。",
         "whyWrongVi": "Tách sai cụm phó từ cố định '越来越': không thể chèn động từ '变得' vào giữa '越来' và '越', phải giữ nguyên cụm '变得越来越挤'.",
-        "pinyin": "qíshí yī dào zhōu liù zǎoshang, zhè tiáo lù méiyǒu yuè lái biàn dé yuè jǐ, nín xiànzài chūmén zuò chē hěn fāngbiàn."
+        "pinyin": "qíshí yī dào zhōu liù zǎoshang, zhè tiáo lù méiyǒu yuè lái biàn de yuè jǐ, nín xiànzài chūmén zuò chē hěn fāngbiàn."
       }
     ],
     "correctIndex": 0,
     "explanationVi": "Để phủ định xu hướng biến đổi trong khung '变得越来越……', ta dùng '并没有变得越来越……' (hoặc '没有变得越来越……') nhằm trấn an người nghe. Cách xưng hô '您' cùng '其实' giúp câu nói vừa rõ ý phủ định vừa lịch sự.",
     "similarExample": {
       "zh": "不过一到晚上九点，地铁站里就不会变得那么挤了，您可以放心坐地铁回去。",
-      "pinyin": "búguò yī dào wǎnshang jiǔ diǎn, dìtiě zhàn lǐ jiù bú huì biàn dé nàme jǐ le, nín kěyǐ fàngxīn zuò dìtiě huíqù.",
+      "pinyin": "búguò yī dào wǎnshang jiǔ diǎn, dìtiě zhàn lǐ jiù bú huì biàn de nàme jǐ le, nín kěyǐ fàngxīn zuò dìtiě huíqù.",
       "vi": "Tuy nhiên cứ đến 9 giờ tối, trong ga tàu điện ngầm sẽ không còn trở nên đông như thế nữa, ngài có thể yên tâm đi tàu điện ngầm về."
     },
     "contentRevision": 2,
@@ -18284,17 +18284,17 @@
       {
         "text": "虽然旁边新开了一个大超市，一到周末晚上，这条街就变得越来越挤，开车过去比平时慢得多。",
         "whyWrongVi": "Dùng sai liên từ '虽然' (tuy rằng, chỉ nhượng bộ); vế trước là nguyên nhân dẫn đến cảnh đông đúc nên phải dùng '因为' (vì).",
-        "pinyin": "suīrán pángbiān xīn kāi le yí gè dà chāoshì, yī dào zhōumò wǎnshang, zhè tiáo jiē jiù biàn dé yuè lái yuè jǐ, kāichē guòqù bǐ píngshí màn dé duō."
+        "pinyin": "suīrán pángbiān xīn kāi le yí gè dà chāoshì, yī dào zhōumò wǎnshang, zhè tiáo jiē jiù biàn de yuè lái yuè jǐ, kāichē guòqù bǐ píngshí màn dé duō."
       },
       {
         "text": "因为旁边新开了一个大超市，一到周末晚上，这条街就变得越来越挤，开车过去比平时慢得多。",
         "vi": "Vì bên cạnh mới mở một siêu thị lớn, nên cứ đến tối cuối tuần, con phố này lại trở nên ngày càng chật chội, lái xe qua đó chậm hơn hẳn ngày thường.",
-        "pinyin": "yīnwèi pángbiān xīn kāi le yí gè dà chāoshì, yī dào zhōumò wǎnshang, zhè tiáo jiē jiù biàn dé yuè lái yuè jǐ, kāichē guòqù bǐ píngshí màn dé duō."
+        "pinyin": "yīnwèi pángbiān xīn kāi le yí gè dà chāoshì, yī dào zhōumò wǎnshang, zhè tiáo jiē jiù biàn de yuè lái yuè jǐ, kāichē guòqù bǐ píngshí màn dé duō."
       },
       {
         "text": "因为旁边新开了一个大超市，一到周末晚上，这条街就变得越来越挤，但是开车过去比平时慢得多。",
         "whyWrongVi": "Thừa và sai logic với liên từ '但是' (nhưng): đường càng chật thì xe đi càng chậm là hệ quả thuận chiều, không phải quan hệ tương phản.",
-        "pinyin": "yīnwèi pángbiān xīn kāi le yí gè dà chāoshì, yī dào zhōumò wǎnshang, zhè tiáo jiē jiù biàn dé yuè lái yuè jǐ, dànshì kāichē guòqù bǐ píngshí màn dé duō."
+        "pinyin": "yīnwèi pángbiān xīn kāi le yí gè dà chāoshì, yī dào zhōumò wǎnshang, zhè tiáo jiē jiù biàn de yuè lái yuè jǐ, dànshì kāichē guòqù bǐ píngshí màn dé duō."
       }
     ],
     "correctIndex": 1,
@@ -32774,24 +32774,24 @@
       {
         "text": "坚持练习一个学期后，她的口语变得越来越很流利，声调也读很准。",
         "whyWrongVi": "Mắc hai lỗi ngữ pháp điển hình: không dùng 很 sau 越来越 (sai 越来越很流利), và thiếu trợ từ kết cấu 得 giữa động từ 读 và bổ ngữ 很准.",
-        "pinyin": "jiānchí liànxí yí gè xuéqī hòu, tā de kǒuyǔ biàn dé yuè lái yuè hěn liúlì, shēngdiào yě dú hěn zhǔn."
+        "pinyin": "jiānchí liànxí yí gè xuéqī hòu, tā de kǒuyǔ biàn de yuè lái yuè hěn liúlì, shēngdiào yě dú hěn zhǔn."
       },
       {
         "text": "坚持练习一个学期后，她的口语变得越来越流利，声调也读得很准。",
         "vi": "Sau một học kỳ kiên trì luyện tập, khẩu ngữ của cô ấy trở nên ngày càng lưu loát, thanh điệu đọc cũng rất chuẩn.",
-        "pinyin": "jiānchí liànxí yí gè xuéqī hòu, tā de kǒuyǔ biàn dé yuè lái yuè liúlì, shēngdiào yě dú de hěn zhǔn."
+        "pinyin": "jiānchí liànxí yí gè xuéqī hòu, tā de kǒuyǔ biàn de yuè lái yuè liúlì, shēngdiào yě dú de hěn zhǔn."
       },
       {
         "text": "坚持练习一个学期后，她的口语变得流利越来越，声调也得很准读。",
         "whyWrongVi": "Sai trật tự từ: 越来越 phải đứng TRƯỚC tính từ (越来越流利), còn bổ ngữ trạng thái với 得 phải đặt SAU động từ (读得很准).",
-        "pinyin": "jiānchí liànxí yí gè xuéqī hòu, tā de kǒuyǔ biàn dé liúlì yuè lái yuè, shēngdiào yě dé hěn zhǔn dú."
+        "pinyin": "jiānchí liànxí yí gè xuéqī hòu, tā de kǒuyǔ biàn de liúlì yuè lái yuè, shēngdiào yě dé hěn zhǔn dú."
       }
     ],
     "correctIndex": 1,
     "explanationVi": "Cấu trúc 变得越来越 + Tính từ dùng để diễn tả xu hướng thay đổi theo thời gian (tuyệt đối không thêm 很/非常 vào trước tính từ). Vế sau dùng Động từ + 得 + 很 + Tính từ để nhận xét mức độ đạt được.",
     "similarExample": {
       "zh": "独自在外面租房一年后，她的生活变得越来越独立，家常菜也做得很好吃。",
-      "pinyin": "dúzì zài wàimiàn zū fáng yī nián hòu, tā de shēnghuó biàn dé yuè lái yuè dúlì, jiācháng cài yě zuò de hěn hǎochī.",
+      "pinyin": "dúzì zài wàimiàn zū fáng yī nián hòu, tā de shēnghuó biàn de yuè lái yuè dúlì, jiācháng cài yě zuò de hěn hǎochī.",
       "vi": "Sau một năm tự ra ngoài thuê nhà ở riêng, cuộc sống của cô ấy trở nên ngày càng tự lập, các món ăn gia đình nấu cũng rất ngon."
     },
     "contentRevision": 2,
@@ -32816,24 +32816,24 @@
       {
         "text": "入职三个月后，她跟各部门沟通变得越来越顺畅，工作周报也得写很仔细。",
         "whyWrongVi": "Đặt sai vị trí trợ từ kết cấu 得: 得 phải đứng ngay SAU động từ 写 để dẫn bổ ngữ trạng thái (写得很仔细), không đặt trước động từ 写.",
-        "pinyin": "rù zhí sān gè yuè hòu, tā gēn gè bùmén gōutōng biàn dé yuè lái yuè shùn chàng, gōngzuò zhōu bào yě dé xiě hěn zǐxì."
+        "pinyin": "rù zhí sān gè yuè hòu, tā gēn gè bùmén gōutōng biàn de yuè lái yuè shùn chàng, gōngzuò zhōu bào yě dé xiě hěn zǐxì."
       },
       {
         "text": "入职三个月后，她跟各部门沟通变得越来越顺畅，写得很仔细工作周报。",
         "whyWrongVi": "Vế giữa đã sửa đúng thành 越来越顺畅, nhưng vế cuối vẫn mắc lỗi trật tự từ kiểu Việt ('viết rất tỉ mỉ báo cáo tuần' -> 写得很仔细工作周报); phải đưa tân ngữ 工作周报 lên trước động từ 写 hoặc lặp lại động từ.",
-        "pinyin": "rù zhí sān gè yuè hòu, tā gēn gè bùmén gōutōng biàn dé yuè lái yuè shùn chàng, xiě de hěn zǐxì gōngzuò zhōu bào."
+        "pinyin": "rù zhí sān gè yuè hòu, tā gēn gè bùmén gōutōng biàn de yuè lái yuè shùn chàng, xiě de hěn zǐxì gōngzuò zhōu bào."
       },
       {
         "text": "入职三个月后，她跟各部门沟通变得越来越顺畅，工作周报也写得很仔细。",
         "vi": "Sau ba tháng nhận việc, việc trao đổi giữa cô ấy với các phòng ban trở nên ngày càng suôn sẻ, báo cáo tuần viết cũng rất tỉ mỉ.",
-        "pinyin": "rù zhí sān gè yuè hòu, tā gēn gè bùmén gōutōng biàn dé yuè lái yuè shùn chàng, gōngzuò zhōu bào yě xiě de hěn zǐxì."
+        "pinyin": "rù zhí sān gè yuè hòu, tā gēn gè bùmén gōutōng biàn de yuè lái yuè shùn chàng, gōngzuò zhōu bào yě xiě de hěn zǐxì."
       }
     ],
     "correctIndex": 2,
     "explanationVi": "Trong tiếng Trung, 越来越 luôn đứng TRƯỚC tính từ (越来越顺畅). Khi nhận xét một hành động có tân ngữ bằng bổ ngữ trạng thái 得, phải đưa tân ngữ lên làm chủ đề (工作周报也写得很仔细) hoặc lặp lại động từ (写工作周报也写得很仔细), không đặt tân ngữ sau 得 + Tính từ.",
     "similarExample": {
       "zh": "跟团队磨合一段时间后，大家配合变得越来越默契，线上会议也开得很高效。",
-      "pinyin": "gēn tuánduì mó hé yī duàn shíjiān hòu, dàjiā pèihé biàn dé yuè lái yuè mò qì, xiànshàng huìyì yě kāi dé hěn gāoxiào.",
+      "pinyin": "gēn tuánduì mó hé yī duàn shíjiān hòu, dàjiā pèihé biàn de yuè lái yuè mò qì, xiànshàng huìyì yě kāi dé hěn gāoxiào.",
       "vi": "Sau một thời gian phối hợp làm quen cùng nhóm, mọi người kết hợp ngày càng ăn ý, họp trực tuyến cũng diễn ra rất hiệu quả."
     },
     "contentRevision": 2,
@@ -32858,12 +32858,12 @@
       {
         "text": "最近这段时间，部门之间的信息同步变得越来越不顺畅，工作交接也做得不太到位。",
         "vi": "Khoảng thời gian gần đây, việc đồng bộ thông tin giữa các phòng ban trở nên ngày càng thiếu trôi chảy, việc bàn giao công việc làm cũng chưa được chu đáo lắm.",
-        "pinyin": "zuìjìn zhè duàn shíjiān, bùmén zhījiān de xìnxī tóng bù biàn dé yuè lái yuè bù shùn chàng, gōngzuò jiāo jiē yě zuò de bù tài dào wèi."
+        "pinyin": "zuìjìn zhè duàn shíjiān, bùmén zhījiān de xìnxī tóng bù biàn de yuè lái yuè bù shùn chàng, gōngzuò jiāo jiē yě zuò de bù tài dào wèi."
       },
       {
         "text": "最近这段时间，部门之间的信息同步变得不越来越顺畅，工作交接也得做不太到位。",
         "whyWrongVi": "Sai vị trí phủ định và sai vị trí 得: phó từ phủ định 不 phải đặt SAU 越来越 (越来越不顺畅), không đặt trước 越来越; và 得 phải đứng sau động từ 做 (做得不太到位).",
-        "pinyin": "zuìjìn zhè duàn shíjiān, bùmén zhījiān de xìnxī tóng bù biàn dé bù yuè lái yuè shùn chàng, gōngzuò jiāo jiē yě dé zuò bù tài dào wèi."
+        "pinyin": "zuìjìn zhè duàn shíjiān, bùmén zhījiān de xìnxī tóng bù biàn de bù yuè lái yuè shùn chàng, gōngzuò jiāo jiē yě dé zuò bù tài dào wèi."
       },
       {
         "text": "最近这段时间，部门之间的信息同步越来越不顺畅了很，工作交接也做不到位得很。",
@@ -32875,7 +32875,7 @@
     "explanationVi": "Khi diễn đạt xu hướng tiêu cực/phủ định với 越来越, đặt phó từ phủ định 不 vào giữa: 越来越不 + Tính từ (tuyệt đối không nói 不越来越). Với bổ ngữ trạng thái dùng 得, dạng phủ định là Động từ + 得 + 不太/不够 + Tính từ.",
     "similarExample": {
       "zh": "项目进入收尾阶段后，现场沟通变得越来越不透明，几项关键数据汇总得不够及时。",
-      "pinyin": "xiàngmù jìnrù shōu wěi jiēduàn hòu, xiànchǎng gōutōng biàn dé yuè lái yuè bú tòumíng, jǐ xiàng guānjiàn shùjù huì zǒng děi búgòu jíshí.",
+      "pinyin": "xiàngmù jìnrù shōu wěi jiēduàn hòu, xiànchǎng gōutōng biàn de yuè lái yuè bú tòumíng, jǐ xiàng guānjiàn shùjù huì zǒng děi búgòu jíshí.",
       "vi": "Sau khi dự án bước vào giai đoạn kết thúc, việc trao đổi tại hiện trường trở nên ngày càng thiếu minh bạch, vài số liệu then chốt tổng hợp chưa đủ kịp thời."
     },
     "contentRevision": 2,
@@ -32900,24 +32900,24 @@
       {
         "text": "哪怕导师经常指出不足，一个月下来，他处理业务变得越来越熟练，客户的问题也回答得很自信。",
         "whyWrongVi": "Dùng sai liên từ 哪怕 ('cho dù'): 哪怕 mang nghĩa nhượng bộ giả định trái chiều, không thể dùng để nêu nguyên nhân tích cực ('nhờ có...') như 多亏.",
-        "pinyin": "nǎpà dǎoshī jīngcháng zhǐchū bùzú, yí gè yuè xiàlái, tā chǔlǐ yèwù biàn dé yuè lái yuè shúliàn, kèhù de wèntí yě huídá dé hěn zìxìn."
+        "pinyin": "nǎpà dǎoshī jīngcháng zhǐchū bùzú, yí gè yuè xiàlái, tā chǔlǐ yèwù biàn de yuè lái yuè shúliàn, kèhù de wèntí yě huídá dé hěn zìxìn."
       },
       {
         "text": "多亏导师经常指出不足，一个月下来，他处理业务变得越来越熟练，客户的问题也回答得很自信。",
         "vi": "Nhờ người hướng dẫn thường xuyên chỉ ra chỗ thiếu sót nên sau một tháng, cậu ấy xử lý nghiệp vụ trở nên ngày càng thành thạo, câu hỏi của khách hàng cũng trả lời rất tự tin.",
-        "pinyin": "duōkuī dǎoshī jīngcháng zhǐchū bùzú, yí gè yuè xiàlái, tā chǔlǐ yèwù biàn dé yuè lái yuè shúliàn, kèhù de wèntí yě huídá dé hěn zìxìn."
+        "pinyin": "duōkuī dǎoshī jīngcháng zhǐchū bùzú, yí gè yuè xiàlái, tā chǔlǐ yèwù biàn de yuè lái yuè shúliàn, kèhù de wèntí yě huídá dé hěn zìxìn."
       },
       {
         "text": "多亏导师经常指出不足，一个月下来，他处理业务变得越来越很熟练，客户的问题也回答很自信。",
         "whyWrongVi": "Mắc lỗi dùng 很 sau 越来越 (越来越很熟练) và thiếu trợ từ 得 trước 很自信 ở vế sau (phải là 回答得很自信).",
-        "pinyin": "duōkuī dǎoshī jīngcháng zhǐchū bùzú, yí gè yuè xiàlái, tā chǔlǐ yèwù biàn dé yuè lái yuè hěn shúliàn, kèhù de wèntí yě huídá hěn zìxìn."
+        "pinyin": "duōkuī dǎoshī jīngcháng zhǐchū bùzú, yí gè yuè xiàlái, tā chǔlǐ yèwù biàn de yuè lái yuè hěn shúliàn, kèhù de wèntí yě huídá hěn zìxìn."
       }
     ],
     "correctIndex": 1,
     "explanationVi": "Kết hợp 多亏... (nhờ có...) ở đầu câu giúp làm rõ nguyên nhân dẫn đến kết quả tích cực; theo sau vẫn tuân thủ mốc thời gian (一个月下来) + 变得越来越 + Tính từ và Động từ + 得 + Tính từ.",
     "similarExample": {
       "zh": "只要每天坚持复盘当天的工作，半年之后，你的统筹能力肯定会变得越来越强，汇报也会讲得更有条理。",
-      "pinyin": "zhǐyào měi tiān jiānchí fù pán dàngtiān de gōngzuò, bàn nián zhīhòu, nǐ de tǒng chóu nénglì kěndìng huì biàn dé yuè lái yuè qiáng, huìbào yě huì jiǎng dé gèng yǒu tiáo lǐ.",
+      "pinyin": "zhǐyào měi tiān jiānchí fù pán dàngtiān de gōngzuò, bàn nián zhīhòu, nǐ de tǒng chóu nénglì kěndìng huì biàn de yuè lái yuè qiáng, huìbào yě huì jiǎng dé gèng yǒu tiáo lǐ.",
       "vi": "Chỉ cần mỗi ngày kiên trì tổng kết lại công việc trong ngày thì sau nửa năm, năng lực điều phối của bạn chắc chắn sẽ trở nên ngày càng vững, phần báo cáo trình bày cũng có hệ thống hơn."
     },
     "contentRevision": 2,
@@ -46844,17 +46844,17 @@
       {
         "text": "由于算法总是优先推送迎合个人喜好的内容，不少人在认知上逐渐变得固执；如果不主动接触多元信息，就很难打破这层束缚。",
         "vi": "Do thuật toán luôn ưu tiên đẩy những nội dung chiều theo sở thích cá nhân, không ít người dần trở nên cố chấp về mặt nhận thức; nếu không chủ động tiếp xúc với thông tin đa chiều, thì rất khó phá vỡ lớp trói buộc này.",
-        "pinyin": "yóuyú suàn fǎ zǒngshì yōuxiān tuī sòng yíng hé gèrén xǐ hào de nèiróng, bù shǎo rén zài rènzhī shàng zhújiàn biàn dé gù zhí; rúguǒ bù zhǔdòng jiēchù duōyuán xìnxī, jiù hěn nán dǎpò zhè céng shù fù."
+        "pinyin": "yóuyú suàn fǎ zǒngshì yōuxiān tuī sòng yíng hé gèrén xǐ hào de nèiróng, bù shǎo rén zài rènzhī shàng zhújiàn biàn de gù zhí; rúguǒ bù zhǔdòng jiēchù duōyuán xìnxī, jiù hěn nán dǎpò zhè céng shù fù."
       },
       {
         "text": "由于算法总是优先推送迎合个人喜好的内容，不少人在认知上逐渐变得固执；只要不主动接触多元信息，才能打破这层束缚。",
         "whyWrongVi": "Sai cặp liên từ (\"只要……才能……\" ghép sai) và sai logic khi nói \"chỉ cần KHÔNG tiếp xúc thông tin đa chiều thì mới phá vỡ được\".",
-        "pinyin": "yóuyú suàn fǎ zǒngshì yōuxiān tuī sòng yíng hé gèrén xǐ hào de nèiróng, bù shǎo rén zài rènzhī shàng zhújiàn biàn dé gù zhí; zhǐyào bù zhǔdòng jiēchù duōyuán xìnxī, cáinéng dǎpò zhè céng shù fù."
+        "pinyin": "yóuyú suàn fǎ zǒngshì yōuxiān tuī sòng yíng hé gèrén xǐ hào de nèiróng, bù shǎo rén zài rènzhī shàng zhújiàn biàn de gù zhí; zhǐyào bù zhǔdòng jiēchù duōyuán xìnxī, cáinéng dǎpò zhè céng shù fù."
       },
       {
         "text": "如果算法总是优先推送迎合个人喜好的内容，因为不少人在认知上变得固执，所以一定能打破这层束缚。",
         "whyWrongVi": "Lẫn lộn liên từ điều kiện (\"如果\") với nhân quả (\"因为……所以……\") và kết luận trái ngược ý nghĩa (\"chắc chắn phá vỡ được\").",
-        "pinyin": "rúguǒ suàn fǎ zǒngshì yōuxiān tuī sòng yíng hé gèrén xǐ hào de nèiróng, yīnwèi bù shǎo rén zài rènzhī shàng biàn dé gù zhí, suǒyǐ yídìng néng dǎpò zhè céng shù fù."
+        "pinyin": "rúguǒ suàn fǎ zǒngshì yōuxiān tuī sòng yíng hé gèrén xǐ hào de nèiróng, yīnwèi bù shǎo rén zài rènzhī shàng biàn de gù zhí, suǒyǐ yídìng néng dǎpò zhè céng shù fù."
       }
     ],
     "correctIndex": 0,
@@ -47432,17 +47432,17 @@
       {
         "text": "许多学生看短视频得入了迷，读书时的专注力却变得越来越薄弱。",
         "whyWrongVi": "Vẫn giữ lỗi quên lặp lại động từ khi động từ mang tân ngữ nối với bổ ngữ trình độ \"得\" (đúng phải là \"看短视频看得……\", không được nói \"看短视频得……\").",
-        "pinyin": "xǔduō xuéshēng kàn duǎn shìpín dé rù le mí, dúshū shí de zhuānzhù lì què biàn dé yuè lái yuè bóruò."
+        "pinyin": "xǔduō xuéshēng kàn duǎn shìpín dé rù le mí, dúshū shí de zhuānzhù lì què biàn de yuè lái yuè bóruò."
       },
       {
         "text": "许多学生看短视频看得入了迷，读书时的专注力却变得薄弱越来越。",
         "whyWrongVi": "Vẫn giữ lỗi đặt phó từ \"越来越\" ra sau tính từ \"薄弱\" (\"薄弱越来越\"); trong tiếng Trung \"越来越\" luôn phải đứng trước tính từ (\"越来越薄弱\").",
-        "pinyin": "xǔduō xuéshēng kàn duǎn shìpín kàn de rù le mí, dúshū shí de zhuānzhù lì què biàn dé bóruò yuè lái yuè."
+        "pinyin": "xǔduō xuéshēng kàn duǎn shìpín kàn de rù le mí, dúshū shí de zhuānzhù lì què biàn de bóruò yuè lái yuè."
       },
       {
         "text": "许多学生看短视频看得入了迷，读书时的专注力却变得越来越薄弱。",
         "vi": "Nhiều sinh viên xem video ngắn đến mức mê mẩn, còn sự tập trung khi đọc sách thì lại trở nên ngày càng yếu ớt.",
-        "pinyin": "xǔduō xuéshēng kàn duǎn shìpín kàn de rù le mí, dúshū shí de zhuānzhù lì què biàn dé yuè lái yuè bóruò."
+        "pinyin": "xǔduō xuéshēng kàn duǎn shìpín kàn de rù le mí, dúshū shí de zhuānzhù lì què biàn de yuè lái yuè bóruò."
       }
     ],
     "correctIndex": 2,
@@ -47983,7 +47983,7 @@
       {
         "text": "不拿自己去和别人比较的那一刻，我终于觉得心里变得比以前更自卑、更焦虑了。",
         "whyWrongVi": "Kết quả cảm xúc mâu thuẫn: ngừng so sánh nhưng lại thấy \"tự ti và lo âu hơn trước\".",
-        "pinyin": "bù ná zìjǐ qù hé biérén bǐjiào de nà yī kè, wǒ zhōngyú juéde xīnlǐ biàn dé bǐ yǐqián gèng zì bēi, gèng jiāolǜ le."
+        "pinyin": "bù ná zìjǐ qù hé biérén bǐjiào de nà yī kè, wǒ zhōngyú juéde xīnlǐ biàn de bǐ yǐqián gèng zì bēi, gèng jiāolǜ le."
       },
       {
         "text": "不再拿自己去和网上别人光鲜的生活作比较的那一刻，我没觉得心里一点儿轻松。",
@@ -48156,7 +48156,7 @@
       {
         "text": "以前我总是不试着远离社交媒体，不过后来发现远离以后生活完全变得枯燥乏味。",
         "whyWrongVi": "Dùng sai phủ định trải nghiệm (\"不试着\" thay vì \"从未试过\") và kết luận cuộc sống trở nên tẻ nhạt (\"完全变得枯燥乏味\").",
-        "pinyin": "yǐqián wǒ zǒngshì bù shì zhe yuǎnlí shè jiāo méitǐ, búguò hòulái fāxiàn yuǎnlí yǐhòu shēnghuó wánquán biàn dé kūzào fá wèi."
+        "pinyin": "yǐqián wǒ zǒngshì bù shì zhe yuǎnlí shè jiāo méitǐ, búguò hòulái fāxiàn yuǎnlí yǐhòu shēnghuó wánquán biàn de kūzào fá wèi."
       }
     ],
     "correctIndex": 1,
@@ -50389,7 +50389,7 @@
     "explanationVi": "Lồng trọn vẹn chuỗi trình tự '先……，接着……，最后再……' vào cấu trúc điều kiện cần '只有……，……才能……', nhấn mạnh quyền làm chủ của người viết.",
     "similarExample": {
       "zh": "只要在使用智能写作工具时坚持先搭好个人框架、接着核实关键数据、最后再做文字修饰，就不必担心文章变得千篇一律。",
-      "pinyin": "zhǐyào zài shǐyòng zhìnéng xiězuò gōngjù shí jiānchí xiān dā hǎo gèrén kuāng jià, jiēzhe hé shí guānjiàn shùjù, zuìhòu zài zuò wénzì xiū shì, jiù búbì dānxīn wénzhāng biàn dé qiān piān yílǜ.",
+      "pinyin": "zhǐyào zài shǐyòng zhìnéng xiězuò gōngjù shí jiānchí xiān dā hǎo gèrén kuāng jià, jiēzhe hé shí guānjiàn shùjù, zuìhòu zài zuò wénzì xiū shì, jiù búbì dānxīn wénzhāng biàn de qiān piān yílǜ.",
       "vi": "Chỉ cần khi sử dụng công cụ viết thông minh kiên trì dựng sẵn khung ý cá nhân trước, tiếp theo kiểm chứng số liệu then chốt, cuối cùng mới trau chuốt câu chữ, thì sẽ không phải lo bài viết trở nên rập khuôn."
     },
     "contentRevision": 2,

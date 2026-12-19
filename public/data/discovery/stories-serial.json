@@ -9513,7 +9513,7 @@
         {
           "index": 0,
           "zh": "大家越说声音越大，厨房里变得很吵。",
-          "pinyin": "dàjiā yuè shuō shēngyīn yuè dà, chúfáng lǐ biàn dé hěn chǎo.",
+          "pinyin": "dàjiā yuè shuō shēngyīn yuè dà, chúfáng lǐ biàn de hěn chǎo.",
           "vi": "Mọi người càng nói giọng càng to, trong căn bếp trở nên rất ồn ào.",
           "chunks": [
             {
@@ -9533,7 +9533,7 @@
             },
             {
               "zh": "变得很吵。",
-              "pinyin": "biàn dé hěn chǎo.",
+              "pinyin": "biàn de hěn chǎo.",
               "vi": "trở nên rất ồn ào."
             }
           ],
@@ -25179,7 +25179,7 @@
         {
           "index": 0,
           "zh": "星期四和星期五，小巷里变得非常热闹。",
-          "pinyin": "xīngqī sì hé xīngqī wǔ, xiǎo xiàng lǐ biàn dé fēicháng rènao.",
+          "pinyin": "xīngqī sì hé xīngqī wǔ, xiǎo xiàng lǐ biàn de fēicháng rènao.",
           "vi": "Thứ Năm và thứ Sáu, trong con ngõ nhỏ trở nên vô cùng náo nhiệt.",
           "chunks": [
             {
@@ -25194,7 +25194,7 @@
             },
             {
               "zh": "变得非常热闹",
-              "pinyin": "biàn dé fēicháng rènao",
+              "pinyin": "biàn de fēicháng rènao",
               "vi": "trở nên vô cùng náo nhiệt"
             }
           ],
@@ -25334,7 +25334,7 @@
         {
           "index": 6,
           "zh": "星期五晚上，老墙变得又平又干，终于可以画画了！",
-          "pinyin": "xīngqī wǔ wǎnshang, lǎo qiáng biàn dé yòu píng yòu gàn, zhōngyú kěyǐ huà huà le!",
+          "pinyin": "xīngqī wǔ wǎnshang, lǎo qiáng biàn de yòu píng yòu gàn, zhōngyú kěyǐ huà huà le!",
           "vi": "Tối thứ Sáu, bức tường cũ trở nên vừa phẳng vừa khô ráo, cuối cùng cũng có thể vẽ được rồi!",
           "chunks": [
             {
@@ -25344,7 +25344,7 @@
             },
             {
               "zh": "老墙变得又平又干",
-              "pinyin": "lǎo qiáng biàn dé yòu píng yòu gàn",
+              "pinyin": "lǎo qiáng biàn de yòu píng yòu gàn",
               "vi": "bức tường cũ trở nên vừa phẳng vừa khô"
             },
             {
@@ -25439,12 +25439,12 @@
             {
               "text": "变得又平又干，可以画画了",
               "vi": "变得又平又干，可以画画了",
-              "pinyin": "biàn dé yòu píng yòu gàn, kěyǐ huà huà le"
+              "pinyin": "biàn de yòu píng yòu gàn, kěyǐ huà huà le"
             },
             {
               "text": "变得更湿了，不能画画",
               "whyWrongVi": "Ngược lại, sau hai ngày sửa chữa, bức tường đã khô ráo và phẳng phiu chứ không bị ẩm hơn.",
-              "pinyin": "biàn dé gèng shī le, bù néng huà huà"
+              "pinyin": "biàn de gèng shī le, bù néng huà huà"
             },
             {
               "text": "上面已经画满了漂亮的花",
@@ -25460,7 +25460,7 @@
           "correctIndex": 0,
           "evidenceSentenceIndex": 6,
           "evidenceQuoteZh": "星期五晚上，老墙变得又平又干，终于可以画画了！",
-          "evidenceQuotePinyin": "xīngqī wǔ wǎnshang, lǎo qiáng biàn dé yòu píng yòu gàn, zhōngyú kěyǐ huà huà le!",
+          "evidenceQuotePinyin": "xīngqī wǔ wǎnshang, lǎo qiáng biàn de yòu píng yòu gàn, zhōngyú kěyǐ huà huà le!",
           "evidenceQuoteVi": "Tối thứ Sáu, bức tường cũ trở nên vừa phẳng vừa khô ráo, cuối cùng cũng có thể vẽ được rồi!",
           "explanationVi": "Câu cuối (chỉ mục 6) khẳng định tối thứ Sáu bức tường đã trở nên vừa phẳng vừa khô và cuối cùng có thể vẽ tranh."
         }
@@ -25821,7 +25821,7 @@
       },
       "prevChapterSummary": {
         "zh": "星期四和星期五，邻居叔叔、同学们、张阿姨和小朋友们一起努力修墙、扫路，大家都又累又开心。星期五晚上，老墙变得又平又干，终于可以画画了。",
-        "pinyin": "xīngqī sì hé xīngqī wǔ, línjū shūshu, tóngxué men, zhāng āyí hé xiǎopéngyǒu men yìqǐ nǔlì xiū qiáng, sǎo lù, dàjiā dōu yòu lèi yòu kāixīn. xīngqī wǔ wǎnshang, lǎo qiáng biàn dé yòu píng yòu gàn, zhōngyú kěyǐ huà huà le.",
+        "pinyin": "xīngqī sì hé xīngqī wǔ, línjū shūshu, tóngxué men, zhāng āyí hé xiǎopéngyǒu men yìqǐ nǔlì xiū qiáng, sǎo lù, dàjiā dōu yòu lèi yòu kāixīn. xīngqī wǔ wǎnshang, lǎo qiáng biàn de yòu píng yòu gàn, zhōngyú kěyǐ huà huà le.",
         "vi": "Thứ Năm và thứ Sáu, hai chú hàng xóm, các sinh viên, cô Trương và các em nhỏ cùng nhau nỗ lực sửa tường, quét đường, ai nấy tuy mệt mà vui. Đến tối thứ Sáu, bức tường cũ đã vừa phẳng vừa khô, cuối cùng có thể vẽ tranh."
       }
     },
@@ -26228,7 +26228,7 @@
         {
           "index": 0,
           "zh": "雨停以后，天气变得又凉快又舒服，老墙还是干干净净的。",
-          "pinyin": "yǔ tíng yǐhòu, tiānqì biàn dé yòu liángkuai yòu shūfu, lǎo qiáng háishì gān gānjìng jìng de.",
+          "pinyin": "yǔ tíng yǐhòu, tiānqì biàn de yòu liángkuai yòu shūfu, lǎo qiáng háishì gān gānjìng jìng de.",
           "vi": "Sau khi mưa tạnh, thời tiết trở nên vừa mát mẻ vừa dễ chịu, bức tường cũ vẫn sạch sẽ gọn gàng.",
           "chunks": [
             {
@@ -26238,7 +26238,7 @@
             },
             {
               "zh": "天气变得又凉快又舒服",
-              "pinyin": "tiānqì biàn dé yòu liángkuai yòu shūfu",
+              "pinyin": "tiānqì biàn de yòu liángkuai yòu shūfu",
               "vi": "thời tiết trở nên vừa mát mẻ vừa dễ chịu"
             },
             {
@@ -34985,7 +34985,7 @@
             {
               "text": "太阳突然出来，天变得很热",
               "whyWrongVi": "Câu 1 (chỉ số 0) nói rõ sương mù bỗng nhiên dày đặc hơn và xung quanh không nhìn rõ gì cả, không phải trời nắng nóng.",
-              "pinyin": "tàiyang tūrán chūlái, tiān biàn dé hěn rè"
+              "pinyin": "tàiyang tūrán chūlái, tiān biàn de hěn rè"
             },
             {
               "text": "突然下起了大雪，树叶都白了",
@@ -36217,7 +36217,7 @@
         {
           "index": 3,
           "zh": "他提醒大家，山上雾天黑得比较早，下雨以后石头路会变得比现在更滑。",
-          "pinyin": "tā tíxǐng dàjiā, shān shàng wù tiān hēi dé bǐjiào zǎo, xiàyǔ yǐhòu shítou lù huì biàn dé bǐ xiànzài gèng huá.",
+          "pinyin": "tā tíxǐng dàjiā, shān shàng wù tiān hēi dé bǐjiào zǎo, xiàyǔ yǐhòu shítou lù huì biàn de bǐ xiànzài gèng huá.",
           "vi": "Chú nhắc mọi người rằng ngày sương mù trên núi trời tối khá sớm, sau khi mưa đường đá sẽ trở nên trơn hơn bây giờ nữa.",
           "chunks": [
             {
@@ -36227,7 +36227,7 @@
             },
             {
               "zh": "下雨以后石头路会变得",
-              "pinyin": "xiàyǔ yǐhòu shítou lù huì biàn dé",
+              "pinyin": "xiàyǔ yǐhòu shítou lù huì biàn de",
               "vi": "sau khi mưa đường đá sẽ trở nên"
             },
             {
@@ -42491,7 +42491,7 @@
         {
           "index": 2,
           "zh": "可是电梯四面都是铁板，一关上门，网络信号就变得特别弱。",
-          "pinyin": "kěshì diàntī sì miàn dōu shì tiě bǎn, yī guān shàngmén, wǎngluò xìnhào jiù biàn dé tèbié ruò.",
+          "pinyin": "kěshì diàntī sì miàn dōu shì tiě bǎn, yī guān shàngmén, wǎngluò xìnhào jiù biàn de tèbié ruò.",
           "vi": "Thế nhưng bốn phía thang máy đều là tấm sắt, hễ đóng cửa lại là tín hiệu mạng trở nên cực kỳ yếu.",
           "chunks": [
             {
@@ -42511,7 +42511,7 @@
             },
             {
               "zh": "变得特别弱。",
-              "pinyin": "biàn dé tèbié ruò.",
+              "pinyin": "biàn de tèbié ruò.",
               "vi": "trở nên cực kỳ yếu."
             }
           ],
@@ -42648,7 +42648,7 @@
         },
         {
           "zh": "变得特别弱",
-          "pinyin": "biàn dé tèbié ruò",
+          "pinyin": "biàn de tèbié ruò",
           "vi": "trở nên cực kỳ yếu",
           "explanationVi": "Động từ 变得 + phó từ chỉ mức độ + tính từ (变得特别弱) diễn tả sự thay đổi trạng thái trở nên như thế nào."
         },
@@ -49646,7 +49646,7 @@
         {
           "index": 4,
           "zh": "刚开始声音还是有点儿小，她就深呼吸，慢慢地让声音变得更稳了。",
-          "pinyin": "gāng kāishǐ shēngyīn háishì yǒudiǎnr xiǎo, tā jiù shēn hūxī, mànmàn de ràng shēngyīn biàn dé gèng wěn le.",
+          "pinyin": "gāng kāishǐ shēngyīn háishì yǒudiǎnr xiǎo, tā jiù shēn hūxī, mànmàn de ràng shēngyīn biàn de gèng wěn le.",
           "vi": "Lúc đầu giọng vẫn còn hơi nhỏ, cô liền hít thở sâu, từ từ giúp giọng nói trở nên vững vàng hơn.",
           "chunks": [
             {
@@ -49676,7 +49676,7 @@
             },
             {
               "zh": "变得更稳了",
-              "pinyin": "biàn dé gèng wěn le",
+              "pinyin": "biàn de gèng wěn le",
               "vi": "trở nên vững vàng hơn"
             }
           ],
@@ -50302,7 +50302,7 @@
       },
       "prevChapterSummary": {
         "zh": "高远给了林安一支黑笔，教她先对着镜子练习再用手机录音。林安回宿舍认真练了好几遍，声音变得更稳了，金娜也夸她比以前好多了。",
-        "pinyin": "gāo yuǎn gěi le lín ān yī zhī hēi bǐ, jiào tā xiān duì zhe jìngzi liànxí zài yòng shǒujī lùyīn. lín ān huí sùshè rènzhēn liàn le hǎo jǐ biàn, shēngyīn biàn dé gèng wěn le, jīn nà yě kuā tā bǐ yǐqián hǎoduō le.",
+        "pinyin": "gāo yuǎn gěi le lín ān yī zhī hēi bǐ, jiào tā xiān duì zhe jìngzi liànxí zài yòng shǒujī lùyīn. lín ān huí sùshè rènzhēn liàn le hǎo jǐ biàn, shēngyīn biàn de gèng wěn le, jīn nà yě kuā tā bǐ yǐqián hǎoduō le.",
         "vi": "Cao Viễn đưa cho Lâm An một cây bút đen, dạy cô tập trước gương rồi dùng điện thoại ghi âm. Lâm An về ký túc xá chăm chỉ luyện nhiều lượt nên giọng vững hơn, được Kim Na khen tiến bộ hơn trước rất nhiều."
       }
     },
@@ -57232,7 +57232,7 @@
         {
           "index": 0,
           "zh": "中秋节快到了，河边的清溪古镇变得非常热闹。",
-          "pinyin": "zhōng qiū jié kuài dào le, hé biān de qīng xī gǔ zhèn biàn dé fēicháng rènao.",
+          "pinyin": "zhōng qiū jié kuài dào le, hé biān de qīng xī gǔ zhèn biàn de fēicháng rènao.",
           "vi": "Tết Trung thu sắp đến rồi, cổ trấn Thanh Khê bên sông trở nên vô cùng náo nhiệt.",
           "chunks": [
             {
@@ -57257,7 +57257,7 @@
             },
             {
               "zh": "变得",
-              "pinyin": "biàn dé",
+              "pinyin": "biàn de",
               "vi": "trở nên"
             },
             {
@@ -57498,7 +57498,7 @@
       "keyChunks": [
         {
           "zh": "变得非常热闹",
-          "pinyin": "biàn dé fēicháng rènao",
+          "pinyin": "biàn de fēicháng rènao",
           "vi": "trở nên vô cùng náo nhiệt",
           "explanationVi": "Động từ '变得' (trở nên) kết hợp tính từ '热闹' (náo nhiệt) diễn tả không khí thị trấn thay đổi hẳn khi lễ hội đến gần."
         },
@@ -70442,7 +70442,7 @@
             }
           ],
           "simpleZh": "晚上十一点，四个人一边喝茶一边工作，关系变得非常融洽。",
-          "simplePinyin": "wǎnshang shí yì diǎn, sì gèrén yìbiān hē chá yìbiān gōngzuò, guānxi biàn dé fēicháng róng qià."
+          "simplePinyin": "wǎnshang shí yì diǎn, sì gèrén yìbiān hē chá yìbiān gōngzuò, guānxi biàn de fēicháng róng qià."
         }
       ],
       "keyChunks": [
@@ -72442,7 +72442,7 @@
         {
           "index": 3,
           "zh": "听到这句话，周明远的脸色突然变得有些紧张，他小声解释说自己也不知道谁还有备用钥匙。",
-          "pinyin": "tīng dào zhè jù huà, zhōu míng yuǎn de liǎnsè tūrán biàn dé yǒuxiē jǐnzhāng, tā xiǎo shēng jiěshì shuō zìjǐ yě bù zhīdao shuí háiyǒu bèiyòng yàoshi.",
+          "pinyin": "tīng dào zhè jù huà, zhōu míng yuǎn de liǎnsè tūrán biàn de yǒuxiē jǐnzhāng, tā xiǎo shēng jiěshì shuō zìjǐ yě bù zhīdao shuí háiyǒu bèiyòng yàoshi.",
           "vi": "Nghe câu nói này, sắc mặt của Châu Minh Viễn đột nhiên trở nên hơi căng thẳng, ông khẽ giải thích rằng chính mình cũng không biết ai còn giữ chìa khóa dự phòng.",
           "chunks": [
             {
@@ -72457,7 +72457,7 @@
             },
             {
               "zh": "突然变得",
-              "pinyin": "tūrán biàn dé",
+              "pinyin": "tūrán biàn de",
               "vi": "đột nhiên trở nên"
             },
             {
@@ -74858,12 +74858,12 @@
         {
           "index": 3,
           "zh": "因为大雨打湿了电报纸，字迹变得十分模糊，年轻的周明远竟然把“二号”看成了“一号”，结果扳错了道岔。",
-          "pinyin": "yīnwèi dà yǔ dǎ shī le diàn bàozhǐ, zì jì biàn dé shífēn móhu, niánqīng de zhōu míng yuǎn jìngrán bǎ “èr hào” kàn chéng le “yī hào”, jiéguǒ bān cuò le dào chà.",
+          "pinyin": "yīnwèi dà yǔ dǎ shī le diàn bàozhǐ, zì jì biàn de shífēn móhu, niánqīng de zhōu míng yuǎn jìngrán bǎ “èr hào” kàn chéng le “yī hào”, jiéguǒ bān cuò le dào chà.",
           "vi": "Do mưa lớn làm ướt tờ giấy điện báo, nét chữ trở nên vô cùng mờ nhòe, Châu Minh Viễn hồi trẻ lại nhìn nhầm \"số 2\" thành \"số 1\", kết quả đã gạt nhầm ghi đường ray.",
           "chunks": [
             {
               "zh": "因为大雨打湿了电报纸，字迹变得十分模糊，",
-              "pinyin": "yīnwèi dà yǔ dǎ shī le diàn bàozhǐ, zì jì biàn dé shífēn móhu,",
+              "pinyin": "yīnwèi dà yǔ dǎ shī le diàn bàozhǐ, zì jì biàn de shífēn móhu,",
               "vi": "Do mưa lớn làm ướt tờ giấy điện báo, nét chữ trở nên vô cùng mờ nhòe,"
             },
             {
@@ -74959,7 +74959,7 @@
       "keyChunks": [
         {
           "zh": "变得十分模糊",
-          "pinyin": "biàn dé shífēn móhu",
+          "pinyin": "biàn de shífēn móhu",
           "vi": "trở nên vô cùng mờ nhòe",
           "explanationVi": "Tính từ/động từ HSK 4-5 模糊 (mờ nhòe, không rõ ràng) dùng để miêu tả chữ viết hoặc ký ức."
         },
@@ -75019,7 +75019,7 @@
           "correctIndex": 0,
           "evidenceSentenceIndex": 3,
           "evidenceQuoteZh": "因为大雨打湿了电报纸，字迹变得十分模糊，年轻的周明远竟然把“二号”看成了“一号”，结果扳错了道岔。",
-          "evidenceQuotePinyin": "yīnwèi dà yǔ dǎ shī le diàn bàozhǐ, zì jì biàn dé shífēn móhu, niánqīng de zhōu míng yuǎn jìngrán bǎ “èr hào” kàn chéng le “yī hào”, jiéguǒ bān cuò le dào chà.",
+          "evidenceQuotePinyin": "yīnwèi dà yǔ dǎ shī le diàn bàozhǐ, zì jì biàn de shífēn móhu, niánqīng de zhōu míng yuǎn jìngrán bǎ “èr hào” kàn chéng le “yī hào”, jiéguǒ bān cuò le dào chà.",
           "evidenceQuoteVi": "Do mưa lớn làm ướt tờ giấy điện báo, nét chữ trở nên vô cùng mờ nhòe, Châu Minh Viễn hồi trẻ lại nhìn nhầm \"số 2\" thành \"số 1\", kết quả đã gạt nhầm ghi đường ray.",
           "explanationVi": "Ở câu thứ 4 (chỉ số 3), do mưa lớn làm ướt tờ điện báo khiến nét chữ mờ nhòe, Châu Minh Viễn hồi trẻ đã nhìn nhầm 'số 2' thành 'số 1' và gạt nhầm ghi đường ray."
         },
@@ -82808,7 +82808,7 @@
             }
           ],
           "simpleZh": "面对这些事实，沈万城脸色变得很难看，一句话也说不出来了，被取消了商会的资格。",
-          "simplePinyin": "miànduì zhèxiē shìshí, shěn wàn chéng liǎnsè biàn dé hěn nánkàn, yī jù huà yě shuō bù chūlái le, bèi qǔxiāo le shāng huì de zīgé."
+          "simplePinyin": "miànduì zhèxiē shìshí, shěn wàn chéng liǎnsè biàn de hěn nánkàn, yī jù huà yě shuō bù chūlái le, bèi qǔxiāo le shāng huì de zīgé."
         }
       ],
       "keyChunks": [
@@ -91653,7 +91653,7 @@
         {
           "index": 3,
           "zh": "映后交流环节开始后，林夕拿着话筒邀请大家发言，现场原本有些拘谨的气氛渐渐变得热烈起来。",
-          "pinyin": "yìng hòu jiāoliú huánjié kāishǐ hòu, lín xī ná zhe huàtǒng yāoqǐng dàjiā fāyán, xiànchǎng yuánběn yǒuxiē jū jǐn de qìfēn jiànjiàn biàn dé rèliè qǐlái.",
+          "pinyin": "yìng hòu jiāoliú huánjié kāishǐ hòu, lín xī ná zhe huàtǒng yāoqǐng dàjiā fāyán, xiànchǎng yuánběn yǒuxiē jū jǐn de qìfēn jiànjiàn biàn de rèliè qǐlái.",
           "vi": "Khi phần giao lưu sau phim bắt đầu, Lâm Tịch cầm micro mời mọi người phát biểu, bầu không khí ban đầu còn chút ngại ngùng dần trở nên sôi nổi.",
           "chunks": [
             {
@@ -91668,7 +91668,7 @@
             },
             {
               "zh": "现场原本有些拘谨的气氛渐渐变得热烈起来",
-              "pinyin": "xiànchǎng yuánběn yǒuxiē jū jǐn de qìfēn jiànjiàn biàn dé rèliè qǐlái",
+              "pinyin": "xiànchǎng yuánběn yǒuxiē jū jǐn de qìfēn jiànjiàn biàn de rèliè qǐlái",
               "vi": "không khí vốn có chút ngại ngùng tại chỗ dần trở nên sôi nổi"
             }
           ],
@@ -94687,12 +94687,12 @@
         {
           "index": 1,
           "zh": "大厅一下子变得漆黑，几位老人吓得叫出声来，周敏赶紧拉响了备用发电机。",
-          "pinyin": "dàtīng yíxià zi biàn dé qī hēi, jǐ wèi lǎorén xià dé jiào chū shēng lái, zhōu mǐn gǎnjǐn lā xiǎng le bèiyòng fādiàn jī.",
+          "pinyin": "dàtīng yíxià zi biàn de qī hēi, jǐ wèi lǎorén xià dé jiào chū shēng lái, zhōu mǐn gǎnjǐn lā xiǎng le bèiyòng fādiàn jī.",
           "vi": "Đại sảnh bỗng chốc tối đen như mực, vài cụ già sợ hãi kêu thành tiếng, Chu Mẫn vội vàng khởi động máy phát điện dự phòng.",
           "chunks": [
             {
               "zh": "大厅一下子变得漆黑，",
-              "pinyin": "dàtīng yíxià zi biàn dé qī hēi,",
+              "pinyin": "dàtīng yíxià zi biàn de qī hēi,",
               "vi": "Đại sảnh bỗng chốc trở nên tối đen,"
             },
             {
@@ -99483,7 +99483,7 @@
             }
           ],
           "simpleZh": "看到大家这么喜欢，周墨非常感动，真正明白了现代软件也能让传统手艺变得更好。",
-          "simplePinyin": "kàn dào dàjiā zhème xǐhuan, zhōu mò fēicháng gǎndòng, zhēnzhèng míngbai le xiàndài ruǎnjiàn yě néng ràng chuántǒng shǒu yì biàn dé gèng hǎo."
+          "simplePinyin": "kàn dào dàjiā zhème xǐhuan, zhōu mò fēicháng gǎndòng, zhēnzhèng míngbai le xiàndài ruǎnjiàn yě néng ràng chuántǒng shǒu yì biàn de gèng hǎo."
         },
         {
           "index": 6,
@@ -101323,7 +101323,7 @@
         {
           "index": 3,
           "zh": "“雨夜”在信里兴奋地写道：“我今天捡到一张蓝色书签，突然觉得安静的图书馆也变得温暖了。”",
-          "pinyin": "“yǔ yè” zài xìn lǐ xīngfèn dì xiě dào: “wǒ jīntiān jiǎn dào yī zhāng lán sè shū qiān, tūrán juéde ānjìng de túshūguǎn yě biàn dé wēnnuǎn le.”",
+          "pinyin": "“yǔ yè” zài xìn lǐ xīngfèn dì xiě dào: “wǒ jīntiān jiǎn dào yī zhāng lán sè shū qiān, tūrán juéde ānjìng de túshūguǎn yě biàn de wēnnuǎn le.”",
           "vi": "\"Đêm Mưa\" hào hứng viết trong thư: \"Hôm nay mình nhặt được một chiếc kẹp sách màu xanh, bỗng nhiên cảm thấy thư viện yên tĩnh cũng trở nên ấm áp.\"",
           "chunks": [
             {
@@ -101343,7 +101343,7 @@
             },
             {
               "zh": "也变得温暖了。”",
-              "pinyin": "yě biàn dé wēnnuǎn le.”",
+              "pinyin": "yě biàn de wēnnuǎn le.”",
               "vi": "cũng trở nên ấm áp rồi.\""
             }
           ],
@@ -105726,7 +105726,7 @@
             {
               "text": "因为它可以让木头变得更轻，不会被强风吹翻",
               "whyWrongVi": "Sai vì hành lang mái tăng trọng lượng chứ không làm gỗ nhẹ đi; chính sức nặng giúp giữ khung gỗ khỏi bị gió mạnh thổi lật.",
-              "pinyin": "yīnwèi tā kěyǐ ràng mùtou biàn dé gèng qīng, bú huì bèi qiáng fēng chuī fān"
+              "pinyin": "yīnwèi tā kěyǐ ràng mùtou biàn de gèng qīng, bú huì bèi qiáng fēng chuī fān"
             },
             {
               "text": "因为它能把桥上的积水全部吸进青瓦里面",
@@ -106094,7 +106094,7 @@
             {
               "text": "让木头吸饱水分，变得比以前更重",
               "whyWrongVi": "Sai vì mục đích là rửa trôi nhựa cây để chống mọt và chống nứt, không phải để làm nặng gỗ.",
-              "pinyin": "ràng mùtou xī bǎo shuǐfèn, biàn dé bǐ yǐqián gèng zhòng"
+              "pinyin": "ràng mùtou xī bǎo shuǐfèn, biàn de bǐ yǐqián gèng zhòng"
             },
             {
               "text": "把木头表皮泡软，方便用手工剥掉树皮",
@@ -106457,7 +106457,7 @@
             {
               "text": "桥身会变得太紧，行人走在上面容易滑倒",
               "whyWrongVi": "Sai vì hậu quả vật lý là gỗ phồng lên làm nứt vỡ lỗ mộng chứ không gây trơn trượt cho người đi.",
-              "pinyin": "qiáo shēn huì biàn dé tài jǐn, xíngrén zǒu zài shàngmiàn róngyì huá dào"
+              "pinyin": "qiáo shēn huì biàn de tài jǐn, xíngrén zǒu zài shàngmiàn róngyì huá dào"
             },
             {
               "text": "铁钉会马上掉出来，木梁就会断成两截",
@@ -106830,7 +106830,7 @@
             {
               "text": "能让整座木桥的重量变得越来越轻",
               "whyWrongVi": "Sai vì thay khối gỗ mới tương đương khối cũ nhằm bảo toàn vòm chịu lực cốt lõi.",
-              "pinyin": "néng ràng zhěng zuò mù qiáo de zhòngliàng biàn dé yuè lái yuè qīng"
+              "pinyin": "néng ràng zhěng zuò mù qiáo de zhòngliàng biàn de yuè lái yuè qīng"
             }
           ],
           "correctIndex": 2,
@@ -109764,7 +109764,7 @@
             }
           ],
           "simpleZh": "大家明白真相以后，码头慢慢安静下来，但是一条突然发出的强台风警报又让刚刚安稳下来的局面变得让人担心。",
-          "simplePinyin": "dàjiā míngbai zhēnxiàng yǐhòu, mǎtóu màn màn ānjìng xiàlái, dànshì yī tiáo tūrán fāchū de qiáng táifēng jǐng bào yòu ràng gānggāng ān wěn xiàlái de júmiàn biàn dé ràng rén dānxīn."
+          "simplePinyin": "dàjiā míngbai zhēnxiàng yǐhòu, mǎtóu màn màn ānjìng xiàlái, dànshì yī tiáo tūrán fāchū de qiáng táifēng jǐng bào yòu ràng gānggāng ān wěn xiàlái de júmiàn biàn de ràng rén dānxīn."
         }
       ],
       "keyChunks": [
@@ -111056,7 +111056,7 @@
         {
           "index": 1,
           "zh": "省里生态督察组与各地摄影爱好者闻风而动，原本宁静的乡村渔港瞬间变得车水马龙。",
-          "pinyin": "shěng lǐ shēngtài dū chá zǔ yǔ gèdì shèyǐng àihào zhě wén fēng ér dòng, yuánběn níng jìng de xiāngcūn yú gǎng shùnjiān biàn dé chē shuǐ mǎ lóng.",
+          "pinyin": "shěng lǐ shēngtài dū chá zǔ yǔ gèdì shèyǐng àihào zhě wén fēng ér dòng, yuánběn níng jìng de xiāngcūn yú gǎng shùnjiān biàn de chē shuǐ mǎ lóng.",
           "vi": "Đoàn thanh tra sinh thái cấp tỉnh cùng giới nhiếp ảnh khắp nơi nghe tiếng lập tức đổ về; bến cá làng quê vốn tĩnh lặng bỗng chốc trở nên xe cộ tấp nập.",
           "chunks": [
             {
@@ -111071,12 +111071,12 @@
             },
             {
               "zh": "瞬间变得车水马龙。",
-              "pinyin": "shùnjiān biàn dé chē shuǐ mǎ lóng.",
+              "pinyin": "shùnjiān biàn de chē shuǐ mǎ lóng.",
               "vi": "chỉ trong chốc lát trở nên nườm nượp xe người."
             }
           ],
           "simpleZh": "省里的检查组和很多爱拍照片的人听到消息就赶来了，本来很安静的小渔村一下子变得特别热闹。",
-          "simplePinyin": "shěng lǐ de jiǎnchá zǔ hé hěn duō ài pāizhào piān de rén tīng dào xiāoxi jiù gǎn lái le, běnlái hěn ānjìng de xiǎo yú cūn yíxià zi biàn dé tèbié rènao."
+          "simplePinyin": "shěng lǐ de jiǎnchá zǔ hé hěn duō ài pāizhào piān de rén tīng dào xiāoxi jiù gǎn lái le, běnlái hěn ānjìng de xiǎo yú cūn yíxià zi biàn de tèbié rènao."
         },
         {
           "index": 2,
@@ -115041,7 +115041,7 @@
             }
           ],
           "simpleZh": "高桥凛听完心里暗叫不好，提醒大家：“在日本文化里，这样随便把大错误说成‘小问题’，会被看作没有一点认错的诚意，只会让事情变得更糟。”",
-          "simplePinyin": "gāo qiáo lǐn tīng wán xīnlǐ àn jiào bù hǎo, tíxǐng dàjiā: “zài rì běn wénhuà lǐ, zhèyàng suíbiàn bǎ dà cuòwù shuō chéng ‘xiǎo wèntí’, huì bèi kànzuò méiyǒu yì diǎn rèncuò de chéng yì, zhǐ huì ràng shìqing biàn dé gèng zāo.”"
+          "simplePinyin": "gāo qiáo lǐn tīng wán xīnlǐ àn jiào bù hǎo, tíxǐng dàjiā: “zài rì běn wénhuà lǐ, zhèyàng suíbiàn bǎ dà cuòwù shuō chéng ‘xiǎo wèntí’, huì bèi kànzuò méiyǒu yì diǎn rèncuò de chéng yì, zhǐ huì ràng shìqing biàn de gèng zāo.”"
         },
         {
           "index": 3,

@@ -2400,7 +2400,7 @@
     "domainLabelVi": "Hóa học & Thực phẩm",
     "hskLevel": 4,
     "titleZh": "面包烤黄后为什么会变得那么香？",
-    "titlePinyin": "miànbāo kǎo huáng hòu wèi shénme huì biàn dé nàme xiāng?",
+    "titlePinyin": "miànbāo kǎo huáng hòu wèi shénme huì biàn de nàme xiāng?",
     "titleVi": "Vì sao bánh mì và thịt áp chảo có màu vàng nâu lại thơm nức?",
     "premiseVi": "Cùng một miếng thịt bò và lát bánh mì, tại sao đem hấp hay luộc lại nhợt nhạt còn cho lên chảo nóng hay lò nướng lại vàng ươm và thơm lừng cả gian bếp? Một phản ứng hóa học âm thầm năm 1912 giải đáp tất cả.",
     "coreSentences": [
@@ -6658,7 +6658,7 @@
         "pinyin": "duī zài yìqǐ de shù yè zhōngjiān wēndù néng shēng dào liù shí dù zuǒyòu, kěyǐ shā sǐ hài chóng.",
         "vi": "Nhiệt độ ở lõi đống lá ủ có thể tăng lên khoảng 60 °C, đủ sức tiêu diệt các loài sâu bệnh có hại.",
         "simpleZh": "堆在一起的树叶里面能变得很热，杀死坏虫子。",
-        "simplePinyin": "duī zài yìqǐ de shù yè lǐmiàn néng biàn dé hěn rè, shā sǐ huài chóngzi."
+        "simplePinyin": "duī zài yìqǐ de shù yè lǐmiàn néng biàn de hěn rè, shā sǐ huài chóngzi."
       },
       {
         "index": 3,
@@ -7034,7 +7034,7 @@
         "pinyin": "jiārù shǎoliàng tóng huò měi xíngchéng hé jīn hòu, bùtóng yuán zǐ néng zǔzhǐ jīnshǔ céng huá dòng, ràng qiángdù chéng bèi tígāo.",
         "vi": "Pha thêm một lượng nhỏ đồng hoặc magie thành hợp kim giúp các nguyên tử lạ cản trượt các lớp mạng tinh thể, tăng độ bền lên gấp nhiều lần.",
         "simpleZh": "在铝里加上一点铜或镁以后，材料会变得特别结实。",
-        "simplePinyin": "zài lǚ lǐ jiāshàng yì diǎn tóng huò měi yǐhòu, cáiliào huì biàn dé tèbié jiēshi."
+        "simplePinyin": "zài lǚ lǐ jiāshàng yì diǎn tóng huò měi yǐhòu, cáiliào huì biàn de tèbié jiēshi."
       }
     ],
     "deeperScienceOrContextVi": "Về vật lý vật liệu, sắt thép có khối lượng riêng ~7,85 g/cm³ trong khi nhôm chỉ nhẹ ~2,70 g/cm³ (gần đúng 1/3). Khác với gỉ sắt ($Fe_2O_3 \\cdot nH_2O$) vốn xốp, giòn và phồng rộp để lộ lớp sắt mới cho quá trình ăn mòn điện hóa ăn sâu vào lõi, nhôm phản ứng tức thì với oxy tạo màng $Al_2O_3$ chỉ dày ~2-5 nm nhưng cực kỳ đặc khít và tự phục hồi khi trầy xước (hiện tượng thụ động hóa). Tuy nhiên, nhôm nguyên chất khá mềm vì mạng tinh thể lập phương tâm diện (FCC) cho phép các mặt nguyên tử dễ trượt lên nhau qua các \"lệch mạng\" (dislocations). Khi kỹ sư pha thêm tỷ lệ nhỏ nguyên tố hợp kim (khoảng 5-10% tổng khối lượng) như đồng, magie hay kẽm (ví dụ hợp kim nhôm hàng không 2024 hoặc 7075), các nguyên tử có kích thước khác biệt làm méo cục bộ mạng tinh thể và tạo hạt kết tủa nano \"ghim chặt\" đường trượt, nâng giới hạn bền kéo lên tới ~480-570 MPa, vượt nhiều loại thép kết cấu thường mà vẫn giữ được trọng lượng siêu nhẹ. Ngoài ra, ở các bộ phận chịu nhiệt và tải trọng khắc nghiệt như cánh quạt nén động cơ phản lực hay giá treo động cơ, hợp kim titan (~4,5 g/cm³) tiếp tục phát huy ưu thế nhẹ và chịu mỏi cực tốt.",
@@ -10465,7 +10465,7 @@
       {
         "index": 2,
         "zh": "走较短的路来回更快，气味就会变得更浓，后来的蚂蚁选这条路的机会也更大。",
-        "pinyin": "zǒu jiào duǎn de lù lái huí gèng kuài, qìwèi jiù huì biàn dé gèng nóng, hòulái de mǎyǐ xuǎn zhè tiáo lù de jīhuì yě gèng dà.",
+        "pinyin": "zǒu jiào duǎn de lù lái huí gèng kuài, qìwèi jiù huì biàn de gèng nóng, hòulái de mǎyǐ xuǎn zhè tiáo lù de jīhuì yě gèng dà.",
         "vi": "Đi theo con đường ngắn hơn sẽ quay về nhanh hơn, mùi vì thế càng đậm đặc hơn, và xác suất những con kiến đi sau chọn con đường này cũng lớn hơn."
       },
       {
@@ -10534,7 +10534,7 @@
       "correctIndex": 3,
       "evidenceSentenceIndex": 2,
       "evidenceQuoteZh": "走较短的路来回更快，气味就会变得更浓，后来的蚂蚁选这条路的机会也更大。",
-      "evidenceQuotePinyin": "zǒu jiào duǎn de lù lái huí gèng kuài, qìwèi jiù huì biàn dé gèng nóng, hòulái de mǎyǐ xuǎn zhè tiáo lù de jīhuì yě gèng dà.",
+      "evidenceQuotePinyin": "zǒu jiào duǎn de lù lái huí gèng kuài, qìwèi jiù huì biàn de gèng nóng, hòulái de mǎyǐ xuǎn zhè tiáo lù de jīhuì yě gèng dà.",
       "evidenceQuoteVi": "Đi theo con đường ngắn hơn sẽ quay về nhanh hơn, mùi vì thế càng đậm đặc hơn, và xác suất những con kiến đi sau chọn con đường này cũng lớn hơn.",
       "explanationVi": "Câu 3 giải thích đi đường ngắn giúp khứ hồi nhanh hơn, mùi vì thế trở nên đậm hơn (变得更浓), khiến xác suất kiến đi sau chọn lối đó lớn hơn."
     },
@@ -10570,7 +10570,7 @@
         "correctIndex": 3,
         "evidenceSentenceIndex": 2,
         "evidenceQuoteZh": "走较短的路来回更快，气味就会变得更浓，后来的蚂蚁选这条路的机会也更大。",
-        "evidenceQuotePinyin": "zǒu jiào duǎn de lù lái huí gèng kuài, qìwèi jiù huì biàn dé gèng nóng, hòulái de mǎyǐ xuǎn zhè tiáo lù de jīhuì yě gèng dà.",
+        "evidenceQuotePinyin": "zǒu jiào duǎn de lù lái huí gèng kuài, qìwèi jiù huì biàn de gèng nóng, hòulái de mǎyǐ xuǎn zhè tiáo lù de jīhuì yě gèng dà.",
         "evidenceQuoteVi": "Đi theo con đường ngắn hơn sẽ quay về nhanh hơn, mùi vì thế càng đậm đặc hơn, và xác suất những con kiến đi sau chọn con đường này cũng lớn hơn.",
         "explanationVi": "Câu 3 giải thích đi đường ngắn giúp khứ hồi nhanh hơn, mùi vì thế trở nên đậm hơn (变得更浓), khiến xác suất kiến đi sau chọn lối đó lớn hơn."
       },
@@ -14841,7 +14841,7 @@
       {
         "index": 3,
         "zh": "大约两千年前，中国改进了这种办法，让纸变得很便宜，大家都能用得起。",
-        "pinyin": "dàyuē liǎng qiān nián qián, Zhōngguó gǎijìn le zhè zhǒng bànfǎ, ràng zhǐ biàn dé hěn piányi, dàjiā dōu néng yòng dé qǐ.",
+        "pinyin": "dàyuē liǎng qiān nián qián, Zhōngguó gǎijìn le zhè zhǒng bànfǎ, ràng zhǐ biàn de hěn piányi, dàjiā dōu néng yòng dé qǐ.",
         "vi": "Khoảng hai nghìn năm trước, Trung Quốc đã cải tiến phương pháp này, giúp giấy trở nên rất rẻ, mọi người đều có thể dùng được.",
         "simpleZh": "两千年前的这个好办法，让很多人都能用上纸。",
         "simplePinyin": "liǎng qiān nián qián de zhège hǎo bànfǎ, ràng hěn duō rén dōu néng yòng shàng zhǐ."
@@ -14904,7 +14904,7 @@
       "correctIndex": 3,
       "evidenceSentenceIndex": 3,
       "evidenceQuoteZh": "大约两千年前，中国改进了这种办法，让纸变得很便宜，大家都能用得起。",
-      "evidenceQuotePinyin": "dàyuē liǎng qiān nián qián, Zhōngguó gǎijìn le zhè zhǒng bànfǎ, ràng zhǐ biàn dé hěn piányi, dàjiā dōu néng yòng dé qǐ.",
+      "evidenceQuotePinyin": "dàyuē liǎng qiān nián qián, Zhōngguó gǎijìn le zhè zhǒng bànfǎ, ràng zhǐ biàn de hěn piányi, dàjiā dōu néng yòng dé qǐ.",
       "evidenceQuoteVi": "Khoảng hai nghìn năm trước, Trung Quốc đã cải tiến phương pháp này, giúp giấy trở nên rất rẻ, mọi người đều có thể dùng được.",
       "explanationVi": "Câu 1 nêu thẻ tre rất nặng và bất tiện, còn câu 3 và 4 chỉ ra giấy vừa nhẹ, trắng lại có giá rất rẻ nên mọi người đều dùng được."
     },
@@ -14940,7 +14940,7 @@
         "correctIndex": 3,
         "evidenceSentenceIndex": 3,
         "evidenceQuoteZh": "大约两千年前，中国改进了这种办法，让纸变得很便宜，大家都能用得起。",
-        "evidenceQuotePinyin": "dàyuē liǎng qiān nián qián, Zhōngguó gǎijìn le zhè zhǒng bànfǎ, ràng zhǐ biàn dé hěn piányi, dàjiā dōu néng yòng dé qǐ.",
+        "evidenceQuotePinyin": "dàyuē liǎng qiān nián qián, Zhōngguó gǎijìn le zhè zhǒng bànfǎ, ràng zhǐ biàn de hěn piányi, dàjiā dōu néng yòng dé qǐ.",
         "evidenceQuoteVi": "Khoảng hai nghìn năm trước, Trung Quốc đã cải tiến phương pháp này, giúp giấy trở nên rất rẻ, mọi người đều có thể dùng được.",
         "explanationVi": "Câu 1 nêu thẻ tre rất nặng và bất tiện, còn câu 3 và 4 chỉ ra giấy vừa nhẹ, trắng lại có giá rất rẻ nên mọi người đều dùng được."
       },
@@ -15012,7 +15012,7 @@
         "pinyin": "rè dìfang de nuǎn hǎi shuǐ xiàng běi liú guòqù, bǎ dàliàng rèliàng sòng gěi Ōuzhōu de dōngtiān, ràng nàlǐ bù nàme lěng.",
         "vi": "Nước biển ấm ở vùng nóng chảy về phía bắc, mang theo lượng nhiệt khổng lồ sưởi cho mùa đông châu Âu, giúp nơi đó bớt lạnh hơn.",
         "simpleZh": "热的海水流到北方，让欧洲变得暖和一些。",
-        "simplePinyin": "rè de hǎi shuǐliú dào běifāng, ràng Ōuzhōu biàn dé nuǎnhuo yìxiē."
+        "simplePinyin": "rè de hǎi shuǐliú dào běifāng, ràng Ōuzhōu biàn de nuǎnhuo yìxiē."
       },
       {
         "index": 2,
@@ -16852,7 +16852,7 @@
         "pinyin": "mǎyǐ zǒulù shí huì liúxia yī tiáo qìwèi xiàn; zǒu duǎn lù de mǎyǐ huílái de gèng kuài, suǒyǐ zhè tiáo lùshang de qìwèi huì yuè lái yuè nóng.",
         "vi": "Khi di chuyển, kiến sẽ để lại một vệt mùi hương; những con kiến đi đường ngắn quay về nhanh hơn, nên mùi hương trên con đường này sẽ ngày càng nồng đậm.",
         "simpleZh": "蚂蚁走过的地方会有味道；路越短，味道就变得越浓。",
-        "simplePinyin": "mǎyǐ zǒu guò de dìfang huì yǒu wèidào; lù yuè duǎn, wèidào jiù biàn dé yuè nóng."
+        "simplePinyin": "mǎyǐ zǒu guò de dìfang huì yǒu wèidào; lù yuè duǎn, wèidào jiù biàn de yuè nóng."
       },
       {
         "index": 2,
@@ -17052,7 +17052,7 @@
         "pinyin": "dànbáizhì bèi fēn jiě chéng ān jī suān yǐhòu, yuánběn píng dàn de dòu zi jiù chǎnshēng le jíqí xiān měi de wèidào.",
         "vi": "Sau khi protein bị phân giải thành các axit amin, những hạt đậu vốn nhạt nhẽo đã tạo ra hương vị thơm ngon đậm đà cực kỳ đặc biệt.",
         "simpleZh": "大豆里的营养被剪开以后，本来没味道的豆子就变得特别香甜鲜美。",
-        "simplePinyin": "dà dòu lǐ de yíngyǎng bèi jiǎn kāi yǐhòu, běnlái méi wèidào de dòu zi jiù biàn dé tèbié xiāng tián xiān měi."
+        "simplePinyin": "dà dòu lǐ de yíngyǎng bèi jiǎn kāi yǐhòu, běnlái méi wèidào de dòu zi jiù biàn de tèbié xiāng tián xiān měi."
       }
     ],
     "deeperScienceOrContextVi": "Cơ chế thứ nhất là **Lên men axit lactic (Lactic Acid Fermentation)** giúp bảo quản thực phẩm: lượng muối **2% đến 3%** rút nước khỏi tế bào rau củ qua áp suất thẩm thấu và ức chế vi khuẩn gây thối rữa. Trong điều kiện yếm khí, các vi khuẩn axit lactic chịu mặn (như *Leuconostoc*, *Lactobacillus*) chuyển hóa đường thành **axit lactic**, hạ độ **pH từ khoảng 6,5 xuống khoảng 3,5 đến 4,0**. Môi trường pH dưới 4,0 khiến hầu hết mầm bệnh và vi khuẩn hỏng thực phẩm bị bất hoạt. Cơ chế thứ hai là **Thủy phân bằng enzyme (Enzymatic Hydrolysis)**: trong quá trình ủ nước tương truyền thống kéo dài **6 đến 12 tháng**, nấm mốc *Aspergillus oryzae* tiết ra **enzyme protease** cắt các đại phân tử **protein** không vị thành **axit amin tự do**, đặc biệt là **axit glutamic** tạo nên vị ngọt thịt thứ năm (**umami**), đồng thời **enzyme amylase** phân giải tinh bột thành đường đơn; chính đường đơn kết hợp với axit amin qua phản ứng Maillard tạo nên hương thơm và màu nâu đặc trưng. Tương tự, lên men sữa chua diễn ra ở **40 đến 45°C** trong **4 đến 8 giờ** để tạo axit lactic làm đông tụ protein sữa.",
@@ -17599,7 +17599,7 @@
       {
         "index": 3,
         "zh": "吉他空空的木盒子和人的嘴巴一样，能让小小的声音变大，变得更好听。",
-        "pinyin": "jí tā kōng kōng de mù hézi hé rén de zuǐba yíyàng, néng ràng xiǎo xiǎo de shēngyīn biàn dà, biàn dé gèng hǎotīng.",
+        "pinyin": "jí tā kōng kōng de mù hézi hé rén de zuǐba yíyàng, néng ràng xiǎo xiǎo de shēngyīn biàn dà, biàn de gèng hǎotīng.",
         "vi": "Hộp gỗ rỗng của cây đàn guitar cũng giống như khoang miệng của con người, có thể làm cho âm thanh nhỏ trở nên to hơn và hay hơn.",
         "simpleZh": "吉他的木头盒子和我们的嘴一样，可以把小声音变大。",
         "simplePinyin": "jí tā de mùtou hézi hé wǒmen de zuǐ yíyàng, kěyǐ bǎ xiǎo shēngyīn biàn dà."
@@ -17733,7 +17733,7 @@
         "correctIndex": 1,
         "evidenceSentenceIndex": 3,
         "evidenceQuoteZh": "吉他空空的木盒子和人的嘴巴一样，能让小小的声音变大，变得更好听。",
-        "evidenceQuotePinyin": "jí tā kōng kōng de mù hézi hé rén de zuǐba yíyàng, néng ràng xiǎo xiǎo de shēngyīn biàn dà, biàn dé gèng hǎotīng.",
+        "evidenceQuotePinyin": "jí tā kōng kōng de mù hézi hé rén de zuǐba yíyàng, néng ràng xiǎo xiǎo de shēngyīn biàn dà, biàn de gèng hǎotīng.",
         "evidenceQuoteVi": "Hộp gỗ rỗng của cây đàn guitar cũng giống như khoang miệng của con người, có thể làm cho âm thanh nhỏ trở nên to hơn và hay hơn.",
         "explanationVi": "Câu 4 so sánh hộp gỗ rỗng của đàn guitar với khoang miệng của người: cả hai đều giúp âm thanh nhỏ ban đầu trở nên to và hay hơn."
       }
@@ -19652,7 +19652,7 @@
     "sourceLabel": "Thiên văn lịch sử & Quang học lượng tử không gian: Mật mã hoán vị & Giao thức QKD (BB84)",
     "discussionPrompt": {
       "zh": "如果未来的信息保护完全靠太空里的光，你觉得生活中哪些事情会变得更安全？",
-      "pinyin": "rúguǒ wèilái de xìnxī bǎohù wánquán kào tàikōng lǐ de guāng, nǐ juéde shēnghuó zhōng nǎxiē shìqing huì biàn dé gèng ānquán?",
+      "pinyin": "rúguǒ wèilái de xìnxī bǎohù wánquán kào tàikōng lǐ de guāng, nǐ juéde shēnghuó zhōng nǎxiē shìqing huì biàn de gèng ānquán?",
       "vi": "Nếu việc bảo vệ thông tin trong tương lai hoàn toàn dựa vào ánh sáng từ ngoài không gian, bạn nghĩ những việc nào trong cuộc sống sẽ trở nên an toàn hơn?"
     },
     "optionalQuestion": {
@@ -20351,7 +20351,7 @@
       {
         "index": 2,
         "zh": "当太阳、地球和月亮排成一条线时，潮水涨落会变得特别大。",
-        "pinyin": "dāng tàiyang, dìqiú hé yuèliang pái chéng yī tiáo xiàn shí, cháo shuǐ zhǎng luò huì biàn dé tèbié dà.",
+        "pinyin": "dāng tàiyang, dìqiú hé yuèliang pái chéng yī tiáo xiàn shí, cháo shuǐ zhǎng luò huì biàn de tèbié dà.",
         "vi": "Khi Mặt Trời, Trái Đất và Mặt Trăng xếp thành một đường thẳng, nước thủy triều dâng rút sẽ trở nên đặc biệt lớn.",
         "simpleZh": "太阳、地球和月亮排成一排时，海水会涨得更高。",
         "simplePinyin": "tàiyang, dìqiú hé yuèliang pái chéng yī pái shí, hǎi shuǐ huì zhǎng dé gèng gāo."
@@ -20493,7 +20493,7 @@
         "correctIndex": 2,
         "evidenceSentenceIndex": 2,
         "evidenceQuoteZh": "当太阳、地球和月亮排成一条线时，潮水涨落会变得特别大。",
-        "evidenceQuotePinyin": "dāng tàiyang, dìqiú hé yuèliang pái chéng yī tiáo xiàn shí, cháo shuǐ zhǎng luò huì biàn dé tèbié dà.",
+        "evidenceQuotePinyin": "dāng tàiyang, dìqiú hé yuèliang pái chéng yī tiáo xiàn shí, cháo shuǐ zhǎng luò huì biàn de tèbié dà.",
         "evidenceQuoteVi": "Khi Mặt Trời, Trái Đất và Mặt Trăng xếp thành một đường thẳng, nước thủy triều dâng rút sẽ trở nên đặc biệt lớn.",
         "explanationVi": "Câu 3 chỉ rõ: khi Mặt Trời, Trái Đất và Mặt Trăng thẳng hàng (\"排成一条线\"), lực kéo cộng hưởng khiến thủy triều dâng đặc biệt lớn."
       }
@@ -21447,7 +21447,7 @@
       {
         "index": 1,
         "zh": "在北大西洋，温暖的海水变冷、变咸后变得更重，就会沉到海底向南流去。",
-        "pinyin": "zài běi dà xī yáng, wēnnuǎn de hǎi shuǐ biàn lěng, biàn xián hòu biàn dé gèng zhòng, jiù huì chén dào hǎi dǐ xiàng nán liú qù.",
+        "pinyin": "zài běi dà xī yáng, wēnnuǎn de hǎi shuǐ biàn lěng, biàn xián hòu biàn de gèng zhòng, jiù huì chén dào hǎi dǐ xiàng nán liú qù.",
         "vi": "Ở vùng Bắc Đại Tây Dương, dòng nước biển ấm sau khi trở nên lạnh hơn và mặn hơn sẽ nặng xuống, rồi chìm tới đáy biển chảy về phương nam.",
         "simpleZh": "在北方，变冷又变咸的海水会沉到海底，往南流去。",
         "simplePinyin": "zài běifāng, biàn lěng yòu biàn xián de hǎi shuǐ huì chén dào hǎi dǐ, wǎng nán liú qù."
@@ -21526,7 +21526,7 @@
       "correctIndex": 3,
       "evidenceSentenceIndex": 1,
       "evidenceQuoteZh": "在北大西洋，温暖的海水变冷、变咸后变得更重，就会沉到海底向南流去。",
-      "evidenceQuotePinyin": "zài běi dà xī yáng, wēnnuǎn de hǎi shuǐ biàn lěng, biàn xián hòu biàn dé gèng zhòng, jiù huì chén dào hǎi dǐ xiàng nán liú qù.",
+      "evidenceQuotePinyin": "zài běi dà xī yáng, wēnnuǎn de hǎi shuǐ biàn lěng, biàn xián hòu biàn de gèng zhòng, jiù huì chén dào hǎi dǐ xiàng nán liú qù.",
       "evidenceQuoteVi": "Ở vùng Bắc Đại Tây Dương, dòng nước biển ấm sau khi trở nên lạnh hơn và mặn hơn sẽ nặng xuống, rồi chìm tới đáy biển chảy về phương nam.",
       "explanationVi": "Câu 1 và 2 giải thích rõ: nước biển ấm ở Bắc Đại Tây Dương sau khi nguội lạnh và tăng độ mặn trở nên nặng hơn rồi chìm xuống đáy."
     },
@@ -21562,7 +21562,7 @@
         "correctIndex": 3,
         "evidenceSentenceIndex": 1,
         "evidenceQuoteZh": "在北大西洋，温暖的海水变冷、变咸后变得更重，就会沉到海底向南流去。",
-        "evidenceQuotePinyin": "zài běi dà xī yáng, wēnnuǎn de hǎi shuǐ biàn lěng, biàn xián hòu biàn dé gèng zhòng, jiù huì chén dào hǎi dǐ xiàng nán liú qù.",
+        "evidenceQuotePinyin": "zài běi dà xī yáng, wēnnuǎn de hǎi shuǐ biàn lěng, biàn xián hòu biàn de gèng zhòng, jiù huì chén dào hǎi dǐ xiàng nán liú qù.",
         "evidenceQuoteVi": "Ở vùng Bắc Đại Tây Dương, dòng nước biển ấm sau khi trở nên lạnh hơn và mặn hơn sẽ nặng xuống, rồi chìm tới đáy biển chảy về phương nam.",
         "explanationVi": "Câu 1 và 2 giải thích rõ: nước biển ấm ở Bắc Đại Tây Dương sau khi nguội lạnh và tăng độ mặn trở nên nặng hơn rồi chìm xuống đáy."
       },
@@ -26042,7 +26042,7 @@
         "pinyin": "chún lǚ qíshí bǐjiào ruǎn, gōngchéngshī zài lǐmiàn jiārù shǎoliàng tóng, měi huò lǐ zhì chéng qīng hé jīn, qiángdù jiù néng dàdà tígāo.",
         "vi": "Nhôm nguyên chất kỳ thực khá mềm; các kỹ sư pha thêm một lượng nhỏ đồng, magiê hoặc liti vào để chế tạo hợp kim nhẹ, giúp độ bền tăng lên vượt bậc.",
         "simpleZh": "纯铝太软，加上一点铜或镁后就变得很结实。",
-        "simplePinyin": "chún lǚ tài ruǎn, jiāshàng yì diǎn tóng huò měi hòu jiù biàn dé hěn jiēshi."
+        "simplePinyin": "chún lǚ tài ruǎn, jiāshàng yì diǎn tóng huò měi hòu jiù biàn de hěn jiēshi."
       },
       {
         "index": 3,
@@ -28044,7 +28044,7 @@
         "pinyin": "gēnjù xìnxī xué zhōng de xī kè dìng lǜ, měi dāngxuǎn xiàng shùliàng chéng bèizēng jiā, rén zuò chū fǎnyìng hé xuǎnzé de shíjiān jiù huì suí zhī biàn zhǎng.",
         "vi": "Theo định luật Hick trong khoa học thông tin, mỗi khi số lượng lựa chọn tăng lên gấp bội, thời gian con người phản xạ và ra quyết định cũng kéo dài theo.",
         "simpleZh": "根据希克定律，选择变得越多，人做决定的时间就越长。",
-        "simplePinyin": "gēnjù xī kè dìng lǜ, xuǎnzé biàn dé yuè duō, rén zuò juédìng de shíjiān jiù yuè zhǎng."
+        "simplePinyin": "gēnjù xī kè dìng lǜ, xuǎnzé biàn de yuè duō, rén zuò juédìng de shíjiān jiù yuè zhǎng."
       },
       {
         "index": 3,
@@ -30751,7 +30751,7 @@
       {
         "index": 1,
         "zh": "然而，一旦环境温度降到零下，电池内部的液态电解质就会变得黏稠，导致离子迁移速度大幅放缓。",
-        "pinyin": "rán’ér, yídàn huánjìng wēndù jiàng dào língxià, diànchí nèibù de yè tài diàn jiě zhì jiù huì biàn dé nián chóu, dǎozhì lí zi qiān yí sùdù dàfú fàng huǎn.",
+        "pinyin": "rán’ér, yídàn huánjìng wēndù jiàng dào língxià, diànchí nèibù de yè tài diàn jiě zhì jiù huì biàn de nián chóu, dǎozhì lí zi qiān yí sùdù dàfú fàng huǎn.",
         "vi": "Tuy nhiên, một khi nhiệt độ môi trường hạ xuống dưới 0°C, chất điện phân lỏng bên trong pin sẽ trở nên nhớt và đặc hơn, khiến tốc độ dịch chuyển của ion chậm đi đáng kể.",
         "simpleZh": "但是天气太冷时，电池里的液体会变稠，离子跑得慢了很多。",
         "simplePinyin": "dànshì tiānqì tài lěng shí, diànchí lǐ de yètǐ huì biàn chóu, lí zi pǎo de màn le hěn duō."
@@ -30830,7 +30830,7 @@
       "correctIndex": 0,
       "evidenceSentenceIndex": 1,
       "evidenceQuoteZh": "然而，一旦环境温度降到零下，电池内部的液态电解质就会变得黏稠，导致离子迁移速度大幅放缓。",
-      "evidenceQuotePinyin": "rán’ér, yídàn huánjìng wēndù jiàng dào língxià, diànchí nèibù de yè tài diàn jiě zhì jiù huì biàn dé nián chóu, dǎozhì lí zi qiān yí sùdù dàfú fàng huǎn.",
+      "evidenceQuotePinyin": "rán’ér, yídàn huánjìng wēndù jiàng dào língxià, diànchí nèibù de yè tài diàn jiě zhì jiù huì biàn de nián chóu, dǎozhì lí zi qiān yí sùdù dàfú fàng huǎn.",
       "evidenceQuoteVi": "Tuy nhiên, một khi nhiệt độ môi trường hạ xuống dưới 0°C, chất điện phân lỏng bên trong pin sẽ trở nên nhớt và đặc hơn, khiến tốc độ dịch chuyển của ion chậm đi đáng kể.",
       "explanationVi": "Câu 2 và 3 giải thích khi nhiệt độ dưới 0°C, chất điện phân lỏng đặc hơn làm ion chạy chậm, điện trở nội tăng vọt và điện áp rơi nhanh khiến dung lượng khả dụng giảm tạm thời 20% đến 40%."
     },
@@ -30866,7 +30866,7 @@
         "correctIndex": 0,
         "evidenceSentenceIndex": 1,
         "evidenceQuoteZh": "然而，一旦环境温度降到零下，电池内部的液态电解质就会变得黏稠，导致离子迁移速度大幅放缓。",
-        "evidenceQuotePinyin": "rán’ér, yídàn huánjìng wēndù jiàng dào língxià, diànchí nèibù de yè tài diàn jiě zhì jiù huì biàn dé nián chóu, dǎozhì lí zi qiān yí sùdù dàfú fàng huǎn.",
+        "evidenceQuotePinyin": "rán’ér, yídàn huánjìng wēndù jiàng dào língxià, diànchí nèibù de yè tài diàn jiě zhì jiù huì biàn de nián chóu, dǎozhì lí zi qiān yí sùdù dàfú fàng huǎn.",
         "evidenceQuoteVi": "Tuy nhiên, một khi nhiệt độ môi trường hạ xuống dưới 0°C, chất điện phân lỏng bên trong pin sẽ trở nên nhớt và đặc hơn, khiến tốc độ dịch chuyển của ion chậm đi đáng kể.",
         "explanationVi": "Câu 2 và 3 giải thích khi nhiệt độ dưới 0°C, chất điện phân lỏng đặc hơn làm ion chạy chậm, điện trở nội tăng vọt và điện áp rơi nhanh khiến dung lượng khả dụng giảm tạm thời 20% đến 40%."
       },
@@ -35351,7 +35351,7 @@
       {
         "index": 2,
         "zh": "随着海拔升高，空气变得稀薄、气压大幅下降，例如在拉萨，水在八十八度左右就会沸腾，而在珠峰顶甚至降到约七十度。",
-        "pinyin": "suí zhe hǎibá shēng gāo, kōngqì biàn dé xī bó, qì yā dàfú xiàjiàng, lìrú zài lā sà, shuǐ zài bā shí bā dù zuǒyòu jiù huì fèi téng, ér zài zhū fēng dǐng shènzhì jiàng dào yuē qī shí dù.",
+        "pinyin": "suí zhe hǎibá shēng gāo, kōngqì biàn de xī bó, qì yā dàfú xiàjiàng, lìrú zài lā sà, shuǐ zài bā shí bā dù zuǒyòu jiù huì fèi téng, ér zài zhū fēng dǐng shènzhì jiàng dào yuē qī shí dù.",
         "vi": "Khi độ cao tăng lên, không khí loãng đi và áp suất giảm mạnh: chẳng hạn ở Lhasa nước sôi quanh 88 độ C, còn trên đỉnh Everest thậm chí tụt xuống khoảng 70 độ C.",
         "simpleZh": "越往高处走，空气越少，压力越小，水不到一百度就开了。",
         "simplePinyin": "yuè wǎng gāo chù zǒu, kōngqì yuè shǎo, yālì yuè xiǎo, shuǐ bú dào yì bǎi dù jiù kāi le."
@@ -35374,7 +35374,7 @@
       },
       {
         "zh": "空气变得稀薄",
-        "pinyin": "kōngqì biàn dé xī bó",
+        "pinyin": "kōngqì biàn de xī bó",
         "vi": "không khí trở nên loãng đi"
       },
       {
@@ -35422,7 +35422,7 @@
       "correctIndex": 3,
       "evidenceSentenceIndex": 2,
       "evidenceQuoteZh": "随着海拔升高，空气变得稀薄、气压大幅下降，例如在拉萨，水在八十八度左右就会沸腾，而在珠峰顶甚至降到约七十度。",
-      "evidenceQuotePinyin": "suí zhe hǎibá shēng gāo, kōngqì biàn dé xī bó, qì yā dàfú xiàjiàng, lìrú zài lā sà, shuǐ zài bā shí bā dù zuǒyòu jiù huì fèi téng, ér zài zhū fēng dǐng shènzhì jiàng dào yuē qī shí dù.",
+      "evidenceQuotePinyin": "suí zhe hǎibá shēng gāo, kōngqì biàn de xī bó, qì yā dàfú xiàjiàng, lìrú zài lā sà, shuǐ zài bā shí bā dù zuǒyòu jiù huì fèi téng, ér zài zhū fēng dǐng shènzhì jiàng dào yuē qī shí dù.",
       "evidenceQuoteVi": "Khi độ cao tăng lên, không khí loãng đi và áp suất giảm mạnh: chẳng hạn ở Lhasa nước sôi quanh 88 độ C, còn trên đỉnh Everest thậm chí tụt xuống khoảng 70 độ C.",
       "explanationVi": "Trên đỉnh Everest (~31 đến 33 kPa), áp suất khí quyển yếu đi rõ rệt nên áp suất hơi bão hòa của nước sớm cân bằng được với áp suất ngoài ngay ở khoảng 68 đến 71°C."
     },
@@ -35458,7 +35458,7 @@
         "correctIndex": 3,
         "evidenceSentenceIndex": 2,
         "evidenceQuoteZh": "随着海拔升高，空气变得稀薄、气压大幅下降，例如在拉萨，水在八十八度左右就会沸腾，而在珠峰顶甚至降到约七十度。",
-        "evidenceQuotePinyin": "suí zhe hǎibá shēng gāo, kōngqì biàn dé xī bó, qì yā dàfú xiàjiàng, lìrú zài lā sà, shuǐ zài bā shí bā dù zuǒyòu jiù huì fèi téng, ér zài zhū fēng dǐng shènzhì jiàng dào yuē qī shí dù.",
+        "evidenceQuotePinyin": "suí zhe hǎibá shēng gāo, kōngqì biàn de xī bó, qì yā dàfú xiàjiàng, lìrú zài lā sà, shuǐ zài bā shí bā dù zuǒyòu jiù huì fèi téng, ér zài zhū fēng dǐng shènzhì jiàng dào yuē qī shí dù.",
         "evidenceQuoteVi": "Khi độ cao tăng lên, không khí loãng đi và áp suất giảm mạnh: chẳng hạn ở Lhasa nước sôi quanh 88 độ C, còn trên đỉnh Everest thậm chí tụt xuống khoảng 70 độ C.",
         "explanationVi": "Trên đỉnh Everest (~31 đến 33 kPa), áp suất khí quyển yếu đi rõ rệt nên áp suất hơi bão hòa của nước sớm cân bằng được với áp suất ngoài ngay ở khoảng 68 đến 71°C."
       },
@@ -35493,7 +35493,7 @@
         "correctIndex": 0,
         "evidenceSentenceIndex": 2,
         "evidenceQuoteZh": "随着海拔升高，空气变得稀薄、气压大幅下降，例如在拉萨，水在八十八度左右就会沸腾，而在珠峰顶甚至降到约七十度。",
-        "evidenceQuotePinyin": "suí zhe hǎibá shēng gāo, kōngqì biàn dé xī bó, qì yā dàfú xiàjiàng, lìrú zài lā sà, shuǐ zài bā shí bā dù zuǒyòu jiù huì fèi téng, ér zài zhū fēng dǐng shènzhì jiàng dào yuē qī shí dù.",
+        "evidenceQuotePinyin": "suí zhe hǎibá shēng gāo, kōngqì biàn de xī bó, qì yā dàfú xiàjiàng, lìrú zài lā sà, shuǐ zài bā shí bā dù zuǒyòu jiù huì fèi téng, ér zài zhū fēng dǐng shènzhì jiàng dào yuē qī shí dù.",
         "evidenceQuoteVi": "Khi độ cao tăng lên, không khí loãng đi và áp suất giảm mạnh: chẳng hạn ở Lhasa nước sôi quanh 88 độ C, còn trên đỉnh Everest thậm chí tụt xuống khoảng 70 độ C.",
         "explanationVi": "Trong nồi hở, nước sôi bị ghim nhiệt độ tại điểm sôi (~70°C ở Everest, ~88°C ở Lhasa) cho đến khi cạn hết nước, nên thức ăn không nhận đủ mức nhiệt cao cần thiết."
       }
@@ -42447,10 +42447,10 @@
       {
         "index": 2,
         "zh": "木头做成的琴身中间是空的，能把小小琴弦的声音变得又大又好听。",
-        "pinyin": "mùtou zuò chéng de qín shēn zhōngjiān shì kōng de, néng bǎ xiǎo xiǎo qín xián de shēngyīn biàn dé yòu dà yòu hǎotīng.",
+        "pinyin": "mùtou zuò chéng de qín shēn zhōngjiān shì kōng de, néng bǎ xiǎo xiǎo qín xián de shēngyīn biàn de yòu dà yòu hǎotīng.",
         "vi": "Thân đàn làm bằng gỗ có phần giữa rỗng, có thể làm cho âm thanh nhỏ bé của dây đàn trở nên vang to và hay hơn.",
         "simpleZh": "中间空的木头能让琴声变得更大更响。",
-        "simplePinyin": "zhōngjiān kōng de mùtou néng ràng qín shēng biàn dé gèng dà gèng xiǎng."
+        "simplePinyin": "zhōngjiān kōng de mùtou néng ràng qín shēng biàn de gèng dà gèng xiǎng."
       },
       {
         "index": 3,
@@ -46156,7 +46156,7 @@
     "sourceLabel": "Sinh thái học đại dương & Chu trình cacbon (Biological Carbon Pump & Thermohaline Circulation)",
     "discussionPrompt": {
       "zh": "如果海面温度变得太高，海里的微小植物变少了，地球的空气和气候会发生什么变化？",
-      "pinyin": "rúguǒ hǎimiàn wēndù biàn dé tài gāo, hǎi lǐ de wēixiǎo zhíwù biàn shǎo le, dìqiú de kōngqì hé qìhòu huì fāshēng shénme biànhuà?",
+      "pinyin": "rúguǒ hǎimiàn wēndù biàn de tài gāo, hǎi lǐ de wēixiǎo zhíwù biàn shǎo le, dìqiú de kōngqì hé qìhòu huì fāshēng shénme biànhuà?",
       "vi": "Nếu nước biển tầng mặt ấm lên nhanh và làm giảm chất dinh dưỡng trồi lên cho thực vật phù du phát triển, \"bơm cacbon\" của đại dương sẽ bị ảnh hưởng ra sao?"
     },
     "optionalQuestion": {
@@ -46884,7 +46884,7 @@
     "sourceLabel": "Sinh thái học cộng sinh & Tuần hoàn dinh dưỡng rạn san hô (Coral-Zooxanthellae Symbiosis)",
     "discussionPrompt": {
       "zh": "如果海水变得太热，小藻类离开了珊瑚，那么住在这里的鱼和虾会遇到什么困难？",
-      "pinyin": "rúguǒ hǎi shuǐ biàn dé tài rè, xiǎo zǎo lèi líkāi le shān hú, nàme zhù zài zhèlǐ de yú hé xiā huì yùdào shénme kùnnan?",
+      "pinyin": "rúguǒ hǎi shuǐ biàn de tài rè, xiǎo zǎo lèi líkāi le shān hú, nàme zhù zài zhèlǐ de yú hé xiā huì yùdào shénme kùnnan?",
       "vi": "Khi nước biển nóng lên khiến tảo nhỏ rời bỏ san hô (\"san hô bị tẩy trắng\"), điều gì sẽ xảy ra với hàng loạt loài cá tôm sống nhờ rạn san hô?"
     },
     "optionalQuestion": {
@@ -47949,7 +47949,7 @@
       {
         "index": 2,
         "zh": "短路上的气味因此变得更浓，后面的蚂蚁选择它的机会就更大。",
-        "pinyin": "duǎn lùshang de qìwèi yīncǐ biàn dé gèng nóng, hòumiàn de mǎyǐ xuǎnzé tā de jīhuì jiù gèng dà.",
+        "pinyin": "duǎn lùshang de qìwèi yīncǐ biàn de gèng nóng, hòumiàn de mǎyǐ xuǎnzé tā de jīhuì jiù gèng dà.",
         "vi": "Vì thế mùi hương trên đường ngắn trở nên đậm đặc hơn, và cơ hội để những con kiến đi sau chọn nó cũng lớn hơn.",
         "simpleZh": "短路上的气味多，更多蚂蚁会选这条路。",
         "simplePinyin": "duǎn lùshang de qìwèi duō, gèng duō mǎyǐ huì xuǎn zhè tiáo lù."
@@ -47972,7 +47972,7 @@
       },
       {
         "zh": "变得更浓",
-        "pinyin": "biàn dé gèng nóng",
+        "pinyin": "biàn de gèng nóng",
         "vi": "trở nên đậm đặc hơn"
       },
       {
@@ -48091,7 +48091,7 @@
         "correctIndex": 3,
         "evidenceSentenceIndex": 2,
         "evidenceQuoteZh": "短路上的气味因此变得更浓，后面的蚂蚁选择它的机会就更大。",
-        "evidenceQuotePinyin": "duǎn lùshang de qìwèi yīncǐ biàn dé gèng nóng, hòumiàn de mǎyǐ xuǎnzé tā de jīhuì jiù gèng dà.",
+        "evidenceQuotePinyin": "duǎn lùshang de qìwèi yīncǐ biàn de gèng nóng, hòumiàn de mǎyǐ xuǎnzé tā de jīhuì jiù gèng dà.",
         "evidenceQuoteVi": "Vì thế mùi hương trên đường ngắn trở nên đậm đặc hơn, và cơ hội để những con kiến đi sau chọn nó cũng lớn hơn.",
         "explanationVi": "Mỗi con kiến chọn hướng đi theo xác suất chịu ảnh hưởng bởi nồng độ pheromone, giúp mạng lưới đường đi tự tối ưu hóa theo thời gian."
       }
@@ -52535,7 +52535,7 @@
       {
         "index": 1,
         "zh": "这本来帮地球减慢了变暖的速度，却让海水悄悄变得更酸了。",
-        "pinyin": "zhè běnlái bāng dìqiú jiǎn màn le biàn nuǎn de sùdù, què ràng hǎi shuǐ qiāoqiāo biàn dé gèng suān le.",
+        "pinyin": "zhè běnlái bāng dìqiú jiǎn màn le biàn nuǎn de sùdù, què ràng hǎi shuǐ qiāoqiāo biàn de gèng suān le.",
         "vi": "Điều này vốn giúp làm chậm tốc độ nóng lên của Trái Đất, nhưng lại âm thầm khiến nước biển trở nên có tính axit hơn.",
         "simpleZh": "这样虽然让地球暖得慢一些，但是海水慢慢变酸了。",
         "simplePinyin": "zhèyàng suīrán ràng dìqiú nuǎn dé màn yìxiē, dànshì hǎi shuǐ màn màn biàn suān le."
@@ -52566,7 +52566,7 @@
       },
       {
         "zh": "变得更酸",
-        "pinyin": "biàn dé gèng suān",
+        "pinyin": "biàn de gèng suān",
         "vi": "trở nên có tính axit hơn"
       },
       {
@@ -52614,7 +52614,7 @@
       "correctIndex": 1,
       "evidenceSentenceIndex": 1,
       "evidenceQuoteZh": "这本来帮地球减慢了变暖的速度，却让海水悄悄变得更酸了。",
-      "evidenceQuotePinyin": "zhè běnlái bāng dìqiú jiǎn màn le biàn nuǎn de sùdù, què ràng hǎi shuǐ qiāoqiāo biàn dé gèng suān le.",
+      "evidenceQuotePinyin": "zhè běnlái bāng dìqiú jiǎn màn le biàn nuǎn de sùdù, què ràng hǎi shuǐ qiāoqiāo biàn de gèng suān le.",
       "evidenceQuoteVi": "Điều này vốn giúp làm chậm tốc độ nóng lên của Trái Đất, nhưng lại âm thầm khiến nước biển trở nên có tính axit hơn.",
       "explanationVi": "Hai câu đầu chỉ rõ: việc hấp thụ CO₂ giúp làm chậm sự nóng lên của Trái Đất nhưng lại khiến nước biển ngày càng có tính axit hơn."
     },
@@ -52650,7 +52650,7 @@
         "correctIndex": 1,
         "evidenceSentenceIndex": 1,
         "evidenceQuoteZh": "这本来帮地球减慢了变暖的速度，却让海水悄悄变得更酸了。",
-        "evidenceQuotePinyin": "zhè běnlái bāng dìqiú jiǎn màn le biàn nuǎn de sùdù, què ràng hǎi shuǐ qiāoqiāo biàn dé gèng suān le.",
+        "evidenceQuotePinyin": "zhè běnlái bāng dìqiú jiǎn màn le biàn nuǎn de sùdù, què ràng hǎi shuǐ qiāoqiāo biàn de gèng suān le.",
         "evidenceQuoteVi": "Điều này vốn giúp làm chậm tốc độ nóng lên của Trái Đất, nhưng lại âm thầm khiến nước biển trở nên có tính axit hơn.",
         "explanationVi": "Hai câu đầu chỉ rõ: việc hấp thụ CO₂ giúp làm chậm sự nóng lên của Trái Đất nhưng lại khiến nước biển ngày càng có tính axit hơn."
       },
@@ -52711,7 +52711,7 @@
       {
         "index": 0,
         "zh": "同样一块牛排，放进锅里水煮只会变白变熟，煎烤却能变得金黄，散发出诱人香味。",
-        "pinyin": "tóngyàng yī kuài niú pái, fàng jìn guō lǐ shuǐ zhǔ zhǐ huì biàn bái biàn shú, jiān kǎo què néng biàn dé jīn huáng, sànfā chū yòu rén xiāng wèi.",
+        "pinyin": "tóngyàng yī kuài niú pái, fàng jìn guō lǐ shuǐ zhǔ zhǐ huì biàn bái biàn shú, jiān kǎo què néng biàn de jīn huáng, sànfā chū yòu rén xiāng wèi.",
         "vi": "Cùng một miếng bít tết, cho vào nồi luộc nước chỉ chín trắng, còn áp chảo hoặc nướng lại ngả màu vàng nâu và tỏa hương thơm quyến rũ.",
         "simpleZh": "一样的牛肉，水煮只是变熟，煎烤却会又香又黄。",
         "simplePinyin": "yíyàng de niú ròu, shuǐ zhǔ zhǐshì biàn shú, jiān kǎo què huì yòu xiāng yòu huáng."
@@ -53287,7 +53287,7 @@
       {
         "index": 3,
         "zh": "如果海水变得太热，小海藻就会离开，珊瑚就会失去颜色变成白色。",
-        "pinyin": "rúguǒ hǎi shuǐ biàn dé tài rè, xiǎo hǎi zǎo jiù huì líkāi, shān hú jiù huì shīqù yánsè biànchéng báisè.",
+        "pinyin": "rúguǒ hǎi shuǐ biàn de tài rè, xiǎo hǎi zǎo jiù huì líkāi, shān hú jiù huì shīqù yánsè biànchéng báisè.",
         "vi": "Nếu nước biển trở nên quá nóng, tảo nhỏ sẽ bỏ đi, và san hô sẽ mất màu rồi hóa trắng.",
         "simpleZh": "要是海水太热，小海藻会走掉，珊瑚就会变白。",
         "simplePinyin": "yàoshi hǎi shuǐ tài rè, xiǎo hǎi zǎo huì zǒu diào, shān hú jiù huì biàn bái."
@@ -53421,7 +53421,7 @@
         "correctIndex": 2,
         "evidenceSentenceIndex": 3,
         "evidenceQuoteZh": "如果海水变得太热，小海藻就会离开，珊瑚就会失去颜色变成白色。",
-        "evidenceQuotePinyin": "rúguǒ hǎi shuǐ biàn dé tài rè, xiǎo hǎi zǎo jiù huì líkāi, shān hú jiù huì shīqù yánsè biànchéng báisè.",
+        "evidenceQuotePinyin": "rúguǒ hǎi shuǐ biàn de tài rè, xiǎo hǎi zǎo jiù huì líkāi, shān hú jiù huì shīqù yánsè biànchéng báisè.",
         "evidenceQuoteVi": "Nếu nước biển trở nên quá nóng, tảo nhỏ sẽ bỏ đi, và san hô sẽ mất màu rồi hóa trắng.",
         "explanationVi": "Câu cuối chỉ rõ: khi nước biển quá nóng, tảo nhỏ rời đi nên san hô mất màu sắc và biến thành màu trắng."
       }
@@ -56236,7 +56236,7 @@
     "sourceLabel": "Hóa học bề mặt & Phỏng sinh học vật liệu nano",
     "discussionPrompt": {
       "zh": "如果你的衣服或鞋子也有像荷叶一样的表面，下雨天生活会变得多方便？",
-      "pinyin": "rúguǒ nǐ de yīfu huò xié zi yě yǒu xiàng hé yè yíyàng de biǎomiàn, xiàyǔ tiān shēnghuó huì biàn dé duō fāngbiàn?",
+      "pinyin": "rúguǒ nǐ de yīfu huò xié zi yě yǒu xiàng hé yè yíyàng de biǎomiàn, xiàyǔ tiān shēnghuó huì biàn de duō fāngbiàn?",
       "vi": "Nếu áo khoác hay giày dép của bạn có lớp phủ giống bề mặt lá sen, cuộc sống ngày mưa sẽ tiện hơn thế nào?"
     },
     "optionalQuestion": {
@@ -56420,7 +56420,7 @@
     "sourceLabel": "Hóa học khí quyển & Cố định đạm tự nhiên",
     "discussionPrompt": {
       "zh": "夏天雷阵雨过后，你有没有注意到窗外的花草树木好像一下子变得更绿了？",
-      "pinyin": "xiàtiān léi zhènyǔ guòhòu, nǐ yǒu méiyǒu zhùyì dào chuāng wài de huā cǎo shùmù hǎoxiàng yíxià zi biàn dé gèng lǜ le?",
+      "pinyin": "xiàtiān léi zhènyǔ guòhòu, nǐ yǒu méiyǒu zhùyì dào chuāng wài de huā cǎo shùmù hǎoxiàng yíxià zi biàn de gèng lǜ le?",
       "vi": "Ở quê hay thành phố bạn sống, bạn có nhận thấy cây cỏ sau cơn mưa giông mùa hè thường xanh mướt lên trông thấy không?"
     },
     "optionalQuestion": {
@@ -56562,7 +56562,7 @@
         "pinyin": "féi zào fèn zǐ néng xiǎnzhù jiàngdī shuǐ de biǎomiàn zhāng lì, ràng zhè céng báo báo de shuǐ mó wěndìng dì wéichí xíngzhuàng.",
         "vi": "Phân tử xà phòng có thể làm giảm đáng kể sức căng bề mặt của nước, giúp lớp màng nước mỏng này giữ được hình dáng ổn định.",
         "simpleZh": "肥皂能让水膜变得很稳，不容易破掉。",
-        "simplePinyin": "féi zào néng ràng shuǐ mó biàn dé hěn wěn, bù róngyì pò diào."
+        "simplePinyin": "féi zào néng ràng shuǐ mó biàn de hěn wěn, bù róngyì pò diào."
       },
       {
         "index": 2,
@@ -57837,7 +57837,7 @@
       {
         "index": 1,
         "zh": "这是因为每升海水里含有大约三十五克盐，让海水变得更重一些。",
-        "pinyin": "zhè shì yīnwèi měi shēng hǎi shuǐ lǐ hányǒu dàyuē sān shí wǔ kè yán, ràng hǎi shuǐ biàn dé gèng zhòng yìxiē.",
+        "pinyin": "zhè shì yīnwèi měi shēng hǎi shuǐ lǐ hányǒu dàyuē sān shí wǔ kè yán, ràng hǎi shuǐ biàn de gèng zhòng yìxiē.",
         "vi": "Đó là vì trong mỗi lít nước biển có chứa khoảng ba mươi lăm gam muối, làm cho nước biển trở nên nặng hơn một chút."
       },
       {
@@ -57910,7 +57910,7 @@
       "correctIndex": 0,
       "evidenceSentenceIndex": 1,
       "evidenceQuoteZh": "这是因为每升海水里含有大约三十五克盐，让海水变得更重一些。",
-      "evidenceQuotePinyin": "zhè shì yīnwèi měi shēng hǎi shuǐ lǐ hányǒu dàyuē sān shí wǔ kè yán, ràng hǎi shuǐ biàn dé gèng zhòng yìxiē.",
+      "evidenceQuotePinyin": "zhè shì yīnwèi měi shēng hǎi shuǐ lǐ hányǒu dàyuē sān shí wǔ kè yán, ràng hǎi shuǐ biàn de gèng zhòng yìxiē.",
       "evidenceQuoteVi": "Đó là vì trong mỗi lít nước biển có chứa khoảng ba mươi lăm gam muối, làm cho nước biển trở nên nặng hơn một chút.",
       "explanationVi": "Câu 1 và câu 2 giải thích chính xác: mỗi lít nước biển hòa tan khoảng 35 g muối làm nước nặng hơn (khối lượng riêng lớn hơn), giúp cơ thể dễ nổi hơn ở sông."
     },
@@ -57946,7 +57946,7 @@
         "correctIndex": 0,
         "evidenceSentenceIndex": 1,
         "evidenceQuoteZh": "这是因为每升海水里含有大约三十五克盐，让海水变得更重一些。",
-        "evidenceQuotePinyin": "zhè shì yīnwèi měi shēng hǎi shuǐ lǐ hányǒu dàyuē sān shí wǔ kè yán, ràng hǎi shuǐ biàn dé gèng zhòng yìxiē.",
+        "evidenceQuotePinyin": "zhè shì yīnwèi měi shēng hǎi shuǐ lǐ hányǒu dàyuē sān shí wǔ kè yán, ràng hǎi shuǐ biàn de gèng zhòng yìxiē.",
         "evidenceQuoteVi": "Đó là vì trong mỗi lít nước biển có chứa khoảng ba mươi lăm gam muối, làm cho nước biển trở nên nặng hơn một chút.",
         "explanationVi": "Câu 1 và câu 2 giải thích chính xác: mỗi lít nước biển hòa tan khoảng 35 g muối làm nước nặng hơn (khối lượng riêng lớn hơn), giúp cơ thể dễ nổi hơn ở sông."
       },
@@ -58930,12 +58930,12 @@
         "pinyin": "hǎi shuǐ dàodá hánlěng de běifāng hòu, wēndù xiàjiàng, yán fèn què liú le xiàlái.",
         "vi": "Sau khi nước biển đến phương bắc lạnh giá, nhiệt độ giảm xuống nhưng lượng muối vẫn ở lại.",
         "simpleZh": "海水到了冷的地方，变得又冷又咸。",
-        "simplePinyin": "hǎi shuǐ dào le lěng de dìfang, biàn dé yòu lěng yòu xián."
+        "simplePinyin": "hǎi shuǐ dào le lěng de dìfang, biàn de yòu lěng yòu xián."
       },
       {
         "index": 2,
         "zh": "又冷又咸的海水变得更重，于是慢慢沉到海底。",
-        "pinyin": "yòu lěng yòu xián de hǎi shuǐ biàn dé gèng zhòng, yúshì màn màn chén dào hǎi dǐ.",
+        "pinyin": "yòu lěng yòu xián de hǎi shuǐ biàn de gèng zhòng, yúshì màn màn chén dào hǎi dǐ.",
         "vi": "Nước biển vừa lạnh vừa mặn trở nên nặng hơn, nên từ từ chìm xuống đáy đại dương.",
         "simpleZh": "又冷又咸的海水很重，会沉到海里。",
         "simplePinyin": "yòu lěng yòu xián de hǎi shuǐ hěn zhòng, huì chén dào hǎi lǐ."
@@ -59006,7 +59006,7 @@
       "correctIndex": 2,
       "evidenceSentenceIndex": 2,
       "evidenceQuoteZh": "又冷又咸的海水变得更重，于是慢慢沉到海底。",
-      "evidenceQuotePinyin": "yòu lěng yòu xián de hǎi shuǐ biàn dé gèng zhòng, yúshì màn màn chén dào hǎi dǐ.",
+      "evidenceQuotePinyin": "yòu lěng yòu xián de hǎi shuǐ biàn de gèng zhòng, yúshì màn màn chén dào hǎi dǐ.",
       "evidenceQuoteVi": "Nước biển vừa lạnh vừa mặn trở nên nặng hơn, nên từ từ chìm xuống đáy đại dương.",
       "explanationVi": "Trong bài đọc nêu rõ: khi nước biển đến phương bắc lạnh giá, nhiệt độ giảm xuống nhưng muối vẫn ở lại; nước vừa lạnh vừa mặn trở nên nặng hơn nên chìm xuống đáy, tạo động lực cho băng chuyền tuần hoàn toàn cầu."
     },
@@ -59042,7 +59042,7 @@
         "correctIndex": 2,
         "evidenceSentenceIndex": 2,
         "evidenceQuoteZh": "又冷又咸的海水变得更重，于是慢慢沉到海底。",
-        "evidenceQuotePinyin": "yòu lěng yòu xián de hǎi shuǐ biàn dé gèng zhòng, yúshì màn màn chén dào hǎi dǐ.",
+        "evidenceQuotePinyin": "yòu lěng yòu xián de hǎi shuǐ biàn de gèng zhòng, yúshì màn màn chén dào hǎi dǐ.",
         "evidenceQuoteVi": "Nước biển vừa lạnh vừa mặn trở nên nặng hơn, nên từ từ chìm xuống đáy đại dương.",
         "explanationVi": "Trong bài đọc nêu rõ: khi nước biển đến phương bắc lạnh giá, nhiệt độ giảm xuống nhưng muối vẫn ở lại; nước vừa lạnh vừa mặn trở nên nặng hơn nên chìm xuống đáy, tạo động lực cho băng chuyền tuần hoàn toàn cầu."
       },
@@ -60223,7 +60223,7 @@
       {
         "index": 2,
         "zh": "随着海拔升高，空气变得稀薄，水分子不需要太高热量就能挣脱束缚变成水蒸气。",
-        "pinyin": "suí zhe hǎibá shēng gāo, kōngqì biàn dé xī bó, shuǐfèn zi bù xūyào tài gāo rèliàng jiù néng zhèng tuō shù fù biànchéng shuǐ zhēng qì.",
+        "pinyin": "suí zhe hǎibá shēng gāo, kōngqì biàn de xī bó, shuǐfèn zi bù xūyào tài gāo rèliàng jiù néng zhèng tuō shù fù biànchéng shuǐ zhēng qì.",
         "vi": "Khi độ cao tăng lên, không khí trở nên loãng hơn, các phân tử nước không cần quá nhiều nhiệt lượng cũng có thể thoát khỏi lực hút để hóa hơi.",
         "simpleZh": "山越高空气越少，水分子不用太多热量就能跑出来变成水蒸气。",
         "simplePinyin": "shān yuè gāo kōngqì yuè shǎo, shuǐfèn zi bú yòng tài duō rèliàng jiù néng pǎo chūlái biànchéng shuǐ zhēng qì."
@@ -60294,7 +60294,7 @@
       "correctIndex": 3,
       "evidenceSentenceIndex": 2,
       "evidenceQuoteZh": "随着海拔升高，空气变得稀薄，水分子不需要太高热量就能挣脱束缚变成水蒸气。",
-      "evidenceQuotePinyin": "suí zhe hǎibá shēng gāo, kōngqì biàn dé xī bó, shuǐfèn zi bù xūyào tài gāo rèliàng jiù néng zhèng tuō shù fù biànchéng shuǐ zhēng qì.",
+      "evidenceQuotePinyin": "suí zhe hǎibá shēng gāo, kōngqì biàn de xī bó, shuǐfèn zi bù xūyào tài gāo rèliàng jiù néng zhèng tuō shù fù biànchéng shuǐ zhēng qì.",
       "evidenceQuoteVi": "Khi độ cao tăng lên, không khí trở nên loãng hơn, các phân tử nước không cần quá nhiều nhiệt lượng cũng có thể thoát khỏi lực hút để hóa hơi.",
       "explanationVi": "Câu 1, 2 và 3 giải thích: điểm sôi phụ thuộc áp suất khí quyển; càng lên cao không khí càng loãng nên phân tử nước dễ dàng thoát ra hóa hơi hơn, khiến nước sôi ngay ở ~71°C và không đủ nóng để làm chín thức ăn."
     },
@@ -60330,7 +60330,7 @@
         "correctIndex": 3,
         "evidenceSentenceIndex": 2,
         "evidenceQuoteZh": "随着海拔升高，空气变得稀薄，水分子不需要太高热量就能挣脱束缚变成水蒸气。",
-        "evidenceQuotePinyin": "suí zhe hǎibá shēng gāo, kōngqì biàn dé xī bó, shuǐfèn zi bù xūyào tài gāo rèliàng jiù néng zhèng tuō shù fù biànchéng shuǐ zhēng qì.",
+        "evidenceQuotePinyin": "suí zhe hǎibá shēng gāo, kōngqì biàn de xī bó, shuǐfèn zi bù xūyào tài gāo rèliàng jiù néng zhèng tuō shù fù biànchéng shuǐ zhēng qì.",
         "evidenceQuoteVi": "Khi độ cao tăng lên, không khí trở nên loãng hơn, các phân tử nước không cần quá nhiều nhiệt lượng cũng có thể thoát khỏi lực hút để hóa hơi.",
         "explanationVi": "Câu 1, 2 và 3 giải thích: điểm sôi phụ thuộc áp suất khí quyển; càng lên cao không khí càng loãng nên phân tử nước dễ dàng thoát ra hóa hơi hơn, khiến nước sôi ngay ở ~71°C và không đủ nóng để làm chín thức ăn."
       },
@@ -61706,7 +61706,7 @@
         "pinyin": "hòulái zhèngfǔ zhèngshì fāxíng jiāo zi, tā chéngwéi shìjiè shàng zuì zǎo de zhǐ bì, dàdà jiākuài le shāngpǐn liútōng.",
         "vi": "Về sau triều đình chính thức phát hành Giao Tử; nó trở thành tiền giấy đầu tiên trên thế giới, giúp đẩy nhanh tốc độ lưu thông hàng hóa.",
         "simpleZh": "后来政府正式发行交子，成了世界上最早的纸币，让买卖变得更快。",
-        "simplePinyin": "hòulái zhèngfǔ zhèngshì fāxíng jiāo zi, chéng le shìjiè shàng zuì zǎo de zhǐ bì, ràng mǎimai biàn dé gèng kuài."
+        "simplePinyin": "hòulái zhèngfǔ zhèngshì fāxíng jiāo zi, chéng le shìjiè shàng zuì zǎo de zhǐ bì, ràng mǎimai biàn de gèng kuài."
       }
     ],
     "deeperScienceOrContextVi": "Sự ra đời của \"Giao Tử\" (交子) là bước ngoặt kinh tế giúp giảm chi phí giao dịch và chi phí vận chuyển (logistics) trong mạng lưới thương mại cổ đại. Đầu thời Bắc Tống, do thiếu đồng, vùng Tứ Xuyên buộc phải chủ yếu dùng tiền sắt (铁钱) có giá trị thấp nhưng rất nặng: sử sách ghi lại mỗi quan (1.000 xu sắt) nặng gần 4 kg, 10 quan tiền sắt nặng khoảng 65 cân cổ (tương đương gần 39 đến 40 kg), khiến thương nhân buôn vải lụa phải thuê cả xe kéo mới mang đủ tiền đi giao dịch. Ban đầu, 16 gia tộc giàu có ở Thành Đô lập xưởng phát hành \"Giao Tử\", tức chứng từ giấy có in ấn dấu mực hai màu đỏ đen chống giả để ký gửi và rút tiền sắt tại các hiệu Giao Tử phố. Đến năm 1024, nhà Bắc Tống lập cơ quan nhà nước chính thức phát hành Giao Tử (sớm hơn châu Âu hơn 600 năm, khi ngân hàng Stockholms Banco ở Thụy Điển phát hành tiền giấy ngân hàng đầu tiên vào năm 1661), đặt nền móng cho hệ thống tiền tệ tín dụng hiện đại.",
@@ -62055,7 +62055,7 @@
       {
         "index": 1,
         "zh": "然而在零摄氏度以下的低温环境中，电解液变得黏稠，锂离子在负极的扩散速度大幅减慢。",
-        "pinyin": "rán’ér zài líng shèshìdù yǐxià de dīwēn huánjìng zhōng, diàn jiě yè biàn dé nián chóu, lǐ lí zi zài fù jí de kuò sàn sùdù dàfú jiǎn màn.",
+        "pinyin": "rán’ér zài líng shèshìdù yǐxià de dīwēn huánjìng zhōng, diàn jiě yè biàn de nián chóu, lǐ lí zi zài fù jí de kuò sàn sùdù dàfú jiǎn màn.",
         "vi": "Tuy nhiên trong môi trường lạnh dưới 0°C, dung dịch điện phân trở nên sánh đặc, khiến tốc độ khuếch tán của ion lithium vào cực âm giảm đi rất nhiều.",
         "simpleZh": "但在零摄氏度以下，电池里的液体变稠，锂离子移动变慢。",
         "simplePinyin": "dàn zài líng shèshìdù yǐxià, diànchí lǐ de yètǐ biàn chóu, lǐ lí zi yídòng biàn màn."
@@ -63359,7 +63359,7 @@
       {
         "index": 3,
         "zh": "在一克好土里面，就有上亿个这样的小帮手，让泥土变得又黑又肥。",
-        "pinyin": "zài yī kè hǎo tǔ lǐmiàn, jiù yǒu shàng yì gè zhèyàng de xiǎo bāng shǒu, ràng ní tǔ biàn dé yòu hēi yòu féi.",
+        "pinyin": "zài yī kè hǎo tǔ lǐmiàn, jiù yǒu shàng yì gè zhèyàng de xiǎo bāng shǒu, ràng ní tǔ biàn de yòu hēi yòu féi.",
         "vi": "Chỉ trong một gam đất tốt đã có hàng trăm triệu trợ thủ nhỏ bé như vậy, giúp đất trở nên đen và màu mỡ.",
         "simpleZh": "一克好土里就有上亿个小帮手，让土又黑又肥。",
         "simplePinyin": "yī kè hǎo tǔ lǐ jiù yǒu shàng yì gè xiǎo bāng shǒu, ràng tǔ yòu hēi yòu féi."
@@ -63379,7 +63379,7 @@
       },
       {
         "zh": "变得又黑又肥",
-        "pinyin": "biàn dé yòu hēi yòu féi",
+        "pinyin": "biàn de yòu hēi yòu féi",
         "vi": "trở nên đen và màu mỡ"
       }
     ],
@@ -63493,7 +63493,7 @@
         "correctIndex": 3,
         "evidenceSentenceIndex": 3,
         "evidenceQuoteZh": "在一克好土里面，就有上亿个这样的小帮手，让泥土变得又黑又肥。",
-        "evidenceQuotePinyin": "zài yī kè hǎo tǔ lǐmiàn, jiù yǒu shàng yì gè zhèyàng de xiǎo bāng shǒu, ràng ní tǔ biàn dé yòu hēi yòu féi.",
+        "evidenceQuotePinyin": "zài yī kè hǎo tǔ lǐmiàn, jiù yǒu shàng yì gè zhèyàng de xiǎo bāng shǒu, ràng ní tǔ biàn de yòu hēi yòu féi.",
         "evidenceQuoteVi": "Chỉ trong một gam đất tốt đã có hàng trăm triệu trợ thủ nhỏ bé như vậy, giúp đất trở nên đen và màu mỡ.",
         "explanationVi": "Mật độ khổng lồ (hàng trăm triệu vi sinh vật/1 gam đất) giúp quá trình phân giải lá rụng diễn ra liên tục và tái tạo độ phì nhiêu của đất."
       }
@@ -63722,7 +63722,7 @@
         "pinyin": "chún lǚ suīrán hěn qīng, dàn zhì dì piān ruǎn; jiārù shǎoliàng tóng huò xīn zuò chéng hé jīn hòu, nèibù wēixiǎo kē lì néng zǔzhǐ jīnshǔ céng huá dòng.",
         "vi": "Nhôm nguyên chất tuy rất nhẹ nhưng hơi mềm; sau khi pha thêm một lượng nhỏ đồng hoặc kẽm làm hợp kim, các hạt vi mô bên trong giúp ngăn các lớp kim loại trượt lên nhau.",
         "simpleZh": "纯铝比较软，加上一点铜或锌以后会变得更硬。",
-        "simplePinyin": "chún lǚ bǐjiào ruǎn, jiāshàng yì diǎn tóng huò xīn yǐhòu huì biàn dé gèng yìng."
+        "simplePinyin": "chún lǚ bǐjiào ruǎn, jiāshàng yì diǎn tóng huò xīn yǐhòu huì biàn de gèng yìng."
       },
       {
         "index": 3,
@@ -66148,7 +66148,7 @@
     "sourceLabel": "Sinh thái học biển & Cộng sinh sinh học (Nghịch lý Darwin)",
     "discussionPrompt": {
       "zh": "如果海水变得太热，珊瑚把体内的海藻朋友赶走而变白，珊瑚礁和小鱼会怎么样？",
-      "pinyin": "rúguǒ hǎi shuǐ biàn dé tài rè, shān hú bǎ tǐ nèi de hǎi zǎo péngyou gǎn zǒu ér biàn bái, shān hú jiāo hé xiǎo yú huì zěnmeyàng?",
+      "pinyin": "rúguǒ hǎi shuǐ biàn de tài rè, shān hú bǎ tǐ nèi de hǎi zǎo péngyou gǎn zǒu ér biàn bái, shān hú jiāo hé xiǎo yú huì zěnmeyàng?",
       "vi": "Khi nước biển nóng lên quá mức khiến san hô đẩy hết bạn tảo nhỏ ra ngoài (hiện tượng san hô bị tẩy trắng), chuyện gì sẽ xảy ra với rạn san hô và cá biển?"
     },
     "optionalQuestion": {
@@ -66850,7 +66850,7 @@
         "pinyin": "zuǒ nǎo fùzé jiě xī yǔfǎ hé cíhuì luójí, yòu nǎo zé jīngzhǔn bǔ zhuō xì wēi de shēngdiào pínlǜ biànhuà, cóng’ér dàfú tíshēng le tīngjué biàn shí lì.",
         "vi": "Não trái đảm nhiệm giải mã ngữ pháp và logic từ vựng, còn não phải bắt chính xác biến thiên tần số thanh điệu tinh vi, qua đó nâng cao rõ rệt năng lực phân biệt thính giác.",
         "simpleZh": "左脑看懂语法和词的意思，右脑听出声调高低的细微差别，听力就变得更敏锐。",
-        "simplePinyin": "zuǒ nǎo kàn dǒng yǔfǎ hé cí de yìsi, yòu nǎo tīng chū shēngdiào gāo dī de xì wēi chābié, tīnglì jiù biàn dé gèng mǐn ruì."
+        "simplePinyin": "zuǒ nǎo kàn dǒng yǔfǎ hé cí de yìsi, yòu nǎo tīng chū shēngdiào gāo dī de xì wēi chābié, tīnglì jiù biàn de gèng mǐn ruì."
       },
       {
         "index": 3,
@@ -71954,7 +71954,7 @@
         "pinyin": "zhège fǎnyìng chóngxīn shēngchéng le jiānyìng de tàn suān gài jīng tǐ, ràng qiáng tǐ jīhū biàn huí yuánlái de shí huī yán.",
         "vi": "Phản ứng này tái tạo thành những tinh thể canxi cacbonat cứng chắc, khiến bức tường gần như biến trở lại thành đá vôi ban đầu.",
         "simpleZh": "这个反应又长出了很硬的碳酸钙晶体，让墙面变得差不多像石头一样硬。",
-        "simplePinyin": "zhège fǎnyìng yòu zhǎng chū le hěn yìng de tàn suān gài jīng tǐ, ràng qiáng miàn biàn dé chàbuduō xiàng shítou yíyàng yìng."
+        "simplePinyin": "zhège fǎnyìng yòu zhǎng chū le hěn yìng de tàn suān gài jīng tǐ, ràng qiáng miàn biàn de chàbuduō xiàng shítou yíyàng yìng."
       },
       {
         "index": 3,
@@ -72871,7 +72871,7 @@
       {
         "index": 3,
         "zh": "如果我们长期少吃蔬菜、生活环境又过度使用杀菌剂，这支微观防卫队就会变得脆弱。",
-        "pinyin": "rúguǒ wǒmen chángqī shǎo chī shūcài, shēnghuó huánjìng yòu guòdù shǐyòng shā jūn jì, zhè zhī wēi guān fáng wèi duì jiù huì biàn dé cuìruò.",
+        "pinyin": "rúguǒ wǒmen chángqī shǎo chī shūcài, shēnghuó huánjìng yòu guòdù shǐyòng shā jūn jì, zhè zhī wēi guān fáng wèi duì jiù huì biàn de cuìruò.",
         "vi": "Nếu chúng ta lâu dài ăn ít rau xanh, lại sống trong môi trường lạm dụng chất diệt khuẩn quá mức, đội quân phòng vệ vi mô này sẽ trở nên yếu ớt.",
         "simpleZh": "如果长期少吃蔬菜，家里又过度使用杀菌产品，这支体内小卫队就会变弱。",
         "simplePinyin": "rúguǒ chángqī shǎo chī shūcài, jiā lǐ yòu guòdù shǐyòng shā jūn chǎnpǐn, zhè zhī tǐ nèi xiǎo wèi duì jiù huì biàn ruò."
@@ -73005,7 +73005,7 @@
         "correctIndex": 3,
         "evidenceSentenceIndex": 3,
         "evidenceQuoteZh": "如果我们长期少吃蔬菜、生活环境又过度使用杀菌剂，这支微观防卫队就会变得脆弱。",
-        "evidenceQuotePinyin": "rúguǒ wǒmen chángqī shǎo chī shūcài, shēnghuó huánjìng yòu guòdù shǐyòng shā jūn jì, zhè zhī wēi guān fáng wèi duì jiù huì biàn dé cuìruò.",
+        "evidenceQuotePinyin": "rúguǒ wǒmen chángqī shǎo chī shūcài, shēnghuó huánjìng yòu guòdù shǐyòng shā jūn jì, zhè zhī wēi guān fáng wèi duì jiù huì biàn de cuìruò.",
         "evidenceQuoteVi": "Nếu chúng ta lâu dài ăn ít rau xanh, lại sống trong môi trường lạm dụng chất diệt khuẩn quá mức, đội quân phòng vệ vi mô này sẽ trở nên yếu ớt.",
         "explanationVi": "Thiếu chất xơ khiến lợi khuẩn “đói” nguồn lên men, còn lạm dụng hóa chất diệt khuẩn tiêu diệt bừa bãi cả vi sinh vật có lợi giúp điều hòa miễn dịch."
       }
@@ -74511,7 +74511,7 @@
       {
         "index": 3,
         "zh": "再加上每隔几十公里就设一个换马的驿站，远距离贸易变得又快又安全。",
-        "pinyin": "zài jiāshàng měi gé jǐ shí gōnglǐ jiù shè yí gè huàn mǎ de yì zhàn, yuǎn jùlí màoyì biàn dé yòu kuài yòu ānquán.",
+        "pinyin": "zài jiāshàng měi gé jǐ shí gōnglǐ jiù shè yí gè huàn mǎ de yì zhàn, yuǎn jùlí màoyì biàn de yòu kuài yòu ānquán.",
         "vi": "Cộng thêm việc cứ cách vài chục kilômét lại đặt một trạm dịch đổi ngựa, giao thương đường dài trở nên vừa nhanh vừa an toàn.",
         "simpleZh": "加上每几十公里就有一个换马的地方，去很远的地方做生意又快又安全。",
         "simplePinyin": "jiāshàng měi jǐ shí gōnglǐ jiù yǒu yí gè huàn mǎ de dìfang, qù hěn yuǎn de dìfang zuò shēngyi yòu kuài yòu ānquán."
@@ -74645,7 +74645,7 @@
         "correctIndex": 2,
         "evidenceSentenceIndex": 3,
         "evidenceQuoteZh": "再加上每隔几十公里就设一个换马的驿站，远距离贸易变得又快又安全。",
-        "evidenceQuotePinyin": "zài jiāshàng měi gé jǐ shí gōnglǐ jiù shè yí gè huàn mǎ de yì zhàn, yuǎn jùlí màoyì biàn dé yòu kuài yòu ānquán.",
+        "evidenceQuotePinyin": "zài jiāshàng měi gé jǐ shí gōnglǐ jiù shè yí gè huàn mǎ de yì zhàn, yuǎn jùlí màoyì biàn de yòu kuài yòu ānquán.",
         "evidenceQuoteVi": "Cộng thêm việc cứ cách vài chục kilômét lại đặt một trạm dịch đổi ngựa, giao thương đường dài trở nên vừa nhanh vừa an toàn.",
         "explanationVi": "Câu cuối giải thích rõ: đặt trạm dịch đổi ngựa cách nhau mỗi vài chục kilômét giúp việc di chuyển và giao thương đường dài nhanh chóng và an toàn hơn."
       }
@@ -78932,7 +78932,7 @@
     "sourceLabel": "Cơ học kết cấu & Lịch sử kỹ thuật: Cầu vòm lực nén (Cầu Triệu Châu)",
     "discussionPrompt": {
       "zh": "在日常生活中，你还见过哪些利用“拱形”结构变得特别结实的东西，比如鸡蛋壳？",
-      "pinyin": "zài rìcháng shēnghuó zhōng, nǐ hái jiàn guò nǎxiē lìyòng “gǒng xíng” jiégòu biàn dé tèbié jiēshi de dōngxi, bǐrú jīdàn ké?",
+      "pinyin": "zài rìcháng shēnghuó zhōng, nǐ hái jiàn guò nǎxiē lìyòng “gǒng xíng” jiégòu biàn de tèbié jiēshi de dōngxi, bǐrú jīdàn ké?",
       "vi": "Trong cuộc sống hằng ngày, bạn có để ý thấy vật gì nhỏ bé cũng dùng hình vòm để chịu lực thật khỏe (như vỏ trứng chẳng hạn) không?"
     },
     "optionalQuestion": {
@@ -80007,10 +80007,10 @@
       {
         "index": 3,
         "zh": "在这么酸的环境里，绝大多数导致食物变质的细菌根本无法生存，蔬菜也因此变得既酸脆又容易消化和保存。",
-        "pinyin": "zài zhème suān de huánjìng lǐ, jué dàduō shù dǎozhì shíwù biànzhì dì xìjūn gēnběn wúfǎ shēngcún, shūcài yě yīncǐ biàn dé jì suān cuì yòu róngyì xiāohuà hé bǎocún.",
+        "pinyin": "zài zhème suān de huánjìng lǐ, jué dàduō shù dǎozhì shíwù biànzhì dì xìjūn gēnběn wúfǎ shēngcún, shūcài yě yīncǐ biàn de jì suān cuì yòu róngyì xiāohuà hé bǎocún.",
         "vi": "Trong môi trường chua như vậy, đại đa số vi khuẩn khiến thực phẩm biến chất hoàn toàn không thể sống sót, rau củ nhờ thế trở nên vừa chua giòn vừa dễ tiêu hóa và bảo quản.",
         "simpleZh": "在这么酸的地方，坏细菌活不下去，菜就变得又酸又脆。",
-        "simplePinyin": "zài zhème suān de dìfang, huài xìjūn huó bù xiàqù, cài jiù biàn dé yòu suān yòu cuì."
+        "simplePinyin": "zài zhème suān de dìfang, huài xìjūn huó bù xiàqù, cài jiù biàn de yòu suān yòu cuì."
       }
     ],
     "deeperScienceOrContextVi": "Đó là quá trình Lên men axit lactic yếm khí (Lactic Acid Fermentation). Khi ngâm rau vào dung dịch muối nồng độ chuẩn khoảng 2% đến 5% theo khối lượng, áp suất thẩm thấu rút nước và đường ra khỏi tế bào rau, đồng thời ức chế vi khuẩn thối rữa và nguồn enzyme làm mềm vách tế bào (pectinase) từ tạp khuẩn. Các lợi khuẩn chịu mặn như *Leuconostoc mesenteroides* và *Lactobacillus plantarum* phát triển ưu thế, dùng hệ enzyme nội bào (như *lactate dehydrogenase*) chuyển hóa đường thành axit lactic mà không cần oxy, kéo pH từ khoảng 6,0 xuống mức 3,5 đến 4,0 chỉ sau vài ngày. Mốc pH dưới 4,6 cực kỳ quan trọng về an toàn thực phẩm vì nó chặn đứng sự nảy mầm, phát triển và sinh độc tố của vi khuẩn nguy hiểm *Clostridium botulinum*, giúp bảo quản thực phẩm hàng tháng trời không cần điện lạnh. Nếu cho quá ít muối (<1%) rau dễ nhũn thối, còn quá mặn (>10%) lại kìm hãm luôn cả lợi khuẩn.",
@@ -82762,7 +82762,7 @@
         "pinyin": "yóuyú chún lǚ tài ruǎn, gōngchéngshī jiārù shǎoliàng tóng hé měi, zhìzào chū jì jiāngù yòu bǐ gāng tiě qīng dé duō de hángkōng lǚ hé jīn.",
         "vi": "Vì nhôm nguyên chất quá mềm, kỹ sư pha thêm đồng và magiê để tạo hợp kim bền chắc, giúp thân máy bay nhẹ hơn thép rất nhiều.",
         "simpleZh": "纯铝太软，加一点铜和镁进去，就会变得特别结实。",
-        "simplePinyin": "chún lǚ tài ruǎn, jiā yì diǎn tóng hé měi jìnqù, jiù huì biàn dé tèbié jiēshi."
+        "simplePinyin": "chún lǚ tài ruǎn, jiā yì diǎn tóng hé měi jìnqù, jiù huì biàn de tèbié jiēshi."
       },
       {
         "index": 3,
@@ -84591,7 +84591,7 @@
       {
         "index": 1,
         "zh": "这些小气泡让液体变得更容易压缩，声音在水里的传播速度一下子慢了很多。",
-        "pinyin": "zhèxiē xiǎoqi pào ràng yètǐ biàn dé gèng róngyì yāsuō, shēngyīn zài shuǐ lǐ de chuánbō sùdù yíxià zi màn le hěn duō.",
+        "pinyin": "zhèxiē xiǎoqi pào ràng yètǐ biàn de gèng róngyì yāsuō, shēngyīn zài shuǐ lǐ de chuánbō sùdù yíxià zi màn le hěn duō.",
         "vi": "Những bọt khí này làm chất lỏng dễ bị nén hơn, khiến tốc độ truyền âm trong nước đột ngột chậm đi rất nhiều.",
         "simpleZh": "气泡让声音在水里走得慢了很多。",
         "simplePinyin": "qì pào ràng shēngyīn zài shuǐ lǐ zǒu de màn le hěn duō."
@@ -84670,7 +84670,7 @@
       "correctIndex": 2,
       "evidenceSentenceIndex": 1,
       "evidenceQuoteZh": "这些小气泡让液体变得更容易压缩，声音在水里的传播速度一下子慢了很多。",
-      "evidenceQuotePinyin": "zhèxiē xiǎoqi pào ràng yètǐ biàn dé gèng róngyì yāsuō, shēngyīn zài shuǐ lǐ de chuánbō sùdù yíxià zi màn le hěn duō.",
+      "evidenceQuotePinyin": "zhèxiē xiǎoqi pào ràng yètǐ biàn de gèng róngyì yāsuō, shēngyīn zài shuǐ lǐ de chuánbō sùdù yíxià zi màn le hěn duō.",
       "evidenceQuoteVi": "Những bọt khí này làm chất lỏng dễ bị nén hơn, khiến tốc độ truyền âm trong nước đột ngột chậm đi rất nhiều.",
       "explanationVi": "Câu 1 và 2 chỉ rõ phản ứng tạo ra nhiều bọt khí CO₂ nhỏ khiến chất lỏng trở nên dễ nén hơn, làm tốc độ truyền âm giảm mạnh."
     },
@@ -84706,7 +84706,7 @@
         "correctIndex": 2,
         "evidenceSentenceIndex": 1,
         "evidenceQuoteZh": "这些小气泡让液体变得更容易压缩，声音在水里的传播速度一下子慢了很多。",
-        "evidenceQuotePinyin": "zhèxiē xiǎoqi pào ràng yètǐ biàn dé gèng róngyì yāsuō, shēngyīn zài shuǐ lǐ de chuánbō sùdù yíxià zi màn le hěn duō.",
+        "evidenceQuotePinyin": "zhèxiē xiǎoqi pào ràng yètǐ biàn de gèng róngyì yāsuō, shēngyīn zài shuǐ lǐ de chuánbō sùdù yíxià zi màn le hěn duō.",
         "evidenceQuoteVi": "Những bọt khí này làm chất lỏng dễ bị nén hơn, khiến tốc độ truyền âm trong nước đột ngột chậm đi rất nhiều.",
         "explanationVi": "Câu 1 và 2 chỉ rõ phản ứng tạo ra nhiều bọt khí CO₂ nhỏ khiến chất lỏng trở nên dễ nén hơn, làm tốc độ truyền âm giảm mạnh."
       },
@@ -86778,7 +86778,7 @@
         "pinyin": "dāng gēn xì xīshōu de shuǐfèn bùzú shí, zhíwù dǎo guǎn nèi wèile wéichí yè piàn zhēng téng yǔ guāng hézuò yòng ér xíngchéng de shuǐ zhù lā lì huì jí jù zēng dà.",
         "vi": "Khi bộ rễ hút không đủ nước, lực kéo của cột nước bên trong mạch dẫn thực vật nhằm duy trì sự thoát hơi nước và quang hợp ở lá sẽ tăng vọt đột ngột.",
         "simpleZh": "植物缺水时，根到叶子中间吸水的力量会变得很大。",
-        "simplePinyin": "zhíwù quē shuǐ shí, gēn dào yèzi zhōngjiān xī shuǐ de lìliàng huì biàn dé hěn dà."
+        "simplePinyin": "zhíwù quē shuǐ shí, gēn dào yèzi zhōngjiān xī shuǐ de lìliàng huì biàn de hěn dà."
       },
       {
         "index": 1,
@@ -87151,7 +87151,7 @@
       {
         "index": 2,
         "zh": "要是骗子在银币里面混进了便宜的铅，声音就会变得很闷，一下子就停了。",
-        "pinyin": "yàoshi piànzi zài yín bì lǐmiàn hùn jìn le piányi de qiān, shēngyīn jiù huì biàn dé hěn mèn, yíxià zi jiù tíng le.",
+        "pinyin": "yàoshi piànzi zài yín bì lǐmiàn hùn jìn le piányi de qiān, shēngyīn jiù huì biàn de hěn mèn, yíxià zi jiù tíng le.",
         "vi": "Nếu kẻ gian trộn thêm chì rẻ tiền vào bên trong đồng xu, tiếng vang lập tức trở nên đục và tắt ngấm ngay tức thì.",
         "simpleZh": "如果是混了铅的假币，声音就很短很闷。",
         "simplePinyin": "rúguǒ shì hùn le qiān de jiǎ bì, shēngyīn jiù hěn duǎn hěn mèn."
@@ -87293,7 +87293,7 @@
         "correctIndex": 1,
         "evidenceSentenceIndex": 2,
         "evidenceQuoteZh": "要是骗子在银币里面混进了便宜的铅，声音就会变得很闷，一下子就停了。",
-        "evidenceQuotePinyin": "yàoshi piànzi zài yín bì lǐmiàn hùn jìn le piányi de qiān, shēngyīn jiù huì biàn dé hěn mèn, yíxià zi jiù tíng le.",
+        "evidenceQuotePinyin": "yàoshi piànzi zài yín bì lǐmiàn hùn jìn le piányi de qiān, shēngyīn jiù huì biàn de hěn mèn, yíxià zi jiù tíng le.",
         "evidenceQuoteVi": "Nếu kẻ gian trộn thêm chì rẻ tiền vào bên trong đồng xu, tiếng vang lập tức trở nên đục và tắt ngấm ngay tức thì.",
         "explanationVi": "Câu 3 chỉ rõ nếu bị trộn chì, tiếng kêu sẽ trở nên đục (很闷) và tắt đi ngay lập tức."
       }
@@ -87372,7 +87372,7 @@
     "sourceLabel": "Tâm lý học tri giác đa giác quan (Hiệu ứng McGurk, Nature 1976)",
     "discussionPrompt": {
       "zh": "你在看配音电影或者和戴口罩的人聊天时，有没有觉得听清话变得更费劲了？",
-      "pinyin": "nǐ zài kàn pèi yīn diànyǐng huòzhě hé dài kǒu zhào de rén liáo tiān shí, yǒu méiyǒu juéde tīng qīng huà biàn dé gèng fèi jìn le?",
+      "pinyin": "nǐ zài kàn pèi yīn diànyǐng huòzhě hé dài kǒu zhào de rén liáo tiān shí, yǒu méiyǒu juéde tīng qīng huà biàn de gèng fèi jìn le?",
       "vi": "Khi xem phim lồng tiếng chưa khớp khẩu hình hoặc trò chuyện với người đeo khẩu trang, bạn có thấy việc nghe rõ lời nói trở nên khó khăn hơn không?"
     },
     "optionalQuestion": {
@@ -87522,7 +87522,7 @@
         "pinyin": "yīnwèi jīng tǐ zhōng de shēng bō chuánbō sùdù bǐ guāng sù màn dàyuē shí wàn bèi, bō cháng yě gēn zhe jí jù suōxiǎo dào wēi mǐ jí.",
         "vi": "Do tốc độ truyền sóng âm trong tinh thể chậm hơn tốc độ ánh sáng khoảng một trăm nghìn lần, bước sóng cũng thu nhỏ đột ngột xuống cấp độ mi-crô-mét.",
         "simpleZh": "因为声波比光慢十万倍，占用的地方就变得特别小。",
-        "simplePinyin": "yīnwèi shēng bō bǐ guāng màn shí wàn bèi, zhàn yòng de dìfang jiù biàn dé tèbié xiǎo."
+        "simplePinyin": "yīnwèi shēng bō bǐ guāng màn shí wàn bèi, zhàn yòng de dìfang jiù biàn de tèbié xiǎo."
       },
       {
         "index": 3,
@@ -88242,7 +88242,7 @@
         "pinyin": "shǎndiàn zài yī shùnjiān bǎ zhōuwéi kōngqì jiārè dào yuē sān wàn shèshìdù, shǐ kōngqì jí jù péng zhàng, cóng’ér chǎnshēng chōngjī bō hé jùdà de léi shēng.",
         "vi": "Tia sét trong khoảnh khắc nung nóng không khí xung quanh lên khoảng 30.000 độ C, khiến không khí giãn nở đột ngột, từ đó tạo ra sóng xung kích và tiếng sấm vang dội.",
         "simpleZh": "闪电让空气突然变得极热并膨胀，发出大雷声。",
-        "simplePinyin": "shǎndiàn ràng kōngqì tūrán biàn dé jí rè bìng péng zhàng, fāchū dà léi shēng."
+        "simplePinyin": "shǎndiàn ràng kōngqì tūrán biàn de jí rè bìng péng zhàng, fāchū dà léi shēng."
       },
       {
         "index": 2,
@@ -90079,7 +90079,7 @@
       {
         "index": 1,
         "zh": "雨水充足、温度适宜的年份，树木长得快，年轮就比较宽；遇到干旱或严寒时，生长变慢，年轮就会变得很窄。",
-        "pinyin": "yǔshuǐ chōngzú, wēndù shìyí de nián fèn, shùmù zhǎng dé kuài, nián lún jiù bǐjiào kuān; yùdào gānhàn huò yánhán shí, shēngzhǎng biàn màn, nián lún jiù huì biàn dé hěn zhǎi.",
+        "pinyin": "yǔshuǐ chōngzú, wēndù shìyí de nián fèn, shùmù zhǎng dé kuài, nián lún jiù bǐjiào kuān; yùdào gānhàn huò yánhán shí, shēngzhǎng biàn màn, nián lún jiù huì biàn de hěn zhǎi.",
         "vi": "Những năm lượng mưa dồi dào, nhiệt độ thích hợp, cây lớn nhanh nên vòng năm khá rộng; khi gặp hạn hán hoặc rét đậm, tốc độ sinh trưởng chậm lại khiến vòng năm trở nên rất hẹp.",
         "simpleZh": "雨多、天气暖和的时候，树长得快，年轮就很宽；天气太冷或太干时，树长得慢，年轮就很窄。",
         "simplePinyin": "yǔ duō, tiānqì nuǎnhuo de shíhou, shù zhǎng dé kuài, nián lún jiù hěn kuān; tiānqì tài lěng huò tài gàn shí, shù zhǎng dé màn, nián lún jiù hěn zhǎi."

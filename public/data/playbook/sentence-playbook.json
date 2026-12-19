@@ -6972,7 +6972,7 @@
         "labelVi": "Cấp 2: Chuẩn giao tiếp",
         "patternZh": "刚开始我 [Thao tác lúng túng ban đầu]，后来学会了 [Mẹo sử dụng]，才变得越来越 [Kết quả tiến bộ]。",
         "exampleZh": "刚开始我挑尺码挑得头都大了，后来学会看详情页的体重建议，下单才变得越来越准。",
-        "examplePinyin": "gāng kāishǐ wǒ tiāo chǐ mǎ tiāo dé tóu dōu dà le, hòulái xuéhuì kàn xiáng qíng yè de tǐzhòng jiànyì, xiàdān cái biàn dé yuè lái yuè zhǔn.",
+        "examplePinyin": "gāng kāishǐ wǒ tiāo chǐ mǎ tiāo dé tóu dōu dà le, hòulái xuéhuì kàn xiáng qíng yè de tǐzhòng jiànyì, xiàdān cái biàn de yuè lái yuè zhǔn.",
         "exampleVi": "Ban đầu mình chọn kích cỡ mà đau hết cả đầu, sau này biết xem phần gợi ý cân nặng ở trang chi tiết thì đặt đơn mới ngày càng chuẩn.",
         "notesVi": ""
       },
@@ -15437,7 +15437,7 @@
         "labelVi": "Cấp 1: Dễ nhớ",
         "patternZh": "一到 [Thời điểm trong ngày]，[Không gian giao thông] 就变得越来越挤。",
         "exampleZh": "一到早上上班时间，地铁换乘通道里就变得越来越挤。",
-        "examplePinyin": "yī dào zǎoshang shàngbān shíjiān, dìtiě huànchéng tōngdào lǐ jiù biàn dé yuè lái yuè jǐ.",
+        "examplePinyin": "yī dào zǎoshang shàngbān shíjiān, dìtiě huànchéng tōngdào lǐ jiù biàn de yuè lái yuè jǐ.",
         "exampleVi": "Cứ tới giờ đi làm buổi sáng là trong hành lang chuyển tuyến tàu điện ngầm lại càng lúc càng chật.",
         "slots": [
           {
@@ -15544,7 +15544,7 @@
       "explanationVi": "Người Việt hay dịch \"càng lúc càng rất đông\" thành 越来越很多 hoặc 越来越很挤. Chỉ cần ghép thẳng tính từ vào sau 越来越 (越来越多, 越来越挤), tuyệt đối không chèn 很.",
       "similarExample": {
         "zh": "一到早上上班时间，地铁换乘通道里就变得越来越挤。",
-        "pinyin": "yī dào zǎoshang shàngbān shíjiān, dìtiě huànchéng tōngdào lǐ jiù biàn dé yuè lái yuè jǐ.",
+        "pinyin": "yī dào zǎoshang shàngbān shíjiān, dìtiě huànchéng tōngdào lǐ jiù biàn de yuè lái yuè jǐ.",
         "vi": "Cứ tới giờ đi làm buổi sáng là trong hành lang chuyển tuyến tàu điện ngầm lại càng lúc càng chật."
       },
       "targetIds": [
@@ -28226,7 +28226,7 @@
         "labelVi": "Cấp 1: Dễ nhớ",
         "patternZh": "[Mốc thời gian] + ，[Tình hình công việc] + 变得越来越 + [Tính từ xu hướng]",
         "exampleZh": "临近季度末，各部门的工作节奏变得越来越紧凑。",
-        "examplePinyin": "lín jìn jìdù mò, gè bùmén de gōngzuò jiézòu biàn dé yuè lái yuè jǐn còu.",
+        "examplePinyin": "lín jìn jìdù mò, gè bùmén de gōngzuò jiézòu biàn de yuè lái yuè jǐn còu.",
         "exampleVi": "Sắp đến cuối quý, nhịp độ làm việc của các phòng ban trở nên ngày càng khẩn trương.",
         "slots": [
           {
@@ -28333,7 +28333,7 @@
       "explanationVi": "Hai lỗi kinh điển của người Việt là nhét 很 vào sau 越来越 (*越来越很顺畅) và bỏ quên trợ từ kết cấu 得 khi đánh giá mức độ thực hiện hành động (*讲很清楚).",
       "similarExample": {
         "zh": "临近季度末，各部门的工作节奏变得越来越紧凑。",
-        "pinyin": "lín jìn jìdù mò, gè bùmén de gōngzuò jiézòu biàn dé yuè lái yuè jǐn còu.",
+        "pinyin": "lín jìn jìdù mò, gè bùmén de gōngzuò jiézòu biàn de yuè lái yuè jǐn còu.",
         "vi": "Sắp đến cuối quý, nhịp độ làm việc của các phòng ban trở nên ngày càng khẩn trương."
       },
       "targetIds": [
@@ -36762,7 +36762,7 @@
             "suggestions": [
               {
                 "zh": "把心结解开以后，状态变得越来越稳了",
-                "pinyin": "bǎ xīn jié jiě kāi yǐhòu, zhuàngtài biàn dé yuè lái yuè wěn le",
+                "pinyin": "bǎ xīn jié jiě kāi yǐhòu, zhuàngtài biàn de yuè lái yuè wěn le",
                 "vi": "Tháo gỡ được nút thắt trong lòng rồi, phong độ trở nên càng ngày càng vững vàng",
                 "hskLevel": 4
               },
@@ -40890,7 +40890,7 @@
               },
               {
                 "zh": "线上检索工具让获取资料变得格外便捷",
-                "pinyin": "xiànshàng jiǎn suǒ gōngjù ràng huòqǔ zīliào biàn dé géwài biànjié",
+                "pinyin": "xiànshàng jiǎn suǒ gōngjù ràng huòqǔ zīliào biàn de géwài biànjié",
                 "vi": "công cụ tra cứu trực tuyến giúp việc tìm tài liệu trở nên đặc biệt thuận tiện",
                 "hskLevel": 5
               }
@@ -40915,7 +40915,7 @@
               },
               {
                 "zh": "长期下来反而会让人变得懒于深度思考",
-                "pinyin": "chángqī xiàlái fǎn’ér huì ràng rén biàn dé lǎn yú shēndù sīkǎo",
+                "pinyin": "chángqī xiàlái fǎn’ér huì ràng rén biàn de lǎn yú shēndù sīkǎo",
                 "vi": "lâu dần ngược lại khiến người ta lười suy nghĩ sâu",
                 "hskLevel": 6
               }
@@ -41007,7 +41007,7 @@
     "wrongZh": "很多人刷短视频得不能停下来，注意力也越来越很不够集中。",
     "wrongPinyin": "hěn duō rén shuā duǎn shìpín dé bù néng tíng xiàlái, zhùyì lì yě yuè lái yuè hěn búgòu jízhōng.",
     "correctZh": "很多人刷短视频刷得停不下来，注意力也变得越来越分散。",
-    "correctPinyin": "hěn duō rén shuā duǎn shìpín shuā dé tíng bù xiàlái, zhùyì lì yě biàn dé yuè lái yuè fēnsàn.",
+    "correctPinyin": "hěn duō rén shuā duǎn shìpín shuā dé tíng bù xiàlái, zhùyì lì yě biàn de yuè lái yuè fēnsàn.",
     "correctVi": "Rất nhiều người lướt video ngắn đến mức không dừng lại được, khả năng tập trung cũng trở nên ngày càng phân tán.",
     "tiers": [
       {
@@ -41050,7 +41050,7 @@
             "suggestions": [
               {
                 "zh": "注意力变得越来越分散",
-                "pinyin": "zhùyì lì biàn dé yuè lái yuè fēnsàn",
+                "pinyin": "zhùyì lì biàn de yuè lái yuè fēnsàn",
                 "vi": "khả năng tập trung trở nên ngày càng phân tán",
                 "hskLevel": 6
               },
@@ -41108,7 +41108,7 @@
         {
           "text": "很多人刷短视频刷得停不下来，注意力也变得越来越分散。",
           "vi": "Rất nhiều người lướt video ngắn đến mức không dừng lại được, khả năng tập trung cũng trở nên ngày càng phân tán.",
-          "pinyin": "hěn duō rén shuā duǎn shìpín shuā dé tíng bù xiàlái, zhùyì lì yě biàn dé yuè lái yuè fēnsàn."
+          "pinyin": "hěn duō rén shuā duǎn shìpín shuā dé tíng bù xiàlái, zhùyì lì yě biàn de yuè lái yuè fēnsàn."
         },
         {
           "text": "很多人看短视频非常得入迷，所以集中的能力越来越低下了。",
@@ -41117,7 +41117,7 @@
         }
       ],
       "answer": "很多人刷短视频刷得停不下来，注意力也变得越来越分散。",
-      "answerPinyin": "hěn duō rén shuā duǎn shìpín shuā dé tíng bù xiàlái, zhùyì lì yě biàn dé yuè lái yuè fēnsàn.",
+      "answerPinyin": "hěn duō rén shuā duǎn shìpín shuā dé tíng bù xiàlái, zhùyì lì yě biàn de yuè lái yuè fēnsàn.",
       "answerVi": "Rất nhiều người lướt video ngắn đến mức không dừng lại được, khả năng tập trung cũng trở nên ngày càng phân tán.",
       "explanationVi": "Khi cụm động tân như 刷短视频 đi kèm bổ ngữ mức độ 得, người Việt thường quên lặp lại động từ 刷 trước 得 (thành 刷短视频得……). Ngoài ra, học viên hay xếp chồng 越来越 với 很 hoặc 非常 (越来越很……), trong khi 越来越 bản thân đã mang nghĩa mức độ tăng tiến.",
       "similarExample": {
@@ -42769,7 +42769,7 @@
     "usageConditionVi": "Dùng trong bài bình luận xu thế nghề nghiệp, phần kết luận dự báo tương lai hoặc khi cần đưa ra nhận định có chừng mực dựa trên tốc độ phát triển công nghệ hiện tại.",
     "commonMistakeVi": "Người học hay gom hai mức độ chắc chắn trái ngược nhau là 肯定 (chắc chắn) và 将会 (sẽ) thành 肯定将会, lại dịch \"trong chưa đầy 5 năm\" thành 在不到五年里 thay cho 不出五年. Ngoài ra, chữ 贵 chỉ giá bán đắt đỏ, không dùng để chỉ năng lực con người có giá trị (值钱 hoặc 稀缺).",
     "wrongZh": "在不到五年里，很多重复的基础工作肯定将会被机器拿走，同时审美能力会变得贵。",
-    "wrongPinyin": "zài bú dào wǔ nián lǐ, hěn duō chóngfù de jīchǔ gōngzuò kěndìng jiāng huì bèi jīqì ná zǒu, tóngshí shěnměi nénglì huì biàn dé guì.",
+    "wrongPinyin": "zài bú dào wǔ nián lǐ, hěn duō chóngfù de jīchǔ gōngzuò kěndìng jiāng huì bèi jīqì ná zǒu, tóngshí shěnměi nénglì huì biàn de guì.",
     "correctZh": "不出五年，大量重复性的基础岗位很可能会被智能化流程接管，而审美与共情能力将愈发值钱。",
     "correctPinyin": "bù chū wǔ nián, dàliàng chóngfù xìng de jīchǔ gǎngwèi hěn kěnéng huì bèi zhìnéng huà liúchéng jiē guǎn, ér shěnměi yǔ gòng qíng nénglì jiāng yù fā zhí qián.",
     "correctVi": "Chỉ trong vòng năm năm tới, hàng loạt vị trí cơ bản mang tính lặp lại rất có thể sẽ được quy trình thông minh tiếp quản, còn năng lực thẩm mỹ và đồng cảm sẽ ngày càng đáng giá.",
@@ -42867,7 +42867,7 @@
         {
           "text": "在不到五年里，很多重复的基础工作肯定将会被机器拿走，同时审美能力会变得贵。",
           "whyWrongVi": "Người học hay gom hai mức độ chắc chắn trái ngược nhau là 肯定 (chắc chắn) và 将会 (sẽ) thành 肯定将会, lại dịch \"trong chưa đầy 5 năm\" thành 在不到五年里 thay cho 不出五年. Ngoài ra, chữ 贵 chỉ giá bán đắt đỏ, không dùng để chỉ năng lực con người có giá trị (值钱 hoặc 稀缺).",
-          "pinyin": "zài bú dào wǔ nián lǐ, hěn duō chóngfù de jīchǔ gōngzuò kěndìng jiāng huì bèi jīqì ná zǒu, tóngshí shěnměi nénglì huì biàn dé guì."
+          "pinyin": "zài bú dào wǔ nián lǐ, hěn duō chóngfù de jīchǔ gōngzuò kěndìng jiāng huì bèi jīqì ná zǒu, tóngshí shěnměi nénglì huì biàn de guì."
         },
         {
           "text": "不出五年，大量重复性的基础岗位很可能会被智能化流程接管，而审美与共情能力将愈发值钱。",

@@ -170,10 +170,10 @@
   "whatIfs": [
     {
       "id": "whatif-001",
-      "hskLevel": 2,
+      "hskLevel": 5,
       "titleZh": "如果地球离太阳近一半，会怎么样？",
       "titlePinyin": "rúguǒ dìqiú lí tàiyang jìn yíbàn, huì zěnmeyàng?",
-      "titleVi": "Nếu Trái Đất ở gần Mặt Trời hơn một nửa khoảng cách hiện tại thì sao?",
+      "titleVi": "Nếu khoảng cách từ Trái Đất đến Mặt Trời chỉ còn một nửa thì sao?",
       "domainLabelVi": "Thiên văn"
     },
     {

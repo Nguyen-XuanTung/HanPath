@@ -64827,7 +64827,7 @@
     "quickMemoryVi": [
       "净: khẩu ngữ 'toàn là, chỉ toàn', phải đứng trước động từ (净说, 净是...).",
       "一同: văn phong lịch sự 'cùng nhau', chủ ngữ từ 2 đối tượng trở lên.",
-      "大都 (dàdū): 'phần lớn, đa số', đứng trước vị ngữ, không đứng trực tiếp trước danh từ."
+      "大都 (dàdōu): 'phần lớn, đa số', đứng trước vị ngữ, không đứng trực tiếp trước danh từ."
     ],
     "easyExamples": [
       {
@@ -64883,11 +64883,11 @@
     ],
     "commonErrors": [
       {
-        "correctPinyin": "Cānhuì dàibiǎo dàdū zànchéng zhè xiàng xīn guīdìng.",
+        "correctPinyin": "Cānhuì dàibiǎo dàdōu zànchéng zhè xiàng xīn guīdìng.",
         "correctVi": "Các đại biểu tham dự hội nghị đa số đều tán thành quy định mới này.",
         "correctZh": "参会代表大都赞成这项新规定。",
         "whyWrongVi": "大都 là phó từ, chỉ đứng trước động từ/tính từ vị ngữ làm trạng ngữ, không đứng trước danh từ để làm định ngữ.",
-        "wrongPinyin": "Dàdū cānhuì dàibiǎo zànchéng zhè xiàng xīn guīdìng.",
+        "wrongPinyin": "Dàdōu cānhuì dàibiǎo zànchéng zhè xiàng xīn guīdìng.",
         "wrongVi": "Đa số đại biểu tham dự hội nghị tán thành quy định mới này.",
         "wrongZh": "大都参会代表赞成这项新规定。"
       },
@@ -64939,7 +64939,7 @@
         "differenceVi": "大多数 là danh từ số lượng, đứng trước danh từ (大多数员工); 大都 là phó từ, đứng trước động từ hoặc tính từ vị ngữ (员工大都...).",
         "targetPattern": "大多数 (dàduōshù)",
         "whyWrongVi": "Trước danh từ 观众 phải dùng định ngữ 大多数 hoặc 绝大多数, không dùng phó từ 大都.",
-        "wrongPinyin": "Dàdū guānzhòng duì zhè bù jìlùpiàn píngjià hěn gāo.",
+        "wrongPinyin": "Dàdōu guānzhòng duì zhè bù jìlùpiàn píngjià hěn gāo.",
         "wrongSentence": "大都观众对这部纪录片评价很高。"
       }
     ],

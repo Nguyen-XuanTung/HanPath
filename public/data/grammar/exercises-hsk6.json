@@ -941,7 +941,7 @@
     "audioFirst": false,
     "correctIndex": 1,
     "exerciseType": "fill_blank",
-    "explanationVi": "Chủ ngữ \"两国元首\" (nguyên thủ hai nước) cùng thực hiện một hành động trang trọng tại một thời điểm cụ thể, nên cần phó từ \"一同\" (yìtóng, cùng nhau). \"净\" mang nghĩa \"chỉ toàn\", \"大都\" (dàdū, phần lớn) chỉ dùng cho tập hợp số đông chứ không dùng cho hai người cụ thể, còn \"一向\" (từ trước đến nay) không đi với hành động xảy ra một lần trong quá khứ (\"参观了\").",
+    "explanationVi": "Chủ ngữ \"两国元首\" (nguyên thủ hai nước) cùng thực hiện một hành động trang trọng tại một thời điểm cụ thể, nên cần phó từ \"一同\" (yìtóng, cùng nhau). \"净\" mang nghĩa \"chỉ toàn\", \"大都\" (dàdōu, phần lớn) chỉ dùng cho tập hợp số đông chứ không dùng cho hai người cụ thể, còn \"一向\" (từ trước đến nay) không đi với hành động xảy ra một lần trong quá khứ (\"参观了\").",
     "fullSentencePinyin": "Liǎng guó yuánshǒu zài yíshì jiéshù hòu, yìtóng cānguān le xīnjiàn de kējì bówùguǎn.",
     "fullSentenceVi": "Sau khi buổi lễ kết thúc, nguyên thủ hai nước đã cùng nhau tham quan bảo tàng khoa học công nghệ mới xây dựng.",
     "fullSentenceZh": "两国元首在仪式结束后，一同参观了新建的科技博物馆。",
@@ -969,10 +969,10 @@
         "whyWrongVi": ""
       },
       {
-        "pinyin": "dàdū",
+        "pinyin": "dàdōu",
         "text": "大都",
         "vi": "phần lớn, đa số",
-        "whyWrongVi": "\"大都\" (dàdū) dùng để chỉ tỷ lệ lớn trong một nhóm đông đảo, không dùng cho hai chủ thể cụ thể."
+        "whyWrongVi": "\"大都\" (dàdōu) dùng để chỉ tỷ lệ lớn trong một nhóm đông đảo, không dùng cho hai chủ thể cụ thể."
       },
       {
         "pinyin": "yíxiàng",

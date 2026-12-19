@@ -1343,7 +1343,7 @@
     },
     "simpleChinese": {
       "zh": "晚上的风一吹，房间很快就变得凉快了。",
-      "pinyin": "wǎnshang de fēng yī chuī, fángjiān hěn kuài jiù biàn dé liángkuai le.",
+      "pinyin": "wǎnshang de fēng yī chuī, fángjiān hěn kuài jiù biàn de liángkuai le.",
       "vi": "Gió buổi tối vừa thổi là căn phòng nhanh chóng mát mẻ hẳn lên.",
       "appropriateMinLevel": 2
     },
@@ -1426,7 +1426,7 @@
     "assetPath": "/assets/context/ctx_019.svg",
     "original": {
       "zh": "说起来，我爷爷做的糖醋鱼才是真的香，我从小吃到大都吃不腻。",
-      "pinyin": "shuō qǐlái, wǒ yéye zuò de táng cù yú cái shì zhēn de xiāng, wǒ cóngxiǎo chī dào dàdū chī bù nì.",
+      "pinyin": "shuō qǐlái, wǒ yéye zuò de táng cù yú cái shì zhēn de xiāng, wǒ cóngxiǎo chī dào dàdōu chī bù nì.",
       "vi": "Nhắc tới chuyện này mới nhớ, món cá sốt chua ngọt ông nội tôi làm mới thật sự thơm ngon, tôi ăn từ nhỏ tới lớn vẫn không ngán."
     },
     "simpleChinese": {
@@ -13766,7 +13766,7 @@
     "assetPath": "/assets/context/ctx_022.svg",
     "original": {
       "zh": "搬家二十多年了，我对老房子的印象早就变得模模糊糊，只记得门前有棵大树。",
-      "pinyin": "bānjiā èr shí duō nián le, wǒ duì lǎo fángzi de yìnxiàng zǎo jiù biàn dé mó móhu hú, zhǐ jìde mén qián yǒu kē dà shù.",
+      "pinyin": "bānjiā èr shí duō nián le, wǒ duì lǎo fángzi de yìnxiàng zǎo jiù biàn de mó móhu hú, zhǐ jìde mén qián yǒu kē dà shù.",
       "vi": "Chuyển nhà hơn hai mươi năm rồi, ấn tượng của tôi về ngôi nhà cũ sớm đã trở nên mơ hồ nhạt nhòa, chỉ còn nhớ trước cửa có một cái cây lớn."
     },
     "simpleChinese": {
@@ -13784,7 +13784,7 @@
       },
       {
         "zh": "我对老房子的印象早就变得模模糊糊，",
-        "pinyin": "wǒ duì lǎo fángzi de yìnxiàng zǎo jiù biàn dé mó móhu hú,",
+        "pinyin": "wǒ duì lǎo fángzi de yìnxiàng zǎo jiù biàn de mó móhu hú,",
         "meaningVi": "ấn tượng của tôi về ngôi nhà cũ sớm đã trở nên mơ hồ nhạt nhòa,",
         "roleNoteVi": "Cấu trúc '变得' kết hợp từ láy diễn tả quá trình ký ức phai mờ dần"
       },
@@ -14004,7 +14004,7 @@
     "assetPath": "/assets/context/ctx_025.svg",
     "original": {
       "zh": "那么多参考书经她手一整理，书架立刻变得井井有条，找哪本都能一眼看见。",
-      "pinyin": "nàme duō cānkǎo shū jīng tā shǒu yī zhěnglǐ, shūjià lìkè biàn dé jǐng jǐng yǒu tiáo, zhǎo nǎ běn dōu néng yī yǎnkàn jiàn.",
+      "pinyin": "nàme duō cānkǎo shū jīng tā shǒu yī zhěnglǐ, shūjià lìkè biàn de jǐng jǐng yǒu tiáo, zhǎo nǎ běn dōu néng yī yǎnkàn jiàn.",
       "vi": "Bao nhiêu sách tham khảo qua tay cô ấy sắp xếp một lượt, giá sách lập tức trở nên ngăn nắp đâu ra đấy, tìm cuốn nào cũng liếc mắt là thấy ngay."
     },
     "simpleChinese": {
@@ -14022,7 +14022,7 @@
       },
       {
         "zh": "书架立刻变得井井有条，",
-        "pinyin": "shūjià lìkè biàn dé jǐng jǐng yǒu tiáo,",
+        "pinyin": "shūjià lìkè biàn de jǐng jǐng yǒu tiáo,",
         "meaningVi": "giá sách lập tức trở nên ngăn nắp đâu ra đấy,",
         "roleNoteVi": "Thành ngữ chỉ trạng thái trật tự quy củ cao sau khi sắp xếp"
       },
@@ -16297,7 +16297,7 @@
     },
     "simpleChinese": {
       "zh": "演讲最后加上那两个真实小故事，一下子让整篇报告变得生动又有感染力了。",
-      "pinyin": "yǎnjiǎng zuìhòu jiāshàng nà liǎng gè zhēnshí xiǎo gùshi, yíxià zi ràng zhěng piān bàogào biàn dé shēngdòng yòu yǒu gǎnrǎn lì le.",
+      "pinyin": "yǎnjiǎng zuìhòu jiāshàng nà liǎng gè zhēnshí xiǎo gùshi, yíxià zi ràng zhěng piān bàogào biàn de shēngdòng yòu yǒu gǎnrǎn lì le.",
       "vi": "Cuối bài diễn thuyết thêm hai câu chuyện nhỏ có thật đó vào, lập tức khiến cả bài báo cáo trở nên sinh động và có sức truyền cảm hẳn lên.",
       "appropriateMinLevel": 2
     },

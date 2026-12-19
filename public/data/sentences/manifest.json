@@ -11,8 +11,8 @@
   "layout": "curriculum/lesson-words.json maps lesson -> word ids; sentences/lessons/<lessonId>.json holds that lesson's words",
   "shardBytes": {
     "count": 95,
-    "max": 246411,
-    "total": 10573593
+    "max": 246335,
+    "total": 10508371
   },
   "excluded": [
     "readings.json (templated)",
@@ -21,8 +21,8 @@
   "pinyinConvention": "tone marks; 一/不 written with spoken tone when text and pinyin align",
   "words": 5400,
   "ownSentences": 17345,
-  "addedSentences": 20897,
-  "sentenceRowsPerLevel": 29038,
+  "addedSentences": 21418,
+  "sentenceRowsPerLevel": 29634,
   "perWord": {
     "min": 2,
     "median": 6,
@@ -30,7 +30,7 @@
   },
   "rejected": {
     "noPinyinOrVi": 0,
-    "placeholder": 4,
-    "length": 618
+    "placeholder": 9,
+    "length": 623
   }
 }
