@@ -1,8 +1,7 @@
-import React, { useRef, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { Link, NavLink, Outlet, useLocation } from "react-router-dom";
 import {
   AlertTriangle,
-  BarChart3,
   BookMarked,
   Bookmark,
   BookOpen,
@@ -34,71 +33,72 @@ import {
   Sun,
   Timer,
   User,
-  Video,
   X
 } from "lucide-react";
 import { useAppState } from "@ui/context/AppStateContext";
 import { GlobalDictionaryDrawer } from "@ui/components/GlobalDictionaryDrawer";
 import { QuickStudyModal } from "@ui/components/QuickStudyModal";
+import { stopAllSpeech } from "@ui/components/learn/speech";
 
 interface NavGroup {
   label: string;
   items: Array<{ to: string; label: string; icon: React.ComponentType<{ className?: string }> }>;
 }
 
-const NAV_GROUPS: NavGroup[] = [
+// Pages that stay reachable by URL but are kept out of the menu while they are reworked:
+// /reading, /topics, /analytics, /watch, /lens, /immersion, /knowledge-map, /cinema.
+const navGroups = (level: number): NavGroup[] => [
   {
-    label: "Hôm nay",
+    label: "Học",
     items: [
       { to: "/", label: "Hôm nay", icon: Home },
-      { to: "/study-plan", label: "Kế hoạch học", icon: Calendar },
-      { to: "/review", label: "Ôn tập FSRS 8 chiều", icon: Brain },
-      { to: "/errors", label: "Sổ tay lỗi sai", icon: AlertTriangle }
+      { to: "/hsk/" + level, label: "Giáo trình HSK " + level, icon: Layers },
+      { to: "/hsk-hub", label: "Tất cả cấp HSK", icon: GraduationCap },
+      { to: "/vocabulary", label: "Từ vựng & Dễ nhầm", icon: Layers },
+      { to: "/words/tu-de-hieu-sai", label: "Từ người Việt hay hiểu sai", icon: Sparkles },
+      { to: "/grammar", label: "Ngữ pháp", icon: BookText },
+      { to: "/hanzi-lab", label: "Luyện chữ Hán", icon: PenTool },
+      { to: "/playbook", label: "My Chinese Playbook", icon: BookMarked },
+      { to: "/study-plan", label: "Kế hoạch học", icon: Calendar }
     ]
   },
   {
-    label: "Luyện HSK & Bộ khung",
+    label: "Luyện",
     items: [
-      { to: "/hsk-hub", label: "Trung tâm Luyện HSK", icon: GraduationCap },
-      { to: "/playbook", label: "My Chinese Playbook", icon: BookMarked },
-      { to: "/hsk/2", label: "Giáo trình HSK 1-6", icon: Layers },
-      { to: "/vocabulary", label: "Từ vựng & Dễ nhầm", icon: Layers },
-      { to: "/hanzi-lab", label: "Luyện chữ Hán", icon: PenTool },
-      { to: "/grammar", label: "Ngữ pháp", icon: BookText },
-      { to: "/sentence-builder", label: "Ghép câu", icon: Keyboard },
-      { to: "/reading", label: "Đọc hiểu HSK", icon: BookOpen },
-      { to: "/writing", label: "Luyện viết & Dịch", icon: FileText },
-      { to: "/speaking", label: "Luyện nói & HSKK", icon: MessageSquare },
+      { to: "/practice", label: "Luyện đọc theo câu", icon: Headphones },
       { to: "/pronunciation-lab", label: "Phát âm & Thanh điệu", icon: Mic },
       { to: "/conversations", label: "Hội thoại tình huống", icon: MessagesSquare },
+      { to: "/speaking", label: "Luyện nói & HSKK", icon: MessageSquare },
       { to: "/listening", label: "Luyện nghe", icon: Headphones },
-      { to: "/exams", label: "Thi thử 60 đề", icon: GraduationCap },
-      { to: "/placement-test", label: "Kiểm tra đầu vào", icon: SlidersHorizontal }
+      { to: "/sentence-builder", label: "Ghép câu", icon: Keyboard },
+      { to: "/writing", label: "Luyện viết & Dịch", icon: FileText },
+      { to: "/exams", label: "Thi thử", icon: GraduationCap },
+      { to: "/placement-test", label: "Kiểm tra đầu vào (không bắt buộc)", icon: SlidersHorizontal }
     ]
   },
   {
-    label: "Khám phá bằng tiếng Trung",
+    label: "Khám phá",
     items: [
       { to: "/discover", label: "Thư viện Khám phá", icon: Compass },
-      { to: "/watch", label: "Xem video (Watch & Speak)", icon: Video },
       { to: "/stories", label: "Thư viện truyện", icon: BookOpen },
       { to: "/world", label: "Khám phá thế giới", icon: Globe },
       { to: "/what-if", label: "What If? Tiếng Trung", icon: HelpCircle },
       { to: "/think-in-chinese", label: "Hiểu theo ngữ cảnh", icon: Sparkles },
-      { to: "/culture", label: "Khám phá văn hóa", icon: Globe },
-      { to: "/topics", label: "Bách khoa chủ đề", icon: Compass }
+      { to: "/culture", label: "Khám phá văn hóa", icon: Globe }
     ]
   },
   {
-    label: "Của tôi & Công cụ",
+    label: "Ôn tập & Của tôi",
     items: [
+      { to: "/review", label: "Ôn tập", icon: Brain },
+      { to: "/practice?set=saved", label: "Câu đã lưu", icon: Bookmark },
+      { to: "/errors", label: "Sổ tay lỗi sai", icon: AlertTriangle },
       { to: "/me", label: "Thư viện của tôi", icon: User },
       { to: "/dictionary", label: "Từ điển cá nhân", icon: Search },
       { to: "/notes", label: "Ghi chú", icon: StickyNote },
       { to: "/bookmarks", label: "Đánh dấu", icon: Bookmark },
       { to: "/workbook", label: "In bài tập A4", icon: Printer },
       { to: "/tutor", label: "Trợ lý phân tích", icon: Sparkles },
-      { to: "/analytics", label: "Phân tích tiến độ", icon: BarChart3 },
       { to: "/settings", label: "Cài đặt & Sao lưu", icon: Settings }
     ]
   }
@@ -153,10 +153,10 @@ const ME_ROUTES = [
 
 const PRIMARY = [
   { to: "/", label: "Hôm nay", icon: Home, paths: ["/", "/study-plan"] },
-  { to: "/hsk-hub", label: "Học HSK", icon: GraduationCap, paths: HSK_ROUTES.filter((p) => p !== "/study-plan").concat("/lessons") },
+  { to: "/hsk-hub", label: "Học", icon: GraduationCap, paths: HSK_ROUTES.filter((p) => p !== "/study-plan" && p !== "/pronunciation-lab" && p !== "/speaking" && p !== "/listening").concat("/lessons", "/word", "/words") },
+  { to: "/practice", label: "Luyện", icon: Headphones, paths: ["/practice", "/pronunciation-lab", "/speaking", "/listening"] },
   { to: "/discover", label: "Khám phá", icon: Compass, paths: DISCOVER_ROUTES },
-  { to: "/review", label: "Ôn tập", icon: Brain, paths: ["/review", "/errors"] },
-  { to: "/me", label: "Cá nhân", icon: User, paths: ME_ROUTES.filter((p) => p !== "/review" && p !== "/errors") }
+  { to: "/review", label: "Ôn tập", icon: Brain, paths: ["/review", "/errors"] }
 ];
 
 function MainNavigation({ mobile, path }: { mobile?: boolean; path: string }) {
@@ -182,6 +182,8 @@ export const AppShell: React.FC = () => {
   const dialog = useRef<HTMLDialogElement>(null);
   const opener = useRef<HTMLButtonElement>(null);
   const close = () => dialog.current?.close();
+  // Leaving a page must never leave a voice talking or a reading queue running.
+  useEffect(() => { stopAllSpeech(); }, [pathname]);
 
   return (
     <div className="min-h-screen bg-[var(--bg-canvas)] text-[var(--text-primary)]">
@@ -199,6 +201,7 @@ export const AppShell: React.FC = () => {
           </div>
           <MainNavigation path={pathname} />
           <div className="flex items-center">
+            <Link to="/me" className={toolButton.replace("inline-flex", "hidden min-[360px]:inline-flex")} title="Cá nhân" aria-label="Cá nhân" aria-current={ME_ROUTES.filter((p) => p !== "/review" && p !== "/errors").some((p) => pathname === p || pathname.startsWith(p + "/")) ? "page" : undefined}><User className="h-5 w-5" /></Link>
             <button type="button" className={toolButton} title="Tìm & Từ điển" aria-label="Tìm & Từ điển" onClick={() => setDictOpen(true)}><Search className="h-5 w-5" /></button>
             <button type="button" className={toolButton} aria-pressed={prefs.includeListening} aria-label={prefs.includeListening ? "Nghe: Bật" : "Nghe: Tắt"} title="Bật hoặc tắt phần nghe" onClick={() => void updatePrefs({ includeListening: !prefs.includeListening })}><Headphones className="h-5 w-5" /></button>
             <button type="button" className={toolButton} aria-label="Chuyển giao diện sáng hoặc tối" title="Đổi giao diện sáng, tối" onClick={() => void updatePrefs({ themeMode: document.documentElement.classList.contains("dark") || (document.documentElement.dataset.theme ?? prefs.themeMode) === "dark" ? "light" : "dark" })}>{prefs.themeMode === "dark" ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}</button>
@@ -215,7 +218,7 @@ export const AppShell: React.FC = () => {
           </div>
           <nav aria-label="Tất cả công cụ" className="overflow-y-auto overscroll-contain px-4 pb-10">
             <div className="flex flex-wrap gap-2 border-b border-[var(--rule)] py-2"><button type="button" className="inline-flex min-h-11 items-center gap-2 px-2" title="Học nhanh" aria-label="Mở phiên học nhanh" onClick={() => { close(); setQuickSessionOpen(true); }}><Timer className="h-5 w-5" /> Học nhanh</button><button type="button" className="inline-flex min-h-11 items-center gap-2 px-2" title="Đổi hệ chữ" aria-label={prefs.scriptVariant === "simplified" ? "Chuyển sang chữ phồn thể" : "Chuyển sang chữ giản thể"} onClick={() => void updatePrefs({ scriptVariant: prefs.scriptVariant === "simplified" ? "traditional" : "simplified" })}><Languages className="h-5 w-5" /> Đổi hệ chữ</button></div>
-            {NAV_GROUPS.map((group) => <section key={group.label} className="border-b border-[var(--border-subtle)] py-4">
+            {navGroups(prefs.currentEstimatedLevel).map((group) => <section key={group.label} className="border-b border-[var(--border-subtle)] py-4">
               <h3 className="mb-2 font-serif text-lg">{group.label}</h3>
               <ul>{group.items.map(({ to, label, icon: Icon }) => <li key={to}><NavLink end={to === "/"} to={to} onClick={close} className={({ isActive }) => `flex min-h-11 items-center gap-3 rounded-md px-2 text-sm hover:bg-[var(--bg-subtle)] ${isActive ? "font-semibold text-[var(--brand-jade)]" : "text-[var(--text-secondary)]"}`}><Icon className="h-4 w-4" aria-hidden="true" />{label}</NavLink></li>)}</ul>
             </section>)}

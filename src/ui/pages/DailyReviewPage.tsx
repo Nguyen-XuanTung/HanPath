@@ -679,9 +679,12 @@ export const DailyReviewPage: React.FC = () => {
         title="Ôn tập thông minh FSRS 8 chiều"
         subtitle="Lập lịch giãn cách qua 8 chiều trí nhớ độc lập. Chỉ đánh dấu thành thạo khi vượt qua cả nhận diện, kiểm tra dài hạn và chuyển hóa ngữ cảnh."
         actions={
-          <Badge tone={budget.throttledByBacklog ? "seal" : "jade"}>
-            Đến hạn: {budget.dueCount} · Đã ôn phiên này: {sessionCount}
-          </Badge>
+          <span className="inline-flex flex-wrap items-center gap-2">
+            <Badge tone={budget.throttledByBacklog ? "seal" : "jade"}>
+              Đến hạn: {budget.dueCount} · Đã ôn phiên này: {sessionCount}
+            </Badge>
+            <Link className="inline-flex min-h-11 items-center text-sm text-[var(--brand-jade)] underline" to="/practice?set=saved">Câu đã lưu</Link>
+          </span>
         }
       />
 
@@ -1009,6 +1012,11 @@ export const DailyReviewPage: React.FC = () => {
           <p className="font-semibold">Không còn thẻ nào cần ôn trong bộ lọc này</p>
           <p className="text-sm text-[var(--text-secondary)]">
             {budget.reasonVi}
+          </p>
+          <p className="text-sm">Thẻ ôn được tạo khi bạn học xong một nhóm từ trong bài và bấm “Xong nhóm này”. Trong lúc chờ, bạn có thể nghe và đọc lại câu.</p>
+          <p className="flex flex-wrap justify-center gap-x-4">
+            <Link className="inline-flex min-h-11 items-center text-[var(--brand-jade)] underline" to="/practice?set=learned">Đọc câu của từ đã học</Link>
+            <Link className="inline-flex min-h-11 items-center text-[var(--brand-jade)] underline" to="/practice?set=saved">Câu đã lưu</Link>
           </p>
         </Card>
       )}

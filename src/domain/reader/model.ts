@@ -2,7 +2,7 @@ import { readerPhrase } from "./phrases";
 import { ChineseSegmenter } from "@domain/segmentation/segmenter";
 import type { HskLevel } from "@domain/schemas";
 
-export type ReaderPassage = { id: string; zh: string; pinyin?: string; vi?: string };
+export type ReaderPassage = { id: string; zh: string; pinyin?: string; vi?: string; speaker?: string; scene?: { title: string; context?: string } };
 export type ReaderGloss = { zh: string; vi: string; pinyin?: string };
 export type ReaderSense = ReaderGloss & { id: string; level: HskLevel };
 export type ReaderLexicon = ReadonlyMap<string, readonly ReaderSense[]>;

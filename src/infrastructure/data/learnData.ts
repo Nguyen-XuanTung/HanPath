@@ -1,0 +1,104 @@
+import type { HskLevel } from "@domain/schemas";
+
+/** One readable sentence from public/data/sentences (built by scripts/build-sentence-bank.ts). */
+export interface BankSentence {
+  id: string;
+  zh: string;
+  py: string;
+  vi: string;
+  src: "vocab" | "grammar" | "dialogue" | "lesson";
+  ref?: string;
+  /** Speaker name for dialogue lines. */
+  sp?: string;
+  /** Number of words above the word's HSK level (0 or absent: readable at this level). */
+  h?: number;
+  /** Short glosses for the words above level: [word, pinyin, meaning, level]. */
+  gl?: Array<[string, string, string, number]>;
+  /** Sense id when the data ties the sentence to one meaning of the word. */
+  sense?: string;
+  note?: string;
+}
+
+interface SentenceLevelFile {
+  version: 1;
+  level: number;
+  words: Record<string, Array<number | [number, string]>>;
+  sentences: Omit<BankSentence, "sense">[];
+}
+
+export interface SlimHanzi {
+  c: string; py: string; hv: string | null; vi: string; d: string; st: string; r: string; rv: string; n: number | null;
+  sem: string | null; pho: string | null; ety: string | null; mn: string | null; ms: string | null;
+}
+
+export interface WordNote {
+  /** A Hán Việt reading that misleads Vietnamese learners, explained. */
+  hanVietTrap?: string;
+  /** Short honest explanation shown under the meaning. */
+  usageVi?: string;
+  /** Contrast group with minimal pairs. */
+  contrast?: { titleVi: string; rows: Array<{ word: string; vi: string; zh: string; py: string; sentVi: string }>; noteVi?: string };
+  /** Readings of a character that changes meaning with its pronunciation. */
+  readings?: Array<{ py: string; vi: string; zh: string; sentPy: string; sentVi: string }>;
+  /** The picture in the asset set does not show this meaning well. */
+  hideVisual?: boolean;
+  /** Extra sentences written for HanPath (not native reviewed). */
+  sentences?: Array<Pick<BankSentence, "zh" | "py" | "vi" | "note">>;
+}
+
+export interface LessonOverlayLine { sp?: string; zh: string; py: string; vi: string; gl?: Array<[string, string, string, number]> }
+export interface LessonOverlay {
+  id: string;
+  sessions?: Array<{ id: string; titleVi: string; vocabIds: string[] }>;
+  focusGrammarId?: string;
+  grammarNoteVi?: string;
+  dialogues?: Array<{ titleVi: string; contextVi?: string; lines: LessonOverlayLine[] }>;
+  reading?: { titleVi: string; lines: LessonOverlayLine[] };
+  reflexes?: Array<{ promptVi: string; zh: string; py: string; vi?: string; noteVi?: string }>;
+  frames?: Array<{ frameZh: string; frameVi: string; slots: Array<{ zh: string; py: string; vi: string }>; before?: string; after?: string }>;
+  reviewStatus: string;
+}
+
+export interface WordSet { id: string; titleVi: string; introVi: string; groups: Array<{ titleVi: string; noteVi?: string; vocabIds: string[] }> }
+
+function cached<T>(load: () => Promise<T>) {
+  let p: Promise<T> | undefined;
+  return () => (p ??= load().catch((e: unknown) => { p = undefined; throw e; }));
+}
+async function json<T>(url: string): Promise<T> {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error("Không tải được " + url + " (" + r.status + ")");
+  return (await r.json()) as T;
+}
+
+const levelFiles = new Map<number, () => Promise<SentenceLevelFile>>();
+function sentenceFile(level: HskLevel) {
+  let get = levelFiles.get(level);
+  if (!get) { get = cached(() => json<SentenceLevelFile>(`/data/sentences/hsk${level}.json`)); levelFiles.set(level, get); }
+  return get();
+}
+
+export const loadWordNotes = cached(() => json<Record<string, WordNote>>("/data/curriculum/v4/word-notes.json"));
+export const loadWordSets = cached(() => json<WordSet[]>("/data/curriculum/v4/word-sets.json"));
+const loadOverlayIndex = cached(() => json<{ lessons: string[] }>("/data/curriculum/v4/index.json"));
+export const loadHanziSlim = cached(async () => new Map((await json<SlimHanzi[]>("/data/hanzi/slim.json")).map((h) => [h.c, h])));
+
+/** Sentences for one word, easiest first; notes written for HanPath come after the data sentences. */
+export async function loadWordSentences(vocabId: string, level: HskLevel): Promise<BankSentence[]> {
+  const [file, notes] = await Promise.all([sentenceFile(level), loadWordNotes().catch(() => ({} as Record<string, WordNote>))]);
+  const rows = (file.words[vocabId] ?? []).map((ref) => {
+    const [i, sense] = Array.isArray(ref) ? ref : [ref, undefined];
+    const s = file.sentences[i];
+    return s ? { ...s, ...(sense ? { sense } : {}) } as BankSentence : null;
+  }).filter((s): s is BankSentence => s !== null);
+  const seen = new Set(rows.map((r) => r.zh));
+  const extra = (notes[vocabId]?.sentences ?? []).filter((s) => !seen.has(s.zh))
+    .map((s, n) => ({ id: `n-${vocabId}-${n + 1}`, src: "lesson" as const, ...s }));
+  return [...rows, ...extra];
+}
+
+export async function loadLessonOverlay(lessonId: string): Promise<LessonOverlay | null> {
+  const index = await loadOverlayIndex().catch(() => ({ lessons: [] as string[] }));
+  if (!index.lessons.includes(lessonId)) return null;
+  return json<LessonOverlay>(`/data/curriculum/v4/lessons/${lessonId}.json`);
+}

@@ -1,0 +1,311 @@
+{
+ "id": "hp3-h2-05",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0 prototype",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h2-05; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Màu sắc và quần áo",
+   "vocabIds": [
+    "v-466",
+    "v-303",
+    "v-353",
+    "v-355",
+    "v-396",
+    "v-383",
+    "v-443"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "So sánh: hơn, kém, như thế",
+   "vocabIds": [
+    "v-309",
+    "v-314",
+    "v-344",
+    "v-488",
+    "v-406",
+    "v-489",
+    "v-407"
+   ]
+  }
+ ],
+ "focusGrammarId": "gram-2-compare-bi",
+ "grammarNoteVi": "A 比 B + tính từ: A hơn B. Mức chênh lệch đặt sau tính từ (一点儿, 多了). Trong câu 比 không đặt 很 hay 非常 trước tính từ. Muốn nói “không bằng”: A 没有 B 那么 + tính từ.",
+ "dialogues": [
+  {
+   "titleVi": "Ở cửa hàng quần áo",
+   "contextVi": "Tiểu Hà mua quần. Người bán hàng giúp cô chọn.",
+   "lines": [
+    {
+     "sp": "小何",
+     "zh": "你好，这条裤子有什么颜色？",
+     "py": "Nǐ hǎo, zhè tiáo kùzi yǒu shénme yánsè?",
+     "vi": "Chào chị, chiếc quần này có những màu gì?"
+    },
+    {
+     "sp": "店员",
+     "zh": "有白色的，也有黑色的。",
+     "py": "Yǒu báisè de, yě yǒu hēisè de.",
+     "vi": "Có màu trắng, cũng có màu đen."
+    },
+    {
+     "sp": "小何",
+     "zh": "我想要黑色的。",
+     "py": "Wǒ xiǎng yào hēisè de.",
+     "vi": "Em muốn chiếc màu đen."
+    },
+    {
+     "sp": "小何",
+     "zh": "这条太长了，有没有短一点儿的？",
+     "py": "Zhè tiáo tài cháng le, yǒu méiyǒu duǎn yìdiǎnr de?",
+     "vi": "Chiếc này dài quá, có chiếc nào ngắn hơn một chút không?",
+     "gl": [
+      [
+       "短",
+       "duǎn",
+       "ngắn",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "店员",
+     "zh": "你看这条，比那条短一点儿。",
+     "py": "Nǐ kàn zhè tiáo, bǐ nà tiáo duǎn yìdiǎnr.",
+     "vi": "Em xem chiếc này, ngắn hơn chiếc kia một chút.",
+     "gl": [
+      [
+       "短",
+       "duǎn",
+       "ngắn",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小何",
+     "zh": "这条好多了。",
+     "py": "Zhè tiáo hǎo duō le.",
+     "vi": "Chiếc này ổn hơn nhiều rồi."
+    },
+    {
+     "sp": "店员",
+     "zh": "红色的也有，你要不要看看？",
+     "py": "Hóngsè de yě yǒu, nǐ yào bu yào kànkan?",
+     "vi": "Cũng có màu đỏ, em có muốn xem không?"
+    },
+    {
+     "sp": "小何",
+     "zh": "不用了。红色的没有黑色的那么好看。",
+     "py": "Bú yòng le. Hóngsè de méiyǒu hēisè de nàme hǎokàn.",
+     "vi": "Thôi ạ. Màu đỏ không đẹp bằng màu đen."
+    },
+    {
+     "sp": "小何",
+     "zh": "我就要这条。",
+     "py": "Wǒ jiù yào zhè tiáo.",
+     "vi": "Em lấy chiếc này."
+    }
+   ]
+  },
+  {
+   "titleVi": "Ai cao hơn?",
+   "contextVi": "Hai chị em đứng cạnh nhau trước gương.",
+   "lines": [
+    {
+     "sp": "妹妹",
+     "zh": "姐姐，我们谁高？",
+     "py": "Jiějie, wǒmen shéi gāo?",
+     "vi": "Chị ơi, hai chị em mình ai cao hơn?"
+    },
+    {
+     "sp": "小何",
+     "zh": "我比你高一点儿。",
+     "py": "Wǒ bǐ nǐ gāo yìdiǎnr.",
+     "vi": "Chị cao hơn em một chút."
+    },
+    {
+     "sp": "妹妹",
+     "zh": "可是你没有哥哥那么高。",
+     "py": "Kěshì nǐ méiyǒu gēge nàme gāo.",
+     "vi": "Nhưng chị không cao bằng anh."
+    },
+    {
+     "sp": "小何",
+     "zh": "对，哥哥个子比我们都高。",
+     "py": "Duì, gēge gèzi bǐ wǒmen dōu gāo.",
+     "vi": "Ừ, anh cao hơn cả hai chị em mình."
+    }
+   ]
+  }
+ ],
+ "reading": {
+  "titleVi": "Chiếc quần quá dài",
+  "lines": [
+   {
+    "zh": "小何个子很高。",
+    "py": "Xiǎo Hé gèzi hěn gāo.",
+    "vi": "Tiểu Hà khá cao."
+   },
+   {
+    "zh": "她喜欢黑色，不太喜欢红色。",
+    "py": "Tā xǐhuan hēisè, bú tài xǐhuan hóngsè.",
+    "vi": "Cô thích màu đen, không thích màu đỏ lắm."
+   },
+   {
+    "zh": "上个星期，她买了一条黑色的裤子。",
+    "py": "Shàng ge xīngqī, tā mǎi le yì tiáo hēisè de kùzi.",
+    "vi": "Tuần trước, cô mua một chiếc quần màu đen."
+   },
+   {
+    "zh": "回家以后，她觉得裤子太长了。",
+    "py": "Huí jiā yǐhòu, tā juéde kùzi tài cháng le.",
+    "vi": "Về nhà rồi, cô thấy chiếc quần dài quá."
+   },
+   {
+    "zh": "她想：“我个子这么高，裤子怎么还这么长？”",
+    "py": "Tā xiǎng: “Wǒ gèzi zhème gāo, kùzi zěnme hái zhème cháng?”",
+    "vi": "Cô nghĩ: “Mình cao thế này mà sao quần vẫn dài thế này?”"
+   },
+   {
+    "zh": "第二天，她去商店换了一条。",
+    "py": "Dì-èr tiān, tā qù shāngdiàn huàn le yì tiáo.",
+    "vi": "Hôm sau, cô ra cửa hàng đổi chiếc khác.",
+    "gl": [
+     [
+      "换",
+      "huàn",
+      "đổi",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "新的这条比那条短一点儿，颜色还是黑色。",
+    "py": "Xīn de zhè tiáo bǐ nà tiáo duǎn yìdiǎnr, yánsè háishi hēisè.",
+    "vi": "Chiếc mới ngắn hơn chiếc cũ một chút, màu vẫn là màu đen.",
+    "gl": [
+     [
+      "短",
+      "duǎn",
+      "ngắn",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "她说：“这样就好了。”",
+    "py": "Tā shuō: “Zhèyàng jiù hǎo le.”",
+    "vi": "Cô nói: “Thế này là được rồi.”"
+   }
+  ]
+ },
+ "reflexes": [
+  {
+   "promptVi": "Nói: Chiếc quần này dài hơn chiếc kia.",
+   "zh": "这条裤子比那条长。",
+   "py": "Zhè tiáo kùzi bǐ nà tiáo cháng.",
+   "vi": "Chiếc quần này dài hơn chiếc kia."
+  },
+  {
+   "promptVi": "Sửa câu sai: 这条比那条很长。",
+   "zh": "这条比那条长多了。",
+   "py": "Zhè tiáo bǐ nà tiáo cháng duō le.",
+   "vi": "Chiếc này dài hơn chiếc kia nhiều.",
+   "noteVi": "Sau 比 B không đặt 很 trước tính từ. Muốn nói hơn nhiều thì thêm 多了 hoặc 得多 sau tính từ."
+  },
+  {
+   "promptVi": "Nói: Tôi không cao bằng anh ấy.",
+   "zh": "我没有他那么高。",
+   "py": "Wǒ méiyǒu tā nàme gāo.",
+   "vi": "Tôi không cao bằng anh ấy.",
+   "noteVi": "“Không … bằng” nói bằng 没有 … 那么. Câu 我不比他高 lại có nghĩa “tôi không cao hơn anh ấy” (có thể bằng nhau)."
+  },
+  {
+   "promptVi": "Hỏi người bán: chiếc quần này có những màu gì?",
+   "zh": "这条裤子有什么颜色？",
+   "py": "Zhè tiáo kùzi yǒu shénme yánsè?",
+   "vi": "Chiếc quần này có những màu gì?"
+  },
+  {
+   "promptVi": "Nói: Tôi muốn chiếc màu trắng.",
+   "zh": "我要白色的。",
+   "py": "Wǒ yào báisè de.",
+   "vi": "Tôi lấy chiếc màu trắng.",
+   "noteVi": "的 thay cho món đồ đã nhắc tới: 白色的 = chiếc màu trắng."
+  },
+  {
+   "promptVi": "Nói: một chiếc quần.",
+   "zh": "一条裤子",
+   "py": "yì tiáo kùzi",
+   "vi": "một chiếc quần",
+   "noteVi": "条 dùng cho vật dài, mềm hoặc chạy dài: 裤子, 鱼, 路."
+  },
+  {
+   "promptVi": "Ngạc nhiên: sao hôm nay nóng thế này?",
+   "zh": "今天怎么这么热？",
+   "py": "Jīntiān zěnme zhème rè?",
+   "vi": "Sao hôm nay nóng thế này?"
+  },
+  {
+   "promptVi": "Bảo bạn: đừng nói như thế.",
+   "zh": "你别那样说。",
+   "py": "Nǐ bié nàyàng shuō.",
+   "vi": "Bạn đừng nói như thế."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "这条裤子比那条___。",
+   "frameVi": "Đổi phần sau tính từ để nói chênh lệch ít hay nhiều.",
+   "slots": [
+    {
+     "zh": "长",
+     "py": "Zhè tiáo kùzi bǐ nà tiáo cháng.",
+     "vi": "Chiếc quần này dài hơn chiếc kia."
+    },
+    {
+     "zh": "长一点儿",
+     "py": "Zhè tiáo kùzi bǐ nà tiáo cháng yìdiǎnr.",
+     "vi": "Chiếc quần này dài hơn chiếc kia một chút."
+    },
+    {
+     "zh": "长多了",
+     "py": "Zhè tiáo kùzi bǐ nà tiáo cháng duō le.",
+     "vi": "Chiếc quần này dài hơn chiếc kia nhiều."
+    },
+    {
+     "zh": "便宜",
+     "py": "Zhè tiáo kùzi bǐ nà tiáo piányi.",
+     "vi": "Chiếc quần này rẻ hơn chiếc kia."
+    }
+   ]
+  },
+  {
+   "frameZh": "我没有他那么___。",
+   "frameVi": "Nói “không … bằng” với 没有 … 那么.",
+   "slots": [
+    {
+     "zh": "高",
+     "py": "Wǒ méiyǒu tā nàme gāo.",
+     "vi": "Tôi không cao bằng anh ấy."
+    },
+    {
+     "zh": "忙",
+     "py": "Wǒ méiyǒu tā nàme máng.",
+     "vi": "Tôi không bận bằng anh ấy."
+    },
+    {
+     "zh": "累",
+     "py": "Wǒ méiyǒu tā nàme lèi.",
+     "vi": "Tôi không mệt bằng anh ấy."
+    }
+   ]
+  }
+ ]
+}

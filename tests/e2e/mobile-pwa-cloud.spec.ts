@@ -72,8 +72,8 @@ test.describe("Mobile Viewport & PWA Cloud Readiness", () => {
     await page.goto("/");
     await expect(page.getByRole("heading", { name: "Học hôm nay" })).toBeVisible();
     await expect(page.getByText("Nội dung cần ôn hôm nay")).toBeVisible();
-    await expect(page.getByRole("link", { name: "Mở bài đầu tiên" })).toHaveAttribute("href", "/lessons/hp3-h2-01");
-    await expect(page.getByRole("link", { name: "Mở giáo trình" })).toHaveAttribute("href", "/hsk/2");
+    await expect(page.getByRole("link", { name: "Mở bài đầu tiên" })).toHaveAttribute("href", "/lessons/hp3-h1-01");
+    await expect(page.getByRole("link", { name: "Mở giáo trình" })).toHaveAttribute("href", "/hsk/1");
     await expect(page.getByText("Phiên học đang dở", { exact: true })).toHaveCount(0);
     await expect(page.getByText("Kiến thức đang yếu cần khắc phục")).toBeVisible();
     await page.getByRole("button", { name: "5 phút", exact: true }).click();
@@ -109,10 +109,11 @@ test.describe("Mobile Viewport & PWA Cloud Readiness", () => {
     await page.setViewportSize({ width: 360, height: 800 });
     const mobileBottomNav = page.getByRole("navigation", { name: "Điều hướng chính trên điện thoại" });
     await expect(mobileBottomNav).toBeVisible();
-    for (const tabLabel of ["Hôm nay", "Học HSK", "Khám phá", "Ôn tập", "Cá nhân"]) {
-      await expect(mobileBottomNav.getByRole("link", { name: tabLabel })).toBeVisible();
+    for (const tabLabel of ["Hôm nay", "Học", "Luyện", "Khám phá", "Ôn tập"]) {
+      await expect(mobileBottomNav.getByRole("link", { name: tabLabel, exact: true })).toBeVisible();
     }
-    await mobileBottomNav.getByRole("link", { name: "Học HSK" }).click();
+    await expect(page.getByRole("link", { name: "Cá nhân" })).toBeVisible();
+    await mobileBottomNav.getByRole("link", { name: "Học", exact: true }).click();
     await expect(page.getByRole("heading", { name: /^Học HSK$/ })).toBeVisible({ timeout: 15000 });
     await page.getByText("Luyện riêng từng kỹ năng", { exact: true }).click();
     await expect(page.getByRole("link", { name: /^Luyện nghe(?: hiểu)?$/i })).toBeVisible();

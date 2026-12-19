@@ -1,0 +1,62 @@
+[
+ {
+  "id": "tu-de-hieu-sai",
+  "titleVi": "Những từ người Việt hay hiểu sai",
+  "introVi": "Nhóm minh họa: từ nhiều nghĩa, từ dễ nhầm, từ có âm Hán Việt đánh lừa, và từ không nên tách nghĩa từng chữ. Bấm vào một từ để xem câu và giải thích.",
+  "reviewStatus": "authored_by_claude_not_native_reviewed",
+  "groups": [
+   {
+    "titleVi": "会, 能, 可以: cùng là “có thể”",
+    "noteVi": "Phân biệt bằng câu, đừng bằng bản dịch.",
+    "vocabIds": [
+     "v-82",
+     "v-145",
+     "v-102"
+    ]
+   },
+   {
+    "titleVi": "Một chữ, nhiều cách đọc",
+    "vocabIds": [
+     "v-332",
+     "v-583",
+     "v-587"
+    ]
+   },
+   {
+    "titleVi": "Nhỏ mà nhiều nghĩa",
+    "vocabIds": [
+     "v-108",
+     "v-474"
+    ]
+   },
+   {
+    "titleVi": "Âm Hán Việt đánh lừa",
+    "noteVi": "Âm Hán Việt giúp nhớ, nhưng nghĩa tiếng Trung có thể khác nghĩa từ Hán Việt trong tiếng Việt.",
+    "vocabIds": [
+     "v-830",
+     "v-3048",
+     "v-1868",
+     "v-503",
+     "v-8",
+     "v-771"
+    ]
+   },
+   {
+    "titleVi": "Nhớ cả từ, đừng tách chữ",
+    "noteVi": "Từ phiên âm và từ có nghĩa không cộng từ nghĩa từng chữ.",
+    "vocabIds": [
+     "v-40",
+     "v-822"
+    ]
+   },
+   {
+    "titleVi": "Ghép nghĩa rõ ràng",
+    "noteVi": "Ở những từ này, nghĩa từng chữ giúp hiểu cả từ.",
+    "vocabIds": [
+     "v-246",
+     "v-69"
+    ]
+   }
+  ]
+ }
+]

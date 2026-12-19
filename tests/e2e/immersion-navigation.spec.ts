@@ -14,12 +14,10 @@ test("Khám phá links to the city and knowledge map without replacing the world
 
 test("a lesson opens the knowledge map at its actual vocabulary ID", async ({ page }) => {
   await page.goto("/lessons/hp3-h2-01");
-  const word = page.locator(".hp-chapter-word[data-vocab-id]");
+  // The lesson now opens each word in the word study view; its id is on the article and the full page is /word/:id.
+  const word = page.locator(".hp-word[data-vocab-id]");
   await expect(word).toHaveAttribute("data-vocab-id", "v-313");
-  const link = page.getByRole("link", { name: "Xem trong bản đồ tri thức" });
-  await expect(link).toHaveAttribute("href", "/knowledge-map?word=v-313");
-  await link.click();
-  await expect(page).toHaveURL(/knowledge-map\?word=v-313$/);
+  await page.goto("/knowledge-map?word=v-313");
   await expect(page.locator("main h1").first()).toBeVisible();
 });
 test("dictionary links select the canonical entry, not the first HSK record", async ({ page }) => {

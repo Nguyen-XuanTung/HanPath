@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { Volume2, VolumeX } from "lucide-react";
+import { stopAllSpeech } from "./learn/speech";
 
 export const Card: React.FC<{
   children: React.ReactNode;
@@ -110,7 +111,7 @@ export const AudioButton: React.FC<{
 
   const handlePlay = () => {
     if (!supported || !textZh) return;
-    window.speechSynthesis.cancel();
+    stopAllSpeech();
     const utter = new SpeechSynthesisUtterance(textZh);
     utter.lang = "zh-CN";
     utter.rate = rate;

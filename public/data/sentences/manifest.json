@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "builtBy": "scripts/build-sentence-bank.ts",
+  "reviewStatus": "assembled_from_existing_data_not_native_reviewed",
+  "sources": [
+    "vocab examples and sense examples",
+    "grammar handbook examples, dialogues, corrected sentences",
+    "legacy lesson dialogues"
+  ],
+  "excluded": [
+    "readings.json (templated)",
+    "translations.json (slot-filled, some ungrammatical)"
+  ],
+  "pinyinConvention": "tone marks; 一/不 written with spoken tone when text and pinyin align",
+  "words": 5400,
+  "ownSentences": 17345,
+  "addedSentences": 20896,
+  "sentenceRowsPerLevel": 29024,
+  "perWord": {
+    "min": 2,
+    "median": 6,
+    "max": 20
+  },
+  "rejected": {
+    "noPinyinOrVi": 0,
+    "placeholder": 4,
+    "length": 617
+  }
+}

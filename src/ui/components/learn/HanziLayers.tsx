@@ -1,0 +1,43 @@
+import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
+import { loadHanziSlim, type SlimHanzi } from "@infra/data/learnData";
+
+const SHAPES: Record<string, string> = {
+  "⿰": "trái và phải", "⿱": "trên và dưới", "⿲": "trái và giữa và phải", "⿳": "trên và giữa và dưới", "⿴": "bao quanh",
+  "⿵": "bao phía trên", "⿶": "bao phía dưới", "⿷": "bao bên trái", "⿸": "bao trái và trên", "⿹": "bao phải và trên",
+  "⿺": "bao trái và dưới", "⿻": "đan chồng lên nhau"
+};
+const IDS = /[\u2FF0-\u2FFB]/u;
+
+export function useHanzi(chars: string[]) {
+  const [map, setMap] = useState<Map<string, SlimHanzi> | null>(null);
+  const [failed, setFailed] = useState(false);
+  const key = chars.join("");
+  useEffect(() => { let on = true; if (!key) return; void loadHanziSlim().then((m) => { if (on) setMap(m); }).catch(() => { if (on) setFailed(true); }); return () => { on = false; }; }, [key]);
+  return { map, failed };
+}
+
+/**
+ * One character in four separate layers: modern structure, sourced meaning/sound parts,
+ * sourced history, and a memory aid that is labelled as such.
+ */
+export function HanziLayers({ h, map }: { h: SlimHanzi; map: Map<string, SlimHanzi> }) {
+  const op = Array.from(h.d).find((c) => IDS.test(c));
+  const parts = Array.from(h.d).filter((c) => !IDS.test(c) && c !== h.c && !/[？?\s]/.test(c));
+  const partLabel = (c: string) => { const p = map.get(c); return p ? `${c} (${p.hv ? p.hv + ", " : ""}${p.vi.split(/[;,；，]/)[0]})` : c; };
+  return <div className="hp-hanzi">
+    <div className="hp-hanzi-head">
+      <span className="hp-hanzi-char" lang="zh-Hans">{h.c}</span>
+      <span><b>{h.py}</b>{h.hv ? <> · âm Hán Việt <b>{h.hv}</b></> : null}<br /><span className="hp-muted">{h.vi}</span></span>
+    </div>
+    <dl className="hp-hanzi-layers">
+      <dt>Cấu tạo</dt>
+      <dd>{parts.length >= 2 ? <>{parts.map(partLabel).join(" + ")}{op && SHAPES[op] ? <span className="hp-muted">, xếp {SHAPES[op]}</span> : null}</> : "Chữ đơn, không tách nhỏ hơn"}
+        {h.r && <span className="hp-muted">. Bộ {h.r}{h.rv ? ` (${h.rv})` : ""}{h.n ? `, ${h.n} nét` : ""}</span>}</dd>
+      {(h.sem || h.pho) && <><dt>Gợi nghĩa, gợi âm</dt><dd>{h.sem && <>Phần {h.sem} gợi nghĩa. </>}{h.pho && <>Phần {h.pho}{map.get(h.pho) ? ` (${map.get(h.pho)!.py})` : ""} gợi âm đọc.</>}</dd></>}
+      {h.ety && <><dt>Nguồn gốc</dt><dd>{h.ety}</dd></>}
+      {h.mn && <><dt>Mẹo nhớ</dt><dd>{h.mn} <span className="hp-muted">(mẹo liên tưởng, không phải lịch sử của chữ)</span></dd></>}
+    </dl>
+    <Link className="hp-link" to={"/hanzi-lab?char=" + encodeURIComponent(h.c)}>Xem thứ tự nét và luyện viết</Link>
+  </div>;
+}

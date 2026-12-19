@@ -23,3 +23,6 @@
 .hp-reader{background:transparent}.hp-reader.hp-reader-paper{background:var(--hp-paper,var(--bg-surface))}.hp-reader-paragraph{border-bottom:0}.hp-reader-dialog{max-height:54dvh;overscroll-behavior:contain}.hp-reader-head{position:sticky;top:-1rem;background:var(--bg-surface);padding-block:.45rem;z-index:1}.hp-reader-py{color:var(--hp-caption,var(--text-secondary))}.hp-reader-save,.hp-reader-head button{min-height:44px}
 .hp-reader-actions summary{cursor:pointer;font-size:.82rem;color:var(--text-secondary);padding-block:.5rem}.hp-reader-actions[open]{display:block}.hp-reader-actions:not([open]){display:block}.hp-reader-actions>button{margin-inline-end:.5rem}
 @media(min-width:48rem){.hp-reader-dialog{max-height:65dvh}}
+
+.hp-reader-speaker{margin:0;font-size:.82rem;font-weight:650;color:var(--brand-jade)}
+.hp-reader-scene{margin:1.4rem 0 .4rem;border-top:1px solid var(--border-subtle);padding-top:.8rem}.hp-reader-scene h3{margin:0;font-size:1.02rem;font-weight:650}.hp-reader-scene p{margin:.1rem 0 0;color:var(--text-secondary);font-size:.93rem}

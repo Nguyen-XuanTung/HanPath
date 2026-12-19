@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { Check, ExternalLink, Plus, Search, X } from "lucide-react";
 import { db } from "@db/hanpathDb";
@@ -102,18 +102,22 @@ export const GlobalDictionaryDrawer: React.FC = () => {
     [query, combinedItems, kindFilter, prefs.currentEstimatedLevel]
   );
 
+  // Each level is loaded at most once. Some search items of kind "vocab" (confusable families,
+  // ids "cf-*") never appear in a level file, so asking again would loop forever.
+  const requestedLevels = useRef(new Set<number>());
   useEffect(() => {
     if (!dictOpen || matches.length === 0) return;
     const neededLevels = new Set<1 | 2 | 3 | 4 | 5 | 6>();
     for (const m of matches) {
-      if (m.kind === "vocab" && !hydratedById[m.id]?.compoundAnalysis && m.hsk >= 1 && m.hsk <= 6) {
+      if (m.kind === "vocab" && !hydratedById[m.id]?.compoundAnalysis && m.hsk >= 1 && m.hsk <= 6 && !requestedLevels.current.has(m.hsk)) {
         neededLevels.add(m.hsk as 1 | 2 | 3 | 4 | 5 | 6);
       }
     }
     if (neededLevels.size === 0) return;
+    neededLevels.forEach((lv) => requestedLevels.current.add(lv));
     let active = true;
     void Promise.all(Array.from(neededLevels).map((lv) => loadVocabForLevel(lv))).then((shards) => {
-      if (!active) return;
+      if (!active) { neededLevels.forEach((lv) => requestedLevels.current.delete(lv)); return; }
       const merged: Record<string, VocabEntry> = {};
       for (const list of shards) {
         for (const v of list) merged[v.id] = v;

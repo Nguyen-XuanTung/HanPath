@@ -1,0 +1,234 @@
+{
+ "_meta": {
+  "reviewStatus": "authored_by_claude_not_native_reviewed",
+  "noteVi": "Ghi chú viết cho bản mẫu HanPath 4.0, chưa có người bản ngữ duyệt."
+ },
+ "v-830": {
+  "hanVietTrap": "Âm Hán Việt là “sinh khí”, nhưng trong lời nói hằng ngày 生气 gần như luôn là “tức giận, giận”. Nghĩa “sức sống” chỉ gặp trong văn viết, như 生气勃勃.",
+  "usageVi": "生气 không mang tân ngữ trực tiếp: nói 生他的气 hoặc 对他生气, không nói 生气他."
+ },
+ "v-474": {
+  "hanVietTrap": "Âm Hán Việt “ý tư” dễ khiến ta nghĩ tới “ý tứ” (tế nhị). Thực ra 意思 thường là “nghĩa” (这个字是什么意思？) hoặc “ý muốn nói” (你的意思是……).",
+  "usageVi": "Ba cụm hay gặp nhất: 什么意思 (nghĩa là gì), 有意思 (thú vị), 不好意思 (ngại quá, xin lỗi nhẹ)."
+ },
+ "v-3048": {
+  "hanVietTrap": "“Thủ đoạn” trong tiếng Việt gần như luôn mang nghĩa xấu. 手段 trong tiếng Trung thường trung tính: “biện pháp, phương tiện” (管理手段 biện pháp quản lý, 支付手段 phương thức thanh toán). Nghĩa xấu chỉ rõ khi có ngữ cảnh, như 耍手段 (giở thủ đoạn)."
+ },
+ "v-1868": {
+  "hanVietTrap": "Ngoài nghĩa “ý kiến, góp ý”, 意见 còn hay mang nghĩa “bất mãn”: 我对他有意见 là “tôi không hài lòng với anh ấy”, không phải một nhận xét trung tính."
+ },
+ "v-503": {
+  "hanVietTrap": "Không phải “người yêu” như cách hiểu thường gặp. Ở Trung Quốc đại lục, 爱人 là cách gọi vợ hoặc chồng. Người yêu chưa cưới là 男朋友 / 女朋友. Ở Đài Loan và trong văn chương, 爱人 có thể là “người yêu”."
+ },
+ "v-82": {
+  "usageVi": "会 có hai nghĩa hay gặp: “biết làm” (nhờ học mà có) và “sẽ” (đoán điều sắp xảy ra).",
+  "contrast": {
+   "titleVi": "会, 能, 可以: tiếng Việt đều có thể dịch là “có thể” hoặc “biết”",
+   "rows": [
+    {
+     "word": "会",
+     "vi": "biết làm (nhờ học mà có)",
+     "zh": "我会游泳。",
+     "py": "Wǒ huì yóuyǒng.",
+     "sentVi": "Tôi biết bơi."
+    },
+    {
+     "word": "能",
+     "vi": "làm được (đủ sức, đủ điều kiện)",
+     "zh": "我能游一公里。",
+     "py": "Wǒ néng yóu yì gōnglǐ.",
+     "sentVi": "Tôi bơi được một cây số."
+    },
+    {
+     "word": "可以",
+     "vi": "được phép",
+     "zh": "这里可以游泳吗？",
+     "py": "Zhèli kěyǐ yóuyǒng ma?",
+     "sentVi": "Ở đây có được bơi không?"
+    },
+    {
+     "word": "会",
+     "vi": "sẽ (đoán điều sắp xảy ra)",
+     "zh": "明天会下雨。",
+     "py": "Míngtiān huì xià yǔ.",
+     "sentVi": "Mai trời sẽ mưa."
+    }
+   ],
+   "noteVi": "Ranh giới giữa 能 và 可以 không tuyệt đối: khi xin phép, cả hai đều tự nhiên (我能进来吗？ / 我可以进来吗？). Nói về khả năng ngoại ngữ, 我会说汉语 là cách nói tự nhiên nhất; 我可以说汉语 cũng gặp, thường mang ý “tôi nói được tiếng Trung (nếu cần)”."
+  }
+ },
+ "v-145": {
+  "usageVi": "能 nói về việc làm được: đủ sức, đủ điều kiện, hoặc hoàn cảnh cho phép.",
+  "contrast": {
+   "titleVi": "会, 能, 可以: tiếng Việt đều có thể dịch là “có thể” hoặc “biết”",
+   "rows": [
+    {
+     "word": "会",
+     "vi": "biết làm (nhờ học mà có)",
+     "zh": "我会游泳。",
+     "py": "Wǒ huì yóuyǒng.",
+     "sentVi": "Tôi biết bơi."
+    },
+    {
+     "word": "能",
+     "vi": "làm được (đủ sức, đủ điều kiện)",
+     "zh": "我能游一公里。",
+     "py": "Wǒ néng yóu yì gōnglǐ.",
+     "sentVi": "Tôi bơi được một cây số."
+    },
+    {
+     "word": "可以",
+     "vi": "được phép",
+     "zh": "这里可以游泳吗？",
+     "py": "Zhèli kěyǐ yóuyǒng ma?",
+     "sentVi": "Ở đây có được bơi không?"
+    },
+    {
+     "word": "会",
+     "vi": "sẽ (đoán điều sắp xảy ra)",
+     "zh": "明天会下雨。",
+     "py": "Míngtiān huì xià yǔ.",
+     "sentVi": "Mai trời sẽ mưa."
+    }
+   ],
+   "noteVi": "Ranh giới giữa 能 và 可以 không tuyệt đối: khi xin phép, cả hai đều tự nhiên (我能进来吗？ / 我可以进来吗？). Nói về khả năng ngoại ngữ, 我会说汉语 là cách nói tự nhiên nhất; 我可以说汉语 cũng gặp, thường mang ý “tôi nói được tiếng Trung (nếu cần)”."
+  }
+ },
+ "v-102": {
+  "usageVi": "可以 hay dùng để nói “được phép”, và để xin phép: 我可以坐这儿吗？",
+  "contrast": {
+   "titleVi": "会, 能, 可以: tiếng Việt đều có thể dịch là “có thể” hoặc “biết”",
+   "rows": [
+    {
+     "word": "会",
+     "vi": "biết làm (nhờ học mà có)",
+     "zh": "我会游泳。",
+     "py": "Wǒ huì yóuyǒng.",
+     "sentVi": "Tôi biết bơi."
+    },
+    {
+     "word": "能",
+     "vi": "làm được (đủ sức, đủ điều kiện)",
+     "zh": "我能游一公里。",
+     "py": "Wǒ néng yóu yì gōnglǐ.",
+     "sentVi": "Tôi bơi được một cây số."
+    },
+    {
+     "word": "可以",
+     "vi": "được phép",
+     "zh": "这里可以游泳吗？",
+     "py": "Zhèli kěyǐ yóuyǒng ma?",
+     "sentVi": "Ở đây có được bơi không?"
+    },
+    {
+     "word": "会",
+     "vi": "sẽ (đoán điều sắp xảy ra)",
+     "zh": "明天会下雨。",
+     "py": "Míngtiān huì xià yǔ.",
+     "sentVi": "Mai trời sẽ mưa."
+    }
+   ],
+   "noteVi": "Ranh giới giữa 能 và 可以 không tuyệt đối: khi xin phép, cả hai đều tự nhiên (我能进来吗？ / 我可以进来吗？). Nói về khả năng ngoại ngữ, 我会说汉语 là cách nói tự nhiên nhất; 我可以说汉语 cũng gặp, thường mang ý “tôi nói được tiếng Trung (nếu cần)”."
+  }
+ },
+ "v-332": {
+  "usageVi": "Một chữ, ba cách đọc, ba chức năng. Đứng sau động từ để nói “làm thế nào” thì đọc de; “phải” thì đọc děi.",
+  "readings": [
+   {
+    "py": "de",
+    "vi": "trợ từ nối động từ với phần nói “làm thế nào”",
+    "zh": "他说得很好。",
+    "sentPy": "Tā shuō de hěn hǎo.",
+    "sentVi": "Anh ấy nói rất hay."
+   },
+   {
+    "py": "dé",
+    "vi": "được, đạt được",
+    "zh": "他得了第一名。",
+    "sentPy": "Tā dé le dì-yī míng.",
+    "sentVi": "Anh ấy đạt giải nhất."
+   },
+   {
+    "py": "děi",
+    "vi": "phải (khẩu ngữ)",
+    "zh": "我得走了。",
+    "sentPy": "Wǒ děi zǒu le.",
+    "sentVi": "Tôi phải đi rồi."
+   }
+  ]
+ },
+ "v-583": {
+  "usageVi": "Đọc dé khi là động từ “được, đạt được”.",
+  "readings": [
+   {
+    "py": "de",
+    "vi": "trợ từ nối động từ với phần nói “làm thế nào”",
+    "zh": "他说得很好。",
+    "sentPy": "Tā shuō de hěn hǎo.",
+    "sentVi": "Anh ấy nói rất hay."
+   },
+   {
+    "py": "dé",
+    "vi": "được, đạt được",
+    "zh": "他得了第一名。",
+    "sentPy": "Tā dé le dì-yī míng.",
+    "sentVi": "Anh ấy đạt giải nhất."
+   },
+   {
+    "py": "děi",
+    "vi": "phải (khẩu ngữ)",
+    "zh": "我得走了。",
+    "sentPy": "Wǒ děi zǒu le.",
+    "sentVi": "Tôi phải đi rồi."
+   }
+  ]
+ },
+ "v-587": {
+  "usageVi": "Đọc děi khi nghĩa là “phải”, chủ yếu trong khẩu ngữ.",
+  "readings": [
+   {
+    "py": "de",
+    "vi": "trợ từ nối động từ với phần nói “làm thế nào”",
+    "zh": "他说得很好。",
+    "sentPy": "Tā shuō de hěn hǎo.",
+    "sentVi": "Anh ấy nói rất hay."
+   },
+   {
+    "py": "dé",
+    "vi": "được, đạt được",
+    "zh": "他得了第一名。",
+    "sentPy": "Tā dé le dì-yī míng.",
+    "sentVi": "Anh ấy đạt giải nhất."
+   },
+   {
+    "py": "děi",
+    "vi": "phải (khẩu ngữ)",
+    "zh": "我得走了。",
+    "sentPy": "Wǒ děi zǒu le.",
+    "sentVi": "Tôi phải đi rồi."
+   }
+  ]
+ },
+ "v-8": {
+  "hanVietTrap": "Âm Hán Việt “bao tử” trùng với từ “bao tử” (dạ dày) trong tiếng Việt, nhưng 包子 là bánh bao có nhân.",
+  "hideVisual": true
+ },
+ "v-40": {
+  "usageVi": "Đọc dōngxi (西 thanh nhẹ) là “đồ, thứ”. Đọc dōngxī (đủ thanh) là “phía đông và phía tây”. Nghĩa “đồ vật” không suy ra được từ hai chữ, hãy nhớ cả từ qua câu."
+ },
+ "v-822": {
+  "usageVi": "Từ phiên âm từ tiếng Anh “sofa”. 沙 (cát) và 发 chỉ dùng để ghi âm, không ghép nghĩa."
+ },
+ "v-246": {
+  "usageVi": "Hai chữ đều liên quan đến nghỉ: 休 là nghỉ, 息 là hơi thở, ngừng lại. Ghép lại là nghỉ ngơi. 息 đọc thanh nhẹ: xiūxi."
+ },
+ "v-771": {
+  "usageVi": "明白 vừa là động từ “hiểu ra” (我明白了) vừa là tính từ “rõ ràng” (说得很明白). 白 thường đọc nhẹ: míngbai."
+ },
+ "v-69": {
+  "usageVi": "汉 (Hán) + 语 (tiếng): tiếng của người Hán. Trong giao tiếp hằng ngày người ta cũng hay nói 中文; 汉语 gặp nhiều trong giáo trình và tên môn học."
+ },
+ "v-108": {
+  "usageVi": "了 không đơn giản là “đã”. Sau động từ, 了 báo hành động đã xong (我买了一本书). Cuối câu, 了 báo tình hình đã thay đổi (下雨了, trời mưa rồi). Phủ định việc đã qua dùng 没, bỏ 了: 我没去."
+ }
+}

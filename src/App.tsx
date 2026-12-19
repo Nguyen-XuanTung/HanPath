@@ -5,6 +5,9 @@ import { AppStateProvider } from "@ui/context/AppStateContext";
 import { AppShell } from "@ui/layout/AppShell";
 import { DashboardPage } from "@ui/pages/DashboardPage";
 
+const PracticePage = lazy(() => import("@ui/pages/PracticePage"));
+const WordPage = lazy(() => import("@ui/pages/WordPage"));
+const WordSetPage = lazy(() => import("@ui/pages/WordSetPage"));
 const DictionaryPage = lazy(() =>
   import("@ui/pages/DictionaryPage").then((m) => ({ default: m.DictionaryPage }))
 );
@@ -161,6 +164,9 @@ export const App: React.FC = () => {
               <Route path="/topics" element={<TopicEncyclopediaPage />} />
               <Route path="/tutor" element={<AiTutorPage />} />
               <Route path="/dictionary" element={<DictionaryPage />} />
+              <Route path="/practice" element={<PracticePage />} />
+              <Route path="/word/:vocabId" element={<WordPage />} />
+              <Route path="/words/:setId" element={<WordSetPage />} />
               <Route path="/review" element={<DailyReviewPage />} />
               <Route path="/errors" element={<ErrorNotebookPage />} />
               <Route path="/exams" element={<ExamCenterPage />} />

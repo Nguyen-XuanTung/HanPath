@@ -1,0 +1,329 @@
+{
+ "id": "hp3-h1-01",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0 prototype",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h1-01; câu viết mới, chỉ dùng từ HSK1",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Chào hỏi",
+   "vocabIds": [
+    "v-147",
+    "v-146",
+    "v-150",
+    "v-221",
+    "v-71",
+    "v-115",
+    "v-144"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Người quanh mình",
+   "vocabIds": [
+    "v-148",
+    "v-26",
+    "v-124",
+    "v-222",
+    "v-211",
+    "v-107",
+    "v-156"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Cảm ơn, xin lỗi, tạm biệt",
+   "vocabIds": [
+    "v-241",
+    "v-14",
+    "v-45",
+    "v-120",
+    "v-272",
+    "v-219",
+    "v-13",
+    "v-44"
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-1-modal-particles",
+ "grammarNoteVi": "吗 đặt cuối một câu kể để hỏi có hay không: 你是老师吗？ Còn 呢 dùng để hỏi lại “còn bạn thì sao?” sau khi đã nói về mình: 我叫小安，你呢？",
+ "dialogues": [
+  {
+   "titleVi": "Đầu giờ học",
+   "contextVi": "An gặp cô Vương ở cửa lớp. Cô bước vào chào cả lớp.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "王老师，您好！",
+     "py": "Wáng lǎoshī, nín hǎo!",
+     "vi": "Em chào cô Vương ạ!"
+    },
+    {
+     "sp": "王老师",
+     "zh": "你好！",
+     "py": "Nǐ hǎo!",
+     "vi": "Chào em!"
+    },
+    {
+     "sp": "王老师",
+     "zh": "同学们好！",
+     "py": "Tóngxuémen hǎo!",
+     "vi": "Chào các em!"
+    },
+    {
+     "sp": "同学们",
+     "zh": "老师好！",
+     "py": "Lǎoshī hǎo!",
+     "vi": "Chúng em chào cô ạ!"
+    }
+   ]
+  },
+  {
+   "titleVi": "Làm quen bạn mới",
+   "contextVi": "Giờ ra chơi, Lý Minh bắt chuyện với An.",
+   "lines": [
+    {
+     "sp": "李明",
+     "zh": "你好！我叫李明。你呢？",
+     "py": "Nǐ hǎo! Wǒ jiào Lǐ Míng. Nǐ ne?",
+     "vi": "Chào bạn! Mình tên là Lý Minh. Còn bạn?"
+    },
+    {
+     "sp": "小安",
+     "zh": "你好！我叫小安。",
+     "py": "Nǐ hǎo! Wǒ jiào Xiǎo Ān.",
+     "vi": "Chào bạn! Mình tên là An."
+    },
+    {
+     "sp": "李明",
+     "zh": "你是新同学吗？",
+     "py": "Nǐ shì xīn tóngxué ma?",
+     "vi": "Bạn là học sinh mới à?"
+    },
+    {
+     "sp": "小安",
+     "zh": "对，我是新同学。你呢？",
+     "py": "Duì, wǒ shì xīn tóngxué. Nǐ ne?",
+     "vi": "Ừ, mình là học sinh mới. Còn bạn?"
+    },
+    {
+     "sp": "李明",
+     "zh": "我也是。",
+     "py": "Wǒ yě shì.",
+     "vi": "Mình cũng vậy."
+    }
+   ]
+  },
+  {
+   "titleVi": "Va phải nhau ở cửa",
+   "contextVi": "An vội đi, va vào Lý Minh làm rơi quyển sách.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "对不起！",
+     "py": "Duìbuqǐ!",
+     "vi": "Xin lỗi!"
+    },
+    {
+     "sp": "李明",
+     "zh": "没关系。",
+     "py": "Méi guānxi.",
+     "vi": "Không sao đâu."
+    },
+    {
+     "sp": "李明",
+     "zh": "这是你的书。",
+     "py": "Zhè shì nǐ de shū.",
+     "vi": "Sách của bạn đây."
+    },
+    {
+     "sp": "小安",
+     "zh": "谢谢你！",
+     "py": "Xièxie nǐ!",
+     "vi": "Cảm ơn bạn!"
+    },
+    {
+     "sp": "李明",
+     "zh": "不客气。",
+     "py": "Bú kèqi.",
+     "vi": "Không có gì."
+    }
+   ]
+  },
+  {
+   "titleVi": "Tan học",
+   "contextVi": "Hết giờ, mọi người chào nhau ra về.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "老师，再见！",
+     "py": "Lǎoshī, zàijiàn!",
+     "vi": "Em chào cô ạ!"
+    },
+    {
+     "sp": "王老师",
+     "zh": "再见！明天见！",
+     "py": "Zàijiàn! Míngtiān jiàn!",
+     "vi": "Chào em! Mai gặp lại nhé!"
+    },
+    {
+     "sp": "小安",
+     "zh": "李明，明天见！",
+     "py": "Lǐ Míng, míngtiān jiàn!",
+     "vi": "Lý Minh, mai gặp nhé!"
+    },
+    {
+     "sp": "李明",
+     "zh": "明天见！",
+     "py": "Míngtiān jiàn!",
+     "vi": "Mai gặp!"
+    }
+   ]
+  }
+ ],
+ "reading": {
+  "titleVi": "Ngày đầu đi học",
+  "lines": [
+   {
+    "zh": "今天是我第一天上课。",
+    "py": "Jīntiān shì wǒ dì-yī tiān shàngkè.",
+    "vi": "Hôm nay là ngày đầu tiên mình đi học."
+   },
+   {
+    "zh": "老师问我：“你叫什么名字？”",
+    "py": "Lǎoshī wèn wǒ: “Nǐ jiào shénme míngzi?”",
+    "vi": "Cô hỏi mình: “Em tên là gì?”"
+   },
+   {
+    "zh": "我说：“我叫小安。”",
+    "py": "Wǒ shuō: “Wǒ jiào Xiǎo Ān.”",
+    "vi": "Mình đáp: “Em tên là An.”"
+   },
+   {
+    "zh": "老师说：“大家好，这是新同学小安。”",
+    "py": "Lǎoshī shuō: “Dàjiā hǎo, zhè shì xīn tóngxué Xiǎo Ān.”",
+    "vi": "Cô nói: “Chào cả lớp, đây là bạn mới, An.”"
+   },
+   {
+    "zh": "同学们说：“你好！”",
+    "py": "Tóngxuémen shuō: “Nǐ hǎo!”",
+    "vi": "Các bạn nói: “Chào bạn!”"
+   },
+   {
+    "zh": "李明也是新同学。",
+    "py": "Lǐ Míng yě shì xīn tóngxué.",
+    "vi": "Lý Minh cũng là học sinh mới."
+   },
+   {
+    "zh": "现在我们是朋友。",
+    "py": "Xiànzài wǒmen shì péngyou.",
+    "vi": "Bây giờ bọn mình là bạn."
+   }
+  ]
+ },
+ "reflexes": [
+  {
+   "promptVi": "Buổi sáng gặp cô giáo ở cổng trường. Bạn chào thế nào?",
+   "zh": "老师，您好！",
+   "py": "Lǎoshī, nín hǎo!",
+   "vi": "Em chào cô ạ!",
+   "noteVi": "Với thầy cô và người lớn tuổi dùng 您. Với bạn bè dùng 你."
+  },
+  {
+   "promptVi": "Bạn đứng trước lớp và muốn chào mọi người.",
+   "zh": "大家好！",
+   "py": "Dàjiā hǎo!",
+   "vi": "Chào mọi người!"
+  },
+  {
+   "promptVi": "Bạn vừa nói tên mình, giờ muốn hỏi lại tên người kia mà không lặp cả câu.",
+   "zh": "你呢？",
+   "py": "Nǐ ne?",
+   "vi": "Còn bạn?"
+  },
+  {
+   "promptVi": "Hỏi một người xem họ có phải là giáo viên không.",
+   "zh": "您是老师吗？",
+   "py": "Nín shì lǎoshī ma?",
+   "vi": "Ông/bà là giáo viên ạ?",
+   "noteVi": "Câu kể + 吗 thành câu hỏi có/không."
+  },
+  {
+   "promptVi": "Bạn lỡ giẫm vào chân người khác.",
+   "zh": "对不起！",
+   "py": "Duìbuqǐ!",
+   "vi": "Xin lỗi!"
+  },
+  {
+   "promptVi": "Có người xin lỗi bạn, bạn không để bụng.",
+   "zh": "没关系。",
+   "py": "Méi guānxi.",
+   "vi": "Không sao đâu."
+  },
+  {
+   "promptVi": "Bạn của bạn nói 谢谢. Bạn đáp lại.",
+   "zh": "不客气。",
+   "py": "Bú kèqi.",
+   "vi": "Không có gì.",
+   "noteVi": "没关系 dùng để đáp lời xin lỗi, không dùng để đáp lời cảm ơn."
+  },
+  {
+   "promptVi": "Chia tay bạn sau giờ học, hẹn mai gặp.",
+   "zh": "明天见！",
+   "py": "Míngtiān jiàn!",
+   "vi": "Mai gặp nhé!"
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "___好！",
+   "frameVi": "Chào ai đó: tên người hoặc cách gọi + 好.",
+   "slots": [
+    {
+     "zh": "老师",
+     "py": "Lǎoshī hǎo!",
+     "vi": "Em chào thầy/cô ạ!"
+    },
+    {
+     "zh": "大家",
+     "py": "Dàjiā hǎo!",
+     "vi": "Chào mọi người!"
+    },
+    {
+     "zh": "同学们",
+     "py": "Tóngxuémen hǎo!",
+     "vi": "Chào các bạn!"
+    },
+    {
+     "zh": "您",
+     "py": "Nín hǎo!",
+     "vi": "Chào ông/bà ạ! (lễ phép)"
+    }
+   ]
+  },
+  {
+   "frameZh": "你是___吗？",
+   "frameVi": "Hỏi có phải không: 你是 … 吗？",
+   "slots": [
+    {
+     "zh": "老师",
+     "py": "Nǐ shì lǎoshī ma?",
+     "vi": "Bạn là giáo viên à?"
+    },
+    {
+     "zh": "新同学",
+     "py": "Nǐ shì xīn tóngxué ma?",
+     "vi": "Bạn là học sinh mới à?"
+    },
+    {
+     "zh": "李明",
+     "py": "Nǐ shì Lǐ Míng ma?",
+     "vi": "Bạn là Lý Minh à?"
+    }
+   ]
+  }
+ ]
+}

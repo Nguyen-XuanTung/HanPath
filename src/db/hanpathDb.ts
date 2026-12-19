@@ -413,7 +413,7 @@ export const db = new HanPathDatabase();
 export const DEFAULT_PREFERENCES: UserPreferences = {
   id: "primary",
   targetLevel: 6,
-  currentEstimatedLevel: 2,
+  currentEstimatedLevel: 1,
   dailyMinutes: 45,
   targetMonths: 20,
   includeListening: true,

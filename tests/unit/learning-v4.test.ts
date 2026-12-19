@@ -1,0 +1,103 @@
+import { describe, expect, it } from "vitest";
+import { readFileSync } from "node:fs";
+import path from "node:path";
+import { HanPathDatabase } from "@db/hanpathDb";
+import { scheduleLearnedWords, setWordHard } from "@domain/fsrs/learnedWords";
+import { listSavedSentences, saveSentence, savedMarks, unsaveSentence } from "@domain/sentences/savedSentences";
+import { alignHanziPinyin, normalizeYiBu } from "@domain/pinyin/sandhi";
+
+const fresh = () => new HanPathDatabase(`hanpath_v4_${Date.now()}_${Math.random().toString(36).slice(2)}`);
+const data = (p: string) => JSON.parse(readFileSync(path.resolve(__dirname, "../../public/data", p), "utf8"));
+
+describe("scheduleLearnedWords", () => {
+  it("adds one meaning-recall card per word and never duplicates", async () => {
+    const db = fresh();
+    const words = [{ id: "v-147", level: 1 as const }, { id: "v-146", level: 1 as const }];
+    expect(await scheduleLearnedWords(db, words, "2026-12-19T00:00:00Z")).toBe(2);
+    expect(await scheduleLearnedWords(db, words, "2026-12-20T00:00:00Z")).toBe(0);
+    const cards = await db.fsrsCards.toArray();
+    expect(cards.map((c) => c.key).sort()).toEqual(["vocab:v-146:meaning_recall", "vocab:v-147:meaning_recall"]);
+    expect(new Set(cards.map((c) => c.dimension))).toEqual(new Set(["meaning_recall"]));
+  });
+
+  it("keeps an existing card and its review history untouched", async () => {
+    const db = fresh();
+    await scheduleLearnedWords(db, [{ id: "v-71", level: 1 }], "2026-01-01T00:00:00Z");
+    const old = (await db.fsrsCards.get("vocab:v-71:meaning_recall"))!;
+    const reviewed = { ...old, reps: 7, lapses: 1, stability: 42, state: "review" as const, dueAt: "2027-02-01T00:00:00Z" };
+    await db.fsrsCards.put(reviewed);
+    await scheduleLearnedWords(db, [{ id: "v-71", level: 1 }, { id: "v-13", level: 1 }], "2026-12-19T00:00:00Z");
+    expect(await db.fsrsCards.get("vocab:v-71:meaning_recall")).toEqual(reviewed);
+    expect(await db.fsrsCards.count()).toBe(2);
+  });
+
+  it("marking a word hard keeps personal notes and does not add other dimensions", async () => {
+    const db = fresh();
+    await db.personalVocab.put({ entityKey: "vocab:v-82", entityType: "vocab", entityId: "v-82", hskLevel: 1, isHard: false, priorityLearn: true,
+      customMnemonic: "mẹo riêng", personalNote: "ghi chú", savedExampleIds: ["x"], ownSentences: [], customTags: ["a"], updatedAt: "2026-01-01T00:00:00Z" });
+    await setWordHard(db, { id: "v-82", level: 1 }, true);
+    const row = (await db.personalVocab.get("vocab:v-82"))!;
+    expect(row.isHard).toBe(true);
+    expect(row.personalNote).toBe("ghi chú");
+    expect(row.customMnemonic).toBe("mẹo riêng");
+    expect(row.priorityLearn).toBe(true);
+    expect((await db.fsrsCards.toArray()).map((c) => c.key)).toEqual(["vocab:v-82:meaning_recall"]);
+    await setWordHard(db, { id: "v-82", level: 1 }, false);
+    expect((await db.personalVocab.get("vocab:v-82"))!.isHard).toBe(false);
+    expect(await db.fsrsCards.count()).toBe(1);
+  });
+});
+
+describe("saved sentences", () => {
+  it("saves, re-marks and archives without deleting", async () => {
+    const db = fresh();
+    const s = { id: "s-abc", zh: "我会说汉语。", py: "Wǒ huì shuō Hànyǔ.", vi: "Tôi biết nói tiếng Trung.", level: 1 as const, from: "test" };
+    await saveSentence(db, s, "hay");
+    expect(await savedMarks(db, ["s-abc", "s-none"])).toEqual({ "s-abc": "hay" });
+    await saveSentence(db, s, "khó");
+    expect(await savedMarks(db, ["s-abc"])).toEqual({ "s-abc": "khó" });
+    expect((await listSavedSentences(db)).length).toBe(1);
+    await unsaveSentence(db, "s-abc");
+    expect(await listSavedSentences(db)).toEqual([]);
+    expect((await db.userTemplates.get("sentence:s-abc"))?.archived).toBe(true);
+  });
+});
+
+describe("v4 lesson overlays", () => {
+  const index = data("curriculum/v4/index.json") as { lessons: string[] };
+  for (const id of index.lessons) {
+    it(`${id}: groups cover exactly the lesson's new words and lines have aligned pinyin`, () => {
+      const level = Number(id.match(/^hp3-h(\d)/)![1]);
+      const lesson = (data(`curriculum/v3/hsk${level}.json`).lessons as Array<{ id: string; newVocabIds: string[] }>).find((l) => l.id === id)!;
+      const overlay = data(`curriculum/v4/lessons/${id}.json`);
+      const ids = overlay.sessions.flatMap((s: { vocabIds: string[] }) => s.vocabIds);
+      expect(new Set(ids).size).toBe(ids.length);
+      expect([...ids].sort()).toEqual([...lesson.newVocabIds].sort());
+      expect(overlay.reviewStatus).toMatch(/not_native_reviewed/);
+      const lines = [...overlay.dialogues.flatMap((d: { lines: unknown[] }) => d.lines), ...overlay.reading.lines, ...overlay.reflexes] as Array<{ zh: string; py: string }>;
+      for (const l of lines) {
+        expect(alignHanziPinyin(l.zh, l.py), l.zh).not.toBeNull();
+        expect(normalizeYiBu(l.zh, l.py), l.zh).toBe(l.py);
+      }
+    });
+  }
+
+  it("word notes and sets only point at real vocabulary ids", () => {
+    const all = new Set<string>();
+    for (let l = 1; l <= 6; l++) for (const v of data(`vocab/hsk${l}.json`) as Array<{ id: string }>) all.add(v.id);
+    const notes = data("curriculum/v4/word-notes.json") as Record<string, unknown>;
+    for (const id of Object.keys(notes).filter((k) => !k.startsWith("_"))) expect(all.has(id), id).toBe(true);
+    for (const set of data("curriculum/v4/word-sets.json") as Array<{ groups: Array<{ vocabIds: string[] }> }>)
+      for (const g of set.groups) for (const id of g.vocabIds) expect(all.has(id), id).toBe(true);
+  });
+
+  it("sentence bank lists sentences for every word and keeps ids unique", () => {
+    for (let l = 1; l <= 2; l++) {
+      const file = data(`sentences/hsk${l}.json`) as { words: Record<string, unknown[]>; sentences: Array<{ id: string; zh: string; py: string; vi: string }> };
+      const vocab = data(`vocab/hsk${l}.json`) as Array<{ id: string }>;
+      for (const v of vocab) expect((file.words[v.id] ?? []).length, v.id).toBeGreaterThan(0);
+      expect(new Set(file.sentences.map((s) => s.id)).size).toBe(file.sentences.length);
+      for (const s of file.sentences) { expect(s.py.length).toBeGreaterThan(0); expect(s.vi.length).toBeGreaterThan(0); }
+    }
+  });
+});

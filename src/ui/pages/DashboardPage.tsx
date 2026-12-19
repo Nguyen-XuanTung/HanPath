@@ -1,11 +1,13 @@
-import { AdaptiveToday } from "@domain/adaptiveLearning/AdaptiveToday";
 import { catalogueReadingHref, watchingHref } from "./notebookResume";
 import { loadCurriculumV3Index, type CurriculumV3Summary } from "@infra/data/curriculumV3";
 import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, BookOpen, Headphones } from "lucide-react";
+import { ArrowRight, BookOpen, Brain, Headphones, Layers } from "lucide-react";
+import "@ui/components/learn/learn.css";
 import { db, type ContentStateRecord, type LessonProgressRecord } from "@db/hanpathDb";
 import { useAppState } from "@ui/context/AppStateContext";
+import { ERROR_CATEGORY_LABELS_VI } from "@domain/error-notebook/errorRemediationEngine";
+import type { ErrorEntry } from "@domain/schemas";
 
 interface DailyMark { dateKey: string; durationMins: number; stepIdx: number; totalSteps: number; stepTitleVi: string }
 const minutes = [5, 10, 15, 30] as const;
@@ -24,22 +26,30 @@ function dailyMark(): DailyMark | null {
 interface TodaySnapshot {
   due: number;
   errors: number;
+  /** The open error noted most often, to practise again today. */
+  topError?: ErrorEntry;
   lesson?: LessonProgressRecord;
+  /** Any lesson ever opened: a profile with none is new and may pick a starting level. */
+  anyLesson: boolean;
+  learnedWords: number;
   reading?: ContentStateRecord;
   watching?: ContentStateRecord;
 }
 
 async function readSnapshot(): Promise<TodaySnapshot> {
-  const [due, errors, lessons, reading, watching] = await Promise.all([
+  const [due, openErrors, lessons, anyLesson, learnedWords, reading, watching] = await Promise.all([
     db.fsrsCards.where("dueAt").belowOrEqual(new Date().toISOString()).count(),
-    db.errors.filter((record) => record.status !== "resolved").count(),
+    db.errors.filter((record) => record.status !== "resolved").toArray(),
     db.lessonProgress.filter((record) => record.completedAt === null).toArray(),
+    db.lessonProgress.count().then((n) => n > 0),
+    db.fsrsCards.where("entityType").equals("vocab").count(),
     db.contentStates.orderBy("updatedAt").reverse().filter((record) =>
       record.consumptionStatus === "reading" && !!catalogueReadingHref(record.contentType, record.contentId)).first(),
     db.contentStates.orderBy("updatedAt").reverse().filter((record) =>
       record.consumptionStatus === "watching" && record.contentType === "video" && !!watchingHref(record.contentId)).first()
   ]);
-  return { due, errors, lesson: lessons.sort((a, b) => b.lastStudiedAt.localeCompare(a.lastStudiedAt))[0], reading, watching };
+  const topError = [...openErrors].sort((a, b) => (b.occurrences - a.occurrences) || b.detectedAt.localeCompare(a.detectedAt))[0];
+  return { due, errors: openErrors.length, topError, anyLesson, learnedWords, lesson: lessons.sort((a, b) => b.lastStudiedAt.localeCompare(a.lastStudiedAt))[0], reading, watching };
 }
 
 interface ReadingChoice { id: string; titleVi: string; titleZh: string; hskLevel: number }
@@ -59,14 +69,6 @@ interface LessonPlate {
 
 // These are chapter-to-scene decisions, not a search for the first word with an image.
 const lessonPlates: Readonly<Partial<Record<string, LessonPlate>>> = {
-  "hp3-h1-07": {
-    src: "/assets/vocab/wp_v-8.webp",
-    alt: "Bánh bao hấp có vỏ trắng mở hé, để lộ phần nhân.",
-    caption: "包子 · Bánh bao. Trong bài, một người muốn ăn hai chiếc vào bữa sáng.",
-    credit: "Francesc Fort, Wikimedia Commons",
-    source: "https://commons.wikimedia.org/wiki/File:Bao_con_cochinita_pibil.jpg",
-    license: { label: "CC BY-SA 4.0", href: "https://creativecommons.org/licenses/by-sa/4.0/" }
-  },
   "hp3-h1-08": {
     src: "/assets/context/editorial/noodle-counter.svg",
     alt: "Một thực khách chỉ vào hình bát mì trên thực đơn; người bán ghi món.",
@@ -89,7 +91,7 @@ function LessonFigure({ plate, onUnavailable }: { plate: LessonPlate; onUnavaila
 export const DashboardPage: React.FC = () => {
   const [lessons,setLessons] = useState<CurriculumV3Summary[]>([]);
   useEffect(()=>{ let active=true; void loadCurriculumV3Index().then(data=>{if(active)setLessons(data.lessons);}).catch(()=>undefined);return ()=>{active=false;}; },[]);
-  const { prefs } = useAppState();
+  const { prefs, updatePrefs } = useAppState();
   const [duration, setDuration] = useState<number>(() => minutes.some((n) => n === prefs.dailyMinutes) ? prefs.dailyMinutes : 15);
   const [saved] = useState(dailyMark);
   const [snapshot, setSnapshot] = useState<TodaySnapshot | null>(null);
@@ -138,12 +140,26 @@ export const DashboardPage: React.FC = () => {
       </div>
       {plate && <LessonFigure plate={plate} onUnavailable={()=>setUnavailablePlate(plate.src)} />}
     </section>
+    {snapshot && !snapshot.anyLesson && !saved && <section className="hp-card" aria-labelledby="pick-level">
+      <h2 id="pick-level">Bắt đầu từ cấp nào?</h2>
+      <p className="hp-muted">Mới học thì bắt đầu từ HSK 1. Không cần làm bài kiểm tra; có thể đổi bất cứ lúc nào.</p>
+      <div className="hp-chips" role="group" aria-label="Chọn cấp bắt đầu">{([1,2,3,4,5,6] as const).map(n=><button key={n} type="button" className="hp-chip" aria-pressed={level===n} onClick={()=>void updatePrefs({currentEstimatedLevel:n})}>HSK {n}</button>)}</div>
+    </section>}
+    <section className="hp-card" aria-labelledby="today-plan">
+      <h2 id="today-plan">Hôm nay</h2>
+      <ul className="hp-list">
+        <li><Link to="/review"><span><Brain size={17} aria-hidden="true" style={{display:"inline",marginRight:6}}/>{snapshot ? snapshot.due ? `Ôn ${snapshot.due} thẻ đến hạn` : "Không có thẻ đến hạn" : "Ôn tập"}</span><ArrowRight size={16} aria-hidden="true"/></Link></li>
+        {snapshot?.topError && <li><Link to={"/errors?entry=" + encodeURIComponent(snapshot.topError.id)}><span><Brain size={17} aria-hidden="true" style={{display:"inline",marginRight:6}}/>Sửa lỗi đã ghi: {ERROR_CATEGORY_LABELS_VI[snapshot.topError.category]}</span><ArrowRight size={16} aria-hidden="true"/></Link></li>}
+        <li><Link to={resume}><span><Layers size={17} aria-hidden="true" style={{display:"inline",marginRight:6}}/>{lesson ? "Học tiếp nhóm từ đang dở" : "Học nhóm từ đầu tiên"}</span><ArrowRight size={16} aria-hidden="true"/></Link></li>
+        <li><Link to={lesson ? "/practice?set=lesson:"+lesson.lessonId : "/practice?set=learned"}><span><Headphones size={17} aria-hidden="true" style={{display:"inline",marginRight:6}}/>{lesson ? "Nghe và đọc theo câu của bài đang học" : "Nghe và đọc theo câu của từ đã học"}</span><ArrowRight size={16} aria-hidden="true"/></Link></li>
+        {snapshot && snapshot.learnedWords > 0 && lesson && <li><Link to="/practice?set=learned"><span><Headphones size={17} aria-hidden="true" style={{display:"inline",marginRight:6}}/>Đọc câu của {snapshot.learnedWords} từ đã học</span><ArrowRight size={16} aria-hidden="true"/></Link></li>}
+      </ul>
+    </section>
     <section className="hp-folio-time" aria-label="Học theo thời lượng">
       <h3>Bạn có bao nhiêu thời gian?</h3>
       <div role="group" aria-label="Chọn thời lượng">{minutes.map(n=><button type="button" key={n} aria-pressed={n===duration} onClick={()=>setDuration(n)}>{n} phút</button>)}</div>
       <Link className="hp-folio-link" to={`/study-plan?mode=daily&mins=${duration}`}>Bắt đầu học ngay <ArrowRight size={15} aria-hidden="true" /></Link>
     </section>
-    <AdaptiveToday duration={duration} level={level} reading={reading ? catalogueReadingHref(reading.contentType,reading.contentId) ?? undefined : undefined} />
     <div className="hp-folio-lower">
       {choice && <section className="hp-folio-reading" aria-labelledby="today-discover"><p className="hp-folio-kicker">Gợi ý đọc · HSK {choice.hskLevel}</p><h2 id="today-discover">{choice.titleVi}</h2><p lang="zh-Hans">{choice.titleZh}</p><Link className="hp-folio-link" to={choice.to}>Đọc bài này <ArrowRight size={15} aria-hidden="true"/></Link></section>}
       <section aria-labelledby="today-review"><h2 id="today-review">Nội dung cần ôn hôm nay</h2>

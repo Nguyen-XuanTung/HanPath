@@ -179,6 +179,8 @@ function ReaderDocument({sourceId,sourceTitle,cinemaPosition,studioReview,level,
     {!hasMandarin&&<p className="hp-reader-hint">Thiết bị chưa cung cấp giọng tiếng Trung. Bạn vẫn có thể đọc và tra từ.</p>}
     {message && <p role="status">{message}</p>}
     {rows.map(({p,tokens})=><article key={p.id} data-reader-passage={p.id} className="hp-reader-paragraph">
+      {p.scene&&<header className="hp-reader-scene"><h3>{p.scene.title}</h3>{p.scene.context&&<p>{p.scene.context}</p>}</header>}
+      {p.speaker&&<p className="hp-reader-speaker">{p.speaker}</p>}
       <p lang="zh-Hans" className="hp-reader-zh">{tokens.map((token,i)=>/\p{Script=Han}/u.test(token)?<button key={i} type="button" className="hp-reader-token" data-study={highlight?study[token]:undefined} aria-pressed={anchor?.p===p.id&&anchor.i===i} onClick={e=>openToken(p,tokens,i,e.currentTarget)}>{token}</button>:<span key={i}>{token}</span>)}</p>
       {visiblePy&&p.pinyin&&<p lang="zh-Latn" className="hp-reader-py">{p.pinyin}</p>}
       {visibleVi&&p.vi&&<p lang="vi">{p.vi}</p>}
