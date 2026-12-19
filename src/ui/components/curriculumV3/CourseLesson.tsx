@@ -123,7 +123,7 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
   const [orders,setOrders]=useState<Record<number,number[]>>({});
   const [attempts,setAttempts]=useState<Record<number,string>>({});
   const [revealed,setRevealed]=useState<Record<number,boolean>>({});
-  const focus=useLessonGrammar(lesson,overlay);
+  const focus=useLessonGrammar(lesson,overlay,step===1);
   const section=lesson.sections[step]!;
   const group=groups[session]!;
   const item=vocab.get(group.vocabIds[word]??"");

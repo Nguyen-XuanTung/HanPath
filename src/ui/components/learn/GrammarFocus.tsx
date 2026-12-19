@@ -23,10 +23,16 @@ export function useHandbook(id: string | undefined, level: HskLevel) {
   return entry;
 }
 
-/** The handbook entry a lesson centres on: the overlay's focus, then the lesson's own grammar ids. */
-export function useLessonGrammar(lesson: CurriculumV3Lesson | null | undefined, overlay: LessonOverlay | null | undefined) {
+/**
+ * The handbook entry a lesson centres on: the overlay's focus, then the lesson's own grammar ids.
+ * A level handbook is 1-3 MB, so nothing is fetched until `active` (the grammar part is open).
+ */
+export function useLessonGrammar(lesson: CurriculumV3Lesson | null | undefined, overlay: LessonOverlay | null | undefined, active = true) {
   const [g, setG] = useState<GrammarHandbookDetail | null | undefined>(undefined);
+  const [wanted, setWanted] = useState(active);
+  if (active && !wanted) setWanted(true);
   useEffect(() => {
+    if (!wanted) return;
     if (!lesson) { setG(null); return; }
     let live = true;
     const level = lesson.level as HskLevel;
@@ -41,7 +47,7 @@ export function useLessonGrammar(lesson: CurriculumV3Lesson | null | undefined, 
       if (live) setG(null);
     })();
     return () => { live = false; };
-  }, [lesson, overlay]);
+  }, [lesson, overlay, wanted]);
   return g;
 }
 
