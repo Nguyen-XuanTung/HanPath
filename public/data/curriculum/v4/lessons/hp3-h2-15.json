@@ -1,0 +1,390 @@
+{
+ "id": "hp3-h2-15",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h2-15; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Bay ra nước ngoài",
+   "vocabIds": [
+    "v-317",
+    "v-446",
+    "v-394",
+    "v-340",
+    "v-363",
+    "v-364",
+    "v-375",
+    "v-348"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Vé và tên",
+   "vocabIds": [
+    "v-416",
+    "v-402",
+    "v-399",
+    "v-464",
+    "v-465",
+    "v-404",
+    "v-493"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Chuẩn bị đi du lịch",
+   "contextVi": "Tiểu An sắp đi Bắc Kinh, Tiểu Lâm hỏi chuyện.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "你下个月要出国旅游吗？",
+     "py": "Nǐ xià ge yuè yào chūguó lǚyóu ma?",
+     "vi": "Tháng sau bạn đi du lịch nước ngoài à?"
+    },
+    {
+     "sp": "小安",
+     "zh": "对，我要去北京。机票已经买好了。",
+     "py": "Duì, wǒ yào qù Běijīng. Jīpiào yǐjīng mǎi hǎo le.",
+     "vi": "Ừ, mình đi Bắc Kinh. Vé máy bay mua xong rồi."
+    },
+    {
+     "sp": "小林",
+     "zh": "从这儿飞过去要多长时间？",
+     "py": "Cóng zhèr fēi guòqu yào duō cháng shíjiān?",
+     "vi": "Từ đây bay sang mất bao lâu?"
+    },
+    {
+     "sp": "小安",
+     "zh": "四个小时。一下飞机，我就坐车去酒店。",
+     "py": "Sì ge xiǎoshí. Yí xià fēijī, wǒ jiù zuò chē qù jiǔdiàn.",
+     "vi": "Bốn tiếng. Vừa xuống máy bay, mình sẽ đi xe về khách sạn."
+    },
+    {
+     "sp": "小林",
+     "zh": "你准备好了吗？",
+     "py": "Nǐ zhǔnbèi hǎo le ma?",
+     "vi": "Bạn chuẩn bị xong chưa?"
+    },
+    {
+     "sp": "小安",
+     "zh": "还没有。明天我先去买东西，再准备行李。",
+     "py": "Hái méiyǒu. Míngtiān wǒ xiān qù mǎi dōngxi, zài zhǔnbèi xíngli.",
+     "vi": "Chưa. Mai mình đi mua đồ trước, rồi chuẩn bị hành lý.",
+     "gl": [
+      [
+       "先",
+       "xiān",
+       "trước, trước tiên",
+       3
+      ],
+      [
+       "行李",
+       "xíngli",
+       "hành lý",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titleVi": "Mua vé vào cửa",
+   "contextVi": "Ở cổng một khu tham quan tại Bắc Kinh.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "您好，我买两张门票。",
+     "py": "Nín hǎo, wǒ mǎi liǎng zhāng ménpiào.",
+     "vi": "Chào anh, tôi mua hai vé vào cửa.",
+     "gl": [
+      [
+       "张",
+       "zhāng",
+       "mở ra, há ra",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "工作人员",
+     "zh": "每张票都要写姓名。您姓什么？",
+     "py": "Měi zhāng piào dōu yào xiě xìngmíng. Nín xìng shénme?",
+     "vi": "Mỗi vé đều phải ghi họ tên. Chị họ gì ạ?",
+     "gl": [
+      [
+       "张",
+       "zhāng",
+       "mở ra, há ra",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "我姓阮，是外国人。这是我的护照。",
+     "py": "Wǒ xìng Ruǎn, shì wàiguórén. Zhè shì wǒ de hùzhào.",
+     "vi": "Tôi họ Nguyễn, là người nước ngoài. Đây là hộ chiếu của tôi.",
+     "gl": [
+      [
+       "护照",
+       "hùzhào",
+       "hộ chiếu",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "工作人员",
+     "zh": "好的。您朋友也过来写一下名字吧。",
+     "py": "Hǎo de. Nín péngyou yě guòlai xiě yíxià míngzi ba.",
+     "vi": "Vâng. Bạn chị cũng qua đây ghi tên giúp em nhé."
+    },
+    {
+     "sp": "小安",
+     "zh": "小林，你过来一下！",
+     "py": "Xiǎo Lín, nǐ guòlai yíxià!",
+     "vi": "Lâm ơi, bạn qua đây một chút!"
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi: tháng sau bạn đi du lịch nước ngoài à?",
+   "zh": "你下个月要出国旅游吗？",
+   "py": "Nǐ xià ge yuè yào chūguó lǚyóu ma?",
+   "vi": "Tháng sau bạn đi du lịch nước ngoài à?"
+  },
+  {
+   "promptVi": "Nói: vé máy bay mua xong rồi.",
+   "zh": "机票已经买好了。",
+   "py": "Jīpiào yǐjīng mǎi hǎo le.",
+   "vi": "Vé máy bay mua xong rồi."
+  },
+  {
+   "promptVi": "Nói: vừa đến khách sạn tôi gọi cho bạn ngay.",
+   "zh": "我一到酒店就给你打电话。",
+   "py": "Wǒ yí dào jiǔdiàn jiù gěi nǐ dǎ diànhuà.",
+   "vi": "Vừa đến khách sạn tôi gọi cho bạn ngay.",
+   "noteVi": "一……就……: vừa xong việc trước là làm việc sau."
+  },
+  {
+   "promptVi": "Hỏi lịch sự: anh họ gì ạ?",
+   "zh": "您姓什么？",
+   "py": "Nín xìng shénme?",
+   "vi": "Anh họ gì ạ?",
+   "noteVi": "Trả lời: 我姓 + họ."
+  },
+  {
+   "promptVi": "Nói: tôi mua hai vé vào cửa.",
+   "zh": "我买两张门票。",
+   "py": "Wǒ mǎi liǎng zhāng ménpiào.",
+   "vi": "Tôi mua hai vé vào cửa.",
+   "gl": [
+    [
+     "张",
+     "zhāng",
+     "mở ra, há ra",
+     3
+    ]
+   ]
+  },
+  {
+   "promptVi": "Gọi: bạn qua đây một chút!",
+   "zh": "你过来一下！",
+   "py": "Nǐ guòlai yíxià!",
+   "vi": "Bạn qua đây một chút!"
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我一___就给你打电话。",
+   "frameVi": "Vừa... là gọi ngay.",
+   "slots": [
+    {
+     "zh": "到机场",
+     "py": "Wǒ yí dào jīchǎng jiù gěi nǐ dǎ diànhuà.",
+     "vi": "Vừa đến sân bay là tôi gọi cho bạn ngay."
+    },
+    {
+     "zh": "下飞机",
+     "py": "Wǒ yíxià fēijī jiù gěi nǐ dǎ diànhuà.",
+     "vi": "Vừa xuống máy bay là tôi gọi cho bạn ngay."
+    },
+    {
+     "zh": "到酒店",
+     "py": "Wǒ yí dào jiǔdiàn jiù gěi nǐ dǎ diànhuà.",
+     "vi": "Vừa đến khách sạn là tôi gọi cho bạn ngay."
+    }
+   ]
+  },
+  {
+   "frameZh": "每张票都要___。",
+   "frameVi": "Mỗi... đều...",
+   "slots": [
+    {
+     "zh": "写姓名",
+     "py": "Měi zhāng piào dōu yào xiě xìngmíng.",
+     "vi": "Mỗi vé đều phải ghi họ tên.",
+     "gl": [
+      [
+       "张",
+       "zhāng",
+       "mở ra, há ra",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "带好",
+     "py": "Měi zhāng piào dōu yào dài hǎo.",
+     "vi": "Mỗi vé đều phải cầm cẩn thận.",
+     "gl": [
+      [
+       "张",
+       "zhāng",
+       "mở ra, há ra",
+       3
+      ],
+      [
+       "带",
+       "dài",
+       "mang theo",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "给他看",
+     "py": "Měi zhāng piào dōu yào gěi tā kàn.",
+     "vi": "Mỗi vé đều phải đưa anh ấy xem.",
+     "gl": [
+      [
+       "张",
+       "zhāng",
+       "mở ra, há ra",
+       3
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-2-134",
+ "grammarNoteVi": "一 A 就 B: vừa A là B ngay (我一到酒店就给你打电话). 先 A 再 B: làm A trước rồi B. 每……都……: mỗi... đều (每张票都要写姓名).",
+ "reading": {
+  "titleVi": "Chuyến đi Bắc Kinh",
+  "lines": [
+   {
+    "zh": "去年夏天，我第一次出国旅游。",
+    "py": "Qùnián xiàtiān, wǒ dì yī cì chūguó lǚyóu.",
+    "vi": "Mùa hè năm ngoái, tôi đi du lịch nước ngoài lần đầu tiên.",
+    "gl": [
+     [
+      "夏天",
+      "xiàtiān",
+      "mùa hè",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "我很早就开始准备，先买机票，再找酒店。",
+    "py": "Wǒ hěn zǎo jiù kāishǐ zhǔnbèi, xiān mǎi jīpiào, zài zhǎo jiǔdiàn.",
+    "vi": "Tôi bắt đầu chuẩn bị từ rất sớm, mua vé máy bay trước, rồi tìm khách sạn.",
+    "gl": [
+     [
+      "先",
+      "xiān",
+      "trước, trước tiên",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "飞机飞了四个小时，一到机场，我就给妈妈打电话。",
+    "py": "Fēijī fēi le sì ge xiǎoshí, yí dào jīchǎng, wǒ jiù gěi māma dǎ diànhuà.",
+    "vi": "Máy bay bay bốn tiếng, vừa đến sân bay là tôi gọi điện cho mẹ ngay."
+   },
+   {
+    "zh": "在北京，我每天都去一个有名的地方。",
+    "py": "Zài Běijīng, wǒ měi tiān dōu qù yí ge yǒumíng de dìfang.",
+    "vi": "Ở Bắc Kinh, ngày nào tôi cũng đi một nơi nổi tiếng.",
+    "gl": [
+     [
+      "有名",
+      "yǒumíng",
+      "nổi tiếng, có tiếng",
+      3
+     ],
+     [
+      "地方",
+      "dìfang",
+      "nơi, chỗ, địa điểm",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "很多地方要买门票，每张票上都有我的姓名。",
+    "py": "Hěn duō dìfang yào mǎi ménpiào, měi zhāng piào shàng dōu yǒu wǒ de xìngmíng.",
+    "vi": "Nhiều nơi phải mua vé vào cửa, trên mỗi vé đều có họ tên tôi.",
+    "gl": [
+     [
+      "地方",
+      "dìfang",
+      "nơi, chỗ, địa điểm",
+      3
+     ],
+     [
+      "张",
+      "zhāng",
+      "mở ra, há ra",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "有一个外国朋友问我：“你姓什么？”我说：“我姓阮。”",
+    "py": "Yǒu yí ge wàiguó péngyou wèn wǒ: “Nǐ xìng shénme?” Wǒ shuō: “Wǒ xìng Ruǎn.”",
+    "vi": "Có một người bạn nước ngoài hỏi tôi: “Bạn họ gì?” Tôi nói: “Tôi họ Nguyễn.”"
+   },
+   {
+    "zh": "回来以后，我把所有的票都放在一个本子里。",
+    "py": "Huílai yǐhòu, wǒ bǎ suǒyǒu de piào dōu fàng zài yí ge běnzi lǐ.",
+    "vi": "Về nhà rồi, tôi kẹp tất cả các vé vào một cuốn sổ.",
+    "gl": [
+     [
+      "以后",
+      "yǐhòu",
+      "sau này",
+      3
+     ],
+     [
+      "把",
+      "bǎ",
+      "cái, chiếc, nắm",
+      3
+     ],
+     [
+      "所有",
+      "suǒyǒu",
+      "tất cả",
+      4
+     ],
+     [
+      "放",
+      "fàng",
+      "đặt, để, cất",
+      3
+     ]
+    ]
+   }
+  ]
+ }
+}

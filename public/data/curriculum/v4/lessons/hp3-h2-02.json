@@ -1,0 +1,309 @@
+{
+ "id": "hp3-h2-02",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h2-02; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Ga và xe",
+   "vocabIds": [
+    "v-315",
+    "v-486",
+    "v-335",
+    "v-346",
+    "v-401"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Ra, lên, xuống",
+   "vocabIds": [
+    "v-316",
+    "v-318",
+    "v-427",
+    "v-460"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Trái, phải, trước, sau",
+   "vocabIds": [
+    "v-499",
+    "v-500",
+    "v-481",
+    "v-482",
+    "v-419",
+    "v-356",
+    "v-403"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Hỏi lối ra",
+   "contextVi": "Ở ga tàu điện ngầm, Tiểu An hỏi nhân viên.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "请问，去学校从哪个门出去？",
+     "py": "Qǐngwèn, qù xuéxiào cóng nǎge mén chūqu?",
+     "vi": "Xin hỏi, đến trường thì ra cửa nào ạ?"
+    },
+    {
+     "sp": "工作人员",
+     "zh": "你从二号口出去。",
+     "py": "Nǐ cóng èr hào kǒu chūqu.",
+     "vi": "Em ra cửa số hai."
+    },
+    {
+     "sp": "小安",
+     "zh": "二号口在哪儿？",
+     "py": "Èr hào kǒu zài nǎr?",
+     "vi": "Cửa số hai ở đâu ạ?"
+    },
+    {
+     "sp": "工作人员",
+     "zh": "往前走，在左边。上去以后，右边就是公交车站。",
+     "py": "Wǎng qián zǒu, zài zuǒbian. Shàngqu yǐhòu, yòubian jiùshì gōngjiāochē zhàn.",
+     "vi": "Đi thẳng, ở bên trái. Lên trên rồi, bên phải chính là bến xe buýt.",
+     "gl": [
+      [
+       "以后",
+       "yǐhòu",
+       "sau này",
+       3
+      ],
+      [
+       "就是",
+       "jiùshì",
+       "chính là",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "坐几路公交车？",
+     "py": "Zuò jǐ lù gōngjiāochē?",
+     "vi": "Đi xe buýt số mấy ạ?"
+    },
+    {
+     "sp": "工作人员",
+     "zh": "坐九路，坐三站就到。",
+     "py": "Zuò jiǔ lù, zuò sān zhàn jiù dào.",
+     "vi": "Đi tuyến số chín, ba bến là tới."
+    },
+    {
+     "sp": "小安",
+     "zh": "谢谢您！",
+     "py": "Xièxie nín!",
+     "vi": "Cảm ơn chị!"
+    }
+   ]
+  },
+  {
+   "titleVi": "Bạn đợi ở ngoài",
+   "contextVi": "Tiểu Lâm gọi điện khi Tiểu An vẫn trong ga.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "喂，你出来了吗？我在门口。",
+     "py": "Wèi, nǐ chūlai le ma? Wǒ zài ménkǒu.",
+     "vi": "A lô, bạn ra chưa? Mình ở cửa."
+    },
+    {
+     "sp": "小安",
+     "zh": "我还在地铁站里，快出来了。",
+     "py": "Wǒ hái zài dìtiě zhàn lǐ, kuài chūlai le.",
+     "vi": "Mình vẫn đang trong ga tàu điện, sắp ra rồi."
+    },
+    {
+     "sp": "小林",
+     "zh": "出来以后往右走，我在书店前面。",
+     "py": "Chūlai yǐhòu wǎng yòu zǒu, wǒ zài shūdiàn qiánmiàn.",
+     "vi": "Ra rồi thì đi về bên phải, mình ở trước hiệu sách.",
+     "gl": [
+      [
+       "以后",
+       "yǐhòu",
+       "sau này",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "书店在右边吗？我看见左边有一个书店。",
+     "py": "Shūdiàn zài yòubian ma? Wǒ kànjiàn zuǒbian yǒu yí ge shūdiàn.",
+     "vi": "Hiệu sách ở bên phải à? Mình thấy bên trái có một hiệu sách."
+    },
+    {
+     "sp": "小林",
+     "zh": "不是那个，是右边的。",
+     "py": "Bú shì nàge, shì yòubian de.",
+     "vi": "Không phải cái đó, là cái bên phải."
+    },
+    {
+     "sp": "小安",
+     "zh": "好，我看见你了！",
+     "py": "Hǎo, wǒ kànjiàn nǐ le!",
+     "vi": "Được rồi, mình thấy bạn rồi!"
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi: đến trường thì ra cửa nào?",
+   "zh": "去学校从哪个门出去？",
+   "py": "Qù xuéxiào cóng nǎge mén chūqu?",
+   "vi": "Đến trường thì ra cửa nào?",
+   "noteVi": "从 + nơi + 出去."
+  },
+  {
+   "promptVi": "Chỉ đường: đi thẳng, ở bên trái.",
+   "zh": "往前走，在左边。",
+   "py": "Wǎng qián zǒu, zài zuǒbian.",
+   "vi": "Đi thẳng, ở bên trái."
+  },
+  {
+   "promptVi": "Nói: tôi ở trước hiệu sách.",
+   "zh": "我在书店前面。",
+   "py": "Wǒ zài shūdiàn qiánmiàn.",
+   "vi": "Tôi ở trước hiệu sách."
+  },
+  {
+   "promptVi": "Bạn đang đợi ngoài ga, hỏi: bạn ra chưa?",
+   "zh": "你出来了吗？",
+   "py": "Nǐ chūlai le ma?",
+   "vi": "Bạn ra chưa?",
+   "noteVi": "Người đứng ngoài hỏi nên dùng 出来."
+  },
+  {
+   "promptVi": "Nói: tôi xuống đi tàu điện ngầm.",
+   "zh": "我下去坐地铁。",
+   "py": "Wǒ xiàqu zuò dìtiě.",
+   "vi": "Tôi xuống đi tàu điện ngầm."
+  },
+  {
+   "promptVi": "Nói: bến xe buýt ở bên phải.",
+   "zh": "公交车站在右边。",
+   "py": "Gōngjiāochē zhàn zài yòubian.",
+   "vi": "Bến xe buýt ở bên phải."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "从___出去。",
+   "frameVi": "Điểm xuất phát đứng sau 从.",
+   "slots": [
+    {
+     "zh": "左边的门",
+     "py": "Cóng zuǒbian de mén chūqu.",
+     "vi": "Ra bằng cửa bên trái."
+    },
+    {
+     "zh": "二号口",
+     "py": "Cóng èr hào kǒu chūqu.",
+     "vi": "Ra bằng cửa số hai."
+    },
+    {
+     "zh": "前面",
+     "py": "Cóng qiánmiàn chūqu.",
+     "vi": "Ra đằng trước."
+    }
+   ]
+  },
+  {
+   "frameZh": "我在___等你。",
+   "frameVi": "在 + nơi + 等.",
+   "slots": [
+    {
+     "zh": "门口",
+     "py": "Wǒ zài ménkǒu děng nǐ.",
+     "vi": "Tôi đợi bạn ở cửa."
+    },
+    {
+     "zh": "车站前面",
+     "py": "Wǒ zài chēzhàn qiánmiàn děng nǐ.",
+     "vi": "Tôi đợi bạn trước bến xe."
+    },
+    {
+     "zh": "地铁站后面",
+     "py": "Wǒ zài dìtiě zhàn hòumiàn děng nǐ.",
+     "vi": "Tôi đợi bạn phía sau ga tàu điện ngầm."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-2-comp-directional",
+ "grammarNoteVi": "来 là hướng về phía người nói, 去 là rời xa người nói. Người đứng ngoài ga hỏi 你出来了吗？; người trong ga nói 我出去. Từ đâu: 从 + nơi + 出去. Đi về hướng nào: 往 + hướng + 走.",
+ "reading": {
+  "titleVi": "Đường đến trường",
+  "lines": [
+   {
+    "zh": "我家前面有一个公交车站，后面有一个地铁站。",
+    "py": "Wǒ jiā qiánmiàn yǒu yí ge gōngjiāochē zhàn, hòumiàn yǒu yí ge dìtiě zhàn.",
+    "vi": "Trước nhà tôi có một bến xe buýt, sau nhà có một ga tàu điện ngầm."
+   },
+   {
+    "zh": "每天早上，我从家里出来，先去坐地铁。",
+    "py": "Měi tiān zǎoshang, wǒ cóng jiā lǐ chūlai, xiān qù zuò dìtiě.",
+    "vi": "Mỗi sáng, tôi ra khỏi nhà, đi tàu điện ngầm trước.",
+    "gl": [
+     [
+      "先",
+      "xiān",
+      "trước, trước tiên",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "地铁站很大，有很多门口。",
+    "py": "Dìtiě zhàn hěn dà, yǒu hěn duō ménkǒu.",
+    "vi": "Ga tàu điện rất lớn, có rất nhiều cửa ra vào."
+   },
+   {
+    "zh": "我从三号口下去，坐五站。",
+    "py": "Wǒ cóng sān hào kǒu xiàqu, zuò wǔ zhàn.",
+    "vi": "Tôi xuống ở cửa số ba, đi năm ga."
+   },
+   {
+    "zh": "下了地铁，我从左边的门出来，再走上去。",
+    "py": "Xià le dìtiě, wǒ cóng zuǒbian de mén chūlai, zài zǒu shàngqu.",
+    "vi": "Xuống tàu, tôi ra cửa bên trái, rồi đi bộ lên."
+   },
+   {
+    "zh": "外面就是学校，学校门口有很多公交车。",
+    "py": "Wàimiàn jiùshì xuéxiào, xuéxiào ménkǒu yǒu hěn duō gōngjiāochē.",
+    "vi": "Bên ngoài chính là trường, trước cổng trường có rất nhiều xe buýt.",
+    "gl": [
+     [
+      "就是",
+      "jiùshì",
+      "chính là",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "可是我喜欢坐地铁，地铁快。",
+    "py": "Kěshì wǒ xǐhuan zuò dìtiě, dìtiě kuài.",
+    "vi": "Nhưng tôi thích đi tàu điện ngầm, tàu điện nhanh.",
+    "gl": [
+     [
+      "可是",
+      "kěshì",
+      "nhưng",
+      3
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,334 @@
+{
+ "id": "hp3-h2-10",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h2-10; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Các môn",
+   "vocabIds": [
+    "v-302",
+    "v-485",
+    "v-421",
+    "v-387",
+    "v-497",
+    "v-327",
+    "v-441"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Chạy, bơi, nhảy",
+   "vocabIds": [
+    "v-414",
+    "v-415",
+    "v-477",
+    "v-478",
+    "v-444",
+    "v-332",
+    "v-378"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Chọn lớp thể thao",
+   "contextVi": "Tiểu Lâm hỏi về câu lạc bộ của trường.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "你有什么爱好？",
+     "py": "Nǐ yǒu shénme àihào?",
+     "vi": "Bạn có sở thích gì?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我喜欢运动，特别是打篮球。",
+     "py": "Wǒ xǐhuan yùndòng, tèbié shì dǎ lánqiú.",
+     "vi": "Mình thích thể thao, nhất là chơi bóng rổ.",
+     "gl": [
+      [
+       "特别",
+       "tèbié",
+       "đặc biệt, khác thường",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "你篮球打得怎么样？",
+     "py": "Nǐ lánqiú dǎ de zěnmeyàng?",
+     "vi": "Bạn chơi bóng rổ thế nào?"
+    },
+    {
+     "sp": "小安",
+     "zh": "打得还可以。你呢？",
+     "py": "Dǎ de hái kěyǐ. Nǐ ne?",
+     "vi": "Cũng tạm được. Còn bạn?"
+    },
+    {
+     "sp": "小林",
+     "zh": "我不会打篮球，可是我踢足球踢得不错。",
+     "py": "Wǒ bú huì dǎ lánqiú, kěshì wǒ tī zúqiú tī de búcuò.",
+     "vi": "Mình không biết chơi bóng rổ, nhưng mình đá bóng khá tốt.",
+     "gl": [
+      [
+       "可是",
+       "kěshì",
+       "nhưng",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "学校有足球课吗？什么时候开始？",
+     "py": "Xuéxiào yǒu zúqiú kè ma? Shénme shíhou kāishǐ?",
+     "vi": "Trường có lớp bóng đá không? Khi nào bắt đầu?"
+    },
+    {
+     "sp": "小林",
+     "zh": "有，下个星期一开始，每天下午五点。",
+     "py": "Yǒu, xià ge xīngqīyī kāishǐ, měi tiān xiàwǔ wǔ diǎn.",
+     "vi": "Có, thứ hai tuần sau bắt đầu, năm giờ chiều mỗi ngày."
+    }
+   ]
+  },
+  {
+   "titleVi": "Ở hồ bơi",
+   "contextVi": "Hai bạn đi bơi lần đầu cùng nhau.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "哇，你游得真快！",
+     "py": "Wa, nǐ yóu de zhēn kuài!",
+     "vi": "Ồ, bạn bơi nhanh thật!",
+     "gl": [
+      [
+       "哇",
+       "wā",
+       "oa",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "我从小就学游泳。你呢？",
+     "py": "Wǒ cóngxiǎo jiù xué yóuyǒng. Nǐ ne?",
+     "vi": "Mình học bơi từ nhỏ. Còn bạn?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我游得很慢，游一会儿就累了。",
+     "py": "Wǒ yóu de hěn màn, yóu yíhuìr jiù lèi le.",
+     "vi": "Mình bơi rất chậm, bơi một lát là mệt."
+    },
+    {
+     "sp": "小林",
+     "zh": "没关系，多游几次就好了。",
+     "py": "Méi guānxi, duō yóu jǐ cì jiù hǎo le.",
+     "vi": "Không sao, bơi thêm vài lần là ổn."
+    },
+    {
+     "sp": "小安",
+     "zh": "明天早上我们一起去跑步吧？",
+     "py": "Míngtiān zǎoshang wǒmen yìqǐ qù pǎobù ba?",
+     "vi": "Sáng mai mình cùng đi chạy bộ nhé?"
+    },
+    {
+     "sp": "小林",
+     "zh": "好啊！可是我跑得没有你快。",
+     "py": "Hǎo a! Kěshì wǒ pǎo de méiyǒu nǐ kuài.",
+     "vi": "Được thôi! Nhưng mình chạy không nhanh bằng bạn.",
+     "gl": [
+      [
+       "可是",
+       "kěshì",
+       "nhưng",
+       3
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi: bạn có sở thích gì?",
+   "zh": "你有什么爱好？",
+   "py": "Nǐ yǒu shénme àihào?",
+   "vi": "Bạn có sở thích gì?"
+  },
+  {
+   "promptVi": "Hỏi: bạn chơi bóng rổ thế nào?",
+   "zh": "你篮球打得怎么样？",
+   "py": "Nǐ lánqiú dǎ de zěnmeyàng?",
+   "vi": "Bạn chơi bóng rổ thế nào?",
+   "noteVi": "Tân ngữ 篮球 đưa lên trước, sau động từ là 得."
+  },
+  {
+   "promptVi": "Khen: bạn bơi nhanh thật!",
+   "zh": "你游得真快！",
+   "py": "Nǐ yóu de zhēn kuài!",
+   "vi": "Bạn bơi nhanh thật!",
+   "noteVi": "Động từ + 得 + đánh giá."
+  },
+  {
+   "promptVi": "Nói: tôi đá bóng khá tốt.",
+   "zh": "我踢足球踢得不错。",
+   "py": "Wǒ tī zúqiú tī de búcuò.",
+   "vi": "Tôi đá bóng khá tốt.",
+   "noteVi": "Có tân ngữ thì lặp lại động từ trước 得."
+  },
+  {
+   "promptVi": "Hỏi: lớp học khi nào bắt đầu?",
+   "zh": "什么时候开始上课？",
+   "py": "Shénme shíhou kāishǐ shàngkè?",
+   "vi": "Lớp học khi nào bắt đầu?"
+  },
+  {
+   "promptVi": "Rủ: sáng mai chúng ta đi chạy bộ nhé?",
+   "zh": "明天早上我们去跑步吧？",
+   "py": "Míngtiān zǎoshang wǒmen qù pǎobù ba?",
+   "vi": "Sáng mai chúng ta đi chạy bộ nhé?"
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "他___得很好。",
+   "frameVi": "Đánh giá cách làm.",
+   "slots": [
+    {
+     "zh": "跳",
+     "py": "Tā tiào de hěn hǎo.",
+     "vi": "Anh ấy nhảy rất giỏi.",
+     "gl": [
+      [
+       "跳",
+       "tiào",
+       "nhảy, bật lên",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "游",
+     "py": "Tā yóu de hěn hǎo.",
+     "vi": "Anh ấy bơi rất giỏi."
+    },
+    {
+     "zh": "唱",
+     "py": "Tā chàng de hěn hǎo.",
+     "vi": "Anh ấy hát rất hay."
+    }
+   ]
+  },
+  {
+   "frameZh": "我跑得___。",
+   "frameVi": "Mức độ sau 得.",
+   "slots": [
+    {
+     "zh": "很慢",
+     "py": "Wǒ pǎo de hěn màn.",
+     "vi": "Tôi chạy rất chậm."
+    },
+    {
+     "zh": "比他快",
+     "py": "Wǒ pǎo de bǐ tā kuài.",
+     "vi": "Tôi chạy nhanh hơn anh ấy."
+    },
+    {
+     "zh": "不太快",
+     "py": "Wǒ pǎo de bú tài kuài.",
+     "vi": "Tôi chạy không nhanh lắm."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-2-comp-degree-state",
+ "grammarNoteVi": "Động từ + 得 + đánh giá: làm thế nào (他跑得很快). Có tân ngữ thì lặp động từ hoặc đưa tân ngữ lên trước: 他打篮球打得很好 / 篮球他打得很好. Hỏi: 你游泳游得怎么样？",
+ "reading": {
+  "titleVi": "Gia đình thích thể thao",
+  "lines": [
+   {
+    "zh": "我们家每个人都喜欢运动。",
+    "py": "Wǒmen jiā měi ge rén dōu xǐhuan yùndòng.",
+    "vi": "Nhà tôi ai cũng thích thể thao."
+   },
+   {
+    "zh": "爸爸的爱好是踢足球，他踢得非常好。",
+    "py": "Bàba de àihào shì tī zúqiú, tā tī de fēicháng hǎo.",
+    "vi": "Sở thích của bố là đá bóng, bố đá rất giỏi."
+   },
+   {
+    "zh": "妈妈喜欢跳舞，每天晚上都在公园跳。",
+    "py": "Māma xǐhuan tiàowǔ, měi tiān wǎnshang dōu zài gōngyuán tiào.",
+    "vi": "Mẹ thích nhảy, tối nào cũng nhảy ở công viên.",
+    "gl": [
+     [
+      "公园",
+      "gōngyuán",
+      "công viên",
+      3
+     ],
+     [
+      "跳",
+      "tiào",
+      "nhảy, bật lên",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "哥哥是篮球队的，他打球打得比我好多了。",
+    "py": "Gēge shì lánqiú duì de, tā dǎ qiú dǎ de bǐ wǒ hǎo duō le.",
+    "vi": "Anh trai tôi ở đội bóng rổ, anh chơi bóng giỏi hơn tôi nhiều."
+   },
+   {
+    "zh": "我最喜欢游泳，夏天我每天都去游。",
+    "py": "Wǒ zuì xǐhuan yóuyǒng, xiàtiān wǒ měi tiān dōu qù yóu.",
+    "vi": "Tôi thích bơi nhất, mùa hè ngày nào tôi cũng đi bơi.",
+    "gl": [
+     [
+      "夏天",
+      "xiàtiān",
+      "mùa hè",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "冬天太冷，不能游泳，我就早上跑步。",
+    "py": "Dōngtiān tài lěng, bù néng yóuyǒng, wǒ jiù zǎoshang pǎobù.",
+    "vi": "Mùa đông lạnh quá, không bơi được, tôi chạy bộ buổi sáng.",
+    "gl": [
+     [
+      "冬天",
+      "dōngtiān",
+      "mùa đông",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "今年我开始学打网球，现在打得还不太好。",
+    "py": "Jīnnián wǒ kāishǐ xué dǎ wǎngqiú, xiànzài dǎ de hái bú tài hǎo.",
+    "vi": "Năm nay tôi bắt đầu học quần vợt, bây giờ chơi chưa giỏi lắm.",
+    "gl": [
+     [
+      "网球",
+      "wǎngqiú",
+      "quần vợt",
+      3
+     ]
+    ]
+   }
+  ]
+ }
+}

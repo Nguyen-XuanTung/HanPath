@@ -1,0 +1,378 @@
+{
+ "id": "hp3-h2-12",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h2-12; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Trường lớp",
+   "vocabIds": [
+    "v-304",
+    "v-368",
+    "v-342",
+    "v-379",
+    "v-435",
+    "v-367",
+    "v-422"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Thi và bài tập",
+   "vocabIds": [
+    "v-380",
+    "v-381",
+    "v-442",
+    "v-322",
+    "v-474",
+    "v-337",
+    "v-326",
+    "v-452"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Nhắn tin xin nghỉ",
+   "contextVi": "Tiểu An gọi điện cho thầy Vương.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "王老师，您好！我今天不舒服，能请假吗？",
+     "py": "Wáng lǎoshī, nín hǎo! Wǒ jīntiān bù shūfu, néng qǐngjià ma?",
+     "vi": "Thầy Vương ơi, em chào thầy! Hôm nay em không khỏe, em xin nghỉ được không ạ?",
+     "gl": [
+      [
+       "请假",
+       "qǐngjià",
+       "xin nghỉ phép",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "王老师",
+     "zh": "可以。你好好休息。",
+     "py": "Kěyǐ. Nǐ hǎohǎo xiūxi.",
+     "vi": "Được. Em nghỉ ngơi cho tốt nhé."
+    },
+    {
+     "sp": "小安",
+     "zh": "今天上课教什么？",
+     "py": "Jīntiān shàngkè jiào shénme?",
+     "vi": "Hôm nay lớp học gì ạ?"
+    },
+    {
+     "sp": "王老师",
+     "zh": "今天学二十个新词，下个星期考试。",
+     "py": "Jīntiān xué èrshí ge xīn cí, xià ge xīngqī kǎoshì.",
+     "vi": "Hôm nay học hai mươi từ mới, tuần sau thi."
+    },
+    {
+     "sp": "小安",
+     "zh": "我在家可以看哪些题？",
+     "py": "Wǒ zài jiā kěyǐ kàn nǎxiē tí?",
+     "vi": "Ở nhà em có thể làm những bài nào ạ?"
+    },
+    {
+     "sp": "王老师",
+     "zh": "书上第三课的题。我让班长告诉你。",
+     "py": "Shū shàng dì sān kè de tí. Wǒ ràng bānzhǎng gàosu nǐ.",
+     "vi": "Bài tập bài ba trong sách. Thầy sẽ bảo lớp trưởng nói với em."
+    }
+   ]
+  },
+  {
+   "titleVi": "Hỏi bài bạn",
+   "contextVi": "Hôm sau, Tiểu An hỏi Tiểu Lâm.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "昨天老师教的词你都懂了吗？",
+     "py": "Zuótiān lǎoshī jiào de cí nǐ dōu dǒng le ma?",
+     "vi": "Từ hôm qua thầy dạy bạn hiểu hết chưa?"
+    },
+    {
+     "sp": "小林",
+     "zh": "懂了。不过“意思”这个词有很多意思。",
+     "py": "Dǒng le. Búguò “yìsi” zhège cí yǒu hěn duō yìsi.",
+     "vi": "Hiểu rồi. Nhưng từ “意思” có nhiều nghĩa lắm.",
+     "gl": [
+      [
+       "不过",
+       "búguò",
+       "nhưng mà",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "这道题我做错了，你能教我吗？",
+     "py": "Zhè dào tí wǒ zuò cuò le, nǐ néng jiào wǒ ma?",
+     "vi": "Câu này mình làm sai rồi, bạn chỉ mình được không?",
+     "gl": [
+      [
+       "道",
+       "dào",
+       "món, câu, lượt",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "可以。你看，因为这里是“去”，所以不能用“来”。",
+     "py": "Kěyǐ. Nǐ kàn, yīnwèi zhèlǐ shì “qù”, suǒyǐ bù néng yòng “lái”.",
+     "vi": "Được. Bạn xem, vì chỗ này là “去”, nên không dùng “来” được.",
+     "gl": [
+      [
+       "用",
+       "yòng",
+       "dùng",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "啊，我懂了！谢谢你。",
+     "py": "A, wǒ dǒng le! Xièxie nǐ.",
+     "vi": "À, mình hiểu rồi! Cảm ơn bạn."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Xin phép: hôm nay tôi xin nghỉ được không?",
+   "zh": "我今天能请假吗？",
+   "py": "Wǒ jīntiān néng qǐngjià ma?",
+   "vi": "Hôm nay tôi xin nghỉ được không?",
+   "gl": [
+    [
+     "请假",
+     "qǐngjià",
+     "xin nghỉ phép",
+     3
+    ]
+   ]
+  },
+  {
+   "promptVi": "Hỏi: hôm nay lớp học những gì?",
+   "zh": "今天上课学了什么？",
+   "py": "Jīntiān shàngkè xué le shénme?",
+   "vi": "Hôm nay lớp học những gì?"
+  },
+  {
+   "promptVi": "Nói: câu này tôi làm sai rồi.",
+   "zh": "这道题我做错了。",
+   "py": "Zhè dào tí wǒ zuò cuò le.",
+   "vi": "Câu này tôi làm sai rồi.",
+   "gl": [
+    [
+     "道",
+     "dào",
+     "món, câu, lượt",
+     4
+    ]
+   ],
+   "noteVi": "Động từ + 错: làm sai."
+  },
+  {
+   "promptVi": "Hỏi: từ này nghĩa là gì?",
+   "zh": "这个词是什么意思？",
+   "py": "Zhège cí shì shénme yìsi?",
+   "vi": "Từ này nghĩa là gì?"
+  },
+  {
+   "promptVi": "Giải thích: vì tôi ốm, nên không đi học.",
+   "zh": "因为我病了，所以没去上课。",
+   "py": "Yīnwèi wǒ bìng le, suǒyǐ méi qù shàngkè.",
+   "vi": "Vì tôi ốm, nên không đi học.",
+   "noteVi": "因为……所以……"
+  },
+  {
+   "promptVi": "Nói: tôi quên mang cặp sách rồi.",
+   "zh": "我忘了带书包。",
+   "py": "Wǒ wàng le dài shūbāo.",
+   "vi": "Tôi quên mang cặp sách rồi.",
+   "gl": [
+    [
+     "带",
+     "dài",
+     "mang theo",
+     3
+    ]
+   ]
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "因为___，所以我没去上课。",
+   "frameVi": "Nêu lý do.",
+   "slots": [
+    {
+     "zh": "我病了",
+     "py": "Yīnwèi wǒ bìng le, suǒyǐ wǒ méi qù shàngkè.",
+     "vi": "Vì tôi ốm nên tôi không đi học."
+    },
+    {
+     "zh": "下大雨",
+     "py": "Yīnwèi xià dà yǔ, suǒyǐ wǒ méi qù shàngkè.",
+     "vi": "Vì mưa to nên tôi không đi học."
+    },
+    {
+     "zh": "我起晚了",
+     "py": "Yīnwèi wǒ qǐ wǎn le, suǒyǐ wǒ méi qù shàngkè.",
+     "vi": "Vì tôi dậy muộn nên tôi không đi học.",
+     "gl": [
+      [
+       "起",
+       "qǐ",
+       "dậy, thức dậy",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "frameZh": "我做___了。",
+   "frameVi": "Kết quả của việc làm.",
+   "slots": [
+    {
+     "zh": "错",
+     "py": "Wǒ zuò cuò le.",
+     "vi": "Tôi làm sai rồi."
+    },
+    {
+     "zh": "完",
+     "py": "Wǒ zuò wán le.",
+     "vi": "Tôi làm xong rồi."
+    },
+    {
+     "zh": "好",
+     "py": "Wǒ zuò hǎo le.",
+     "vi": "Tôi làm xong xuôi rồi."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-2-yinwei-suoyi",
+ "grammarNoteVi": "因为 nêu lý do, 所以 nêu kết quả: 因为我病了，所以没去上课. Khi nói nhanh có thể bỏ một vế. Hỏi lý do: 为什么. 题 là câu hỏi trong bài, đếm bằng 道: 三道题.",
+ "reading": {
+  "titleVi": "Ngày đầu đi học",
+  "lines": [
+   {
+    "zh": "今天开学，我们班来了一位新同学。",
+    "py": "Jīntiān kāixué, wǒmen bān lái le yí wèi xīn tóngxué.",
+    "vi": "Hôm nay khai giảng, lớp tôi có một bạn mới."
+   },
+   {
+    "zh": "他高中是在别的城市上的。",
+    "py": "Tā gāozhōng shì zài biéde chéngshì shàng de.",
+    "vi": "Cậu ấy học cấp ba ở thành phố khác.",
+    "gl": [
+     [
+      "别的",
+      "biéde",
+      "khác, cái khác, người khác",
+      3
+     ],
+     [
+      "城市",
+      "chéngshì",
+      "thành phố, đô thị",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "第一节课，他走错了教室。",
+    "py": "Dì yī jié kè, tā zǒu cuò le jiàoshì.",
+    "vi": "Tiết đầu tiên, cậu ấy vào nhầm phòng học.",
+    "gl": [
+     [
+      "节",
+      "jié",
+      "tiết",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "后来他找到我们班，可是又发现自己忘了带书包。",
+    "py": "Hòulái tā zhǎo dào wǒmen bān, kěshì yòu fāxiàn zìjǐ wàng le dài shūbāo.",
+    "vi": "Sau đó cậu ấy tìm được lớp tôi, nhưng lại phát hiện mình quên mang cặp sách.",
+    "gl": [
+     [
+      "后来",
+      "hòulái",
+      "sau này",
+      3
+     ],
+     [
+      "可是",
+      "kěshì",
+      "nhưng",
+      3
+     ],
+     [
+      "又",
+      "yòu",
+      "lại",
+      3
+     ],
+     [
+      "发现",
+      "fāxiàn",
+      "phát hiện",
+      3
+     ],
+     [
+      "带",
+      "dài",
+      "mang theo",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "老师笑着说：“没关系，你先跟同学一起看吧。”",
+    "py": "Lǎoshī xiào zhe shuō: “Méi guānxi, nǐ xiān gēn tóngxué yìqǐ kàn ba.”",
+    "vi": "Thầy cười nói: “Không sao, em xem chung với bạn trước nhé.”",
+    "gl": [
+     [
+      "先",
+      "xiān",
+      "trước, trước tiên",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "我让他坐在我旁边，我们一起看一本书。",
+    "py": "Wǒ ràng tā zuò zài wǒ pángbiān, wǒmen yìqǐ kàn yì běn shū.",
+    "vi": "Tôi nhường cho cậu ấy ngồi cạnh mình, hai đứa cùng xem một cuốn sách."
+   },
+   {
+    "zh": "因为他很聪明，所以老师教的题他都很快就懂了。",
+    "py": "Yīnwèi tā hěn cōngming, suǒyǐ lǎoshī jiào de tí tā dōu hěn kuài jiù dǒng le.",
+    "vi": "Vì cậu ấy rất thông minh, nên bài thầy dạy cậu ấy đều hiểu rất nhanh.",
+    "gl": [
+     [
+      "聪明",
+      "cōngming",
+      "thông minh, lanh lợi, sáng dạ",
+      3
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,357 @@
+{
+ "id": "hp3-h2-14",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h2-14; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Thời tiết và nơi chốn",
+   "vocabIds": [
+    "v-420",
+    "v-475",
+    "v-447",
+    "v-371",
+    "v-341",
+    "v-312",
+    "v-398"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Nối lý do và ý trái lại",
+   "vocabIds": [
+    "v-438",
+    "v-330",
+    "v-331",
+    "v-476",
+    "v-439",
+    "v-498"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Gặp ở đâu?",
+   "contextVi": "Tiểu Lâm và Tiểu An hẹn học nhóm cuối tuần.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "星期六我们在哪儿见？去公园还是去咖啡馆？",
+     "py": "Xīngqīliù wǒmen zài nǎr jiàn? Qù gōngyuán háishi qù kāfēiguǎn?",
+     "vi": "Thứ bảy mình gặp ở đâu? Đi công viên hay quán cà phê?",
+     "gl": [
+      [
+       "公园",
+       "gōngyuán",
+       "công viên",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "公园不错，但是天气预报说星期六是阴天。",
+     "py": "Gōngyuán búcuò, dànshì tiānqì yùbào shuō xīngqīliù shì yīntiān.",
+     "vi": "Công viên cũng được, nhưng dự báo thời tiết nói thứ bảy trời âm u.",
+     "gl": [
+      [
+       "公园",
+       "gōngyuán",
+       "công viên",
+       3
+      ],
+      [
+       "预报",
+       "yùbào",
+       "dự báo",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "阴天也可以啊，外面不太热。",
+     "py": "Yīntiān yě kěyǐ a, wàimiàn bú tài rè.",
+     "vi": "Trời âm u cũng được mà, bên ngoài không nóng lắm."
+    },
+    {
+     "sp": "小安",
+     "zh": "虽然不热，但是可能会下雨。",
+     "py": "Suīrán bú rè, dànshì kěnéng huì xià yǔ.",
+     "vi": "Tuy không nóng, nhưng có thể sẽ mưa."
+    },
+    {
+     "sp": "小林",
+     "zh": "那还是去咖啡馆吧。学校旁边那家最近。",
+     "py": "Nà háishi qù kāfēiguǎn ba. Xuéxiào pángbiān nà jiā zuì jìn.",
+     "vi": "Thế thôi đi quán cà phê đi. Quán cạnh trường gần nhất."
+    },
+    {
+     "sp": "小安",
+     "zh": "好，因为那家店人不多，所以很安静。",
+     "py": "Hǎo, yīnwèi nà jiā diàn rén bù duō, suǒyǐ hěn ānjìng.",
+     "vi": "Được, vì quán đó ít người nên rất yên tĩnh.",
+     "gl": [
+      [
+       "安静",
+       "ānjìng",
+       "yên tĩnh, yên ắng, bình tĩnh",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titleVi": "Chủ nhật đi đâu chơi",
+   "contextVi": "Hai bạn bàn tiếp.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "星期天是晴天，我们去爬山吧！",
+     "py": "Xīngqītiān shì qíngtiān, wǒmen qù pá shān ba!",
+     "vi": "Chủ nhật trời nắng, mình đi leo núi nhé!",
+     "gl": [
+      [
+       "爬",
+       "pá",
+       "leo, trèo",
+       3
+      ],
+      [
+       "山",
+       "shān",
+       "núi, ngọn núi",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "那座山太高了，我爬不上去。",
+     "py": "Nà zuò shān tài gāo le, wǒ pá bu shàngqu.",
+     "vi": "Núi đó cao quá, mình leo không nổi đâu.",
+     "gl": [
+      [
+       "座",
+       "zuò",
+       "chỗ ngồi, ghế ngồi",
+       4
+      ],
+      [
+       "山",
+       "shān",
+       "núi, ngọn núi",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "虽然山很高，但是上面很漂亮。",
+     "py": "Suīrán shān hěn gāo, dànshì shàngmiàn hěn piàoliang.",
+     "vi": "Tuy núi cao, nhưng trên đó đẹp lắm.",
+     "gl": [
+      [
+       "山",
+       "shān",
+       "núi, ngọn núi",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "在家看电视太没意思了。好，我们去吧！",
+     "py": "Zài jiā kàn diànshì tài méi yìsi le. Hǎo, wǒmen qù ba!",
+     "vi": "Ở nhà xem ti vi chán quá. Được, mình đi!"
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi: đi công viên hay quán cà phê?",
+   "zh": "去公园还是去咖啡馆？",
+   "py": "Qù gōngyuán háishi qù kāfēiguǎn?",
+   "vi": "Đi công viên hay quán cà phê?",
+   "gl": [
+    [
+     "公园",
+     "gōngyuán",
+     "công viên",
+     3
+    ]
+   ]
+  },
+  {
+   "promptVi": "Nói: tuy không nóng, nhưng có thể mưa.",
+   "zh": "虽然不热，但是可能会下雨。",
+   "py": "Suīrán bú rè, dànshì kěnéng huì xià yǔ.",
+   "vi": "Tuy không nóng, nhưng có thể mưa.",
+   "noteVi": "虽然……但是……"
+  },
+  {
+   "promptVi": "Đề xuất: thôi đi quán cà phê đi.",
+   "zh": "还是去咖啡馆吧。",
+   "py": "Háishi qù kāfēiguǎn ba.",
+   "vi": "Thôi đi quán cà phê đi.",
+   "noteVi": "还是……吧: chọn sau khi cân nhắc."
+  },
+  {
+   "promptVi": "Nói: quán đó gần nhất.",
+   "zh": "那家最近。",
+   "py": "Nà jiā zuì jìn.",
+   "vi": "Quán đó gần nhất.",
+   "noteVi": "最 + tính từ."
+  },
+  {
+   "promptVi": "Nói: ở nhà chán quá.",
+   "zh": "在家太没意思了。",
+   "py": "Zài jiā tài méi yìsi le.",
+   "vi": "Ở nhà chán quá."
+  },
+  {
+   "promptVi": "Giải thích: vì ít người, nên rất yên tĩnh.",
+   "zh": "因为人不多，所以很安静。",
+   "py": "Yīnwèi rén bù duō, suǒyǐ hěn ānjìng.",
+   "vi": "Vì ít người, nên rất yên tĩnh.",
+   "gl": [
+    [
+     "安静",
+     "ānjìng",
+     "yên tĩnh, yên ắng, bình tĩnh",
+     3
+    ]
+   ]
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "虽然___，但是我很喜欢。",
+   "frameVi": "Dù vậy vẫn thích.",
+   "slots": [
+    {
+     "zh": "有点儿远",
+     "py": "Suīrán yǒudiǎnr yuǎn, dànshì wǒ hěn xǐhuan.",
+     "vi": "Tuy hơi xa, nhưng tôi rất thích."
+    },
+    {
+     "zh": "有点儿贵",
+     "py": "Suīrán yǒudiǎnr guì, dànshì wǒ hěn xǐhuan.",
+     "vi": "Tuy hơi đắt, nhưng tôi rất thích."
+    },
+    {
+     "zh": "人很多",
+     "py": "Suīrán rén hěn duō, dànshì wǒ hěn xǐhuan.",
+     "vi": "Tuy đông người, nhưng tôi rất thích."
+    }
+   ]
+  },
+  {
+   "frameZh": "还是___吧。",
+   "frameVi": "Đề xuất sau khi cân nhắc.",
+   "slots": [
+    {
+     "zh": "去咖啡馆",
+     "py": "Háishi qù kāfēiguǎn ba.",
+     "vi": "Thôi đi quán cà phê đi."
+    },
+    {
+     "zh": "在家看书",
+     "py": "Háishi zài jiā kàn shū ba.",
+     "vi": "Thôi ở nhà đọc sách đi."
+    },
+    {
+     "zh": "明天去",
+     "py": "Háishi míngtiān qù ba.",
+     "vi": "Thôi mai hẵng đi."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-2-suiran-danshi",
+ "grammarNoteVi": "虽然 A，但是 B: dù A nhưng B; B trái với điều người nghe đoán từ A. Đề xuất nhẹ: 还是……吧 (还是去咖啡馆吧). 最 + tính từ: nhất.",
+ "reading": {
+  "titleVi": "Hai quán cà phê",
+  "lines": [
+   {
+    "zh": "我家附近有两家咖啡馆。",
+    "py": "Wǒ jiā fùjìn yǒu liǎng jiā kāfēiguǎn.",
+    "vi": "Gần nhà tôi có hai quán cà phê.",
+    "gl": [
+     [
+      "附近",
+      "fùjìn",
+      "vùng lân cận, khu vực gần đây, xung quan",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "一家离我家很近，走路五分钟就到。",
+    "py": "Yì jiā lí wǒ jiā hěn jìn, zǒulù wǔ fēnzhōng jiù dào.",
+    "vi": "Một quán rất gần nhà tôi, đi bộ năm phút là tới."
+   },
+   {
+    "zh": "虽然那家很近，但是人很多，有点儿吵。",
+    "py": "Suīrán nà jiā hěn jìn, dànshì rén hěn duō, yǒudiǎnr chǎo.",
+    "vi": "Tuy quán đó gần, nhưng đông người, hơi ồn.",
+    "gl": [
+     [
+      "吵",
+      "chǎo",
+      "ồn ào, ầm ĩ",
+      5
+     ]
+    ]
+   },
+   {
+    "zh": "另一家有点儿远，但是外面有很多花，很安静。",
+    "py": "Lìng yì jiā yǒudiǎnr yuǎn, dànshì wàimiàn yǒu hěn duō huā, hěn ānjìng.",
+    "vi": "Quán kia hơi xa, nhưng bên ngoài có nhiều hoa, rất yên tĩnh.",
+    "gl": [
+     [
+      "另",
+      "lìng",
+      "khác",
+      4
+     ],
+     [
+      "安静",
+      "ānjìng",
+      "yên tĩnh, yên ắng, bình tĩnh",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "晴天的时候，我最喜欢坐在外面看书。",
+    "py": "Qíngtiān de shíhou, wǒ zuì xǐhuan zuò zài wàimiàn kàn shū.",
+    "vi": "Những hôm trời nắng, tôi thích nhất là ngồi ngoài đọc sách."
+   },
+   {
+    "zh": "阴天的时候，我就在家旁边的那家喝一杯。",
+    "py": "Yīntiān de shíhou, wǒ jiù zài jiā pángbiān de nà jiā hē yì bēi.",
+    "vi": "Những hôm trời âm u, tôi uống một cốc ở quán cạnh nhà."
+   },
+   {
+    "zh": "因为这两家都不错，所以我很难说哪家最好。",
+    "py": "Yīnwèi zhè liǎng jiā dōu búcuò, suǒyǐ wǒ hěn nán shuō nǎ jiā zuì hǎo.",
+    "vi": "Vì cả hai quán đều được, nên tôi khó nói quán nào tốt nhất.",
+    "gl": [
+     [
+      "难",
+      "nán",
+      "khó",
+      3
+     ]
+    ]
+   }
+  ]
+ }
+}

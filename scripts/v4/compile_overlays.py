@@ -56,9 +56,14 @@ HANDBOOK = {g["id"] for n in range(1, 7) for g in load(f"grammar/handbook-hsk{n}
 READINGS: dict[str, set[str]] = {}
 LEVEL: dict[str, int] = {}
 MEANING: dict[str, str] = {}
+BY_READING: dict[tuple[str, str], tuple[int, str]] = {}  # (word, reading) -> (level, short meaning)
 for v in VOCAB:
     w = v["simplified"]
-    READINGS.setdefault(w, set()).add(re.sub(r"\s+", " ", v["pinyinDisplay"].replace("…", "")).strip())
+    r = re.sub(r"\s+", " ", v["pinyinDisplay"].replace("…", "")).strip()
+    READINGS.setdefault(w, set()).add(r)
+    short = (v["viMeaning"] or "").split(";")[0].split("；")[0].split("(")[0].strip()[:40]
+    if (w, r) not in BY_READING or v["hskLevel"] < BY_READING[(w, r)][0]:
+        BY_READING[(w, r)] = (v["hskLevel"], short)
     if w not in LEVEL or v["hskLevel"] < LEVEL[w]:
         LEVEL[w] = v["hskLevel"]
         MEANING[w] = (v["viMeaning"] or "").split(";")[0].split("；")[0].split("(")[0].strip()[:40]
@@ -119,6 +124,17 @@ EXTRA = {
     "上边": "shàngbian", "下边": "xiàbian", "前边": "qiánbian", "后边": "hòubian", "里边": "lǐbian",
     "左边": "zuǒbian", "右边": "yòubian", "旁边": "pángbiān", "东边": "dōngbian", "西边": "xībian",
     "南边": "nánbian", "北边": "běibian", "上面": "shàngmiàn", "下面": "xiàmiàn",
+    # Reduplicated verbs take a neutral second syllable; 长 "long" after a degree word.
+    "看看": "kànkan", "试试": "shìshi", "想想": "xiǎngxiang", "走走": "zǒuzou", "问问": "wènwen",
+    "听听": "tīngting", "说说": "shuōshuo", "等等": "děngdeng", "尝尝": "chángchang", "找找": "zhǎozhao",
+    "多长": "duō cháng", "很长": "hěn cháng", "太长": "tài cháng", "这么长": "zhème cháng", "那么长": "nàme cháng",
+    "房东": "fángdōng", "慢慢地": "mànmàn de", "好好": "hǎohǎo",
+    "村子": "cūnzi", "篮球队": "lánqiú duì", "足球队": "zúqiú duì", "好多了": "hǎo duō le", "哇": "wā",
+    "星期一": "xīngqīyī", "星期二": "xīngqī'èr", "星期三": "xīngqīsān", "星期四": "xīngqīsì",
+    "星期五": "xīngqīwǔ", "星期六": "xīngqīliù", "河边": "hébiān", "海边": "hǎibiān", "路边": "lùbiān",
+    "楼下": "lóuxià", "楼上": "lóushàng", "班长": "bānzhǎng", "睡不着": "shuì bu zháo",
+    "咖啡馆": "kāfēiguǎn", "阴天": "yīntiān", "晴天": "qíngtiān", "牛肉": "niúròu", "羊肉": "yángròu",
+    "肉菜": "ròucài", "你好好": "nǐ hǎohǎo", "外国人": "wàiguórén", "爬不上去": "pá bu shàngqu", "上去": "shàngqu", "下去": "xiàqu",
 }
 EXTRA.pop("觉", None)  # a lone 觉 is ambiguous; 睡觉 and 觉得 are listed above
 DICT: dict[str, str] = {}
@@ -126,8 +142,11 @@ for w, rs in READINGS.items():
     if len(rs) == 1 and len(w) > 1:
         DICT[w] = next(iter(rs))
 DICT.update(EXTRA)
+for _sn, _sp in (("王", "Wáng"), ("李", "Lǐ"), ("张", "Zhāng"), ("刘", "Liú"), ("陈", "Chén"), ("林", "Lín"),
+                 ("周", "Zhōu"), ("马", "Mǎ"), ("高", "Gāo"), ("黄", "Huáng"), ("杨", "Yáng"), ("赵", "Zhào"), ("阮", "Ruǎn")):
+    DICT["姓" + _sn] = "xìng " + _sp
 # Dictionary words that the greedy match finds across a word boundary in our sentences.
-for w in ("多元", "说明天", "上学期"):
+for w in ("多元", "说明天", "上学期", "最近", "最好"):  # 最近/最好 read as 最 + adjective in our lines
     DICT.pop(w, None)
 MAXLEN = max(len(w) for w in DICT)
 
@@ -205,7 +224,7 @@ def char_reading(tokens, k: int) -> str:
         return "le"
     if w == "着" and prev and HAN.match(prev[-1]):
         return "zhe"
-    if w == "过" and prev and HAN.match(prev[-1]) and nxt not in ("来", "去") and prev[-1] not in "不没太":
+    if w == "过" and prev and HAN.match(prev[-1]) and nxt not in ("来", "去") and prev[-1] not in "不没太又再也都还就才刚先已":
         return "guo"
     if w == "地" and len(prev) >= 2 and nxt and HAN.match(nxt[0]):
         return "de"
@@ -292,13 +311,30 @@ def to_pinyin(zh: str) -> str:
     return out
 
 
-def above_level(zh: str, level: int):
+def reading_in_line(w: str, py: str):
+    """The HSK reading of w that the line's pinyin actually uses; None if it cannot be told."""
+    rs = READINGS[w]
+    if len(rs) == 1:
+        return next(iter(rs))
+    low = py.lower()
+    tokens = set(re.findall(r"[a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü']+", low))
+    flat = re.sub(r"[^a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]", "", low)
+    hits = [r for r in rs if (r.lower() in tokens if " " not in r and len(w) == 1 else r.lower().replace(" ", "").replace("'", "") in flat)]
+    return hits[0] if len(hits) == 1 else None
+
+
+def above_level(zh: str, level: int, py: str):
     seen, gl = set(), []
     for w, _ in segment(zh):
-        lv = LEVEL.get(w)
-        if lv and lv > level and w not in seen:
+        if w in seen or w not in LEVEL:
+            continue
+        r = reading_in_line(w, py)
+        if r is None:
+            continue
+        lv, meaning = BY_READING[(w, r)]
+        if lv > level:
             seen.add(w)
-            gl.append([w, DICT.get(w) or next(iter(READINGS[w])), MEANING[w], lv])
+            gl.append([w, DICT.get(w, r) if len(READINGS[w]) == 1 else r, meaning, lv])
     return gl
 
 
@@ -341,7 +377,7 @@ def compile_block(b, path):
     def make_line(zh: str, vi: str, sp: str | None = None, given: str | None = None):
         py = given or to_pinyin(zh)
         line = {"sp": sp, "zh": zh, "py": py, "vi": vi} if sp else {"zh": zh, "py": py, "vi": vi}
-        gl = above_level(zh, level)
+        gl = above_level(zh, level, py)
         if gl:
             line["gl"] = gl
             report["above"].update(g[0] for g in gl)

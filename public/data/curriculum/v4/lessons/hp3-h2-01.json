@@ -1,0 +1,290 @@
+{
+ "id": "hp3-h2-01",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h2-01; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Đang trên đường",
+   "vocabIds": [
+    "v-319",
+    "v-393",
+    "v-491",
+    "v-431",
+    "v-334",
+    "v-471"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Sắp tới, đã tới",
+   "vocabIds": [
+    "v-472",
+    "v-386",
+    "v-384",
+    "v-397",
+    "v-376",
+    "v-382",
+    "v-313"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Đến muộn",
+   "contextVi": "Tiểu Lâm đã đứng đợi ở rạp chiếu phim.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "喂，小安，你到了吗？",
+     "py": "Wèi, Xiǎo Ān, nǐ dào le ma?",
+     "vi": "A lô, An ơi, bạn tới chưa?"
+    },
+    {
+     "sp": "小安",
+     "zh": "不好意思，我还在路上。",
+     "py": "Bù hǎoyìsi, wǒ hái zài lùshang.",
+     "vi": "Xin lỗi nhé, mình vẫn đang trên đường."
+    },
+    {
+     "sp": "小林",
+     "zh": "你几点出门的？",
+     "py": "Nǐ jǐ diǎn chūmén de?",
+     "vi": "Bạn ra khỏi nhà lúc mấy giờ?"
+    },
+    {
+     "sp": "小安",
+     "zh": "六点半。路上车太多，开得很慢。",
+     "py": "Liù diǎn bàn. Lùshang chē tài duō, kāi de hěn màn.",
+     "vi": "Sáu rưỡi. Trên đường xe nhiều quá, đi rất chậm."
+    },
+    {
+     "sp": "小林",
+     "zh": "电影快要开始了。",
+     "py": "Diànyǐng kuàiyào kāishǐ le.",
+     "vi": "Phim sắp bắt đầu rồi."
+    },
+    {
+     "sp": "小安",
+     "zh": "我可能还要十分钟。你能等我一会儿吗？",
+     "py": "Wǒ kěnéng hái yào shí fēnzhōng. Nǐ néng děng wǒ yíhuìr ma?",
+     "vi": "Chắc mình còn mười phút nữa. Bạn đợi mình một lát được không?"
+    },
+    {
+     "sp": "小林",
+     "zh": "可以，我在门口等你。",
+     "py": "Kěyǐ, wǒ zài ménkǒu děng nǐ.",
+     "vi": "Được, mình đợi bạn ở cửa."
+    },
+    {
+     "sp": "小安",
+     "zh": "好，我很快就到。",
+     "py": "Hǎo, wǒ hěn kuài jiù dào.",
+     "vi": "Ừ, mình tới ngay đây."
+    }
+   ]
+  },
+  {
+   "titleVi": "Vừa kịp",
+   "contextVi": "Tiểu An chạy đến cửa rạp.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "对不起，我来晚了。",
+     "py": "Duìbuqǐ, wǒ lái wǎn le.",
+     "vi": "Xin lỗi, mình đến muộn."
+    },
+    {
+     "sp": "小林",
+     "zh": "没关系，电影还没开始呢。",
+     "py": "Méi guānxi, diànyǐng hái méi kāishǐ ne.",
+     "vi": "Không sao, phim vẫn chưa bắt đầu đâu."
+    },
+    {
+     "sp": "小安",
+     "zh": "你等了多长时间？",
+     "py": "Nǐ děng le duō cháng shíjiān?",
+     "vi": "Bạn đợi bao lâu rồi?"
+    },
+    {
+     "sp": "小林",
+     "zh": "我已经等了二十分钟了。",
+     "py": "Wǒ yǐjīng děng le èrshí fēnzhōng le.",
+     "vi": "Mình đợi hai mươi phút rồi."
+    },
+    {
+     "sp": "小安",
+     "zh": "真不好意思！下次我早点儿出门。",
+     "py": "Zhēn bù hǎoyìsi! Xià cì wǒ zǎo diǎnr chūmén.",
+     "vi": "Ngại quá! Lần sau mình sẽ ra khỏi nhà sớm hơn."
+    },
+    {
+     "sp": "小林",
+     "zh": "走吧，我们快进去。",
+     "py": "Zǒu ba, wǒmen kuài jìnqu.",
+     "vi": "Đi thôi, mình vào nhanh nào."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Báo: xin lỗi, tôi vẫn đang trên đường.",
+   "zh": "不好意思，我还在路上。",
+   "py": "Bù hǎoyìsi, wǒ hái zài lùshang.",
+   "vi": "Xin lỗi, tôi vẫn đang trên đường."
+  },
+  {
+   "promptVi": "Hỏi: bạn tới chưa?",
+   "zh": "你到了吗？",
+   "py": "Nǐ dào le ma?",
+   "vi": "Bạn tới chưa?"
+  },
+  {
+   "promptVi": "Nhờ: bạn đợi tôi một lát được không?",
+   "zh": "你能等我一会儿吗？",
+   "py": "Nǐ néng děng wǒ yíhuìr ma?",
+   "vi": "Bạn đợi tôi một lát được không?",
+   "noteVi": "一会儿 đứng sau động từ: một lát."
+  },
+  {
+   "promptVi": "Nói: phim vẫn chưa bắt đầu.",
+   "zh": "电影还没开始呢。",
+   "py": "Diànyǐng hái méi kāishǐ ne.",
+   "vi": "Phim vẫn chưa bắt đầu.",
+   "noteVi": "还没 + động từ, không thêm 了."
+  },
+  {
+   "promptVi": "Nói: tôi đợi hai mươi phút rồi.",
+   "zh": "我已经等了二十分钟了。",
+   "py": "Wǒ yǐjīng děng le èrshí fēnzhōng le.",
+   "vi": "Tôi đã đợi hai mươi phút rồi."
+  },
+  {
+   "promptVi": "Nói: tôi sắp tới rồi.",
+   "zh": "我快要到了。",
+   "py": "Wǒ kuàiyào dào le.",
+   "vi": "Tôi sắp tới rồi.",
+   "noteVi": "快要……了 = sắp."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我还没___呢。",
+   "frameVi": "Việc vẫn chưa xảy ra.",
+   "slots": [
+    {
+     "zh": "吃饭",
+     "py": "Wǒ hái méi chī fàn ne.",
+     "vi": "Tôi vẫn chưa ăn cơm."
+    },
+    {
+     "zh": "出门",
+     "py": "Wǒ hái méi chūmén ne.",
+     "vi": "Tôi vẫn chưa ra khỏi nhà."
+    },
+    {
+     "zh": "到",
+     "py": "Wǒ hái méi dào ne.",
+     "vi": "Tôi vẫn chưa tới."
+    }
+   ]
+  },
+  {
+   "frameZh": "___快要开始了。",
+   "frameVi": "Sắp bắt đầu.",
+   "slots": [
+    {
+     "zh": "电影",
+     "py": "Diànyǐng kuàiyào kāishǐ le.",
+     "vi": "Phim sắp bắt đầu rồi."
+    },
+    {
+     "zh": "汉语课",
+     "py": "Hànyǔ kè kuàiyào kāishǐ le.",
+     "vi": "Tiết tiếng Trung sắp bắt đầu rồi."
+    },
+    {
+     "zh": "比赛",
+     "py": "Bǐsài kuàiyào kāishǐ le.",
+     "vi": "Trận đấu sắp bắt đầu rồi.",
+     "gl": [
+      [
+       "比赛",
+       "bǐsài",
+       "thi đấu, tranh tài",
+       3
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-2-haimei",
+ "grammarNoteVi": "还没(有) + động từ (+ 呢): việc vẫn chưa xảy ra, không thêm 了 (电影还没开始呢). 已经……了: đã rồi. 快要……了: sắp. 就 trước động từ: sớm, ngay (我很快就到).",
+ "reading": {
+  "titleVi": "Một buổi tối vội vàng",
+  "lines": [
+   {
+    "zh": "今天我和小林七点在电影院见。",
+    "py": "Jīntiān wǒ hé Xiǎo Lín qī diǎn zài diànyǐngyuàn jiàn.",
+    "vi": "Hôm nay tôi và Lâm hẹn gặp nhau ở rạp chiếu phim lúc bảy giờ."
+   },
+   {
+    "zh": "我六点半才出门，已经有点儿晚了。",
+    "py": "Wǒ liù diǎn bàn cái chūmén, yǐjīng yǒudiǎnr wǎn le.",
+    "vi": "Sáu rưỡi tôi mới ra khỏi nhà, đã hơi muộn rồi.",
+    "gl": [
+     [
+      "才",
+      "cái",
+      "mới",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "路上车很多，出租车走得很慢。",
+    "py": "Lùshang chē hěn duō, chūzūchē zǒu de hěn màn.",
+    "vi": "Trên đường xe rất đông, taxi đi rất chậm."
+   },
+   {
+    "zh": "我正想给小林打电话，他就给我打来了。",
+    "py": "Wǒ zhèng xiǎng gěi Xiǎo Lín dǎ diànhuà, tā jiù gěi wǒ dǎ lái le.",
+    "vi": "Tôi đang định gọi cho Lâm thì cậu ấy đã gọi cho tôi."
+   },
+   {
+    "zh": "我说：“不好意思，我可能要晚到一会儿。”",
+    "py": "Wǒ shuō: “Bù hǎoyìsi, wǒ kěnéng yào wǎn dào yíhuìr.”",
+    "vi": "Tôi nói: “Xin lỗi nhé, chắc mình đến muộn một lát.”"
+   },
+   {
+    "zh": "他说：“没关系，电影还没开始，我等你。”",
+    "py": "Tā shuō: “Méi guānxi, diànyǐng hái méi kāishǐ, wǒ děng nǐ.”",
+    "vi": "Cậu ấy nói: “Không sao, phim chưa bắt đầu, mình đợi bạn.”"
+   },
+   {
+    "zh": "七点十分，我到了电影院。",
+    "py": "Qī diǎn shífēn, wǒ dào le diànyǐngyuàn.",
+    "vi": "Bảy giờ mười, tôi đến rạp chiếu phim.",
+    "gl": [
+     [
+      "十分",
+      "shífēn",
+      "rất",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "那时，电影快要开始了。",
+    "py": "Nà shí, diànyǐng kuàiyào kāishǐ le.",
+    "vi": "Lúc đó, phim sắp bắt đầu."
+   }
+  ]
+ }
+}

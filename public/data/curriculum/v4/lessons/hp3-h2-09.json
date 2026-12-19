@@ -1,0 +1,307 @@
+{
+ "id": "hp3-h2-09",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h2-09; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Gọi điện và nhắn lại",
+   "vocabIds": [
+    "v-301",
+    "v-343",
+    "v-345",
+    "v-361",
+    "v-432",
+    "v-492"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Gia đình và thói quen",
+   "vocabIds": [
+    "v-369",
+    "v-374",
+    "v-417",
+    "v-487",
+    "v-428",
+    "v-455"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Gọi không gặp",
+   "contextVi": "Tiểu An gọi điện đến nhà thầy Vương.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "喂，您好！请问王老师在家吗？",
+     "py": "Wèi, nín hǎo! Qǐngwèn Wáng lǎoshī zài jiā ma?",
+     "vi": "A lô, chào cô! Xin hỏi thầy Vương có nhà không ạ?"
+    },
+    {
+     "sp": "王太太",
+     "zh": "我是他妻子。他出去了，还没回来。",
+     "py": "Wǒ shì tā qīzi. Tā chūqu le, hái méi huílai.",
+     "vi": "Tôi là vợ thầy. Thầy đi ra ngoài rồi, chưa về."
+    },
+    {
+     "sp": "小安",
+     "zh": "他什么时候回来？",
+     "py": "Tā shénme shíhou huílai?",
+     "vi": "Khi nào thầy về ạ?"
+    },
+    {
+     "sp": "王太太",
+     "zh": "可能晚上八点。你有什么事情吗？",
+     "py": "Kěnéng wǎnshang bā diǎn. Nǐ yǒu shénme shìqing ma?",
+     "vi": "Chắc khoảng tám giờ tối. Cháu có việc gì không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我是他的学生小安。请您告诉他，我下个周不能去上课了。",
+     "py": "Wǒ shì tā de xuésheng Xiǎo Ān. Qǐng nín gàosu tā, wǒ xià ge zhōu bù néng qù shàngkè le.",
+     "vi": "Cháu là học sinh của thầy, tên An. Nhờ cô nói với thầy là tuần sau cháu không đi học được ạ."
+    },
+    {
+     "sp": "王太太",
+     "zh": "好，我让他给你回电话。",
+     "py": "Hǎo, wǒ ràng tā gěi nǐ huí diànhuà.",
+     "vi": "Được, cô sẽ bảo thầy gọi lại cho cháu."
+    },
+    {
+     "sp": "小安",
+     "zh": "谢谢您！",
+     "py": "Xièxie nín!",
+     "vi": "Cháu cảm ơn cô!"
+    }
+   ]
+  },
+  {
+   "titleVi": "Thầy gọi lại",
+   "contextVi": "Tám giờ tối.",
+   "lines": [
+    {
+     "sp": "王老师",
+     "zh": "小安啊，我妻子说你给我打过电话。有什么事情？",
+     "py": "Xiǎo Ān a, wǒ qīzi shuō nǐ gěi wǒ dǎ guo diànhuà. Yǒu shénme shìqing?",
+     "vi": "An à, vợ thầy nói em có gọi cho thầy. Có việc gì thế?"
+    },
+    {
+     "sp": "小安",
+     "zh": "王老师好！我下个周要跟爸爸妈妈回老家。",
+     "py": "Wáng lǎoshī hǎo! Wǒ xià ge zhōu yào gēn bàba māma huí lǎojiā.",
+     "vi": "Em chào thầy! Tuần sau em phải cùng bố mẹ về quê.",
+     "gl": [
+      [
+       "老家",
+       "lǎojiā",
+       "quê nhà",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "王老师",
+     "zh": "没关系。你可以经常上网看看我们的课。",
+     "py": "Méi guānxi. Nǐ kěyǐ jīngcháng shàngwǎng kànkan wǒmen de kè.",
+     "vi": "Không sao. Em có thể thường xuyên lên mạng xem bài của lớp."
+    },
+    {
+     "sp": "小安",
+     "zh": "好的。我希望回来以后还能跟上大家。",
+     "py": "Hǎo de. Wǒ xīwàng huílai yǐhòu hái néng gēn shàng dàjiā.",
+     "vi": "Vâng ạ. Em hy vọng về rồi vẫn theo kịp mọi người.",
+     "gl": [
+      [
+       "以后",
+       "yǐhòu",
+       "sau này",
+       3
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi qua điện thoại: xin hỏi thầy Vương có nhà không?",
+   "zh": "请问王老师在家吗？",
+   "py": "Qǐngwèn Wáng lǎoshī zài jiā ma?",
+   "vi": "Xin hỏi thầy Vương có nhà không?"
+  },
+  {
+   "promptVi": "Nhắn: nhờ cô nói với thầy là tôi đã gọi.",
+   "zh": "请您告诉他，我打过电话。",
+   "py": "Qǐng nín gàosu tā, wǒ dǎ guo diànhuà.",
+   "vi": "Nhờ cô nói với thầy là tôi đã gọi.",
+   "noteVi": "请 + người + động từ."
+  },
+  {
+   "promptVi": "Hứa: tôi sẽ bảo anh ấy gọi lại cho bạn.",
+   "zh": "我让他给你回电话。",
+   "py": "Wǒ ràng tā gěi nǐ huí diànhuà.",
+   "vi": "Tôi sẽ bảo anh ấy gọi lại cho bạn.",
+   "noteVi": "让 + người + làm gì."
+  },
+  {
+   "promptVi": "Hỏi: bạn có việc gì không?",
+   "zh": "你有什么事情吗？",
+   "py": "Nǐ yǒu shénme shìqing ma?",
+   "vi": "Bạn có việc gì không?"
+  },
+  {
+   "promptVi": "Nói: tuần sau tôi về quê cùng bố mẹ.",
+   "zh": "下个周我跟爸爸妈妈回老家。",
+   "py": "Xià ge zhōu wǒ gēn bàba māma huí lǎojiā.",
+   "vi": "Tuần sau tôi về quê cùng bố mẹ.",
+   "gl": [
+    [
+     "老家",
+     "lǎojiā",
+     "quê nhà",
+     4
+    ]
+   ],
+   "noteVi": "跟 + người: cùng với ai."
+  },
+  {
+   "promptVi": "Chúc: mong bạn sớm khỏe lại.",
+   "zh": "希望你身体快点儿好起来。",
+   "py": "Xīwàng nǐ shēntǐ kuài diǎnr hǎo qǐlai.",
+   "vi": "Mong bạn sớm khỏe lại.",
+   "noteVi": "希望 + cả một mệnh đề."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "请你告诉他___。",
+   "frameVi": "Nhờ chuyển lời.",
+   "slots": [
+    {
+     "zh": "我打过电话",
+     "py": "Qǐng nǐ gàosu tā wǒ dǎ guo diànhuà.",
+     "vi": "Nhờ bạn nói với anh ấy là tôi đã gọi."
+    },
+    {
+     "zh": "明天不上课",
+     "py": "Qǐng nǐ gàosu tā míngtiān bú shàngkè.",
+     "vi": "Nhờ bạn nói với anh ấy là mai không học."
+    },
+    {
+     "zh": "我在门口等他",
+     "py": "Qǐng nǐ gàosu tā wǒ zài ménkǒu děng tā.",
+     "vi": "Nhờ bạn nói với anh ấy là tôi đợi ở cửa."
+    }
+   ]
+  },
+  {
+   "frameZh": "我让他___。",
+   "frameVi": "Bảo ai làm gì.",
+   "slots": [
+    {
+     "zh": "给你回电话",
+     "py": "Wǒ ràng tā gěi nǐ huí diànhuà.",
+     "vi": "Tôi sẽ bảo anh ấy gọi lại cho bạn."
+    },
+    {
+     "zh": "早点儿回来",
+     "py": "Wǒ ràng tā zǎo diǎnr huílai.",
+     "vi": "Tôi sẽ bảo anh ấy về sớm một chút."
+    },
+    {
+     "zh": "去买药",
+     "py": "Wǒ ràng tā qù mǎi yào.",
+     "vi": "Tôi sẽ bảo anh ấy đi mua thuốc."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-2-pivotal-jianyu",
+ "grammarNoteVi": "Câu kiêm ngữ: 请/叫/让 + người + làm gì (请他给我回电话). Người ở giữa vừa là tân ngữ của 请, vừa là chủ ngữ của động từ sau. 跟 + người + 说: nói với ai.",
+ "reading": {
+  "titleVi": "Bà hàng xóm",
+  "lines": [
+   {
+    "zh": "我家旁边住着一对老人，丈夫姓李，妻子姓张。",
+    "py": "Wǒ jiā pángbiān zhù zhe yí duì lǎorén, zhàngfu xìng Lǐ, qīzi xìng Zhāng.",
+    "vi": "Cạnh nhà tôi có một đôi vợ chồng già, chồng họ Lý, vợ họ Trương.",
+    "gl": [
+     [
+      "老人",
+      "lǎorén",
+      "người cao tuổi",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "他们的儿子在上海工作，一年只回来一次。",
+    "py": "Tāmen de érzi zài Shànghǎi gōngzuò, yì nián zhǐ huílai yí cì.",
+    "vi": "Con trai họ làm việc ở Thượng Hải, mỗi năm chỉ về một lần.",
+    "gl": [
+     [
+      "只",
+      "zhǐ",
+      "chỉ, chỉ có, chỉ là",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "儿子经常给他们打电话，每个周都打两三次。",
+    "py": "Érzi jīngcháng gěi tāmen dǎ diànhuà, měi ge zhōu dōu dǎ liǎng sān cì.",
+    "vi": "Người con thường xuyên gọi điện cho ông bà, tuần nào cũng gọi hai ba lần."
+   },
+   {
+    "zh": "张奶奶不会上网，有一天她请我教她。",
+    "py": "Zhāng nǎinai bú huì shàngwǎng, yǒu yì tiān tā qǐng wǒ jiào tā.",
+    "vi": "Bà Trương không biết lên mạng, một hôm bà nhờ tôi dạy bà.",
+    "gl": [
+     [
+      "张",
+      "zhāng",
+      "mở ra, há ra",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "我给她介绍了怎么在手机上看视频。",
+    "py": "Wǒ gěi tā jièshào le zěnme zài shǒujī shàng kàn shìpín.",
+    "vi": "Tôi chỉ cho bà cách xem video trên điện thoại.",
+    "gl": [
+     [
+      "视频",
+      "shìpín",
+      "video",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "现在她每天都跟儿子在网上见面。",
+    "py": "Xiànzài tā měi tiān dōu gēn érzi zài wǎngshang jiànmiàn.",
+    "vi": "Bây giờ ngày nào bà cũng gặp con trai trên mạng.",
+    "gl": [
+     [
+      "见面",
+      "jiànmiàn",
+      "gặp mặt, gặp nhau",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "她笑着告诉我：“我希望你也经常来我家玩儿啊！”",
+    "py": "Tā xiào zhe gàosu wǒ: “Wǒ xīwàng nǐ yě jīngcháng lái wǒ jiā wánr a!”",
+    "vi": "Bà cười bảo tôi: “Bà mong cháu cũng hay sang nhà bà chơi nhé!”"
+   }
+  ]
+ }
+}

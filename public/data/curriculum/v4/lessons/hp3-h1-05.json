@@ -112,7 +112,7 @@
     {
      "sp": "小林",
      "zh": "今天星期五。",
-     "py": "Jīntiān xīngqī wǔ.",
+     "py": "Jīntiān xīngqīwǔ.",
      "vi": "Hôm nay thứ sáu."
     },
     {
@@ -211,7 +211,7 @@
     },
     {
      "zh": "星期六下午",
-     "py": "Wǒmen xīngqī liù xiàwǔ jiàn.",
+     "py": "Wǒmen xīngqīliù xiàwǔ jiàn.",
      "vi": "Chiều thứ bảy chúng ta gặp nhau."
     },
     {
@@ -227,7 +227,7 @@
    "slots": [
     {
      "zh": "星期三",
-     "py": "Jīntiān shì xīngqī sān.",
+     "py": "Jīntiān shì xīngqīsān.",
      "vi": "Hôm nay là thứ tư."
     },
     {
@@ -263,7 +263,7 @@
    },
    {
     "zh": "今天是星期一，九月三号。",
-    "py": "Jīntiān shì xīngqī yī, jiǔ yuè sān hào.",
+    "py": "Jīntiān shì xīngqīyī, jiǔ yuè sān hào.",
     "vi": "Hôm nay là thứ hai, ngày ba tháng chín."
    },
    {
@@ -309,7 +309,7 @@
    },
    {
     "zh": "明天是星期二，我也有汉语课。",
-    "py": "Míngtiān shì xīngqī èr, wǒ yě yǒu Hànyǔ kè.",
+    "py": "Míngtiān shì xīngqī'èr, wǒ yě yǒu Hànyǔ kè.",
     "vi": "Ngày mai là thứ ba, tôi cũng có tiết tiếng Trung."
    },
    {

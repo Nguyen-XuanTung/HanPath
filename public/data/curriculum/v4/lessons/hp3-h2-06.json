@@ -1,0 +1,444 @@
+{
+ "id": "hp3-h2-06",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h2-06; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Phòng và đồ đạc",
+   "vocabIds": [
+    "v-366",
+    "v-391",
+    "v-400",
+    "v-321",
+    "v-390",
+    "v-413",
+    "v-426",
+    "v-459"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Vào và mở",
+   "vocabIds": [
+    "v-370",
+    "v-372",
+    "v-373",
+    "v-329",
+    "v-490"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Đi xem phòng thuê",
+   "contextVi": "Chủ nhà dẫn Tiểu An đi xem phòng.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "您好，我想看看这间房间。",
+     "py": "Nín hǎo, wǒ xiǎng kànkan zhè jiān fángjiān.",
+     "vi": "Chào bác, cháu muốn xem căn phòng này."
+    },
+    {
+     "sp": "房东",
+     "zh": "好，这间在三楼，请跟我来。",
+     "py": "Hǎo, zhè jiān zài sān lóu, qǐng gēn wǒ lái.",
+     "vi": "Được, phòng này ở tầng ba, mời cháu đi theo bác."
+    },
+    {
+     "sp": "房东",
+     "zh": "就是这间。门开着，你进去看看吧。",
+     "py": "Jiùshì zhè jiān. Mén kāi zhe, nǐ jìnqu kànkan ba.",
+     "vi": "Chính là phòng này. Cửa đang mở, cháu vào xem đi.",
+     "gl": [
+      [
+       "就是",
+       "jiùshì",
+       "chính là",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "里面真干净！床旁边是什么？",
+     "py": "Lǐmiàn zhēn gānjìng! Chuáng pángbiān shì shénme?",
+     "vi": "Bên trong sạch quá! Cạnh giường là gì vậy ạ?",
+     "gl": [
+      [
+       "干净",
+       "gānjìng",
+       "sạch sẽ, gọn gàng, tinh tươm",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "房东",
+     "zh": "是一张桌子，上面放着一个灯。",
+     "py": "Shì yì zhāng zhuōzi, shàngmiàn fàng zhe yí ge dēng.",
+     "vi": "Là một cái bàn, trên đó có đặt một cái đèn.",
+     "gl": [
+      [
+       "张",
+       "zhāng",
+       "mở ra, há ra",
+       3
+      ],
+      [
+       "放",
+       "fàng",
+       "đặt, để, cất",
+       3
+      ],
+      [
+       "灯",
+       "dēng",
+       "đèn, bóng đèn",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "窗户可以打开吗？",
+     "py": "Chuānghu kěyǐ dǎkāi ma?",
+     "vi": "Cửa sổ mở được không ạ?",
+     "gl": [
+      [
+       "窗户",
+       "chuānghu",
+       "cửa sổ",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "房东",
+     "zh": "可以，你打开看看，下面就是公园。",
+     "py": "Kěyǐ, nǐ dǎkāi kànkan, xiàmiàn jiùshì gōngyuán.",
+     "vi": "Được, cháu mở ra xem, bên dưới chính là công viên.",
+     "gl": [
+      [
+       "就是",
+       "jiùshì",
+       "chính là",
+       4
+      ],
+      [
+       "公园",
+       "gōngyuán",
+       "công viên",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titleVi": "Bạn đến chơi phòng mới",
+   "contextVi": "Tiểu Lâm gõ cửa.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "小安，我可以进来吗？",
+     "py": "Xiǎo Ān, wǒ kěyǐ jìnlai ma?",
+     "vi": "An ơi, mình vào được không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "门没关，进来吧！",
+     "py": "Mén méi guān, jìnlai ba!",
+     "vi": "Cửa không đóng đâu, vào đi!",
+     "gl": [
+      [
+       "关",
+       "guān",
+       "đóng, khép",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "你的新房间真不错。这些书放在哪儿？",
+     "py": "Nǐ de xīn fángjiān zhēn búcuò. Zhèxiē shū fàng zài nǎr?",
+     "vi": "Phòng mới của bạn được đấy. Mấy cuốn sách này để đâu?",
+     "gl": [
+      [
+       "放",
+       "fàng",
+       "đặt, để, cất",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "放在床下面吧。",
+     "py": "Fàng zài chuáng xiàmiàn ba.",
+     "vi": "Để dưới gầm giường đi.",
+     "gl": [
+      [
+       "放",
+       "fàng",
+       "đặt, để, cất",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "床上面怎么有一只猫？",
+     "py": "Chuáng shàngmiàn zěnme yǒu yì zhī māo?",
+     "vi": "Sao trên giường lại có một con mèo?"
+    },
+    {
+     "sp": "小安",
+     "zh": "那是房东的猫，它常常进来睡觉。",
+     "py": "Nà shì fángdōng de māo, tā chángcháng jìnlai shuìjiào.",
+     "vi": "Đó là mèo của chủ nhà, nó hay vào đây ngủ.",
+     "gl": [
+      [
+       "房东",
+       "fángdōng",
+       "chủ nhà",
+       4
+      ],
+      [
+       "常常",
+       "chángcháng",
+       "thường xuyên, hay",
+       3
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi: phòng này ở tầng mấy?",
+   "zh": "这间房间在几楼？",
+   "py": "Zhè jiān fángjiān zài jǐ lóu?",
+   "vi": "Phòng này ở tầng mấy?",
+   "noteVi": "Lượng từ của phòng là 间."
+  },
+  {
+   "promptVi": "Xin phép: tôi vào xem được không?",
+   "zh": "我可以进去看看吗？",
+   "py": "Wǒ kěyǐ jìnqu kànkan ma?",
+   "vi": "Tôi vào xem được không?",
+   "noteVi": "Đứng ngoài, nói mình vào trong: 进去."
+  },
+  {
+   "promptVi": "Bạn ở trong phòng, mời người khác: vào đi!",
+   "zh": "进来吧！",
+   "py": "Jìnlai ba!",
+   "vi": "Vào đi!",
+   "noteVi": "Người ở trong mời vào: 进来."
+  },
+  {
+   "promptVi": "Nói: cửa đang mở.",
+   "zh": "门开着。",
+   "py": "Mén kāi zhe.",
+   "vi": "Cửa đang mở.",
+   "noteVi": "着 chỉ trạng thái kéo dài."
+  },
+  {
+   "promptVi": "Nói: trên bàn có đặt một cái máy tính.",
+   "zh": "桌子上放着一个电脑。",
+   "py": "Zhuōzi shàng fàng zhe yí ge diànnǎo.",
+   "vi": "Trên bàn có đặt một cái máy tính.",
+   "gl": [
+    [
+     "放",
+     "fàng",
+     "đặt, để, cất",
+     3
+    ]
+   ]
+  },
+  {
+   "promptVi": "Hỏi: cạnh giường là gì?",
+   "zh": "床旁边是什么？",
+   "py": "Chuáng pángbiān shì shénme?",
+   "vi": "Cạnh giường là gì?"
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "桌子上放着___。",
+   "frameVi": "Nơi chốn + 放着 + vật.",
+   "slots": [
+    {
+     "zh": "一本书",
+     "py": "Zhuōzi shàng fàng zhe yì běn shū.",
+     "vi": "Trên bàn có đặt một cuốn sách.",
+     "gl": [
+      [
+       "放",
+       "fàng",
+       "đặt, để, cất",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "一杯水",
+     "py": "Zhuōzi shàng fàng zhe yì bēi shuǐ.",
+     "vi": "Trên bàn có đặt một cốc nước.",
+     "gl": [
+      [
+       "放",
+       "fàng",
+       "đặt, để, cất",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "我的手机",
+     "py": "Zhuōzi shàng fàng zhe wǒ de shǒujī.",
+     "vi": "Trên bàn có đặt điện thoại của tôi.",
+     "gl": [
+      [
+       "放",
+       "fàng",
+       "đặt, để, cất",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "frameZh": "___开着。",
+   "frameVi": "Trạng thái đang mở.",
+   "slots": [
+    {
+     "zh": "门",
+     "py": "Mén kāi zhe.",
+     "vi": "Cửa đang mở."
+    },
+    {
+     "zh": "窗户",
+     "py": "Chuānghu kāi zhe.",
+     "vi": "Cửa sổ đang mở.",
+     "gl": [
+      [
+       "窗户",
+       "chuānghu",
+       "cửa sổ",
+       4
+      ]
+     ]
+    },
+    {
+     "zh": "电视",
+     "py": "Diànshì kāi zhe.",
+     "vi": "Ti vi đang bật."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-2-existential-cunxian",
+ "grammarNoteVi": "Nơi chốn + động từ + 着 + vật: tả cái gì đang ở đâu (桌子上放着一本书). Trạng thái kéo dài: 门开着. Người ở trong mời vào: 进来; người ở ngoài nói mình vào: 进去.",
+ "reading": {
+  "titleVi": "Căn phòng nhỏ của tôi",
+  "lines": [
+   {
+    "zh": "我住在一间小房间里，房间在五楼。",
+    "py": "Wǒ zhù zài yì jiān xiǎo fángjiān lǐ, fángjiān zài wǔ lóu.",
+    "vi": "Tôi sống trong một căn phòng nhỏ, phòng ở tầng năm."
+   },
+   {
+    "zh": "门上贴着一个“福”字。",
+    "py": "Mén shàng tiē zhe yí ge “fú” zì.",
+    "vi": "Trên cửa có dán một chữ “Phúc”.",
+    "gl": [
+     [
+      "贴",
+      "tiē",
+      "dán, dính lên",
+      5
+     ],
+     [
+      "福",
+      "fú",
+      "phúc lành, may mắn, hạnh phúc",
+      5
+     ]
+    ]
+   },
+   {
+    "zh": "进去以后，左边是床，右边是桌子。",
+    "py": "Jìnqu yǐhòu, zuǒbian shì chuáng, yòubian shì zhuōzi.",
+    "vi": "Vào trong, bên trái là giường, bên phải là bàn.",
+    "gl": [
+     [
+      "以后",
+      "yǐhòu",
+      "sau này",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "床上放着一本书，桌子上放着我的电脑。",
+    "py": "Chuáng shàng fàng zhe yì běn shū, zhuōzi shàng fàng zhe wǒ de diànnǎo.",
+    "vi": "Trên giường có một cuốn sách, trên bàn để máy tính của tôi.",
+    "gl": [
+     [
+      "放",
+      "fàng",
+      "đặt, để, cất",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "桌子旁边有一个窗户，打开窗户，可以看见很多树。",
+    "py": "Zhuōzi pángbiān yǒu yí ge chuānghu, dǎkāi chuānghu, kěyǐ kànjiàn hěn duō shù.",
+    "vi": "Cạnh bàn có một cửa sổ, mở cửa sổ ra là thấy rất nhiều cây.",
+    "gl": [
+     [
+      "窗户",
+      "chuānghu",
+      "cửa sổ",
+      4
+     ],
+     [
+      "树",
+      "shù",
+      "cây, cây cối",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "下面是一家小饭店，晚上很热闹。",
+    "py": "Xiàmiàn shì yì jiā xiǎo fàndiàn, wǎnshang hěn rènao.",
+    "vi": "Bên dưới là một quán ăn nhỏ, buổi tối rất nhộn nhịp.",
+    "gl": [
+     [
+      "热闹",
+      "rènao",
+      "náo nhiệt",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "我很喜欢这间房间。",
+    "py": "Wǒ hěn xǐhuan zhè jiān fángjiān.",
+    "vi": "Tôi rất thích căn phòng này."
+   }
+  ]
+ }
+}

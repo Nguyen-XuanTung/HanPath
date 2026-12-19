@@ -1,0 +1,313 @@
+{
+ "id": "hp3-h2-04",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h2-04; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Quà tặng",
+   "vocabIds": [
+    "v-307",
+    "v-310",
+    "v-358",
+    "v-434",
+    "v-308",
+    "v-359"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Sinh nhật và mua sắm",
+   "vocabIds": [
+    "v-430",
+    "v-385",
+    "v-437",
+    "v-424",
+    "v-451",
+    "v-357",
+    "v-449"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Tặng gì bây giờ?",
+   "contextVi": "Tiểu Lâm hỏi ý Tiểu An.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "下个星期是小美的生日，我想送她一个礼物。",
+     "py": "Xià ge xīngqī shì Xiǎo Měi de shēngrì, wǒ xiǎng sòng tā yí ge lǐwù.",
+     "vi": "Tuần sau là sinh nhật Tiểu Mỹ, mình muốn tặng cô ấy một món quà.",
+     "gl": [
+      [
+       "礼物",
+       "lǐwù",
+       "quà",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "你想送她什么？",
+     "py": "Nǐ xiǎng sòng tā shénme?",
+     "vi": "Bạn định tặng cô ấy gì?"
+    },
+    {
+     "sp": "小林",
+     "zh": "我不知道。送花怎么样？",
+     "py": "Wǒ bù zhīdào. Sòng huā zěnmeyàng?",
+     "vi": "Mình không biết. Tặng hoa thì sao?"
+    },
+    {
+     "sp": "小安",
+     "zh": "花很好。可是她喜欢画画，你可以送她一些笔和一个本子。",
+     "py": "Huā hěn hǎo. Kěshì tā xǐhuan huà huà, nǐ kěyǐ sòng tā yìxiē bǐ hé yí ge běnzi.",
+     "vi": "Hoa cũng được. Nhưng cô ấy thích vẽ, bạn có thể tặng mấy cây bút và một cuốn sổ.",
+     "gl": [
+      [
+       "可是",
+       "kěshì",
+       "nhưng",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "好主意！我们去商场看看吧。",
+     "py": "Hǎo zhǔyi! Wǒmen qù shāngchǎng kànkan ba.",
+     "vi": "Ý hay! Mình đi trung tâm thương mại xem nhé.",
+     "gl": [
+      [
+       "主意",
+       "zhǔyi",
+       "ý tưởng",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "网上也可以买，比商场便宜。",
+     "py": "Wǎngshang yě kěyǐ mǎi, bǐ shāngchǎng piányi.",
+     "vi": "Trên mạng cũng mua được, rẻ hơn ở trung tâm thương mại."
+    }
+   ]
+  },
+  {
+   "titleVi": "Ở trung tâm thương mại",
+   "contextVi": "Tiểu Lâm nhìn thấy một chiếc đồng hồ.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "这块手表真好看！多少钱？",
+     "py": "Zhè kuài shǒubiǎo zhēn hǎokàn! Duōshao qián?",
+     "vi": "Chiếc đồng hồ này đẹp thật! Bao nhiêu tiền?"
+    },
+    {
+     "sp": "店员",
+     "zh": "一万二。",
+     "py": "Yí wàn èr.",
+     "vi": "Mười hai nghìn ạ."
+    },
+    {
+     "sp": "小林",
+     "zh": "太贵了！我没有那么多钱。",
+     "py": "Tài guì le! Wǒ méiyǒu nàme duō qián.",
+     "vi": "Đắt quá! Mình không có nhiều tiền thế."
+    },
+    {
+     "sp": "小安",
+     "zh": "别花那么多钱。小美喜欢画画，送她画画的笔吧。",
+     "py": "Bié huā nàme duō qián. Xiǎo Měi xǐhuan huà huà, sòng tā huà huà de bǐ ba.",
+     "vi": "Đừng tiêu nhiều tiền thế. Tiểu Mỹ thích vẽ, tặng cô ấy bút vẽ đi."
+    },
+    {
+     "sp": "小林",
+     "zh": "好，那我买这些笔，再买一个小本子。",
+     "py": "Hǎo, nà wǒ mǎi zhèxiē bǐ, zài mǎi yí ge xiǎo běnzi.",
+     "vi": "Được, thế mình mua mấy cây bút này, mua thêm một cuốn sổ nhỏ."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Chúc: chúc mừng sinh nhật!",
+   "zh": "生日快乐！",
+   "py": "Shēngrì kuàilè!",
+   "vi": "Chúc mừng sinh nhật!"
+  },
+  {
+   "promptVi": "Hỏi: bạn định tặng cô ấy gì?",
+   "zh": "你想送她什么？",
+   "py": "Nǐ xiǎng sòng tā shénme?",
+   "vi": "Bạn định tặng cô ấy gì?"
+  },
+  {
+   "promptVi": "Nói: tôi muốn mua hoa cho mẹ.",
+   "zh": "我想给妈妈买花。",
+   "py": "Wǒ xiǎng gěi māma mǎi huā.",
+   "vi": "Tôi muốn mua hoa cho mẹ.",
+   "noteVi": "给 + người đứng trước động từ."
+  },
+  {
+   "promptVi": "Nói: tôi tặng bạn một cuốn sổ.",
+   "zh": "我送你一个本子。",
+   "py": "Wǒ sòng nǐ yí ge běnzi.",
+   "vi": "Tôi tặng bạn một cuốn sổ.",
+   "noteVi": "送 + người + vật."
+  },
+  {
+   "promptVi": "Khuyên: đừng tiêu nhiều tiền thế.",
+   "zh": "别花那么多钱。",
+   "py": "Bié huā nàme duō qián.",
+   "vi": "Đừng tiêu nhiều tiền thế.",
+   "noteVi": "花 ở đây là động từ “tiêu”."
+  },
+  {
+   "promptVi": "Nói: mua trên mạng rẻ hơn một chút.",
+   "zh": "网上买便宜一点儿。",
+   "py": "Wǎngshang mǎi piányi yìdiǎnr.",
+   "vi": "Mua trên mạng rẻ hơn một chút."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我想给妈妈买___。",
+   "frameVi": "Mua cho ai: 给 + người + 买.",
+   "slots": [
+    {
+     "zh": "花",
+     "py": "Wǒ xiǎng gěi māma mǎi huā.",
+     "vi": "Tôi muốn mua hoa cho mẹ."
+    },
+    {
+     "zh": "一个包",
+     "py": "Wǒ xiǎng gěi māma mǎi yí ge bāo.",
+     "vi": "Tôi muốn mua cho mẹ một chiếc túi."
+    },
+    {
+     "zh": "一块手表",
+     "py": "Wǒ xiǎng gěi māma mǎi yí kuài shǒubiǎo.",
+     "vi": "Tôi muốn mua cho mẹ một chiếc đồng hồ."
+    }
+   ]
+  },
+  {
+   "frameZh": "我送你___。",
+   "frameVi": "Tặng: 送 + người + vật.",
+   "slots": [
+    {
+     "zh": "一支笔",
+     "py": "Wǒ sòng nǐ yì zhī bǐ.",
+     "vi": "Tôi tặng bạn một cây bút.",
+     "gl": [
+      [
+       "支",
+       "zhī",
+       "chiếc, cây, ngọn",
+       5
+      ]
+     ]
+    },
+    {
+     "zh": "一本书",
+     "py": "Wǒ sòng nǐ yì běn shū.",
+     "vi": "Tôi tặng bạn một cuốn sách."
+    },
+    {
+     "zh": "一张画",
+     "py": "Wǒ sòng nǐ yì zhāng huà.",
+     "vi": "Tôi tặng bạn một bức tranh.",
+     "gl": [
+      [
+       "张",
+       "zhāng",
+       "mở ra, há ra",
+       3
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-2-gei-dui-sentences",
+ "grammarNoteVi": "给 + người + động từ: làm cho ai (给妹妹买花). 送 + người + vật: tặng (送她一本书), hoặc 送给 + người. 花 vừa là “hoa”, vừa là động từ “tiêu” (花钱, 花时间).",
+ "reading": {
+  "titleVi": "Sinh nhật em gái",
+  "lines": [
+   {
+    "zh": "今天是妹妹的生日。",
+    "py": "Jīntiān shì mèimei de shēngrì.",
+    "vi": "Hôm nay là sinh nhật em gái tôi."
+   },
+   {
+    "zh": "上午，我和妈妈去商场给她买礼物。",
+    "py": "Shàngwǔ, wǒ hé māma qù shāngchǎng gěi tā mǎi lǐwù.",
+    "vi": "Buổi sáng, tôi và mẹ đi trung tâm thương mại mua quà cho em.",
+    "gl": [
+     [
+      "礼物",
+      "lǐwù",
+      "quà",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "妈妈给她买了一个新包，我给她买了一盒笔。",
+    "py": "Māma gěi tā mǎi le yí ge xīn bāo, wǒ gěi tā mǎi le yì hé bǐ.",
+    "vi": "Mẹ mua cho em một chiếc túi mới, tôi mua cho em một hộp bút."
+   },
+   {
+    "zh": "爸爸在网上给她买了一块手表，花了八百块。",
+    "py": "Bàba zài wǎngshang gěi tā mǎi le yí kuài shǒubiǎo, huā le bābǎi kuài.",
+    "vi": "Bố mua cho em một chiếc đồng hồ trên mạng, tốn tám trăm đồng."
+   },
+   {
+    "zh": "晚上，我们一起唱：“祝你生日快乐！”",
+    "py": "Wǎnshang, wǒmen yìqǐ chàng: “Zhù nǐ shēngrì kuàilè!”",
+    "vi": "Buổi tối, cả nhà cùng hát: “Chúc mừng sinh nhật!”",
+    "gl": [
+     [
+      "祝",
+      "zhù",
+      "chúc",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "妹妹非常高兴，马上画了一张画送给我们。",
+    "py": "Mèimei fēicháng gāoxìng, mǎshàng huà le yì zhāng huà sòng gěi wǒmen.",
+    "vi": "Em gái rất vui, liền vẽ một bức tranh tặng cả nhà.",
+    "gl": [
+     [
+      "马上",
+      "mǎshàng",
+      "ngay, ngay lập tức, sắp sửa",
+      3
+     ],
+     [
+      "张",
+      "zhāng",
+      "mở ra, há ra",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "画上有爸爸、妈妈、我和她，还有很多花。",
+    "py": "Huà shàng yǒu bàba, māma, wǒ hé tā, hái yǒu hěn duō huā.",
+    "vi": "Trong tranh có bố, mẹ, tôi và em, còn có rất nhiều hoa."
+   }
+  ]
+ }
+}

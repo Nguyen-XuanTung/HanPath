@@ -1,0 +1,345 @@
+{
+ "id": "hp3-h2-13",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h2-13; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Vào quán",
+   "vocabIds": [
+    "v-339",
+    "v-453",
+    "v-336",
+    "v-473",
+    "v-457",
+    "v-423",
+    "v-483"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Đồ uống",
+   "vocabIds": [
+    "v-352",
+    "v-354",
+    "v-395",
+    "v-408",
+    "v-377"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Gọi món",
+   "contextVi": "Ba người bạn vào một quán ăn.",
+   "lines": [
+    {
+     "sp": "服务员",
+     "zh": "您好，几位？",
+     "py": "Nín hǎo, jǐ wèi?",
+     "vi": "Xin chào, mấy người ạ?"
+    },
+    {
+     "sp": "小林",
+     "zh": "三位。",
+     "py": "Sān wèi.",
+     "vi": "Ba người."
+    },
+    {
+     "sp": "服务员",
+     "zh": "这边请。你们想吃什么？",
+     "py": "Zhèbiān qǐng. Nǐmen xiǎng chī shénme?",
+     "vi": "Mời đi lối này. Các bạn muốn ăn gì?"
+    },
+    {
+     "sp": "小林",
+     "zh": "我们点一条鱼，一起吃吧。",
+     "py": "Wǒmen diǎn yì tiáo yú, yìqǐ chī ba.",
+     "vi": "Bọn mình gọi một con cá, ăn chung nhé."
+    },
+    {
+     "sp": "小安",
+     "zh": "好。再要一个肉菜，你们吃牛肉还是羊肉？",
+     "py": "Hǎo. Zài yào yí ge ròucài, nǐmen chī niúròu háishi yángròu?",
+     "vi": "Được. Gọi thêm một món thịt, các bạn ăn bò hay cừu?"
+    },
+    {
+     "sp": "小美",
+     "zh": "牛肉吧。",
+     "py": "Niúròu ba.",
+     "vi": "Bò đi."
+    },
+    {
+     "sp": "服务员",
+     "zh": "好的。喝点儿什么？",
+     "py": "Hǎo de. Hē diǎnr shénme?",
+     "vi": "Vâng. Uống gì ạ?"
+    },
+    {
+     "sp": "小林",
+     "zh": "我要一杯红茶。",
+     "py": "Wǒ yào yì bēi hóngchá.",
+     "vi": "Cho tôi một cốc hồng trà."
+    },
+    {
+     "sp": "小美",
+     "zh": "我喝绿茶。小安，你喝咖啡还是奶茶？",
+     "py": "Wǒ hē lǜchá. Xiǎo Ān, nǐ hē kāfēi háishi nǎichá?",
+     "vi": "Mình uống trà xanh. An, bạn uống cà phê hay trà sữa?"
+    },
+    {
+     "sp": "小安",
+     "zh": "晚上喝咖啡睡不着，我要奶茶。",
+     "py": "Wǎnshang hē kāfēi shuì bu zháo, wǒ yào nǎichá.",
+     "vi": "Buổi tối uống cà phê không ngủ được, mình lấy trà sữa."
+    }
+   ]
+  },
+  {
+   "titleVi": "Trong bữa ăn",
+   "contextVi": "Món ăn được mang lên.",
+   "lines": [
+    {
+     "sp": "小美",
+     "zh": "这条鱼真好吃！",
+     "py": "Zhè tiáo yú zhēn hǎochī!",
+     "vi": "Con cá này ngon thật!"
+    },
+    {
+     "sp": "小林",
+     "zh": "是啊，肉也不错。",
+     "py": "Shì a, ròu yě búcuò.",
+     "vi": "Ừ, thịt cũng ngon."
+    },
+    {
+     "sp": "小安",
+     "zh": "请问，洗手间在哪儿？",
+     "py": "Qǐngwèn, xǐshǒujiān zài nǎr?",
+     "vi": "Xin hỏi, nhà vệ sinh ở đâu ạ?"
+    },
+    {
+     "sp": "服务员",
+     "zh": "在那边，往前走，左边就是。",
+     "py": "Zài nàbiān, wǎng qián zǒu, zuǒbian jiùshì.",
+     "vi": "Ở đằng kia, đi thẳng, bên trái là tới.",
+     "gl": [
+      [
+       "就是",
+       "jiùshì",
+       "chính là",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小美",
+     "zh": "吃完了，我们一起去喝杯咖啡怎么样？",
+     "py": "Chī wán le, wǒmen yìqǐ qù hē bēi kāfēi zěnmeyàng?",
+     "vi": "Ăn xong, chúng mình cùng đi uống cà phê nhé?"
+    },
+    {
+     "sp": "小林",
+     "zh": "好啊。今天我请客！",
+     "py": "Hǎo a. Jīntiān wǒ qǐngkè!",
+     "vi": "Được đấy. Hôm nay mình mời!",
+     "gl": [
+      [
+       "请客",
+       "qǐngkè",
+       "mời khách, chiêu đãi, khao ăn uống",
+       3
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Phục vụ hỏi: mấy người ạ?",
+   "zh": "几位？",
+   "py": "Jǐ wèi?",
+   "vi": "Mấy người ạ?",
+   "noteVi": "位 là lượng từ lịch sự cho người."
+  },
+  {
+   "promptVi": "Gọi món: chúng tôi gọi một con cá ăn chung.",
+   "zh": "我们点一条鱼，一起吃。",
+   "py": "Wǒmen diǎn yì tiáo yú, yìqǐ chī.",
+   "vi": "Chúng tôi gọi một con cá ăn chung."
+  },
+  {
+   "promptVi": "Hỏi bạn: bạn uống cà phê hay trà sữa?",
+   "zh": "你喝咖啡还是奶茶？",
+   "py": "Nǐ hē kāfēi háishi nǎichá?",
+   "vi": "Bạn uống cà phê hay trà sữa?",
+   "noteVi": "Câu có 还是 thì không thêm 吗."
+  },
+  {
+   "promptVi": "Trả lời: cho tôi một cốc hồng trà.",
+   "zh": "我要一杯红茶。",
+   "py": "Wǒ yào yì bēi hóngchá.",
+   "vi": "Cho tôi một cốc hồng trà."
+  },
+  {
+   "promptVi": "Hỏi: xin hỏi nhà vệ sinh ở đâu?",
+   "zh": "请问，洗手间在哪儿？",
+   "py": "Qǐngwèn, xǐshǒujiān zài nǎr?",
+   "vi": "Xin hỏi, nhà vệ sinh ở đâu?"
+  },
+  {
+   "promptVi": "Mời: hôm nay tôi mời!",
+   "zh": "今天我请客！",
+   "py": "Jīntiān wǒ qǐngkè!",
+   "vi": "Hôm nay tôi mời!",
+   "gl": [
+    [
+     "请客",
+     "qǐngkè",
+     "mời khách, chiêu đãi, khao ăn uống",
+     3
+    ]
+   ]
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "你喝___还是___？",
+   "frameVi": "Hỏi lựa chọn với 还是.",
+   "slots": [
+    {
+     "zh": "红茶 / 绿茶",
+     "py": "Nǐ hē hóngchá / lǜchá háishi hóngchá / lǜchá?",
+     "vi": "Bạn uống hồng trà hay trà xanh?"
+    },
+    {
+     "zh": "咖啡 / 奶茶",
+     "py": "Nǐ hē kāfēi / nǎichá háishi kāfēi / nǎichá?",
+     "vi": "Bạn uống cà phê hay trà sữa?"
+    },
+    {
+     "zh": "水 / 果汁",
+     "py": "Nǐ hē shuǐ / guǒzhī háishi shuǐ / guǒzhī?",
+     "vi": "Bạn uống nước lọc hay nước hoa quả?",
+     "gl": [
+      [
+       "果汁",
+       "guǒzhī",
+       "nước ép trái cây",
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "frameZh": "我们点___，一起吃吧。",
+   "frameVi": "Gọi món ăn chung.",
+   "slots": [
+    {
+     "zh": "一条鱼",
+     "py": "Wǒmen diǎn yì tiáo yú, yìqǐ chī ba.",
+     "vi": "Chúng ta gọi một con cá ăn chung nhé."
+    },
+    {
+     "zh": "两个肉菜",
+     "py": "Wǒmen diǎn liǎng ge ròucài, yìqǐ chī ba.",
+     "vi": "Chúng ta gọi hai món thịt ăn chung nhé."
+    },
+    {
+     "zh": "一个大的",
+     "py": "Wǒmen diǎn yí ge dà de, yìqǐ chī ba.",
+     "vi": "Chúng ta gọi một phần lớn ăn chung nhé."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-2-119",
+ "grammarNoteVi": "Hỏi lựa chọn: A 还是 B？ (喝红茶还是绿茶？). Câu đã có 还是 thì không thêm 吗. Trả lời bằng chính lựa chọn: 红茶. 位 là lượng từ lịch sự cho người: 几位？",
+ "reading": {
+  "titleVi": "Quán ăn gần trường",
+  "lines": [
+   {
+    "zh": "学校旁边有一家小饭馆，我和朋友经常去。",
+    "py": "Xuéxiào pángbiān yǒu yì jiā xiǎo fànguǎn, wǒ hé péngyou jīngcháng qù.",
+    "vi": "Cạnh trường có một quán ăn nhỏ, tôi và bạn bè hay đến đó."
+   },
+   {
+    "zh": "那里的鱼做得最好，肉菜也很好吃。",
+    "py": "Nàlǐ de yú zuò de zuì hǎo, ròucài yě hěn hǎochī.",
+    "vi": "Cá ở đó làm ngon nhất, món thịt cũng rất ngon."
+   },
+   {
+    "zh": "饭馆不大，只有六张桌子，每张桌子坐四位客人。",
+    "py": "Fànguǎn bú dà, zhǐyǒu liù zhāng zhuōzi, měi zhāng zhuōzi zuò sì wèi kèrén.",
+    "vi": "Quán không lớn, chỉ có sáu bàn, mỗi bàn ngồi bốn khách.",
+    "gl": [
+     [
+      "只有",
+      "zhǐyǒu",
+      "chỉ có",
+      3
+     ],
+     [
+      "张",
+      "zhāng",
+      "mở ra, há ra",
+      3
+     ],
+     [
+      "客人",
+      "kèrén",
+      "khách, khách đến thăm, khách hàng",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "我们三个人一般点一条鱼、一个菜，一起吃。",
+    "py": "Wǒmen sān ge rén yìbān diǎn yì tiáo yú, yí ge cài, yìqǐ chī.",
+    "vi": "Ba chúng tôi thường gọi một con cá, một món rau, ăn chung.",
+    "gl": [
+     [
+      "一般",
+      "yìbān",
+      "bình thường",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "那里也有很多喝的，红茶、绿茶、奶茶什么的。",
+    "py": "Nàlǐ yě yǒu hěn duō hē de, hóngchá, lǜchá, nǎichá shénme de.",
+    "vi": "Ở đó cũng có nhiều đồ uống, hồng trà, trà xanh, trà sữa các kiểu."
+   },
+   {
+    "zh": "老板总是问我：“今天喝红茶还是绿茶？”",
+    "py": "Lǎobǎn zǒngshì wèn wǒ: “Jīntiān hē hóngchá háishi lǜchá?”",
+    "vi": "Ông chủ lúc nào cũng hỏi tôi: “Hôm nay uống hồng trà hay trà xanh?”",
+    "gl": [
+     [
+      "老板",
+      "lǎobǎn",
+      "ông chủ",
+      5
+     ],
+     [
+      "总是",
+      "zǒngshì",
+      "luôn luôn",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "我每次都说：“还是奶茶吧！”",
+    "py": "Wǒ měi cì dōu shuō: “Háishi nǎichá ba!”",
+    "vi": "Lần nào tôi cũng nói: “Thôi, trà sữa đi!”"
+   }
+  ]
+ }
+}

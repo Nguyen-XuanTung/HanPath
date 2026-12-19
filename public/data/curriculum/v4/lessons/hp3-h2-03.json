@@ -1,0 +1,333 @@
+{
+ "id": "hp3-h2-03",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h2-03; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Xa gần, đường đi",
+   "vocabIds": [
+    "v-389",
+    "v-484",
+    "v-392",
+    "v-324",
+    "v-450",
+    "v-495",
+    "v-496"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Đi qua, đi ra, quay về",
+   "vocabIds": [
+    "v-347",
+    "v-350",
+    "v-320",
+    "v-362",
+    "v-328",
+    "v-323"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Nhà có xa không?",
+   "contextVi": "Hai bạn nói chuyện sau giờ học.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "你家离学校远吗？",
+     "py": "Nǐ jiā lí xuéxiào yuǎn ma?",
+     "vi": "Nhà bạn cách trường có xa không?"
+    },
+    {
+     "sp": "小林",
+     "zh": "不太远，走路二十分钟。",
+     "py": "Bú tài yuǎn, zǒulù èrshí fēnzhōng.",
+     "vi": "Không xa lắm, đi bộ hai mươi phút."
+    },
+    {
+     "sp": "小安",
+     "zh": "你每天走路来吗？",
+     "py": "Nǐ měi tiān zǒulù lái ma?",
+     "vi": "Ngày nào bạn cũng đi bộ đến à?"
+    },
+    {
+     "sp": "小林",
+     "zh": "不，我骑自行车，十分钟就到了。",
+     "py": "Bù, wǒ qí zìxíngchē, shí fēnzhōng jiù dào le.",
+     "vi": "Không, mình đi xe đạp, mười phút là tới.",
+     "gl": [
+      [
+       "骑",
+       "qí",
+       "đi",
+       3
+      ],
+      [
+       "自行车",
+       "zìxíngchē",
+       "xe đạp",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "下雨的时候呢？",
+     "py": "Xià yǔ de shíhou ne?",
+     "vi": "Lúc trời mưa thì sao?"
+    },
+    {
+     "sp": "小林",
+     "zh": "下雨的时候我打车。",
+     "py": "Xià yǔ de shíhou wǒ dǎchē.",
+     "vi": "Lúc trời mưa mình bắt taxi."
+    }
+   ]
+  },
+  {
+   "titleVi": "Đi công viên",
+   "contextVi": "Cuối tuần, hai bạn rủ nhau đi chơi.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "我们去公园吧！从这儿怎么走？",
+     "py": "Wǒmen qù gōngyuán ba! Cóng zhèr zěnme zǒu?",
+     "vi": "Mình đi công viên đi! Từ đây đi thế nào?",
+     "gl": [
+      [
+       "公园",
+       "gōngyuán",
+       "công viên",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "往前走，过两个路口就到了。",
+     "py": "Wǎng qián zǒu, guò liǎng ge lùkǒu jiù dào le.",
+     "vi": "Đi thẳng, qua hai ngã tư là tới.",
+     "gl": [
+      [
+       "路口",
+       "lùkǒu",
+       "giao lộ, ngã tư, ngã ba",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "远吗？",
+     "py": "Yuǎn ma?",
+     "vi": "Có xa không?"
+    },
+    {
+     "sp": "小林",
+     "zh": "不远。你去过那个公园吗？",
+     "py": "Bù yuǎn. Nǐ qù guo nàge gōngyuán ma?",
+     "vi": "Không xa. Bạn đến công viên đó bao giờ chưa?",
+     "gl": [
+      [
+       "公园",
+       "gōngyuán",
+       "công viên",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "去过一次，那里很漂亮。",
+     "py": "Qù guo yí cì, nàlǐ hěn piàoliang.",
+     "vi": "Đến một lần rồi, ở đó đẹp lắm."
+    },
+    {
+     "sp": "小林",
+     "zh": "那我们走过去吧，晚上再打车回去。",
+     "py": "Nà wǒmen zǒu guòqu ba, wǎnshang zài dǎchē huíqu.",
+     "vi": "Thế mình đi bộ qua đó, tối rồi bắt taxi về."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi: nhà bạn cách trường xa không?",
+   "zh": "你家离学校远吗？",
+   "py": "Nǐ jiā lí xuéxiào yuǎn ma?",
+   "vi": "Nhà bạn cách trường có xa không?",
+   "noteVi": "A 离 B + 远/近."
+  },
+  {
+   "promptVi": "Nói: đi bộ hai mươi phút.",
+   "zh": "走路二十分钟。",
+   "py": "Zǒulù èrshí fēnzhōng.",
+   "vi": "Đi bộ hai mươi phút."
+  },
+  {
+   "promptVi": "Hỏi đường: từ đây đi thế nào?",
+   "zh": "从这儿怎么走？",
+   "py": "Cóng zhèr zěnme zǒu?",
+   "vi": "Từ đây đi thế nào?"
+  },
+  {
+   "promptVi": "Nói: tôi đến đó một lần rồi.",
+   "zh": "我去过一次。",
+   "py": "Wǒ qù guo yí cì.",
+   "vi": "Tôi đến đó một lần rồi.",
+   "noteVi": "Số lần đứng sau động từ (và sau 过)."
+  },
+  {
+   "promptVi": "Rủ: chúng ta qua đó đi.",
+   "zh": "我们过去吧。",
+   "py": "Wǒmen guòqu ba.",
+   "vi": "Chúng ta qua đó đi."
+  },
+  {
+   "promptVi": "Nói: tối nay tôi bắt taxi về.",
+   "zh": "晚上我打车回去。",
+   "py": "Wǎnshang wǒ dǎchē huíqu.",
+   "vi": "Tối nay tôi bắt taxi về."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我家离___很远。",
+   "frameVi": "Khoảng cách: A 离 B 远.",
+   "slots": [
+    {
+     "zh": "学校",
+     "py": "Wǒ jiā lí xuéxiào hěn yuǎn.",
+     "vi": "Nhà tôi cách trường rất xa."
+    },
+    {
+     "zh": "公司",
+     "py": "Wǒ jiā lí gōngsī hěn yuǎn.",
+     "vi": "Nhà tôi cách công ty rất xa."
+    },
+    {
+     "zh": "车站",
+     "py": "Wǒ jiā lí chēzhàn hěn yuǎn.",
+     "vi": "Nhà tôi cách bến xe rất xa."
+    }
+   ]
+  },
+  {
+   "frameZh": "我去过___。",
+   "frameVi": "Số lần sau động từ.",
+   "slots": [
+    {
+     "zh": "一次",
+     "py": "Wǒ qù guo yí cì.",
+     "vi": "Tôi đến đó một lần rồi."
+    },
+    {
+     "zh": "两次",
+     "py": "Wǒ qù guo liǎng cì.",
+     "vi": "Tôi đến đó hai lần rồi."
+    },
+    {
+     "zh": "很多次",
+     "py": "Wǒ qù guo hěn duō cì.",
+     "vi": "Tôi đến đó nhiều lần rồi."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-2-comp-duration-freq",
+ "grammarNoteVi": "Khoảng cách: A 离 B + 远/近 (我家离学校很远). Điểm đầu và điểm cuối: 从 A 到 B. Bao lâu và mấy lần đứng sau động từ: 走了二十分钟, 去过两次.",
+ "reading": {
+  "titleVi": "Đi bộ về nhà",
+  "lines": [
+   {
+    "zh": "我家离学校有点儿远。",
+    "py": "Wǒ jiā lí xuéxiào yǒudiǎnr yuǎn.",
+    "vi": "Nhà tôi cách trường hơi xa."
+   },
+   {
+    "zh": "从我家到学校，走路要四十分钟。",
+    "py": "Cóng wǒ jiā dào xuéxiào, zǒulù yào sìshí fēnzhōng.",
+    "vi": "Từ nhà tôi đến trường, đi bộ mất bốn mươi phút."
+   },
+   {
+    "zh": "所以我每天坐公交车，一次两块钱。",
+    "py": "Suǒyǐ wǒ měi tiān zuò gōngjiāochē, yí cì liǎng kuài qián.",
+    "vi": "Vì thế ngày nào tôi cũng đi xe buýt, mỗi lần hai đồng."
+   },
+   {
+    "zh": "有一次，公交车很久不来，我只好打车。",
+    "py": "Yǒu yí cì, gōngjiāochē hěn jiǔ bù lái, wǒ zhǐhǎo dǎchē.",
+    "vi": "Có một lần, xe buýt mãi không đến, tôi đành bắt taxi.",
+    "gl": [
+     [
+      "久",
+      "jiǔ",
+      "lâu, dài lâu",
+      3
+     ],
+     [
+      "只好",
+      "zhǐhǎo",
+      "đành phải, không còn lựa chọn nào khác n",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "今天天气很好，我想走路回去。",
+    "py": "Jīntiān tiānqì hěn hǎo, wǒ xiǎng zǒulù huíqu.",
+    "vi": "Hôm nay trời đẹp, tôi muốn đi bộ về."
+   },
+   {
+    "zh": "我从学校出去，往东走，过了一条路，又过了一个公园。",
+    "py": "Wǒ cóng xuéxiào chūqu, wǎng dōng zǒu, guò le yì tiáo lù, yòu guò le yí ge gōngyuán.",
+    "vi": "Tôi ra khỏi trường, đi về phía đông, qua một con đường, rồi qua một công viên.",
+    "gl": [
+     [
+      "东",
+      "dōng",
+      "phía đông, hướng đông",
+      3
+     ],
+     [
+      "又",
+      "yòu",
+      "lại",
+      3
+     ],
+     [
+      "公园",
+      "gōngyuán",
+      "công viên",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "走了一个小时，我才到家。",
+    "py": "Zǒu le yí ge xiǎoshí, wǒ cái dào jiā.",
+    "vi": "Đi một tiếng đồng hồ, tôi mới về đến nhà.",
+    "gl": [
+     [
+      "才",
+      "cái",
+      "mới",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "妈妈说：“你今天怎么这么晚？”我说：“我是走回来的！”",
+    "py": "Māma shuō: “Nǐ jīntiān zěnme zhème wǎn?” Wǒ shuō: “Wǒ shì zǒu huílai de!”",
+    "vi": "Mẹ nói: “Sao hôm nay con về muộn thế?” Tôi nói: “Con đi bộ về mà!”"
+   }
+  ]
+ }
+}

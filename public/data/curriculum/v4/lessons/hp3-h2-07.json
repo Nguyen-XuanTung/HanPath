@@ -1,0 +1,430 @@
+{
+ "id": "hp3-h2-07",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h2-07; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Giúp nhau",
+   "vocabIds": [
+    "v-305",
+    "v-306",
+    "v-405",
+    "v-433",
+    "v-494",
+    "v-333"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Xong việc, lên xuống",
+   "vocabIds": [
+    "v-456",
+    "v-448",
+    "v-360",
+    "v-418",
+    "v-425",
+    "v-458"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Sáng chủ nhật",
+   "contextVi": "Hai bạn cùng phòng định dọn phòng.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "小林，快起来！今天我们收拾房间。",
+     "py": "Xiǎo Lín, kuài qǐlai! Jīntiān wǒmen shōushi fángjiān.",
+     "vi": "Lâm ơi, dậy nhanh! Hôm nay mình dọn phòng.",
+     "gl": [
+      [
+       "收拾",
+       "shōushi",
+       "thu dọn, dọn dẹp, thu xếp",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "好，好，我起来了。我做什么？",
+     "py": "Hǎo, hǎo, wǒ qǐlai le. Wǒ zuò shénme?",
+     "vi": "Rồi, rồi, mình dậy rồi. Mình làm gì đây?"
+    },
+    {
+     "sp": "小安",
+     "zh": "你洗衣服，我洗杯子和碗。",
+     "py": "Nǐ xǐ yīfu, wǒ xǐ bēizi hé wǎn.",
+     "vi": "Bạn giặt quần áo, mình rửa cốc với bát.",
+     "gl": [
+      [
+       "碗",
+       "wǎn",
+       "cái bát, cái chén",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "洗衣机坏了，我只能用手洗。",
+     "py": "Xǐyījī huài le, wǒ zhǐ néng yòng shǒu xǐ.",
+     "vi": "Máy giặt hỏng rồi, mình chỉ giặt tay được thôi.",
+     "gl": [
+      [
+       "洗衣机",
+       "xǐyījī",
+       "máy giặt",
+       3
+      ],
+      [
+       "只能",
+       "zhǐ néng",
+       "chỉ có thể",
+       3
+      ],
+      [
+       "用",
+       "yòng",
+       "dùng",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "那我先帮你洗衣服吧。",
+     "py": "Nà wǒ xiān bāng nǐ xǐ yīfu ba.",
+     "vi": "Thế mình giúp bạn giặt quần áo trước nhé.",
+     "gl": [
+      [
+       "先",
+       "xiān",
+       "trước, trước tiên",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "不用，我自己洗。你帮我拿一下那个大盒子，好吗？",
+     "py": "Búyòng, wǒ zìjǐ xǐ. Nǐ bāng wǒ ná yíxià nàge dà hézi, hǎo ma?",
+     "vi": "Không cần, mình tự giặt. Bạn lấy giúp mình cái hộp to kia được không?",
+     "gl": [
+      [
+       "不用",
+       "búyòng",
+       "không cần",
+       3
+      ],
+      [
+       "盒子",
+       "hézi",
+       "cái hộp, hộp đựng",
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titleVi": "Gần xong rồi",
+   "contextVi": "Một tiếng sau.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "你洗完了吗？",
+     "py": "Nǐ xǐ wán le ma?",
+     "vi": "Bạn rửa xong chưa?"
+    },
+    {
+     "sp": "小安",
+     "zh": "杯子洗完了，碗还没洗完。",
+     "py": "Bēizi xǐ wán le, wǎn hái méi xǐ wán.",
+     "vi": "Cốc rửa xong rồi, bát vẫn chưa xong.",
+     "gl": [
+      [
+       "碗",
+       "wǎn",
+       "cái bát, cái chén",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "楼下的王阿姨说要上来帮忙。",
+     "py": "Lóuxià de Wáng āyí shuō yào shànglai bāngmáng.",
+     "vi": "Cô Vương ở tầng dưới nói sẽ lên đây giúp."
+    },
+    {
+     "sp": "小安",
+     "zh": "不用麻烦她了，我们快做完了。",
+     "py": "Búyòng máfan tā le, wǒmen kuài zuò wán le.",
+     "vi": "Không cần làm phiền cô ấy đâu, mình sắp làm xong rồi.",
+     "gl": [
+      [
+       "不用",
+       "búyòng",
+       "không cần",
+       3
+      ],
+      [
+       "麻烦",
+       "máfan",
+       "phiền phức",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "好。我把这些书拿下来，你慢慢地放到桌子上。",
+     "py": "Hǎo. Wǒ bǎ zhèxiē shū ná xiàlai, nǐ mànmàn de fàng dào zhuōzi shàng.",
+     "vi": "Được. Mình lấy mấy cuốn sách này xuống, bạn từ từ đặt lên bàn.",
+     "gl": [
+      [
+       "把",
+       "bǎ",
+       "cái, chiếc, nắm",
+       3
+      ],
+      [
+       "放",
+       "fàng",
+       "đặt, để, cất",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "好了！房间干净多了。",
+     "py": "Hǎo le! Fángjiān gānjìng duō le.",
+     "vi": "Xong rồi! Phòng sạch hơn nhiều rồi.",
+     "gl": [
+      [
+       "干净",
+       "gānjìng",
+       "sạch sẽ, gọn gàng, tinh tươm",
+       3
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Gọi bạn: dậy nhanh lên!",
+   "zh": "快起来！",
+   "py": "Kuài qǐlai!",
+   "vi": "Dậy nhanh lên!"
+  },
+  {
+   "promptVi": "Nhờ: lấy giúp tôi cái này được không?",
+   "zh": "你帮我拿一下这个，好吗？",
+   "py": "Nǐ bāng wǒ ná yíxià zhège, hǎo ma?",
+   "vi": "Bạn lấy giúp tôi cái này được không?"
+  },
+  {
+   "promptVi": "Nói: không cần, tôi tự làm.",
+   "zh": "不用，我自己做。",
+   "py": "Búyòng, wǒ zìjǐ zuò.",
+   "vi": "Không cần, tôi tự làm.",
+   "gl": [
+    [
+     "不用",
+     "búyòng",
+     "không cần",
+     3
+    ]
+   ],
+   "noteVi": "自己 đứng trước động từ: tự mình."
+  },
+  {
+   "promptVi": "Hỏi: bạn rửa xong chưa?",
+   "zh": "你洗完了吗？",
+   "py": "Nǐ xǐ wán le ma?",
+   "vi": "Bạn rửa xong chưa?",
+   "noteVi": "Động từ + 完: làm xong."
+  },
+  {
+   "promptVi": "Nói: bát vẫn chưa rửa xong.",
+   "zh": "碗还没洗完。",
+   "py": "Wǎn hái méi xǐ wán.",
+   "vi": "Bát vẫn chưa rửa xong.",
+   "gl": [
+    [
+     "碗",
+     "wǎn",
+     "cái bát, cái chén",
+     3
+    ]
+   ],
+   "noteVi": "还没 + động từ + 完, không có 了."
+  },
+  {
+   "promptVi": "Báo: máy giặt hỏng rồi.",
+   "zh": "洗衣机坏了。",
+   "py": "Xǐyījī huài le.",
+   "vi": "Máy giặt hỏng rồi.",
+   "gl": [
+    [
+     "洗衣机",
+     "xǐyījī",
+     "máy giặt",
+     3
+    ]
+   ]
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我还没___完。",
+   "frameVi": "Việc còn dang dở.",
+   "slots": [
+    {
+     "zh": "洗",
+     "py": "Wǒ hái méi xǐ wán.",
+     "vi": "Tôi vẫn chưa rửa xong."
+    },
+    {
+     "zh": "吃",
+     "py": "Wǒ hái méi chī wán.",
+     "vi": "Tôi vẫn chưa ăn xong."
+    },
+    {
+     "zh": "看",
+     "py": "Wǒ hái méi kàn wán.",
+     "vi": "Tôi vẫn chưa xem xong."
+    }
+   ]
+  },
+  {
+   "frameZh": "你帮我___，好吗？",
+   "frameVi": "Nhờ ai giúp.",
+   "slots": [
+    {
+     "zh": "拿一下水",
+     "py": "Nǐ bāng wǒ ná yíxià shuǐ, hǎo ma?",
+     "vi": "Bạn lấy giúp tôi chút nước được không?"
+    },
+    {
+     "zh": "洗一下杯子",
+     "py": "Nǐ bāng wǒ xǐ yíxià bēizi, hǎo ma?",
+     "vi": "Bạn rửa giúp tôi cái cốc được không?"
+    },
+    {
+     "zh": "开一下门",
+     "py": "Nǐ bāng wǒ kāi yíxià mén, hǎo ma?",
+     "vi": "Bạn mở giúp tôi cái cửa được không?"
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-2-comp-resultative",
+ "grammarNoteVi": "Động từ + 完/好: làm xong (洗完, 做好). Chưa xong: 还没洗完. 帮忙 là động từ ly hợp: nói 帮我一个忙 hoặc 帮我, không nói 帮忙我. 地 nối trạng ngữ với động từ: 慢慢地拿.",
+ "reading": {
+  "titleVi": "Dọn nhà cho ông bà",
+  "lines": [
+   {
+    "zh": "上个星期天，我去爷爷奶奶家帮忙。",
+    "py": "Shàng ge xīngqītiān, wǒ qù yéye nǎinai jiā bāngmáng.",
+    "vi": "Chủ nhật tuần trước, tôi đến nhà ông bà giúp việc."
+   },
+   {
+    "zh": "他们家的洗衣机坏了，奶奶只能用手洗衣服。",
+    "py": "Tāmen jiā de xǐyījī huài le, nǎinai zhǐ néng yòng shǒu xǐ yīfu.",
+    "vi": "Máy giặt nhà ông bà hỏng rồi, bà chỉ có thể giặt tay.",
+    "gl": [
+     [
+      "洗衣机",
+      "xǐyījī",
+      "máy giặt",
+      3
+     ],
+     [
+      "只能",
+      "zhǐ néng",
+      "chỉ có thể",
+      3
+     ],
+     [
+      "用",
+      "yòng",
+      "dùng",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "我说：“奶奶，您休息，我来洗。”",
+    "py": "Wǒ shuō: “Nǎinai, nín xiūxi, wǒ lái xǐ.”",
+    "vi": "Tôi nói: “Bà ơi, bà nghỉ đi, để cháu giặt.”"
+   },
+   {
+    "zh": "洗完衣服，我又帮爷爷把旧书拿下来。",
+    "py": "Xǐ wán yīfu, wǒ yòu bāng yéye bǎ jiù shū ná xiàlai.",
+    "vi": "Giặt xong quần áo, tôi lại giúp ông lấy sách cũ xuống.",
+    "gl": [
+     [
+      "又",
+      "yòu",
+      "lại",
+      3
+     ],
+     [
+      "把",
+      "bǎ",
+      "cái, chiếc, nắm",
+      3
+     ],
+     [
+      "旧",
+      "jiù",
+      "cũ, đã qua sử dụng, thuộc về trước đây",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "爷爷笑着说：“我自己也能拿。”",
+    "py": "Yéye xiào zhe shuō: “Wǒ zìjǐ yě néng ná.”",
+    "vi": "Ông cười nói: “Ông tự lấy cũng được mà.”"
+   },
+   {
+    "zh": "可是那些书太多了，我们一起拿了很长时间。",
+    "py": "Kěshì nàxiē shū tài duō le, wǒmen yìqǐ ná le hěn cháng shíjiān.",
+    "vi": "Nhưng sách nhiều quá, hai ông cháu cùng lấy rất lâu.",
+    "gl": [
+     [
+      "可是",
+      "kěshì",
+      "nhưng",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "做完以后，奶奶给我做了很多好吃的菜。",
+    "py": "Zuò wán yǐhòu, nǎinai gěi wǒ zuò le hěn duō hǎochī de cài.",
+    "vi": "Làm xong, bà nấu cho tôi rất nhiều món ngon.",
+    "gl": [
+     [
+      "以后",
+      "yǐhòu",
+      "sau này",
+      3
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,286 @@
+{
+ "id": "hp3-h2-11",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h2-11; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Cơ thể",
+   "vocabIds": [
+    "v-429",
+    "v-445",
+    "v-467",
+    "v-440",
+    "v-436",
+    "v-388"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Lời khuyên",
+   "vocabIds": [
+    "v-311",
+    "v-338",
+    "v-468",
+    "v-469",
+    "v-454"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Bạn không khỏe",
+   "contextVi": "Trong giờ học, Tiểu An trông mệt mỏi.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "你怎么了？身体不舒服吗？",
+     "py": "Nǐ zěnme le? Shēntǐ bù shūfu ma?",
+     "vi": "Bạn sao thế? Người không khỏe à?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我头疼，眼睛也有点儿疼。",
+     "py": "Wǒ tóu téng, yǎnjing yě yǒudiǎnr téng.",
+     "vi": "Mình đau đầu, mắt cũng hơi đau."
+    },
+    {
+     "sp": "小林",
+     "zh": "为什么？昨天晚上没睡好吗？",
+     "py": "Wèi shénme? Zuótiān wǎnshang méi shuì hǎo ma?",
+     "vi": "Sao vậy? Tối qua ngủ không ngon à?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我看电脑看到两点。",
+     "py": "Wǒ kàn diànnǎo kàn dào liǎng diǎn.",
+     "vi": "Mình xem máy tính đến hai giờ."
+    },
+    {
+     "sp": "小林",
+     "zh": "别看那么长时间电脑了。你先休息一会儿吧。",
+     "py": "Bié kàn nàme cháng shíjiān diànnǎo le. Nǐ xiān xiūxi yíhuìr ba.",
+     "vi": "Đừng xem máy tính lâu thế nữa. Bạn nghỉ một lát trước đi.",
+     "gl": [
+      [
+       "先",
+       "xiān",
+       "trước, trước tiên",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "好，下课以后我去药店买点儿药。",
+     "py": "Hǎo, xiàkè yǐhòu wǒ qù yàodiàn mǎi diǎnr yào.",
+     "vi": "Ừ, tan học mình ra hiệu thuốc mua ít thuốc.",
+     "gl": [
+      [
+       "以后",
+       "yǐhòu",
+       "sau này",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titleVi": "Ở hiệu thuốc",
+   "contextVi": "Tiểu An hỏi người bán thuốc.",
+   "lines": [
+    {
+     "sp": "店员",
+     "zh": "你好，哪儿不舒服？",
+     "py": "Nǐ hǎo, nǎr bù shūfu?",
+     "vi": "Chào em, em khó chịu ở đâu?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我头很疼，身体也很累。",
+     "py": "Wǒ tóu hěn téng, shēntǐ yě hěn lèi.",
+     "vi": "Em đau đầu lắm, người cũng rất mệt."
+    },
+    {
+     "sp": "店员",
+     "zh": "这个药一天吃两次。吃了药，别喝咖啡。",
+     "py": "Zhège yào yì tiān chī liǎng cì. Chī le yào, bié hē kāfēi.",
+     "vi": "Thuốc này ngày uống hai lần. Uống thuốc rồi thì đừng uống cà phê."
+    },
+    {
+     "sp": "小安",
+     "zh": "我可以去运动吗？",
+     "py": "Wǒ kěyǐ qù yùndòng ma?",
+     "vi": "Em có đi tập thể thao được không ạ?"
+    },
+    {
+     "sp": "店员",
+     "zh": "这两天别运动，多睡觉。如果明天还疼，就去医院看看。",
+     "py": "Zhè liǎng tiān bié yùndòng, duō shuìjiào. Rúguǒ míngtiān hái téng, jiù qù yīyuàn kànkan.",
+     "vi": "Hai hôm nay đừng tập, ngủ nhiều vào. Nếu mai vẫn đau thì đi bệnh viện khám.",
+     "gl": [
+      [
+       "如果",
+       "rúguǒ",
+       "nếu",
+       3
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi thăm: bạn sao thế? Người không khỏe à?",
+   "zh": "你怎么了？身体不舒服吗？",
+   "py": "Nǐ zěnme le? Shēntǐ bù shūfu ma?",
+   "vi": "Bạn sao thế? Người không khỏe à?"
+  },
+  {
+   "promptVi": "Nói: tôi đau đầu.",
+   "zh": "我头疼。",
+   "py": "Wǒ tóu téng.",
+   "vi": "Tôi đau đầu.",
+   "noteVi": "Câu chủ-vị: người + bộ phận + 疼."
+  },
+  {
+   "promptVi": "Khuyên: đừng xem điện thoại nữa.",
+   "zh": "别看手机了。",
+   "py": "Bié kàn shǒujī le.",
+   "vi": "Đừng xem điện thoại nữa.",
+   "noteVi": "别……了: nhắc dừng việc đang làm."
+  },
+  {
+   "promptVi": "Bảo người khác: đừng cử động!",
+   "zh": "别动！",
+   "py": "Bié dòng!",
+   "vi": "Đừng cử động!"
+  },
+  {
+   "promptVi": "Nói: tôi đi hiệu thuốc mua ít thuốc.",
+   "zh": "我去药店买点儿药。",
+   "py": "Wǒ qù yàodiàn mǎi diǎnr yào.",
+   "vi": "Tôi đi hiệu thuốc mua ít thuốc."
+  },
+  {
+   "promptVi": "Hỏi: tại sao bạn mệt thế?",
+   "zh": "你为什么这么累？",
+   "py": "Nǐ wèi shénme zhème lèi?",
+   "vi": "Tại sao bạn mệt thế?"
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我___疼。",
+   "frameVi": "Đau ở đâu.",
+   "slots": [
+    {
+     "zh": "头",
+     "py": "Wǒ tóu téng.",
+     "vi": "Tôi đau đầu."
+    },
+    {
+     "zh": "眼睛",
+     "py": "Wǒ yǎnjing téng.",
+     "vi": "Tôi đau mắt."
+    },
+    {
+     "zh": "手",
+     "py": "Wǒ shǒu téng.",
+     "vi": "Tôi đau tay."
+    }
+   ]
+  },
+  {
+   "frameZh": "别___了。",
+   "frameVi": "Khuyên dừng lại.",
+   "slots": [
+    {
+     "zh": "喝咖啡",
+     "py": "Bié hē kāfēi le.",
+     "vi": "Đừng uống cà phê nữa."
+    },
+    {
+     "zh": "看电脑",
+     "py": "Bié kàn diànnǎo le.",
+     "vi": "Đừng xem máy tính nữa."
+    },
+    {
+     "zh": "说话",
+     "py": "Bié shuōhuà le.",
+     "vi": "Đừng nói nữa."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-2-bie-buyao",
+ "grammarNoteVi": "别 + động từ: đừng (别动). Nhắc nhẹ thường thêm 了: 别看手机了. Câu chủ-vị: 我头疼 nghĩa là “tôi đau đầu”, chủ ngữ lớn là người, chủ ngữ nhỏ là bộ phận cơ thể.",
+ "reading": {
+  "titleVi": "Một tuần quá mệt",
+  "lines": [
+   {
+    "zh": "上个星期我太忙了，每天都睡得很晚。",
+    "py": "Shàng ge xīngqī wǒ tài máng le, měi tiān dōu shuì de hěn wǎn.",
+    "vi": "Tuần trước tôi bận quá, ngày nào cũng ngủ rất muộn."
+   },
+   {
+    "zh": "星期五早上起来，我觉得头很疼，身体也不舒服。",
+    "py": "Xīngqīwǔ zǎoshang qǐlai, wǒ juéde tóu hěn téng, shēntǐ yě bù shūfu.",
+    "vi": "Sáng thứ sáu dậy, tôi thấy đau đầu, người cũng khó chịu."
+   },
+   {
+    "zh": "我的眼睛很累，看书的时候也疼。",
+    "py": "Wǒ de yǎnjing hěn lèi, kàn shū de shíhou yě téng.",
+    "vi": "Mắt tôi rất mỏi, lúc đọc sách cũng đau."
+   },
+   {
+    "zh": "妈妈说：“别动了，你在床上休息吧。”",
+    "py": "Māma shuō: “Bié dòng le, nǐ zài chuáng shàng xiūxi ba.”",
+    "vi": "Mẹ nói: “Đừng làm gì nữa, con nằm nghỉ trên giường đi.”"
+   },
+   {
+    "zh": "她去药店给我买了药，还给我做了一碗热汤。",
+    "py": "Tā qù yàodiàn gěi wǒ mǎi le yào, hái gěi wǒ zuò le yì wǎn rè tāng.",
+    "vi": "Mẹ ra hiệu thuốc mua thuốc cho tôi, còn nấu cho tôi một bát canh nóng.",
+    "gl": [
+     [
+      "碗",
+      "wǎn",
+      "cái bát, cái chén",
+      3
+     ],
+     [
+      "汤",
+      "tāng",
+      "canh, súp, nước dùng",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "我问她：“为什么我这么累？”",
+    "py": "Wǒ wèn tā: “Wèi shénme wǒ zhème lèi?”",
+    "vi": "Tôi hỏi mẹ: “Sao con mệt thế này?”"
+   },
+   {
+    "zh": "妈妈笑着说：“因为你每天都不好好睡觉啊。”",
+    "py": "Māma xiào zhe shuō: “Yīnwèi nǐ měi tiān dōu bù hǎohǎo shuìjiào a.”",
+    "vi": "Mẹ cười nói: “Vì ngày nào con cũng không ngủ cho tử tế đấy.”",
+    "gl": [
+     [
+      "好好",
+      "hǎohǎo",
+      "thật tốt, cẩn thận, chăm chỉ",
+      4
+     ]
+    ]
+   }
+  ]
+ }
+}

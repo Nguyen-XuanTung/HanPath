@@ -1,0 +1,594 @@
+# HanPath 4.0 · HSK 2 lesson overlays (hp3-h2-05 is kept as hand-written JSON).
+# Written for HanPath, not reviewed by a native speaker. Compile: python scripts/v4/compile_overlays.py hsk2
+
+=== hp3-h2-01
+grammar: gh-2-haimei
+note: 还没(有) + động từ (+ 呢): việc vẫn chưa xảy ra, không thêm 了 (电影还没开始呢). 已经……了: đã rồi. 快要……了: sắp. 就 trước động từ: sớm, ngay (我很快就到).
+group g1 Đang trên đường: v-319 v-393 v-491 v-431 v-334 v-471
+group g2 Sắp tới, đã tới: v-472 v-386 v-384 v-397 v-376 v-382 v-313
+dialogue: Đến muộn | Tiểu Lâm đã đứng đợi ở rạp chiếu phim.
+小林: 喂，小安，你到了吗？ | A lô, An ơi, bạn tới chưa?
+小安: 不好意思，我还在路上。 | Xin lỗi nhé, mình vẫn đang trên đường.
+小林: 你几点出门的？ | Bạn ra khỏi nhà lúc mấy giờ?
+小安: 六点半。路上车太多，开得很慢。 | Sáu rưỡi. Trên đường xe nhiều quá, đi rất chậm.
+小林: 电影快要开始了。 | Phim sắp bắt đầu rồi.
+小安: 我可能还要十分钟。你能等我一会儿吗？ | Chắc mình còn mười phút nữa. Bạn đợi mình một lát được không?
+小林: 可以，我在门口等你。 | Được, mình đợi bạn ở cửa.
+小安: 好，我很快就到。 | Ừ, mình tới ngay đây.
+dialogue: Vừa kịp | Tiểu An chạy đến cửa rạp.
+小安: 对不起，我来晚了。 | Xin lỗi, mình đến muộn.
+小林: 没关系，电影还没开始呢。 | Không sao, phim vẫn chưa bắt đầu đâu.
+小安: 你等了多长时间？ | Bạn đợi bao lâu rồi?
+小林: 我已经等了二十分钟了。 | Mình đợi hai mươi phút rồi.
+小安: 真不好意思！下次我早点儿出门。 | Ngại quá! Lần sau mình sẽ ra khỏi nhà sớm hơn.
+小林: 走吧，我们快进去。 | Đi thôi, mình vào nhanh nào.
+reading: Một buổi tối vội vàng
+今天我和小林七点在电影院见。 | Hôm nay tôi và Lâm hẹn gặp nhau ở rạp chiếu phim lúc bảy giờ.
+我六点半才出门，已经有点儿晚了。 | Sáu rưỡi tôi mới ra khỏi nhà, đã hơi muộn rồi.
+路上车很多，出租车走得很慢。 | Trên đường xe rất đông, taxi đi rất chậm.
+我正想给小林打电话，他就给我打来了。 | Tôi đang định gọi cho Lâm thì cậu ấy đã gọi cho tôi.
+我说：“不好意思，我可能要晚到一会儿。” | Tôi nói: “Xin lỗi nhé, chắc mình đến muộn một lát.”
+他说：“没关系，电影还没开始，我等你。” | Cậu ấy nói: “Không sao, phim chưa bắt đầu, mình đợi bạn.”
+七点十分，我到了电影院。 | Bảy giờ mười, tôi đến rạp chiếu phim.
+那时，电影快要开始了。 | Lúc đó, phim sắp bắt đầu.
+reflex: Báo: xin lỗi, tôi vẫn đang trên đường. | 不好意思，我还在路上。 | Xin lỗi, tôi vẫn đang trên đường.
+reflex: Hỏi: bạn tới chưa? | 你到了吗？ | Bạn tới chưa?
+reflex: Nhờ: bạn đợi tôi một lát được không? | 你能等我一会儿吗？ | Bạn đợi tôi một lát được không? | 一会儿 đứng sau động từ: một lát.
+reflex: Nói: phim vẫn chưa bắt đầu. | 电影还没开始呢。 | Phim vẫn chưa bắt đầu. | 还没 + động từ, không thêm 了.
+reflex: Nói: tôi đợi hai mươi phút rồi. | 我已经等了二十分钟了。 | Tôi đã đợi hai mươi phút rồi.
+reflex: Nói: tôi sắp tới rồi. | 我快要到了。 | Tôi sắp tới rồi. | 快要……了 = sắp.
+frame: 我还没___呢。 | Việc vẫn chưa xảy ra.
+- 吃饭 | Tôi vẫn chưa ăn cơm.
+- 出门 | Tôi vẫn chưa ra khỏi nhà.
+- 到 | Tôi vẫn chưa tới.
+frame: ___快要开始了。 | Sắp bắt đầu.
+- 电影 | Phim sắp bắt đầu rồi.
+- 汉语课 | Tiết tiếng Trung sắp bắt đầu rồi.
+- 比赛 | Trận đấu sắp bắt đầu rồi.
+
+=== hp3-h2-02
+grammar: gh-2-comp-directional
+note: 来 là hướng về phía người nói, 去 là rời xa người nói. Người đứng ngoài ga hỏi 你出来了吗？; người trong ga nói 我出去. Từ đâu: 从 + nơi + 出去. Đi về hướng nào: 往 + hướng + 走.
+group g1 Ga và xe: v-315 v-486 v-335 v-346 v-401
+group g2 Ra, lên, xuống: v-316 v-318 v-427 v-460
+group g3 Trái, phải, trước, sau: v-499 v-500 v-481 v-482 v-419 v-356 v-403
+dialogue: Hỏi lối ra | Ở ga tàu điện ngầm, Tiểu An hỏi nhân viên.
+小安: 请问，去学校从哪个门出去？ | Xin hỏi, đến trường thì ra cửa nào ạ?
+工作人员: 你从二号口出去。 | Em ra cửa số hai.
+小安: 二号口在哪儿？ | Cửa số hai ở đâu ạ?
+工作人员: 往前走，在左边。上去以后，右边就是公交车站。 | Đi thẳng, ở bên trái. Lên trên rồi, bên phải chính là bến xe buýt.
+小安: 坐几路公交车？ | Đi xe buýt số mấy ạ?
+工作人员: 坐九路，坐三站就到。 | Đi tuyến số chín, ba bến là tới.
+小安: 谢谢您！ | Cảm ơn chị!
+dialogue: Bạn đợi ở ngoài | Tiểu Lâm gọi điện khi Tiểu An vẫn trong ga.
+小林: 喂，你出来了吗？我在门口。 | A lô, bạn ra chưa? Mình ở cửa.
+小安: 我还在地铁站里，快出来了。 | Mình vẫn đang trong ga tàu điện, sắp ra rồi.
+小林: 出来以后往右走，我在书店前面。 | Ra rồi thì đi về bên phải, mình ở trước hiệu sách.
+小安: 书店在右边吗？我看见左边有一个书店。 | Hiệu sách ở bên phải à? Mình thấy bên trái có một hiệu sách.
+小林: 不是那个，是右边的。 | Không phải cái đó, là cái bên phải.
+小安: 好，我看见你了！ | Được rồi, mình thấy bạn rồi!
+reading: Đường đến trường
+我家前面有一个公交车站，后面有一个地铁站。 | Trước nhà tôi có một bến xe buýt, sau nhà có một ga tàu điện ngầm.
+每天早上，我从家里出来，先去坐地铁。 | Mỗi sáng, tôi ra khỏi nhà, đi tàu điện ngầm trước.
+地铁站很大，有很多门口。 | Ga tàu điện rất lớn, có rất nhiều cửa ra vào.
+我从三号口下去，坐五站。 | Tôi xuống ở cửa số ba, đi năm ga.
+下了地铁，我从左边的门出来，再走上去。 | Xuống tàu, tôi ra cửa bên trái, rồi đi bộ lên.
+外面就是学校，学校门口有很多公交车。 | Bên ngoài chính là trường, trước cổng trường có rất nhiều xe buýt.
+可是我喜欢坐地铁，地铁快。 | Nhưng tôi thích đi tàu điện ngầm, tàu điện nhanh.
+reflex: Hỏi: đến trường thì ra cửa nào? | 去学校从哪个门出去？ | Đến trường thì ra cửa nào? | 从 + nơi + 出去.
+reflex: Chỉ đường: đi thẳng, ở bên trái. | 往前走，在左边。 | Đi thẳng, ở bên trái.
+reflex: Nói: tôi ở trước hiệu sách. | 我在书店前面。 | Tôi ở trước hiệu sách.
+reflex: Bạn đang đợi ngoài ga, hỏi: bạn ra chưa? | 你出来了吗？ | Bạn ra chưa? | Người đứng ngoài hỏi nên dùng 出来.
+reflex: Nói: tôi xuống đi tàu điện ngầm. | 我下去坐地铁。 | Tôi xuống đi tàu điện ngầm.
+reflex: Nói: bến xe buýt ở bên phải. | 公交车站在右边。 | Bến xe buýt ở bên phải.
+frame: 从___出去。 | Điểm xuất phát đứng sau 从.
+- 左边的门 | Ra bằng cửa bên trái.
+- 二号口 | Ra bằng cửa số hai.
+- 前面 | Ra đằng trước.
+frame: 我在___等你。 | 在 + nơi + 等.
+- 门口 | Tôi đợi bạn ở cửa.
+- 车站前面 | Tôi đợi bạn trước bến xe.
+- 地铁站后面 | Tôi đợi bạn phía sau ga tàu điện ngầm.
+
+=== hp3-h2-03
+grammar: gh-2-comp-duration-freq
+note: Khoảng cách: A 离 B + 远/近 (我家离学校很远). Điểm đầu và điểm cuối: 从 A 到 B. Bao lâu và mấy lần đứng sau động từ: 走了二十分钟, 去过两次.
+group g1 Xa gần, đường đi: v-389 v-484 v-392 v-324 v-450 v-495 v-496
+group g2 Đi qua, đi ra, quay về: v-347 v-350 v-320 v-362 v-328 v-323
+dialogue: Nhà có xa không? | Hai bạn nói chuyện sau giờ học.
+小安: 你家离学校远吗？ | Nhà bạn cách trường có xa không?
+小林: 不太远，走路二十分钟。 | Không xa lắm, đi bộ hai mươi phút.
+小安: 你每天走路来吗？ | Ngày nào bạn cũng đi bộ đến à?
+小林: 不，我骑自行车，十分钟就到了。 | Không, mình đi xe đạp, mười phút là tới.
+小安: 下雨的时候呢？ | Lúc trời mưa thì sao?
+小林: 下雨的时候我打车。 | Lúc trời mưa mình bắt taxi.
+dialogue: Đi công viên | Cuối tuần, hai bạn rủ nhau đi chơi.
+小安: 我们去公园吧！从这儿怎么走？ | Mình đi công viên đi! Từ đây đi thế nào?
+小林: 往前走，过两个路口就到了。 | Đi thẳng, qua hai ngã tư là tới.
+小安: 远吗？ | Có xa không?
+小林: 不远。你去过那个公园吗？ | Không xa. Bạn đến công viên đó bao giờ chưa?
+小安: 去过一次，那里很漂亮。 | Đến một lần rồi, ở đó đẹp lắm.
+小林: 那我们走过去吧，晚上再打车回去。 | Thế mình đi bộ qua đó, tối rồi bắt taxi về.
+reading: Đi bộ về nhà
+我家离学校有点儿远。 | Nhà tôi cách trường hơi xa.
+从我家到学校，走路要四十分钟。 | Từ nhà tôi đến trường, đi bộ mất bốn mươi phút.
+所以我每天坐公交车，一次两块钱。 | Vì thế ngày nào tôi cũng đi xe buýt, mỗi lần hai đồng.
+有一次，公交车很久不来，我只好打车。 | Có một lần, xe buýt mãi không đến, tôi đành bắt taxi.
+今天天气很好，我想走路回去。 | Hôm nay trời đẹp, tôi muốn đi bộ về.
+我从学校出去，往东走，过了一条路，又过了一个公园。 | Tôi ra khỏi trường, đi về phía đông, qua một con đường, rồi qua một công viên.
+走了一个小时，我才到家。 | Đi một tiếng đồng hồ, tôi mới về đến nhà.
+妈妈说：“你今天怎么这么晚？”我说：“我是走回来的！” | Mẹ nói: “Sao hôm nay con về muộn thế?” Tôi nói: “Con đi bộ về mà!”
+reflex: Hỏi: nhà bạn cách trường xa không? | 你家离学校远吗？ | Nhà bạn cách trường có xa không? | A 离 B + 远/近.
+reflex: Nói: đi bộ hai mươi phút. | 走路二十分钟。 | Đi bộ hai mươi phút.
+reflex: Hỏi đường: từ đây đi thế nào? | 从这儿怎么走？ | Từ đây đi thế nào?
+reflex: Nói: tôi đến đó một lần rồi. | 我去过一次。 | Tôi đến đó một lần rồi. | Số lần đứng sau động từ (và sau 过).
+reflex: Rủ: chúng ta qua đó đi. | 我们过去吧。 | Chúng ta qua đó đi.
+reflex: Nói: tối nay tôi bắt taxi về. | 晚上我打车回去。 | Tối nay tôi bắt taxi về.
+frame: 我家离___很远。 | Khoảng cách: A 离 B 远.
+- 学校 | Nhà tôi cách trường rất xa.
+- 公司 | Nhà tôi cách công ty rất xa.
+- 车站 | Nhà tôi cách bến xe rất xa.
+frame: 我去过___。 | Số lần sau động từ.
+- 一次 | Tôi đến đó một lần rồi.
+- 两次 | Tôi đến đó hai lần rồi.
+- 很多次 | Tôi đến đó nhiều lần rồi.
+
+=== hp3-h2-04
+grammar: gh-2-gei-dui-sentences
+note: 给 + người + động từ: làm cho ai (给妹妹买花). 送 + người + vật: tặng (送她一本书), hoặc 送给 + người. 花 vừa là “hoa”, vừa là động từ “tiêu” (花钱, 花时间).
+group g1 Quà tặng: v-307 v-310 v-358 v-434 v-308 v-359
+group g2 Sinh nhật và mua sắm: v-430 v-385 v-437 v-424 v-451 v-357 v-449
+dialogue: Tặng gì bây giờ? | Tiểu Lâm hỏi ý Tiểu An.
+小林: 下个星期是小美的生日，我想送她一个礼物。 | Tuần sau là sinh nhật Tiểu Mỹ, mình muốn tặng cô ấy một món quà.
+小安: 你想送她什么？ | Bạn định tặng cô ấy gì?
+小林: 我不知道。送花怎么样？ | Mình không biết. Tặng hoa thì sao?
+小安: 花很好。可是她喜欢画画，你可以送她一些笔和一个本子。 | Hoa cũng được. Nhưng cô ấy thích vẽ, bạn có thể tặng mấy cây bút và một cuốn sổ.
+小林: 好主意！我们去商场看看吧。 | Ý hay! Mình đi trung tâm thương mại xem nhé.
+小安: 网上也可以买，比商场便宜。 | Trên mạng cũng mua được, rẻ hơn ở trung tâm thương mại.
+dialogue: Ở trung tâm thương mại | Tiểu Lâm nhìn thấy một chiếc đồng hồ.
+小林: 这块手表真好看！多少钱？ | Chiếc đồng hồ này đẹp thật! Bao nhiêu tiền?
+店员: 一万二。 | Mười hai nghìn ạ.
+小林: 太贵了！我没有那么多钱。 | Đắt quá! Mình không có nhiều tiền thế.
+小安: 别花那么多钱。小美喜欢画画，送她画画的笔吧。 | Đừng tiêu nhiều tiền thế. Tiểu Mỹ thích vẽ, tặng cô ấy bút vẽ đi.
+小林: 好，那我买这些笔，再买一个小本子。 | Được, thế mình mua mấy cây bút này, mua thêm một cuốn sổ nhỏ.
+reading: Sinh nhật em gái
+今天是妹妹的生日。 | Hôm nay là sinh nhật em gái tôi.
+上午，我和妈妈去商场给她买礼物。 | Buổi sáng, tôi và mẹ đi trung tâm thương mại mua quà cho em.
+妈妈给她买了一个新包，我给她买了一盒笔。 | Mẹ mua cho em một chiếc túi mới, tôi mua cho em một hộp bút.
+爸爸在网上给她买了一块手表，花了八百块。 | Bố mua cho em một chiếc đồng hồ trên mạng, tốn tám trăm đồng.
+晚上，我们一起唱：“祝你生日快乐！” | Buổi tối, cả nhà cùng hát: “Chúc mừng sinh nhật!”
+妹妹非常高兴，马上画了一张画送给我们。 | Em gái rất vui, liền vẽ một bức tranh tặng cả nhà.
+画上有爸爸、妈妈、我和她，还有很多花。 | Trong tranh có bố, mẹ, tôi và em, còn có rất nhiều hoa.
+reflex: Chúc: chúc mừng sinh nhật! | 生日快乐！ | Chúc mừng sinh nhật!
+reflex: Hỏi: bạn định tặng cô ấy gì? | 你想送她什么？ | Bạn định tặng cô ấy gì?
+reflex: Nói: tôi muốn mua hoa cho mẹ. | 我想给妈妈买花。 | Tôi muốn mua hoa cho mẹ. | 给 + người đứng trước động từ.
+reflex: Nói: tôi tặng bạn một cuốn sổ. | 我送你一个本子。 | Tôi tặng bạn một cuốn sổ. | 送 + người + vật.
+reflex: Khuyên: đừng tiêu nhiều tiền thế. | 别花那么多钱。 | Đừng tiêu nhiều tiền thế. | 花 ở đây là động từ “tiêu”.
+reflex: Nói: mua trên mạng rẻ hơn một chút. | 网上买便宜一点儿。 | Mua trên mạng rẻ hơn một chút.
+frame: 我想给妈妈买___。 | Mua cho ai: 给 + người + 买.
+- 花 | Tôi muốn mua hoa cho mẹ.
+- 一个包 | Tôi muốn mua cho mẹ một chiếc túi.
+- 一块手表 | Tôi muốn mua cho mẹ một chiếc đồng hồ.
+frame: 我送你___。 | Tặng: 送 + người + vật.
+- 一支笔 | Tôi tặng bạn một cây bút.
+- 一本书 | Tôi tặng bạn một cuốn sách.
+- 一张画 | Tôi tặng bạn một bức tranh.
+
+=== hp3-h2-06
+grammar: gh-2-existential-cunxian
+note: Nơi chốn + động từ + 着 + vật: tả cái gì đang ở đâu (桌子上放着一本书). Trạng thái kéo dài: 门开着. Người ở trong mời vào: 进来; người ở ngoài nói mình vào: 进去.
+group g1 Phòng và đồ đạc: v-366 v-391 v-400 v-321 v-390 v-413 v-426 v-459
+group g2 Vào và mở: v-370 v-372 v-373 v-329 v-490
+dialogue: Đi xem phòng thuê | Chủ nhà dẫn Tiểu An đi xem phòng.
+小安: 您好，我想看看这间房间。 | Chào bác, cháu muốn xem căn phòng này.
+房东: 好，这间在三楼，请跟我来。 | Được, phòng này ở tầng ba, mời cháu đi theo bác.
+房东: 就是这间。门开着，你进去看看吧。 | Chính là phòng này. Cửa đang mở, cháu vào xem đi.
+小安: 里面真干净！床旁边是什么？ | Bên trong sạch quá! Cạnh giường là gì vậy ạ?
+房东: 是一张桌子，上面放着一个灯。 | Là một cái bàn, trên đó có đặt một cái đèn.
+小安: 窗户可以打开吗？ | Cửa sổ mở được không ạ?
+房东: 可以，你打开看看，下面就是公园。 | Được, cháu mở ra xem, bên dưới chính là công viên.
+dialogue: Bạn đến chơi phòng mới | Tiểu Lâm gõ cửa.
+小林: 小安，我可以进来吗？ | An ơi, mình vào được không?
+小安: 门没关，进来吧！ | Cửa không đóng đâu, vào đi!
+小林: 你的新房间真不错。这些书放在哪儿？ | Phòng mới của bạn được đấy. Mấy cuốn sách này để đâu?
+小安: 放在床下面吧。 | Để dưới gầm giường đi.
+小林: 床上面怎么有一只猫？ | Sao trên giường lại có một con mèo?
+小安: 那是房东的猫，它常常进来睡觉。 | Đó là mèo của chủ nhà, nó hay vào đây ngủ.
+reading: Căn phòng nhỏ của tôi
+我住在一间小房间里，房间在五楼。 | Tôi sống trong một căn phòng nhỏ, phòng ở tầng năm.
+门上贴着一个“福”字。 | Trên cửa có dán một chữ “Phúc”.
+进去以后，左边是床，右边是桌子。 | Vào trong, bên trái là giường, bên phải là bàn.
+床上放着一本书，桌子上放着我的电脑。 | Trên giường có một cuốn sách, trên bàn để máy tính của tôi.
+桌子旁边有一个窗户，打开窗户，可以看见很多树。 | Cạnh bàn có một cửa sổ, mở cửa sổ ra là thấy rất nhiều cây.
+下面是一家小饭店，晚上很热闹。 | Bên dưới là một quán ăn nhỏ, buổi tối rất nhộn nhịp.
+我很喜欢这间房间。 | Tôi rất thích căn phòng này.
+reflex: Hỏi: phòng này ở tầng mấy? | 这间房间在几楼？ | Phòng này ở tầng mấy? | Lượng từ của phòng là 间.
+reflex: Xin phép: tôi vào xem được không? | 我可以进去看看吗？ | Tôi vào xem được không? | Đứng ngoài, nói mình vào trong: 进去.
+reflex: Bạn ở trong phòng, mời người khác: vào đi! | 进来吧！ | Vào đi! | Người ở trong mời vào: 进来.
+reflex: Nói: cửa đang mở. | 门开着。 | Cửa đang mở. | 着 chỉ trạng thái kéo dài.
+reflex: Nói: trên bàn có đặt một cái máy tính. | 桌子上放着一个电脑。 | Trên bàn có đặt một cái máy tính.
+reflex: Hỏi: cạnh giường là gì? | 床旁边是什么？ | Cạnh giường là gì?
+frame: 桌子上放着___。 | Nơi chốn + 放着 + vật.
+- 一本书 | Trên bàn có đặt một cuốn sách.
+- 一杯水 | Trên bàn có đặt một cốc nước.
+- 我的手机 | Trên bàn có đặt điện thoại của tôi.
+frame: ___开着。 | Trạng thái đang mở.
+- 门 | Cửa đang mở.
+- 窗户 | Cửa sổ đang mở.
+- 电视 | Ti vi đang bật.
+
+=== hp3-h2-07
+grammar: gh-2-comp-resultative
+note: Động từ + 完/好: làm xong (洗完, 做好). Chưa xong: 还没洗完. 帮忙 là động từ ly hợp: nói 帮我一个忙 hoặc 帮我, không nói 帮忙我. 地 nối trạng ngữ với động từ: 慢慢地拿.
+group g1 Giúp nhau: v-305 v-306 v-405 v-433 v-494 v-333
+group g2 Xong việc, lên xuống: v-456 v-448 v-360 v-418 v-425 v-458
+dialogue: Sáng chủ nhật | Hai bạn cùng phòng định dọn phòng.
+小安: 小林，快起来！今天我们收拾房间。 | Lâm ơi, dậy nhanh! Hôm nay mình dọn phòng.
+小林: 好，好，我起来了。我做什么？ | Rồi, rồi, mình dậy rồi. Mình làm gì đây?
+小安: 你洗衣服，我洗杯子和碗。 | Bạn giặt quần áo, mình rửa cốc với bát.
+小林: 洗衣机坏了，我只能用手洗。 | Máy giặt hỏng rồi, mình chỉ giặt tay được thôi.
+小安: 那我先帮你洗衣服吧。 | Thế mình giúp bạn giặt quần áo trước nhé.
+小林: 不用，我自己洗。你帮我拿一下那个大盒子，好吗？ | Không cần, mình tự giặt. Bạn lấy giúp mình cái hộp to kia được không?
+dialogue: Gần xong rồi | Một tiếng sau.
+小林: 你洗完了吗？ | Bạn rửa xong chưa?
+小安: 杯子洗完了，碗还没洗完。 | Cốc rửa xong rồi, bát vẫn chưa xong.
+小林: 楼下的王阿姨说要上来帮忙。 | Cô Vương ở tầng dưới nói sẽ lên đây giúp.
+小安: 不用麻烦她了，我们快做完了。 | Không cần làm phiền cô ấy đâu, mình sắp làm xong rồi.
+小林: 好。我把这些书拿下来，你慢慢地放到桌子上。 | Được. Mình lấy mấy cuốn sách này xuống, bạn từ từ đặt lên bàn.
+小安: 好了！房间干净多了。 | Xong rồi! Phòng sạch hơn nhiều rồi.
+reading: Dọn nhà cho ông bà
+上个星期天，我去爷爷奶奶家帮忙。 | Chủ nhật tuần trước, tôi đến nhà ông bà giúp việc.
+他们家的洗衣机坏了，奶奶只能用手洗衣服。 | Máy giặt nhà ông bà hỏng rồi, bà chỉ có thể giặt tay.
+我说：“奶奶，您休息，我来洗。” | Tôi nói: “Bà ơi, bà nghỉ đi, để cháu giặt.”
+洗完衣服，我又帮爷爷把旧书拿下来。 | Giặt xong quần áo, tôi lại giúp ông lấy sách cũ xuống.
+爷爷笑着说：“我自己也能拿。” | Ông cười nói: “Ông tự lấy cũng được mà.”
+可是那些书太多了，我们一起拿了很长时间。 | Nhưng sách nhiều quá, hai ông cháu cùng lấy rất lâu.
+做完以后，奶奶给我做了很多好吃的菜。 | Làm xong, bà nấu cho tôi rất nhiều món ngon.
+reflex: Gọi bạn: dậy nhanh lên! | 快起来！ | Dậy nhanh lên!
+reflex: Nhờ: lấy giúp tôi cái này được không? | 你帮我拿一下这个，好吗？ | Bạn lấy giúp tôi cái này được không?
+reflex: Nói: không cần, tôi tự làm. | 不用，我自己做。 | Không cần, tôi tự làm. | 自己 đứng trước động từ: tự mình.
+reflex: Hỏi: bạn rửa xong chưa? | 你洗完了吗？ | Bạn rửa xong chưa? | Động từ + 完: làm xong.
+reflex: Nói: bát vẫn chưa rửa xong. | 碗还没洗完。 | Bát vẫn chưa rửa xong. | 还没 + động từ + 完, không có 了.
+reflex: Báo: máy giặt hỏng rồi. | 洗衣机坏了。 | Máy giặt hỏng rồi.
+frame: 我还没___完。 | Việc còn dang dở.
+- 洗 | Tôi vẫn chưa rửa xong.
+- 吃 | Tôi vẫn chưa ăn xong.
+- 看 | Tôi vẫn chưa xem xong.
+frame: 你帮我___，好吗？ | Nhờ ai giúp.
+- 拿一下水 | Bạn lấy giúp tôi chút nước được không?
+- 洗一下杯子 | Bạn rửa giúp tôi cái cốc được không?
+- 开一下门 | Bạn mở giúp tôi cái cửa được không?
+
+=== hp3-h2-08
+grammar: gh-2-particle-guo
+note: Động từ + 过: từng có trải nghiệm (我去过北京). Phủ định: 没 + động từ + 过. Kể một việc cụ thể đã xảy ra thì dùng 了 (上个周末我去了奶奶家). 有时: thỉnh thoảng, đứng trước động từ.
+group g1 Ông bà và trẻ nhỏ: v-470 v-409 v-461 v-410 v-412 v-462 v-325
+group g2 Nhớ lại: v-351 v-365 v-349 v-480 v-463 v-411 v-479
+dialogue: Cuối tuần về quê | Thứ hai, Tiểu Lâm hỏi Tiểu An.
+小林: 你周末去哪儿了？ | Cuối tuần bạn đi đâu thế?
+小安: 我去爷爷奶奶家了。 | Mình về nhà ông bà.
+小林: 他们住在哪儿？ | Ông bà sống ở đâu?
+小安: 在一个小村子里。我从小就常去那儿。 | Ở một ngôi làng nhỏ. Từ nhỏ mình đã hay về đó.
+小林: 那里有意思吗？ | Ở đó có vui không?
+小安: 很有意思！早上能听见鸟叫，晚上能看见很多星星。 | Vui lắm! Sáng nghe tiếng chim hót, tối thấy rất nhiều sao.
+dialogue: Bạn đã từng chưa? | Hai bạn nói chuyện tiếp.
+小林: 我没去过村子。你记得小时候的事吗？ | Mình chưa về làng bao giờ. Bạn còn nhớ chuyện hồi nhỏ không?
+小安: 记得。过年的时候，很多小孩儿在一起玩儿。 | Nhớ chứ. Lúc Tết, rất nhiều trẻ con chơi cùng nhau.
+小林: 男孩儿和女孩儿一起玩儿吗？ | Con trai con gái chơi cùng nhau à?
+小安: 对，有时爷爷也跟我们一起玩儿，大家都笑得很高兴。 | Ừ, thỉnh thoảng ông cũng chơi với tụi mình, ai cũng cười rất vui.
+小林: 真好！下次我也想去看看。 | Hay thật! Lần sau mình cũng muốn đi xem thử.
+reading: Hồi nhỏ ở nhà ông bà
+小时候，我在爷爷奶奶家住过两年。 | Hồi nhỏ, tôi từng sống ở nhà ông bà hai năm.
+他们家门口有一棵大树，树上有很多鸟。 | Trước cửa nhà ông bà có một cái cây to, trên cây có rất nhiều chim.
+每天早上，鸟一叫，我就起床。 | Mỗi sáng, chim vừa hót là tôi dậy.
+爷爷常常带我去河边，有时我们一起看书。 | Ông hay dẫn tôi ra bờ sông, thỉnh thoảng hai ông cháu cùng đọc sách.
+我还记得，过年的时候，奶奶给每个小孩儿一个红包。 | Tôi vẫn nhớ, mỗi dịp Tết, bà lì xì cho mỗi đứa trẻ một phong bao đỏ.
+男孩儿和女孩儿拿到红包，都笑得非常开心。 | Con trai con gái nhận được bao lì xì đều cười rất vui.
+现在我很少回去，可是我从来没忘记那些有意思的日子。 | Giờ tôi ít khi về, nhưng tôi chưa bao giờ quên những ngày vui ấy.
+reflex: Hỏi: cuối tuần bạn đi đâu thế? | 你周末去哪儿了？ | Cuối tuần bạn đi đâu thế? | Hỏi một việc cụ thể đã xảy ra: dùng 了.
+reflex: Nói: tôi từng đến Bắc Kinh. | 我去过北京。 | Tôi từng đến Bắc Kinh. | Động từ + 过: trải nghiệm.
+reflex: Nói: tôi chưa từng về làng. | 我没去过村子。 | Tôi chưa từng về làng. | Phủ định: 没 + động từ + 过.
+reflex: Hỏi: bạn còn nhớ chuyện hồi nhỏ không? | 你记得小时候的事吗？ | Bạn còn nhớ chuyện hồi nhỏ không?
+reflex: Nói: từ nhỏ tôi đã thích chim. | 我从小就喜欢鸟。 | Từ nhỏ tôi đã thích chim.
+reflex: Nói: thỉnh thoảng ông chơi với chúng tôi. | 有时爷爷跟我们一起玩儿。 | Thỉnh thoảng ông chơi với chúng tôi.
+frame: 你___过吗？ | Hỏi về trải nghiệm.
+- 去 | Bạn đến đó bao giờ chưa?
+- 吃 | Bạn ăn món đó bao giờ chưa?
+- 看 | Bạn xem cái đó bao giờ chưa?
+frame: 我从小就___。 | Từ nhỏ đã như vậy.
+- 喜欢唱歌 | Từ nhỏ tôi đã thích hát.
+- 住在这儿 | Từ nhỏ tôi đã sống ở đây.
+- 认识他 | Từ nhỏ tôi đã quen anh ấy.
+
+=== hp3-h2-09
+grammar: gh-2-pivotal-jianyu
+note: Câu kiêm ngữ: 请/叫/让 + người + làm gì (请他给我回电话). Người ở giữa vừa là tân ngữ của 请, vừa là chủ ngữ của động từ sau. 跟 + người + 说: nói với ai.
+group g1 Gọi điện và nhắn lại: v-301 v-343 v-345 v-361 v-432 v-492
+group g2 Gia đình và thói quen: v-369 v-374 v-417 v-487 v-428 v-455
+dialogue: Gọi không gặp | Tiểu An gọi điện đến nhà thầy Vương.
+小安: 喂，您好！请问王老师在家吗？ | A lô, chào cô! Xin hỏi thầy Vương có nhà không ạ?
+王太太: 我是他妻子。他出去了，还没回来。 | Tôi là vợ thầy. Thầy đi ra ngoài rồi, chưa về.
+小安: 他什么时候回来？ | Khi nào thầy về ạ?
+王太太: 可能晚上八点。你有什么事情吗？ | Chắc khoảng tám giờ tối. Cháu có việc gì không?
+小安: 我是他的学生小安。请您告诉他，我下个周不能去上课了。 | Cháu là học sinh của thầy, tên An. Nhờ cô nói với thầy là tuần sau cháu không đi học được ạ.
+王太太: 好，我让他给你回电话。 | Được, cô sẽ bảo thầy gọi lại cho cháu.
+小安: 谢谢您！ | Cháu cảm ơn cô!
+dialogue: Thầy gọi lại | Tám giờ tối.
+王老师: 小安啊，我妻子说你给我打过电话。有什么事情？ | An à, vợ thầy nói em có gọi cho thầy. Có việc gì thế?
+小安: 王老师好！我下个周要跟爸爸妈妈回老家。 | Em chào thầy! Tuần sau em phải cùng bố mẹ về quê.
+王老师: 没关系。你可以经常上网看看我们的课。 | Không sao. Em có thể thường xuyên lên mạng xem bài của lớp.
+小安: 好的。我希望回来以后还能跟上大家。 | Vâng ạ. Em hy vọng về rồi vẫn theo kịp mọi người.
+reading: Bà hàng xóm
+我家旁边住着一对老人，丈夫姓李，妻子姓张。 | Cạnh nhà tôi có một đôi vợ chồng già, chồng họ Lý, vợ họ Trương.
+他们的儿子在上海工作，一年只回来一次。 | Con trai họ làm việc ở Thượng Hải, mỗi năm chỉ về một lần.
+儿子经常给他们打电话，每个周都打两三次。 | Người con thường xuyên gọi điện cho ông bà, tuần nào cũng gọi hai ba lần.
+张奶奶不会上网，有一天她请我教她。 | Bà Trương không biết lên mạng, một hôm bà nhờ tôi dạy bà.
+我给她介绍了怎么在手机上看视频。 | Tôi chỉ cho bà cách xem video trên điện thoại.
+现在她每天都跟儿子在网上见面。 | Bây giờ ngày nào bà cũng gặp con trai trên mạng.
+她笑着告诉我：“我希望你也经常来我家玩儿啊！” | Bà cười bảo tôi: “Bà mong cháu cũng hay sang nhà bà chơi nhé!”
+reflex: Hỏi qua điện thoại: xin hỏi thầy Vương có nhà không? | 请问王老师在家吗？ | Xin hỏi thầy Vương có nhà không?
+reflex: Nhắn: nhờ cô nói với thầy là tôi đã gọi. | 请您告诉他，我打过电话。 | Nhờ cô nói với thầy là tôi đã gọi. | 请 + người + động từ.
+reflex: Hứa: tôi sẽ bảo anh ấy gọi lại cho bạn. | 我让他给你回电话。 | Tôi sẽ bảo anh ấy gọi lại cho bạn. | 让 + người + làm gì.
+reflex: Hỏi: bạn có việc gì không? | 你有什么事情吗？ | Bạn có việc gì không?
+reflex: Nói: tuần sau tôi về quê cùng bố mẹ. | 下个周我跟爸爸妈妈回老家。 | Tuần sau tôi về quê cùng bố mẹ. | 跟 + người: cùng với ai.
+reflex: Chúc: mong bạn sớm khỏe lại. | 希望你身体快点儿好起来。 | Mong bạn sớm khỏe lại. | 希望 + cả một mệnh đề.
+frame: 请你告诉他___。 | Nhờ chuyển lời.
+- 我打过电话 | Nhờ bạn nói với anh ấy là tôi đã gọi.
+- 明天不上课 | Nhờ bạn nói với anh ấy là mai không học.
+- 我在门口等他 | Nhờ bạn nói với anh ấy là tôi đợi ở cửa.
+frame: 我让他___。 | Bảo ai làm gì.
+- 给你回电话 | Tôi sẽ bảo anh ấy gọi lại cho bạn.
+- 早点儿回来 | Tôi sẽ bảo anh ấy về sớm một chút.
+- 去买药 | Tôi sẽ bảo anh ấy đi mua thuốc.
+
+=== hp3-h2-10
+grammar: gh-2-comp-degree-state
+note: Động từ + 得 + đánh giá: làm thế nào (他跑得很快). Có tân ngữ thì lặp động từ hoặc đưa tân ngữ lên trước: 他打篮球打得很好 / 篮球他打得很好. Hỏi: 你游泳游得怎么样？
+group g1 Các môn: v-302 v-485 v-421 v-387 v-497 v-327 v-441
+group g2 Chạy, bơi, nhảy: v-414 v-415 v-477 v-478 v-444 v-332 v-378
+dialogue: Chọn lớp thể thao | Tiểu Lâm hỏi về câu lạc bộ của trường.
+小林: 你有什么爱好？ | Bạn có sở thích gì?
+小安: 我喜欢运动，特别是打篮球。 | Mình thích thể thao, nhất là chơi bóng rổ.
+小林: 你篮球打得怎么样？ | Bạn chơi bóng rổ thế nào?
+小安: 打得还可以。你呢？ | Cũng tạm được. Còn bạn?
+小林: 我不会打篮球，可是我踢足球踢得不错。 | Mình không biết chơi bóng rổ, nhưng mình đá bóng khá tốt.
+小安: 学校有足球课吗？什么时候开始？ | Trường có lớp bóng đá không? Khi nào bắt đầu?
+小林: 有，下个星期一开始，每天下午五点。 | Có, thứ hai tuần sau bắt đầu, năm giờ chiều mỗi ngày.
+dialogue: Ở hồ bơi | Hai bạn đi bơi lần đầu cùng nhau.
+小安: 哇，你游得真快！ | Ồ, bạn bơi nhanh thật!
+小林: 我从小就学游泳。你呢？ | Mình học bơi từ nhỏ. Còn bạn?
+小安: 我游得很慢，游一会儿就累了。 | Mình bơi rất chậm, bơi một lát là mệt.
+小林: 没关系，多游几次就好了。 | Không sao, bơi thêm vài lần là ổn.
+小安: 明天早上我们一起去跑步吧？ | Sáng mai mình cùng đi chạy bộ nhé?
+小林: 好啊！可是我跑得没有你快。 | Được thôi! Nhưng mình chạy không nhanh bằng bạn.
+reading: Gia đình thích thể thao
+我们家每个人都喜欢运动。 | Nhà tôi ai cũng thích thể thao.
+爸爸的爱好是踢足球，他踢得非常好。 | Sở thích của bố là đá bóng, bố đá rất giỏi.
+妈妈喜欢跳舞，每天晚上都在公园跳。 | Mẹ thích nhảy, tối nào cũng nhảy ở công viên.
+哥哥是篮球队的，他打球打得比我好多了。 | Anh trai tôi ở đội bóng rổ, anh chơi bóng giỏi hơn tôi nhiều.
+我最喜欢游泳，夏天我每天都去游。 | Tôi thích bơi nhất, mùa hè ngày nào tôi cũng đi bơi.
+冬天太冷，不能游泳，我就早上跑步。 | Mùa đông lạnh quá, không bơi được, tôi chạy bộ buổi sáng.
+今年我开始学打网球，现在打得还不太好。 | Năm nay tôi bắt đầu học quần vợt, bây giờ chơi chưa giỏi lắm.
+reflex: Hỏi: bạn có sở thích gì? | 你有什么爱好？ | Bạn có sở thích gì?
+reflex: Hỏi: bạn chơi bóng rổ thế nào? | 你篮球打得怎么样？ | Bạn chơi bóng rổ thế nào? | Tân ngữ 篮球 đưa lên trước, sau động từ là 得.
+reflex: Khen: bạn bơi nhanh thật! | 你游得真快！ | Bạn bơi nhanh thật! | Động từ + 得 + đánh giá.
+reflex: Nói: tôi đá bóng khá tốt. | 我踢足球踢得不错。 | Tôi đá bóng khá tốt. | Có tân ngữ thì lặp lại động từ trước 得.
+reflex: Hỏi: lớp học khi nào bắt đầu? | 什么时候开始上课？ | Lớp học khi nào bắt đầu?
+reflex: Rủ: sáng mai chúng ta đi chạy bộ nhé? | 明天早上我们去跑步吧？ | Sáng mai chúng ta đi chạy bộ nhé?
+frame: 他___得很好。 | Đánh giá cách làm.
+- 跳 | Anh ấy nhảy rất giỏi.
+- 游 | Anh ấy bơi rất giỏi.
+- 唱 | Anh ấy hát rất hay.
+frame: 我跑得___。 | Mức độ sau 得.
+- 很慢 | Tôi chạy rất chậm.
+- 比他快 | Tôi chạy nhanh hơn anh ấy.
+- 不太快 | Tôi chạy không nhanh lắm.
+
+=== hp3-h2-11
+grammar: gh-2-bie-buyao
+note: 别 + động từ: đừng (别动). Nhắc nhẹ thường thêm 了: 别看手机了. Câu chủ-vị: 我头疼 nghĩa là “tôi đau đầu”, chủ ngữ lớn là người, chủ ngữ nhỏ là bộ phận cơ thể.
+group g1 Cơ thể: v-429 v-445 v-467 v-440 v-436 v-388
+group g2 Lời khuyên: v-311 v-338 v-468 v-469 v-454
+dialogue: Bạn không khỏe | Trong giờ học, Tiểu An trông mệt mỏi.
+小林: 你怎么了？身体不舒服吗？ | Bạn sao thế? Người không khỏe à?
+小安: 我头疼，眼睛也有点儿疼。 | Mình đau đầu, mắt cũng hơi đau.
+小林: 为什么？昨天晚上没睡好吗？ | Sao vậy? Tối qua ngủ không ngon à?
+小安: 我看电脑看到两点。 | Mình xem máy tính đến hai giờ.
+小林: 别看那么长时间电脑了。你先休息一会儿吧。 | Đừng xem máy tính lâu thế nữa. Bạn nghỉ một lát trước đi.
+小安: 好，下课以后我去药店买点儿药。 | Ừ, tan học mình ra hiệu thuốc mua ít thuốc.
+dialogue: Ở hiệu thuốc | Tiểu An hỏi người bán thuốc.
+店员: 你好，哪儿不舒服？ | Chào em, em khó chịu ở đâu?
+小安: 我头很疼，身体也很累。 | Em đau đầu lắm, người cũng rất mệt.
+店员: 这个药一天吃两次。吃了药，别喝咖啡。 | Thuốc này ngày uống hai lần. Uống thuốc rồi thì đừng uống cà phê.
+小安: 我可以去运动吗？ | Em có đi tập thể thao được không ạ?
+店员: 这两天别运动，多睡觉。如果明天还疼，就去医院看看。 | Hai hôm nay đừng tập, ngủ nhiều vào. Nếu mai vẫn đau thì đi bệnh viện khám.
+reading: Một tuần quá mệt
+上个星期我太忙了，每天都睡得很晚。 | Tuần trước tôi bận quá, ngày nào cũng ngủ rất muộn.
+星期五早上起来，我觉得头很疼，身体也不舒服。 | Sáng thứ sáu dậy, tôi thấy đau đầu, người cũng khó chịu.
+我的眼睛很累，看书的时候也疼。 | Mắt tôi rất mỏi, lúc đọc sách cũng đau.
+妈妈说：“别动了，你在床上休息吧。” | Mẹ nói: “Đừng làm gì nữa, con nằm nghỉ trên giường đi.”
+她去药店给我买了药，还给我做了一碗热汤。 | Mẹ ra hiệu thuốc mua thuốc cho tôi, còn nấu cho tôi một bát canh nóng. || Tā qù yàodiàn gěi wǒ mǎi le yào, hái gěi wǒ zuò le yì wǎn rè tāng.
+我问她：“为什么我这么累？” | Tôi hỏi mẹ: “Sao con mệt thế này?”
+妈妈笑着说：“因为你每天都不好好睡觉啊。” | Mẹ cười nói: “Vì ngày nào con cũng không ngủ cho tử tế đấy.”
+reflex: Hỏi thăm: bạn sao thế? Người không khỏe à? | 你怎么了？身体不舒服吗？ | Bạn sao thế? Người không khỏe à?
+reflex: Nói: tôi đau đầu. | 我头疼。 | Tôi đau đầu. | Câu chủ-vị: người + bộ phận + 疼.
+reflex: Khuyên: đừng xem điện thoại nữa. | 别看手机了。 | Đừng xem điện thoại nữa. | 别……了: nhắc dừng việc đang làm.
+reflex: Bảo người khác: đừng cử động! | 别动！ | Đừng cử động!
+reflex: Nói: tôi đi hiệu thuốc mua ít thuốc. | 我去药店买点儿药。 | Tôi đi hiệu thuốc mua ít thuốc.
+reflex: Hỏi: tại sao bạn mệt thế? | 你为什么这么累？ | Tại sao bạn mệt thế?
+frame: 我___疼。 | Đau ở đâu.
+- 头 | Tôi đau đầu.
+- 眼睛 | Tôi đau mắt.
+- 手 | Tôi đau tay.
+frame: 别___了。 | Khuyên dừng lại.
+- 喝咖啡 | Đừng uống cà phê nữa.
+- 看电脑 | Đừng xem máy tính nữa.
+- 说话 | Đừng nói nữa.
+
+=== hp3-h2-12
+grammar: gh-2-yinwei-suoyi
+note: 因为 nêu lý do, 所以 nêu kết quả: 因为我病了，所以没去上课. Khi nói nhanh có thể bỏ một vế. Hỏi lý do: 为什么. 题 là câu hỏi trong bài, đếm bằng 道: 三道题.
+group g1 Trường lớp: v-304 v-368 v-342 v-379 v-435 v-367 v-422
+group g2 Thi và bài tập: v-380 v-381 v-442 v-322 v-474 v-337 v-326 v-452
+dialogue: Nhắn tin xin nghỉ | Tiểu An gọi điện cho thầy Vương.
+小安: 王老师，您好！我今天不舒服，能请假吗？ | Thầy Vương ơi, em chào thầy! Hôm nay em không khỏe, em xin nghỉ được không ạ?
+王老师: 可以。你好好休息。 | Được. Em nghỉ ngơi cho tốt nhé.
+小安: 今天上课教什么？ | Hôm nay lớp học gì ạ?
+王老师: 今天学二十个新词，下个星期考试。 | Hôm nay học hai mươi từ mới, tuần sau thi.
+小安: 我在家可以看哪些题？ | Ở nhà em có thể làm những bài nào ạ?
+王老师: 书上第三课的题。我让班长告诉你。 | Bài tập bài ba trong sách. Thầy sẽ bảo lớp trưởng nói với em.
+dialogue: Hỏi bài bạn | Hôm sau, Tiểu An hỏi Tiểu Lâm.
+小安: 昨天老师教的词你都懂了吗？ | Từ hôm qua thầy dạy bạn hiểu hết chưa?
+小林: 懂了。不过“意思”这个词有很多意思。 | Hiểu rồi. Nhưng từ “意思” có nhiều nghĩa lắm.
+小安: 这道题我做错了，你能教我吗？ | Câu này mình làm sai rồi, bạn chỉ mình được không?
+小林: 可以。你看，因为这里是“去”，所以不能用“来”。 | Được. Bạn xem, vì chỗ này là “去”, nên không dùng “来” được.
+小安: 啊，我懂了！谢谢你。 | À, mình hiểu rồi! Cảm ơn bạn.
+reading: Ngày đầu đi học
+今天开学，我们班来了一位新同学。 | Hôm nay khai giảng, lớp tôi có một bạn mới.
+他高中是在别的城市上的。 | Cậu ấy học cấp ba ở thành phố khác.
+第一节课，他走错了教室。 | Tiết đầu tiên, cậu ấy vào nhầm phòng học.
+后来他找到我们班，可是又发现自己忘了带书包。 | Sau đó cậu ấy tìm được lớp tôi, nhưng lại phát hiện mình quên mang cặp sách.
+老师笑着说：“没关系，你先跟同学一起看吧。” | Thầy cười nói: “Không sao, em xem chung với bạn trước nhé.”
+我让他坐在我旁边，我们一起看一本书。 | Tôi nhường cho cậu ấy ngồi cạnh mình, hai đứa cùng xem một cuốn sách.
+因为他很聪明，所以老师教的题他都很快就懂了。 | Vì cậu ấy rất thông minh, nên bài thầy dạy cậu ấy đều hiểu rất nhanh.
+reflex: Xin phép: hôm nay tôi xin nghỉ được không? | 我今天能请假吗？ | Hôm nay tôi xin nghỉ được không?
+reflex: Hỏi: hôm nay lớp học những gì? | 今天上课学了什么？ | Hôm nay lớp học những gì?
+reflex: Nói: câu này tôi làm sai rồi. | 这道题我做错了。 | Câu này tôi làm sai rồi. | Động từ + 错: làm sai.
+reflex: Hỏi: từ này nghĩa là gì? | 这个词是什么意思？ | Từ này nghĩa là gì?
+reflex: Giải thích: vì tôi ốm, nên không đi học. | 因为我病了，所以没去上课。 | Vì tôi ốm, nên không đi học. | 因为……所以……
+reflex: Nói: tôi quên mang cặp sách rồi. | 我忘了带书包。 | Tôi quên mang cặp sách rồi.
+frame: 因为___，所以我没去上课。 | Nêu lý do.
+- 我病了 | Vì tôi ốm nên tôi không đi học.
+- 下大雨 | Vì mưa to nên tôi không đi học.
+- 我起晚了 | Vì tôi dậy muộn nên tôi không đi học.
+frame: 我做___了。 | Kết quả của việc làm.
+- 错 | Tôi làm sai rồi.
+- 完 | Tôi làm xong rồi.
+- 好 | Tôi làm xong xuôi rồi.
+
+=== hp3-h2-13
+grammar: syl-g-2-119
+note: Hỏi lựa chọn: A 还是 B？ (喝红茶还是绿茶？). Câu đã có 还是 thì không thêm 吗. Trả lời bằng chính lựa chọn: 红茶. 位 là lượng từ lịch sự cho người: 几位？
+group g1 Vào quán: v-339 v-453 v-336 v-473 v-457 v-423 v-483
+group g2 Đồ uống: v-352 v-354 v-395 v-408 v-377
+dialogue: Gọi món | Ba người bạn vào một quán ăn.
+服务员: 您好，几位？ | Xin chào, mấy người ạ?
+小林: 三位。 | Ba người.
+服务员: 这边请。你们想吃什么？ | Mời đi lối này. Các bạn muốn ăn gì?
+小林: 我们点一条鱼，一起吃吧。 | Bọn mình gọi một con cá, ăn chung nhé.
+小安: 好。再要一个肉菜，你们吃牛肉还是羊肉？ | Được. Gọi thêm một món thịt, các bạn ăn bò hay cừu?
+小美: 牛肉吧。 | Bò đi.
+服务员: 好的。喝点儿什么？ | Vâng. Uống gì ạ?
+小林: 我要一杯红茶。 | Cho tôi một cốc hồng trà.
+小美: 我喝绿茶。小安，你喝咖啡还是奶茶？ | Mình uống trà xanh. An, bạn uống cà phê hay trà sữa?
+小安: 晚上喝咖啡睡不着，我要奶茶。 | Buổi tối uống cà phê không ngủ được, mình lấy trà sữa.
+dialogue: Trong bữa ăn | Món ăn được mang lên.
+小美: 这条鱼真好吃！ | Con cá này ngon thật!
+小林: 是啊，肉也不错。 | Ừ, thịt cũng ngon.
+小安: 请问，洗手间在哪儿？ | Xin hỏi, nhà vệ sinh ở đâu ạ?
+服务员: 在那边，往前走，左边就是。 | Ở đằng kia, đi thẳng, bên trái là tới.
+小美: 吃完了，我们一起去喝杯咖啡怎么样？ | Ăn xong, chúng mình cùng đi uống cà phê nhé?
+小林: 好啊。今天我请客！ | Được đấy. Hôm nay mình mời!
+reading: Quán ăn gần trường
+学校旁边有一家小饭馆，我和朋友经常去。 | Cạnh trường có một quán ăn nhỏ, tôi và bạn bè hay đến đó.
+那里的鱼做得最好，肉菜也很好吃。 | Cá ở đó làm ngon nhất, món thịt cũng rất ngon.
+饭馆不大，只有六张桌子，每张桌子坐四位客人。 | Quán không lớn, chỉ có sáu bàn, mỗi bàn ngồi bốn khách.
+我们三个人一般点一条鱼、一个菜，一起吃。 | Ba chúng tôi thường gọi một con cá, một món rau, ăn chung.
+那里也有很多喝的，红茶、绿茶、奶茶什么的。 | Ở đó cũng có nhiều đồ uống, hồng trà, trà xanh, trà sữa các kiểu.
+老板总是问我：“今天喝红茶还是绿茶？” | Ông chủ lúc nào cũng hỏi tôi: “Hôm nay uống hồng trà hay trà xanh?”
+我每次都说：“还是奶茶吧！” | Lần nào tôi cũng nói: “Thôi, trà sữa đi!”
+reflex: Phục vụ hỏi: mấy người ạ? | 几位？ | Mấy người ạ? | 位 là lượng từ lịch sự cho người.
+reflex: Gọi món: chúng tôi gọi một con cá ăn chung. | 我们点一条鱼，一起吃。 | Chúng tôi gọi một con cá ăn chung.
+reflex: Hỏi bạn: bạn uống cà phê hay trà sữa? | 你喝咖啡还是奶茶？ | Bạn uống cà phê hay trà sữa? | Câu có 还是 thì không thêm 吗.
+reflex: Trả lời: cho tôi một cốc hồng trà. | 我要一杯红茶。 | Cho tôi một cốc hồng trà.
+reflex: Hỏi: xin hỏi nhà vệ sinh ở đâu? | 请问，洗手间在哪儿？ | Xin hỏi, nhà vệ sinh ở đâu?
+reflex: Mời: hôm nay tôi mời! | 今天我请客！ | Hôm nay tôi mời!
+frame: 你喝___还是___？ | Hỏi lựa chọn với 还是.
+- 红茶 / 绿茶 | Bạn uống hồng trà hay trà xanh?
+- 咖啡 / 奶茶 | Bạn uống cà phê hay trà sữa?
+- 水 / 果汁 | Bạn uống nước lọc hay nước hoa quả?
+frame: 我们点___，一起吃吧。 | Gọi món ăn chung.
+- 一条鱼 | Chúng ta gọi một con cá ăn chung nhé.
+- 两个肉菜 | Chúng ta gọi hai món thịt ăn chung nhé.
+- 一个大的 | Chúng ta gọi một phần lớn ăn chung nhé.
+
+=== hp3-h2-14
+grammar: gh-2-suiran-danshi
+note: 虽然 A，但是 B: dù A nhưng B; B trái với điều người nghe đoán từ A. Đề xuất nhẹ: 还是……吧 (还是去咖啡馆吧). 最 + tính từ: nhất.
+group g1 Thời tiết và nơi chốn: v-420 v-475 v-447 v-371 v-341 v-312 v-398
+group g2 Nối lý do và ý trái lại: v-438 v-330 v-331 v-476 v-439 v-498
+dialogue: Gặp ở đâu? | Tiểu Lâm và Tiểu An hẹn học nhóm cuối tuần.
+小林: 星期六我们在哪儿见？去公园还是去咖啡馆？ | Thứ bảy mình gặp ở đâu? Đi công viên hay quán cà phê?
+小安: 公园不错，但是天气预报说星期六是阴天。 | Công viên cũng được, nhưng dự báo thời tiết nói thứ bảy trời âm u.
+小林: 阴天也可以啊，外面不太热。 | Trời âm u cũng được mà, bên ngoài không nóng lắm.
+小安: 虽然不热，但是可能会下雨。 | Tuy không nóng, nhưng có thể sẽ mưa.
+小林: 那还是去咖啡馆吧。学校旁边那家最近。 | Thế thôi đi quán cà phê đi. Quán cạnh trường gần nhất.
+小安: 好，因为那家店人不多，所以很安静。 | Được, vì quán đó ít người nên rất yên tĩnh.
+dialogue: Chủ nhật đi đâu chơi | Hai bạn bàn tiếp.
+小林: 星期天是晴天，我们去爬山吧！ | Chủ nhật trời nắng, mình đi leo núi nhé!
+小安: 那座山太高了，我爬不上去。 | Núi đó cao quá, mình leo không nổi đâu.
+小林: 虽然山很高，但是上面很漂亮。 | Tuy núi cao, nhưng trên đó đẹp lắm.
+小安: 在家看电视太没意思了。好，我们去吧！ | Ở nhà xem ti vi chán quá. Được, mình đi!
+reading: Hai quán cà phê
+我家附近有两家咖啡馆。 | Gần nhà tôi có hai quán cà phê.
+一家离我家很近，走路五分钟就到。 | Một quán rất gần nhà tôi, đi bộ năm phút là tới.
+虽然那家很近，但是人很多，有点儿吵。 | Tuy quán đó gần, nhưng đông người, hơi ồn.
+另一家有点儿远，但是外面有很多花，很安静。 | Quán kia hơi xa, nhưng bên ngoài có nhiều hoa, rất yên tĩnh.
+晴天的时候，我最喜欢坐在外面看书。 | Những hôm trời nắng, tôi thích nhất là ngồi ngoài đọc sách.
+阴天的时候，我就在家旁边的那家喝一杯。 | Những hôm trời âm u, tôi uống một cốc ở quán cạnh nhà.
+因为这两家都不错，所以我很难说哪家最好。 | Vì cả hai quán đều được, nên tôi khó nói quán nào tốt nhất.
+reflex: Hỏi: đi công viên hay quán cà phê? | 去公园还是去咖啡馆？ | Đi công viên hay quán cà phê?
+reflex: Nói: tuy không nóng, nhưng có thể mưa. | 虽然不热，但是可能会下雨。 | Tuy không nóng, nhưng có thể mưa. | 虽然……但是……
+reflex: Đề xuất: thôi đi quán cà phê đi. | 还是去咖啡馆吧。 | Thôi đi quán cà phê đi. | 还是……吧: chọn sau khi cân nhắc.
+reflex: Nói: quán đó gần nhất. | 那家最近。 | Quán đó gần nhất. | 最 + tính từ.
+reflex: Nói: ở nhà chán quá. | 在家太没意思了。 | Ở nhà chán quá.
+reflex: Giải thích: vì ít người, nên rất yên tĩnh. | 因为人不多，所以很安静。 | Vì ít người, nên rất yên tĩnh.
+frame: 虽然___，但是我很喜欢。 | Dù vậy vẫn thích.
+- 有点儿远 | Tuy hơi xa, nhưng tôi rất thích.
+- 有点儿贵 | Tuy hơi đắt, nhưng tôi rất thích.
+- 人很多 | Tuy đông người, nhưng tôi rất thích.
+frame: 还是___吧。 | Đề xuất sau khi cân nhắc.
+- 去咖啡馆 | Thôi đi quán cà phê đi.
+- 在家看书 | Thôi ở nhà đọc sách đi.
+- 明天去 | Thôi mai hẵng đi.
+
+=== hp3-h2-15
+grammar: syl-g-2-134
+note: 一 A 就 B: vừa A là B ngay (我一到酒店就给你打电话). 先 A 再 B: làm A trước rồi B. 每……都……: mỗi... đều (每张票都要写姓名).
+group g1 Bay ra nước ngoài: v-317 v-446 v-394 v-340 v-363 v-364 v-375 v-348
+group g2 Vé và tên: v-416 v-402 v-399 v-464 v-465 v-404 v-493
+dialogue: Chuẩn bị đi du lịch | Tiểu An sắp đi Bắc Kinh, Tiểu Lâm hỏi chuyện.
+小林: 你下个月要出国旅游吗？ | Tháng sau bạn đi du lịch nước ngoài à?
+小安: 对，我要去北京。机票已经买好了。 | Ừ, mình đi Bắc Kinh. Vé máy bay mua xong rồi.
+小林: 从这儿飞过去要多长时间？ | Từ đây bay sang mất bao lâu?
+小安: 四个小时。一下飞机，我就坐车去酒店。 | Bốn tiếng. Vừa xuống máy bay, mình sẽ đi xe về khách sạn. || Sì ge xiǎoshí. Yí xià fēijī, wǒ jiù zuò chē qù jiǔdiàn.
+小林: 你准备好了吗？ | Bạn chuẩn bị xong chưa?
+小安: 还没有。明天我先去买东西，再准备行李。 | Chưa. Mai mình đi mua đồ trước, rồi chuẩn bị hành lý.
+dialogue: Mua vé vào cửa | Ở cổng một khu tham quan tại Bắc Kinh.
+小安: 您好，我买两张门票。 | Chào anh, tôi mua hai vé vào cửa.
+工作人员: 每张票都要写姓名。您姓什么？ | Mỗi vé đều phải ghi họ tên. Chị họ gì ạ?
+小安: 我姓阮，是外国人。这是我的护照。 | Tôi họ Nguyễn, là người nước ngoài. Đây là hộ chiếu của tôi.
+工作人员: 好的。您朋友也过来写一下名字吧。 | Vâng. Bạn chị cũng qua đây ghi tên giúp em nhé.
+小安: 小林，你过来一下！ | Lâm ơi, bạn qua đây một chút!
+reading: Chuyến đi Bắc Kinh
+去年夏天，我第一次出国旅游。 | Mùa hè năm ngoái, tôi đi du lịch nước ngoài lần đầu tiên.
+我很早就开始准备，先买机票，再找酒店。 | Tôi bắt đầu chuẩn bị từ rất sớm, mua vé máy bay trước, rồi tìm khách sạn.
+飞机飞了四个小时，一到机场，我就给妈妈打电话。 | Máy bay bay bốn tiếng, vừa đến sân bay là tôi gọi điện cho mẹ ngay.
+在北京，我每天都去一个有名的地方。 | Ở Bắc Kinh, ngày nào tôi cũng đi một nơi nổi tiếng.
+很多地方要买门票，每张票上都有我的姓名。 | Nhiều nơi phải mua vé vào cửa, trên mỗi vé đều có họ tên tôi.
+有一个外国朋友问我：“你姓什么？”我说：“我姓阮。” | Có một người bạn nước ngoài hỏi tôi: “Bạn họ gì?” Tôi nói: “Tôi họ Nguyễn.”
+回来以后，我把所有的票都放在一个本子里。 | Về nhà rồi, tôi kẹp tất cả các vé vào một cuốn sổ.
+reflex: Hỏi: tháng sau bạn đi du lịch nước ngoài à? | 你下个月要出国旅游吗？ | Tháng sau bạn đi du lịch nước ngoài à?
+reflex: Nói: vé máy bay mua xong rồi. | 机票已经买好了。 | Vé máy bay mua xong rồi.
+reflex: Nói: vừa đến khách sạn tôi gọi cho bạn ngay. | 我一到酒店就给你打电话。 | Vừa đến khách sạn tôi gọi cho bạn ngay. | 一……就……: vừa xong việc trước là làm việc sau.
+reflex: Hỏi lịch sự: anh họ gì ạ? | 您姓什么？ | Anh họ gì ạ? | Trả lời: 我姓 + họ.
+reflex: Nói: tôi mua hai vé vào cửa. | 我买两张门票。 | Tôi mua hai vé vào cửa.
+reflex: Gọi: bạn qua đây một chút! | 你过来一下！ | Bạn qua đây một chút!
+frame: 我一___就给你打电话。 | Vừa... là gọi ngay.
+- 到机场 | Vừa đến sân bay là tôi gọi cho bạn ngay.
+- 下飞机 | Vừa xuống máy bay là tôi gọi cho bạn ngay.
+- 到酒店 | Vừa đến khách sạn là tôi gọi cho bạn ngay.
+frame: 每张票都要___。 | Mỗi... đều...
+- 写姓名 | Mỗi vé đều phải ghi họ tên.
+- 带好 | Mỗi vé đều phải cầm cẩn thận.
+- 给他看 | Mỗi vé đều phải đưa anh ấy xem.
