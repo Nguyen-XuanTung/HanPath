@@ -1,10 +1,10 @@
-import React, { useEffect, useRef, useState } from "react";
-import { AlertCircle, Mic, Square, Volume2 } from "lucide-react";
+import React, { useState } from "react";
+import { Volume2 } from "lucide-react";
 import {
   computeMandarinToneSandhi,
   VIETNAMESE_INTERFERENCE_PAIRS
 } from "@domain/pinyin/pinyinEngine";
-import { estimatePitchTrackHz } from "@domain/audio/pitchAnalyzer";
+import { VoicePractice } from "@ui/components/VoicePractice";
 import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
 
 type LabTab = "initials_finals" | "tones_sandhi" | "viet_traps" | "rules_rhythm";
@@ -80,6 +80,22 @@ const FINALS_OVERVIEW = [
   { group: "Vận mẫu mũi sau (-ng)", items: ["ang", "eng", "ing", "ong", "iang", "uang", "ueng", "iong"] }
 ];
 
+function NasalGuide() {
+  return <figure className="max-w-xl space-y-2">
+    <figcaption className="font-semibold">Hai chỗ chạm lưỡi khi kết thúc vần</figcaption>
+    <svg viewBox="0 0 400 110" className="w-full text-[var(--brand-jade)]" role="img" aria-label="Hai hình nhìn nghiêng, răng ở bên trái. Âm cuối n dùng đầu lưỡi phía trước, ng dùng phần sau lưỡi chạm ngạc mềm.">
+      {[0, 200].map((dx, i) => <g key={dx} transform={`translate(${dx} 0)`}>
+        <path d="M18 49 Q25 27 49 27 Q93 8 148 27 L169 42" stroke="currentColor" fill="none" strokeWidth="4" />
+        <path d="M24 37 L27 53 L32 51 L32 34 M34 35 L36 49" stroke="currentColor" fill="none" strokeWidth="2" />
+        <path d={i===0 ? "M38 69 Q39 47 48 28 Q54 26 59 43 Q75 64 111 63 Q132 63 147 52" : "M38 64 Q68 69 91 57 Q111 43 130 24 Q139 20 147 33 L151 52"} stroke="currentColor" strokeWidth="3" fill="none" />
+        <circle cx={i===0?49:133} cy={i===0?28:24} r="5" fill="currentColor" />
+        <text x="21" y="94" fill="currentColor" fontSize="16">{i===0?"ān · 安":"áng · 昂"}</text>
+      </g>)}
+    </svg>
+    <p className="text-sm">Nhìn nghiêng, răng ở bên trái. Với an trong 安, đầu lưỡi chạm lợi phía sau răng trên. Với ang trong 昂, phần sau lưỡi nâng lên chạm ngạc mềm; đừng thêm âm g ở cuối.</p>
+    <AudioButton textZh="平安" label="Nghe 平安 píng'ān" /> <AudioButton textZh="高昂" label="Nghe 高昂 gāo'áng" />
+  </figure>;
+}
 const SANDHI_DEMOS: Array<{ zh: string; baseSyllables: string[]; vi: string }> = [
   { zh: "你好", baseSyllables: ["ni3", "hao3"], vi: "Xin chào (hai thanh 3 -> 2 + 3)" },
   { zh: "一斤", baseSyllables: ["yi1", "jin1"], vi: "Một cân (一 trước thanh 1 -> thanh 4)" },
@@ -90,121 +106,8 @@ const SANDHI_DEMOS: Array<{ zh: string; baseSyllables: string[]; vi: string }> =
 
 export const PronunciationLabPage: React.FC = () => {
   const [tab, setTab] = useState<LabTab>("initials_finals");
-  const [recording, setRecording] = useState(false);
-  const [micError, setMicError] = useState<string | null>(null);
-  const [recordedUrl, setRecordedUrl] = useState<string | null>(null);
-  const [pitchTrack, setPitchTrack] = useState<Array<number | null>>([]);
   const [sandhiIdx, setSandhiIdx] = useState(0);
   const [pairDrillAnswer, setPairDrillAnswer] = useState<Record<string, string>>({});
-
-  const mediaRecorderRef = useRef<MediaRecorder | null>(null);
-  const chunksRef = useRef<Blob[]>([]);
-  const canvasRef = useRef<HTMLCanvasElement | null>(null);
-
-  useEffect(() => {
-    const canvas = canvasRef.current;
-    if (!canvas) return;
-    const ctx = canvas.getContext("2d");
-    if (!ctx) return;
-
-    const w = canvas.width;
-    const h = canvas.height;
-    ctx.clearRect(0, 0, w, h);
-    ctx.fillStyle = "rgba(27, 94, 83, 0.06)";
-    ctx.fillRect(0, 0, w, h);
-
-    // Vẽ lưới cao độ 80 Hz -> 380 Hz
-    ctx.strokeStyle = "rgba(120, 120, 115, 0.2)";
-    ctx.lineWidth = 1;
-    for (let g = 1; g < 4; g++) {
-      const y = (h / 4) * g;
-      ctx.beginPath();
-      ctx.moveTo(0, y);
-      ctx.lineTo(w, y);
-      ctx.stroke();
-    }
-
-    if (pitchTrack.length === 0) return;
-
-    ctx.strokeStyle = "#1B5E53";
-    ctx.lineWidth = 2.5;
-    ctx.beginPath();
-    let penDown = false;
-    const minHz = 75;
-    const maxHz = 380;
-
-    pitchTrack.forEach((hz, idx) => {
-      const x = (idx / Math.max(1, pitchTrack.length - 1)) * w;
-      if (hz === null) {
-        penDown = false;
-        return;
-      }
-      const clamped = Math.max(minHz, Math.min(maxHz, hz));
-      const y = h - ((clamped - minHz) / (maxHz - minHz)) * (h - 20) - 10;
-      if (!penDown) {
-        ctx.moveTo(x, y);
-        penDown = true;
-      } else {
-        ctx.lineTo(x, y);
-      }
-    });
-    ctx.stroke();
-  }, [pitchTrack]);
-
-  const startRecording = async () => {
-    setMicError(null);
-    if (
-      typeof navigator === "undefined" ||
-      !navigator.mediaDevices ||
-      !navigator.mediaDevices.getUserMedia
-    ) {
-      setMicError("Trình duyệt hiện tại không hỗ trợ API thu âm micro. Em vẫn có thể nghe âm mẫu và luyện theo bình thường.");
-      return;
-    }
-    try {
-      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      const recorder = new MediaRecorder(stream);
-      chunksRef.current = [];
-      recorder.ondataavailable = (ev) => {
-        if (ev.data.size > 0) chunksRef.current.push(ev.data);
-      };
-      recorder.onstop = async () => {
-        stream.getTracks().forEach((t) => t.stop());
-        const blob = new Blob(chunksRef.current, { type: "audio/webm" });
-        const url = URL.createObjectURL(blob);
-        setRecordedUrl(url);
-        try {
-          const buf = await blob.arrayBuffer();
-          const audioCtx = new AudioContext();
-          const decoded = await audioCtx.decodeAudioData(buf);
-          const channel = decoded.getChannelData(0);
-          setPitchTrack(estimatePitchTrackHz(channel, decoded.sampleRate));
-          await audioCtx.close();
-        } catch {
-          setPitchTrack([]);
-        }
-      };
-      mediaRecorderRef.current = recorder;
-      recorder.start();
-      setRecording(true);
-    } catch (err) {
-      const name = err instanceof Error ? err.name : "";
-      if (name === "NotAllowedError" || name === "PermissionDeniedError") {
-        setMicError(
-          "Quyền truy cập micro đã bị từ chối. Để ghi âm và so sánh giọng, hãy cấp quyền micro trên thanh địa chỉ trình duyệt rồi thử lại."
-        );
-      } else {
-        setMicError("Không thể khởi động thiết bị thu âm. Vui lòng kiểm tra micro trên máy.");
-      }
-    }
-  };
-
-  const stopRecording = () => {
-    if (mediaRecorderRef.current && mediaRecorderRef.current.state !== "inactive") {
-      mediaRecorderRef.current.stop();
-    }
-    setRecording(false);
-  };
 
   const activeSandhi = SANDHI_DEMOS[sandhiIdx] ?? SANDHI_DEMOS[0]!;
   const sandhiComputed = computeMandarinToneSandhi(activeSandhi.zh, activeSandhi.baseSyllables);
@@ -237,58 +140,7 @@ export const PronunciationLabPage: React.FC = () => {
         }
       />
 
-      {/* Khu vực ghi âm và đường F0 dùng chung mọi tab */}
-      <Card className="space-y-3">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <div>
-            <h2 className="text-sm font-semibold">Ghi âm, nghe lại và quan sát đường cao độ F0</h2>
-            <p className="text-xs text-[var(--text-muted)]">
-              Phân biệt rõ: bài học phía dưới hiển thị hình minh họa thanh điệu mẫu, còn biểu đồ này vẽ đường cao độ F0 đo trực tiếp từ tín hiệu micro (hàm <code>estimatePitchTrackHz</code>) để đối chiếu tham khảo. Kết quả F0 phụ thuộc tạp âm phòng, âm vô thanh (không có F0 liên tục), tầm giọng cá nhân và biến điệu khi nói nối âm, nên hệ thống tuyệt đối không chấm điểm phát âm giả từ micro.
-            </p>
-          </div>
-          <div className="flex flex-wrap items-center gap-2">
-            {!recording ? (
-              <Button size="sm" onClick={() => void startRecording()}>
-                <Mic className="h-4 w-4" />
-                Ghi âm thử
-              </Button>
-            ) : (
-              <Button size="sm" variant="danger" onClick={stopRecording}>
-                <Square className="h-4 w-4" />
-                Dừng ghi âm
-              </Button>
-            )}
-            {recordedUrl && (
-              <audio controls src={recordedUrl} className="h-8" aria-label="Bản ghi âm của bạn" />
-            )}
-          </div>
-        </div>
-
-        {micError && (
-          <div
-            role="alert"
-            className="flex items-start gap-2 rounded-lg border border-[var(--accent-seal)] bg-[var(--accent-seal-soft)] p-3 text-xs text-[var(--accent-seal)]"
-          >
-            <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" />
-            <span>{micError}</span>
-          </div>
-        )}
-
-        <div className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-2">
-          <canvas
-            ref={canvasRef}
-            width={640}
-            height={110}
-            className="h-[110px] w-full"
-            aria-label="Biểu đồ đường cao độ F0"
-          />
-          <p className="mt-1 text-[11px] text-[var(--text-muted)]">
-            {pitchTrack.length > 0
-              ? `Đã phân tích ${pitchTrack.length} khung âm thanh (khoảng hiển thị 75 Hz đến 380 Hz).`
-              : "Chưa có dữ liệu ghi âm. Bấm Ghi âm thử để xem đường cao độ thực tế của em."}
-          </p>
-        </div>
-      </Card>
+      <VoicePractice />
 
       {tab === "initials_finals" && (
         <div className="space-y-4">
@@ -402,6 +254,7 @@ export const PronunciationLabPage: React.FC = () => {
 
       {tab === "viet_traps" && (
         <div className="space-y-4">
+          <NasalGuide />
           {VIETNAMESE_INTERFERENCE_PAIRS.map((pair) => (
             <Card key={pair.id} className="space-y-3">
               <h2 className="text-base font-bold text-[var(--brand-jade)]">{pair.pairLabel}</h2>

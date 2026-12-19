@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
+import { useSearchParams } from "react-router-dom";
 import { liveQuery } from "dexie";
 import { db, type ContentStateRecord } from "@db/hanpathDb";
 import type { HskLevel, KnowledgeArticle } from "@domain/schemas";
@@ -23,7 +24,60 @@ function readingLabel(a:KnowledgeArticle,state?:ContentStateRecord) {
   if(i!=null && i>=0 && i<a.coreSentences.length)return "Đọc tới câu "+(i+1)+"/"+a.coreSentences.length;
   return state?.consumptionStatus==="reading"?"Đang đọc":"Chưa đọc";
 }
+type IssuePassage = { id:string; zh:string; pinyin:string; vi:string };
+type IssueEdition = { level:2|4|6; note:string; question:string; answer:string; passages:IssuePassage[] };
+type Issue = { id:string; zh:string; vi:string; topic:string; cap:string; art:string; source:string; url:string; glossary:{zh:string;pinyin:string;vi:string}[]; editions:IssueEdition[] };
+const issuePath="/data/discovery/field-notes-v4.json";
+function IssueShelf({includeListening}:{includeListening:boolean}) {
+  const [params, setParams]=useSearchParams();
+  const issueId=params.get("issue");
+  const level=params.get("edition");
+  const [issues,setIssues]=useState<Issue[]|null>(null);
+  const [failed,setFailed]=useState(false);
+  const [attempt,setAttempt]=useState(0);
+  const focus=useRef<HTMLHeadingElement>(null);
+  useEffect(()=>{
+    const ctl=new AbortController();
+    setFailed(false);
+    fetch(issuePath,{signal:ctl.signal}).then(async r=>{
+      if(!r.ok)throw Error("unavailable");
+      const result:Issue[]=await r.json();
+      if(!Array.isArray(result)||!result.length)throw Error("empty issue");
+      if(!ctl.signal.aborted)setIssues(result);
+    }).catch(()=>{if(!ctl.signal.aborted)setFailed(true);});
+    return ()=>ctl.abort();
+  },[attempt]);
+  useEffect(()=>{if(issueId)focus.current?.focus();},[issueId,issues]);
+  function choose(id?:string, lv?:number) {
+    setParams(previous=>{const q=new URLSearchParams(previous);
+      q.delete("id");q.delete("level");
+      if(id){q.set("issue",id);q.set("edition",String(lv??2));}else{q.delete("issue");q.delete("edition");}
+      return q;
+    },{preventScrollReset:true});
+  }
+  const selected=issues?.find(i=>i.id===issueId);
+  const edition=selected?.editions.find(e=>String(e.level)===level)??selected?.editions[0];
+  const band=(n:number)=>n===2?"HSK 1, 2":n===4?"HSK 3, 4":"HSK 5, 6";
+  if(failed)return <section className="wi-issue-shelf"><h2>Sổ khám phá</h2><p>Chưa tải được chuyên đề. Bạn vẫn có thể đọc các bài đã lưu.</p><button onClick={()=>setAttempt(v=>v+1)}>Tải lại chuyên đề</button>{issueId&&<button onClick={()=>choose()}>Trở về tủ sách</button>}</section>;
+  if(!issues)return <p role="status">Đang mở chuyên đề.</p>;
+  if(issueId&&!selected)return <section className="wi-issue-shelf"><p>Không tìm thấy chuyên đề này.</p><button onClick={()=>choose()}>Trở về tủ sách</button></section>;
+  if(selected&&edition)return <article className="wi-issue-read">
+    <button onClick={()=>choose()}>Về tủ sách</button><header><small>{selected.topic} / Sổ khám phá</small>
+    <h2 ref={focus} tabIndex={-1} lang="zh-Hans">{selected.zh}</h2><p>{selected.vi}</p></header>
+    <figure><img src={selected.art} width="640" height="240" alt={selected.cap}/><figcaption>{selected.cap}</figcaption></figure>
+    <div className="wi-issue-versions" role="group" aria-label="Chọn bản đọc theo cấp độ">{selected.editions.map(e=><button key={e.level} aria-pressed={e===edition} onClick={()=>choose(selected.id,e.level)}>{band(e.level)}</button>)}</div>
+    <p>{edition.note}</p><InteractiveReader sourceId={"what_if:discovery-"+selected.id+"-h"+edition.level} sourceTitle={selected.vi} passages={edition.passages} glossary={selected.glossary} level={edition.level} includeListening={includeListening}/>
+    <details key={selected.id+edition.level}><summary>{edition.question}</summary><p>{edition.answer}</p></details>
+    <p className="wi-meta">Nguồn đối chiếu: <a href={selected.url} target="_blank" rel="noreferrer">{selected.source}</a></p>
+    <nav aria-label="Chuyên đề tiếp theo">{issues.filter(i=>i.id!==selected.id).map(i=><button key={i.id} onClick={()=>choose(i.id,edition.level)}>{i.vi}</button>)}</nav>
+  </article>;
+  return <section className="wi-issue-shelf" aria-label="Sổ khám phá"><header><h2>Sổ khám phá</h2><p>Một câu hỏi, ba cách đọc tiếng Trung. Chọn bản đọc để xem gợi ý từ mới.</p></header>
+    <div>{issues.map(issue=><button key={issue.id} onClick={()=>choose(issue.id)}><img alt="" src={issue.art} width="160" height="60" loading="lazy"/><span><small>{issue.topic}</small><strong lang="zh-Hans">{issue.zh}</strong>{issue.vi}</span></button>)}</div>
+  </section>;
+}
+
 export function WhatIfBook(p:Props) {
+  const [issueParams]=useSearchParams();
   const reader = useRef<HTMLDivElement>(null);
   const index = useRef<HTMLElement>(null);
   const [simple,setSimple]=useState(false);
@@ -43,7 +97,8 @@ export function WhatIfBook(p:Props) {
   return <section className={"wi-book"+(inArticle?" wi-open":"")} aria-label="Nếu như">
     <header className="wi-mast"><div><span className="wi-series">HanPath / Tủ sách khoa học</span><h1>Nếu như<span>?</span></h1></div>
       <p>Những câu hỏi khoa học, đọc bằng tiếng Trung.</p></header>
-    {p.loading&&<p role="status">Đang tải bài đọc.</p>}
+    {!p.selectedId&&<IssueShelf includeListening={p.includeListening}/>}
+    {issueParams.get("issue")&&!p.selectedId?null:<>{p.loading&&<p role="status">Đang tải bài đọc.</p>}
     {p.failed&&<div role="alert"><p>Chưa tải được bài đọc. Hãy kiểm tra kết nối hoặc thử lại.</p><button onClick={p.retry}>Thử lại</button></div>}
     {!p.loading&&!p.failed&&!a&&<div role="status"><p>{p.selectedId?"Không tìm thấy bài đọc này.":"Chưa có bài ở cấp độ này."}</p>{p.selectedId&&<button onClick={()=>p.select(null)}>Về danh sách bài</button>}</div>}
     {p.progressUnavailable&&<p role="status">Bạn vẫn có thể đọc, nhưng hiện không thể lưu tiến độ trên thiết bị này.</p>}
@@ -76,5 +131,5 @@ export function WhatIfBook(p:Props) {
       <div className="wi-levels" aria-label="Lọc theo trình độ tham khảo">{[0,1,2,3,4,5,6].map(lv=><button key={lv} aria-pressed={lv===p.level} onClick={()=>{setSimple(false);p.filter(lv);}}>{lv?"HSK "+lv:"Mọi cấp"}</button>)}</div>
       <div className="wi-items">{p.pool.map((x,i)=><button key={x.id} data-article-id={x.id} aria-current={a?.id===x.id?"true":undefined} onClick={()=>open(x.id)}>
         <span className="wi-num">{String(i+1).padStart(2,"0")}</span><span><small>{x.domainLabelVi} · HSK {x.hskLevel} · {readingLabel(x,state(x))}</small><p lang="zh-Hans">{x.titleZh}</p><p>{x.titleVi}</p></span></button>)}</div></aside>
-    </div></section>;
+    </div></>}</section>;
 }

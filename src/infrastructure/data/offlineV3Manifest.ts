@@ -37,11 +37,13 @@ export function buildOfflineManifest(root: string): OfflineManifest {
   const shards: unknown=JSON.parse(read(catalog).toString("utf8")).packs;
   if (!Array.isArray(shards)||!shards.length||!shards.every(s=>typeof s==="string"&&/^pack-[0-9a-f]{16}\.json$/.test(s))) throw new Error("Invalid story catalogue");
   pack("stories","Thư viện truyện HanPath 3.0","stories",[catalog,...shards.map(s=>"/data/stories-v3/"+s),
-    "/assets/stories/editorial/mural.svg", "/assets/stories/editorial/booth.svg"]);
+    "/assets/stories/editorial/mural.svg", "/assets/stories/editorial/booth.svg", "/assets/stories/editorial/blue-bowl.svg"]);
   const whatIf: { assetPath?: string }[] = JSON.parse(read("/data/discovery/what-if.json").toString("utf8"));
-  const figures = whatIf.flatMap(article => article.assetPath ? [article.assetPath] : []);
+  const fieldNotesUrl = "/data/discovery/field-notes-v4.json";
+  const fieldNotes: { art: string }[] = JSON.parse(read(fieldNotesUrl).toString("utf8"));
+  const figures = [...whatIf.flatMap(article => article.assetPath ? [article.assetPath] : []), ...fieldNotes.map(note => note.art)];
   if (figures.some(url => !/^\/assets\/[a-zA-Z0-9_/-]+\.(?:svg|webp|png|jpg)$/.test(url))) throw new Error("Invalid offline illustration path");
-  pack("world","Kiến thức, văn hóa và What If?","world",[...["world-articles","what-if","culture-discovery","think-in-chinese"].map(s=>"/data/discovery/"+s+".json"), "/data/search/index-media.json", ...figures]);
+  pack("world","Kiến thức, văn hóa và What If?","world",[...["world-articles","what-if","culture-discovery","think-in-chinese"].map(s=>"/data/discovery/"+s+".json"), "/data/search/index-media.json", fieldNotesUrl, ...figures]);
   const version=createHash("sha256").update(JSON.stringify({assets,packs})).digest("hex").slice(0,24);
   return {version,cacheName:"hanpath-optin-v3-"+version,assets,packs:packs.map(p=>({...p,packId:p.packId+"@"+version}))};
 }

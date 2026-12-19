@@ -15,7 +15,12 @@ it("pins six curricula, legacy aliases and all current story shards",()=>{const 
   const shards=JSON.parse(readFileSync("public"+catalogue,"utf8")).packs as string[];
   expect(new Set(shards).size).toBe(90);
   expect(shards.every(s=>/^pack-[0-9a-f]{16}\.json$/.test(s))).toBe(true);
-  expect([...stories.urls].sort()).toEqual([catalogue,...shards.map(s=>"/data/stories-v3/"+s),"/assets/stories/editorial/mural.svg","/assets/stories/editorial/booth.svg"].sort());
+  expect([...stories.urls].sort()).toEqual([catalogue,...shards.map(s=>"/data/stories-v3/"+s),"/assets/stories/editorial/mural.svg","/assets/stories/editorial/booth.svg","/assets/stories/editorial/blue-bowl.svg"].sort());
+  const cover="/assets/stories/editorial/blue-bowl.svg";
+  expect(m.assets[cover]?.integrity).toBe("sha256-"+createHash("sha256").update(readFileSync("public"+cover)).digest("base64"));
+  const world = m.packs.find(pack => pack.kind === "world");
+  expect(world?.urls).toEqual(expect.arrayContaining(["/data/discovery/field-notes-v4.json", "/assets/what-if-original/discovery-moon.svg", "/assets/what-if-original/discovery-thunder.svg", "/assets/what-if-original/discovery-woodblock.svg"]));
+  expect(Object.keys(m.assets).some(path => /\/ocr\/|tesseract|traineddata|knowledge-map|map-slices/i.test(path))).toBe(false);
   for(const p of m.packs){expect(p.packId.endsWith("@"+m.version)).toBe(true);expect(p.bytes).toBe(p.urls.reduce((n,u)=>n+m.assets[u]!.bytes,0));}});
 
 it("reuses only identical bytes on N+1 and never licenses changed old content offline",async()=>{

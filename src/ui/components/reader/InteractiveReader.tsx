@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
+import { Link } from "react-router-dom";
 import type { HskLevel } from "@domain/schemas";
 import { loadReaderLexicon, lookupReaderText, makeReaderSegmenter, selectRange, type ReaderGloss, type ReaderLexicon, type ReaderPassage } from "@domain/reader/model";
 import { readerResumeTarget, readResume, writeResume, saveReadingEncounter } from "@domain/reader/save";
@@ -191,6 +192,8 @@ function ReaderDocument({sourceId,sourceTitle,cinemaPosition,studioReview,level,
         {answer.context?.pinyin&&<p>{answer.context.pinyin}</p>}
         {answer.senses.length>0&&<fieldset><legend>Nghĩa từ điển</legend>{answer.senses.map(v=><label key={v.id} className="hp-reader-sense"><input type="radio" name="reader-sense" checked={sense?.id===v.id} onChange={()=>{setSenseId(v.id);setSaveStatus("idle");}}/> <span>{v.pinyin} · {v.vi} (HSK {v.level})</span></label>)}</fieldset>}
         {!answer.context&&!answer.phrase&&!answer.senses.length&&<p>{dictStatus==="loading"?"Đang tải từ điển.":"Chưa có nghĩa đã kiểm chứng cho lựa chọn này. Bạn có thể lưu nguyên văn và câu gốc."}</p>}
+        {sense && <Link className="inline-flex min-h-11 items-center text-[var(--brand-jade)] underline" to={'/knowledge-map?word='+encodeURIComponent(sense.id)}>Xem trong bản đồ tri thức</Link>}
+        {chosen.p.zh.length <= 180 && /\p{Script=Han}/u.test(chosen.p.zh) && <Link className="inline-flex min-h-11 items-center underline" to={"/pronunciation-lab#say="+encodeURIComponent(chosen.p.zh)}>Luyện nói theo câu này</Link>}
         <p className="hp-reader-source" lang="zh-Hans">{chosen.p.zh}</p>{hasMandarin&&<AudioButton textZh={chosen.text} label="Nghe lựa chọn" />}
         <button type="button" className="hp-reader-save" disabled={busy || saveStatus==="saved" || (answer.senses.length>1&&!sense)} onClick={()=>void save()}>{saveStatus==="saved"?"Đã lưu":saveStatus==="saving"?"Đang lưu":"Lưu vào sổ tay"}</button>
         {answer.senses.length>1&&!sense&&<p>Chọn nghĩa bạn gặp trong câu trước khi lưu.</p>}

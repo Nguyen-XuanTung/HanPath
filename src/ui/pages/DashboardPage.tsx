@@ -1,3 +1,4 @@
+import { AdaptiveToday } from "@domain/adaptiveLearning/AdaptiveToday";
 import { catalogueReadingHref, watchingHref } from "./notebookResume";
 import { loadCurriculumV3Index, type CurriculumV3Summary } from "@infra/data/curriculumV3";
 import React, { useEffect, useState } from "react";
@@ -142,6 +143,7 @@ export const DashboardPage: React.FC = () => {
       <div role="group" aria-label="Chọn thời lượng">{minutes.map(n=><button type="button" key={n} aria-pressed={n===duration} onClick={()=>setDuration(n)}>{n} phút</button>)}</div>
       <Link className="hp-folio-link" to={`/study-plan?mode=daily&mins=${duration}`}>Bắt đầu học ngay <ArrowRight size={15} aria-hidden="true" /></Link>
     </section>
+    <AdaptiveToday duration={duration} level={level} reading={reading ? catalogueReadingHref(reading.contentType,reading.contentId) ?? undefined : undefined} />
     <div className="hp-folio-lower">
       {choice && <section className="hp-folio-reading" aria-labelledby="today-discover"><p className="hp-folio-kicker">Gợi ý đọc · HSK {choice.hskLevel}</p><h2 id="today-discover">{choice.titleVi}</h2><p lang="zh-Hans">{choice.titleZh}</p><Link className="hp-folio-link" to={choice.to}>Đọc bài này <ArrowRight size={15} aria-hidden="true"/></Link></section>}
       <section aria-labelledby="today-review"><h2 id="today-review">Nội dung cần ôn hôm nay</h2>

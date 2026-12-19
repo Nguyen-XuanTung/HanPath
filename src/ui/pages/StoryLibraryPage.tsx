@@ -1,3 +1,5 @@
+import { AdaptiveChapterNotes, AdaptiveShelf, MarketChoice } from "./StoryAdaptiveShelf";
+import { bowlSeriesId } from "@infra/data/storyFlagships";
 import React, { useEffect, useMemo, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import {
@@ -37,8 +39,9 @@ import { InteractiveReader } from "@ui/components/reader/InteractiveReader";
 import storyEditorial from "@infra/data/storyEditorial.json";
 import "./story-editorial.css";
 
-const shelfNotes:Record<string,{cast:string[];setting:string}> = storyEditorial;
+const shelfNotes:Record<string,{cast:string[];setting:string}> = {...storyEditorial,[bowlSeriesId]:{cast:["Tiểu Vũ","Tiểu Đông","bà cụ","mèo Tiểu Mễ"],setting:"Khu nhà và chợ rau bên kia phố."}};
 const editorialArt:Record<string,{file:string;alt:string}> = {
+  [bowlSeriesId]:{file:"blue-bowl",alt:"Mèo trắng ngồi cạnh bát xanh trên chiếu nghỉ trước cửa nhà."},
   "ser-07":{file:"mural",alt:"Ba bạn nhỏ nhìn lên bức tranh tường phai màu trong ngõ, bên quán trà của dì Trương."},
   "ser-30":{file:"booth",alt:"Ba phiên dịch viên ngồi trước micro, tai nghe và bản thảo trong buồng kính của hội trường."}
 };
@@ -378,7 +381,7 @@ export const StoryLibraryPage: React.FC = () => {
           <div className="space-y-1.5 border-b border-[var(--border-subtle)] pb-3">
             <div className="flex flex-wrap items-center gap-2">
               <Badge tone="jade">HSK {activeStory.hskLevel}</Badge>
-              <Badge tone="neutral">{activeStory.estimatedMinutes} phút đọc</Badge>
+
               {activeStory.seriesId && <Badge tone="amber">Chương {activeStory.chapterNumber}</Badge>}
             </div>
             <h1 className="font-hanzi text-2xl font-bold sm:text-3xl">{activeStory.titleZh}</h1>
@@ -406,7 +409,12 @@ export const StoryLibraryPage: React.FC = () => {
           )}
 
           {art && <figure className="story-frontispiece"><img src={artUrl(art.file)} alt={art.alt} /><figcaption>{art.alt}</figcaption></figure>}
-          {activeBible && <details className="story-contents"><summary>Mục lục · {activeBible.titleVi}</summary>
+          {activeStory.seriesId===bowlSeriesId && <div className="story-editions" aria-label="Chọn bản đọc">
+          <button type="button" aria-pressed={gradedBand==="default"} onClick={()=>{setGradedBand("default");void updateStoryState({lastPosition:{...st?.lastPosition,gradedBand:"default",sentenceIndex:0}});}}>Bản đầy đủ</button>
+          <button type="button" aria-pressed={gradedBand==="hsk1_2"} onClick={()=>{setGradedBand("hsk1_2");void updateStoryState({lastPosition:{...st?.lastPosition,gradedBand:"hsk1_2",sentenceIndex:0}});}}>Bản dễ có trợ giúp</button>
+        </div>}
+        <AdaptiveChapterNotes key={activeStory.id+gradedBand} sentences={activeSentences} />
+        {activeBible && <details className="story-contents"><summary>Mục lục · {activeBible.titleVi}</summary>
             <p>{shelfNotes[activeBible.seriesId]?.cast.join(" · ")}</p>
             <ol>{seriesChapters.map(c=><li key={c.id}><Link aria-current={activeStory.id===c.id?"page":undefined} to={"/stories/"+c.id}>{c.titleVi}</Link></li>)}</ol>
           </details>}
@@ -526,6 +534,7 @@ export const StoryLibraryPage: React.FC = () => {
           )}
         </article>
 
+        {activeStory.id === bowlSeriesId+"-6" && <MarketChoice />}
         {/* Bottom-sheet Giải thích ngữ pháp trong câu (ẩn hoàn toàn ở Just Read mode) */}
         {!justReadMode && selectedSentenceGrammar && (
           <Card className="sticky bottom-16 z-20 space-y-2 border-[var(--brand-jade)] shadow-lg lg:bottom-4">
@@ -722,6 +731,7 @@ export const StoryLibraryPage: React.FC = () => {
     <div className="story-library space-y-5">
       <header className="story-library-head"><small>HANPATH / TỦ SÁCH</small><h1>Thư viện truyện tiếng Trung</h1><p>Chọn một câu chuyện để theo cùng nhân vật qua từng chương.</p>
       {last && <Link className="story-resume" to={"/stories/"+last.id}>Đọc tiếp: {last.titleVi} <span aria-hidden="true">→</span></Link>}</header>
+      <AdaptiveShelf catalogue={catalogue} chapterStart={chapterStart} />
       <section aria-label="Tủ sách chọn lọc" className="story-picks">{["ser-07","ser-30"].map(id=>{
         const book=serialBundle.seriesBibles.find(b=>b.seriesId===id); if(!book)return null;
         return <Link className="story-pick" key={id} to={"/stories/"+chapterStart(book.chapterIds)}><img src={artUrl(editorialArt[id]!.file)} alt={editorialArt[id]!.alt}/>

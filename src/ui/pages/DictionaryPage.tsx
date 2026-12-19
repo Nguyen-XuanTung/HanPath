@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { Bookmark, BookOpen, Plus, Search, Trash2 } from "lucide-react";
 import { db, type CustomDictionaryRecord } from "@db/hanpathDb";
 import { useAppState } from "@ui/context/AppStateContext";
@@ -24,8 +24,11 @@ type SearchMode = "word" | "sentence" | "radical" | "custom";
 
 export const DictionaryPage: React.FC = () => {
   const { prefs } = useAppState();
+  const [params] = useSearchParams();
+  const requestedId = params.get("word")?.trim() || "";
+  const requestedText = params.get("q")?.trim() || "";
   const [mode, setMode] = useState<SearchMode>("word");
-  const [query, setQuery] = useState("");
+  const [query, setQuery] = useState(requestedText);
   const [hskFilter, setHskFilter] = useState<string>("all");
   const [vocab, setVocab] = useState<VocabEntry[]>([]);
   const [hanzi, setHanzi] = useState<HanziEntry[]>([]);
@@ -58,17 +61,21 @@ export const DictionaryPage: React.FC = () => {
       setExtDict(ext);
       setCustomWords(cust);
       setWordUsageIndex(wu);
-      if (v[0]) {
-        setSelectedWord(v[0]);
-        void loadVocabById(v[0].id, v[0].hskLevel).then((rich) => {
-          if (active && rich) setSelectedWord(rich);
-        });
-      }
+
     });
     return () => {
       active = false;
     };
   }, []);
+
+  useEffect(() => {
+    if (!vocab.length) return;
+    const match = (requestedId ? vocab.find(v => v.id === requestedId) : undefined)
+      ?? (requestedText ? vocab.find(v => v.simplified === requestedText || v.traditional === requestedText) : undefined);
+    setMode("word");
+    setQuery(requestedText || match?.simplified || "");
+    setSelectedWord(match ?? (!requestedId && !requestedText ? vocab[0] : null) ?? null);
+  }, [requestedId, requestedText, vocab]);
 
   useEffect(() => {
     if (!selectedWord || selectedWord.compoundAnalysis) return;
@@ -498,6 +505,7 @@ export const DictionaryPage: React.FC = () => {
                       {selectedWord.componentChars.join(" · ")}
                     </span>
                   </span>
+                  <Link to={'/knowledge-map?word='+encodeURIComponent(selectedWord.id)} className="inline-flex min-h-11 items-center font-medium text-[var(--brand-jade)] underline">Xem trong bản đồ tri thức</Link>
                   {selectedWord.lessonId && (
                     <Link
                       to={`/lessons/${selectedWord.lessonId}`}

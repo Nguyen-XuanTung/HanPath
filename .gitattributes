@@ -2,3 +2,9 @@
 public/assets/**/*.svg text eol=lf
 public/assets/grammar/*.svg text eol=crlf
 public/assets/context/*.svg text eol=crlf
+# Preserve hashes declared alongside the upper-level learning illustrations.
+public/data/visual-learning/hsk3/*.svg text eol=lf
+public/data/visual-learning/hsk4/*.svg text eol=lf
+public/data/visual-learning/hsk5/*.svg text eol=lf
+public/data/visual-learning/hsk6/*.svg text eol=lf
+public/data/visual-learning/upper-scenes/*.svg text eol=lf

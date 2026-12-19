@@ -1,9 +1,17 @@
-import { exportBackup, importBackup, type BackupPayload } from "@db/backup";
-import { mergeBackups } from "@domain/sync/backupMerge";
-
-const PENDING_KEY = "hanpath_sync_pending";
-const LAST_SYNC_KEY = "hanpath_last_sync_at";
-const SYNC_VERSION_KEY = "hanpath_sync_version";
+import Dexie from "dexie";
+import { db, type HanPathDatabase } from "@db/hanpathDb";
+import { parseWire } from "./portableLedger";
+import {
+  acknowledge,
+  bindAccount,
+  discardConflict,
+  getBinding,
+  portableRecordCount,
+  prepare,
+  sameData,
+  type Envelope,
+  type Pending
+} from "./syncStore";
 
 export interface CloudSyncStatus {
   available: boolean;
@@ -13,297 +21,188 @@ export interface CloudSyncStatus {
   lastSyncedAt: string | null;
   pendingRetry: boolean;
 }
-
 export interface CloudSyncResult {
   ok: boolean;
   version: number;
   syncedRecords: number;
   messageVi: string;
 }
-
-export function isLocalDevHostname(): boolean {
-  if (typeof window === "undefined") return true;
-  const host = window.location.hostname.toLowerCase();
-  return host === "localhost" || host === "127.0.0.1" || host === "[::1]";
+export function isLocalDevHostname() {
+  return (
+    typeof window === "undefined" ||
+    ["localhost", "127.0.0.1", "[::1]"].includes(window.location.hostname.toLowerCase())
+  );
 }
-
 export async function fetchJsonSafe<T>(
   input: RequestInfo | URL,
   init?: RequestInit
 ): Promise<{ status: number; ok: boolean; data: T | null; isJson: boolean }> {
-  const res = await fetch(input, init);
-  const ct = (res.headers.get("content-type") ?? "").toLowerCase();
-  if (!ct.includes("application/json")) {
-    return { status: res.status, ok: false, data: null, isJson: false };
-  }
-  const data = (await res.json()) as T;
-  return { status: res.status, ok: res.ok, data, isJson: true };
+  const r = await fetch(input, { cache: "no-store", credentials: "same-origin", ...init });
+  if (!r.headers.get("content-type")?.includes("application/json"))
+    return { status: r.status, ok: false, isJson: false, data: null };
+  return { status: r.status, ok: r.ok, isJson: true, data: (await r.json()) as T };
 }
-
-function readLocalSyncMeta(): { lastSyncedAt: string | null; pendingRetry: boolean } {
-  if (typeof window === "undefined") return { lastSyncedAt: null, pendingRetry: false };
-  try {
-    return {
-      lastSyncedAt: window.localStorage.getItem(LAST_SYNC_KEY),
-      pendingRetry: window.localStorage.getItem(PENDING_KEY) === "1"
-    };
-  } catch {
-    return { lastSyncedAt: null, pendingRetry: false };
-  }
+interface Session {
+  enabled?: boolean;
+  accountKey?: string;
+  authenticatedEmail?: string;
 }
-
-function markPending(): void {
-  if (typeof window === "undefined") return;
-  try {
-    window.localStorage.setItem(PENDING_KEY, "1");
-  } catch {
-    // Bỏ qua nếu môi trường chặn localStorage
-  }
+interface ResponseBody {
+  accountKey?: string;
+  version?: number;
+  payload?: unknown;
+  accountChanged?: boolean;
 }
-
-function markSynced(version: number): void {
-  if (typeof window === "undefined") return;
-  try {
-    window.localStorage.removeItem(PENDING_KEY);
-    window.localStorage.setItem(LAST_SYNC_KEY, new Date().toISOString());
-    window.localStorage.setItem(SYNC_VERSION_KEY, String(version));
-  } catch {
-    // Bỏ qua nếu môi trường chặn localStorage
-  }
+async function session() {
+  return fetchJsonSafe<Session>("/api/sync/status");
 }
-
 export async function getCloudSyncStatus(): Promise<CloudSyncStatus> {
-  const meta = readLocalSyncMeta();
-  if (isLocalDevHostname()) {
-    return {
-      available: false,
-      provider: "local-only",
-      authenticatedEmail: null,
-      reasonVi:
-        "Đang chạy trên máy cục bộ. Dữ liệu lưu trực tiếp trong IndexedDB và có thể xuất tệp .hanpath.json.",
-      ...meta
-    };
-  }
-
+  const local = await getBinding(db).catch(() => undefined);
+  const fallback: CloudSyncStatus = {
+    available: false,
+    provider: "local-only",
+    authenticatedEmail: null,
+    reasonVi: "Chưa kết nối dịch vụ đồng bộ. Bạn vẫn có thể học trên máy và xuất bản sao lưu.",
+    lastSyncedAt: local?.syncedAt ?? null,
+    pendingRetry: !!local?.pending
+  };
   try {
-    const res = await fetchJsonSafe<{
-      enabled: boolean;
-      provider: string;
-      authenticatedEmail: string | null;
-      error?: string;
-    }>("/api/sync/status");
-
-    if (!res.isJson) {
+    const r = await session();
+    if (!r.ok || !r.data?.enabled || !r.data.accountKey) return fallback;
+    if (local && local.account !== r.data.accountKey)
       return {
-        available: false,
-        provider: "local-only",
-        authenticatedEmail: null,
-        reasonVi:
-          "Bản phát hành tĩnh chưa bật API đồng bộ. Tiến độ vẫn lưu an toàn trong IndexedDB và xuất nhập .hanpath.json.",
-        ...meta
+        ...fallback,
+        reasonVi: "Hồ sơ trên máy thuộc tài khoản khác. Hãy dùng hồ sơ trình duyệt riêng."
       };
-    }
-
-    if (res.status === 401 || res.status === 403) {
-      return {
-        available: false,
-        provider: "cloudflare-d1",
-        authenticatedEmail: null,
-        reasonVi:
-          "Chưa xác thực phiên Cloudflare Access. Vui lòng đăng nhập lại bằng email cá nhân.",
-        ...meta
-      };
-    }
-
-    if (!res.ok || !res.data?.enabled) {
-      return {
-        available: false,
-        provider: "local-only",
-        authenticatedEmail: res.data?.authenticatedEmail ?? null,
-        reasonVi:
-          "Đã đăng nhập nhưng cơ sở dữ liệu Cloudflare D1 chưa được gắn trên Worker. Dùng xuất/nhập .hanpath.json để chuyển thiết bị.",
-        ...meta
-      };
-    }
-
     return {
+      ...fallback,
       available: true,
       provider: "cloudflare-d1",
-      authenticatedEmail: res.data.authenticatedEmail,
-      reasonVi: "Sẵn sàng đồng bộ qua Cloudflare D1 miễn phí (có gộp xung đột theo thời gian).",
-      ...meta
+      authenticatedEmail: r.data.authenticatedEmail ?? null,
+      reasonVi: local
+        ? "Hồ sơ đã liên kết. Tệp ghi âm và gói tải xuống vẫn ở trên thiết bị."
+        : "Chọn đồng bộ để liên kết hồ sơ trên thiết bị với tài khoản này."
     };
   } catch {
-    return {
-      available: false,
-      provider: "cloudflare-d1",
-      authenticatedEmail: null,
-      reasonVi:
-        "Đang ngoại tuyến hoặc chưa kết nối được API đồng bộ. Tiến độ tiếp tục lưu trong IndexedDB.",
-      ...meta
-    };
+    return fallback;
   }
 }
-
-function countPayloadRecords(payload: BackupPayload): number {
-  const d = payload.data;
-  return (
-    d.preferences.length +
-    d.fsrsCards.length +
-    d.errors.length +
-    d.placements.length +
-    d.lessonProgress.length +
-    d.hanziPractice.length +
-    d.writingSubmissions.length +
-    d.readingHistory.length +
-    d.examAttempts.length +
-    d.externalListening.length +
-    d.customDictionary.length +
-    d.notes.length +
-    d.bookmarks.length +
-    d.studyLogs.length +
-    (d.speakingSessions?.length ?? 0) +
-    (d.userTemplates?.length ?? 0) +
-    (d.contentStates?.length ?? 0) +
-    (d.offlinePacks?.length ?? 0)
-  );
+export interface Transport {
+  pull(account: string): Promise<Envelope>;
+  put(account: string, p: Pending): Promise<{ version: number } | { conflict: true }>;
 }
-
-const RETRY_DELAYS_MS = [300, 900, 1800];
-
-export async function syncProgressWithCloud(): Promise<CloudSyncResult> {
-  if (typeof navigator !== "undefined" && !navigator.onLine) {
-    markPending();
+const http: Transport = {
+  async pull(account) {
+    const r = await fetchJsonSafe<ResponseBody>("/api/sync/snapshot", {
+      headers: { "X-HanPath-Account": account }
+    });
+    if (r.status === 404 && r.isJson) return { version: 0 };
+    if (!r.ok || r.data?.accountKey !== account || !Number.isSafeInteger(r.data?.version))
+      throw Error("Không thể tải bản đồng bộ đã xác thực.");
+    return { version: r.data!.version!, payload: parseWire(r.data!.payload) };
+  },
+  async put(account, p) {
+    const r = await fetchJsonSafe<ResponseBody>("/api/sync/snapshot", {
+      method: "PUT",
+      headers: { "Content-Type": "application/json", "X-HanPath-Account": account },
+      body: JSON.stringify({ expectedVersion: p.version, payload: p.payload, operationId: p.id })
+    });
+    if (r.status === 409 && r.data?.accountChanged)
+      throw Error("Phiên đăng nhập đã đổi. Dừng đồng bộ.");
+    if (r.status === 409) return { conflict: true };
+    if (!r.ok || r.data?.accountKey !== account || !Number.isSafeInteger(r.data?.version))
+      throw Error("Máy chủ chưa xác nhận thao tác. Dữ liệu trên máy vẫn còn.");
+    return { version: r.data!.version! };
+  }
+};
+export async function runBoundSync(
+  database: HanPathDatabase,
+  account: string,
+  transport: Transport = http
+): Promise<CloudSyncResult> {
+  for (let attempt = 0; attempt < 3; attempt++) {
+    const remote = await transport.pull(account);
+    const op = await prepare(database, account, remote);
+    const response =
+      remote.payload && sameData(op.payload, remote.payload)
+        ? { version: remote.version }
+        : await transport.put(account, op);
+    if ("conflict" in response) {
+      await discardConflict(database, account, op.id);
+      continue;
+    }
+    await acknowledge(database, account, op.id, response.version);
     return {
-      ok: false,
-      version: 0,
-      syncedRecords: 0,
-      messageVi:
-        "Thiết bị đang ngoại tuyến. Đã đánh dấu chờ đồng bộ tự động ngay khi có mạng trở lại."
+      ok: true,
+      version: response.version,
+      syncedRecords: portableRecordCount(op.payload),
+      messageVi: "Đã đồng bộ tiến độ của tài khoản trên thiết bị này."
     };
   }
-
+  throw Error("Dữ liệu đang được cập nhật trên thiết bị khác. Hãy thử lại.");
+}
+let active: Promise<CloudSyncResult> | undefined;
+async function sync(interactive: boolean): Promise<CloudSyncResult> {
   try {
-    const localSnapshot = await exportBackup();
-    const pullRes = await fetchJsonSafe<{
-      version: number;
-      updatedAt: string;
-      payload: BackupPayload;
-      error?: string;
-    }>("/api/sync/snapshot");
-
-    if (!pullRes.isJson) {
-      return {
-        ok: false,
-        version: 0,
-        syncedRecords: 0,
-        messageVi: "Máy chủ hiện tại không hỗ trợ API đồng bộ đám mây."
-      };
-    }
-
-    if (pullRes.status === 401 || pullRes.status === 403 || pullRes.status === 503) {
-      return {
-        ok: false,
-        version: 0,
-        syncedRecords: 0,
-        messageVi: pullRes.data?.error ?? "Chưa đủ quyền hoặc chưa gắn Cloudflare D1."
-      };
-    }
-
-    let expectedVersion = 0;
-    let payloadToSave = localSnapshot;
-
-    if (pullRes.ok && pullRes.data?.payload) {
-      expectedVersion = pullRes.data.version;
-      payloadToSave = mergeBackups(localSnapshot, pullRes.data.payload);
-      await importBackup(payloadToSave);
-    } else if (pullRes.status !== 404) {
-      markPending();
-      return {
-        ok: false,
-        version: 0,
-        syncedRecords: 0,
-        messageVi: pullRes.data?.error ?? `Lỗi tải dữ liệu đồng bộ (${pullRes.status}).`
-      };
-    }
-
-    for (let attempt = 0; attempt < RETRY_DELAYS_MS.length; attempt++) {
-      const pushRes = await fetchJsonSafe<{
-        ok?: boolean;
-        version?: number;
-        conflict?: boolean;
-        currentVersion?: number;
-        currentPayload?: BackupPayload;
-        error?: string;
-      }>("/api/sync/snapshot", {
-        method: "PUT",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          expectedVersion,
-          payload: payloadToSave
-        })
-      });
-
-      if (pushRes.ok && typeof pushRes.data?.version === "number") {
-        markSynced(pushRes.data.version);
-        return {
-          ok: true,
-          version: pushRes.data.version,
-          syncedRecords: countPayloadRecords(payloadToSave),
-          messageVi: `Đã đồng bộ an toàn ${countPayloadRecords(payloadToSave)} bản ghi lên Cloudflare D1 (phiên bản ${pushRes.data.version}).`
-        };
-      }
-
-      if (pushRes.status === 409 && pushRes.data?.currentPayload) {
-        expectedVersion = pushRes.data.currentVersion ?? expectedVersion + 1;
-        payloadToSave = mergeBackups(payloadToSave, pushRes.data.currentPayload);
-        await importBackup(payloadToSave);
-        const delay = RETRY_DELAYS_MS[attempt] ?? 300;
-        await new Promise((resolve) => setTimeout(resolve, delay));
-        continue;
-      }
-
-      markPending();
-      return {
-        ok: false,
-        version: expectedVersion,
-        syncedRecords: 0,
-        messageVi: pushRes.data?.error ?? `Không thể lưu đồng bộ (${pushRes.status}).`
-      };
-    }
-
-    markPending();
-    return {
-      ok: false,
-      version: expectedVersion,
-      syncedRecords: 0,
-      messageVi: "Xung đột cập nhật liên tiếp từ thiết bị khác. Hãy thử bấm đồng bộ lại."
-    };
-  } catch {
-    markPending();
+    const state = await getBinding(db);
+    if (!interactive && !state) throw Error("Chưa liên kết thiết bị.");
+    if (!navigator.onLine) throw Error("Đang ngoại tuyến. Tiến độ vẫn được giữ trên máy.");
+    const r = await session(),
+      account = r.data?.accountKey;
+    if (!r.ok || !r.data?.enabled || !account)
+      throw Error("Đồng bộ chưa được cấu hình hoặc phiên đăng nhập đã hết hạn.");
+    const consent =
+      !!state ||
+      (interactive &&
+        window.confirm(
+          "Liên kết và đồng bộ tiến độ, sổ tay, câu đã lưu và lịch sử học trên thiết bị này với tài khoản " +
+            (r.data.authenticatedEmail ?? "đang đăng nhập") +
+            "? Tệp ghi âm không được tải lên."
+        ));
+    await bindAccount(db, account, consent);
+    return await runBoundSync(db, account);
+  } catch (e) {
     return {
       ok: false,
       version: 0,
       syncedRecords: 0,
       messageVi:
-        "Mất kết nối mạng khi đồng bộ. Đã xếp hàng tự động thử lại khi trực tuyến."
+        e instanceof Error
+          ? e.message
+          : "Đồng bộ chưa hoàn tất. Tiến độ vẫn được lưu trên thiết bị."
     };
   }
 }
-
+export function syncProgressWithCloud(interactive = true): Promise<CloudSyncResult> {
+  if (!active)
+    active = sync(interactive).finally(() => {
+      active = undefined;
+    });
+  return active;
+}
 export function registerOnlineSyncRetry(): () => void {
-  if (typeof window === "undefined") {
-    return () => {};
-  }
-  const onOnline = () => {
-    try {
-      if (window.localStorage.getItem(PENDING_KEY) === "1" && !isLocalDevHostname()) {
-        void syncProgressWithCloud();
-      }
-    } catch {
-      // Bỏ qua nếu môi trường chặn localStorage
-    }
+  if (typeof window === "undefined") return () => {};
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const schedule = () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      void syncProgressWithCloud(false);
+    }, 1200);
   };
-  window.addEventListener("online", onOnline);
-  return () => window.removeEventListener("online", onOnline);
+  const changed = (parts: Record<string, unknown>) => {
+    if (
+      Object.keys(parts).some(
+        (p) => p.startsWith("idb://" + db.name + "/") && !p.includes("/syncState/")
+      )
+    )
+      schedule();
+  };
+  Dexie.on("storagemutated", changed);
+  window.addEventListener("online", schedule);
+  schedule();
+  return () => {
+    clearTimeout(timer);
+    Dexie.on("storagemutated").unsubscribe(changed);
+    window.removeEventListener("online", schedule);
+  };
 }

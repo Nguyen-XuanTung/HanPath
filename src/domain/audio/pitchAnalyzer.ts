@@ -31,6 +31,7 @@ export function estimatePitchTrackHz(
 
     let bestLag = -1;
     let bestCorr = 0;
+    const correlations = new Float32Array(maxLag + 1);
 
     for (let lag = minLag; lag <= maxLag; lag++) {
       let num = 0;
@@ -47,12 +48,22 @@ export function estimatePitchTrackHz(
       const denom = Math.sqrt(denA * denB);
       if (denom <= 1e-8) continue;
       const corr = num / denom;
+      correlations[lag] = corr;
       if (corr > bestCorr) {
         bestCorr = corr;
         bestLag = lag;
       }
     }
 
+    // A periodic vowel can match two or three full periods slightly better
+    // than one at integer lags. Prefer the earliest near-best local peak.
+    for (let k = minLag + 1; k < bestLag; k++) {
+      const c = correlations[k]!;
+      if (c >= Math.max(.72, bestCorr * .985) && c > correlations[k - 1]! && c >= correlations[k + 1]!) {
+        bestLag = k;
+        break;
+      }
+    }
     if (bestLag > 0 && bestCorr >= 0.72) {
       track.push(Number((sampleRate / bestLag).toFixed(1)));
     } else {

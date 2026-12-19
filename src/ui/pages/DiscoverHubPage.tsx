@@ -46,6 +46,9 @@ function PersonalReader({ level }: { level: HskLevel }) {
 }
 
 const paths = [
+  ["/lens", "Đọc chữ từ ảnh", "Chọn ảnh có chữ Trung để nhận dạng và tra từ."],
+  ["/immersion", "Thành phố tiếng Trung", "Ghé một địa điểm, chạm vào đồ vật và thử đối thoại với người ở đó."],
+  ["/knowledge-map", "Bản đồ tri thức", "Bắt đầu từ một chữ. Tìm những từ chứa chữ đó hoặc so sánh các chữ cùng thành phần."],
   ["/stories", "Thư viện truyện", "Đọc một truyện ngắn hoặc theo nhân vật qua nhiều chương."],
   ["/cinema", "HanPath Cinema", "Xem theo tập, luyện nghe từng câu hoặc mở video và phụ đề của bạn."],
   ["/what-if", "What If?", "Đọc một câu hỏi khoa học bằng tiếng Trung, chạm từ ngay trong bài."],

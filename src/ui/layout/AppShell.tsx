@@ -125,6 +125,9 @@ const HSK_ROUTES = [
 
 const DISCOVER_ROUTES = [
   "/discover",
+  "/lens",
+  "/immersion",
+  "/knowledge-map",
   "/watch",
   "/stories",
   "/world",

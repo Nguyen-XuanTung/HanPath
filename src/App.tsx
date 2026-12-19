@@ -100,6 +100,9 @@ const WatchAndSpeakPage = lazy(() =>
 );
 const CinemaPage = lazy(() => import("@ui/pages/CinemaPage"));
 const PictureDictionaryPage = lazy(() => import("@ui/pages/PictureDictionaryPage"));
+const LensPage = lazy(() => import("@ui/pages/LensPage").then(m => ({ default: m.LensPage })));
+const ImmersionPage = lazy(() => import("@ui/pages/ImmersionPage").then(m => ({ default: m.ImmersionPage })));
+const KnowledgeMapPage = lazy(() => import("@ui/pages/KnowledgeMapPage").then(m => ({ default: m.KnowledgeMapPage })));
 const KnowledgeWorldPage = lazy(() =>
   import("@ui/pages/KnowledgeWorldPage").then((m) => ({ default: m.KnowledgeWorldPage }))
 );
@@ -129,6 +132,9 @@ export const App: React.FC = () => {
               <Route path="/hsk-hub" element={<HskHubPage />} />
               <Route path="/playbook" element={<PlaybookPage />} />
               <Route path="/discover" element={<DiscoverHubPage />} />
+              <Route path="/lens" element={<LensPage />} />
+              <Route path="/immersion" element={<ImmersionPage />} />
+              <Route path="/knowledge-map" element={<KnowledgeMapPage />} />
               <Route path="/stories" element={<StoryLibraryPage />} />
               <Route path="/stories/:storyId" element={<StoryLibraryPage />} />
               <Route path="/cinema" element={<CinemaPage />} />

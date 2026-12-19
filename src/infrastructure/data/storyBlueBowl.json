@@ -1,0 +1,602 @@
+[
+  {
+    "title": {
+      "zh": "门外的声音",
+      "pinyin": "Ménwài de shēngyīn",
+      "vi": "Tiếng ngoài cửa"
+    },
+    "body": [
+      {
+        "zh": "小雨和妈妈今天搬家。",
+        "pinyin": "Xiǎoyǔ hé māma jīntiān bānjiā.",
+        "vi": "Hôm nay Tiểu Vũ và mẹ chuyển nhà."
+      },
+      {
+        "zh": "晚上，门外有声音。",
+        "pinyin": "Wǎnshang, ménwài yǒu shēngyīn.",
+        "vi": "Tối đến, bên ngoài cửa có tiếng động."
+      },
+      {
+        "zh": "小雨开门，看见一只小白猫。",
+        "pinyin": "Xiǎoyǔ kāimén, kànjiàn yì zhī xiǎo báimāo.",
+        "vi": "Tiểu Vũ mở cửa, thấy một con mèo trắng nhỏ."
+      },
+      {
+        "zh": "猫坐在一个蓝碗旁边。",
+        "pinyin": "Māo zuò zài yí ge lán wǎn pángbiān.",
+        "vi": "Con mèo ngồi bên một cái bát xanh."
+      },
+      {
+        "zh": "妈妈问：“这是谁家的猫？”",
+        "pinyin": "Māma wèn: “Zhè shì shéi jiā de māo?”",
+        "vi": "Mẹ hỏi: “Mèo nhà ai thế nhỉ?”"
+      }
+    ],
+    "short": [
+      {
+        "zh": "小雨开门。",
+        "pinyin": "Xiǎoyǔ kāimén.",
+        "vi": "Tiểu Vũ mở cửa."
+      },
+      {
+        "zh": "门口有一只白猫。",
+        "pinyin": "Ménkǒu yǒu yì zhī báimāo.",
+        "vi": "Có một con mèo trắng trước cửa."
+      }
+    ],
+    "chunks": [
+      {
+        "zh": "门外",
+        "pinyin": "ménwài",
+        "vi": "ngoài cửa",
+        "explanationVi": "外 đặt sau 门 để chỉ phía ngoài cửa."
+      },
+      {
+        "zh": "谁家的猫",
+        "pinyin": "shéi jiā de māo",
+        "vi": "mèo nhà ai",
+        "explanationVi": "谁 hỏi người; 家的猫 là mèo của nhà đó."
+      }
+    ]
+  },
+  {
+    "title": {
+      "zh": "一碗水",
+      "pinyin": "Yì wǎn shuǐ",
+      "vi": "Một bát nước"
+    },
+    "body": [
+      {
+        "zh": "早上，小雨又去看那个碗。",
+        "pinyin": "Zǎoshang, Xiǎoyǔ yòu qù kàn nàge wǎn.",
+        "vi": "Sáng ra, Tiểu Vũ lại đến xem cái bát."
+      },
+      {
+        "zh": "碗里没有水，小白猫也不在。",
+        "pinyin": "Wǎn lǐ méiyǒu shuǐ, xiǎo báimāo yě bú zài.",
+        "vi": "Trong bát không có nước, mèo trắng cũng không ở đó."
+      },
+      {
+        "zh": "她拿来一杯水，慢慢地倒进碗里。",
+        "pinyin": "Tā nálái yì bēi shuǐ, mànmàn de dào jìn wǎn lǐ.",
+        "vi": "Cô bé lấy một cốc nước, từ từ rót vào bát."
+      },
+      {
+        "zh": "刚要走，猫就来了。",
+        "pinyin": "Gāng yào zǒu, māo jiù lái le.",
+        "vi": "Cô bé vừa định đi thì mèo tới."
+      },
+      {
+        "zh": "它喝了水，没有跟小雨回家。",
+        "pinyin": "Tā hē le shuǐ, méiyǒu gēn Xiǎoyǔ huí jiā.",
+        "vi": "Nó uống nước nhưng không theo Tiểu Vũ về nhà."
+      }
+    ],
+    "short": [
+      {
+        "zh": "她给猫喝水。",
+        "pinyin": "Tā gěi māo hē shuǐ.",
+        "vi": "Cô bé cho mèo uống nước."
+      },
+      {
+        "zh": "猫喝了水，就走了。",
+        "pinyin": "Māo hē le shuǐ, jiù zǒu le.",
+        "vi": "Mèo uống xong rồi đi."
+      }
+    ],
+    "chunks": [
+      {
+        "zh": "碗里",
+        "pinyin": "wǎn lǐ",
+        "vi": "trong bát",
+        "explanationVi": "里 đứng sau tên đồ vật để chỉ phía trong."
+      },
+      {
+        "zh": "跟小雨回家",
+        "pinyin": "gēn Xiǎoyǔ huí jiā",
+        "vi": "về nhà cùng Tiểu Vũ",
+        "explanationVi": "跟 chỉ người đi cùng, không phải nơi đến."
+      }
+    ]
+  },
+  {
+    "title": {
+      "zh": "猫去哪里了",
+      "pinyin": "Māo qù nǎli le",
+      "vi": "Mèo đi đâu rồi?"
+    },
+    "body": [
+      {
+        "zh": "小白猫走下楼。",
+        "pinyin": "Xiǎo báimāo zǒu xià lóu.",
+        "vi": "Mèo trắng đi xuống cầu thang."
+      },
+      {
+        "zh": "小雨想跟它走，可是妈妈在等她吃饭。",
+        "pinyin": "Xiǎoyǔ xiǎng gēn tā zǒu, kěshì māma zài děng tā chīfàn.",
+        "vi": "Tiểu Vũ muốn đi theo nhưng mẹ đang chờ cô bé về ăn cơm."
+      },
+      {
+        "zh": "楼下有人说：“小米，吃饭了！”",
+        "pinyin": "Lóuxià yǒu rén shuō: “Xiǎomǐ, chīfàn le!”",
+        "vi": "Dưới nhà có người gọi: “Tiểu Mễ, ăn cơm thôi!”"
+      },
+      {
+        "zh": "小雨笑了：“还有谁在等它呢？”",
+        "pinyin": "Xiǎoyǔ xiào le: “Hái yǒu shéi zài děng tā ne?”",
+        "vi": "Tiểu Vũ mỉm cười: “Còn ai đang đợi nó thế nhỉ?”"
+      },
+      {
+        "zh": "她关上门，先回去吃饭。",
+        "pinyin": "Tā guānshang mén, xiān huíqù chīfàn.",
+        "vi": "Cô bé đóng cửa rồi trở vào ăn cơm trước."
+      }
+    ],
+    "short": [
+      {
+        "zh": "猫下楼了。",
+        "pinyin": "Māo xià lóu le.",
+        "vi": "Mèo đi xuống tầng dưới."
+      },
+      {
+        "zh": "有人叫它“小米”。",
+        "pinyin": "Yǒu rén jiào tā “Xiǎomǐ”.",
+        "vi": "Có người gọi nó là Tiểu Mễ."
+      }
+    ],
+    "chunks": [
+      {
+        "zh": "走下楼",
+        "pinyin": "zǒu xià lóu",
+        "vi": "đi xuống cầu thang",
+        "explanationVi": "下 cho biết hướng đi."
+      },
+      {
+        "zh": "等她吃饭",
+        "pinyin": "děng tā chīfàn",
+        "vi": "chờ cô bé ăn cơm cùng",
+        "explanationVi": "等 có người được chờ đứng ngay sau."
+      }
+    ]
+  },
+  {
+    "title": {
+      "zh": "一个名字",
+      "pinyin": "Yí ge míngzi",
+      "vi": "Một cái tên"
+    },
+    "body": [
+      {
+        "zh": "第二天，小雨在楼下碰见一个男孩。",
+        "pinyin": "Dì èr tiān, Xiǎoyǔ zài lóuxià pèngjiàn yí ge nánhái.",
+        "vi": "Hôm sau, Tiểu Vũ gặp một cậu bé dưới nhà."
+      },
+      {
+        "zh": "“你叫小米吗？”她问。",
+        "pinyin": "“Nǐ jiào Xiǎomǐ ma?” tā wèn.",
+        "vi": "“Bạn tên Tiểu Mễ à?” cô bé hỏi."
+      },
+      {
+        "zh": "男孩指了指自己：“我叫小东。”",
+        "pinyin": "Nánhái zhǐ le zhǐ zìjǐ: “Wǒ jiào Xiǎodōng.”",
+        "vi": "Cậu bé chỉ vào mình: “Mình tên Tiểu Đông.”"
+      },
+      {
+        "zh": "“叫小米的是那只白猫！”",
+        "pinyin": "“Jiào Xiǎomǐ de shì nà zhī báimāo!”",
+        "vi": "“Con mèo trắng kia mới tên là Tiểu Mễ!”"
+      },
+      {
+        "zh": "小雨看看他的手，他手里也有一个碗。",
+        "pinyin": "Xiǎoyǔ kànkan tā de shǒu, tā shǒu lǐ yě yǒu yí ge wǎn.",
+        "vi": "Tiểu Vũ nhìn tay cậu. Trong tay cậu cũng có một cái bát."
+      }
+    ],
+    "short": [
+      {
+        "zh": "男孩叫小东。",
+        "pinyin": "Nánhái jiào Xiǎodōng.",
+        "vi": "Cậu bé tên Tiểu Đông."
+      },
+      {
+        "zh": "猫叫小米。",
+        "pinyin": "Māo jiào Xiǎomǐ.",
+        "vi": "Mèo tên Tiểu Mễ."
+      }
+    ],
+    "chunks": [
+      {
+        "zh": "你叫",
+        "pinyin": "nǐ jiào",
+        "vi": "bạn tên là",
+        "explanationVi": "叫 ở đây dùng khi hỏi tên người."
+      },
+      {
+        "zh": "那只白猫",
+        "pinyin": "nà zhī báimāo",
+        "vi": "con mèo trắng kia",
+        "explanationVi": "只 là lượng từ dùng cho con mèo."
+      }
+    ]
+  },
+  {
+    "title": {
+      "zh": "两个碗",
+      "pinyin": "Liǎng ge wǎn",
+      "vi": "Hai cái bát"
+    },
+    "body": [
+      {
+        "zh": "小东手里的碗是白的。",
+        "pinyin": "Xiǎodōng shǒu lǐ de wǎn shì bái de.",
+        "vi": "Chiếc bát trong tay Tiểu Đông màu trắng."
+      },
+      {
+        "zh": "他说：“这是吃饭的碗，不是喝水的碗。”",
+        "pinyin": "Tā shuō: “Zhè shì chīfàn de wǎn, bú shì hē shuǐ de wǎn.”",
+        "vi": "Cậu nói: “Đây là bát ăn, không phải bát uống nước.”"
+      },
+      {
+        "zh": "“那么，蓝碗是谁的？”",
+        "pinyin": "“Nàme, lán wǎn shì shéi de?”",
+        "vi": "“Thế còn cái bát xanh là của ai?”"
+      },
+      {
+        "zh": "小东抬头看了看楼上。",
+        "pinyin": "Xiǎodōng táitóu kàn le kàn lóushàng.",
+        "vi": "Tiểu Đông ngẩng đầu nhìn lên tầng trên."
+      },
+      {
+        "zh": "“以前，有一位奶奶住在你家。”",
+        "pinyin": "“Yǐqián, yǒu yí wèi nǎinai zhù zài nǐ jiā.”",
+        "vi": "“Trước đây có một bà cụ sống ở nhà bạn.”"
+      }
+    ],
+    "short": [
+      {
+        "zh": "小东有一个白碗。",
+        "pinyin": "Xiǎodōng yǒu yí ge bái wǎn.",
+        "vi": "Tiểu Đông có một cái bát trắng."
+      },
+      {
+        "zh": "以前，奶奶住在楼上。",
+        "pinyin": "Yǐqián, nǎinai zhù zài lóushàng.",
+        "vi": "Ngày trước bà cụ sống ở tầng trên."
+      }
+    ],
+    "chunks": [
+      {
+        "zh": "喝水的碗",
+        "pinyin": "hē shuǐ de wǎn",
+        "vi": "bát để uống nước",
+        "explanationVi": "的 nối công dụng với tên đồ vật."
+      },
+      {
+        "zh": "以前",
+        "pinyin": "yǐqián",
+        "vi": "trước đây",
+        "explanationVi": "Từ này chuyển câu chuyện về lúc bà cụ còn sống ở đây."
+      }
+    ]
+  },
+  {
+    "title": {
+      "zh": "找奶奶",
+      "pinyin": "Zhǎo nǎinai",
+      "vi": "Đi tìm bà"
+    },
+    "body": [
+      {
+        "zh": "“奶奶现在住在哪儿？”小雨问。",
+        "pinyin": "“Nǎinai xiànzài zhù zài nǎr?” Xiǎoyǔ wèn.",
+        "vi": "“Giờ bà sống ở đâu?” Tiểu Vũ hỏi."
+      },
+      {
+        "zh": "小东不知道，只知道她每天来买菜。",
+        "pinyin": "Xiǎodōng bù zhīdào, zhǐ zhīdào tā měitiān lái mǎi cài.",
+        "vi": "Tiểu Đông không biết, chỉ biết ngày nào bà cũng đến mua rau."
+      },
+      {
+        "zh": "两个人来到卖菜的地方。",
+        "pinyin": "Liǎng ge rén láidào mài cài de dìfang.",
+        "vi": "Hai bạn đến chỗ bán rau."
+      },
+      {
+        "zh": "小雨看见三位老奶奶，都拿着菜。",
+        "pinyin": "Xiǎoyǔ kànjiàn sān wèi lǎonǎinai, dōu názhe cài.",
+        "vi": "Tiểu Vũ thấy ba bà cụ, ai cũng đang cầm rau."
+      },
+      {
+        "zh": "她没有大声叫，只打开手机里的照片。",
+        "pinyin": "Tā méiyǒu dàshēng jiào, zhǐ dǎkāi shǒujī lǐ de zhàopiàn.",
+        "vi": "Cô bé không gọi lớn mà chỉ mở ảnh trên điện thoại."
+      }
+    ],
+    "short": [
+      {
+        "zh": "奶奶来买菜。",
+        "pinyin": "Nǎinai lái mǎi cài.",
+        "vi": "Bà đến mua rau."
+      },
+      {
+        "zh": "小雨拿出照片。",
+        "pinyin": "Xiǎoyǔ náchū zhàopiàn.",
+        "vi": "Tiểu Vũ lấy ảnh ra."
+      }
+    ],
+    "chunks": [
+      {
+        "zh": "住在哪儿",
+        "pinyin": "zhù zài nǎr",
+        "vi": "sống ở đâu",
+        "explanationVi": "在哪儿 hỏi địa điểm, không hỏi đường đi."
+      },
+      {
+        "zh": "买菜",
+        "pinyin": "mǎi cài",
+        "vi": "mua rau, đi chợ",
+        "explanationVi": "Ở đây hai bạn tìm người đi mua rau."
+      }
+    ]
+  },
+  {
+    "title": {
+      "zh": "照片里是谁",
+      "pinyin": "Zhàopiàn lǐ shì shéi",
+      "vi": "Trong ảnh là ai?"
+    },
+    "body": [
+      {
+        "zh": "照片里没有人，只有小米和蓝碗。",
+        "pinyin": "Zhàopiàn lǐ méiyǒu rén, zhǐ yǒu Xiǎomǐ hé lán wǎn.",
+        "vi": "Trong ảnh không có người, chỉ có Tiểu Mễ và cái bát xanh."
+      },
+      {
+        "zh": "一位奶奶看见了，说：“蓝碗还在呀！”",
+        "pinyin": "Yí wèi nǎinai kànjiàn le, shuō: “Lán wǎn hái zài ya!”",
+        "vi": "Một bà cụ nhìn thấy rồi nói: “Cái bát xanh vẫn còn à!”"
+      },
+      {
+        "zh": "她放下手里的菜，问：“它还爱坐在门口吗？”",
+        "pinyin": "Tā fàngxià shǒu lǐ de cài, wèn: “Tā hái ài zuò zài ménkǒu ma?”",
+        "vi": "Bà đặt rau xuống, hỏi: “Nó vẫn thích ngồi trước cửa chứ?”"
+      },
+      {
+        "zh": "小雨点点头，把照片给她看。",
+        "pinyin": "Xiǎoyǔ diǎndian tóu, bǎ zhàopiàn gěi tā kàn.",
+        "vi": "Tiểu Vũ gật đầu, đưa ảnh cho bà xem."
+      },
+      {
+        "zh": "奶奶用手轻轻碰了碰照片里的猫。",
+        "pinyin": "Nǎinai yòng shǒu qīngqīng pèng le pèng zhàopiàn lǐ de māo.",
+        "vi": "Bà khẽ chạm vào con mèo trong ảnh."
+      }
+    ],
+    "short": [
+      {
+        "zh": "照片里有猫，也有蓝碗。",
+        "pinyin": "Zhàopiàn lǐ yǒu māo, yě yǒu lán wǎn.",
+        "vi": "Trong ảnh có mèo và cả bát xanh."
+      },
+      {
+        "zh": "奶奶看见了，很高兴。",
+        "pinyin": "Nǎinai kànjiàn le, hěn gāoxìng.",
+        "vi": "Bà nhìn thấy và rất vui."
+      }
+    ],
+    "chunks": [
+      {
+        "zh": "还在",
+        "pinyin": "hái zài",
+        "vi": "vẫn còn ở đó",
+        "explanationVi": "还 cho biết việc cái bát ở đó chưa thay đổi."
+      },
+      {
+        "zh": "门口",
+        "pinyin": "ménkǒu",
+        "vi": "trước cửa",
+        "explanationVi": "Đây là chỗ mèo hay ngồi đợi."
+      }
+    ]
+  },
+  {
+    "title": {
+      "zh": "三个家",
+      "pinyin": "Sān ge jiā",
+      "vi": "Ba ngôi nhà"
+    },
+    "body": [
+      {
+        "zh": "奶奶说：“小米晚上睡在小东家。”",
+        "pinyin": "Nǎinai shuō: “Xiǎomǐ wǎnshang shuì zài Xiǎodōng jiā.”",
+        "vi": "Bà nói: “Buổi tối Tiểu Mễ ngủ ở nhà Tiểu Đông.”"
+      },
+      {
+        "zh": "“白天，它到我门口来喝水。”",
+        "pinyin": "“Báitiān, tā dào wǒ ménkǒu lái hē shuǐ.”",
+        "vi": "“Ban ngày nó lại đến cửa nhà bà uống nước.”"
+      },
+      {
+        "zh": "小雨问：“您现在住得远吗？”",
+        "pinyin": "Xiǎoyǔ wèn: “Nín xiànzài zhù de yuǎn ma?”",
+        "vi": "Tiểu Vũ hỏi: “Bây giờ bà sống có xa không ạ?”"
+      },
+      {
+        "zh": "奶奶笑了：“过了那条街，就到了。”",
+        "pinyin": "Nǎinai xiào le: “Guò le nà tiáo jiē, jiù dào le.”",
+        "vi": "Bà cười: “Qua con phố kia là đến rồi.”"
+      },
+      {
+        "zh": "小雨有了一个主意。",
+        "pinyin": "Xiǎoyǔ yǒu le yí ge zhǔyi.",
+        "vi": "Tiểu Vũ chợt có một ý."
+      }
+    ],
+    "short": [
+      {
+        "zh": "晚上，小米去小东家。",
+        "pinyin": "Wǎnshang, Xiǎomǐ qù Xiǎodōng jiā.",
+        "vi": "Buổi tối Tiểu Mễ đến nhà Tiểu Đông."
+      },
+      {
+        "zh": "奶奶的新家不远。",
+        "pinyin": "Nǎinai de xīn jiā bù yuǎn.",
+        "vi": "Nhà mới của bà không xa."
+      }
+    ],
+    "chunks": [
+      {
+        "zh": "白天",
+        "pinyin": "báitiān",
+        "vi": "ban ngày",
+        "explanationVi": "Đối lại với 晚上 trong câu trước."
+      },
+      {
+        "zh": "您",
+        "pinyin": "nín",
+        "vi": "bà, ông, ngài",
+        "explanationVi": "Đại từ ngôi hai thể hiện sự kính trọng khi nói với bà."
+      }
+    ]
+  },
+  {
+    "title": {
+      "zh": "星期天见",
+      "pinyin": "Xīngqītiān jiàn",
+      "vi": "Hẹn gặp chủ nhật"
+    },
+    "body": [
+      {
+        "zh": "星期天，奶奶来小雨家喝茶。",
+        "pinyin": "Xīngqītiān, nǎinai lái Xiǎoyǔ jiā hē chá.",
+        "vi": "Chủ nhật, bà đến nhà Tiểu Vũ uống trà."
+      },
+      {
+        "zh": "小东也来了，手里拿着白碗。",
+        "pinyin": "Xiǎodōng yě lái le, shǒu lǐ názhe bái wǎn.",
+        "vi": "Tiểu Đông cũng đến, tay cầm chiếc bát trắng."
+      },
+      {
+        "zh": "门外没有猫。",
+        "pinyin": "Ménwài méiyǒu māo.",
+        "vi": "Ngoài cửa không có mèo."
+      },
+      {
+        "zh": "三个人等了一会儿，茶都凉了。",
+        "pinyin": "Sān ge rén děng le yíhuìr, chá dōu liáng le.",
+        "vi": "Ba người đợi một lúc, trà nguội cả."
+      },
+      {
+        "zh": "这时，桌子下面传来了一声轻轻的猫叫。",
+        "pinyin": "Zhè shí, zhuōzi xiàmian chuánlái le yì shēng qīngqīng de māojiào.",
+        "vi": "Đúng lúc ấy, dưới gầm bàn vang lên một tiếng mèo kêu khe khẽ."
+      }
+    ],
+    "short": [
+      {
+        "zh": "奶奶来喝茶。",
+        "pinyin": "Nǎinai lái hē chá.",
+        "vi": "Bà đến uống trà."
+      },
+      {
+        "zh": "猫不在门口。",
+        "pinyin": "Māo bú zài ménkǒu.",
+        "vi": "Mèo không ở trước cửa."
+      }
+    ],
+    "chunks": [
+      {
+        "zh": "星期天",
+        "pinyin": "xīngqītiān",
+        "vi": "chủ nhật",
+        "explanationVi": "Có thể dùng 星期日 với cùng nghĩa."
+      },
+      {
+        "zh": "桌子下面",
+        "pinyin": "zhuōzi xiàmian",
+        "vi": "dưới gầm bàn",
+        "explanationVi": "下面 đứng sau đồ vật dùng làm mốc."
+      }
+    ]
+  },
+  {
+    "title": {
+      "zh": "谁家的猫",
+      "pinyin": "Shéi jiā de māo",
+      "vi": "Mèo nhà ai?"
+    },
+    "body": [
+      {
+        "zh": "小雨低头一看，小米在奶奶的脚边睡觉。",
+        "pinyin": "Xiǎoyǔ dītóu yí kàn, Xiǎomǐ zài nǎinai de jiǎobiān shuìjiào.",
+        "vi": "Tiểu Vũ cúi xuống: Tiểu Mễ đang ngủ bên chân bà."
+      },
+      {
+        "zh": "“你什么时候进来的？”小东小声问。",
+        "pinyin": "“Nǐ shénme shíhou jìnlái de?” Xiǎodōng xiǎoshēng wèn.",
+        "vi": "“Mày vào từ lúc nào thế?” Tiểu Đông thì thầm."
+      },
+      {
+        "zh": "小米睁开一只眼，又闭上了。",
+        "pinyin": "Xiǎomǐ zhēngkāi yì zhī yǎn, yòu bìshang le.",
+        "vi": "Tiểu Mễ hé một mắt rồi nhắm lại."
+      },
+      {
+        "zh": "妈妈又问：“这是哪家的猫？”",
+        "pinyin": "Māma yòu wèn: “Zhè shì nǎ jiā de māo?”",
+        "vi": "Mẹ lại hỏi: “Đây là mèo nhà nào nhỉ?”"
+      },
+      {
+        "zh": "小雨把蓝碗放好：“它自己知道回家的路。”",
+        "pinyin": "Xiǎoyǔ bǎ lán wǎn fànghǎo: “Tā zìjǐ zhīdào huí jiā de lù.”",
+        "vi": "Tiểu Vũ đặt bát xanh về chỗ cũ: “Nó tự biết đường về nhà mà mẹ.”"
+      }
+    ],
+    "short": [
+      {
+        "zh": "小米在桌子下面。",
+        "pinyin": "Xiǎomǐ zài zhuōzi xiàmian.",
+        "vi": "Tiểu Mễ ở dưới gầm bàn."
+      },
+      {
+        "zh": "它知道怎么回家。",
+        "pinyin": "Tā zhīdào zěnme huí jiā.",
+        "vi": "Nó biết cách về nhà."
+      }
+    ],
+    "chunks": [
+      {
+        "zh": "小声问",
+        "pinyin": "xiǎoshēng wèn",
+        "vi": "hỏi khẽ",
+        "explanationVi": "小声 nói về âm lượng, không phải giọng của trẻ nhỏ."
+      },
+      {
+        "zh": "回家的路",
+        "pinyin": "huí jiā de lù",
+        "vi": "đường về nhà",
+        "explanationVi": "回家 bổ nghĩa cho 路: con đường để về nhà."
+      }
+    ]
+  }
+]

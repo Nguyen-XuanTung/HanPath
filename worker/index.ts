@@ -1,3 +1,4 @@
+import { accessConfig, verifyAccess } from "./access";
 export interface D1Meta {
   changes?: number;
 }
@@ -34,14 +35,10 @@ interface SnapshotRow {
   version: number;
   updated_at: string;
   payload_json: string;
-}
-
-interface AccessJwk extends JsonWebKey {
-  kid?: string;
+  last_operation_id: string | null;
 }
 
 const MAX_SYNC_BYTES = 5 * 1024 * 1024;
-const jwksCache = new Map<string, { fetchedAt: number; keys: AccessJwk[] }>();
 
 function jsonResponse(data: unknown, status = 200): Response {
   return new Response(JSON.stringify(data), {
@@ -53,162 +50,33 @@ function jsonResponse(data: unknown, status = 200): Response {
   });
 }
 
-function base64UrlToUint8Array(input: string): Uint8Array {
-  const normalized = input.replace(/-/g, "+").replace(/_/g, "/");
-  const padLen = (4 - (normalized.length % 4)) % 4;
-  const padded = normalized + "=".repeat(padLen);
-  const bin = atob(padded);
-  const out = new Uint8Array(bin.length);
-  for (let i = 0; i < bin.length; i++) {
-    out[i] = bin.charCodeAt(i);
-  }
-  return out;
-}
-
-function decodeBase64UrlJson<T>(segment: string): T | null {
-  try {
-    const bytes = base64UrlToUint8Array(segment);
-    const decoded = new TextDecoder().decode(bytes);
-    return JSON.parse(decoded) as T;
-  } catch {
-    return null;
+async function readBounded(request: Request): Promise<string> {
+  if (Number(request.headers.get("Content-Length") ?? 0) > MAX_SYNC_BYTES) throw new RangeError();
+  const reader = request.body?.getReader();
+  if (!reader) throw new Error();
+  const decoder = new TextDecoder("utf-8", { fatal: true });
+  let bytes = 0, result = "";
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) return result + decoder.decode();
+    bytes += value.byteLength;
+    if (bytes > MAX_SYNC_BYTES) { await reader.cancel(); throw new RangeError(); }
+    result += decoder.decode(value, { stream: true });
   }
 }
 
-async function fetchAccessJwks(teamDomain: string): Promise<AccessJwk[]> {
-  const now = Date.now();
-  const cached = jwksCache.get(teamDomain);
-  if (cached && now - cached.fetchedAt < 300_000) {
-    return cached.keys;
-  }
-  const cleanDomain = teamDomain.replace(/^https?:\/\//i, "").replace(/\/+$/, "");
-  const res = await fetch(`https://${cleanDomain}/cdn-cgi/access/certs`);
-  if (!res.ok) {
-    throw new Error(`Không tải được JWKS của Cloudflare Access (${res.status})`);
-  }
-  const body = (await res.json()) as { keys?: AccessJwk[] };
-  const keys = Array.isArray(body.keys) ? body.keys : [];
-  jwksCache.set(teamDomain, { fetchedAt: now, keys });
-  return keys;
-}
-
-async function verifyAccessJwt(
-  jwtToken: string,
-  expectedEmail: string,
-  env: WorkerEnv
-): Promise<boolean> {
-  const parts = jwtToken.split(".");
-  if (parts.length !== 3) return false;
-  const [headerB64, payloadB64, sigB64] = parts;
-  if (!headerB64 || !payloadB64 || !sigB64) return false;
-
-  const header = decodeBase64UrlJson<{ kid?: string; alg?: string }>(headerB64);
-  const payload = decodeBase64UrlJson<{
-    aud?: string | string[];
-    exp?: number;
-    email?: string;
-  }>(payloadB64);
-  if (!header || !payload || header.alg !== "RS256" || !header.kid) {
-    return false;
-  }
-
-  const nowSec = Math.floor(Date.now() / 1000);
-  if (typeof payload.exp !== "number" || payload.exp <= nowSec) {
-    return false;
-  }
-
-  const expectedAud = env.CF_ACCESS_AUD?.trim();
-  if (expectedAud) {
-    const audList = Array.isArray(payload.aud)
-      ? payload.aud
-      : typeof payload.aud === "string"
-        ? [payload.aud]
-        : [];
-    if (!audList.includes(expectedAud)) {
-      return false;
+function containsPrivateMedia(root: unknown): boolean {
+  const pending: unknown[] = [root];
+  const keys = new Set(["audioblob", "imageblob", "apikey", "accesstoken", "refreshtoken", "password"]);
+  while (pending.length) {
+    const obj = pending.pop();
+    if (!obj || typeof obj !== "object") continue;
+    for (const [key, value] of Object.entries(obj)) {
+      if (keys.has(key.toLowerCase())) return true;
+      if (typeof value === "object" && value !== null) pending.push(value);
     }
   }
-
-  if (payload.email && payload.email.trim().toLowerCase() !== expectedEmail.toLowerCase()) {
-    return false;
-  }
-
-  const teamDomain = env.CF_ACCESS_TEAM_DOMAIN?.trim();
-  if (!teamDomain) return false;
-
-  const keys = await fetchAccessJwks(teamDomain);
-  const matched = keys.find((k) => k.kid === header.kid);
-  if (!matched) return false;
-
-  const cryptoKey = await crypto.subtle.importKey(
-    "jwk",
-    matched,
-    { name: "RSASSA-PKCS1-v1_5", hash: "SHA-256" },
-    false,
-    ["verify"]
-  );
-  const signature = base64UrlToUint8Array(sigB64);
-  const signedData = new TextEncoder().encode(`${headerB64}.${payloadB64}`);
-  return crypto.subtle.verify(
-    "RSASSA-PKCS1-v1_5",
-    cryptoKey,
-    signature.buffer as ArrayBuffer,
-    signedData.buffer as ArrayBuffer
-  );
-}
-
-async function authenticateAccess(
-  request: Request,
-  env: WorkerEnv
-): Promise<{ ok: true; email: string } | { ok: false; response: Response }> {
-  const email = request.headers.get("Cf-Access-Authenticated-User-Email")?.trim().toLowerCase();
-  const jwt = request.headers.get("Cf-Access-Jwt-Assertion")?.trim();
-
-  if (!email || !jwt) {
-    return {
-      ok: false,
-      response: jsonResponse(
-        { error: "Yêu cầu xác thực qua Cloudflare Access trước khi truy cập API đồng bộ." },
-        401
-      )
-    };
-  }
-
-  const allowedEmail = env.ALLOWED_EMAIL?.trim().toLowerCase();
-  if (allowedEmail && email !== allowedEmail) {
-    return {
-      ok: false,
-      response: jsonResponse(
-        { error: "Tài khoản này không nằm trong danh sách được phép sử dụng HanPath." },
-        403
-      )
-    };
-  }
-
-  if (env.CF_ACCESS_TEAM_DOMAIN && env.CF_ACCESS_AUD) {
-    try {
-      const valid = await verifyAccessJwt(jwt, email, env);
-      if (!valid) {
-        return {
-          ok: false,
-          response: jsonResponse(
-            { error: "Chữ ký hoặc phiên Cloudflare Access không hợp lệ." },
-            403
-          )
-        };
-      }
-    } catch {
-      return {
-        ok: false,
-        response: jsonResponse(
-          { error: "Không xác minh được chứng chỉ Cloudflare Access." },
-          403
-        )
-      };
-    }
-  }
-
-  return { ok: true, email };
+  return false;
 }
 
 function isValidBackupObject(candidate: unknown): candidate is {
@@ -223,8 +91,9 @@ function isValidBackupObject(candidate: unknown): candidate is {
     obj.schemaVersion === 1 &&
     obj.appName === "HanPath" &&
     typeof obj.exportedAt === "string" &&
-    Boolean(obj.data) &&
-    typeof obj.data === "object"
+    obj.data !== null &&
+    typeof obj.data === "object" && !Array.isArray(obj.data) &&
+    Object.values(obj.data).every(rows => Array.isArray(rows))
   );
 }
 
@@ -266,7 +135,7 @@ async function handleWorkerRequestInner(request: Request, env: WorkerEnv): Promi
       ok: true,
       runtime: "cloudflare-workers",
       localAiGateway: false,
-      cloudSyncConfigured: Boolean(env.DB)
+      cloudSyncConfigured: Boolean(env.DB && accessConfig(env))
     });
   }
 
@@ -282,18 +151,19 @@ async function handleWorkerRequestInner(request: Request, env: WorkerEnv): Promi
   }
 
   if (pathname === "/api/sync/status") {
-    const auth = await authenticateAccess(request, env);
-    if (!auth.ok) return auth.response;
+    const auth = await verifyAccess(request, env);
+    if (!auth.ok) return jsonResponse({ error: auth.error }, auth.status);
     return jsonResponse({
       enabled: Boolean(env.DB),
       provider: "cloudflare-d1",
-      authenticatedEmail: auth.email
+      authenticatedEmail: auth.email,
+      accountKey: auth.accountKey
     });
   }
 
   if (pathname === "/api/sync/snapshot") {
-    const auth = await authenticateAccess(request, env);
-    if (!auth.ok) return auth.response;
+    const auth = await verifyAccess(request, env);
+    if (!auth.ok) return jsonResponse({ error: auth.error }, auth.status);
 
     if (!env.DB) {
       return jsonResponse(
@@ -305,11 +175,14 @@ async function handleWorkerRequestInner(request: Request, env: WorkerEnv): Promi
       );
     }
 
+    if (request.headers.get("X-HanPath-Account") !== auth.accountKey) {
+      return jsonResponse({ accountChanged: true, error: "Tài khoản đã thay đổi. Hãy xác nhận lại trước khi đồng bộ." }, 409);
+    }
     if (request.method === "GET") {
       const row = await env.DB.prepare(
-        "SELECT user_email, version, updated_at, payload_json FROM sync_snapshots WHERE user_email = ?"
+        "SELECT user_email, version, updated_at, payload_json, last_operation_id FROM sync_snapshots WHERE user_email = ?"
       )
-        .bind(auth.email)
+        .bind(auth.accountKey)
         .first<SnapshotRow>();
 
       if (!row) {
@@ -317,6 +190,7 @@ async function handleWorkerRequestInner(request: Request, env: WorkerEnv): Promi
       }
 
       return jsonResponse({
+        accountKey: auth.accountKey,
         version: row.version,
         updatedAt: row.updated_at,
         payload: JSON.parse(row.payload_json) as unknown
@@ -324,26 +198,20 @@ async function handleWorkerRequestInner(request: Request, env: WorkerEnv): Promi
     }
 
     if (request.method === "PUT") {
-      const rawText = await request.text();
-      if (new TextEncoder().encode(rawText).byteLength > MAX_SYNC_BYTES) {
-        return jsonResponse({ error: "Kích thước bản sao lưu vượt giới hạn 5 MB." }, 413);
-      }
-      if (rawText.includes('"audioBlob"')) {
-        return jsonResponse(
-          { error: "Không được phép tải tệp ghi âm (audioBlob) lên đồng bộ đám mây." },
-          400
-        );
-      }
+      if (request.headers.get("Origin") !== url.origin) return jsonResponse({ error: "Yêu cầu ghi phải đến từ HanPath." }, 403);
+      if (request.headers.get("Content-Type")?.split(";")[0]?.trim().toLowerCase() !== "application/json") return jsonResponse({ error: "Cần dữ liệu JSON." }, 415);
+      let rawText: string;
+      try { rawText = await readBounded(request); } catch (e) { return jsonResponse({ error: "Dữ liệu vượt giới hạn hoặc không đọc được." }, e instanceof RangeError ? 413 : 400); }
 
-      let parsedBody: { expectedVersion?: unknown; payload?: unknown };
+      let parsedBody: { expectedVersion?: unknown; operationId?: unknown; payload?: unknown };
       try {
-        parsedBody = JSON.parse(rawText) as { expectedVersion?: unknown; payload?: unknown };
+        parsedBody = JSON.parse(rawText) as { expectedVersion?: unknown; operationId?: unknown; payload?: unknown };
       } catch {
         return jsonResponse({ error: "Dữ liệu JSON đồng bộ không hợp lệ." }, 400);
       }
 
       if (
-        typeof parsedBody.expectedVersion !== "number" ||
+        !parsedBody || typeof parsedBody !== "object" || typeof parsedBody.expectedVersion !== "number" ||
         !Number.isInteger(parsedBody.expectedVersion) ||
         parsedBody.expectedVersion < 0 ||
         !isValidBackupObject(parsedBody.payload)
@@ -351,40 +219,47 @@ async function handleWorkerRequestInner(request: Request, env: WorkerEnv): Promi
         return jsonResponse({ error: "Cấu trúc bản sao lưu HanPath không hợp lệ." }, 400);
       }
 
+      if (containsPrivateMedia(parsedBody.payload)) return jsonResponse({ error: "Không đồng bộ bản ghi âm, ảnh hoặc khóa truy cập." }, 400);
+      const op = parsedBody.operationId ?? null;
+      if (op !== null && (typeof op !== "string" || !/^[A-Za-z0-9:._-]{8,96}$/.test(op))) return jsonResponse({ error: "Mã thao tác không hợp lệ." }, 400);
       const serializedPayload = JSON.stringify(parsedBody.payload);
       const nowIso = new Date().toISOString();
 
       if (parsedBody.expectedVersion === 0) {
         const insertRes = await env.DB.prepare(
-          "INSERT OR IGNORE INTO sync_snapshots (user_email, version, updated_at, payload_json) VALUES (?, 1, ?, ?)"
+          "INSERT OR IGNORE INTO sync_snapshots (user_email, version, updated_at, payload_json, last_operation_id) VALUES (?, 1, ?, ?, ?)"
         )
-          .bind(auth.email, nowIso, serializedPayload)
+          .bind(auth.accountKey, nowIso, serializedPayload, op)
           .run();
 
         if ((insertRes.meta.changes ?? 0) === 1) {
-          return jsonResponse({ ok: true, version: 1, updatedAt: nowIso }, 200);
+          return jsonResponse({ ok: true, accountKey: auth.accountKey, version: 1, updatedAt: nowIso }, 200);
         }
       } else {
         const nextVersion = parsedBody.expectedVersion + 1;
         const updateRes = await env.DB.prepare(
-          "UPDATE sync_snapshots SET version = ?, updated_at = ?, payload_json = ? WHERE user_email = ? AND version = ?"
+          "UPDATE sync_snapshots SET version = ?, updated_at = ?, payload_json = ?, last_operation_id = ? WHERE user_email = ? AND version = ?"
         )
-          .bind(nextVersion, nowIso, serializedPayload, auth.email, parsedBody.expectedVersion)
+          .bind(nextVersion, nowIso, serializedPayload, op, auth.accountKey, parsedBody.expectedVersion)
           .run();
 
         if ((updateRes.meta.changes ?? 0) === 1) {
-          return jsonResponse({ ok: true, version: nextVersion, updatedAt: nowIso }, 200);
+          return jsonResponse({ ok: true, accountKey: auth.accountKey, version: nextVersion, updatedAt: nowIso }, 200);
         }
       }
 
       const currentRow = await env.DB.prepare(
-        "SELECT user_email, version, updated_at, payload_json FROM sync_snapshots WHERE user_email = ?"
+        "SELECT user_email, version, updated_at, payload_json, last_operation_id FROM sync_snapshots WHERE user_email = ?"
       )
-        .bind(auth.email)
+        .bind(auth.accountKey)
         .first<SnapshotRow>();
 
+      if (op && currentRow?.last_operation_id === op && currentRow.version === parsedBody.expectedVersion + 1 && currentRow.payload_json === serializedPayload) {
+        return jsonResponse({ ok: true, replayed: true, accountKey: auth.accountKey, version: currentRow.version, updatedAt: currentRow.updated_at });
+      }
       return jsonResponse(
         {
+          accountKey: auth.accountKey,
           conflict: true,
           error: "Phiên bản trên đám mây mới hơn dữ liệu vừa gửi.",
           currentVersion: currentRow?.version ?? 0,

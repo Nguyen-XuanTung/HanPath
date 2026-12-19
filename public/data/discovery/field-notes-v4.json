@@ -1,0 +1,329 @@
+[
+  {
+    "id": "moon",
+    "zh": "月亮怎么少了一块？",
+    "vi": "Ai đã lấy mất một mảnh trăng?",
+    "topic": "Vũ trụ",
+    "cap": "Nhìn từ Trái Đất vào những đêm khác nhau: phần sáng ta thấy thay đổi, không phải Mặt Trăng mất đi một phần. Hình mô tả ba pha, không phải ba kích cỡ khác nhau.",
+    "url": "https://science.nasa.gov/moon/moon-phases/",
+    "source": "NASA: các pha của Mặt Trăng",
+    "art": "/assets/what-if-original/discovery-moon.svg",
+    "glossary": [
+      {
+        "zh": "月亮",
+        "pinyin": "yuèliang",
+        "vi": "Mặt Trăng"
+      },
+      {
+        "zh": "反射",
+        "pinyin": "fǎnshè",
+        "vi": "phản xạ"
+      },
+      {
+        "zh": "月相",
+        "pinyin": "yuèxiàng",
+        "vi": "pha của Mặt Trăng"
+      }
+    ],
+    "editions": [
+      {
+        "level": 2,
+        "note": "Đọc qua quan sát. Từ gợi ý: 月亮 là Mặt Trăng, 照 là chiếu sáng.",
+        "question": "Trăng có thật sự nhỏ đi không?",
+        "answer": "Không. Ta chỉ thấy phần sáng dưới góc nhìn khác.",
+        "passages": [
+          {
+            "id": "s1",
+            "zh": "昨天晚上，我看见了圆圆的月亮。",
+            "pinyin": "Zuótiān wǎnshang, wǒ kànjiàn le yuányuán de yuèliang.",
+            "vi": "Tối hôm qua, tôi nhìn thấy một vầng trăng tròn."
+          },
+          {
+            "id": "s2",
+            "zh": "有时候，它看起来像一只小船。",
+            "pinyin": "Yǒu shíhou, tā kàn qǐlái xiàng yì zhī xiǎochuán.",
+            "vi": "Đôi khi, trông nó như một con thuyền nhỏ."
+          },
+          {
+            "id": "s3",
+            "zh": "月亮没有变小。太阳照着它，我们看到的亮的地方变了。",
+            "pinyin": "Yuèliang méiyǒu biàn xiǎo. Tàiyáng zhào zhe tā, wǒmen kàndào de liàng de dìfang biàn le.",
+            "vi": "Mặt Trăng không nhỏ đi. Mặt Trời chiếu vào nó; phần sáng mà ta nhìn thấy đã thay đổi."
+          }
+        ]
+      },
+      {
+        "level": 4,
+        "note": "Đọc một thí nghiệm với đèn và quả bóng. 注意: 挡住 nghĩa là chắn mất.",
+        "question": "Vì sao người đứng yên lại thấy phần sáng thay đổi?",
+        "answer": "Quả bóng di chuyển so với đèn và người quan sát.",
+        "passages": [
+          {
+            "id": "s1",
+            "zh": "晚上关上大灯，留一盏台灯，再拿一个球。",
+            "pinyin": "Wǎnshang guānshang dàdēng, liú yì zhǎn táidēng, zài ná yí ge qiú.",
+            "vi": "Buổi tối, tắt đèn lớn, chừa một chiếc đèn bàn rồi lấy một quả bóng."
+          },
+          {
+            "id": "s2",
+            "zh": "站在原地，把球举高一点，别让自己的头挡住灯光。",
+            "pinyin": "Zhàn zài yuándì, bǎ qiú jǔ gāo yìdiǎn, bié ràng zìjǐ de tóu dǎngzhù dēngguāng.",
+            "vi": "Đứng tại chỗ và giơ bóng hơi cao để đầu không che ánh đèn."
+          },
+          {
+            "id": "s3",
+            "zh": "举着球慢慢转身。灯的位置没动，你却看到球上的亮面有时宽，有时窄。",
+            "pinyin": "Jǔ zhe qiú mànmàn zhuǎnshēn. Dēng de wèizhi méi dòng, nǐ què kàndào qiú shang de liàngmiàn yǒushí kuān, yǒushí zhǎi.",
+            "vi": "Cầm bóng và từ từ xoay người. Đèn đứng yên, nhưng phần sáng bạn nhìn thấy trên bóng lúc rộng, lúc hẹp."
+          }
+        ]
+      },
+      {
+        "level": 6,
+        "note": "Phân biệt góc nhìn với bóng của Trái Đất. Từ chuyên môn: 月食 là nguyệt thực.",
+        "question": "Một đêm chỉ thấy nửa đĩa trăng sáng có đủ để kết luận đang có nguyệt thực không?",
+        "answer": "Không. Pha trăng thường do góc nhìn; nguyệt thực đòi hỏi Mặt Trăng đi vào bóng Trái Đất.",
+        "passages": [
+          {
+            "id": "s1",
+            "zh": "月光来自月面反射的太阳光，而不是月球自己发出的光。",
+            "pinyin": "Yuèguāng láizì yuèmiàn fǎnshè de tàiyángguāng, ér bú shì yuèqiú zìjǐ fāchū de guāng.",
+            "vi": "Ánh trăng là ánh sáng Mặt Trời phản xạ từ bề mặt Mặt Trăng, không phải ánh sáng do chính nó phát ra."
+          },
+          {
+            "id": "s2",
+            "zh": "通常，太阳照亮月球的一半；但这一半和朝向地球的一面并不总是重合。",
+            "pinyin": "Tōngcháng, tàiyáng zhàoliàng yuèqiú de yíbàn; dàn zhè yíbàn hé cháoxiàng dìqiú de yí miàn bìng bù zǒng shì chónghé.",
+            "vi": "Thông thường, Mặt Trời chiếu sáng một nửa Mặt Trăng. Nửa này không phải lúc nào cũng trùng với mặt hướng về Trái Đất."
+          },
+          {
+            "id": "s3",
+            "zh": "月球绕地球运行，两者重合的范围随之改变，这才形成了我们看到的月相。",
+            "pinyin": "Yuèqiú rào dìqiú yùnxíng, liǎngzhě chónghé de fànwéi suízhī gǎibiàn, zhè cái xíngchéng le wǒmen kàndào de yuèxiàng.",
+            "vi": "Khi Mặt Trăng chuyển động quanh Trái Đất, phần giao nhau thay đổi. Đó là nguồn gốc các pha trăng ta thấy."
+          },
+          {
+            "id": "s4",
+            "zh": "只有当月球进入地球的影子时，才会发生月食。",
+            "pinyin": "Zhǐyǒu dāng yuèqiú jìnrù dìqiú de yǐngzi shí, cái huì fāshēng yuèshí.",
+            "vi": "Chỉ khi Mặt Trăng đi vào vùng bóng của Trái Đất mới xảy ra nguyệt thực."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thunder",
+    "zh": "为什么先看见闪电？",
+    "vi": "Vì sao thấy chớp trước khi nghe sấm?",
+    "topic": "Khoa học",
+    "cap": "Hai tín hiệu xuất phát từ cùng một sự kiện. Trên trục thời gian, ánh sáng đến mắt trước, tiếng sấm đến tai sau. Khoảng cách trên hình chỉ có tính minh họa.",
+    "url": "https://www.weather.gov/safety/lightning-science-thunder",
+    "source": "Cơ quan Thời tiết Quốc gia Hoa Kỳ: tiếng sấm",
+    "art": "/assets/what-if-original/discovery-thunder.svg",
+    "glossary": [
+      {
+        "zh": "闪电",
+        "pinyin": "shǎndiàn",
+        "vi": "tia chớp"
+      },
+      {
+        "zh": "雷声",
+        "pinyin": "léishēng",
+        "vi": "tiếng sấm"
+      },
+      {
+        "zh": "传播",
+        "pinyin": "chuánbō",
+        "vi": "lan truyền"
+      }
+    ],
+    "editions": [
+      {
+        "level": 2,
+        "note": "Đọc một cảnh sát cửa sổ. Hai từ mới: 闪电 là chớp, 雷声 là tiếng sấm.",
+        "question": "Trong cảnh này, mắt hay tai nhận tín hiệu trước?",
+        "answer": "Mắt nhìn thấy ánh chớp trước khi tai nghe thấy sấm.",
+        "passages": [
+          {
+            "id": "s1",
+            "zh": "我在家里看雨。窗外突然亮了一下。",
+            "pinyin": "Wǒ zài jiālǐ kàn yǔ. Chuāngwài tūrán liàng le yíxià.",
+            "vi": "Tôi ngồi trong nhà nhìn mưa. Ngoài cửa sổ chợt lóe sáng."
+          },
+          {
+            "id": "s2",
+            "zh": "过了一会儿，我才听见雷声。",
+            "pinyin": "Guò le yíhuìr, wǒ cái tīngjiàn léishēng.",
+            "vi": "Một lúc sau tôi mới nghe tiếng sấm."
+          },
+          {
+            "id": "s3",
+            "zh": "光跑得快，声音来得慢。",
+            "pinyin": "Guāng pǎo de kuài, shēngyīn lái de màn.",
+            "vi": "Ánh sáng đi nhanh, âm thanh đến chậm."
+          }
+        ]
+      },
+      {
+        "level": 4,
+        "note": "Tìm nguyên nhân bằng cách so sánh hai tín hiệu cùng đi đến một nơi.",
+        "question": "Sấm đến chậm có đồng nghĩa với sấm sinh ra muộn không?",
+        "answer": "Không. Âm thanh truyền đến người nghe chậm hơn ánh sáng.",
+        "passages": [
+          {
+            "id": "s1",
+            "zh": "小林以为，天上先有闪电，过几秒才发出声音。",
+            "pinyin": "Xiǎolín yǐwéi, tiānshang xiān yǒu shǎndiàn, guò jǐ miǎo cái fāchū shēngyīn.",
+            "vi": "Tiểu Lâm tưởng rằng sau khi có chớp vài giây thì trên trời mới phát ra tiếng động."
+          },
+          {
+            "id": "s2",
+            "zh": "其实，声音不是一直在天上等。它已经在来我们这里的路上了。",
+            "pinyin": "Qíshí, shēngyīn bú shì yìzhí zài tiānshang děng. Tā yǐjīng zài lái wǒmen zhèlǐ de lùshang le.",
+            "vi": "Thật ra âm thanh không đợi trên trời. Nó đã trên đường truyền đến chỗ chúng ta."
+          },
+          {
+            "id": "s3",
+            "zh": "同一次闪电离我们越远，一般要等越久才能听见雷声。",
+            "pinyin": "Tóng yí cì shǎndiàn lí wǒmen yuè yuǎn, yìbān yào děng yuè jiǔ cái néng tīngjiàn léishēng.",
+            "vi": "Với cùng một lần chớp, người ở xa hơn thường phải chờ lâu hơn mới nghe thấy sấm."
+          }
+        ]
+      },
+      {
+        "level": 6,
+        "note": "Đọc cơ chế vật lý và giới hạn của phép ước lượng. Từ chuyên môn: 膨胀 là giãn nở.",
+        "question": "Vì sao ba giây cho một kilômét chỉ là con số gần đúng?",
+        "answer": "Tốc độ âm thanh thay đổi theo điều kiện không khí và tia sét không phải một điểm.",
+        "passages": [
+          {
+            "id": "s1",
+            "zh": "闪电使通道周围的空气迅速升温、膨胀，形成向外传播的声波。",
+            "pinyin": "Shǎndiàn shǐ tōngdào zhōuwéi de kōngqì xùnsù shēngwēn, péngzhàng, xíngchéng xiàng wài chuánbō de shēngbō.",
+            "vi": "Sét làm không khí quanh đường phóng điện nóng lên và giãn nở nhanh, sinh ra sóng âm lan ra ngoài."
+          },
+          {
+            "id": "s2",
+            "zh": "在常见的近地面条件下，声音大约三秒走一公里，光走过同样的距离却几乎不需要等待。",
+            "pinyin": "Zài chángjiàn de jìn dìmiàn tiáojiàn xià, shēngyīn dàyuē sān miǎo zǒu yì gōnglǐ, guāng zǒuguò tóngyàng de jùlí què jīhū bù xūyào děngdài.",
+            "vi": "Trong điều kiện thường gặp gần mặt đất, âm thanh đi khoảng một kilômét trong ba giây; ánh sáng vượt quãng đường đó gần như tức thời theo cảm nhận của ta."
+          },
+          {
+            "id": "s3",
+            "zh": "这只能粗略估计距离，不能用来判断站在室外是否安全。",
+            "pinyin": "Zhè zhǐ néng cūlüè gūjì jùlí, bù néng yònglái pànduàn zhàn zài shìwài shìfǒu ānquán.",
+            "vi": "Ta chỉ có thể ước lượng sơ bộ khoảng cách, không thể dựa vào đó để kết luận đứng ngoài trời có an toàn hay không."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "woodblock",
+    "zh": "木板上的字为什么是反的？",
+    "vi": "Vì sao chữ trên bản khắc gỗ bị ngược?",
+    "topic": "Văn hóa Trung Quốc",
+    "cap": "Trái: mũi tên khắc nổi trên ván. Phải: dấu mực trên tờ in quay về hướng ngược lại. Mũi tên minh họa chiều của một nét, không mô phỏng chữ Hán.",
+    "url": "https://www.metmuseum.org/exhibitions/listings/2012/printed-image-in-china",
+    "source": "The Metropolitan Museum of Art: kỹ thuật in tranh ở Trung Quốc",
+    "art": "/assets/what-if-original/discovery-woodblock.svg",
+    "glossary": [
+      {
+        "zh": "木板",
+        "pinyin": "mùbǎn",
+        "vi": "ván gỗ"
+      },
+      {
+        "zh": "线条",
+        "pinyin": "xiàntiáo",
+        "vi": "nét vẽ"
+      },
+      {
+        "zh": "木版画",
+        "pinyin": "mùbǎnhuà",
+        "vi": "tranh in khắc gỗ"
+      }
+    ],
+    "editions": [
+      {
+        "level": 2,
+        "note": "Hình dung con dấu và tờ giấy. Chữ mới: 印 là in, 墨 là mực.",
+        "question": "Sau khi nhấc gỗ lên, chữ nằm ở đâu?",
+        "answer": "Mực từ gỗ đã in hình chữ lên giấy.",
+        "passages": [
+          {
+            "id": "s1",
+            "zh": "老师拿来一块木头。木头上有一个字。",
+            "pinyin": "Lǎoshī nálái yí kuài mùtou. Mùtou shang yǒu yí ge zì.",
+            "vi": "Cô giáo mang đến một miếng gỗ có một chữ ở trên."
+          },
+          {
+            "id": "s2",
+            "zh": "她给字刷上墨，把一张纸放在上面。",
+            "pinyin": "Tā gěi zì shuāshang mò, bǎ yì zhāng zhǐ fàng zài shàngmian.",
+            "vi": "Cô quét mực lên chữ rồi đặt một tờ giấy lên trên."
+          },
+          {
+            "id": "s3",
+            "zh": "拿起纸一看，字到纸上来了！",
+            "pinyin": "Náqǐ zhǐ yí kàn, zì dào zhǐ shang lái le!",
+            "vi": "Nhấc giấy lên xem, chữ đã hiện trên giấy!"
+          }
+        ]
+      },
+      {
+        "level": 4,
+        "note": "Theo dõi người thợ từ bản vẽ đến mặt gỗ nổi. 刻 là khắc.",
+        "question": "Phần gỗ giữ lại hay phần bị khoét truyền hình sang giấy?",
+        "answer": "Phần nhô cao được giữ lại nhận mực và tiếp xúc với giấy.",
+        "passages": [
+          {
+            "id": "s1",
+            "zh": "师傅把画好的薄纸反过来贴在木板上。透过纸，原来的图案成了反的。",
+            "pinyin": "Shīfu bǎ huàhǎo de báozhǐ fǎn guòlái tiē zài mùbǎn shang. Tòuguò zhǐ, yuánlái de túàn chéng le fǎn de.",
+            "vi": "Người thợ lật úp tờ giấy mỏng đã vẽ lên ván gỗ. Qua lớp giấy, hình mẫu hiện ra theo chiều ngược."
+          },
+          {
+            "id": "s2",
+            "zh": "他刻掉线条以外的空白，只留下稍微高一点的线条。",
+            "pinyin": "Tā kèdiào xiàntiáo yǐwài de kòngbái, zhǐ liúxià shāowēi gāo yìdiǎn de xiàntiáo.",
+            "vi": "Ông khoét bỏ chỗ trống ngoài nét vẽ, để các nét nhô cao hơn một chút."
+          },
+          {
+            "id": "s3",
+            "zh": "刷墨、盖纸、轻轻擦过纸背，再揭开，图案就转回原来的方向了。",
+            "pinyin": "Shuā mò, gài zhǐ, qīngqīng cāguò zhǐbèi, zài jiēkāi, túàn jiù zhuǎnhuí yuánlái de fāngxiàng le.",
+            "vi": "Quét mực, đặt giấy, xoa nhẹ mặt sau rồi bóc ra: hình in lại có chiều như bản vẽ ban đầu."
+          }
+        ]
+      },
+      {
+        "level": 6,
+        "note": "Lý giải hai lần đảo chiều và tính lặp lại của bản in. 凸起 nghĩa là nhô lên.",
+        "question": "Nếu bản khắc có một nét thiếu, in nhiều lần có làm nét ấy xuất hiện không?",
+        "answer": "Không. Các bản in lặp lại hình trên bề mặt nổi; cần sửa bản khắc hoặc sửa từng tờ.",
+        "passages": [
+          {
+            "id": "s1",
+            "zh": "一张木版画的方向，要经过两次转换。先把稿子反贴在木板上，再由木板把图像印回纸上。",
+            "pinyin": "Yì zhāng mùbǎnhuà de fāngxiàng, yào jīngguò liǎng cì zhuǎnhuàn. Xiān bǎ gǎozi fǎntiē zài mùbǎn shang, zài yóu mùbǎn bǎ túxiàng yìnhuí zhǐ shang.",
+            "vi": "Hướng của một bức tranh khắc gỗ trải qua hai lần biến đổi. Bản mẫu được dán úp lên gỗ, sau đó hình từ gỗ lại được in sang giấy."
+          },
+          {
+            "id": "s2",
+            "zh": "决定纸面上哪里有墨的，不是刻刀经过的凹槽，而是留下的凸起部分。",
+            "pinyin": "Juédìng zhǐmiàn shang nǎlǐ yǒu mò de, bú shì kèdāo jīngguò de āocáo, ér shì liúxià de tūqǐ bùfen.",
+            "vi": "Phần quyết định chỗ nào có mực trên giấy không phải rãnh dao đã khắc, mà là phần gỗ nổi được giữ lại."
+          },
+          {
+            "id": "s3",
+            "zh": "同一块版可以反复使用；刻错的一笔，也可能跟着每一张印出来。",
+            "pinyin": "Tóng yí kuài bǎn kěyǐ fǎnfù shǐyòng; kècuò de yì bǐ, yě kěnéng gēnzhe měi yì zhāng yìn chūlái.",
+            "vi": "Có thể dùng đi dùng lại một bản khắc. Một nét bị khắc sai cũng có thể xuất hiện trên mọi tờ in từ bản ấy."
+          }
+        ]
+      }
+    ]
+  }
+]

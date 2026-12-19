@@ -1,3 +1,4 @@
+import { addOriginalSeries, bowlChapters } from "./storyFlagships";
 import type { SerialStoryBible, StoryItem } from "@domain/schemas";
 
 export type StorySummary = Pick<StoryItem, "id" | "titleZh" | "titleVi" | "hskLevel" | "genre" | "seriesId" | "chapterNumber"> & { graded: boolean; pack: number };
@@ -16,10 +17,12 @@ async function json<T>(name: string): Promise<T> {
 export function loadStoryCatalogue(): Promise<StoryCatalogue> {
   return catalogue ??= json<StoryCatalogue>("catalogue-v1.json").then(m => {
     if (m.version !== 1 || !Array.isArray(m.entries) || !Array.isArray(m.seriesBibles) || !Array.isArray(m.packs)) throw new Error("Danh mục truyện không hợp lệ.");
-    return m;
+    return addOriginalSeries(m);
   }).catch((error: unknown) => { catalogue = undefined; throw error; });
 }
 export async function loadStoryById(id: string, manifest: StoryCatalogue): Promise<StoryItem | null> {
+  const original = bowlChapters.find(c => c.id === id);
+  if (original) return original;
   const meta = manifest.entries.find(s => s.id === id);
   if (!meta) return null;
   const name = manifest.packs[meta.pack];

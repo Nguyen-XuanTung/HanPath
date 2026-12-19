@@ -1,0 +1,7 @@
+HanPath Lens v1: on-demand, same-origin Simplified Chinese recognition.
+worker.min.js (111307 bytes) is the npm tesseract.js 7.0.0 distribution, SHA-256 576b7df7e3393e137e51849357c9adb53fe7ac1bb69bfa06cf3d61520f182c6d. See LICENSE-js.txt and worker.min.js.LICENSE.txt.
+tesseract-core-lstm.wasm.js (3896484 bytes) is the universal scalar LSTM WASM build from npm tesseract.js-core 7.0.0, SHA-256 eef5f8b2f8e20e150680b20adaec4a60babafee3adbe8a94583c81fee46e8680. See LICENSE-core.txt.
+chi_sim.traineddata (2469156 bytes), SHA-256 a5fcb6f0db1e1d6d8522f39db4e848f05984669172e584e8d76b6b3141e1f730.
+https://github.com/tesseract-ocr/tessdata_fast/blob/87416418657359cb625c412a48b6e1d6d41c29bd/chi_sim.traineddata
+Model license: Apache-2.0; see LICENSE-data.txt.
+No user image is stored with these files.

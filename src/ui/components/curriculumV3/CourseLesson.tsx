@@ -171,6 +171,7 @@ function Chapter({lesson,initial}:{lesson:CurriculumV3Lesson;initial?:LessonProg
           {!!item.collocations?.length&&<p>Cụm thường gặp: <span lang="zh-Hans">{item.collocations.join(" · ")}</span></p>}
           {item.commonMistake&&<p>Lưu ý: {item.commonMistake}</p>}
           <Link className="inline-flex min-h-11 items-center underline" to={'/vocabulary?q='+encodeURIComponent(item.simplified)}>Mở từ điển</Link>
+          <Link className="inline-flex min-h-11 items-center underline" to={'/knowledge-map?word='+encodeURIComponent(item.id)}>Xem trong bản đồ tri thức</Link>
         </details>
       </section>:wordState==="loading"?<p>Đang mở từ vựng…</p>:<p role="alert">Chưa tải được từ vựng. <button type="button" className={button} onClick={()=>setWordTry(n=>n+1)}>Thử lại</button></p>}
       <div className="hp-chapter-turn"><button type="button" disabled={word===0&&session===0} onClick={()=>void (word>0?move(0,session,word-1):move(0,session-1,lesson.sessions[session-1]!.vocabIds.length-1))}>Từ trước</button>

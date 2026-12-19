@@ -515,6 +515,7 @@ export async function importBackup(
   await database.transaction(
     "rw",
     [
+      database.syncState,
       database.preferences,
       database.fsrsCards,
       database.errors,
@@ -538,6 +539,8 @@ export async function importBackup(
     ],
     async () => {
       await Promise.all([
+        // A restored profile must not inherit another account's outbox.
+        database.syncState.clear(),
         database.preferences.clear(),
         database.fsrsCards.clear(),
         database.errors.clear(),

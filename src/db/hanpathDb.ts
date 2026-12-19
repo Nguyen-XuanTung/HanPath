@@ -319,6 +319,9 @@ export class HanPathDatabase extends Dexie {
   grammarProgress!: Table<GrammarProgressRecord, string>;
   personalVocab!: Table<PersonalVocabRecord, string>;
 
+  // Device-only binding, account-scoped sync cursor and pending operation. Never exported.
+  syncState!: Table<{ id: string }, string>;
+
   constructor(name = "hanpath_db") {
     super(name);
     this.version(1).stores({
@@ -401,6 +404,7 @@ export class HanPathDatabase extends Dexie {
       grammarProgress: "grammarId, status, hskLevel, saved, updatedAt",
       personalVocab: "entityKey, entityType, entityId, hskLevel, isHard, priorityLearn, updatedAt"
     });
+    this.version(5).stores({syncState: 'id'});
   }
 }
 

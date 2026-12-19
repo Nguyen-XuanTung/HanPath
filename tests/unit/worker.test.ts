@@ -1,4 +1,9 @@
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { webcrypto } from "node:crypto";
+import { DatabaseSync, type SQLInputValue } from "node:sqlite";
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
+afterEach(() => vi.unstubAllGlobals());
 import {
   handleWorkerRequest,
   type D1Database,
@@ -7,72 +12,19 @@ import {
   type WorkerEnv
 } from "../../worker/index";
 
-interface MemoryRow {
-  user_email: string;
-  version: number;
-  updated_at: string;
-  payload_json: string;
-}
-
+const fixtures: DatabaseSync[] = [];
+afterEach(() => { while (fixtures.length) fixtures.pop()?.close(); });
 function createMockD1(): D1Database {
-  const rows = new Map<string, MemoryRow>();
-
-  return {
-    prepare(query: string): D1PreparedStatement {
-      let args: unknown[] = [];
-      const stmt: D1PreparedStatement = {
-        bind(...values: unknown[]) {
-          args = values;
-          return stmt;
-        },
-        async first<T = Record<string, unknown>>(): Promise<T | null> {
-          if (query.includes("FROM sync_snapshots WHERE user_email")) {
-            const email = String(args[0] ?? "");
-            const row = rows.get(email);
-            return (row ? { ...row } : null) as T | null;
-          }
-          return null;
-        },
-        async run(): Promise<D1RunResult> {
-          if (query.startsWith("INSERT OR IGNORE INTO sync_snapshots")) {
-            const [email, updatedAt, payloadJson] = args as [string, string, string];
-            if (rows.has(email)) {
-              return { success: true, meta: { changes: 0 } };
-            }
-            rows.set(email, {
-              user_email: email,
-              version: 1,
-              updated_at: updatedAt,
-              payload_json: payloadJson
-            });
-            return { success: true, meta: { changes: 1 } };
-          }
-          if (query.startsWith("UPDATE sync_snapshots SET version")) {
-            const [nextVersion, updatedAt, payloadJson, email, expectedVersion] = args as [
-              number,
-              string,
-              string,
-              string,
-              number
-            ];
-            const current = rows.get(email);
-            if (!current || current.version !== expectedVersion) {
-              return { success: true, meta: { changes: 0 } };
-            }
-            rows.set(email, {
-              user_email: email,
-              version: nextVersion,
-              updated_at: updatedAt,
-              payload_json: payloadJson
-            });
-            return { success: true, meta: { changes: 1 } };
-          }
-          return { success: true, meta: { changes: 0 } };
-        }
-      };
-      return stmt;
-    }
-  };
+  const sqlite = new DatabaseSync(":memory:");
+  fixtures.push(sqlite);
+  for (const file of ["0001_sync_snapshots.sql", "0002_sync_receipt.sql"]) sqlite.exec(readFileSync(resolve("worker/migrations", file), "utf8"));
+  return {prepare(query: string): D1PreparedStatement {
+    const stmt = sqlite.prepare(query); let params: SQLInputValue[] = [];
+    return {bind(...values: unknown[]) {params = values as SQLInputValue[];return this;},
+      async first<T>():Promise<T|null> {return (stmt.get(...params) as T | undefined) ?? null;},
+      async run():Promise<D1RunResult> {return {success:true,meta:{changes:Number(stmt.run(...params).changes)}};}
+    };
+  }};
 }
 
 const SAMPLE_PAYLOAD = {
@@ -84,6 +36,22 @@ const SAMPLE_PAYLOAD = {
     fsrsCards: []
   }
 };
+
+async function signedFixture(DB: D1Database) {
+  vi.stubGlobal("crypto", webcrypto);
+  const pair = await webcrypto.subtle.generateKey({name:"RSASSA-PKCS1-v1_5",modulusLength:2048,publicExponent:new Uint8Array([1,0,1]),hash:"SHA-256"}, true, ["sign","verify"]);
+  const host = "fixture-" + webcrypto.randomUUID() + ".cloudflareaccess.com";
+  const key = {...await webcrypto.subtle.exportKey("jwk",pair.publicKey),kid:"test-key"};
+  vi.stubGlobal("fetch",vi.fn(async(url: string) => { if(url!=="https://"+host+"/cdn-cgi/access/certs") throw Error("Unexpected fixture network"); return Response.json({keys:[key]}); }));
+  const env:WorkerEnv={DB,CF_ACCESS_TEAM_DOMAIN:host,CF_ACCESS_AUD:"fixture-audience"};
+  const encode=(x:unknown)=>Buffer.from(JSON.stringify(x)).toString("base64url");
+  return {env,headersFor:async(sub:string,email:string, override:Record<string,unknown>={})=>{
+    const claims={sub,email,iss:"https://"+host,aud:["fixture-audience"],exp:Math.floor(Date.now()/1000)+60,...override};
+    const message=encode({alg:"RS256",kid:"test-key"})+"."+encode(claims);
+    const sig=await webcrypto.subtle.sign("RSASSA-PKCS1-v1_5",pair.privateKey,Buffer.from(message));
+    return {"Content-Type":"application/json",Origin:"https://hanpath.workers.dev","X-HanPath-Account":"https://"+host+"|"+sub,"Cf-Access-Jwt-Assertion":message+"."+Buffer.from(sig).toString("base64url")};
+  }};
+}
 
 describe("Cloudflare Worker API & Access Security", () => {
   it("reports worker health and blocks local-only AI gateway routes with 501 JSON", async () => {
@@ -127,18 +95,15 @@ describe("Cloudflare Worker API & Access Security", () => {
       }),
       env
     );
-    expect(wrongEmail.status).toBe(403);
+    expect(wrongEmail.status).toBe(503); // No configured verifier; never trust an identity header alone.
   });
 
   it("enforces optimistic version locking (409 conflict) and rejects audioBlob uploads on D1 sync", async () => {
     const db = createMockD1();
-    const env: WorkerEnv = { DB: db, ALLOWED_EMAIL: "owner@example.com" };
-    const authHeaders = {
-      "Content-Type": "application/json",
-      "Cf-Access-Authenticated-User-Email": "owner@example.com",
-      "Cf-Access-Jwt-Assertion": "mock.jwt.token"
-    };
-
+    const { env, headersFor } = await signedFixture(db);
+    const authHeaders = await headersFor("owner", "owner@example.com");
+    const denied = await handleWorkerRequest(new Request("https://hanpath.workers.dev/api/sync/status", {headers: await headersFor("other", "stranger@example.com")}), {...env, ALLOWED_EMAIL:"owner@example.com"});
+    expect(denied.status).toBe(403);
     const audioRes = await handleWorkerRequest(
       new Request("https://hanpath.workers.dev/api/sync/snapshot", {
         method: "PUT",
@@ -188,5 +153,23 @@ describe("Cloudflare Worker API & Access Security", () => {
     expect(put2.status).toBe(200);
     const put2Body = (await put2.json()) as { version: number };
     expect(put2Body.version).toBe(2);
+  });
+});
+
+describe("portable cloud identity and receipts",()=>{
+  it("requires configured identity, pins the local account, isolates two verified subjects and acknowledges a repeated operation",async()=>{
+    const db=createMockD1(),{env,headersFor}=await signedFixture(db);
+    const a=await headersFor("a","one@example.com"),b=await headersFor("b","two@example.com");
+    const call=(path:string,headers:Record<string,string>,body?:unknown)=>handleWorkerRequest(new Request("https://hanpath.workers.dev/api/sync/"+path,{method:body?"PUT":"GET",headers,...(body?{body:JSON.stringify(body)}:{})}),env);
+    const data={expectedVersion:0,operationId:"local-op-01",payload:{...SAMPLE_PAYLOAD,syncV4:{deleted:{notes:["abc"]}}}};
+    const status=await call("status",a);expect((await status.json()).accountKey).toBe(a["X-HanPath-Account"]);
+    for (const claims of [{iss:"https://not-our-issuer.invalid"},{aud:"wrong-audience"},{exp:1}]) expect((await call("status",await headersFor("a","one@example.com",claims))).status).toBe(403);
+    expect((await call("snapshot",{...a,Origin:"https://unrelated.invalid"},data)).status).toBe(403);
+    expect((await call("snapshot",a,data)).status).toBe(200);
+    expect(await (await call("snapshot",a,data)).json()).toMatchObject({replayed:true,version:1});
+    expect(await (await call("snapshot",a)).json()).toMatchObject({version:1,payload:{syncV4:{deleted:{notes:["abc"]}}}});
+    expect((await call("snapshot",b)).status).toBe(404);
+    const changed=await call("snapshot",{...b,"X-HanPath-Account":a["X-HanPath-Account"]},data);
+    expect(changed.status).toBe(409);expect(await changed.json()).toMatchObject({accountChanged:true});
   });
 });

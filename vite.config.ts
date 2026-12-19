@@ -8,6 +8,13 @@ import { buildOfflineManifest } from "./src/infrastructure/data/offlineV3Manifes
 const offline = buildOfflineManifest(process.cwd());
 export default defineConfig({
   define: {__HANPATH_OFFLINE__:JSON.stringify(offline)},
+  build: {
+    rollupOptions: { output: {
+      chunkFileNames: chunk => chunk.moduleIds.some(id => id.replaceAll("\\", "/").includes("/knowledgeMap/slices/"))
+        ? "assets/map-slices/[name]-[hash].js"
+        : "assets/[name]-[hash].js"
+    }}
+  },
   plugins: [
     react(),
     tailwindcss(),
@@ -52,8 +59,23 @@ export default defineConfig({
       workbox: {
         maximumFileSizeToCacheInBytes: 15 * 1024 * 1024,
         globPatterns: ["**/*.{js,css,html,webmanifest}", "icons/*.{svg,png}"],
+        globIgnores: ["**/node_modules/**/*", "ocr/**", "assets/map-slices/**"],
         navigateFallbackDenylist: [/^\/api\//,/^\/data\//],
         runtimeCaching: [
+          {
+            urlPattern: ({url, sameOrigin}) => sameOrigin && url.pathname.startsWith("/ocr/v1/"),
+            method: "GET",
+            handler: "CacheFirst",
+            options: {cacheName: "hanpath-ocr-v1", cacheableResponse: {statuses: [200]},
+              expiration: {maxEntries: 8, maxAgeSeconds: 60 * 60 * 24 * 180}}
+          },
+          {
+            urlPattern: ({url, sameOrigin}) => sameOrigin && url.pathname.startsWith("/assets/map-slices/"),
+            method: "GET",
+            handler: "CacheFirst",
+            options: {cacheName: "hanpath-map-slices", cacheableResponse: {statuses: [200]},
+              expiration: {maxEntries: 80, maxAgeSeconds: 60 * 60 * 24 * 90}}
+          },
           ...Object.entries(offline.assets).map(([url,asset])=>({
             urlPattern:new RegExp(url.replaceAll(".","\\.")+"$"),
             handler:"CacheFirst" as const,

@@ -1,5 +1,5 @@
-import React, { useEffect, useMemo, useState } from "react";
-import { Link } from "react-router-dom";
+import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Link, useSearchParams } from "react-router-dom";
 import { AlertTriangle, BookMarked, CheckCircle2, GitBranch, Plus, RefreshCw } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import {
@@ -64,12 +64,26 @@ export const ErrorNotebookPage: React.FC = () => {
     [errors, statusFilter, categoryFilter, levelFilter]
   );
 
-  const handleStartRemediation = (err: ErrorEntry) => {
+  const handleStartRemediation = useCallback((err: ErrorEntry) => {
     setActiveError(err);
     setDrills(generateTransferDrills(err, vocabPool));
     setDrillAnswers({});
     setDrillFeedback(null);
-  };
+  }, [vocabPool]);
+
+  const [query] = useSearchParams();
+  const requested = query.get("entry");
+  const opened = useRef<string | null>(null);
+  useEffect(() => {
+    if (!requested) { opened.current = null; return; }
+    if (opened.current === requested) return;
+    const match = errors.find(e => e.id === requested && e.status !== "resolved");
+    if (!match) return;
+    opened.current = requested;
+    handleStartRemediation(match);
+    const frame = requestAnimationFrame(() => document.getElementById("adaptive-error-drill")?.scrollIntoView?.({block:"start"}));
+    return () => cancelAnimationFrame(frame);
+  }, [requested, errors, handleStartRemediation]);
 
   const handleSubmitDrills = async () => {
     if (!activeError) return;
@@ -300,6 +314,7 @@ export const ErrorNotebookPage: React.FC = () => {
 
         {/* Khung khắc phục & bài tập chuyển hóa + form thêm nhanh */}
         <div className="space-y-5">
+          <span id="adaptive-error-drill" />
           {activeError && lesson ? (
             <Card className="space-y-4">
               <div className="flex items-center justify-between gap-2">
