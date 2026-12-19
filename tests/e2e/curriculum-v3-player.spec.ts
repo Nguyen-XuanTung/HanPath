@@ -1,4 +1,11 @@
 import { expect, test } from "@playwright/test";
+import { readFileSync } from "node:fs";
+import path from "node:path";
+
+/** Word order of a lesson as the learner sees it: the 4.0 overlay groups, in order. */
+const lessonOrder = (id: string): string[] =>
+  (JSON.parse(readFileSync(path.join(process.cwd(), "public/data/curriculum/v4/lessons", id + ".json"), "utf8")) as { sessions: Array<{ vocabIds: string[] }> })
+    .sessions.flatMap((s) => s.vocabIds);
 
 test("HSK 6 exposes twenty canonical lessons and remembers a word inside a session", async ({ page }) => {
   await page.goto("/hsk/6");
@@ -31,13 +38,14 @@ test("HSK 2 keeps the visible word across an immediate reload", async ({ page })
   const current = page.locator(".hp-word[data-vocab-id]");
   const next = page.getByRole("button", { name: "Từ tiếp", exact: true });
   const previous = page.getByRole("button", { name: "Từ trước", exact: true });
-  await expect(current).toHaveAttribute("data-vocab-id", "v-313");
+  const [w0, w1, w2, w3] = lessonOrder("hp3-h2-01");
+  await expect(current).toHaveAttribute("data-vocab-id", w0!);
   await next.click();
-  await expect(current).toHaveAttribute("data-vocab-id", "v-319");
+  await expect(current).toHaveAttribute("data-vocab-id", w1!);
   await next.click();
-  await expect(current).toHaveAttribute("data-vocab-id", "v-334");
-  for (const id of ["v-393", "v-334", "v-393", "v-334", "v-393"]) {
-    await (id === "v-393" ? next : previous).click();
+  await expect(current).toHaveAttribute("data-vocab-id", w2!);
+  for (const id of [w3!, w2!, w3!, w2!, w3!]) {
+    await (id === w3 ? next : previous).click();
     await expect(current).toHaveAttribute("data-vocab-id", id);
     await page.reload();
     await expect(current).toHaveAttribute("data-vocab-id", id);

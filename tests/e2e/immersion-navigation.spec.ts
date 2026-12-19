@@ -1,4 +1,6 @@
 import { expect, test } from "@playwright/test";
+import { readFileSync } from "node:fs";
+import path from "node:path";
 
 test("Khám phá links to the city and knowledge map without replacing the world library", async ({ page }) => {
   await page.goto("/discover");
@@ -16,8 +18,10 @@ test("a lesson opens the knowledge map at its actual vocabulary ID", async ({ pa
   await page.goto("/lessons/hp3-h2-01");
   // The lesson now opens each word in the word study view; its id is on the article and the full page is /word/:id.
   const word = page.locator(".hp-word[data-vocab-id]");
-  await expect(word).toHaveAttribute("data-vocab-id", "v-313");
-  await page.goto("/knowledge-map?word=v-313");
+  // First word of the first 4.0 study group.
+  const first = (JSON.parse(readFileSync(path.join(process.cwd(), "public/data/curriculum/v4/lessons/hp3-h2-01.json"), "utf8")) as { sessions: Array<{ vocabIds: string[] }> }).sessions[0]!.vocabIds[0]!;
+  await expect(word).toHaveAttribute("data-vocab-id", first);
+  await page.goto("/knowledge-map?word=" + first);
   await expect(page.locator("main h1").first()).toBeVisible();
 });
 test("dictionary links select the canonical entry, not the first HSK record", async ({ page }) => {
