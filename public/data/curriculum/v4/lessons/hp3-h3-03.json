@@ -1,0 +1,310 @@
+{
+ "id": "hp3-h3-03",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h3-03; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Thể thao",
+   "vocabIds": [
+    "v-853",
+    "v-854",
+    "v-811",
+    "v-872",
+    "v-950",
+    "v-960",
+    "v-961",
+    "v-524"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Luyện tập",
+   "vocabIds": [
+    "v-751",
+    "v-856",
+    "v-585",
+    "v-846",
+    "v-618",
+    "v-968"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Biểu diễn",
+   "vocabIds": [
+    "v-530",
+    "v-710",
+    "v-871",
+    "v-935",
+    "v-831",
+    "v-782",
+    "v-676"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Sở thích",
+   "vocabIds": [
+    "v-910",
+    "v-637",
+    "v-886",
+    "v-944",
+    "v-757"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Chọn và quyết định",
+   "vocabIds": [
+    "v-546",
+    "v-914",
+    "v-724",
+    "v-957",
+    "v-689",
+    "v-566"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Đăng ký hội thao",
+   "contextVi": "Tiểu Lâm rủ Tiểu An tham gia hội thao của trường.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "下个星期学校开运动会，你参加吗？",
+     "py": "Xià ge xīngqī xuéxiào kāi yùndònghuì, nǐ cānjiā ma?",
+     "vi": "Tuần sau trường tổ chức hội thao, bạn tham gia không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我想参加，可是我的水平不高。",
+     "py": "Wǒ xiǎng cānjiā, kěshì wǒ de shuǐpíng bù gāo.",
+     "vi": "Mình muốn tham gia, nhưng trình độ mình không cao."
+    },
+    {
+     "sp": "小林",
+     "zh": "除了跑步，还有网球和羽毛球比赛。你对什么感兴趣？",
+     "py": "Chúle pǎobù, hái yǒu wǎngqiú hé yǔmáoqiú bǐsài. Nǐ duì shénme gǎn xìngqù?",
+     "vi": "Ngoài chạy bộ, còn có thi quần vợt và cầu lông. Bạn thích môn nào?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我对羽毛球比较感兴趣，可是好久没练了。",
+     "py": "Wǒ duì yǔmáoqiú bǐjiào gǎn xìngqù, kěshì hǎojiǔ méi liàn le.",
+     "vi": "Mình khá thích cầu lông, nhưng lâu lắm rồi không tập."
+    },
+    {
+     "sp": "小林",
+     "zh": "没关系，每天下午体育馆都可以练。",
+     "py": "Méi guānxi, měi tiān xiàwǔ tǐyùguǎn dōu kěyǐ liàn.",
+     "vi": "Không sao, chiều nào nhà thi đấu cũng tập được."
+    },
+    {
+     "sp": "小安",
+     "zh": "好，我决定了，参加羽毛球比赛！",
+     "py": "Hǎo, wǒ juédìng le, cānjiā yǔmáoqiú bǐsài!",
+     "vi": "Được, mình quyết định rồi, tham gia thi cầu lông!"
+    }
+   ]
+  },
+  {
+   "titleVi": "Đêm văn nghệ",
+   "contextVi": "Tiểu Mỹ phụ trách chương trình.",
+   "lines": [
+    {
+     "sp": "小美",
+     "zh": "除了运动会，下个月还有新年晚会。你愿意表演一个节目吗？",
+     "py": "Chúle yùndònghuì, xià ge yuè hái yǒu xīnnián wǎnhuì. Nǐ yuànyì biǎoyǎn yí ge jiémù ma?",
+     "vi": "Ngoài hội thao, tháng sau còn có đêm văn nghệ năm mới. Bạn có muốn biểu diễn một tiết mục không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我唱歌太难听了！",
+     "py": "Wǒ chàng gē tài nántīng le!",
+     "vi": "Mình hát dở lắm!"
+    },
+    {
+     "sp": "小美",
+     "zh": "那你可以跳舞，或者带大家玩儿一个游戏。",
+     "py": "Nà nǐ kěyǐ tiàowǔ, huòzhě dài dàjiā wánr yí ge yóuxì.",
+     "vi": "Thế bạn có thể nhảy, hoặc dẫn mọi người chơi một trò chơi."
+    },
+    {
+     "sp": "小安",
+     "zh": "我从小就喜爱画画，可以在台上画一张画吗？",
+     "py": "Wǒ cóngxiǎo jiù xǐ'ài huà huà, kěyǐ zài tái shàng huà yì zhāng huà ma?",
+     "vi": "Từ nhỏ mình đã rất thích vẽ, mình vẽ một bức tranh trên sân khấu được không?",
+     "gl": [
+      [
+       "台",
+       "tái",
+       "chiếc, cái",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小美",
+     "zh": "好主意！这是一个好机会，大家可以更了解你。",
+     "py": "Hǎo zhǔyi! Zhè shì yí ge hǎo jīhuì, dàjiā kěyǐ gèng liǎojiě nǐ.",
+     "vi": "Ý hay! Đây là cơ hội tốt, mọi người có thể hiểu bạn hơn.",
+     "gl": [
+      [
+       "主意",
+       "zhǔyi",
+       "ý tưởng",
+       4
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi: bạn có hứng thú với môn gì?",
+   "zh": "你对什么感兴趣？",
+   "py": "Nǐ duì shénme gǎn xìngqù?",
+   "vi": "Bạn có hứng thú với môn gì?",
+   "noteVi": "对 + việc + 感兴趣."
+  },
+  {
+   "promptVi": "Nói: ngoài chạy bộ, còn có cầu lông.",
+   "zh": "除了跑步，还有羽毛球。",
+   "py": "Chúle pǎobù, hái yǒu yǔmáoqiú.",
+   "vi": "Ngoài chạy bộ, còn có cầu lông.",
+   "noteVi": "除了……还……: thêm vào."
+  },
+  {
+   "promptVi": "Nói: trừ tôi ra, mọi người đều đi.",
+   "zh": "除了我，大家都去。",
+   "py": "Chúle wǒ, dàjiā dōu qù.",
+   "vi": "Trừ tôi ra, mọi người đều đi.",
+   "noteVi": "除了……都……: loại trừ."
+  },
+  {
+   "promptVi": "Hỏi: bạn có muốn biểu diễn một tiết mục không?",
+   "zh": "你愿意表演一个节目吗？",
+   "py": "Nǐ yuànyì biǎoyǎn yí ge jiémù ma?",
+   "vi": "Bạn có muốn biểu diễn một tiết mục không?"
+  },
+  {
+   "promptVi": "Nói: tôi quyết định tham gia cuộc thi.",
+   "zh": "我决定参加比赛。",
+   "py": "Wǒ juédìng cānjiā bǐsài.",
+   "vi": "Tôi quyết định tham gia cuộc thi."
+  },
+  {
+   "promptVi": "Nói: đây là một cơ hội tốt.",
+   "zh": "这是一个好机会。",
+   "py": "Zhè shì yí ge hǎo jīhuì.",
+   "vi": "Đây là một cơ hội tốt."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我对___很感兴趣。",
+   "frameVi": "Nói về sở thích.",
+   "slots": [
+    {
+     "zh": "音乐",
+     "py": "Wǒ duì yīnyuè hěn gǎn xìngqù.",
+     "vi": "Tôi rất có hứng thú với âm nhạc."
+    },
+    {
+     "zh": "体育",
+     "py": "Wǒ duì tǐyù hěn gǎn xìngqù.",
+     "vi": "Tôi rất có hứng thú với thể thao."
+    },
+    {
+     "zh": "画画",
+     "py": "Wǒ duì huà huà hěn gǎn xìngqù.",
+     "vi": "Tôi rất có hứng thú với việc vẽ tranh."
+    }
+   ]
+  },
+  {
+   "frameZh": "除了___，还有网球比赛。",
+   "frameVi": "Ngoài... còn có...",
+   "slots": [
+    {
+     "zh": "跑步",
+     "py": "Chúle pǎobù, hái yǒu wǎngqiú bǐsài.",
+     "vi": "Ngoài chạy bộ, còn có thi quần vợt."
+    },
+    {
+     "zh": "羽毛球",
+     "py": "Chúle yǔmáoqiú, hái yǒu wǎngqiú bǐsài.",
+     "vi": "Ngoài cầu lông, còn có thi quần vợt."
+    },
+    {
+     "zh": "篮球",
+     "py": "Chúle lánqiú, hái yǒu wǎngqiú bǐsài.",
+     "vi": "Ngoài bóng rổ, còn có thi quần vợt."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-3-chule-yiwai",
+ "grammarNoteVi": "除了 A（以外），还/也 B: ngoài A còn B (thêm vào). 除了 A（以外），都 B: trừ A ra thì đều B (loại trừ). 对……感兴趣: có hứng thú với; 兴趣 là danh từ, không nói 我很兴趣.",
+ "reading": {
+  "titleVi": "Em trai tôi",
+  "lines": [
+   {
+    "zh": "我弟弟从小就对体育很感兴趣。",
+    "py": "Wǒ dìdi cóngxiǎo jiù duì tǐyù hěn gǎn xìngqù.",
+    "vi": "Em trai tôi từ nhỏ đã rất thích thể thao."
+   },
+   {
+    "zh": "他十岁开始练网球，每天放学都去球场。",
+    "py": "Tā shí suì kāishǐ liàn wǎngqiú, měi tiān fàngxué dōu qù qiúchǎng.",
+    "vi": "Mười tuổi em bắt đầu tập quần vợt, ngày nào tan học cũng ra sân."
+   },
+   {
+    "zh": "慢慢地，他的水平越来越高，比赛的时候经常得分。",
+    "py": "Mànmàn de, tā de shuǐpíng yuè lái yuè gāo, bǐsài de shíhou jīngcháng défēn.",
+    "vi": "Dần dần, trình độ em ngày càng cao, lúc thi đấu thường ghi điểm."
+   },
+   {
+    "zh": "后来他长高了，跳得也高，又选择了打篮球。",
+    "py": "Hòulái tā zhǎng gāo le, tiào de yě gāo, yòu xuǎnzé le dǎ lánqiú.",
+    "vi": "Sau này em cao lên, bật nhảy cũng cao, lại chọn chơi bóng rổ."
+   },
+   {
+    "zh": "现在他是学校的运动员，每年都参加运动会。",
+    "py": "Xiànzài tā shì xuéxiào de yùndòngyuán, měi nián dōu cānjiā yùndònghuì.",
+    "vi": "Giờ em là vận động viên của trường, năm nào cũng tham gia hội thao."
+   },
+   {
+    "zh": "除了体育，他也喜欢音乐，可是他唱歌的声音不太好听。",
+    "py": "Chúle tǐyù, tā yě xǐhuan yīnyuè, kěshì tā chàng gē de shēngyīn bú tài hǎotīng.",
+    "vi": "Ngoài thể thao, em cũng thích âm nhạc, nhưng giọng hát của em không hay lắm."
+   },
+   {
+    "zh": "我想当画家，他想当运动员，爸爸说：“孩子喜欢什么，就让他往哪方面发展吧。”",
+    "py": "Wǒ xiǎng dāng huàjiā, tā xiǎng dāng yùndòngyuán, bàba shuō: “Háizi xǐhuan shénme, jiù ràng tā wǎng nǎ fāngmiàn fāzhǎn ba.”",
+    "vi": "Tôi muốn làm họa sĩ, em muốn làm vận động viên, bố nói: “Con thích gì thì cứ để con phát triển theo hướng đó.”",
+    "gl": [
+     [
+      "当",
+      "dāng",
+      "làm, đảm nhiệm",
+      4
+     ],
+     [
+      "方面",
+      "fāngmiàn",
+      "phương diện, khía cạnh, mặt, lĩnh vực",
+      4
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,333 @@
+{
+ "id": "hp3-h3-02",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h3-02; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Ngày và giờ",
+   "vocabIds": [
+    "v-806",
+    "v-673",
+    "v-513",
+    "v-735",
+    "v-795",
+    "v-693",
+    "v-915"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Vừa mới, ngay",
+   "vocabIds": [
+    "v-641",
+    "v-642",
+    "v-643",
+    "v-766",
+    "v-544",
+    "v-801"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Trình tự",
+   "vocabIds": [
+    "v-890",
+    "v-813",
+    "v-926",
+    "v-627",
+    "v-712"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Trên lớp",
+   "vocabIds": [
+    "v-708",
+    "v-736",
+    "v-738",
+    "v-669",
+    "v-804",
+    "v-520",
+    "v-1000"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Trường và lớp",
+   "vocabIds": [
+    "v-843",
+    "v-508",
+    "v-783",
+    "v-565",
+    "v-780",
+    "v-899",
+    "v-900",
+    "v-955"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Thời khóa biểu mới",
+   "contextVi": "Đầu học kỳ, hai bạn so lịch học.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "这个学期你每天几节课？",
+     "py": "Zhège xuéqī nǐ měi tiān jǐ jié kè?",
+     "vi": "Học kỳ này mỗi ngày bạn mấy tiết?"
+    },
+    {
+     "sp": "小林",
+     "zh": "一般四节。星期一最忙，四点一刻才放学。",
+     "py": "Yìbān sì jié. Xīngqīyī zuì máng, sì diǎn yí kè cái fàngxué.",
+     "vi": "Thường bốn tiết. Thứ hai bận nhất, bốn giờ mười lăm mới tan học."
+    },
+    {
+     "sp": "小安",
+     "zh": "星期二上午我有数学课，你呢？",
+     "py": "Xīngqī'èr shàngwǔ wǒ yǒu shùxué kè, nǐ ne?",
+     "vi": "Sáng thứ ba mình có tiết toán, còn bạn?"
+    },
+    {
+     "sp": "小林",
+     "zh": "我也是。不过刚才校长说，数学课要改到下午。",
+     "py": "Wǒ yě shì. Búguò gāngcái xiàozhǎng shuō, shùxué kè yào gǎi dào xiàwǔ.",
+     "vi": "Mình cũng thế. Nhưng lúc nãy hiệu trưởng nói tiết toán sẽ đổi sang buổi chiều.",
+     "gl": [
+      [
+       "不过",
+       "búguò",
+       "nhưng mà",
+       4
+      ],
+      [
+       "改",
+       "gǎi",
+       "sửa",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "真的吗？我刚刚看了，还没变啊。",
+     "py": "Zhēn de ma? Wǒ gānggāng kàn le, hái méi biàn a.",
+     "vi": "Thật à? Mình vừa xem xong, vẫn chưa đổi mà."
+    },
+    {
+     "sp": "小林",
+     "zh": "他说马上就改。",
+     "py": "Tā shuō mǎshàng jiù gǎi.",
+     "vi": "Thầy nói sẽ đổi ngay.",
+     "gl": [
+      [
+       "改",
+       "gǎi",
+       "sửa",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "那星期二下课以后，我们先去图书馆写作业，然后一起吃饭，好吗？",
+     "py": "Nà xīngqī'èr xiàkè yǐhòu, wǒmen xiān qù túshūguǎn xiě zuòyè, ránhòu yìqǐ chī fàn, hǎo ma?",
+     "vi": "Thế thứ ba tan học, mình đến thư viện làm bài tập trước, rồi cùng đi ăn nhé?"
+    },
+    {
+     "sp": "小林",
+     "zh": "好，我得把课本和笔记带上。",
+     "py": "Hǎo, wǒ děi bǎ kèběn hé bǐjì dài shàng.",
+     "vi": "Được, mình phải mang theo sách giáo khoa và vở ghi."
+    }
+   ]
+  },
+  {
+   "titleVi": "Nghỉ một buổi",
+   "contextVi": "Tiểu Lâm hỏi Tiểu An.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "你前天怎么没来上课？",
+     "py": "Nǐ qiántiān zěnme méi lái shàngkè?",
+     "vi": "Hôm kia sao bạn không đi học?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我起晚了，到学校的时候，第一节课已经结束了。",
+     "py": "Wǒ qǐ wǎn le, dào xuéxiào de shíhou, dì yī jié kè yǐjīng jiéshù le.",
+     "vi": "Mình dậy muộn, lúc đến trường thì tiết một đã hết rồi."
+    },
+    {
+     "sp": "小林",
+     "zh": "后天要考课文，你准备了吗？",
+     "py": "Hòutiān yào kǎo kèwén, nǐ zhǔnbèi le ma?",
+     "vi": "Ngày kia thi bài khóa, bạn chuẩn bị chưa?"
+    },
+    {
+     "sp": "小安",
+     "zh": "还没有。平时我上课都写笔记，可是那天没写。",
+     "py": "Hái méiyǒu. Píngshí wǒ shàngkè dōu xiě bǐjì, kěshì nà tiān méi xiě.",
+     "vi": "Chưa. Bình thường lên lớp mình đều ghi chép, nhưng hôm đó không ghi được."
+    },
+    {
+     "sp": "小林",
+     "zh": "没关系，我的笔记借你看。我写了半天呢！",
+     "py": "Méi guānxi, wǒ de bǐjì jiè nǐ kàn. Wǒ xiě le bàntiān ne!",
+     "vi": "Không sao, cho bạn mượn vở của mình. Mình viết mất cả buổi đấy!"
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi: học kỳ này mỗi ngày bạn học mấy tiết?",
+   "zh": "这个学期你每天几节课？",
+   "py": "Zhège xuéqī nǐ měi tiān jǐ jié kè?",
+   "vi": "Học kỳ này mỗi ngày bạn học mấy tiết?",
+   "noteVi": "Lượng từ của tiết học là 节."
+  },
+  {
+   "promptVi": "Nói: bốn giờ mười lăm mới tan học.",
+   "zh": "四点一刻才放学。",
+   "py": "Sì diǎn yí kè cái fàngxué.",
+   "vi": "Bốn giờ mười lăm mới tan học.",
+   "noteVi": "才: muộn hơn mong đợi."
+  },
+  {
+   "promptVi": "Kể: lúc nãy hiệu trưởng có nói.",
+   "zh": "刚才校长说了。",
+   "py": "Gāngcái xiàozhǎng shuō le.",
+   "vi": "Lúc nãy hiệu trưởng có nói.",
+   "noteVi": "刚才 là danh từ chỉ thời gian."
+  },
+  {
+   "promptVi": "Nói: tôi vừa mới đến.",
+   "zh": "我刚到。",
+   "py": "Wǒ gāng dào.",
+   "vi": "Tôi vừa mới đến.",
+   "noteVi": "刚 đứng ngay trước động từ."
+  },
+  {
+   "promptVi": "Đề nghị: làm bài tập trước, rồi đi ăn.",
+   "zh": "先写作业，然后去吃饭。",
+   "py": "Xiān xiě zuòyè, ránhòu qù chī fàn.",
+   "vi": "Làm bài tập trước, rồi đi ăn.",
+   "noteVi": "先……然后……"
+  },
+  {
+   "promptVi": "Hỏi: hôm kia sao bạn không đi học?",
+   "zh": "你前天怎么没来上课？",
+   "py": "Nǐ qiántiān zěnme méi lái shàngkè?",
+   "vi": "Hôm kia sao bạn không đi học?"
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我们先___，然后去吃饭。",
+   "frameVi": "Trình tự hai việc.",
+   "slots": [
+    {
+     "zh": "写作业",
+     "py": "Wǒmen xiān xiě zuòyè, ránhòu qù chī fàn.",
+     "vi": "Chúng ta làm bài tập trước, rồi đi ăn."
+    },
+    {
+     "zh": "去图书馆",
+     "py": "Wǒmen xiān qù túshūguǎn, ránhòu qù chī fàn.",
+     "vi": "Chúng ta đến thư viện trước, rồi đi ăn."
+    },
+    {
+     "zh": "上数学课",
+     "py": "Wǒmen xiān shàng shùxué kè, ránhòu qù chī fàn.",
+     "vi": "Chúng ta học tiết toán trước, rồi đi ăn."
+    }
+   ]
+  },
+  {
+   "frameZh": "我刚___。",
+   "frameVi": "Vừa mới làm xong.",
+   "slots": [
+    {
+     "zh": "下课",
+     "py": "Wǒ gāng xiàkè.",
+     "vi": "Tôi vừa tan lớp."
+    },
+    {
+     "zh": "到学校",
+     "py": "Wǒ gāng dào xuéxiào.",
+     "vi": "Tôi vừa đến trường."
+    },
+    {
+     "zh": "写完作业",
+     "py": "Wǒ gāng xiě wán zuòyè.",
+     "vi": "Tôi vừa làm xong bài tập."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-3-xian-ranhou",
+ "grammarNoteVi": "先 A，然后 B / 先 A，再 B: làm A trước rồi B. 刚 + động từ: vừa mới (我刚到); 刚才 là danh từ chỉ lúc nãy, đứng được trước chủ ngữ (刚才校长说……). 才: muộn hơn mong đợi (四点才放学).",
+ "reading": {
+  "titleVi": "Hồi học cấp hai",
+  "lines": [
+   {
+    "zh": "我上初中的时候，我们班级有四十个学生，男生比女生多。",
+    "py": "Wǒ shàng chūzhōng de shíhou, wǒmen bānjí yǒu sìshí ge xuésheng, nánshēng bǐ nǚshēng duō.",
+    "vi": "Hồi tôi học cấp hai, lớp tôi có bốn mươi học sinh, nam nhiều hơn nữ."
+   },
+   {
+    "zh": "我们的校园很大，里面有一个小花园。",
+    "py": "Wǒmen de xiàoyuán hěn dà, lǐmiàn yǒu yí ge xiǎo huāyuán.",
+    "vi": "Khuôn viên trường rất rộng, bên trong có một vườn hoa nhỏ."
+   },
+   {
+    "zh": "每个季节，园子里都开着不同的花。",
+    "py": "Měi ge jìjié, yuánzi lǐ dōu kāi zhe bù tóng de huā.",
+    "vi": "Mùa nào trong vườn cũng có những loại hoa khác nhau."
+   },
+   {
+    "zh": "校长平时很少说话，可是很喜欢跟学生一起在花园里走走。",
+    "py": "Xiàozhǎng píngshí hěn shǎo shuōhuà, kěshì hěn xǐhuan gēn xuésheng yìqǐ zài huāyuán lǐ zǒuzou.",
+    "vi": "Thầy hiệu trưởng bình thường ít nói, nhưng rất thích cùng học sinh đi dạo trong vườn."
+   },
+   {
+    "zh": "上课的时候，老师先在黑板上写课文，然后让我们用铅笔抄下来。",
+    "py": "Shàngkè de shíhou, lǎoshī xiān zài hēibǎn shàng xiě kèwén, ránhòu ràng wǒmen yòng qiānbǐ chāo xiàlai.",
+    "vi": "Trong giờ học, thầy cô viết bài khóa lên bảng trước, rồi bảo chúng tôi dùng bút chì chép lại.",
+    "gl": [
+     [
+      "抄",
+      "chāo",
+      "chép lại",
+      6
+     ]
+    ]
+   },
+   {
+    "zh": "那时候，我觉得作业总是写不完。",
+    "py": "Nà shíhou, wǒ juéde zuòyè zǒngshì xiě bù wán.",
+    "vi": "Hồi đó, tôi thấy bài tập lúc nào cũng làm không hết."
+   },
+   {
+    "zh": "现在我上大学一年级了，才知道初中的生活多么简单。",
+    "py": "Xiànzài wǒ shàng dàxué yī niánjí le, cái zhīdào chūzhōng de shēnghuó duōme jiǎndān.",
+    "vi": "Bây giờ tôi học năm nhất đại học, mới biết cuộc sống cấp hai đơn giản biết bao.",
+    "gl": [
+     [
+      "多么",
+      "duōme",
+      "biết bao",
+      4
+     ]
+    ]
+   }
+  ]
+ }
+}

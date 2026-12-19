@@ -1,0 +1,337 @@
+{
+ "id": "hp3-h3-08",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h3-08; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Đồ vật",
+   "vocabIds": [
+    "v-613",
+    "v-896",
+    "v-972",
+    "v-820",
+    "v-516",
+    "v-506",
+    "v-992"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Mất và tìm",
+   "vocabIds": [
+    "v-596",
+    "v-539",
+    "v-582",
+    "v-617",
+    "v-624",
+    "v-815",
+    "v-895"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Máy móc",
+   "vocabIds": [
+    "v-652",
+    "v-653",
+    "v-728",
+    "v-706",
+    "v-887",
+    "v-721"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Mượn và trả",
+   "vocabIds": [
+    "v-715",
+    "v-678",
+    "v-692",
+    "v-874",
+    "v-807",
+    "v-933"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Gặp khó",
+   "vocabIds": [
+    "v-775",
+    "v-781",
+    "v-713",
+    "v-511",
+    "v-621",
+    "v-953"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Lo và giúp",
+   "vocabIds": [
+    "v-969",
+    "v-790",
+    "v-514",
+    "v-948",
+    "v-543",
+    "v-965"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Tai nghe biến mất",
+   "contextVi": "Sau giờ học, Tiểu An lục tung cặp.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "我的耳机不见了！",
+     "py": "Wǒ de ěrjī bújiàn le!",
+     "vi": "Tai nghe của mình biến mất rồi!"
+    },
+    {
+     "sp": "小林",
+     "zh": "别着急，你是什么时候发现的？",
+     "py": "Bié zháojí, nǐ shì shénme shíhou fāxiàn de?",
+     "vi": "Đừng lo, bạn phát hiện ra lúc nào?"
+    },
+    {
+     "sp": "小安",
+     "zh": "刚才。上午我在图书馆一边听音乐一边看报纸。",
+     "py": "Gāngcái. Shàngwǔ wǒ zài túshūguǎn yìbiān tīng yīnyuè yìbiān kàn bàozhǐ.",
+     "vi": "Vừa nãy. Buổi sáng mình ở thư viện vừa nghe nhạc vừa đọc báo."
+    },
+    {
+     "sp": "小林",
+     "zh": "你是在图书馆丢的吗？",
+     "py": "Nǐ shì zài túshūguǎn diū de ma?",
+     "vi": "Bạn làm mất ở thư viện à?"
+    },
+    {
+     "sp": "小安",
+     "zh": "可能是。我记得我把耳机放在桌子上了，后来就忘记拿了。",
+     "py": "Kěnéng shì. Wǒ jìde wǒ bǎ ěrjī fàng zài zhuōzi shàng le, hòulái jiù wàngjì ná le.",
+     "vi": "Có thể. Mình nhớ là mình để tai nghe trên bàn, sau đó quên cầm theo."
+    },
+    {
+     "sp": "小林",
+     "zh": "不行，我们得马上去问问。",
+     "py": "Bù xíng, wǒmen děi mǎshàng qù wènwen.",
+     "vi": "Không được, mình phải đi hỏi ngay."
+    }
+   ]
+  },
+  {
+   "titleVi": "Ở quầy đồ thất lạc",
+   "contextVi": "Hai bạn đến quầy thông tin thư viện.",
+   "lines": [
+    {
+     "sp": "工作人员",
+     "zh": "你丢的耳机是怎样的？",
+     "py": "Nǐ diū de ěrjī shì zěnyàng de?",
+     "vi": "Tai nghe em làm mất trông thế nào?"
+    },
+    {
+     "sp": "小安",
+     "zh": "白色的，有点儿旧，像这个手机一样大。",
+     "py": "Báisè de, yǒudiǎnr jiù, xiàng zhège shǒujī yíyàng dà.",
+     "vi": "Màu trắng, hơi cũ, to cỡ cái điện thoại này."
+    },
+    {
+     "sp": "工作人员",
+     "zh": "这里有两个白色的，你认得哪个是你的吗？",
+     "py": "Zhèlǐ yǒu liǎng ge báisè de, nǐ rènde nǎge shì nǐ de ma?",
+     "vi": "Ở đây có hai cái màu trắng, em nhận ra cái nào là của em không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "认得，这个是我的。上面有一张小照片，是我和我妹妹。",
+     "py": "Rènde, zhège shì wǒ de. Shàngmiàn yǒu yì zhāng xiǎo zhàopiàn, shì wǒ hé wǒ mèimei.",
+     "vi": "Nhận ra ạ, cái này là của em. Trên đó có một tấm ảnh nhỏ, là em và em gái."
+    },
+    {
+     "sp": "工作人员",
+     "zh": "好，请写清楚你的名字和电话号码。",
+     "py": "Hǎo, qǐng xiě qīngchu nǐ de míngzi hé diànhuà hàomǎ.",
+     "vi": "Được, em ghi rõ tên và số điện thoại nhé."
+    },
+    {
+     "sp": "小安",
+     "zh": "谢谢你们的帮助！",
+     "py": "Xièxie nǐmen de bāngzhù!",
+     "vi": "Cảm ơn sự giúp đỡ của các anh chị!"
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Báo: tai nghe của tôi biến mất rồi!",
+   "zh": "我的耳机不见了！",
+   "py": "Wǒ de ěrjī bújiàn le!",
+   "vi": "Tai nghe của tôi biến mất rồi!"
+  },
+  {
+   "promptVi": "Hỏi: bạn làm mất ở đâu?",
+   "zh": "你是在哪儿丢的？",
+   "py": "Nǐ shì zài nǎr diū de?",
+   "vi": "Bạn làm mất ở đâu?",
+   "noteVi": "是……的 hỏi chi tiết của việc đã xảy ra."
+  },
+  {
+   "promptVi": "Kể: tôi nhớ là đã để nó trên bàn.",
+   "zh": "我记得我把它放在桌子上了。",
+   "py": "Wǒ jìde wǒ bǎ tā fàng zài zhuōzi shàng le.",
+   "vi": "Tôi nhớ là đã để nó trên bàn."
+  },
+  {
+   "promptVi": "Nói: ngày mai tôi trả máy ảnh cho bạn.",
+   "zh": "明天我把相机还给你。",
+   "py": "Míngtiān wǒ bǎ xiàngjī huán gěi nǐ.",
+   "vi": "Ngày mai tôi trả máy ảnh cho bạn.",
+   "noteVi": "还 ở đây đọc huán: trả lại."
+  },
+  {
+   "promptVi": "Trấn an: đừng sợ, chúng ta cùng nghĩ cách.",
+   "zh": "别怕，我们一起想办法。",
+   "py": "Bié pà, wǒmen yìqǐ xiǎng bànfǎ.",
+   "vi": "Đừng sợ, chúng ta cùng nghĩ cách."
+  },
+  {
+   "promptVi": "Hỏi: cái ô của bạn trông thế nào?",
+   "zh": "你的伞是怎样的？",
+   "py": "Nǐ de sǎn shì zěnyàng de?",
+   "vi": "Cái ô của bạn trông thế nào?"
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "你是___丢的？",
+   "frameVi": "Hỏi chi tiết với 是……的.",
+   "slots": [
+    {
+     "zh": "在哪儿",
+     "py": "Nǐ shì zài nǎr diū de?",
+     "vi": "Bạn làm mất ở đâu?"
+    },
+    {
+     "zh": "什么时候",
+     "py": "Nǐ shì shénme shíhou diū de?",
+     "vi": "Bạn làm mất lúc nào?"
+    },
+    {
+     "zh": "怎么",
+     "py": "Nǐ shì zěnme diū de?",
+     "vi": "Bạn làm mất thế nào?"
+    }
+   ]
+  },
+  {
+   "frameZh": "我把___忘在公交车上了。",
+   "frameVi": "Để quên đồ ở đâu.",
+   "slots": [
+    {
+     "zh": "一把伞",
+     "py": "Wǒ bǎ yi bǎ sǎn wàng zài gōngjiāochē shàng le.",
+     "vi": "Tôi để quên một chiếc ô trên xe buýt."
+    },
+    {
+     "zh": "耳机",
+     "py": "Wǒ bǎ ěrjī wàng zài gōngjiāochē shàng le.",
+     "vi": "Tôi để quên tai nghe trên xe buýt."
+    },
+    {
+     "zh": "相机",
+     "py": "Wǒ bǎ xiàngjī wàng zài gōngjiāochē shàng le.",
+     "vi": "Tôi để quên máy ảnh trên xe buýt."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gram-3-shi-de",
+ "grammarNoteVi": "是……的 hỏi và kể chi tiết của việc đã xảy ra: lúc nào, ở đâu, bằng cách nào (你是在哪儿丢的？). 还 đọc huán khi là “trả lại” (还给你), đọc hái khi là “vẫn, còn”. 一把伞: 把 là lượng từ cho vật có tay cầm.",
+ "reading": {
+  "titleVi": "Người hay quên",
+  "lines": [
+   {
+    "zh": "我是一个很容易忘记东西的人。",
+    "py": "Wǒ shì yí ge hěn róngyì wàngjì dōngxi de rén.",
+    "vi": "Tôi là người rất hay quên đồ."
+   },
+   {
+    "zh": "上个月，我借了朋友的相机去旅游，回来以后找不到了。",
+    "py": "Shàng ge yuè, wǒ jiè le péngyou de xiàngjī qù lǚyóu, huílai yǐhòu zhǎo bú dào le.",
+    "vi": "Tháng trước, tôi mượn máy ảnh của bạn đi du lịch, về nhà thì không tìm thấy."
+   },
+   {
+    "zh": "我到处找，房间里、包里都找了，还是没有。",
+    "py": "Wǒ dàochù zhǎo, fángjiān lǐ, bāo lǐ dōu zhǎo le, háishi méiyǒu.",
+    "vi": "Tôi tìm khắp nơi, trong phòng, trong túi đều tìm rồi, vẫn không thấy."
+   },
+   {
+    "zh": "我很着急，怕没办法还给他。",
+    "py": "Wǒ hěn zháojí, pà méi bànfǎ huán gěi tā.",
+    "vi": "Tôi rất lo, sợ không có cách nào trả lại cho bạn."
+   },
+   {
+    "zh": "朋友给我打电话，我的手机正好关机了，没接到。开机以后，我马上给他回了电话。",
+    "py": "Péngyou gěi wǒ dǎ diànhuà, wǒ de shǒujī zhènghǎo guānjī le, méi jiē dào. Kāijī yǐhòu, wǒ mǎshàng gěi tā huí le diànhuà.",
+    "vi": "Bạn gọi điện cho tôi, điện thoại tôi lại đúng lúc tắt máy nên không nghe được. Bật máy xong, tôi gọi lại cho bạn ngay.",
+    "gl": [
+     [
+      "正好",
+      "zhènghǎo",
+      "vừa hay, đúng lúc",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "我把遇到的难题告诉了他，他说：“别怕，我们一起想办法解决。”",
+    "py": "Wǒ bǎ yùdào de nántí gàosu le tā, tā shuō: “Bié pà, wǒmen yìqǐ xiǎng bànfǎ jiějué.”",
+    "vi": "Tôi kể cho bạn nghe chuyện khó mình gặp phải, bạn nói: “Đừng sợ, chúng ta cùng nghĩ cách giải quyết.”"
+   },
+   {
+    "zh": "最后，我在洗衣机后面发现了相机，原来是它掉下去了。",
+    "py": "Zuìhòu, wǒ zài xǐyījī hòumiàn fāxiàn le xiàngjī, yuánlái shì tā diào xiàqu le.",
+    "vi": "Cuối cùng, tôi phát hiện ra máy ảnh ở sau máy giặt, hóa ra nó rơi xuống đó.",
+    "gl": [
+     [
+      "原来",
+      "yuánlái",
+      "ban đầu, trước đây",
+      4
+     ],
+     [
+      "掉",
+      "diào",
+      "rơi, rớt, rụng",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "从那以后，我用一个有用的方法：出门以前，把要带的东西写下来，关门以前再看一遍。",
+    "py": "Cóng nà yǐhòu, wǒ yòng yí ge yǒuyòng de fāngfǎ: chūmén yǐqián, bǎ yào dài de dōngxi xiě xiàlai, guān mén yǐqián zài kàn yí biàn.",
+    "vi": "Từ đó, tôi dùng một cách rất hữu ích: trước khi ra ngoài, viết ra những thứ cần mang, trước khi đóng cửa thì xem lại một lượt."
+   },
+   {
+    "zh": "可是上个星期，我又把一把伞忘在了公交车上。看来，这个习惯真难改啊！",
+    "py": "Kěshì shàng ge xīngqī, wǒ yòu bǎ yi bǎ sǎn wàng zài le gōngjiāochē shàng. Kànlái, zhège xíguàn zhēn nán gǎi a!",
+    "vi": "Nhưng tuần trước, tôi lại để quên một chiếc ô trên xe buýt. Xem ra, thói quen này thật khó sửa!",
+    "gl": [
+     [
+      "改",
+      "gǎi",
+      "sửa",
+      4
+     ]
+    ]
+   }
+  ]
+ }
+}

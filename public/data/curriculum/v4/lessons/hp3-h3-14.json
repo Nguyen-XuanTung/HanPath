@@ -1,0 +1,425 @@
+{
+ "id": "hp3-h3-14",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h3-14; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Thời tiết bất ngờ",
+   "vocabIds": [
+    "v-629",
+    "v-651",
+    "v-862",
+    "v-691",
+    "v-690",
+    "v-616"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Kể chuyện",
+   "vocabIds": [
+    "v-650",
+    "v-703",
+    "v-607",
+    "v-527",
+    "v-523",
+    "v-857",
+    "v-660"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Trình tự",
+   "vocabIds": [
+    "v-927",
+    "v-671",
+    "v-997",
+    "v-974",
+    "v-949",
+    "v-717",
+    "v-954"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Cảm xúc",
+   "vocabIds": [
+    "v-740",
+    "v-777",
+    "v-830",
+    "v-798",
+    "v-892",
+    "v-838"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Thực ra",
+   "vocabIds": [
+    "v-799",
+    "v-930",
+    "v-771",
+    "v-731",
+    "v-978",
+    "v-977",
+    "v-964"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Bị và khác",
+   "vocabIds": [
+    "v-519",
+    "v-561",
+    "v-603",
+    "v-764",
+    "v-835",
+    "v-555",
+    "v-970"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Vì sao đến muộn",
+   "contextVi": "Tiểu An vào lớp muộn mười phút.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "你今天怎么迟到了？",
+     "py": "Nǐ jīntiān zěnme chídào le?",
+     "vi": "Hôm nay sao bạn đến muộn?"
+    },
+    {
+     "sp": "小安",
+     "zh": "别提了！早上我刚出门，突然刮起了大风。",
+     "py": "Bié tí le! Zǎoshang wǒ gāng chūmén, tūrán guā qǐ le dà fēng.",
+     "vi": "Đừng nhắc nữa! Sáng nay mình vừa ra khỏi nhà thì đột nhiên nổi gió to.",
+     "gl": [
+      [
+       "提",
+       "tí",
+       "xách",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "是啊，我听说很多树都被风刮倒了。",
+     "py": "Shì a, wǒ tīngshuō hěn duō shù dōu bèi fēng guā dǎo le.",
+     "vi": "Đúng vậy, mình nghe nói nhiều cây bị gió quật đổ."
+    },
+    {
+     "sp": "小安",
+     "zh": "我的伞也被刮走了，我只能跑回家拿雨衣。",
+     "py": "Wǒ de sǎn yě bèi guā zǒu le, wǒ zhǐ néng pǎo huí jiā ná yǔyī.",
+     "vi": "Ô của mình cũng bị thổi bay, mình đành chạy về nhà lấy áo mưa."
+    },
+    {
+     "sp": "小林",
+     "zh": "那你一定很着急吧？",
+     "py": "Nà nǐ yídìng hěn zháojí ba?",
+     "vi": "Thế chắc bạn sốt ruột lắm nhỉ?"
+    },
+    {
+     "sp": "小安",
+     "zh": "急极了！我以为今天考试，其实考试是明天。",
+     "py": "Jí jí le! Wǒ yǐwéi jīntiān kǎoshì, qíshí kǎoshì shì míngtiān.",
+     "vi": "Sốt ruột cực kỳ! Mình tưởng hôm nay thi, thực ra mai mới thi."
+    },
+    {
+     "sp": "小林",
+     "zh": "那你可以放心了。",
+     "py": "Nà nǐ kěyǐ fàngxīn le.",
+     "vi": "Thế thì bạn yên tâm được rồi."
+    }
+   ]
+  },
+  {
+   "titleVi": "Kể chuyện trong lớp",
+   "contextVi": "Giờ nói, thầy mời học sinh kể chuyện.",
+   "lines": [
+    {
+     "sp": "老师",
+     "zh": "今天谁来讲一个故事？",
+     "py": "Jīntiān shéi lái jiǎng yí ge gùshi?",
+     "vi": "Hôm nay ai kể một câu chuyện nào?"
+    },
+    {
+     "sp": "小美",
+     "zh": "我来！以前有一匹马，它觉得自己是世界上最漂亮的动物。",
+     "py": "Wǒ lái! Yǐqián yǒu yì pǐ mǎ, tā juéde zìjǐ shì shìjiè shàng zuì piàoliang de dòngwù.",
+     "vi": "Em ạ! Ngày xưa có một con ngựa, nó cho rằng mình là con vật đẹp nhất thế giới.",
+     "gl": [
+      [
+       "匹",
+       "pǐ",
+       "con",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "小美",
+     "zh": "它每天都去河边照自己的样子。",
+     "py": "Tā měi tiān dōu qù hébiān zhào zìjǐ de yàngzi.",
+     "vi": "Ngày nào nó cũng ra bờ sông soi bóng mình.",
+     "gl": [
+      [
+       "样子",
+       "yàngzi",
+       "dáng vẻ, vẻ ngoài",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小美",
+     "zh": "有一天，它又去河边，突然看见水里有一只老虎。",
+     "py": "Yǒu yì tiān, tā yòu qù hébiān, tūrán kànjiàn shuǐ lǐ yǒu yì zhī lǎohǔ.",
+     "vi": "Một hôm, nó lại ra bờ sông, đột nhiên thấy dưới nước có một con hổ.",
+     "gl": [
+      [
+       "老虎",
+       "lǎohǔ",
+       "con hổ, cọp",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "同学",
+     "zh": "后来呢？",
+     "py": "Hòulái ne?",
+     "vi": "Sau đó thì sao?"
+    },
+    {
+     "sp": "小美",
+     "zh": "后来它才明白，漂亮只是外面的，安全更重要。",
+     "py": "Hòulái tā cái míngbai, piàoliang zhǐshì wàimiàn de, ānquán gèng zhòngyào.",
+     "vi": "Sau đó nó mới hiểu, đẹp chỉ là bề ngoài, an toàn quan trọng hơn."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi: hôm nay sao bạn đến muộn?",
+   "zh": "你今天怎么迟到了？",
+   "py": "Nǐ jīntiān zěnme chídào le?",
+   "vi": "Hôm nay sao bạn đến muộn?"
+  },
+  {
+   "promptVi": "Kể: ô của tôi bị gió thổi bay.",
+   "zh": "我的伞被风刮走了。",
+   "py": "Wǒ de sǎn bèi fēng guā zǒu le.",
+   "vi": "Ô của tôi bị gió thổi bay.",
+   "noteVi": "被 + tác nhân + động từ + kết quả."
+  },
+  {
+   "promptVi": "Nói: tôi tưởng hôm nay thi, thực ra là ngày mai.",
+   "zh": "我以为今天考试，其实是明天。",
+   "py": "Wǒ yǐwéi jīntiān kǎoshì, qíshí shì míngtiān.",
+   "vi": "Tôi tưởng hôm nay thi, thực ra là ngày mai.",
+   "noteVi": "以为: tưởng nhầm."
+  },
+  {
+   "promptVi": "Hỏi: sau đó thì sao?",
+   "zh": "后来呢？",
+   "py": "Hòulái ne?",
+   "vi": "Sau đó thì sao?"
+  },
+  {
+   "promptVi": "Than: làm sao bây giờ?",
+   "zh": "怎么办？",
+   "py": "Zěnme bàn?",
+   "vi": "Làm sao bây giờ?"
+  },
+  {
+   "promptVi": "Kể: mãi đến bốn giờ mưa mới tạnh.",
+   "zh": "直到四点，雨才停。",
+   "py": "Zhídào sì diǎn, yǔ cái tíng.",
+   "vi": "Mãi đến bốn giờ mưa mới tạnh.",
+   "gl": [
+    [
+     "停",
+     "tíng",
+     "dừng",
+     4
+    ]
+   ]
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我的___被风刮走了。",
+   "frameVi": "Câu bị động với 被.",
+   "slots": [
+    {
+     "zh": "伞",
+     "py": "Wǒ de sǎn bèi fēng guā zǒu le.",
+     "vi": "Ô của tôi bị gió thổi bay."
+    },
+    {
+     "zh": "帽子",
+     "py": "Wǒ de màozi bèi fēng guā zǒu le.",
+     "vi": "Mũ của tôi bị gió thổi bay.",
+     "gl": [
+      [
+       "帽子",
+       "màozi",
+       "mũ, nón",
+       4
+      ]
+     ]
+    },
+    {
+     "zh": "报纸",
+     "py": "Wǒ de bàozhǐ bèi fēng guā zǒu le.",
+     "vi": "Tờ báo của tôi bị gió thổi bay."
+    }
+   ]
+  },
+  {
+   "frameZh": "我以为___，其实不是。",
+   "frameVi": "Tưởng là vậy, thực ra không phải.",
+   "slots": [
+    {
+     "zh": "今天考试",
+     "py": "Wǒ yǐwéi jīntiān kǎoshì, qíshí bú shì.",
+     "vi": "Tôi tưởng hôm nay thi, thực ra không phải."
+    },
+    {
+     "zh": "他生气了",
+     "py": "Wǒ yǐwéi tā shēngqì le, qíshí bú shì.",
+     "vi": "Tôi tưởng anh ấy giận, thực ra không phải."
+    },
+    {
+     "zh": "雨很快就停",
+     "py": "Wǒ yǐwéi yǔ hěn kuài jiù tíng, qíshí bú shì.",
+     "vi": "Tôi tưởng mưa sắp tạnh, thực ra không phải.",
+     "gl": [
+      [
+       "停",
+       "tíng",
+       "dừng",
+       4
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-3-bei-sentence",
+ "grammarNoteVi": "被 + người/vật gây ra + động từ + kết quả: bị (伞被风刮走了). Khi không cần nói ai gây ra: 树被刮倒了. Câu có 被 thường kể việc không mong muốn. 以为: tưởng (mà thực tế không phải); 其实: thực ra.",
+ "reading": {
+  "titleVi": "Cơn mưa bất ngờ",
+  "lines": [
+   {
+    "zh": "上个周末发生了一件奇怪的事。",
+    "py": "Shàng ge zhōumò fāshēng le yí jiàn qíguài de shì.",
+    "vi": "Cuối tuần trước đã xảy ra một chuyện lạ."
+   },
+   {
+    "zh": "那天天气很好，我和朋友去动物园看动物。",
+    "py": "Nà tiān tiānqì hěn hǎo, wǒ hé péngyou qù dòngwùyuán kàn dòngwù.",
+    "vi": "Hôm đó trời đẹp, tôi và bạn đến sở thú xem các con vật."
+   },
+   {
+    "zh": "我们经过一条小河的时候，天突然黑了，风越刮越大。",
+    "py": "Wǒmen jīngguò yì tiáo xiǎo hé de shíhou, tiān tūrán hēi le, fēng yuè guā yuè dà.",
+    "vi": "Lúc chúng tôi đi qua một con sông nhỏ, trời đột nhiên tối sầm, gió càng lúc càng mạnh.",
+    "gl": [
+     [
+      "黑",
+      "hēi",
+      "đen, màu đen",
+      5
+     ]
+    ]
+   },
+   {
+    "zh": "雨下得极大，我们只能在一棵树下等着。在那儿，我们又遇见了两个同学。",
+    "py": "Yǔ xià de jí dà, wǒmen zhǐ néng zài yì kē shù xià děng zhe. Zài nàr, wǒmen yòu yùjiàn le liǎng ge tóngxué.",
+    "vi": "Mưa to cực kỳ, chúng tôi chỉ có thể đứng đợi dưới một gốc cây. Ở đó, chúng tôi còn tình cờ gặp hai bạn cùng lớp.",
+    "gl": [
+     [
+      "棵",
+      "kē",
+      "cây",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "朋友难过得快哭了，她说：“我的新手机被雨打湿了，怎么办？”",
+    "py": "Péngyou nánguò de kuài kū le, tā shuō: “Wǒ de xīn shǒujī bèi yǔ dǎ shī le, zěnme bàn?”",
+    "vi": "Bạn tôi buồn đến phát khóc, cô ấy nói: “Điện thoại mới của mình bị mưa làm ướt rồi, làm sao bây giờ?”",
+    "gl": [
+     [
+      "湿",
+      "shī",
+      "ẩm ướt, ướt",
+      5
+     ]
+    ]
+   },
+   {
+    "zh": "我说：“别生气了，夏天突然下大雨很常见，比如上个星期也下过一次。”",
+    "py": "Wǒ shuō: “Bié shēngqì le, xiàtiān tūrán xià dà yǔ hěn cháng jiàn, bǐrú shàng ge xīngqī yě xià guo yí cì.”",
+    "vi": "Tôi nói: “Đừng bực nữa, mùa hè mưa to bất chợt là chuyện thường, ví dụ tuần trước cũng mưa một lần.”"
+   },
+   {
+    "zh": "雨很大，可我们一点儿也不害怕。直到下午四点，雨才停。",
+    "py": "Yǔ hěn dà, kě wǒmen yìdiǎnr yě bú hàipà. Zhídào xiàwǔ sì diǎn, yǔ cái tíng.",
+    "vi": "Mưa rất to, nhưng chúng tôi không sợ chút nào. Mãi đến bốn giờ chiều mưa mới tạnh.",
+    "gl": [
+     [
+      "停",
+      "tíng",
+      "dừng",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "最后，我们都受了凉，回家就感冒了。",
+    "py": "Zuìhòu, wǒmen dōu shòu le liáng, huí jiā jiù gǎnmào le.",
+    "vi": "Cuối cùng, chúng tôi đều bị nhiễm lạnh, về nhà là cảm luôn.",
+    "gl": [
+     [
+      "凉",
+      "liáng",
+      "mát, se lạnh",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "我把这段经历写成了一个小故事，讲给妈妈听了好几遍。妈妈说：“过去的事就别想了，我相信你们下次出门一定会带伞。”",
+    "py": "Wǒ bǎ zhè duàn jīnglì xiě chéng le yí ge xiǎo gùshi, jiǎng gěi māma tīng le hǎo jǐ biàn. Māma shuō: “Guòqu de shì jiù bié xiǎng le, wǒ xiāngxìn nǐmen xià cì chūmén yídìng huì dài sǎn.”",
+    "vi": "Tôi viết lại trải nghiệm này thành một câu chuyện nhỏ, kể cho mẹ nghe mấy lượt. Mẹ nói: “Chuyện đã qua thì đừng nghĩ nữa, mẹ tin lần sau ra ngoài các con nhất định sẽ mang ô.”",
+    "gl": [
+     [
+      "经历",
+      "jīnglì",
+      "trải qua",
+      4
+     ],
+     [
+      "成",
+      "chéng",
+      "phần mười",
+      6
+     ]
+    ]
+   }
+  ]
+ }
+}

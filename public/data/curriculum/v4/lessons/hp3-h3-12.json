@@ -1,0 +1,371 @@
+{
+ "id": "hp3-h3-12",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h3-12; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Văn phòng",
+   "vocabIds": [
+    "v-512",
+    "v-834",
+    "v-859",
+    "v-718",
+    "v-956",
+    "v-772",
+    "v-921"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Họp",
+   "vocabIds": [
+    "v-683",
+    "v-684",
+    "v-727",
+    "v-656",
+    "v-946",
+    "v-985"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Ngày làm, ngày nghỉ",
+   "vocabIds": [
+    "v-649",
+    "v-711",
+    "v-911",
+    "v-805",
+    "v-998",
+    "v-993"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Đề nghị và đồng ý",
+   "vocabIds": [
+    "v-912",
+    "v-920",
+    "v-860",
+    "v-581",
+    "v-584",
+    "v-875"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Hoàn thành",
+   "vocabIds": [
+    "v-640",
+    "v-868",
+    "v-800",
+    "v-819",
+    "v-734",
+    "v-952"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Nhờ đổi ca",
+   "contextVi": "Tiểu An hỏi đồng nghiệp.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "小王，你星期六有空吗？",
+     "py": "Xiǎo Wáng, nǐ xīngqīliù yǒu kòng ma?",
+     "vi": "Tiểu Vương, thứ bảy bạn rảnh không?",
+     "gl": [
+      [
+       "空",
+       "kòng",
+       "để trống, chừa trống",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小王",
+     "zh": "有，怎么了？",
+     "py": "Yǒu, zěnme le?",
+     "vi": "Rảnh, sao thế?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我星期六得回老家，你愿意跟我换个班吗？星期天我替你上班。",
+     "py": "Wǒ xīngqīliù děi huí lǎojiā, nǐ yuànyì gēn wǒ huàn ge bān ma? Xīngqītiān wǒ tì nǐ shàngbān.",
+     "vi": "Thứ bảy mình phải về quê, bạn có muốn đổi ca với mình không? Chủ nhật mình làm thay bạn.",
+     "gl": [
+      [
+       "老家",
+       "lǎojiā",
+       "quê nhà",
+       4
+      ],
+      [
+       "替",
+       "tì",
+       "thay thế, thế chỗ",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "小王",
+     "zh": "当然可以。不过你得问问经理同不同意。",
+     "py": "Dāngrán kěyǐ. Búguò nǐ děi wènwen jīnglǐ tóng bù tóngyì.",
+     "vi": "Tất nhiên được. Nhưng bạn phải hỏi xem quản lý có đồng ý không.",
+     "gl": [
+      [
+       "不过",
+       "búguò",
+       "nhưng mà",
+       4
+      ],
+      [
+       "同",
+       "tóng",
+       "giống, cùng",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "好，我马上去办公室找他。",
+     "py": "Hǎo, wǒ mǎshàng qù bàngōngshì zhǎo tā.",
+     "vi": "Được, mình đến văn phòng tìm anh ấy ngay."
+    }
+   ]
+  },
+  {
+   "titleVi": "Nói với quản lý",
+   "contextVi": "Tiểu An gõ cửa văn phòng.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "经理，关于星期六的工作，我想跟您说一下。",
+     "py": "Jīnglǐ, guānyú xīngqīliù de gōngzuò, wǒ xiǎng gēn nín shuō yíxià.",
+     "vi": "Anh ơi, về công việc thứ bảy, em muốn nói với anh một chút."
+    },
+    {
+     "sp": "经理",
+     "zh": "什么事？",
+     "py": "Shénme shì?",
+     "vi": "Chuyện gì thế?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我家里有事，需要请一天假。小王已经同意跟我换班了。",
+     "py": "Wǒ jiā lǐ yǒu shì, xūyào qǐng yì tiān jiǎ. Xiǎo Wáng yǐjīng tóngyì gēn wǒ huàn bān le.",
+     "vi": "Nhà em có việc, cần xin nghỉ một ngày. Tiểu Vương đã đồng ý đổi ca với em rồi.",
+     "gl": [
+      [
+       "假",
+       "jiǎ",
+       "giả",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "经理",
+     "zh": "可以。如果你们俩都同意，就把名单改一下吧。",
+     "py": "Kěyǐ. Rúguǒ nǐmen liǎ dōu tóngyì, jiù bǎ míngdān gǎi yíxià ba.",
+     "vi": "Được. Nếu hai em đều đồng ý thì sửa lại danh sách nhé.",
+     "gl": [
+      [
+       "俩",
+       "liǎ",
+       "hai, cả hai",
+       4
+      ],
+      [
+       "改",
+       "gǎi",
+       "sửa",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "谢谢经理！星期五以前我会把其他工作都完成。",
+     "py": "Xièxie jīnglǐ! Xīngqīwǔ yǐqián wǒ huì bǎ qítā gōngzuò dōu wánchéng.",
+     "vi": "Cảm ơn anh! Trước thứ sáu em sẽ hoàn thành hết các việc khác."
+    },
+    {
+     "sp": "经理",
+     "zh": "好。星期一上午开会，跟新年节日有关，很重要，别迟到。",
+     "py": "Hǎo. Xīngqīyī shàngwǔ kāihuì, gēn xīnnián jiérì yǒuguān, hěn zhòngyào, bié chídào.",
+     "vi": "Được. Sáng thứ hai họp, liên quan đến dịp lễ năm mới, rất quan trọng, đừng đến muộn."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi: bạn có muốn đổi ca với tôi không?",
+   "zh": "你愿意跟我换个班吗？",
+   "py": "Nǐ yuànyì gēn wǒ huàn ge bān ma?",
+   "vi": "Bạn có muốn đổi ca với tôi không?",
+   "noteVi": "愿意 + động từ: sẵn lòng."
+  },
+  {
+   "promptVi": "Trả lời: tất nhiên được.",
+   "zh": "当然可以。",
+   "py": "Dāngrán kěyǐ.",
+   "vi": "Tất nhiên được."
+  },
+  {
+   "promptVi": "Mở đầu: về công việc thứ bảy, tôi muốn nói một chút.",
+   "zh": "关于星期六的工作，我想说一下。",
+   "py": "Guānyú xīngqīliù de gōngzuò, wǒ xiǎng shuō yíxià.",
+   "vi": "Về công việc thứ bảy, tôi muốn nói một chút.",
+   "noteVi": "关于 đứng đầu, nêu chủ đề."
+  },
+  {
+   "promptVi": "Hứa: trước thứ sáu tôi sẽ hoàn thành.",
+   "zh": "星期五以前我会完成。",
+   "py": "Xīngqīwǔ yǐqián wǒ huì wánchéng.",
+   "vi": "Trước thứ sáu tôi sẽ hoàn thành."
+  },
+  {
+   "promptVi": "Nhắc: cuộc họp này rất quan trọng.",
+   "zh": "这个会议很重要。",
+   "py": "Zhège huìyì hěn zhòngyào.",
+   "vi": "Cuộc họp này rất quan trọng."
+  },
+  {
+   "promptVi": "Xin: tôi cần xin nghỉ một ngày.",
+   "zh": "我需要请一天假。",
+   "py": "Wǒ xūyào qǐng yì tiān jiǎ.",
+   "vi": "Tôi cần xin nghỉ một ngày.",
+   "gl": [
+    [
+     "假",
+     "jiǎ",
+     "giả",
+     4
+    ]
+   ]
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "你愿意___吗？",
+   "frameVi": "Hỏi xem ai đó có sẵn lòng.",
+   "slots": [
+    {
+     "zh": "跟我换班",
+     "py": "Nǐ yuànyì gēn wǒ huàn bān ma?",
+     "vi": "Bạn có muốn đổi ca với tôi không?"
+    },
+    {
+     "zh": "帮我一个忙",
+     "py": "Nǐ yuànyì bāng wǒ yí ge máng ma?",
+     "vi": "Bạn có sẵn lòng giúp tôi một việc không?"
+    },
+    {
+     "zh": "星期六来开会",
+     "py": "Nǐ yuànyì xīngqīliù lái kāihuì ma?",
+     "vi": "Bạn có sẵn lòng thứ bảy đến họp không?"
+    }
+   ]
+  },
+  {
+   "frameZh": "关于___，我想说一下。",
+   "frameVi": "Nêu chủ đề.",
+   "slots": [
+    {
+     "zh": "这个会议",
+     "py": "Guānyú zhège huìyì, wǒ xiǎng shuō yíxià.",
+     "vi": "Về cuộc họp này, tôi muốn nói một chút."
+    },
+    {
+     "zh": "休假的事",
+     "py": "Guānyú xiūjià de shì, wǒ xiǎng shuō yíxià.",
+     "vi": "Về chuyện nghỉ phép, tôi muốn nói một chút."
+    },
+    {
+     "zh": "新年的节日",
+     "py": "Guānyú xīnnián de jiérì, wǒ xiǎng shuō yíxià.",
+     "vi": "Về dịp lễ năm mới, tôi muốn nói một chút."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-3-modal-yuanyi-gan-keneng",
+ "grammarNoteVi": "愿意 + động từ: sẵn lòng (你愿意跟我换班吗？). Trả lời lịch sự: 当然可以 / 当然愿意. 关于 đứng đầu cụm, chỉ chủ đề (关于星期六的工作); 有关 thường đi với 跟/和: 跟新年有关.",
+ "reading": {
+  "titleVi": "Đời sống văn phòng",
+  "lines": [
+   {
+    "zh": "我在这家公司工作了三年，前年才从别的城市搬过来。",
+    "py": "Wǒ zài zhè jiā gōngsī gōngzuò le sān nián, qiánnián cái cóng biéde chéngshì bān guòlai.",
+    "vi": "Tôi làm ở công ty này ba năm, năm kia mới chuyển từ thành phố khác đến."
+   },
+   {
+    "zh": "我们办公室有八个员工，大家关系都很好。",
+    "py": "Wǒmen bàngōngshì yǒu bā ge yuángōng, dàjiā guānxi dōu hěn hǎo.",
+    "vi": "Văn phòng chúng tôi có tám nhân viên, mọi người đều thân nhau.",
+    "gl": [
+     [
+      "员工",
+      "yuángōng",
+      "nhân viên",
+      5
+     ]
+    ]
+   },
+   {
+    "zh": "最近工作特别忙，经理总要求我们周末也来上班。",
+    "py": "Zuì jìn gōngzuò tèbié máng, jīnglǐ zǒng yāoqiú wǒmen zhōumò yě lái shàngbān.",
+    "vi": "Dạo này công việc đặc biệt bận, quản lý luôn yêu cầu chúng tôi cuối tuần cũng đi làm."
+   },
+   {
+    "zh": "工作日每天都要开会，会议有时开到很晚。",
+    "py": "Gōngzuòrì měi tiān dōu yào kāihuì, huìyì yǒushí kāi dào hěn wǎn.",
+    "vi": "Ngày làm việc nào cũng phải họp, cuộc họp có khi kéo dài đến rất muộn."
+   },
+   {
+    "zh": "有一次，为了完成一份三十页的报告，我干到了晚上十一点。",
+    "py": "Yǒu yí cì, wèile wánchéng yí fèn sānshí yè de bàogào, wǒ gàn dào le wǎnshang shíyī diǎn.",
+    "vi": "Có lần, để hoàn thành một bản báo cáo ba mươi trang, tôi làm đến mười một giờ đêm.",
+    "gl": [
+     [
+      "份",
+      "fèn",
+      "bản",
+      4
+     ],
+     [
+      "报告",
+      "bàogào",
+      "báo cáo, trình bày",
+      5
+     ]
+    ]
+   },
+   {
+    "zh": "后来经理同意我休假一个星期，我终于得到了休息的机会。",
+    "py": "Hòulái jīnglǐ tóngyì wǒ xiūjià yí ge xīngqī, wǒ zhōngyú dédào le xiūxi de jīhuì.",
+    "vi": "Sau đó quản lý đồng ý cho tôi nghỉ phép một tuần, cuối cùng tôi cũng có dịp nghỉ ngơi."
+   },
+   {
+    "zh": "节日前一天下大雨，我穿着雨衣去上班，同事们都笑我像个小孩儿。",
+    "py": "Jiérì qián yì tiān xià dà yǔ, wǒ chuān zhe yǔyī qù shàngbān, tóngshìmen dōu xiào wǒ xiàng ge xiǎoháir.",
+    "vi": "Hôm trước ngày lễ trời mưa to, tôi mặc áo mưa đi làm, đồng nghiệp đều cười tôi trông như đứa trẻ."
+   },
+   {
+    "zh": "可是我觉得，只要大家一起努力，再忙的工作也能做好。",
+    "py": "Kěshì wǒ juéde, zhǐyào dàjiā yìqǐ nǔlì, zài máng de gōngzuò yě néng zuò hǎo.",
+    "vi": "Nhưng tôi thấy, chỉ cần mọi người cùng cố gắng, công việc bận đến mấy cũng làm tốt được."
+   }
+  ]
+ }
+}

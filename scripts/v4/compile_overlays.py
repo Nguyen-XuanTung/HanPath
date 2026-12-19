@@ -137,7 +137,7 @@ EXTRA = {
     "肉菜": "ròucài", "你好好": "nǐ hǎohǎo", "外国人": "wàiguórén", "爬不上去": "pá bu shàngqu",
     "我得": "wǒ děi", "你得": "nǐ děi", "他得": "tā děi", "她得": "tā děi", "我们得": "wǒmen děi",
     "咱们得": "zánmen děi", "你们得": "nǐmen děi", "园子": "yuánzi", "脏": "zāng", "睡着了": "shuì zháo le",
-    "慢慢": "mànmàn", "上去": "shàngqu", "下去": "xiàqu",
+    "慢慢": "mànmàn", "您得": "nín děi", "刮倒": "guā dǎo", "上去": "shàngqu", "下去": "xiàqu",
 }
 EXTRA.pop("觉", None)  # a lone 觉 is ambiguous; 睡觉 and 觉得 are listed above
 DICT: dict[str, str] = {}
@@ -149,7 +149,7 @@ for _sn, _sp in (("王", "Wáng"), ("李", "Lǐ"), ("张", "Zhāng"), ("刘", "L
                  ("周", "Zhōu"), ("马", "Mǎ"), ("高", "Gāo"), ("黄", "Huáng"), ("杨", "Yáng"), ("赵", "Zhào"), ("阮", "Ruǎn")):
     DICT["姓" + _sn] = "xìng " + _sp
 # Dictionary words that the greedy match finds across a word boundary in our sentences.
-for w in ("多元", "说明天", "上学期", "最近", "最好"):  # 最近/最好 read as 最 + adjective in our lines
+for w in ("多元", "说明天", "上学期", "最近", "最好", "天下"):  # 最近/最好 read as 最 + adjective in our lines
     DICT.pop(w, None)
 MAXLEN = max(len(w) for w in DICT)
 

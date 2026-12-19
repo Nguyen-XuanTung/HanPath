@@ -1,0 +1,388 @@
+{
+ "id": "hp3-h3-04",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h3-04; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Bốn mùa",
+   "vocabIds": [
+    "v-848",
+    "v-694",
+    "v-568",
+    "v-889",
+    "v-810",
+    "v-601",
+    "v-849",
+    "v-672"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Vườn và cây",
+   "vocabIds": [
+    "v-648",
+    "v-675",
+    "v-547",
+    "v-548",
+    "v-842",
+    "v-919"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Dọn dẹp",
+   "vocabIds": [
+    "v-571",
+    "v-821",
+    "v-636",
+    "v-963",
+    "v-888",
+    "v-699"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Thói quen",
+   "vocabIds": [
+    "v-885",
+    "v-554",
+    "v-557",
+    "v-994",
+    "v-932",
+    "v-664",
+    "v-719"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Thay đổi",
+   "vocabIds": [
+    "v-526",
+    "v-528",
+    "v-529",
+    "v-958",
+    "v-852",
+    "v-701",
+    "v-608"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Cố gắng",
+   "vocabIds": [
+    "v-697",
+    "v-786",
+    "v-876",
+    "v-572",
+    "v-922",
+    "v-983",
+    "v-979",
+    "v-980"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Thói quen ngủ sớm",
+   "contextVi": "Tiểu Lâm thấy Tiểu An dạo này khỏe hẳn.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "你最近看起来越来越健康了，有什么变化吗？",
+     "py": "Nǐ zuì jìn kàn qǐlai yuè lái yuè jiànkāng le, yǒu shénme biànhuà ma?",
+     "vi": "Dạo này trông bạn ngày càng khỏe, có thay đổi gì vậy?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我养成了早睡的习惯。以前我总是一两点才睡。",
+     "py": "Wǒ yǎngchéng le zǎo shuì de xíguàn. Yǐqián wǒ zǒngshì yì liǎng diǎn cái shuì.",
+     "vi": "Mình tập được thói quen ngủ sớm. Trước đây mình luôn một hai giờ sáng mới ngủ.",
+     "gl": [
+      [
+       "养成",
+       "yǎngchéng",
+       "hình thành, rèn luyện thành",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "早睡难吗？",
+     "py": "Zǎo shuì nán ma?",
+     "vi": "Ngủ sớm có khó không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "开始很难，可是我坚持了一个月，终于习惯了。",
+     "py": "Kāishǐ hěn nán, kěshì wǒ jiānchí le yí ge yuè, zhōngyú xíguàn le.",
+     "vi": "Lúc đầu khó lắm, nhưng mình kiên trì một tháng, cuối cùng cũng quen."
+    },
+    {
+     "sp": "小林",
+     "zh": "你一般几点睡？",
+     "py": "Nǐ yìbān jǐ diǎn shuì?",
+     "vi": "Bạn thường ngủ lúc mấy giờ?"
+    },
+    {
+     "sp": "小安",
+     "zh": "十一点。早上六点起来，去公园锻炼半个小时。上课也更认真了，成绩提高了不少。",
+     "py": "Shíyī diǎn. Zǎoshang liù diǎn qǐlai, qù gōngyuán duànliàn bàn ge xiǎoshí. Shàngkè yě gèng rènzhēn le, chéngjì tígāo le bù shǎo.",
+     "vi": "Mười một giờ. Sáng sáu giờ dậy, ra công viên tập nửa tiếng. Lên lớp cũng chăm chú hơn, điểm tăng lên khá nhiều."
+    },
+    {
+     "sp": "小林",
+     "zh": "我也打算早点儿睡，可是我常常晚上看手机。",
+     "py": "Wǒ yě dǎsuan zǎo diǎnr shuì, kěshì wǒ chángcháng wǎnshang kàn shǒujī.",
+     "vi": "Mình cũng định ngủ sớm hơn, nhưng tối nào mình cũng hay xem điện thoại."
+    },
+    {
+     "sp": "小安",
+     "zh": "只要把手机放在别的屋子里，就能早睡。",
+     "py": "Zhǐyào bǎ shǒujī fàng zài biéde wūzi lǐ, jiù néng zǎo shuì.",
+     "vi": "Chỉ cần để điện thoại ở phòng khác là ngủ sớm được."
+    }
+   ]
+  },
+  {
+   "titleVi": "Phòng sạch",
+   "contextVi": "Tiểu Lâm sang phòng Tiểu An.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "你的房间真干净！",
+     "py": "Nǐ de fángjiān zhēn gānjìng!",
+     "vi": "Phòng bạn sạch thật!"
+    },
+    {
+     "sp": "小安",
+     "zh": "为了不让房间变脏，我每天都简单地打扫一下。",
+     "py": "Wèile bú ràng fángjiān biàn zāng, wǒ měi tiān dōu jiǎndān de dǎsǎo yíxià.",
+     "vi": "Để phòng không bẩn, ngày nào mình cũng dọn qua một chút."
+    },
+    {
+     "sp": "小林",
+     "zh": "我的房间好久没打扫了，地上很脏。",
+     "py": "Wǒ de fángjiān hǎojiǔ méi dǎsǎo le, dìshang hěn zāng.",
+     "vi": "Phòng mình lâu lắm rồi không dọn, sàn bẩn lắm."
+    },
+    {
+     "sp": "小安",
+     "zh": "只有每天扫一扫，房间才能一直这么干净。",
+     "py": "Zhǐyǒu měi tiān sǎo yi sǎo, fángjiān cáinéng yìzhí zhème gānjìng.",
+     "vi": "Phải ngày nào cũng quét một chút thì phòng mới luôn sạch như thế này được.",
+     "gl": [
+      [
+       "才能",
+       "cáinéng",
+       "tài năng, năng lực",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "好，我一定努力！从今天起，我每天洗澡以后就扫地。",
+     "py": "Hǎo, wǒ yídìng nǔlì! Cóng jīntiān qǐ, wǒ měi tiān xǐzǎo yǐhòu jiù sǎo dì.",
+     "vi": "Được, mình nhất định cố gắng! Từ hôm nay, ngày nào tắm xong mình cũng quét nhà."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Nhận xét: dạo này trông bạn ngày càng khỏe.",
+   "zh": "你最近越来越健康了。",
+   "py": "Nǐ zuì jìn yuè lái yuè jiànkāng le.",
+   "vi": "Dạo này trông bạn ngày càng khỏe.",
+   "noteVi": "越来越 + tính từ, không thêm 很."
+  },
+  {
+   "promptVi": "Kể: tôi kiên trì một tháng, cuối cùng cũng quen.",
+   "zh": "我坚持了一个月，终于习惯了。",
+   "py": "Wǒ jiānchí le yí ge yuè, zhōngyú xíguàn le.",
+   "vi": "Tôi kiên trì một tháng, cuối cùng cũng quen."
+  },
+  {
+   "promptVi": "Khuyên: chỉ cần để điện thoại ở phòng khác là ngủ sớm được.",
+   "zh": "只要把手机放在别的屋子里，就能早睡。",
+   "py": "Zhǐyào bǎ shǒujī fàng zài biéde wūzi lǐ, jiù néng zǎo shuì.",
+   "vi": "Chỉ cần để điện thoại ở phòng khác là ngủ sớm được.",
+   "noteVi": "只要……就……: điều kiện đủ."
+  },
+  {
+   "promptVi": "Nói: phải kiên trì mới thấy thay đổi.",
+   "zh": "只有坚持，才能看见变化。",
+   "py": "Zhǐyǒu jiānchí, cáinéng kànjiàn biànhuà.",
+   "vi": "Phải kiên trì mới thấy thay đổi.",
+   "gl": [
+    [
+     "才能",
+     "cáinéng",
+     "tài năng, năng lực",
+     6
+    ]
+   ],
+   "noteVi": "只有……才……: điều kiện bắt buộc."
+  },
+  {
+   "promptVi": "Nói: để giữ sức khỏe, tôi tập thể dục mỗi ngày.",
+   "zh": "为了健康，我每天锻炼。",
+   "py": "Wèile jiànkāng, wǒ měi tiān duànliàn.",
+   "vi": "Để giữ sức khỏe, tôi tập thể dục mỗi ngày."
+  },
+  {
+   "promptVi": "Hỏi: bạn thích mùa nào nhất?",
+   "zh": "你最喜欢哪个季节？",
+   "py": "Nǐ zuì xǐhuan nǎge jìjié?",
+   "vi": "Bạn thích mùa nào nhất?"
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "天气越来越___了。",
+   "frameVi": "Thay đổi dần.",
+   "slots": [
+    {
+     "zh": "热",
+     "py": "Tiānqì yuè lái yuè rè le.",
+     "vi": "Trời ngày càng nóng."
+    },
+    {
+     "zh": "冷",
+     "py": "Tiānqì yuè lái yuè lěng le.",
+     "vi": "Trời ngày càng lạnh."
+    },
+    {
+     "zh": "好",
+     "py": "Tiānqì yuè lái yuè hǎo le.",
+     "vi": "Thời tiết ngày càng đẹp."
+    }
+   ]
+  },
+  {
+   "frameZh": "只要___，就能早睡。",
+   "frameVi": "Chỉ cần... là được.",
+   "slots": [
+    {
+     "zh": "不看手机",
+     "py": "Zhǐyào bú kàn shǒujī, jiù néng zǎo shuì.",
+     "vi": "Chỉ cần không xem điện thoại là ngủ sớm được."
+    },
+    {
+     "zh": "不喝咖啡",
+     "py": "Zhǐyào bù hē kāfēi, jiù néng zǎo shuì.",
+     "vi": "Chỉ cần không uống cà phê là ngủ sớm được."
+    },
+    {
+     "zh": "早点儿洗澡",
+     "py": "Zhǐyào zǎo diǎnr xǐzǎo, jiù néng zǎo shuì.",
+     "vi": "Chỉ cần tắm sớm một chút là ngủ sớm được."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-3-yuelaiyue",
+ "grammarNoteVi": "越来越 + tính từ/động từ tâm lý: ngày càng (越来越健康). 只要 A 就 B: chỉ cần A là đủ để có B. 只有 A 才 B: phải có A thì mới B. 为了 + mục đích đứng đầu câu.",
+ "reading": {
+  "titleVi": "Khu vườn của ông",
+  "lines": [
+   {
+    "zh": "我家后面有一个小花园，四季都很漂亮。",
+    "py": "Wǒ jiā hòumiàn yǒu yí ge xiǎo huāyuán, sìjì dōu hěn piàoliang.",
+    "vi": "Sau nhà tôi có một khu vườn nhỏ, bốn mùa đều đẹp."
+   },
+   {
+    "zh": "每个季节，花园里的样子都不一样。",
+    "py": "Měi ge jìjié, huāyuán lǐ de yàngzi dōu bù yíyàng.",
+    "vi": "Mỗi mùa, khu vườn lại mang một dáng vẻ khác.",
+    "gl": [
+     [
+      "样子",
+      "yàngzi",
+      "dáng vẻ, vẻ ngoài",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "春天，草地变绿了，树上开满了花。",
+    "py": "Chūntiān, cǎodì biàn lǜ le, shù shàng kāi mǎn le huā.",
+    "vi": "Mùa xuân, bãi cỏ xanh lại, trên cây nở đầy hoa.",
+    "gl": [
+     [
+      "满",
+      "mǎn",
+      "đầy, tràn đầy, đầy đủ",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "夏天，太阳很大，我们常坐在树下聊天儿。",
+    "py": "Xiàtiān, tàiyáng hěn dà, wǒmen cháng zuò zài shù xià liáotiānr.",
+    "vi": "Mùa hè, nắng gắt, chúng tôi hay ngồi dưới gốc cây trò chuyện."
+   },
+   {
+    "zh": "秋天，树叶变成了黄色，爷爷每天早上都去扫叶子。",
+    "py": "Qiūtiān, shù yè biànchéng le huángsè, yéye měi tiān zǎoshang dōu qù sǎo yèzi.",
+    "vi": "Mùa thu, lá cây chuyển sang màu vàng, sáng nào ông cũng ra quét lá.",
+    "gl": [
+     [
+      "叶子",
+      "yèzi",
+      "lá",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "冬天，花园里的变化最大，草和树都好像睡着了。",
+    "py": "Dōngtiān, huāyuán lǐ de biànhuà zuì dà, cǎo hé shù dōu hǎoxiàng shuì zháo le.",
+    "vi": "Mùa đông, khu vườn thay đổi nhiều nhất, cỏ và cây như đang ngủ."
+   },
+   {
+    "zh": "爷爷说：“养花跟学习一样，只有坚持，才能看见变化。”",
+    "py": "Yéye shuō: “Yǎng huā gēn xuéxí yíyàng, zhǐyǒu jiānchí, cáinéng kànjiàn biànhuà.”",
+    "vi": "Ông nói: “Trồng hoa cũng giống như học, phải kiên trì mới thấy được thay đổi.”",
+    "gl": [
+     [
+      "才能",
+      "cáinéng",
+      "tài năng, năng lực",
+      6
+     ]
+    ]
+   },
+   {
+    "zh": "他今年七十岁了，身体很健康，因为他一直在花园里锻炼。",
+    "py": "Tā jīnnián qīshí suì le, shēntǐ hěn jiànkāng, yīnwèi tā yìzhí zài huāyuán lǐ duànliàn.",
+    "vi": "Năm nay ông bảy mươi tuổi, sức khỏe rất tốt, vì ông luôn vận động trong vườn."
+   },
+   {
+    "zh": "他打算后年在花园里再种一棵树。",
+    "py": "Tā dǎsuan hòunián zài huāyuán lǐ zài zhòng yì kē shù.",
+    "vi": "Ông dự định năm sau nữa trồng thêm một cái cây trong vườn.",
+    "gl": [
+     [
+      "种",
+      "zhòng",
+      "trồng, gieo trồng",
+      4
+     ],
+     [
+      "棵",
+      "kē",
+      "cây",
+      4
+     ]
+    ]
+   }
+  ]
+ }
+}

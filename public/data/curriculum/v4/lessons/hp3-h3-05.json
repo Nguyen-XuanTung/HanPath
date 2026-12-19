@@ -1,0 +1,375 @@
+{
+ "id": "hp3-h3-05",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h3-05; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Phương hướng",
+   "vocabIds": [
+    "v-597",
+    "v-774",
+    "v-880",
+    "v-517",
+    "v-622",
+    "v-599",
+    "v-882"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Các miền",
+   "vocabIds": [
+    "v-518",
+    "v-776",
+    "v-598",
+    "v-600",
+    "v-881",
+    "v-884"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Nơi chốn",
+   "vocabIds": [
+    "v-560",
+    "v-658",
+    "v-865",
+    "v-661",
+    "v-823",
+    "v-789"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Nghỉ lễ đi chơi",
+   "vocabIds": [
+    "v-696",
+    "v-625",
+    "v-943",
+    "v-747",
+    "v-562"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Tàu xe, máy bay",
+   "vocabIds": [
+    "v-644",
+    "v-567",
+    "v-754",
+    "v-847",
+    "v-802",
+    "v-870",
+    "v-700"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Chọn vé",
+   "vocabIds": [
+    "v-685",
+    "v-686",
+    "v-928",
+    "v-931",
+    "v-966",
+    "v-967"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Mua vé đi miền Nam",
+   "contextVi": "Gần đến kỳ nghỉ, hai bạn lên kế hoạch.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "放假的时候，咱们去南方玩儿吧！",
+     "py": "Fàngjià de shíhou, zánmen qù nánfāng wánr ba!",
+     "vi": "Lúc nghỉ lễ, mình đi miền Nam chơi đi!"
+    },
+    {
+     "sp": "小林",
+     "zh": "好啊！坐高铁还是坐飞机？",
+     "py": "Hǎo a! Zuò gāotiě háishi zuò fēijī?",
+     "vi": "Được đấy! Đi tàu cao tốc hay máy bay?"
+    },
+    {
+     "sp": "小安",
+     "zh": "高铁吧，飞机常常晚点。",
+     "py": "Gāotiě ba, fēijī chángcháng wǎndiǎn.",
+     "vi": "Tàu cao tốc đi, máy bay hay trễ giờ."
+    },
+    {
+     "sp": "小林",
+     "zh": "我在网上看看……下午三点那趟只有站票了。",
+     "py": "Wǒ zài wǎngshang kànkan ……xiàwǔ sān diǎn nà tàng zhǐyǒu zhàn piào le.",
+     "vi": "Để mình xem trên mạng... Chuyến ba giờ chiều chỉ còn vé đứng.",
+     "gl": [
+      [
+       "趟",
+       "tàng",
+       "chuyến",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "站五个小时太累了，还有别的吗？",
+     "py": "Zhàn wǔ ge xiǎoshí tài lèi le, hái yǒu biéde ma?",
+     "vi": "Đứng năm tiếng mệt lắm, còn chuyến khác không?"
+    },
+    {
+     "sp": "小林",
+     "zh": "早上七点或者晚上八点的都有座位。",
+     "py": "Zǎoshang qī diǎn huòzhě wǎnshang bā diǎn de dōu yǒu zuòwèi.",
+     "vi": "Chuyến bảy giờ sáng hoặc tám giờ tối đều còn chỗ ngồi.",
+     "gl": [
+      [
+       "座位",
+       "zuòwèi",
+       "chỗ ngồi, ghế ngồi",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "那就早上七点的吧，买两张。",
+     "py": "Nà jiù zǎoshang qī diǎn de ba, mǎi liǎng zhāng.",
+     "vi": "Thế lấy chuyến bảy giờ sáng, mua hai vé."
+    },
+    {
+     "sp": "小林",
+     "zh": "买好了。别忘了早点儿出发，六点半就开始检票。",
+     "py": "Mǎi hǎo le. Bié wàng le zǎo diǎnr chūfā, liù diǎn bàn jiù kāishǐ jiǎnpiào.",
+     "vi": "Mua xong rồi. Nhớ xuất phát sớm, sáu rưỡi đã bắt đầu soát vé."
+    }
+   ]
+  },
+  {
+   "titleVi": "Trên taxi",
+   "contextVi": "Đến nơi, hai bạn bắt xe ra biển.",
+   "lines": [
+    {
+     "sp": "司机",
+     "zh": "你们去哪儿？",
+     "py": "Nǐmen qù nǎr?",
+     "vi": "Các bạn đi đâu?"
+    },
+    {
+     "sp": "小安",
+     "zh": "去海边。我们是外地来的游客，不太认识方向。",
+     "py": "Qù hǎibiān. Wǒmen shì wàidì lái de yóukè, bú tài rènshi fāngxiàng.",
+     "vi": "Ra biển ạ. Bọn cháu là khách ở nơi khác đến, không rành đường lắm."
+    },
+    {
+     "sp": "司机",
+     "zh": "海在城市的东边，往东开二十分钟就到。",
+     "py": "Hǎi zài chéngshì de dōngbian, wǎng dōng kāi èrshí fēnzhōng jiù dào.",
+     "vi": "Biển ở phía đông thành phố, chạy về hướng đông hai mươi phút là tới."
+    },
+    {
+     "sp": "小林",
+     "zh": "坐船去对面的山要多长时间？",
+     "py": "Zuò chuán qù duìmiàn de shān yào duō cháng shíjiān?",
+     "vi": "Đi thuyền sang ngọn núi bên kia mất bao lâu ạ?",
+     "gl": [
+      [
+       "对面",
+       "duìmiàn",
+       "phía đối diện, bên kia đường",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "司机",
+     "zh": "一个小时左右。一米二以下的孩子和七十岁以上的老人不用买票。",
+     "py": "Yí ge xiǎoshí zuǒyòu. Yì mǐ èr yǐxià de háizi hé qīshí suì yǐshàng de lǎorén búyòng mǎi piào.",
+     "vi": "Khoảng một tiếng. Trẻ em dưới một mét hai và người già trên bảy mươi tuổi không cần mua vé.",
+     "gl": [
+      [
+       "左右",
+       "zuǒyòu",
+       "bên trái và bên phải",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "那我们先去海边，然后去爬山！",
+     "py": "Nà wǒmen xiān qù hǎibiān, ránhòu qù pá shān!",
+     "vi": "Thế bọn mình ra biển trước, rồi đi leo núi!"
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi: đi tàu cao tốc hay máy bay?",
+   "zh": "坐高铁还是坐飞机？",
+   "py": "Zuò gāotiě háishi zuò fēijī?",
+   "vi": "Đi tàu cao tốc hay máy bay?",
+   "noteVi": "Câu hỏi lựa chọn dùng 还是."
+  },
+  {
+   "promptVi": "Nói: sáng hoặc tối đều được.",
+   "zh": "早上或者晚上都可以。",
+   "py": "Zǎoshang huòzhě wǎnshang dōu kěyǐ.",
+   "vi": "Sáng hoặc tối đều được.",
+   "noteVi": "Câu kể dùng 或者."
+  },
+  {
+   "promptVi": "Nói: chỉ còn vé đứng.",
+   "zh": "只有站票了。",
+   "py": "Zhǐyǒu zhàn piào le.",
+   "vi": "Chỉ còn vé đứng."
+  },
+  {
+   "promptVi": "Hỏi: chuyến này có trễ giờ không?",
+   "zh": "这趟车晚点吗？",
+   "py": "Zhè tàng chē wǎndiǎn ma?",
+   "vi": "Chuyến này có trễ giờ không?",
+   "gl": [
+    [
+     "趟",
+     "tàng",
+     "chuyến",
+     4
+    ]
+   ]
+  },
+  {
+   "promptVi": "Nói: chúng tôi là khách ở nơi khác đến.",
+   "zh": "我们是外地来的游客。",
+   "py": "Wǒmen shì wàidì lái de yóukè.",
+   "vi": "Chúng tôi là khách ở nơi khác đến."
+  },
+  {
+   "promptVi": "Chỉ đường: chạy về phía đông hai mươi phút là tới.",
+   "zh": "往东开二十分钟就到。",
+   "py": "Wǎng dōng kāi èrshí fēnzhōng jiù dào.",
+   "vi": "Chạy về phía đông hai mươi phút là tới."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "早上或者___都可以。",
+   "frameVi": "Hai lựa chọn đều được.",
+   "slots": [
+    {
+     "zh": "晚上",
+     "py": "Zǎoshang huòzhě wǎnshang dōu kěyǐ.",
+     "vi": "Sáng hoặc tối đều được."
+    },
+    {
+     "zh": "下午",
+     "py": "Zǎoshang huòzhě xiàwǔ dōu kěyǐ.",
+     "vi": "Sáng hoặc chiều đều được."
+    },
+    {
+     "zh": "明天早上",
+     "py": "Zǎoshang huòzhě míngtiān zǎoshang dōu kěyǐ.",
+     "vi": "Sáng nay hoặc sáng mai đều được."
+    }
+   ]
+  },
+  {
+   "frameZh": "___岁以下的孩子不用买票。",
+   "frameVi": "以下 đứng sau con số.",
+   "slots": [
+    {
+     "zh": "六",
+     "py": "Liù suì yǐxià de háizi búyòng mǎi piào.",
+     "vi": "Trẻ em dưới sáu tuổi không cần mua vé."
+    },
+    {
+     "zh": "三",
+     "py": "Sān suì yǐxià de háizi búyòng mǎi piào.",
+     "vi": "Trẻ em dưới ba tuổi không cần mua vé."
+    },
+    {
+     "zh": "十",
+     "py": "Shí suì yǐxià de háizi búyòng mǎi piào.",
+     "vi": "Trẻ em dưới mười tuổi không cần mua vé."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "syl-g-3-170",
+ "grammarNoteVi": "或者 nối hai lựa chọn trong câu kể (早上或者晚上都可以). 还是 dùng trong câu hỏi lựa chọn (坐高铁还是坐飞机？). 往/向 + hướng: đi về phía. Phương vị ghép đọc từ đông/tây trước: 东北, 西南.",
+ "reading": {
+  "titleVi": "Bắc và Nam",
+  "lines": [
+   {
+    "zh": "我们国家很大，北方和南方很不一样。",
+    "py": "Wǒmen guójiā hěn dà, běifāng hé nánfāng hěn bù yíyàng.",
+    "vi": "Đất nước chúng tôi rất rộng, miền Bắc và miền Nam rất khác nhau."
+   },
+   {
+    "zh": "东南有很多海，西北有很多山。",
+    "py": "Dōngnán yǒu hěn duō hǎi, xīběi yǒu hěn duō shān.",
+    "vi": "Phía đông nam có nhiều biển, phía tây bắc có nhiều núi."
+   },
+   {
+    "zh": "我是北方人，家在东北，冬天非常冷。",
+    "py": "Wǒ shì běifāng rén, jiā zài dōngběi, dōngtiān fēicháng lěng.",
+    "vi": "Tôi là người miền Bắc, nhà ở vùng Đông Bắc, mùa đông vô cùng lạnh."
+   },
+   {
+    "zh": "去年假期，我第一次离开家，去西南的一个城市旅游。",
+    "py": "Qùnián jiàqī, wǒ dì yī cì líkāi jiā, qù xīnán de yí ge chéngshì lǚyóu.",
+    "vi": "Kỳ nghỉ năm ngoái, tôi lần đầu xa nhà, đi du lịch một thành phố ở phía tây nam."
+   },
+   {
+    "zh": "那里游客很多，还有很多西方人。我们一辆车坐了二十多个人，司机一边开车一边给我们介绍。",
+    "py": "Nàlǐ yóukè hěn duō, hái yǒu hěn duō xīfāng rén. Wǒmen yí liàng chē zuò le èrshí duō gèrén, sījī yìbiān kāichē yìbiān gěi wǒmen jièshào.",
+    "vi": "Ở đó rất đông du khách, còn có nhiều người phương Tây. Một chiếc xe chở hơn hai mươi người, bác tài vừa lái xe vừa giới thiệu cho chúng tôi.",
+    "gl": [
+     [
+      "个人",
+      "gèrén",
+      "cá nhân",
+      5
+     ]
+    ]
+   },
+   {
+    "zh": "第二天早上五点，我们就爬到山上，看太阳从东方出来。",
+    "py": "Dì èr tiān zǎoshang wǔ diǎn, wǒmen jiù pá dào shān shàng, kàn tàiyáng cóng dōngfāng chūlai.",
+    "vi": "Năm giờ sáng hôm sau, chúng tôi đã leo lên núi, ngắm mặt trời mọc ở phía đông."
+   },
+   {
+    "zh": "傍晚，我们站在山上往西看，太阳正慢慢下山，美得我张大了嘴。",
+    "py": "Bàngwǎn, wǒmen zhàn zài shān shàng wǎng xī kàn, tàiyáng zhèng mànmàn xià shān, měi de wǒ zhāng dà le zuǐ.",
+    "vi": "Chiều tối, chúng tôi đứng trên núi nhìn về phía tây, mặt trời đang từ từ lặn, đẹp đến mức tôi há hốc miệng.",
+    "gl": [
+     [
+      "傍晚",
+      "bàngwǎn",
+      "chiều tối, chập tối",
+      5
+     ],
+     [
+      "美",
+      "měi",
+      "đẹp",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "回来的时候，飞机晚点了两个小时，晚上十点才起飞。",
+    "py": "Huílai de shíhou, fēijī wǎndiǎn le liǎng ge xiǎoshí, wǎnshang shí diǎn cái qǐfēi.",
+    "vi": "Lúc về, máy bay trễ hai tiếng, mười giờ tối mới cất cánh."
+   }
+  ]
+ }
+}

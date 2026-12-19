@@ -1,0 +1,339 @@
+{
+ "id": "hp3-h3-06",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h3-06; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Nhận phòng",
+   "vocabIds": [
+    "v-533",
+    "v-510",
+    "v-674",
+    "v-666",
+    "v-632",
+    "v-767"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Thanh toán",
+   "vocabIds": [
+    "v-725",
+    "v-907",
+    "v-937",
+    "v-680",
+    "v-908",
+    "v-540"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Hành lý",
+   "vocabIds": [
+    "v-909",
+    "v-893",
+    "v-578",
+    "v-575",
+    "v-574"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Xung quanh",
+   "vocabIds": [
+    "v-633",
+    "v-590",
+    "v-592",
+    "v-976",
+    "v-679",
+    "v-753"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Nhận phòng",
+   "contextVi": "Tiểu An đến quầy lễ tân khách sạn.",
+   "lines": [
+    {
+     "sp": "服务员",
+     "zh": "您好，欢迎来到我们宾馆！",
+     "py": "Nín hǎo, huānyíng lái dào wǒmen bīnguǎn!",
+     "vi": "Xin chào, chào mừng chị đến khách sạn của chúng tôi!"
+    },
+    {
+     "sp": "小安",
+     "zh": "你好，我在网上订了一个房间，住两个晚上。",
+     "py": "Nǐ hǎo, wǒ zài wǎngshang dìng le yí ge fángjiān, zhù liǎng ge wǎnshang.",
+     "vi": "Chào anh, tôi đã đặt một phòng trên mạng, ở hai đêm.",
+     "gl": [
+      [
+       "订",
+       "dìng",
+       "đặt trước",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "服务员",
+     "zh": "请给我看一下您的护照。几位大人？",
+     "py": "Qǐng gěi wǒ kàn yíxià nín de hùzhào. Jǐ wèi dàren?",
+     "vi": "Cho tôi xem hộ chiếu của chị. Mấy người lớn ạ?"
+    },
+    {
+     "sp": "小安",
+     "zh": "两个大人，我和我朋友。",
+     "py": "Liǎng ge dàren, wǒ hé wǒ péngyou.",
+     "vi": "Hai người lớn, tôi và bạn tôi."
+    },
+    {
+     "sp": "服务员",
+     "zh": "好的。请在这张纸上写一下您的手机号码。",
+     "py": "Hǎo de. Qǐng zài zhè zhāng zhǐ shàng xiě yíxià nín de shǒujī hàomǎ.",
+     "vi": "Vâng. Chị viết giúp số điện thoại vào tờ giấy này."
+    },
+    {
+     "sp": "小安",
+     "zh": "可以用信用卡吗？",
+     "py": "Kěyǐ yòng xìnyòngkǎ ma?",
+     "vi": "Dùng thẻ tín dụng được không?"
+    },
+    {
+     "sp": "服务员",
+     "zh": "可以，信用卡、银行卡都行。",
+     "py": "Kěyǐ, xìnyòngkǎ, yínhángkǎ dōu xíng.",
+     "vi": "Được ạ, thẻ tín dụng hay thẻ ngân hàng đều được."
+    },
+    {
+     "sp": "小安",
+     "zh": "我想换一个大一点儿的房间，可以吗？",
+     "py": "Wǒ xiǎng huàn yí ge dà yìdiǎnr de fángjiān, kěyǐ ma?",
+     "vi": "Tôi muốn đổi sang phòng rộng hơn một chút, được không?"
+    },
+    {
+     "sp": "服务员",
+     "zh": "可以，不过要加一百块。这是您的房卡，房间在八层。",
+     "py": "Kěyǐ, búguò yào jiā yìbǎi kuài. Zhè shì nín de fáng kǎ, fángjiān zài bā céng.",
+     "vi": "Được, nhưng phải thêm một trăm tệ. Đây là thẻ phòng của chị, phòng ở tầng tám.",
+     "gl": [
+      [
+       "不过",
+       "búguò",
+       "nhưng mà",
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titleVi": "Hỏi lễ tân",
+   "contextVi": "Tiểu An hỏi thêm vài điều.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "请问，附近有地铁站吗？",
+     "py": "Qǐngwèn, fùjìn yǒu dìtiě zhàn ma?",
+     "vi": "Xin hỏi, gần đây có ga tàu điện ngầm không?"
+    },
+    {
+     "sp": "服务员",
+     "zh": "有，走路五分钟。这是一张地图，地点我已经画好了。",
+     "py": "Yǒu, zǒulù wǔ fēnzhōng. Zhè shì yì zhāng dìtú, dìdiǎn wǒ yǐjīng huà hǎo le.",
+     "vi": "Có, đi bộ năm phút. Đây là bản đồ, tôi đã đánh dấu chỗ rồi."
+    },
+    {
+     "sp": "小安",
+     "zh": "太好了。我的箱子很大，能先放在这里吗？",
+     "py": "Tài hǎo le. Wǒ de xiāngzi hěn dà, néng xiān fàng zài zhèlǐ ma?",
+     "vi": "Tốt quá. Vali của tôi rất to, để tạm ở đây được không?"
+    },
+    {
+     "sp": "服务员",
+     "zh": "没问题，我们帮您把行李送到房间，不用您自己带上去。",
+     "py": "Méi wèntí, wǒmen bāng nín bǎ xíngli sòng dào fángjiān, búyòng nín zìjǐ dài shàngqu.",
+     "vi": "Không vấn đề gì, chúng tôi sẽ mang hành lý lên phòng giúp chị, chị không cần tự mang lên."
+    },
+    {
+     "sp": "小安",
+     "zh": "你们的服务挺好的！",
+     "py": "Nǐmen de fúwù tǐng hǎo de!",
+     "vi": "Dịch vụ ở đây khá tốt đấy!"
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Nói ở lễ tân: tôi đã đặt một phòng, ở hai đêm.",
+   "zh": "我订了一个房间，住两个晚上。",
+   "py": "Wǒ dìng le yí ge fángjiān, zhù liǎng ge wǎnshang.",
+   "vi": "Tôi đã đặt một phòng, ở hai đêm.",
+   "gl": [
+    [
+     "订",
+     "dìng",
+     "đặt trước",
+     4
+    ]
+   ]
+  },
+  {
+   "promptVi": "Hỏi: dùng thẻ tín dụng được không?",
+   "zh": "可以用信用卡吗？",
+   "py": "Kěyǐ yòng xìnyòngkǎ ma?",
+   "vi": "Dùng thẻ tín dụng được không?"
+  },
+  {
+   "promptVi": "Xin: tôi muốn đổi phòng khác.",
+   "zh": "我想换一个房间。",
+   "py": "Wǒ xiǎng huàn yí ge fángjiān.",
+   "vi": "Tôi muốn đổi phòng khác."
+  },
+  {
+   "promptVi": "Hỏi: gần đây có ga tàu điện ngầm không?",
+   "zh": "附近有地铁站吗？",
+   "py": "Fùjìn yǒu dìtiě zhàn ma?",
+   "vi": "Gần đây có ga tàu điện ngầm không?"
+  },
+  {
+   "promptVi": "Khen: dịch vụ ở đây khá tốt.",
+   "zh": "你们的服务挺好的。",
+   "py": "Nǐmen de fúwù tǐng hǎo de.",
+   "vi": "Dịch vụ ở đây khá tốt.",
+   "noteVi": "挺……的: khá, nhẹ nhàng hơn 很."
+  },
+  {
+   "promptVi": "Từ chối giúp đỡ: không cần, tôi tự mang được.",
+   "zh": "不用，我自己带上去。",
+   "py": "Búyòng, wǒ zìjǐ dài shàngqu.",
+   "vi": "Không cần, tôi tự mang lên được.",
+   "noteVi": "不用 + động từ: không cần."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "这里的环境挺___的。",
+   "frameVi": "Khen nhẹ nhàng với 挺.",
+   "slots": [
+    {
+     "zh": "安静",
+     "py": "Zhèlǐ de huánjìng tǐng ānjìng de.",
+     "vi": "Không gian ở đây khá yên tĩnh."
+    },
+    {
+     "zh": "好",
+     "py": "Zhèlǐ de huánjìng tǐng hǎo de.",
+     "vi": "Không gian ở đây khá tốt."
+    },
+    {
+     "zh": "凉快",
+     "py": "Zhèlǐ de huánjìng tǐng liángkuai de.",
+     "vi": "Ở đây khá mát mẻ."
+    }
+   ]
+  },
+  {
+   "frameZh": "可以用___吗？",
+   "frameVi": "Hỏi cách thanh toán.",
+   "slots": [
+    {
+     "zh": "信用卡",
+     "py": "Kěyǐ yòng xìnyòngkǎ ma?",
+     "vi": "Dùng thẻ tín dụng được không?"
+    },
+    {
+     "zh": "银行卡",
+     "py": "Kěyǐ yòng yínhángkǎ ma?",
+     "vi": "Dùng thẻ ngân hàng được không?"
+    },
+    {
+     "zh": "手机",
+     "py": "Kěyǐ yòng shǒujī ma?",
+     "vi": "Trả bằng điện thoại được không?"
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-3-ting",
+ "grammarNoteVi": "挺 + tính từ + 的: khá là, giọng khẩu ngữ, nhẹ hơn 很 khi khen (挺安静的). 不用 + động từ: không cần (不用您自己带). 行 ở cuối câu: được, ổn (银行卡也行).",
+ "reading": {
+  "titleVi": "Nhận xét về khách sạn",
+  "lines": [
+   {
+    "zh": "这次旅游，我们住在一家小宾馆。",
+    "py": "Zhè cì lǚyóu, wǒmen zhù zài yì jiā xiǎo bīnguǎn.",
+    "vi": "Chuyến du lịch này, chúng tôi ở một khách sạn nhỏ."
+   },
+   {
+    "zh": "宾馆的地点很好，附近有很多饭店和商店。",
+    "py": "Bīnguǎn de dìdiǎn hěn hǎo, fùjìn yǒu hěn duō fàndiàn hé shāngdiàn.",
+    "vi": "Vị trí khách sạn rất tốt, gần đó có nhiều quán ăn và cửa hàng."
+   },
+   {
+    "zh": "房间不大，可是很干净，环境也挺安静的。",
+    "py": "Fángjiān bú dà, kěshì hěn gānjìng, huánjìng yě tǐng ānjìng de.",
+    "vi": "Phòng không lớn, nhưng rất sạch, không gian cũng khá yên tĩnh."
+   },
+   {
+    "zh": "晚上开着窗户，风吹进来，很凉快。",
+    "py": "Wǎnshang kāi zhe chuānghu, fēng chuī jìnlai, hěn liángkuai.",
+    "vi": "Buổi tối mở cửa sổ, gió thổi vào, rất mát.",
+    "gl": [
+     [
+      "窗户",
+      "chuānghu",
+      "cửa sổ",
+      4
+     ],
+     [
+      "吹",
+      "chuī",
+      "thổi",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "服务员很热情，给了我们一张纸做的地图，上面写着好玩儿的地方。",
+    "py": "Fúwùyuán hěn rèqíng, gěi le wǒmen yì zhāng zhǐ zuò de dìtú, shàngmiàn xiě zhe hǎowánr de dìfang.",
+    "vi": "Nhân viên rất nhiệt tình, đưa chúng tôi một tấm bản đồ giấy, trên đó ghi những chỗ vui chơi."
+   },
+   {
+    "zh": "我们的箱子太大，他们就帮我们换了一个大小合适的房间。",
+    "py": "Wǒmen de xiāngzi tài dà, tāmen jiù bāng wǒmen huàn le yí ge dàxiǎo héshì de fángjiān.",
+    "vi": "Vali của chúng tôi to quá, họ liền đổi cho chúng tôi một phòng rộng vừa phải."
+   },
+   {
+    "zh": "办手续很快，用银行卡就能付钱。",
+    "py": "Bàn shǒuxù hěn kuài, yòng yínhángkǎ jiù néng fù qián.",
+    "vi": "Làm thủ tục rất nhanh, dùng thẻ ngân hàng là trả tiền được.",
+    "gl": [
+     [
+      "手续",
+      "shǒuxù",
+      "thủ tục",
+      5
+     ],
+     [
+      "付",
+      "fù",
+      "trả",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "总的来说，我对这家宾馆很满意。",
+    "py": "Zǒng de lái shuō, wǒ duì zhè jiā bīnguǎn hěn mǎnyì.",
+    "vi": "Nói chung, tôi rất hài lòng với khách sạn này."
+   }
+  ]
+ }
+}

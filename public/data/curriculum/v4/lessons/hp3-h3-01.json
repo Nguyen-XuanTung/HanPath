@@ -1,0 +1,372 @@
+{
+ "id": "hp3-h3-01",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h3-01; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Nhà và khu ở",
+   "vocabIds": [
+    "v-623",
+    "v-897",
+    "v-549",
+    "v-594",
+    "v-761",
+    "v-879",
+    "v-877",
+    "v-739"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Chuyển đến",
+   "vocabIds": [
+    "v-507",
+    "v-509",
+    "v-822",
+    "v-504",
+    "v-828",
+    "v-758"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Giới thiệu bản thân",
+   "vocabIds": [
+    "v-743",
+    "v-563",
+    "v-759",
+    "v-760",
+    "v-784",
+    "v-745",
+    "v-829",
+    "v-858"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Người trong nhà",
+   "vocabIds": [
+    "v-501",
+    "v-503",
+    "v-631",
+    "v-714",
+    "v-779",
+    "v-787"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Trò chuyện",
+   "vocabIds": [
+    "v-755",
+    "v-756",
+    "v-962",
+    "v-826",
+    "v-654"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Bạn cùng phòng mới",
+   "contextVi": "Tiểu An chuyển đến ký túc xá.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "你好！你就是新来的室友吧？我叫小林。",
+     "py": "Nǐ hǎo! Nǐ jiùshì xīn lái de shì yǒu ba? Wǒ jiào Xiǎo Lín.",
+     "vi": "Chào bạn! Bạn là bạn cùng phòng mới phải không? Mình là Lâm.",
+     "gl": [
+      [
+       "就是",
+       "jiùshì",
+       "chính là",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "对，我叫小安，来自越南，是留学生。",
+     "py": "Duì, wǒ jiào Xiǎo Ān, láizì Yuènán, shì liúxuéshēng.",
+     "vi": "Đúng rồi, mình là An, đến từ Việt Nam, là du học sinh."
+    },
+    {
+     "sp": "小林",
+     "zh": "欢迎！咱们住六层，电梯坏了，只能走楼梯。",
+     "py": "Huānyíng! Zánmen zhù liù céng, diàntī huài le, zhǐ néng zǒu lóutī.",
+     "vi": "Chào mừng! Chúng mình ở tầng sáu, thang máy hỏng rồi, chỉ đi thang bộ được thôi."
+    },
+    {
+     "sp": "小安",
+     "zh": "没关系，我的东西不多，我先把箱子搬上去。",
+     "py": "Méi guānxi, wǒ de dōngxi bù duō, wǒ xiān bǎ xiāngzi bān shàngqu.",
+     "vi": "Không sao, đồ của mình không nhiều, mình mang vali lên trước."
+    },
+    {
+     "sp": "小林",
+     "zh": "我帮你。这间屋子挺大的，你想把床放在哪儿？",
+     "py": "Wǒ bāng nǐ. Zhè jiān wūzi tǐng dà de, nǐ xiǎng bǎ chuáng fàng zài nǎr?",
+     "vi": "Mình giúp bạn. Phòng này khá rộng, bạn muốn kê giường ở đâu?"
+    },
+    {
+     "sp": "小安",
+     "zh": "放在窗户旁边吧。沙发呢？",
+     "py": "Fàng zài chuānghu pángbiān ba. Shāfā ne?",
+     "vi": "Kê cạnh cửa sổ đi. Còn ghế sô pha?",
+     "gl": [
+      [
+       "窗户",
+       "chuānghu",
+       "cửa sổ",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "把沙发搬到空调下面吧，夏天坐在那儿很舒服。",
+     "py": "Bǎ shāfā bān dào kōngtiáo xiàmiàn ba, xiàtiān zuò zài nàr hěn shūfu.",
+     "vi": "Chuyển sô pha xuống dưới điều hòa đi, mùa hè ngồi đó rất dễ chịu."
+    },
+    {
+     "sp": "小安",
+     "zh": "好。卫生间在哪儿？",
+     "py": "Hǎo. Wèishēngjiān zài nǎr?",
+     "vi": "Được. Nhà vệ sinh ở đâu?"
+    },
+    {
+     "sp": "小林",
+     "zh": "在门旁边，咱们俩一起用。",
+     "py": "Zài mén pángbiān, zánmen liǎ yìqǐ yòng.",
+     "vi": "Ở cạnh cửa, hai đứa mình dùng chung.",
+     "gl": [
+      [
+       "俩",
+       "liǎ",
+       "hai, cả hai",
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titleVi": "Buổi tối đầu tiên",
+   "contextVi": "Hai bạn ngồi nói chuyện.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "你有兄弟姐妹吗？",
+     "py": "Nǐ yǒu xiōngdì jiěmèi ma?",
+     "vi": "Bạn có anh chị em không?",
+     "gl": [
+      [
+       "兄弟",
+       "xiōngdì",
+       "anh em",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "有，我们家三个姐妹，我是老二。我是在河内出生的。",
+     "py": "Yǒu, wǒmen jiā sān ge jiěmèi, wǒ shì lǎo èr. Wǒ shì zài Hénèi chūshēng de.",
+     "vi": "Có, nhà mình ba chị em gái, mình là thứ hai. Mình sinh ra ở Hà Nội."
+    },
+    {
+     "sp": "小林",
+     "zh": "你这么年轻就出国留学，真不容易。",
+     "py": "Nǐ zhème niánqīng jiù chūguó liúxué, zhēn bù róngyì.",
+     "vi": "Bạn trẻ thế mà đã đi du học, giỏi thật."
+    },
+    {
+     "sp": "小安",
+     "zh": "还好。这个小区怎么样？",
+     "py": "Hái hǎo. Zhège xiǎoqū zěnmeyàng?",
+     "vi": "Cũng bình thường. Khu này thế nào?"
+    },
+    {
+     "sp": "小林",
+     "zh": "挺安静的。邻居王阿姨和她爱人住在楼下，夫妻俩都很热情。",
+     "py": "Tǐng ānjìng de. Línjū Wáng āyí hé tā àiren zhù zài lóuxià, fūqī liǎ dōu hěn rèqíng.",
+     "vi": "Khá yên tĩnh. Hàng xóm là cô Vương và chồng cô sống ở tầng dưới, hai vợ chồng đều rất nhiệt tình.",
+     "gl": [
+      [
+       "俩",
+       "liǎ",
+       "hai, cả hai",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "在外国生活，身边有好邻居很重要。",
+     "py": "Zài wàiguó shēnghuó, shēnbiān yǒu hǎo línjū hěn zhòngyào.",
+     "vi": "Sống ở nước ngoài, bên cạnh có hàng xóm tốt rất quan trọng."
+    },
+    {
+     "sp": "小林",
+     "zh": "是啊。以后咱们常一起聊天儿吧！",
+     "py": "Shì a. Yǐhòu zánmen cháng yìqǐ liáotiānr ba!",
+     "vi": "Đúng vậy. Sau này chúng mình hay trò chuyện với nhau nhé!"
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Giới thiệu: tôi đến từ Việt Nam, là du học sinh.",
+   "zh": "我来自越南，是留学生。",
+   "py": "Wǒ láizì Yuènán, shì liúxuéshēng.",
+   "vi": "Tôi đến từ Việt Nam, là du học sinh.",
+   "noteVi": "来自 + nơi chốn, hơi trang trọng."
+  },
+  {
+   "promptVi": "Hỏi: bạn muốn kê giường ở đâu?",
+   "zh": "你想把床放在哪儿？",
+   "py": "Nǐ xiǎng bǎ chuáng fàng zài nǎr?",
+   "vi": "Bạn muốn kê giường ở đâu?",
+   "noteVi": "把 + vật + 放在 + nơi."
+  },
+  {
+   "promptVi": "Đề nghị: chuyển sô pha ra cạnh cửa sổ đi.",
+   "zh": "把沙发搬到窗户旁边吧。",
+   "py": "Bǎ shāfā bān dào chuānghu pángbiān ba.",
+   "vi": "Chuyển sô pha ra cạnh cửa sổ đi.",
+   "gl": [
+    [
+     "窗户",
+     "chuānghu",
+     "cửa sổ",
+     4
+    ]
+   ]
+  },
+  {
+   "promptVi": "Nói: thang máy hỏng rồi, đi thang bộ thôi.",
+   "zh": "电梯坏了，走楼梯吧。",
+   "py": "Diàntī huài le, zǒu lóutī ba.",
+   "vi": "Thang máy hỏng rồi, đi thang bộ thôi."
+  },
+  {
+   "promptVi": "Hỏi: bạn có anh chị em không?",
+   "zh": "你有兄弟姐妹吗？",
+   "py": "Nǐ yǒu xiōngdì jiěmèi ma?",
+   "vi": "Bạn có anh chị em không?",
+   "gl": [
+    [
+     "兄弟",
+     "xiōngdì",
+     "anh em",
+     4
+    ]
+   ]
+  },
+  {
+   "promptVi": "Nhận xét: khu này khá yên tĩnh.",
+   "zh": "这个小区挺安静的。",
+   "py": "Zhège xiǎoqū tǐng ānjìng de.",
+   "vi": "Khu này khá yên tĩnh.",
+   "noteVi": "挺……的: khá, trong khẩu ngữ."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "把___搬到楼上去。",
+   "frameVi": "把 + vật + 搬到 + nơi.",
+   "slots": [
+    {
+     "zh": "箱子",
+     "py": "Bǎ xiāngzi bān dào lóushàng qù.",
+     "vi": "Mang vali lên tầng trên."
+    },
+    {
+     "zh": "沙发",
+     "py": "Bǎ shāfā bān dào lóushàng qù.",
+     "vi": "Chuyển sô pha lên tầng trên."
+    },
+    {
+     "zh": "这些书",
+     "py": "Bǎ zhèxiē shū bān dào lóushàng qù.",
+     "vi": "Mang mấy cuốn sách này lên tầng trên."
+    }
+   ]
+  },
+  {
+   "frameZh": "我是在___出生的。",
+   "frameVi": "是……的 nhấn nơi sinh.",
+   "slots": [
+    {
+     "zh": "河内",
+     "py": "Wǒ shì zài Hénèi chūshēng de.",
+     "vi": "Tôi sinh ra ở Hà Nội."
+    },
+    {
+     "zh": "北京",
+     "py": "Wǒ shì zài Běijīng chūshēng de.",
+     "vi": "Tôi sinh ra ở Bắc Kinh."
+    },
+    {
+     "zh": "一个小城市",
+     "py": "Wǒ shì zài yí ge xiǎo chéngshì chūshēng de.",
+     "vi": "Tôi sinh ra ở một thành phố nhỏ."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-3-ba-sentence",
+ "grammarNoteVi": "把 + vật đã xác định + động từ + kết quả/nơi đến: 把沙发搬到窗户旁边. Động từ sau 把 không đứng một mình, phải có phần sau (搬到, 放好, 打开). 来自 + nơi: đến từ đâu, trang trọng hơn 是……人.",
+ "reading": {
+  "titleVi": "Nơi ở mới",
+  "lines": [
+   {
+    "zh": "我叫小安，来自越南，现在在北京留学。",
+    "py": "Wǒ jiào Xiǎo Ān, láizì Yuènán, xiànzài zài Běijīng liúxué.",
+    "vi": "Tôi là An, đến từ Việt Nam, hiện đang du học ở Bắc Kinh."
+   },
+   {
+    "zh": "上个月我搬家了，搬到了学校旁边的一个小区。",
+    "py": "Shàng ge yuè wǒ bānjiā le, bān dào le xuéxiào pángbiān de yí ge xiǎoqū.",
+    "vi": "Tháng trước tôi chuyển nhà, chuyển đến một khu dân cư cạnh trường."
+   },
+   {
+    "zh": "房子在七层，有电梯，可是我喜欢走楼梯。",
+    "py": "Fángzi zài qī céng, yǒu diàntī, kěshì wǒ xǐhuan zǒu lóutī.",
+    "vi": "Căn hộ ở tầng bảy, có thang máy, nhưng tôi thích đi thang bộ."
+   },
+   {
+    "zh": "楼下住着一对老夫妻，我叫他们王阿姨和王叔叔。",
+    "py": "Lóuxià zhù zhe yí duì lǎo fūqī, wǒ jiào tāmen Wáng āyí hé Wáng shūshu.",
+    "vi": "Tầng dưới có một đôi vợ chồng già, tôi gọi họ là cô Vương và chú Vương."
+   },
+   {
+    "zh": "他们跟儿子的关系很好，儿子每个周末都回来看他们。",
+    "py": "Tāmen gēn érzi de guānxi hěn hǎo, érzi měi ge zhōumò dōu huílai kàn tāmen.",
+    "vi": "Họ và con trai rất thân, cuối tuần nào con trai cũng về thăm."
+   },
+   {
+    "zh": "晚饭以后，小区里的男人、女人、老人和孩子都喜欢出来走走，聊聊天儿。",
+    "py": "Wǎnfàn yǐhòu, xiǎoqū lǐ de nánrén, nǚrén, lǎorén hé háizi dōu xǐhuan chūlai zǒuzou, liáo liáotiānr.",
+    "vi": "Sau bữa tối, đàn ông, phụ nữ, người già và trẻ con trong khu đều thích ra ngoài đi dạo, trò chuyện."
+   },
+   {
+    "zh": "晚上很安静，有时只能听见楼上孩子的笑声。",
+    "py": "Wǎnshang hěn ānjìng, yǒushí zhǐ néng tīngjiàn lóushàng háizi de xiào shēng.",
+    "vi": "Buổi tối rất yên tĩnh, thỉnh thoảng chỉ nghe thấy tiếng cười của trẻ con tầng trên."
+   },
+   {
+    "zh": "我在这里的生活挺好的，身边的人都很热情。",
+    "py": "Wǒ zài zhèlǐ de shēnghuó tǐng hǎo de, shēnbiān de rén dōu hěn rèqíng.",
+    "vi": "Cuộc sống của tôi ở đây khá tốt, mọi người xung quanh đều rất nhiệt tình."
+   }
+  ]
+ }
+}

@@ -1,0 +1,379 @@
+{
+ "id": "hp3-h3-09",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h3-09; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Đói, no, khát",
+   "vocabIds": [
+    "v-610",
+    "v-515",
+    "v-732",
+    "v-553",
+    "v-905",
+    "v-947"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Món ăn",
+   "vocabIds": [
+    "v-687",
+    "v-785",
+    "v-918",
+    "v-620",
+    "v-866",
+    "v-545"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Đồ ngọt và trái cây",
+   "vocabIds": [
+    "v-580",
+    "v-535",
+    "v-850",
+    "v-855",
+    "v-695",
+    "v-883",
+    "v-891"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Đồ uống",
+   "vocabIds": [
+    "v-938",
+    "v-720",
+    "v-794",
+    "v-742",
+    "v-534",
+    "v-536",
+    "v-796"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Bát đũa",
+   "vocabIds": [
+    "v-741",
+    "v-825",
+    "v-869",
+    "v-792",
+    "v-924"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Gọi món",
+   "contextVi": "Tiểu An ăn ở một quán nổi tiếng.",
+   "lines": [
+    {
+     "sp": "服务员",
+     "zh": "这是菜单，您看看想吃点儿什么。",
+     "py": "Zhè shì càidān, nín kànkan xiǎng chī diǎnr shénme.",
+     "vi": "Đây là thực đơn, chị xem muốn ăn gì."
+    },
+    {
+     "sp": "小安",
+     "zh": "你们这儿最有名的菜是什么？",
+     "py": "Nǐmen zhèr zuì yǒumíng de cài shì shénme?",
+     "vi": "Món nổi tiếng nhất ở đây là gì?"
+    },
+    {
+     "sp": "服务员",
+     "zh": "我们的鸡和羊肉都很有名，很多客人都专门来尝。",
+     "py": "Wǒmen de jī hé yángròu dōu hěn yǒumíng, hěn duō kèrén dōu zhuānmén lái cháng.",
+     "vi": "Gà và thịt cừu của chúng tôi đều nổi tiếng, nhiều khách đến chỉ để ăn thử.",
+     "gl": [
+      [
+       "专门",
+       "zhuānmén",
+       "chuyên để, riêng để",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "这个鸡里有花生吗？我不能吃花生。",
+     "py": "Zhège jī lǐ yǒu huāshēng ma? Wǒ bù néng chī huāshēng.",
+     "vi": "Món gà này có lạc không? Tôi không ăn được lạc.",
+     "gl": [
+      [
+       "花生",
+       "huāshēng",
+       "đậu phộng, lạc",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "服务员",
+     "zh": "有一点儿。如果您不能吃，我们就不加花生。",
+     "py": "Yǒu yìdiǎnr. Rúguǒ nín bù néng chī, wǒmen jiù bù jiā huāshēng.",
+     "vi": "Có một chút. Nếu chị không ăn được thì chúng tôi không cho lạc.",
+     "gl": [
+      [
+       "花生",
+       "huāshēng",
+       "đậu phộng, lạc",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "太好了。再要一碗米饭。",
+     "py": "Tài hǎo le. Zài yào yì wǎn mǐfàn.",
+     "vi": "Tốt quá. Thêm một bát cơm nữa."
+    },
+    {
+     "sp": "服务员",
+     "zh": "喝点儿什么饮料？我们有啤酒、矿泉水，还有新鲜的西瓜汁。",
+     "py": "Hē diǎnr shénme yǐnliào? Wǒmen yǒu píjiǔ, kuàngquánshuǐ, hái yǒu xīnxiān de xīguā zhī.",
+     "vi": "Chị uống gì? Chúng tôi có bia, nước khoáng, còn có nước ép dưa hấu tươi."
+    },
+    {
+     "sp": "小安",
+     "zh": "我不喝酒。来一瓶冰的矿泉水吧，我渴死了。",
+     "py": "Wǒ bù hē jiǔ. Lái yì píng bīng de kuàngquánshuǐ ba, wǒ kě sǐ le.",
+     "vi": "Tôi không uống rượu bia. Cho một chai nước khoáng lạnh, tôi khát chết mất.",
+     "gl": [
+      [
+       "死",
+       "sǐ",
+       "chết",
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titleVi": "Tối muộn ở nhà",
+   "contextVi": "Hai bạn cùng phòng thấy đói.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "我饿了，冰箱里还有什么吃的？",
+     "py": "Wǒ è le, bīngxiāng lǐ hái yǒu shénme chī de?",
+     "vi": "Mình đói rồi, trong tủ lạnh còn gì ăn không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "只有两包方便面和几个香蕉。",
+     "py": "Zhǐyǒu liǎng bāo fāngbiànmiàn hé jǐ ge xiāngjiāo.",
+     "vi": "Chỉ còn hai gói mì ăn liền và mấy quả chuối."
+    },
+    {
+     "sp": "小林",
+     "zh": "方便面不健康。我们叫外卖吧？",
+     "py": "Fāngbiànmiàn bú jiànkāng. Wǒmen jiào wàimài ba?",
+     "vi": "Mì ăn liền không tốt cho sức khỏe. Mình gọi đồ ăn ngoài nhé?"
+    },
+    {
+     "sp": "小安",
+     "zh": "好啊。如果太晚了，就点附近那家吧，送得快。",
+     "py": "Hǎo a. Rúguǒ tài wǎn le, jiù diǎn fùjìn nà jiā ba, sòng de kuài.",
+     "vi": "Được. Nếu muộn quá thì gọi quán gần đây, giao nhanh."
+    },
+    {
+     "sp": "小林",
+     "zh": "我还想吃冰激凌！",
+     "py": "Wǒ hái xiǎng chī bīngjīlíng!",
+     "vi": "Mình còn muốn ăn kem nữa!"
+    },
+    {
+     "sp": "小安",
+     "zh": "吃那么多，你不怕吃不下吗？",
+     "py": "Chī nàme duō, nǐ bú pà chī bú xià ma?",
+     "vi": "Ăn nhiều thế, bạn không sợ ăn không nổi à?"
+    },
+    {
+     "sp": "小林",
+     "zh": "没关系，我还没饱呢！",
+     "py": "Méi guānxi, wǒ hái méi bǎo ne!",
+     "vi": "Không sao, mình vẫn chưa no mà!"
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi: món nổi tiếng nhất ở đây là gì?",
+   "zh": "你们这儿最有名的菜是什么？",
+   "py": "Nǐmen zhèr zuì yǒumíng de cài shì shénme?",
+   "vi": "Món nổi tiếng nhất ở đây là gì?"
+  },
+  {
+   "promptVi": "Dặn: tôi không ăn được lạc, đừng cho lạc.",
+   "zh": "我不能吃花生，请不要加花生。",
+   "py": "Wǒ bù néng chī huāshēng, qǐng búyào jiā huāshēng.",
+   "vi": "Tôi không ăn được lạc, đừng cho lạc.",
+   "gl": [
+    [
+     "花生",
+     "huāshēng",
+     "đậu phộng, lạc",
+     6
+    ]
+   ]
+  },
+  {
+   "promptVi": "Gọi: cho một chai nước khoáng lạnh.",
+   "zh": "来一瓶冰的矿泉水。",
+   "py": "Lái yì píng bīng de kuàngquánshuǐ.",
+   "vi": "Cho một chai nước khoáng lạnh.",
+   "noteVi": "瓶 là lượng từ mượn từ đồ đựng."
+  },
+  {
+   "promptVi": "Đề nghị: nếu muộn quá thì gọi đồ ăn ngoài.",
+   "zh": "如果太晚了，就叫外卖吧。",
+   "py": "Rúguǒ tài wǎn le, jiù jiào wàimài ba.",
+   "vi": "Nếu muộn quá thì gọi đồ ăn ngoài.",
+   "noteVi": "如果……就……"
+  },
+  {
+   "promptVi": "Mời: bạn nếm thử món này đi.",
+   "zh": "你尝尝这个菜吧。",
+   "py": "Nǐ chángchang zhège cài ba.",
+   "vi": "Bạn nếm thử món này đi."
+  },
+  {
+   "promptVi": "Nói: tôi no rồi, không ăn nổi nữa.",
+   "zh": "我饱了，吃不下了。",
+   "py": "Wǒ bǎo le, chī bú xià le.",
+   "vi": "Tôi no rồi, không ăn nổi nữa."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "如果您不能吃___，我们就不加。",
+   "frameVi": "Dặn không cho một thứ.",
+   "slots": [
+    {
+     "zh": "花生",
+     "py": "Rúguǒ nín bù néng chī huāshēng, wǒmen jiù bù jiā.",
+     "vi": "Nếu chị không ăn được lạc thì chúng tôi không cho.",
+     "gl": [
+      [
+       "花生",
+       "huāshēng",
+       "đậu phộng, lạc",
+       6
+      ]
+     ]
+    },
+    {
+     "zh": "糖",
+     "py": "Rúguǒ nín bù néng chī táng, wǒmen jiù bù jiā.",
+     "vi": "Nếu chị không ăn được đường thì chúng tôi không cho."
+    },
+    {
+     "zh": "鸡蛋",
+     "py": "Rúguǒ nín bù néng chī jīdàn, wǒmen jiù bù jiā.",
+     "vi": "Nếu chị không ăn được trứng thì chúng tôi không cho."
+    }
+   ]
+  },
+  {
+   "frameZh": "再要一___。",
+   "frameVi": "Gọi thêm với lượng từ đồ đựng.",
+   "slots": [
+    {
+     "zh": "碗米饭",
+     "py": "Zài yào yì wǎn mǐfàn.",
+     "vi": "Thêm một bát cơm."
+    },
+    {
+     "zh": "盘鸡",
+     "py": "Zài yào yì pán jī.",
+     "vi": "Thêm một đĩa gà.",
+     "gl": [
+      [
+       "盘",
+       "pán",
+       "đĩa, mâm, khay",
+       6
+      ]
+     ]
+    },
+    {
+     "zh": "瓶啤酒",
+     "py": "Zài yào yì píng píjiǔ.",
+     "vi": "Thêm một chai bia."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-3-ruguo-jiu",
+ "grammarNoteVi": "如果 A，就 B: nếu A thì B; 就 đứng sau chủ ngữ của vế sau (如果您不能吃，我们就不加). Lượng từ mượn từ đồ đựng: 一碗饭, 一盘菜, 一瓶水. 尝尝 (nếm thử) đọc cháng.",
+ "reading": {
+  "titleVi": "Sinh nhật bà",
+  "lines": [
+   {
+    "zh": "上个周末是奶奶的生日，我们一家人一块儿在家吃饭。",
+    "py": "Shàng ge zhōumò shì nǎinai de shēngrì, wǒmen yì jiārén yíkuàir zài jiā chī fàn.",
+    "vi": "Cuối tuần trước là sinh nhật bà, cả nhà tôi cùng ăn cơm ở nhà."
+   },
+   {
+    "zh": "妈妈做了很多菜，有鸡，有牛肉，还有奶奶最喜欢的羊肉汤。",
+    "py": "Māma zuò le hěn duō cài, yǒu jī, yǒu niúròu, hái yǒu nǎinai zuì xǐhuan de yángròu tāng.",
+    "vi": "Mẹ nấu rất nhiều món, có gà, có thịt bò, còn có canh thịt cừu bà thích nhất.",
+    "gl": [
+     [
+      "汤",
+      "tāng",
+      "canh, súp, nước dùng",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "桌子上放着新的碗、盘子、筷子和勺子。",
+    "py": "Zhuōzi shàng fàng zhe xīn de wǎn, pánzi, kuàizi hé sháozi.",
+    "vi": "Trên bàn bày bát, đĩa, đũa và thìa mới."
+   },
+   {
+    "zh": "爸爸从冰箱里拿出几瓶啤酒，给我们小孩儿拿了饮料。",
+    "py": "Bàba cóng bīngxiāng lǐ ná chū jǐ píng píjiǔ, gěi wǒmen xiǎoháir ná le yǐnliào.",
+    "vi": "Bố lấy mấy chai bia trong tủ lạnh ra, lấy nước ngọt cho bọn trẻ chúng tôi."
+   },
+   {
+    "zh": "吃完饭，我们又吃了西瓜和香蕉，大家都饱了。爸爸把空瓶子都收好了。",
+    "py": "Chī wán fàn, wǒmen yòu chī le xīguā hé xiāngjiāo, dàjiā dōu bǎo le. Bàba bǎ kōng píngzi dōu shōu hǎo le.",
+    "vi": "Ăn cơm xong, chúng tôi lại ăn dưa hấu và chuối, ai cũng no. Bố dọn hết vỏ chai.",
+    "gl": [
+     [
+      "空",
+      "kōng",
+      "trống không, rỗng",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "最后，我拿出了一个大蛋糕。奶奶说：“蛋糕太甜了，我不能吃太多糖。”",
+    "py": "Zuìhòu, wǒ ná chū le yí ge dà dàngāo. Nǎinai shuō: “Dàngāo tài tián le, wǒ bù néng chī tài duō táng.”",
+    "vi": "Cuối cùng, tôi mang ra một chiếc bánh ngọt lớn. Bà nói: “Bánh ngọt quá, bà không ăn được nhiều đường.”"
+   },
+   {
+    "zh": "我说：“没关系，如果您觉得太甜，就尝一小口吧。”",
+    "py": "Wǒ shuō: “Méi guānxi, rúguǒ nín juéde tài tián, jiù cháng yì xiǎo kǒu ba.”",
+    "vi": "Tôi nói: “Không sao ạ, nếu bà thấy ngọt quá thì nếm một miếng nhỏ thôi.”"
+   },
+   {
+    "zh": "奶奶吃了一块，笑着说：“这是我吃过最好吃的蛋糕！”",
+    "py": "Nǎinai chī le yí kuài, xiào zhe shuō: “Zhè shì wǒ chī guo zuì hǎochī de dàngāo!”",
+    "vi": "Bà ăn một miếng, cười nói: “Đây là chiếc bánh ngon nhất bà từng ăn!”"
+   }
+  ]
+ }
+}

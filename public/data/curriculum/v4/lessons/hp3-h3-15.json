@@ -1,0 +1,341 @@
+{
+ "id": "hp3-h3-15",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h3-15; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Lời mời",
+   "vocabIds": [
+    "v-906",
+    "v-630",
+    "v-722",
+    "v-677",
+    "v-809",
+    "v-999",
+    "v-737"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Lễ tết",
+   "vocabIds": [
+    "v-903",
+    "v-659",
+    "v-709",
+    "v-748",
+    "v-959",
+    "v-726"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Đi chơi",
+   "vocabIds": [
+    "v-604",
+    "v-576",
+    "v-733",
+    "v-973",
+    "v-986",
+    "v-702"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Văn hóa",
+   "vocabIds": [
+    "v-749",
+    "v-878",
+    "v-773",
+    "v-609",
+    "v-532"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Tâm trạng",
+   "vocabIds": [
+    "v-814",
+    "v-729",
+    "v-638",
+    "v-902",
+    "v-837",
+    "v-840"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Nhận thư mời",
+   "contextVi": "Tiểu Lâm gọi điện cho Tiểu An.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "小安，我收到你的信了！你周末要请客吗？",
+     "py": "Xiǎo Ān, wǒ shōudào nǐ de xìn le! Nǐ zhōumò yào qǐngkè ma?",
+     "vi": "An ơi, mình nhận được thư của bạn rồi! Cuối tuần bạn mời khách à?"
+    },
+    {
+     "sp": "小安",
+     "zh": "对，新年快到了，我想请几个朋友来我家做客。",
+     "py": "Duì, xīnnián kuài dào le, wǒ xiǎng qǐng jǐ ge péngyou lái wǒ jiā zuòkè.",
+     "vi": "Ừ, sắp năm mới rồi, mình muốn mời vài người bạn đến nhà chơi."
+    },
+    {
+     "sp": "小林",
+     "zh": "信里最后一句写得真好：“有朋友来，心里就开心。”",
+     "py": "Xìn lǐ zuìhòu yí jù xiě de zhēn hǎo: “Yǒu péngyou lái, xīnlǐ jiù kāixīn.”",
+     "vi": "Câu cuối trong thư viết hay thật: “Có bạn đến chơi, trong lòng là vui.”"
+    },
+    {
+     "sp": "小安",
+     "zh": "谢谢！不用带礼物，人来就行。你们一到就给我打电话，我下楼接你们。",
+     "py": "Xièxie! Búyòng dài lǐwù, rén lái jiù xíng. Nǐmen yí dào jiù gěi wǒ dǎ diànhuà, wǒ xià lóu jiē nǐmen.",
+     "vi": "Cảm ơn! Không cần mang quà, người đến là được. Các bạn vừa tới thì gọi cho mình, mình xuống đón."
+    },
+    {
+     "sp": "小林",
+     "zh": "好。我想带我的越南朋友一起来，可以吗？",
+     "py": "Hǎo. Wǒ xiǎng dài wǒ de Yuènán péngyou yì qǐlai, kěyǐ ma?",
+     "vi": "Được. Mình muốn dẫn bạn người Việt Nam của mình đến cùng, được không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "当然欢迎！客人越多越热闹。",
+     "py": "Dāngrán huānyíng! Kèrén yuè duō yuè rènao.",
+     "vi": "Tất nhiên là hoan nghênh! Khách càng đông càng vui.",
+     "gl": [
+      [
+       "热闹",
+       "rènao",
+       "náo nhiệt",
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titleVi": "Sau buổi tiệc",
+   "contextVi": "Hôm sau, Tiểu Lâm gọi lại.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "昨天在你家过节，大家都很开心。你的家人真热情！",
+     "py": "Zuótiān zài nǐ jiā guòjié, dàjiā dōu hěn kāixīn. Nǐ de jiārén zhēn rèqíng!",
+     "vi": "Hôm qua ăn tết ở nhà bạn, mọi người đều rất vui. Người nhà bạn nhiệt tình thật!"
+    },
+    {
+     "sp": "小安",
+     "zh": "谢谢你们来！你的朋友对中国文化很感兴趣。",
+     "py": "Xièxie nǐmen lái! Nǐ de péngyou duì Zhōngguó wénhuà hěn gǎn xìngqù.",
+     "vi": "Cảm ơn các bạn đã đến! Bạn của bạn rất thích văn hóa Trung Quốc."
+    },
+    {
+     "sp": "小林",
+     "zh": "是啊，他说想去看大熊猫。",
+     "py": "Shì a, tā shuō xiǎng qù kàn dàxióngmāo.",
+     "vi": "Đúng vậy, cậu ấy nói muốn đi xem gấu trúc."
+    },
+    {
+     "sp": "小安",
+     "zh": "那下个周末我们一起去动物园吧，那里的大熊猫可爱极了。",
+     "py": "Nà xià ge zhōumò wǒmen yìqǐ qù dòngwùyuán ba, nàlǐ de dàxióngmāo kě'ài jí le.",
+     "vi": "Thế cuối tuần sau chúng mình cùng đi sở thú đi, gấu trúc ở đó đáng yêu cực kỳ."
+    },
+    {
+     "sp": "小林",
+     "zh": "好啊，我们可以在那儿照相。",
+     "py": "Hǎo a, wǒmen kěyǐ zài nàr zhàoxiàng.",
+     "vi": "Được đấy, chúng mình có thể chụp ảnh ở đó."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Mời: cuối tuần mời bạn đến nhà tôi chơi.",
+   "zh": "周末请你来我家做客。",
+   "py": "Zhōumò qǐng nǐ lái wǒ jiā zuòkè.",
+   "vi": "Cuối tuần mời bạn đến nhà tôi chơi."
+  },
+  {
+   "promptVi": "Dặn: các bạn vừa tới thì gọi cho tôi.",
+   "zh": "你们一到就给我打电话。",
+   "py": "Nǐmen yí dào jiù gěi wǒ dǎ diànhuà.",
+   "vi": "Các bạn vừa tới thì gọi cho tôi.",
+   "noteVi": "一……就……: vừa... là ngay."
+  },
+  {
+   "promptVi": "Nói: không cần mang quà, người đến là được.",
+   "zh": "不用带礼物，人来就行。",
+   "py": "Búyòng dài lǐwù, rén lái jiù xíng.",
+   "vi": "Không cần mang quà, người đến là được."
+  },
+  {
+   "promptVi": "Đáp lời mời: cảm ơn, tôi nhất định sẽ đến.",
+   "zh": "谢谢，我一定去。",
+   "py": "Xièxie, wǒ yídìng qù.",
+   "vi": "Cảm ơn, tôi nhất định sẽ đến."
+  },
+  {
+   "promptVi": "Nói: tôi nhận được thư của bạn rồi.",
+   "zh": "我收到你的信了。",
+   "py": "Wǒ shōudào nǐ de xìn le.",
+   "vi": "Tôi nhận được thư của bạn rồi."
+  },
+  {
+   "promptVi": "Cảm ơn sau buổi tiệc: hôm qua mọi người đều rất vui.",
+   "zh": "昨天大家都很开心。",
+   "py": "Zuótiān dàjiā dōu hěn kāixīn.",
+   "vi": "Hôm qua mọi người đều rất vui."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "你一___就给我打电话。",
+   "frameVi": "Vừa... là gọi ngay.",
+   "slots": [
+    {
+     "zh": "到",
+     "py": "Nǐ yí dào jiù gěi wǒ dǎ diànhuà.",
+     "vi": "Bạn vừa tới thì gọi cho tôi."
+    },
+    {
+     "zh": "下飞机",
+     "py": "Nǐ yíxià fēijī jiù gěi wǒ dǎ diànhuà.",
+     "vi": "Bạn vừa xuống máy bay thì gọi cho tôi."
+    },
+    {
+     "zh": "收到信",
+     "py": "Nǐ yì shōudào xìn jiù gěi wǒ dǎ diànhuà.",
+     "vi": "Bạn vừa nhận được thư thì gọi cho tôi."
+    }
+   ]
+  },
+  {
+   "frameZh": "周末请你来___。",
+   "frameVi": "Lời mời.",
+   "slots": [
+    {
+     "zh": "我家做客",
+     "py": "Zhōumò qǐng nǐ lái wǒ jiā zuòkè.",
+     "vi": "Cuối tuần mời bạn đến nhà tôi chơi."
+    },
+    {
+     "zh": "参加晚会",
+     "py": "Zhōumò qǐng nǐ lái cānjiā wǎnhuì.",
+     "vi": "Cuối tuần mời bạn đến dự buổi tiệc tối."
+    },
+    {
+     "zh": "一起过节",
+     "py": "Zhōumò qǐng nǐ lái yìqǐ guòjié.",
+     "vi": "Cuối tuần mời bạn đến cùng đón lễ."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-3-yi-jiu",
+ "grammarNoteVi": "一 A 就 B: vừa A là B ngay (你们一到就给我打电话). Lượng từ của thư là 封: 一封信. 做客: đến nhà ai chơi với tư cách khách; 请客: mời (ăn uống), mình là người trả.",
+ "reading": {
+  "titleVi": "Một lá thư mời",
+  "lines": [
+   {
+    "zh": "小美，你好！好久没见面了，你最近怎么样？",
+    "py": "Xiǎo Měi, nǐ hǎo! Hǎojiǔ méi jiànmiàn le, nǐ zuì jìn zěnmeyàng?",
+    "vi": "Tiểu Mỹ thân mến! Lâu lắm rồi không gặp, dạo này bạn thế nào?"
+   },
+   {
+    "zh": "下个星期六是我姐姐结婚的日子，我们全家都很开心。",
+    "py": "Xià ge xīngqīliù shì wǒ jiějie jiéhūn de rìzi, wǒmen quán jiā dōu hěn kāixīn.",
+    "vi": "Thứ bảy tuần sau là ngày cưới của chị gái mình, cả nhà mình đều rất vui.",
+    "gl": [
+     [
+      "日子",
+      "rìzi",
+      "ngày, ngày tháng",
+      4
+     ],
+     [
+      "全",
+      "quán",
+      "đầy đủ, toàn bộ",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "我想请你来参加，一起吃饭、聊天儿。这件事我还没告诉别人，你是第一个知道的。",
+    "py": "Wǒ xiǎng qǐng nǐ lái cānjiā, yìqǐ chī fàn, liáotiānr. Zhè jiàn shì wǒ hái méi gàosu biérén, nǐ shì dì yī ge zhīdào de.",
+    "vi": "Mình muốn mời bạn đến dự, cùng ăn cơm, trò chuyện. Chuyện này mình chưa nói với ai khác, bạn là người đầu tiên biết."
+   },
+   {
+    "zh": "那天晚上月亮很圆，院子里的树也都开花了，非常漂亮。",
+    "py": "Nà tiān wǎnshang yuèliang hěn yuán, yuànzi lǐ de shù yě dōu kāihuā le, fēicháng piàoliang.",
+    "vi": "Tối hôm đó trăng rất tròn, cây trong sân cũng đều nở hoa, đẹp lắm.",
+    "gl": [
+     [
+      "圆",
+      "yuán",
+      "hình tròn",
+      5
+     ],
+     [
+      "院子",
+      "yuànzi",
+      "sân",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "我知道你在学中国历史，我爷爷很懂历史，跟他聊天儿就像跟书里的名人对话一样。",
+    "py": "Wǒ zhīdào nǐ zài xué Zhōngguó lìshǐ, wǒ yéye hěn dǒng lìshǐ, gēn tā liáotiānr jiù xiàng gēn shū lǐ de míngrén duìhuà yíyàng.",
+    "vi": "Mình biết bạn đang học lịch sử Trung Quốc, ông mình rất am hiểu lịch sử, trò chuyện với ông giống như đối thoại với những danh nhân trong sách."
+   },
+   {
+    "zh": "以前我常常受到你的帮助，心里一直很感谢你。",
+    "py": "Yǐqián wǒ chángcháng shòudào nǐ de bāngzhù, xīnlǐ yìzhí hěn gǎnxiè nǐ.",
+    "vi": "Trước đây mình thường được bạn giúp đỡ, trong lòng luôn rất biết ơn bạn.",
+    "gl": [
+     [
+      "感谢",
+      "gǎnxiè",
+      "cảm ơn",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "收到这封信以后，请告诉我你能不能来。能收到你的回信，我会感到非常高兴。",
+    "py": "Shōudào zhè fēng xìn yǐhòu, qǐng gàosu wǒ nǐ néng bu néng lái. Néng shōudào nǐ de huíxìn, wǒ huì gǎndào fēicháng gāoxìng.",
+    "vi": "Nhận được thư này, bạn cho mình biết có đến được không nhé. Nhận được thư hồi âm của bạn, mình sẽ rất vui.",
+    "gl": [
+     [
+      "回信",
+      "huíxìn",
+      "trả lời thư, viết hồi âm",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "欢迎你来做客！祝你新年快乐！",
+    "py": "Huānyíng nǐ lái zuòkè! Zhù nǐ xīnnián kuàilè!",
+    "vi": "Rất hoan nghênh bạn đến chơi! Chúc bạn năm mới vui vẻ!",
+    "gl": [
+     [
+      "祝",
+      "zhù",
+      "chúc",
+      4
+     ]
+    ]
+   }
+  ]
+ }
+}

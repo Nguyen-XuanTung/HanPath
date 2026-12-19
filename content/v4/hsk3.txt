@@ -1,0 +1,714 @@
+# HanPath 4.0 · HSK 3 lesson overlays. Written for HanPath, not reviewed by a native speaker.
+# Compile: python scripts/v4/compile_overlays.py hsk3
+
+=== hp3-h3-01
+grammar: gh-3-ba-sentence
+note: 把 + vật đã xác định + động từ + kết quả/nơi đến: 把沙发搬到窗户旁边. Động từ sau 把 không đứng một mình, phải có phần sau (搬到, 放好, 打开). 来自 + nơi: đến từ đâu, trang trọng hơn 是……人.
+group g1 Nhà và khu ở: v-623 v-897 v-549 v-594 v-761 v-879 v-877 v-739
+group g2 Chuyển đến: v-507 v-509 v-822 v-504 v-828 v-758
+group g3 Giới thiệu bản thân: v-743 v-563 v-759 v-760 v-784 v-745 v-829 v-858
+group g4 Người trong nhà: v-501 v-503 v-631 v-714 v-779 v-787
+group g5 Trò chuyện: v-755 v-756 v-962 v-826 v-654
+dialogue: Bạn cùng phòng mới | Tiểu An chuyển đến ký túc xá.
+小林: 你好！你就是新来的室友吧？我叫小林。 | Chào bạn! Bạn là bạn cùng phòng mới phải không? Mình là Lâm.
+小安: 对，我叫小安，来自越南，是留学生。 | Đúng rồi, mình là An, đến từ Việt Nam, là du học sinh.
+小林: 欢迎！咱们住六层，电梯坏了，只能走楼梯。 | Chào mừng! Chúng mình ở tầng sáu, thang máy hỏng rồi, chỉ đi thang bộ được thôi.
+小安: 没关系，我的东西不多，我先把箱子搬上去。 | Không sao, đồ của mình không nhiều, mình mang vali lên trước.
+小林: 我帮你。这间屋子挺大的，你想把床放在哪儿？ | Mình giúp bạn. Phòng này khá rộng, bạn muốn kê giường ở đâu?
+小安: 放在窗户旁边吧。沙发呢？ | Kê cạnh cửa sổ đi. Còn ghế sô pha?
+小林: 把沙发搬到空调下面吧，夏天坐在那儿很舒服。 | Chuyển sô pha xuống dưới điều hòa đi, mùa hè ngồi đó rất dễ chịu.
+小安: 好。卫生间在哪儿？ | Được. Nhà vệ sinh ở đâu?
+小林: 在门旁边，咱们俩一起用。 | Ở cạnh cửa, hai đứa mình dùng chung.
+dialogue: Buổi tối đầu tiên | Hai bạn ngồi nói chuyện.
+小林: 你有兄弟姐妹吗？ | Bạn có anh chị em không?
+小安: 有，我们家三个姐妹，我是老二。我是在河内出生的。 | Có, nhà mình ba chị em gái, mình là thứ hai. Mình sinh ra ở Hà Nội.
+小林: 你这么年轻就出国留学，真不容易。 | Bạn trẻ thế mà đã đi du học, giỏi thật.
+小安: 还好。这个小区怎么样？ | Cũng bình thường. Khu này thế nào?
+小林: 挺安静的。邻居王阿姨和她爱人住在楼下，夫妻俩都很热情。 | Khá yên tĩnh. Hàng xóm là cô Vương và chồng cô sống ở tầng dưới, hai vợ chồng đều rất nhiệt tình.
+小安: 在外国生活，身边有好邻居很重要。 | Sống ở nước ngoài, bên cạnh có hàng xóm tốt rất quan trọng.
+小林: 是啊。以后咱们常一起聊天儿吧！ | Đúng vậy. Sau này chúng mình hay trò chuyện với nhau nhé!
+reading: Nơi ở mới
+我叫小安，来自越南，现在在北京留学。 | Tôi là An, đến từ Việt Nam, hiện đang du học ở Bắc Kinh.
+上个月我搬家了，搬到了学校旁边的一个小区。 | Tháng trước tôi chuyển nhà, chuyển đến một khu dân cư cạnh trường.
+房子在七层，有电梯，可是我喜欢走楼梯。 | Căn hộ ở tầng bảy, có thang máy, nhưng tôi thích đi thang bộ.
+楼下住着一对老夫妻，我叫他们王阿姨和王叔叔。 | Tầng dưới có một đôi vợ chồng già, tôi gọi họ là cô Vương và chú Vương.
+他们跟儿子的关系很好，儿子每个周末都回来看他们。 | Họ và con trai rất thân, cuối tuần nào con trai cũng về thăm.
+晚饭以后，小区里的男人、女人、老人和孩子都喜欢出来走走，聊聊天儿。 | Sau bữa tối, đàn ông, phụ nữ, người già và trẻ con trong khu đều thích ra ngoài đi dạo, trò chuyện.
+晚上很安静，有时只能听见楼上孩子的笑声。 | Buổi tối rất yên tĩnh, thỉnh thoảng chỉ nghe thấy tiếng cười của trẻ con tầng trên.
+我在这里的生活挺好的，身边的人都很热情。 | Cuộc sống của tôi ở đây khá tốt, mọi người xung quanh đều rất nhiệt tình.
+reflex: Giới thiệu: tôi đến từ Việt Nam, là du học sinh. | 我来自越南，是留学生。 | Tôi đến từ Việt Nam, là du học sinh. | 来自 + nơi chốn, hơi trang trọng.
+reflex: Hỏi: bạn muốn kê giường ở đâu? | 你想把床放在哪儿？ | Bạn muốn kê giường ở đâu? | 把 + vật + 放在 + nơi.
+reflex: Đề nghị: chuyển sô pha ra cạnh cửa sổ đi. | 把沙发搬到窗户旁边吧。 | Chuyển sô pha ra cạnh cửa sổ đi.
+reflex: Nói: thang máy hỏng rồi, đi thang bộ thôi. | 电梯坏了，走楼梯吧。 | Thang máy hỏng rồi, đi thang bộ thôi.
+reflex: Hỏi: bạn có anh chị em không? | 你有兄弟姐妹吗？ | Bạn có anh chị em không?
+reflex: Nhận xét: khu này khá yên tĩnh. | 这个小区挺安静的。 | Khu này khá yên tĩnh. | 挺……的: khá, trong khẩu ngữ.
+frame: 把___搬到楼上去。 | 把 + vật + 搬到 + nơi.
+- 箱子 | Mang vali lên tầng trên.
+- 沙发 | Chuyển sô pha lên tầng trên.
+- 这些书 | Mang mấy cuốn sách này lên tầng trên.
+frame: 我是在___出生的。 | 是……的 nhấn nơi sinh.
+- 河内 | Tôi sinh ra ở Hà Nội.
+- 北京 | Tôi sinh ra ở Bắc Kinh.
+- 一个小城市 | Tôi sinh ra ở một thành phố nhỏ.
+
+=== hp3-h3-02
+grammar: gh-3-xian-ranhou
+note: 先 A，然后 B / 先 A，再 B: làm A trước rồi B. 刚 + động từ: vừa mới (我刚到); 刚才 là danh từ chỉ lúc nãy, đứng được trước chủ ngữ (刚才校长说……). 才: muộn hơn mong đợi (四点才放学).
+group g1 Ngày và giờ: v-806 v-673 v-513 v-735 v-795 v-693 v-915
+group g2 Vừa mới, ngay: v-641 v-642 v-643 v-766 v-544 v-801
+group g3 Trình tự: v-890 v-813 v-926 v-627 v-712
+group g4 Trên lớp: v-708 v-736 v-738 v-669 v-804 v-520 v-1000
+group g5 Trường và lớp: v-843 v-508 v-783 v-565 v-780 v-899 v-900 v-955
+dialogue: Thời khóa biểu mới | Đầu học kỳ, hai bạn so lịch học.
+小安: 这个学期你每天几节课？ | Học kỳ này mỗi ngày bạn mấy tiết?
+小林: 一般四节。星期一最忙，四点一刻才放学。 | Thường bốn tiết. Thứ hai bận nhất, bốn giờ mười lăm mới tan học.
+小安: 星期二上午我有数学课，你呢？ | Sáng thứ ba mình có tiết toán, còn bạn?
+小林: 我也是。不过刚才校长说，数学课要改到下午。 | Mình cũng thế. Nhưng lúc nãy hiệu trưởng nói tiết toán sẽ đổi sang buổi chiều.
+小安: 真的吗？我刚刚看了，还没变啊。 | Thật à? Mình vừa xem xong, vẫn chưa đổi mà.
+小林: 他说马上就改。 | Thầy nói sẽ đổi ngay.
+小安: 那星期二下课以后，我们先去图书馆写作业，然后一起吃饭，好吗？ | Thế thứ ba tan học, mình đến thư viện làm bài tập trước, rồi cùng đi ăn nhé?
+小林: 好，我得把课本和笔记带上。 | Được, mình phải mang theo sách giáo khoa và vở ghi.
+dialogue: Nghỉ một buổi | Tiểu Lâm hỏi Tiểu An.
+小林: 你前天怎么没来上课？ | Hôm kia sao bạn không đi học?
+小安: 我起晚了，到学校的时候，第一节课已经结束了。 | Mình dậy muộn, lúc đến trường thì tiết một đã hết rồi.
+小林: 后天要考课文，你准备了吗？ | Ngày kia thi bài khóa, bạn chuẩn bị chưa?
+小安: 还没有。平时我上课都写笔记，可是那天没写。 | Chưa. Bình thường lên lớp mình đều ghi chép, nhưng hôm đó không ghi được.
+小林: 没关系，我的笔记借你看。我写了半天呢！ | Không sao, cho bạn mượn vở của mình. Mình viết mất cả buổi đấy!
+reading: Hồi học cấp hai
+我上初中的时候，我们班级有四十个学生，男生比女生多。 | Hồi tôi học cấp hai, lớp tôi có bốn mươi học sinh, nam nhiều hơn nữ.
+我们的校园很大，里面有一个小花园。 | Khuôn viên trường rất rộng, bên trong có một vườn hoa nhỏ.
+每个季节，园子里都开着不同的花。 | Mùa nào trong vườn cũng có những loại hoa khác nhau.
+校长平时很少说话，可是很喜欢跟学生一起在花园里走走。 | Thầy hiệu trưởng bình thường ít nói, nhưng rất thích cùng học sinh đi dạo trong vườn.
+上课的时候，老师先在黑板上写课文，然后让我们用铅笔抄下来。 | Trong giờ học, thầy cô viết bài khóa lên bảng trước, rồi bảo chúng tôi dùng bút chì chép lại.
+那时候，我觉得作业总是写不完。 | Hồi đó, tôi thấy bài tập lúc nào cũng làm không hết.
+现在我上大学一年级了，才知道初中的生活多么简单。 | Bây giờ tôi học năm nhất đại học, mới biết cuộc sống cấp hai đơn giản biết bao.
+reflex: Hỏi: học kỳ này mỗi ngày bạn học mấy tiết? | 这个学期你每天几节课？ | Học kỳ này mỗi ngày bạn học mấy tiết? | Lượng từ của tiết học là 节.
+reflex: Nói: bốn giờ mười lăm mới tan học. | 四点一刻才放学。 | Bốn giờ mười lăm mới tan học. | 才: muộn hơn mong đợi.
+reflex: Kể: lúc nãy hiệu trưởng có nói. | 刚才校长说了。 | Lúc nãy hiệu trưởng có nói. | 刚才 là danh từ chỉ thời gian.
+reflex: Nói: tôi vừa mới đến. | 我刚到。 | Tôi vừa mới đến. | 刚 đứng ngay trước động từ.
+reflex: Đề nghị: làm bài tập trước, rồi đi ăn. | 先写作业，然后去吃饭。 | Làm bài tập trước, rồi đi ăn. | 先……然后……
+reflex: Hỏi: hôm kia sao bạn không đi học? | 你前天怎么没来上课？ | Hôm kia sao bạn không đi học?
+frame: 我们先___，然后去吃饭。 | Trình tự hai việc.
+- 写作业 | Chúng ta làm bài tập trước, rồi đi ăn.
+- 去图书馆 | Chúng ta đến thư viện trước, rồi đi ăn.
+- 上数学课 | Chúng ta học tiết toán trước, rồi đi ăn.
+frame: 我刚___。 | Vừa mới làm xong.
+- 下课 | Tôi vừa tan lớp.
+- 到学校 | Tôi vừa đến trường.
+- 写完作业 | Tôi vừa làm xong bài tập.
+
+=== hp3-h3-03
+grammar: gh-3-chule-yiwai
+note: 除了 A（以外），还/也 B: ngoài A còn B (thêm vào). 除了 A（以外），都 B: trừ A ra thì đều B (loại trừ). 对……感兴趣: có hứng thú với; 兴趣 là danh từ, không nói 我很兴趣.
+group g1 Thể thao: v-853 v-854 v-811 v-872 v-950 v-960 v-961 v-524
+group g2 Luyện tập: v-751 v-856 v-585 v-846 v-618 v-968
+group g3 Biểu diễn: v-530 v-710 v-871 v-935 v-831 v-782 v-676
+group g4 Sở thích: v-910 v-637 v-886 v-944 v-757
+group g5 Chọn và quyết định: v-546 v-914 v-724 v-957 v-689 v-566
+dialogue: Đăng ký hội thao | Tiểu Lâm rủ Tiểu An tham gia hội thao của trường.
+小林: 下个星期学校开运动会，你参加吗？ | Tuần sau trường tổ chức hội thao, bạn tham gia không?
+小安: 我想参加，可是我的水平不高。 | Mình muốn tham gia, nhưng trình độ mình không cao.
+小林: 除了跑步，还有网球和羽毛球比赛。你对什么感兴趣？ | Ngoài chạy bộ, còn có thi quần vợt và cầu lông. Bạn thích môn nào?
+小安: 我对羽毛球比较感兴趣，可是好久没练了。 | Mình khá thích cầu lông, nhưng lâu lắm rồi không tập.
+小林: 没关系，每天下午体育馆都可以练。 | Không sao, chiều nào nhà thi đấu cũng tập được.
+小安: 好，我决定了，参加羽毛球比赛！ | Được, mình quyết định rồi, tham gia thi cầu lông!
+dialogue: Đêm văn nghệ | Tiểu Mỹ phụ trách chương trình.
+小美: 除了运动会，下个月还有新年晚会。你愿意表演一个节目吗？ | Ngoài hội thao, tháng sau còn có đêm văn nghệ năm mới. Bạn có muốn biểu diễn một tiết mục không?
+小安: 我唱歌太难听了！ | Mình hát dở lắm!
+小美: 那你可以跳舞，或者带大家玩儿一个游戏。 | Thế bạn có thể nhảy, hoặc dẫn mọi người chơi một trò chơi.
+小安: 我从小就喜爱画画，可以在台上画一张画吗？ | Từ nhỏ mình đã rất thích vẽ, mình vẽ một bức tranh trên sân khấu được không?
+小美: 好主意！这是一个好机会，大家可以更了解你。 | Ý hay! Đây là cơ hội tốt, mọi người có thể hiểu bạn hơn.
+reading: Em trai tôi
+我弟弟从小就对体育很感兴趣。 | Em trai tôi từ nhỏ đã rất thích thể thao.
+他十岁开始练网球，每天放学都去球场。 | Mười tuổi em bắt đầu tập quần vợt, ngày nào tan học cũng ra sân.
+慢慢地，他的水平越来越高，比赛的时候经常得分。 | Dần dần, trình độ em ngày càng cao, lúc thi đấu thường ghi điểm.
+后来他长高了，跳得也高，又选择了打篮球。 | Sau này em cao lên, bật nhảy cũng cao, lại chọn chơi bóng rổ.
+现在他是学校的运动员，每年都参加运动会。 | Giờ em là vận động viên của trường, năm nào cũng tham gia hội thao.
+除了体育，他也喜欢音乐，可是他唱歌的声音不太好听。 | Ngoài thể thao, em cũng thích âm nhạc, nhưng giọng hát của em không hay lắm.
+我想当画家，他想当运动员，爸爸说：“孩子喜欢什么，就让他往哪方面发展吧。” | Tôi muốn làm họa sĩ, em muốn làm vận động viên, bố nói: “Con thích gì thì cứ để con phát triển theo hướng đó.”
+reflex: Hỏi: bạn có hứng thú với môn gì? | 你对什么感兴趣？ | Bạn có hứng thú với môn gì? | 对 + việc + 感兴趣.
+reflex: Nói: ngoài chạy bộ, còn có cầu lông. | 除了跑步，还有羽毛球。 | Ngoài chạy bộ, còn có cầu lông. | 除了……还……: thêm vào.
+reflex: Nói: trừ tôi ra, mọi người đều đi. | 除了我，大家都去。 | Trừ tôi ra, mọi người đều đi. | 除了……都……: loại trừ.
+reflex: Hỏi: bạn có muốn biểu diễn một tiết mục không? | 你愿意表演一个节目吗？ | Bạn có muốn biểu diễn một tiết mục không?
+reflex: Nói: tôi quyết định tham gia cuộc thi. | 我决定参加比赛。 | Tôi quyết định tham gia cuộc thi.
+reflex: Nói: đây là một cơ hội tốt. | 这是一个好机会。 | Đây là một cơ hội tốt.
+frame: 我对___很感兴趣。 | Nói về sở thích.
+- 音乐 | Tôi rất có hứng thú với âm nhạc.
+- 体育 | Tôi rất có hứng thú với thể thao.
+- 画画 | Tôi rất có hứng thú với việc vẽ tranh.
+frame: 除了___，还有网球比赛。 | Ngoài... còn có...
+- 跑步 | Ngoài chạy bộ, còn có thi quần vợt.
+- 羽毛球 | Ngoài cầu lông, còn có thi quần vợt.
+- 篮球 | Ngoài bóng rổ, còn có thi quần vợt.
+
+=== hp3-h3-04
+grammar: gh-3-yuelaiyue
+note: 越来越 + tính từ/động từ tâm lý: ngày càng (越来越健康). 只要 A 就 B: chỉ cần A là đủ để có B. 只有 A 才 B: phải có A thì mới B. 为了 + mục đích đứng đầu câu.
+group g1 Bốn mùa: v-848 v-694 v-568 v-889 v-810 v-601 v-849 v-672
+group g2 Vườn và cây: v-648 v-675 v-547 v-548 v-842 v-919
+group g3 Dọn dẹp: v-571 v-821 v-636 v-963 v-888 v-699
+group g4 Thói quen: v-885 v-554 v-557 v-994 v-932 v-664 v-719
+group g5 Thay đổi: v-526 v-528 v-529 v-958 v-852 v-701 v-608
+group g6 Cố gắng: v-697 v-786 v-876 v-572 v-922 v-983 v-979 v-980
+dialogue: Thói quen ngủ sớm | Tiểu Lâm thấy Tiểu An dạo này khỏe hẳn.
+小林: 你最近看起来越来越健康了，有什么变化吗？ | Dạo này trông bạn ngày càng khỏe, có thay đổi gì vậy?
+小安: 我养成了早睡的习惯。以前我总是一两点才睡。 | Mình tập được thói quen ngủ sớm. Trước đây mình luôn một hai giờ sáng mới ngủ.
+小林: 早睡难吗？ | Ngủ sớm có khó không?
+小安: 开始很难，可是我坚持了一个月，终于习惯了。 | Lúc đầu khó lắm, nhưng mình kiên trì một tháng, cuối cùng cũng quen.
+小林: 你一般几点睡？ | Bạn thường ngủ lúc mấy giờ?
+小安: 十一点。早上六点起来，去公园锻炼半个小时。上课也更认真了，成绩提高了不少。 | Mười một giờ. Sáng sáu giờ dậy, ra công viên tập nửa tiếng. Lên lớp cũng chăm chú hơn, điểm tăng lên khá nhiều.
+小林: 我也打算早点儿睡，可是我常常晚上看手机。 | Mình cũng định ngủ sớm hơn, nhưng tối nào mình cũng hay xem điện thoại.
+小安: 只要把手机放在别的屋子里，就能早睡。 | Chỉ cần để điện thoại ở phòng khác là ngủ sớm được.
+dialogue: Phòng sạch | Tiểu Lâm sang phòng Tiểu An.
+小林: 你的房间真干净！ | Phòng bạn sạch thật!
+小安: 为了不让房间变脏，我每天都简单地打扫一下。 | Để phòng không bẩn, ngày nào mình cũng dọn qua một chút.
+小林: 我的房间好久没打扫了，地上很脏。 | Phòng mình lâu lắm rồi không dọn, sàn bẩn lắm.
+小安: 只有每天扫一扫，房间才能一直这么干净。 | Phải ngày nào cũng quét một chút thì phòng mới luôn sạch như thế này được.
+小林: 好，我一定努力！从今天起，我每天洗澡以后就扫地。 | Được, mình nhất định cố gắng! Từ hôm nay, ngày nào tắm xong mình cũng quét nhà.
+reading: Khu vườn của ông
+我家后面有一个小花园，四季都很漂亮。 | Sau nhà tôi có một khu vườn nhỏ, bốn mùa đều đẹp.
+每个季节，花园里的样子都不一样。 | Mỗi mùa, khu vườn lại mang một dáng vẻ khác.
+春天，草地变绿了，树上开满了花。 | Mùa xuân, bãi cỏ xanh lại, trên cây nở đầy hoa.
+夏天，太阳很大，我们常坐在树下聊天儿。 | Mùa hè, nắng gắt, chúng tôi hay ngồi dưới gốc cây trò chuyện.
+秋天，树叶变成了黄色，爷爷每天早上都去扫叶子。 | Mùa thu, lá cây chuyển sang màu vàng, sáng nào ông cũng ra quét lá.
+冬天，花园里的变化最大，草和树都好像睡着了。 | Mùa đông, khu vườn thay đổi nhiều nhất, cỏ và cây như đang ngủ.
+爷爷说：“养花跟学习一样，只有坚持，才能看见变化。” | Ông nói: “Trồng hoa cũng giống như học, phải kiên trì mới thấy được thay đổi.”
+他今年七十岁了，身体很健康，因为他一直在花园里锻炼。 | Năm nay ông bảy mươi tuổi, sức khỏe rất tốt, vì ông luôn vận động trong vườn.
+他打算后年在花园里再种一棵树。 | Ông dự định năm sau nữa trồng thêm một cái cây trong vườn. || Tā dǎsuan hòunián zài huāyuán lǐ zài zhòng yì kē shù.
+reflex: Nhận xét: dạo này trông bạn ngày càng khỏe. | 你最近越来越健康了。 | Dạo này trông bạn ngày càng khỏe. | 越来越 + tính từ, không thêm 很.
+reflex: Kể: tôi kiên trì một tháng, cuối cùng cũng quen. | 我坚持了一个月，终于习惯了。 | Tôi kiên trì một tháng, cuối cùng cũng quen.
+reflex: Khuyên: chỉ cần để điện thoại ở phòng khác là ngủ sớm được. | 只要把手机放在别的屋子里，就能早睡。 | Chỉ cần để điện thoại ở phòng khác là ngủ sớm được. | 只要……就……: điều kiện đủ.
+reflex: Nói: phải kiên trì mới thấy thay đổi. | 只有坚持，才能看见变化。 | Phải kiên trì mới thấy thay đổi. | 只有……才……: điều kiện bắt buộc.
+reflex: Nói: để giữ sức khỏe, tôi tập thể dục mỗi ngày. | 为了健康，我每天锻炼。 | Để giữ sức khỏe, tôi tập thể dục mỗi ngày.
+reflex: Hỏi: bạn thích mùa nào nhất? | 你最喜欢哪个季节？ | Bạn thích mùa nào nhất?
+frame: 天气越来越___了。 | Thay đổi dần.
+- 热 | Trời ngày càng nóng.
+- 冷 | Trời ngày càng lạnh.
+- 好 | Thời tiết ngày càng đẹp.
+frame: 只要___，就能早睡。 | Chỉ cần... là được.
+- 不看手机 | Chỉ cần không xem điện thoại là ngủ sớm được.
+- 不喝咖啡 | Chỉ cần không uống cà phê là ngủ sớm được.
+- 早点儿洗澡 | Chỉ cần tắm sớm một chút là ngủ sớm được.
+
+=== hp3-h3-05
+grammar: syl-g-3-170
+note: 或者 nối hai lựa chọn trong câu kể (早上或者晚上都可以). 还是 dùng trong câu hỏi lựa chọn (坐高铁还是坐飞机？). 往/向 + hướng: đi về phía. Phương vị ghép đọc từ đông/tây trước: 东北, 西南.
+group g1 Phương hướng: v-597 v-774 v-880 v-517 v-622 v-599 v-882
+group g2 Các miền: v-518 v-776 v-598 v-600 v-881 v-884
+group g3 Nơi chốn: v-560 v-658 v-865 v-661 v-823 v-789
+group g4 Nghỉ lễ đi chơi: v-696 v-625 v-943 v-747 v-562
+group g5 Tàu xe, máy bay: v-644 v-567 v-754 v-847 v-802 v-870 v-700
+group g6 Chọn vé: v-685 v-686 v-928 v-931 v-966 v-967
+dialogue: Mua vé đi miền Nam | Gần đến kỳ nghỉ, hai bạn lên kế hoạch.
+小安: 放假的时候，咱们去南方玩儿吧！ | Lúc nghỉ lễ, mình đi miền Nam chơi đi!
+小林: 好啊！坐高铁还是坐飞机？ | Được đấy! Đi tàu cao tốc hay máy bay?
+小安: 高铁吧，飞机常常晚点。 | Tàu cao tốc đi, máy bay hay trễ giờ.
+小林: 我在网上看看……下午三点那趟只有站票了。 | Để mình xem trên mạng... Chuyến ba giờ chiều chỉ còn vé đứng.
+小安: 站五个小时太累了，还有别的吗？ | Đứng năm tiếng mệt lắm, còn chuyến khác không?
+小林: 早上七点或者晚上八点的都有座位。 | Chuyến bảy giờ sáng hoặc tám giờ tối đều còn chỗ ngồi.
+小安: 那就早上七点的吧，买两张。 | Thế lấy chuyến bảy giờ sáng, mua hai vé.
+小林: 买好了。别忘了早点儿出发，六点半就开始检票。 | Mua xong rồi. Nhớ xuất phát sớm, sáu rưỡi đã bắt đầu soát vé.
+dialogue: Trên taxi | Đến nơi, hai bạn bắt xe ra biển.
+司机: 你们去哪儿？ | Các bạn đi đâu?
+小安: 去海边。我们是外地来的游客，不太认识方向。 | Ra biển ạ. Bọn cháu là khách ở nơi khác đến, không rành đường lắm.
+司机: 海在城市的东边，往东开二十分钟就到。 | Biển ở phía đông thành phố, chạy về hướng đông hai mươi phút là tới.
+小林: 坐船去对面的山要多长时间？ | Đi thuyền sang ngọn núi bên kia mất bao lâu ạ?
+司机: 一个小时左右。一米二以下的孩子和七十岁以上的老人不用买票。 | Khoảng một tiếng. Trẻ em dưới một mét hai và người già trên bảy mươi tuổi không cần mua vé.
+小安: 那我们先去海边，然后去爬山！ | Thế bọn mình ra biển trước, rồi đi leo núi!
+reading: Bắc và Nam
+我们国家很大，北方和南方很不一样。 | Đất nước chúng tôi rất rộng, miền Bắc và miền Nam rất khác nhau.
+东南有很多海，西北有很多山。 | Phía đông nam có nhiều biển, phía tây bắc có nhiều núi.
+我是北方人，家在东北，冬天非常冷。 | Tôi là người miền Bắc, nhà ở vùng Đông Bắc, mùa đông vô cùng lạnh.
+去年假期，我第一次离开家，去西南的一个城市旅游。 | Kỳ nghỉ năm ngoái, tôi lần đầu xa nhà, đi du lịch một thành phố ở phía tây nam.
+那里游客很多，还有很多西方人。我们一辆车坐了二十多个人，司机一边开车一边给我们介绍。 | Ở đó rất đông du khách, còn có nhiều người phương Tây. Một chiếc xe chở hơn hai mươi người, bác tài vừa lái xe vừa giới thiệu cho chúng tôi.
+第二天早上五点，我们就爬到山上，看太阳从东方出来。 | Năm giờ sáng hôm sau, chúng tôi đã leo lên núi, ngắm mặt trời mọc ở phía đông.
+傍晚，我们站在山上往西看，太阳正慢慢下山，美得我张大了嘴。 | Chiều tối, chúng tôi đứng trên núi nhìn về phía tây, mặt trời đang từ từ lặn, đẹp đến mức tôi há hốc miệng.
+回来的时候，飞机晚点了两个小时，晚上十点才起飞。 | Lúc về, máy bay trễ hai tiếng, mười giờ tối mới cất cánh.
+reflex: Hỏi: đi tàu cao tốc hay máy bay? | 坐高铁还是坐飞机？ | Đi tàu cao tốc hay máy bay? | Câu hỏi lựa chọn dùng 还是.
+reflex: Nói: sáng hoặc tối đều được. | 早上或者晚上都可以。 | Sáng hoặc tối đều được. | Câu kể dùng 或者.
+reflex: Nói: chỉ còn vé đứng. | 只有站票了。 | Chỉ còn vé đứng.
+reflex: Hỏi: chuyến này có trễ giờ không? | 这趟车晚点吗？ | Chuyến này có trễ giờ không?
+reflex: Nói: chúng tôi là khách ở nơi khác đến. | 我们是外地来的游客。 | Chúng tôi là khách ở nơi khác đến.
+reflex: Chỉ đường: chạy về phía đông hai mươi phút là tới. | 往东开二十分钟就到。 | Chạy về phía đông hai mươi phút là tới.
+frame: 早上或者___都可以。 | Hai lựa chọn đều được.
+- 晚上 | Sáng hoặc tối đều được.
+- 下午 | Sáng hoặc chiều đều được.
+- 明天早上 | Sáng nay hoặc sáng mai đều được.
+frame: ___岁以下的孩子不用买票。 | 以下 đứng sau con số.
+- 六 | Trẻ em dưới sáu tuổi không cần mua vé.
+- 三 | Trẻ em dưới ba tuổi không cần mua vé.
+- 十 | Trẻ em dưới mười tuổi không cần mua vé.
+
+=== hp3-h3-06
+grammar: gh-3-ting
+note: 挺 + tính từ + 的: khá là, giọng khẩu ngữ, nhẹ hơn 很 khi khen (挺安静的). 不用 + động từ: không cần (不用您自己带). 行 ở cuối câu: được, ổn (银行卡也行).
+group g1 Nhận phòng: v-533 v-510 v-674 v-666 v-632 v-767
+group g2 Thanh toán: v-725 v-907 v-937 v-680 v-908 v-540
+group g3 Hành lý: v-909 v-893 v-578 v-575 v-574
+group g4 Xung quanh: v-633 v-590 v-592 v-976 v-679 v-753
+dialogue: Nhận phòng | Tiểu An đến quầy lễ tân khách sạn.
+服务员: 您好，欢迎来到我们宾馆！ | Xin chào, chào mừng chị đến khách sạn của chúng tôi!
+小安: 你好，我在网上订了一个房间，住两个晚上。 | Chào anh, tôi đã đặt một phòng trên mạng, ở hai đêm.
+服务员: 请给我看一下您的护照。几位大人？ | Cho tôi xem hộ chiếu của chị. Mấy người lớn ạ?
+小安: 两个大人，我和我朋友。 | Hai người lớn, tôi và bạn tôi.
+服务员: 好的。请在这张纸上写一下您的手机号码。 | Vâng. Chị viết giúp số điện thoại vào tờ giấy này.
+小安: 可以用信用卡吗？ | Dùng thẻ tín dụng được không?
+服务员: 可以，信用卡、银行卡都行。 | Được ạ, thẻ tín dụng hay thẻ ngân hàng đều được.
+小安: 我想换一个大一点儿的房间，可以吗？ | Tôi muốn đổi sang phòng rộng hơn một chút, được không?
+服务员: 可以，不过要加一百块。这是您的房卡，房间在八层。 | Được, nhưng phải thêm một trăm tệ. Đây là thẻ phòng của chị, phòng ở tầng tám.
+dialogue: Hỏi lễ tân | Tiểu An hỏi thêm vài điều.
+小安: 请问，附近有地铁站吗？ | Xin hỏi, gần đây có ga tàu điện ngầm không?
+服务员: 有，走路五分钟。这是一张地图，地点我已经画好了。 | Có, đi bộ năm phút. Đây là bản đồ, tôi đã đánh dấu chỗ rồi.
+小安: 太好了。我的箱子很大，能先放在这里吗？ | Tốt quá. Vali của tôi rất to, để tạm ở đây được không?
+服务员: 没问题，我们帮您把行李送到房间，不用您自己带上去。 | Không vấn đề gì, chúng tôi sẽ mang hành lý lên phòng giúp chị, chị không cần tự mang lên.
+小安: 你们的服务挺好的！ | Dịch vụ ở đây khá tốt đấy!
+reading: Nhận xét về khách sạn
+这次旅游，我们住在一家小宾馆。 | Chuyến du lịch này, chúng tôi ở một khách sạn nhỏ.
+宾馆的地点很好，附近有很多饭店和商店。 | Vị trí khách sạn rất tốt, gần đó có nhiều quán ăn và cửa hàng.
+房间不大，可是很干净，环境也挺安静的。 | Phòng không lớn, nhưng rất sạch, không gian cũng khá yên tĩnh.
+晚上开着窗户，风吹进来，很凉快。 | Buổi tối mở cửa sổ, gió thổi vào, rất mát.
+服务员很热情，给了我们一张纸做的地图，上面写着好玩儿的地方。 | Nhân viên rất nhiệt tình, đưa chúng tôi một tấm bản đồ giấy, trên đó ghi những chỗ vui chơi.
+我们的箱子太大，他们就帮我们换了一个大小合适的房间。 | Vali của chúng tôi to quá, họ liền đổi cho chúng tôi một phòng rộng vừa phải.
+办手续很快，用银行卡就能付钱。 | Làm thủ tục rất nhanh, dùng thẻ ngân hàng là trả tiền được.
+总的来说，我对这家宾馆很满意。 | Nói chung, tôi rất hài lòng với khách sạn này.
+reflex: Nói ở lễ tân: tôi đã đặt một phòng, ở hai đêm. | 我订了一个房间，住两个晚上。 | Tôi đã đặt một phòng, ở hai đêm.
+reflex: Hỏi: dùng thẻ tín dụng được không? | 可以用信用卡吗？ | Dùng thẻ tín dụng được không?
+reflex: Xin: tôi muốn đổi phòng khác. | 我想换一个房间。 | Tôi muốn đổi phòng khác.
+reflex: Hỏi: gần đây có ga tàu điện ngầm không? | 附近有地铁站吗？ | Gần đây có ga tàu điện ngầm không?
+reflex: Khen: dịch vụ ở đây khá tốt. | 你们的服务挺好的。 | Dịch vụ ở đây khá tốt. | 挺……的: khá, nhẹ nhàng hơn 很.
+reflex: Từ chối giúp đỡ: không cần, tôi tự mang được. | 不用，我自己带上去。 | Không cần, tôi tự mang lên được. | 不用 + động từ: không cần.
+frame: 这里的环境挺___的。 | Khen nhẹ nhàng với 挺.
+- 安静 | Không gian ở đây khá yên tĩnh.
+- 好 | Không gian ở đây khá tốt.
+- 凉快 | Ở đây khá mát mẻ.
+frame: 可以用___吗？ | Hỏi cách thanh toán.
+- 信用卡 | Dùng thẻ tín dụng được không?
+- 银行卡 | Dùng thẻ ngân hàng được không?
+- 手机 | Trả bằng điện thoại được không?
+
+=== hp3-h3-07
+grammar: gh-3-yizhi
+note: 一直 có hai nghĩa: đi thẳng (一直走) và liên tục suốt (一直下雨). 向/往 + hướng + động từ: 向右走. 应该 là “nên”, 必须 là “bắt buộc phải”; phủ định của 必须 thường là 不用.
+group g1 Đường phố: v-707 v-765 v-763 v-762 v-670 v-588 v-667
+group g2 Vị trí: v-591 v-589 v-982 v-770 v-894 v-934 v-769
+group g3 Xe cộ: v-797 v-991 v-803 v-936 v-619
+group g4 An toàn: v-505 v-898 v-988 v-525 v-939
+group g5 Phỏng đoán: v-573 v-688 v-730
+dialogue: Lạc đường | Tiểu An gọi điện cho Tiểu Lâm.
+小安: 喂，小林，我好像走错了，找不到你说的那个地方。 | A lô, Lâm ơi, hình như mình đi nhầm rồi, không tìm thấy chỗ bạn nói.
+小林: 别着急。你现在在哪儿？你面前有什么？ | Đừng lo. Bây giờ bạn ở đâu? Trước mặt bạn có gì?
+小安: 我面前是一条河，河边有一家银行。 | Trước mặt mình là một con sông, bên sông có một ngân hàng.
+小林: 看来你骑过了。你应该在第二个路口向右，不是第一个。 | Xem ra bạn đạp xe quá rồi. Lẽ ra bạn phải rẽ phải ở ngã tư thứ hai, không phải thứ nhất.
+小安: 那我现在怎么走？ | Thế bây giờ mình đi thế nào?
+小林: 往回骑大概两百米，到红绿灯那儿向左，然后一直走。 | Đạp ngược lại khoảng hai trăm mét, đến chỗ đèn giao thông thì rẽ trái, rồi đi thẳng.
+小安: 我看见了，路边有一个公交车站，在两条马路中间。 | Mình thấy rồi, bên đường có một bến xe buýt, nằm giữa hai con đường.
+小林: 对，就是那条街。我在街口等你。 | Đúng rồi, chính là con phố đó. Mình đợi bạn ở đầu phố.
+dialogue: Chú ý an toàn | Tiểu An cuối cùng cũng đến nơi.
+小林: 你终于到了！这条路汽车很多，骑自行车必须注意安全。 | Cuối cùng bạn cũng tới! Đường này nhiều ô tô lắm, đi xe đạp phải chú ý an toàn.
+小安: 是啊，几乎每个路口都有很多车。 | Đúng vậy, hầu như ngã tư nào cũng đông xe.
+小林: 过马路的时候，一定要看红绿灯，小心点儿。 | Lúc qua đường nhất định phải nhìn đèn giao thông, cẩn thận một chút.
+小安: 知道了。下次我坐地铁来，更方便。 | Biết rồi. Lần sau mình đi tàu điện ngầm, tiện hơn.
+reading: Lần lạc đường đầu tiên
+来北京的第一个星期，我几乎每天都走错路。 | Tuần đầu tiên đến Bắc Kinh, hầu như ngày nào tôi cũng đi nhầm đường.
+有一次我骑自行车去银行，在一个路口走错了方向。 | Có lần tôi đạp xe đến ngân hàng, đi nhầm hướng ở một ngã tư.
+我一直向前骑，骑了半个小时，看来是越走越远了。 | Tôi cứ đạp thẳng về phía trước, đạp nửa tiếng, xem ra càng đi càng xa.
+后来我在一条小河边停下来，地上有很多树叶，周围一个人也没有。 | Sau đó tôi dừng lại bên một con sông nhỏ, dưới đất có rất nhiều lá cây, xung quanh không có lấy một người.
+我拿出手机看地图，才发现银行就在我家和学校中间。 | Tôi lấy điện thoại ra xem bản đồ, mới phát hiện ngân hàng nằm ngay giữa nhà tôi và trường.
+从那以后，我出门以前都先在地图上看好路。 | Từ đó trở đi, trước khi ra ngoài tôi đều xem kỹ đường trên bản đồ.
+妈妈在电话里说：“在外面要注意安全，骑车的时候应该慢一点儿。” | Mẹ nói qua điện thoại: “Ở bên ngoài phải chú ý an toàn, lúc đạp xe nên đi chậm một chút.”
+reflex: Báo: hình như tôi đi nhầm đường rồi. | 我好像走错路了。 | Hình như tôi đi nhầm đường rồi.
+reflex: Hỏi: trước mặt bạn có gì? | 你面前有什么？ | Trước mặt bạn có gì?
+reflex: Chỉ đường: đến đèn giao thông thì rẽ trái, rồi đi thẳng. | 到红绿灯向左，然后一直走。 | Đến đèn giao thông thì rẽ trái, rồi đi thẳng. | 一直走: đi thẳng.
+reflex: Nói: đi tiếp khoảng hai trăm mét. | 再走大概两百米。 | Đi tiếp khoảng hai trăm mét. | 大概 đứng trước con số: khoảng.
+reflex: Nhắc: đi xe đạp phải chú ý an toàn. | 骑自行车必须注意安全。 | Đi xe đạp phải chú ý an toàn.
+reflex: Kết luận: xem ra bạn đi quá rồi. | 看来你走过了。 | Xem ra bạn đi quá rồi.
+frame: 一直走，就能看见___。 | Đi thẳng là thấy.
+- 银行 | Đi thẳng là thấy ngân hàng.
+- 那条河 | Đi thẳng là thấy con sông đó.
+- 红绿灯 | Đi thẳng là thấy đèn giao thông.
+frame: 过马路的时候，应该___。 | Lời khuyên khi qua đường.
+- 看红绿灯 | Lúc qua đường nên nhìn đèn giao thông.
+- 小心汽车 | Lúc qua đường nên cẩn thận ô tô.
+- 走慢一点儿 | Lúc qua đường nên đi chậm một chút.
+
+=== hp3-h3-08
+grammar: gram-3-shi-de
+note: 是……的 hỏi và kể chi tiết của việc đã xảy ra: lúc nào, ở đâu, bằng cách nào (你是在哪儿丢的？). 还 đọc huán khi là “trả lại” (还给你), đọc hái khi là “vẫn, còn”. 一把伞: 把 là lượng từ cho vật có tay cầm.
+group g1 Đồ vật: v-613 v-896 v-972 v-820 v-516 v-506 v-992
+group g2 Mất và tìm: v-596 v-539 v-582 v-617 v-624 v-815 v-895
+group g3 Máy móc: v-652 v-653 v-728 v-706 v-887 v-721
+group g4 Mượn và trả: v-715 v-678 v-692 v-874 v-807 v-933
+group g5 Gặp khó: v-775 v-781 v-713 v-511 v-621 v-953
+group g6 Lo và giúp: v-969 v-790 v-514 v-948 v-543 v-965
+dialogue: Tai nghe biến mất | Sau giờ học, Tiểu An lục tung cặp.
+小安: 我的耳机不见了！ | Tai nghe của mình biến mất rồi!
+小林: 别着急，你是什么时候发现的？ | Đừng lo, bạn phát hiện ra lúc nào?
+小安: 刚才。上午我在图书馆一边听音乐一边看报纸。 | Vừa nãy. Buổi sáng mình ở thư viện vừa nghe nhạc vừa đọc báo.
+小林: 你是在图书馆丢的吗？ | Bạn làm mất ở thư viện à?
+小安: 可能是。我记得我把耳机放在桌子上了，后来就忘记拿了。 | Có thể. Mình nhớ là mình để tai nghe trên bàn, sau đó quên cầm theo.
+小林: 不行，我们得马上去问问。 | Không được, mình phải đi hỏi ngay.
+dialogue: Ở quầy đồ thất lạc | Hai bạn đến quầy thông tin thư viện.
+工作人员: 你丢的耳机是怎样的？ | Tai nghe em làm mất trông thế nào?
+小安: 白色的，有点儿旧，像这个手机一样大。 | Màu trắng, hơi cũ, to cỡ cái điện thoại này.
+工作人员: 这里有两个白色的，你认得哪个是你的吗？ | Ở đây có hai cái màu trắng, em nhận ra cái nào là của em không?
+小安: 认得，这个是我的。上面有一张小照片，是我和我妹妹。 | Nhận ra ạ, cái này là của em. Trên đó có một tấm ảnh nhỏ, là em và em gái.
+工作人员: 好，请写清楚你的名字和电话号码。 | Được, em ghi rõ tên và số điện thoại nhé.
+小安: 谢谢你们的帮助！ | Cảm ơn sự giúp đỡ của các anh chị!
+reading: Người hay quên
+我是一个很容易忘记东西的人。 | Tôi là người rất hay quên đồ.
+上个月，我借了朋友的相机去旅游，回来以后找不到了。 | Tháng trước, tôi mượn máy ảnh của bạn đi du lịch, về nhà thì không tìm thấy.
+我到处找，房间里、包里都找了，还是没有。 | Tôi tìm khắp nơi, trong phòng, trong túi đều tìm rồi, vẫn không thấy.
+我很着急，怕没办法还给他。 | Tôi rất lo, sợ không có cách nào trả lại cho bạn.
+朋友给我打电话，我的手机正好关机了，没接到。开机以后，我马上给他回了电话。 | Bạn gọi điện cho tôi, điện thoại tôi lại đúng lúc tắt máy nên không nghe được. Bật máy xong, tôi gọi lại cho bạn ngay.
+我把遇到的难题告诉了他，他说：“别怕，我们一起想办法解决。” | Tôi kể cho bạn nghe chuyện khó mình gặp phải, bạn nói: “Đừng sợ, chúng ta cùng nghĩ cách giải quyết.”
+最后，我在洗衣机后面发现了相机，原来是它掉下去了。 | Cuối cùng, tôi phát hiện ra máy ảnh ở sau máy giặt, hóa ra nó rơi xuống đó.
+从那以后，我用一个有用的方法：出门以前，把要带的东西写下来，关门以前再看一遍。 | Từ đó, tôi dùng một cách rất hữu ích: trước khi ra ngoài, viết ra những thứ cần mang, trước khi đóng cửa thì xem lại một lượt.
+可是上个星期，我又把一把伞忘在了公交车上。看来，这个习惯真难改啊！ | Nhưng tuần trước, tôi lại để quên một chiếc ô trên xe buýt. Xem ra, thói quen này thật khó sửa!
+reflex: Báo: tai nghe của tôi biến mất rồi! | 我的耳机不见了！ | Tai nghe của tôi biến mất rồi!
+reflex: Hỏi: bạn làm mất ở đâu? | 你是在哪儿丢的？ | Bạn làm mất ở đâu? | 是……的 hỏi chi tiết của việc đã xảy ra.
+reflex: Kể: tôi nhớ là đã để nó trên bàn. | 我记得我把它放在桌子上了。 | Tôi nhớ là đã để nó trên bàn.
+reflex: Nói: ngày mai tôi trả máy ảnh cho bạn. | 明天我把相机还给你。 | Ngày mai tôi trả máy ảnh cho bạn. | 还 ở đây đọc huán: trả lại.
+reflex: Trấn an: đừng sợ, chúng ta cùng nghĩ cách. | 别怕，我们一起想办法。 | Đừng sợ, chúng ta cùng nghĩ cách.
+reflex: Hỏi: cái ô của bạn trông thế nào? | 你的伞是怎样的？ | Cái ô của bạn trông thế nào?
+frame: 你是___丢的？ | Hỏi chi tiết với 是……的.
+- 在哪儿 | Bạn làm mất ở đâu?
+- 什么时候 | Bạn làm mất lúc nào?
+- 怎么 | Bạn làm mất thế nào?
+frame: 我把___忘在公交车上了。 | Để quên đồ ở đâu.
+- 一把伞 | Tôi để quên một chiếc ô trên xe buýt.
+- 耳机 | Tôi để quên tai nghe trên xe buýt.
+- 相机 | Tôi để quên máy ảnh trên xe buýt.
+
+=== hp3-h3-09
+grammar: gh-3-ruguo-jiu
+note: 如果 A，就 B: nếu A thì B; 就 đứng sau chủ ngữ của vế sau (如果您不能吃，我们就不加). Lượng từ mượn từ đồ đựng: 一碗饭, 一盘菜, 一瓶水. 尝尝 (nếm thử) đọc cháng.
+group g1 Đói, no, khát: v-610 v-515 v-732 v-553 v-905 v-947
+group g2 Món ăn: v-687 v-785 v-918 v-620 v-866 v-545
+group g3 Đồ ngọt và trái cây: v-580 v-535 v-850 v-855 v-695 v-883 v-891
+group g4 Đồ uống: v-938 v-720 v-794 v-742 v-534 v-536 v-796
+group g5 Bát đũa: v-741 v-825 v-869 v-792 v-924
+dialogue: Gọi món | Tiểu An ăn ở một quán nổi tiếng.
+服务员: 这是菜单，您看看想吃点儿什么。 | Đây là thực đơn, chị xem muốn ăn gì.
+小安: 你们这儿最有名的菜是什么？ | Món nổi tiếng nhất ở đây là gì?
+服务员: 我们的鸡和羊肉都很有名，很多客人都专门来尝。 | Gà và thịt cừu của chúng tôi đều nổi tiếng, nhiều khách đến chỉ để ăn thử.
+小安: 这个鸡里有花生吗？我不能吃花生。 | Món gà này có lạc không? Tôi không ăn được lạc.
+服务员: 有一点儿。如果您不能吃，我们就不加花生。 | Có một chút. Nếu chị không ăn được thì chúng tôi không cho lạc.
+小安: 太好了。再要一碗米饭。 | Tốt quá. Thêm một bát cơm nữa.
+服务员: 喝点儿什么饮料？我们有啤酒、矿泉水，还有新鲜的西瓜汁。 | Chị uống gì? Chúng tôi có bia, nước khoáng, còn có nước ép dưa hấu tươi.
+小安: 我不喝酒。来一瓶冰的矿泉水吧，我渴死了。 | Tôi không uống rượu bia. Cho một chai nước khoáng lạnh, tôi khát chết mất.
+dialogue: Tối muộn ở nhà | Hai bạn cùng phòng thấy đói.
+小林: 我饿了，冰箱里还有什么吃的？ | Mình đói rồi, trong tủ lạnh còn gì ăn không?
+小安: 只有两包方便面和几个香蕉。 | Chỉ còn hai gói mì ăn liền và mấy quả chuối.
+小林: 方便面不健康。我们叫外卖吧？ | Mì ăn liền không tốt cho sức khỏe. Mình gọi đồ ăn ngoài nhé?
+小安: 好啊。如果太晚了，就点附近那家吧，送得快。 | Được. Nếu muộn quá thì gọi quán gần đây, giao nhanh.
+小林: 我还想吃冰激凌！ | Mình còn muốn ăn kem nữa!
+小安: 吃那么多，你不怕吃不下吗？ | Ăn nhiều thế, bạn không sợ ăn không nổi à?
+小林: 没关系，我还没饱呢！ | Không sao, mình vẫn chưa no mà!
+reading: Sinh nhật bà
+上个周末是奶奶的生日，我们一家人一块儿在家吃饭。 | Cuối tuần trước là sinh nhật bà, cả nhà tôi cùng ăn cơm ở nhà.
+妈妈做了很多菜，有鸡，有牛肉，还有奶奶最喜欢的羊肉汤。 | Mẹ nấu rất nhiều món, có gà, có thịt bò, còn có canh thịt cừu bà thích nhất.
+桌子上放着新的碗、盘子、筷子和勺子。 | Trên bàn bày bát, đĩa, đũa và thìa mới.
+爸爸从冰箱里拿出几瓶啤酒，给我们小孩儿拿了饮料。 | Bố lấy mấy chai bia trong tủ lạnh ra, lấy nước ngọt cho bọn trẻ chúng tôi.
+吃完饭，我们又吃了西瓜和香蕉，大家都饱了。爸爸把空瓶子都收好了。 | Ăn cơm xong, chúng tôi lại ăn dưa hấu và chuối, ai cũng no. Bố dọn hết vỏ chai.
+最后，我拿出了一个大蛋糕。奶奶说：“蛋糕太甜了，我不能吃太多糖。” | Cuối cùng, tôi mang ra một chiếc bánh ngọt lớn. Bà nói: “Bánh ngọt quá, bà không ăn được nhiều đường.”
+我说：“没关系，如果您觉得太甜，就尝一小口吧。” | Tôi nói: “Không sao ạ, nếu bà thấy ngọt quá thì nếm một miếng nhỏ thôi.”
+奶奶吃了一块，笑着说：“这是我吃过最好吃的蛋糕！” | Bà ăn một miếng, cười nói: “Đây là chiếc bánh ngon nhất bà từng ăn!”
+reflex: Hỏi: món nổi tiếng nhất ở đây là gì? | 你们这儿最有名的菜是什么？ | Món nổi tiếng nhất ở đây là gì?
+reflex: Dặn: tôi không ăn được lạc, đừng cho lạc. | 我不能吃花生，请不要加花生。 | Tôi không ăn được lạc, đừng cho lạc.
+reflex: Gọi: cho một chai nước khoáng lạnh. | 来一瓶冰的矿泉水。 | Cho một chai nước khoáng lạnh. | 瓶 là lượng từ mượn từ đồ đựng.
+reflex: Đề nghị: nếu muộn quá thì gọi đồ ăn ngoài. | 如果太晚了，就叫外卖吧。 | Nếu muộn quá thì gọi đồ ăn ngoài. | 如果……就……
+reflex: Mời: bạn nếm thử món này đi. | 你尝尝这个菜吧。 | Bạn nếm thử món này đi.
+reflex: Nói: tôi no rồi, không ăn nổi nữa. | 我饱了，吃不下了。 | Tôi no rồi, không ăn nổi nữa.
+frame: 如果您不能吃___，我们就不加。 | Dặn không cho một thứ.
+- 花生 | Nếu chị không ăn được lạc thì chúng tôi không cho.
+- 糖 | Nếu chị không ăn được đường thì chúng tôi không cho.
+- 鸡蛋 | Nếu chị không ăn được trứng thì chúng tôi không cho.
+frame: 再要一___。 | Gọi thêm với lượng từ đồ đựng.
+- 碗米饭 | Thêm một bát cơm.
+- 盘鸡 | Thêm một đĩa gà.
+- 瓶啤酒 | Thêm một chai bia.
+
+=== hp3-h3-10
+grammar: gh-3-compare-yiyang
+note: A 跟 B 一样 (+ tính từ): giống nhau, bằng nhau; phủ định 不一样. So sánh hơn: A 比 B 更……; A 比 B 差一点儿. 只 (zhǐ) là “chỉ”; 一种: một loại. Tiền khẩu ngữ 块/毛, viết là 元/角.
+group g1 Quần áo: v-558 v-577 v-824 v-812 v-606 v-901 v-845
+group g2 Vóc dáng: v-793 v-839 v-502 v-605 v-668 v-778
+group g3 Màu và kiểu: v-681 v-744 v-984 v-851 v-541 v-925
+group g4 So sánh: v-521 v-646 v-551 v-552 v-665 v-663
+group g5 Chọn và thử: v-833 v-913 v-531 v-929 v-975 v-788 v-791
+group g6 Tiền và cân: v-923 v-704 v-768 v-716 v-647 v-832 v-917 v-844
+dialogue: Chọn áo | Tiểu Mỹ mua áo để đi phỏng vấn.
+店员: 您好，想买点儿什么？ | Chào chị, chị muốn mua gì ạ?
+小美: 我想买一件上衣，下个星期面试的时候穿。 | Tôi muốn mua một chiếc áo, tuần sau mặc đi phỏng vấn.
+店员: 这件蓝衬衫怎么样？很多女生都喜欢。 | Chiếc sơ mi xanh này thế nào ạ? Nhiều bạn nữ thích lắm.
+小美: 我试试……好像有点儿短。 | Để tôi thử... Hình như hơi ngắn.
+店员: 您再试试这件，颜色一样，大一号。 | Chị thử chiếc này xem, cùng màu, to hơn một cỡ.
+小美: 这件比较合适。还有别的颜色吗？ | Chiếc này khá vừa. Còn màu khác không?
+店员: 除了蓝的以外，还有黄色的，黄色的更特别。 | Ngoài màu xanh, còn có màu vàng, màu vàng đặc biệt hơn.
+小美: 黄色的跟蓝色的价钱一样吗？ | Màu vàng với màu xanh giá như nhau không?
+店员: 一样，都是一百九十九。 | Như nhau, đều là một trăm chín mươi chín.
+小美: 那我选蓝的吧。我能拍照给我妈妈看看吗？ | Thế tôi chọn màu xanh. Tôi chụp ảnh gửi mẹ xem được không?
+dialogue: Ở chợ | Tiểu An mua hoa quả và đồ dùng.
+小安: 苹果多少钱一斤？ | Táo bao nhiêu tiền một cân?
+老板: 六块五毛一斤。 | Sáu tệ rưỡi một cân.
+小安: 一公斤是两斤，对吧？我要一公斤。 | Một ki-lô-gam là hai cân, đúng không? Cho tôi một ki-lô-gam.
+老板: 好，一共十三块。还要别的吗？ | Được, tổng cộng mười ba tệ. Còn lấy gì nữa không?
+小安: 再要一个牙刷。 | Thêm một cái bàn chải đánh răng.
+老板: 牙刷有两种，这种软一点儿，刷牙更舒服。 | Bàn chải có hai loại, loại này mềm hơn, đánh răng dễ chịu hơn.
+小安: 两种差不多，我只要便宜的。 | Hai loại cũng như nhau, tôi chỉ lấy loại rẻ. || Liǎng zhǒng chàbuduō, wǒ zhǐ yào piányi de.
+老板: 便宜的三块五角，一共十六块五。 | Loại rẻ ba tệ năm hào, tổng cộng mười sáu tệ rưỡi.
+reading: Hai chị em
+我和姐姐长得差不多，可是穿衣服的习惯很不一样。 | Tôi và chị gái trông gần giống nhau, nhưng thói quen ăn mặc rất khác nhau.
+姐姐比较瘦，喜欢穿裙子和大衣。 | Chị khá gầy, thích mặc váy và áo khoác dài.
+我有点儿胖，个子也比她矮，所以喜欢穿短裤和衬衫。 | Tôi hơi mập, người cũng thấp hơn chị, nên thích mặc quần đùi và áo sơ mi.
+姐姐的数学很好，我比她差多了；可是我跑步比她快。 | Chị học toán rất giỏi, tôi kém chị nhiều; nhưng tôi chạy nhanh hơn chị.
+有一次，我们在市中心的商场看见一双鞋。 | Có lần, chúng tôi nhìn thấy một đôi giày ở trung tâm thương mại giữa thành phố.
+那双鞋很特别，我觉得好看，姐姐却说难看。 | Đôi giày đó rất đặc biệt, tôi thấy đẹp, chị lại nói xấu.
+最后，我们一人买了一双不同颜色的。 | Cuối cùng, mỗi người mua một đôi khác màu.
+回家的路上，好多人看我们，好像在说：“这两个女孩儿真像！” | Trên đường về, rất nhiều người nhìn chúng tôi, như đang nói: “Hai cô bé này giống nhau thật!”
+reflex: Hỏi: màu vàng và màu xanh giá như nhau không? | 黄色的跟蓝色的价钱一样吗？ | Màu vàng và màu xanh giá như nhau không? | A 跟 B 一样.
+reflex: Nhận xét: chiếc này hình như hơi ngắn. | 这件好像有点儿短。 | Chiếc này hình như hơi ngắn.
+reflex: Hỏi: còn màu khác không? | 还有别的颜色吗？ | Còn màu khác không?
+reflex: Hỏi giá: táo bao nhiêu tiền một cân? | 苹果多少钱一斤？ | Táo bao nhiêu tiền một cân? | 一斤 = nửa ki-lô-gam.
+reflex: So sánh: chiếc này hợp hơn chiếc kia. | 这件比那件更合适。 | Chiếc này hợp hơn chiếc kia. | A 比 B 更 + tính từ.
+reflex: Nói: tôi và chị gái gần giống nhau. | 我跟姐姐差不多。 | Tôi và chị gái gần giống nhau.
+frame: 这件跟那件___。 | So sánh ngang bằng hoặc khác.
+- 一样大 | Chiếc này và chiếc kia to như nhau.
+- 差不多 | Chiếc này và chiếc kia gần giống nhau.
+- 不一样 | Chiếc này và chiếc kia không giống nhau.
+frame: 我想试试___。 | Xin thử đồ.
+- 这件衬衫 | Tôi muốn thử chiếc sơ mi này.
+- 那条裙子 | Tôi muốn thử chiếc váy kia.
+- 这双鞋 | Tôi muốn thử đôi giày này.
+
+=== hp3-h3-11
+grammar: gh-3-modal-yinggai-bixu-dei
+note: 得 (děi): phải, khẩu ngữ (你得先来检查). 应该 / 该: nên. 最好: tốt nhất là, nhẹ nhàng hơn 应该. 得 còn đọc dé khi là “mắc, được” (得了感冒).
+group g1 Cơ thể: v-612 v-705 v-750 v-864 v-916 v-995 v-861 v-827
+group g2 Bị ốm: v-639 v-615 v-583 v-698 v-550 v-941
+group g3 Bệnh viện: v-537 v-989 v-564 v-542 v-808
+group g4 Lo và yên tâm: v-579 v-662 v-626 v-655 v-971 v-940
+group g5 Lời khuyên: v-635 v-587 v-996 v-746 v-841
+dialogue: Hẹn khám | Tiểu An gọi điện đến phòng khám.
+小安: 你好，我想约个时间看病。 | Chào chị, tôi muốn hẹn giờ khám bệnh.
+护士: 您哪儿不舒服？ | Chị khó chịu ở đâu?
+小安: 我感冒了，从前天开始发烧，耳朵也有点儿疼。 | Tôi bị cảm, từ hôm kia bắt đầu sốt, tai cũng hơi đau.
+护士: 那您得先来检查一下。明天上午九点可以吗？ | Vậy chị phải đến kiểm tra trước. Chín giờ sáng mai được không?
+小安: 可以。我要带什么吗？ | Được. Tôi cần mang gì không?
+护士: 带上护照就行。 | Mang hộ chiếu là được.
+dialogue: Gặp bác sĩ | Sáng hôm sau.
+医生: 张开嘴，我看看。牙疼吗？ | Há miệng ra, tôi xem nào. Có đau răng không?
+小安: 牙不疼，就是嗓子很疼。 | Răng không đau, chỉ là họng đau lắm.
+医生: 你得的是感冒，不用害怕，也不用住院。 | Cô bị cảm thôi, không cần sợ, cũng không cần nhập viện. || Nǐ dé de shì gǎnmào, búyòng hàipà, yě búyòng zhùyuàn.
+医生: 这几天你最好在家休息，多喝水。 | Mấy ngày này tốt nhất cô ở nhà nghỉ ngơi, uống nhiều nước.
+小安: 我还能去上课吗？ | Tôi vẫn đi học được chứ?
+医生: 你该请假休息两天，不然会影响别的同学。 | Cô nên xin nghỉ hai ngày, nếu không sẽ ảnh hưởng đến các bạn khác.
+小安: 好的，我放心了。 | Vâng, tôi yên tâm rồi.
+reading: Ông nằm viện
+上个月，爷爷走路的时候不小心摔了一下，腿和脚都很疼，只好住院。 | Tháng trước, ông đi đường không cẩn thận bị ngã, chân và bàn chân đều rất đau, đành phải nhập viện.
+医生给他查了好几次，说老人的病得慢慢好。 | Bác sĩ kiểm tra cho ông mấy lần, nói bệnh của người già phải từ từ mới khỏi. || Yīshēng gěi tā chá le hǎo jǐ cì, shuō lǎorén de bìng děi mànmàn hǎo.
+爸爸工作很忙，叔叔每天都去医院照顾他。 | Bố tôi bận việc, chú ngày nào cũng vào viện chăm ông.
+同一个房间的病人都很关心爷爷，常常跟他聊天儿。 | Các bệnh nhân cùng phòng đều rất quan tâm đến ông, hay trò chuyện với ông.
+我很担心，每个周末都去看他。 | Tôi rất lo, cuối tuần nào cũng vào thăm ông.
+爷爷的头发全白了，脸也瘦了，护士说他的身高好像比以前矮了一点儿。 | Tóc ông bạc trắng, mặt cũng gầy đi, y tá nói chiều cao của ông hình như thấp hơn trước một chút.
+医生给他用了新药，不久，爷爷就出院了。 | Bác sĩ cho ông dùng thuốc mới, không lâu sau ông được ra viện.
+他笑着说：“你们放心吧，我还能自己走路呢！” | Ông cười nói: “Các con yên tâm đi, ông vẫn tự đi được mà!”
+reflex: Gọi điện: tôi muốn hẹn giờ khám bệnh. | 我想约个时间看病。 | Tôi muốn hẹn giờ khám bệnh.
+reflex: Kể: từ hôm kia tôi bắt đầu sốt. | 我从前天开始发烧。 | Từ hôm kia tôi bắt đầu sốt.
+reflex: Nói: tôi phải đi kiểm tra trước. | 我得先去检查一下。 | Tôi phải đi kiểm tra trước. | 得 (děi): phải, khẩu ngữ.
+reflex: Khuyên: tốt nhất bạn ở nhà nghỉ ngơi. | 你最好在家休息。 | Tốt nhất bạn ở nhà nghỉ ngơi. | 最好 nhẹ nhàng hơn 应该.
+reflex: Trấn an: đừng lo, không cần nhập viện. | 别担心，不用住院。 | Đừng lo, không cần nhập viện.
+reflex: Nói: hôm nay tôi phải xin nghỉ. | 今天我得请假。 | Hôm nay tôi phải xin nghỉ.
+frame: 我___疼，想去看病。 | Nói chỗ đau.
+- 耳朵 | Tôi đau tai, muốn đi khám.
+- 牙 | Tôi đau răng, muốn đi khám.
+- 腿 | Tôi đau chân, muốn đi khám.
+frame: 你最好___。 | Lời khuyên nhẹ nhàng.
+- 在家休息 | Tốt nhất bạn ở nhà nghỉ ngơi.
+- 多喝水 | Tốt nhất bạn uống nhiều nước.
+- 去医院检查一下 | Tốt nhất bạn đến bệnh viện kiểm tra.
+
+=== hp3-h3-12
+grammar: gh-3-modal-yuanyi-gan-keneng
+note: 愿意 + động từ: sẵn lòng (你愿意跟我换班吗？). Trả lời lịch sự: 当然可以 / 当然愿意. 关于 đứng đầu cụm, chỉ chủ đề (关于星期六的工作); 有关 thường đi với 跟/和: 跟新年有关.
+group g1 Văn phòng: v-512 v-834 v-859 v-718 v-956 v-772 v-921
+group g2 Họp: v-683 v-684 v-727 v-656 v-946 v-985
+group g3 Ngày làm, ngày nghỉ: v-649 v-711 v-911 v-805 v-998 v-993
+group g4 Đề nghị và đồng ý: v-912 v-920 v-860 v-581 v-584 v-875
+group g5 Hoàn thành: v-640 v-868 v-800 v-819 v-734 v-952
+dialogue: Nhờ đổi ca | Tiểu An hỏi đồng nghiệp.
+小安: 小王，你星期六有空吗？ | Tiểu Vương, thứ bảy bạn rảnh không?
+小王: 有，怎么了？ | Rảnh, sao thế?
+小安: 我星期六得回老家，你愿意跟我换个班吗？星期天我替你上班。 | Thứ bảy mình phải về quê, bạn có muốn đổi ca với mình không? Chủ nhật mình làm thay bạn. || Wǒ xīngqīliù děi huí lǎojiā, nǐ yuànyì gēn wǒ huàn ge bān ma? Xīngqītiān wǒ tì nǐ shàngbān.
+小王: 当然可以。不过你得问问经理同不同意。 | Tất nhiên được. Nhưng bạn phải hỏi xem quản lý có đồng ý không.
+小安: 好，我马上去办公室找他。 | Được, mình đến văn phòng tìm anh ấy ngay.
+dialogue: Nói với quản lý | Tiểu An gõ cửa văn phòng.
+小安: 经理，关于星期六的工作，我想跟您说一下。 | Anh ơi, về công việc thứ bảy, em muốn nói với anh một chút.
+经理: 什么事？ | Chuyện gì thế?
+小安: 我家里有事，需要请一天假。小王已经同意跟我换班了。 | Nhà em có việc, cần xin nghỉ một ngày. Tiểu Vương đã đồng ý đổi ca với em rồi.
+经理: 可以。如果你们俩都同意，就把名单改一下吧。 | Được. Nếu hai em đều đồng ý thì sửa lại danh sách nhé.
+小安: 谢谢经理！星期五以前我会把其他工作都完成。 | Cảm ơn anh! Trước thứ sáu em sẽ hoàn thành hết các việc khác.
+经理: 好。星期一上午开会，跟新年节日有关，很重要，别迟到。 | Được. Sáng thứ hai họp, liên quan đến dịp lễ năm mới, rất quan trọng, đừng đến muộn.
+reading: Đời sống văn phòng
+我在这家公司工作了三年，前年才从别的城市搬过来。 | Tôi làm ở công ty này ba năm, năm kia mới chuyển từ thành phố khác đến.
+我们办公室有八个员工，大家关系都很好。 | Văn phòng chúng tôi có tám nhân viên, mọi người đều thân nhau.
+最近工作特别忙，经理总要求我们周末也来上班。 | Dạo này công việc đặc biệt bận, quản lý luôn yêu cầu chúng tôi cuối tuần cũng đi làm.
+工作日每天都要开会，会议有时开到很晚。 | Ngày làm việc nào cũng phải họp, cuộc họp có khi kéo dài đến rất muộn.
+有一次，为了完成一份三十页的报告，我干到了晚上十一点。 | Có lần, để hoàn thành một bản báo cáo ba mươi trang, tôi làm đến mười một giờ đêm.
+后来经理同意我休假一个星期，我终于得到了休息的机会。 | Sau đó quản lý đồng ý cho tôi nghỉ phép một tuần, cuối cùng tôi cũng có dịp nghỉ ngơi.
+节日前一天下大雨，我穿着雨衣去上班，同事们都笑我像个小孩儿。 | Hôm trước ngày lễ trời mưa to, tôi mặc áo mưa đi làm, đồng nghiệp đều cười tôi trông như đứa trẻ.
+可是我觉得，只要大家一起努力，再忙的工作也能做好。 | Nhưng tôi thấy, chỉ cần mọi người cùng cố gắng, công việc bận đến mấy cũng làm tốt được.
+reflex: Hỏi: bạn có muốn đổi ca với tôi không? | 你愿意跟我换个班吗？ | Bạn có muốn đổi ca với tôi không? | 愿意 + động từ: sẵn lòng.
+reflex: Trả lời: tất nhiên được. | 当然可以。 | Tất nhiên được.
+reflex: Mở đầu: về công việc thứ bảy, tôi muốn nói một chút. | 关于星期六的工作，我想说一下。 | Về công việc thứ bảy, tôi muốn nói một chút. | 关于 đứng đầu, nêu chủ đề.
+reflex: Hứa: trước thứ sáu tôi sẽ hoàn thành. | 星期五以前我会完成。 | Trước thứ sáu tôi sẽ hoàn thành.
+reflex: Nhắc: cuộc họp này rất quan trọng. | 这个会议很重要。 | Cuộc họp này rất quan trọng.
+reflex: Xin: tôi cần xin nghỉ một ngày. | 我需要请一天假。 | Tôi cần xin nghỉ một ngày.
+frame: 你愿意___吗？ | Hỏi xem ai đó có sẵn lòng.
+- 跟我换班 | Bạn có muốn đổi ca với tôi không?
+- 帮我一个忙 | Bạn có sẵn lòng giúp tôi một việc không?
+- 星期六来开会 | Bạn có sẵn lòng thứ bảy đến họp không?
+frame: 关于___，我想说一下。 | Nêu chủ đề.
+- 这个会议 | Về cuộc họp này, tôi muốn nói một chút.
+- 休假的事 | Về chuyện nghỉ phép, tôi muốn nói một chút.
+- 新年的节日 | Về dịp lễ năm mới, tôi muốn nói một chút.
+
+=== hp3-h3-13
+grammar: gh-3-budan-erqie
+note: 不但 A，而且 B: không những A mà còn B; B mạnh hơn hoặc thêm vào A. Cùng chủ ngữ thì 不但 đứng sau chủ ngữ (她不但聪明，而且认真). ……的话，就……: nếu... thì, khẩu ngữ.
+group g1 Học tập: v-634 v-752 v-817 v-559 v-723 v-682 v-602
+group g2 Tài liệu: v-569 v-990 v-522 v-595 v-863 v-873 v-593
+group g3 Thư và tin: v-942 v-945 v-614 v-836 v-904 v-657
+group g4 Ngôn ngữ: v-867 v-951 v-556 v-818 v-570 v-987
+group g5 Nối ý: v-538 v-611 v-586 v-645 v-816 v-628 v-981
+dialogue: Chia việc ôn thi | Hai bạn lên kế hoạch học nhóm.
+小林: 下个星期要考试了，咱们一起复习吧。 | Tuần sau thi rồi, chúng mình cùng ôn nhé.
+小安: 好啊。我认为咱们应该把课文分开，每个人准备两课。 | Được. Mình nghĩ chúng mình nên chia bài khóa ra, mỗi người chuẩn bị hai bài.
+小林: 好主意。你准备第一、二课，我准备第三、四课。 | Ý hay. Bạn chuẩn bị bài một, hai, mình chuẩn bị bài ba, bốn.
+小安: 准备好的话，就发邮件给对方。 | Chuẩn bị xong thì gửi email cho nhau.
+小林: 我还没有你的邮箱，你发给我吧。 | Mình chưa có địa chỉ email của bạn, bạn gửi cho mình nhé.
+小安: 好……收到了吗？ | Được... Nhận được chưa?
+小林: 收到了。星期五下午我们在图书馆见，互相问问题。 | Nhận được rồi. Chiều thứ sáu mình gặp ở thư viện, hỏi bài nhau.
+dialogue: Tra từ | Ở thư viện.
+小安: 这个句子的意思我还是不懂。 | Câu này mình vẫn chưa hiểu nghĩa.
+小林: 你查词典了吗？ | Bạn tra từ điển chưa?
+小安: 查了，可是字典里写得太难了。 | Tra rồi, nhưng trong từ điển viết khó quá.
+小林: 我常用一个网站，不但有很多句子，而且可以听声音。 | Mình hay dùng một trang web, không những có nhiều câu mà còn nghe được âm thanh.
+小安: 太好了！我的笔记本电脑没电了，能用你的吗？ | Tốt quá! Máy tính xách tay của mình hết pin rồi, dùng máy bạn được không?
+小林: 用吧。根据我的经验，常用的词最容易忘，要多练习。 | Dùng đi. Theo kinh nghiệm của mình, từ hay dùng lại dễ quên nhất, phải luyện nhiều.
+reading: Cách học ngoại ngữ của Tiểu Mỹ
+我认为学外语不但要聪明，而且要认真。 | Tôi cho rằng học ngoại ngữ không những phải thông minh mà còn phải chăm chỉ.
+我的同学小美学了三种语言，她的成绩一直很好。 | Bạn học Tiểu Mỹ của tôi học ba ngôn ngữ, điểm của bạn ấy luôn rất tốt.
+她的方法主要有三个：每天在网站上看中文新闻，把常用的句子写在笔记本里，上课常常回答老师的问题。 | Phương pháp của bạn ấy chủ yếu có ba điều: mỗi ngày đọc tin tức tiếng Trung trên mạng, chép những câu hay dùng vào sổ, trên lớp thường trả lời câu hỏi của thầy cô.
+她很少用纸做的词典，主要看电子书。 | Bạn ấy ít dùng từ điển giấy, chủ yếu đọc sách điện tử.
+她关注了很多中文老师，每天都能收到新的练习。 | Bạn ấy theo dõi nhiều giáo viên tiếng Trung, ngày nào cũng nhận được bài luyện mới.
+她说：“学语言不容易，可是坚持下去，你就会懂得它的美。” | Bạn ấy nói: “Học ngôn ngữ không dễ, nhưng kiên trì tiếp thì bạn sẽ hiểu được cái hay của nó.”
+现在我也跟她一样，每天早上复习半个小时。 | Bây giờ tôi cũng giống bạn ấy, mỗi sáng ôn bài nửa tiếng.
+reflex: Đề nghị: chúng ta chia bài khóa ra, mỗi người chuẩn bị hai bài. | 咱们把课文分开，每个人准备两课。 | Chúng ta chia bài khóa ra, mỗi người chuẩn bị hai bài.
+reflex: Nói: chuẩn bị xong thì gửi email cho tôi. | 准备好的话，就发邮件给我。 | Chuẩn bị xong thì gửi email cho tôi. | ……的话，就……: nếu... thì.
+reflex: Hỏi: bạn nhận được email của tôi chưa? | 你收到我的邮件了吗？ | Bạn nhận được email của tôi chưa?
+reflex: Khen: trang web này không những có câu mẫu mà còn nghe được. | 这个网站不但有句子，而且可以听。 | Trang web này không những có câu mẫu mà còn nghe được. | 不但……而且……
+reflex: Nói: theo kinh nghiệm của tôi, từ hay dùng dễ quên nhất. | 根据我的经验，常用的词最容易忘。 | Theo kinh nghiệm của tôi, từ hay dùng dễ quên nhất.
+reflex: Nói: máy tính của tôi hết pin rồi. | 我的电脑没电了。 | Máy tính của tôi hết pin rồi.
+frame: 她不但聪明，而且___。 | Không những... mà còn...
+- 很认真 | Bạn ấy không những thông minh mà còn rất chăm chỉ.
+- 很热情 | Bạn ấy không những thông minh mà còn rất nhiệt tình.
+- 会三种语言 | Bạn ấy không những thông minh mà còn biết ba ngôn ngữ.
+frame: 有时间的话，就___。 | Nếu có thời gian thì...
+- 去图书馆复习 | Có thời gian thì đến thư viện ôn bài.
+- 多做练习 | Có thời gian thì làm nhiều bài luyện.
+- 看看新闻 | Có thời gian thì đọc tin tức.
+
+=== hp3-h3-14
+grammar: gh-3-bei-sentence
+note: 被 + người/vật gây ra + động từ + kết quả: bị (伞被风刮走了). Khi không cần nói ai gây ra: 树被刮倒了. Câu có 被 thường kể việc không mong muốn. 以为: tưởng (mà thực tế không phải); 其实: thực ra.
+group g1 Thời tiết bất ngờ: v-629 v-651 v-862 v-691 v-690 v-616
+group g2 Kể chuyện: v-650 v-703 v-607 v-527 v-523 v-857 v-660
+group g3 Trình tự: v-927 v-671 v-997 v-974 v-949 v-717 v-954
+group g4 Cảm xúc: v-740 v-777 v-830 v-798 v-892 v-838
+group g5 Thực ra: v-799 v-930 v-771 v-731 v-978 v-977 v-964
+group g6 Bị và khác: v-519 v-561 v-603 v-764 v-835 v-555 v-970
+dialogue: Vì sao đến muộn | Tiểu An vào lớp muộn mười phút.
+小林: 你今天怎么迟到了？ | Hôm nay sao bạn đến muộn?
+小安: 别提了！早上我刚出门，突然刮起了大风。 | Đừng nhắc nữa! Sáng nay mình vừa ra khỏi nhà thì đột nhiên nổi gió to.
+小林: 是啊，我听说很多树都被风刮倒了。 | Đúng vậy, mình nghe nói nhiều cây bị gió quật đổ.
+小安: 我的伞也被刮走了，我只能跑回家拿雨衣。 | Ô của mình cũng bị thổi bay, mình đành chạy về nhà lấy áo mưa.
+小林: 那你一定很着急吧？ | Thế chắc bạn sốt ruột lắm nhỉ?
+小安: 急极了！我以为今天考试，其实考试是明天。 | Sốt ruột cực kỳ! Mình tưởng hôm nay thi, thực ra mai mới thi.
+小林: 那你可以放心了。 | Thế thì bạn yên tâm được rồi.
+dialogue: Kể chuyện trong lớp | Giờ nói, thầy mời học sinh kể chuyện.
+老师: 今天谁来讲一个故事？ | Hôm nay ai kể một câu chuyện nào?
+小美: 我来！以前有一匹马，它觉得自己是世界上最漂亮的动物。 | Em ạ! Ngày xưa có một con ngựa, nó cho rằng mình là con vật đẹp nhất thế giới.
+小美: 它每天都去河边照自己的样子。 | Ngày nào nó cũng ra bờ sông soi bóng mình.
+小美: 有一天，它又去河边，突然看见水里有一只老虎。 | Một hôm, nó lại ra bờ sông, đột nhiên thấy dưới nước có một con hổ.
+同学: 后来呢？ | Sau đó thì sao?
+小美: 后来它才明白，漂亮只是外面的，安全更重要。 | Sau đó nó mới hiểu, đẹp chỉ là bề ngoài, an toàn quan trọng hơn.
+reading: Cơn mưa bất ngờ
+上个周末发生了一件奇怪的事。 | Cuối tuần trước đã xảy ra một chuyện lạ.
+那天天气很好，我和朋友去动物园看动物。 | Hôm đó trời đẹp, tôi và bạn đến sở thú xem các con vật.
+我们经过一条小河的时候，天突然黑了，风越刮越大。 | Lúc chúng tôi đi qua một con sông nhỏ, trời đột nhiên tối sầm, gió càng lúc càng mạnh.
+雨下得极大，我们只能在一棵树下等着。在那儿，我们又遇见了两个同学。 | Mưa to cực kỳ, chúng tôi chỉ có thể đứng đợi dưới một gốc cây. Ở đó, chúng tôi còn tình cờ gặp hai bạn cùng lớp.
+朋友难过得快哭了，她说：“我的新手机被雨打湿了，怎么办？” | Bạn tôi buồn đến phát khóc, cô ấy nói: “Điện thoại mới của mình bị mưa làm ướt rồi, làm sao bây giờ?”
+我说：“别生气了，夏天突然下大雨很常见，比如上个星期也下过一次。” | Tôi nói: “Đừng bực nữa, mùa hè mưa to bất chợt là chuyện thường, ví dụ tuần trước cũng mưa một lần.”
+雨很大，可我们一点儿也不害怕。直到下午四点，雨才停。 | Mưa rất to, nhưng chúng tôi không sợ chút nào. Mãi đến bốn giờ chiều mưa mới tạnh.
+最后，我们都受了凉，回家就感冒了。 | Cuối cùng, chúng tôi đều bị nhiễm lạnh, về nhà là cảm luôn.
+我把这段经历写成了一个小故事，讲给妈妈听了好几遍。妈妈说：“过去的事就别想了，我相信你们下次出门一定会带伞。” | Tôi viết lại trải nghiệm này thành một câu chuyện nhỏ, kể cho mẹ nghe mấy lượt. Mẹ nói: “Chuyện đã qua thì đừng nghĩ nữa, mẹ tin lần sau ra ngoài các con nhất định sẽ mang ô.”
+reflex: Hỏi: hôm nay sao bạn đến muộn? | 你今天怎么迟到了？ | Hôm nay sao bạn đến muộn?
+reflex: Kể: ô của tôi bị gió thổi bay. | 我的伞被风刮走了。 | Ô của tôi bị gió thổi bay. | 被 + tác nhân + động từ + kết quả.
+reflex: Nói: tôi tưởng hôm nay thi, thực ra là ngày mai. | 我以为今天考试，其实是明天。 | Tôi tưởng hôm nay thi, thực ra là ngày mai. | 以为: tưởng nhầm.
+reflex: Hỏi: sau đó thì sao? | 后来呢？ | Sau đó thì sao?
+reflex: Than: làm sao bây giờ? | 怎么办？ | Làm sao bây giờ?
+reflex: Kể: mãi đến bốn giờ mưa mới tạnh. | 直到四点，雨才停。 | Mãi đến bốn giờ mưa mới tạnh.
+frame: 我的___被风刮走了。 | Câu bị động với 被.
+- 伞 | Ô của tôi bị gió thổi bay.
+- 帽子 | Mũ của tôi bị gió thổi bay.
+- 报纸 | Tờ báo của tôi bị gió thổi bay.
+frame: 我以为___，其实不是。 | Tưởng là vậy, thực ra không phải.
+- 今天考试 | Tôi tưởng hôm nay thi, thực ra không phải.
+- 他生气了 | Tôi tưởng anh ấy giận, thực ra không phải.
+- 雨很快就停 | Tôi tưởng mưa sắp tạnh, thực ra không phải.
+
+=== hp3-h3-15
+grammar: gh-3-yi-jiu
+note: 一 A 就 B: vừa A là B ngay (你们一到就给我打电话). Lượng từ của thư là 封: 一封信. 做客: đến nhà ai chơi với tư cách khách; 请客: mời (ăn uống), mình là người trả.
+group g1 Lời mời: v-906 v-630 v-722 v-677 v-809 v-999 v-737
+group g2 Lễ tết: v-903 v-659 v-709 v-748 v-959 v-726
+group g3 Đi chơi: v-604 v-576 v-733 v-973 v-986 v-702
+group g4 Văn hóa: v-749 v-878 v-773 v-609 v-532
+group g5 Tâm trạng: v-814 v-729 v-638 v-902 v-837 v-840
+dialogue: Nhận thư mời | Tiểu Lâm gọi điện cho Tiểu An.
+小林: 小安，我收到你的信了！你周末要请客吗？ | An ơi, mình nhận được thư của bạn rồi! Cuối tuần bạn mời khách à?
+小安: 对，新年快到了，我想请几个朋友来我家做客。 | Ừ, sắp năm mới rồi, mình muốn mời vài người bạn đến nhà chơi.
+小林: 信里最后一句写得真好：“有朋友来，心里就开心。” | Câu cuối trong thư viết hay thật: “Có bạn đến chơi, trong lòng là vui.”
+小安: 谢谢！不用带礼物，人来就行。你们一到就给我打电话，我下楼接你们。 | Cảm ơn! Không cần mang quà, người đến là được. Các bạn vừa tới thì gọi cho mình, mình xuống đón.
+小林: 好。我想带我的越南朋友一起来，可以吗？ | Được. Mình muốn dẫn bạn người Việt Nam của mình đến cùng, được không?
+小安: 当然欢迎！客人越多越热闹。 | Tất nhiên là hoan nghênh! Khách càng đông càng vui.
+dialogue: Sau buổi tiệc | Hôm sau, Tiểu Lâm gọi lại.
+小林: 昨天在你家过节，大家都很开心。你的家人真热情！ | Hôm qua ăn tết ở nhà bạn, mọi người đều rất vui. Người nhà bạn nhiệt tình thật!
+小安: 谢谢你们来！你的朋友对中国文化很感兴趣。 | Cảm ơn các bạn đã đến! Bạn của bạn rất thích văn hóa Trung Quốc.
+小林: 是啊，他说想去看大熊猫。 | Đúng vậy, cậu ấy nói muốn đi xem gấu trúc.
+小安: 那下个周末我们一起去动物园吧，那里的大熊猫可爱极了。 | Thế cuối tuần sau chúng mình cùng đi sở thú đi, gấu trúc ở đó đáng yêu cực kỳ.
+小林: 好啊，我们可以在那儿照相。 | Được đấy, chúng mình có thể chụp ảnh ở đó.
+reading: Một lá thư mời
+小美，你好！好久没见面了，你最近怎么样？ | Tiểu Mỹ thân mến! Lâu lắm rồi không gặp, dạo này bạn thế nào?
+下个星期六是我姐姐结婚的日子，我们全家都很开心。 | Thứ bảy tuần sau là ngày cưới của chị gái mình, cả nhà mình đều rất vui.
+我想请你来参加，一起吃饭、聊天儿。这件事我还没告诉别人，你是第一个知道的。 | Mình muốn mời bạn đến dự, cùng ăn cơm, trò chuyện. Chuyện này mình chưa nói với ai khác, bạn là người đầu tiên biết.
+那天晚上月亮很圆，院子里的树也都开花了，非常漂亮。 | Tối hôm đó trăng rất tròn, cây trong sân cũng đều nở hoa, đẹp lắm.
+我知道你在学中国历史，我爷爷很懂历史，跟他聊天儿就像跟书里的名人对话一样。 | Mình biết bạn đang học lịch sử Trung Quốc, ông mình rất am hiểu lịch sử, trò chuyện với ông giống như đối thoại với những danh nhân trong sách.
+以前我常常受到你的帮助，心里一直很感谢你。 | Trước đây mình thường được bạn giúp đỡ, trong lòng luôn rất biết ơn bạn.
+收到这封信以后，请告诉我你能不能来。能收到你的回信，我会感到非常高兴。 | Nhận được thư này, bạn cho mình biết có đến được không nhé. Nhận được thư hồi âm của bạn, mình sẽ rất vui.
+欢迎你来做客！祝你新年快乐！ | Rất hoan nghênh bạn đến chơi! Chúc bạn năm mới vui vẻ!
+reflex: Mời: cuối tuần mời bạn đến nhà tôi chơi. | 周末请你来我家做客。 | Cuối tuần mời bạn đến nhà tôi chơi.
+reflex: Dặn: các bạn vừa tới thì gọi cho tôi. | 你们一到就给我打电话。 | Các bạn vừa tới thì gọi cho tôi. | 一……就……: vừa... là ngay.
+reflex: Nói: không cần mang quà, người đến là được. | 不用带礼物，人来就行。 | Không cần mang quà, người đến là được.
+reflex: Đáp lời mời: cảm ơn, tôi nhất định sẽ đến. | 谢谢，我一定去。 | Cảm ơn, tôi nhất định sẽ đến.
+reflex: Nói: tôi nhận được thư của bạn rồi. | 我收到你的信了。 | Tôi nhận được thư của bạn rồi.
+reflex: Cảm ơn sau buổi tiệc: hôm qua mọi người đều rất vui. | 昨天大家都很开心。 | Hôm qua mọi người đều rất vui.
+frame: 你一___就给我打电话。 | Vừa... là gọi ngay.
+- 到 | Bạn vừa tới thì gọi cho tôi.
+- 下飞机 | Bạn vừa xuống máy bay thì gọi cho tôi.
+- 收到信 | Bạn vừa nhận được thư thì gọi cho tôi.
+frame: 周末请你来___。 | Lời mời.
+- 我家做客 | Cuối tuần mời bạn đến nhà tôi chơi.
+- 参加晚会 | Cuối tuần mời bạn đến dự buổi tiệc tối.
+- 一起过节 | Cuối tuần mời bạn đến cùng đón lễ.

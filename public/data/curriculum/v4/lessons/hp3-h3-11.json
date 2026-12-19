@@ -1,0 +1,374 @@
+{
+ "id": "hp3-h3-11",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h3-11; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Cơ thể",
+   "vocabIds": [
+    "v-612",
+    "v-705",
+    "v-750",
+    "v-864",
+    "v-916",
+    "v-995",
+    "v-861",
+    "v-827"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Bị ốm",
+   "vocabIds": [
+    "v-639",
+    "v-615",
+    "v-583",
+    "v-698",
+    "v-550",
+    "v-941"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Bệnh viện",
+   "vocabIds": [
+    "v-537",
+    "v-989",
+    "v-564",
+    "v-542",
+    "v-808"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Lo và yên tâm",
+   "vocabIds": [
+    "v-579",
+    "v-662",
+    "v-626",
+    "v-655",
+    "v-971",
+    "v-940"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Lời khuyên",
+   "vocabIds": [
+    "v-635",
+    "v-587",
+    "v-996",
+    "v-746",
+    "v-841"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Hẹn khám",
+   "contextVi": "Tiểu An gọi điện đến phòng khám.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "你好，我想约个时间看病。",
+     "py": "Nǐ hǎo, wǒ xiǎng yuē ge shíjiān kànbìng.",
+     "vi": "Chào chị, tôi muốn hẹn giờ khám bệnh.",
+     "gl": [
+      [
+       "约",
+       "yuē",
+       "hẹn, rủ",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "护士",
+     "zh": "您哪儿不舒服？",
+     "py": "Nín nǎr bù shūfu?",
+     "vi": "Chị khó chịu ở đâu?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我感冒了，从前天开始发烧，耳朵也有点儿疼。",
+     "py": "Wǒ gǎnmào le, cóng qiántiān kāishǐ fāshāo, ěrduo yě yǒudiǎnr téng.",
+     "vi": "Tôi bị cảm, từ hôm kia bắt đầu sốt, tai cũng hơi đau."
+    },
+    {
+     "sp": "护士",
+     "zh": "那您得先来检查一下。明天上午九点可以吗？",
+     "py": "Nà nín děi xiān lái jiǎnchá yíxià. Míngtiān shàngwǔ jiǔ diǎn kěyǐ ma?",
+     "vi": "Vậy chị phải đến kiểm tra trước. Chín giờ sáng mai được không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "可以。我要带什么吗？",
+     "py": "Kěyǐ. Wǒ yào dài shénme ma?",
+     "vi": "Được. Tôi cần mang gì không?"
+    },
+    {
+     "sp": "护士",
+     "zh": "带上护照就行。",
+     "py": "Dài shàng hùzhào jiù xíng.",
+     "vi": "Mang hộ chiếu là được."
+    }
+   ]
+  },
+  {
+   "titleVi": "Gặp bác sĩ",
+   "contextVi": "Sáng hôm sau.",
+   "lines": [
+    {
+     "sp": "医生",
+     "zh": "张开嘴，我看看。牙疼吗？",
+     "py": "Zhāng kāi zuǐ, wǒ kànkan. Yá téng ma?",
+     "vi": "Há miệng ra, tôi xem nào. Có đau răng không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "牙不疼，就是嗓子很疼。",
+     "py": "Yá bù téng, jiùshì sǎngzi hěn téng.",
+     "vi": "Răng không đau, chỉ là họng đau lắm.",
+     "gl": [
+      [
+       "就是",
+       "jiùshì",
+       "chính là",
+       4
+      ],
+      [
+       "嗓子",
+       "sǎngzi",
+       "cổ họng, thanh quản",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "医生",
+     "zh": "你得的是感冒，不用害怕，也不用住院。",
+     "py": "Nǐ dé de shì gǎnmào, búyòng hàipà, yě búyòng zhùyuàn.",
+     "vi": "Cô bị cảm thôi, không cần sợ, cũng không cần nhập viện."
+    },
+    {
+     "sp": "医生",
+     "zh": "这几天你最好在家休息，多喝水。",
+     "py": "Zhè jǐ tiān nǐ zuì hǎo zài jiā xiūxi, duō hē shuǐ.",
+     "vi": "Mấy ngày này tốt nhất cô ở nhà nghỉ ngơi, uống nhiều nước."
+    },
+    {
+     "sp": "小安",
+     "zh": "我还能去上课吗？",
+     "py": "Wǒ hái néng qù shàngkè ma?",
+     "vi": "Tôi vẫn đi học được chứ?"
+    },
+    {
+     "sp": "医生",
+     "zh": "你该请假休息两天，不然会影响别的同学。",
+     "py": "Nǐ gāi qǐngjià xiūxi liǎng tiān, bùrán huì yǐngxiǎng biéde tóngxué.",
+     "vi": "Cô nên xin nghỉ hai ngày, nếu không sẽ ảnh hưởng đến các bạn khác.",
+     "gl": [
+      [
+       "不然",
+       "bùrán",
+       "nếu không thì, bằng không",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "好的，我放心了。",
+     "py": "Hǎo de, wǒ fàngxīn le.",
+     "vi": "Vâng, tôi yên tâm rồi."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Gọi điện: tôi muốn hẹn giờ khám bệnh.",
+   "zh": "我想约个时间看病。",
+   "py": "Wǒ xiǎng yuē ge shíjiān kànbìng.",
+   "vi": "Tôi muốn hẹn giờ khám bệnh.",
+   "gl": [
+    [
+     "约",
+     "yuē",
+     "hẹn, rủ",
+     4
+    ]
+   ]
+  },
+  {
+   "promptVi": "Kể: từ hôm kia tôi bắt đầu sốt.",
+   "zh": "我从前天开始发烧。",
+   "py": "Wǒ cóng qiántiān kāishǐ fāshāo.",
+   "vi": "Từ hôm kia tôi bắt đầu sốt."
+  },
+  {
+   "promptVi": "Nói: tôi phải đi kiểm tra trước.",
+   "zh": "我得先去检查一下。",
+   "py": "Wǒ děi xiān qù jiǎnchá yíxià.",
+   "vi": "Tôi phải đi kiểm tra trước.",
+   "noteVi": "得 (děi): phải, khẩu ngữ."
+  },
+  {
+   "promptVi": "Khuyên: tốt nhất bạn ở nhà nghỉ ngơi.",
+   "zh": "你最好在家休息。",
+   "py": "Nǐ zuì hǎo zài jiā xiūxi.",
+   "vi": "Tốt nhất bạn ở nhà nghỉ ngơi.",
+   "noteVi": "最好 nhẹ nhàng hơn 应该."
+  },
+  {
+   "promptVi": "Trấn an: đừng lo, không cần nhập viện.",
+   "zh": "别担心，不用住院。",
+   "py": "Bié dānxīn, búyòng zhùyuàn.",
+   "vi": "Đừng lo, không cần nhập viện."
+  },
+  {
+   "promptVi": "Nói: hôm nay tôi phải xin nghỉ.",
+   "zh": "今天我得请假。",
+   "py": "Jīntiān wǒ děi qǐngjià.",
+   "vi": "Hôm nay tôi phải xin nghỉ."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我___疼，想去看病。",
+   "frameVi": "Nói chỗ đau.",
+   "slots": [
+    {
+     "zh": "耳朵",
+     "py": "Wǒ ěrduo téng, xiǎng qù kànbìng.",
+     "vi": "Tôi đau tai, muốn đi khám."
+    },
+    {
+     "zh": "牙",
+     "py": "Wǒ yá téng, xiǎng qù kànbìng.",
+     "vi": "Tôi đau răng, muốn đi khám."
+    },
+    {
+     "zh": "腿",
+     "py": "Wǒ tuǐ téng, xiǎng qù kànbìng.",
+     "vi": "Tôi đau chân, muốn đi khám."
+    }
+   ]
+  },
+  {
+   "frameZh": "你最好___。",
+   "frameVi": "Lời khuyên nhẹ nhàng.",
+   "slots": [
+    {
+     "zh": "在家休息",
+     "py": "Nǐ zuì hǎo zài jiā xiūxi.",
+     "vi": "Tốt nhất bạn ở nhà nghỉ ngơi."
+    },
+    {
+     "zh": "多喝水",
+     "py": "Nǐ zuì hǎoduō hē shuǐ.",
+     "vi": "Tốt nhất bạn uống nhiều nước."
+    },
+    {
+     "zh": "去医院检查一下",
+     "py": "Nǐ zuì hǎo qù yīyuàn jiǎnchá yíxià.",
+     "vi": "Tốt nhất bạn đến bệnh viện kiểm tra."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-3-modal-yinggai-bixu-dei",
+ "grammarNoteVi": "得 (děi): phải, khẩu ngữ (你得先来检查). 应该 / 该: nên. 最好: tốt nhất là, nhẹ nhàng hơn 应该. 得 còn đọc dé khi là “mắc, được” (得了感冒).",
+ "reading": {
+  "titleVi": "Ông nằm viện",
+  "lines": [
+   {
+    "zh": "上个月，爷爷走路的时候不小心摔了一下，腿和脚都很疼，只好住院。",
+    "py": "Shàng ge yuè, yéye zǒulù de shíhou bù xiǎoxīn shuāi le yíxià, tuǐ hé jiǎo dōu hěn téng, zhǐhǎo zhùyuàn.",
+    "vi": "Tháng trước, ông đi đường không cẩn thận bị ngã, chân và bàn chân đều rất đau, đành phải nhập viện.",
+    "gl": [
+     [
+      "摔",
+      "shuāi",
+      "ngã, té",
+      5
+     ],
+     [
+      "只好",
+      "zhǐhǎo",
+      "đành phải, không còn lựa chọn nào khác n",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "医生给他查了好几次，说老人的病得慢慢好。",
+    "py": "Yīshēng gěi tā chá le hǎo jǐ cì, shuō lǎorén de bìng děi mànmàn hǎo.",
+    "vi": "Bác sĩ kiểm tra cho ông mấy lần, nói bệnh của người già phải từ từ mới khỏi."
+   },
+   {
+    "zh": "爸爸工作很忙，叔叔每天都去医院照顾他。",
+    "py": "Bàba gōngzuò hěn máng, shūshu měi tiān dōu qù yīyuàn zhàogù tā.",
+    "vi": "Bố tôi bận việc, chú ngày nào cũng vào viện chăm ông."
+   },
+   {
+    "zh": "同一个房间的病人都很关心爷爷，常常跟他聊天儿。",
+    "py": "Tóngyí ge fángjiān de bìngrén dōu hěn guānxīn yéye, chángcháng gēn tā liáotiānr.",
+    "vi": "Các bệnh nhân cùng phòng đều rất quan tâm đến ông, hay trò chuyện với ông.",
+    "gl": [
+     [
+      "同一",
+      "tóngyī",
+      "cùng một, đồng nhất",
+      5
+     ]
+    ]
+   },
+   {
+    "zh": "我很担心，每个周末都去看他。",
+    "py": "Wǒ hěn dānxīn, měi ge zhōumò dōu qù kàn tā.",
+    "vi": "Tôi rất lo, cuối tuần nào cũng vào thăm ông."
+   },
+   {
+    "zh": "爷爷的头发全白了，脸也瘦了，护士说他的身高好像比以前矮了一点儿。",
+    "py": "Yéye de tóufa quán bái le, liǎn yě shòu le, hùshi shuō tā de shēngāo hǎoxiàng bǐ yǐqián ǎi le yìdiǎnr.",
+    "vi": "Tóc ông bạc trắng, mặt cũng gầy đi, y tá nói chiều cao của ông hình như thấp hơn trước một chút.",
+    "gl": [
+     [
+      "全",
+      "quán",
+      "đầy đủ, toàn bộ",
+      4
+     ],
+     [
+      "白",
+      "bái",
+      "trắng, trống không",
+      5
+     ],
+     [
+      "护士",
+      "hùshi",
+      "y tá, điều dưỡng viên",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "医生给他用了新药，不久，爷爷就出院了。",
+    "py": "Yīshēng gěi tā yòng le xīn yào, bùjiǔ, yéye jiù chūyuàn le.",
+    "vi": "Bác sĩ cho ông dùng thuốc mới, không lâu sau ông được ra viện."
+   },
+   {
+    "zh": "他笑着说：“你们放心吧，我还能自己走路呢！”",
+    "py": "Tā xiào zhe shuō: “Nǐmen fàngxīn ba, wǒ hái néng zìjǐ zǒulù ne!”",
+    "vi": "Ông cười nói: “Các con yên tâm đi, ông vẫn tự đi được mà!”"
+   }
+  ]
+ }
+}

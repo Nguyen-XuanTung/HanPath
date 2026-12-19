@@ -1,0 +1,389 @@
+{
+ "id": "hp3-h3-10",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h3-10; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Quần áo",
+   "vocabIds": [
+    "v-558",
+    "v-577",
+    "v-824",
+    "v-812",
+    "v-606",
+    "v-901",
+    "v-845"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Vóc dáng",
+   "vocabIds": [
+    "v-793",
+    "v-839",
+    "v-502",
+    "v-605",
+    "v-668",
+    "v-778"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Màu và kiểu",
+   "vocabIds": [
+    "v-681",
+    "v-744",
+    "v-984",
+    "v-851",
+    "v-541",
+    "v-925"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "So sánh",
+   "vocabIds": [
+    "v-521",
+    "v-646",
+    "v-551",
+    "v-552",
+    "v-665",
+    "v-663"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Chọn và thử",
+   "vocabIds": [
+    "v-833",
+    "v-913",
+    "v-531",
+    "v-929",
+    "v-975",
+    "v-788",
+    "v-791"
+   ]
+  },
+  {
+   "id": "g6",
+   "titleVi": "Tiền và cân",
+   "vocabIds": [
+    "v-923",
+    "v-704",
+    "v-768",
+    "v-716",
+    "v-647",
+    "v-832",
+    "v-917",
+    "v-844"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Chọn áo",
+   "contextVi": "Tiểu Mỹ mua áo để đi phỏng vấn.",
+   "lines": [
+    {
+     "sp": "店员",
+     "zh": "您好，想买点儿什么？",
+     "py": "Nín hǎo, xiǎng mǎi diǎnr shénme?",
+     "vi": "Chào chị, chị muốn mua gì ạ?"
+    },
+    {
+     "sp": "小美",
+     "zh": "我想买一件上衣，下个星期面试的时候穿。",
+     "py": "Wǒ xiǎng mǎi yí jiàn shàngyī, xià ge xīngqī miànshì de shíhou chuān.",
+     "vi": "Tôi muốn mua một chiếc áo, tuần sau mặc đi phỏng vấn.",
+     "gl": [
+      [
+       "面试",
+       "miànshì",
+       "phỏng vấn",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "店员",
+     "zh": "这件蓝衬衫怎么样？很多女生都喜欢。",
+     "py": "Zhè jiàn lán chènshān zěnmeyàng? Hěn duō nǚshēng dōu xǐhuan.",
+     "vi": "Chiếc sơ mi xanh này thế nào ạ? Nhiều bạn nữ thích lắm."
+    },
+    {
+     "sp": "小美",
+     "zh": "我试试……好像有点儿短。",
+     "py": "Wǒ shìshi ……hǎoxiàng yǒudiǎnr duǎn.",
+     "vi": "Để tôi thử... Hình như hơi ngắn."
+    },
+    {
+     "sp": "店员",
+     "zh": "您再试试这件，颜色一样，大一号。",
+     "py": "Nín zài shìshi zhè jiàn, yánsè yíyàng, dà yī hào.",
+     "vi": "Chị thử chiếc này xem, cùng màu, to hơn một cỡ."
+    },
+    {
+     "sp": "小美",
+     "zh": "这件比较合适。还有别的颜色吗？",
+     "py": "Zhè jiàn bǐjiào héshì. Hái yǒu biéde yánsè ma?",
+     "vi": "Chiếc này khá vừa. Còn màu khác không?"
+    },
+    {
+     "sp": "店员",
+     "zh": "除了蓝的以外，还有黄色的，黄色的更特别。",
+     "py": "Chúle lán de yǐwài, hái yǒu huángsè de, huángsè de gèng tèbié.",
+     "vi": "Ngoài màu xanh, còn có màu vàng, màu vàng đặc biệt hơn."
+    },
+    {
+     "sp": "小美",
+     "zh": "黄色的跟蓝色的价钱一样吗？",
+     "py": "Huángsè de gēn lán sè de jiàqián yíyàng ma?",
+     "vi": "Màu vàng với màu xanh giá như nhau không?",
+     "gl": [
+      [
+       "价钱",
+       "jiàqián",
+       "giá cả",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "店员",
+     "zh": "一样，都是一百九十九。",
+     "py": "Yíyàng, dōu shì yìbǎijiǔshíjiǔ.",
+     "vi": "Như nhau, đều là một trăm chín mươi chín."
+    },
+    {
+     "sp": "小美",
+     "zh": "那我选蓝的吧。我能拍照给我妈妈看看吗？",
+     "py": "Nà wǒ xuǎn lán de ba. Wǒ néng pāizhào gěi wǒ māma kànkan ma?",
+     "vi": "Thế tôi chọn màu xanh. Tôi chụp ảnh gửi mẹ xem được không?"
+    }
+   ]
+  },
+  {
+   "titleVi": "Ở chợ",
+   "contextVi": "Tiểu An mua hoa quả và đồ dùng.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "苹果多少钱一斤？",
+     "py": "Píngguǒ duōshao qián yì jīn?",
+     "vi": "Táo bao nhiêu tiền một cân?"
+    },
+    {
+     "sp": "老板",
+     "zh": "六块五毛一斤。",
+     "py": "Liù kuài wǔ máo yì jīn.",
+     "vi": "Sáu tệ rưỡi một cân."
+    },
+    {
+     "sp": "小安",
+     "zh": "一公斤是两斤，对吧？我要一公斤。",
+     "py": "Yì gōngjīn shì liǎng jīn, duì ba? Wǒ yào yì gōngjīn.",
+     "vi": "Một ki-lô-gam là hai cân, đúng không? Cho tôi một ki-lô-gam."
+    },
+    {
+     "sp": "老板",
+     "zh": "好，一共十三块。还要别的吗？",
+     "py": "Hǎo, yígòng shísān kuài. Hái yào biéde ma?",
+     "vi": "Được, tổng cộng mười ba tệ. Còn lấy gì nữa không?"
+    },
+    {
+     "sp": "小安",
+     "zh": "再要一个牙刷。",
+     "py": "Zài yào yí ge yáshuā.",
+     "vi": "Thêm một cái bàn chải đánh răng."
+    },
+    {
+     "sp": "老板",
+     "zh": "牙刷有两种，这种软一点儿，刷牙更舒服。",
+     "py": "Yáshuā yǒu liǎng zhǒng, zhè zhǒng ruǎn yìdiǎnr, shuā yá gèng shūfu.",
+     "vi": "Bàn chải có hai loại, loại này mềm hơn, đánh răng dễ chịu hơn.",
+     "gl": [
+      [
+       "软",
+       "ruǎn",
+       "mềm",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "两种差不多，我只要便宜的。",
+     "py": "Liǎng zhǒng chàbuduō, wǒ zhǐ yào piányi de.",
+     "vi": "Hai loại cũng như nhau, tôi chỉ lấy loại rẻ."
+    },
+    {
+     "sp": "老板",
+     "zh": "便宜的三块五角，一共十六块五。",
+     "py": "Piányi de sān kuài wǔ jiǎo, yígòng shíliù kuài wǔ.",
+     "vi": "Loại rẻ ba tệ năm hào, tổng cộng mười sáu tệ rưỡi."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi: màu vàng và màu xanh giá như nhau không?",
+   "zh": "黄色的跟蓝色的价钱一样吗？",
+   "py": "Huángsè de gēn lán sè de jiàqián yíyàng ma?",
+   "vi": "Màu vàng và màu xanh giá như nhau không?",
+   "gl": [
+    [
+     "价钱",
+     "jiàqián",
+     "giá cả",
+     4
+    ]
+   ],
+   "noteVi": "A 跟 B 一样."
+  },
+  {
+   "promptVi": "Nhận xét: chiếc này hình như hơi ngắn.",
+   "zh": "这件好像有点儿短。",
+   "py": "Zhè jiàn hǎoxiàng yǒudiǎnr duǎn.",
+   "vi": "Chiếc này hình như hơi ngắn."
+  },
+  {
+   "promptVi": "Hỏi: còn màu khác không?",
+   "zh": "还有别的颜色吗？",
+   "py": "Hái yǒu biéde yánsè ma?",
+   "vi": "Còn màu khác không?"
+  },
+  {
+   "promptVi": "Hỏi giá: táo bao nhiêu tiền một cân?",
+   "zh": "苹果多少钱一斤？",
+   "py": "Píngguǒ duōshao qián yì jīn?",
+   "vi": "Táo bao nhiêu tiền một cân?",
+   "noteVi": "一斤 = nửa ki-lô-gam."
+  },
+  {
+   "promptVi": "So sánh: chiếc này hợp hơn chiếc kia.",
+   "zh": "这件比那件更合适。",
+   "py": "Zhè jiàn bǐ nà jiàn gèng héshì.",
+   "vi": "Chiếc này hợp hơn chiếc kia.",
+   "noteVi": "A 比 B 更 + tính từ."
+  },
+  {
+   "promptVi": "Nói: tôi và chị gái gần giống nhau.",
+   "zh": "我跟姐姐差不多。",
+   "py": "Wǒ gēn jiějie chàbuduō.",
+   "vi": "Tôi và chị gái gần giống nhau."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "这件跟那件___。",
+   "frameVi": "So sánh ngang bằng hoặc khác.",
+   "slots": [
+    {
+     "zh": "一样大",
+     "py": "Zhè jiàn gēn nà jiàn yíyàng dà.",
+     "vi": "Chiếc này và chiếc kia to như nhau."
+    },
+    {
+     "zh": "差不多",
+     "py": "Zhè jiàn gēn nà jiàn chàbuduō.",
+     "vi": "Chiếc này và chiếc kia gần giống nhau."
+    },
+    {
+     "zh": "不一样",
+     "py": "Zhè jiàn gēn nà jiàn bù yíyàng.",
+     "vi": "Chiếc này và chiếc kia không giống nhau."
+    }
+   ]
+  },
+  {
+   "frameZh": "我想试试___。",
+   "frameVi": "Xin thử đồ.",
+   "slots": [
+    {
+     "zh": "这件衬衫",
+     "py": "Wǒ xiǎng shìshi zhè jiàn chènshān.",
+     "vi": "Tôi muốn thử chiếc sơ mi này."
+    },
+    {
+     "zh": "那条裙子",
+     "py": "Wǒ xiǎng shìshi nà tiáo qúnzi.",
+     "vi": "Tôi muốn thử chiếc váy kia."
+    },
+    {
+     "zh": "这双鞋",
+     "py": "Wǒ xiǎng shìshi zhè shuāng xié.",
+     "vi": "Tôi muốn thử đôi giày này."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-3-compare-yiyang",
+ "grammarNoteVi": "A 跟 B 一样 (+ tính từ): giống nhau, bằng nhau; phủ định 不一样. So sánh hơn: A 比 B 更……; A 比 B 差一点儿. 只 (zhǐ) là “chỉ”; 一种: một loại. Tiền khẩu ngữ 块/毛, viết là 元/角.",
+ "reading": {
+  "titleVi": "Hai chị em",
+  "lines": [
+   {
+    "zh": "我和姐姐长得差不多，可是穿衣服的习惯很不一样。",
+    "py": "Wǒ hé jiějie zhǎng de chàbuduō, kěshì chuān yīfu de xíguàn hěn bù yíyàng.",
+    "vi": "Tôi và chị gái trông gần giống nhau, nhưng thói quen ăn mặc rất khác nhau."
+   },
+   {
+    "zh": "姐姐比较瘦，喜欢穿裙子和大衣。",
+    "py": "Jiějie bǐjiào shòu, xǐhuan chuān qúnzi hé dàyī.",
+    "vi": "Chị khá gầy, thích mặc váy và áo khoác dài."
+   },
+   {
+    "zh": "我有点儿胖，个子也比她矮，所以喜欢穿短裤和衬衫。",
+    "py": "Wǒ yǒudiǎnr pàng, gèzi yě bǐ tā ǎi, suǒyǐ xǐhuan chuān duǎnkù hé chènshān.",
+    "vi": "Tôi hơi mập, người cũng thấp hơn chị, nên thích mặc quần đùi và áo sơ mi."
+   },
+   {
+    "zh": "姐姐的数学很好，我比她差多了；可是我跑步比她快。",
+    "py": "Jiějie de shùxué hěn hǎo, wǒ bǐ tā chà duō le; kěshì wǒ pǎobù bǐ tā kuài.",
+    "vi": "Chị học toán rất giỏi, tôi kém chị nhiều; nhưng tôi chạy nhanh hơn chị."
+   },
+   {
+    "zh": "有一次，我们在市中心的商场看见一双鞋。",
+    "py": "Yǒu yí cì, wǒmen zài shì zhōngxīn de shāngchǎng kànjiàn yì shuāng xié.",
+    "vi": "Có lần, chúng tôi nhìn thấy một đôi giày ở trung tâm thương mại giữa thành phố.",
+    "gl": [
+     [
+      "中心",
+      "zhōngxīn",
+      "trung tâm",
+      5
+     ]
+    ]
+   },
+   {
+    "zh": "那双鞋很特别，我觉得好看，姐姐却说难看。",
+    "py": "Nà shuāng xié hěn tèbié, wǒ juéde hǎokàn, jiějie què shuō nánkàn.",
+    "vi": "Đôi giày đó rất đặc biệt, tôi thấy đẹp, chị lại nói xấu.",
+    "gl": [
+     [
+      "却",
+      "què",
+      "nhưng lại, lại",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "最后，我们一人买了一双不同颜色的。",
+    "py": "Zuìhòu, wǒmen yì rén mǎi le yì shuāng bù tóng yánsè de.",
+    "vi": "Cuối cùng, mỗi người mua một đôi khác màu."
+   },
+   {
+    "zh": "回家的路上，好多人看我们，好像在说：“这两个女孩儿真像！”",
+    "py": "Huí jiā de lùshang, hǎoduō rén kàn wǒmen, hǎoxiàng zài shuō: “Zhè liǎng ge nǚháir zhēn xiàng!”",
+    "vi": "Trên đường về, rất nhiều người nhìn chúng tôi, như đang nói: “Hai cô bé này giống nhau thật!”"
+   }
+  ]
+ }
+}

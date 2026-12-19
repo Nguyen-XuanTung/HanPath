@@ -1,0 +1,310 @@
+{
+ "id": "hp3-h3-07",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h3-07; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Đường phố",
+   "vocabIds": [
+    "v-707",
+    "v-765",
+    "v-763",
+    "v-762",
+    "v-670",
+    "v-588",
+    "v-667"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Vị trí",
+   "vocabIds": [
+    "v-591",
+    "v-589",
+    "v-982",
+    "v-770",
+    "v-894",
+    "v-934",
+    "v-769"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Xe cộ",
+   "vocabIds": [
+    "v-797",
+    "v-991",
+    "v-803",
+    "v-936",
+    "v-619"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "An toàn",
+   "vocabIds": [
+    "v-505",
+    "v-898",
+    "v-988",
+    "v-525",
+    "v-939"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Phỏng đoán",
+   "vocabIds": [
+    "v-573",
+    "v-688",
+    "v-730"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Lạc đường",
+   "contextVi": "Tiểu An gọi điện cho Tiểu Lâm.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "喂，小林，我好像走错了，找不到你说的那个地方。",
+     "py": "Wèi, Xiǎo Lín, wǒ hǎoxiàng zǒu cuò le, zhǎo bú dào nǐ shuō de nàge dìfang.",
+     "vi": "A lô, Lâm ơi, hình như mình đi nhầm rồi, không tìm thấy chỗ bạn nói."
+    },
+    {
+     "sp": "小林",
+     "zh": "别着急。你现在在哪儿？你面前有什么？",
+     "py": "Bié zháojí. Nǐ xiànzài zài nǎr? Nǐ miànqián yǒu shénme?",
+     "vi": "Đừng lo. Bây giờ bạn ở đâu? Trước mặt bạn có gì?"
+    },
+    {
+     "sp": "小安",
+     "zh": "我面前是一条河，河边有一家银行。",
+     "py": "Wǒ miànqián shì yì tiáo hé, hébiān yǒu yì jiā yínháng.",
+     "vi": "Trước mặt mình là một con sông, bên sông có một ngân hàng."
+    },
+    {
+     "sp": "小林",
+     "zh": "看来你骑过了。你应该在第二个路口向右，不是第一个。",
+     "py": "Kànlái nǐ qí guo le. Nǐ yīnggāi zài dì èr ge lùkǒu xiàng yòu, bú shì dì yī ge.",
+     "vi": "Xem ra bạn đạp xe quá rồi. Lẽ ra bạn phải rẽ phải ở ngã tư thứ hai, không phải thứ nhất."
+    },
+    {
+     "sp": "小安",
+     "zh": "那我现在怎么走？",
+     "py": "Nà wǒ xiànzài zěnme zǒu?",
+     "vi": "Thế bây giờ mình đi thế nào?"
+    },
+    {
+     "sp": "小林",
+     "zh": "往回骑大概两百米，到红绿灯那儿向左，然后一直走。",
+     "py": "Wǎng huí qí dàgài liǎng bǎi mǐ, dào hóng-lǜdēng nàr xiàng zuǒ, ránhòu yìzhí zǒu.",
+     "vi": "Đạp ngược lại khoảng hai trăm mét, đến chỗ đèn giao thông thì rẽ trái, rồi đi thẳng."
+    },
+    {
+     "sp": "小安",
+     "zh": "我看见了，路边有一个公交车站，在两条马路中间。",
+     "py": "Wǒ kànjiàn le, lùbiān yǒu yí ge gōngjiāochē zhàn, zài liǎng tiáo mǎlù zhōngjiān.",
+     "vi": "Mình thấy rồi, bên đường có một bến xe buýt, nằm giữa hai con đường."
+    },
+    {
+     "sp": "小林",
+     "zh": "对，就是那条街。我在街口等你。",
+     "py": "Duì, jiùshì nà tiáo jiē. Wǒ zài jiē kǒu děng nǐ.",
+     "vi": "Đúng rồi, chính là con phố đó. Mình đợi bạn ở đầu phố.",
+     "gl": [
+      [
+       "就是",
+       "jiùshì",
+       "chính là",
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titleVi": "Chú ý an toàn",
+   "contextVi": "Tiểu An cuối cùng cũng đến nơi.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "你终于到了！这条路汽车很多，骑自行车必须注意安全。",
+     "py": "Nǐ zhōngyú dào le! Zhè tiáo lù qìchē hěn duō, qí zìxíngchē bìxū zhùyì ānquán.",
+     "vi": "Cuối cùng bạn cũng tới! Đường này nhiều ô tô lắm, đi xe đạp phải chú ý an toàn."
+    },
+    {
+     "sp": "小安",
+     "zh": "是啊，几乎每个路口都有很多车。",
+     "py": "Shì a, jīhū měi ge lùkǒu dōu yǒu hěn duō chē.",
+     "vi": "Đúng vậy, hầu như ngã tư nào cũng đông xe."
+    },
+    {
+     "sp": "小林",
+     "zh": "过马路的时候，一定要看红绿灯，小心点儿。",
+     "py": "Guò mǎlù de shíhou, yídìng yào kàn hóng-lǜdēng, xiǎoxīn diǎnr.",
+     "vi": "Lúc qua đường nhất định phải nhìn đèn giao thông, cẩn thận một chút."
+    },
+    {
+     "sp": "小安",
+     "zh": "知道了。下次我坐地铁来，更方便。",
+     "py": "Zhīdào le. Xià cì wǒ zuò dìtiě lái, gèng fāngbiàn.",
+     "vi": "Biết rồi. Lần sau mình đi tàu điện ngầm, tiện hơn."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Báo: hình như tôi đi nhầm đường rồi.",
+   "zh": "我好像走错路了。",
+   "py": "Wǒ hǎoxiàng zǒu cuò lù le.",
+   "vi": "Hình như tôi đi nhầm đường rồi."
+  },
+  {
+   "promptVi": "Hỏi: trước mặt bạn có gì?",
+   "zh": "你面前有什么？",
+   "py": "Nǐ miànqián yǒu shénme?",
+   "vi": "Trước mặt bạn có gì?"
+  },
+  {
+   "promptVi": "Chỉ đường: đến đèn giao thông thì rẽ trái, rồi đi thẳng.",
+   "zh": "到红绿灯向左，然后一直走。",
+   "py": "Dào hóng-lǜdēng xiàng zuǒ, ránhòu yìzhí zǒu.",
+   "vi": "Đến đèn giao thông thì rẽ trái, rồi đi thẳng.",
+   "noteVi": "一直走: đi thẳng."
+  },
+  {
+   "promptVi": "Nói: đi tiếp khoảng hai trăm mét.",
+   "zh": "再走大概两百米。",
+   "py": "Zài zǒu dàgài liǎng bǎi mǐ.",
+   "vi": "Đi tiếp khoảng hai trăm mét.",
+   "noteVi": "大概 đứng trước con số: khoảng."
+  },
+  {
+   "promptVi": "Nhắc: đi xe đạp phải chú ý an toàn.",
+   "zh": "骑自行车必须注意安全。",
+   "py": "Qí zìxíngchē bìxū zhùyì ānquán.",
+   "vi": "Đi xe đạp phải chú ý an toàn."
+  },
+  {
+   "promptVi": "Kết luận: xem ra bạn đi quá rồi.",
+   "zh": "看来你走过了。",
+   "py": "Kànlái nǐ zǒu guo le.",
+   "vi": "Xem ra bạn đi quá rồi."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "一直走，就能看见___。",
+   "frameVi": "Đi thẳng là thấy.",
+   "slots": [
+    {
+     "zh": "银行",
+     "py": "Yìzhí zǒu, jiù néng kànjiàn yínháng.",
+     "vi": "Đi thẳng là thấy ngân hàng."
+    },
+    {
+     "zh": "那条河",
+     "py": "Yìzhí zǒu, jiù néng kànjiàn nà tiáo hé.",
+     "vi": "Đi thẳng là thấy con sông đó."
+    },
+    {
+     "zh": "红绿灯",
+     "py": "Yìzhí zǒu, jiù néng kànjiàn hóng-lǜdēng.",
+     "vi": "Đi thẳng là thấy đèn giao thông."
+    }
+   ]
+  },
+  {
+   "frameZh": "过马路的时候，应该___。",
+   "frameVi": "Lời khuyên khi qua đường.",
+   "slots": [
+    {
+     "zh": "看红绿灯",
+     "py": "Guò mǎlù de shíhou, yīnggāi kàn hóng-lǜdēng.",
+     "vi": "Lúc qua đường nên nhìn đèn giao thông."
+    },
+    {
+     "zh": "小心汽车",
+     "py": "Guò mǎlù de shíhou, yīnggāi xiǎoxīn qìchē.",
+     "vi": "Lúc qua đường nên cẩn thận ô tô."
+    },
+    {
+     "zh": "走慢一点儿",
+     "py": "Guò mǎlù de shíhou, yīnggāi zǒu màn yìdiǎnr.",
+     "vi": "Lúc qua đường nên đi chậm một chút."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-3-yizhi",
+ "grammarNoteVi": "一直 có hai nghĩa: đi thẳng (一直走) và liên tục suốt (一直下雨). 向/往 + hướng + động từ: 向右走. 应该 là “nên”, 必须 là “bắt buộc phải”; phủ định của 必须 thường là 不用.",
+ "reading": {
+  "titleVi": "Lần lạc đường đầu tiên",
+  "lines": [
+   {
+    "zh": "来北京的第一个星期，我几乎每天都走错路。",
+    "py": "Lái Běijīng de dì yī ge xīngqī, wǒ jīhū měi tiān dōu zǒu cuò lù.",
+    "vi": "Tuần đầu tiên đến Bắc Kinh, hầu như ngày nào tôi cũng đi nhầm đường."
+   },
+   {
+    "zh": "有一次我骑自行车去银行，在一个路口走错了方向。",
+    "py": "Yǒu yí cì wǒ qí zìxíngchē qù yínháng, zài yí ge lùkǒu zǒu cuò le fāngxiàng.",
+    "vi": "Có lần tôi đạp xe đến ngân hàng, đi nhầm hướng ở một ngã tư."
+   },
+   {
+    "zh": "我一直向前骑，骑了半个小时，看来是越走越远了。",
+    "py": "Wǒ yìzhí xiàng qián qí, qí le bàn ge xiǎoshí, kànlái shì yuè zǒu yuè yuǎn le.",
+    "vi": "Tôi cứ đạp thẳng về phía trước, đạp nửa tiếng, xem ra càng đi càng xa."
+   },
+   {
+    "zh": "后来我在一条小河边停下来，地上有很多树叶，周围一个人也没有。",
+    "py": "Hòulái wǒ zài yì tiáo xiǎo hébiān tíng xiàlai, dìshang yǒu hěn duō shù yè, zhōuwéi yí ge rén yě méiyǒu.",
+    "vi": "Sau đó tôi dừng lại bên một con sông nhỏ, dưới đất có rất nhiều lá cây, xung quanh không có lấy một người.",
+    "gl": [
+     [
+      "停",
+      "tíng",
+      "dừng",
+      4
+     ],
+     [
+      "周围",
+      "zhōuwéi",
+      "xung quanh",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "我拿出手机看地图，才发现银行就在我家和学校中间。",
+    "py": "Wǒ ná chū shǒujī kàn dìtú, cái fāxiàn yínháng jiù zài wǒ jiā hé xuéxiào zhōngjiān.",
+    "vi": "Tôi lấy điện thoại ra xem bản đồ, mới phát hiện ngân hàng nằm ngay giữa nhà tôi và trường."
+   },
+   {
+    "zh": "从那以后，我出门以前都先在地图上看好路。",
+    "py": "Cóng nà yǐhòu, wǒ chūmén yǐqián dōu xiān zài dìtú shàng kànhǎo lù.",
+    "vi": "Từ đó trở đi, trước khi ra ngoài tôi đều xem kỹ đường trên bản đồ.",
+    "gl": [
+     [
+      "看好",
+      "kànhǎo",
+      "đánh giá cao, đặt kỳ vọng, lạc quan về t",
+      6
+     ]
+    ]
+   },
+   {
+    "zh": "妈妈在电话里说：“在外面要注意安全，骑车的时候应该慢一点儿。”",
+    "py": "Māma zài diànhuà lǐ shuō: “Zài wàimiàn yào zhùyì ānquán, qí chē de shíhou yīnggāi màn yìdiǎnr.”",
+    "vi": "Mẹ nói qua điện thoại: “Ở bên ngoài phải chú ý an toàn, lúc đạp xe nên đi chậm một chút.”"
+   }
+  ]
+ }
+}

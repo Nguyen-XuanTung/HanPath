@@ -1,0 +1,340 @@
+{
+ "id": "hp3-h3-13",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath 4.0",
+  "basis": "Từ và mục ngữ pháp của bài hp3-h3-13; câu viết mới, từ trên cấp có chú thích",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Học tập",
+   "vocabIds": [
+    "v-634",
+    "v-752",
+    "v-817",
+    "v-559",
+    "v-723",
+    "v-682",
+    "v-602"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Tài liệu",
+   "vocabIds": [
+    "v-569",
+    "v-990",
+    "v-522",
+    "v-595",
+    "v-863",
+    "v-873",
+    "v-593"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Thư và tin",
+   "vocabIds": [
+    "v-942",
+    "v-945",
+    "v-614",
+    "v-836",
+    "v-904",
+    "v-657"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Ngôn ngữ",
+   "vocabIds": [
+    "v-867",
+    "v-951",
+    "v-556",
+    "v-818",
+    "v-570",
+    "v-987"
+   ]
+  },
+  {
+   "id": "g5",
+   "titleVi": "Nối ý",
+   "vocabIds": [
+    "v-538",
+    "v-611",
+    "v-586",
+    "v-645",
+    "v-816",
+    "v-628",
+    "v-981"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Chia việc ôn thi",
+   "contextVi": "Hai bạn lên kế hoạch học nhóm.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "下个星期要考试了，咱们一起复习吧。",
+     "py": "Xià ge xīngqī yào kǎoshì le, zánmen yìqǐ fùxí ba.",
+     "vi": "Tuần sau thi rồi, chúng mình cùng ôn nhé."
+    },
+    {
+     "sp": "小安",
+     "zh": "好啊。我认为咱们应该把课文分开，每个人准备两课。",
+     "py": "Hǎo a. Wǒ rènwéi zánmen yīnggāi bǎ kèwén fēnkāi, měi ge rén zhǔnbèi liǎng kè.",
+     "vi": "Được. Mình nghĩ chúng mình nên chia bài khóa ra, mỗi người chuẩn bị hai bài."
+    },
+    {
+     "sp": "小林",
+     "zh": "好主意。你准备第一、二课，我准备第三、四课。",
+     "py": "Hǎo zhǔyi. Nǐ zhǔnbèi dì yī, èr kè, wǒ zhǔnbèi dì sān, sì kè.",
+     "vi": "Ý hay. Bạn chuẩn bị bài một, hai, mình chuẩn bị bài ba, bốn.",
+     "gl": [
+      [
+       "主意",
+       "zhǔyi",
+       "ý tưởng",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小安",
+     "zh": "准备好的话，就发邮件给对方。",
+     "py": "Zhǔnbèi hǎo dehuà, jiù fā yóujiàn gěi duìfāng.",
+     "vi": "Chuẩn bị xong thì gửi email cho nhau.",
+     "gl": [
+      [
+       "对方",
+       "duìfāng",
+       "đối phương",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "我还没有你的邮箱，你发给我吧。",
+     "py": "Wǒ hái méiyǒu nǐ de yóuxiāng, nǐ fā gěi wǒ ba.",
+     "vi": "Mình chưa có địa chỉ email của bạn, bạn gửi cho mình nhé."
+    },
+    {
+     "sp": "小安",
+     "zh": "好……收到了吗？",
+     "py": "Hǎo ……shōudào le ma?",
+     "vi": "Được... Nhận được chưa?"
+    },
+    {
+     "sp": "小林",
+     "zh": "收到了。星期五下午我们在图书馆见，互相问问题。",
+     "py": "Shōudào le. Xīngqīwǔ xiàwǔ wǒmen zài túshūguǎn jiàn, hùxiāng wèn wèntí.",
+     "vi": "Nhận được rồi. Chiều thứ sáu mình gặp ở thư viện, hỏi bài nhau.",
+     "gl": [
+      [
+       "互相",
+       "hùxiāng",
+       "lẫn nhau, qua lại",
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titleVi": "Tra từ",
+   "contextVi": "Ở thư viện.",
+   "lines": [
+    {
+     "sp": "小安",
+     "zh": "这个句子的意思我还是不懂。",
+     "py": "Zhège jùzi de yìsi wǒ háishi bù dǒng.",
+     "vi": "Câu này mình vẫn chưa hiểu nghĩa."
+    },
+    {
+     "sp": "小林",
+     "zh": "你查词典了吗？",
+     "py": "Nǐ chá cídiǎn le ma?",
+     "vi": "Bạn tra từ điển chưa?"
+    },
+    {
+     "sp": "小安",
+     "zh": "查了，可是字典里写得太难了。",
+     "py": "Chá le, kěshì zìdiǎn lǐ xiě de tài nán le.",
+     "vi": "Tra rồi, nhưng trong từ điển viết khó quá."
+    },
+    {
+     "sp": "小林",
+     "zh": "我常用一个网站，不但有很多句子，而且可以听声音。",
+     "py": "Wǒ cháng yòng yí ge wǎngzhàn, búdàn yǒu hěn duō jùzi, érqiě kěyǐ tīng shēngyīn.",
+     "vi": "Mình hay dùng một trang web, không những có nhiều câu mà còn nghe được âm thanh."
+    },
+    {
+     "sp": "小安",
+     "zh": "太好了！我的笔记本电脑没电了，能用你的吗？",
+     "py": "Tài hǎo le! Wǒ de bǐjìběn diànnǎo méi diàn le, néng yòng nǐ de ma?",
+     "vi": "Tốt quá! Máy tính xách tay của mình hết pin rồi, dùng máy bạn được không?"
+    },
+    {
+     "sp": "小林",
+     "zh": "用吧。根据我的经验，常用的词最容易忘，要多练习。",
+     "py": "Yòng ba. Gēnjù wǒ de jīngyàn, cháng yòng de cí zuì róngyì wàng, yào duō liànxí.",
+     "vi": "Dùng đi. Theo kinh nghiệm của mình, từ hay dùng lại dễ quên nhất, phải luyện nhiều.",
+     "gl": [
+      [
+       "经验",
+       "jīngyàn",
+       "kinh nghiệm",
+       4
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Đề nghị: chúng ta chia bài khóa ra, mỗi người chuẩn bị hai bài.",
+   "zh": "咱们把课文分开，每个人准备两课。",
+   "py": "Zánmen bǎ kèwén fēnkāi, měi ge rén zhǔnbèi liǎng kè.",
+   "vi": "Chúng ta chia bài khóa ra, mỗi người chuẩn bị hai bài."
+  },
+  {
+   "promptVi": "Nói: chuẩn bị xong thì gửi email cho tôi.",
+   "zh": "准备好的话，就发邮件给我。",
+   "py": "Zhǔnbèi hǎo dehuà, jiù fā yóujiàn gěi wǒ.",
+   "vi": "Chuẩn bị xong thì gửi email cho tôi.",
+   "noteVi": "……的话，就……: nếu... thì."
+  },
+  {
+   "promptVi": "Hỏi: bạn nhận được email của tôi chưa?",
+   "zh": "你收到我的邮件了吗？",
+   "py": "Nǐ shōudào wǒ de yóujiàn le ma?",
+   "vi": "Bạn nhận được email của tôi chưa?"
+  },
+  {
+   "promptVi": "Khen: trang web này không những có câu mẫu mà còn nghe được.",
+   "zh": "这个网站不但有句子，而且可以听。",
+   "py": "Zhège wǎngzhàn búdàn yǒu jùzi, érqiě kěyǐ tīng.",
+   "vi": "Trang web này không những có câu mẫu mà còn nghe được.",
+   "noteVi": "不但……而且……"
+  },
+  {
+   "promptVi": "Nói: theo kinh nghiệm của tôi, từ hay dùng dễ quên nhất.",
+   "zh": "根据我的经验，常用的词最容易忘。",
+   "py": "Gēnjù wǒ de jīngyàn, cháng yòng de cí zuì róngyì wàng.",
+   "vi": "Theo kinh nghiệm của tôi, từ hay dùng dễ quên nhất.",
+   "gl": [
+    [
+     "经验",
+     "jīngyàn",
+     "kinh nghiệm",
+     4
+    ]
+   ]
+  },
+  {
+   "promptVi": "Nói: máy tính của tôi hết pin rồi.",
+   "zh": "我的电脑没电了。",
+   "py": "Wǒ de diànnǎo méi diàn le.",
+   "vi": "Máy tính của tôi hết pin rồi."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "她不但聪明，而且___。",
+   "frameVi": "Không những... mà còn...",
+   "slots": [
+    {
+     "zh": "很认真",
+     "py": "Tā búdàn cōngming, érqiě hěn rènzhēn.",
+     "vi": "Bạn ấy không những thông minh mà còn rất chăm chỉ."
+    },
+    {
+     "zh": "很热情",
+     "py": "Tā búdàn cōngming, érqiě hěn rèqíng.",
+     "vi": "Bạn ấy không những thông minh mà còn rất nhiệt tình."
+    },
+    {
+     "zh": "会三种语言",
+     "py": "Tā búdàn cōngming, érqiě huì sān zhǒng yǔyán.",
+     "vi": "Bạn ấy không những thông minh mà còn biết ba ngôn ngữ."
+    }
+   ]
+  },
+  {
+   "frameZh": "有时间的话，就___。",
+   "frameVi": "Nếu có thời gian thì...",
+   "slots": [
+    {
+     "zh": "去图书馆复习",
+     "py": "Yǒu shíjiān dehuà, jiù qù túshūguǎn fùxí.",
+     "vi": "Có thời gian thì đến thư viện ôn bài."
+    },
+    {
+     "zh": "多做练习",
+     "py": "Yǒu shíjiān dehuà, jiù duō zuò liànxí.",
+     "vi": "Có thời gian thì làm nhiều bài luyện."
+    },
+    {
+     "zh": "看看新闻",
+     "py": "Yǒu shíjiān dehuà, jiù kànkan xīnwén.",
+     "vi": "Có thời gian thì đọc tin tức."
+    }
+   ]
+  }
+ ],
+ "focusGrammarId": "gh-3-budan-erqie",
+ "grammarNoteVi": "不但 A，而且 B: không những A mà còn B; B mạnh hơn hoặc thêm vào A. Cùng chủ ngữ thì 不但 đứng sau chủ ngữ (她不但聪明，而且认真). ……的话，就……: nếu... thì, khẩu ngữ.",
+ "reading": {
+  "titleVi": "Cách học ngoại ngữ của Tiểu Mỹ",
+  "lines": [
+   {
+    "zh": "我认为学外语不但要聪明，而且要认真。",
+    "py": "Wǒ rènwéi xué wàiyǔ búdàn yào cōngming, érqiě yào rènzhēn.",
+    "vi": "Tôi cho rằng học ngoại ngữ không những phải thông minh mà còn phải chăm chỉ."
+   },
+   {
+    "zh": "我的同学小美学了三种语言，她的成绩一直很好。",
+    "py": "Wǒ de tóngxué Xiǎo Měi xué le sān zhǒng yǔyán, tā de chéngjì yìzhí hěn hǎo.",
+    "vi": "Bạn học Tiểu Mỹ của tôi học ba ngôn ngữ, điểm của bạn ấy luôn rất tốt."
+   },
+   {
+    "zh": "她的方法主要有三个：每天在网站上看中文新闻，把常用的句子写在笔记本里，上课常常回答老师的问题。",
+    "py": "Tā de fāngfǎ zhǔyào yǒu sān ge: měi tiān zài wǎngzhàn shàng kàn Zhōngwén xīnwén, bǎ cháng yòng de jùzi xiě zài bǐjìběn lǐ, shàngkè chángcháng huídá lǎoshī de wèntí.",
+    "vi": "Phương pháp của bạn ấy chủ yếu có ba điều: mỗi ngày đọc tin tức tiếng Trung trên mạng, chép những câu hay dùng vào sổ, trên lớp thường trả lời câu hỏi của thầy cô."
+   },
+   {
+    "zh": "她很少用纸做的词典，主要看电子书。",
+    "py": "Tā hěn shǎo yòng zhǐ zuò de cídiǎn, zhǔyào kàn diànzǐshū.",
+    "vi": "Bạn ấy ít dùng từ điển giấy, chủ yếu đọc sách điện tử."
+   },
+   {
+    "zh": "她关注了很多中文老师，每天都能收到新的练习。",
+    "py": "Tā guānzhù le hěn duō Zhōngwén lǎoshī, měi tiān dōu néng shōudào xīn de liànxí.",
+    "vi": "Bạn ấy theo dõi nhiều giáo viên tiếng Trung, ngày nào cũng nhận được bài luyện mới."
+   },
+   {
+    "zh": "她说：“学语言不容易，可是坚持下去，你就会懂得它的美。”",
+    "py": "Tā shuō: “Xué yǔyán bù róngyì, kěshì jiānchí xiàqu, nǐ jiù huì dǒngde tā de měi.”",
+    "vi": "Bạn ấy nói: “Học ngôn ngữ không dễ, nhưng kiên trì tiếp thì bạn sẽ hiểu được cái hay của nó.”",
+    "gl": [
+     [
+      "美",
+      "měi",
+      "đẹp",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "现在我也跟她一样，每天早上复习半个小时。",
+    "py": "Xiànzài wǒ yě gēn tā yíyàng, měi tiān zǎoshang fùxí bàn ge xiǎoshí.",
+    "vi": "Bây giờ tôi cũng giống bạn ấy, mỗi sáng ôn bài nửa tiếng."
+   }
+  ]
+ }
+}
