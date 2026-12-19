@@ -90,7 +90,7 @@ Quy trình chuyển toàn bộ lịch sử FSRS và tiến độ học:
 - **Cổng Gemini API (`server/`)**: Chỉ hoạt động khi chạy cục bộ trên máy tính cá nhân (`localhost`). Bản cloud hoạt động đầy đủ với Gia sư ngoại tuyến 13 chế độ và Cầu nối Google AI Ultra thủ công.
 - **Giọng đọc (TTS) và nhận dạng giọng nói**: Phụ thuộc engine Text-to-Speech và Web Speech API của từng trình duyệt/hệ điều hành; trên iOS Safari hoặc thiết bị không hỗ trợ `SpeechRecognition`, người học dùng tính năng ghi âm phát lại hoặc nhập transcript thủ công.
 - **Chấm nét viết chữ Hán**: Chấm đúng thứ tự nét và hình học cơ bản theo bộ dữ liệu Arphic/Make Me a Hanzi, không chấm thẩm mỹ thư pháp.
-- **Thẩm định bản ngữ**: Các câu ví dụ và bài đọc HSK 5 đến 6 đã sạch khuôn mẫu máy móc và kiểm định bằng công cụ tự động, cần thêm bước giáo viên bản ngữ rà soát sắc thái tự nhiên.
+- **Thẩm định bản ngữ**: Các câu ví dụ và bài đọc HSK 5 đến 6 đã sạch khuôn mẫu máy móc và kiểm định bằng công cụ tự động, cần thêm bước giáo viên bản ngữ rà soát sắc thái tự nhiên. Hội thoại, bài đọc và nhóm từ của 95 bài 4.0 do Claude soạn, chưa có người bản ngữ duyệt; trạng thái này ghi trong trường `reviewStatus` và `provenance` của từng tệp bài.
 
 ## 9. Tài liệu nghiệm thu và giấy phép dữ liệu mở
 
@@ -107,6 +107,17 @@ Bộ báo cáo nghiệm thu kỹ thuật và chất lượng:
 8. [FINAL_RELEASE_REPORT.md](./FINAL_RELEASE_REPORT.md)
 9. [DEPLOYMENT_GUIDE_VI.md](./DEPLOYMENT_GUIDE_VI.md)
 10. [DEPLOYMENT_REPORT.md](./DEPLOYMENT_REPORT.md)
+
+## HanPath 4.0: học theo bài
+
+- Trang đầu cho biết bài và nhóm từ đang học dở; bấm một lần là vào học tiếp.
+- 95 bài HSK 1 đến 6. Mỗi bài chia nhóm từ vừa sức, có hội thoại và bài đọc dùng đúng từ và điểm ngữ pháp của bài. Câu ví dụ có pinyin và nghĩa tiếng Việt.
+- Chữ Hán được giải thích ngay trong bài: nguồn gốc lịch sử, cấu tạo hiện đại và mẹo nhớ tách riêng.
+- Đọc và nói theo từng câu: chỉnh tốc độ, lặp câu khó, tự dừng khi rời trang; báo rõ khi máy không có giọng tiếng Trung.
+- "Xong nhóm này" tạo thẻ FSRS cho từ mới và không ghi đè thẻ cũ. Daily Chinese lấy từ và ngữ pháp của bài đang học.
+- Câu mẫu và từ vựng tách theo bài, chỉ tải khi mở bài. Gói ngoại tuyến theo từng cấp ở `/me`.
+- Nâng cấp từ 3.0 giữ nguyên tiến độ, thẻ ôn, ghi chú và câu đã lưu; tệp `.hanpath.json` cũ vẫn khôi phục được.
+- Soạn bài: `content/v4/hskN.txt`, biên dịch bằng `python scripts/v4/compile_overlays.py hskN` (xem CLAUDE.md).
 
 ## Bản thử HanPath 3.0
 

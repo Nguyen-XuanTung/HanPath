@@ -2,12 +2,13 @@
 
 Ứng dụng học tiếng Trung cá nhân cho một sinh viên Việt Nam. Local-first (React 19 + Vite + Dexie/IndexedDB + PWA), triển khai Cloudflare Workers. Mục tiêu: học dễ hơn, nhớ lâu hơn, đọc và nói nhiều hơn. Không thêm tính năng chỉ để trông to hơn.
 
-## Git: mã thật nằm ở đâu (kiểm tra lại trước mỗi việc)
+## Git và triển khai (kiểm tra lại trước mỗi việc)
 
-- `origin/main` = `039f404` (tag v3.0.0). Worktree này: `.cache/hanpath-4.0`. Việc 4.0 làm trên nhánh `feature/hanpath-4.0-learning` (điểm khôi phục: commit `39f2433`, nhánh `backup/hanpath-4.0-wip-20261219`).
-- Checkout gốc `HanPath/` đang ở `main` cục bộ `2bd19bb`, **chậm 5 commit** so với remote. Đừng sửa ở đó.
-- Worktree này có nhiều thay đổi **chưa commit** (Immersion, Lens, KnowledgeMap, VoicePractice, đồng bộ v4...). Đó là việc dở của chủ dự án: không xoá, không reset, không stash.
-- Không commit, push, merge, deploy nếu chưa được duyệt. Push lên main có thể kích hoạt CI deploy.
+- 4.0 làm trên nhánh `feature/hanpath-4.0-learning` (worktree `.cache/hanpath-4.0`), gộp vào `main` bằng fast-forward. Không force-push, không viết lại lịch sử.
+- Push lên `main` kích hoạt CI `.github/workflows/ci-cd.yml`: typecheck, validators, vitest, build, Playwright, rồi deploy Worker `hanpath` (https://hanpath.hanpath.workers.dev). Worker chỉ có binding ASSETS, không có D1.
+- Rollback: `npx wrangler deployments list` để lấy version trước, rồi `npx wrangler rollback <version-id>`. Rollback chỉ đổi mã phục vụ; dữ liệu học nằm trong IndexedDB của người dùng nên không bị ảnh hưởng.
+- Checkout gốc `HanPath/` và worktree `.cache/hanpath-3.0` là của chủ dự án: không sửa, không reset, không stash.
+- Không commit, push, merge, deploy nếu chưa được duyệt.
 
 ## Bản đồ mã
 
@@ -17,7 +18,9 @@
 - Bài cũ `l-*` (300) và `c-*` (295): `LessonPlayerPage.tsx` + `public/data/lessons/`. Ánh xạ sang 3.0 ở `src/domain/sync/curriculumV3Migration.ts`.
 - Daily Chinese 9 bước (một lộ trình song song): `src/ui/components/DailyChineseSession.tsx`, `/study-plan?mode=daily`.
 - FSRS: `src/domain/fsrs/`, trang `/review` (`DailyReviewPage.tsx`). Trong bài 3.0, nút "Xong nhóm này" tạo đúng 1 thẻ `meaning_recall` cho mỗi từ chưa có thẻ (`src/domain/fsrs/learnedWords.ts`). Không bao giờ ghi đè thẻ cũ.
-- 4.0 (bản mẫu): học từ `src/ui/components/learn/` (WordStudy, HanziLayers, GrammarFocus, ReadAloud, speech.ts), `/practice` (đọc liên tục), `/word/:id`, `/words/:setId`. Ngân hàng câu `public/data/sentences/` do `node scripts/build-sentence-bank.ts` sinh ra. Lớp phủ bài viết tay: `public/data/curriculum/v4/` (hiện có hp3-h1-01, hp3-h2-05).
+- 4.0: học từ `src/ui/components/learn/` (WordStudy, HanziLayers, GrammarFocus, ReadAloud, speech.ts, focusLesson.ts), `/practice` (đọc liên tục), `/word/:id`, `/words/:setId`. Trang đầu lấy bài đang học từ `focusLesson.ts`. GrammarFocus chỉ tải sổ tay ngữ pháp khi mở phần ngữ pháp.
+- Lớp phủ bài 4.0: `public/data/curriculum/v4/lessons/<id>.json`, đủ 95 bài (`index.json`). Mỗi tệp có sessions (nhóm từ), focusGrammarId, dialogues, reading, reflexes, frames và `reviewStatus: "authored_by_claude_not_native_reviewed"`. Không ghi trạng thái này lên màn hình học.
+- Ngân hàng câu và từ theo bài: `public/data/sentences/lessons/`, `public/data/vocab/lessons/`, `public/data/hanzi/slim/` do `node scripts/build-sentence-bank.ts` sinh ra (đọc cả lớp phủ). Gói ngoại tuyến theo cấp: `src/infrastructure/data/offlineV3Manifest.ts`, giao diện ở `/me`.
 - Sổ tay đọc + thẻ FSRS: `src/domain/reader/save.ts` (`saveReadingEncounter`). Reader: `src/ui/components/reader/InteractiveReader.tsx`.
 - TTS: `AudioButton` trong `src/ui/components/Primitives.tsx` (Web Speech, zh-CN, mỗi lần một câu). Không có audio thu sẵn.
 - DB: `src/db/hanpathDb.ts` (Dexie, tên `hanpath_db`). Sao lưu: `src/db/backup.ts`. Đồng bộ: `src/infrastructure/sync/`, `worker/`.
@@ -44,6 +47,18 @@
 - `npm run typecheck`, `npm test` (vitest), `npm run test:e2e` (preview cổng 43193), `npm run validate:all`.
 - Vitest trên máy này: chạy từ `C:/Users/...` (ổ C viết hoa). Nếu cwd là `c:/...`, cả 69 tệp lỗi "Cannot read properties of undefined (reading 'config')".
 - Ghi chú: `npx tsx -e` từng bị treo trên máy này. Dùng Python cho script thống kê dữ liệu.
+- Playwright: máy này 16 luồng, mặc định 8 worker làm preview quá tải và sinh lỗi trang trắng giả. Chạy `npx playwright test --workers=2` như CI. Vitest khi máy bận: `npx vitest run --maxWorkers=2`.
+- Python trên Windows: đặt `PYTHONIOENCODING=utf-8` trước khi in tiếng Trung.
+
+## Soạn bài 4.0
+
+1. `python scripts/v4/lesson_brief.py hp3-hN-NN` xem từ, ngữ pháp và cảnh của bài 3.0.
+2. Viết `content/v4/hskN.txt` (DSL: `=== id`, `grammar:`, `note:`, `group auto`, `dialogue: Tiêu đề | bối cảnh` với dòng `Người: 中文 | Việt`, `reading: Tiêu đề`, `reflex:`, `frame:`). Ghi đè pinyin bằng ` || pinyin` khi cần.
+3. `python scripts/v4/compile_overlays.py hskN`: sửa mọi dòng ALIGN/ERROR, đọc kỹ dòng "check" (chữ đa âm). Từ đọc sai thì thêm vào bảng `EXTRA` trong script. Biến điệu 一/不 do `scripts/v4/finalize.ts` xử lý.
+4. `python scripts/v4/crosscheck_pinyin.py hp3-hN` đối chiếu pypinyin. pypinyin cũng sai (地 de, 得 děi, 长 cháng...), nên chỉ coi là gợi ý.
+5. `node scripts/build-sentence-bank.ts`, rồi `npx vitest run tests/unit/learning-v4.test.ts tests/unit/pinyin-sandhi.test.ts`.
+- Lỗi pinyin lan khắp dữ liệu (ví dụ 变得 biàn de, phó từ 大都 dàdōu): sửa bằng script có điều kiện như `scripts/v4/fix_known_pinyin.py` (giữ định dạng JSON, chạy lại không đổi gì), rồi dựng lại truyện (`node scripts/build-stories-v3.mjs`, gói đặt tên theo hash, xoá gói cũ bằng `git rm`) và chỉ mục tìm kiếm (`python scripts/build_search_index_and_packs.py`).
+- Không viết câu chỉ để đủ số lượng; tránh "……" và 嗯 trong dòng thoại (pinyin lệch khoảng trắng).
 
 ## Quy chuẩn học liệu tiếng Trung
 
