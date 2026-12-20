@@ -564,7 +564,7 @@
     "assetId": "vis-vocab-v-503",
     "assetPath": "/assets/vocab/wp_v-503.webp",
     "visualCategory": "objects",
-    "hanVietWarning": null,
+    "hanVietWarning": "Ở Trung Quốc đại lục, 爱人 là vợ hoặc chồng, không phải 'người yêu' (男朋友, 女朋友).",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {
@@ -55748,7 +55748,7 @@
       "学"
     ],
     "audioType": "tts",
-    "hanVietWarning": null,
+    "hanVietWarning": "'Du học' là 留学; 游学 là chuyến học kết hợp du lịch ngắn ngày.",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {
@@ -71091,7 +71091,7 @@
     "assetId": "vis-vocab-v-830",
     "assetPath": "/assets/vocab/om_v-830.svg",
     "visualCategory": "emotions",
-    "hanVietWarning": null,
+    "hanVietWarning": "Nghĩa thường dùng là tức giận (别生气), không phải 'sinh khí, sức sống'.",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {
