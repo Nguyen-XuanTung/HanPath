@@ -163,7 +163,7 @@ export const DashboardPage: React.FC = () => {
     </section>
     {snapshot && prefs.priorStudy === undefined && level <= 3 && <section className="hp-card" aria-labelledby="prior-study">
       <h2 id="prior-study">Bạn đã học HSK 2 theo giáo trình cũ?</h2>
-      <p className="hp-muted">Nếu đã học, HanPath bắt đầu từ HSK 3 theo chuẩn 3.0. Mỗi bài chỉ nhắc những từ HSK 1–2 mới mà giáo trình cũ (2010) chưa có. Không có bài kiểm tra, và đổi lại được ở trang Từ nền.</p>
+      <p className="hp-muted">Nếu đã học, HanPath bắt đầu từ HSK 3 theo chuẩn 3.0. Mỗi bài chỉ nhắc những từ HSK 1-2 mới mà giáo trình cũ (2010) chưa có. Không có bài kiểm tra, và đổi lại được ở trang Từ nền.</p>
       <div className="hp-row">
         <button type="button" className="hp-btn" onClick={() => void updatePrefs({ priorStudy: "hsk2_2010", currentEstimatedLevel: level < 3 ? 3 : level })}>Đã học HSK 2 cũ</button>
         <button type="button" className="hp-btn-ghost" onClick={() => void updatePrefs({ priorStudy: "none" })}>Chưa học</button>
@@ -178,7 +178,7 @@ export const DashboardPage: React.FC = () => {
       <h2 id="today-plan">Hôm nay</h2>
       <ul className="hp-list">
         <li><Link to="/review"><span><Brain size={17} aria-hidden="true" style={{display:"inline",marginRight:6}}/>{snapshot ? snapshot.due ? `Ôn ${snapshot.due} thẻ đến hạn` : "Không có thẻ đến hạn" : "Ôn tập"}</span><ArrowRight size={16} aria-hidden="true"/></Link></li>
-        {backgroundLeft !== null && backgroundLeft > 0 && <li><Link to="/words/background"><span><Layers size={17} aria-hidden="true" style={{display:"inline",marginRight:6}}/>Từ nền HSK 1–2: còn {backgroundLeft} từ chưa xem</span><ArrowRight size={16} aria-hidden="true"/></Link></li>}
+        {backgroundLeft !== null && backgroundLeft > 0 && <li><Link to="/words/background"><span><Layers size={17} aria-hidden="true" style={{display:"inline",marginRight:6}}/>Từ nền HSK 1-2: còn {backgroundLeft} từ chưa xem</span><ArrowRight size={16} aria-hidden="true"/></Link></li>}
         {snapshot?.topError && <li><Link to={"/errors?entry=" + encodeURIComponent(snapshot.topError.id)}><span><Brain size={17} aria-hidden="true" style={{display:"inline",marginRight:6}}/>Sửa lỗi đã ghi: {ERROR_CATEGORY_LABELS_VI[snapshot.topError.category]}</span><ArrowRight size={16} aria-hidden="true"/></Link></li>}
         <li><Link to={resume}><span><Layers size={17} aria-hidden="true" style={{display:"inline",marginRight:6}}/>{lesson ? "Học tiếp nhóm từ đang dở" : "Học nhóm từ đầu tiên"}</span><ArrowRight size={16} aria-hidden="true"/></Link></li>
         <li><Link to={lesson ? "/practice?set=lesson:"+lesson.lessonId : "/practice?set=learned"}><span><Headphones size={17} aria-hidden="true" style={{display:"inline",marginRight:6}}/>{lesson ? "Nghe và đọc theo câu của bài đang học" : "Nghe và đọc theo câu của từ đã học"}</span><ArrowRight size={16} aria-hidden="true"/></Link></li>

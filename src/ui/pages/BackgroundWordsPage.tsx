@@ -9,7 +9,7 @@ import { WordPeek, chipGloss, useWordStates } from "@ui/components/learn/Backgro
 import "@ui/components/learn/learn.css";
 
 const TIERS: Array<{ tier: 1 | 2 | 3; titleVi: string; noteVi: string; bulk: boolean }> = [
-  { tier: 3, titleVi: "Có chữ mới", noteVi: "Mỗi từ có ít nhất một chữ mà danh sách HSK 1–2 cũ không có. Đây là phần nên học.", bulk: false },
+  { tier: 3, titleVi: "Có chữ mới", noteVi: "Mỗi từ có ít nhất một chữ mà danh sách HSK 1-2 cũ không có. Đây là phần nên học.", bulk: false },
   { tier: 2, titleVi: "Chữ đã gặp, nay đứng riêng thành từ", noteVi: "Bạn đã gặp chữ này trong một từ cũ (说 trong 说话, 站 trong 火车站). Nhiều chữ giữ nghĩa quen; vài chữ đứng riêng có nghĩa khác (站 còn là “đứng”, 面 là “mì”). Lướt qua rồi đánh dấu từ đã biết.", bulk: true },
   { tier: 1, titleVi: "Ghép từ những chữ đã học", noteVi: "Mọi chữ đều có trong danh sách cũ (他们, 洗手间, 白天). Thường đoán được nghĩa, nhưng vài từ cần nhớ riêng (个子 là “vóc dáng”, 经常 là “thường xuyên”).", bulk: true }
 ];
@@ -31,7 +31,7 @@ export default function BackgroundWordsPage() {
     return () => { on = false; };
   }, []);
   const { states, reload } = useWordStates((words ?? []).map((w) => w.id));
-  if (failed) return <div className="hp-learn"><h1>Từ nền HSK 1–2</h1><p className="hp-note">Không tải được danh sách. Kiểm tra kết nối rồi mở lại trang.</p></div>;
+  if (failed) return <div className="hp-learn"><h1>Từ nền HSK 1-2</h1><p className="hp-note">Không tải được danh sách. Kiểm tra kết nối rồi mở lại trang.</p></div>;
   if (!words || !states) return <div className="hp-learn"><p className="hp-note" aria-busy="true">Đang tải…</p></div>;
   const counts = { known: 0, learning: 0 };
   for (const s of states.values()) counts[s]++;
@@ -42,15 +42,15 @@ export default function BackgroundWordsPage() {
     reload();
   };
   return <div className="hp-learn">
-    <h1>Từ nền HSK 1–2 (chuẩn 3.0)</h1>
-    <p className="hp-learn-sub">Danh sách HSK 1–2 cũ (2010) có 297 từ. Chuẩn HSK 3.0 có 500 từ ở hai cấp này; {words.length} từ dưới đây không có trong danh sách cũ.
+    <h1>Từ nền HSK 1-2 (chuẩn 3.0)</h1>
+    <p className="hp-learn-sub">Danh sách HSK 1-2 cũ (2010) có 297 từ. Chuẩn HSK 3.0 có 500 từ ở hai cấp này; {words.length} từ dưới đây không có trong danh sách cũ.
       Không cần học hết trước khi vào HSK 3: mỗi bài HSK 3 trở lên sẽ nhắc những từ nền mà hội thoại và bài đọc của bài dùng đến.</p>
     {prefs.priorStudy !== "hsk2_2010"
       ? <section className="hp-card">
-        <p>Bạn đã học HSK 1–2 theo giáo trình cũ? Bật lựa chọn này để bắt đầu từ HSK 3 và nhận gợi ý từ nền trong từng bài.</p>
+        <p>Bạn đã học HSK 1-2 theo giáo trình cũ? Bật lựa chọn này để bắt đầu từ HSK 3 và nhận gợi ý từ nền trong từng bài.</p>
         <button type="button" className="hp-btn" onClick={() => void updatePrefs({ priorStudy: "hsk2_2010", currentEstimatedLevel: prefs.currentEstimatedLevel < 3 ? 3 : prefs.currentEstimatedLevel })}>Tôi đã học HSK 2 cũ</button>
       </section>
-      : <p className="hp-muted">Bạn đã chọn: đã học HSK 1–2 theo giáo trình cũ. <button type="button" className="hp-link" onClick={() => void updatePrefs({ priorStudy: "none" })}>Bỏ chọn</button></p>}
+      : <p className="hp-muted">Bạn đã chọn: đã học HSK 1-2 theo giáo trình cũ. <button type="button" className="hp-link" onClick={() => void updatePrefs({ priorStudy: "none" })}>Bỏ chọn</button></p>}
     <p><b>Đã biết {counts.known}</b> · đang ôn {counts.learning} · chưa xem {left}</p>
     <label className="hp-muted"><input type="checkbox" checked={onlyNew} onChange={(e) => setOnlyNew(e.target.checked)} /> Chỉ hiện từ chưa xem</label>
     <p role="status" className="hp-muted">{msg}</p>

@@ -93,7 +93,7 @@ export function LessonBackground({ lessonId, level }: { lessonId: string; level:
   if (!pending.length) return msg ? <p role="status" className="hp-muted">{msg}</p> : null;
   const current = pending.find((w) => w.id === open);
   return <details className="hp-bg">
-    <summary>Từ nền HSK 1–2 trong bài <span className="hp-ra-count">{pending.filter((w) => !states.has(w.id)).length} từ</span></summary>
+    <summary>Từ nền HSK 1-2 trong bài <span className="hp-ra-count">{pending.filter((w) => !states.has(w.id)).length} từ</span></summary>
     <p className="hp-muted">Giáo trình HSK 2 cũ chưa dạy những từ này, còn hội thoại và bài đọc của bài có dùng. Bấm một từ để xem nhanh.</p>
     <div className="hp-chips" role="group" aria-label="Từ nền trong bài">
       {pending.map((w) => <button key={w.id} type="button" className="hp-chip" aria-expanded={open === w.id} aria-pressed={states.has(w.id)} onClick={() => setOpen(open === w.id ? "" : w.id)}>
@@ -101,6 +101,6 @@ export function LessonBackground({ lessonId, level }: { lessonId: string; level:
     </div>
     {current && <WordPeek w={current} state={states.get(current.id)} onChange={(m) => { setMsg(m); setOpen(""); reload(); }} />}
     <p role="status" className="hp-muted">{msg}</p>
-    <Link className="hp-link" to="/words/background">Xem toàn bộ từ nền HSK 1–2</Link>
+    <Link className="hp-link" to="/words/background">Xem toàn bộ từ nền HSK 1-2</Link>
   </details>;
 }
