@@ -4,7 +4,7 @@
 
 ## Git và triển khai (kiểm tra lại trước mỗi việc)
 
-- Chỉ còn một checkout: `HanPath/` (các worktree `.cache/*` đã gỡ khi dọn dung lượng). Làm trên nhánh tính năng (4.1: `feature/hanpath-4.1-personal-path`), gộp vào `main` bằng fast-forward. Không force-push, không viết lại lịch sử.
+- Chỉ còn một checkout: `HanPath/` (các worktree `.cache/*` đã gỡ khi dọn dung lượng). Làm trên nhánh tính năng (4.1: `feature/hanpath-4.1-personal-path`, 4.1.1: `feature/hanpath-4.1.1-word-study`), gộp vào `main` bằng fast-forward. Không force-push, không viết lại lịch sử.
 - Push lên `main` kích hoạt CI `.github/workflows/ci-cd.yml`: typecheck, validators, vitest, build, Playwright. Job deploy luôn bị bỏ qua vì repo không có secret Cloudflare; sau khi CI xanh, deploy Worker `hanpath` (https://hanpath.hanpath.workers.dev) bằng `npx wrangler deploy` (đăng nhập OAuth trên máy này). Worker chỉ có binding ASSETS, không có D1.
 - Rollback: `npx wrangler deployments list` để lấy version trước, rồi `npx wrangler rollback <version-id>`. Rollback chỉ đổi mã phục vụ; dữ liệu học nằm trong IndexedDB của người dùng nên không bị ảnh hưởng.
 - Thay đổi chưa commit trong checkout có thể là của chủ dự án: không reset, không stash, không ghi đè.
@@ -19,9 +19,22 @@
 - Daily Chinese 9 bước (một lộ trình song song): `src/ui/components/DailyChineseSession.tsx`, `/study-plan?mode=daily`.
 - FSRS: `src/domain/fsrs/`, trang `/review` (`DailyReviewPage.tsx`). Trong bài 3.0, nút "Xong nhóm này" tạo đúng 1 thẻ `meaning_recall` cho mỗi từ chưa có thẻ (`src/domain/fsrs/learnedWords.ts`). Không bao giờ ghi đè thẻ cũ.
 - 4.0: học từ `src/ui/components/learn/` (WordStudy, HanziLayers, GrammarFocus, ReadAloud, speech.ts, focusLesson.ts), `/practice` (đọc liên tục), `/word/:id`, `/words/:setId`. Trang đầu lấy bài đang học từ `focusLesson.ts`. GrammarFocus chỉ tải sổ tay ngữ pháp khi mở phần ngữ pháp.
+- Trang từ (WordStudy, 4.1.1), theo thứ tự:
+  - nghĩa và bẫy Hán Việt;
+  - `WordMemory`, luôn mở:
+    - cấu tạo: từ nhiều chữ lấy `compoundAnalysis.parts`; từ một chữ lấy cấu tạo chữ từ hanzi slim, vì `parts` của từ một chữ gán nghĩa cho phần gợi âm, như 安 trong 按;
+    - mẹo `memoryTipVi`, ghi rõ là liên tưởng;
+    - từ phiên âm và từ nghĩa cả cụm chỉ có một câu nhắc nhớ cả từ: tóm tắt của chúng trong dữ liệu nêu nguồn gốc không có nguồn (咖啡, 马上);
+  - `WordUse`: cụm hay dùng, lượng từ, lỗi người Việt hay mắc;
+  - câu ví dụ, họ từ;
+  - `WordDepth`, đóng mặc định: các nghĩa, cách đọc, dễ nhầm, vị trí và sắc thái, chữ Hán từng lớp.
 - Lớp phủ bài 4.0: `public/data/curriculum/v4/lessons/<id>.json`, đủ 95 bài (`index.json`). Mỗi tệp có sessions (nhóm từ), focusGrammarId, dialogues, reading, reflexes, frames và `reviewStatus: "authored_by_claude_not_native_reviewed"`. Không ghi trạng thái này lên màn hình học.
 - 4.1, lộ trình cá nhân: người đã học HSK 2 cũ (`UserPreferences.priorStudy = "hsk2_2010"`) bắt đầu ở HSK 3. Từ HSK 1–2 chuẩn 3.0 không có trong danh sách cũ (228 từ, 3 tầng) ở `public/data/curriculum/v4/background-hsk2.json`; trong bài chỉ hiện tầng 2–3 mà hội thoại và bài đọc của bài dùng (`LessonBackground` trong `learn/BackgroundWords.tsx`), cả danh sách ở `/words/background`. "Biết rồi" ghi nhãn `known` vào `personalVocab.customTags` (`src/domain/learner/knownWords.ts`), không tạo thẻ FSRS; "Xong nhóm này" bỏ qua từ đã biết.
-- 4.1, họ từ: `learn/WordFamilies.tsx` trên trang từ, dữ liệu `public/data/vocab/families/<0-f>.json` do `python scripts/v4/build_families.py` sinh từ `compoundAnalysis` (cùng chữ, cùng âm, cùng nghĩa; bỏ từ phiên âm và từ nghĩa cả cụm; phụ tố chỉ có ghi chú). Từ liên quan mở tại chỗ bằng `WordPeek`.
+- 4.1, họ từ: `learn/WordFamilies.tsx` trên trang từ, dữ liệu `public/data/vocab/families/<0-f>.json` do `python scripts/v4/build_families.py` sinh từ `compoundAnalysis` (cùng chữ, cùng âm, cùng nghĩa; bỏ từ phiên âm và từ nghĩa cả cụm; phụ tố chỉ có ghi chú).
+  - Từ một chữ là gốc. Từ ghép vào nhóm của gốc khi một cụm nghĩa của chính nó trùng một nghĩa của gốc, hoặc bắt đầu bằng nghĩa đó như một từ trọn vẹn ("học tập" theo "học").
+  - Không ghép khi cụm nghĩa là từ Hán Việt ("học vấn"), hoặc khi nghĩa của gốc có giới hạn ("sống (chưa nấu chín)").
+  - Các cách đọc khác nhau tách riêng: 长 cháng/zhǎng, 发 fā/fà.
+  - Xem nhóm của một chữ: `python scripts/v4/build_families.py --show 学发`. Từ liên quan mở tại chỗ bằng `WordPeek`.
 - Ngân hàng câu và từ theo bài: `public/data/sentences/lessons/`, `public/data/vocab/lessons/`, `public/data/hanzi/slim/` do `node scripts/build-sentence-bank.ts` sinh ra (đọc cả lớp phủ). Gói ngoại tuyến theo cấp: `src/infrastructure/data/offlineV3Manifest.ts`, giao diện ở `/me`.
 - Sổ tay đọc + thẻ FSRS: `src/domain/reader/save.ts` (`saveReadingEncounter`). Reader: `src/ui/components/reader/InteractiveReader.tsx`.
 - TTS: `AudioButton` trong `src/ui/components/Primitives.tsx` (Web Speech, zh-CN, mỗi lần một câu). Không có audio thu sẵn.
@@ -29,7 +42,18 @@
 
 ## Dữ liệu (public/data, khoảng 281 MB; đừng đọc cả file vào context, hãy dùng script)
 
-- `sentences/lessons/<bài>.json` (bản 3): `basic` là câu có ít nhất 90% chữ đã học tính đến bài đó; câu có `x:1` là câu mở rộng, `gl` ghi nghĩa từ chưa học. Câu tự soạn ở `content/v4/sentences/hskN.txt` (dòng `v-id | 中文 | Việt [|| pinyin]`), biên dịch bằng `python scripts/v4/compile_sentences.py`. Mọi từ HSK 3–6 có ít nhất 3 câu cơ bản; manifest ghi số liệu kiểm tra độ khó.
+- `sentences/lessons/<bài>.json` (bản 3). Độ khó đọc tại bài dạy từ (`difficultyAt` trong `build-sentence-bank.ts`); câu có `x:1` là câu mở rộng, `gl` ghi nghĩa từ chưa học.
+  - Câu cơ bản phải đủ ba điều:
+    - ít nhất 90% chữ đã học;
+    - không có cấu trúc ngữ pháp bài sau mới dạy. Cấu trúc lấy từ `hanziHeadword` của `grammar/hsk1-6.json` (不是……吗, 越……越…; 在……上 và 不是……还 bị loại vì trùng câu thường), coi là đã học từ bài dạy nó hoặc bài dạy một từ của nó (越 mang theo 越……越);
+    - không dài quá phân vị 90 của câu ví dụ mở rộng cùng cấp (`MAX_BASIC`).
+  - Thứ tự trong mỗi phần:
+    - từ chưa học, tính trọng số theo cấp;
+    - cấu trúc bài sau;
+    - độ dài vượt phân vị 90 của câu ví dụ đơn giản (`COMFY`);
+    - số vế;
+    - câu dựa vào câu trước (所以……, 那我们……, A: …… B: ……).
+  - Nguồn câu có thêm ví dụ của từng điểm ngữ pháp và các cặp câu phân biệt từ gần nghĩa. Bài tập và truyện không dùng. Câu tự soạn ở `content/v4/sentences/hskN.txt` (dòng `v-id | 中文 | Việt [|| pinyin]`), biên dịch bằng `python scripts/v4/compile_sentences.py`. Mọi từ HSK 3–6 có ít nhất 3 câu cơ bản, và câu tự soạn cũng phải đạt chuẩn cơ bản mới. Manifest ghi số liệu kiểm tra độ khó và số liệu của ba câu đầu (`hsk3to6FirstView`).
 - `vocab/hskN.json`: 5.400 từ. Trường chính: senses[], examples[] (thường 3 câu: simple/conversational/extended), basicExample, compoundAnalysis, memoryTipVi, hanViet, hanVietWarning, usageDetails, nearSynonyms, collocationItems.
 - `hanzi/hsk-all.json`: 1.940 chữ. Gồm decomposition, etymologyType/Confidence, etymologyNoteVi, pedagogicalMnemonic, phonetic/semanticComponent.
 - `grammar/`: `hsk1-6.json` (571 mục), `handbook-hskN.json` (usages, khoảng 6–10 câu/điểm, dialogues, selfApplyFrames), `exercises-hskN.json`, `comparisons.json`.
