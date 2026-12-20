@@ -109,7 +109,7 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
   const [done,setDone]=useState<string[]>(initial?.completedSections??[]);
   const [mode,setMode]=useState<"quick"|"full"|"review">(initial?.studyMode??"full");
   const moveLock=useRef(false);
-  // On a phone the group row scrolls sideways; keep the current group in view.
+  // The group row scrolls sideways; keep the current group in view.
   const groupRow=useRef<HTMLDivElement>(null);
   useEffect(()=>{
     const row=groupRow.current, on=row?.querySelector<HTMLElement>('[aria-pressed="true"]');

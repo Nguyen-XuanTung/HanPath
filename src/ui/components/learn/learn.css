@@ -25,12 +25,9 @@
 .hp-chip[aria-pressed="true"], .hp-chip.is-on { background: var(--brand-jade-soft); color: var(--brand-jade); border-color: var(--brand-jade); }
 .hp-chip.is-rec { background: var(--accent-seal-soft); color: var(--accent-seal); border-color: var(--accent-seal); }
 .hp-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.5rem 0; }
-/* Long group lists (HSK 4-6 lessons have up to 20 groups) become one sideways row on phones. */
-.hp-chips-row { position: relative; }
-@media (max-width: 640px) {
-  .hp-chips-row { flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; padding-bottom: 0.3rem; }
-  .hp-chips-row > .hp-chip { flex: 0 0 auto; white-space: nowrap; }
-}
+/* Long group lists (HSK 4-6 lessons have up to 20 groups) stay one sideways row, so the words come first. */
+.hp-chips-row { position: relative; flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; padding-bottom: 0.3rem; }
+.hp-chips-row > .hp-chip { flex: 0 0 auto; white-space: nowrap; }
 .hp-icon-btn {
   display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; flex: none;
   border-radius: 999px; border: 0; background: transparent; color: var(--text-secondary); cursor: pointer; vertical-align: middle;
@@ -72,15 +69,25 @@ mark.hp-term { background: transparent; color: var(--accent-seal); font-weight: 
 
 /* Word head */
 .hp-word-head { padding: 0.5rem 0 0.25rem; }
-.hp-word-main { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.hp-word-main { display: flex; align-items: center; gap: 0.4rem 1rem; flex-wrap: wrap; }
+.hp-word-main > div { flex: 1 1 9rem; min-width: 0; }
 .hp-word-zh { font-family: var(--font-hanzi); font-size: 3.6rem; line-height: 1.1; margin: 0; font-weight: 400; }
+@media (max-width: 640px) { .hp-word-zh { font-size: 3rem; } .hp-word-py { font-size: 1.2rem; } }
 .hp-word-py { font-size: 1.35rem; margin: 0; display: flex; align-items: center; gap: 0.1rem; color: var(--text-primary); }
 .hp-word-meta { display: flex; flex-wrap: wrap; gap: 0.2rem 0.8rem; margin: 0; color: var(--text-secondary); font-size: 0.92rem; }
 .hp-word-vi { font-size: 1.15rem; margin: 0.6rem 0 0.25rem; font-weight: 550; }
 .hp-word-usage { margin: 0.3rem 0; color: var(--text-secondary); }
 .hp-word-actions { margin: 0.5rem 0; }
 .hp-word-visual { max-width: 22rem; margin: 0.5rem 0; }
+.hp-word-visual:empty { display: none; }
 .hp-word-visual img { max-width: 100%; height: auto; border-radius: 8px; }
+/* A small picture (not a scene plate) sits beside the meaning and the text runs around it. */
+.hp-word-head { display: flow-root; }
+.hp-word-visual:has(.word-plate--catalog):not(:has(.word-plate:not(.word-plate--catalog))) { float: right; width: clamp(6.5rem, 24vw, 11rem); margin: 0.1rem 0 0.4rem 0.9rem; }
+.hp-word-visual .word-plate--catalog { margin: 0; }
+.hp-word-visual .word-plate--catalog img { max-height: 9rem; }
+.hp-word-visual .word-plate--catalog svg { width: 100%; }
+.hp-word-visual .word-plate--catalog figcaption { font-size: 0.72rem; line-height: 1.3; margin-block-start: 0.25rem; overflow-wrap: anywhere; }
 .hp-trap, .hp-mistake { border-left: 3px solid var(--accent-seal); background: var(--accent-seal-soft); padding: 0.55rem 0.75rem; border-radius: 0 8px 8px 0; margin: 0.5rem 0; }
 .hp-mnemonic { border-left: 3px solid var(--border-strong); background: var(--bg-subtle); padding: 0.55rem 0.75rem; border-radius: 0 8px 8px 0; }
 /* Under the meaning: how the word is built and one memory aid */
@@ -91,6 +98,12 @@ mark.hp-term { background: transparent; color: var(--accent-seal); font-weight: 
 .hp-memory-label { display: inline-block; min-width: 4.2rem; margin-right: 0.35rem; font-size: 0.82rem; font-weight: 650; color: var(--text-muted); }
 .hp-memory-label span[lang] { font-family: var(--font-hanzi); font-size: 1rem; }
 .hp-memory-note { color: var(--text-secondary); font-size: 0.95rem; }
+/* A compound's parts as small tiles joined by +: character, sound, meaning. */
+.hp-parts { display: flex; flex-wrap: wrap; align-items: stretch; gap: 0.3rem 0.4rem; }
+.hp-parts .hp-memory-label { align-self: center; }
+.hp-part { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.3rem; padding: 0.15rem 0.55rem; border: 1px solid var(--border-subtle); border-radius: 8px; background: var(--bg-surface); max-width: 100%; }
+.hp-part-vi { font-size: 0.9rem; }
+.hp-parts-plus { align-self: center; color: var(--text-muted); font-weight: 600; }
 /* Before the sentences: usual phrases and the mistake to avoid */
 .hp-use .hp-colloc { margin: 0.35rem 0 0.4rem; }
 .hp-use-measure { margin: 0.25rem 0; }
@@ -196,6 +209,7 @@ mark.hp-term { background: transparent; color: var(--accent-seal); font-weight: 
 .hp-fam-group { margin: 0.35rem 0 0.6rem; }
 .hp-fam-title { margin: 0.2rem 0; font-weight: 600; color: var(--text-secondary); }
 .hp-fam-title span[lang="zh-Hans"] { font-family: var(--font-hanzi); font-size: 1.15rem; color: var(--text-primary); }
+.hp-fam-key { font-weight: 700; color: var(--brand-jade); }
 .hp-fam-other { margin: 0.25rem 0; font-size: 0.92rem; color: var(--text-muted); }
 .hp-fam-other span[lang="zh-Hans"] { font-family: var(--font-hanzi); color: var(--text-secondary); }
 .hp-fam .hp-chip[aria-pressed="true"]::after { content: " ✓"; color: var(--brand-jade); }

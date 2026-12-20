@@ -57,7 +57,9 @@ export function WordFamilies({ v }: { v: VocabEntry }) {
   const line = (key: string, char: string, g: FamilyGroup, lead: string) => <p key={key} className="hp-fam-other">
     {lead} <span lang="zh-Hans">{char}</span> <span lang="zh-Latn">{g.py}</span> “{g.m}” trong <span lang="zh-Hans">{g.w.filter((m) => m[0] !== v.id).slice(0, 3).map((m) => m[1]).join("、")}</span>
   </p>;
-  const chipsFor = (key: string, ms: FamilyMember[]) => {
+  /** The family's character stands out inside each word (出发, 发表), so the link shows at a glance. */
+  const marked = (w: string, char: string) => Array.from(w).map((c, i) => (c === char ? <b key={i} className="hp-fam-key">{c}</b> : c));
+  const chipsFor = (key: string, ms: FamilyMember[], char: string) => {
     const sorted = sortMembers(ms);
     const shown = all[key] ? sorted : sorted.slice(0, SHOW);
     const current = sorted.find((m) => m[0] === open);
@@ -65,7 +67,7 @@ export function WordFamilies({ v }: { v: VocabEntry }) {
       <div className="hp-chips" role="group">
         {shown.map((m) => <button key={m[0]} type="button" className="hp-chip" aria-expanded={open === m[0]} aria-pressed={states?.has(m[0]) ?? false}
           title={states?.has(m[0]) ? "Đã học hoặc đã biết" : undefined} onClick={() => setOpen(open === m[0] ? "" : m[0])}>
-          <span lang="zh-Hans">{m[1]}</span><small className="hp-muted">&nbsp;{chipGloss(m[3])}</small></button>)}
+          <span lang="zh-Hans">{marked(m[1], char)}</span><small className="hp-muted">&nbsp;{chipGloss(m[3])}</small></button>)}
         {sorted.length > SHOW && <button type="button" className="hp-btn-ghost" onClick={() => setAll({ ...all, [key]: !all[key] })}>{all[key] ? "Thu gọn" : `+${sorted.length - SHOW} từ`}</button>}
       </div>
       {current && <WordPeek w={peek(current)} state={states?.get(current[0])} onChange={(t) => { setMsg(t); setOpen(""); reload(); }} />}
@@ -78,7 +80,7 @@ export function WordFamilies({ v }: { v: VocabEntry }) {
       if (g.suffix) out.push(<p key={key} className="hp-muted"><span lang="zh-Hans">{f.char}</span> trong từ này: {g.m}.</p>);
       else if (g.w.length > 1) out.push(<div key={key} className="hp-fam-group">
         <p className="hp-fam-title">{single ? <>Từ ghép cùng nghĩa “{g.m}”</> : <>Cùng chữ <span lang="zh-Hans">{f.char}</span> <span lang="zh-Latn">{g.py}</span> nghĩa “{g.m}”</>}</p>
-        {chipsFor(key, g.w)}
+        {chipsFor(key, g.w, f.char)}
       </div>);
     }
     for (const g of f.otherMeanings) out.push(line(f.char + g.py + g.m, f.char, g, "Nghĩa khác trong từ ghép:"));

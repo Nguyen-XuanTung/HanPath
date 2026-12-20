@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState, type ReactNode } from "react";
+import { Fragment, useEffect, useMemo, useState, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { Headphones, Volume2 } from "lucide-react";
 import { db } from "@db/hanpathDb";
@@ -50,8 +50,9 @@ function useWordMarks(v: VocabEntry) {
   return { ...marks, toggleHard, toggleKnown };
 }
 
-/** What a learner needs at first sight: the word, its sound, Hán Việt, meaning, then how to remember it and one usage line. */
-export function WordHead({ v, note, memory }: { v: VocabEntry; note?: WordNote; memory?: ReactNode }) {
+/** What a learner needs at first sight: the word, its sound, Hán Việt, meaning (beside its picture, if it has one), then
+ * how to remember it and one usage line. */
+export function WordHead({ v, note, memory, visual }: { v: VocabEntry; note?: WordNote; memory?: ReactNode; visual?: ReactNode }) {
   const { hard, known, toggleHard, toggleKnown } = useWordMarks(v);
   const meaning = v.senses.length > 1 ? v.senses.map((s) => s.viMeaning).join("; ") : v.viMeaning;
   return <header className="hp-word-head">
@@ -64,6 +65,7 @@ export function WordHead({ v, note, memory }: { v: VocabEntry; note?: WordNote; 
         <p className="hp-word-meta">{v.hanViet && <span>Hán Việt: <b>{v.hanViet}</b></span>}{v.posVi && <span>{v.posVi}</span>}<span>HSK {v.hskLevel}</span></p>
       </div>
     </div>
+    {visual && <div className="hp-word-visual">{visual}</div>}
     <p className="hp-word-vi">{meaning}</p>
     {(note?.hanVietTrap || v.hanVietWarning) && <p className="hp-trap"><b>Dễ hiểu nhầm theo Hán Việt.</b> {note?.hanVietTrap ?? v.hanVietWarning}</p>}
     {memory}
@@ -94,13 +96,17 @@ export function WordMemory({ v, map }: { v: VocabEntry; map: Map<string, SlimHan
     // The data's summaries of these words make origin claims without sources (咖啡, 马上): not shown.
     : whole ? (ca.kind === "loanword" ? "Từ phiên âm: phần ghi âm không mang nghĩa của từng chữ. Hãy nhớ cả từ." : "Nghĩa của cả từ không cộng từ nghĩa từng chữ. Hãy nhớ cả từ qua câu.")
       : ca.kind === "semi_compositional" || ca.kind === "reduplication" || (ca.kind === "compositional" && !tip) ? ca.summaryVi : null;
+  // Beside the parts and a memory aid, the summary of a partly compositional word says the same again: its label stays.
+  const label = ca ? KIND_VI[ca.kind] : undefined;
+  const repeats = Boolean(label && tip && parts.length);
   if (!parts.length && !showChar && !note && !tip) return null;
   return <section className="hp-memory" aria-label={"Cấu tạo và mẹo nhớ " + v.simplified}>
-    {parts.length > 0 && <p className="hp-memory-line"><span className="hp-memory-label">Cấu tạo</span>
-      {parts.map((p, i) => <span key={p.segment + i}>{i > 0 && " + "}<b lang="zh-Hans">{p.segment}</b> <span className="hp-muted" lang="zh-Latn">{p.pinyin}</span> {p.meaningVi}</span>)}</p>}
+    {parts.length > 0 && <div className="hp-memory-line hp-parts"><span className="hp-memory-label">Cấu tạo</span>
+      {parts.map((p, i) => <Fragment key={p.segment + i}>{i > 0 && <span className="hp-parts-plus" aria-hidden="true">+</span>}
+        <span className="hp-part"><b lang="zh-Hans">{p.segment}</b> <span className="hp-muted" lang="zh-Latn">{p.pinyin}</span> <span className="hp-part-vi">{p.meaningVi}</span></span></Fragment>)}</div>}
     {showChar && h && map && <p className="hp-memory-line"><span className="hp-memory-label">Chữ <span lang="zh-Hans">{h.c}</span></span>
       {charParts(h).length >= 2 && <CharStructure h={h} map={map} />}{(h.sem || h.pho) && <span className="hp-muted"> <CharSemPho h={h} map={map} /></span>}</p>}
-    {note && <p className="hp-memory-note">{ca && KIND_VI[ca.kind] && <b>{KIND_VI[ca.kind]}. </b>}{note}</p>}
+    {note && <p className="hp-memory-note">{label && <b>{label}.</b>}{!repeats && <> {note}</>}</p>}
     {tip && <p className="hp-mnemonic"><b>Mẹo nhớ</b> <span className="hp-muted">(liên tưởng, không phải lịch sử chữ)</span>: {tip}</p>}
   </section>;
 }
@@ -224,8 +230,8 @@ export function WordStudy({ v, note, showVisual = true }: { v: VocabEntry; note?
   const chars = useMemo(() => Array.from(new Set(Array.from(v.simplified).filter((c) => HAN.test(c)))), [v.simplified]);
   const { map } = useHanzi(chars);
   return <article className="hp-word" data-vocab-id={v.id}>
-    <WordHead v={v} note={note} memory={<WordMemory v={v} map={map} />} />
-    {showVisual && !note?.hideVisual && <div className="hp-word-visual"><VocabularyVisual level={v.hskLevel} vocabId={v.id} /></div>}
+    <WordHead v={v} note={note} memory={<WordMemory v={v} map={map} />}
+      visual={showVisual && !note?.hideVisual ? <VocabularyVisual level={v.hskLevel} vocabId={v.id} /> : undefined} />
     <WordUse v={v} />
     <WordSentences v={v} />
     <WordFamilies v={v} />

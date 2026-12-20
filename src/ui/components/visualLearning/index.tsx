@@ -1,7 +1,7 @@
 import { editorialPlates, editorialPlatePath } from '../../../domain/visualLearning/editorialScenes';
 import './editorial.css';
 import {DeskScene} from './DeskScene';
-import {useState} from 'react';
+import {useEffect,useState} from 'react';
 import {visualCatalog as words,choicesFor,type VisualWord} from '../../../domain/visualLearning';
 const licenseLinks: Readonly<Record<string, string>> = {
   "CC BY-SA 2.0": "https://creativecommons.org/licenses/by-sa/2.0/",
@@ -38,9 +38,24 @@ function Illustration({word,credit=true,practice=false}:{word:VisualWord;credit?
       {practice?<details><summary>Nguồn hình</summary>{creditLine}</details>:<small>{creditLine}</small>}</figcaption>}
   </figure>;
 }
+/** Pictures checked against the meaning for HSK 3-6 words (content/v4/word-images.txt), loaded only when needed. */
+let checkedPictures: Promise<readonly VisualWord[]> | undefined;
+function useCheckedPicture(level:number,vocabId:string,wanted:boolean){
+  const [found,setFound]=useState<VisualWord|undefined>();
+  useEffect(()=>{
+    if(!wanted||level<3)return;
+    let live=true;
+    checkedPictures??=import('../../../domain/visualLearning/wordImages').then(m=>m.wordImages).catch(()=>{checkedPictures=undefined;return [];});
+    void checkedPictures.then(list=>{if(live)setFound(list.find(x=>x.id===vocabId&&x.level===level));});
+    return ()=>{live=false;setFound(undefined);};
+  },[level,vocabId,wanted]);
+  return found;
+}
 export function VocabularyVisual({level,vocabId}:{level:number;vocabId:string}){
-  const w=words.find(x=>x.level===level&&x.id===vocabId);
+  const own=words.find(x=>x.level===level&&x.id===vocabId);
   const plate=editorialPlates[vocabId];
+  const checked=useCheckedPicture(level,vocabId,!own&&!(plate&&plate.level===level));
+  const w=own??checked;
   if(!plate || plate.level!==level)return w?<Illustration key={w.id} word={w}/>:null;
   return <div><figure className="word-plate" data-vocab-id={vocabId} data-visual-kind={plate.kind}>
     <img src={editorialPlatePath(plate)} alt={plate.altVi} width={640} height={360}/>
