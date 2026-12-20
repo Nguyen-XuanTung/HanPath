@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "builtBy": "scripts/build-sentence-bank.ts",
   "reviewStatus": "assembled_from_existing_data_not_native_reviewed",
   "sources": [
@@ -9,10 +9,11 @@
     "4.0 lesson overlays (authored, not native reviewed)"
   ],
   "layout": "curriculum/lesson-words.json maps lesson -> word ids; sentences/lessons/<lessonId>.json holds that lesson's words",
+  "difficulty": "A sentence is basic (no x flag) when at least 90% of its Han characters belong to words taught up to the lesson, to proper names, or to characters already met inside taught words. h = words not yet taught; gl = glosses for them. words[id] lists basic sentences first; basic[id] counts them.",
   "shardBytes": {
     "count": 95,
-    "max": 246335,
-    "total": 10508371
+    "max": 281082,
+    "total": 10786800
   },
   "excluded": [
     "readings.json (templated)",
@@ -20,13 +21,23 @@
   ],
   "pinyinConvention": "tone marks; 一/不 written with spoken tone when text and pinyin align",
   "words": 5400,
-  "ownSentences": 17345,
-  "addedSentences": 21418,
-  "sentenceRowsPerLevel": 29634,
+  "ownSentences": 18426,
+  "addedSentences": 19657,
+  "sentenceRows": 34449,
+  "droppedNameSwaps": 8,
   "perWord": {
-    "min": 2,
+    "min": 3,
     "median": 6,
-    "max": 20
+    "max": 24
+  },
+  "authoredSentences": 1085,
+  "authoredProblems": 0,
+  "hsk3to6": {
+    "words": 4900,
+    "sentenceRefs": 33676,
+    "basicShare": 0.804,
+    "wordsWithoutBasic": 0,
+    "wordsWithFewerThan3Basic": 0
   },
   "rejected": {
     "noPinyinOrVi": 0,

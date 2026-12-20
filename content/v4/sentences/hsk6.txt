@@ -1,0 +1,243 @@
+# Câu cơ bản viết thêm cho từ HSK 6 còn ít câu dễ. Vốn từ: HSK 1–5 và các bài HSK 6 tới bài của từ đó.
+
+# hp3-h6-01
+v-4232 | 污染问题在不断加剧。 | Vấn đề ô nhiễm đang ngày càng trầm trọng.
+v-4283 | 他接连三天都迟到了。 | Anh ấy đi muộn ba ngày liền.
+v-4420 | 山里有狼。 | Trong núi có sói.
+v-4420 | 狼常常在晚上出来找食物。 | Sói thường ra ngoài kiếm ăn vào ban đêm.
+v-4544 | 南极洲非常寒冷。 | Châu Nam Cực vô cùng lạnh giá.
+v-4772 | 这种草的生命力很强。 | Loài cỏ này có sức sống rất mạnh. || Zhè zhǒng cǎo de shēngmìnglì hěn qiáng.
+v-4780 | 动物园里有两只狮子。 | Vườn thú có hai con sư tử.
+v-4780 | 狮子正在睡觉。 | Sư tử đang ngủ.
+v-4835 | 这里的水流很急。 | Dòng nước ở đây chảy rất xiết.
+v-4835 | 水流的声音很好听。 | Tiếng nước chảy rất êm tai.
+v-4994 | 我养了一只乌龟。 | Tôi nuôi một con rùa.
+v-5038 | 这两个房间是相连的。 | Hai căn phòng này thông với nhau.
+v-5097 | 水在自然界中不断循环。 | Nước tuần hoàn không ngừng trong tự nhiên.
+v-5105 | 他们在严寒中工作。 | Họ làm việc trong giá rét.
+v-5105 | 严寒的天气让人不想出门。 | Thời tiết giá rét khiến người ta chẳng muốn ra ngoài.
+v-5172 | 这本书易于理解。 | Cuốn sách này dễ hiểu.
+v-5172 | 这种方法易于操作。 | Cách này dễ thực hiện.
+v-5341 | 院子里有两株小树。 | Trong sân có hai cây nhỏ.
+v-5341 | 这株花开得很好看。 | Cây hoa này nở rất đẹp.
+
+# hp3-h6-02
+v-3627 | 气球爆了。 | Quả bóng bay nổ rồi.
+v-3631 | 他的缺点暴露出来了。 | Khuyết điểm của anh ta đã lộ ra.
+v-3633 | 工厂发生了爆炸。 | Nhà máy xảy ra vụ nổ.
+v-3778 | 地震以后，人们重建了家园。 | Sau trận động đất, người ta đã xây dựng lại quê nhà.
+v-3778 | 这座桥需要重建。 | Cây cầu này cần được xây lại.
+v-4126 | 今年这里发生了旱灾。 | Năm nay ở đây xảy ra hạn hán.
+v-4126 | 这个地方常常发生旱灾。 | Nơi này thường xuyên bị hạn hán.
+v-4323 | 医生警告他不要再吸烟了。 | Bác sĩ cảnh báo anh ấy đừng hút thuốc nữa.
+v-4741 | 晚上下大雨，还有闪电。 | Buổi tối mưa to, còn có cả chớp.
+v-4741 | 他跑得像闪电一样快。 | Anh ấy chạy nhanh như chớp.
+v-4844 | 我们需要搜集更多资料。 | Chúng ta cần thu thập thêm tài liệu.
+v-4879 | 每种材料都有自己的特性。 | Mỗi loại vật liệu đều có đặc tính riêng.
+v-4923 | 阳光透过窗户照进来。 | Ánh nắng xuyên qua cửa sổ chiếu vào.
+v-5129 | 做好这件事有三个要素。 | Làm tốt việc này có ba yếu tố.
+v-5129 | 这是写作文的基本要素。 | Đây là yếu tố cơ bản khi viết bài văn.
+v-5239 | 那一年，村里受了灾。 | Năm ấy, làng bị thiên tai.
+v-5394 | 这些钱足以买一辆车。 | Số tiền này đủ để mua một chiếc xe.
+
+# hp3-h6-03
+v-3603 | 按摩一下会舒服很多。 | Mát-xa một chút sẽ dễ chịu hơn nhiều.
+v-3643 | 听了老师的话，他信心倍增。 | Nghe lời thầy, cậu ấy tự tin hẳn lên.
+v-3650 | 女性在公司里的比重越来越大。 | Tỉ trọng nữ giới trong công ty ngày càng lớn.
+v-3686 | 你哪个部位疼？ | Bạn đau ở chỗ nào?
+v-3804 | 流感是一种传染病。 | Cúm là một bệnh truyền nhiễm.
+v-3912 | 吃药要定时。 | Uống thuốc phải đúng giờ.
+v-3912 | 我每天定时锻炼。 | Ngày nào tôi cũng tập thể dục vào giờ cố định.
+v-3933 | 请找出对应的答案。 | Hãy tìm đáp án tương ứng.
+v-3949 | 这种病冬天容易发病。 | Bệnh này dễ phát vào mùa đông.
+v-3958 | 孩子正在发育。 | Đứa trẻ đang tuổi phát triển.
+v-3958 | 这个孩子发育得很好。 | Đứa trẻ này phát triển rất tốt.
+v-3958 | 多运动对孩子的发育有好处。 | Vận động nhiều có lợi cho sự phát triển của trẻ.
+v-3974 | 我们要做好疾病的防治工作。 | Chúng ta phải làm tốt công tác phòng và chữa bệnh.
+v-3983 | 他因为肺炎住院了。 | Anh ấy nhập viện vì viêm phổi.
+v-4001 | 价格上升的幅度很大。 | Mức tăng giá rất lớn.
+v-4229 | 我要加倍努力。 | Tôi phải cố gắng gấp bội.
+v-4262 | 他的身体很健全。 | Cơ thể anh ấy lành lặn khỏe mạnh.
+v-4262 | 这家公司的管理很健全。 | Việc quản lý của công ty này rất hoàn chỉnh.
+v-4395 | 要注意口腔卫生。 | Phải chú ý vệ sinh răng miệng.
+v-4790 | 高铁的时速是三百公里。 | Tàu cao tốc chạy ba trăm cây số một giờ.
+
+# hp3-h6-04
+v-3706 | 他买彩票中了大奖。 | Anh ấy mua vé số trúng giải lớn. || Tā mǎi cǎipiào zhòng le dàjiǎng.
+v-3851 | 大使明天要来我们学校。 | Ngày mai ngài đại sứ sẽ đến trường chúng tôi.
+v-3851 | 他的父亲是一位大使。 | Cha anh ấy là một đại sứ.
+v-3851 | 大使在会上讲了话。 | Đại sứ phát biểu tại cuộc họp.
+v-3853 | 我还没去过大洋洲。 | Tôi chưa từng đến châu Đại Dương.
+v-3853 | 大洋洲离这里很远。 | Châu Đại Dương cách đây rất xa.
+v-4070 | 这次活动共计有五百人参加。 | Hoạt động lần này có tổng cộng năm trăm người tham gia.
+v-4070 | 共计三百元。 | Tổng cộng ba trăm tệ.
+v-4070 | 这本书共计十个单元。 | Cuốn sách này có tổng cộng mười bài.
+v-4156 | 我选后者。 | Tôi chọn cái sau.
+v-4206 | 饥饿的时候吃什么都香。 | Lúc đói thì ăn gì cũng ngon.
+v-4339 | 大家都去救灾了。 | Mọi người đều đi cứu trợ thiên tai rồi.
+v-4339 | 很多年轻人去参加救灾。 | Nhiều người trẻ đi tham gia cứu trợ.
+v-4429 | 请按类别放好。 | Hãy xếp theo từng loại.
+v-4607 | 他迫切地想见到妈妈。 | Cậu bé nóng lòng muốn gặp mẹ.
+v-4639 | 前者比后者便宜。 | Cái trước rẻ hơn cái sau.
+v-4833 | 南方种了很多水稻。 | Miền nam trồng rất nhiều lúa nước. || Nánfāng zhòng le hěn duō shuǐdào.
+v-4952 | 他从事外交工作。 | Ông ấy làm công tác ngoại giao.
+v-5030 | 这个商品有现货吗？ | Mặt hàng này có sẵn không?
+v-5030 | 现货卖完了，要等一个星期。 | Hàng có sẵn bán hết rồi, phải đợi một tuần.
+v-5098 | 他向朋友寻求帮助。 | Anh ấy tìm sự giúp đỡ từ bạn bè.
+v-5141 | 老师一一回答了我们的问题。 | Thầy lần lượt trả lời từng câu hỏi của chúng tôi.
+v-5223 | 原先这里是一片树林。 | Trước đây chỗ này là một khu rừng.
+v-5335 | 这个月工作的重心是招聘。 | Trọng tâm công việc tháng này là tuyển dụng.
+v-5388 | 这次旅行总计花了两千元。 | Chuyến đi này tổng cộng tốn hai nghìn tệ.
+v-5388 | 参加的人总计有一百个。 | Người tham gia tổng cộng có một trăm.
+
+# hp3-h6-05
+v-3759 | 这次比赛由我们学校承办。 | Cuộc thi lần này do trường chúng tôi đăng cai tổ chức.
+v-3850 | 大伙儿一起来吧！ | Mọi người cùng làm nào!
+v-3905 | 他的工作调动了。 | Anh ấy đã được điều chuyển công tác.
+v-3986 | 这个手机可以分期付钱。 | Chiếc điện thoại này có thể trả góp.
+v-4223 | 我们队获得了季军。 | Đội chúng tôi giành hạng ba.
+v-4263 | 这是城市里最高的建筑物。 | Đây là tòa nhà cao nhất trong thành phố.
+v-4328 | 他参加了数学竞赛。 | Cậu ấy đã tham gia cuộc thi toán.
+v-4603 | 他被评选为优秀学生。 | Cậu ấy được bình chọn là học sinh xuất sắc. || Tā bèi píngxuǎn wéi yōuxiù xuésheng.
+v-4642 | 我们要强化练习。 | Chúng ta cần tăng cường luyện tập.
+v-4748 | 这件事要先问上级。 | Việc này phải hỏi cấp trên trước.
+v-4933 | 孩子把药吐出来了。 | Đứa bé nhổ thuốc ra rồi.
+v-4933 | 不要往地上吐东西。 | Đừng nhổ đồ xuống đất.
+v-5177 | 她获得了一块银牌。 | Cô ấy giành được một huy chương bạc.
+
+# hp3-h6-06
+v-3683 | 他在部队工作。 | Anh ấy làm việc trong quân đội.
+v-3825 | 他从业十年了。 | Anh ấy làm nghề này mười năm rồi.
+v-3825 | 这个行业的从业人数越来越多。 | Số người làm trong ngành này ngày càng nhiều.
+v-4057 | 网上有人攻击他。 | Trên mạng có người công kích anh ấy.
+v-4110 | 大家一起唱国歌。 | Mọi người cùng hát quốc ca.
+v-4110 | 比赛前要放国歌。 | Trước trận đấu phải phát quốc ca.
+v-4111 | 这是越南的国旗。 | Đây là quốc kỳ Việt Nam.
+v-4147 | 我恨自己没有早点儿去。 | Tôi hận bản thân đã không đi sớm hơn.
+v-4357 | 他在军队里待了五年。 | Anh ấy ở trong quân đội năm năm. || Tā zài jūnduì lǐ dāi le wǔ nián.
+v-4572 | 这家公司的规模很庞大。 | Quy mô của công ty này rất đồ sộ.
+v-4802 | 他在公司里有很大的势力。 | Anh ta có thế lực rất lớn trong công ty.
+v-4831 | 他率领球队赢得了比赛。 | Anh ấy dẫn dắt đội bóng giành chiến thắng.
+v-5049 | 他们消灭了敌人。 | Họ đã tiêu diệt quân địch.
+v-5067 | 他的薪水很高。 | Lương của anh ấy rất cao.
+v-5260 | 战斗结束了。 | Trận chiến đã kết thúc.
+v-5261 | 这件事占据了我很多时间。 | Việc này chiếm của tôi rất nhiều thời gian.
+v-5263 | 这家公司占有很大的市场。 | Công ty này chiếm thị phần rất lớn.
+v-5263 | 他总想占有别人的东西。 | Hắn lúc nào cũng muốn chiếm đồ của người khác.
+v-5302 | 他担任经理的职务。 | Anh ấy giữ chức vụ giám đốc.
+v-5397 | 我爱我的祖国。 | Tôi yêu Tổ quốc của tôi.
+v-5397 | 他终于回到了祖国。 | Cuối cùng anh ấy đã trở về Tổ quốc.
+
+# hp3-h6-07
+v-4490 | 这里的冬天很漫长。 | Mùa đông ở đây dài đằng đẵng.
+v-4491 | 我喜欢看漫画。 | Tôi thích đọc truyện tranh.
+v-4565 | 他是我的偶像。 | Anh ấy là thần tượng của tôi.
+v-4565 | 很多年轻人有自己的偶像。 | Nhiều người trẻ có thần tượng của riêng mình.
+v-4615 | 我在中国住了三年，其间去过很多地方。 | Tôi sống ở Trung Quốc ba năm, trong thời gian đó đã đi nhiều nơi.
+v-4710 | 日前，这家公司推出了新手机。 | Mới đây, công ty này đã ra mắt điện thoại mới.
+v-4711 | 医生日夜照顾病人。 | Bác sĩ chăm sóc bệnh nhân suốt ngày đêm.
+v-4711 | 他日夜都在想这件事。 | Ngày đêm anh ấy đều nghĩ về chuyện này.
+v-5081 | 这本书最近修订了。 | Cuốn sách này mới được hiệu đính.
+v-5332 | 众人都笑了。 | Mọi người đều bật cười.
+v-5345 | 她是一名主播。 | Cô ấy là một người dẫn chương trình trực tuyến.
+
+# hp3-h6-08
+v-3947 | 她戴着一对耳环。 | Cô ấy đeo một đôi bông tai.
+v-4031 | 他的技术很高超。 | Kỹ thuật của anh ấy rất điêu luyện.
+v-4094 | 很多人来这里观赏风景。 | Nhiều người đến đây ngắm cảnh.
+v-4298 | 他给她买了一个戒指。 | Anh ấy mua cho cô ấy một chiếc nhẫn.
+v-4445 | 看到这张照片，我联想到了小时候。 | Nhìn bức ảnh này, tôi liên tưởng đến hồi nhỏ.
+v-4445 | 这个词让我联想到家乡。 | Từ này khiến tôi liên tưởng đến quê hương.
+v-4533 | 她是一名模特儿。 | Cô ấy là người mẫu.
+v-4533 | 这个模特儿很高。 | Người mẫu này rất cao.
+v-4678 | 这本书很有趣味。 | Cuốn sách này rất thú vị.
+v-5041 | 她戴着一条项链。 | Cô ấy đeo một sợi dây chuyền.
+v-5041 | 这条项链很贵。 | Sợi dây chuyền này rất đắt.
+v-5168 | 很多艺人参加了这个节目。 | Nhiều nghệ sĩ tham gia chương trình này.
+v-5168 | 他是一位很有名的艺人。 | Anh ấy là một nghệ sĩ rất nổi tiếng.
+v-5175 | 这个词有两个音节。 | Từ này có hai âm tiết.
+v-5202 | 这里美得犹如一幅画。 | Nơi này đẹp tựa một bức tranh.
+v-5202 | 他跑起来犹如一阵风。 | Anh ấy chạy nhanh như một cơn gió.
+v-5202 | 对他来说，这个消息犹如一场梦。 | Với anh ấy, tin này như một giấc mơ.
+
+# hp3-h6-09
+v-4037 | 这是一家高新技术公司。 | Đây là một công ty công nghệ cao.
+v-4444 | 这台电脑不能联网。 | Chiếc máy tính này không kết nối mạng được.
+v-4932 | 这张图像很清楚。 | Hình ảnh này rất rõ nét.
+v-5029 | 我的耐心是有限度的。 | Sự kiên nhẫn của tôi có giới hạn.
+v-5314 | 这个游戏能锻炼孩子的智力。 | Trò chơi này có thể rèn luyện trí tuệ của trẻ.
+v-5314 | 这些题是测试智力的。 | Những câu này dùng để kiểm tra trí tuệ.
+
+# hp3-h6-10
+v-4203 | 我们队击败了对手。 | Đội chúng tôi đã đánh bại đối thủ.
+v-4286 | 他是一位杰出的科学家。 | Ông ấy là một nhà khoa học kiệt xuất.
+v-4577 | 他们培育出了新品种。 | Họ đã lai tạo ra giống mới.
+v-4702 | 我再也忍受不了了。 | Tôi không thể chịu đựng thêm nữa.
+v-4798 | 老师先示范了一遍。 | Thầy làm mẫu trước một lần.
+v-5120 | 他仰起头看星星。 | Anh ấy ngửa đầu ngắm sao.
+v-5187 | 他是我们心中的英雄。 | Anh ấy là người hùng trong lòng chúng tôi.
+v-5204 | 这个游戏真有劲！ | Trò chơi này hay thật!
+
+# hp3-h6-11
+v-3703 | 雨后天上出现了彩虹。 | Sau mưa trên trời xuất hiện cầu vồng.
+v-3792 | 假日很多人选择出游。 | Ngày nghỉ nhiều người chọn đi du ngoạn.
+v-3893 | 这里的地形很复杂。 | Địa hình ở đây rất phức tạp.
+v-3895 | 他在大学里研究地质。 | Anh ấy nghiên cứu địa chất ở trường đại học.
+v-4011 | 他家很富裕。 | Nhà anh ấy rất khá giả.
+v-4011 | 这里的人越来越富裕。 | Người dân ở đây ngày càng sung túc.
+v-4071 | 车掉进了沟里。 | Xe rơi xuống mương rồi.
+v-4199 | 小孩子不能玩火柴。 | Trẻ con không được nghịch diêm.
+
+# hp3-h6-12
+v-4105 | 他跪在地上。 | Anh ấy quỳ trên đất.
+v-4343 | 秋天菊花开了。 | Mùa thu hoa cúc nở rồi.
+v-4971 | 爷爷喜欢下围棋。 | Ông thích chơi cờ vây.
+v-4971 | 你会下围棋吗？ | Bạn có biết chơi cờ vây không?
+v-4971 | 下围棋需要耐心。 | Chơi cờ vây cần kiên nhẫn.
+v-5006 | 他们家最近有喜事。 | Nhà họ gần đây có chuyện vui.
+
+# hp3-h6-13
+v-4113 | 国王有三个女儿。 | Nhà vua có ba cô con gái.
+v-4257 | 他手里拿着一把剑。 | Anh ấy cầm một thanh kiếm.
+v-4426 | 那个老太太是我的邻居。 | Bà cụ kia là hàng xóm của tôi.
+v-4676 | 他娶了一个中国姑娘。 | Anh ấy cưới một cô gái Trung Quốc.
+v-4850 | 您多大岁数了？ | Bác bao nhiêu tuổi rồi ạ?
+
+# hp3-h6-14
+v-3649 | 我给你打个比方吧。 | Để tôi lấy một ví dụ cho bạn nhé.
+v-3936 | 她多才多艺，会唱歌也会画画。 | Cô ấy đa tài, biết hát lại biết vẽ.
+v-5113 | 他的言语让我很感动。 | Lời nói của anh ấy khiến tôi rất cảm động.
+v-5113 | 他的言语很粗。 | Lời lẽ của anh ta rất thô.
+v-5164 | 祝你工作一帆风顺！ | Chúc bạn công việc thuận buồm xuôi gió!
+
+# hp3-h6-15
+v-3687 | 不许说话！ | Không được nói chuyện!
+v-3687 | 上课不许玩手机。 | Trong giờ học không được chơi điện thoại.
+v-3923 | 他和疾病斗争了很多年。 | Ông ấy chiến đấu với bệnh tật nhiều năm.
+v-4871 | 他想逃跑，但被抓住了。 | Hắn định bỏ chạy nhưng bị tóm được.
+
+# hp3-h6-16
+v-4651 | 他的父母都很勤劳。 | Bố mẹ anh ấy đều rất cần cù.
+v-4858 | 我们去打台球吧。 | Chúng mình đi chơi bi-a nhé.
+v-4960 | 王子爱上了一个姑娘。 | Hoàng tử phải lòng một cô gái.
+v-5093 | 他的血管很细。 | Mạch máu của anh ấy rất nhỏ.
+v-5384 | 这是我自愿的。 | Đây là tôi tự nguyện.
+v-5387 | 他是这家公司的总裁。 | Ông ấy là tổng giám đốc của công ty này.
+
+# hp3-h6-17
+v-5124 | 植物能产生氧气。 | Thực vật có thể tạo ra khí oxy.
+
+# hp3-h6-18
+v-4249 | 这块石头很坚硬。 | Hòn đá này rất cứng.
+v-4249 | 冬天的地面很坚硬。 | Mặt đất mùa đông rất cứng.
+
+# hp3-h6-19
+v-4997 | 这无疑是一个好消息。 | Đây chắc chắn là một tin tốt.
+
+# hp3-h6-20
+v-4150 | 这个计划很宏大。 | Kế hoạch này rất hoành tráng.
+v-4140 | 我们都希望世界和平。 | Chúng ta đều mong thế giới hòa bình.
+v-4952 | 两个国家的外交关系很好。 | Quan hệ ngoại giao giữa hai nước rất tốt.
+v-3952 | 车发动不了了。 | Xe không nổ máy được nữa.
+v-4191 | 经理下午要会见客人。 | Chiều nay giám đốc sẽ tiếp khách.
+v-4647 | 这个办法很巧妙。 | Cách này rất khéo léo.

@@ -106,4 +106,26 @@ describe("v4 lesson overlays", () => {
     expect(seen.size).toBeGreaterThan(5000);
     expect({ wordsWithoutSentences, filesWithDuplicateIds, sentencesMissingPinyinOrVi, wordsInNoLesson }).toEqual({ wordsWithoutSentences: [], filesWithDuplicateIds: [], sentencesMissingPinyinOrVi: [], wordsInNoLesson: [] });
   });
+
+  it("sentence bank: HSK 3-6 words open with at least 3 basic sentences, basic before extended", () => {
+    const index = (data("curriculum/lesson-words.json") as { lessons: Record<string, string[]> }).lessons;
+    const fewerThan3: string[] = [], misordered: string[] = [];
+    for (const [lesson, ids] of Object.entries(index)) {
+      const level = Number(/^hp3-h(\d)-/.exec(lesson)?.[1] ?? 0);
+      const file = data(`sentences/lessons/${lesson}.json`) as { basic: Record<string, number>; words: Record<string, Array<number | [number, string]>>; sentences: Array<{ x?: 1 }> };
+      for (const id of ids) {
+        const refs = (file.words[id] ?? []).map((r) => (Array.isArray(r) ? r[0] : r));
+        const n = file.basic[id] ?? 0;
+        if (level >= 3 && n < 3) fewerThan3.push(`${lesson}:${id}`);
+        if (refs.some((i, k) => (k < n) === Boolean(file.sentences[i]?.x))) misordered.push(`${lesson}:${id}`);
+      }
+    }
+    expect({ fewerThan3, misordered }).toEqual({ fewerThan3: [], misordered: [] });
+  });
+
+  it("sentences written for HanPath say they are not native reviewed", () => {
+    const authored = JSON.parse(readFileSync(path.resolve(__dirname, "../../content/v4/sentences.compiled.json"), "utf8")) as { reviewStatus: string; sentences: unknown[] };
+    expect(authored.reviewStatus).toBe("authored_by_claude_not_native_reviewed");
+    expect(authored.sentences.length).toBeGreaterThan(1000);
+  });
 });

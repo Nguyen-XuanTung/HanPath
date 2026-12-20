@@ -1,0 +1,451 @@
+# Câu cơ bản viết thêm cho từ HSK 5 còn ít câu dễ. Vốn từ: HSK 1–4 và các bài HSK 5 tới bài của từ đó.
+
+# hp3-h5-01
+v-2125 | 我的车停在车库里。 | Xe của tôi đỗ trong gara.
+v-2192 | 我们要自己创造机会。 | Chúng ta phải tự tạo ra cơ hội.
+v-2341 | 这里的房屋都很旧。 | Nhà cửa ở đây đều rất cũ.
+v-2341 | 这个村子的房屋都很漂亮。 | Nhà cửa trong ngôi làng này đều rất đẹp.
+v-2384 | 年轻人要敢于尝试。 | Người trẻ phải dám thử.
+v-2384 | 他敢于向老师提问题。 | Cậu ấy dám đặt câu hỏi cho thầy.
+v-2401 | 她很有个性。 | Cô ấy rất có cá tính.
+v-2401 | 每个孩子都有自己的个性。 | Mỗi đứa trẻ đều có cá tính riêng.
+v-2454 | 不要过度使用手机。 | Đừng dùng điện thoại quá mức.
+v-2472 | 他这个人好管别人的事。 | Anh ta hay xen vào chuyện của người khác. || Tā zhège rén hào guǎn biérén de shì.
+v-2472 | 这个孩子太好动了。 | Đứa trẻ này hiếu động quá. || Zhège háizi tài hàodòng le.
+v-2583 | 考得好，妈妈奖励了我一个新手机。 | Thi tốt nên mẹ thưởng cho tôi một chiếc điện thoại mới.
+v-2583 | 公司奖励了他五千块钱。 | Công ty thưởng cho anh ấy năm nghìn tệ.
+v-2637 | 我家距学校不远。 | Nhà tôi cách trường không xa.
+v-3223 | 他很快就吸收了新知识。 | Cậu ấy tiếp thu kiến thức mới rất nhanh.
+v-3309 | 这门课有两个学分。 | Môn này có hai tín chỉ.
+v-3310 | 你最喜欢哪个学科？ | Bạn thích môn học nào nhất?
+v-3310 | 数学是一门很重要的学科。 | Toán là một môn học rất quan trọng.
+v-3379 | 我们去机场迎接客人。 | Chúng tôi ra sân bay đón khách.
+v-3419 | 我的语文成绩不太好。 | Điểm ngữ văn của tôi không tốt lắm.
+v-3419 | 她是我们的语文老师。 | Cô ấy là giáo viên ngữ văn của chúng tôi.
+v-3550 | 这个城市的住房很贵。 | Nhà ở thành phố này rất đắt.
+v-3573 | 父母都希望子女过得好。 | Cha mẹ nào cũng mong con cái sống tốt. || Fùmǔ dōu xīwàng zǐnǚ guò de hǎo.
+
+# hp3-h5-02
+v-2042 | 他有很多本领。 | Anh ấy có nhiều tài năng.
+v-2098 | 我曾经在北京住过两年。 | Tôi từng sống ở Bắc Kinh hai năm.
+v-2108 | 每个人都有自己的长处。 | Ai cũng có điểm mạnh của mình.
+v-2141 | 他在工作上取得了很大的成就。 | Anh ấy đạt được thành tựu lớn trong công việc.
+v-2141 | 这是他一生最大的成就。 | Đây là thành tựu lớn nhất trong đời ông ấy.
+v-2141 | 他的成就让父母很骄傲。 | Thành tựu của anh ấy khiến bố mẹ rất tự hào.
+v-2148 | 他比以前成熟多了。 | Anh ấy chín chắn hơn trước nhiều.
+v-2237 | 这家公司的待遇很好。 | Chế độ đãi ngộ của công ty này rất tốt.
+v-2237 | 他对工资待遇不太满意。 | Anh ấy không hài lòng lắm với lương và chế độ.
+v-2273 | 他在公司里的地位很高。 | Địa vị của ông ấy trong công ty rất cao.
+v-2301 | 每个人都有长处和短处。 | Ai cũng có điểm mạnh và điểm yếu.
+v-2301 | 不要只看别人的短处。 | Đừng chỉ nhìn vào điểm yếu của người khác.
+v-2301 | 他从来不说朋友的短处。 | Anh ấy không bao giờ nói điểm yếu của bạn bè.
+v-2399 | 各行各业的人都来参加了。 | Người thuộc mọi ngành nghề đều đến tham gia.
+v-2399 | 现在各行各业都在使用互联网。 | Bây giờ mọi ngành nghề đều dùng Internet.
+v-2399 | 我们班的同学毕业后去了各行各业。 | Các bạn lớp tôi tốt nghiệp xong đi làm đủ mọi ngành nghề.
+v-2413 | 他哥哥是一名公务员。 | Anh trai cậu ấy là công chức.
+v-2551 | 今天的节目请来了两位嘉宾。 | Chương trình hôm nay mời hai vị khách mời.
+v-2638 | 他具备当老师的能力。 | Anh ấy có đủ năng lực làm giáo viên.
+v-2638 | 我们还不具备这个条件。 | Chúng tôi vẫn chưa có đủ điều kiện này.
+v-2667 | 我们一起克服困难。 | Chúng ta cùng nhau vượt qua khó khăn.
+v-2700 | 他上个月离职了。 | Tháng trước anh ấy đã nghỉ việc.
+v-2700 | 离职以前要把工作交给别人。 | Trước khi nghỉ việc phải bàn giao công việc cho người khác.
+v-2730 | 他在这个领域很有名。 | Ông ấy rất nổi tiếng trong lĩnh vực này.
+v-2796 | 她是一个很能干的人。 | Cô ấy là một người rất giỏi giang.
+v-2796 | 你妈妈真能干！ | Mẹ bạn tháo vát thật!
+v-2863 | 船慢慢地前进。 | Con thuyền chầm chậm tiến về phía trước.
+v-2865 | 这个工作很有前途。 | Công việc này rất có tương lai.
+v-2865 | 他是一个很有前途的年轻人。 | Cậu ấy là một người trẻ rất có triển vọng.
+v-2895 | 网购是现在的趋势。 | Mua hàng trên mạng là xu hướng hiện nay.
+v-2895 | 学汉语的人有增加的趋势。 | Số người học tiếng Trung có xu hướng tăng.
+v-2895 | 天气有变冷的趋势。 | Thời tiết có xu hướng lạnh đi.
+v-2922 | 做这件事很费人力。 | Làm việc này rất tốn nhân lực.
+v-2922 | 这件事需要很多人力。 | Việc này cần rất nhiều nhân lực.
+v-2952 | 我不擅长唱歌。 | Tôi không giỏi hát.
+v-2952 | 你擅长什么运动？ | Bạn giỏi môn thể thao nào?
+v-2953 | 她是一个善良的姑娘。 | Cô ấy là một cô gái hiền lành.
+v-2953 | 他很善良，常常帮助别人。 | Anh ấy rất tốt bụng, thường giúp đỡ người khác.
+v-2954 | 他善于和别人交流。 | Anh ấy giỏi giao tiếp với người khác.
+v-3009 | 他失业半年了。 | Anh ấy thất nghiệp nửa năm rồi.
+v-3009 | 失业以后，他开始自己做生意。 | Sau khi thất nghiệp, anh ấy bắt đầu tự kinh doanh.
+v-3040 | 他很重视自己的事业。 | Anh ấy rất coi trọng sự nghiệp của mình.
+v-3040 | 他的事业很成功。 | Sự nghiệp của anh ấy rất thành công.
+v-3150 | 他的成绩很突出。 | Thành tích của cậu ấy rất nổi bật.
+v-3150 | 这篇文章没有突出重点。 | Bài văn này không làm nổi bật trọng tâm.
+v-3245 | 我们要先了解现状。 | Chúng ta phải tìm hiểu hiện trạng trước.
+v-3245 | 他对现状很满意。 | Anh ấy rất hài lòng với tình hình hiện tại.
+v-3245 | 他不想改变现状。 | Anh ấy không muốn thay đổi hiện trạng.
+v-3260 | 这个孩子很积极向上。 | Đứa trẻ này rất tích cực, cầu tiến.
+v-3305 | 他很虚心地听大家的意见。 | Anh ấy khiêm tốn lắng nghe ý kiến của mọi người.
+v-3305 | 我们要虚心向别人学习。 | Chúng ta phải khiêm tốn học hỏi người khác.
+v-3311 | 这个工作对学历没有要求。 | Công việc này không yêu cầu bằng cấp.
+v-3385 | 我们要想办法应对。 | Chúng ta phải tìm cách ứng phó.
+v-3400 | 他的优势是会说三种外语。 | Lợi thế của anh ấy là nói được ba ngoại ngữ.
+v-3400 | 我们队没有什么优势。 | Đội chúng tôi chẳng có lợi thế gì.
+v-3400 | 年轻是你最大的优势。 | Tuổi trẻ là lợi thế lớn nhất của bạn.
+v-3441 | 学了新词要多运用。 | Học từ mới rồi phải vận dụng nhiều.
+v-3441 | 他能运用学过的知识解决问题。 | Cậu ấy biết vận dụng kiến thức đã học để giải quyết vấn đề.
+v-3466 | 他向大家展示了自己的作品。 | Anh ấy giới thiệu tác phẩm của mình với mọi người.
+v-3466 | 请给我们展示一下。 | Hãy trình bày cho chúng tôi xem.
+v-3466 | 这次比赛他展示了自己的能力。 | Trong cuộc thi này anh ấy đã thể hiện năng lực của mình.
+v-3488 | 他们都在争第一名。 | Họ đều đang tranh vị trí số một.
+v-3493 | 他一个月挣五千块钱。 | Một tháng anh ấy kiếm được năm nghìn tệ.
+v-3493 | 挣钱很辛苦。 | Kiếm tiền rất vất vả.
+v-3523 | 我们是通过中介租的房子。 | Chúng tôi thuê nhà qua môi giới.
+v-3523 | 找中介租房要付钱。 | Tìm môi giới thuê nhà thì phải trả tiền.
+v-3578 | 我们要先找自身的原因。 | Chúng ta phải tìm nguyên nhân ở bản thân trước.
+v-3578 | 他很注意自身的健康。 | Anh ấy rất chú ý đến sức khỏe của bản thân.
+
+# hp3-h5-03
+v-2046 | 现在的比分是二比一。 | Tỉ số hiện tại là hai một.
+v-2061 | 这是我们学校的标志。 | Đây là biểu tượng của trường chúng tôi.
+v-2061 | 红色的标志表示危险。 | Biển báo màu đỏ biểu thị nguy hiểm.
+v-2101 | 我和他的差距很大。 | Khoảng cách giữa tôi và anh ấy rất lớn.
+v-2138 | 大家的汉语程度不一样。 | Trình độ tiếng Trung của mọi người không giống nhau.
+v-2185 | 音乐能传递感情。 | Âm nhạc có thể truyền tải cảm xúc.
+v-2185 | 请把这本书传递给后面的同学。 | Hãy chuyền cuốn sách này cho bạn ngồi sau.
+v-2199 | 这个游戏很刺激。 | Trò chơi này rất kích thích.
+v-2231 | 五大于三。 | Năm lớn hơn ba.
+v-2231 | 今年的收入大于去年。 | Thu nhập năm nay lớn hơn năm ngoái.
+v-2231 | 报名的人数大于需要的人数。 | Số người đăng ký nhiều hơn số người cần.
+v-2265 | 一加一等于二。 | Một cộng một bằng hai.
+v-2282 | 她在电视台工作。 | Cô ấy làm việc ở đài truyền hình.
+v-2349 | 这些学校分布在城市的各个地方。 | Những trường học này phân bố khắp các nơi trong thành phố.
+v-2349 | 这种树主要分布在南方。 | Loại cây này chủ yếu phân bố ở miền nam. || Zhè zhǒng shù zhǔyào fēnbù zài nánfāng.
+v-2349 | 他的朋友分布在世界各地。 | Bạn bè của anh ấy ở khắp nơi trên thế giới.
+v-2441 | 这个节目受到了广大观众的欢迎。 | Chương trình này được đông đảo khán giả yêu thích.
+v-2441 | 广大学生都很支持这个活动。 | Đông đảo học sinh đều ủng hộ hoạt động này.
+v-2441 | 谢谢广大网友的支持。 | Cảm ơn sự ủng hộ của đông đảo cư dân mạng.
+v-2466 | 成功需要汗水。 | Thành công cần có mồ hôi.
+v-2504 | 他走得很缓慢。 | Ông ấy đi rất chậm.
+v-2504 | 经济发展得很缓慢。 | Kinh tế phát triển rất chậm.
+v-2504 | 老人缓慢地走上楼。 | Ông cụ chậm rãi bước lên lầu.
+v-2534 | 我们是一个集体。 | Chúng ta là một tập thể.
+v-2534 | 集体活动大家都要参加。 | Hoạt động tập thể thì mọi người đều phải tham gia.
+v-2554 | 把饭加热一下再吃。 | Hâm nóng cơm rồi hãy ăn.
+v-2593 | 这里的东西较贵。 | Đồ ở đây tương đối đắt.
+v-2593 | 他的成绩较好。 | Thành tích của cậu ấy khá tốt.
+v-2617 | 近年来，网购越来越普遍。 | Những năm gần đây, mua hàng qua mạng ngày càng phổ biến.
+v-2617 | 近年来，学汉语的人越来越多。 | Những năm gần đây, người học tiếng Trung ngày càng nhiều.
+v-2697 | 我买了三个梨。 | Tôi mua ba quả lê.
+v-2697 | 这个梨很甜。 | Quả lê này rất ngọt.
+v-2720 | 你真了不起！ | Bạn giỏi thật đấy!
+v-2720 | 他一个人做完了这么多工作，真了不起。 | Một mình anh ấy làm xong nhiều việc như vậy, thật đáng nể.
+v-2720 | 这没什么了不起的。 | Cái này có gì ghê gớm đâu.
+v-2964 | 最近气温开始上升了。 | Gần đây nhiệt độ bắt đầu tăng lên.
+v-3002 | 我们终于胜利了！ | Cuối cùng chúng ta đã chiến thắng!
+v-3002 | 我们队取得了胜利。 | Đội chúng tôi đã giành chiến thắng.
+v-3134 | 他跳高跳得很好。 | Anh ấy nhảy cao rất giỏi.
+v-3134 | 我参加了跳高比赛。 | Tôi đã tham gia thi nhảy cao.
+v-3135 | 她是跳远冠军。 | Cô ấy là vô địch nhảy xa.
+v-3271 | 三小于五。 | Ba nhỏ hơn năm.
+v-3295 | 他很注意自己的形象。 | Anh ấy rất chú ý hình ảnh của bản thân.
+v-3295 | 老师讲得很形象。 | Thầy giảng rất sinh động.
+v-3365 | 中国有十四亿人。 | Trung Quốc có một tỷ bốn trăm triệu người.
+v-3365 | 这部电影赚了十亿。 | Bộ phim này kiếm được một tỷ.
+v-3422 | 谁也不能预测明天会发生什么。 | Không ai đoán trước được ngày mai sẽ xảy ra chuyện gì.
+v-3422 | 比赛的结果很难预测。 | Kết quả trận đấu rất khó đoán.
+v-3425 | 飞机预计十点起飞。 | Máy bay dự kiến cất cánh lúc mười giờ.
+v-3425 | 这个工作预计下个月完成。 | Công việc này dự kiến hoàn thành vào tháng sau.
+v-3426 | 我喜欢吃玉米。 | Tôi thích ăn ngô.
+v-3426 | 我爷爷在农村种玉米。 | Ông tôi trồng ngô ở quê. || Wǒ yéye zài nóngcūn zhòng yùmǐ.
+v-3481 | 他是一个很真诚的人。 | Anh ấy là một người rất chân thành.
+v-3482 | 老师针对我的问题做了说明。 | Thầy đã giải thích nhắm đúng vào câu hỏi của tôi.
+v-3532 | 这个城市有众多的大学。 | Thành phố này có rất nhiều trường đại học.
+v-3532 | 他在众多的学生中很突出。 | Cậu ấy nổi bật giữa rất nhiều học sinh.
+v-3532 | 众多观众来看比赛。 | Đông đảo khán giả đến xem trận đấu.
+
+# hp3-h5-04
+v-2049 | 长城是来北京必去的地方。 | Vạn Lý Trường Thành là nơi nhất định phải đến khi tới Bắc Kinh.
+v-2049 | 他每天必看新闻。 | Ngày nào anh ấy cũng nhất định xem tin tức.
+v-2053 | 不努力，必然会失败。 | Không cố gắng thì chắc chắn sẽ thất bại.
+v-2053 | 这是必然的结果。 | Đây là kết quả tất yếu.
+v-2128 | 车主很快就来了。 | Chủ xe đến rất nhanh.
+v-2208 | 行李可以存放在这里。 | Hành lý có thể gửi ở đây.
+v-2255 | 熬夜导致他身体不好。 | Thức khuya khiến sức khỏe anh ấy kém đi.
+v-2333 | 我们明天返回北京。 | Ngày mai chúng tôi quay về Bắc Kinh.
+v-2460 | 我们在海关等了一个小时。 | Chúng tôi chờ ở hải quan một tiếng.
+v-2460 | 过海关要检查行李。 | Qua hải quan phải kiểm tra hành lý.
+v-2460 | 他在海关工作。 | Anh ấy làm việc ở hải quan.
+v-2519 | 或许他已经知道了。 | Có lẽ anh ấy đã biết rồi.
+v-2672 | 鸟在空中飞。 | Chim bay trên không trung.
+v-2775 | 这是我的名片。 | Đây là danh thiếp của tôi.
+v-2809 | 我们是偶然认识的。 | Chúng tôi quen nhau một cách tình cờ.
+v-2888 | 说话要注意轻重。 | Nói năng phải biết chừng mực.
+v-2888 | 你要知道事情的轻重。 | Bạn phải biết việc nào quan trọng việc nào không.
+v-2937 | 时间安排如下。 | Lịch trình như sau.
+v-3010 | 我还在倒时差。 | Tôi vẫn đang điều chỉnh lệch múi giờ. || Wǒ hái zài dǎo shíchā.
+v-3137 | 这条铁路很长。 | Tuyến đường sắt này rất dài.
+v-3137 | 他在铁路部门工作。 | Anh ấy làm việc trong ngành đường sắt.
+v-3231 | 他们先后到了。 | Họ lần lượt đến.
+v-3504 | 这个工厂有五百名职工。 | Nhà máy này có năm trăm công nhân viên.
+v-3504 | 公司给职工发了奖金。 | Công ty phát tiền thưởng cho nhân viên.
+v-3506 | 他的血止住了。 | Máu của anh ấy đã cầm lại. || Tā de xiě zhǐzhù le.
+v-3592 | 我想阻止他，可是来不及了。 | Tôi muốn ngăn anh ấy lại, nhưng không kịp nữa.
+v-3592 | 谁也阻止不了他。 | Không ai ngăn được anh ấy.
+
+# hp3-h5-05
+v-2003 | 唉，又下雨了。 | Haiz, lại mưa rồi.
+v-2023 | 宝贝，快来吃饭！ | Con yêu, mau lại ăn cơm!
+v-2075 | 你的病不要紧，休息几天就好了。 | Bệnh của bạn không sao đâu, nghỉ vài ngày là khỏi.
+v-2306 | 他对待工作很认真。 | Anh ấy đối với công việc rất nghiêm túc.
+v-2306 | 老师对待每个学生都一样。 | Thầy đối xử với mọi học sinh như nhau.
+v-2455 | 你这样说太过分了。 | Bạn nói như vậy quá đáng lắm.
+v-2755 | 这么多工作，我没法儿一个人做完。 | Nhiều việc thế này, tôi không thể làm xong một mình.
+v-2755 | 他不听，我也没法儿。 | Anh ấy không nghe, tôi cũng chịu.
+v-2772 | 她的皮肤很敏感。 | Da cô ấy rất nhạy cảm.
+v-2876 | 他悄悄地离开了。 | Anh ấy lặng lẽ rời đi.
+v-2882 | 亲情是最重要的。 | Tình thân là quan trọng nhất.
+
+# hp3-h5-06
+v-2173 | 公司成立初期，困难很多。 | Thời kỳ đầu mới thành lập, công ty gặp nhiều khó khăn.
+v-2212 | 他终于达成了自己的目标。 | Cuối cùng anh ấy đã đạt được mục tiêu của mình.
+v-2446 | 您贵姓？ | Ông họ gì ạ?
+v-2475 | 这样做合法吗？ | Làm như vậy có hợp pháp không?
+v-2475 | 他的收入都是合法的。 | Thu nhập của anh ấy đều hợp pháp.
+v-2475 | 这种买卖是不合法的。 | Kiểu mua bán này là không hợp pháp.
+v-2711 | 两家公司联合举办了这次活动。 | Hai công ty cùng tổ chức hoạt động lần này.
+v-2711 | 我们要联合起来。 | Chúng ta phải liên kết lại với nhau.
+v-2749 | 他做了一笔大买卖。 | Anh ấy làm được một vụ làm ăn lớn.
+v-2795 | 这是公司内部的事情。 | Đây là chuyện nội bộ của công ty.
+v-2795 | 房子内部很干净。 | Bên trong ngôi nhà rất sạch.
+v-2899 | 每个人都有学习的权利。 | Ai cũng có quyền được học.
+v-2899 | 你没有权利这样做。 | Bạn không có quyền làm như vậy.
+v-2899 | 孩子也有自己的权利。 | Trẻ em cũng có quyền của mình.
+v-2906 | 我们要确保大家的安全。 | Chúng ta phải đảm bảo an toàn cho mọi người.
+v-2930 | 墙上挂着一本日历。 | Trên tường treo một cuốn lịch.
+v-2959 | 他爸爸是一个商人。 | Bố cậu ấy là một thương nhân.
+v-2959 | 这个商人很有钱。 | Người buôn bán này rất giàu.
+v-3042 | 这个方法适用于所有学生。 | Phương pháp này áp dụng được cho mọi học sinh.
+v-3042 | 这个方法也适用于大人。 | Phương pháp này cũng áp dụng được cho người lớn.
+v-3094 | 熬夜会损害健康。 | Thức khuya sẽ hại sức khỏe.
+v-3094 | 不要做损害别人的事。 | Đừng làm việc gây hại cho người khác.
+v-3210 | 这张票已经无效了。 | Tấm vé này đã hết hiệu lực rồi.
+v-3210 | 吃了很多药都无效。 | Uống bao nhiêu thuốc cũng không có tác dụng.
+v-3316 | 我打电话询问了价格。 | Tôi gọi điện hỏi giá.
+v-3316 | 有问题可以向老师询问。 | Có thắc mắc có thể hỏi thầy cô.
+v-3403 | 我把书邮寄给你。 | Tôi gửi sách qua bưu điện cho bạn.
+v-3403 | 这些东西可以邮寄吗？ | Những thứ này có gửi bưu điện được không?
+v-3440 | 这些水果要用飞机运输。 | Số hoa quả này phải vận chuyển bằng máy bay.
+v-3444 | 连我在内，一共有十个人。 | Tính cả tôi thì có tất cả mười người.
+v-3510 | 我们制订了一个新计划。 | Chúng tôi đã lập một kế hoạch mới.
+v-3524 | 学期中期有一次考试。 | Giữa học kỳ có một bài thi.
+
+# hp3-h5-07
+v-2070 | 有问题请拨打这个电话。 | Có vấn đề xin gọi số điện thoại này.
+v-2070 | 您拨打的电话没有人接。 | Số máy quý khách vừa gọi không có người nghe.
+v-2232 | 这首歌很受大众的欢迎。 | Bài hát này rất được công chúng yêu thích.
+v-2232 | 这家饭店的价格很大众。 | Giá ở nhà hàng này rất bình dân.
+v-2344 | 他去中国访问了一个星期。 | Ông ấy sang Trung Quốc thăm một tuần.
+v-2360 | 球迷们疯狂了。 | Các cổ động viên phát cuồng.
+v-2360 | 他疯狂地爱上了她。 | Anh ấy yêu cô ấy say đắm.
+v-2364 | 他否认了这件事。 | Anh ấy đã phủ nhận chuyện này.
+v-2535 | 我们急需一名翻译。 | Chúng tôi đang cần gấp một phiên dịch.
+v-2619 | 近日天气很冷。 | Mấy ngày gần đây trời rất lạnh.
+v-2619 | 他近日就要回国。 | Mấy ngày tới anh ấy sẽ về nước.
+v-2713 | 听到电话响，他连忙跑过去。 | Nghe điện thoại reo, anh ấy vội chạy tới.
+v-2764 | 这是我们俩的秘密。 | Đây là bí mật của hai chúng ta.
+v-2957 | 你的话伤害了她。 | Lời bạn nói đã làm cô ấy tổn thương.
+v-2982 | 警察问他的身份。 | Cảnh sát hỏi danh tính của anh ta.
+v-2982 | 他用老师的身份跟家长说话。 | Anh ấy nói chuyện với phụ huynh với tư cách giáo viên.
+v-2982 | 他的身份很特别。 | Thân phận của anh ấy rất đặc biệt.
+v-3047 | 这是我首次来中国。 | Đây là lần đầu tiên tôi đến Trung Quốc.
+v-3071 | 西瓜里有很多水分。 | Dưa hấu có rất nhiều nước.
+v-3071 | 这个数字有水分。 | Con số này có phần thổi phồng.
+v-3078 | 这是我的私人问题。 | Đây là chuyện riêng của tôi.
+v-3078 | 这是一家私人医院。 | Đây là một bệnh viện tư nhân.
+v-3265 | 不要太消极。 | Đừng quá tiêu cực.
+v-3265 | 他对工作的态度很消极。 | Thái độ làm việc của anh ấy rất tiêu cực.
+v-3376 | 这本书印刷得很好。 | Cuốn sách này in rất đẹp.
+v-3376 | 他在印刷厂工作。 | Anh ấy làm việc ở xưởng in.
+v-3549 | 你注册了吗？ | Bạn đăng ký chưa?
+v-3549 | 注册的时候要填写姓名。 | Khi đăng ký phải điền họ tên.
+
+# hp3-h5-08
+v-2016 | 这句话包含了很多意思。 | Câu này chứa đựng nhiều ý nghĩa.
+v-2016 | 价格包含早餐吗？ | Giá đã bao gồm bữa sáng chưa?
+v-2120 | 他开车超速了。 | Anh ấy lái xe quá tốc độ.
+v-2120 | 超速很危险。 | Chạy quá tốc độ rất nguy hiểm.
+v-2134 | 这种病被称为流感。 | Bệnh này được gọi là cúm.
+v-2145 | 这部电影只适合成人看。 | Bộ phim này chỉ dành cho người lớn xem.
+v-2241 | 这里的菜太单一了。 | Món ăn ở đây đơn điệu quá.
+v-2241 | 这家店的商品太单一了。 | Hàng hóa của cửa hàng này quá ít loại.
+v-2418 | 他为公司做出了很大的贡献。 | Anh ấy đã đóng góp rất lớn cho công ty.
+v-2421 | 水是由什么构成的？ | Nước được cấu thành từ những gì?
+v-2465 | 这种水果含有很多水分。 | Loại quả này chứa nhiều nước.
+v-2465 | 这种食物含有很多糖。 | Loại thức ăn này chứa nhiều đường.
+v-2465 | 他的话含有别的意思。 | Lời anh ấy hàm ý khác.
+v-2528 | 吸烟会引起很多疾病。 | Hút thuốc gây ra nhiều bệnh tật.
+v-2611 | 这两个问题联系很紧密。 | Hai vấn đề này liên quan rất chặt chẽ.
+v-2611 | 我们和他们的关系很紧密。 | Quan hệ giữa chúng tôi và họ rất khăng khít.
+v-2733 | 最近流感很严重。 | Gần đây dịch cúm rất nặng.
+v-2811 | 请按顺序排列。 | Hãy xếp theo thứ tự.
+v-2943 | 这幅画的色彩很好看。 | Màu sắc của bức tranh này rất đẹp.
+v-2943 | 这件衣服的色彩太多了。 | Bộ quần áo này quá nhiều màu.
+v-3092 | 不要随意扔垃圾。 | Đừng vứt rác bừa bãi.
+v-3092 | 请随意，不用客气。 | Cứ tự nhiên, đừng khách sáo.
+v-3112 | 这种药可以减轻疼痛。 | Loại thuốc này có thể giảm đau.
+v-3112 | 疼痛让他睡不着。 | Cơn đau khiến anh ấy không ngủ được.
+v-3167 | 房子的外部很旧。 | Bên ngoài ngôi nhà rất cũ.
+v-3369 | 保护环境是每个人的义务。 | Bảo vệ môi trường là nghĩa vụ của mỗi người.
+v-3369 | 他在医院做义务工作。 | Anh ấy làm tình nguyện ở bệnh viện.
+v-3528 | 这位中医很有名。 | Vị thầy thuốc Đông y này rất nổi tiếng.
+v-3594 | 张开嘴巴。 | Há miệng ra.
+v-3594 | 他的嘴巴很甜。 | Anh ấy rất khéo miệng.
+v-3594 | 他的嘴巴很大。 | Miệng anh ấy rất to.
+
+# hp3-h5-09
+v-2078 | 照片和实际情况不符。 | Ảnh không khớp với tình hình thực tế.
+v-2107 | 旅游是这里的重要产业。 | Du lịch là ngành quan trọng ở đây.
+v-2109 | 这条裤子的长度不够。 | Chiếc quần này không đủ dài.
+v-2153 | 我每天吃一个橙子。 | Mỗi ngày tôi ăn một quả cam.
+v-2162 | 我的手机该充值了。 | Điện thoại của tôi phải nạp tiền rồi.
+v-2175 | 这个房子正在出售。 | Căn nhà này đang được rao bán.
+v-2235 | 他的努力带动了全班同学。 | Sự cố gắng của cậu ấy đã kéo cả lớp cùng tiến.
+v-2329 | 这个城市越来越繁荣。 | Thành phố này ngày càng phồn vinh.
+v-2370 | 他家很富。 | Nhà anh ấy rất giàu.
+v-2370 | 这个地方以前很穷，现在很富。 | Nơi này trước đây rất nghèo, bây giờ rất giàu.
+v-2370 | 他想早点儿富起来。 | Anh ấy muốn sớm giàu lên.
+v-2498 | 这个月的话费太多了。 | Tiền điện thoại tháng này nhiều quá.
+v-2506 | 黄金的价格又上升了。 | Giá vàng lại tăng rồi.
+v-2590 | 这笔交易很成功。 | Thương vụ này rất thành công.
+v-2893 | 我有一个请求。 | Tôi có một đề nghị.
+v-2894 | 他小时候家里很穷。 | Hồi nhỏ nhà anh ấy rất nghèo.
+v-3054 | 这个手机售价三千元。 | Chiếc điện thoại này giá bán ba nghìn tệ.
+v-3072 | 买房子要交税。 | Mua nhà phải nộp thuế.
+v-3164 | 多付的钱会退还给你。 | Tiền trả thừa sẽ được hoàn lại cho bạn.
+v-3169 | 这辆车的外观很漂亮。 | Vẻ ngoài của chiếc xe này rất đẹp.
+v-3171 | 这个手机的外形很特别。 | Hình dáng chiếc điện thoại này rất đặc biệt.
+v-3395 | 这个东西有什么用途？ | Thứ này dùng để làm gì?
+v-3398 | 她的学习成绩一直很优良。 | Kết quả học tập của cô ấy luôn rất tốt.
+v-3398 | 这里的服务很优良。 | Dịch vụ ở đây rất tốt.
+v-2413 | 考公务员的人越来越多。 | Người thi công chức ngày càng đông.
+v-2046 | 最后的比分是三比零。 | Tỉ số cuối cùng là ba không.
+v-3401 | 这家店只卖优质水果。 | Cửa hàng này chỉ bán hoa quả chất lượng cao.
+v-3459 | 买两个赠送一个。 | Mua hai tặng một.
+v-3470 | 我打了好几次，都占线。 | Tôi gọi mấy lần rồi, đều bận máy.
+v-3470 | 电话一直占线。 | Điện thoại cứ bận máy suốt.
+v-3595 | 他喝醉了。 | Anh ấy say rồi.
+
+# hp3-h5-10
+v-2086 | 我们必须采取措施。 | Chúng ta phải có biện pháp.
+v-2112 | 这是生活常识。 | Đây là kiến thức thường thức trong cuộc sống.
+v-2352 | 他们不得不分离。 | Họ buộc phải chia xa.
+v-2352 | 母子分离了十年。 | Hai mẹ con xa cách nhau mười năm.
+v-2388 | 这座山的高度是三千米。 | Ngọn núi này cao ba nghìn mét.
+v-2501 | 我最喜欢化学课。 | Tôi thích nhất giờ hóa học.
+v-2531 | 飞机即将起飞。 | Máy bay sắp cất cánh.
+v-2531 | 比赛即将开始。 | Trận đấu sắp bắt đầu.
+v-2586 | 今年夏天降水很多。 | Mùa hè năm nay mưa nhiều.
+v-2854 | 他能活下来真是一个奇迹。 | Anh ấy sống sót được đúng là một kỳ tích.
+v-2873 | 今天的阳光很强烈。 | Nắng hôm nay rất gắt.
+v-2926 | 人体需要很多水。 | Cơ thể người cần nhiều nước.
+v-2945 | 我的鞋里进了沙子。 | Giày tôi bị lọt cát vào.
+v-3039 | 这种新药还在试验。 | Loại thuốc mới này vẫn đang thử nghiệm.
+v-3039 | 我们先试验一下。 | Chúng ta thử nghiệm trước đã.
+v-3039 | 试验成功了！ | Thí nghiệm thành công rồi!
+v-3209 | 年轻人有无限的可能。 | Người trẻ có vô vàn khả năng.
+v-3209 | 他对这份工作有无限的热情。 | Anh ấy có niềm say mê vô hạn với công việc này.
+v-3209 | 时间不是无限的。 | Thời gian không phải là vô hạn.
+v-3220 | 现在的物质生活越来越好。 | Đời sống vật chất bây giờ ngày càng tốt.
+v-3220 | 水是一种物质。 | Nước là một loại vật chất.
+v-3220 | 这种食物含有对身体不好的物质。 | Loại thức ăn này chứa chất không tốt cho cơ thể.
+v-3297 | 他受伤了，不能行走。 | Anh ấy bị thương, không đi lại được.
+v-3297 | 我们在山里行走了三个小时。 | Chúng tôi đi bộ trong núi ba tiếng.
+v-3329 | 他们研制出了一种新药。 | Họ đã nghiên cứu chế tạo ra một loại thuốc mới.
+v-3340 | 这些药品要放好。 | Những thuốc này phải cất cẩn thận.
+v-3340 | 药店里有各种药品。 | Hiệu thuốc có đủ loại thuốc.
+v-3341 | 不要随便使用药物。 | Đừng tùy tiện dùng thuốc.
+v-3424 | 预防感冒要多锻炼。 | Muốn phòng cảm thì phải tập thể dục nhiều.
+v-3424 | 多洗手可以预防疾病。 | Rửa tay thường xuyên có thể phòng bệnh.
+v-3486 | 医生诊断是流感。 | Bác sĩ chẩn đoán là cúm.
+v-3486 | 医生还没有诊断出是什么病。 | Bác sĩ vẫn chưa chẩn đoán ra là bệnh gì. || Yīshēng hái méiyǒu zhěnduàn chū shì shénme bìng.
+v-3530 | 我买了一些花的种子。 | Tôi mua ít hạt giống hoa.
+v-3530 | 把种子放进土里。 | Đặt hạt giống vào đất.
+
+# hp3-h5-11
+v-2156 | 借我一把尺子。 | Cho tôi mượn cái thước.
+v-2375 | 请把这个文件复制一份。 | Hãy sao chép tệp này ra một bản.
+v-2903 | 这是一台全新的电脑。 | Đây là một chiếc máy tính mới tinh.
+v-3254 | 我听到了一个很大的响声。 | Tôi nghe thấy một tiếng động rất lớn.
+v-3508 | 上课时间是周一至周五。 | Thời gian học là từ thứ hai đến thứ sáu.
+
+# hp3-h5-12
+v-2196 | 此后，他再也没有来过。 | Từ đó về sau, anh ấy không bao giờ đến nữa.
+v-2197 | 此前我从来没去过中国。 | Trước đó tôi chưa bao giờ đến Trung Quốc.
+v-2197 | 此前他已经离开了。 | Trước đó anh ấy đã rời đi rồi.
+v-2197 | 这件事此前没人知道。 | Chuyện này trước đây không ai biết.
+v-2220 | 学校明天开大会。 | Ngày mai trường họp toàn thể.
+v-2220 | 他在大会上发言。 | Anh ấy phát biểu tại đại hội.
+v-2268 | 他把我当成敌人。 | Anh ta coi tôi như kẻ thù.
+v-2268 | 懒是学习的敌人。 | Lười biếng là kẻ thù của việc học.
+v-2347 | 他去非洲旅游了。 | Anh ấy đi du lịch châu Phi.
+v-2347 | 非洲有很多动物。 | Châu Phi có rất nhiều động vật.
+v-2485 | 这块玻璃的厚度不够。 | Tấm kính này không đủ dày.
+v-2550 | 书上记载了这件事。 | Sách có ghi chép lại sự việc này.
+v-2578 | 这座桥是一百年前建造的。 | Cây cầu này được xây dựng từ một trăm năm trước.
+v-2808 | 他在欧洲留学。 | Anh ấy du học ở châu Âu.
+v-2857 | 孩子手里拿着一个气球。 | Đứa trẻ cầm một quả bóng bay.
+v-2857 | 气球飞走了。 | Quả bóng bay bay mất rồi.
+v-2949 | 他拿着扇子扇风。 | Anh ấy cầm quạt quạt cho mát. || Tā ná zhe shànzi shān fēng.
+v-2955 | 这把扇子很漂亮。 | Cái quạt này rất đẹp.
+v-2962 | 我们一起去赏花吧。 | Chúng mình cùng đi ngắm hoa nhé.
+v-2962 | 晚上大家一起赏月。 | Buổi tối mọi người cùng ngắm trăng.
+v-2999 | 中国有很多省份。 | Trung Quốc có rất nhiều tỉnh.
+v-2999 | 你是哪个省份的人？ | Bạn là người tỉnh nào?
+v-3110 | 这是中国特有的动物。 | Đây là loài động vật chỉ Trung Quốc mới có.
+v-3193 | 他是一个伟大的人。 | Ông ấy là một con người vĩ đại.
+v-3431 | 元旦放三天假。 | Tết Dương lịch được nghỉ ba ngày.
+v-3450 | 这是他早期的作品。 | Đây là tác phẩm thời kỳ đầu của ông ấy.
+v-3521 | 中华民族有很长的历史。 | Dân tộc Trung Hoa có lịch sử rất lâu đời.
+v-3525 | 这次活动有很多中外游客参加。 | Hoạt động lần này có nhiều du khách trong và ngoài nước tham gia.
+
+# hp3-h5-13
+v-2198 | 此时他已经睡着了。 | Lúc này anh ấy đã ngủ rồi.
+v-2778 | 她是一个电影明星。 | Cô ấy là một ngôi sao điện ảnh.
+v-2780 | 命运让我们又见面了。 | Số phận đã cho chúng ta gặp lại nhau.
+v-2780 | 他不相信命运。 | Anh ấy không tin vào số phận.
+v-3151 | 墙上有一幅图画。 | Trên tường có một bức tranh.
+v-3214 | 公园里的花五颜六色。 | Hoa trong công viên muôn màu muôn vẻ.
+v-3273 | 这幅画挂斜了。 | Bức tranh này treo bị lệch rồi.
+v-3296 | 这块石头的形状很奇怪。 | Hòn đá này có hình dạng rất lạ.
+v-3372 | 请把音量调小一点儿。 | Hãy vặn nhỏ âm lượng một chút. || Qǐng bǎ yīnliàng tiáo xiǎo yìdiǎnr.
+v-3383 | 他在一家影视公司工作。 | Anh ấy làm việc ở một công ty phim ảnh.
+
+# hp3-h5-14
+v-2321 | 他发起了这次活动。 | Anh ấy khởi xướng hoạt động lần này.
+v-2453 | 树上结满了果实。 | Trên cây trĩu quả. || Shù shàng jiēmǎn le guǒshí.
+v-2484 | 动物园里有很多猴子。 | Vườn thú có rất nhiều khỉ.
+v-2490 | 一只蝴蝶飞进了房间。 | Một con bướm bay vào phòng.
+v-2680 | 昆虫有六条腿。 | Côn trùng có sáu chân.
+v-2680 | 夏天昆虫很多。 | Mùa hè có rất nhiều côn trùng.
+v-2739 | 他们终于看到了陆地。 | Cuối cùng họ cũng nhìn thấy đất liền.
+v-2739 | 地球上的陆地比海洋少。 | Đất liền trên Trái Đất ít hơn đại dương.
+v-2828 | 草地上有一匹马。 | Trên bãi cỏ có một con ngựa.
+v-2828 | 他买了两匹马。 | Anh ấy mua hai con ngựa.
+v-2835 | 这种苹果是新品种。 | Loại táo này là giống mới. || Zhè zhǒng píngguǒ shì xīn pǐnzhǒng.
+v-2911 | 火还在燃烧。 | Lửa vẫn đang cháy.
+v-2911 | 这种东西很容易燃烧。 | Thứ này rất dễ cháy.
+v-2911 | 大火燃烧了一整夜。 | Đám cháy lớn cháy suốt cả đêm.
+v-2969 | 我很怕蛇。 | Tôi rất sợ rắn.
+v-2986 | 这件事对他的影响很深远。 | Chuyện này ảnh hưởng rất sâu xa đến anh ấy.
+v-2991 | 没有水，动物就不能生存。 | Không có nước thì động vật không thể sống được.
+v-3155 | 我家养了一只兔子。 | Nhà tôi nuôi một con thỏ.
+v-3155 | 兔子跑得很快。 | Thỏ chạy rất nhanh.
+v-3182 | 污染威胁着人们的健康。 | Ô nhiễm đang đe dọa sức khỏe con người.
+v-3478 | 公司明天召开会议。 | Ngày mai công ty tổ chức cuộc họp.
+
+# hp3-h5-15
+v-2398 | 个别同学还没交作业。 | Một vài bạn vẫn chưa nộp bài tập.
+v-2698 | 他们去年离婚了。 | Họ ly hôn năm ngoái.
+v-3036 | 他把我视为好朋友。 | Anh ấy coi tôi là bạn tốt.
+v-3036 | 他把工作视为生命。 | Anh ấy coi công việc như mạng sống.
+v-3585 | 总统明天来访问。 | Ngày mai tổng thống đến thăm.
+v-3600 | 他作出了一个重要的决定。 | Anh ấy đưa ra một quyết định quan trọng.
+v-3413 | 运动对身体有益。 | Vận động có lợi cho cơ thể.
+v-3311 | 他有硕士学历。 | Anh ấy có bằng thạc sĩ.
+v-3504 | 公司为职工准备了午餐。 | Công ty chuẩn bị bữa trưa cho nhân viên.
+v-3444 | 算上孩子在内，一共来了二十个人。 | Tính cả trẻ con thì có tất cả hai mươi người đến.
+v-2145 | 成人票一百元，儿童票五十元。 | Vé người lớn một trăm tệ, vé trẻ em năm mươi tệ.
+v-2659 | 他把我看作自己的孩子。 | Ông ấy coi tôi như con mình.
+v-3534 | 这个地方种植了很多树。 | Nơi này đã trồng rất nhiều cây.
+v-3534 | 他在院子里种植了很多花。 | Ông ấy trồng rất nhiều hoa trong sân.

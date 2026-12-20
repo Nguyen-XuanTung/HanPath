@@ -1,0 +1,125 @@
+# Câu cơ bản viết thêm cho từ HSK 3 còn ít câu dễ. Mỗi câu chỉ dùng từ đã học tới bài của từ đó.
+# Định dạng: v-id | 中文 | Việt  (thêm " || pinyin" khi cần ghi đè cách đọc)
+
+# hp3-h3-01
+v-503 | 她爱人是医生。 | Chồng cô ấy là bác sĩ.
+v-503 | 他和爱人住在一个小区。 | Anh ấy và vợ sống cùng một khu dân cư.
+v-503 | 你爱人今天上班吗？ | Hôm nay vợ anh có đi làm không?
+v-563 | 我出生在北京。 | Tôi sinh ra ở Bắc Kinh.
+v-563 | 他是哪年出生的？ | Anh ấy sinh năm nào?
+v-654 | 我们两个人关系很好。 | Hai chúng tôi rất thân với nhau.
+v-654 | 你和他是什么关系？ | Bạn với anh ấy là quan hệ thế nào?
+v-714 | 她们是姐妹。 | Họ là chị em gái.
+v-714 | 你有姐妹吗？ | Bạn có chị em gái không?
+v-756 | 我们坐在沙发上聊天儿。 | Chúng tôi ngồi trên ghế sofa trò chuyện.
+v-756 | 晚上我经常跟妈妈聊天儿。 | Buổi tối tôi hay trò chuyện với mẹ.
+v-756 | 别聊天儿了，上课了！ | Đừng nói chuyện nữa, vào lớp rồi!
+v-759 | 我哥哥在中国留学。 | Anh trai tôi đang du học ở Trung Quốc.
+v-759 | 你想去哪儿留学？ | Bạn muốn đi du học ở đâu?
+v-779 | 门口有一个男人。 | Ở cửa có một người đàn ông.
+v-779 | 那个男人是谁？ | Người đàn ông kia là ai?
+v-787 | 那个年轻的女人是我们的邻居。 | Người phụ nữ trẻ kia là hàng xóm của chúng tôi.
+v-787 | 电梯里有两个女人。 | Trong thang máy có hai người phụ nữ.
+v-826 | 妈妈不在我身边。 | Mẹ không ở bên cạnh tôi.
+v-826 | 孩子坐在妈妈身边。 | Đứa bé ngồi bên cạnh mẹ.
+v-877 | 卫生间在哪儿？ | Nhà vệ sinh ở đâu?
+v-877 | 我们的房子有两个卫生间。 | Nhà chúng tôi có hai phòng vệ sinh.
+v-879 | 屋子里很安静。 | Trong phòng rất yên tĩnh.
+v-879 | 这间屋子很小。 | Căn phòng này rất nhỏ.
+
+# hp3-h3-02
+v-627 | 你几点放学？ | Mấy giờ bạn tan học?
+v-627 | 放学以后我们去打篮球吧。 | Tan học xong chúng mình đi chơi bóng rổ nhé.
+v-693 | 现在是雨季，经常下雨。 | Bây giờ là mùa mưa, trời hay mưa.
+v-693 | 这家店每季都有新衣服。 | Cửa hàng này mùa nào cũng có quần áo mới.
+v-693 | 我看完了第一季。 | Tôi xem xong phần một rồi.
+v-712 | 考试结束了。 | Kỳ thi kết thúc rồi.
+v-712 | 课几点结束？ | Mấy giờ thì lớp học kết thúc?
+v-736 | 请打开课本。 | Các em mở sách giáo khoa ra.
+v-804 | 你有铅笔吗？ | Bạn có bút chì không?
+v-804 | 我的铅笔找不到了。 | Tôi không tìm thấy bút chì của mình đâu cả.
+v-899 | 我们的校园很漂亮。 | Khuôn viên trường chúng tôi rất đẹp.
+v-899 | 晚上校园里很安静。 | Buổi tối trong khuôn viên trường rất yên tĩnh.
+v-900 | 校长今天来我们班了。 | Hôm nay thầy hiệu trưởng đến lớp chúng tôi.
+v-955 | 爷爷家后面有一个小菜园。 | Phía sau nhà ông có một vườn rau nhỏ.
+v-955 | 我们去果园吃水果吧。 | Chúng mình ra vườn cây ăn trái hái quả ăn nhé.
+v-955 | 奶奶每天都去菜园。 | Ngày nào bà cũng ra vườn rau.
+
+# hp3-h3-03
+v-530 | 晚会上有很多表演。 | Buổi dạ hội có rất nhiều tiết mục biểu diễn.
+v-585 | 他这次比赛得分最高。 | Trận đấu lần này anh ấy ghi nhiều điểm nhất.
+v-618 | 中国发展得很快。 | Trung Quốc phát triển rất nhanh.
+v-618 | 他想去大公司发展。 | Anh ấy muốn vào công ty lớn để phát triển sự nghiệp.
+v-676 | 我姐姐是画家。 | Chị gái tôi là họa sĩ.
+v-676 | 这个画家画的花很好看。 | Hoa do họa sĩ này vẽ rất đẹp.
+v-782 | 他唱歌很难听。 | Anh ấy hát rất khó nghe.
+v-871 | 你参加明天的晚会吗？ | Bạn có đi dự buổi dạ hội ngày mai không?
+v-886 | 孩子们都喜爱这个游戏。 | Bọn trẻ đều rất thích trò chơi này.
+v-886 | 她是大家喜爱的老师。 | Cô ấy là giáo viên được mọi người quý mến.
+v-886 | 这是我最喜爱的歌。 | Đây là bài hát tôi yêu thích nhất.
+v-910 | 我对音乐很有兴趣。 | Tôi rất có hứng thú với âm nhạc.
+v-910 | 你对什么有兴趣？ | Bạn hứng thú với điều gì?
+v-910 | 他对体育没有兴趣。 | Anh ấy không hứng thú với thể thao.
+v-914 | 你选择哪个？ | Bạn chọn cái nào?
+v-914 | 这是我自己的选择。 | Đây là lựa chọn của chính tôi.
+v-957 | 你愿意参加比赛吗？ | Bạn có muốn tham gia cuộc thi không?
+
+# hp3-h3-04
+v-529 | 这里的变化真大！ | Nơi này thay đổi nhiều thật!
+v-672 | 我打算后年去中国留学。 | Tôi dự định năm sau nữa sang Trung Quốc du học.
+v-694 | 你最喜欢哪个季节？ | Bạn thích mùa nào nhất?
+v-919 | 我家养了一只猫。 | Nhà tôi nuôi một con mèo.
+v-919 | 你想养狗吗？ | Bạn có muốn nuôi chó không?
+v-919 | 奶奶在花园里养了很多花。 | Bà trồng rất nhiều hoa trong vườn.
+
+# hp3-h3-05
+v-567 | 海上有一条船。 | Trên biển có một con thuyền.
+v-567 | 你坐过船吗？ | Bạn đã đi thuyền bao giờ chưa?
+v-598 | 东北的冬天非常冷。 | Mùa đông ở vùng Đông Bắc rất lạnh.
+v-600 | 机场在城市的东南。 | Sân bay nằm ở phía đông nam thành phố.
+v-685 | 你可以坐高铁或飞机去。 | Bạn có thể đi tàu cao tốc hoặc máy bay.
+v-700 | 火车站已经开始检票了。 | Ga tàu đã bắt đầu soát vé rồi.
+v-847 | 我爸爸是出租车司机。 | Bố tôi là tài xế taxi.
+v-847 | 司机，我们去机场。 | Bác tài ơi, cho chúng tôi ra sân bay.
+v-881 | 西北的山很多。 | Vùng tây bắc có nhiều núi.
+v-881 | 车站在学校的西北边。 | Bến xe ở phía tây bắc của trường.
+v-882 | 他很喜欢西方音乐。 | Anh ấy rất thích nhạc phương Tây.
+v-882 | 很多西方游客来这里旅游。 | Nhiều du khách phương Tây đến đây du lịch.
+v-884 | 我家在城市的西南。 | Nhà tôi ở phía tây nam thành phố.
+v-928 | 十八岁以上的人可以开车。 | Người từ mười tám tuổi trở lên được lái xe.
+v-928 | 去机场要一个小时以上。 | Ra sân bay mất hơn một tiếng.
+v-931 | 这里的东西都在一百块以下。 | Đồ ở đây đều dưới một trăm tệ.
+v-931 | 三岁以下的孩子不能坐这个。 | Trẻ dưới ba tuổi không được ngồi cái này.
+
+# hp3-h3-06
+v-575 | 这个箱子的大小怎么样？ | Cái vali này kích cỡ thế nào?
+v-575 | 你要什么大小的箱子？ | Bạn muốn vali cỡ nào?
+v-590 | 明天考试的地点在哪儿？ | Địa điểm thi ngày mai ở đâu?
+v-767 | 你对这个房间满意吗？ | Bạn có hài lòng với căn phòng này không?
+v-767 | 我对这次考试不太满意。 | Tôi không hài lòng lắm với bài thi lần này.
+v-907 | 我没带信用卡。 | Tôi không mang thẻ tín dụng.
+v-907 | 我想办一张信用卡。 | Tôi muốn làm một thẻ tín dụng.
+
+# hp3-h3-07
+v-982 | 我坐在他们两个人中间。 | Tôi ngồi giữa hai người họ.
+
+# hp3-h3-08
+v-653 | 上课的时候请关机。 | Trong giờ học xin tắt điện thoại.
+v-728 | 飞机到了，你可以开机了。 | Máy bay hạ cánh rồi, bạn có thể bật máy được rồi.
+v-896 | 这是我新买的相机。 | Đây là chiếc máy ảnh tôi mới mua.
+
+# hp3-h3-09 .. 3-14
+v-924 | 我们一块儿去吃饭吧。 | Chúng mình cùng đi ăn cơm nhé.
+v-793 | 他比我胖。 | Anh ấy béo hơn tôi.
+v-583 | 他小时候得过一次大病。 | Hồi nhỏ anh ấy từng bị một trận ốm nặng. || Tā xiǎoshíhou dé guo yí cì dà bìng.
+v-861 | 她的头发很长。 | Tóc cô ấy rất dài.
+v-656 | 我想看一些关于中国的书。 | Tôi muốn đọc vài cuốn sách về Trung Quốc.
+v-772 | 会议名单上有你的名字。 | Trong danh sách dự họp có tên bạn.
+v-772 | 请把名单给我看看。 | Cho tôi xem danh sách với.
+v-946 | 这件事跟我有关。 | Việc này có liên quan đến tôi.
+v-946 | 这个问题跟工作有关。 | Vấn đề này liên quan đến công việc.
+v-657 | 很多人关注这个新闻。 | Nhiều người quan tâm theo dõi tin này.
+v-838 | 这个故事很受孩子们喜爱。 | Câu chuyện này rất được trẻ em yêu thích.
+v-838 | 他受爸爸的影响很大。 | Anh ấy chịu ảnh hưởng rất lớn từ bố.
+v-694 | 这个季节水果很多。 | Mùa này có rất nhiều hoa quả.
+v-946 | 他的病跟天气有关。 | Bệnh của anh ấy có liên quan đến thời tiết.

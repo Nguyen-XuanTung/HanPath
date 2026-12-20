@@ -10,9 +10,11 @@ export interface BankSentence {
   ref?: string;
   /** Speaker name for dialogue lines. */
   sp?: string;
-  /** Number of words above the word's HSK level (0 or absent: readable at this level). */
+  /** Number of words not yet taught at the word's lesson. */
   h?: number;
-  /** Short glosses for the words above level: [word, pinyin, meaning, level]. */
+  /** Extended sentence: under 90% of its characters are taught by the word's lesson. Absent: basic. */
+  x?: 1;
+  /** Short glosses for the words not yet taught: [word, pinyin, meaning, level]. */
   gl?: Array<[string, string, string, number]>;
   /** Sense id when the data ties the sentence to one meaning of the word. */
   sense?: string;
@@ -20,10 +22,13 @@ export interface BankSentence {
 }
 
 interface SentenceLessonFile {
-  version: 2;
+  version: 3;
   lesson: string;
   level: number;
+  /** Sentence refs per word: basic sentences first, then extended ones. */
   words: Record<string, Array<number | [number, string]>>;
+  /** How many of words[id] are basic. */
+  basic: Record<string, number>;
   sentences: Omit<BankSentence, "sense">[];
 }
 
@@ -101,7 +106,10 @@ export async function loadHanziSlim(chars: string[]): Promise<Map<string, SlimHa
   return new Map(lists.flat().filter((h) => chars.includes(h.c)).map((h) => [h.c, h]));
 }
 
-/** Sentences for one word, easiest first; notes written for HanPath come after the data sentences. */
+/**
+ * Sentences for one word: basic ones (read with words already taught) first, then extended ones (x: 1).
+ * Notes written for HanPath come after the data sentences.
+ */
 export async function loadWordSentences(vocabId: string, _level?: HskLevel): Promise<BankSentence[]> {
   const notesP = loadWordNotes().catch(() => ({} as Record<string, WordNote>));
   const lesson = (await loadLessonWords()).lessonOf.get(vocabId);
