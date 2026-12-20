@@ -11,7 +11,7 @@ import "@ui/components/learn/learn.css";
 const TIERS: Array<{ tier: 1 | 2 | 3; titleVi: string; noteVi: string; bulk: boolean }> = [
   { tier: 3, titleVi: "Có chữ mới", noteVi: "Mỗi từ có ít nhất một chữ mà danh sách HSK 1-2 cũ không có. Đây là phần nên học.", bulk: false },
   { tier: 2, titleVi: "Chữ đã gặp, nay đứng riêng thành từ", noteVi: "Bạn đã gặp chữ này trong một từ cũ (说 trong 说话, 站 trong 火车站). Nhiều chữ giữ nghĩa quen; vài chữ đứng riêng có nghĩa khác (站 còn là “đứng”, 面 là “mì”). Lướt qua rồi đánh dấu từ đã biết.", bulk: true },
-  { tier: 1, titleVi: "Ghép từ những chữ đã học", noteVi: "Mọi chữ đều có trong danh sách cũ (他们, 洗手间, 白天). Thường đoán được nghĩa, nhưng vài từ cần nhớ riêng (个子 là “vóc dáng”, 经常 là “thường xuyên”).", bulk: true }
+  { tier: 1, titleVi: "Ghép từ những chữ đã học", noteVi: "Mọi chữ đều có trong danh sách cũ (他们, 洗手间, 白天), nhưng biết từng chữ chưa chắc đã biết cả từ (个子 là “vóc dáng”, 经常 là “thường xuyên”). Mỗi bài HSK 3 trở lên nhắc vài từ của nhóm này.", bulk: true }
 ];
 
 /**

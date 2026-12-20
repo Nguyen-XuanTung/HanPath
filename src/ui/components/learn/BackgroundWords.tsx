@@ -71,36 +71,53 @@ export function WordPeek({ w, state, onChange }: { w: PeekWord; state?: WordStat
 /**
  * In an HSK 3-6 lesson, for a learner who studied the HSK 2.0 levels 1-2 lists: the level 1-2 words of HSK 3.0 that
  * this lesson's dialogues, reading or word-page sentences use and those lists did not have (a word no lesson text
- * uses is placed where its sentences first show it). Words built only from old characters
- * (他们, 洗手间) are left to the background page; known words and words under review disappear.
+ * uses is placed where its sentences first show it). Words built only from old characters (个子, 经常, 他们) are not
+ * taken as known: each comes once, in one lesson that uses it, at most four a lesson, under a fold of their own.
+ * Known words and words under review disappear.
  */
 export function LessonBackground({ lessonId, level }: { lessonId: string; level: HskLevel }) {
   const { prefs } = useAppState();
   const on = prefs.priorStudy === "hsk2_2010" && level >= 3;
   const [items, setItems] = useState<BackgroundWord[]>([]);
+  const [compounds, setCompounds] = useState<BackgroundWord[]>([]);
   const [open, setOpen] = useState("");
   const [msg, setMsg] = useState("");
   useEffect(() => {
     if (!on) return;
     let live = true;
     void loadBackgroundWords().then((bg) => {
-      if (live) setItems((bg.lessons[lessonId] ?? []).map((id) => bg.byId.get(id)!).filter((w) => w && w.tier >= 2));
+      if (!live) return;
+      const pick = (ids: string[] | undefined) => (ids ?? []).map((id) => bg.byId.get(id)).filter((w): w is BackgroundWord => !!w);
+      setItems(pick(bg.lessons[lessonId]).filter((w) => w.tier >= 2));
+      setCompounds(pick(bg.compounds[lessonId]).filter((w) => w.tier === 1));
     }).catch(() => undefined);
     return () => { live = false; };
   }, [on, lessonId]);
-  const { states, reload } = useWordStates(items.map((w) => w.id));
+  const { states, reload } = useWordStates([...items, ...compounds].map((w) => w.id));
   if (!on || !states) return null;
-  const pending = items.filter((w) => !states.has(w.id) || w.id === open);
-  if (!pending.length) return msg ? <p role="status" className="hp-muted">{msg}</p> : null;
-  const current = pending.find((w) => w.id === open);
-  return <details className="hp-bg">
-    <summary>Từ nền HSK 1-2 trong bài <span className="hp-ra-count">{pending.filter((w) => !states.has(w.id)).length} từ</span></summary>
-    <p className="hp-muted">Giáo trình HSK 2 cũ chưa dạy những từ này, còn hội thoại, bài đọc hoặc câu ví dụ của bài có dùng. Bấm một từ để xem nhanh.</p>
-    <div className="hp-chips" role="group" aria-label="Từ nền trong bài">
-      {pending.map((w) => <button key={w.id} type="button" className="hp-chip" aria-expanded={open === w.id} aria-pressed={states.has(w.id)} onClick={() => setOpen(open === w.id ? "" : w.id)}>
+  const left = (list: BackgroundWord[]) => list.filter((w) => !states.has(w.id) || w.id === open);
+  const unmarked = (list: BackgroundWord[]) => list.filter((w) => !states.has(w.id)).length;
+  const pending = left(items), pendingCompounds = left(compounds);
+  if (!pending.length && !pendingCompounds.length) return msg ? <p role="status" className="hp-muted">{msg}</p> : null;
+  const done = (m: string) => { setMsg(m); setOpen(""); reload(); };
+  const chips = (list: BackgroundWord[], label: string) => <>
+    <div className="hp-chips" role="group" aria-label={label}>
+      {list.map((w) => <button key={w.id} type="button" className="hp-chip" aria-expanded={open === w.id} aria-pressed={states.has(w.id)} onClick={() => setOpen(open === w.id ? "" : w.id)}>
         <span lang="zh-Hans">{w.w}</span><small className="hp-muted">&nbsp;{chipGloss(w.vi)}</small></button>)}
     </div>
-    {current && <WordPeek w={current} state={states.get(current.id)} onChange={(m) => { setMsg(m); setOpen(""); reload(); }} />}
+    {list.some((w) => w.id === open) && <WordPeek w={list.find((w) => w.id === open)!} state={states.get(open)} onChange={done} />}
+  </>;
+  return <details className="hp-bg">
+    <summary>Từ nền HSK 1-2 trong bài <span className="hp-ra-count">{unmarked(pending) + unmarked(pendingCompounds)} từ</span></summary>
+    {pending.length > 0 && <>
+      <p className="hp-muted">Giáo trình HSK 2 cũ chưa dạy những từ này, còn hội thoại, bài đọc hoặc câu ví dụ của bài có dùng. Bấm một từ để xem nhanh.</p>
+      {chips(pending, "Từ nền trong bài")}
+    </>}
+    {pendingCompounds.length > 0 && <details className="hp-bg-more">
+      <summary>Từ ghép từ chữ đã học <span className="hp-ra-count">{unmarked(pendingCompounds)} từ</span></summary>
+      <p className="hp-muted">Mọi chữ đều có trong danh sách cũ, nhưng biết từng chữ chưa chắc đã biết cả từ (个子 là “vóc dáng”). Từ nào đã quen thì bấm “Biết rồi”.</p>
+      {chips(pendingCompounds, "Từ ghép từ chữ đã học")}
+    </details>}
     <p role="status" className="hp-muted">{msg}</p>
     <Link className="hp-link" to="/words/background">Xem toàn bộ từ nền HSK 1-2</Link>
   </details>;

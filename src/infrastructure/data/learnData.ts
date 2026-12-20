@@ -99,10 +99,13 @@ export interface BackgroundWord {
   /** 1: several characters, all met in the old lists; 2: one old character, now a word of its own; 3: a new character. */
   tier: 1 | 2 | 3;
 }
-/** Background words for learners who studied HSK 2.0 levels 1-2, and the HSK 3-6 lessons whose texts use them. */
+/**
+ * Background words for learners who studied HSK 2.0 levels 1-2: the HSK 3-6 lessons whose texts use them, and for
+ * tier 1 words the one lesson that shows each (compounds).
+ */
 export const loadBackgroundWords = cached(async () => {
-  const f = await json<{ words: BackgroundWord[]; lessons: Record<string, string[]> }>("/data/curriculum/v4/background-hsk2.json");
-  return { words: f.words, byId: new Map(f.words.map((w) => [w.id, w])), lessons: f.lessons };
+  const f = await json<{ words: BackgroundWord[]; lessons: Record<string, string[]>; compounds?: Record<string, string[]> }>("/data/curriculum/v4/background-hsk2.json");
+  return { words: f.words, byId: new Map(f.words.map((w) => [w.id, w])), lessons: f.lessons, compounds: f.compounds ?? {} };
 });
 export const loadWordSets = cached(() => json<WordSet[]>("/data/curriculum/v4/word-sets.json"));
 

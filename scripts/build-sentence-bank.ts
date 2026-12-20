@@ -39,7 +39,20 @@ const HAN = /\p{Script=Han}/u;
 const hanCount = (s: string) => Array.from(s).filter((c) => HAN.test(c)).length;
 const norm = (s: string) => Array.from(s).filter((c) => HAN.test(c) || /[A-Za-z0-9]/.test(c)).join("");
 const plain = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ü/g, "v").toLowerCase().replace(/[^a-z]/g, "");
-const shortVi = (s: string) => (s.split(/[;；]/)[0] ?? s).split(/\s*\(/)[0]!.trim().slice(0, 40);
+/**
+ * A meaning short enough for a gloss: the first part before ";", without bracketed labels ("(tính từ)", "(máy bay)"),
+ * then whole comma parts up to 36 characters. Never empty and never cut inside a word: "(máy bay) cất cánh" gives
+ * "cất cánh", a first part over 40 characters ends at a space with "…".
+ */
+function shortVi(s: string): string {
+  const head = (s.split(/[;；]/)[0] ?? s).trim();
+  const core = head.replace(/\s*[(（][^)）]*([)）]|$)/g, " ").replace(/\s+/g, " ").trim() || head.replace(/[()（）]/g, "").trim();
+  const parts = core.split(/\s*[,，]\s*/).filter(Boolean);
+  let out = parts[0] ?? "";
+  for (const p of parts.slice(1)) { if (out.length + 2 + p.length > 36) break; out += ", " + p; }
+  if (out.length > 40) { const cut = out.slice(0, 40); out = cut.slice(0, Math.max(cut.lastIndexOf(" "), 1)).replace(/[\s,.;:]+$/, "") + "…"; }
+  return out;
+}
 
 // ---- vocabulary
 const entries: Entry[] = [];
@@ -51,6 +64,20 @@ for (const e of entries) byWord.set(e.w, [...(byWord.get(e.w) ?? []), e]);
 const wordLevel = new Map<string, number>();
 for (const e of entries) wordLevel.set(e.w, Math.min(wordLevel.get(e.w) ?? 9, e.L));
 const maxLen = Math.max(...entries.map((e) => e.w.length));
+/**
+ * Erhua words are often written without 儿 (面条 for 面条儿, 聊天 for 聊天儿, 小偷 for 小偷儿). Where no entry has the
+ * shorter form, it is the same word, said without the final r. Not 一点, 一块, 一会: after 一 they are also a number and
+ * a measure word (十一点, 一块面包).
+ */
+const erhuaOf = new Map<string, Entry>();
+for (const e of entries) {
+  const base = e.w.slice(0, -1);
+  if (e.w.length < 3 || !e.w.endsWith("儿") || byWord.has(base) || base.startsWith("一")) continue;
+  if (alignHanziPinyin(base, e.py.replace(/r$/, ""))) erhuaOf.set(base, e);
+}
+for (const [base, e] of erhuaOf) { byWord.set(base, [e]); wordLevel.set(base, e.L); }
+/** The written form a token stands for: 面条 is 面条儿. */
+const formOf = (w: string) => erhuaOf.get(w)?.w ?? w;
 
 const MEASURE_BEFORE = new Set(Array.from("零一二三四五六七八九十百千万多两几这那每哪"));
 const NUMERAL = new Set(Array.from("零一二三四五六七八九十百千万两几"));
@@ -224,9 +251,13 @@ const polyphone = new Set<string>();
 for (const [w, list] of byWord) if (w.length === 1 && new Set(list.map((e) => e.py)).size > 1) polyphone.add(w);
 // Entries with the same form and reading (会 "biết" / 会 "cuộc họp"): content/v4/homographs.txt says how to choose.
 const homographs = new Map<string, { cues: string[]; preferred: boolean }>();
+/** Senses of one entry told apart for the gloss (一直 "thẳng" / "luôn"): the lines of homographs.txt with a sense id. */
+const senseCues = new Map<string, Array<{ sense: string; cues: string[]; preferred: boolean }>>();
 for (const line of readFileSync(new URL("../content/v4/homographs.txt", import.meta.url), "utf8").split(/\r?\n/)) {
   const m = /^(v-\d+)\s+\S+\s*(\*)?\s*\|\s*(.*)$/.exec(line.trim());
   if (m) homographs.set(m[1]!, { cues: m[3]!.split(";").map((s) => s.trim().toLowerCase()).filter(Boolean), preferred: !!m[2] });
+  const s = /^((v-\d+)-s\d+)\s+\S+\s*(\*)?\s*\|\s*(.*)$/.exec(line.trim());
+  if (s) senseCues.set(s[2]!, [...(senseCues.get(s[2]!) ?? []), { sense: s[1]!, cues: s[4]!.split(";").map((x) => x.trim().toLowerCase()).filter(Boolean), preferred: !!s[3] }]);
 }
 const entryPos = new Map(entries.map((e) => [e.id, e.pos]));
 const isMeasure = (id: string) => /量/.test(entryPos.get(id) ?? "");
@@ -288,6 +319,16 @@ function glossVi(e: Entry, vi: string): string {
   const senses = ((e.raw.senses ?? []) as Raw[]).map((x) => String(x.viMeaning ?? "")).filter(Boolean);
   if (senses.length < 2) return shortVi(e.vi);
   const v = vi.normalize("NFC").toLowerCase();
+  // Senses with cue words in homographs.txt: the longest cue found decides, else the sense marked *.
+  const listed = senseCues.get(e.id);
+  if (listed) {
+    const hits = listed.map((x) => Math.max(0, ...x.cues.filter((c) => wholeWords(c).test(v)).map((c) => c.length)));
+    const top = Math.max(...hits);
+    const pick = top > 0 && hits.filter((h) => h === top).length === 1 ? listed[hits.indexOf(top)]! : listed.find((x) => x.preferred);
+    const k = pick ? ((e.raw.senses ?? []) as Raw[]).findIndex((x) => x.senseId === pick.sense) : -1;
+    if (k === 0) return shortVi(e.vi);
+    if (k > 0) return glossOf(String(e.raw.senses[k].viMeaning));
+  }
   const phrases = (m: string) => m.normalize("NFC").toLowerCase().split(/[,;；，()（）/]/).map((x) => x.replace(/\p{Script=Han}+|\.+/gu, "").trim());
   // Two syllables or more first; then single words of four letters or more ("suốt", "nguội"), never "cho" or "dễ".
   for (const ok of [(x: string) => x.includes(" "), (x: string) => x.length >= 4]) {
@@ -301,8 +342,7 @@ function glossVi(e: Entry, vi: string): string {
 }
 function glossOf(sense: string): string {
   glossStats.otherSense++;
-  const [first, second] = (sense.split(/[;；]/)[0] ?? "").split(/\s*\(/)[0]!.trim().split(/\s*[,，]\s*/);
-  return second && first!.length + second.length <= 36 ? `${first}, ${second}` : first!.slice(0, 40);
+  return shortVi(sense);
 }
 
 const tokenInfo = new Map<string, { tokens: Array<{ w: string; ids: string[]; start: number }> }>();
@@ -323,7 +363,7 @@ for (const [key, p] of pool) {
       const sylls = [...new Set(Array.from(t.w).map((_, k) => aligned.map[t.start + k]!))].map((i) => aligned.sylls[i]!.text);
       const said = plain(sylls.join(""));
       ids = list.filter((e) => {
-        if (plain(e.py) !== said) return false;
+        if (plain(t.w === e.w ? e.py : e.py.replace(/r$/, "")) !== said) return false;
         if (TONE_MATTERS.has(t.w)) {
           const own = alignHanziPinyin(t.w, e.py)?.sylls.map((s) => syllableTone(s.text)).join("");
           return own === sylls.map((s) => syllableTone(s)).join("");
@@ -365,6 +405,7 @@ for (const e of entries) {
   if (p === undefined) throw new Error("word without lesson: " + e.id);
   firstPos.set(e.w, Math.min(firstPos.get(e.w) ?? 9999, p));
 }
+for (const [base, e] of erhuaOf) firstPos.set(base, firstPos.get(e.w)!);
 /** Characters met inside words taught up to each lesson: a learner recognises 爸 in 爸妈 after 爸爸. */
 const knownCharsAt: Array<Set<string>> = [];
 {
@@ -569,7 +610,7 @@ function difficultyAt(key: string, pos: number): Difficulty {
   const leans = (LEANS.has(first) || REPLY.test(zh) ? 1 : 0) + (/[AB][:：]/.test(zh) ? 0.5 : 0);
   // One untaught word (12) outweighs any length short of a paragraph; a character beyond COMFY costs 0.5 and every
   // character 1/8, so among equally known sentences the shorter, single-clause, self-contained one comes first.
-  const score = 12 * r.weight + 12 * r.grammar.length + n / 8 + Math.max(0, n - COMFY[L]!) / 2 + Math.max(0, clauses - 2) + (n < 5 ? 1 : 0) + 2 * leans;
+  const score = 12 * r.weight + 12 * r.grammar.length + n / 8 + Math.max(0, n - COMFY[L]!) + Math.max(0, clauses - 2) + (n < 5 ? 1 : 0) + 2 * leans;
   const basic = r.cov >= BASIC && r.grammar.length === 0 && n <= MAX_BASIC[L]!;
   return { ...r, n, clauses, leans, score, basic };
 }
@@ -588,22 +629,26 @@ const similar = (a: Set<string>, b: Set<string>) => { let n = 0; for (const x of
 /** The words just before and after a word in a sentence (保持 | 安静): what a use of it is paired with. */
 function neighboursOf(k: string, w: string): { left: string; right: string } {
   const toks = tokenInfo.get(k)!.tokens;
-  const i = toks.findIndex((t) => t.w === w);
+  const i = toks.findIndex((t) => formOf(t.w) === w);
   return { left: i > 0 ? toks[i - 1]!.w : "^", right: i >= 0 && i + 1 < toks.length ? toks[i + 1]!.w : "$" };
 }
 const PARTICLE_AFTER = new Set(["的", "了", "着", "过", "吗", "呢", "吧", "啊", "呀", "嘛", "$"]);
 /**
  * Easiest first, but a sentence that repeats a pairing already shown waits: after 图书馆里请大家保持安静, the next is
  * 保持联系 or 保持健康 rather than another 保持安静. The same word after costs 8, the same word before 4, and a sentence
- * that mostly repeats one already shown (现在大家都离不开互联网 after 现在大家的生活都离不开互联网) 10; an untaught word
- * costs 12, so ease still comes first.
+ * that mostly repeats one already shown (现在大家都离不开互联网 after 现在大家的生活都离不开互联网) 10. Only sentences
+ * nearly as easy as the easiest one left may move up (EASE_MARGIN: about three characters beyond a comfortable length,
+ * or one clause more): variety never puts a long or hard sentence before a short, easy one.
  */
+const EASE_MARGIN = 2;
 function varied<T extends { k: string; r: { score: number } }>(list: T[], w: string): T[] {
   const out: T[] = [], rest = [...list], uses = new Map(list.map((c) => [c.k, neighboursOf(c.k, w)]));
   const grams = new Map(list.map((c) => [c.k, bigrams(pool.get(c.k)!.zh)]));
   while (rest.length) {
     let bi = 0, bs = Infinity;
+    const easiest = Math.min(...rest.map((c) => c.r.score));
     rest.forEach((c, i) => {
+      if (c.r.score > easiest + EASE_MARGIN) return;
       const u = uses.get(c.k)!;
       let s = c.r.score;
       for (const o of out) {
@@ -664,7 +709,7 @@ for (const lesson of lessonOrder) {
     const gl = r.unknown.flatMap((w) => {
       const ids = new Set(tokens.filter((t) => t.w === w).flatMap((t) => t.ids));
       const e = (byWord.get(w) ?? []).filter((x) => ids.has(x.id)).sort((a, b) => a.L - b.L)[0];
-      return e ? [[w, e.py, glossVi(e, p.vi), e.L]] : [];
+      return e ? [[w, w === e.w ? e.py : e.py.replace(/r$/, ""), glossVi(e, p.vi), e.L]] : [];
     }).slice(0, 5);
     const id = "s-" + createHash("sha1").update(norm(p.zh)).digest("hex").slice(0, 10);
     const row: Raw = { id, zh: p.zh, py: p.py, vi: p.vi, src: p.src, ref: p.ref };
@@ -802,6 +847,28 @@ for (const shown of [shownFirst, shownAll]) for (const e of supplement) {
   inText.add(e.id); fromSentences++;
 }
 const unplaced = supplement.filter((e) => !inText.has(e.id)).map((e) => e.w);
+// Knowing the characters is not knowing the word: tier 1 words (个子 "vóc dáng", 经常, 他们) are shown too, each once, in
+// one lesson that uses it (its dialogues and reading, or the first three sentences of its word pages), at most
+// COMPOUNDS_PER_LESSON a lesson. Lessons go in order; a word with no later lesson that uses it is taken first (so a lesson
+// may hold more), then the words with the fewest later chances.
+const COMPOUNDS_PER_LESSON = 4;
+const compoundsByLesson: Record<string, string[]> = {};
+{
+  const usesIn = (lesson: string, id: string) => (backgroundByLesson[lesson] ?? []).includes(id)
+    || (shownFirst.get(lesson) ?? []).some((k) => tokenInfo.get(k)!.tokens.some((t) => t.ids.includes(id)));
+  const tier1 = supplement.filter((e) => tierOf(e.w) === 1).map((e) => e.id);
+  const chances = new Map(tier1.map((id) => [id, upper.flatMap((l, i) => (usesIn(l, id) ? [i] : []))]));
+  const left = new Set(tier1);
+  upper.forEach((lesson, li) => {
+    const later = (id: string) => chances.get(id)!.filter((i) => i > li).length;
+    const textOrder = (id: string) => { const i = (backgroundByLesson[lesson] ?? []).indexOf(id); return i < 0 ? 999 : i; };
+    const here = [...left].filter((id) => chances.get(id)!.includes(li)).sort((a, b) => later(a) - later(b) || textOrder(a) - textOrder(b));
+    const take = here.filter((id, i) => later(id) === 0 || i < COMPOUNDS_PER_LESSON).sort((a, b) => textOrder(a) - textOrder(b));
+    if (!take.length) return;
+    compoundsByLesson[lesson] = take;
+    for (const id of take) left.delete(id);
+  });
+}
 const backgroundFile = {
   version: 1,
   builtBy: "scripts/build-sentence-bank.ts",
@@ -809,7 +876,9 @@ const backgroundFile = {
   oldListWords: oldWords.length,
   tiers: "1: several characters, all met in the old lists; 2: one character met inside an old word, now a word of its own; 3: has a character the old lists never had",
   words: supplement.map((e) => ({ id: e.id, w: e.w, py: e.py, vi: shortVi(e.vi), L: e.L, lesson: lessonOf.get(e.id), tier: tierOf(e.w) })),
-  lessons: backgroundByLesson
+  lessons: backgroundByLesson,
+  compounds: compoundsByLesson,
+  compoundsAbout: `the one lesson that shows each tier 1 word, at most ${COMPOUNDS_PER_LESSON} a lesson unless a word has no later lesson that uses it`
 };
 writeFileSync(new URL("curriculum/v4/background-hsk2.json", root), JSON.stringify(backgroundFile));
 {
@@ -817,7 +886,8 @@ writeFileSync(new URL("curriculum/v4/background-hsk2.json", root), JSON.stringif
   const perLesson = Object.values(backgroundByLesson).map((ids) => ids.filter((id) => tierOf(entryById.get(id)!.w) >= 2).length).sort((a, b) => a - b);
   console.log("background words:", supplement.length, "tiers 1/2/3:", tiers.join("/"), "old-list words:", oldWords.length,
     "tier 2-3 words per HSK 3-6 lesson: min", perLesson[0], "median", perLesson[Math.floor(perLesson.length / 2)], "max", perLesson[perLesson.length - 1],
-    "| placed by word-page sentences:", fromSentences, "| in no lesson:", unplaced.join(" ") || "none");
+    "| placed by word-page sentences:", fromSentences, "| in no lesson:", unplaced.join(" ") || "none",
+    "| tier 1 words shown:", Object.values(compoundsByLesson).flat().length, "max a lesson:", Math.max(...Object.values(compoundsByLesson).map((x) => x.length)));
 }
 writeFileSync(new URL("curriculum/lesson-words.json", root), JSON.stringify({ version: 1, lessons: shardIndex }));
 // Full vocabulary entries per lesson, same content as vocab/hskN.json.

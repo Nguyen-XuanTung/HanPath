@@ -5,8 +5,9 @@ import type { BankSentence } from "@infra/data/learnData";
 import type { SavedMark } from "@domain/sentences/savedSentences";
 import { speakOnce } from "./speech";
 
-/** Marks every occurrence of the studied word inside a sentence. */
-export function Highlighted({ text, term }: { text: string; term?: string }) {
+/** Marks every occurrence of the studied word inside a sentence; an erhua word also without its 儿 (面条 for 面条儿). */
+export function Highlighted({ text, term: word }: { text: string; term?: string }) {
+  const term = word && !text.includes(word) && word.length > 2 && word.endsWith("儿") ? word.slice(0, -1) : word;
   if (!term || !text.includes(term)) return <>{text}</>;
   const parts = text.split(term);
   return <>{parts.map((p, i) => <React.Fragment key={i}>{p}{i < parts.length - 1 && <mark className="hp-term">{term}</mark>}</React.Fragment>)}</>;

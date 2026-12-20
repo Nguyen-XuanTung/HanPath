@@ -9,6 +9,8 @@
 # Format: id form [*] | cue; cue; ...
 # A cue written -phrase is taken out of the Vietnamese before the cues are looked for: 生 in 实习生 is not "sinh"
 # although "thực tập sinh" holds the word.
+# A line whose id names a sense (v-934-s2) chooses the gloss shown under a sentence, for one entry whose senses
+# differ (一直 "thẳng" / "luôn"): the sense with the longest cue found wins, else the sense marked *.
 v-10 本 | quyển; cuốn
 v-2040 本 | vốn; vốn dĩ; lẽ ra; bản thân
 v-33 点 * | giờ; chút; ít; điểm; chấm; giọt
@@ -61,3 +63,7 @@ v-4341 局 | ván; hiệp; trận; séc; kèo; cuộc
 v-4342 局 | cục; sở; bưu điện; công an; cảnh sát
 v-4450 料 | nguyên liệu; vật liệu; chất liệu; thức ăn; gia vị
 v-4451 料 | ngờ; đoán; liệu trước; dự liệu; lường
+
+# senses of one entry, for glosses
+v-934-s1 一直 | thẳng; về phía trước
+v-934-s2 一直 * | luôn; mãi; suốt; cứ; vẫn; liên tục; trước nay; trước giờ; hoài

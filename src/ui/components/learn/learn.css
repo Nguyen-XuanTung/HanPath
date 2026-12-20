@@ -198,6 +198,11 @@ mark.hp-term { background: transparent; color: var(--accent-seal); font-weight: 
 .hp-bg > summary::before { content: "▸"; margin-right: 0.5rem; color: var(--text-muted); transition: transform 0.15s; }
 .hp-bg[open] > summary::before { transform: rotate(90deg); }
 .hp-bg[open] { padding-bottom: 0.6rem; }
+.hp-bg-more { margin: 0.4rem 0 0.2rem; border-top: 1px dashed var(--border-subtle); }
+.hp-bg-more > summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 600; color: var(--text-secondary); }
+.hp-bg-more > summary::-webkit-details-marker { display: none; }
+.hp-bg-more > summary::before { content: "▸"; margin-right: 0.5rem; color: var(--text-muted); transition: transform 0.15s; }
+.hp-bg-more[open] > summary::before { transform: rotate(90deg); }
 .hp-bg-card { background: var(--brand-jade-soft); border-radius: 10px; padding: 0.7rem 0.85rem; margin: 0.5rem 0; }
 .hp-bg-card p { margin: 0.2rem 0; }
 .hp-bg-word span[lang="zh-Hans"] { font-family: var(--font-hanzi); font-size: 2rem; color: var(--text-primary); margin-right: 0.4rem; }

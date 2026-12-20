@@ -194,11 +194,75 @@ describe("v4 lesson overlays", () => {
       expect(new Set(first).size).toBe(3);
     });
 
-    it("background words: every HSK 1-2 word missing from the old lists but one is placed in an HSK 3-6 lesson", () => {
+    it("background words: every HSK 1-2 word missing from the old lists is placed in an HSK 3-6 lesson", () => {
       const bg = data("curriculum/v4/background-hsk2.json") as { words: Array<{ id: string }>; lessons: Record<string, string[]> };
       const placed = new Set(Object.entries(bg.lessons).filter(([l]) => /^hp3-h[3-6]-/.test(l)).flatMap(([, ids]) => ids));
-      expect(bg.words.filter((w) => !placed.has(w.id)).length).toBeLessThanOrEqual(1);
+      expect(bg.words.filter((w) => !placed.has(w.id))).toEqual([]);
     });
+
+    it("background words built from old characters come once each, in a lesson that uses them, four a lesson at most", () => {
+      const bg = data("curriculum/v4/background-hsk2.json") as { words: Array<{ id: string; w: string; tier: number }>; lessons: Record<string, string[]>; compounds: Record<string, string[]> };
+      const form = new Map(bg.words.map((w) => [w.id, w.w]));
+      const tier1 = bg.words.filter((w) => w.tier === 1).map((w) => w.id);
+      const shown = Object.values(bg.compounds).flat();
+      expect(tier1.length).toBe(127);
+      expect([...shown].sort()).toEqual([...tier1].sort());
+      expect(Object.values(bg.compounds).filter((ids) => ids.length > 4)).toEqual([]);
+      for (const [lesson, ids] of Object.entries(bg.compounds)) {
+        const f = file(lesson);
+        const inPages = new Set(Object.values(f.words).flatMap((rs) => rs.slice(0, 3).map((r) => f.sentences[Array.isArray(r) ? r[0] : r]!.zh)));
+        for (const id of ids) {
+          const w = form.get(id)!;
+          expect((bg.lessons[lesson] ?? []).includes(id) || [...inPages].some((z) => z.includes(w)), `${w} in ${lesson}`).toBe(true);
+        }
+      }
+    });
+
+    it("an erhua word written without 儿 is that word: 面条 is 面条儿, 小偷偷走 is 小偷 + 偷", () => {
+      expect(zh("hp3-h1-08", "v-127").some((z) => /面条(?!儿)/.test(z))).toBe(true);
+      expect(zh("hp3-h6-14", "v-4917").filter((z) => z.includes("小偷偷"))).toEqual([]);
+      // 条款 is "điều khoản": no gloss reads its 款 as "khoản tiền" or its 条 as the measure word.
+      const tiaokuan: string[] = [];
+      for (const lesson of Object.keys((data("curriculum/lesson-words.json") as { lessons: Record<string, string[]> }).lessons))
+        for (const s of file(lesson).sentences) if (s.zh.includes("条款") && s.gl?.some((g) => g[0] === "款" || g[0] === "条")) tiaokuan.push(s.zh);
+      expect(tiaokuan).toEqual([]);
+    });
+
+    it("glosses: never empty or cut inside a word; 一直 is “thẳng” only where the line goes straight", () => {
+      const bad: string[] = [];
+      const yizhi: string[] = [];
+      for (const lesson of Object.keys((data("curriculum/lesson-words.json") as { lessons: Record<string, string[]> }).lessons))
+        for (const s of file(lesson).sentences) for (const [w, , vi] of s.gl ?? []) {
+          if (!vi.trim() || /[,;:(\s]$/.test(vi) || vi.split("(").length !== vi.split(")").length || vi.length > 41) bad.push(`${w} ${vi}`);
+          if (w === "一直" && vi === "thẳng" && !/thẳng/.test(s.vi)) yizhi.push(s.zh);
+        }
+      expect({ bad, yizhi }).toEqual({ bad: [], yizhi: [] });
+    });
+
+    it("order: no sentence among the first three runs long while a short, fully known one waits behind it", () => {
+      const COMFY = [0, 11, 12, 15, 18, 19, 20];
+      const han = (z: string) => Array.from(z).filter((c) => /\p{Script=Han}/u.test(c)).length;
+      const clauses = (z: string) => 1 + (z.replace(/[，,；;：:]+\s*$/, "").match(/[，,；;：:]/g)?.length ?? 0);
+      const wrong: string[] = [];
+      for (const lesson of Object.keys((data("curriculum/lesson-words.json") as { lessons: Record<string, string[]> }).lessons).filter((l) => /^hp3-h[3-6]-/.test(l))) {
+        const f = data(`sentences/lessons/${lesson}.json`) as { level: number; words: Record<string, Array<number | [number, string]>>; basic: Record<string, number>; sentences: Array<Row & { h?: number }> };
+        for (const [id, rs] of Object.entries(f.words)) {
+          const list = rs.slice(0, f.basic[id]).map((r) => f.sentences[Array.isArray(r) ? r[0] : r]!);
+          list.slice(0, 3).forEach((s, i) => {
+            if (han(s.zh) > COMFY[f.level]! + 3 && list.slice(i + 1).some((t) => han(t.zh) <= COMFY[f.level]! && !t.h && clauses(t.zh) <= 2)) wrong.push(`${id} ${s.zh}`);
+          });
+        }
+      }
+      expect(wrong).toEqual([]);
+    });
+  });
+
+  it("memory tips of 北 and 尤其 give an association, not a history or a wrong structure", () => {
+    const tip = (level: number, id: string) => (data(`vocab/hsk${level}.json`) as Array<{ id: string; memoryTipVi?: string }>).find((v) => v.id === id)!.memoryTipVi ?? "";
+    expect(tip(3, "v-517")).not.toMatch(/nghĩa ban đầu|nay viết|người xưa/);
+    expect(tip(3, "v-517")).toContain("Để nhớ");
+    expect(tip(4, "v-1886")).not.toMatch(/giống chữ 无|nên 尤其/);
+    expect(tip(4, "v-1886")).toContain("尢");
   });
 
   it("sentences written for HanPath say they are not native reviewed", () => {

@@ -407,3 +407,4 @@ v-1466 | 我会做很多中国菜，例如饺子和面条。 | Tôi biết nấu
 v-1473 | 我要三两饺子。 | Tôi muốn ba lạng sủi cảo.
 v-1473 | 一斤是十两。 | Một cân là mười lạng.
 v-1812 | 北京有很多好吃的小吃。 | Bắc Kinh có rất nhiều món ăn vặt ngon.
+v-1187 | 这个字有两种写法。 | Chữ này có hai cách viết.

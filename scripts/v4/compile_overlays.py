@@ -52,6 +52,24 @@ BY_ID = {v["id"]: v for v in VOCAB}
 LESSONS = {l["id"]: l for n in range(1, 7) for l in load(f"curriculum/v3/hsk{n}.json")["lessons"]}
 HANDBOOK = {g["id"] for n in range(1, 7) for g in load(f"grammar/handbook-hsk{n}.json")}
 
+def short_meaning(vi: str) -> str:
+    """A meaning short enough for a gloss, as shortVi in scripts/build-sentence-bank.ts: the first part before ";",
+    without bracketed labels ("(tính từ)", "(máy bay)"), then whole comma parts up to 36 characters. Never empty and
+    never cut inside a word: a first part over 40 characters ends at a space with "…"."""
+    head = re.split(r"[;；]", vi or "")[0].strip()
+    core = re.sub(r"\s+", " ", re.sub(r"\s*[(（][^)）]*([)）]|$)", " ", head)).strip() or re.sub(r"[()（）]", "", head).strip()
+    parts = [x for x in re.split(r"\s*[,，]\s*", core) if x]
+    out = parts[0] if parts else ""
+    for x in parts[1:]:
+        if len(out) + 2 + len(x) > 36:
+            break
+        out += ", " + x
+    if len(out) > 40:
+        cut = out[:40]
+        out = re.sub(r"[\s,.;:]+$", "", cut[:max(cut.rfind(" "), 1)]) + "…"
+    return out
+
+
 # word -> pinyin for words with one reading; level = lowest HSK level of the word
 READINGS: dict[str, set[str]] = {}
 LEVEL: dict[str, int] = {}
@@ -61,12 +79,12 @@ for v in VOCAB:
     w = v["simplified"]
     r = re.sub(r"\s+", " ", v["pinyinDisplay"].replace("…", "")).strip()
     READINGS.setdefault(w, set()).add(r)
-    short = (v["viMeaning"] or "").split(";")[0].split("；")[0].split("(")[0].strip()[:40]
+    short = short_meaning(v["viMeaning"])
     if (w, r) not in BY_READING or v["hskLevel"] < BY_READING[(w, r)][0]:
         BY_READING[(w, r)] = (v["hskLevel"], short)
     if w not in LEVEL or v["hskLevel"] < LEVEL[w]:
         LEVEL[w] = v["hskLevel"]
-        MEANING[w] = (v["viMeaning"] or "").split(";")[0].split("；")[0].split("(")[0].strip()[:40]
+        MEANING[w] = short_meaning(v["viMeaning"])
 
 # Names and words used in the stories that the HSK list lacks or reads ambiguously.
 EXTRA = {
@@ -523,7 +541,7 @@ def compile_block(b, path):
 
 def main(levels):
     os.makedirs(OUT, exist_ok=True)
-    files = [os.path.join(SRC, f"{l}.txt") for l in levels] if levels else sorted(glob.glob(os.path.join(SRC, "hsk*.txt")))
+    files = [os.path.join(SRC, f"{l}.txt") for l in levels] if levels else sorted(glob.glob(os.path.join(SRC, "hsk[1-6].txt")))  # not hsk2-2010-levels-1-2.txt, a word list
     written, failed = [], False
     for path in files:
         for b in parse(path):
