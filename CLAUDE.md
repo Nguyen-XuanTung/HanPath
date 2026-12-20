@@ -29,7 +29,7 @@
   - câu ví dụ, họ từ;
   - `WordDepth`, đóng mặc định: các nghĩa, cách đọc, dễ nhầm, vị trí và sắc thái, chữ Hán từng lớp.
 - Lớp phủ bài 4.0: `public/data/curriculum/v4/lessons/<id>.json`, đủ 95 bài (`index.json`). Mỗi tệp có sessions (nhóm từ), focusGrammarId, dialogues, reading, reflexes, frames và `reviewStatus: "authored_by_claude_not_native_reviewed"`. Không ghi trạng thái này lên màn hình học.
-- 4.1, lộ trình cá nhân: người đã học HSK 2 cũ (`UserPreferences.priorStudy = "hsk2_2010"`) bắt đầu ở HSK 3. Từ HSK 1–2 chuẩn 3.0 không có trong danh sách cũ (228 từ, 3 tầng) ở `public/data/curriculum/v4/background-hsk2.json`; trong bài chỉ hiện tầng 2–3 mà hội thoại và bài đọc của bài dùng (`LessonBackground` trong `learn/BackgroundWords.tsx`), cả danh sách ở `/words/background`. "Biết rồi" ghi nhãn `known` vào `personalVocab.customTags` (`src/domain/learner/knownWords.ts`), không tạo thẻ FSRS; "Xong nhóm này" bỏ qua từ đã biết.
+- 4.1, lộ trình cá nhân: người đã học HSK 2 cũ (`UserPreferences.priorStudy = "hsk2_2010"`) bắt đầu ở HSK 3. Từ HSK 1–2 chuẩn 3.0 không có trong danh sách cũ (228 từ, 3 tầng) ở `public/data/curriculum/v4/background-hsk2.json`; trong bài hiện tầng 2–3 mà hội thoại và bài đọc của bài dùng (`LessonBackground` trong `learn/BackgroundWords.tsx`). Tầng 1 (từ ghép từ chữ đã học như 个子) không coi là đã biết: mỗi từ hiện một lần, ở một bài có dùng nó, tối đa 4 từ một bài, trong mục thu gọn "Từ ghép từ chữ đã học" (khoá `compounds`). Cả danh sách ở `/words/background`. "Biết rồi" ghi nhãn `known` vào `personalVocab.customTags` (`src/domain/learner/knownWords.ts`), không tạo thẻ FSRS; "Xong nhóm này" bỏ qua từ đã biết.
 - 4.1, họ từ: `learn/WordFamilies.tsx` trên trang từ, dữ liệu `public/data/vocab/families/<0-f>.json` do `python scripts/v4/build_families.py` sinh từ `compoundAnalysis` (cùng chữ, cùng âm, cùng nghĩa; bỏ từ phiên âm và từ nghĩa cả cụm; phụ tố chỉ có ghi chú).
   - Từ một chữ là gốc. Từ ghép vào nhóm của gốc khi một cụm nghĩa của chính nó trùng một nghĩa của gốc, hoặc bắt đầu bằng nghĩa đó như một từ trọn vẹn ("học tập" theo "học").
   - Không ghép khi cụm nghĩa là từ Hán Việt ("học vấn"), hoặc khi nghĩa của gốc có giới hạn ("sống (chưa nấu chín)").
@@ -50,15 +50,15 @@
   - Thứ tự trong mỗi phần:
     - từ chưa học, tính trọng số theo cấp;
     - cấu trúc bài sau;
-    - độ dài vượt phân vị 90 của câu ví dụ đơn giản (`COMFY`);
+    - độ dài vượt phân vị 90 của câu ví dụ đơn giản (`COMFY`), mỗi chữ vượt tính 1 điểm, nên câu rất dài xếp sau câu ngắn có một từ chưa học (có `gl`);
     - số vế;
     - câu dựa vào câu trước (所以……, 那我们……, A: …… B: ……).
-    - Sau đó xếp cho đa dạng: tránh ba câu đầu cùng từ đứng sau (保持安静 ×3); manifest ghi `wordsRepeatingTheWordAfter`.
+    - Sau đó xếp cho đa dạng: tránh ba câu đầu cùng từ đứng sau (保持安静 ×3), nhưng chỉ giữa các câu dễ gần bằng câu dễ nhất còn lại (`EASE_MARGIN`): đa dạng không đẩy câu dài lên trước câu ngắn. Manifest ghi `wordsRepeatingTheWordAfter`.
   - Gắn từ vào câu phải đúng từ và đúng nghĩa, không chỉ khớp chuỗi:
-    - tách từ theo `content/v4/segmentation.txt` (`|` ranh giới bắt buộc, `{…}` giữ nguyên cụm, không tách qua dấu câu): 不得|以, 几天|才, 七点|十分. Thử: `node scripts/build-sentence-bank.ts --seg 句子`;
+    - tách từ theo `content/v4/segmentation.txt` (`|` ranh giới bắt buộc, `{…}` giữ nguyên cụm, không tách qua dấu câu): 不得|以, 几天|才, 七点|十分. Thử: `node scripts/build-sentence-bank.ts --seg 句子`. Từ có 儿 viết thiếu 儿 là chính từ đó (面条 là 面条儿, 聊天 là 聊天儿; trừ 一点, 一块, 一会), xem `erhuaOf`;
     - mục cùng chữ cùng âm chọn theo `content/v4/homographs.txt` (才 "mới"/"tài", 两 "hai"/"lạng", 会 "biết"/"cuộc họp"); không chọn được thì không gắn. Độ khó tính theo bài dạy mục đã chọn;
     - chữ thuộc tên riêng (pinyin viết hoa giữa câu, họ trước chức danh như 张老师) không gắn vào từ;
-    - nghĩa của từ một chữ có nghĩa lượng từ theo ngữ cảnh (一部电影 là lượng từ); `gl` lấy nghĩa mà bản dịch dùng nếu khác nghĩa đầu.
+    - nghĩa của từ một chữ có nghĩa lượng từ theo ngữ cảnh (一部电影 là lượng từ); `gl` lấy nghĩa mà bản dịch dùng nếu khác nghĩa đầu; với từ có dòng nghĩa trong `homographs.txt` (`v-934-s2 一直 * | luôn; mãi…`) thì theo gợi ý đó. Nghĩa rút gọn (`shortVi`, `short_meaning` trong `compile_overlays.py`) bỏ nhãn trong ngoặc, không bao giờ rỗng hay cắt giữa chữ.
   - Nguồn câu có thêm ví dụ của từng điểm ngữ pháp và các cặp câu phân biệt từ gần nghĩa. Bài tập và truyện không dùng. Câu tự soạn ở `content/v4/sentences/hskN.txt` (dòng `v-id | 中文 | Việt [|| pinyin]`), biên dịch bằng `python scripts/v4/compile_sentences.py`. Mọi từ HSK 3–6 có ít nhất 3 câu cơ bản, và câu tự soạn cũng phải đạt chuẩn cơ bản mới. Manifest ghi số liệu kiểm tra độ khó và số liệu của ba câu đầu (`hsk3to6FirstView`).
 - `vocab/hskN.json`: 5.400 từ. Trường chính: senses[], examples[] (thường 3 câu: simple/conversational/extended), basicExample, compoundAnalysis, memoryTipVi, hanViet, hanVietWarning, usageDetails, nearSynonyms, collocationItems.
 - `hanzi/hsk-all.json`: 1.940 chữ. Gồm decomposition, etymologyType/Confidence, etymologyNoteVi, pedagogicalMnemonic, phonetic/semanticComponent.
