@@ -44,7 +44,8 @@ describe("known words", () => {
       themeMode: "system", reducedMotion: false, fontScale: 1, aiMode: "offline", supabaseSyncEnabled: false, supabaseUrl: "", priorStudy: "hsk2_2010", updatedAt: "2026-12-20T00:00:00Z" };
     const schema = BackupPayloadSchema.shape.data.shape.preferences;
     expect(schema.parse([prefs])[0]!.priorStudy).toBe("hsk2_2010");
-    const { priorStudy: _omit, ...old } = prefs;
+    const old: Partial<typeof prefs> = { ...prefs };
+    delete old.priorStudy;
     expect(schema.parse([old])[0]!.priorStudy).toBeUndefined();
   });
 });

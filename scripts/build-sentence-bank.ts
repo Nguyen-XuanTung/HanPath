@@ -193,7 +193,7 @@ for (const [key, p] of pool) {
     const syl = a.sylls[a.map[k]!];
     if (!syl) continue;
     let b = syl.start;
-    while (b > 0 && /[A-Za-zÀ-ɏ\u0300-\u036f]/.test(p.py[b - 1]!)) b--;
+    while (b > 0 && /[A-Za-zÀ-ɏ\p{M}]/u.test(p.py[b - 1]!)) b--;
     if (!/^[A-ZĀÁǍÀĒÉĚÈŌÓǑÒ]/.test(p.py.slice(b))) continue;
     const before = p.py.slice(0, b).trim();
     m[k] = before === "" || /[.!?。！？"“”]$/.test(before) ? 2 : 1;
