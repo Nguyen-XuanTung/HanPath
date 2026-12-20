@@ -20,10 +20,10 @@
 - FSRS: `src/domain/fsrs/`, trang `/review` (`DailyReviewPage.tsx`). Trong bài 3.0, nút "Xong nhóm này" tạo đúng 1 thẻ `meaning_recall` cho mỗi từ chưa có thẻ (`src/domain/fsrs/learnedWords.ts`). Không bao giờ ghi đè thẻ cũ.
 - 4.0: học từ `src/ui/components/learn/` (WordStudy, HanziLayers, GrammarFocus, ReadAloud, speech.ts, focusLesson.ts), `/practice` (đọc liên tục), `/word/:id`, `/words/:setId`. Trang đầu lấy bài đang học từ `focusLesson.ts`. GrammarFocus chỉ tải sổ tay ngữ pháp khi mở phần ngữ pháp.
 - Trang từ (WordStudy, 4.1.1), theo thứ tự:
-  - nghĩa và bẫy Hán Việt;
+  - nghĩa và bẫy Hán Việt; hình nhỏ bên cạnh nghĩa nếu từ có hình (catalog `src/domain/visualLearning/`, hoặc với HSK 3–6 là hình có sẵn trong `public/assets/vocab` đã duyệt từng hình ở `content/v4/word-images.txt`, sinh `wordImages.ts` bằng `python scripts/v4/build_word_images.py`; không thêm hình chỉ gần nghĩa);
   - `WordMemory`, luôn mở:
     - cấu tạo: từ nhiều chữ lấy `compoundAnalysis.parts`; từ một chữ lấy cấu tạo chữ từ hanzi slim, vì `parts` của từ một chữ gán nghĩa cho phần gợi âm, như 安 trong 按;
-    - mẹo `memoryTipVi`, ghi rõ là liên tưởng;
+    - mẹo `memoryTipVi`, ghi rõ là liên tưởng; từ ghép một phần đã có mẹo thì chỉ giữ nhãn, ẩn đoạn tóm tắt lặp lại;
     - từ phiên âm và từ nghĩa cả cụm chỉ có một câu nhắc nhớ cả từ: tóm tắt của chúng trong dữ liệu nêu nguồn gốc không có nguồn (咖啡, 马上);
   - `WordUse`: cụm hay dùng, lượng từ, lỗi người Việt hay mắc;
   - câu ví dụ, họ từ;
@@ -53,6 +53,12 @@
     - độ dài vượt phân vị 90 của câu ví dụ đơn giản (`COMFY`);
     - số vế;
     - câu dựa vào câu trước (所以……, 那我们……, A: …… B: ……).
+    - Sau đó xếp cho đa dạng: tránh ba câu đầu cùng từ đứng sau (保持安静 ×3); manifest ghi `wordsRepeatingTheWordAfter`.
+  - Gắn từ vào câu phải đúng từ và đúng nghĩa, không chỉ khớp chuỗi:
+    - tách từ theo `content/v4/segmentation.txt` (`|` ranh giới bắt buộc, `{…}` giữ nguyên cụm, không tách qua dấu câu): 不得|以, 几天|才, 七点|十分. Thử: `node scripts/build-sentence-bank.ts --seg 句子`;
+    - mục cùng chữ cùng âm chọn theo `content/v4/homographs.txt` (才 "mới"/"tài", 两 "hai"/"lạng", 会 "biết"/"cuộc họp"); không chọn được thì không gắn. Độ khó tính theo bài dạy mục đã chọn;
+    - chữ thuộc tên riêng (pinyin viết hoa giữa câu, họ trước chức danh như 张老师) không gắn vào từ;
+    - nghĩa của từ một chữ có nghĩa lượng từ theo ngữ cảnh (一部电影 là lượng từ); `gl` lấy nghĩa mà bản dịch dùng nếu khác nghĩa đầu.
   - Nguồn câu có thêm ví dụ của từng điểm ngữ pháp và các cặp câu phân biệt từ gần nghĩa. Bài tập và truyện không dùng. Câu tự soạn ở `content/v4/sentences/hskN.txt` (dòng `v-id | 中文 | Việt [|| pinyin]`), biên dịch bằng `python scripts/v4/compile_sentences.py`. Mọi từ HSK 3–6 có ít nhất 3 câu cơ bản, và câu tự soạn cũng phải đạt chuẩn cơ bản mới. Manifest ghi số liệu kiểm tra độ khó và số liệu của ba câu đầu (`hsk3to6FirstView`).
 - `vocab/hskN.json`: 5.400 từ. Trường chính: senses[], examples[] (thường 3 câu: simple/conversational/extended), basicExample, compoundAnalysis, memoryTipVi, hanViet, hanVietWarning, usageDetails, nearSynonyms, collocationItems.
 - `hanzi/hsk-all.json`: 1.940 chữ. Gồm decomposition, etymologyType/Confidence, etymologyNoteVi, pedagogicalMnemonic, phonetic/semanticComponent.
