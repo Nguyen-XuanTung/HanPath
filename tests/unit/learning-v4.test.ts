@@ -149,6 +149,58 @@ describe("v4 lesson overlays", () => {
     expect({ tooLong, early }).toEqual({ tooLong: [], early: [] });
   });
 
+  describe("sentence bank: a word page shows the word itself, in the sense it teaches", () => {
+    type Row = { zh: string; vi: string; gl?: Array<[string, string, string, number]> };
+    const file = (lesson: string) => data(`sentences/lessons/${lesson}.json`) as { words: Record<string, Array<number | [number, string]>>; sentences: Row[] };
+    const page = (lesson: string, id: string) => {
+      const f = file(lesson);
+      return (f.words[id] ?? []).map((r) => ({ ...f.sentences[Array.isArray(r) ? r[0] : r]!, sense: Array.isArray(r) ? r[1] : undefined }));
+    };
+    const zh = (lesson: string, id: string) => page(lesson, id).map((s) => s.zh);
+
+    it("word boundaries: 不得|以, 才|能, 几点|十分, names and punctuation", () => {
+      expect(zh("hp3-h6-01", "v-3883").length).toBeGreaterThanOrEqual(3);
+      expect(zh("hp3-h6-01", "v-3883").filter((z) => z.includes("不得以"))).toEqual([]);
+      expect(zh("hp3-h4-11", "v-1657").filter((z) => /点十分/.test(z))).toEqual([]);
+      expect(zh("hp3-h6-19", "v-4526").filter((z) => /明，明/.test(z))).toEqual([]);
+      // 张老师, 张伟: a surname is not the measure word 张.
+      expect(zh("hp3-h3-05", "v-967").filter((z) => /^张(老师|先生|奶奶|伟)/.test(z))).toEqual([]);
+      // 才能 "tài năng" is glossed and listed only where it is a noun, not in 只有……才能 + verb.
+      const verbAfter = /才能(?![，。！？、的和与]|$)/;
+      const nounUse = /[有的其展挥]才能|才能[，。！？、的和与]|才能$/;
+      const wrong: string[] = [];
+      for (let l = 3; l <= 6; l++) for (const lesson of Object.keys((data("curriculum/lesson-words.json") as { lessons: Record<string, string[]> }).lessons).filter((x) => x.startsWith(`hp3-h${l}-`)))
+        for (const s of file(lesson).sentences) if (verbAfter.test(s.zh) && !nounUse.test(s.zh) && s.gl?.some((g) => g[0] === "才能")) wrong.push(s.zh);
+      expect(wrong).toEqual([]);
+      expect(zh("hp3-h6-18", "v-3697").filter((z) => !nounUse.test(z))).toEqual([]);
+    });
+
+    it("same form, other word: 两 lạng, 才 tài, 会 cuộc họp, 生 sinh", () => {
+      // 两 "lạng" weighs (二两, 五两); 两千, 两个, 一两次 count.
+      expect(zh("hp3-h4-10", "v-1473").filter((z) => /两[百千万个次下点]/.test(z) && !/[二三四五六七八九十]两/.test(z))).toEqual([]);
+      expect(zh("hp3-h5-01", "v-2083").filter((z) => !/有才|才艺|爱才|之才|德才|人才|才华|才干/.test(z))).toEqual([]);
+      expect(zh("hp3-h3-12", "v-683")).not.toContain("没关系，如果飞机晚点，可能会把会议推迟到下午。");
+      expect(zh("hp3-h4-13", "v-1646").filter((z) => /实习生|交换生|新生|高中生/.test(z))).toEqual([]);
+    });
+
+    it("senses: 部 after a numeral or demonstrative is the measure word", () => {
+      const bu = page("hp3-h4-05", "v-1050");
+      expect(bu.filter((s) => s.sense === "v-1050-s1" && /[一这那哪每几两]部(?!门|分)/.test(s.zh))).toEqual([]);
+      expect(bu.some((s) => s.sense === "v-1050-s2")).toBe(true);
+    });
+
+    it("variety: 保持 opens with three different uses", () => {
+      const first = zh("hp3-h5-01", "v-2024").slice(0, 3).map((z) => z.slice(z.indexOf("保持") + 2, z.indexOf("保持") + 4));
+      expect(new Set(first).size).toBe(3);
+    });
+
+    it("background words: every HSK 1-2 word missing from the old lists but one is placed in an HSK 3-6 lesson", () => {
+      const bg = data("curriculum/v4/background-hsk2.json") as { words: Array<{ id: string }>; lessons: Record<string, string[]> };
+      const placed = new Set(Object.entries(bg.lessons).filter(([l]) => /^hp3-h[3-6]-/.test(l)).flatMap(([, ids]) => ids));
+      expect(bg.words.filter((w) => !placed.has(w.id)).length).toBeLessThanOrEqual(1);
+    });
+  });
+
   it("sentences written for HanPath say they are not native reviewed", () => {
     const authored = JSON.parse(readFileSync(path.resolve(__dirname, "../../content/v4/sentences.compiled.json"), "utf8")) as { reviewStatus: string; sentences: unknown[] };
     expect(authored.reviewStatus).toBe("authored_by_claude_not_native_reviewed");

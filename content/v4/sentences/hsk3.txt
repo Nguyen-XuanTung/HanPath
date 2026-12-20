@@ -132,3 +132,12 @@ v-724 | 我决定明天去北京。 | Tôi quyết định ngày mai đi Bắc K
 v-914 | 我选择了这本书。 | Tôi đã chọn cuốn sách này.
 v-957 | 我很愿意帮你。 | Tôi rất sẵn lòng giúp bạn.
 v-786 | 他学习很努力。 | Cậu ấy học rất chăm chỉ.
+
+# Bù cho từ mất câu sai nghĩa khi sửa cách tách từ (2026-12-20): 南门/西湖 là tên riêng, 马上 không phải 马.
+v-774 | 我家在城市的南边。 | Nhà tôi ở phía nam thành phố.
+v-774 | 学校的南门离地铁站很近。 | Cổng phía nam của trường rất gần ga tàu điện ngầm.
+v-880 | 我家在学校的西边。 | Nhà tôi ở phía tây trường học.
+v-880 | 往西走十分钟就到了。 | Đi về phía tây mười phút là tới.
+v-764 | 我第一次骑马，有点儿害怕。 | Lần đầu tôi cưỡi ngựa, hơi sợ một chút.
+v-764 | 这个孩子很喜欢骑马。 | Đứa trẻ này rất thích cưỡi ngựa.
+v-787 | 那个女人在打电话。 | Người phụ nữ kia đang gọi điện thoại.

@@ -55,22 +55,84 @@ const maxLen = Math.max(...entries.map((e) => e.w.length));
 const MEASURE_BEFORE = new Set(Array.from("零一二三四五六七八九十百千万多两几这那每哪"));
 const NUMERAL = new Set(Array.from("零一二三四五六七八九十百千万两几"));
 const AFTER_NUMERAL_NOT = new Set(["十分", "千万", "万一"]);
+
+// ---- segmentation rules (content/v4/segmentation.txt): boundaries the fewest-words split gets wrong, words kept
+// whole only in some contexts (有才能 but 才能说好), and compounds no entry owns (尺码, 死记硬背, 上海).
+interface SegRule { rx: RegExp; cuts: number[]; keeps: Array<[number, number]>; weight: number }
+const segRules: SegRule[] = [];
+/** Words that are no entry but stay whole, so that no character inside them is read as a word. */
+const opaqueWords = new Set<string>();
+for (const raw of readFileSync(new URL("../content/v4/segmentation.txt", import.meta.url), "utf8").split(/\r?\n/)) {
+  for (const item of raw.replace(/#.*/, "").trim().split(/\s+/).filter(Boolean)) {
+    let src = "", units = 0, open = -1, word = "";
+    const cuts: number[] = [], keeps: Array<[number, number]> = [];
+    for (let i = 0; i < item.length; i++) {
+      const c = item[i]!;
+      if (c === "|") cuts.push(units);
+      else if (c === "{") { open = units; word = ""; }
+      else if (c === "}") { keeps.push([open, units]); if (!wordLevel.has(word)) opaqueWords.add(word); open = -1; }
+      else if (c === "[") { const j = item.indexOf("]", i); src += item.slice(i, j + 1); i = j; units++; }
+      else if (c === "^" && i === 0) src += "^";
+      else if (c === "$" && i === item.length - 1) src += "$";
+      else { src += c.replace(/[.*+?()\\]/g, "\\$&"); units++; if (open >= 0) word += c; }
+    }
+    segRules.push({ rx: new RegExp(src, "gu"), cuts, keeps, weight: units + (src.startsWith("^") ? 1 : 0) + (src.endsWith("$") ? 1 : 0) });
+  }
+}
+/**
+ * Han positions where a boundary must fall, and positions inside a word kept whole. Where both meet, the rule with
+ * more context wins: 有{才能} over 才|能, 预算|了 over a kept 算了.
+ */
+function constraints(zh: string): { cut: Set<number>; inner: Set<number> } {
+  const before: number[] = [];
+  let h = 0;
+  for (const c of zh) { before.push(h); if (HAN.test(c)) h++; }
+  before.push(h);
+  const cutW = new Map<number, number>(), innerW = new Map<number, number>();
+  const raise = (m: Map<number, number>, p: number, w: number) => m.set(p, Math.max(m.get(p) ?? 0, w));
+  // No word runs across punctuation or a non-Han character: 李明，明天见 is not 明明, 聊聊天，真是 is not 天真.
+  {
+    let k = 0, prevHan = true;
+    for (const c of zh) { const han = HAN.test(c); if (han) { if (!prevHan && k > 0) cutW.set(k, Infinity); k++; } prevHan = han; }
+  }
+  for (const r of segRules) {
+    r.rx.lastIndex = 0;
+    for (let m = r.rx.exec(zh); m; m = r.rx.exec(zh)) {
+      const at = Array.from(zh.slice(0, m.index)).length;
+      for (const c of r.cuts) raise(cutW, before[at + c]!, r.weight);
+      for (const [a, b] of r.keeps) for (let p = before[at + a]! + 1; p < before[at + b]!; p++) raise(innerW, p, r.weight);
+      r.rx.lastIndex = m.index + 1;
+    }
+  }
+  const cut = new Set<number>(), inner = new Set<number>();
+  for (const [p, w] of cutW) if (w >= (innerW.get(p) ?? 0)) cut.add(p);
+  for (const [p, w] of innerW) if (w > (cutW.get(p) ?? 0)) inner.add(p);
+  return { cut, inner };
+}
+
 /**
  * Fewest-words segmentation over the vocabulary (Han characters only; indexes count Han characters).
  * Greedy longest match misreads 这家电视台 as 这 家电 视 台; the fewest-words split gives 这 家 电视台.
  * Ties go to the split whose words have the lower HSK levels: 当作家 is 当 作家, 不符合 is 不 符合.
+ * The rules above come first; a sentence they would leave unsplittable is split without them.
  */
-function segment(zh: string): Array<{ w: string; start: number }> {
+function segment(zh: string, ruled = true): Array<{ w: string; start: number }> {
   const chars = Array.from(zh).filter((c) => HAN.test(c));
   const n = chars.length;
+  const { cut, inner } = ruled ? constraints(zh) : { cut: new Set<number>(), inner: new Set<number>() };
   const best: Array<{ cost: number; lv: number; len: number }> = [{ cost: 0, lv: 0, len: 0 }];
   for (let i = 1; i <= n; i++) {
     let b = { cost: Infinity, lv: Infinity, len: 1 };
+    if (inner.has(i)) { best.push(b); continue; }
     for (let len = 1; len <= Math.min(maxLen, i); len++) {
       const j = i - len;
+      if (inner.has(j)) continue;
       const w = chars.slice(j, i).join("");
       if (len > 1) {
-        if (!wordLevel.has(w)) continue;
+        if (!wordLevel.has(w) && !opaqueWords.has(w)) continue;
+        let crosses = false;
+        for (let p = j + 1; p < i && !crosses; p++) crosses = cut.has(p);
+        if (crosses) continue;
         // A measure word 个 after a numeral or demonstrative never starts a word: 两个人 is 两 个 人.
         if (chars[j] === "个" && j > 0 && MEASURE_BEFORE.has(chars[j - 1]!)) continue;
         // After a numeral these are numbers, not adverbs: 八十分 is 八 十 分, not 八 十分 (but 两千克 keeps 千克).
@@ -82,9 +144,16 @@ function segment(zh: string): Array<{ w: string; start: number }> {
     }
     best.push(b);
   }
+  if (ruled && best[n]!.cost === Infinity) return segment(zh, false);
   const out: Array<{ w: string; start: number }> = [];
   for (let i = n; i > 0; i -= best[i]!.len) out.push({ w: chars.slice(i - best[i]!.len, i).join(""), start: i - best[i]!.len });
   return out.reverse();
+}
+
+// Checking a rule: node scripts/build-sentence-bank.ts --seg 不得以任何理由 几天才能送到 prints the split and stops.
+if (process.argv[2] === "--seg") {
+  for (const zh of process.argv.slice(3)) console.log(segment(zh).map((t) => t.w).join(" | "));
+  process.exit(0);
 }
 
 // ---- pool
@@ -100,7 +169,9 @@ function add(r: Raw | undefined, src: Pooled["src"], ref: string, level: number,
   const key = norm(zh);
   let p = pool.get(key);
   if (!p) { p = { zh, py: normalizeYiBu(zh, py), vi, src, ref, sp, ownerIds: new Set(), senseOf: new Map(), level }; pool.set(key, p); }
-  if (owner) { p.ownerIds.add(owner); if (senseId && !p.senseOf.has(owner)) p.senseOf.set(owner, senseId); }
+  // The data copies a word's own examples into its first sense, and lists the sentence again under the sense it
+  // shows (一部新电影 under 部 "bộ, phòng, ban" and under 部 the measure word): the last sense that lists it wins.
+  if (owner) { p.ownerIds.add(owner); if (senseId) p.senseOf.set(owner, senseId); }
 }
 for (const e of entries) {
   const v = e.raw;
@@ -146,26 +217,129 @@ for (const a of authored) {
 }
 
 // ---- match words inside sentences, checking the reading of polyphonic characters
+/** Words whose meaning changes with a neutral tone: 人家 rénjia "người ta" but rénjiā "hộ gia đình", 东西 dōngxi "đồ vật"
+ * but dōngxī "đông tây". The whole reading must match. */
+const TONE_MATTERS = new Set(["人家", "东西", "地道", "生意", "大爷", "多少", "运气", "地下"]);
 const polyphone = new Set<string>();
 for (const [w, list] of byWord) if (w.length === 1 && new Set(list.map((e) => e.py)).size > 1) polyphone.add(w);
-const tokenInfo = new Map<string, { tokens: Array<{ w: string; ids: string[] }> }>();
+// Entries with the same form and reading (会 "biết" / 会 "cuộc họp"): content/v4/homographs.txt says how to choose.
+const homographs = new Map<string, { cues: string[]; preferred: boolean }>();
+for (const line of readFileSync(new URL("../content/v4/homographs.txt", import.meta.url), "utf8").split(/\r?\n/)) {
+  const m = /^(v-\d+)\s+\S+\s*(\*)?\s*\|\s*(.*)$/.exec(line.trim());
+  if (m) homographs.set(m[1]!, { cues: m[3]!.split(";").map((s) => s.trim().toLowerCase()).filter(Boolean), preferred: !!m[2] });
+}
+const entryPos = new Map(entries.map((e) => [e.id, e.pos]));
+const isMeasure = (id: string) => /量/.test(entryPos.get(id) ?? "");
+/** Words listed first as measure words (个, 斤, 次 量、（形）): not 笔 or 回, whose measure use is a side sense. */
+const mainlyMeasure = (id: string) => /^量/.test(entryPos.get(id) ?? "");
+const onlyMeasure = (id: string) => (entryPos.get(id) ?? "").replace(/[（）()]/g, "").split(/[、,，]/).every((x) => x.includes("量"));
+const NUM_BEFORE = new Set(Array.from("零一二三四五六七八九十百千万两几半多"));
+const DEM_BEFORE = new Set(Array.from("这那哪每某整"));
+const cueRx = new Map<string, RegExp>();
+/** A Vietnamese phrase matched as whole words: "an" does not match inside "bạn". */
+function wholeWords(phrase: string): RegExp {
+  let rx = cueRx.get(phrase);
+  if (!rx) { rx = new RegExp(`(?<![\\p{L}\\p{M}])${phrase.replace(/[.*+?()[\]\\]/g, "\\$&")}(?![\\p{L}\\p{M}])`, "u"); cueRx.set(phrase, rx); }
+  return rx;
+}
+/** Length of the longest cue of an entry found as whole words in a Vietnamese sentence, 0 if none. A cue that is also
+ * the meaning of a longer word of the sentence holding the same character says nothing: "cuộc họp" translates 会议 in
+ * 可能会把会议推迟, where 会 is "sẽ". */
+function cueHit(id: string, vi: string, taken: string): number {
+  let best = 0;
+  const cues = homographs.get(id)!.cues;
+  for (const not of cues.filter((x) => x.startsWith("-"))) vi = vi.split(not.slice(1).trim()).join(" ");
+  for (const cue of cues.filter((x) => !x.startsWith("-"))) {
+    const rx = wholeWords(cue);
+    if (rx.test(vi) && !rx.test(taken)) best = Math.max(best, cue.length);
+  }
+  return best;
+}
+/** Words after which a measure word is not one: 两 in 两千 and 两个 counts, it does not weigh (十 is left out: 七点十分). */
+const NUMBER_UNITS = new Set(Array.from("百千万亿"));
+function chooseHomograph(ids: string[], p: Pooled, prev: string | undefined, next: string | undefined, taken: string): string[] {
+  if (ids.length < 2 || !ids.every((id) => homographs.has(id))) return ids;
+  const own = ids.filter((id) => p.ownerIds.has(id));
+  if (own.length) return own;
+  let c = ids;
+  const countsNext = next !== undefined && (NUMBER_UNITS.has(next) || (byWord.get(next) ?? []).some((e) => mainlyMeasure(e.id)));
+  // 一两天, 一两下: "one or two", never one liang in this vocabulary's sentences.
+  const range = prev === "一" && p.zh.includes("一两");
+  const measureContext = prev !== undefined && !countsNext && !range && (NUM_BEFORE.has(prev) || (DEM_BEFORE.has(prev) && !c.some((id) => /数/.test(entryPos.get(id) ?? ""))));
+  if (measureContext && c.some(isMeasure)) c = c.filter(isMeasure);
+  if ((countsNext || range) && c.some((id) => !onlyMeasure(id))) c = c.filter((id) => !onlyMeasure(id));
+  if (c.length === 1) return c;
+  const vi = p.vi.normalize("NFC").toLowerCase();
+  const hits = c.map((id) => cueHit(id, vi, taken));
+  const top = Math.max(...hits);
+  if (top > 0 && hits.filter((h) => h === top).length === 1) return [c[hits.indexOf(top)]!];
+  const preferred = c.filter((id) => homographs.get(id)!.preferred);
+  if (preferred.length === 1) return preferred;
+  if (!measureContext) { const rest = c.filter((id) => !onlyMeasure(id)); if (rest.length === 1) return rest; }
+  return [];
+}
+const homographStats = { tokens: 0, undecided: 0 };
+
+/** What a gloss says: the first meaning, unless the translation uses the words of another sense and not of the first
+ * (一直 "liên tục, suốt" when the line says "suốt", not "thẳng"). Short words such as "cho" or "dễ" never count: they
+ * turn up in any sentence. */
+const glossStats = { otherSense: 0 };
+function glossVi(e: Entry, vi: string): string {
+  const senses = ((e.raw.senses ?? []) as Raw[]).map((x) => String(x.viMeaning ?? "")).filter(Boolean);
+  if (senses.length < 2) return shortVi(e.vi);
+  const v = vi.normalize("NFC").toLowerCase();
+  const phrases = (m: string) => m.normalize("NFC").toLowerCase().split(/[,;；，()（）/]/).map((x) => x.replace(/\p{Script=Han}+|\.+/gu, "").trim());
+  // Two syllables or more first; then single words of four letters or more ("suốt", "nguội"), never "cho" or "dễ".
+  for (const ok of [(x: string) => x.includes(" "), (x: string) => x.length >= 4]) {
+    const hit = (m: string) => phrases(m).some((x) => ok(x) && wholeWords(x).test(v));
+    if (hit(senses[0]!) || hit(e.vi.split(/[;；]/)[0]!)) return shortVi(e.vi);
+    const others = senses.slice(1).filter(hit);
+    if (others.length > 1) return shortVi(e.vi);
+    if (others.length === 1) return glossOf(others[0]!);
+  }
+  return shortVi(e.vi);
+}
+function glossOf(sense: string): string {
+  glossStats.otherSense++;
+  const [first, second] = (sense.split(/[;；]/)[0] ?? "").split(/\s*\(/)[0]!.trim().split(/\s*[,，]\s*/);
+  return second && first!.length + second.length <= 36 ? `${first}, ${second}` : first!.slice(0, 40);
+}
+
+const tokenInfo = new Map<string, { tokens: Array<{ w: string; ids: string[]; start: number }> }>();
 for (const [key, p] of pool) {
   const aligned = alignHanziPinyin(p.zh, p.py);
-  const tokens: Array<{ w: string; ids: string[] }> = [];
-  for (const t of segment(p.zh)) {
+  const han = Array.from(p.zh).filter((c) => HAN.test(c));
+  const tokens: Array<{ w: string; ids: string[]; start: number }> = [];
+  const segs = segment(p.zh);
+  /** Han characters followed directly by another, with no punctuation between: the word after counts only then. */
+  const joined = new Set<number>();
+  { let k = -1, prevHan = false; for (const ch of p.zh) { if (HAN.test(ch)) { if (prevHan) joined.add(k); k++; prevHan = true; } else prevHan = false; } }
+  for (const [si, t] of segs.entries()) {
     const list = byWord.get(t.w);
-    if (!list) { tokens.push({ w: t.w, ids: [] }); continue; }
+    if (!list) { tokens.push({ w: t.w, ids: [], start: t.start }); continue; }
     let ids = list.map((e) => e.id);
     if (aligned) {
-      const sylls = Array.from(t.w).map((_, k) => aligned.sylls[aligned.map[t.start + k]!]!.text);
+      // 儿 shares the syllable of the character before it (nàr for 那儿): each syllable once.
+      const sylls = [...new Set(Array.from(t.w).map((_, k) => aligned.map[t.start + k]!))].map((i) => aligned.sylls[i]!.text);
       const said = plain(sylls.join(""));
       ids = list.filter((e) => {
         if (plain(e.py) !== said) return false;
+        if (TONE_MATTERS.has(t.w)) {
+          const own = alignHanziPinyin(t.w, e.py)?.sylls.map((s) => syllableTone(s.text)).join("");
+          return own === sylls.map((s) => syllableTone(s)).join("");
+        }
         if (t.w.length > 1 || t.w === "一" || t.w === "不") return true;
         return syllableTone(e.py) === syllableTone(sylls[0]!);
       }).map((e) => e.id);
     } else if (polyphone.has(t.w)) ids = [];
-    tokens.push({ w: t.w, ids });
+    if (ids.length > 1 && ids.every((id) => homographs.has(id))) {
+      homographStats.tokens++;
+      const taken = segs.filter((o) => o !== t && o.w.length > 1 && o.w.includes(t.w)).flatMap((o) => (byWord.get(o.w) ?? []).map((e) => e.vi)).join(" ; ").normalize("NFC").toLowerCase();
+      const end = t.start + Array.from(t.w).length - 1;
+      ids = chooseHomograph(ids, p, joined.has(t.start - 1) ? han[t.start - 1] : undefined, joined.has(end) ? segs[si + 1]?.w : undefined, taken);
+      if (!ids.length) homographStats.undecided++;
+    }
+    tokens.push({ w: t.w, ids, start: t.start });
   }
   tokenInfo.set(key, { tokens });
 }
@@ -203,10 +377,15 @@ const knownCharsAt: Array<Set<string>> = [];
 // ---- proper names: Han characters read as part of a capitalised pinyin word (Wáng, Dàwèi)
 // 1 = inside a sentence, 2 = at a sentence start, where a capital does not prove a name.
 const nameMask = new Map<string, number[]>();
+let nameTokens = 0;
+const NAME_HEADS = new Set(Array.from("节路街山湖河江省市县区村镇桥门寺宫园楼店馆站院校岛"));
+const SURNAMES = new Set(Array.from("张王李刘陈杨黄赵周吴马高林白金方江文关孔牛丁宋钱孙朱胡郭何罗梁谢韩唐许冯曹叶田万常石毛包安夏华"));
+const TITLES = new Set(["先生", "老师", "女士", "小姐", "太太", "阿姨", "叔叔", "奶奶", "爷爷", "大爷", "经理", "师傅", "大夫", "医生", "同学", "教授", "主任", "校长", "老板", "律师", "记者", "博士", "总"]);
 for (const [key, p] of pool) {
   const a = alignHanziPinyin(p.zh, p.py);
   const n = hanCount(p.zh);
   const m: number[] = new Array(n).fill(0);
+  const wordAt: number[] = new Array(n).fill(-1);
   if (a) for (let k = 0; k < n; k++) {
     const syl = a.sylls[a.map[k]!];
     if (!syl) continue;
@@ -215,8 +394,45 @@ for (const [key, p] of pool) {
     if (!/^[A-ZĀÁǍÀĒÉĚÈŌÓǑÒ]/.test(p.py.slice(b))) continue;
     const before = p.py.slice(0, b).trim();
     m[k] = before === "" || /[.!?。！？"“”]$/.test(before) ? 2 : 1;
+    wordAt[k] = b;
   }
   nameMask.set(key, m);
+  // A character inside a name is not its word: 张 in Zhāng nǚshì, 小 in Xiǎo Wáng, 海 in Shànghǎi. Only inside a
+  // sentence, where a capital proves a name (names at a sentence start are in content/v4/segmentation.txt). Words
+  // that are names themselves (汉语 Hànyǔ, 中国 Zhōngguó) keep their sentences, and so does the common noun that ends
+  // a name (节 in Jiàoshī Jié, 路 in Rénmín Lù).
+  const toks = tokenInfo.get(key)!.tokens;
+  for (const [ti, t] of toks.entries()) {
+    // A surname at a sentence start shows by what follows: a title (张老师) or a capitalised given name (张伟).
+    if (t.ids.length && m[t.start] === 2 && SURNAMES.has(t.w)) {
+      const next = toks[ti + 1];
+      if (next && (TITLES.has(next.w) || (m[next.start] === 1 && wordAt[next.start] !== wordAt[t.start]))) { t.ids = []; nameTokens++; continue; }
+    }
+    if (!t.ids.length || Array.from(t.w).length !== 1 || m[t.start] !== 1) continue;
+    const same = wordAt.flatMap((b, k) => (b === wordAt[t.start] ? [k] : []));
+    if (same.length > 1 && same[same.length - 1] === t.start && NAME_HEADS.has(t.w)) continue;
+    t.ids = []; nameTokens++;
+  }
+}
+
+// ---- senses of single-character words that are measure words too: a sentence the data lists only under the
+// first sense moves to the measure sense after a numeral or demonstrative (两包饼干, 一笔钱), and from a measure sense
+// to the verb sense before a complement or aspect particle (张开嘴, 刻了几个字, 把信封封好).
+const VERB_AFTER = new Set(Array.from("了着过开好起住上下大完成"));
+let sensesMoved = 0;
+for (const [key, p] of pool) for (const [owner, senseId] of p.senseOf) {
+  const e = entryById.get(owner)!;
+  const senses = ((e.raw.senses ?? []) as Raw[]).map((x) => ({ id: String(x.senseId), pos: String(x.pos ?? "") }));
+  const measure = senses.filter((x) => x.pos.includes("量")), verb = senses.filter((x) => x.pos.includes("动") && !x.pos.includes("量"));
+  if (Array.from(e.w).length !== 1 || !measure.length || measure.length === senses.length) continue;
+  const han = Array.from(p.zh).filter((c) => HAN.test(c));
+  const at = tokenInfo.get(key)!.tokens.filter((t) => t.w === e.w).map((t) => t.start);
+  const measureCtx = at.some((k) => k > 0 && (NUM_BEFORE.has(han[k - 1]!) || DEM_BEFORE.has(han[k - 1]!)));
+  const isMeasure = measure.some((x) => x.id === senseId);
+  let to: string | undefined;
+  if (!isMeasure && measureCtx && measure.length === 1) to = measure[0]!.id;
+  else if (isMeasure && !measureCtx && verb.length === 1 && at.some((k) => VERB_AFTER.has(han[k + 1] ?? ""))) to = verb[0]!.id;
+  if (to && to !== senseId) { p.senseOf.set(owner, to); sensesMoved++; }
 }
 
 // ---- grammar constructions whose words a learner may know before the construction is taught (越……越……,
@@ -306,10 +522,13 @@ function readAt(key: string, pos: number): Reading {
   for (const t of info.tokens) {
     const len = Array.from(t.w).length;
     total += len;
-    const fp = firstPos.get(t.w);
+    // Same form and reading, other word (content/v4/homographs.txt): 两 "lạng" is taught at hp3-h4-10, long after 两 "hai".
+    const chosen = t.ids.length && t.ids.every((id) => homographs.has(id)) ? t.ids.map((id) => lessonPos.get(lessonOf.get(id) ?? "") ?? 9999) : [];
+    const fp = chosen.length ? Math.min(...chosen) : firstPos.get(t.w);
     const ms = mask.slice(k, k + len);
     const isName = ms.length === len && (ms.every((x) => x === 1) || (ms.every((x) => x > 0) && fp === undefined));
-    const seen = (fp !== undefined && fp <= pos) || (fp === undefined && len === 1 && kc.has(t.w));
+    // A compound no entry owns (尺码, 上海) reads as known once all its characters are.
+    const seen = (fp !== undefined && fp <= pos) || (fp === undefined && (len === 1 || opaqueWords.has(t.w)) && Array.from(t.w).every((c) => kc.has(c)));
     if (isName || seen) known += len;
     else if (!unknown.includes(t.w)) {
       unknown.push(t.w);
@@ -366,6 +585,39 @@ function target(e: Entry): number {
 }
 const bigrams = (s: string) => { const c = Array.from(norm(s)); const b = new Set<string>(); for (let i = 0; i < c.length - 1; i++) b.add(c[i]! + c[i + 1]!); return b; };
 const similar = (a: Set<string>, b: Set<string>) => { let n = 0; for (const x of a) if (b.has(x)) n++; return n / Math.max(1, Math.min(a.size, b.size)); };
+/** The words just before and after a word in a sentence (保持 | 安静): what a use of it is paired with. */
+function neighboursOf(k: string, w: string): { left: string; right: string } {
+  const toks = tokenInfo.get(k)!.tokens;
+  const i = toks.findIndex((t) => t.w === w);
+  return { left: i > 0 ? toks[i - 1]!.w : "^", right: i >= 0 && i + 1 < toks.length ? toks[i + 1]!.w : "$" };
+}
+const PARTICLE_AFTER = new Set(["的", "了", "着", "过", "吗", "呢", "吧", "啊", "呀", "嘛", "$"]);
+/**
+ * Easiest first, but a sentence that repeats a pairing already shown waits: after 图书馆里请大家保持安静, the next is
+ * 保持联系 or 保持健康 rather than another 保持安静. The same word after costs 8, the same word before 4, and a sentence
+ * that mostly repeats one already shown (现在大家都离不开互联网 after 现在大家的生活都离不开互联网) 10; an untaught word
+ * costs 12, so ease still comes first.
+ */
+function varied<T extends { k: string; r: { score: number } }>(list: T[], w: string): T[] {
+  const out: T[] = [], rest = [...list], uses = new Map(list.map((c) => [c.k, neighboursOf(c.k, w)]));
+  const grams = new Map(list.map((c) => [c.k, bigrams(pool.get(c.k)!.zh)]));
+  while (rest.length) {
+    let bi = 0, bs = Infinity;
+    rest.forEach((c, i) => {
+      const u = uses.get(c.k)!;
+      let s = c.r.score;
+      for (const o of out) {
+        const v = uses.get(o.k)!;
+        if (v.right === u.right && !PARTICLE_AFTER.has(u.right)) s += 8;
+        if (v.left === u.left && u.left !== "^") s += 4;
+        if (similar(grams.get(o.k)!, grams.get(c.k)!) > 0.5) s += 10;
+      }
+      if (s < bs) { bs = s; bi = i; }
+    });
+    out.push(rest.splice(bi, 1)[0]!);
+  }
+  return out;
+}
 const isQuestion = (zh: string) => /[？?]|吗|呢|什么|哪|谁|几|怎么|多少|为什么/.test(zh);
 const isNeg = (zh: string) => /不|没|别/.test(zh);
 
@@ -380,7 +632,7 @@ for (const [key, info] of tokenInfo) {
 const stats = { words: 0, sentences: 0, own: 0, added: 0, droppedNameSwaps: 0, bySource: { vocab: 0, grammar: 0, dialogue: 0, lesson: 0 } as Record<string, number>, perWord: [] as number[] };
 const audit = { refs: 0, basicRefs: 0, wordsNoBasic: 0, wordsUnder3Basic: 0, words: 0 }; // HSK 3–6 words
 /** The first three sentences a word page shows (basic ones first, then extended ones in list order), HSK 3–6 words. */
-const firstView = { sentences: 0, chars: 0, untaughtWords: 0, untaughtConstruction: 0, overComfy: 0, threeClauses: 0, leans: 0, words: 0, firstUntaught: 0, firstChars: 0 };
+const firstView = { repeatedUse: 0, sentences: 0, chars: 0, untaughtWords: 0, untaughtConstruction: 0, overComfy: 0, threeClauses: 0, leans: 0, words: 0, firstUntaught: 0, firstChars: 0 };
 const rank = { vocab: 0, lesson: 1, grammar: 2, dialogue: 3 } as const;
 
 rmSync(new URL("sentences/", root), { recursive: true, force: true });
@@ -388,6 +640,8 @@ mkdirSync(new URL("sentences/lessons/", root), { recursive: true });
 const shardIndex: Record<string, string[]> = {};
 const shardBytes: number[] = [];
 const wordsByLesson = new Map<string, Entry[]>();
+/** Per lesson: the sentences its word pages show first (three per word), then all of them. */
+const shownFirst = new Map<string, string[]>(), shownAll = new Map<string, string[]>();
 for (const e of entries) wordsByLesson.set(lessonOf.get(e.id)!, [...(wordsByLesson.get(lessonOf.get(e.id)!) ?? []), e]);
 
 for (const lesson of lessonOrder) {
@@ -405,10 +659,13 @@ for (const lesson of lessonOrder) {
     if (index.has(key)) return index.get(key)!;
     const p = pool.get(key)!;
     const r = reading(key);
-    const gl = r.unknown.filter((w) => byWord.has(w)).slice(0, 5).map((w) => {
-      const e = [...(byWord.get(w) ?? [])].sort((a, b) => a.L - b.L)[0]!;
-      return [w, e.py, shortVi(e.vi), e.L];
-    });
+    // The gloss of the entry the sentence uses: 才 "mới" or 才 "tài năng", none when it is undecided.
+    const tokens = tokenInfo.get(key)!.tokens;
+    const gl = r.unknown.flatMap((w) => {
+      const ids = new Set(tokens.filter((t) => t.w === w).flatMap((t) => t.ids));
+      const e = (byWord.get(w) ?? []).filter((x) => ids.has(x.id)).sort((a, b) => a.L - b.L)[0];
+      return e ? [[w, e.py, glossVi(e, p.vi), e.L]] : [];
+    }).slice(0, 5);
     const id = "s-" + createHash("sha1").update(norm(p.zh)).digest("hex").slice(0, 10);
     const row: Raw = { id, zh: p.zh, py: p.py, vi: p.vi, src: p.src, ref: p.ref };
     if (p.sp) row.sp = p.sp;
@@ -448,19 +705,25 @@ for (const lesson of lessonOrder) {
     let basic = basicOwn;
     let hasQ = chosen.some((c) => isBasic(c) && isQuestion(pool.get(c.k)!.zh));
     let hasN = chosen.some((c) => isBasic(c) && isNeg(pool.get(c.k)!.zh));
-    for (const pass of [0, 1]) for (const c of others) {
+    // A question and a negative first if the word has none, then sentences pairing the word with something new.
+    const pairedWith = new Set(chosen.filter((c) => isBasic(c)).map((c) => neighboursOf(c.k, e.w).right));
+    for (const pass of [0, 1, 2]) for (const c of others) {
       if (basic >= want) break;
       const zh = pool.get(c.k)!.zh;
+      const right = neighboursOf(c.k, e.w).right;
       if (pass === 0 && !((!hasQ && isQuestion(zh)) || (!hasN && isNeg(zh)))) continue;
-      if (take(c, true)) { basic++; hasQ ||= isQuestion(zh); hasN ||= isNeg(zh); }
+      if (pass === 1 && pairedWith.has(right) && !PARTICLE_AFTER.has(right)) continue;
+      if (take(c, true)) { basic++; hasQ ||= isQuestion(zh); hasN ||= isNeg(zh); pairedWith.add(right); }
     }
     // A few slightly harder project sentences for words that still have little to read.
     if (chosen.length < Math.min(want, 6)) for (const c of all.filter((x) => !x.own && x.n <= 30 && x.r.cov >= 0.75).sort(byEase)) {
       if (chosen.length >= Math.min(want, 6)) break;
       take(c, true);
     }
-    const ordered = [...chosen.filter((c) => isBasic(c)).sort(byEase), ...chosen.filter((c) => !isBasic(c)).sort(byEase)];
+    const ordered = [...varied(chosen.filter((c) => isBasic(c)).sort(byEase), e.w), ...varied(chosen.filter((c) => !isBasic(c)).sort(byEase), e.w)];
     basicCount[e.id] = ordered.filter((c) => isBasic(c)).length;
+    shownFirst.set(lesson, [...(shownFirst.get(lesson) ?? []), ...ordered.slice(0, 3).map((c) => c.k)]);
+    shownAll.set(lesson, [...(shownAll.get(lesson) ?? []), ...ordered.map((c) => c.k)]);
     words[e.id] = ordered.map(({ k }) => {
       const i = put(k);
       const sense = pool.get(k)!.senseOf.get(e.id);
@@ -474,6 +737,8 @@ for (const lesson of lessonOrder) {
       const nb = basicCount[e.id]!;
       const view = [...ordered.slice(0, Math.min(nb, 5)), ...ordered.slice(nb, nb + Math.max(0, 3 - nb))].slice(0, 3);
       firstView.words++;
+      const rights = view.map((c) => neighboursOf(c.k, e.w).right).filter((w) => !PARTICLE_AFTER.has(w));
+      if (new Set(rights).size < rights.length) firstView.repeatedUse++;
       view.forEach((c, k) => {
         firstView.sentences++; firstView.chars += c.n;
         if (c.r.unknown.length) firstView.untaughtWords++;
@@ -501,6 +766,7 @@ for (const a of authored) {
   if (!r.basic) authoredProblems.push(`not basic (cov ${r.cov.toFixed(2)}, ${r.n} chars) ${a.v} ${entryById.get(a.v)!.w}: ${a.zh}  untaught: ${[...r.unknown, ...r.grammar].join(" ")}`);
 }
 for (const x of authoredProblems) console.log("AUTHORED", x);
+console.log("segmentation rules", segRules.length, "opaque words", opaqueWords.size, "| same-reading tokens", homographStats.tokens, "undecided", homographStats.undecided, "| name characters", nameTokens, "| senses moved", sensesMoved, "| glosses from another sense", glossStats.otherSense);
 
 // ---- background words for a learner who studied HSK 2.0 levels 1-2 (2010 lists) and starts at HSK 3.0 level 3:
 // the HSK 3.0 level 1-2 words those lists did not have, and the HSK 3-6 lessons whose dialogues and reading use them.
@@ -518,12 +784,24 @@ const supplementIds = new Set(supplement.map((e) => e.id));
 const lessonLines = new Map<string, string[]>();
 for (const [key, p] of pool) if (p.src === "lesson") lessonLines.set(p.ref, [...(lessonLines.get(p.ref) ?? []), key]);
 const backgroundByLesson: Record<string, string[]> = {};
-for (const lesson of lessonOrder) {
-  if ((lessonLevel.get(lesson) ?? 0) < 3) continue;
+const upper = lessonOrder.filter((lesson) => (lessonLevel.get(lesson) ?? 0) >= 3);
+for (const lesson of upper) {
   const found: string[] = [];
   for (const k of lessonLines.get(lesson) ?? []) for (const t of tokenInfo.get(k)?.tokens ?? []) for (const id of t.ids) if (supplementIds.has(id) && !found.includes(id)) found.push(id);
   if (found.length) backgroundByLesson[lesson] = found;
 }
+// A word no lesson text uses goes to the first lesson whose word pages show it: in their first three sentences,
+// else further down (超市 in hp3-h3-02: 你刚才在超市买了什么？).
+const inText = new Set(Object.values(backgroundByLesson).flat());
+let fromSentences = 0;
+for (const shown of [shownFirst, shownAll]) for (const e of supplement) {
+  if (inText.has(e.id)) continue;
+  const lesson = upper.find((l) => (shown.get(l) ?? []).some((k) => tokenInfo.get(k)!.tokens.some((t) => t.ids.includes(e.id))));
+  if (!lesson) continue;
+  (backgroundByLesson[lesson] ??= []).push(e.id);
+  inText.add(e.id); fromSentences++;
+}
+const unplaced = supplement.filter((e) => !inText.has(e.id)).map((e) => e.w);
 const backgroundFile = {
   version: 1,
   builtBy: "scripts/build-sentence-bank.ts",
@@ -538,7 +816,8 @@ writeFileSync(new URL("curriculum/v4/background-hsk2.json", root), JSON.stringif
   const tiers = [1, 2, 3].map((n) => backgroundFile.words.filter((w) => w.tier === n).length);
   const perLesson = Object.values(backgroundByLesson).map((ids) => ids.filter((id) => tierOf(entryById.get(id)!.w) >= 2).length).sort((a, b) => a - b);
   console.log("background words:", supplement.length, "tiers 1/2/3:", tiers.join("/"), "old-list words:", oldWords.length,
-    "tier 2-3 words per HSK 3-6 lesson text: min", perLesson[0], "median", perLesson[Math.floor(perLesson.length / 2)], "max", perLesson[perLesson.length - 1]);
+    "tier 2-3 words per HSK 3-6 lesson: min", perLesson[0], "median", perLesson[Math.floor(perLesson.length / 2)], "max", perLesson[perLesson.length - 1],
+    "| placed by word-page sentences:", fromSentences, "| in no lesson:", unplaced.join(" ") || "none");
 }
 writeFileSync(new URL("curriculum/lesson-words.json", root), JSON.stringify({ version: 1, lessons: shardIndex }));
 // Full vocabulary entries per lesson, same content as vocab/hskN.json.
@@ -570,6 +849,7 @@ const manifest = {
     longerThanComfortable: +(firstView.overComfy / firstView.sentences).toFixed(3),
     threeOrMoreClauses: +(firstView.threeClauses / firstView.sentences).toFixed(3),
     leaningOnContext: +(firstView.leans / firstView.sentences).toFixed(3),
+    wordsRepeatingTheWordAfter: +(firstView.repeatedUse / firstView.words).toFixed(3),
     firstSentence: { meanChars: +(firstView.firstChars / firstView.words).toFixed(1), withUntaughtWords: +(firstView.firstUntaught / firstView.words).toFixed(3) }
   },
   rejected

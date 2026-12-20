@@ -1,0 +1,42 @@
+# Rules for the sentence-bank segmenter (scripts/build-sentence-bank.ts), which splits a sentence into the fewest
+# vocabulary words. It knows only the HSK list, so it misreads some strings: 不得以任何理由 as 不 得以, 几天才能 as
+# 几 天才 能, 七点十分 as 七 点 十分, 日本人 as 日 本人. Each rule is matched against the sentence with its
+# punctuation; several rules may share a line, separated by spaces.
+#   |      a word boundary that must exist here
+#   {…}    these characters stay one word; if no entry owns it (an idiom, a loanword, a name, a compound whose
+#          character has another meaning), no character inside is read as a word of its own
+#   [..]   one character from the set ([^..] any other);  ^ $  start and end of the sentence
+# Found by comparing the bank with an independent segmenter (jieba) and the sentences' Vietnamese, 2026-12-20.
+
+# ---- boundaries
+不得|以
+[几两三四五六七八九十百每这那前后一当半整聊今昨明雨]天|[才上下真]
+家|常 [聊拉唠话叙从些点]{家常} {家常}[，,。！!？?的话菜便饭]
+点十|分 差十|分
+日本|人 寄存|在 改造|成 打造|成 预算|是 预算|了 总算|是 书本|能 比分|为 长期|待 多样性|能 [难值记觉懂获取赢显晓舍使免省]得|了 降低|碳 雨水|流
+后|退换 后|人事 要|点菜 晚|点儿 普通|话题 换算成|分数 为|此事 照看|好 很大|多 在|场上 面对|接下来 着|凉爽
+能|干完 先|前往 [一二三四五六七八九十几]成|年轻 夜里|头疼 响应|当地 年|代码 极大|地 [十百千万]多|元 夺得|了 好|不了 星期一|再
+行动|力 青瓷|器皿 就|读完 何种|地位 周一|同一 同一|时段 随即|便 不用|餐具 丝毫|不 办好|不 天空|中 [李周王张]明|明天
+|法语
+的|话题 各|地区 个别|的 你|好运 家|人口 来源|于 起源|于 不|适用 上|来往 号|码头 有|名气 太空|中 特|地道[，,。！!]
+电子|书籍 忍受|不了 早晚|会 木|材质 跟随|着 开|发票 一路|上 出现|在 退落|后
+
+# ---- words kept whole only where they are that word
+# 才能 "talent" is a noun; before a verb it is 才 + 能: 只有多练，才能说好.
+才|能 [有的其]{才能} {才能}[，,。！!？?、的和与] {才能}$
+# 得了 "enough!" and 算了 "forget it" end or open a clause; elsewhere 得 + 了 (他得了第一名), 算 + 了 (我算了一下).
+得|了 {得了}[，,。！!？?] ^{得了} {不得了}
+算|了 ^{算了} [就不是吧：:，,]{算了}
+# 好不 "how very" comes before an adjective of feeling: 好不热闹; 天气很好不冷 is 好 + 不.
+好|不 {好不}[热向容高快开伤]
+也|好 {也好}[，,] [这那]样{也好} 不[^，,。]{也好}
+
+# ---- compounds no entry owns
+# idioms
+{死记硬背} {突如其来} {迫不及待} {以防万一} {无牵无挂} {闭口不谈} {井井有条} {无缘无故} {无边无际} {不可开交}
+{力所能及} {热火朝天} {派上用场} {此路不通} {顺其自然} {心里有数} {绕弯子} {告一段落} {表哥} {表弟} {表妹} {表姐} {团建} {流浪}
+# loanwords and names
+{马拉松} {沙拉} {三明治} {落基} {法语} {日本} {美国} {英国} {上海} {云南} {广州} {深圳} {浙江} {江南} {香山} {桂林}
+{大卫} {兵马俑} {北京} {南京} {西湖} {天津} {杭州} {西安} {香港} {长城} {长江} {黄河}
+# a character with another meaning than its own word: 尺 "thước" in 尺码 "cỡ", 牙 "răng" in 蓝牙
+{尺码} {草莓} {膝盖} {蓝牙} {气色} {代码} {便饭} {招牌} {走神} {抛锚} {平板} {划算} {记性} {香喷喷}

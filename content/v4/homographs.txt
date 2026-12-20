@@ -1,0 +1,63 @@
+# Entries with the same written form and the same reading (会 "biết" and 会 "cuộc họp"), read by
+# scripts/build-sentence-bank.ts. Pinyin cannot tell them apart, so a sentence goes to:
+#   1. the entry it was written for, if it is one of them;
+#   2. after a numeral or demonstrative (两本, 这局), the measure-word entry, unless a measure word or 百/千/万/亿
+#      follows (一两次, 两千: then not the measure-word entry);
+#   3. the entry with the longest cue word found in the sentence's Vietnamese (whole words), not counting a cue
+#      that is also the meaning of a longer word of the sentence with the same character ("cuộc họp" for 会议);
+#   4. the entry marked *, or, if none is marked, a non-measure entry left alone; otherwise no entry.
+# Format: id form [*] | cue; cue; ...
+# A cue written -phrase is taken out of the Vietnamese before the cues are looked for: 生 in 实习生 is not "sinh"
+# although "thực tập sinh" holds the word.
+v-10 本 | quyển; cuốn
+v-2040 本 | vốn; vốn dĩ; lẽ ra; bản thân
+v-33 点 * | giờ; chút; ít; điểm; chấm; giọt
+v-336 点 | gọi; chọn; đặt món; gọi món
+v-82 会 * | biết; sẽ; có thể
+v-683 会 | họp; buổi họp; cuộc họp; hội nghị; hiệp hội; hội thảo; đại hội
+v-111 两 * | hai
+v-1473 两 | lạng
+v-218 喂 * | a lô; alô; này
+v-3195 喂 | cho ăn; đút; mớm; bón
+v-311 别 * | đừng; chớ
+v-2066 别 | chia tay; từ biệt; cài; gài; ghim
+v-334 等 * | đợi; chờ
+v-1147 等 | vân vân; v.v; hạng; bậc; như
+v-350 过去 | qua; sang; đi qua; trôi qua; qua đi
+v-660 过去 | quá khứ; trước đây; trước kia; ngày trước; hồi trước; đã qua
+v-357 花 | tiêu; tốn; mất; bỏ ra; dành
+v-358 花 | hoa; bông
+v-403 面 * | phía; bên; tấm; bức; hướng
+v-2767 面 | bề mặt; khía cạnh; phương diện
+v-486 站 | trạm; bến; ga; điểm dừng
+v-966 站 | đứng; đứng dậy
+v-544 才 * | mới; chỉ
+v-2083 才 | có tài; tài năng; nhân tài; tài giỏi; tài hoa
+v-591 地方 * | nơi; chỗ; địa điểm
+v-3892 地方 | địa phương; chính quyền; vùng
+v-635 该 * | nên; phải; đến lượt; cần
+v-4013 该 | nói trên; này; đó; ấy
+v-1078 乘 * | đi; ngồi; nhân
+v-3757 乘 | nhân dịp; nhân lúc; tranh thủ; thừa dịp
+v-1382 结果 * | kết quả; kết cục; cuối cùng; rốt cuộc
+v-4282 结果 | kết trái; ra quả; ra trái; đơm hoa
+v-1646 生 | sinh; đẻ; nảy sinh; sinh ra; -sinh viên; -học sinh; -thực tập sinh; -nghiên cứu sinh; -thí sinh
+v-1647 生 | sống; chưa chín; tái; non; lạ; sượng; lã
+v-1650 省 | tỉnh
+v-2998 省 | tiết kiệm; đỡ; bớt; lược; khỏi
+v-2132 称 * | cân; gọi là; xưng; khen
+v-2133 称 | cho biết; nói rằng; tuyên bố; cho rằng; khẳng định
+v-2369 副 | đôi; cặp; bộ
+v-4007 副 | phó; phụ
+v-2825 批 * | lô; đợt; mẻ; tốp; loạt
+v-2826 批 | phê; duyệt; phê duyệt; chỉ trích; phê bình; chấm
+v-2989 升 * | tăng; lên; thăng; mọc; dâng
+v-4769 升 | lít
+v-3098 所 | ngôi; căn; nơi; sở
+v-4854 所 * | điều; những gì; cái mà
+v-3499 支 | chiếc; cây; ngọn; đội; bài
+v-5294 支 | chống; đỡ; dựng; duy trì; chi; trả; ủng hộ
+v-4341 局 | ván; hiệp; trận; séc; kèo; cuộc
+v-4342 局 | cục; sở; bưu điện; công an; cảnh sát
+v-4450 料 | nguyên liệu; vật liệu; chất liệu; thức ăn; gia vị
+v-4451 料 | ngờ; đoán; liệu trước; dự liệu; lường

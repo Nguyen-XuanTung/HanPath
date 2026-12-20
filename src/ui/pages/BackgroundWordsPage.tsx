@@ -44,7 +44,7 @@ export default function BackgroundWordsPage() {
   return <div className="hp-learn">
     <h1>Từ nền HSK 1-2 (chuẩn 3.0)</h1>
     <p className="hp-learn-sub">Danh sách HSK 1-2 cũ (2010) có 297 từ. Chuẩn HSK 3.0 có 500 từ ở hai cấp này; {words.length} từ dưới đây không có trong danh sách cũ.
-      Không cần học hết trước khi vào HSK 3: mỗi bài HSK 3 trở lên sẽ nhắc những từ nền mà hội thoại và bài đọc của bài dùng đến.</p>
+      Không cần học hết trước khi vào HSK 3: mỗi bài HSK 3 trở lên sẽ nhắc những từ nền mà hội thoại, bài đọc hoặc câu ví dụ của bài dùng đến.</p>
     {prefs.priorStudy !== "hsk2_2010"
       ? <section className="hp-card">
         <p>Bạn đã học HSK 1-2 theo giáo trình cũ? Bật lựa chọn này để bắt đầu từ HSK 3 và nhận gợi ý từ nền trong từng bài.</p>

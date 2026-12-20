@@ -246,3 +246,9 @@ v-4647 | 这个办法很巧妙。 | Cách này rất khéo léo.
 v-3790 | 你说的和他说的有些出入。 | Điều bạn nói và điều anh ấy nói có phần chênh lệch.
 v-4328 | 这次竞赛有很多学生报名。 | Cuộc thi lần này có rất nhiều học sinh đăng ký.
 v-4199 | 现在很少有人用火柴了。 | Bây giờ rất ít người còn dùng diêm.
+
+# Bù cho từ mất câu sai nghĩa khi sửa cách tách từ (2026-12-20).
+v-4980 | 他想去中国留学，为此每天都学习汉语。 | Anh ấy muốn sang Trung Quốc du học, vì thế ngày nào cũng học tiếng Trung.
+v-4605 | 他不小心把水泼到了我的衣服上。 | Anh ấy vô ý hắt nước lên áo tôi.
+v-4893 | 天下没有免费的午餐。 | Trên đời không có bữa trưa nào miễn phí. || Tiānxià méiyǒu miǎnfèi de wǔcān.
+v-4340 | 他们救助了很多流浪动物。 | Họ đã cứu trợ rất nhiều động vật lang thang. || Tāmen jiùzhù le hěn duō liúlàng dòngwù.

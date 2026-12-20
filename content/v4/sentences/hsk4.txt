@@ -395,3 +395,15 @@ v-1724 | 他很讨厌别人迟到。 | Anh ấy rất ghét người khác đế
 v-1994 | 他做梦都想去中国。 | Anh ấy mơ cũng muốn đi Trung Quốc.
 v-1791 | 她写的字又小又细。 | Chữ cô ấy viết vừa nhỏ vừa mảnh.
 v-1363 | 这家商店降低了价格。 | Cửa hàng này đã hạ giá.
+
+# Bù cho từ mất câu sai nghĩa khi sửa cách tách từ (2026-12-20).
+v-1828 | 大家都知道这件事的重要性。 | Mọi người đều biết tầm quan trọng của việc này.
+v-1086 | 我没听清楚，你能重说一遍吗？ | Tôi nghe không rõ, bạn có thể nói lại một lần không? || Wǒ méi tīng qīngchu, nǐ néng chóng shuō yí biàn ma?
+v-1781 | 这种饮料是无糖的。 | Loại đồ uống này không có đường.
+v-1781 | 我要一杯无糖的绿茶。 | Cho tôi một cốc trà xanh không đường.
+v-1879 | 这个房间是用来看书的。 | Căn phòng này dùng để đọc sách.
+v-1147 | 我喜欢吃苹果、香蕉等水果。 | Tôi thích ăn các loại trái cây như táo, chuối.
+v-1466 | 我会做很多中国菜，例如饺子和面条。 | Tôi biết nấu nhiều món Trung Quốc, ví dụ như sủi cảo và mì. || Wǒ huì zuò hěn duō Zhōngguó cài, lìrú jiǎozi hé miàntiáo.
+v-1473 | 我要三两饺子。 | Tôi muốn ba lạng sủi cảo.
+v-1473 | 一斤是十两。 | Một cân là mười lạng.
+v-1812 | 北京有很多好吃的小吃。 | Bắc Kinh có rất nhiều món ăn vặt ngon.

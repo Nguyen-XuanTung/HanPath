@@ -70,7 +70,8 @@ export function WordPeek({ w, state, onChange }: { w: PeekWord; state?: WordStat
 
 /**
  * In an HSK 3-6 lesson, for a learner who studied the HSK 2.0 levels 1-2 lists: the level 1-2 words of HSK 3.0 that
- * this lesson's dialogues and reading use and those lists did not have. Words built only from old characters
+ * this lesson's dialogues, reading or word-page sentences use and those lists did not have (a word no lesson text
+ * uses is placed where its sentences first show it). Words built only from old characters
  * (他们, 洗手间) are left to the background page; known words and words under review disappear.
  */
 export function LessonBackground({ lessonId, level }: { lessonId: string; level: HskLevel }) {
@@ -94,7 +95,7 @@ export function LessonBackground({ lessonId, level }: { lessonId: string; level:
   const current = pending.find((w) => w.id === open);
   return <details className="hp-bg">
     <summary>Từ nền HSK 1-2 trong bài <span className="hp-ra-count">{pending.filter((w) => !states.has(w.id)).length} từ</span></summary>
-    <p className="hp-muted">Giáo trình HSK 2 cũ chưa dạy những từ này, còn hội thoại và bài đọc của bài có dùng. Bấm một từ để xem nhanh.</p>
+    <p className="hp-muted">Giáo trình HSK 2 cũ chưa dạy những từ này, còn hội thoại, bài đọc hoặc câu ví dụ của bài có dùng. Bấm một từ để xem nhanh.</p>
     <div className="hp-chips" role="group" aria-label="Từ nền trong bài">
       {pending.map((w) => <button key={w.id} type="button" className="hp-chip" aria-expanded={open === w.id} aria-pressed={states.has(w.id)} onClick={() => setOpen(open === w.id ? "" : w.id)}>
         <span lang="zh-Hans">{w.w}</span><small className="hp-muted">&nbsp;{chipGloss(w.vi)}</small></button>)}

@@ -458,3 +458,16 @@ v-2897 | 他的爷爷去年去世了。 | Ông của anh ấy đã qua đời n�
 v-3254 | 你听，楼上有响声。 | Bạn nghe kìa, trên lầu có tiếng động.
 v-2752 | 我买了一支毛笔。 | Tôi đã mua một cây bút lông.
 v-3299 | 这两件事的性质不一样。 | Tính chất của hai việc này không giống nhau.
+
+# Bù cho từ mất câu sai nghĩa khi sửa cách tách từ (2026-12-20): câu của 才 "mới", 喂 "a lô", 别 "đừng" không còn gắn vào nghĩa khác.
+v-2083 | 他是一个很有才的年轻人。 | Anh ấy là một người trẻ rất có tài.
+v-2083 | 这个孩子从小就很有才。 | Đứa trẻ này từ nhỏ đã rất có tài.
+v-2796 | 我姐姐又聪明又能干。 | Chị tôi vừa thông minh vừa giỏi giang.
+v-2772 | 这个孩子很敏感，你说话要小心。 | Đứa trẻ này rất nhạy cảm, bạn nói chuyện phải cẩn thận.
+v-3195 | 奶奶每天早上都去公园喂鸟。 | Sáng nào bà cũng ra công viên cho chim ăn.
+v-2525 | 请写上你的姓名及电话号码。 | Hãy ghi họ tên và số điện thoại của bạn.
+v-2066 | 她在衣服上别了一朵花。 | Cô ấy cài một bông hoa lên áo.
+v-2767 | 这张纸的两面都写满了字。 | Cả hai mặt của tờ giấy đều viết kín chữ.
+v-2954 | 她善于学习外语。 | Cô ấy giỏi học ngoại ngữ.
+v-2055 | 你没有必要担心。 | Bạn không cần phải lo lắng.
+v-3584 | 总体来说，这次考试不太难。 | Nhìn chung, kỳ thi lần này không khó lắm.
