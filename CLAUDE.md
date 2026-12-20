@@ -18,7 +18,13 @@
 - Bài cũ `l-*` (300) và `c-*` (295): `LessonPlayerPage.tsx` + `public/data/lessons/`. Ánh xạ sang 3.0 ở `src/domain/sync/curriculumV3Migration.ts`.
 - Daily Chinese 9 bước (một lộ trình song song): `src/ui/components/DailyChineseSession.tsx`, `/study-plan?mode=daily`.
 - FSRS: `src/domain/fsrs/`, trang `/review` (`DailyReviewPage.tsx`). Trong bài 3.0, nút "Xong nhóm này" tạo đúng 1 thẻ `meaning_recall` cho mỗi từ chưa có thẻ (`src/domain/fsrs/learnedWords.ts`). Không bao giờ ghi đè thẻ cũ.
-- 4.0: học từ `src/ui/components/learn/` (WordStudy, HanziLayers, GrammarFocus, ReadAloud, speech.ts, focusLesson.ts), `/practice` (đọc liên tục), `/word/:id`, `/words/:setId`. Trang đầu lấy bài đang học từ `focusLesson.ts`. GrammarFocus chỉ tải sổ tay ngữ pháp khi mở phần ngữ pháp.
+- 4.0: học từ `src/ui/components/learn/` (WordStudy, HanziLayers, GrammarFocus, ReadAloud, speech.ts, focusLesson.ts), `/practice` (đọc liên tục), `/word/:id`, `/words/:setId`. Daily Chinese lấy bài đang học từ `focusLesson.ts`. GrammarFocus chỉ tải sổ tay ngữ pháp khi mở phần ngữ pháp.
+- Giao diện 4.2:
+  - Trang đầu `DashboardPage.tsx`: bài đang học bên cạnh một danh sách (lớp `hp-home-*` trong `theme.css`). Chỉ vẽ khi đã đọc xong prefs (`loaded`), tiến độ, mục lục, gợi ý đọc và số từ nền; vẽ sớm thì bố cục nhảy và câu hỏi "đã học HSK 2 cũ?" hiện sai.
+  - `curriculumV3/lessonSteps.ts`: tên 5 phần và chỗ mở lại của bài, dùng chung cho trang đầu, mục lục (`CurriculumCatalog`, `catalog.css`) và bài.
+  - `/review`: thẻ trước; bộ lọc và hồ sơ 8 chiều nằm trong `details.hp-review-tools`. Chưa có thẻ thì báo ngay; có thẻ thì chờ dữ liệu từ rồi mới hiện, không hiện "không còn thẻ" giả.
+  - Trong bài, `.hp-chapter :is(button,select,summary)` có cỡ tối thiểu 44px. Từ trong reader là đích chạm nội dòng nên được miễn (`reader.css`), nếu không từng chữ bị giãn rời.
+  - Công thức ngữ pháp vẽ từ `formulas[].parts` của sổ tay (`Formula` trong `GrammarFocus.tsx`).
 - Trang từ (WordStudy, 4.1.1), theo thứ tự:
   - nghĩa và bẫy Hán Việt; hình nhỏ bên cạnh nghĩa nếu từ có hình (catalog `src/domain/visualLearning/`, hoặc với HSK 3–6 là hình có sẵn trong `public/assets/vocab` đã duyệt từng hình ở `content/v4/word-images.txt`, sinh `wordImages.ts` bằng `python scripts/v4/build_word_images.py`; không thêm hình chỉ gần nghĩa);
   - `WordMemory`, luôn mở:

@@ -128,6 +128,15 @@ Bộ báo cáo nghiệm thu kỹ thuật và chất lượng:
 - Họ từ trên trang từ: các từ có cùng chữ với cùng âm và cùng nghĩa (发现 → 出发, 发展), âm khác tách riêng (头发 fà). Từ phiên âm như 沙发 không bị gom. Bấm một từ để xem nhanh ngay tại chỗ.
 - Học liệu do Claude soạn và kiểm tra bằng script, chưa có người bản ngữ duyệt.
 
+## HanPath 4.2: hoàn thiện giao diện
+
+- Trang đầu: bài đang học, chỗ sẽ mở lại (phần và nhóm từ) và nút Tiếp tục; bên cạnh là một danh sách ôn tập, từ nền, sửa lỗi, nghe đọc và gợi ý đọc. Trang chỉ hiện khi đã đọc xong tiến độ, nên không nhảy.
+- Mục lục HSK: mỗi bài ghi chưa học, đang học (ở phần nào) hoặc đã xong; thẻ "Đang học" đưa thẳng về bài dở.
+- Trang từ: hình nhỏ không còn ép nghĩa trên điện thoại; ô cấu tạo không để dấu + lơ lửng; mẹo nhớ có nhãn liên tưởng ngắn; cụm từ xếp lưới; cảnh báo chỉ có vạch màu.
+- Ngữ pháp hiện công thức thành từng phần (cố định, bắt buộc, có thể bỏ). Hội thoại không còn giãn rời từng chữ; mỗi người nói một màu.
+- Ôn tập: thẻ lên đầu, bộ lọc và hồ sơ trí nhớ gom vào một mục thu gọn, không hiện dòng 0/0. Thanh nghe đọc: phát, lặp, câu trước/sau cùng một hàng.
+- Không thêm thư viện; gói tải đầu tăng khoảng 1,6 KB (gzip). Dữ liệu học, ID, FSRS, ghi chú, sao lưu và đồng bộ không đổi.
+
 ## Bản thử HanPath 3.0
 
 [Preview và rollback](HANPATH_3_RELEASE.md) · [Phiếu nghiệm thu](HANPATH_3_ACCEPTANCE.md) · [Bảo toàn tiến độ](HANPATH_3_MIGRATION.md). Bản thử trên nhánh riêng, chưa được duyệt phát hành.
