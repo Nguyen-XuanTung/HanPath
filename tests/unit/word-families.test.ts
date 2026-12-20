@@ -28,17 +28,39 @@ describe("word families", () => {
     }
   });
 
-  it("a word appears at most once under each of its characters", () => {
+  it("a compound appears at most once under each of its characters; a root word only in groups of its own reading", () => {
     for (const shard of Object.values(shards)) for (const [char, groups] of Object.entries(shard)) {
-      const ids = groups.flatMap((g) => g.w.map((m) => m[0]));
+      const ids = groups.flatMap((g) => g.w.filter((m) => m[1].length > 1).map((m) => m[0]));
       expect(new Set(ids).size, char).toBe(ids.length);
+      for (const g of groups) for (const [id, word, py] of g.w) if (word === char) expect(py.toLowerCase(), `${char} ${id}`).toBe(g.py);
     }
   });
 
-  it("loanwords and words whose meaning is not built from their characters are left out", () => {
-    for (const shard of Object.values(shards)) for (const groups of Object.values(shard)) for (const g of groups) for (const [id] of g.w) {
-      expect(["loanword", "idiomatic"]).not.toContain(vocab.get(id)?.compoundAnalysis?.kind);
+  it("the root word joins the compounds that share its meaning, not every compound with its character", () => {
+    const together = (char: string, a: string, b: string) => groupsOf(char).some((g) => g.w.some((m) => m[1] === a) && g.w.some((m) => m[1] === b));
+    expect(together("学", "学", "学习")).toBe(true);
+    expect(together("学", "学", "同学")).toBe(true);
+    expect(together("学", "学", "数学")).toBe(false);
+    expect(together("学", "数学", "科学")).toBe(true);
+    expect(together("发", "发", "发送")).toBe(true);
+    expect(together("发", "发", "头发")).toBe(false);
+    expect(together("生", "生", "学生")).toBe(false);
+    expect(together("生", "学生", "留学生")).toBe(true);
+    const raw = groupsOf("生").find((g) => g.w.some((m) => m[0] === "v-1647" ) && g.w.some((m) => m[1] === "生活"));
+    expect(raw).toBeUndefined();
+    expect(together("长", "长", "长期")).toBe(true);
+    expect(together("长", "长", "校长")).toBe(true);
+    const chang = groupsOf("长").find((g) => g.w.some((m) => m[0] === "v-314"))!;
+    expect(chang.w.some((m) => m[1] === "校长")).toBe(false);
+    expect(chang.w.some((m) => m[0] === "v-968")).toBe(false);
+  });
+
+  it("multi-character loanwords and idiomatic words are not split into characters", () => {
+    // A one-character loanword is a whole word, not split: 卡 "thẻ" rightly heads 信用卡 and 银行卡.
+    for (const shard of Object.values(shards)) for (const groups of Object.values(shard)) for (const g of groups) for (const [id, word] of g.w) {
+      if (word.length > 1) expect(["loanword", "idiomatic"], `${word}`).not.toContain(vocab.get(id)?.compoundAnalysis?.kind);
     }
+    expect(Object.values(shards).some((s) => (s["沙"] ?? []).some((g) => g.w.some((m) => m[1] === "沙发")))).toBe(false);
   });
 
   it("one character with two readings or meanings gives separate families", () => {

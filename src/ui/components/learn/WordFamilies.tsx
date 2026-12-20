@@ -6,12 +6,13 @@ import { chipGloss, useWordStates, WordPeek, type PeekWord } from "./BackgroundW
 const SHOW = 8;
 const peek = (m: FamilyMember): PeekWord => ({ id: m[0], w: m[1], py: m[2], vi: m[3], L: m[4] });
 
-interface CharFamily { char: string; own?: FamilyGroup; otherReadings: FamilyGroup[]; all: FamilyGroup[] }
+interface CharFamily { char: string; own: FamilyGroup[]; otherMeanings: FamilyGroup[]; otherReadings: FamilyGroup[] }
 
 /**
  * Words related through one character of this word, grouped by the meaning that character has in them
- * (scripts/v4/build_families.py). 发现 shows 出发, 发展… (发 fā "phát ra") and, apart, 头发 (发 fà "tóc").
- * Loanwords and idiomatic words are not split into characters.
+ * (scripts/v4/build_families.py). 发现 shows 发 itself, 出发, 发表… (发 fā "phát ra") and, apart, 头发 (发 fà "tóc").
+ * On a single-character word (学) the compounds that share one of its senses come first (学习, 同学), and its other
+ * meanings in compounds get one line each (数学, 科学: "môn học"). Loanwords and idiomatic words are not split.
  */
 export function WordFamilies({ v }: { v: VocabEntry }) {
   const chars = useMemo(() => Array.from(new Set(Array.from(v.simplified).filter((c) => /\p{Script=Han}/u.test(c)))), [v.simplified]);
@@ -31,25 +32,31 @@ export function WordFamilies({ v }: { v: VocabEntry }) {
     if (!map || whole) return [];
     return chars.map((char) => {
       const groups = map.get(char) ?? [];
-      const own = groups.find((g) => g.w.some((m) => m[0] === v.id));
+      // A compound is in one group per character; a root word can be in one group per sense.
+      const own = groups.filter((g) => g.w.some((m) => m[0] === v.id));
+      const reading = own[0]?.py ?? v.pinyinDisplay.toLowerCase();
+      const rest = groups.filter((g) => !own.includes(g) && !g.suffix && g.w.some((m) => m[0] !== v.id));
       // Each other reading once, by its largest group (groups come sorted by size): 结 jié next to 结实 jiēshi.
       const otherReadings: FamilyGroup[] = [];
-      for (const g of groups) {
-        if (!own || g === own || g.suffix || g.py === own.py || otherReadings.some((o) => o.py === g.py)) continue;
-        if (otherReadings.length < 2) otherReadings.push(g);
-      }
-      return { char, own, otherReadings, all: groups.filter((g) => !g.suffix) };
+      for (const g of rest) if (g.py !== reading && !otherReadings.some((o) => o.py === g.py) && otherReadings.length < 2) otherReadings.push(g);
+      const otherMeanings = single ? rest.filter((g) => g.py === reading).slice(0, 3) : [];
+      return { char, own, otherMeanings, otherReadings: own.length || single ? otherReadings : [] };
     });
-  }, [map, chars, v.id, whole]);
-  const ids = useMemo(() => [...new Set(families.flatMap((f) => (single ? f.all : f.own ? [f.own] : []).flatMap((g) => g.w.map((m) => m[0]))))].filter((id) => id !== v.id), [families, single, v.id]);
+  }, [map, chars, v.id, v.pinyinDisplay, whole, single]);
+  const ids = useMemo(() => [...new Set(families.flatMap((f) => f.own.flatMap((g) => g.w.map((m) => m[0]))))].filter((id) => id !== v.id), [families, v.id]);
   const { states, reload } = useWordStates(ids);
   if (!map) return null;
   if (whole) {
     const kind = v.compoundAnalysis?.kind === "loanword" ? "từ phiên âm" : "từ có nghĩa cả cụm";
     return chars.length > 1 ? <section className="hp-block hp-fam" aria-label="Họ từ"><p className="hp-muted"><span lang="zh-Hans">{v.simplified}</span> là {kind}: các chữ không mang nghĩa riêng ở đây, nên không xếp vào họ của từng chữ.</p></section> : null;
   }
+  // The root word first (学 next to 学习), then words already learned, then by level.
   const sortMembers = (ms: FamilyMember[]) => [...ms].filter((m) => m[0] !== v.id)
-    .sort((a, b) => Number(states?.has(b[0]) ?? false) - Number(states?.has(a[0]) ?? false) || a[4] - b[4]);
+    .sort((a, b) => Number(Array.from(b[1]).length === 1) - Number(Array.from(a[1]).length === 1)
+      || Number(states?.has(b[0]) ?? false) - Number(states?.has(a[0]) ?? false) || a[4] - b[4]);
+  const line = (key: string, char: string, g: FamilyGroup, lead: string) => <p key={key} className="hp-fam-other">
+    {lead} <span lang="zh-Hans">{char}</span> <span lang="zh-Latn">{g.py}</span> “{g.m}” trong <span lang="zh-Hans">{g.w.filter((m) => m[0] !== v.id).slice(0, 3).map((m) => m[1]).join("、")}</span>
+  </p>;
   const chipsFor = (key: string, ms: FamilyMember[]) => {
     const sorted = sortMembers(ms);
     const shown = all[key] ? sorted : sorted.slice(0, SHOW);
@@ -65,26 +72,22 @@ export function WordFamilies({ v }: { v: VocabEntry }) {
     </>;
   };
   const blocks = families.flatMap((f) => {
-    if (single) {
-      return f.all.filter((g) => g.w.length > 1 || g.w[0]?.[0] !== v.id).slice(0, 4).map((g) => <div key={f.char + g.py + g.m} className="hp-fam-group">
-        <p className="hp-fam-title"><span lang="zh-Hans">{f.char}</span> <span lang="zh-Latn">{g.py}</span> “{g.m}”</p>
-        {chipsFor(f.char + g.py + g.m, g.w)}
+    const out = [];
+    for (const g of f.own) {
+      const key = f.char + g.py + g.m;
+      if (g.suffix) out.push(<p key={key} className="hp-muted"><span lang="zh-Hans">{f.char}</span> trong từ này: {g.m}.</p>);
+      else if (g.w.length > 1) out.push(<div key={key} className="hp-fam-group">
+        <p className="hp-fam-title">{single ? <>Từ ghép cùng nghĩa “{g.m}”</> : <>Cùng chữ <span lang="zh-Hans">{f.char}</span> <span lang="zh-Latn">{g.py}</span> nghĩa “{g.m}”</>}</p>
+        {chipsFor(key, g.w)}
       </div>);
     }
-    const out = [];
-    if (f.own?.suffix) out.push(<p key={f.char + "-s"} className="hp-muted"><span lang="zh-Hans">{f.char}</span> trong từ này: {f.own.m}.</p>);
-    else if (f.own && f.own.w.length > 1) out.push(<div key={f.char} className="hp-fam-group">
-      <p className="hp-fam-title">Cùng chữ <span lang="zh-Hans">{f.char}</span> <span lang="zh-Latn">{f.own.py}</span> nghĩa “{f.own.m}”</p>
-      {chipsFor(f.char, f.own.w)}
-    </div>);
-    for (const g of f.otherReadings) out.push(<p key={f.char + g.py} className="hp-fam-other">
-      Khác âm, khác nghĩa: <span lang="zh-Hans">{f.char}</span> <span lang="zh-Latn">{g.py}</span> “{g.m}” trong <span lang="zh-Hans">{g.w.slice(0, 3).map((m) => m[1]).join("、")}</span>
-    </p>);
+    for (const g of f.otherMeanings) out.push(line(f.char + g.py + g.m, f.char, g, "Nghĩa khác trong từ ghép:"));
+    for (const g of f.otherReadings) out.push(line(f.char + g.py + "-r", f.char, g, "Khác âm, khác nghĩa:"));
     return out;
   });
   if (!blocks.length) return null;
   return <section className="hp-block hp-fam" aria-labelledby={"fam-" + v.id}>
-    <h3 id={"fam-" + v.id}>{single ? <>Từ có chữ <span lang="zh-Hans">{v.simplified}</span></> : "Họ từ"}</h3>
+    <h3 id={"fam-" + v.id}>{single ? <>Từ ghép có chữ <span lang="zh-Hans">{v.simplified}</span></> : "Họ từ"}</h3>
     {blocks}
     <p role="status" className="hp-muted">{msg}</p>
   </section>;
