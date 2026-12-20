@@ -4,10 +4,10 @@
 
 ## Git và triển khai (kiểm tra lại trước mỗi việc)
 
-- 4.0 làm trên nhánh `feature/hanpath-4.0-learning` (worktree `.cache/hanpath-4.0`), gộp vào `main` bằng fast-forward. Không force-push, không viết lại lịch sử.
-- Push lên `main` kích hoạt CI `.github/workflows/ci-cd.yml`: typecheck, validators, vitest, build, Playwright, rồi deploy Worker `hanpath` (https://hanpath.hanpath.workers.dev). Worker chỉ có binding ASSETS, không có D1.
+- Chỉ còn một checkout: `HanPath/` (các worktree `.cache/*` đã gỡ khi dọn dung lượng). Làm trên nhánh tính năng (4.1: `feature/hanpath-4.1-personal-path`), gộp vào `main` bằng fast-forward. Không force-push, không viết lại lịch sử.
+- Push lên `main` kích hoạt CI `.github/workflows/ci-cd.yml`: typecheck, validators, vitest, build, Playwright. Job deploy luôn bị bỏ qua vì repo không có secret Cloudflare; sau khi CI xanh, deploy Worker `hanpath` (https://hanpath.hanpath.workers.dev) bằng `npx wrangler deploy` (đăng nhập OAuth trên máy này). Worker chỉ có binding ASSETS, không có D1.
 - Rollback: `npx wrangler deployments list` để lấy version trước, rồi `npx wrangler rollback <version-id>`. Rollback chỉ đổi mã phục vụ; dữ liệu học nằm trong IndexedDB của người dùng nên không bị ảnh hưởng.
-- Checkout gốc `HanPath/` và worktree `.cache/hanpath-3.0` là của chủ dự án: không sửa, không reset, không stash.
+- Thay đổi chưa commit trong checkout có thể là của chủ dự án: không reset, không stash, không ghi đè.
 - Không commit, push, merge, deploy nếu chưa được duyệt.
 
 ## Bản đồ mã
@@ -20,6 +20,8 @@
 - FSRS: `src/domain/fsrs/`, trang `/review` (`DailyReviewPage.tsx`). Trong bài 3.0, nút "Xong nhóm này" tạo đúng 1 thẻ `meaning_recall` cho mỗi từ chưa có thẻ (`src/domain/fsrs/learnedWords.ts`). Không bao giờ ghi đè thẻ cũ.
 - 4.0: học từ `src/ui/components/learn/` (WordStudy, HanziLayers, GrammarFocus, ReadAloud, speech.ts, focusLesson.ts), `/practice` (đọc liên tục), `/word/:id`, `/words/:setId`. Trang đầu lấy bài đang học từ `focusLesson.ts`. GrammarFocus chỉ tải sổ tay ngữ pháp khi mở phần ngữ pháp.
 - Lớp phủ bài 4.0: `public/data/curriculum/v4/lessons/<id>.json`, đủ 95 bài (`index.json`). Mỗi tệp có sessions (nhóm từ), focusGrammarId, dialogues, reading, reflexes, frames và `reviewStatus: "authored_by_claude_not_native_reviewed"`. Không ghi trạng thái này lên màn hình học.
+- 4.1, lộ trình cá nhân: người đã học HSK 2 cũ (`UserPreferences.priorStudy = "hsk2_2010"`) bắt đầu ở HSK 3. Từ HSK 1–2 chuẩn 3.0 không có trong danh sách cũ (228 từ, 3 tầng) ở `public/data/curriculum/v4/background-hsk2.json`; trong bài chỉ hiện tầng 2–3 mà hội thoại và bài đọc của bài dùng (`LessonBackground` trong `learn/BackgroundWords.tsx`), cả danh sách ở `/words/background`. "Biết rồi" ghi nhãn `known` vào `personalVocab.customTags` (`src/domain/learner/knownWords.ts`), không tạo thẻ FSRS; "Xong nhóm này" bỏ qua từ đã biết.
+- 4.1, họ từ: `learn/WordFamilies.tsx` trên trang từ, dữ liệu `public/data/vocab/families/<0-f>.json` do `python scripts/v4/build_families.py` sinh từ `compoundAnalysis` (cùng chữ, cùng âm, cùng nghĩa; bỏ từ phiên âm và từ nghĩa cả cụm; phụ tố chỉ có ghi chú). Từ liên quan mở tại chỗ bằng `WordPeek`.
 - Ngân hàng câu và từ theo bài: `public/data/sentences/lessons/`, `public/data/vocab/lessons/`, `public/data/hanzi/slim/` do `node scripts/build-sentence-bank.ts` sinh ra (đọc cả lớp phủ). Gói ngoại tuyến theo cấp: `src/infrastructure/data/offlineV3Manifest.ts`, giao diện ở `/me`.
 - Sổ tay đọc + thẻ FSRS: `src/domain/reader/save.ts` (`saveReadingEncounter`). Reader: `src/ui/components/reader/InteractiveReader.tsx`.
 - TTS: `AudioButton` trong `src/ui/components/Primitives.tsx` (Web Speech, zh-CN, mỗi lần một câu). Không có audio thu sẵn.
@@ -27,6 +29,7 @@
 
 ## Dữ liệu (public/data, khoảng 281 MB; đừng đọc cả file vào context, hãy dùng script)
 
+- `sentences/lessons/<bài>.json` (bản 3): `basic` là câu có ít nhất 90% chữ đã học tính đến bài đó; câu có `x:1` là câu mở rộng, `gl` ghi nghĩa từ chưa học. Câu tự soạn ở `content/v4/sentences/hskN.txt` (dòng `v-id | 中文 | Việt [|| pinyin]`), biên dịch bằng `python scripts/v4/compile_sentences.py`. Mọi từ HSK 3–6 có ít nhất 3 câu cơ bản; manifest ghi số liệu kiểm tra độ khó.
 - `vocab/hskN.json`: 5.400 từ. Trường chính: senses[], examples[] (thường 3 câu: simple/conversational/extended), basicExample, compoundAnalysis, memoryTipVi, hanViet, hanVietWarning, usageDetails, nearSynonyms, collocationItems.
 - `hanzi/hsk-all.json`: 1.940 chữ. Gồm decomposition, etymologyType/Confidence, etymologyNoteVi, pedagogicalMnemonic, phonetic/semanticComponent.
 - `grammar/`: `hsk1-6.json` (571 mục), `handbook-hskN.json` (usages, khoảng 6–10 câu/điểm, dialogues, selfApplyFrames), `exercises-hskN.json`, `comparisons.json`.
@@ -56,7 +59,8 @@
 2. Viết `content/v4/hskN.txt` (DSL: `=== id`, `grammar:`, `note:`, `group auto`, `dialogue: Tiêu đề | bối cảnh` với dòng `Người: 中文 | Việt`, `reading: Tiêu đề`, `reflex:`, `frame:`). Ghi đè pinyin bằng ` || pinyin` khi cần.
 3. `python scripts/v4/compile_overlays.py hskN`: sửa mọi dòng ALIGN/ERROR, đọc kỹ dòng "check" (chữ đa âm). Từ đọc sai thì thêm vào bảng `EXTRA` trong script. Biến điệu 一/不 do `scripts/v4/finalize.ts` xử lý.
 4. `python scripts/v4/crosscheck_pinyin.py hp3-hN` đối chiếu pypinyin. pypinyin cũng sai (地 de, 得 děi, 长 cháng...), nên chỉ coi là gợi ý.
-5. `node scripts/build-sentence-bank.ts`, rồi `npx vitest run tests/unit/learning-v4.test.ts tests/unit/pinyin-sandhi.test.ts`.
+5. `node scripts/build-sentence-bank.ts`, rồi `npx vitest run tests/unit/learning-v4.test.ts tests/unit/pinyin-sandhi.test.ts`. Lệnh build in số từ thiếu câu cơ bản và `authoredProblems`; cả hai phải bằng 0.
+- Sửa dữ liệu từ bằng script có điều kiện, chạy lại không đổi gì: `fix_compound_segments.py` (phần cấu tạo phải là chữ giản thể của chính từ đó), `fix_history_tips.py` (mẹo nhớ không được nói sai cấu tạo chữ), `add_hanviet_warnings.py` (chỉ điền ô trống, ghi cả `hsk-all.json`). Sau đó chạy lại `build-sentence-bank.ts` và `build_families.py`.
 - Lỗi pinyin lan khắp dữ liệu (ví dụ 变得 biàn de, phó từ 大都 dàdōu): sửa bằng script có điều kiện như `scripts/v4/fix_known_pinyin.py` (giữ định dạng JSON, chạy lại không đổi gì), rồi dựng lại truyện (`node scripts/build-stories-v3.mjs`, gói đặt tên theo hash, xoá gói cũ bằng `git rm`) và chỉ mục tìm kiếm (`python scripts/build_search_index_and_packs.py`).
 - Không viết câu chỉ để đủ số lượng; tránh "……" và 嗯 trong dòng thoại (pinyin lệch khoảng trắng).
 
@@ -66,7 +70,7 @@
 - Không tách nghĩa gượng ép từ vay mượn, thành ngữ, từ không suy được nghĩa (东西, 沙发...).
 - Pinyin: thống nhất biến điệu 一/不. Dữ liệu hiện trộn lẫn, ví dụ `bù` trước thanh 4 xuất hiện khoảng 391 lần, `yī bēi`. Thanh nhẹ đúng. Tên riêng viết hoa.
 - Câu ví dụ phải đúng cấp: câu đầu tiên của từ chỉ nên dùng từ cùng cấp trở xuống.
-- Đánh dấu bẫy Hán Việt (`hanVietWarning`). Hiện chỉ có 31/5.400 từ, ví dụ 手段 vẫn chưa có.
+- Đánh dấu bẫy Hán Việt (`hanVietWarning`). Hiện có 48/5.400 từ (thêm 手段, 表情, 地道, 爱人, 困难...), còn thiếu nhiều.
 - Không ghi "đã được bản ngữ thẩm định" khi chưa có người thật duyệt.
 
 ## Mở file nào cho việc gì

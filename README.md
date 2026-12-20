@@ -119,6 +119,15 @@ Bộ báo cáo nghiệm thu kỹ thuật và chất lượng:
 - Nâng cấp từ 3.0 giữ nguyên tiến độ, thẻ ôn, ghi chú và câu đã lưu; tệp `.hanpath.json` cũ vẫn khôi phục được.
 - Soạn bài: `content/v4/hskN.txt`, biên dịch bằng `python scripts/v4/compile_overlays.py hskN` (xem CLAUDE.md).
 
+## HanPath 4.1: lộ trình riêng và họ từ
+
+- Đã học HSK 2 theo giáo trình cũ (2.0)? Trang đầu hỏi một lần, rồi bắt đầu từ HSK 3. Không có bài kiểm tra xếp lớp.
+- 228 từ HSK 1–2 chuẩn 3.0 không có trong danh sách cũ (so với danh sách HSK 2.0 cấp 1–2 của complete-hsk-vocabulary, MIT) được nhắc đúng bài cần dùng, kèm cách đọc, nghĩa và một câu dễ. Bấm "Biết rồi" để bỏ qua: không tạo thẻ ôn. Danh sách đầy đủ ở `/words/background`.
+- Ôn tập chỉ gồm từ đã học thật hoặc tự chọn "Học từ này"; ứng dụng không tự đánh dấu đã thuộc.
+- Câu ví dụ của mỗi từ: câu dễ trước (ít nhất 90% chữ đã gặp đến bài đó), câu mở rộng sau một nút, nghĩa từ mới ghi ngay dưới câu.
+- Họ từ trên trang từ: các từ có cùng chữ với cùng âm và cùng nghĩa (发现 → 出发, 发展), âm khác tách riêng (头发 fà). Từ phiên âm như 沙发 không bị gom. Bấm một từ để xem nhanh ngay tại chỗ.
+- Học liệu do Claude soạn và kiểm tra bằng script, chưa có người bản ngữ duyệt.
+
 ## Bản thử HanPath 3.0
 
 [Preview và rollback](HANPATH_3_RELEASE.md) · [Phiếu nghiệm thu](HANPATH_3_ACCEPTANCE.md) · [Bảo toàn tiến độ](HANPATH_3_MIGRATION.md). Bản thử trên nhánh riêng, chưa được duyệt phát hành.
