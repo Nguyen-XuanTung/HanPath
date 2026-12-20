@@ -24,6 +24,8 @@ const KIND_VI: Record<string, string> = {
   single_char: "Từ một chữ"
 };
 const FIRST = 5;
+/** At the first lessons few words are known yet: the first view still shows this many sentences. */
+const AT_LEAST = 3;
 
 export function useWordSentences(v: VocabEntry | null) {
   const [state, setState] = useState<{ id: string; list: BankSentence[] | null; failed: boolean }>({ id: "", list: null, failed: false });
@@ -88,7 +90,10 @@ export function WordSentences({ v, initial = FIRST }: { v: VocabEntry; initial?:
   const shown = sense ? items.filter((x) => x.sense === sense) : items;
   // Basic sentences use words already taught by this lesson; extended ones are longer and carry glosses.
   const basic = shown.filter((x) => !x.x);
-  const extended = shown.filter((x) => x.x);
+  // Too few basic sentences (HSK 1, lesson 1): the easiest extended ones join the first view, glossed.
+  const easiest = shown.filter((x) => x.x).sort((a, b) => (a.h ?? 0) - (b.h ?? 0) || a.zh.length - b.zh.length);
+  const fill = easiest.slice(0, Math.max(0, AT_LEAST - basic.length));
+  const extended = easiest.slice(fill.length);
   const visible = all ? basic : basic.slice(0, initial);
   const row = (s: BankSentence) => <SentenceRow key={s.id} s={s} term={v.simplified} view={sv.view} saved={saved.marks[s.id]} onSave={(m) => void saved.set(s, m)} />;
   if (failed) return <p className="hp-note">Không tải được câu ví dụ. Kiểm tra kết nối rồi mở lại trang.</p>;
@@ -102,7 +107,11 @@ export function WordSentences({ v, initial = FIRST }: { v: VocabEntry; initial?:
       <button type="button" className="hp-chip" aria-pressed={!sense} onClick={() => setSense("")}>Tất cả</button>
       {senses.map((s) => <button key={s.senseId} type="button" className="hp-chip" aria-pressed={sense === s.senseId} onClick={() => setSense(s.senseId)}>{s.viMeaning}</button>)}
     </div>}
-    <ol className="hp-sent-list">{visible.map(row)}</ol>
+    {visible.length > 0 && <ol className="hp-sent-list">{visible.map(row)}</ol>}
+    {fill.length > 0 && <>
+      <p className="hp-muted">{visible.length ? "Thêm câu có từ bạn chưa học" : "Câu có từ bạn chưa học"}; nghĩa từ mới ghi ngay dưới câu.</p>
+      <ol className="hp-sent-list">{fill.map(row)}</ol>
+    </>}
     {basic.length > initial && <button type="button" className="hp-btn-ghost" onClick={() => setAll(!all)}>{all ? "Thu gọn" : `Xem thêm ${basic.length - initial} câu dễ`}</button>}
     {extended.length > 0 && <div className="hp-sent-more">
       <button type="button" className="hp-btn-ghost" aria-expanded={more} onClick={() => setMore(!more)}>
