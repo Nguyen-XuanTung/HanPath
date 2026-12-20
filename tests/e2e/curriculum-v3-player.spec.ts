@@ -13,7 +13,9 @@ test("HSK 6 exposes twenty canonical lessons and remembers a word inside a sessi
   await expect(lessons).toHaveCount(20);
   await lessons.first().click();
   const groups = page.getByRole("group", { name: "Nhóm từ" }).getByRole("button");
-  const extension = page.locator(".hp-depth details").filter({ has: page.locator("summary", { hasText: /^Cấu tạo từ$/ }) });
+  // How the word is built shows under the meaning; the character layers stay closed until asked for.
+  await expect(page.locator(".hp-word-head .hp-memory")).toBeVisible();
+  const extension = page.locator(".hp-depth details").filter({ has: page.locator("summary", { hasText: /^Chữ Hán trong từ$/ }) });
   await expect(extension.locator("summary")).toBeVisible();
   await expect(extension).not.toHaveAttribute("open", "");
   await groups.nth(1).click();

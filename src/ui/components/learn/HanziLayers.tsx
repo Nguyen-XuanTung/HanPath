@@ -27,14 +27,29 @@ export function useHanzi(chars: string[]) {
   return { map, failed };
 }
 
+/** The visible parts of a character (its decomposition without layout marks), at least two for a split. */
+export const charParts = (h: SlimHanzi) => Array.from(h.d).filter((c) => !IDS.test(c) && c !== h.c && !/[？?\s]/.test(c));
+
+/** Modern structure in one line: parts with their Hán Việt and meaning, and the layout. */
+export function CharStructure({ h, map }: { h: SlimHanzi; map: Map<string, SlimHanzi> }) {
+  const op = Array.from(h.d).find((c) => IDS.test(c));
+  const parts = charParts(h);
+  const partLabel = (c: string) => { const p = map.get(c); return p ? `${c} (${p.hv ? p.hv + ", " : ""}${p.vi.split(/[;,；，]/)[0]})` : c; };
+  if (parts.length < 2) return <>Chữ đơn, không tách nhỏ hơn</>;
+  return <>{parts.map(partLabel).join(" + ")}{op && SHAPES[op] ? <span className="hp-muted">, xếp {SHAPES[op]}</span> : null}</>;
+}
+
+/** Sourced meaning and sound parts, when the data marks the analysis as sourced. */
+export function CharSemPho({ h, map }: { h: SlimHanzi; map: Map<string, SlimHanzi> }) {
+  if (!h.sem && !h.pho) return null;
+  return <>{h.sem && <>Phần {h.sem} gợi nghĩa. </>}{h.pho && <>Phần {h.pho}{map.get(h.pho) ? ` (${map.get(h.pho)!.py})` : ""} gợi âm đọc.</>}</>;
+}
+
 /**
  * One character in four separate layers: modern structure, sourced meaning/sound parts,
  * sourced history, and a memory aid that is labelled as such.
  */
 export function HanziLayers({ h, map }: { h: SlimHanzi; map: Map<string, SlimHanzi> }) {
-  const op = Array.from(h.d).find((c) => IDS.test(c));
-  const parts = Array.from(h.d).filter((c) => !IDS.test(c) && c !== h.c && !/[？?\s]/.test(c));
-  const partLabel = (c: string) => { const p = map.get(c); return p ? `${c} (${p.hv ? p.hv + ", " : ""}${p.vi.split(/[;,；，]/)[0]})` : c; };
   return <div className="hp-hanzi">
     <div className="hp-hanzi-head">
       <span className="hp-hanzi-char" lang="zh-Hans">{h.c}</span>
@@ -42,9 +57,9 @@ export function HanziLayers({ h, map }: { h: SlimHanzi; map: Map<string, SlimHan
     </div>
     <dl className="hp-hanzi-layers">
       <dt>Cấu tạo</dt>
-      <dd>{parts.length >= 2 ? <>{parts.map(partLabel).join(" + ")}{op && SHAPES[op] ? <span className="hp-muted">, xếp {SHAPES[op]}</span> : null}</> : "Chữ đơn, không tách nhỏ hơn"}
+      <dd><CharStructure h={h} map={map} />
         {h.r && <span className="hp-muted">. Bộ {h.r}{h.rv ? ` (${h.rv})` : ""}{h.n ? `, ${h.n} nét` : ""}</span>}</dd>
-      {(h.sem || h.pho) && <><dt>Gợi nghĩa, gợi âm</dt><dd>{h.sem && <>Phần {h.sem} gợi nghĩa. </>}{h.pho && <>Phần {h.pho}{map.get(h.pho) ? ` (${map.get(h.pho)!.py})` : ""} gợi âm đọc.</>}</dd></>}
+      {(h.sem || h.pho) && <><dt>Gợi nghĩa, gợi âm</dt><dd><CharSemPho h={h} map={map} /></dd></>}
       {h.ety && <><dt>Nguồn gốc</dt><dd>{h.ety}</dd></>}
       {h.mn && <><dt>Mẹo nhớ</dt><dd>{h.mn} <span className="hp-muted">(mẹo liên tưởng, không phải lịch sử của chữ)</span></dd></>}
     </dl>

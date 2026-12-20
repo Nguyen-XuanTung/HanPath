@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { Headphones, Volume2 } from "lucide-react";
 import { db } from "@db/hanpathDb";
@@ -6,23 +6,21 @@ import type { VocabEntry } from "@domain/schemas";
 import { normalizeYiBu } from "@domain/pinyin/sandhi";
 import { setWordHard } from "@domain/fsrs/learnedWords";
 import { KNOWN_TAG, setWordKnown } from "@domain/learner/knownWords";
-import { loadWordSentences, type BankSentence, type WordNote } from "@infra/data/learnData";
+import { loadWordSentences, type BankSentence, type SlimHanzi, type WordNote } from "@infra/data/learnData";
 import { VocabularyVisual } from "../visualLearning";
-import { HanziLayers, useHanzi } from "./HanziLayers";
+import { CharSemPho, CharStructure, HanziLayers, charParts, useHanzi } from "./HanziLayers";
 import { SentenceRow } from "./SentenceRow";
 import { WordFamilies } from "./WordFamilies";
 import { useSavedSentences, useSentenceView, ViewToggles } from "./ReadAloud";
 import { speakOnce } from "./speech";
 import "./learn.css";
 
+/** Kinds whose summary is shown under the meaning, with this label first. */
 const KIND_VI: Record<string, string> = {
-  compositional: "Nghĩa ghép từ các thành phần",
   semi_compositional: "Nghĩa ghép một phần, cần nhớ cả từ",
-  idiomatic: "Nghĩa cả cụm, không suy từ từng chữ",
-  loanword: "Từ phiên âm, các chữ chỉ ghi âm",
-  reduplication: "Từ lặp",
-  single_char: "Từ một chữ"
+  reduplication: "Từ lặp"
 };
+const HAN = /\p{Script=Han}/u;
 const FIRST = 5;
 /** At the first lessons few words are known yet: the first view still shows this many sentences. */
 const AT_LEAST = 3;
@@ -52,8 +50,8 @@ function useWordMarks(v: VocabEntry) {
   return { ...marks, toggleHard, toggleKnown };
 }
 
-/** What a learner needs at first sight: the word, its sound, Hán Việt, meaning and one usage line. */
-export function WordHead({ v, note }: { v: VocabEntry; note?: WordNote }) {
+/** What a learner needs at first sight: the word, its sound, Hán Việt, meaning, then how to remember it and one usage line. */
+export function WordHead({ v, note, memory }: { v: VocabEntry; note?: WordNote; memory?: ReactNode }) {
   const { hard, known, toggleHard, toggleKnown } = useWordMarks(v);
   const meaning = v.senses.length > 1 ? v.senses.map((s) => s.viMeaning).join("; ") : v.viMeaning;
   return <header className="hp-word-head">
@@ -68,6 +66,7 @@ export function WordHead({ v, note }: { v: VocabEntry; note?: WordNote }) {
     </div>
     <p className="hp-word-vi">{meaning}</p>
     {(note?.hanVietTrap || v.hanVietWarning) && <p className="hp-trap"><b>Dễ hiểu nhầm theo Hán Việt.</b> {note?.hanVietTrap ?? v.hanVietWarning}</p>}
+    {memory}
     {note?.usageVi && <p className="hp-word-usage">{note.usageVi}</p>}
     <div className="hp-word-actions">
       <button type="button" className="hp-chip" aria-pressed={hard} onClick={() => void toggleHard()}>{hard ? "Đã đánh dấu từ khó" : "Đánh dấu từ khó"}</button>
@@ -75,6 +74,51 @@ export function WordHead({ v, note }: { v: VocabEntry; note?: WordNote }) {
         onClick={() => void toggleKnown()}>{known ? "Đã biết từ này" : "Tôi biết từ này rồi"}</button>
     </div>
   </header>;
+}
+
+/**
+ * Right under the meaning, always open: how the word is built (its parts, or the character's parts for a
+ * one-character word) and one memory aid, labelled as such. The full character layers stay in WordDepth.
+ */
+export function WordMemory({ v, map }: { v: VocabEntry; map: Map<string, SlimHanzi> | null }) {
+  const ca = v.compoundAnalysis;
+  const whole = ca?.kind === "loanword" || ca?.kind === "idiomatic";
+  const chars = Array.from(v.simplified).filter((c) => HAN.test(c));
+  // A one-character word shows the character's own structure: the data's "parts" for 按 give the sound part 安 a meaning.
+  const parts = ca && !whole && ca.kind !== "reduplication" && chars.length > 1 && ca.parts.length > 1 ? ca.parts : [];
+  const h = chars.length === 1 ? map?.get(chars[0]!) : undefined;
+  const showChar = Boolean(h && map && (charParts(h).length >= 2 || h.sem || h.pho));
+  // The mnemonic repeats the parts for most compositional words; their summary is shown only without one.
+  const tip = whole ? undefined : v.memoryTipVi;
+  const note = !ca ? null
+    // The data's summaries of these words make origin claims without sources (咖啡, 马上): not shown.
+    : whole ? (ca.kind === "loanword" ? "Từ phiên âm: phần ghi âm không mang nghĩa của từng chữ. Hãy nhớ cả từ." : "Nghĩa của cả từ không cộng từ nghĩa từng chữ. Hãy nhớ cả từ qua câu.")
+      : ca.kind === "semi_compositional" || ca.kind === "reduplication" || (ca.kind === "compositional" && !tip) ? ca.summaryVi : null;
+  if (!parts.length && !showChar && !note && !tip) return null;
+  return <section className="hp-memory" aria-label={"Cấu tạo và mẹo nhớ " + v.simplified}>
+    {parts.length > 0 && <p className="hp-memory-line"><span className="hp-memory-label">Cấu tạo</span>
+      {parts.map((p, i) => <span key={p.segment + i}>{i > 0 && " + "}<b lang="zh-Hans">{p.segment}</b> <span className="hp-muted" lang="zh-Latn">{p.pinyin}</span> {p.meaningVi}</span>)}</p>}
+    {showChar && h && map && <p className="hp-memory-line"><span className="hp-memory-label">Chữ <span lang="zh-Hans">{h.c}</span></span>
+      {charParts(h).length >= 2 && <CharStructure h={h} map={map} />}{(h.sem || h.pho) && <span className="hp-muted"> <CharSemPho h={h} map={map} /></span>}</p>}
+    {note && <p className="hp-memory-note">{ca && KIND_VI[ca.kind] && <b>{KIND_VI[ca.kind]}. </b>}{note}</p>}
+    {tip && <p className="hp-mnemonic"><b>Mẹo nhớ</b> <span className="hp-muted">(liên tưởng, không phải lịch sử chữ)</span>: {tip}</p>}
+  </section>;
+}
+
+/** Before the sentences: the phrases the word usually comes in, its measure words, and the mistake to avoid. */
+export function WordUse({ v }: { v: VocabEntry }) {
+  const items = v.collocationItems ?? [];
+  const measure = v.usageDetails?.measureWords ?? [];
+  if (!items.length && !measure.length && !v.commonMistake) return null;
+  return <section className="hp-block hp-use" aria-labelledby={"use-" + v.id}>
+    <h3 id={"use-" + v.id}>{items.length ? "Cụm hay dùng" : "Lưu ý khi dùng"}</h3>
+    {items.length > 0 && <ul className="hp-colloc">{items.map((c) => <li key={c.zh}>
+      <button type="button" className="hp-icon-btn" aria-label={"Nghe " + c.zh} onClick={() => speakOnce(c.zh, 0.8)}><Volume2 size={16} /></button>
+      <span lang="zh-Hans" className="hp-colloc-zh">{c.zh}</span> <span className="hp-sent-py">{normalizeYiBu(c.zh, c.pinyin)}</span> <span>{c.vi}</span>
+    </li>)}</ul>}
+    {measure.length > 0 && <p className="hp-use-measure">Lượng từ: <span lang="zh-Hans">{measure.join("、")}</span></p>}
+    {v.commonMistake && <p className="hp-mistake"><b>Lỗi người Việt hay mắc.</b> {v.commonMistake}</p>}
+  </section>;
 }
 
 /** The sentence list of one word: easy sentences first, the rest on demand, and a way to read all of them aloud. */
@@ -88,10 +132,11 @@ export function WordSentences({ v, initial = FIRST }: { v: VocabEntry; initial?:
   const saved = useSavedSentences(items, v.hskLevel, "word:" + v.id);
   const senses = v.senses.filter((s) => items.some((x) => x.sense === s.senseId));
   const shown = sense ? items.filter((x) => x.sense === sense) : items;
-  // Basic sentences use words already taught by this lesson; extended ones are longer and carry glosses.
+  // Basic sentences use words and grammar already taught by this lesson; extended ones are longer or harder and
+  // carry glosses. The bank lists each part easiest first.
   const basic = shown.filter((x) => !x.x);
   // Too few basic sentences (HSK 1, lesson 1): the easiest extended ones join the first view, glossed.
-  const easiest = shown.filter((x) => x.x).sort((a, b) => (a.h ?? 0) - (b.h ?? 0) || a.zh.length - b.zh.length);
+  const easiest = shown.filter((x) => x.x);
   const fill = easiest.slice(0, Math.max(0, AT_LEAST - basic.length));
   const extended = easiest.slice(fill.length);
   const visible = all ? basic : basic.slice(0, initial);
@@ -109,7 +154,7 @@ export function WordSentences({ v, initial = FIRST }: { v: VocabEntry; initial?:
     </div>}
     {visible.length > 0 && <ol className="hp-sent-list">{visible.map(row)}</ol>}
     {fill.length > 0 && <>
-      <p className="hp-muted">{visible.length ? "Thêm câu có từ bạn chưa học" : "Câu có từ bạn chưa học"}; nghĩa từ mới ghi ngay dưới câu.</p>
+      <p className="hp-muted">{visible.length ? "Thêm câu khó hơn một chút" : "Câu khó hơn một chút"}; nghĩa từ mới ghi ngay dưới câu.</p>
       <ol className="hp-sent-list">{fill.map(row)}</ol>
     </>}
     {basic.length > initial && <button type="button" className="hp-btn-ghost" onClick={() => setAll(!all)}>{all ? "Thu gọn" : `Xem thêm ${basic.length - initial} câu dễ`}</button>}
@@ -118,7 +163,7 @@ export function WordSentences({ v, initial = FIRST }: { v: VocabEntry; initial?:
         {more ? "Ẩn câu mở rộng" : `Câu mở rộng (${extended.length})`}
       </button>
       {more && <>
-        <p className="hp-muted">Câu dài hơn, có từ bạn chưa học. Nghĩa của từ mới ghi ngay dưới câu.</p>
+        <p className="hp-muted">Câu dài hơn, hoặc có từ hay cấu trúc bạn chưa học. Nghĩa của từ mới ghi ngay dưới câu.</p>
         <ol className="hp-sent-list">{extended.map(row)}</ol>
       </>}
     </div>}
@@ -129,14 +174,11 @@ export function WordSentences({ v, initial = FIRST }: { v: VocabEntry; initial?:
 }
 
 /** Everything beyond the first sight, opened only when the learner wants it. */
-export function WordDepth({ v, note, open = false }: { v: VocabEntry; note?: WordNote; open?: boolean }) {
-  const chars = useMemo(() => Array.from(new Set(Array.from(v.simplified).filter((c) => /\p{Script=Han}/u.test(c)))), [v.simplified]);
-  const { map } = useHanzi(chars);
-  const ca = v.compoundAnalysis;
-  const honestWhole = ca && (ca.kind === "loanword" || ca.kind === "idiomatic");
+export function WordDepth({ v, note, map, open = false }: { v: VocabEntry; note?: WordNote; map: Map<string, SlimHanzi> | null; open?: boolean }) {
+  const chars = Array.from(new Set(Array.from(v.simplified).filter((c) => HAN.test(c))));
   const usage = v.usageDetails;
-  const hasUsage = Boolean(v.collocationItems?.length || usage?.sentencePositionVi || usage?.nuanceVi || usage?.measureWords?.length || usage?.spokenVsWrittenVi);
-  const hasConfuse = Boolean(note?.contrast || v.nearSynonyms.length || v.commonMistake);
+  const hasUsage = Boolean(usage?.sentencePositionVi || usage?.nuanceVi || usage?.spokenVsWrittenVi);
+  const hasConfuse = Boolean(note?.contrast || v.nearSynonyms.length);
   return <div className="hp-depth">
     {v.senses.length > 1 && <details open={open}>
       <summary>Các nghĩa ({v.senses.length})</summary>
@@ -163,42 +205,30 @@ export function WordDepth({ v, note, open = false }: { v: VocabEntry; note?: Wor
         {note.contrast.noteVi && <p className="hp-muted">{note.contrast.noteVi}</p>}
       </div>}
       {!note?.contrast && v.nearSynonyms.length > 0 && <ul className="hp-plain">{v.nearSynonyms.map((s) => <li key={s} lang="zh-Hans">{s}</li>)}</ul>}
-      {v.commonMistake && <p className="hp-mistake"><b>Lỗi người Việt hay mắc.</b> {v.commonMistake}</p>}
     </details>}
     {hasUsage && <details open={open}>
-      <summary>Cách dùng</summary>
+      <summary>Vị trí trong câu, sắc thái</summary>
       {usage?.sentencePositionVi && <p>{usage.sentencePositionVi}</p>}
       {usage?.nuanceVi && <p className="hp-muted">{usage.nuanceVi}</p>}
       {usage?.spokenVsWrittenVi && <p className="hp-muted">{usage.spokenVsWrittenVi}</p>}
-      {usage?.measureWords && usage.measureWords.length > 0 && <p>Lượng từ: <span lang="zh-Hans">{usage.measureWords.join("、")}</span></p>}
-      {v.collocationItems && v.collocationItems.length > 0 && <ul className="hp-colloc">{v.collocationItems.map((c) => <li key={c.zh}>
-        <button type="button" className="hp-icon-btn" aria-label={"Nghe " + c.zh} onClick={() => speakOnce(c.zh, 0.8)}><Volume2 size={16} /></button>
-        <span lang="zh-Hans" className="hp-colloc-zh">{c.zh}</span> <span className="hp-sent-py">{normalizeYiBu(c.zh, c.pinyin)}</span> <span>{c.vi}</span>
-      </li>)}</ul>}
-    </details>}
-    {ca && <details open={open && chars.length > 1}>
-      <summary>Cấu tạo từ</summary>
-      <p className="hp-kind">{KIND_VI[ca.kind] ?? ""}</p>
-      {honestWhole
-        ? <p>{ca.kind === "loanword" ? "Các chữ trong từ này được chọn để ghi âm, không ghép nghĩa. Hãy nhớ cả từ." : "Nghĩa của cả từ không cộng từ nghĩa từng chữ. Hãy nhớ cả từ qua câu."}</p>
-        : <>{ca.parts.length > 1 && <ul className="hp-parts">{ca.parts.map((p) => <li key={p.segment}><b lang="zh-Hans">{p.segment}</b> <span className="hp-muted">{p.pinyin}</span> {p.meaningVi}</li>)}</ul>}
-          <p className="hp-muted">{ca.summaryVi}</p></>}
     </details>}
     {chars.length > 0 && <details>
       <summary>Chữ Hán trong từ</summary>
       {!map ? <p className="hp-note">Đang tải dữ liệu chữ…</p> : chars.map((c) => { const h = map.get(c); return h ? <HanziLayers key={c} h={h} map={map} /> : <p key={c} lang="zh-Hans">{c}: chưa có dữ liệu cấu tạo.</p>; })}
-      {v.memoryTipVi && !honestWhole && <p className="hp-mnemonic"><b>Mẹo liên tưởng</b> (để nhớ, không phải lịch sử chữ): {v.memoryTipVi}</p>}
     </details>}
   </div>;
 }
 
 /** Full word study block used inside lessons and on /word/:id. */
 export function WordStudy({ v, note, showVisual = true }: { v: VocabEntry; note?: WordNote; showVisual?: boolean }) {
+  const chars = useMemo(() => Array.from(new Set(Array.from(v.simplified).filter((c) => HAN.test(c)))), [v.simplified]);
+  const { map } = useHanzi(chars);
   return <article className="hp-word" data-vocab-id={v.id}>
-    <WordHead v={v} note={note} />
+    <WordHead v={v} note={note} memory={<WordMemory v={v} map={map} />} />
     {showVisual && !note?.hideVisual && <div className="hp-word-visual"><VocabularyVisual level={v.hskLevel} vocabId={v.id} /></div>}
+    <WordUse v={v} />
     <WordSentences v={v} />
     <WordFamilies v={v} />
-    <WordDepth v={v} note={note} />
+    <WordDepth v={v} note={note} map={map} />
   </article>;
 }

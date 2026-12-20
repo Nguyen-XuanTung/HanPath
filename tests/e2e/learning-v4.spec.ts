@@ -176,8 +176,9 @@ test("word set, honest notes and the comparison grammar step", async ({ page }) 
   await page.getByRole("button", { name: /^会/ }).click();
   await expect(page.locator(".hp-contrast")).toContainText("我能游一公里。");
   await page.getByRole("button", { name: /^沙发/ }).click();
-  await page.locator("summary", { hasText: "Cấu tạo từ" }).click();
-  await expect(page.getByText("Các chữ trong từ này được chọn để ghi âm", { exact: false })).toBeVisible();
+  // A loanword says so under its meaning and gets no character-based memory aid.
+  await expect(page.locator(".hp-memory")).toContainText("Từ phiên âm: phần ghi âm không mang nghĩa của từng chữ.");
+  await expect(page.locator(".hp-memory .hp-mnemonic")).toHaveCount(0);
 
   await page.goto("/lessons/hp3-h2-05");
   await page.getByRole("navigation", { name: "Các phần của bài" }).getByRole("button", { name: /Ngữ pháp/ }).click();
@@ -185,6 +186,23 @@ test("word set, honest notes and the comparison grammar step", async ({ page }) 
   await page.getByRole("button", { name: "长多了", exact: true }).click();
   await expect(page.locator(".hp-frame .hp-sent-zh").first()).toContainText("这条裤子比那条长多了。");
   await expect(page.locator(".hp-errors li").first()).toBeVisible();
+});
+
+test("word page: structure and memory aid under the meaning, usual phrases before the sentences", async ({ page }) => {
+  await fakeSpeech(page);
+  await page.goto("/word/v-52");
+  const head = page.locator(".hp-word-head");
+  await expect(head.locator(".hp-memory")).toContainText("房");
+  await expect(head.locator(".hp-memory")).toContainText("间");
+  await expect(head.locator(".hp-memory .hp-mnemonic")).toContainText("Mẹo nhớ");
+  await expect(page.locator(".hp-use")).toContainText("打扫房间");
+  await expect(page.locator(".hp-use .hp-mistake")).toBeVisible();
+  await expect(page.locator(".hp-word .hp-sent").first()).toBeVisible();
+  // Order on the page: meaning, memory, phrases, then the sentences.
+  const top = async (sel: string) => (await page.locator(sel).first().boundingBox())!.y;
+  expect(await top(".hp-word-vi")).toBeLessThan(await top(".hp-memory"));
+  expect(await top(".hp-memory")).toBeLessThan(await top(".hp-use"));
+  expect(await top(".hp-use")).toBeLessThan(await top(".hp-word .hp-sent"));
 });
 
 for (const width of [360, 1280]) {

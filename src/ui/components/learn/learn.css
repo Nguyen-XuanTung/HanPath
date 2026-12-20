@@ -83,6 +83,17 @@ mark.hp-term { background: transparent; color: var(--accent-seal); font-weight: 
 .hp-word-visual img { max-width: 100%; height: auto; border-radius: 8px; }
 .hp-trap, .hp-mistake { border-left: 3px solid var(--accent-seal); background: var(--accent-seal-soft); padding: 0.55rem 0.75rem; border-radius: 0 8px 8px 0; margin: 0.5rem 0; }
 .hp-mnemonic { border-left: 3px solid var(--border-strong); background: var(--bg-subtle); padding: 0.55rem 0.75rem; border-radius: 0 8px 8px 0; }
+/* Under the meaning: how the word is built and one memory aid */
+.hp-memory { display: grid; gap: 0.35rem; margin: 0.45rem 0 0.5rem; }
+.hp-memory p { margin: 0; }
+.hp-memory-line { overflow-wrap: anywhere; }
+.hp-memory-line b[lang] { font-family: var(--font-hanzi); font-size: 1.25rem; font-weight: 400; }
+.hp-memory-label { display: inline-block; min-width: 4.2rem; margin-right: 0.35rem; font-size: 0.82rem; font-weight: 650; color: var(--text-muted); }
+.hp-memory-label span[lang] { font-family: var(--font-hanzi); font-size: 1rem; }
+.hp-memory-note { color: var(--text-secondary); font-size: 0.95rem; }
+/* Before the sentences: usual phrases and the mistake to avoid */
+.hp-use .hp-colloc { margin: 0.35rem 0 0.4rem; }
+.hp-use-measure { margin: 0.25rem 0; }
 
 /* On demand depth */
 .hp-depth details, .hp-depth-one { border-top: 1px solid var(--border-subtle); padding: 0.1rem 0; }
