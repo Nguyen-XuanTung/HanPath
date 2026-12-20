@@ -5,6 +5,7 @@ import { db } from "@db/hanpathDb";
 import type { VocabEntry } from "@domain/schemas";
 import { normalizeYiBu } from "@domain/pinyin/sandhi";
 import { setWordHard } from "@domain/fsrs/learnedWords";
+import { KNOWN_TAG, setWordKnown } from "@domain/learner/knownWords";
 import { loadWordSentences, type BankSentence, type WordNote } from "@infra/data/learnData";
 import { VocabularyVisual } from "../visualLearning";
 import { HanziLayers, useHanzi } from "./HanziLayers";
@@ -36,16 +37,21 @@ export function useWordSentences(v: VocabEntry | null) {
   return state.id === v?.id ? state : { id: "", list: null, failed: false };
 }
 
-function useHard(v: VocabEntry) {
-  const [hard, setHard] = useState(false);
-  useEffect(() => { let on = true; void db.personalVocab.get("vocab:" + v.id).then((r) => { if (on) setHard(Boolean(r?.isHard)); }).catch(() => undefined); return () => { on = false; }; }, [v.id]);
-  const toggle = async () => { const next = !hard; await setWordHard(db, { id: v.id, level: v.hskLevel }, next); setHard(next); };
-  return { hard, toggle };
+function useWordMarks(v: VocabEntry) {
+  const [marks, setMarks] = useState({ hard: false, known: false });
+  useEffect(() => {
+    let on = true;
+    void db.personalVocab.get("vocab:" + v.id).then((r) => { if (on) setMarks({ hard: Boolean(r?.isHard), known: Boolean(r?.customTags.includes(KNOWN_TAG)) }); }).catch(() => undefined);
+    return () => { on = false; };
+  }, [v.id]);
+  const toggleHard = async () => { const next = !marks.hard; await setWordHard(db, { id: v.id, level: v.hskLevel }, next); setMarks((m) => ({ ...m, hard: next })); };
+  const toggleKnown = async () => { const next = !marks.known; await setWordKnown(db, { id: v.id, level: v.hskLevel }, next); setMarks((m) => ({ ...m, known: next })); };
+  return { ...marks, toggleHard, toggleKnown };
 }
 
 /** What a learner needs at first sight: the word, its sound, Hán Việt, meaning and one usage line. */
 export function WordHead({ v, note }: { v: VocabEntry; note?: WordNote }) {
-  const { hard, toggle } = useHard(v);
+  const { hard, known, toggleHard, toggleKnown } = useWordMarks(v);
   const meaning = v.senses.length > 1 ? v.senses.map((s) => s.viMeaning).join("; ") : v.viMeaning;
   return <header className="hp-word-head">
     <div className="hp-word-main">
@@ -61,7 +67,9 @@ export function WordHead({ v, note }: { v: VocabEntry; note?: WordNote }) {
     {(note?.hanVietTrap || v.hanVietWarning) && <p className="hp-trap"><b>Dễ hiểu nhầm theo Hán Việt.</b> {note?.hanVietTrap ?? v.hanVietWarning}</p>}
     {note?.usageVi && <p className="hp-word-usage">{note.usageVi}</p>}
     <div className="hp-word-actions">
-      <button type="button" className="hp-chip" aria-pressed={hard} onClick={() => void toggle()}>{hard ? "Đã đánh dấu từ khó" : "Đánh dấu từ khó"}</button>
+      <button type="button" className="hp-chip" aria-pressed={hard} onClick={() => void toggleHard()}>{hard ? "Đã đánh dấu từ khó" : "Đánh dấu từ khó"}</button>
+      <button type="button" className="hp-chip" aria-pressed={known} title="Từ đã biết không được thêm vào lịch ôn khi bấm Xong nhóm"
+        onClick={() => void toggleKnown()}>{known ? "Đã biết từ này" : "Tôi biết từ này rồi"}</button>
     </div>
   </header>;
 }

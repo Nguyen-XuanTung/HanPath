@@ -5,6 +5,8 @@ import { Link } from "react-router-dom";
 import { db, type LessonProgressRecord } from "@db/hanpathDb";
 import type { HskLevel, VocabEntry } from "@domain/schemas";
 import { scheduleLearnedWords } from "@domain/fsrs/learnedWords";
+import { knownIds } from "@domain/learner/knownWords";
+import { LessonBackground } from "@ui/components/learn/BackgroundWords";
 import { loadCurriculumV3Lesson, loadCurriculumV3Index, type CurriculumV3Lesson, type CurriculumV3Section } from "@infra/data/curriculumV3";
 import { loadVocabForIds } from "@infra/data/vocabLoader";
 import { getCurriculumV3Targets } from "@domain/sync/curriculumV3Migration";
@@ -115,7 +117,7 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
   },[session,step]);
   const [saving,setSaving]=useState(false);
   const [notice,setNotice]=useState("");
-  const [groupDone,setGroupDone]=useState<{title:string;added:number;index:number}|null>(null);
+  const [groupDone,setGroupDone]=useState<{title:string;added:number;skipped:number;index:number}|null>(null);
   const [vocab,setVocab]=useState<Map<string,VocabEntry>>(new Map());
   const [notes,setNotes]=useState<Record<string,WordNote>>({});
   const [wordState,setWordState]=useState<"loading"|"ready"|"failed">("loading");
@@ -155,13 +157,18 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
   }
   async function finishGroup(){
     const index=session;
-    let added=0;
+    let added=0, skipped=0;
     if(mode!=="review"){
-      try{added=await scheduleLearnedWords(db,group.vocabIds.map(id=>({id,level:vocab.get(id)?.hskLevel??level})));}
+      try{
+        // Words the learner marked as already known get no review card.
+        const known=await knownIds(db,group.vocabIds);
+        skipped=known.size;
+        added=await scheduleLearnedWords(db,group.vocabIds.filter(id=>!known.has(id)).map(id=>({id,level:vocab.get(id)?.hskLevel??level})));
+      }
       catch{setNotice("Chưa thêm được từ vào lịch ôn. Tiến độ bài vẫn được lưu.");}
     }
     await (session<groups.length-1 ? move(0,session+1,0,mode==="review"?[]:[group.id]) : move(1,session,word,mode==="review"?[]:[group.id]));
-    setGroupDone({title:group.titleVi,added,index});
+    setGroupDone({title:group.titleVi,added,skipped,index});
   }
   const question=val(section,"promptVi","promptZh","questionZh","taskVi");
   const response=val(section,"modelAnswerZh","sampleAnswerZh","basicAnswerZh","shortAnswerZh","answerZh");
@@ -187,6 +194,7 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
       <p lang="zh-Hans" className="hp-chapter-subtitle">{lesson.titleZh}</p>
       <p className="hp-chapter-goal">{lesson.goalVi}</p>
       <p><Link className="hp-link" to={"/practice?set=lesson:"+lesson.id}><Headphones size={16} aria-hidden="true"/>&nbsp;Nghe và đọc theo cả bài</Link></p>
+      <LessonBackground lessonId={lesson.id} level={level}/>
     </header>
     <nav aria-label="Các phần của bài" className="hp-chapter-toc">{lesson.sections.map((s,i)=><button type="button" key={s.id} aria-current={i===step?"step":undefined} onClick={()=>{setGroupDone(null);void move(i);}}><span className="hp-chapter-index" aria-hidden="true">0{i+1}</span>{STEP_TITLES[i]??s.titleVi}{done.includes(s.id)&&<span className="sr-only"> · Đã học</span>}</button>)}</nav>
     <article className="hp-chapter-body"><div className="hp-chapter-running"><h2>{STEP_TITLES[step]??section.titleVi}</h2>
@@ -194,7 +202,7 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
         <option value="full">Học đầy đủ</option><option value="quick">Học nhanh một nhóm từ</option><option value="review">Đọc tự do</option>
       </select></label></div>
     {groupDone&&<div className="hp-done" role="status">
-      <p><b>Xong nhóm “{groupDone.title}”.</b> {mode==="review"?"Chế độ đọc tự do không thêm từ vào lịch ôn.":groupDone.added>0?`Đã thêm ${groupDone.added} từ vào lịch ôn.`:"Các từ này đã có trong lịch ôn; lịch cũ được giữ nguyên."}</p>
+      <p><b>Xong nhóm “{groupDone.title}”.</b> {mode==="review"?"Chế độ đọc tự do không thêm từ vào lịch ôn.":groupDone.added>0?`Đã thêm ${groupDone.added} từ vào lịch ôn.`:"Các từ này đã có trong lịch ôn; lịch cũ được giữ nguyên."}{mode!=="review"&&groupDone.skipped>0?` ${groupDone.skipped} từ bạn đã đánh dấu là biết rồi không được thêm.`:""}</p>
       <p className="hp-row" style={{margin:0}}><Link className="hp-btn" to={"/practice?set=group:"+lesson.id+":"+groupDone.index}><Headphones size={18} aria-hidden="true"/> Đọc liền các câu của nhóm vừa học</Link>
         <button type="button" className="hp-btn-ghost" onClick={()=>setGroupDone(null)}>Đóng</button></p>
     </div>}

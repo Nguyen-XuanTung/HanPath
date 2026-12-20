@@ -3,15 +3,16 @@ import type { HanPathDatabase } from "@db/hanpathDb";
 import type { HskLevel } from "@domain/schemas";
 import { loadCurriculumV3Index, loadCurriculumV3Lesson, type CurriculumV3Lesson } from "@infra/data/curriculumV3";
 import { loadLessonOverlay, type LessonOverlay } from "@infra/data/learnData";
+import { wordStates } from "@domain/learner/knownWords";
 import { lessonGroups } from "./practiceSets";
 
 export interface FocusLesson {
   lesson: CurriculumV3Lesson;
   overlay: LessonOverlay | null;
   groups: ReturnType<typeof lessonGroups>;
-  /** The first group that still has a word without a review card. */
+  /** The first group that still has a word without a review card or a "known" mark. */
   groupIndex: number;
-  /** Words of that group without a review card yet, in lesson order. */
+  /** Words of that group with neither a review card nor a "known" mark, in lesson order. */
   newIds: string[];
 }
 
@@ -35,8 +36,8 @@ export async function findFocusLesson(database: HanPathDatabase, level: HskLevel
   if (!lesson) return null;
   const overlay = await loadLessonOverlay(id).catch(() => null);
   const groups = lessonGroups(lesson, overlay);
-  const known = new Set((await database.fsrsCards.where("entityId").anyOf(lesson.newVocabIds).toArray())
-    .filter((c) => c.entityType === "vocab").map((c) => c.entityId));
+  // A word is done once it has a review card or the learner marked it as already known.
+  const known = new Set((await wordStates(database, lesson.newVocabIds)).keys());
   let groupIndex = groups.findIndex((g) => g.vocabIds.some((v) => !known.has(v)));
   if (groupIndex < 0) groupIndex = groups.length - 1;
   const newIds = (groups[groupIndex]?.vocabIds ?? []).filter((v) => !known.has(v));

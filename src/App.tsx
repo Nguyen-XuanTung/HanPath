@@ -8,6 +8,7 @@ import { DashboardPage } from "@ui/pages/DashboardPage";
 const PracticePage = lazy(() => import("@ui/pages/PracticePage"));
 const WordPage = lazy(() => import("@ui/pages/WordPage"));
 const WordSetPage = lazy(() => import("@ui/pages/WordSetPage"));
+const BackgroundWordsPage = lazy(() => import("@ui/pages/BackgroundWordsPage"));
 const DictionaryPage = lazy(() =>
   import("@ui/pages/DictionaryPage").then((m) => ({ default: m.DictionaryPage }))
 );
@@ -166,6 +167,7 @@ export const App: React.FC = () => {
               <Route path="/dictionary" element={<DictionaryPage />} />
               <Route path="/practice" element={<PracticePage />} />
               <Route path="/word/:vocabId" element={<WordPage />} />
+              <Route path="/words/background" element={<BackgroundWordsPage />} />
               <Route path="/words/:setId" element={<WordSetPage />} />
               <Route path="/review" element={<DailyReviewPage />} />
               <Route path="/errors" element={<ErrorNotebookPage />} />

@@ -166,3 +166,17 @@ mark.hp-term { background: transparent; color: var(--accent-seal); font-weight: 
 .hp-list > li:last-child > a, .hp-list > li:last-child > button { border-bottom: 0; }
 .hp-list small { color: var(--text-muted); }
 .hp-big-zh { font-family: var(--font-hanzi); font-size: 1.35rem; }
+
+/* Background words: HSK 3.0 levels 1-2 words missing from the HSK 2.0 lists */
+.hp-bg { margin: 0.6rem 0 0; border: 1px solid var(--border-subtle); border-left: 3px solid var(--brand-jade); border-radius: 0 10px 10px 0; background: var(--bg-surface); padding: 0 0.8rem; }
+.hp-bg > summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 600; list-style-position: inside; }
+.hp-bg > summary::-webkit-details-marker { display: none; }
+.hp-bg > summary::before { content: "▸"; margin-right: 0.5rem; color: var(--text-muted); transition: transform 0.15s; }
+.hp-bg[open] > summary::before { transform: rotate(90deg); }
+.hp-bg[open] { padding-bottom: 0.6rem; }
+.hp-bg-card { background: var(--brand-jade-soft); border-radius: 10px; padding: 0.7rem 0.85rem; margin: 0.5rem 0; }
+.hp-bg-card p { margin: 0.2rem 0; }
+.hp-bg-word span[lang="zh-Hans"] { font-family: var(--font-hanzi); font-size: 2rem; color: var(--text-primary); margin-right: 0.4rem; }
+.hp-bg-sent { border-top: 1px dashed var(--border-subtle); margin-top: 0.4rem; padding-top: 0.3rem; }
+.hp-bg-sent .hp-sent-zh { font-size: 1.2rem; }
+.hp-bg-tier { font-size: 1.15rem; font-weight: 650; margin: 0.4rem 0 0.2rem; }
