@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { Headphones, Volume2 } from "lucide-react";
-import type { GrammarHandbookDetail, HskLevel } from "@domain/schemas";
+import type { GrammarFormula, GrammarHandbookDetail, HskLevel } from "@domain/schemas";
 import { normalizeYiBu } from "@domain/pinyin/sandhi";
 import { loadGrammarHandbookById } from "@infra/data/grammarLoader";
 import type { BankSentence, LessonOverlay } from "@infra/data/learnData";
@@ -76,6 +76,24 @@ function Frame({ f }: { f: NonNullable<LessonOverlay["frames"]>[number] }) {
   </div>;
 }
 
+const ROLE_VI = { fixed: "cố định", required: "bắt buộc", optional: "có thể bỏ" } as const;
+
+/** A formula as its parts: the fixed words stand out, optional parts are dashed. */
+function Formula({ f }: { f: GrammarFormula }) {
+  return <div className="hp-formula">
+    <p className="hp-formula-label">{f.labelVi}</p>
+    <p className="hp-formula-parts" aria-label={f.formulaText}>{f.parts.map((p, i) => {
+      // Optional parts get their brackets from the style; some are written with them already.
+      const text = p.role === "optional" ? p.text.replace(/^[(（](.*)[)）]$/u, "$1") : p.text;
+      return <span key={p.text + i} className="hp-formula-step" aria-hidden="true">
+        {i > 0 && <span className="hp-formula-plus">+</span>}
+        <span className={"hp-formula-part is-" + p.role} title={ROLE_VI[p.role]} lang={/\p{Script=Han}/u.test(text) && !/\p{Script=Latin}/u.test(text) ? "zh-Hans" : undefined}>{text}</span>
+      </span>;
+    })}</p>
+    {f.conditionNoteVi && <p className="hp-formula-note">{f.conditionNoteVi}</p>}
+  </div>;
+}
+
 /**
  * The grammar point of a lesson, examples first: what it means, sentences to hear, the
  * mistakes Vietnamese learners make, and gap-fill frames.
@@ -89,7 +107,7 @@ export function GrammarFocus({ g, level, overlay, from }: { g: GrammarHandbookDe
   return <article className="hp-grammar" data-grammar-id={g.id}>
     <header>
       <h3 className="hp-grammar-title">{g.titleVi}</h3>
-      <p className="hp-grammar-pattern" lang="zh-Hans">{g.pattern}</p>
+      {g.formulas.length ? g.formulas.slice(0, 2).map((f) => <Formula key={f.id} f={f} />) : <p className="hp-grammar-pattern" lang="zh-Hans">{g.pattern}</p>}
       {overlay?.grammarNoteVi ? <p>{overlay.grammarNoteVi}</p> : firstUsage && <p>{firstUsage.meaningVi}</p>}
     </header>
     <section className="hp-block">

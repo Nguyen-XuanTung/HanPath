@@ -24,5 +24,16 @@
 .hp-reader-actions summary{cursor:pointer;font-size:.82rem;color:var(--text-secondary);padding-block:.5rem}.hp-reader-actions[open]{display:block}.hp-reader-actions:not([open]){display:block}.hp-reader-actions>button{margin-inline-end:.5rem}
 @media(min-width:48rem){.hp-reader-dialog{max-height:65dvh}}
 
-.hp-reader-speaker{margin:0;font-size:.82rem;font-weight:650;color:var(--brand-jade)}
+.hp-reader-speaker{display:inline-block;margin:0 0 .15rem;padding:.05rem .6rem;border-radius:999px;font-family:var(--font-hanzi,inherit);font-size:.92rem;font-weight:600;color:var(--brand-jade);background:var(--brand-jade-soft)}
+.hp-reader-speaker[data-voice="1"]{color:var(--accent-seal);background:var(--accent-seal-soft)}
+/* The hint and the reading options share one line above the text. */
+.hp-reader-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 1rem}
+.hp-reader-bar~.hp-reader-paragraph:first-of-type{padding-top:0}.hp-reader-bar~.hp-reader-paragraph:first-of-type .hp-reader-scene{margin-top:.5rem}
+.hp-reader-bar .hp-reader-hint{margin:0;display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
+.hp-reader-bar .hp-reader-settings summary{display:inline-flex;align-items:center;min-height:44px}
+.hp-reader-bar .hp-reader-settings[open]{flex-basis:100%;padding-bottom:.4rem}
+.hp-reader-hint button{text-decoration:underline;text-underline-offset:.2em;color:var(--brand-jade)}
+/* Inside a lesson, words are inline targets: the lesson's 44px button minimum would space every character apart. */
+.hp-chapter .hp-reader-token{min-width:0;min-height:0}
+.hp-chapter .hp-reader{margin-inline:0}
 .hp-reader-scene{margin:1.4rem 0 .4rem;border-top:1px solid var(--border-subtle);padding-top:.8rem}.hp-reader-scene h3{margin:0;font-size:1.02rem;font-weight:650}.hp-reader-scene p{margin:.1rem 0 0;color:var(--text-secondary);font-size:.93rem}

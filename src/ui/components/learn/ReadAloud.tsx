@@ -112,6 +112,11 @@ export function ReadAloud({ setId, title, sentences, level, term, from }: {
         </button>
         <button type="button" className="hp-icon-btn" aria-label="Câu sau" onClick={player.next} disabled={player.index >= sentences.length - 1}><SkipForward size={20} aria-hidden="true" /></button>
         <span className="hp-ra-pos" aria-live="polite">{player.index + 1}/{sentences.length}</span>
+        <button type="button" className={"hp-icon-btn" + (repeat !== "off" ? " is-on" : "")} aria-label={repeat === "off" ? "Lặp: tắt" : repeat === "one" ? "Lặp: một câu" : "Lặp: cả bộ"}
+          title={repeat === "off" ? "Không lặp" : repeat === "one" ? "Lặp câu này" : "Lặp cả bộ"}
+          onClick={() => { const n: RepeatMode = repeat === "off" ? "one" : repeat === "one" ? "all" : "off"; setRepeat(n); keep("hanpath.ra.repeat", n); }}>
+          {repeat === "one" ? <Repeat1 size={19} aria-hidden="true" /> : <Repeat size={19} aria-hidden="true" />}
+        </button>
       </div>
       <div className="hp-ra-opts">
         <label><span className="sr-only">Tốc độ</span><select aria-label="Tốc độ đọc" value={String(rate)} onChange={(e) => { const r = Number(e.target.value); setRate(r); keep("hanpath.ra.rate", e.target.value); }}>
@@ -120,11 +125,6 @@ export function ReadAloud({ setId, title, sentences, level, term, from }: {
         <label><span className="sr-only">Khoảng nghỉ</span><select aria-label="Khoảng nghỉ sau mỗi câu" value={pace} onChange={(e) => { const p = e.target.value as Pace; setPace(p); keep("hanpath.ra.pace", p); }}>
           <option value="echo">Nghỉ đọc nhại</option><option value="short">Nghỉ ngắn</option><option value="flow">Đọc liền</option>
         </select></label>
-        <button type="button" className={"hp-icon-btn" + (repeat !== "off" ? " is-on" : "")} aria-label={repeat === "off" ? "Lặp: tắt" : repeat === "one" ? "Lặp: một câu" : "Lặp: cả bộ"}
-          title={repeat === "off" ? "Không lặp" : repeat === "one" ? "Lặp câu này" : "Lặp cả bộ"}
-          onClick={() => { const n: RepeatMode = repeat === "off" ? "one" : repeat === "one" ? "all" : "off"; setRepeat(n); keep("hanpath.ra.repeat", n); }}>
-          {repeat === "one" ? <Repeat1 size={19} aria-hidden="true" /> : <Repeat size={19} aria-hidden="true" />}
-        </button>
       </div>
     </div>
   </section>;

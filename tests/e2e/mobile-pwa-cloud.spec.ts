@@ -71,11 +71,14 @@ test.describe("Mobile Viewport & PWA Cloud Readiness", () => {
     await page.setViewportSize({ width: 375, height: 812 });
     await page.goto("/");
     await expect(page.getByRole("heading", { name: "Học hôm nay" })).toBeVisible();
-    await expect(page.getByText("Nội dung cần ôn hôm nay")).toBeVisible();
+    // Review, practice and reading share one list beside the lesson; nothing is repeated.
+    const plan = page.locator("section[aria-labelledby='today-plan']");
+    await expect(plan.getByRole("link", { name: /Ôn tập/ })).toHaveAttribute("href", "/review");
     await expect(page.getByRole("link", { name: "Mở bài đầu tiên" })).toHaveAttribute("href", "/lessons/hp3-h1-01");
     await expect(page.getByRole("link", { name: "Mở giáo trình" })).toHaveAttribute("href", "/hsk/1");
     await expect(page.getByText("Phiên học đang dở", { exact: true })).toHaveCount(0);
-    await expect(page.getByText("Kiến thức đang yếu cần khắc phục")).toBeVisible();
+    // A new profile has no noted errors, so the error row does not show.
+    await expect(plan.getByText("Sửa lỗi đã ghi")).toHaveCount(0);
     await page.getByRole("button", { name: "5 phút", exact: true }).click();
     await page.waitForTimeout(150);
     await page.screenshot({ path: test.info().outputPath("26-mobile-today-375.png") });

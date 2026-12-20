@@ -179,25 +179,60 @@ body {
 .hp-folio-head { display:flex; gap:1rem; justify-content:space-between; align-items:baseline; padding-block:.15rem .65rem; border-bottom:1px solid var(--rule); }
 .hp-folio-head h1 { font-size:clamp(1.2rem,2vw,1.65rem); font-weight:600; }
 .hp-folio-head time, .hp-folio-note, .hp-plate-caption { color:var(--caption); font-size:.84rem; }
-.hp-folio-spread { display:grid; grid-template-areas:"copy" "plate"; gap:1.3rem; padding-block:1.5rem; }
-.hp-folio-copy { grid-area:copy; align-self:center; }
 .hp-folio-kicker { font-size:.83rem; color:var(--action); font-weight:700; }
-.hp-folio-copy h2 { font-size:clamp(2.25rem,5vw,4.4rem); line-height:1.09; letter-spacing:-.015em; max-width:17ch; margin:.4rem 0 .65rem; text-wrap:balance; }
 .hp-folio-zh { font-family:var(--font-hanzi); color:var(--caption); font-size:clamp(1.25rem,2.2vw,1.9rem); }
-.hp-folio-summary { font-size:1rem; line-height:1.65; max-width:47ch; margin:.65rem 0 1.15rem; }
+.hp-folio-summary { font-size:1rem; line-height:1.6; max-width:47ch; margin:.5rem 0 1rem; color:var(--caption); }
 .hp-folio-cta { display:inline-flex; gap:.65rem; align-items:center; justify-content:center; min-height:46px; padding:.5rem 1.2rem; color:var(--on-action); background:var(--action); border-radius:.3rem; font-weight:700; }
 .hp-folio-cta:hover { background:var(--brand-jade-hover); }
+.hp-folio-cta:active { transform:translateY(1px); }
 .hp-folio a:focus-visible, .hp-folio button:focus-visible { outline:2px solid var(--action); outline-offset:3px; }
-.hp-folio-plate { grid-area:plate; align-self:center; min-width:0; }
+.hp-folio-plate { min-width:0; margin-top:1.25rem; max-width:30rem; }
 .hp-folio-plate svg { display:block; width:100%; height:auto; }
 .hp-folio-plate .wash { fill:#ece8d7; } .hp-folio-plate .hill {fill:#bdccbc;} .hp-folio-plate .far{fill:#91ada1;} .hp-folio-plate .water{fill:#cadaCF;} .hp-folio-plate .ink{fill:#294c45;} .hp-folio-plate .umber{fill:#ab684c;} .hp-folio-plate .wood{fill:#c29971;} .hp-folio-plate .page{fill:#faf0cf;} .hp-folio-plate .inkline{stroke:#36594e;} .hp-folio-plate .lightline{stroke:#9da791;}
 [data-theme="dark"] .hp-folio-plate .wash{fill:#24332d;} [data-theme="dark"] .hp-folio-plate .hill{fill:#394e43;} [data-theme="dark"] .hp-folio-plate .far{fill:#547264;} [data-theme="dark"] .hp-folio-plate .water{fill:#425f54;} [data-theme="dark"] .hp-folio-plate .ink{fill:#132b25;} [data-theme="dark"] .hp-folio-plate .wood{fill:#9c7859;} [data-theme="dark"] .hp-folio-plate .page{fill:#d8c9a2;} [data-theme="dark"] .hp-folio-plate .lightline{stroke:#788d77;}
 .hp-plate-caption { display:flex; align-items:baseline; gap:.65rem; padding-top:.4rem; } .hp-plate-caption [lang]{font-family:var(--font-hanzi);font-size:1.1rem;color:var(--ink);}
-.hp-folio-time { display:flex; align-items:baseline; flex-wrap:wrap; gap:.25rem 1.3rem; padding-block:.65rem; border-block:1px solid var(--rule); }
-.hp-folio-time h3 {font-size:1.13rem;} .hp-folio-time button {min-width:46px;min-height:44px;padding-inline:.4rem;} .hp-folio-time button[aria-pressed="true"] { color:var(--action);font-weight:700;text-decoration:underline;text-underline-offset:.35rem; }
+.hp-folio-time { display:flex; align-items:center; flex-wrap:wrap; gap:.25rem 1rem; padding-block:.5rem; border-block:1px solid var(--rule); }
+.hp-folio-time h3 {font-size:1rem; font-weight:600;} .hp-folio-time [role="group"] {display:flex; gap:.25rem;}
+.hp-folio-time button {min-width:46px;min-height:40px;padding-inline:.6rem;border-radius:999px;color:var(--caption);}
+.hp-folio-time button:hover {background:var(--bg-subtle);color:var(--ink);}
+.hp-folio-time button[aria-pressed="true"] { color:var(--action);font-weight:700;background:var(--brand-jade-soft); }
 .hp-folio-link { color:var(--action); display:inline-flex; align-items:center; gap:.45rem; min-height:44px; font-weight:600; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:.25rem; }
-.hp-folio-lower {display:grid; gap:1.4rem; padding-block:1.5rem; } .hp-folio-lower h2 {font-size:clamp(1.45rem,2.5vw,2.1rem);line-height:1.2; margin-bottom:.5rem;} .hp-folio-lower h3 {font-size:1.12rem;} .hp-folio-lower p{line-height:1.6;} .hp-folio-reading [lang]{font-family:var(--font-hanzi);font-size:1.8rem;line-height:1.5;} .hp-folio-footer {border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:0 1.3rem;}
-@media(min-width: 48rem) { .hp-folio-spread {grid-template-columns:1fr 1.12fr;grid-template-areas:"copy plate";gap:clamp(1.8rem,4vw,4rem);padding-block:2.6rem;} .hp-folio-lower{grid-template-columns:1.25fr 1fr;gap:3rem;padding-block:2rem;} .hp-folio-time .hp-folio-link{margin-inline-start:auto;} }
+.hp-folio-reading [lang]{font-family:var(--font-hanzi);font-size:1.8rem;line-height:1.5;}
+.hp-folio-footer {display:flex;flex-wrap:wrap;gap:0 1.3rem;padding-top:.25rem;} .hp-folio-footer .hp-folio-link {font-weight:500;color:var(--caption);font-size:.92rem;}
+.hp-folio-footer .hp-folio-link:hover {color:var(--action);}
+@media(min-width: 48rem) { .hp-folio-time .hp-folio-link{margin-inline-start:auto;} }
+/* Home: the lesson to continue beside one list of the rest of the day. */
+.hp-home-grid { display:grid; gap:1.5rem; padding-block:1.1rem 1.5rem; }
+.hp-home-lesson h2 { font-size:clamp(1.8rem,4vw,2.9rem); line-height:1.12; letter-spacing:-.01em; max-width:20ch; margin:.3rem 0 .35rem; text-wrap:balance; }
+.hp-home-lesson .hp-folio-zh { font-size:clamp(1.2rem,2vw,1.6rem); }
+.hp-home-actions { display:flex; flex-wrap:wrap; align-items:center; gap:.5rem 1.4rem; }
+.hp-home-steps { display:flex; gap:4px; list-style:none; padding:0; margin:-.25rem 0 1.1rem; max-width:15rem; }
+.hp-home-steps li { flex:1; height:5px; border-radius:3px; background:var(--border-subtle); }
+.hp-home-steps li.is-done { background:var(--action); }
+.hp-home-steps li.is-now:not(.is-done) { background:color-mix(in srgb, var(--action) 40%, var(--border-subtle)); }
+.hp-home-plan h2 { font-size:.83rem; font-weight:700; color:var(--caption); margin:0 0 .35rem; }
+.hp-home-tasks { list-style:none; margin:0; padding:0; border-top:1px solid var(--rule); }
+.hp-home-tasks a { display:grid; grid-template-columns:1.25rem minmax(0,1fr) auto; align-items:center; gap:.8rem; min-height:58px; padding:.55rem .4rem; border-bottom:1px solid var(--rule); color:var(--ink); text-decoration:none; transition:background-color .15s; }
+.hp-home-tasks a:hover { background:var(--bg-subtle); }
+.hp-home-tasks a:active { background:var(--brand-jade-soft); }
+.hp-home-tasks a > svg { color:var(--caption); }
+.hp-home-tasks a > svg:last-child { color:var(--text-muted); }
+.hp-home-tasks b { font-weight:600; }
+.hp-home-tasks span[lang] { font-family:var(--font-hanzi); font-size:1.08rem; color:var(--caption); }
+.hp-home-tasks small { display:block; color:var(--caption); font-size:.85rem; line-height:1.35; }
+.hp-home-tasks small.is-due { color:var(--action); font-weight:650; }
+@media(min-width: 46rem) { .hp-home-grid { grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); gap:clamp(2rem,5vw,4.5rem); align-items:start; padding-block:2.2rem 2.4rem; } .hp-home-plan { padding-top:.2rem; } }
+
+/* Review: the card first; filters and the memory profile folded under it. */
+.hp-review > header { margin-bottom: 0; }
+.hp-review-tools { max-width: 42rem; margin-inline: auto; border-block: 1px solid var(--border-subtle); }
+.hp-review-tools > summary { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; min-height: 48px; cursor: pointer; font-weight: 600; font-size: .95rem; color: var(--text-secondary); list-style: none; }
+.hp-review-tools > summary::-webkit-details-marker { display: none; }
+.hp-review-tools > summary::after { content: "▸"; margin-left: auto; color: var(--text-muted); transition: transform .15s; }
+.hp-review-tools[open] > summary::after { transform: rotate(90deg); }
+.hp-review-tools > summary:hover { color: var(--text-primary); }
+.hp-review-tools[open] { padding-bottom: 1rem; }
+.hp-review-active { font-size: .8rem; font-weight: 650; color: var(--brand-jade); background: var(--brand-jade-soft); border-radius: 999px; padding: .1rem .6rem; }
 
 /* Vietnamese folios use the bundled, offline Noto face. Keep Chinese learning text in WenKai. */
 #hanpath-menu .font-serif,

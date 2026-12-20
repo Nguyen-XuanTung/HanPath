@@ -106,7 +106,7 @@ export const MyLibraryPage: React.FC = () => {
     <div className="space-y-5">
       <PageHeader
         title="Thư viện & Hồ sơ của tôi"
-        subtitle="Quản lý bộ khung cá nhân, truyện và video đang theo dõi, lịch ôn tập FSRS và tùy chỉnh hỗ trợ trực tiếp."
+        subtitle="Nội dung đã lưu, gói ngoại tuyến, sổ tay ôn tập và cách hiển thị."
       />
 
       {profileMsg && (
@@ -120,9 +120,9 @@ export const MyLibraryPage: React.FC = () => {
         <div className="flex items-center justify-between">
           <h2 className="inline-flex items-center gap-2 text-base font-bold">
             <BookMarked className="h-4 w-4 text-[var(--brand-jade)]" />
-            1. Bộ khung của tôi (My Chinese Playbook)
+            Bộ khung câu của tôi
           </h2>
-          <Badge tone="jade">{templates.length} khung đã lưu</Badge>
+          {templates.length > 0 && <Badge tone="jade">{templates.length} khung đã lưu</Badge>}
         </div>
         <div className="grid gap-2.5 sm:grid-cols-2">
           <Link
@@ -147,29 +147,29 @@ export const MyLibraryPage: React.FC = () => {
         <div className="flex items-center justify-between">
           <h2 className="inline-flex items-center gap-2 text-base font-bold">
             <History className="h-4 w-4 text-[var(--brand-jade)]" />
-            2. Nội dung của tôi (Truyện, Video, Đã lưu & Gói ngoại tuyến)
+            Truyện, video và gói ngoại tuyến
           </h2>
-          <Badge tone="neutral">{savedStates.length} đã lưu</Badge>
+          {savedStates.length > 0 && <Badge tone="neutral">{savedStates.length} đã lưu</Badge>}
         </div>
 
         <div className="grid gap-2.5 sm:grid-cols-3 text-xs">
           <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3">
             <p className="font-semibold">Truyện đã mở / đã đọc</p>
-            <p className="mt-1 text-lg font-bold">{readingStates.length} bài</p>
+            <p className={readingStates.length ? "mt-1 text-lg font-bold" : "mt-1 text-[var(--text-muted)]"}>{readingStates.length ? `${readingStates.length} bài` : "Chưa mở truyện nào"}</p>
             <Link to="/stories" className="text-[var(--brand-jade)] underline">
               Mở lại Thư viện truyện
             </Link>
           </div>
           <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3">
             <p className="font-semibold">Video đã mở / đã xem</p>
-            <p className="mt-1 text-lg font-bold">{watchingStates.length} video</p>
+            <p className={watchingStates.length ? "mt-1 text-lg font-bold" : "mt-1 text-[var(--text-muted)]"}>{watchingStates.length ? `${watchingStates.length} video` : "Chưa xem video nào"}</p>
             <Link to="/watch" className="text-[var(--brand-jade)] underline">
               Mở lại Thư viện video
             </Link>
           </div>
           <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3">
             <p className="font-semibold">Đánh dấu & Bộ sưu tập</p>
-            <p className="mt-1 text-lg font-bold">{savedStates.length} mục</p>
+            <p className={savedStates.length ? "mt-1 text-lg font-bold" : "mt-1 text-[var(--text-muted)]"}>{savedStates.length ? `${savedStates.length} mục` : "Chưa đánh dấu mục nào"}</p>
             <Link to="/bookmarks" className="text-[var(--brand-jade)] underline">
               Quản lý đánh dấu
             </Link>
@@ -204,7 +204,8 @@ export const MyLibraryPage: React.FC = () => {
         )}
 
         <div className="space-y-2 border-t border-[var(--border-subtle)] pt-3 text-xs">
-          <p className="font-semibold">Gói đọc & học ngoại tuyến (hiển thị dung lượng trước khi tải):</p>
+          <p className="font-semibold">Gói học ngoại tuyến <span className="font-normal text-[var(--text-muted)]">· tải khi cần, dung lượng ghi rõ trước</span></p>
+          <div className="grid gap-2 lg:grid-cols-2">
           {OFFLINE_PACK_CATALOG.map((pack) => {
             const outdated=priorCacheNames(pack,packHistory).length>0;
             const installed = offlinePacks.find((p) => p.packId === pack.packId);
@@ -242,6 +243,7 @@ export const MyLibraryPage: React.FC = () => {
               </div>
             );
           })}
+          </div>
         </div>
       </Card>
 
@@ -249,28 +251,28 @@ export const MyLibraryPage: React.FC = () => {
       <Card className="space-y-3">
         <h2 className="inline-flex items-center gap-2 text-base font-bold">
           <Brain className="h-4 w-4 text-[var(--brand-jade)]" />
-          3. Ôn tập & Công cụ ghi nhớ
+          Ôn tập và sổ tay
         </h2>
         <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4 text-xs">
           <Link to="/review" className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 hover:border-[var(--brand-jade)]">
-            <p className="font-semibold">Ôn tập FSRS 8 chiều</p>
-            <p className="mt-0.5 text-[var(--brand-jade)] font-bold">{dueFsrsCount} thẻ đến hạn</p>
+            <p className="font-semibold">Ôn tập</p>
+            <p className={dueFsrsCount ? "mt-0.5 text-[var(--brand-jade)] font-bold" : "mt-0.5 text-[var(--text-muted)]"}>{dueFsrsCount ? `${dueFsrsCount} thẻ đến hạn` : "Không có thẻ đến hạn"}</p>
           </Link>
           <Link to="/errors" className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 hover:border-[var(--brand-jade)]">
             <p className="inline-flex items-center gap-1 font-semibold">
               <AlertTriangle className="h-3.5 w-3.5 text-[var(--accent-seal)]" /> Sổ tay lỗi sai
             </p>
-            <p className="mt-0.5 text-[var(--accent-seal)] font-bold">{openErrorsCount} lỗi đang mở</p>
+            <p className={openErrorsCount ? "mt-0.5 text-[var(--accent-seal)] font-bold" : "mt-0.5 text-[var(--text-muted)]"}>{openErrorsCount ? `${openErrorsCount} lỗi đang mở` : "Chưa có lỗi cần sửa"}</p>
           </Link>
           <Link to="/vocabulary" className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 hover:border-[var(--brand-jade)]">
             <p className="font-semibold">Sổ tay từ vựng cá nhân</p>
-            <p className="mt-0.5 text-[var(--brand-jade)] font-bold">{personalVocabCount} từ đánh dấu & mẹo riêng</p>
+            <p className={personalVocabCount ? "mt-0.5 text-[var(--brand-jade)] font-bold" : "mt-0.5 text-[var(--text-muted)]"}>{personalVocabCount ? `${personalVocabCount} từ đánh dấu & mẹo riêng` : "Chưa đánh dấu từ nào"}</p>
           </Link>
           <Link to="/dictionary" className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 hover:border-[var(--brand-jade)]">
             <p className="inline-flex items-center gap-1 font-semibold">
               <Search className="h-3.5 w-3.5 text-[var(--brand-jade)]" /> Từ điển cá nhân
             </p>
-            <p className="mt-0.5 text-[var(--text-secondary)]">Đã tiếp xúc {learnedCount} mục</p>
+            <p className="mt-0.5 text-[var(--text-secondary)]">{learnedCount ? `Đã tiếp xúc ${learnedCount} mục` : "Tra mọi từ đã gặp"}</p>
           </Link>
           <Link to="/workbook" className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 hover:border-[var(--brand-jade)]">
             <p className="inline-flex items-center gap-1 font-semibold">
@@ -286,7 +288,7 @@ export const MyLibraryPage: React.FC = () => {
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="inline-flex items-center gap-2 text-base font-bold">
             <SlidersHorizontal className="h-4 w-4 text-[var(--brand-jade)]" />
-            4. Hồ sơ cá nhân & Điều chỉnh nhanh
+            Mức độ và cách hiển thị
           </h2>
           <Link to="/settings">
             <Button size="sm" variant="secondary">

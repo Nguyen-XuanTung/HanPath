@@ -158,9 +158,13 @@ function ReaderDocument({sourceId,sourceTitle,cinemaPosition,studioReview,level,
       setSaveStatus("saved");
     } catch {setSaveStatus("error");} finally {setBusy(false);}
   }
+  // Each person of a dialogue keeps one colour, so turns are easy to follow.
+  const speakers=Array.from(new Set(passages.flatMap(p=>p.speaker?[p.speaker]:[])));
   const goTo=(id:string|null)=>{ if(!id)return; Array.from(root.current?.querySelectorAll<HTMLElement>("[data-reader-passage]")??[]).find(n=>n.dataset.readerPassage===id)?.scrollIntoView({block:"center"}); };
 
   return <section ref={root} aria-label="Đọc và tra từ" className={"hp-reader"+(paper?" hp-reader-paper":"")+(zoom?" hp-reader-large":"")+(spacious?" hp-reader-spacious":"")}>
+    <div className="hp-reader-bar">
+    <p className="hp-reader-hint">Chạm một từ để tra. <button type="button" aria-pressed={phrase} onClick={()=>{setPhrase(!phrase);setAnchor(null);}}>{phrase?"Hủy chọn cụm":"Chọn cụm từ"}</button></p>
     <details className="hp-reader-settings"><summary>Tùy chọn đọc</summary>
       {showPinyin===undefined && showVi===undefined && <label>Hiển thị <select value={mode} onChange={e=>{setMode(e.target.value);remember("hanpath.reader.mode",e.target.value);}}>
         <option value="zh">Chữ Hán</option><option value="pinyin">Chữ Hán và Pinyin</option><option value="vi">Chữ Hán và tiếng Việt</option><option value="both">Song ngữ và Pinyin</option></select></label>}
@@ -173,14 +177,14 @@ function ReaderDocument({sourceId,sourceTitle,cinemaPosition,studioReview,level,
       <button type="button" onClick={()=>{const id=lastStored.current??passages[0]?.id;if(id){remember(markKey,id);setBookmark(id);setMessage("Đã đánh dấu vị trí đọc.");}}}>Đánh dấu vị trí</button>
       {bookmark && <button type="button" onClick={()=>goTo(bookmark)}>Đến dấu trang</button>}
     </details>
-    <p className="hp-reader-hint">Chạm một từ để tra. <button type="button" aria-pressed={phrase} onClick={()=>{setPhrase(!phrase);setAnchor(null);}}>{phrase?"Hủy chọn cụm":"Chọn cụm từ"}</button></p>
+    </div>
     {phrase && <p role="status">{anchor?"Chọn từ cuối trong cùng câu.":"Chọn từ đầu của cụm."}</p>}
     {dictStatus==="error" && <p role="status">Từ điển chưa tải được. Bạn vẫn có thể đọc và tra chú thích của bài. <button type="button" onClick={()=>{setDictStatus("loading");setRetry(n=>n+1);}}>Tải lại từ điển</button></p>}
     {!hasMandarin&&<p className="hp-reader-hint">Thiết bị chưa cung cấp giọng tiếng Trung. Bạn vẫn có thể đọc và tra từ.</p>}
     {message && <p role="status">{message}</p>}
     {rows.map(({p,tokens})=><article key={p.id} data-reader-passage={p.id} className="hp-reader-paragraph">
       {p.scene&&<header className="hp-reader-scene"><h3>{p.scene.title}</h3>{p.scene.context&&<p>{p.scene.context}</p>}</header>}
-      {p.speaker&&<p className="hp-reader-speaker">{p.speaker}</p>}
+      {p.speaker&&<p className="hp-reader-speaker" data-voice={speakers.indexOf(p.speaker)%2}>{p.speaker}</p>}
       <p lang="zh-Hans" className="hp-reader-zh">{tokens.map((token,i)=>/\p{Script=Han}/u.test(token)?<button key={i} type="button" className="hp-reader-token" data-study={highlight?study[token]:undefined} aria-pressed={anchor?.p===p.id&&anchor.i===i} onClick={e=>openToken(p,tokens,i,e.currentTarget)}>{token}</button>:<span key={i}>{token}</span>)}</p>
       {visiblePy&&p.pinyin&&<p lang="zh-Latn" className="hp-reader-py">{p.pinyin}</p>}
       {visibleVi&&p.vi&&<p lang="vi">{p.vi}</p>}

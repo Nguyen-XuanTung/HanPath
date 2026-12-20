@@ -73,7 +73,7 @@ test("original local WebM with genuine SRT and VTT: cue clock, replay, lookup, s
   await page.reload(); await media.setInputFiles(fixture("webm"));
   await expect.poll(() => video.evaluate(v => (v as HTMLVideoElement).currentTime)).toBeCloseTo(5,1);
   await page.goto("/review");
-  await expect(page.getByRole("heading",{name:/Ôn tập thông minh FSRS/})).toBeVisible();
+  await expect(page.getByRole("heading",{name:"Ôn tập",exact:true})).toBeVisible();
   const entry=page.getByPlaceholder("Gõ nghĩa, chữ Hán hoặc câu đặt thử...");
   await entry.fill("bến xe");
   await page.getByRole("button",{name:/Kiểm tra đáp án và chấm mức nhớ/}).click();

@@ -1,35 +1,59 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
+import { ArrowRight, Check } from "lucide-react";
 import type { HskLevel } from "@domain/schemas";
-import { db } from "@db/hanpathDb";
+import { db, type LessonProgressRecord } from "@db/hanpathDb";
 import { loadCurriculumV3Index, type CurriculumV3Summary } from "@infra/data/curriculumV3";
+import { lessonPlace, partsDone, STEP_TITLES } from "./lessonSteps";
+import "./catalog.css";
 
 export function CurriculumCatalog({ level }: { level: HskLevel }) {
   const [lessons, setLessons] = useState<CurriculumV3Summary[]>();
-  const [finished, setFinished] = useState<Set<string>>(new Set());
+  const [progress, setProgress] = useState<Map<string, LessonProgressRecord>>(new Map());
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
   useEffect(() => {
     let active = true;
-    setLessons(undefined); setFailed(false); setFinished(new Set());
+    setLessons(undefined); setFailed(false); setProgress(new Map());
     void loadCurriculumV3Index().then(data => {
       if (active) setLessons(data.lessons.filter(l => l.level === level));
     }).catch(() => { if (active) setFailed(true); });
     void db.lessonProgress.where("hskLevel").equals(level).toArray().then(rows => {
-      if (active) setFinished(new Set(rows.filter(r => r.completedAt).map(r => r.lessonId)));
+      if (active) setProgress(new Map(rows.map(r => [r.lessonId, r])));
     }).catch(() => { /* The course remains readable without device storage. */ });
     return () => { active = false; };
   }, [level, attempt]);
-  if (failed) return <p role="alert">Không tải được mục lục. <button type="button" onClick={() => setAttempt(n => n + 1)}>Thử lại</button></p>;
+  if (failed) return <p role="alert">Không tải được mục lục. <button type="button" className="underline" onClick={() => setAttempt(n => n + 1)}>Thử lại</button></p>;
   if (!lessons) return <p role="status">Đang mở mục lục…</p>;
-  return <section aria-label={'Giáo trình HSK ' + level} className="space-y-4">
-    <p className="text-sm text-[var(--text-secondary)]">{lessons.length} bài · {lessons.reduce((n,l) => n + l.vocabCount,0).toLocaleString("vi-VN")} từ mới</p>
-    <ol className="divide-y divide-[var(--border-subtle)]">{lessons.map(l =>
-      <li key={l.id}><Link to={'/lessons/'+l.id} className="flex gap-4 py-4 hover:text-[var(--brand-jade)] focus-visible:outline">
-        <span aria-hidden="true" className="text-sm tabular-nums pt-1">{String(l.ordinal).padStart(2,"0")}</span>
-        <div><h3 className="font-semibold">{l.titleVi}</h3><span lang="zh-Hans">{l.titleZh}</span>
-        <p className="mt-1 text-sm text-[var(--text-secondary)]">{l.goalVi}</p>
-        {finished.has(l.id) && <span className="text-sm">Đã hoàn thành</span>}</div>
-      </Link></li>)}</ol>
-  </section>;
+  const finished = lessons.filter(l => progress.get(l.id)?.completedAt).length;
+  // The lesson to go back to: the one studied last and not finished, or else the first one not finished.
+  const open = lessons.map(l => progress.get(l.id)).filter((r): r is LessonProgressRecord => Boolean(r && !r.completedAt))
+    .sort((a, b) => b.lastStudiedAt.localeCompare(a.lastStudiedAt))[0];
+  const resume = open ? lessons.find(l => l.id === open.lessonId) : finished && finished < lessons.length ? lessons.find(l => !progress.get(l.id)?.completedAt) : undefined;
+  return <>
+    {resume && <Link to={"/lessons/" + resume.id} className="hp-catalog-resume">
+      <span>
+        <small>{open ? "Đang học" : "Bài tiếp theo"} · Bài {resume.ordinal}</small>
+        <b>{resume.titleVi}</b>
+        <small>{open ? `${lessonPlace(open)} · xong ${partsDone(open)}/${STEP_TITLES.length} phần` : resume.goalVi}</small>
+      </span>
+      <ArrowRight size={18} aria-hidden="true" />
+    </Link>}
+    <section aria-label={"Giáo trình HSK " + level} className="hp-catalog">
+      <p className="hp-catalog-meta">{lessons.length} bài · {lessons.reduce((n, l) => n + l.vocabCount, 0).toLocaleString("vi-VN")} từ mới{finished > 0 && <> · đã xong {finished}</>}</p>
+      <ol className="hp-catalog-list">{lessons.map(l => {
+        const p = progress.get(l.id);
+        const status = p?.completedAt ? "done" : p ? "open" : "new";
+        return <li key={l.id} data-status={status}><Link to={"/lessons/" + l.id} aria-current={p && p === open ? "step" : undefined}>
+          <span className="hp-catalog-n" aria-hidden="true">{status === "done" ? <Check size={15} strokeWidth={2.5} /> : String(l.ordinal).padStart(2, "0")}</span>
+          <span className="hp-catalog-body">
+            <h3>{l.titleVi} <span lang="zh-Hans">{l.titleZh}</span></h3>
+            <span className="hp-catalog-goal">{l.goalVi}</span>
+            {status === "open" && p && <span className="hp-catalog-status">Đang học · {lessonPlace(p)}</span>}
+            {status === "done" && <span className="hp-catalog-status">Đã hoàn thành</span>}
+          </span>
+        </Link></li>;
+      })}</ol>
+    </section>
+  </>;
 }

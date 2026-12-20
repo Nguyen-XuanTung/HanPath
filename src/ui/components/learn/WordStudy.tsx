@@ -1,6 +1,6 @@
-import { Fragment, useEffect, useMemo, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { Link } from "react-router-dom";
-import { Headphones, Volume2 } from "lucide-react";
+import { Headphones, Lightbulb, Volume2 } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import type { VocabEntry } from "@domain/schemas";
 import { normalizeYiBu } from "@domain/pinyin/sandhi";
@@ -90,6 +90,8 @@ export function WordMemory({ v, map }: { v: VocabEntry; map: Map<string, SlimHan
   const parts = ca && !whole && ca.kind !== "reduplication" && chars.length > 1 && ca.parts.length > 1 ? ca.parts : [];
   const h = chars.length === 1 ? map?.get(chars[0]!) : undefined;
   const showChar = Boolean(h && map && (charParts(h).length >= 2 || h.sem || h.pho));
+  // Until the character data arrives, its line keeps its place so the text below does not jump.
+  const pendingChar = chars.length === 1 && !map && !whole;
   // The mnemonic repeats the parts for most compositional words; their summary is shown only without one.
   const tip = whole ? undefined : v.memoryTipVi;
   const note = !ca ? null
@@ -99,15 +101,16 @@ export function WordMemory({ v, map }: { v: VocabEntry; map: Map<string, SlimHan
   // Beside the parts and a memory aid, the summary of a partly compositional word says the same again: its label stays.
   const label = ca ? KIND_VI[ca.kind] : undefined;
   const repeats = Boolean(label && tip && parts.length);
-  if (!parts.length && !showChar && !note && !tip) return null;
+  if (!parts.length && !showChar && !pendingChar && !note && !tip) return null;
   return <section className="hp-memory" aria-label={"Cấu tạo và mẹo nhớ " + v.simplified}>
-    {parts.length > 0 && <div className="hp-memory-line hp-parts"><span className="hp-memory-label">Cấu tạo</span>
-      {parts.map((p, i) => <Fragment key={p.segment + i}>{i > 0 && <span className="hp-parts-plus" aria-hidden="true">+</span>}
-        <span className="hp-part"><b lang="zh-Hans">{p.segment}</b> <span className="hp-muted" lang="zh-Latn">{p.pinyin}</span> <span className="hp-part-vi">{p.meaningVi}</span></span></Fragment>)}</div>}
-    {showChar && h && map && <p className="hp-memory-line"><span className="hp-memory-label">Chữ <span lang="zh-Hans">{h.c}</span></span>
-      {charParts(h).length >= 2 && <CharStructure h={h} map={map} />}{(h.sem || h.pho) && <span className="hp-muted"> <CharSemPho h={h} map={map} /></span>}</p>}
+    {parts.length > 0 && <div className="hp-memory-line"><span className="hp-memory-label">Cấu tạo</span>
+      <span className="hp-parts">{parts.map((p, i) => <span key={p.segment + i} className="hp-part-step">{i > 0 && <span className="hp-parts-plus" aria-hidden="true">+</span>}
+        <span className="hp-part"><b lang="zh-Hans">{p.segment}</b> <span className="hp-muted" lang="zh-Latn">{p.pinyin}</span> <span className="hp-part-vi">{p.meaningVi}</span></span></span>)}</span></div>}
+    {showChar && h && map && <div className="hp-memory-line"><span className="hp-memory-label">Chữ <span lang="zh-Hans">{h.c}</span></span>
+      <p>{charParts(h).length >= 2 && <CharStructure h={h} map={map} />}{(h.sem || h.pho) && <span className="hp-muted"> <CharSemPho h={h} map={map} /></span>}</p></div>}
+    {pendingChar && <div className="hp-memory-line" aria-hidden="true"><span className="hp-memory-label">Chữ <span lang="zh-Hans">{chars[0]}</span></span><p className="hp-muted">…</p></div>}
     {note && <p className="hp-memory-note">{label && <b>{label}.</b>}{!repeats && <> {note}</>}</p>}
-    {tip && <p className="hp-mnemonic"><b>Mẹo nhớ</b> <span className="hp-muted">(liên tưởng, không phải lịch sử chữ)</span>: {tip}</p>}
+    {tip && <div className="hp-mnemonic"><p className="hp-mnemonic-label"><Lightbulb size={15} aria-hidden="true" /> Mẹo nhớ <span>(liên tưởng, không phải lịch sử chữ)</span></p><p>{tip}</p></div>}
   </section>;
 }
 
@@ -120,9 +123,10 @@ export function WordUse({ v }: { v: VocabEntry }) {
     <h3 id={"use-" + v.id}>{items.length ? "Cụm hay dùng" : "Lưu ý khi dùng"}</h3>
     {items.length > 0 && <ul className="hp-colloc">{items.map((c) => <li key={c.zh}>
       <button type="button" className="hp-icon-btn" aria-label={"Nghe " + c.zh} onClick={() => speakOnce(c.zh, 0.8)}><Volume2 size={16} /></button>
-      <span lang="zh-Hans" className="hp-colloc-zh">{c.zh}</span> <span className="hp-sent-py">{normalizeYiBu(c.zh, c.pinyin)}</span> <span>{c.vi}</span>
+      <span className="hp-colloc-text"><span lang="zh-Hans" className="hp-colloc-zh">{c.zh}</span> <span className="hp-colloc-py" lang="zh-Latn">{normalizeYiBu(c.zh, c.pinyin)}</span></span>
+      <span className="hp-colloc-vi">{c.vi}</span>
     </li>)}</ul>}
-    {measure.length > 0 && <p className="hp-use-measure">Lượng từ: <span lang="zh-Hans">{measure.join("、")}</span></p>}
+    {measure.length > 0 && <p className="hp-use-measure"><span className="hp-memory-label">Lượng từ</span> <span lang="zh-Hans">{measure.join("、")}</span></p>}
     {v.commonMistake && <p className="hp-mistake"><b>Lỗi người Việt hay mắc.</b> {v.commonMistake}</p>}
   </section>;
 }

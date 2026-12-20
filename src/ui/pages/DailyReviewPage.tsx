@@ -85,10 +85,15 @@ export const DailyReviewPage: React.FC = () => {
   const [sessionCount, setSessionCount] = useState(0);
   const [knowledgeSentence, setKnowledgeSentence] = useState<string | null>(null);
   const [writingBlindMode, setWritingBlindMode] = useState(true);
+  const [loadState, setLoadState] = useState<"loading" | "ready" | "failed">("loading");
+  const [toolsOpen, setToolsOpen] = useState(false);
 
   useEffect(() => {
+    const ownCards = db.fsrsCards.toArray();
+    // With no card yet the page can say so at once; the word data is only needed to show a card.
+    void ownCards.then((c) => { if (c.length === 0) { setCards(c); setLoadState("ready"); } }).catch(() => undefined);
     void Promise.all([
-      db.fsrsCards.toArray(),
+      ownCards,
       db.errors.toArray(),
       fetch("/data/vocab/hsk-all.json").then((r) => r.json() as Promise<VocabEntry[]>),
       fetch("/data/hanzi/hsk-all.json").then((r) => r.json() as Promise<HanziEntry[]>),
@@ -119,7 +124,8 @@ export const DailyReviewPage: React.FC = () => {
       setChunkMap(new Map(chs.map((ch) => [ch.id, ch])));
       setPlaybookMap(new Map(pbs.map((pb) => [pb.id, pb])));
       setGrammarMap(new Map(grams.map((g) => [g.id, g])));
-    });
+      setLoadState("ready");
+    }).catch(() => setLoadState((state) => (state === "ready" ? state : "failed")));
   }, []);
 
   const nowIso = new Date().toISOString();
@@ -673,103 +679,122 @@ export const DailyReviewPage: React.FC = () => {
     );
   };
 
-  return (
-    <div className="space-y-6">
-      <PageHeader
-        title="Ôn tập thông minh FSRS 8 chiều"
-        subtitle="Lập lịch giãn cách qua 8 chiều trí nhớ độc lập. Chỉ đánh dấu thành thạo khi vượt qua cả nhận diện, kiểm tra dài hạn và chuyển hóa ngữ cảnh."
-        actions={
-          <span className="inline-flex flex-wrap items-center gap-2">
-            <Badge tone={budget.throttledByBacklog ? "seal" : "jade"}>
-              Đến hạn: {budget.dueCount} · Đã ôn phiên này: {sessionCount}
-            </Badge>
-            <Link className="inline-flex min-h-11 items-center text-sm text-[var(--brand-jade)] underline" to="/practice?set=saved">Câu đã lưu</Link>
-          </span>
-        }
-      />
-
-      {/* Bảng theo dõi 8 chiều ghi nhớ */}
-      <Card padding="sm" className="space-y-2">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--text-secondary)]">
-            <Layers className="h-3.5 w-3.5 text-[var(--brand-jade)]" />
-            Hồ sơ 8 chiều trí nhớ FSRS (bấm vào chiều để lọc ôn chuyên sâu)
-          </span>
-          {dimFilter !== "all" && (
-            <Button size="sm" variant="secondary" onClick={() => setDimFilter("all")}>
-              Hiện cả 8 chiều
-            </Button>
+  const resetAnswer = () => {
+    setRevealed(false);
+    setRecallInput("");
+    setSelectedOption("");
+    setInteractiveFeedback(null);
+  };
+  const shownDims = ALL_SKILL_DIMENSIONS.filter((dim) => dimProfile[dim].total > 0);
+  const filtering = deck !== "due_today" || dimFilter !== "all";
+  const activeFilter = [deck !== "due_today" ? DECK_OPTIONS.find((o) => o.id === deck)?.labelVi : undefined,
+    dimFilter !== "all" ? SKILL_DIMENSION_LABELS_VI[dimFilter] : undefined].filter(Boolean).join(" · ");
+  // Filters and the memory profile come after the card: what to review now comes first.
+  const tools = cards.length > 0 && (
+    <details className="hp-review-tools" open={toolsOpen} onToggle={(e) => setToolsOpen(e.currentTarget.open)}>
+      <summary>
+        <Filter className="h-4 w-4" aria-hidden="true" />
+        <span>Lọc thẻ và hồ sơ trí nhớ</span>
+        {filtering && <span className="hp-review-active">Đang lọc: {activeFilter}</span>}
+      </summary>
+      <div className="space-y-4 pt-2">
+        <div className="space-y-2">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--text-secondary)]">
+              <Layers className="h-3.5 w-3.5 text-[var(--brand-jade)]" aria-hidden="true" />
+              Hồ sơ 8 chiều trí nhớ FSRS (bấm vào chiều để lọc ôn chuyên sâu)
+            </span>
+            {dimFilter !== "all" && (
+              <Button size="sm" variant="secondary" onClick={() => setDimFilter("all")}>
+                Bỏ lọc theo chiều
+              </Button>
+            )}
+          </div>
+          <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+            {shownDims.map((dim) => {
+              const st = dimProfile[dim];
+              return (
+                <button
+                  key={dim}
+                  type="button"
+                  aria-pressed={dimFilter === dim}
+                  onClick={() => {
+                    const nextDim = dimFilter === dim ? "all" : dim;
+                    setDimFilter(nextDim);
+                    if (nextDim !== "all" && st.due === 0 && st.total > 0 && deck === "due_today") {
+                      setDeck("new_cards");
+                    }
+                    resetAnswer();
+                  }}
+                  className={`min-h-11 cursor-pointer rounded-lg border p-2 text-left text-xs transition-colors ${
+                    dimFilter === dim
+                      ? "border-[var(--brand-jade)] bg-[var(--brand-jade-soft)]"
+                      : "border-[var(--border-subtle)] bg-[var(--bg-canvas)] hover:border-[var(--border-strong)]"
+                  }`}
+                >
+                  <div className="flex items-center justify-between font-semibold">
+                    <span>{SKILL_DIMENSION_LABELS_VI[dim]}</span>
+                    <span className="text-[var(--brand-jade)]">{st.due}/{st.total}</span>
+                  </div>
+                  <p className="mt-0.5 text-[11px] text-[var(--text-muted)]">
+                    Ổn định TB: {st.avgStability} ngày · Vững: {st.stableCount}
+                  </p>
+                </button>
+              );
+            })}
+          </div>
+          {shownDims.length < ALL_SKILL_DIMENSIONS.length && (
+            <p className="text-xs text-[var(--text-muted)]">Chiều chưa có thẻ nào không hiện ở đây.</p>
           )}
         </div>
-        <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
-          {ALL_SKILL_DIMENSIONS.map((dim) => {
-            const st = dimProfile[dim];
-            return (
-              <button
-                key={dim}
-                type="button"
+        <div className="space-y-2">
+          <p className="text-xs font-semibold text-[var(--text-secondary)]">Ôn theo nhóm</p>
+          <div className="flex flex-wrap gap-2" role="group" aria-label="Nhóm thẻ ôn">
+            {DECK_OPTIONS.map((opt) => (
+              <Button
+                key={opt.id}
+                size="sm"
+                variant={deck === opt.id ? "primary" : "secondary"}
+                aria-pressed={deck === opt.id}
                 onClick={() => {
-                  const nextDim = dimFilter === dim ? "all" : dim;
-                  setDimFilter(nextDim);
-                  if (nextDim !== "all" && st.due === 0 && st.total > 0 && deck === "due_today") {
-                    setDeck("new_cards");
-                  }
-                  setRevealed(false);
-                  setRecallInput("");
-                  setSelectedOption("");
-                  setInteractiveFeedback(null);
+                  setDeck(opt.id);
+                  resetAnswer();
                 }}
-                className={`cursor-pointer rounded-lg border p-2 text-left text-xs transition-colors ${
-                  dimFilter === dim
-                    ? "border-[var(--brand-jade)] bg-[var(--brand-jade-soft)]/50"
-                    : "border-[var(--border-subtle)] bg-[var(--bg-canvas)] hover:border-[var(--border-strong)]"
-                }`}
               >
-                <div className="flex items-center justify-between font-semibold">
-                  <span>{SKILL_DIMENSION_LABELS_VI[dim]}</span>
-                  <span className="text-[var(--brand-jade)]">{st.due}/{st.total}</span>
-                </div>
-                <p className="mt-0.5 text-[11px] text-[var(--text-muted)]">
-                  Ổn định TB: {st.avgStability} ngày · Vững: {st.stableCount}
-                </p>
-              </button>
-            );
-          })}
+                {opt.labelVi}
+              </Button>
+            ))}
+          </div>
         </div>
-      </Card>
+      </div>
+    </details>
+  );
 
-      <Card padding="sm" className="flex flex-wrap items-center gap-2">
-        <span className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--text-muted)]">
-          <Filter className="h-3.5 w-3.5" />
-          Bộ lọc ôn tập ({DECK_OPTIONS.length} nhóm):
-        </span>
-        {DECK_OPTIONS.map((opt) => (
-          <Button
-            key={opt.id}
-            size="sm"
-            variant={deck === opt.id ? "primary" : "secondary"}
-            onClick={() => {
-              setDeck(opt.id);
-              setRevealed(false);
-              setRecallInput("");
-              setSelectedOption("");
-              setInteractiveFeedback(null);
-            }}
-          >
-            {opt.labelVi}
-          </Button>
-        ))}
-      </Card>
+  return (
+    <div className="hp-review space-y-5">
+      <PageHeader
+        title="Ôn tập"
+        subtitle={loadState === "loading" ? "Đang mở thẻ ôn…" : cards.length === 0 ? "Chưa có thẻ ôn nào." : `${budget.dueCount} thẻ đến hạn · đã ôn ${sessionCount} thẻ trong phiên này`}
+        actions={
+          <Link className="inline-flex min-h-11 items-center text-sm text-[var(--brand-jade)] underline" to="/practice?set=saved">Câu đã lưu</Link>
+        }
+      />
+      {loadState === "ready" && budget.throttledByBacklog && (
+        <p className="mx-auto max-w-2xl text-sm text-[var(--accent-seal)]">{budget.reasonVi}</p>
+      )}
 
-      {currentCard && (currentVocab || currentHanzi || readerCard || currentChunk || currentPlaybook || currentGrammar) ? (
+      {loadState === "loading" ? (
+        <Card className="mx-auto max-w-2xl"><p role="status" className="text-sm text-[var(--text-secondary)]">Đang mở thẻ ôn…</p></Card>
+      ) : loadState === "failed" ? (
+        <Card className="mx-auto max-w-2xl space-y-2"><p role="alert" className="font-semibold">Không mở được dữ liệu ôn tập.</p>
+          <p className="text-sm text-[var(--text-secondary)]">Thẻ ôn vẫn được giữ trên thiết bị. Kiểm tra kết nối rồi tải lại trang.</p></Card>
+      ) : currentCard && (currentVocab || currentHanzi || readerCard || currentChunk || currentPlaybook || currentGrammar) ? (
         <Card className="mx-auto max-w-2xl space-y-5">
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border-subtle)] pb-3">
             <div className="flex flex-wrap items-center gap-2">
               <Badge tone="jade">HSK {currentCard.hskLevel}</Badge>
               <Badge tone="neutral">{SKILL_DIMENSION_LABELS_VI[currentCard.dimension]}</Badge>
-              <Badge tone="amber">
-                Ổn định: {currentCard.stability.toFixed(1)} ngày · Lặp: {currentCard.reps}
-              </Badge>
+              {currentCard.reps > 0 && <span className="text-xs text-[var(--text-muted)]">Lần ôn thứ {currentCard.reps + 1}</span>}
             </div>
             <span className="text-xs text-[var(--text-muted)]">Còn {filteredQueue.length} thẻ</span>
           </div>
@@ -1007,19 +1032,28 @@ export const DailyReviewPage: React.FC = () => {
           )}
         </Card>
       ) : (
-        <Card className="space-y-2 text-center">
-          <CheckCircle2 className="mx-auto h-8 w-8 text-[var(--brand-jade)]" />
-          <p className="font-semibold">Không còn thẻ nào cần ôn trong bộ lọc này</p>
-          <p className="text-sm text-[var(--text-secondary)]">
-            {budget.reasonVi}
-          </p>
-          <p className="text-sm">Thẻ ôn được tạo khi bạn học xong một nhóm từ trong bài và bấm “Xong nhóm này”. Trong lúc chờ, bạn có thể nghe và đọc lại câu.</p>
-          <p className="flex flex-wrap justify-center gap-x-4">
-            <Link className="inline-flex min-h-11 items-center text-[var(--brand-jade)] underline" to="/practice?set=learned">Đọc câu của từ đã học</Link>
-            <Link className="inline-flex min-h-11 items-center text-[var(--brand-jade)] underline" to="/practice?set=saved">Câu đã lưu</Link>
-          </p>
+        <Card className="mx-auto max-w-2xl space-y-2 text-center">
+          <CheckCircle2 className="mx-auto h-8 w-8 text-[var(--brand-jade)]" aria-hidden="true" />
+          {cards.length === 0 ? <>
+            <p className="font-semibold">Chưa có thẻ ôn nào</p>
+            <p className="text-sm text-[var(--text-secondary)]">Thẻ ôn được tạo khi bạn học xong một nhóm từ trong bài và bấm “Xong nhóm này”.</p>
+            <p className="flex flex-wrap justify-center gap-x-4">
+              <Link className="inline-flex min-h-11 items-center font-semibold text-[var(--brand-jade)] underline" to="/">Học tiếp bài đang học</Link>
+              <Link className="inline-flex min-h-11 items-center text-[var(--brand-jade)] underline" to="/practice?set=saved">Câu đã lưu</Link>
+            </p>
+          </> : <>
+            <p className="font-semibold">{filtering ? "Không có thẻ nào trong bộ lọc này" : "Đã ôn hết thẻ đến hạn"}</p>
+            <p className="text-sm text-[var(--text-secondary)]">{budget.reasonVi}</p>
+            <p className="flex flex-wrap justify-center gap-x-4">
+              {filtering && <button type="button" className="inline-flex min-h-11 items-center font-semibold text-[var(--brand-jade)] underline" onClick={() => { setDeck("due_today"); setDimFilter("all"); resetAnswer(); }}>Bỏ lọc</button>}
+              <Link className="inline-flex min-h-11 items-center text-[var(--brand-jade)] underline" to="/practice?set=learned">Đọc câu của từ đã học</Link>
+              <Link className="inline-flex min-h-11 items-center text-[var(--brand-jade)] underline" to="/practice?set=saved">Câu đã lưu</Link>
+            </p>
+          </>}
         </Card>
       )}
+
+      {tools}
 
       <KnowledgeMapDrawer sentenceZh={knowledgeSentence} onClose={() => setKnowledgeSentence(null)} />
     </div>

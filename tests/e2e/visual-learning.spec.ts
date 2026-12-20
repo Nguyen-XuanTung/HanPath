@@ -165,6 +165,8 @@ test.describe("Visual Learning & Rescue Tools E2E (M35)", () => {
     await expect(page.getByText(/Đã hoàn thành bài học và lên lịch ôn tập/i)).toBeVisible();
 
     await page.goto("/review");
+    // The profile and filters are folded under the card.
+    await page.getByText("Lọc thẻ và hồ sơ trí nhớ").click();
     await expect(page.getByText(/Hồ sơ 8 chiều trí nhớ FSRS/i)).toBeVisible();
     await expect(page.getByText(/0\/[1-9]\d*/).first()).toBeVisible({ timeout: 15000 });
     await page.getByRole("button", { name: /Nhớ Pinyin/i }).click();

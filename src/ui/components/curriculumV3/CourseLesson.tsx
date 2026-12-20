@@ -1,4 +1,5 @@
 import "./chapter.css";
+import { STEP_TITLES } from "./lessonSteps";
 import { ChapterGrammar } from "./ChapterReferences";
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
@@ -20,7 +21,7 @@ import { ReadAloud, useSentenceView, ViewToggles } from "@ui/components/learn/Re
 import { lessonDialogueLines, lessonGroups, lessonReadingLines } from "@ui/components/learn/practiceSets";
 import { speakOnce } from "@ui/components/learn/speech";
 import { Reflexes } from "@ui/components/learn/Reflexes";
-import { Headphones, Volume2 } from "lucide-react";
+import { Check, Headphones, Volume2 } from "lucide-react";
 
 const touchControls="[&_button]:min-h-11 [&_button]:min-w-11 [&_button]:max-w-full [&_button]:whitespace-normal [&_button]:break-words [&_button:focus-visible]:outline [&_button:focus-visible]:outline-2 [&_button:focus-visible]:outline-offset-2";
 const button="min-w-11 min-h-11 rounded-md border border-[var(--border-subtle)] px-4 py-2 disabled:opacity-50";
@@ -74,7 +75,6 @@ export function CourseLesson({id}:{id:string}) {
   return <Chapter key={data.id} lesson={data} initial={record} overlay={overlay}/>;
 }
 
-const STEP_TITLES=["Từ mới","Ngữ pháp","Hội thoại","Bài đọc","Tự nói"];
 
 /** The lesson's main grammar point: the overlay's choice, then the section's, then the first handbook entry found. */
 /** Read with tap-to-look-up, or listen to every line in order with the shadowing bar. */
@@ -196,7 +196,7 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
       <p><Link className="hp-link" to={"/practice?set=lesson:"+lesson.id}><Headphones size={16} aria-hidden="true"/>&nbsp;Nghe và đọc theo cả bài</Link></p>
       <LessonBackground lessonId={lesson.id} level={level}/>
     </header>
-    <nav aria-label="Các phần của bài" className="hp-chapter-toc">{lesson.sections.map((s,i)=><button type="button" key={s.id} aria-current={i===step?"step":undefined} onClick={()=>{setGroupDone(null);void move(i);}}><span className="hp-chapter-index" aria-hidden="true">0{i+1}</span>{STEP_TITLES[i]??s.titleVi}{done.includes(s.id)&&<span className="sr-only"> · Đã học</span>}</button>)}</nav>
+    <nav aria-label="Các phần của bài" className="hp-chapter-toc">{lesson.sections.map((s,i)=><button type="button" key={s.id} aria-current={i===step?"step":undefined} onClick={()=>{setGroupDone(null);void move(i);}}><span className="hp-chapter-index" aria-hidden="true">0{i+1}</span>{STEP_TITLES[i]??s.titleVi}{done.includes(s.id)&&<><Check size={14} strokeWidth={2.5} className="hp-chapter-done" aria-hidden="true"/><span className="sr-only"> · Đã học</span></>}</button>)}</nav>
     <article className="hp-chapter-body"><div className="hp-chapter-running"><h2>{STEP_TITLES[step]??section.titleVi}</h2>
       <label className="hp-chapter-mode"><span className="sr-only">Cách học</span><select value={mode} onChange={e=>void move(e.target.value==="quick"?0:step,session,word,[],e.target.value as typeof mode)}>
         <option value="full">Học đầy đủ</option><option value="quick">Học nhanh một nhóm từ</option><option value="review">Đọc tự do</option>
@@ -216,7 +216,7 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
       <div className="hp-group-nav"><button type="button" className="hp-btn-ghost" disabled={word===0&&session===0} onClick={()=>void (word>0?move(0,session,word-1):move(0,session-1,groups[session-1]!.vocabIds.length-1))}>Từ trước</button>
         {lastWord?<button type="button" className="hp-btn" disabled={!item} onClick={()=>void finishGroup()}>{mode==="review"?(session<groups.length-1?"Nhóm tiếp":"Sang ngữ pháp"):"Xong nhóm này"}</button>:
         <button type="button" className="hp-btn" disabled={!item} onClick={()=>void move(0,session,word+1)}>Từ tiếp</button>}</div>
-      {mode==="full"&&<details className="hp-chapter-further"><summary>Luyện bằng hình ảnh</summary><div className={touchControls+" [&_button]:m-1 [&_button]:rounded-md [&_button]:border [&_button]:px-3"}><PicturePractice level={level} vocabIds={group.vocabIds}/></div></details>}
+      {mode==="full"&&item&&<details className="hp-chapter-further"><summary>Luyện bằng hình ảnh</summary><div className={touchControls+" [&_button]:m-1 [&_button]:rounded-md [&_button]:border [&_button]:px-3"}><PicturePractice level={level} vocabIds={group.vocabIds}/></div></details>}
     </>}
     {step===1&&<>
       {focus===undefined&&<p role="status">Đang mở ngữ pháp…</p>}
