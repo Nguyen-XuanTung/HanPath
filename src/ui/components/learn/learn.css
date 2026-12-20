@@ -62,6 +62,8 @@
 .hp-sent-vi { color: var(--text-primary); font-size: 0.97rem; margin: 0.15rem 0 0; }
 .hp-sent-gloss { display: flex; flex-wrap: wrap; gap: 0.2rem 0.9rem; font-size: 0.85rem; color: var(--text-muted); margin: 0.25rem 0 0; }
 .hp-sent-gloss span[lang] { font-family: var(--font-hanzi); color: var(--text-secondary); }
+.hp-sent-more { margin-top: 0.6rem; border-top: 1px dashed var(--border-subtle); padding-top: 0.5rem; }
+.hp-sent-more > .hp-muted { margin: 0.3rem 0 0.2rem; font-size: 0.88rem; }
 .hp-sent-speaker { display: inline-block; font-family: var(--font-ui); font-size: 0.8rem; font-weight: 650; color: var(--brand-jade); background: var(--brand-jade-soft); border-radius: 6px; padding: 0 0.4rem; margin-right: 0.45rem; vertical-align: 0.25em; }
 .hp-sent-actions { display: flex; flex-direction: column; align-items: center; }
 .hp-sent-extra { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.5rem; align-items: center; }

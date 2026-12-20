@@ -27,7 +27,8 @@ export function SentenceRow({ s, term, view, saved, onSave, active, onSelect, ex
       <p className="hp-sent-zh" lang="zh-Hans">{s.sp && <span className="hp-sent-speaker">{s.sp}</span>}<Highlighted text={s.zh} term={term} /></p>
       {view.showPinyin && <p className="hp-sent-py" lang="zh-Latn">{py}</p>}
       {view.showVi && <p className="hp-sent-vi">{s.vi}</p>}
-      {(s.gl?.length || s.note) && view.showVi ? <p className="hp-sent-gloss">
+      {/* Extended sentences keep the meanings of their new words in view: they are reading help, not the translation. */}
+      {(s.gl?.length || s.note) && (view.showVi || s.x) ? <p className="hp-sent-gloss">
         {s.gl?.map(([w, p, v, l]) => <span key={w}><span lang="zh-Hans">{w}</span> {p} · {v}{l ? <small> HSK{l}</small> : null}</span>)}
         {s.note && <span>{s.note}</span>}
       </p> : null}

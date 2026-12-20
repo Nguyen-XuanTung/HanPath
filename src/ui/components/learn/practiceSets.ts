@@ -30,10 +30,10 @@ export function lineToSentence(l: LessonOverlayLine, lessonId: string): BankSent
   return { id: lineId(l.zh), zh: l.zh, py: l.py, vi: l.vi, src: "lesson", ref: lessonId, ...(l.sp ? { sp: l.sp } : {}), ...(l.gl ? { gl: l.gl } : {}) };
 }
 
-/** The easiest sentences of a word: sentences at the word's level come first in the bank already. */
+/** The easiest sentences of a word: the bank lists basic sentences first, easiest first. */
 async function easiest(v: VocabEntry, n: number) {
   const all = await loadWordSentences(v.id, v.hskLevel).catch(() => [] as BankSentence[]);
-  const easy = all.filter((s) => !s.h);
+  const easy = all.filter((s) => !s.x);
   return (easy.length >= n ? easy : all).slice(0, n);
 }
 
