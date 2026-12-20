@@ -105,6 +105,24 @@ export const loadBackgroundWords = cached(async () => {
   return { words: f.words, byId: new Map(f.words.map((w) => [w.id, w])), lessons: f.lessons };
 });
 export const loadWordSets = cached(() => json<WordSet[]>("/data/curriculum/v4/word-sets.json"));
+
+/** [id, word, pinyin, short meaning, HSK level] */
+export type FamilyMember = [string, string, string, string, number];
+/** Words that use one character with one reading and meaning (scripts/v4/build_families.py). */
+export interface FamilyGroup { py: string; m: string; suffix?: 1; w: FamilyMember[] }
+const familyShards = new Map<string, () => Promise<Record<string, FamilyGroup[]>>>();
+/** Families of the given characters only (16 shards by code point, about 40 KB each). */
+export async function loadFamilies(chars: string[]): Promise<Map<string, FamilyGroup[]>> {
+  const keys = [...new Set(chars.map((c) => (c.codePointAt(0)! % 16).toString(16)))];
+  const lists = await Promise.all(keys.map((k) => {
+    let get = familyShards.get(k);
+    if (!get) { get = cached(() => json<Record<string, FamilyGroup[]>>(`/data/vocab/families/${k}.json`)); familyShards.set(k, get); }
+    return get();
+  }));
+  const out = new Map<string, FamilyGroup[]>();
+  for (const shard of lists) for (const c of chars) if (shard[c]) out.set(c, shard[c]);
+  return out;
+}
 const loadOverlayIndex = cached(() => json<{ lessons: string[] }>("/data/curriculum/v4/index.json"));
 const hanziShards = new Map<string, () => Promise<SlimHanzi[]>>();
 /** Character cards for the given characters only (16 shards by code point, about 70 KB each). */

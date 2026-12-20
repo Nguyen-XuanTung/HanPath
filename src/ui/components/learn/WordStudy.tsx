@@ -10,6 +10,7 @@ import { loadWordSentences, type BankSentence, type WordNote } from "@infra/data
 import { VocabularyVisual } from "../visualLearning";
 import { HanziLayers, useHanzi } from "./HanziLayers";
 import { SentenceRow } from "./SentenceRow";
+import { WordFamilies } from "./WordFamilies";
 import { useSavedSentences, useSentenceView, ViewToggles } from "./ReadAloud";
 import { speakOnce } from "./speech";
 import "./learn.css";
@@ -188,6 +189,7 @@ export function WordStudy({ v, note, showVisual = true }: { v: VocabEntry; note?
     <WordHead v={v} note={note} />
     {showVisual && !note?.hideVisual && <div className="hp-word-visual"><VocabularyVisual level={v.hskLevel} vocabId={v.id} /></div>}
     <WordSentences v={v} />
+    <WordFamilies v={v} />
     <WordDepth v={v} note={note} />
   </article>;
 }

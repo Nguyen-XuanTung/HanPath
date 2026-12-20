@@ -28,8 +28,11 @@ export function useWordStates(ids: string[]) {
   return { states, reload };
 }
 
-/** A quick look at one background word: sound, meaning, one easy sentence, then "known" or "learn". */
-export function BackgroundCard({ w, state, onChange }: { w: BackgroundWord; state?: WordState; onChange: (msg: string) => void }) {
+/** A word to look at without leaving the page. */
+export interface PeekWord { id: string; w: string; py: string; vi: string; L: number }
+
+/** A quick look at one word: sound, meaning, one easy sentence, then "known" or "learn", and back to the page. */
+export function WordPeek({ w, state, onChange }: { w: PeekWord; state?: WordState; onChange: (msg: string) => void }) {
   const [sentence, setSentence] = useState<BankSentence | null>(null);
   const [busy, setBusy] = useState(false);
   useEffect(() => {
@@ -96,7 +99,7 @@ export function LessonBackground({ lessonId, level }: { lessonId: string; level:
       {pending.map((w) => <button key={w.id} type="button" className="hp-chip" aria-expanded={open === w.id} aria-pressed={states.has(w.id)} onClick={() => setOpen(open === w.id ? "" : w.id)}>
         <span lang="zh-Hans">{w.w}</span><small className="hp-muted">&nbsp;{chipGloss(w.vi)}</small></button>)}
     </div>
-    {current && <BackgroundCard w={current} state={states.get(current.id)} onChange={(m) => { setMsg(m); setOpen(""); reload(); }} />}
+    {current && <WordPeek w={current} state={states.get(current.id)} onChange={(m) => { setMsg(m); setOpen(""); reload(); }} />}
     <p role="status" className="hp-muted">{msg}</p>
     <Link className="hp-link" to="/words/background">Xem toàn bộ từ nền HSK 1–2</Link>
   </details>;

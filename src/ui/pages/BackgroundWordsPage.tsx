@@ -5,7 +5,7 @@ import type { HskLevel } from "@domain/schemas";
 import { setWordsKnown } from "@domain/learner/knownWords";
 import { loadBackgroundWords, type BackgroundWord } from "@infra/data/learnData";
 import { useAppState } from "@ui/context/AppStateContext";
-import { BackgroundCard, chipGloss, useWordStates } from "@ui/components/learn/BackgroundWords";
+import { WordPeek, chipGloss, useWordStates } from "@ui/components/learn/BackgroundWords";
 import "@ui/components/learn/learn.css";
 
 const TIERS: Array<{ tier: 1 | 2 | 3; titleVi: string; noteVi: string; bulk: boolean }> = [
@@ -66,7 +66,7 @@ export default function BackgroundWordsPage() {
             <span lang="zh-Hans">{w.w}</span><small className="hp-muted" style={{ fontFamily: "var(--font-ui)" }}>&nbsp;{chipGloss(w.vi)}</small></button>)}
           {!shown.length && <p className="hp-muted">Đã xem hết nhóm này.</p>}
         </div>
-        {open && all.some((w) => w.id === open) && <BackgroundCard w={all.find((w) => w.id === open)!} state={states.get(open)} onChange={(m) => { setMsg(m); setOpen(""); reload(); }} />}
+        {open && all.some((w) => w.id === open) && <WordPeek w={all.find((w) => w.id === open)!} state={states.get(open)} onChange={(m) => { setMsg(m); setOpen(""); reload(); }} />}
         {t.bulk && unmarked.length > 0 && <button type="button" className="hp-btn-ghost" onClick={() => void markAll(unmarked)}>Tôi biết cả {unmarked.length} từ còn lại của nhóm này</button>}
       </section>;
     })}

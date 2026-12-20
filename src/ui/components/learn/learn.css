@@ -180,3 +180,11 @@ mark.hp-term { background: transparent; color: var(--accent-seal); font-weight: 
 .hp-bg-sent { border-top: 1px dashed var(--border-subtle); margin-top: 0.4rem; padding-top: 0.3rem; }
 .hp-bg-sent .hp-sent-zh { font-size: 1.2rem; }
 .hp-bg-tier { font-size: 1.15rem; font-weight: 650; margin: 0.4rem 0 0.2rem; }
+
+/* Word families: words sharing one character with the same reading and meaning */
+.hp-fam-group { margin: 0.35rem 0 0.6rem; }
+.hp-fam-title { margin: 0.2rem 0; font-weight: 600; color: var(--text-secondary); }
+.hp-fam-title span[lang="zh-Hans"] { font-family: var(--font-hanzi); font-size: 1.15rem; color: var(--text-primary); }
+.hp-fam-other { margin: 0.25rem 0; font-size: 0.92rem; color: var(--text-muted); }
+.hp-fam-other span[lang="zh-Hans"] { font-family: var(--font-hanzi); color: var(--text-secondary); }
+.hp-fam .hp-chip[aria-pressed="true"]::after { content: " ✓"; color: var(--brand-jade); }
