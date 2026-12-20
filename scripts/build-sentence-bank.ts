@@ -1,19 +1,25 @@
 /**
  * Builds public/data/sentences/: for every vocabulary entry, the example sentences
  * already present in the project, gathered, checked and ordered for reading aloud.
- * Output is split by lesson (sentences/lessons/<lessonId>.json, at most about 250 KB).
- * Each word lists basic sentences first (about 90% or more of the text already taught by its
- * lesson, see readAt) and extended ones after, with glosses for the words not yet taught;
+ * Output is split by lesson (sentences/lessons/<lessonId>.json, at most about 300 KB).
+ * Each word lists basic sentences first and extended ones after, easiest first in each part, with glosses
+ * for the words not yet taught. Difficulty is read at the lesson that teaches the word (difficultyAt):
+ * the words not yet taught, weighted by level; the grammar constructions taught only later; the length
+ * against what the vocabulary's own examples use at that level; the clauses; and lines that lean on the
+ * line before them;
  * and the full vocabulary entries are copied per lesson too (vocab/lessons/<lessonId>.json),
  * so a lesson or word page loads one small file instead of a 2–11 MB level file.
  * curriculum/lesson-words.json maps each lesson to its word ids for both.
  * No sentence is written or translated here.
  *
  * Sources (all existing project data): the entry's own examples and sense examples,
- * Grammar Academy handbook examples, dialogues and corrected sentences, and the dialogue
- * lines of the 295 legacy lessons, and the dialogue, reading and reflex lines written for
- * the 4.0 lesson overlays (public/data/curriculum/v4). readings.json and translations.json are excluded: the
- * survey of 2026-12-19 found templated and ungrammatical sentences in both.
+ * Grammar Academy handbook examples, dialogues and corrected sentences, the examples and corrected
+ * sentences of the grammar points (grammar/hsk1-6.json) and the near-synonym contrast pairs
+ * (grammar/comparisons.json), the dialogue lines of the 295 legacy lessons, and the dialogue, reading
+ * and reflex lines written for the 4.0 lesson overlays (public/data/curriculum/v4).
+ * readings.json and translations.json are excluded: the survey of 2026-12-19 found templated and
+ * ungrammatical sentences in both. Grammar exercises are excluded (some sentences are wrong on purpose or
+ * have blanks), and so are the stories (machine pinyin, sentences that need the story around them).
  *
  * Run: node scripts/build-sentence-bank.ts
  */
@@ -111,6 +117,14 @@ for (let L = 1; L <= 6; L++) {
   }
   for (const l of read(`lessons/hsk${L}.json`) as Raw[]) for (const d of l.dialogues ?? []) for (const x of d.lines ?? []) add(x, "dialogue", l.id, L, undefined, undefined, x.speaker);
 }
+// Grammar points: their easy and advanced examples and corrected sentences, and the sentence pairs that contrast near
+// synonyms (grammar/comparisons.json).
+for (const g of read("grammar/hsk1-6.json") as Raw[]) {
+  const L = Number(g.introLevel ?? g.hskLevel ?? 1);
+  for (const x of [...(g.easyExamples ?? []), ...(g.advancedExamples ?? [])]) add(x, "grammar", g.id, L);
+  for (const c of g.commonErrors ?? []) add({ zh: c.correctZh, pinyin: c.correctPinyin, vi: c.correctVi }, "grammar", g.id, L);
+}
+for (const c of read("grammar/comparisons.json") as Raw[]) for (const p of c.contrastPairs ?? []) for (const x of p.sentences ?? []) add(x, "grammar", String(c.id ?? "comparison"), Number(c.hskLevel ?? c.level ?? 3));
 // 4.0 overlays: lines written for one lesson, already in spoken-tone pinyin.
 const overlayIndex = existsSync(new URL("curriculum/v4/index.json", root)) ? read("curriculum/v4/index.json") : { lessons: [] };
 for (const id of overlayIndex.lessons as string[]) {
@@ -161,11 +175,15 @@ const entryById = new Map(entries.map((e) => [e.id, e]));
 const lessonOf = new Map<string, string>();
 const lessonOrder: string[] = [];
 const lessonLevel = new Map<string, number>();
+/** First lesson position whose grammarIds name each grammar point. */
+const grammarPos = new Map<string, number>();
 for (let L = 1; L <= 6; L++) for (const l of read(`curriculum/v3/hsk${L}.json`).lessons as Raw[]) {
+  for (const g of (l.grammarIds ?? []) as string[]) if (!grammarPos.has(g)) grammarPos.set(g, lessonOrder.length);
   lessonOrder.push(l.id); lessonLevel.set(l.id, L);
   for (const v of l.newVocabIds as string[]) lessonOf.set(v, l.id);
 }
 const lessonPos = new Map(lessonOrder.map((id, i) => [id, i]));
+const levelOfPos = lessonOrder.map((id) => lessonLevel.get(id)!);
 /** Earliest lesson that teaches each written form. */
 const firstPos = new Map<string, number>();
 for (const e of entries) {
@@ -201,13 +219,88 @@ for (const [key, p] of pool) {
   nameMask.set(key, m);
 }
 
-interface Reading { cov: number; unknown: string[]; skeleton: string }
-/** Share of Han characters a learner at lesson position `pos` already knows, and the words they do not. */
+// ---- grammar constructions whose words a learner may know before the construction is taught (越……越……,
+// 不是……吗？, 对……来说): read from the headwords of grammar/hsk1-6.json, placed at the first lesson that teaches them.
+// Single grammar words (把, 被, 即使) are vocabulary and already count as untaught words until their lesson.
+interface Construction { rx: RegExp; pos: number; label: string }
+const constructions: Construction[] = [];
+{
+  const byRx = new Map<string, Construction>();
+  const ONLY_FUNCTION = /^[不没也都就还]+$/; // 不……不……, 不……也……: too common to tell the construction from chance
+  // Same form as everyday sentences: 在……上/下/中 teaches the abstract use (在老师的帮助下), but 坐在沙发上 is HSK 1;
+  // 不是……，还…… matches 并不是不如她，只是还没…….
+  const LOOSE = new Set(["在……上/下/中", "不是……，还/还是……"]);
+  for (const g of read("grammar/hsk1-6.json") as Raw[]) {
+    const hw = String(g.hanziHeadword ?? "");
+    if (/[A-Za-z]|词|语|句|补|宾/.test(hw)) continue; // 疑问代词+都……, X是X: written in grammar terms, not words
+    const pos = grammarPos.get(g.id) ?? lessonOrder.findIndex((id) => lessonLevel.get(id) === (g.introLevel ?? g.hskLevel));
+    for (const alt of hw.split(/\s+\/\s+/)) {
+      const a = alt.replace(/[（(][^）)]*[）)]/g, "").replace(/[？?]/g, "").trim(); // optional parts: 除了……（以外）
+      if (!/……|…|\.\.\./.test(a)) continue;
+      const parts: Array<{ alts: string[]; adj: boolean }> = [];
+      let ok = true;
+      for (const p of a.split(/……|…|\.\.\.|[，,；]/).map((s) => s.trim()).filter(Boolean)) {
+        p.split("+").forEach((sp, k) => {
+          // 怎么都/也 is 怎么都 or 怎么也: a shorter alternative replaces the end of a long first one.
+          const alts = sp.split("/").map((s) => s.trim()).filter(Boolean)
+            .map((x, j, all) => (j > 0 && all[0]!.length >= 3 && x.length < all[0]!.length ? all[0]!.slice(0, all[0]!.length - x.length) + x : x));
+          if (!alts.length || !alts.every((x) => /^\p{Script=Han}+$/u.test(x))) ok = false;
+          parts.push({ alts, adj: k > 0 });
+        });
+      }
+      if (!ok || parts.length < 2 || parts.every((p) => p.alts.every((x) => ONLY_FUNCTION.test(x)))) continue;
+      // Matched on whole words: the sentence carries a | between words (see marked), so 越来越 is not 越……越.
+      let rx = "";
+      parts.forEach((p, i) => {
+        const body = "(?:" + [...p.alts].sort((x, y) => y.length - x.length).map((x) => Array.from(x).join("\\|?")).join("|") + ")";
+        const pre = i === 0 ? "(?<!\\p{Script=Han})" : p.adj ? "\\|?" : "[^。！？!?]*?\\p{Script=Han}[^。！？!?]*?(?<!\\p{Script=Han})";
+        rx += pre + body + (parts[i + 1]?.adj ? "" : "(?!\\p{Script=Han})");
+      });
+      // A final particle closes its clause: 是……的 is 我是昨天来的, not 这是我的书.
+      const last = parts[parts.length - 1]!.alts;
+      if (last.every((x) => /^[的了吗呢吧]$/.test(x)) && /[的了吗呢吧]$/.test(a)) rx += "(?=[，。！？,.!?；;”\"]|$)";
+      if (LOOSE.has(a.replace(/\s+/g, ""))) continue;
+      // The lesson that teaches 越 or 既 as a word shows them in 越……越 and 既……又: a construction is also met from the
+      // first lesson teaching one of its words of the construction's level or above (not 不是 in 不是……吗, an HSK 1 word).
+      const lv = g.introLevel ?? g.hskLevel;
+      const viaWord = Math.min(...parts.flatMap((q) => q.alts).filter((w) => (wordLevel.get(w) ?? 0) >= lv).map((w) => firstPos.get(w) ?? 9999));
+      const at = Math.min(pos, viaWord);
+      const prev = byRx.get(rx);
+      if (!prev || at < prev.pos) byRx.set(rx, { rx: new RegExp(rx, "u"), pos: at, label: a.replace(/\s+/g, "") });
+    }
+  }
+  constructions.push(...byRx.values());
+}
+/** The sentence with | between the words found by segment, punctuation kept. */
+function marked(zh: string): string {
+  const starts = new Set(segment(zh).map((t) => t.start));
+  let out = "", k = 0, prevHan = false;
+  for (const c of zh) {
+    const han = HAN.test(c);
+    if (han) { if (prevHan && starts.has(k)) out += "|"; k++; }
+    out += c; prevHan = han;
+  }
+  return out;
+}
+const constructionsIn = new Map<string, Construction[]>();
+for (const [key, p] of pool) {
+  const m = marked(p.zh);
+  const found = constructions.filter((c) => c.rx.test(m));
+  if (found.length) constructionsIn.set(key, found);
+}
+
+interface Reading { cov: number; unknown: string[]; skeleton: string; weight: number; grammar: string[] }
+/**
+ * What a learner at lesson position `pos` meets in a sentence: the share of Han characters already known,
+ * the words not yet taught (weighted by how far above the lesson's level they are), and the grammar
+ * constructions taught only in a later lesson.
+ */
 function readAt(key: string, pos: number): Reading {
   const info = tokenInfo.get(key)!;
   const mask = nameMask.get(key)!;
   const kc = knownCharsAt[pos]!;
-  let known = 0, total = 0, k = 0;
+  const L = levelOfPos[pos]!;
+  let known = 0, total = 0, k = 0, weight = 0;
   const unknown: string[] = [];
   let skeleton = "";
   for (const t of info.tokens) {
@@ -217,14 +310,52 @@ function readAt(key: string, pos: number): Reading {
     const ms = mask.slice(k, k + len);
     const isName = ms.length === len && (ms.every((x) => x === 1) || (ms.every((x) => x > 0) && fp === undefined));
     const seen = (fp !== undefined && fp <= pos) || (fp === undefined && len === 1 && kc.has(t.w));
-    if (isName || seen) known += len; else if (!unknown.includes(t.w)) unknown.push(t.w);
+    if (isName || seen) known += len;
+    else if (!unknown.includes(t.w)) {
+      unknown.push(t.w);
+      // Later in the same level 1, the next level 1.5, two levels up or outside the HSK lists 2; half that for one
+      // character already met inside taught words (成 after 完成 and 变成).
+      const lv = wordLevel.get(t.w);
+      weight += (lv === undefined || lv >= L + 2 ? 2 : lv === L + 1 ? 1.5 : 1) * (len === 1 && kc.has(t.w) ? 0.5 : 1);
+    }
     skeleton += isName ? "N" : t.w;
     k += len;
   }
-  return { cov: total ? known / total : 1, unknown, skeleton };
+  const grammar = (constructionsIn.get(key) ?? []).filter((c) => c.pos > pos).map((c) => c.label);
+  return { cov: total ? known / total : 1, unknown, skeleton, weight, grammar };
 }
 
-// ---- per-word lists: basic sentences (about 90% or more already met) first, then extended ones
+// ---- difficulty at a lesson: untaught words and constructions, length, clauses, and lines that need their context
+/** Share of Han characters already met that a basic sentence needs at least. */
+const BASIC = 0.9;
+/**
+ * Lengths in Han characters, from the vocabulary's own three examples per word (index = HSK level): COMFY is the 90th
+ * percentile of the simple examples, a sentence taken in at one reading; MAX_BASIC the 90th percentile of the
+ * extended ones, beyond which a sentence is extended at that level whatever its words.
+ */
+const COMFY = [0, 11, 12, 15, 18, 19, 20];
+const MAX_BASIC = [0, 26, 31, 35, 37, 42, 46];
+const clauseCount = (zh: string) => 1 + (zh.replace(/[，,；;：:]+\s*$/, "").match(/[，,；;：:]/g)?.length ?? 0);
+/** Lines that lean on the line before them (所以……, 那我们走吧, 对，……) read worse alone. */
+const LEANS = new Set(["那么", "所以", "但是", "可是", "不过", "而且", "然后", "因此", "于是", "另外", "还有"]);
+const REPLY = /^(对|是啊|是的|好的|好吧|那)[，,！!]|^那(我|你|咱|就)/;
+interface Difficulty extends Reading { n: number; clauses: number; leans: number; score: number; basic: boolean }
+function difficultyAt(key: string, pos: number): Difficulty {
+  const r = readAt(key, pos);
+  const zh = pool.get(key)!.zh;
+  const L = levelOfPos[pos]!;
+  const n = hanCount(zh), clauses = clauseCount(zh);
+  const first = tokenInfo.get(key)!.tokens[0]?.w ?? "";
+  // Two speakers in one line (A: …… B: ……) also read as a scene more than as one sentence.
+  const leans = (LEANS.has(first) || REPLY.test(zh) ? 1 : 0) + (/[AB][:：]/.test(zh) ? 0.5 : 0);
+  // One untaught word (12) outweighs any length short of a paragraph; a character beyond COMFY costs 0.5 and every
+  // character 1/8, so among equally known sentences the shorter, single-clause, self-contained one comes first.
+  const score = 12 * r.weight + 12 * r.grammar.length + n / 8 + Math.max(0, n - COMFY[L]!) / 2 + Math.max(0, clauses - 2) + (n < 5 ? 1 : 0) + 2 * leans;
+  const basic = r.cov >= BASIC && r.grammar.length === 0 && n <= MAX_BASIC[L]!;
+  return { ...r, n, clauses, leans, score, basic };
+}
+
+// ---- per-word lists: basic sentences (difficultyAt) first, then extended ones, easiest first in each
 function target(e: Entry): number {
   const pos = e.pos;
   if (/助|介|连|副|代|量/.test(pos)) return e.L <= 3 ? 20 : 12;
@@ -233,7 +364,6 @@ function target(e: Entry): number {
   if (/名/.test(pos)) return e.L <= 4 ? 7 : 5;
   return 6;
 }
-const BASIC = 0.9;
 const bigrams = (s: string) => { const c = Array.from(norm(s)); const b = new Set<string>(); for (let i = 0; i < c.length - 1; i++) b.add(c[i]! + c[i + 1]!); return b; };
 const similar = (a: Set<string>, b: Set<string>) => { let n = 0; for (const x of a) if (b.has(x)) n++; return n / Math.max(1, Math.min(a.size, b.size)); };
 const isQuestion = (zh: string) => /[？?]|吗|呢|什么|哪|谁|几|怎么|多少|为什么/.test(zh);
@@ -249,8 +379,9 @@ for (const [key, info] of tokenInfo) {
 
 const stats = { words: 0, sentences: 0, own: 0, added: 0, droppedNameSwaps: 0, bySource: { vocab: 0, grammar: 0, dialogue: 0, lesson: 0 } as Record<string, number>, perWord: [] as number[] };
 const audit = { refs: 0, basicRefs: 0, wordsNoBasic: 0, wordsUnder3Basic: 0, words: 0 }; // HSK 3–6 words
+/** The first three sentences a word page shows (basic ones first, then extended ones in list order), HSK 3–6 words. */
+const firstView = { sentences: 0, chars: 0, untaughtWords: 0, untaughtConstruction: 0, overComfy: 0, threeClauses: 0, leans: 0, words: 0, firstUntaught: 0, firstChars: 0 };
 const rank = { vocab: 0, lesson: 1, grammar: 2, dialogue: 3 } as const;
-const bucket = (n: number) => (n <= 10 ? 0 : n <= 16 ? 1 : 2);
 
 rmSync(new URL("sentences/", root), { recursive: true, force: true });
 mkdirSync(new URL("sentences/lessons/", root), { recursive: true });
@@ -268,8 +399,8 @@ for (const lesson of lessonOrder) {
   const index = new Map<string, number>();
   const words: Record<string, Array<number | [number, string]>> = {};
   const basicCount: Record<string, number> = {};
-  const readings = new Map<string, Reading>();
-  const reading = (k: string) => readings.get(k) ?? readings.set(k, readAt(k, pos)).get(k)!;
+  const readings = new Map<string, Difficulty>();
+  const reading = (k: string) => readings.get(k) ?? readings.set(k, difficultyAt(k, pos)).get(k)!;
   const put = (key: string) => {
     if (index.has(key)) return index.get(key)!;
     const p = pool.get(key)!;
@@ -282,7 +413,7 @@ for (const lesson of lessonOrder) {
     const row: Raw = { id, zh: p.zh, py: p.py, vi: p.vi, src: p.src, ref: p.ref };
     if (p.sp) row.sp = p.sp;
     if (r.unknown.length) row.h = r.unknown.length;
-    if (r.cov < BASIC) row.x = 1;
+    if (!r.basic) row.x = 1;
     if (gl.length) row.gl = gl;
     sentences.push(row);
     index.set(key, sentences.length - 1);
@@ -292,7 +423,7 @@ for (const lesson of lessonOrder) {
   for (const e of ws) {
     const keys = candidates.get(e.id) ?? [];
     const isOwn = (k: string) => pool.get(k)!.ownerIds.has(e.id);
-    const info = (k: string) => ({ k, r: reading(k), n: hanCount(pool.get(k)!.zh), own: isOwn(k), src: pool.get(k)!.src });
+    const info = (k: string) => ({ k, r: reading(k), n: reading(k).n, own: isOwn(k), src: pool.get(k)!.src });
     const all = keys.map(info);
     // A sentence that differs from another only by the names in it adds nothing: keep the first.
     const skeletons = new Set<string>();
@@ -306,16 +437,17 @@ for (const lesson of lessonOrder) {
       chosen.push(c); grams.push(g); skeletons.add(c.r.skeleton);
       return true;
     };
+    const isBasic = (c: ReturnType<typeof info>) => c.r.basic;
     const byEase = (a: ReturnType<typeof info>, b: ReturnType<typeof info>) =>
-      a.r.unknown.length - b.r.unknown.length || bucket(a.n) - bucket(b.n) || rank[a.src] - rank[b.src] || a.n - b.n;
+      a.r.score - b.r.score || rank[a.src] - rank[b.src] || a.n - b.n || (a.k < b.k ? -1 : 1);
     // The word's own examples are kept (they were written for it); other project sentences fill the basic list.
     for (const c of all.filter((x) => x.own).sort(byEase)) take(c, false);
     const want = target(e);
-    const basicOwn = chosen.filter((c) => c.r.cov >= BASIC).length;
-    const others = all.filter((x) => !x.own && x.n <= 36 && x.r.cov >= BASIC).sort(byEase);
+    const basicOwn = chosen.filter((c) => isBasic(c)).length;
+    const others = all.filter((x) => !x.own && isBasic(x)).sort(byEase);
     let basic = basicOwn;
-    let hasQ = chosen.some((c) => c.r.cov >= BASIC && isQuestion(pool.get(c.k)!.zh));
-    let hasN = chosen.some((c) => c.r.cov >= BASIC && isNeg(pool.get(c.k)!.zh));
+    let hasQ = chosen.some((c) => isBasic(c) && isQuestion(pool.get(c.k)!.zh));
+    let hasN = chosen.some((c) => isBasic(c) && isNeg(pool.get(c.k)!.zh));
     for (const pass of [0, 1]) for (const c of others) {
       if (basic >= want) break;
       const zh = pool.get(c.k)!.zh;
@@ -327,8 +459,8 @@ for (const lesson of lessonOrder) {
       if (chosen.length >= Math.min(want, 6)) break;
       take(c, true);
     }
-    const ordered = [...chosen.filter((c) => c.r.cov >= BASIC).sort(byEase), ...chosen.filter((c) => c.r.cov < BASIC).sort((a, b) => b.r.cov - a.r.cov || a.n - b.n)];
-    basicCount[e.id] = ordered.filter((c) => c.r.cov >= BASIC).length;
+    const ordered = [...chosen.filter((c) => isBasic(c)).sort(byEase), ...chosen.filter((c) => !isBasic(c)).sort(byEase)];
+    basicCount[e.id] = ordered.filter((c) => isBasic(c)).length;
     words[e.id] = ordered.map(({ k }) => {
       const i = put(k);
       const sense = pool.get(k)!.senseOf.get(e.id);
@@ -339,6 +471,18 @@ for (const lesson of lessonOrder) {
       audit.words++; audit.refs += ordered.length; audit.basicRefs += basicCount[e.id]!;
       if (!basicCount[e.id]) audit.wordsNoBasic++;
       if (basicCount[e.id]! < 3) audit.wordsUnder3Basic++;
+      const nb = basicCount[e.id]!;
+      const view = [...ordered.slice(0, Math.min(nb, 5)), ...ordered.slice(nb, nb + Math.max(0, 3 - nb))].slice(0, 3);
+      firstView.words++;
+      view.forEach((c, k) => {
+        firstView.sentences++; firstView.chars += c.n;
+        if (c.r.unknown.length) firstView.untaughtWords++;
+        if (c.r.grammar.length) firstView.untaughtConstruction++;
+        if (c.n > COMFY[L]!) firstView.overComfy++;
+        if (c.r.clauses >= 3) firstView.threeClauses++;
+        if (c.r.leans) firstView.leans++;
+        if (k === 0) { firstView.firstChars += c.n; if (c.r.unknown.length) firstView.firstUntaught++; }
+      });
     }
   }
   stats.sentences += sentences.length;
@@ -352,9 +496,9 @@ for (const a of authored) {
   const key = norm(a.zh);
   const p = pool.get(key)!;
   const pos = lessonPos.get(lessonOf.get(a.v)!)!;
-  const r = readAt(key, pos);
+  const r = difficultyAt(key, pos);
   if (!alignHanziPinyin(p.zh, p.py)) authoredProblems.push(`pinyin does not align: ${a.v} ${a.zh} | ${p.py}`);
-  if (r.cov < BASIC) authoredProblems.push(`not basic (${r.cov.toFixed(2)}) ${a.v} ${entryById.get(a.v)!.w}: ${a.zh}  untaught: ${r.unknown.join(" ")}`);
+  if (!r.basic) authoredProblems.push(`not basic (cov ${r.cov.toFixed(2)}, ${r.n} chars) ${a.v} ${entryById.get(a.v)!.w}: ${a.zh}  untaught: ${[...r.unknown, ...r.grammar].join(" ")}`);
 }
 for (const x of authoredProblems) console.log("AUTHORED", x);
 
@@ -408,16 +552,26 @@ const manifest = {
   version: 2,
   builtBy: "scripts/build-sentence-bank.ts",
   reviewStatus: "assembled_from_existing_data_not_native_reviewed",
-  sources: ["vocab examples and sense examples", "grammar handbook examples, dialogues, corrected sentences", "legacy lesson dialogues", "4.0 lesson overlays (authored, not native reviewed)"],
+  sources: ["vocab examples and sense examples", "grammar handbook examples, dialogues, corrected sentences", "grammar point examples and corrected sentences (grammar/hsk1-6.json)", "near-synonym contrast pairs (grammar/comparisons.json)", "legacy lesson dialogues", "4.0 lesson overlays (authored, not native reviewed)"],
   layout: "curriculum/lesson-words.json maps lesson -> word ids; sentences/lessons/<lessonId>.json holds that lesson's words",
-  difficulty: "A sentence is basic (no x flag) when at least 90% of its Han characters belong to words taught up to the lesson, to proper names, or to characters already met inside taught words. h = words not yet taught; gl = glosses for them. words[id] lists basic sentences first; basic[id] counts them.",
+  difficulty: "Read at the lesson that teaches the word. A sentence is basic (no x flag) when at least 90% of its Han characters belong to words taught up to the lesson, to proper names, or to characters already met inside taught words; it uses no grammar construction taught in a later lesson (constructions such as 越……越…… come from the headwords of grammar/hsk1-6.json, met at the first lesson that teaches them or one of their words); and it is no longer than 90% of the vocabulary's extended examples at that level. Order inside basic and extended: words not yet taught (weighted by level), later constructions, length beyond 90% of the simple examples, clauses beyond two, lines that lean on the line before. h = words not yet taught; gl = glosses for them. words[id] lists basic sentences first; basic[id] counts them.",
   shardBytes: { count: shardBytes.length, max: Math.max(...shardBytes), total: shardBytes.reduce((a, b) => a + b, 0) },
-  excluded: ["readings.json (templated)", "translations.json (slot-filled, some ungrammatical)"],
+  excluded: ["readings.json (templated)", "translations.json (slot-filled, some ungrammatical)", "grammar exercises (wrong-on-purpose sentences, blanks)", "stories-v3 (machine pinyin, context-bound sentences)"],
   pinyinConvention: "tone marks; 一/不 written with spoken tone when text and pinyin align",
   words: stats.words, ownSentences: stats.own, addedSentences: stats.added, sentenceRows: stats.sentences, droppedNameSwaps: stats.droppedNameSwaps,
   perWord: { min: per[0], median: per[Math.floor(per.length / 2)], max: per[per.length - 1] },
   authoredSentences: authored.length, authoredProblems: authoredProblems.length,
   hsk3to6: { words: audit.words, sentenceRefs: audit.refs, basicShare: +(audit.basicRefs / audit.refs).toFixed(3), wordsWithoutBasic: audit.wordsNoBasic, wordsWithFewerThan3Basic: audit.wordsUnder3Basic },
+  hsk3to6FirstView: {
+    about: "the first three sentences of each word page",
+    meanChars: +(firstView.chars / firstView.sentences).toFixed(1),
+    withUntaughtWords: +(firstView.untaughtWords / firstView.sentences).toFixed(3),
+    withUntaughtConstruction: +(firstView.untaughtConstruction / firstView.sentences).toFixed(3),
+    longerThanComfortable: +(firstView.overComfy / firstView.sentences).toFixed(3),
+    threeOrMoreClauses: +(firstView.threeClauses / firstView.sentences).toFixed(3),
+    leaningOnContext: +(firstView.leans / firstView.sentences).toFixed(3),
+    firstSentence: { meanChars: +(firstView.firstChars / firstView.words).toFixed(1), withUntaughtWords: +(firstView.firstUntaught / firstView.words).toFixed(3) }
+  },
   rejected
 };
 writeFileSync(new URL("sentences/manifest.json", root), JSON.stringify(manifest, null, 2) + "\n");

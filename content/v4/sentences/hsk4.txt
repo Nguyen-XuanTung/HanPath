@@ -387,3 +387,11 @@ v-1957 | 我们中午吃中餐吧。 | Trưa nay chúng mình ăn món Trung nh�
 v-1869 | 他一生都住在这个小村子里。 | Cả đời ông ấy sống trong ngôi làng nhỏ này.
 v-1638 | 他少年时就离开了家乡。 | Từ thời niên thiếu anh ấy đã rời quê hương.
 v-1638 | 这个少年很有礼貌。 | Cậu thiếu niên này rất lễ phép.
+
+# 4.1.1: thêm một câu dễ cho từ chỉ còn hai câu cơ bản khi độ khó tính cả ngữ pháp và độ dài câu
+v-1148 | 我等到十点，他还没来。 | Tôi đợi đến mười giờ mà anh ấy vẫn chưa đến.
+v-1518 | 你来中国的目的是什么？ | Bạn đến Trung Quốc với mục đích gì?
+v-1724 | 他很讨厌别人迟到。 | Anh ấy rất ghét người khác đến muộn.
+v-1994 | 他做梦都想去中国。 | Anh ấy mơ cũng muốn đi Trung Quốc.
+v-1791 | 她写的字又小又细。 | Chữ cô ấy viết vừa nhỏ vừa mảnh.
+v-1363 | 这家商店降低了价格。 | Cửa hàng này đã hạ giá.

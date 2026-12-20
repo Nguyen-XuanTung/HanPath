@@ -449,3 +449,12 @@ v-2145 | 成人票一百元，儿童票五十元。 | Vé người lớn một t
 v-2659 | 他把我看作自己的孩子。 | Ông ấy coi tôi như con mình.
 v-3534 | 这个地方种植了很多树。 | Nơi này đã trồng rất nhiều cây.
 v-3534 | 他在院子里种植了很多花。 | Ông ấy trồng rất nhiều hoa trong sân.
+
+# 4.1.1: thêm một câu dễ cho từ chỉ còn hai câu cơ bản khi độ khó tính cả ngữ pháp và độ dài câu
+v-3413 | 这本书对学生很有益。 | Cuốn sách này rất bổ ích cho học sinh.
+v-3573 | 他的子女都在国外工作。 | Con cái của ông ấy đều làm việc ở nước ngoài. || Tā de zǐnǚ dōu zài guówài gōngzuò.
+v-2243 | 这个孩子很胆小。 | Đứa trẻ này rất nhát gan.
+v-2897 | 他的爷爷去年去世了。 | Ông của anh ấy đã qua đời năm ngoái.
+v-3254 | 你听，楼上有响声。 | Bạn nghe kìa, trên lầu có tiếng động.
+v-2752 | 我买了一支毛笔。 | Tôi đã mua một cây bút lông.
+v-3299 | 这两件事的性质不一样。 | Tính chất của hai việc này không giống nhau.

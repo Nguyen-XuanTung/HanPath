@@ -123,6 +123,32 @@ describe("v4 lesson overlays", () => {
     expect({ fewerThan3, misordered }).toEqual({ fewerThan3: [], misordered: [] });
   });
 
+  it("sentence bank: basic sentences fit their level's length and use no construction a later lesson teaches", () => {
+    const lessons: string[] = [];
+    for (let l = 1; l <= 6; l++) for (const x of (data(`curriculum/v3/hsk${l}.json`) as { lessons: Array<{ id: string }> }).lessons) lessons.push(x.id);
+    const at = (id: string) => lessons.indexOf(id);
+    // 90th percentile of the vocabulary's extended examples at each level, as in scripts/build-sentence-bank.ts.
+    const MAX = [0, 26, 31, 35, 37, 42, 46];
+    // 不是……吗？ uses HSK 1 words but is taught at hp3-h3-10 (the 3.0 bank had it in basic sentences of h3-02, h3-03,
+    // h3-06); 越……越…… comes with the word 越 (hp3-h3-04; 越来越 is a word of its own).
+    const later = [
+      { name: "不是……吗", rx: /不是[^。！？!?]+吗[？?]/, skip: /是不是/, from: at("hp3-h3-10") },
+      { name: "越……越", rx: /越[^。！？!?]+越/, skip: /越来越/, from: at("hp3-h3-04") }
+    ];
+    const tooLong: string[] = [], early: string[] = [];
+    for (const lesson of lessons) {
+      const level = Number(/^hp3-h(\d)-/.exec(lesson)?.[1] ?? 0);
+      const file = data(`sentences/lessons/${lesson}.json`) as { sentences: Array<{ zh: string; x?: 1 }> };
+      for (const s of file.sentences) {
+        if (s.x) continue;
+        if ((s.zh.match(/\p{Script=Han}/gu) ?? []).length > MAX[level]!) tooLong.push(`${lesson}: ${s.zh}`);
+        for (const c of later) if (at(lesson) < c.from && c.rx.test(s.zh) && !c.skip.test(s.zh)) early.push(`${lesson} ${c.name}: ${s.zh}`);
+      }
+    }
+    expect(later.every((c) => c.from > 0)).toBe(true);
+    expect({ tooLong, early }).toEqual({ tooLong: [], early: [] });
+  });
+
   it("sentences written for HanPath say they are not native reviewed", () => {
     const authored = JSON.parse(readFileSync(path.resolve(__dirname, "../../content/v4/sentences.compiled.json"), "utf8")) as { reviewStatus: string; sentences: unknown[] };
     expect(authored.reviewStatus).toBe("authored_by_claude_not_native_reviewed");

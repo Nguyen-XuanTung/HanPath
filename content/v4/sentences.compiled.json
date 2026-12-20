@@ -633,6 +633,48 @@
 "vi": "Bệnh của anh ấy có liên quan đến thời tiết."
 },
 {
+"v": "v-806",
+"zh": "我前天没去上课。",
+"py": "Wǒ qiántiān méi qù shàngkè.",
+"vi": "Hôm kia tôi không đi học."
+},
+{
+"v": "v-585",
+"zh": "他得分了，大家都很高兴。",
+"py": "Tā défēn le, dàjiā dōu hěn gāoxìng.",
+"vi": "Cậu ấy ghi điểm rồi, mọi người đều rất vui."
+},
+{
+"v": "v-676",
+"zh": "那个画家住在我家旁边。",
+"py": "Nàge huàjiā zhù zài wǒ jiā pángbiān.",
+"vi": "Người họa sĩ đó sống cạnh nhà tôi."
+},
+{
+"v": "v-724",
+"zh": "我决定明天去北京。",
+"py": "Wǒ juédìng míngtiān qù Běijīng.",
+"vi": "Tôi quyết định ngày mai đi Bắc Kinh."
+},
+{
+"v": "v-914",
+"zh": "我选择了这本书。",
+"py": "Wǒ xuǎnzé le zhè běn shū.",
+"vi": "Tôi đã chọn cuốn sách này."
+},
+{
+"v": "v-957",
+"zh": "我很愿意帮你。",
+"py": "Wǒ hěn yuànyì bāng nǐ.",
+"vi": "Tôi rất sẵn lòng giúp bạn."
+},
+{
+"v": "v-786",
+"zh": "他学习很努力。",
+"py": "Tā xuéxí hěn nǔlì.",
+"vi": "Cậu ấy học rất chăm chỉ."
+},
+{
 "v": "v-1026",
 "zh": "我太笨了，这个题还是不会。",
 "py": "Wǒ tài bèn le, zhège tí háishi bù huì.",
@@ -2779,6 +2821,42 @@
 "zh": "这个少年很有礼貌。",
 "py": "Zhège shàonián hěn yǒu lǐmào.",
 "vi": "Cậu thiếu niên này rất lễ phép."
+},
+{
+"v": "v-1148",
+"zh": "我等到十点，他还没来。",
+"py": "Wǒ děngdào shí diǎn, tā hái méi lái.",
+"vi": "Tôi đợi đến mười giờ mà anh ấy vẫn chưa đến."
+},
+{
+"v": "v-1518",
+"zh": "你来中国的目的是什么？",
+"py": "Nǐ lái Zhōngguó de mùdì shì shénme?",
+"vi": "Bạn đến Trung Quốc với mục đích gì?"
+},
+{
+"v": "v-1724",
+"zh": "他很讨厌别人迟到。",
+"py": "Tā hěn tǎoyàn biérén chídào.",
+"vi": "Anh ấy rất ghét người khác đến muộn."
+},
+{
+"v": "v-1994",
+"zh": "他做梦都想去中国。",
+"py": "Tā zuòmèng dōu xiǎng qù Zhōngguó.",
+"vi": "Anh ấy mơ cũng muốn đi Trung Quốc."
+},
+{
+"v": "v-1791",
+"zh": "她写的字又小又细。",
+"py": "Tā xiě de zì yòu xiǎo yòu xì.",
+"vi": "Chữ cô ấy viết vừa nhỏ vừa mảnh."
+},
+{
+"v": "v-1363",
+"zh": "这家商店降低了价格。",
+"py": "Zhè jiā shāngdiàn jiàngdī le jiàgé.",
+"vi": "Cửa hàng này đã hạ giá."
 },
 {
 "v": "v-2125",
@@ -5301,6 +5379,48 @@
 "vi": "Ông ấy trồng rất nhiều hoa trong sân."
 },
 {
+"v": "v-3413",
+"zh": "这本书对学生很有益。",
+"py": "Zhè běn shū duì xuésheng hěn yǒuyì.",
+"vi": "Cuốn sách này rất bổ ích cho học sinh."
+},
+{
+"v": "v-3573",
+"zh": "他的子女都在国外工作。",
+"py": "Tā de zǐnǚ dōu zài guówài gōngzuò.",
+"vi": "Con cái của ông ấy đều làm việc ở nước ngoài."
+},
+{
+"v": "v-2243",
+"zh": "这个孩子很胆小。",
+"py": "Zhège háizi hěn dǎnxiǎo.",
+"vi": "Đứa trẻ này rất nhát gan."
+},
+{
+"v": "v-2897",
+"zh": "他的爷爷去年去世了。",
+"py": "Tā de yéye qùnián qùshì le.",
+"vi": "Ông của anh ấy đã qua đời năm ngoái."
+},
+{
+"v": "v-3254",
+"zh": "你听，楼上有响声。",
+"py": "Nǐ tīng, lóushàng yǒu xiǎngshēng.",
+"vi": "Bạn nghe kìa, trên lầu có tiếng động."
+},
+{
+"v": "v-2752",
+"zh": "我买了一支毛笔。",
+"py": "Wǒ mǎi le yī zhī máobǐ.",
+"vi": "Tôi đã mua một cây bút lông."
+},
+{
+"v": "v-3299",
+"zh": "这两件事的性质不一样。",
+"py": "Zhè liǎng jiàn shì de xìngzhì bù yíyàng.",
+"vi": "Tính chất của hai việc này không giống nhau."
+},
+{
 "v": "v-4232",
 "zh": "污染问题在不断加剧。",
 "py": "Wūrǎn wèntí zài búduàn jiājù.",
@@ -6511,6 +6631,24 @@
 "zh": "这个办法很巧妙。",
 "py": "Zhège bànfǎ hěn qiǎomiào.",
 "vi": "Cách này rất khéo léo."
+},
+{
+"v": "v-3790",
+"zh": "你说的和他说的有些出入。",
+"py": "Nǐ shuō de hé tā shuō de yǒuxiē chūrù.",
+"vi": "Điều bạn nói và điều anh ấy nói có phần chênh lệch."
+},
+{
+"v": "v-4328",
+"zh": "这次竞赛有很多学生报名。",
+"py": "Zhè cì jìngsài yǒu hěn duō xuésheng bàomíng.",
+"vi": "Cuộc thi lần này có rất nhiều học sinh đăng ký."
+},
+{
+"v": "v-4199",
+"zh": "现在很少有人用火柴了。",
+"py": "Xiànzài hěn shǎo yǒu rén yòng huǒchái le.",
+"vi": "Bây giờ rất ít người còn dùng diêm."
 }
 ]
 }

@@ -123,3 +123,12 @@ v-838 | 这个故事很受孩子们喜爱。 | Câu chuyện này rất được
 v-838 | 他受爸爸的影响很大。 | Anh ấy chịu ảnh hưởng rất lớn từ bố.
 v-694 | 这个季节水果很多。 | Mùa này có rất nhiều hoa quả.
 v-946 | 他的病跟天气有关。 | Bệnh của anh ấy có liên quan đến thời tiết.
+
+# 4.1.1: thêm một câu dễ cho từ chỉ còn hai câu cơ bản khi độ khó tính cả ngữ pháp và độ dài câu
+v-806 | 我前天没去上课。 | Hôm kia tôi không đi học.
+v-585 | 他得分了，大家都很高兴。 | Cậu ấy ghi điểm rồi, mọi người đều rất vui. || Tā défēn le, dàjiā dōu hěn gāoxìng.
+v-676 | 那个画家住在我家旁边。 | Người họa sĩ đó sống cạnh nhà tôi.
+v-724 | 我决定明天去北京。 | Tôi quyết định ngày mai đi Bắc Kinh.
+v-914 | 我选择了这本书。 | Tôi đã chọn cuốn sách này.
+v-957 | 我很愿意帮你。 | Tôi rất sẵn lòng giúp bạn.
+v-786 | 他学习很努力。 | Cậu ấy học rất chăm chỉ.

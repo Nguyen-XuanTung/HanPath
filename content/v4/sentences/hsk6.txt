@@ -241,3 +241,8 @@ v-4952 | 两个国家的外交关系很好。 | Quan hệ ngoại giao giữa ha
 v-3952 | 车发动不了了。 | Xe không nổ máy được nữa.
 v-4191 | 经理下午要会见客人。 | Chiều nay giám đốc sẽ tiếp khách.
 v-4647 | 这个办法很巧妙。 | Cách này rất khéo léo.
+
+# 4.1.1: thêm một câu dễ cho từ chỉ còn hai câu cơ bản khi độ khó tính cả ngữ pháp và độ dài câu
+v-3790 | 你说的和他说的有些出入。 | Điều bạn nói và điều anh ấy nói có phần chênh lệch.
+v-4328 | 这次竞赛有很多学生报名。 | Cuộc thi lần này có rất nhiều học sinh đăng ký.
+v-4199 | 现在很少有人用火柴了。 | Bây giờ rất ít người còn dùng diêm.

@@ -5,43 +5,60 @@
   "sources": [
     "vocab examples and sense examples",
     "grammar handbook examples, dialogues, corrected sentences",
+    "grammar point examples and corrected sentences (grammar/hsk1-6.json)",
+    "near-synonym contrast pairs (grammar/comparisons.json)",
     "legacy lesson dialogues",
     "4.0 lesson overlays (authored, not native reviewed)"
   ],
   "layout": "curriculum/lesson-words.json maps lesson -> word ids; sentences/lessons/<lessonId>.json holds that lesson's words",
-  "difficulty": "A sentence is basic (no x flag) when at least 90% of its Han characters belong to words taught up to the lesson, to proper names, or to characters already met inside taught words. h = words not yet taught; gl = glosses for them. words[id] lists basic sentences first; basic[id] counts them.",
+  "difficulty": "Read at the lesson that teaches the word. A sentence is basic (no x flag) when at least 90% of its Han characters belong to words taught up to the lesson, to proper names, or to characters already met inside taught words; it uses no grammar construction taught in a later lesson (constructions such as 越……越…… come from the headwords of grammar/hsk1-6.json, met at the first lesson that teaches them or one of their words); and it is no longer than 90% of the vocabulary's extended examples at that level. Order inside basic and extended: words not yet taught (weighted by level), later constructions, length beyond 90% of the simple examples, clauses beyond two, lines that lean on the line before. h = words not yet taught; gl = glosses for them. words[id] lists basic sentences first; basic[id] counts them.",
   "shardBytes": {
     "count": 95,
-    "max": 281082,
-    "total": 10786800
+    "max": 288525,
+    "total": 11055114
   },
   "excluded": [
     "readings.json (templated)",
-    "translations.json (slot-filled, some ungrammatical)"
+    "translations.json (slot-filled, some ungrammatical)",
+    "grammar exercises (wrong-on-purpose sentences, blanks)",
+    "stories-v3 (machine pinyin, context-bound sentences)"
   ],
   "pinyinConvention": "tone marks; 一/不 written with spoken tone when text and pinyin align",
   "words": 5400,
-  "ownSentences": 18426,
-  "addedSentences": 19657,
-  "sentenceRows": 34449,
-  "droppedNameSwaps": 8,
+  "ownSentences": 18449,
+  "addedSentences": 20510,
+  "sentenceRows": 35193,
+  "droppedNameSwaps": 11,
   "perWord": {
     "min": 3,
     "median": 6,
     "max": 24
   },
-  "authoredSentences": 1085,
+  "authoredSentences": 1108,
   "authoredProblems": 0,
   "hsk3to6": {
     "words": 4900,
-    "sentenceRefs": 33676,
-    "basicShare": 0.804,
+    "sentenceRefs": 34556,
+    "basicShare": 0.808,
     "wordsWithoutBasic": 0,
     "wordsWithFewerThan3Basic": 0
+  },
+  "hsk3to6FirstView": {
+    "about": "the first three sentences of each word page",
+    "meanChars": 17.8,
+    "withUntaughtWords": 0.15,
+    "withUntaughtConstruction": 0,
+    "longerThanComfortable": 0.361,
+    "threeOrMoreClauses": 0.134,
+    "leaningOnContext": 0.01,
+    "firstSentence": {
+      "meanChars": 13.1,
+      "withUntaughtWords": 0.022
+    }
   },
   "rejected": {
     "noPinyinOrVi": 0,
     "placeholder": 9,
-    "length": 623
+    "length": 626
   }
 }
