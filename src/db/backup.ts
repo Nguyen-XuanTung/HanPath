@@ -59,6 +59,7 @@ const UserPreferencesSchema: z.ZodType<UserPreferences> = z.object({
   aiMode: z.enum(["offline", "manual_ultra", "gemini_api"]),
   supabaseSyncEnabled: z.boolean(),
   supabaseUrl: z.string(),
+  priorStudy: z.enum(["hsk2_2010", "none"]).optional(),
   updatedAt: z.string()
 });
 

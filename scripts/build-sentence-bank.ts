@@ -357,6 +357,45 @@ for (const a of authored) {
   if (r.cov < BASIC) authoredProblems.push(`not basic (${r.cov.toFixed(2)}) ${a.v} ${entryById.get(a.v)!.w}: ${a.zh}  untaught: ${r.unknown.join(" ")}`);
 }
 for (const x of authoredProblems) console.log("AUTHORED", x);
+
+// ---- background words for a learner who studied HSK 2.0 levels 1-2 (2010 lists) and starts at HSK 3.0 level 3:
+// the HSK 3.0 level 1-2 words those lists did not have, and the HSK 3-6 lessons whose dialogues and reading use them.
+// legacyHsk2Level matches complete-hsk-vocabulary (drkameleon, MIT); the old lists themselves, including the nine words
+// HSK 3.0 dropped (唱歌, 火车站...), are in content/v4/hsk2-2010-levels-1-2.txt.
+// tier 1: several characters, all met in the old lists (他们, 洗手间); tier 2: one character met inside an old word,
+// now a word of its own (说 from 说话, 站 from 火车站); tier 3: a character the old lists never had (楼, 舒服).
+const oldList = (e: Entry) => typeof e.raw.legacyHsk2Level === "number" && e.raw.legacyHsk2Level <= 2;
+const oldWords = readFileSync(new URL("../content/v4/hsk2-2010-levels-1-2.txt", import.meta.url), "utf8")
+  .split(/\r?\n/).map((s) => s.trim()).filter((s) => s && !s.startsWith("#"));
+const oldChars = new Set(oldWords.join(""));
+const supplement = entries.filter((e) => e.L <= 2 && !oldList(e));
+const tierOf = (w: string) => (!Array.from(w).every((c) => oldChars.has(c)) ? 3 : Array.from(w).length === 1 ? 2 : 1);
+const supplementIds = new Set(supplement.map((e) => e.id));
+const lessonLines = new Map<string, string[]>();
+for (const [key, p] of pool) if (p.src === "lesson") lessonLines.set(p.ref, [...(lessonLines.get(p.ref) ?? []), key]);
+const backgroundByLesson: Record<string, string[]> = {};
+for (const lesson of lessonOrder) {
+  if ((lessonLevel.get(lesson) ?? 0) < 3) continue;
+  const found: string[] = [];
+  for (const k of lessonLines.get(lesson) ?? []) for (const t of tokenInfo.get(k)?.tokens ?? []) for (const id of t.ids) if (supplementIds.has(id) && !found.includes(id)) found.push(id);
+  if (found.length) backgroundByLesson[lesson] = found;
+}
+const backgroundFile = {
+  version: 1,
+  builtBy: "scripts/build-sentence-bank.ts",
+  source: "HSK 2.0 (2010) levels 1-2: complete-hsk-vocabulary (drkameleon, MIT), tags o1 and o2; the vocabulary field legacyHsk2Level carries the same tags.",
+  oldListWords: oldWords.length,
+  tiers: "1: several characters, all met in the old lists; 2: one character met inside an old word, now a word of its own; 3: has a character the old lists never had",
+  words: supplement.map((e) => ({ id: e.id, w: e.w, py: e.py, vi: shortVi(e.vi), L: e.L, lesson: lessonOf.get(e.id), tier: tierOf(e.w) })),
+  lessons: backgroundByLesson
+};
+writeFileSync(new URL("curriculum/v4/background-hsk2.json", root), JSON.stringify(backgroundFile));
+{
+  const tiers = [1, 2, 3].map((n) => backgroundFile.words.filter((w) => w.tier === n).length);
+  const perLesson = Object.values(backgroundByLesson).map((ids) => ids.filter((id) => tierOf(entryById.get(id)!.w) >= 2).length).sort((a, b) => a - b);
+  console.log("background words:", supplement.length, "tiers 1/2/3:", tiers.join("/"), "old-list words:", oldWords.length,
+    "tier 2-3 words per HSK 3-6 lesson text: min", perLesson[0], "median", perLesson[Math.floor(perLesson.length / 2)], "max", perLesson[perLesson.length - 1]);
+}
 writeFileSync(new URL("curriculum/lesson-words.json", root), JSON.stringify({ version: 1, lessons: shardIndex }));
 // Full vocabulary entries per lesson, same content as vocab/hskN.json.
 rmSync(new URL("vocab/lessons/", root), { recursive: true, force: true });

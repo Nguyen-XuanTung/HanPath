@@ -25,7 +25,7 @@ export function buildOfflineManifest(root: string): OfflineManifest {
   const sentenceIndex: { lessons: Record<string, string[]> } = JSON.parse(read("/data/curriculum/lesson-words.json").toString("utf8"));
   const overlayIndex: { lessons: string[] } = JSON.parse(read("/data/curriculum/v4/index.json").toString("utf8"));
   const v4ForLevel = (level: number) => [
-    "/data/curriculum/lesson-words.json", "/data/curriculum/v4/index.json", "/data/curriculum/v4/word-notes.json", "/data/curriculum/v4/word-sets.json",
+    "/data/curriculum/lesson-words.json", "/data/curriculum/v4/index.json", "/data/curriculum/v4/word-notes.json", "/data/curriculum/v4/word-sets.json", "/data/curriculum/v4/background-hsk2.json",
     ...Array.from({ length: 16 }, (_, k) => "/data/hanzi/slim/" + k.toString(16) + ".json"),
     ...Object.keys(sentenceIndex.lessons).filter(id => id.startsWith("hp3-h" + level + "-")).flatMap(id => ["/data/sentences/lessons/" + id + ".json", "/data/vocab/lessons/" + id + ".json"]),
     ...overlayIndex.lessons.filter(id => id.startsWith("hp3-h" + level + "-")).map(id => "/data/curriculum/v4/lessons/" + id + ".json")

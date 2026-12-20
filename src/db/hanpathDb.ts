@@ -28,6 +28,11 @@ export interface UserPreferences {
   aiMode: "offline" | "manual_ultra" | "gemini_api";
   supabaseSyncEnabled: boolean;
   supabaseUrl: string;
+  /**
+   * What the learner studied before HanPath. "hsk2_2010": the HSK 2.0 levels 1-2 lists, so lessons from HSK 3.0
+   * level 3 point out the level 1-2 words those lists lacked. Absent: not asked yet.
+   */
+  priorStudy?: "hsk2_2010" | "none";
   updatedAt: string;
 }
 

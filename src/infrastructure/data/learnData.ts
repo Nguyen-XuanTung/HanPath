@@ -92,6 +92,18 @@ function sentenceFile(lesson: string) {
 }
 
 export const loadWordNotes = cached(() => json<Record<string, WordNote>>("/data/curriculum/v4/word-notes.json"));
+
+/** One HSK 3.0 level 1-2 word missing from the HSK 2.0 level 1-2 lists. */
+export interface BackgroundWord {
+  id: string; w: string; py: string; vi: string; L: 1 | 2; lesson: string;
+  /** 1: several characters, all met in the old lists; 2: one old character, now a word of its own; 3: a new character. */
+  tier: 1 | 2 | 3;
+}
+/** Background words for learners who studied HSK 2.0 levels 1-2, and the HSK 3-6 lessons whose texts use them. */
+export const loadBackgroundWords = cached(async () => {
+  const f = await json<{ words: BackgroundWord[]; lessons: Record<string, string[]> }>("/data/curriculum/v4/background-hsk2.json");
+  return { words: f.words, byId: new Map(f.words.map((w) => [w.id, w])), lessons: f.lessons };
+});
 export const loadWordSets = cached(() => json<WordSet[]>("/data/curriculum/v4/word-sets.json"));
 const loadOverlayIndex = cached(() => json<{ lessons: string[] }>("/data/curriculum/v4/index.json"));
 const hanziShards = new Map<string, () => Promise<SlimHanzi[]>>();
