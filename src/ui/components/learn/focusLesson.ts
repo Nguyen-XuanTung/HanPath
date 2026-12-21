@@ -1,4 +1,3 @@
-import { useEffect, useState } from "react";
 import type { HanPathDatabase } from "@db/hanpathDb";
 import type { HskLevel } from "@domain/schemas";
 import { loadCurriculumV3Index, loadCurriculumV3Lesson, type CurriculumV3Lesson } from "@infra/data/curriculumV3";
@@ -42,14 +41,4 @@ export async function findFocusLesson(database: HanPathDatabase, level: HskLevel
   if (groupIndex < 0) groupIndex = groups.length - 1;
   const newIds = (groups[groupIndex]?.vocabIds ?? []).filter((v) => !known.has(v));
   return { lesson, overlay, groups, groupIndex, newIds };
-}
-
-export function useFocusLesson(database: HanPathDatabase, level: HskLevel) {
-  const [focus, setFocus] = useState<FocusLesson | null | undefined>(undefined);
-  useEffect(() => {
-    let on = true;
-    void findFocusLesson(database, level).then((f) => { if (on) setFocus(f); }).catch(() => { if (on) setFocus(null); });
-    return () => { on = false; };
-  }, [database, level]);
-  return focus;
 }

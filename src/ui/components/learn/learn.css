@@ -153,7 +153,6 @@ mark.hp-term { background: transparent; color: var(--accent-seal); font-weight: 
 .hp-colloc-py { color: var(--text-muted); font-size: 0.82rem; }
 .hp-colloc-vi { color: var(--text-primary); font-size: 0.95rem; line-height: 1.35; }
 .hp-parts b { font-family: var(--font-hanzi); font-size: 1.3rem; font-weight: 400; }
-.hp-kind { font-weight: 600; color: var(--text-secondary); margin: 0.25rem 0; }
 .hp-wrong s { color: var(--text-muted); font-family: var(--font-hanzi); font-size: 1.2rem; }
 .hp-wrong > span { color: var(--accent-seal); font-weight: 700; font-size: 0.9rem; }
 .hp-right { font-family: var(--font-hanzi); font-size: 1.25rem; }
@@ -212,8 +211,6 @@ mark.hp-term { background: transparent; color: var(--accent-seal); font-weight: 
 .hp-ra-opts select { min-height: 40px; border-radius: 999px; border: 1px solid var(--border-subtle); background: var(--bg-surface); color: var(--text-primary); padding: 0 0.5rem; font: inherit; font-size: 0.88rem; width: 100%; min-width: 0; }
 
 /* Lesson step layout */
-.hp-steps { display: flex; gap: 0.35rem; overflow-x: auto; padding: 0.25rem 0 0.5rem; scrollbar-width: thin; }
-.hp-steps button { white-space: nowrap; }
 .hp-group-nav { position: sticky; bottom: calc(60px + env(safe-area-inset-bottom, 0px)); z-index: 15; display: flex; justify-content: space-between; gap: 0.5rem; background: var(--bg-canvas); padding: 0.5rem 0; border-top: 1px solid var(--border-subtle); }
 @media (min-width: 1024px) { .hp-group-nav { bottom: 0; } }
 .hp-group-list { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.25rem 0 0.75rem; }
@@ -231,7 +228,6 @@ mark.hp-term { background: transparent; color: var(--accent-seal); font-weight: 
 .hp-list > li > a, .hp-list > li > button { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; min-height: 52px; padding: 0.4rem 0; border-bottom: 1px solid var(--border-subtle); color: var(--text-primary); text-decoration: none; width: 100%; background: none; border-left: 0; border-right: 0; border-top: 0; font: inherit; text-align: left; cursor: pointer; }
 .hp-list > li:last-child > a, .hp-list > li:last-child > button { border-bottom: 0; }
 .hp-list small { color: var(--text-muted); }
-.hp-big-zh { font-family: var(--font-hanzi); font-size: 1.35rem; }
 
 /* Background words: HSK 3.0 levels 1-2 words missing from the HSK 2.0 lists */
 .hp-bg { margin: 0.6rem 0 0; border: 1px solid var(--border-subtle); border-left: 3px solid var(--brand-jade); border-radius: 0 10px 10px 0; background: var(--bg-surface); padding: 0 0.8rem; }

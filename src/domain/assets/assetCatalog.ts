@@ -1,4 +1,4 @@
-import type { VisualAsset, VisualAssetCategory } from "@domain/schemas";
+import type { VisualAsset } from "@domain/schemas";
 
 let cachedAssetsPromise: Promise<VisualAsset[]> | null = null;
 let cachedMap: Map<string, VisualAsset> | null = null;
@@ -22,11 +22,4 @@ export async function getVisualAssetById(id: string): Promise<VisualAsset | null
   }
   const all = await loadVisualAssetManifest();
   return all.find((a) => a.id === id) ?? null;
-}
-
-export async function getVisualAssetsByCategory(
-  category: VisualAssetCategory
-): Promise<VisualAsset[]> {
-  const all = await loadVisualAssetManifest();
-  return all.filter((a) => a.category === category);
 }

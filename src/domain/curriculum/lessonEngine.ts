@@ -1,4 +1,4 @@
-import type { ExerciseItem, Lesson } from "@domain/schemas";
+import type { ExerciseItem } from "@domain/schemas";
 
 export interface LessonStepMeta {
   stepNumber: number;
@@ -18,17 +18,6 @@ export const LESSON_STEPS_META: LessonStepMeta[] = [
   { stepNumber: 9, titleVi: "Viết & Vận dụng", purposeVi: "Đặt câu hoặc viết đoạn ngắn với phản hồi lỗi tức thì và gợi ý kiểm tra nâng cao." },
   { stepNumber: 10, titleVi: "Ôn tập & Lịch FSRS", purposeVi: "Làm bài tập tổng hợp, xem chữa lỗi chi tiết và lên lịch ôn 8 chiều FSRS." }
 ];
-
-export function canUnlockLesson(lesson: Lesson, completedLessonIds: Set<string>): {
-  unlocked: boolean;
-  missingPrerequisites: string[];
-} {
-  const missing = lesson.prerequisites.filter((preId) => !completedLessonIds.has(preId));
-  return {
-    unlocked: missing.length === 0,
-    missingPrerequisites: missing
-  };
-}
 
 export function normalizeChineseInput(text: string): string {
   return text

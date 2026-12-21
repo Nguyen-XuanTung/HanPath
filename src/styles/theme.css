@@ -237,8 +237,5 @@ body {
 /* Vietnamese folios use the bundled, offline Noto face. Keep Chinese learning text in WenKai. */
 #hanpath-menu .font-serif,
 .hp-chapter .hp-chapter-head h1,
-.hp-chapter .hp-chapter-running h2,
-.hp-chapter .hp-chapter-notes h4 {font-family:var(--font-editorial);}
-.hp-chapter .hp-chapter-subtitle:lang(zh),
-.hp-chapter .hp-chapter-definition h3:lang(zh),
-.hp-chapter .hp-chapter-notes blockquote p:lang(zh) {font-family:var(--font-hanzi);}
+.hp-chapter .hp-chapter-running h2 {font-family:var(--font-editorial);}
+.hp-chapter .hp-chapter-subtitle:lang(zh) {font-family:var(--font-hanzi);}

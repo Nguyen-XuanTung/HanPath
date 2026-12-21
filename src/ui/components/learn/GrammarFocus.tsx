@@ -11,18 +11,6 @@ import { useSavedSentences, useSentenceView, ViewToggles } from "./ReadAloud";
 import { speakOnce } from "./speech";
 import "./learn.css";
 
-export function useHandbook(id: string | undefined, level: HskLevel) {
-  const [entry, setEntry] = useState<GrammarHandbookDetail | null | undefined>(undefined);
-  useEffect(() => {
-    if (!id) { setEntry(null); return; }
-    let on = true;
-    setEntry(undefined);
-    void loadGrammarHandbookById(id, level).then((e) => { if (on) setEntry(e); }).catch(() => { if (on) setEntry(null); });
-    return () => { on = false; };
-  }, [id, level]);
-  return entry;
-}
-
 /**
  * The handbook entry a lesson centres on: the overlay's focus, then the lesson's own grammar ids.
  * A level handbook is 1-3 MB, so nothing is fetched until `active` (the grammar part is open).
