@@ -532,10 +532,10 @@
    "kind": "choose",
    "gapZh": "下雨的时候，你或者带伞，___穿雨衣。",
    "options": [
-    "或者",
-    "还是"
+    "还是",
+    "或者"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "下雨的时候，你或者带伞，或者穿雨衣。",
    "py": "Xià yǔ de shíhou, nǐ huòzhě dài sǎn, huòzhě chuān yǔyī.",
    "vi": "Lúc trời mưa, bạn hoặc mang ô, hoặc mặc áo mưa.",
@@ -545,10 +545,10 @@
    "kind": "choose",
    "gapZh": "雨太大了，船停了___。",
    "options": [
-    "下来",
-    "下去"
+    "下去",
+    "下来"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "雨太大了，船停了下来。",
    "py": "Yǔ tài dà le, chuán tíng le xiàlai.",
    "vi": "Mưa to quá, thuyền dừng lại.",

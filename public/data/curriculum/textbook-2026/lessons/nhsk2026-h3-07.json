@@ -457,10 +457,10 @@
    "kind": "choose",
    "gapZh": "这条裙子比短裤___好看。",
    "options": [
-    "更",
-    "很"
+    "很",
+    "更"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "这条裙子比短裤更好看。",
    "py": "Zhè tiáo qúnzi bǐ duǎnkù gèng hǎokàn.",
    "vi": "Chiếc váy này đẹp hơn quần soóc.",

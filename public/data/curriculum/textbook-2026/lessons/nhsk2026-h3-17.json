@@ -450,10 +450,10 @@
    "kind": "choose",
    "gapZh": "只有多练习，___能说好汉语。",
    "options": [
-    "才",
-    "就"
+    "就",
+    "才"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "只有多练习，才能说好汉语。",
    "py": "Zhǐyǒu duō liànxí, cái néng shuō hǎo Hànyǔ.",
    "vi": "Chỉ có luyện tập nhiều mới nói giỏi tiếng Trung được.",
@@ -463,10 +463,10 @@
    "kind": "choose",
    "gapZh": "你___去留学了吗？",
    "options": [
-    "不是",
-    "是不是"
+    "是不是",
+    "不是"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "你不是去留学了吗？",
    "py": "Nǐ bú shì qù liúxué le ma?",
    "vi": "Chẳng phải bạn đi du học rồi sao?",
@@ -476,10 +476,10 @@
    "kind": "choose",
    "gapZh": "一直___前走，就到了。",
    "options": [
-    "向",
-    "在"
+    "在",
+    "向"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "一直向前走，就到了。",
    "py": "Yìzhí xiàng qián zǒu, jiù dào le.",
    "vi": "Cứ đi thẳng về phía trước là đến.",

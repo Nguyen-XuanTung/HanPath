@@ -11,7 +11,7 @@ test("old HSK 2 learner starts at HSK 3; marking a background word known creates
   await page.goto("/");
   await page.getByRole("button", { name: "Đã học HSK 2 cũ" }).click();
   await expect(page.locator(".hp-folio-kicker").first()).toContainText("HSK 3");
-  await expect(page.getByText(/Từ nền HSK 1-2: còn 228 từ chưa xem/)).toBeVisible();
+  await expect(page.getByText(/Còn 225 từ chưa xem, học song song với HSK 3/)).toBeVisible();
 
   await page.goto("/lessons/hp3-h3-01");
   const summary = page.locator("details.hp-bg > summary");

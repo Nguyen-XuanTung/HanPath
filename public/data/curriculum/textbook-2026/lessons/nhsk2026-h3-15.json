@@ -454,10 +454,10 @@
    "kind": "choose",
    "gapZh": "___地图，景点就在附近。",
    "options": [
-    "根据",
-    "看来"
+    "看来",
+    "根据"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "根据地图，景点就在附近。",
    "py": "Gēnjù dìtú, jǐngdiǎn jiù zài fùjìn.",
    "vi": "Theo bản đồ, điểm tham quan ở ngay gần đây.",

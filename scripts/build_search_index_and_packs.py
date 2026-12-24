@@ -87,6 +87,23 @@ def main():
             "kw": clean_vi(f"{l['titleVi']} {topic_lbl} {objs} bài học HSK {l['hskLevel']}"),
         })
 
+    # 2a. HSK 3 lessons that follow 新HSK教程3 (2026)
+    tb_path = DATA_DIR / "curriculum" / "textbook-2026" / "hsk3.json"
+    if tb_path.exists():
+        for l in json.loads(tb_path.read_text(encoding="utf-8"))["lessons"]:
+            n = l["ordinal"]
+            core.append({
+                "id": l["id"],
+                "kind": "lesson",
+                "title": clean_vi(f"Bài {n}: {l['titleVi']}"),
+                "sub": clean_vi(f"新HSK教程3 - HSK 3"),
+                "zh": l["titleZh"],
+                "py": clean_vi(l.get("titlePinyin", "")),
+                "hsk": 3,
+                "to": f"/lessons/{l['id']}",
+                "kw": clean_vi(f"{l['titleVi']} {l.get('goalVi', '')} bài {n} giáo trình 新HSK教程3 HSK 3"),
+            })
+
     # 2b. Component & Word Families (if generated)
     cf_path = DATA_DIR / "hanzi" / "component-families.json"
     if cf_path.exists():

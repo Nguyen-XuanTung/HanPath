@@ -478,10 +478,10 @@
    "kind": "choose",
    "gapZh": "大熊猫一会儿吃竹子，___睡觉。",
    "options": [
-    "一会儿",
-    "一边"
+    "一边",
+    "一会儿"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "大熊猫一会儿吃竹子，一会儿睡觉。",
    "py": "Dàxióngmāo yíhuìr chī zhúzi, yíhuìr shuìjiào.",
    "vi": "Gấu trúc lúc thì ăn tre, lúc thì ngủ.",
@@ -491,10 +491,10 @@
    "kind": "choose",
    "gapZh": "___来说，周末动物园的人很多。",
    "options": [
-    "一般",
-    "关于"
+    "关于",
+    "一般"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "一般来说，周末动物园的人很多。",
    "py": "Yìbān lái shuō, zhōumò dòngwùyuán de rén hěn duō.",
    "vi": "Thông thường, cuối tuần vườn thú rất đông người.",
@@ -504,10 +504,10 @@
    "kind": "choose",
    "gapZh": "他比我___来了半个小时。",
    "options": [
-    "晚",
-    "很晚"
+    "很晚",
+    "晚"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "他比我晚来了半个小时。",
    "py": "Tā bǐ wǒ wǎn lái le bàn ge xiǎoshí.",
    "vi": "Anh ấy đến muộn hơn tôi nửa tiếng.",

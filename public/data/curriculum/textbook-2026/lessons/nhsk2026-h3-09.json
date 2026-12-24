@@ -561,10 +561,10 @@
    "kind": "choose",
    "gapZh": "他___练越好。",
    "options": [
-    "越",
-    "更"
+    "更",
+    "越"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "他越练越好。",
    "py": "Tā yuè liàn yuè hǎo.",
    "vi": "Anh ấy càng tập càng giỏi.",

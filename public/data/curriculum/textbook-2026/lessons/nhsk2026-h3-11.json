@@ -529,10 +529,10 @@
    "kind": "choose",
    "gapZh": "明天___后天都可以。",
    "options": [
-    "或者",
-    "还是"
+    "还是",
+    "或者"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "明天或者后天都可以。",
    "py": "Míngtiān huòzhě hòutiān dōu kěyǐ.",
    "vi": "Mai hoặc ngày kia đều được.",
@@ -542,10 +542,10 @@
    "kind": "choose",
    "gapZh": "我把作业做___了。",
    "options": [
-    "完",
-    "到"
+    "到",
+    "完"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "我把作业做完了。",
    "py": "Wǒ bǎ zuòyè zuò wán le.",
    "vi": "Tôi làm xong bài tập rồi.",

@@ -499,10 +499,10 @@
    "kind": "choose",
    "gapZh": "路上车太多，我两个小时___到。",
    "options": [
-    "才",
-    "就"
+    "就",
+    "才"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "路上车太多，我两个小时才到。",
    "py": "Lùshang chē tài duō, wǒ liǎng ge xiǎoshí cái dào.",
    "vi": "Đường đông xe quá, hai tiếng tôi mới tới.",
@@ -512,10 +512,10 @@
    "kind": "choose",
    "gapZh": "搬了一天家，大家都累___了。",
    "options": [
-    "坏",
-    "好"
+    "好",
+    "坏"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "搬了一天家，大家都累坏了。",
    "py": "Bān le yì tiān jiā, dàjiā dōu lèi huài le.",
    "vi": "Chuyển nhà cả ngày, ai cũng mệt rã rời.",

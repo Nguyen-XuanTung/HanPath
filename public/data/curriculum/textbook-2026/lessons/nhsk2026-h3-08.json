@@ -485,10 +485,10 @@
    "kind": "choose",
    "gapZh": "这种药你得吃___，不能不吃。",
    "options": [
-    "下去",
-    "下来"
+    "下来",
+    "下去"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "这种药你得吃下去，不能不吃。",
    "py": "Zhè zhǒng yào nǐ děi chī xiàqu, bù néng bù chī.",
    "vi": "Loại thuốc này bạn phải uống tiếp, không được bỏ.",

@@ -433,11 +433,11 @@
    "kind": "choose",
    "gapZh": "我太累了，___都不想做。",
    "options": [
+    "谁",
     "什么",
-    "哪儿",
-    "谁"
+    "哪儿"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "我太累了，什么都不想做。",
    "py": "Wǒ tài lèi le, shénme dōu bù xiǎng zuò.",
    "vi": "Tôi mệt quá, chẳng muốn làm gì cả.",
@@ -447,10 +447,10 @@
    "kind": "choose",
    "gapZh": "他昨天来了，今天___来了。",
    "options": [
-    "又",
-    "再"
+    "再",
+    "又"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "他昨天来了，今天又来了。",
    "py": "Tā zuótiān lái le, jīntiān yòu lái le.",
    "vi": "Hôm qua anh ấy đến, hôm nay lại đến.",
@@ -460,10 +460,10 @@
    "kind": "choose",
    "gapZh": "你想喝什么，就喝___。",
    "options": [
-    "什么",
-    "那个"
+    "那个",
+    "什么"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "你想喝什么，就喝什么。",
    "py": "Nǐ xiǎng hē shénme, jiù hē shénme.",
    "vi": "Bạn muốn uống gì thì uống cái đó.",

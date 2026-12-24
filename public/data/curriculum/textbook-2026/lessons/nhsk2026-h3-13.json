@@ -449,10 +449,10 @@
    "kind": "choose",
    "gapZh": "妈妈把房间打扫___很干净。",
    "options": [
-    "得",
-    "了"
+    "了",
+    "得"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "妈妈把房间打扫得很干净。",
    "py": "Māma bǎ fángjiān dǎsǎo de hěn gānjìng.",
    "vi": "Mẹ dọn phòng rất sạch.",
@@ -462,10 +462,10 @@
    "kind": "choose",
    "gapZh": "她一边做菜，___跟客人说话。",
    "options": [
-    "一边",
-    "一起"
+    "一起",
+    "一边"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "她一边做菜，一边跟客人说话。",
    "py": "Tā yìbiān zuò cài, yìbiān gēn kèrén shuōhuà.",
    "vi": "Cô ấy vừa nấu ăn vừa nói chuyện với khách.",

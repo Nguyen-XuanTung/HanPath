@@ -532,10 +532,10 @@
    "kind": "choose",
    "gapZh": "我的相机跟你的___。",
    "options": [
-    "一样",
-    "一起"
+    "一起",
+    "一样"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "我的相机跟你的一样。",
    "py": "Wǒ de xiàngjī gēn nǐ de yíyàng.",
    "vi": "Máy ảnh của tôi giống của bạn.",

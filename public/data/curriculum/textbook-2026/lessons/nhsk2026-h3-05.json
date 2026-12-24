@@ -544,10 +544,10 @@
    "kind": "choose",
    "gapZh": "我吃___早饭就去锻炼。",
    "options": [
-    "了",
-    "过"
+    "过",
+    "了"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "我吃了早饭就去锻炼。",
    "py": "Wǒ chī le zǎofàn jiù qù duànliàn.",
    "vi": "Tôi ăn sáng xong là đi tập ngay.",

@@ -400,10 +400,10 @@
    "kind": "choose",
    "gapZh": "昨天我先去了图书馆，___去吃饭了。",
    "options": [
-    "然后",
-    "再"
+    "再",
+    "然后"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "昨天我先去了图书馆，然后去吃饭了。",
    "py": "Zuótiān wǒ xiān qù le túshūguǎn, ránhòu qù chī fàn le.",
    "vi": "Hôm qua tôi đi thư viện trước, sau đó đi ăn.",
@@ -413,10 +413,10 @@
    "kind": "choose",
    "gapZh": "你急___？还有十分钟呢。",
    "options": [
-    "什么",
-    "怎么"
+    "怎么",
+    "什么"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "你急什么？还有十分钟呢。",
    "py": "Nǐ jí shénme? Hái yǒu shí fēnzhōng ne.",
    "vi": "Bạn vội gì? Vẫn còn mười phút cơ mà.",

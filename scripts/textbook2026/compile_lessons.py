@@ -398,8 +398,11 @@ def compile_block(b):
                 report["errors"].append(f"{where} choose needs exactly one starred option")
                 continue
             opts = [x.lstrip("*") for x in opts]
-            full = parts[0].replace("___", opts[right[0]])
-            o["exercises"].append({"kind": "choose", "gapZh": parts[0], "options": opts, "correct": right[0],
+            answer = opts[right[0]]
+            # The source writes the right option first; the learner sees them in a fixed order that does not give it away.
+            opts = sorted(opts, key=lambda x: hashlib.sha1((parts[0] + "|" + x).encode("utf-8")).hexdigest())
+            full = parts[0].replace("___", answer)
+            o["exercises"].append({"kind": "choose", "gapZh": parts[0], "options": opts, "correct": opts.index(answer),
                                    **make_line(full, parts[2], None, given), "whyVi": parts[3]})
             mode = None
         elif line.startswith("translate:"):

@@ -475,10 +475,10 @@
    "kind": "choose",
    "gapZh": "___的电话是谁打的？",
    "options": [
-    "刚才",
-    "刚刚"
+    "刚刚",
+    "刚才"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "刚才的电话是谁打的？",
    "py": "Gāngcái de diànhuà shì shéi dǎ de?",
    "vi": "Cuộc điện thoại lúc nãy là ai gọi?",
@@ -488,10 +488,10 @@
    "kind": "choose",
    "gapZh": "只要你来，我___很高兴。",
    "options": [
-    "就",
-    "才"
+    "才",
+    "就"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "只要你来，我就很高兴。",
    "py": "Zhǐyào nǐ lái, wǒ jiù hěn gāoxìng.",
    "vi": "Chỉ cần bạn đến là tôi vui rồi.",

@@ -547,10 +547,10 @@
    "kind": "choose",
    "gapZh": "我好像在___见过你。",
    "options": [
-    "哪儿",
-    "什么"
+    "什么",
+    "哪儿"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "我好像在哪儿见过你。",
    "py": "Wǒ hǎoxiàng zài nǎr jiàn guo nǐ.",
    "vi": "Hình như tôi đã gặp bạn ở đâu đó.",
