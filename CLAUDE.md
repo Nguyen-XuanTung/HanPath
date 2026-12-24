@@ -89,6 +89,16 @@
 - Playwright: máy này 16 luồng, mặc định 8 worker làm preview quá tải và sinh lỗi trang trắng giả. Chạy `npx playwright test --workers=2` như CI. Vitest khi máy bận: `npx vitest run --maxWorkers=2`.
 - Python trên Windows: đặt `PYTHONIOENCODING=utf-8` trước khi in tiếng Trung.
 
+## HSK 3 theo giáo trình 新HSK教程3 (2026)
+
+- HSK 3 đi theo sách 新HSK教程3 (FLTRP 2026, chủ biên 郭风岚, ISBN 9787521368031): 18 bài `nhsk2026-h3-01..18`, nhánh `feature/hsk3-textbook-2026`. 15 bài `hp3-h3-*` vẫn mở được, ở mục "Lộ trình trước đây" trong `/hsk/3`.
+- Dữ kiện sách: `content/textbook-2026/hsk3-book.txt` (tên bài, trang, 63 điểm ngôn ngữ, danh sách từ theo bài, nguồn O/H/C/P/S ghi ở đầu tệp). Chỉ ghi dữ kiện, không chép hội thoại, bài đọc, bài tập của sách. Bài 1 đối chiếu bản xem thử chính thức; bài 2–18 theo hai nguồn phụ khớp nhau (chưa có trang 词语表 174–182). Hai chỗ lệch: bài 11 笔记本/笔记本电脑, bài 18 出国/出发.
+- `python scripts/textbook2026/build_hsk3.py` sinh `public/data/curriculum/textbook-2026/hsk3.json` (dạng bài 3.0 + `book`: words có kind new/ext/old/bridge/add, sense, noteVi; names; points có grammarIds/comparisonIds; coverage). Từ sách dùng mà HSK không có: `scripts/textbook2026/add_words.py` ghi `vocab/extra.json` (id `v-110xx`, `curriculumSource: textbook_2026_extension`) và thêm nghĩa sách dạy (v-97-s4, v-326-s3); không thêm vào hskN.json (giữ 5.400).
+- Bài HanPath viết cho sách: `content/textbook-2026/hsk3-lessons.txt`, DSL 4.0 thêm `point N:`, `wrong:`, `vs:`, `order:`, `choose:`, `translate:`, `ask:` (cú pháp ở đầu `scripts/textbook2026/compile_lessons.py`). Biên dịch: `python scripts/textbook2026/compile_lessons.py`, ra `curriculum/textbook-2026/lessons/<id>.json` + `index.json`, rồi `finalize.ts --dir=textbook-2026/lessons`. Nhóm từ phải đúng thứ tự từ của sách, tối đa 10; mỗi điểm cần ghi chú và ít nhất 2 câu (cộng câu sổ tay đủ 4). Chạy lại `build_hsk3.py` sau khi đổi nhóm.
+- Ngân hàng câu có lộ trình thứ hai (`TEXTBOOK` trong `build-sentence-bank.ts`): 30 bài HSK 1–2 rồi 18 bài sách. Tệp `sentences/lessons/nhsk2026-*.json`, `vocab/lessons/nhsk2026-*.json`, khoá `textbook2026` trong `lesson-words.json` (khoá `lessons` chỉ có bài hp3). `loadWordSentences(id, level, lessonId)` và `loadVocabForLesson` dùng tệp của bài sách khi đang ở bài đó.
+- Bù HSK 1–2: 225 từ (danh sách cũ 300 từ, có 哪儿/那儿/这儿). Bài sách hiện mỗi từ một lần, ở bài đầu tiên dùng nó (`lessons`/`compounds` khoá nhsk trong `background-hsk2.json`), tối đa 8 từ trước rồi "Xem thêm". Trang `/words/background` nhóm theo bài cần (`textbookGroups`), có Biết rồi / Học từ này / Để sau (nhãn `later` trong `customTags`) và thao tác cả nhóm. Không tự đánh dấu, không tự tạo thẻ.
+- Giao diện: `curriculumV3/TextbookParts.tsx` (mọi điểm ngữ pháp của bài, bài tập, tên riêng, dòng nguồn); `CourseLesson` nhận ra bài sách qua `lesson.book`. `/words/hsk3-not-in-book`: 48 từ HSK 3 sách không dạy. Trang đầu, `focusLesson.ts` ưu tiên bài sách ở cấp 3.
+
 ## Soạn bài 4.0
 
 1. `python scripts/v4/lesson_brief.py hp3-hN-NN` xem từ, ngữ pháp và cảnh của bài 3.0.
