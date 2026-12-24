@@ -1,0 +1,584 @@
+{
+ "id": "nhsk2026-h3-13",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath",
+  "basis": "Từ và điểm ngôn ngữ của bài 13 sách 新HSK教程3 (2026); câu, hội thoại và bài đọc HanPath viết mới, không chép từ sách",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Mời khách",
+   "vocabIds": [
+    "v-809",
+    "v-776",
+    "v-518",
+    "v-1992",
+    "v-541",
+    "v-695",
+    "v-586",
+    "v-999",
+    "v-758"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Đến nhà hàng xóm",
+   "vocabIds": [
+    "v-626",
+    "v-720",
+    "v-624",
+    "v-737",
+    "v-871",
+    "v-748",
+    "v-676",
+    "v-792",
+    "v-933"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Văn hóa Đông Tây",
+   "vocabIds": [
+    "v-756",
+    "v-743",
+    "v-631",
+    "v-974",
+    "v-592",
+    "v-33",
+    "v-638",
+    "v-599",
+    "v-878"
+   ]
+  }
+ ],
+ "points": [
+  {
+   "n": 1,
+   "noteVi": "Điều kiện + 的话，(chủ ngữ) + 就 + kết quả: \"nếu… thì…\". 的话 đứng cuối vế điều kiện, có thể đi cùng 如果 ở đầu: 如果……的话. Khi nói chuyện hay dùng 的话 một mình.",
+   "examples": [
+    {
+     "zh": "你有时间的话，就来我家做客吧。",
+     "py": "Nǐ yǒu shíjiān dehuà, jiù lái wǒ jiā zuòkè ba.",
+     "vi": "Bạn có thời gian thì đến nhà tôi chơi nhé."
+    },
+    {
+     "zh": "明天下雨的话，我们就在家吃饭。",
+     "py": "Míngtiān xià yǔ dehuà, wǒmen jiù zài jiā chī fàn.",
+     "vi": "Mai mà mưa thì chúng ta ăn ở nhà."
+    },
+    {
+     "zh": "你不喜欢甜的话，我就少放一点儿糖。",
+     "py": "Nǐ bù xǐhuan tián dehuà, wǒ jiù shǎo fàng yìdiǎnr táng.",
+     "vi": "Bạn không thích ngọt thì tôi cho ít đường thôi.",
+     "gl": [
+      [
+       "糖",
+       "táng",
+       "đường",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "如果你想去的话，就给我打电话。",
+     "py": "Rúguǒ nǐ xiǎng qù dehuà, jiù gěi wǒ dǎ diànhuà.",
+     "vi": "Nếu bạn muốn đi thì gọi điện cho tôi."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "的话你有时间，就来吧。",
+     "zh": "你有时间的话，就来吧。",
+     "py": "Nǐ yǒu shíjiān dehuà, jiù lái ba.",
+     "vi": "Bạn có thời gian thì đến nhé.",
+     "whyVi": "的话 đứng cuối vế điều kiện, không đứng đầu câu."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 2,
+   "noteVi": "Câu chữ 把 (4): 把 + vật + động từ + bổ ngữ xu hướng (拿过来, 放进去, 带回去): đưa vật đi đâu; 把 + vật + động từ + 得 + miêu tả (打扫得很干净): làm vật thành ra thế nào.",
+   "examples": [
+    {
+     "zh": "请把盘子拿过来。",
+     "py": "Qǐng bǎ pánzi ná guòlai.",
+     "vi": "Làm ơn mang cái đĩa lại đây."
+    },
+    {
+     "zh": "他把礼物放进了包里。",
+     "py": "Tā bǎ lǐwù fàng jìn le bāo lǐ.",
+     "vi": "Anh ấy cất món quà vào túi."
+    },
+    {
+     "zh": "妈妈把房间打扫得很干净。",
+     "py": "Māma bǎ fángjiān dǎsǎo de hěn gānjìng.",
+     "vi": "Mẹ dọn phòng rất sạch."
+    },
+    {
+     "zh": "邻居把菜做得特别好吃。",
+     "py": "Línjū bǎ cài zuò de tèbié hǎochī.",
+     "vi": "Hàng xóm nấu món ăn rất ngon."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "他把房间打扫很干净。",
+     "zh": "他把房间打扫得很干净。",
+     "py": "Tā bǎ fángjiān dǎsǎo de hěn gānjìng.",
+     "vi": "Anh ấy dọn phòng rất sạch.",
+     "whyVi": "Miêu tả kết quả sau động từ cần có 得."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 3,
+   "noteVi": "一边 A，一边 B: vừa làm A vừa làm B, hai việc cùng lúc, cùng một người. Chủ ngữ đứng trước 一边 thứ nhất. Khi nói chuyện có thể rút gọn: 边吃边聊.",
+   "examples": [
+    {
+     "zh": "我们一边吃饭，一边聊天儿。",
+     "py": "Wǒmen yìbiān chī fàn, yìbiān liáotiānr.",
+     "vi": "Chúng tôi vừa ăn cơm vừa trò chuyện."
+    },
+    {
+     "zh": "他一边听音乐，一边看地图。",
+     "py": "Tā yìbiān tīng yīnyuè, yìbiān kàn dìtú.",
+     "vi": "Anh ấy vừa nghe nhạc vừa xem bản đồ."
+    },
+    {
+     "zh": "她一边做菜，一边跟客人说话。",
+     "py": "Tā yìbiān zuò cài, yìbiān gēn kèrén shuōhuà.",
+     "vi": "Cô ấy vừa nấu ăn vừa nói chuyện với khách."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "一边我吃饭，一边我看电视。",
+     "zh": "我一边吃饭，一边看电视。",
+     "py": "Wǒ yìbiān chī fàn, yìbiān kàn diànshì.",
+     "vi": "Tôi vừa ăn cơm vừa xem ti vi.",
+     "whyVi": "Chủ ngữ đứng trước 一边 thứ nhất, không lặp lại trong mỗi vế."
+    }
+   ],
+   "contrast": [
+    {
+     "zh": "我们边吃边聊吧。",
+     "py": "Wǒmen biān chī biān liáo ba.",
+     "vi": "Chúng ta vừa ăn vừa nói chuyện nhé.",
+     "gl": [
+      [
+       "聊",
+       "liáo",
+       "trò chuyện, tán gẫu",
+       3
+      ]
+     ],
+     "noteVi": "边……边…… là dạng ngắn, đi với động từ một chữ."
+    }
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Lời mời",
+   "contextVi": "Hàng xóm mới mời A Lan sang nhà chơi.",
+   "lines": [
+    {
+     "sp": "邻居",
+     "zh": "你好！我们是新搬来的邻居，我叫安娜，来自英国。",
+     "py": "Nǐ hǎo! Wǒmen shì xīn bān lái de línjū, wǒ jiào Ānnà, láizì Yīngguó.",
+     "vi": "Chào bạn! Chúng tôi là hàng xóm mới chuyển đến, tôi tên Anna, đến từ nước Anh."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "你好！欢迎欢迎！我叫阿兰。",
+     "py": "Nǐ hǎo! Huānyíng huānyíng! Wǒ jiào Ā Lán.",
+     "vi": "Chào chị! Chào mừng chị! Em tên A Lan."
+    },
+    {
+     "sp": "邻居",
+     "zh": "这个星期六晚上我们请客，你有时间的话，就来我家做客吧。",
+     "py": "Zhège xīngqīliù wǎnshang wǒmen qǐngkè, nǐ yǒu shíjiān dehuà, jiù lái wǒ jiā zuòkè ba.",
+     "vi": "Tối thứ bảy này nhà chị mời khách, em có thời gian thì sang nhà chị chơi nhé."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "好啊！需要我带什么吗？",
+     "py": "Hǎo a! Xūyào wǒ dài shénme ma?",
+     "vi": "Vâng ạ! Em có cần mang gì không?"
+    },
+    {
+     "sp": "邻居",
+     "zh": "什么都不用带。你喜欢吃什么菜？",
+     "py": "Shénme dōu búyòng dài. Nǐ xǐhuan chī shénme cài?",
+     "vi": "Không cần mang gì cả. Em thích ăn món gì?"
+    },
+    {
+     "sp": "阿兰",
+     "zh": "我是南方人，喜欢吃甜一点儿的。",
+     "py": "Wǒ shì nánfāng rén, xǐhuan chī tián yìdiǎnr de.",
+     "vi": "Em là người miền Nam, thích ăn ngọt một chút."
+    },
+    {
+     "sp": "邻居",
+     "zh": "听说南方和北方的做法很不同，北方菜常常加很多盐。",
+     "py": "Tīngshuō nánfāng hé běifāng de zuòfǎ hěn bù tóng, běifāng cài chángcháng jiā hěn duō yán.",
+     "vi": "Nghe nói cách nấu miền Nam và miền Bắc khác nhau lắm, món miền Bắc hay cho nhiều muối.",
+     "gl": [
+      [
+       "盐",
+       "yán",
+       "muối, muối ăn",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "是的。不过你放心，我什么都吃。",
+     "py": "Shì de. Búguò nǐ fàngxīn, wǒ shénme dōu chī.",
+     "vi": "Vâng. Nhưng chị yên tâm, em ăn gì cũng được.",
+     "gl": [
+      [
+       "不过",
+       "búguò",
+       "nhưng mà",
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titleVi": "Tối thứ bảy",
+   "contextVi": "A Lan mang quà sang nhà hàng xóm.",
+   "lines": [
+    {
+     "sp": "阿兰",
+     "zh": "这是我送给你们的礼物，一点儿小东西。",
+     "py": "Zhè shì wǒ sòng gěi nǐmen de lǐwù, yìdiǎnr xiǎo dōngxi.",
+     "vi": "Đây là quà em tặng anh chị, chút quà nhỏ thôi ạ."
+    },
+    {
+     "sp": "邻居",
+     "zh": "谢谢！快请进。这是我先生，他是画家。我们夫妻俩都很喜欢中国。",
+     "py": "Xièxie! Kuài qǐng jìn. Zhè shì wǒ xiānsheng, tā shì huàjiā. Wǒmen fūqī liǎ dōu hěn xǐhuan Zhōngguó.",
+     "vi": "Cảm ơn em! Mời vào. Đây là chồng chị, anh ấy là họa sĩ. Vợ chồng chị đều rất thích Trung Quốc.",
+     "gl": [
+      [
+       "俩",
+       "liǎ",
+       "hai, cả hai",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "画家",
+     "zh": "欢迎！今天的客人不多，就像一个小晚会。你喝酒吗？",
+     "py": "Huānyíng! Jīntiān de kèrén bù duō, jiù xiàng yí ge xiǎo wǎnhuì. Nǐ hē jiǔ ma?",
+     "vi": "Chào mừng! Hôm nay khách không đông, giống một bữa tiệc nhỏ. Em uống rượu không?"
+    },
+    {
+     "sp": "阿兰",
+     "zh": "我不喝酒，喝茶就行。我帮你们把盘子拿过来吧。",
+     "py": "Wǒ bù hē jiǔ, hē chá jiù xíng. Wǒ bāng nǐmen bǎ pánzi ná guòlai ba.",
+     "vi": "Em không uống rượu, uống trà là được. Để em mang đĩa lại giúp anh chị nhé."
+    },
+    {
+     "sp": "邻居",
+     "zh": "好，放在桌子上就行。大家一边吃，一边聊天儿吧。",
+     "py": "Hǎo, fàng zài zhuōzi shàng jiù xíng. Dàjiā yìbiān chī, yìbiān liáotiānr ba.",
+     "vi": "Được, để lên bàn là được. Mọi người vừa ăn vừa trò chuyện nhé."
+    },
+    {
+     "sp": "画家",
+     "zh": "你看，墙上这张是世界地图。地图上这个点就是我们的家乡。",
+     "py": "Nǐ kàn, qiáng shàng zhè zhāng shì shìjiè dìtú. Dìtú shàng zhège diǎn jiùshì wǒmen de jiāxiāng.",
+     "vi": "Em xem, tấm trên tường là bản đồ thế giới. Chấm này trên bản đồ chính là quê của anh chị.",
+     "gl": [
+      [
+       "墙",
+       "qiáng",
+       "tường, bức tường",
+       5
+      ],
+      [
+       "就是",
+       "jiùshì",
+       "chính là",
+       4
+      ],
+      [
+       "家乡",
+       "jiāxiāng",
+       "quê hương",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "离中国好远啊！你们为什么来中国？",
+     "py": "Lí Zhōngguó hǎo yuǎn a! Nǐmen wèi shénme lái Zhōngguó?",
+     "vi": "Xa Trung Quốc quá! Sao anh chị lại đến Trung Quốc?"
+    },
+    {
+     "sp": "画家",
+     "zh": "我们对东方文化很感兴趣，来了以后感到这里的生活很有意思。",
+     "py": "Wǒmen duì dōngfāng wénhuà hěn gǎn xìngqù, lái le yǐhòu gǎndào zhèlǐ de shēnghuó hěn yǒu yìsi.",
+     "vi": "Anh chị rất hứng thú với văn hóa phương Đông, đến rồi thấy cuộc sống ở đây rất thú vị."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Mời hàng xóm khi nào rảnh thì sang chơi.",
+   "zh": "你有时间的话，就来我家做客吧。",
+   "py": "Nǐ yǒu shíjiān dehuà, jiù lái wǒ jiā zuòkè ba.",
+   "vi": "Khi nào có thời gian thì sang nhà mình chơi nhé."
+  },
+  {
+   "promptVi": "Tặng quà khi đến làm khách.",
+   "zh": "这是我送给你们的礼物，一点儿小东西。",
+   "py": "Zhè shì wǒ sòng gěi nǐmen de lǐwù, yìdiǎnr xiǎo dōngxi.",
+   "vi": "Đây là quà mình tặng các bạn, chút quà nhỏ thôi."
+  },
+  {
+   "promptVi": "Bảo chủ nhà cứ yên tâm, bạn ăn gì cũng được.",
+   "zh": "你放心，我什么都吃。",
+   "py": "Nǐ fàngxīn, wǒ shénme dōu chī.",
+   "vi": "Bạn yên tâm, mình ăn gì cũng được."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "你有时间的话，就___。",
+   "frameVi": "……的话，就……: nếu … thì ….",
+   "slots": [
+    {
+     "zh": "来我家做客吧",
+     "py": "Nǐ yǒu shíjiān dehuà, jiù lái wǒ jiā zuòkè ba.",
+     "vi": "Bạn có thời gian thì đến nhà tôi chơi nhé."
+    },
+    {
+     "zh": "给我打电话",
+     "py": "Nǐ yǒu shíjiān dehuà, jiù gěi wǒ dǎ diànhuà.",
+     "vi": "Bạn có thời gian thì gọi điện cho tôi."
+    },
+    {
+     "zh": "跟我们一起去吧",
+     "py": "Nǐ yǒu shíjiān dehuà, jiù gēn wǒmen yìqǐ qù ba.",
+     "vi": "Bạn có thời gian thì đi cùng chúng tôi nhé."
+    }
+   ]
+  },
+  {
+   "frameZh": "我们一边___，一边聊天儿。",
+   "frameVi": "一边……一边……: vừa … vừa ….",
+   "slots": [
+    {
+     "zh": "吃饭",
+     "py": "Wǒmen yìbiān chī fàn, yìbiān liáotiānr.",
+     "vi": "Chúng tôi vừa ăn cơm vừa trò chuyện."
+    },
+    {
+     "zh": "喝茶",
+     "py": "Wǒmen yìbiān hē chá, yìbiān liáotiānr.",
+     "vi": "Chúng tôi vừa uống trà vừa trò chuyện."
+    },
+    {
+     "zh": "散步",
+     "py": "Wǒmen yìbiān sànbù, yìbiān liáotiānr.",
+     "vi": "Chúng tôi vừa đi dạo vừa trò chuyện.",
+     "gl": [
+      [
+       "散步",
+       "sànbù",
+       "đi dạo",
+       4
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "order",
+   "pieces": [
+    "把盘子",
+    "请",
+    "拿",
+    "过来"
+   ],
+   "zh": "请把盘子拿过来。",
+   "py": "Qǐng bǎ pánzi ná guòlai.",
+   "vi": "Làm ơn mang cái đĩa lại đây."
+  },
+  {
+   "kind": "order",
+   "pieces": [
+    "看地图",
+    "一边听音乐",
+    "一边",
+    "他"
+   ],
+   "zh": "他一边听音乐，一边看地图。",
+   "py": "Tā yìbiān tīng yīnyuè, yìbiān kàn dìtú.",
+   "vi": "Anh ấy vừa nghe nhạc vừa xem bản đồ."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "明天下雨___，我们就在家吃饭。",
+   "options": [
+    "的话",
+    "以后"
+   ],
+   "correct": 0,
+   "zh": "明天下雨的话，我们就在家吃饭。",
+   "py": "Míngtiān xià yǔ dehuà, wǒmen jiù zài jiā chī fàn.",
+   "vi": "Mai mà mưa thì chúng ta ăn ở nhà.",
+   "whyVi": "Vế điều kiện kết thúc bằng 的话."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "妈妈把房间打扫___很干净。",
+   "options": [
+    "得",
+    "了"
+   ],
+   "correct": 0,
+   "zh": "妈妈把房间打扫得很干净。",
+   "py": "Māma bǎ fángjiān dǎsǎo de hěn gānjìng.",
+   "vi": "Mẹ dọn phòng rất sạch.",
+   "whyVi": "把 + vật + động từ + 得 + miêu tả."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "她一边做菜，___跟客人说话。",
+   "options": [
+    "一边",
+    "一起"
+   ],
+   "correct": 0,
+   "zh": "她一边做菜，一边跟客人说话。",
+   "py": "Tā yìbiān zuò cài, yìbiān gēn kèrén shuōhuà.",
+   "vi": "Cô ấy vừa nấu ăn vừa nói chuyện với khách.",
+   "whyVi": "一边……一边……"
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Hàng xóm mới của tôi đến từ nước Anh.",
+   "zh": "我的新邻居来自英国。",
+   "py": "Wǒ de xīn línjū láizì Yīngguó.",
+   "vi": "Hàng xóm mới của tôi đến từ nước Anh."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Cách nấu món ăn miền Nam và miền Bắc khác nhau.",
+   "zh": "南方菜和北方菜的做法不同。",
+   "py": "Nánfāng cài hé běifāng cài de zuòfǎ bù tóng.",
+   "vi": "Cách nấu món ăn miền Nam và miền Bắc khác nhau."
+  }
+ ],
+ "questions": [
+  {
+   "qZh": "新邻居来自哪儿？",
+   "qPy": "Xīn línjū láizì nǎr?",
+   "zh": "来自英国。",
+   "py": "Láizì Yīngguó.",
+   "vi": "Đến từ nước Anh."
+  },
+  {
+   "qZh": "阿兰喜欢吃什么样的菜？",
+   "qPy": "Ā Lán xǐhuan chī shénme yàng de cài?",
+   "qGl": [
+    [
+     "样",
+     "yàng",
+     "loại",
+     6
+    ]
+   ],
+   "zh": "她喜欢吃甜一点儿的菜。",
+   "py": "Tā xǐhuan chī tián yìdiǎnr de cài.",
+   "vi": "Cô ấy thích ăn món ngọt một chút."
+  },
+  {
+   "qZh": "阿兰和邻居聊到几点？",
+   "qPy": "Ā Lán hé línjū liáo dào jǐ diǎn?",
+   "qGl": [
+    [
+     "聊",
+     "liáo",
+     "trò chuyện, tán gẫu",
+     3
+    ]
+   ],
+   "zh": "直到晚上十一点。",
+   "py": "Zhídào wǎnshang shíyī diǎn.",
+   "vi": "Mãi đến mười một giờ tối."
+  }
+ ],
+ "reading": {
+  "titleVi": "Hàng xóm đến từ nước Anh",
+  "lines": [
+   {
+    "zh": "我的新邻居是一对来自英国的夫妻。",
+    "py": "Wǒ de xīn línjū shì yí duì láizì Yīngguó de fūqī.",
+    "vi": "Hàng xóm mới của tôi là một cặp vợ chồng đến từ nước Anh."
+   },
+   {
+    "zh": "上个星期六，他们请我去家里做客。",
+    "py": "Shàng ge xīngqīliù, tāmen qǐng wǒ qù jiā lǐ zuòkè.",
+    "vi": "Thứ bảy tuần trước, họ mời tôi đến nhà chơi."
+   },
+   {
+    "zh": "我给他们带了一个小礼物。",
+    "py": "Wǒ gěi tāmen dài le yí ge xiǎo lǐwù.",
+    "vi": "Tôi mang cho họ một món quà nhỏ."
+   },
+   {
+    "zh": "女主人做了很多菜，有英国菜，也有中国菜。",
+    "py": "Nǚ zhǔrén zuò le hěn duō cài, yǒu Yīngguó cài, yě yǒu Zhōngguó cài.",
+    "vi": "Bà chủ nhà nấu rất nhiều món, có món Anh, cũng có món Trung Quốc.",
+    "gl": [
+     [
+      "主人",
+      "zhǔrén",
+      "chủ nhà, người chủ, chủ nhân",
+      5
+     ]
+    ]
+   },
+   {
+    "zh": "她说中国菜的做法很难，可是她做得很好吃。",
+    "py": "Tā shuō Zhōngguó cài de zuòfǎ hěn nán, kěshì tā zuò de hěn hǎochī.",
+    "vi": "Chị ấy nói cách nấu món Trung Quốc rất khó, nhưng chị ấy nấu rất ngon.",
+    "gl": [
+     [
+      "可是",
+      "kěshì",
+      "nhưng",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "我们一边吃饭，一边聊天儿，直到晚上十一点我才回家。",
+    "py": "Wǒmen yìbiān chī fàn, yìbiān liáotiānr, zhídào wǎnshang shíyī diǎn wǒ cái huí jiā.",
+    "vi": "Chúng tôi vừa ăn vừa trò chuyện, mãi đến mười một giờ tối tôi mới về nhà."
+   },
+   {
+    "zh": "我感到，虽然我们的文化不同，但是做朋友一点儿也不难。",
+    "py": "Wǒ gǎndào, suīrán wǒmen de wénhuà bù tóng, dànshì zuò péngyou yìdiǎnr yě bù nán.",
+    "vi": "Tôi cảm thấy, tuy văn hóa của chúng tôi khác nhau, nhưng làm bạn chẳng khó chút nào."
+   }
+  ]
+ }
+}

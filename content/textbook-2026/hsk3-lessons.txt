@@ -870,3 +870,224 @@ choose: 明天___后天都可以。 | *或者 / 还是 | Mai hoặc ngày kia đ
 choose: 我把作业做___了。 | *完 / 到 | Tôi làm xong bài tập rồi. | Câu 把 + động từ + bổ ngữ kết quả 完.
 translate: Đối với tôi, đây là một cơ hội tốt. | 对我来说，这是一个好机会。
 translate: Máy tính không có tiếng, xem ra hỏng rồi. | 电脑没有声音，看来是坏了。
+
+=== nhsk2026-h3-12
+group g1 Đi chơi công viên: v-707 v-726 v-648 v-567 v-649 v-591 v-642 v-651 v-629
+group g2 Mưa gió, mượn ô: v-904 v-820 v-715 v-506 v-952 v-526 v-694 v-529 v-601
+group g3 Bốn mùa: v-557 v-657 v-848 v-568 v-889 v-753 v-810 v-1864 v-528
+point 1: 或者 A，或者 B: "hoặc A, hoặc B", liệt kê các lựa chọn trong câu trần thuật, chọn cái nào cũng được. Câu hỏi bắt chọn thì dùng 还是 (bài 11).
+- 周末我们或者去公园，或者去街上走走。 | Cuối tuần chúng ta hoặc đi công viên, hoặc ra phố dạo.
+- 下雨的时候，你或者带伞，或者穿雨衣。 | Lúc trời mưa, bạn hoặc mang ô, hoặc mặc áo mưa.
+- 工作日我或者坐地铁，或者骑自行车去上班。 | Ngày thường tôi hoặc đi tàu điện ngầm, hoặc đạp xe đi làm.
+wrong: 周末我还是去公园，还是在家休息。 | 周末我或者去公园，或者在家休息。 | Cuối tuần tôi hoặc đi công viên, hoặc ở nhà nghỉ ngơi. | Câu trần thuật liệt kê lựa chọn dùng 或者……或者……; 还是 dành cho câu hỏi.
+point 2: Động từ / tính từ + 起来: bắt đầu và tiếp diễn: 笑起来 "bật cười", 热起来 "nóng lên". Động từ có tân ngữ thì tân ngữ đứng giữa 起 và 来: 下起雨来 "đổ mưa", 刮起风来 "nổi gió".
+- 天气慢慢热起来了。 | Trời dần nóng lên.
+- 刚才还是晴天，现在下起雨来了。 | Lúc nãy còn nắng, giờ đã đổ mưa rồi.
+- 听了他的话，大家都笑了起来。 | Nghe anh ấy nói, mọi người đều bật cười.
+- 外面刮起风来了。 | Bên ngoài nổi gió rồi.
+wrong: 外面下雨起来了。 | 外面下起雨来了。 | Bên ngoài đổ mưa rồi. | Tân ngữ (雨) đặt giữa 起 và 来.
+point 3: 就 = "chỉ": 就 + động từ + số lượng (我就借了一本书); 就 + người / vật ngoại lệ (就他没来 "chỉ có anh ấy không đến"). Nghĩa này giống 只, đọc nhấn vào 就. Không dùng 只就 chồng lên nhau.
+- 我就带了一把伞。 | Tôi chỉ mang một cái ô.
+- 工作日公园里就我们几个人。 | Ngày thường trong công viên chỉ có mấy người chúng tôi.
+- 大家都来了，就小林没来。 | Mọi người đều đến rồi, chỉ có Tiểu Lâm không đến.
+wrong: 我只就带了一把伞。 | 我就带了一把伞。 | Tôi chỉ mang một cái ô. | 就 đã là "chỉ", không thêm 只 (hoặc nói 我只带了一把伞).
+vs: 我明天就去。 | Mai tôi đi luôn. | 就 trước động từ không có số lượng là "ngay, sớm" (bài 3), không phải "chỉ".
+point 4: Động từ + 下来: ghi lại, giữ lại, dừng lại: 记下来 "ghi lại", 拍下来 "chụp lại", 留下来 "ở lại", 停下来 "dừng lại". Khác 下去 (bài 8) là "tiếp tục".
+- 请把这个地方记下来。 | Hãy ghi lại chỗ này.
+- 我把公园里的花都拍了下来。 | Tôi chụp lại hết hoa trong công viên.
+- 雨太大了，船停了下来。 | Mưa to quá, thuyền dừng lại.
+- 你说得太快，我没写下来。 | Bạn nói nhanh quá, tôi chưa ghi lại được.
+wrong: 我把你的电话写下去了。 | 我把你的电话写下来了。 | Tôi ghi lại số điện thoại của bạn rồi. | "Ghi lại" là 写下来; 写下去 là "viết tiếp".
+vs: 天慢慢黑下来了。 | Trời dần tối lại. | Tính từ + 下来: trạng thái dần chuyển sang yên, tối, lạnh.
+
+dialogue: Đi công viên | Tiểu Lâm rủ A Lan cuối tuần đi công viên.
+小林: 阿兰，公园里的树都开花了，周末去看看吧。 | A Lan, cây trong công viên ra hoa cả rồi, cuối tuần đi xem đi.
+阿兰: 周末人太多了，工作日人少一点儿。 | Cuối tuần đông người lắm, ngày thường vắng hơn.
+小林: 可是工作日我们都没时间。我们或者早上去，或者晚上去。 | Nhưng ngày thường chúng ta đều không có thời gian. Mình hoặc đi buổi sáng, hoặc đi buổi tối.
+阿兰: 好，早上去吧。听说公园里还可以坐船。 | Được, đi buổi sáng đi. Nghe nói trong công viên còn có thể đi thuyền.
+小林: 对，那个地方很漂亮，我刚才在网上看到了照片。 | Đúng vậy, chỗ đó đẹp lắm, lúc nãy anh vừa xem ảnh trên mạng.
+阿兰: 你看天气新闻了吗？明天会不会刮风？ | Anh xem tin thời tiết chưa? Mai có gió không?
+小林: 新闻说明天有大风，可能还会下雨。 | Bản tin nói mai gió to, có thể còn mưa nữa.
+阿兰: 这个季节天气变化很快。我们最好带上伞。 | Mùa này thời tiết thay đổi rất nhanh. Tốt nhất mình mang ô theo.
+小林: 我家就一把伞，可以跟你借一件雨衣吗？ | Nhà anh chỉ có một cái ô, cho anh mượn một chiếc áo mưa được không?
+阿兰: 没问题。 | Không vấn đề gì.
+dialogue: Trời đổi | Hôm sau, đang ở công viên thì trời đổi.
+阿兰: 刚才还是晴天，怎么下起雨来了？ | Lúc nãy còn nắng, sao lại đổ mưa rồi?
+小林: 风也刮起来了，船都停了下来。 | Gió cũng nổi lên rồi, thuyền đều dừng lại hết.
+阿兰: 天气变得太快了！ | Trời thay đổi nhanh quá!
+小林: 北京的春天就是这样，常常刮风。 | Mùa xuân Bắc Kinh là thế đấy, hay có gió lắm.
+阿兰: 我把这些花都拍下来了，回去发给妈妈看。 | Em chụp lại hết chỗ hoa này rồi, về gửi cho mẹ xem.
+小林: 你妈妈也关注北京的天气吗？ | Mẹ em cũng theo dõi thời tiết Bắc Kinh à?
+阿兰: 是啊，她每天都看北京的天气新闻。 | Vâng, ngày nào mẹ cũng xem tin thời tiết Bắc Kinh.
+reading: Bốn mùa ở Bắc Kinh
+北京的四季变化很大。 | Bốn mùa ở Bắc Kinh thay đổi rất rõ.
+春天，公园里的花都开了，可是常常刮风。 | Mùa xuân, hoa trong công viên nở hết, nhưng hay có gió.
+夏天很热，有时候会突然下起大雨来。 | Mùa hè rất nóng, có khi đột nhiên đổ mưa to.
+秋天最好，天气凉快，叶子也变成了红色和黄色。 | Mùa thu là đẹp nhất, trời mát mẻ, lá cũng chuyển sang màu đỏ và màu vàng.
+冬天很冷，街上的人也少了。 | Mùa đông rất lạnh, người trên phố cũng ít đi.
+我最喜欢秋天，每个周末或者去公园，或者去爬山。 | Tôi thích nhất mùa thu, cuối tuần nào cũng hoặc đi công viên, hoặc đi leo núi.
+我常常把好看的叶子留下来，放在书里。 | Tôi hay giữ lại những chiếc lá đẹp, kẹp vào trong sách.
+ask: 他们为什么要带伞？ | 因为这个季节天气变化很快，明天可能会下雨。 | Vì mùa này thời tiết thay đổi rất nhanh, mai có thể mưa.
+ask: 小林家有几把伞？ | 就一把。 | Chỉ có một cái.
+ask: 北京的秋天怎么样？ | 天气凉快，叶子变成了红色和黄色。 | Trời mát mẻ, lá chuyển sang màu đỏ và màu vàng.
+reflex: Trời bỗng đổ mưa, bạn ngạc nhiên. | 怎么下起雨来了？ | Sao lại đổ mưa rồi?
+reflex: Bạn hỏi mượn áo mưa. | 可以借我一件雨衣吗？ | Cho mình mượn một chiếc áo mưa được không?
+reflex: Nhờ bạn ghi lại địa chỉ. | 请把地址写下来。 | Bạn ghi lại địa chỉ giúp mình nhé.
+frame: 周末我们或者去公园，或者___。 | 或者……，或者……: liệt kê lựa chọn.
+- 去爬山 | Cuối tuần chúng ta hoặc đi công viên, hoặc đi leo núi.
+- 在家休息 | Cuối tuần chúng ta hoặc đi công viên, hoặc ở nhà nghỉ ngơi.
+- 去看电影 | Cuối tuần chúng ta hoặc đi công viên, hoặc đi xem phim.
+frame: 我把___记下来了。 | 把 + vật + 记下来: ghi lại.
+- 你的电话 | Tôi ghi lại số điện thoại của bạn rồi.
+- 老师的话 | Tôi ghi lại lời thầy rồi.
+- 这个地方 | Tôi ghi lại chỗ này rồi.
+order: 外面 / 下起 / 雨 / 来了。 | Bên ngoài đổ mưa rồi.
+order: 大家都来了， / 就 / 小林 / 没来。 | Mọi người đều đến rồi, chỉ có Tiểu Lâm không đến.
+choose: 下雨的时候，你或者带伞，___穿雨衣。 | *或者 / 还是 | Lúc trời mưa, bạn hoặc mang ô, hoặc mặc áo mưa. | Câu trần thuật liệt kê lựa chọn dùng 或者……或者.
+choose: 雨太大了，船停了___。 | *下来 / 下去 | Mưa to quá, thuyền dừng lại. | 停下来 là "dừng lại".
+choose: 天气慢慢热___了。 | *起来 / 下来 | Trời dần nóng lên. | Tính từ + 起来: bắt đầu nóng và tiếp tục nóng.
+translate: Mùa này thời tiết thay đổi rất nhanh. | 这个季节天气变化很快。
+translate: Lá đã chuyển sang màu vàng. | 叶子变成了黄色。
+
+=== nhsk2026-h3-13
+group g1 Mời khách: v-809 v-776 v-518 v-1992 v-541 v-695 v-586 v-999 v-758
+group g2 Đến nhà hàng xóm: v-626 v-720 v-624 v-737 v-871 v-748 v-676 v-792 v-933
+group g3 Văn hóa Đông Tây: v-756 v-743 v-631 v-974 v-592 v-33 v-638 v-599 v-878
+point 1: Điều kiện + 的话，(chủ ngữ) + 就 + kết quả: "nếu… thì…". 的话 đứng cuối vế điều kiện, có thể đi cùng 如果 ở đầu: 如果……的话. Khi nói chuyện hay dùng 的话 một mình.
+- 你有时间的话，就来我家做客吧。 | Bạn có thời gian thì đến nhà tôi chơi nhé.
+- 明天下雨的话，我们就在家吃饭。 | Mai mà mưa thì chúng ta ăn ở nhà.
+- 你不喜欢甜的话，我就少放一点儿糖。 | Bạn không thích ngọt thì tôi cho ít đường thôi.
+- 如果你想去的话，就给我打电话。 | Nếu bạn muốn đi thì gọi điện cho tôi.
+wrong: 的话你有时间，就来吧。 | 你有时间的话，就来吧。 | Bạn có thời gian thì đến nhé. | 的话 đứng cuối vế điều kiện, không đứng đầu câu.
+point 2: Câu chữ 把 (4): 把 + vật + động từ + bổ ngữ xu hướng (拿过来, 放进去, 带回去): đưa vật đi đâu; 把 + vật + động từ + 得 + miêu tả (打扫得很干净): làm vật thành ra thế nào.
+- 请把盘子拿过来。 | Làm ơn mang cái đĩa lại đây.
+- 他把礼物放进了包里。 | Anh ấy cất món quà vào túi.
+- 妈妈把房间打扫得很干净。 | Mẹ dọn phòng rất sạch.
+- 邻居把菜做得特别好吃。 | Hàng xóm nấu món ăn rất ngon.
+wrong: 他把房间打扫很干净。 | 他把房间打扫得很干净。 | Anh ấy dọn phòng rất sạch. | Miêu tả kết quả sau động từ cần có 得.
+point 3: 一边 A，一边 B: vừa làm A vừa làm B, hai việc cùng lúc, cùng một người. Chủ ngữ đứng trước 一边 thứ nhất. Khi nói chuyện có thể rút gọn: 边吃边聊.
+- 我们一边吃饭，一边聊天儿。 | Chúng tôi vừa ăn cơm vừa trò chuyện.
+- 他一边听音乐，一边看地图。 | Anh ấy vừa nghe nhạc vừa xem bản đồ.
+- 她一边做菜，一边跟客人说话。 | Cô ấy vừa nấu ăn vừa nói chuyện với khách.
+wrong: 一边我吃饭，一边我看电视。 | 我一边吃饭，一边看电视。 | Tôi vừa ăn cơm vừa xem ti vi. | Chủ ngữ đứng trước 一边 thứ nhất, không lặp lại trong mỗi vế.
+vs: 我们边吃边聊吧。 | Chúng ta vừa ăn vừa nói chuyện nhé. | 边……边…… là dạng ngắn, đi với động từ một chữ.
+
+dialogue: Lời mời | Hàng xóm mới mời A Lan sang nhà chơi.
+邻居: 你好！我们是新搬来的邻居，我叫安娜，来自英国。 | Chào bạn! Chúng tôi là hàng xóm mới chuyển đến, tôi tên Anna, đến từ nước Anh.
+阿兰: 你好！欢迎欢迎！我叫阿兰。 | Chào chị! Chào mừng chị! Em tên A Lan.
+邻居: 这个星期六晚上我们请客，你有时间的话，就来我家做客吧。 | Tối thứ bảy này nhà chị mời khách, em có thời gian thì sang nhà chị chơi nhé.
+阿兰: 好啊！需要我带什么吗？ | Vâng ạ! Em có cần mang gì không?
+邻居: 什么都不用带。你喜欢吃什么菜？ | Không cần mang gì cả. Em thích ăn món gì?
+阿兰: 我是南方人，喜欢吃甜一点儿的。 | Em là người miền Nam, thích ăn ngọt một chút.
+邻居: 听说南方和北方的做法很不同，北方菜常常加很多盐。 | Nghe nói cách nấu miền Nam và miền Bắc khác nhau lắm, món miền Bắc hay cho nhiều muối.
+阿兰: 是的。不过你放心，我什么都吃。 | Vâng. Nhưng chị yên tâm, em ăn gì cũng được.
+dialogue: Tối thứ bảy | A Lan mang quà sang nhà hàng xóm.
+阿兰: 这是我送给你们的礼物，一点儿小东西。 | Đây là quà em tặng anh chị, chút quà nhỏ thôi ạ.
+邻居: 谢谢！快请进。这是我先生，他是画家。我们夫妻俩都很喜欢中国。 | Cảm ơn em! Mời vào. Đây là chồng chị, anh ấy là họa sĩ. Vợ chồng chị đều rất thích Trung Quốc.
+画家: 欢迎！今天的客人不多，就像一个小晚会。你喝酒吗？ | Chào mừng! Hôm nay khách không đông, giống một bữa tiệc nhỏ. Em uống rượu không?
+阿兰: 我不喝酒，喝茶就行。我帮你们把盘子拿过来吧。 | Em không uống rượu, uống trà là được. Để em mang đĩa lại giúp anh chị nhé.
+邻居: 好，放在桌子上就行。大家一边吃，一边聊天儿吧。 | Được, để lên bàn là được. Mọi người vừa ăn vừa trò chuyện nhé.
+画家: 你看，墙上这张是世界地图。地图上这个点就是我们的家乡。 | Em xem, tấm trên tường là bản đồ thế giới. Chấm này trên bản đồ chính là quê của anh chị.
+阿兰: 离中国好远啊！你们为什么来中国？ | Xa Trung Quốc quá! Sao anh chị lại đến Trung Quốc?
+画家: 我们对东方文化很感兴趣，来了以后感到这里的生活很有意思。 | Anh chị rất hứng thú với văn hóa phương Đông, đến rồi thấy cuộc sống ở đây rất thú vị.
+reading: Hàng xóm đến từ nước Anh
+我的新邻居是一对来自英国的夫妻。 | Hàng xóm mới của tôi là một cặp vợ chồng đến từ nước Anh.
+上个星期六，他们请我去家里做客。 | Thứ bảy tuần trước, họ mời tôi đến nhà chơi.
+我给他们带了一个小礼物。 | Tôi mang cho họ một món quà nhỏ.
+女主人做了很多菜，有英国菜，也有中国菜。 | Bà chủ nhà nấu rất nhiều món, có món Anh, cũng có món Trung Quốc.
+她说中国菜的做法很难，可是她做得很好吃。 | Chị ấy nói cách nấu món Trung Quốc rất khó, nhưng chị ấy nấu rất ngon.
+我们一边吃饭，一边聊天儿，直到晚上十一点我才回家。 | Chúng tôi vừa ăn vừa trò chuyện, mãi đến mười một giờ tối tôi mới về nhà.
+我感到，虽然我们的文化不同，但是做朋友一点儿也不难。 | Tôi cảm thấy, tuy văn hóa của chúng tôi khác nhau, nhưng làm bạn chẳng khó chút nào.
+ask: 新邻居来自哪儿？ | 来自英国。 | Đến từ nước Anh.
+ask: 阿兰喜欢吃什么样的菜？ | 她喜欢吃甜一点儿的菜。 | Cô ấy thích ăn món ngọt một chút.
+ask: 阿兰和邻居聊到几点？ | 直到晚上十一点。 | Mãi đến mười một giờ tối.
+reflex: Mời hàng xóm khi nào rảnh thì sang chơi. | 你有时间的话，就来我家做客吧。 | Khi nào có thời gian thì sang nhà mình chơi nhé.
+reflex: Tặng quà khi đến làm khách. | 这是我送给你们的礼物，一点儿小东西。 | Đây là quà mình tặng các bạn, chút quà nhỏ thôi.
+reflex: Bảo chủ nhà cứ yên tâm, bạn ăn gì cũng được. | 你放心，我什么都吃。 | Bạn yên tâm, mình ăn gì cũng được.
+frame: 你有时间的话，就___。 | ……的话，就……: nếu … thì ….
+- 来我家做客吧 | Bạn có thời gian thì đến nhà tôi chơi nhé.
+- 给我打电话 | Bạn có thời gian thì gọi điện cho tôi.
+- 跟我们一起去吧 | Bạn có thời gian thì đi cùng chúng tôi nhé.
+frame: 我们一边___，一边聊天儿。 | 一边……一边……: vừa … vừa ….
+- 吃饭 | Chúng tôi vừa ăn cơm vừa trò chuyện.
+- 喝茶 | Chúng tôi vừa uống trà vừa trò chuyện.
+- 散步 | Chúng tôi vừa đi dạo vừa trò chuyện.
+order: 请 / 把盘子 / 拿 / 过来。 | Làm ơn mang cái đĩa lại đây.
+order: 他 / 一边听音乐， / 一边 / 看地图。 | Anh ấy vừa nghe nhạc vừa xem bản đồ.
+choose: 明天下雨___，我们就在家吃饭。 | *的话 / 以后 | Mai mà mưa thì chúng ta ăn ở nhà. | Vế điều kiện kết thúc bằng 的话.
+choose: 妈妈把房间打扫___很干净。 | *得 / 了 | Mẹ dọn phòng rất sạch. | 把 + vật + động từ + 得 + miêu tả.
+choose: 她一边做菜，___跟客人说话。 | *一边 / 一起 | Cô ấy vừa nấu ăn vừa nói chuyện với khách. | 一边……一边……
+translate: Hàng xóm mới của tôi đến từ nước Anh. | 我的新邻居来自英国。
+translate: Cách nấu món ăn miền Nam và miền Bắc khác nhau. | 南方菜和北方菜的做法不同。
+
+=== nhsk2026-h3-14
+group g1 Ở thư viện: v-569 v-996 v-708 v-863 v-519 v-773 v-650 v-813 v-516
+group g2 Tiết mục của lớp: v-874 v-595 v-788 v-530 v-710 v-964 v-900 v-770 v-266
+group g3 Tết của lớp: v-892 v-903 v-508 v-856 v-760 v-997 v-924 v-873 v-1673
+point 1: Câu bị động với 被: người / vật chịu tác động + 被 + (người làm) + động từ + thành phần khác (bổ ngữ, 了): 书被别人借走了. Người làm có thể bỏ: 书被借走了. Thường nói chuyện không như ý. Sau động từ phải có bổ ngữ hoặc 了, không để động từ trơ.
+- 这本书被别人借走了。 | Cuốn sách này bị người khác mượn mất rồi.
+- 我的词典被同学拿走了。 | Từ điển của tôi bị bạn cùng lớp cầm đi rồi.
+- 我的自行车被小林骑走了。 | Xe đạp của tôi bị Tiểu Lâm đạp đi rồi.
+- 他被校长叫到了办公室。 | Anh ấy bị hiệu trưởng gọi lên văn phòng.
+wrong: 这本书被借。 | 这本书被借走了。 | Cuốn sách này bị mượn mất rồi. | Động từ sau 被 cần bổ ngữ (走) hoặc 了.
+vs: 别人借走了这本书。 | Người khác đã mượn mất cuốn sách này. | Câu chủ động: người làm đứng đầu. Câu 被 đặt vật (这本书) lên đầu để nói chuyện xảy ra với nó.
+point 2: 先 + việc 1，再 / 然后 + việc 2: kể trình tự "trước…, sau đó…". 再 dùng cho việc chưa làm (kế hoạch, lời khuyên). 然后 dùng được cả cho việc đã làm. 先 và 再 đứng sau chủ ngữ, trước động từ.
+- 我们先去图书馆，然后去吃饭。 | Chúng ta đi thư viện trước, sau đó đi ăn.
+- 你先查查词典，再问老师。 | Bạn tra từ điển trước, rồi hãy hỏi thầy.
+- 他先看了报纸，然后去上课了。 | Anh ấy đọc báo trước, sau đó đi học.
+- 先吃饭，再表演节目吧。 | Ăn cơm trước đã, rồi hãy biểu diễn tiết mục.
+wrong: 昨天我先去了图书馆，再去吃饭了。 | 昨天我先去了图书馆，然后去吃饭了。 | Hôm qua tôi đi thư viện trước, sau đó đi ăn. | Việc đã xảy ra dùng 然后; 再 dành cho việc chưa làm.
+point 3: Động từ / tính từ + 什么（啊）: gạt đi điều người kia nói, ý "có gì mà phải…": 急什么 "vội gì", 怕什么 "sợ gì", 谢什么 "cảm ơn gì chứ", 贵什么 "đắt gì đâu". 什么 đứng sau từ bị gạt đi.
+- 你急什么？还有十分钟呢。 | Bạn vội gì? Vẫn còn mười phút cơ mà.
+- 谢什么啊，大家都是朋友。 | Cảm ơn gì chứ, mọi người đều là bạn mà.
+- 怕什么，我们一块儿去。 | Sợ gì, chúng ta cùng đi.
+- 贵什么啊，一点儿也不贵。 | Đắt gì đâu, chẳng đắt chút nào.
+wrong: 你什么急？ | 你急什么？ | Bạn vội gì? | 什么 đứng sau từ bị gạt đi (急).
+
+dialogue: Ở thư viện | A Lan đến thư viện tìm sách.
+阿兰: 您好，我想借一本名人故事的书。 | Chào cô, em muốn mượn một cuốn sách truyện danh nhân.
+老师: 对不起，这本书被别人借走了。 | Xin lỗi, cuốn sách này có người mượn mất rồi.
+阿兰: 怎么办？我下节课就要用。 | Làm sao bây giờ? Tiết sau em phải dùng rồi.
+老师: 你最好看电子书，图书馆的网站上就有。 | Tốt nhất em đọc sách điện tử, trên trang web của thư viện có đấy.
+阿兰: 太好了。那我先在网站上看，然后再来借书。 | Tốt quá. Vậy em xem trên trang web trước, sau đó lại đến mượn sách.
+阿兰: 今天的报纸在哪儿？ | Báo hôm nay ở đâu ạ?
+老师: 在那边。看完以后，请把报纸放回去。 | Ở đằng kia. Đọc xong em để báo lại chỗ cũ nhé.
+老师: 好的。对了，你的词典忘记拿了。 | Được. À phải, em quên cầm từ điển rồi.
+阿兰: 谢谢您！ | Em cảm ơn cô!
+老师: 谢什么，下次别忘了。 | Cảm ơn gì chứ, lần sau đừng quên nhé.
+dialogue: Chuẩn bị tiết mục Tết | Lớp A Lan chuẩn bị tiết mục cho đêm văn nghệ năm mới.
+小美: 阿兰，新年晚会上我们班级要表演一个节目。 | A Lan, ở đêm văn nghệ năm mới, lớp mình phải biểu diễn một tiết mục.
+阿兰: 表演什么？ | Biểu diễn gì?
+小美: 几个女生一块儿跳舞。校长和留学生们都会来看。 | Mấy bạn nữ cùng nhảy múa. Hiệu trưởng và các bạn du học sinh đều sẽ đến xem.
+阿兰: 在校长面前跳舞？我有些紧张。 | Nhảy trước mặt hiệu trưởng á? Mình hơi căng thẳng.
+小美: 怕什么？我们先练习一个星期，然后再表演。 | Sợ gì? Mình tập một tuần trước, rồi mới biểu diễn.
+阿兰: 如果我忘记了怎么跳，怎么办？ | Nếu mình quên cách nhảy thì làm sao?
+小美: 我相信你不会忘的。最后我们还要把视频放到学校的网站上。 | Mình tin cậu sẽ không quên đâu. Cuối cùng bọn mình còn đưa video lên trang web của trường nữa.
+reading: Đêm văn nghệ năm mới
+新年晚会那天，我们班级表演了一个跳舞的节目。 | Hôm đêm văn nghệ năm mới, lớp chúng tôi biểu diễn một tiết mục nhảy múa.
+表演以前，我有些紧张，我怕在校长面前忘记怎么跳。 | Trước khi biểu diễn, tôi hơi căng thẳng, tôi sợ quên cách nhảy trước mặt hiệu trưởng.
+小美说，紧张什么啊，我们练了这么多天。 | Tiểu Mỹ nói, căng thẳng gì chứ, bọn mình tập bao nhiêu ngày rồi.
+我们先跳了一遍，然后留学生们也跟我们一块儿跳了起来。 | Chúng tôi nhảy trước một lượt, sau đó các bạn du học sinh cũng cùng nhảy với chúng tôi.
+最后，校长说我们的节目最好看。 | Cuối cùng, hiệu trưởng nói tiết mục của chúng tôi hay nhất.
+第二天，我们的视频被放到了学校的网站上，很多人都看了。 | Hôm sau, video của chúng tôi được đưa lên trang web của trường, rất nhiều người đã xem.
+ask: 阿兰为什么借不到那本书？ | 因为那本书被别人借走了。 | Vì cuốn sách đó bị người khác mượn mất rồi.
+ask: 老师让阿兰怎么办？ | 最好在图书馆的网站上看电子书。 | Tốt nhất xem sách điện tử trên trang web của thư viện.
+ask: 晚会上她们班表演了什么节目？ | 几个女生一块儿跳舞。 | Mấy bạn nữ cùng nhảy múa.
+reflex: Bạn của bạn cảm ơn mãi, bạn gạt đi. | 谢什么啊，大家都是朋友。 | Cảm ơn gì chứ, mình là bạn mà.
+reflex: Bạn nói cuốn sách bị người khác mượn mất rồi. | 那本书被别人借走了。 | Cuốn sách đó bị người khác mượn mất rồi.
+reflex: Bạn đề nghị ăn trước rồi đi thư viện. | 我们先吃饭，然后去图书馆吧。 | Mình ăn trước rồi đi thư viện nhé.
+frame: 我的___被同学拿走了。 | Câu 被: vật + 被 + người + động từ + 走了.
+- 词典 | Từ điển của tôi bị bạn cùng lớp cầm đi rồi.
+- 雨伞 | Ô của tôi bị bạn cùng lớp cầm đi rồi.
+- 报纸 | Tờ báo của tôi bị bạn cùng lớp cầm đi rồi.
+frame: 我们先去图书馆，然后___。 | 先……，然后……: trình tự.
+- 去吃饭 | Chúng ta đi thư viện trước, sau đó đi ăn.
+- 去上课 | Chúng ta đi thư viện trước, sau đó đi học.
+- 回家 | Chúng ta đi thư viện trước, sau đó về nhà.
+order: 这本书 / 被别人 / 借 / 走了。 | Cuốn sách này bị người khác mượn mất rồi.
+order: 我们 / 先去图书馆， / 然后 / 去吃饭。 | Chúng ta đi thư viện trước, sau đó đi ăn.
+choose: 我的自行车___小林骑走了。 | *被 / 把 | Xe đạp của tôi bị Tiểu Lâm đạp đi rồi. | Xe đạp chịu tác động, đứng đầu câu: dùng 被.
+choose: 昨天我先去了图书馆，___去吃饭了。 | *然后 / 再 | Hôm qua tôi đi thư viện trước, sau đó đi ăn. | Việc đã xảy ra dùng 然后.
+choose: 你急___？还有十分钟呢。 | *什么 / 怎么 | Bạn vội gì? Vẫn còn mười phút cơ mà. | Động từ + 什么: gạt đi.
+translate: Tốt nhất bạn nên đọc sách điện tử. | 你最好看电子书。
+translate: Mình tin bạn sẽ không quên đâu. | 我相信你不会忘记的。

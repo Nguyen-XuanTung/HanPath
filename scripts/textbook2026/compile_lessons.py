@@ -227,6 +227,9 @@ def known_at(lid: str) -> set[tuple[str, str]]:
 
 # A separable word opened up (发了两天烧, 住了一个星期的院) is the word the learner knows: its two characters are
 # not glossed as words of their own (发 "gửi", 烧 "nấu"). Gap of 1-6 characters inside one clause.
+DIRECTIONAL = {"起来", "下来", "上来", "过来", "回来", "进来", "出来", "下去", "上去", "过去", "回去", "进去", "出去"}
+
+
 def split_parts(zh: str, known: set[tuple[str, str]]) -> set[str]:
     out = set()
     for w, _ in known:
@@ -235,7 +238,7 @@ def split_parts(zh: str, known: set[tuple[str, str]]) -> set[str]:
                 gap = m.group(1)
                 if w[0] in gap or w[1] in gap:  # 照了一张照片 is 照 + 照片, not 照……片
                     continue
-                if any(c in "了过一二两三四五六七八九十几个天次的" for c in gap):
+                if any(c in "了过一二两三四五六七八九十几个天次的" for c in gap) or (w in DIRECTIONAL and len(gap) <= 3):
                     out.update((w[0], w[1]))
     return out
 

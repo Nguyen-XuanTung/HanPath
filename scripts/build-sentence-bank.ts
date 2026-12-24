@@ -364,6 +364,8 @@ function glossOf(sense: string): string {
 }
 
 const tokenInfo = new Map<string, { tokens: Array<{ w: string; ids: string[]; start: number }> }>();
+/** Directional complements an object can split: 下起雨来, 拿出书来. */
+const DIRECTIONAL = new Set(["起来", "下来", "上来", "过来", "回来", "进来", "出来", "下去", "上去", "过去", "回去", "进去", "出去"]);
 /** Separable words written apart in a sentence (发了两天烧): token indexes of their two characters. */
 const splitWords = new Map<string, Array<{ a: number; b: number; w: string }>>();
 for (const [key, p] of pool) {
@@ -413,7 +415,8 @@ for (const [key, p] of pool) {
       const prev = tokens[j - 1]!;
       if (!joined.has(prev.start + Array.from(prev.w).length - 1)) break;
       const B = tokens[j]!;
-      if (gap && Array.from(B.w).length === 1 && byWord.has(A.w + B.w) && /[了过一二两三四五六七八九十几个天次的]/u.test(gap) && !gap.includes(A.w) && !gap.includes(B.w)) {
+      const opened = /[了过一二两三四五六七八九十几个天次的]/u.test(gap) || (DIRECTIONAL.has(A.w + B.w) && Array.from(gap).length <= 3);
+      if (gap && Array.from(B.w).length === 1 && byWord.has(A.w + B.w) && opened && !gap.includes(A.w) && !gap.includes(B.w)) {
         pairs.push({ a: i, b: j, w: A.w + B.w });
         break;
       }

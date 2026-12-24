@@ -1,0 +1,498 @@
+{
+ "id": "nhsk2026-h3-14",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath",
+  "basis": "Từ và điểm ngôn ngữ của bài 14 sách 新HSK教程3 (2026); câu, hội thoại và bài đọc HanPath viết mới, không chép từ sách",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Ở thư viện",
+   "vocabIds": [
+    "v-569",
+    "v-996",
+    "v-708",
+    "v-863",
+    "v-519",
+    "v-773",
+    "v-650",
+    "v-813",
+    "v-516"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Tiết mục của lớp",
+   "vocabIds": [
+    "v-874",
+    "v-595",
+    "v-788",
+    "v-530",
+    "v-710",
+    "v-964",
+    "v-900",
+    "v-770",
+    "v-266"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Tết của lớp",
+   "vocabIds": [
+    "v-892",
+    "v-903",
+    "v-508",
+    "v-856",
+    "v-760",
+    "v-997",
+    "v-924",
+    "v-873",
+    "v-1673"
+   ]
+  }
+ ],
+ "points": [
+  {
+   "n": 1,
+   "noteVi": "Câu bị động với 被: người / vật chịu tác động + 被 + (người làm) + động từ + thành phần khác (bổ ngữ, 了): 书被别人借走了. Người làm có thể bỏ: 书被借走了. Thường nói chuyện không như ý. Sau động từ phải có bổ ngữ hoặc 了, không để động từ trơ.",
+   "examples": [
+    {
+     "zh": "这本书被别人借走了。",
+     "py": "Zhè běn shū bèi biérén jiè zǒu le.",
+     "vi": "Cuốn sách này bị người khác mượn mất rồi."
+    },
+    {
+     "zh": "我的词典被同学拿走了。",
+     "py": "Wǒ de cídiǎn bèi tóngxué ná zǒu le.",
+     "vi": "Từ điển của tôi bị bạn cùng lớp cầm đi rồi."
+    },
+    {
+     "zh": "我的自行车被小林骑走了。",
+     "py": "Wǒ de zìxíngchē bèi Xiǎo Lín qí zǒu le.",
+     "vi": "Xe đạp của tôi bị Tiểu Lâm đạp đi rồi."
+    },
+    {
+     "zh": "他被校长叫到了办公室。",
+     "py": "Tā bèi xiàozhǎng jiào dào le bàngōngshì.",
+     "vi": "Anh ấy bị hiệu trưởng gọi lên văn phòng."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "这本书被借。",
+     "zh": "这本书被借走了。",
+     "py": "Zhè běn shū bèi jiè zǒu le.",
+     "vi": "Cuốn sách này bị mượn mất rồi.",
+     "whyVi": "Động từ sau 被 cần bổ ngữ (走) hoặc 了."
+    }
+   ],
+   "contrast": [
+    {
+     "zh": "别人借走了这本书。",
+     "py": "Biérén jiè zǒu le zhè běn shū.",
+     "vi": "Người khác đã mượn mất cuốn sách này.",
+     "noteVi": "Câu chủ động: người làm đứng đầu. Câu 被 đặt vật (这本书) lên đầu để nói chuyện xảy ra với nó."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "noteVi": "先 + việc 1，再 / 然后 + việc 2: kể trình tự \"trước…, sau đó…\". 再 dùng cho việc chưa làm (kế hoạch, lời khuyên). 然后 dùng được cả cho việc đã làm. 先 và 再 đứng sau chủ ngữ, trước động từ.",
+   "examples": [
+    {
+     "zh": "我们先去图书馆，然后去吃饭。",
+     "py": "Wǒmen xiān qù túshūguǎn, ránhòu qù chī fàn.",
+     "vi": "Chúng ta đi thư viện trước, sau đó đi ăn."
+    },
+    {
+     "zh": "你先查查词典，再问老师。",
+     "py": "Nǐ xiān zhā zhā cídiǎn, zài wèn lǎoshī.",
+     "vi": "Bạn tra từ điển trước, rồi hãy hỏi thầy.",
+     "gl": [
+      [
+       "查",
+       "chá",
+       "tra cứu",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "他先看了报纸，然后去上课了。",
+     "py": "Tā xiān kàn le bàozhǐ, ránhòu qù shàngkè le.",
+     "vi": "Anh ấy đọc báo trước, sau đó đi học."
+    },
+    {
+     "zh": "先吃饭，再表演节目吧。",
+     "py": "Xiān chī fàn, zài biǎoyǎn jiémù ba.",
+     "vi": "Ăn cơm trước đã, rồi hãy biểu diễn tiết mục."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "昨天我先去了图书馆，再去吃饭了。",
+     "zh": "昨天我先去了图书馆，然后去吃饭了。",
+     "py": "Zuótiān wǒ xiān qù le túshūguǎn, ránhòu qù chī fàn le.",
+     "vi": "Hôm qua tôi đi thư viện trước, sau đó đi ăn.",
+     "whyVi": "Việc đã xảy ra dùng 然后; 再 dành cho việc chưa làm."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 3,
+   "noteVi": "Động từ / tính từ + 什么（啊）: gạt đi điều người kia nói, ý \"có gì mà phải…\": 急什么 \"vội gì\", 怕什么 \"sợ gì\", 谢什么 \"cảm ơn gì chứ\", 贵什么 \"đắt gì đâu\". 什么 đứng sau từ bị gạt đi.",
+   "examples": [
+    {
+     "zh": "你急什么？还有十分钟呢。",
+     "py": "Nǐ jí shénme? Hái yǒu shí fēnzhōng ne.",
+     "vi": "Bạn vội gì? Vẫn còn mười phút cơ mà."
+    },
+    {
+     "zh": "谢什么啊，大家都是朋友。",
+     "py": "Xiè shénme a, dàjiā dōu shì péngyou.",
+     "vi": "Cảm ơn gì chứ, mọi người đều là bạn mà."
+    },
+    {
+     "zh": "怕什么，我们一块儿去。",
+     "py": "Pà shénme, wǒmen yíkuàir qù.",
+     "vi": "Sợ gì, chúng ta cùng đi."
+    },
+    {
+     "zh": "贵什么啊，一点儿也不贵。",
+     "py": "Guì shénme a, yìdiǎnr yě bú guì.",
+     "vi": "Đắt gì đâu, chẳng đắt chút nào."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "你什么急？",
+     "zh": "你急什么？",
+     "py": "Nǐ jí shénme?",
+     "vi": "Bạn vội gì?",
+     "whyVi": "什么 đứng sau từ bị gạt đi (急)."
+    }
+   ],
+   "contrast": []
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Ở thư viện",
+   "contextVi": "A Lan đến thư viện tìm sách.",
+   "lines": [
+    {
+     "sp": "阿兰",
+     "zh": "您好，我想借一本名人故事的书。",
+     "py": "Nín hǎo, wǒ xiǎng jiè yì běn míngrén gùshi de shū.",
+     "vi": "Chào cô, em muốn mượn một cuốn sách truyện danh nhân."
+    },
+    {
+     "sp": "老师",
+     "zh": "对不起，这本书被别人借走了。",
+     "py": "Duìbuqǐ, zhè běn shū bèi biérén jiè zǒu le.",
+     "vi": "Xin lỗi, cuốn sách này có người mượn mất rồi."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "怎么办？我下节课就要用。",
+     "py": "Zěnme bàn? Wǒ xià jié kè jiù yào yòng.",
+     "vi": "Làm sao bây giờ? Tiết sau em phải dùng rồi."
+    },
+    {
+     "sp": "老师",
+     "zh": "你最好看电子书，图书馆的网站上就有。",
+     "py": "Nǐ zuì hǎokàn diànzǐshū, túshūguǎn de wǎngzhàn shàng jiù yǒu.",
+     "vi": "Tốt nhất em đọc sách điện tử, trên trang web của thư viện có đấy."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "太好了。那我先在网站上看，然后再来借书。",
+     "py": "Tài hǎo le. Nà wǒ xiān zài wǎngzhàn shàng kàn, ránhòu zài lái jiè shū.",
+     "vi": "Tốt quá. Vậy em xem trên trang web trước, sau đó lại đến mượn sách."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "今天的报纸在哪儿？",
+     "py": "Jīntiān de bàozhǐ zài nǎr?",
+     "vi": "Báo hôm nay ở đâu ạ?"
+    },
+    {
+     "sp": "老师",
+     "zh": "在那边。看完以后，请把报纸放回去。",
+     "py": "Zài nàbiān. Kàn wán yǐhòu, qǐng bǎ bàozhǐ fàng huíqu.",
+     "vi": "Ở đằng kia. Đọc xong em để báo lại chỗ cũ nhé."
+    },
+    {
+     "sp": "老师",
+     "zh": "好的。对了，你的词典忘记拿了。",
+     "py": "Hǎo de. Duì le, nǐ de cídiǎn wàngjì ná le.",
+     "vi": "Được. À phải, em quên cầm từ điển rồi."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "谢谢您！",
+     "py": "Xièxie nín!",
+     "vi": "Em cảm ơn cô!"
+    },
+    {
+     "sp": "老师",
+     "zh": "谢什么，下次别忘了。",
+     "py": "Xiè shénme, xià cì bié wàng le.",
+     "vi": "Cảm ơn gì chứ, lần sau đừng quên nhé."
+    }
+   ]
+  },
+  {
+   "titleVi": "Chuẩn bị tiết mục Tết",
+   "contextVi": "Lớp A Lan chuẩn bị tiết mục cho đêm văn nghệ năm mới.",
+   "lines": [
+    {
+     "sp": "小美",
+     "zh": "阿兰，新年晚会上我们班级要表演一个节目。",
+     "py": "Ā Lán, xīnnián wǎnhuì shàng wǒmen bānjí yào biǎoyǎn yí ge jiémù.",
+     "vi": "A Lan, ở đêm văn nghệ năm mới, lớp mình phải biểu diễn một tiết mục."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "表演什么？",
+     "py": "Biǎoyǎn shénme?",
+     "vi": "Biểu diễn gì?"
+    },
+    {
+     "sp": "小美",
+     "zh": "几个女生一块儿跳舞。校长和留学生们都会来看。",
+     "py": "Jǐ ge nǚshēng yíkuàir tiàowǔ. Xiàozhǎng hé liúxuéshēngmen dōu huì lái kàn.",
+     "vi": "Mấy bạn nữ cùng nhảy múa. Hiệu trưởng và các bạn du học sinh đều sẽ đến xem."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "在校长面前跳舞？我有些紧张。",
+     "py": "Zài xiàozhǎng miànqián tiàowǔ? Wǒ yǒuxiē jǐnzhāng.",
+     "vi": "Nhảy trước mặt hiệu trưởng á? Mình hơi căng thẳng."
+    },
+    {
+     "sp": "小美",
+     "zh": "怕什么？我们先练习一个星期，然后再表演。",
+     "py": "Pà shénme? Wǒmen xiān liànxí yí ge xīngqī, ránhòu zài biǎoyǎn.",
+     "vi": "Sợ gì? Mình tập một tuần trước, rồi mới biểu diễn."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "如果我忘记了怎么跳，怎么办？",
+     "py": "Rúguǒ wǒ wàngjì le zěnme tiào, zěnme bàn?",
+     "vi": "Nếu mình quên cách nhảy thì làm sao?"
+    },
+    {
+     "sp": "小美",
+     "zh": "我相信你不会忘的。最后我们还要把视频放到学校的网站上。",
+     "py": "Wǒ xiāngxìn nǐ bú huì wàng de. Zuìhòu wǒmen hái yào bǎ shìpín fàng dào xuéxiào de wǎngzhàn shàng.",
+     "vi": "Mình tin cậu sẽ không quên đâu. Cuối cùng bọn mình còn đưa video lên trang web của trường nữa."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Bạn của bạn cảm ơn mãi, bạn gạt đi.",
+   "zh": "谢什么啊，大家都是朋友。",
+   "py": "Xiè shénme a, dàjiā dōu shì péngyou.",
+   "vi": "Cảm ơn gì chứ, mình là bạn mà."
+  },
+  {
+   "promptVi": "Bạn nói cuốn sách bị người khác mượn mất rồi.",
+   "zh": "那本书被别人借走了。",
+   "py": "Nà běn shū bèi biérén jiè zǒu le.",
+   "vi": "Cuốn sách đó bị người khác mượn mất rồi."
+  },
+  {
+   "promptVi": "Bạn đề nghị ăn trước rồi đi thư viện.",
+   "zh": "我们先吃饭，然后去图书馆吧。",
+   "py": "Wǒmen xiān chī fàn, ránhòu qù túshūguǎn ba.",
+   "vi": "Mình ăn trước rồi đi thư viện nhé."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "我的___被同学拿走了。",
+   "frameVi": "Câu 被: vật + 被 + người + động từ + 走了.",
+   "slots": [
+    {
+     "zh": "词典",
+     "py": "Wǒ de cídiǎn bèi tóngxué ná zǒu le.",
+     "vi": "Từ điển của tôi bị bạn cùng lớp cầm đi rồi."
+    },
+    {
+     "zh": "雨伞",
+     "py": "Wǒ de yǔ sǎn bèi tóngxué ná zǒu le.",
+     "vi": "Ô của tôi bị bạn cùng lớp cầm đi rồi."
+    },
+    {
+     "zh": "报纸",
+     "py": "Wǒ de bàozhǐ bèi tóngxué ná zǒu le.",
+     "vi": "Tờ báo của tôi bị bạn cùng lớp cầm đi rồi."
+    }
+   ]
+  },
+  {
+   "frameZh": "我们先去图书馆，然后___。",
+   "frameVi": "先……，然后……: trình tự.",
+   "slots": [
+    {
+     "zh": "去吃饭",
+     "py": "Wǒmen xiān qù túshūguǎn, ránhòu qù chī fàn.",
+     "vi": "Chúng ta đi thư viện trước, sau đó đi ăn."
+    },
+    {
+     "zh": "去上课",
+     "py": "Wǒmen xiān qù túshūguǎn, ránhòu qù shàngkè.",
+     "vi": "Chúng ta đi thư viện trước, sau đó đi học."
+    },
+    {
+     "zh": "回家",
+     "py": "Wǒmen xiān qù túshūguǎn, ránhòu huí jiā.",
+     "vi": "Chúng ta đi thư viện trước, sau đó về nhà."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "order",
+   "pieces": [
+    "这本书",
+    "走了",
+    "被别人",
+    "借"
+   ],
+   "zh": "这本书被别人借走了。",
+   "py": "Zhè běn shū bèi biérén jiè zǒu le.",
+   "vi": "Cuốn sách này bị người khác mượn mất rồi."
+  },
+  {
+   "kind": "order",
+   "pieces": [
+    "先去图书馆",
+    "然后",
+    "去吃饭",
+    "我们"
+   ],
+   "zh": "我们先去图书馆，然后去吃饭。",
+   "py": "Wǒmen xiān qù túshūguǎn, ránhòu qù chī fàn.",
+   "vi": "Chúng ta đi thư viện trước, sau đó đi ăn."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "我的自行车___小林骑走了。",
+   "options": [
+    "被",
+    "把"
+   ],
+   "correct": 0,
+   "zh": "我的自行车被小林骑走了。",
+   "py": "Wǒ de zìxíngchē bèi Xiǎo Lín qí zǒu le.",
+   "vi": "Xe đạp của tôi bị Tiểu Lâm đạp đi rồi.",
+   "whyVi": "Xe đạp chịu tác động, đứng đầu câu: dùng 被."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "昨天我先去了图书馆，___去吃饭了。",
+   "options": [
+    "然后",
+    "再"
+   ],
+   "correct": 0,
+   "zh": "昨天我先去了图书馆，然后去吃饭了。",
+   "py": "Zuótiān wǒ xiān qù le túshūguǎn, ránhòu qù chī fàn le.",
+   "vi": "Hôm qua tôi đi thư viện trước, sau đó đi ăn.",
+   "whyVi": "Việc đã xảy ra dùng 然后."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "你急___？还有十分钟呢。",
+   "options": [
+    "什么",
+    "怎么"
+   ],
+   "correct": 0,
+   "zh": "你急什么？还有十分钟呢。",
+   "py": "Nǐ jí shénme? Hái yǒu shí fēnzhōng ne.",
+   "vi": "Bạn vội gì? Vẫn còn mười phút cơ mà.",
+   "whyVi": "Động từ + 什么: gạt đi."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Tốt nhất bạn nên đọc sách điện tử.",
+   "zh": "你最好看电子书。",
+   "py": "Nǐ zuì hǎokàn diànzǐshū.",
+   "vi": "Tốt nhất bạn nên đọc sách điện tử."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Mình tin bạn sẽ không quên đâu.",
+   "zh": "我相信你不会忘记的。",
+   "py": "Wǒ xiāngxìn nǐ bú huì wàngjì de.",
+   "vi": "Mình tin bạn sẽ không quên đâu."
+  }
+ ],
+ "questions": [
+  {
+   "qZh": "阿兰为什么借不到那本书？",
+   "qPy": "Ā Lán wèi shénme jiè bú dào nà běn shū?",
+   "zh": "因为那本书被别人借走了。",
+   "py": "Yīnwèi nà běn shū bèi biérén jiè zǒu le.",
+   "vi": "Vì cuốn sách đó bị người khác mượn mất rồi."
+  },
+  {
+   "qZh": "老师让阿兰怎么办？",
+   "qPy": "Lǎoshī ràng Ā Lán zěnme bàn?",
+   "zh": "最好在图书馆的网站上看电子书。",
+   "py": "Zuì hǎo zài túshūguǎn de wǎngzhàn shàng kàn diànzǐshū.",
+   "vi": "Tốt nhất xem sách điện tử trên trang web của thư viện."
+  },
+  {
+   "qZh": "晚会上她们班表演了什么节目？",
+   "qPy": "Wǎnhuì shàng tāmen bān biǎoyǎn le shénme jiémù?",
+   "zh": "几个女生一块儿跳舞。",
+   "py": "Jǐ ge nǚshēng yíkuàir tiàowǔ.",
+   "vi": "Mấy bạn nữ cùng nhảy múa."
+  }
+ ],
+ "reading": {
+  "titleVi": "Đêm văn nghệ năm mới",
+  "lines": [
+   {
+    "zh": "新年晚会那天，我们班级表演了一个跳舞的节目。",
+    "py": "Xīnnián wǎnhuì nà tiān, wǒmen bānjí biǎoyǎn le yí ge tiàowǔ de jiémù.",
+    "vi": "Hôm đêm văn nghệ năm mới, lớp chúng tôi biểu diễn một tiết mục nhảy múa."
+   },
+   {
+    "zh": "表演以前，我有些紧张，我怕在校长面前忘记怎么跳。",
+    "py": "Biǎoyǎn yǐqián, wǒ yǒuxiē jǐnzhāng, wǒ pà zài xiàozhǎng miànqián wàngjì zěnme tiào.",
+    "vi": "Trước khi biểu diễn, tôi hơi căng thẳng, tôi sợ quên cách nhảy trước mặt hiệu trưởng."
+   },
+   {
+    "zh": "小美说，紧张什么啊，我们练了这么多天。",
+    "py": "Xiǎo Měi shuō, jǐnzhāng shénme a, wǒmen liàn le zhème duō tiān.",
+    "vi": "Tiểu Mỹ nói, căng thẳng gì chứ, bọn mình tập bao nhiêu ngày rồi."
+   },
+   {
+    "zh": "我们先跳了一遍，然后留学生们也跟我们一块儿跳了起来。",
+    "py": "Wǒmen xiān tiào le yí biàn, ránhòu liúxuéshēngmen yě gēn wǒmen yíkuàir tiào le qǐlai.",
+    "vi": "Chúng tôi nhảy trước một lượt, sau đó các bạn du học sinh cũng cùng nhảy với chúng tôi."
+   },
+   {
+    "zh": "最后，校长说我们的节目最好看。",
+    "py": "Zuìhòu, xiàozhǎng shuō wǒmen de jiémù zuì hǎokàn.",
+    "vi": "Cuối cùng, hiệu trưởng nói tiết mục của chúng tôi hay nhất."
+   },
+   {
+    "zh": "第二天，我们的视频被放到了学校的网站上，很多人都看了。",
+    "py": "Dì èr tiān, wǒmen de shìpín bèi fàng dào le xuéxiào de wǎngzhàn shàng, hěn duō rén dōu kàn le.",
+    "vi": "Hôm sau, video của chúng tôi được đưa lên trang web của trường, rất nhiều người đã xem."
+   }
+  ]
+ }
+}

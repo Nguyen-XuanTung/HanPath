@@ -1,0 +1,686 @@
+{
+ "id": "nhsk2026-h3-12",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath",
+  "basis": "Từ và điểm ngôn ngữ của bài 12 sách 新HSK教程3 (2026); câu, hội thoại và bài đọc HanPath viết mới, không chép từ sách",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Đi chơi công viên",
+   "vocabIds": [
+    "v-707",
+    "v-726",
+    "v-648",
+    "v-567",
+    "v-649",
+    "v-591",
+    "v-642",
+    "v-651",
+    "v-629"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Mưa gió, mượn ô",
+   "vocabIds": [
+    "v-904",
+    "v-820",
+    "v-715",
+    "v-506",
+    "v-952",
+    "v-526",
+    "v-694",
+    "v-529",
+    "v-601"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Bốn mùa",
+   "vocabIds": [
+    "v-557",
+    "v-657",
+    "v-848",
+    "v-568",
+    "v-889",
+    "v-753",
+    "v-810",
+    "v-1864",
+    "v-528"
+   ]
+  }
+ ],
+ "points": [
+  {
+   "n": 1,
+   "noteVi": "或者 A，或者 B: \"hoặc A, hoặc B\", liệt kê các lựa chọn trong câu trần thuật, chọn cái nào cũng được. Câu hỏi bắt chọn thì dùng 还是 (bài 11).",
+   "examples": [
+    {
+     "zh": "周末我们或者去公园，或者去街上走走。",
+     "py": "Zhōumò wǒmen huòzhě qù gōngyuán, huòzhě qù jiē shàng zǒuzou.",
+     "vi": "Cuối tuần chúng ta hoặc đi công viên, hoặc ra phố dạo.",
+     "gl": [
+      [
+       "周末",
+       "zhōumò",
+       "cuối tuần",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "下雨的时候，你或者带伞，或者穿雨衣。",
+     "py": "Xià yǔ de shíhou, nǐ huòzhě dài sǎn, huòzhě chuān yǔyī.",
+     "vi": "Lúc trời mưa, bạn hoặc mang ô, hoặc mặc áo mưa."
+    },
+    {
+     "zh": "工作日我或者坐地铁，或者骑自行车去上班。",
+     "py": "Gōngzuòrì wǒ huòzhě zuò dìtiě, huòzhě qí zìxíngchē qù shàngbān.",
+     "vi": "Ngày thường tôi hoặc đi tàu điện ngầm, hoặc đạp xe đi làm."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "周末我还是去公园，还是在家休息。",
+     "zh": "周末我或者去公园，或者在家休息。",
+     "py": "Zhōumò wǒ huòzhě qù gōngyuán, huòzhě zài jiā xiūxi.",
+     "vi": "Cuối tuần tôi hoặc đi công viên, hoặc ở nhà nghỉ ngơi.",
+     "gl": [
+      [
+       "周末",
+       "zhōumò",
+       "cuối tuần",
+       3
+      ]
+     ],
+     "whyVi": "Câu trần thuật liệt kê lựa chọn dùng 或者……或者……; 还是 dành cho câu hỏi."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 2,
+   "noteVi": "Động từ / tính từ + 起来: bắt đầu và tiếp diễn: 笑起来 \"bật cười\", 热起来 \"nóng lên\". Động từ có tân ngữ thì tân ngữ đứng giữa 起 và 来: 下起雨来 \"đổ mưa\", 刮起风来 \"nổi gió\".",
+   "examples": [
+    {
+     "zh": "天气慢慢热起来了。",
+     "py": "Tiānqì mànmàn rè qǐlai le.",
+     "vi": "Trời dần nóng lên."
+    },
+    {
+     "zh": "刚才还是晴天，现在下起雨来了。",
+     "py": "Gāngcái háishi qíngtiān, xiànzài xià qǐ yǔ lái le.",
+     "vi": "Lúc nãy còn nắng, giờ đã đổ mưa rồi."
+    },
+    {
+     "zh": "听了他的话，大家都笑了起来。",
+     "py": "Tīng le tā de huà, dàjiā dōu xiào le qǐlai.",
+     "vi": "Nghe anh ấy nói, mọi người đều bật cười."
+    },
+    {
+     "zh": "外面刮起风来了。",
+     "py": "Wàimiàn guā qǐ fēng lái le.",
+     "vi": "Bên ngoài nổi gió rồi."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "外面下雨起来了。",
+     "zh": "外面下起雨来了。",
+     "py": "Wàimiàn xià qǐ yǔ lái le.",
+     "vi": "Bên ngoài đổ mưa rồi.",
+     "whyVi": "Tân ngữ (雨) đặt giữa 起 và 来."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 3,
+   "noteVi": "就 = \"chỉ\": 就 + động từ + số lượng (我就借了一本书); 就 + người / vật ngoại lệ (就他没来 \"chỉ có anh ấy không đến\"). Nghĩa này giống 只, đọc nhấn vào 就. Không dùng 只就 chồng lên nhau.",
+   "examples": [
+    {
+     "zh": "我就带了一把伞。",
+     "py": "Wǒ jiù dài le yì bǎ sǎn.",
+     "vi": "Tôi chỉ mang một cái ô."
+    },
+    {
+     "zh": "工作日公园里就我们几个人。",
+     "py": "Gōngzuòrì gōngyuán lǐ jiù wǒmen jǐ ge rén.",
+     "vi": "Ngày thường trong công viên chỉ có mấy người chúng tôi."
+    },
+    {
+     "zh": "大家都来了，就小林没来。",
+     "py": "Dàjiā dōu lái le, jiù Xiǎo Lín méi lái.",
+     "vi": "Mọi người đều đến rồi, chỉ có Tiểu Lâm không đến."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "我只就带了一把伞。",
+     "zh": "我就带了一把伞。",
+     "py": "Wǒ jiù dài le yì bǎ sǎn.",
+     "vi": "Tôi chỉ mang một cái ô.",
+     "whyVi": "就 đã là \"chỉ\", không thêm 只 (hoặc nói 我只带了一把伞)."
+    }
+   ],
+   "contrast": [
+    {
+     "zh": "我明天就去。",
+     "py": "Wǒ míngtiān jiù qù.",
+     "vi": "Mai tôi đi luôn.",
+     "noteVi": "就 trước động từ không có số lượng là \"ngay, sớm\" (bài 3), không phải \"chỉ\"."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "noteVi": "Động từ + 下来: ghi lại, giữ lại, dừng lại: 记下来 \"ghi lại\", 拍下来 \"chụp lại\", 留下来 \"ở lại\", 停下来 \"dừng lại\". Khác 下去 (bài 8) là \"tiếp tục\".",
+   "examples": [
+    {
+     "zh": "请把这个地方记下来。",
+     "py": "Qǐng bǎ zhège dìfang jì xiàlai.",
+     "vi": "Hãy ghi lại chỗ này."
+    },
+    {
+     "zh": "我把公园里的花都拍了下来。",
+     "py": "Wǒ bǎ gōngyuán lǐ de huā dōu pāi le xiàlai.",
+     "vi": "Tôi chụp lại hết hoa trong công viên.",
+     "gl": [
+      [
+       "拍",
+       "pāi",
+       "vỗ, đập nhẹ, chụp, quay",
+       4
+      ]
+     ]
+    },
+    {
+     "zh": "雨太大了，船停了下来。",
+     "py": "Yǔ tài dà le, chuán tíng le xiàlai.",
+     "vi": "Mưa to quá, thuyền dừng lại.",
+     "gl": [
+      [
+       "停",
+       "tíng",
+       "dừng",
+       4
+      ]
+     ]
+    },
+    {
+     "zh": "你说得太快，我没写下来。",
+     "py": "Nǐ shuō de tài kuài, wǒ méi xiě xiàlai.",
+     "vi": "Bạn nói nhanh quá, tôi chưa ghi lại được."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "我把你的电话写下去了。",
+     "zh": "我把你的电话写下来了。",
+     "py": "Wǒ bǎ nǐ de diànhuà xiě xiàlai le.",
+     "vi": "Tôi ghi lại số điện thoại của bạn rồi.",
+     "whyVi": "\"Ghi lại\" là 写下来; 写下去 là \"viết tiếp\"."
+    }
+   ],
+   "contrast": [
+    {
+     "zh": "天慢慢黑下来了。",
+     "py": "Tiān mànmàn hēi xiàlai le.",
+     "vi": "Trời dần tối lại.",
+     "gl": [
+      [
+       "黑",
+       "hēi",
+       "đen, màu đen",
+       5
+      ]
+     ],
+     "noteVi": "Tính từ + 下来: trạng thái dần chuyển sang yên, tối, lạnh."
+    }
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Đi công viên",
+   "contextVi": "Tiểu Lâm rủ A Lan cuối tuần đi công viên.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "阿兰，公园里的树都开花了，周末去看看吧。",
+     "py": "Ā Lán, gōngyuán lǐ de shù dōu kāihuā le, zhōumò qù kànkan ba.",
+     "vi": "A Lan, cây trong công viên ra hoa cả rồi, cuối tuần đi xem đi.",
+     "gl": [
+      [
+       "周末",
+       "zhōumò",
+       "cuối tuần",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "周末人太多了，工作日人少一点儿。",
+     "py": "Zhōumò rén tài duō le, gōngzuòrì rén shǎo yìdiǎnr.",
+     "vi": "Cuối tuần đông người lắm, ngày thường vắng hơn.",
+     "gl": [
+      [
+       "周末",
+       "zhōumò",
+       "cuối tuần",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "可是工作日我们都没时间。我们或者早上去，或者晚上去。",
+     "py": "Kěshì gōngzuòrì wǒmen dōu méi shíjiān. Wǒmen huòzhě zǎoshang qù, huòzhě wǎnshang qù.",
+     "vi": "Nhưng ngày thường chúng ta đều không có thời gian. Mình hoặc đi buổi sáng, hoặc đi buổi tối.",
+     "gl": [
+      [
+       "可是",
+       "kěshì",
+       "nhưng",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "好，早上去吧。听说公园里还可以坐船。",
+     "py": "Hǎo, zǎoshang qù ba. Tīngshuō gōngyuán lǐ hái kěyǐ zuò chuán.",
+     "vi": "Được, đi buổi sáng đi. Nghe nói trong công viên còn có thể đi thuyền."
+    },
+    {
+     "sp": "小林",
+     "zh": "对，那个地方很漂亮，我刚才在网上看到了照片。",
+     "py": "Duì, nàge dìfang hěn piàoliang, wǒ gāngcái zài wǎngshang kàn dào le zhàopiàn.",
+     "vi": "Đúng vậy, chỗ đó đẹp lắm, lúc nãy anh vừa xem ảnh trên mạng."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "你看天气新闻了吗？明天会不会刮风？",
+     "py": "Nǐ kàn tiānqì xīnwén le ma? Míngtiān huì bu huì guā fēng?",
+     "vi": "Anh xem tin thời tiết chưa? Mai có gió không?"
+    },
+    {
+     "sp": "小林",
+     "zh": "新闻说明天有大风，可能还会下雨。",
+     "py": "Xīnwén shuō míngtiān yǒu dà fēng, kěnéng hái huì xià yǔ.",
+     "vi": "Bản tin nói mai gió to, có thể còn mưa nữa."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "这个季节天气变化很快。我们最好带上伞。",
+     "py": "Zhège jìjié tiānqì biànhuà hěn kuài. Wǒmen zuì hǎo dài shàng sǎn.",
+     "vi": "Mùa này thời tiết thay đổi rất nhanh. Tốt nhất mình mang ô theo."
+    },
+    {
+     "sp": "小林",
+     "zh": "我家就一把伞，可以跟你借一件雨衣吗？",
+     "py": "Wǒ jiā jiù yì bǎ sǎn, kěyǐ gēn nǐ jiè yí jiàn yǔyī ma?",
+     "vi": "Nhà anh chỉ có một cái ô, cho anh mượn một chiếc áo mưa được không?"
+    },
+    {
+     "sp": "阿兰",
+     "zh": "没问题。",
+     "py": "Méi wèntí.",
+     "vi": "Không vấn đề gì."
+    }
+   ]
+  },
+  {
+   "titleVi": "Trời đổi",
+   "contextVi": "Hôm sau, đang ở công viên thì trời đổi.",
+   "lines": [
+    {
+     "sp": "阿兰",
+     "zh": "刚才还是晴天，怎么下起雨来了？",
+     "py": "Gāngcái háishi qíngtiān, zěnme xià qǐ yǔ lái le?",
+     "vi": "Lúc nãy còn nắng, sao lại đổ mưa rồi?"
+    },
+    {
+     "sp": "小林",
+     "zh": "风也刮起来了，船都停了下来。",
+     "py": "Fēng yě guā qǐlai le, chuán dōu tíng le xiàlai.",
+     "vi": "Gió cũng nổi lên rồi, thuyền đều dừng lại hết.",
+     "gl": [
+      [
+       "停",
+       "tíng",
+       "dừng",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "天气变得太快了！",
+     "py": "Tiānqì biàn de tài kuài le!",
+     "vi": "Trời thay đổi nhanh quá!"
+    },
+    {
+     "sp": "小林",
+     "zh": "北京的春天就是这样，常常刮风。",
+     "py": "Běijīng de chūntiān jiùshì zhèyàng, chángcháng guā fēng.",
+     "vi": "Mùa xuân Bắc Kinh là thế đấy, hay có gió lắm.",
+     "gl": [
+      [
+       "就是",
+       "jiùshì",
+       "chính là",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "我把这些花都拍下来了，回去发给妈妈看。",
+     "py": "Wǒ bǎ zhèxiē huā dōu pāi xiàlai le, huíqu fā gěi māma kàn.",
+     "vi": "Em chụp lại hết chỗ hoa này rồi, về gửi cho mẹ xem.",
+     "gl": [
+      [
+       "拍",
+       "pāi",
+       "vỗ, đập nhẹ, chụp, quay",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "你妈妈也关注北京的天气吗？",
+     "py": "Nǐ māma yě guānzhù Běijīng de tiānqì ma?",
+     "vi": "Mẹ em cũng theo dõi thời tiết Bắc Kinh à?"
+    },
+    {
+     "sp": "阿兰",
+     "zh": "是啊，她每天都看北京的天气新闻。",
+     "py": "Shì a, tā měi tiān dōu kàn Běijīng de tiānqì xīnwén.",
+     "vi": "Vâng, ngày nào mẹ cũng xem tin thời tiết Bắc Kinh."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Trời bỗng đổ mưa, bạn ngạc nhiên.",
+   "zh": "怎么下起雨来了？",
+   "py": "Zěnme xià qǐ yǔ lái le?",
+   "vi": "Sao lại đổ mưa rồi?"
+  },
+  {
+   "promptVi": "Bạn hỏi mượn áo mưa.",
+   "zh": "可以借我一件雨衣吗？",
+   "py": "Kěyǐ jiè wǒ yí jiàn yǔyī ma?",
+   "vi": "Cho mình mượn một chiếc áo mưa được không?"
+  },
+  {
+   "promptVi": "Nhờ bạn ghi lại địa chỉ.",
+   "zh": "请把地址写下来。",
+   "py": "Qǐng bǎ dìzhǐ xiě xiàlai.",
+   "vi": "Bạn ghi lại địa chỉ giúp mình nhé.",
+   "gl": [
+    [
+     "地址",
+     "dìzhǐ",
+     "địa chỉ",
+     4
+    ]
+   ]
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "周末我们或者去公园，或者___。",
+   "frameVi": "或者……，或者……: liệt kê lựa chọn.",
+   "slots": [
+    {
+     "zh": "去爬山",
+     "py": "Zhōumò wǒmen huòzhě qù gōngyuán, huòzhě qù pá shān.",
+     "vi": "Cuối tuần chúng ta hoặc đi công viên, hoặc đi leo núi.",
+     "gl": [
+      [
+       "周末",
+       "zhōumò",
+       "cuối tuần",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "在家休息",
+     "py": "Zhōumò wǒmen huòzhě qù gōngyuán, huòzhě zài jiā xiūxi.",
+     "vi": "Cuối tuần chúng ta hoặc đi công viên, hoặc ở nhà nghỉ ngơi.",
+     "gl": [
+      [
+       "周末",
+       "zhōumò",
+       "cuối tuần",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "去看电影",
+     "py": "Zhōumò wǒmen huòzhě qù gōngyuán, huòzhě qù kàn diànyǐng.",
+     "vi": "Cuối tuần chúng ta hoặc đi công viên, hoặc đi xem phim.",
+     "gl": [
+      [
+       "周末",
+       "zhōumò",
+       "cuối tuần",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "frameZh": "我把___记下来了。",
+   "frameVi": "把 + vật + 记下来: ghi lại.",
+   "slots": [
+    {
+     "zh": "你的电话",
+     "py": "Wǒ bǎ nǐ de diànhuà jì xiàlai le.",
+     "vi": "Tôi ghi lại số điện thoại của bạn rồi."
+    },
+    {
+     "zh": "老师的话",
+     "py": "Wǒ bǎ lǎoshī de huà jì xiàlai le.",
+     "vi": "Tôi ghi lại lời thầy rồi."
+    },
+    {
+     "zh": "这个地方",
+     "py": "Wǒ bǎ zhège dìfang jì xiàlai le.",
+     "vi": "Tôi ghi lại chỗ này rồi."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "order",
+   "pieces": [
+    "下起",
+    "雨",
+    "来了",
+    "外面"
+   ],
+   "zh": "外面下起雨来了。",
+   "py": "Wàimiàn xià qǐ yǔ lái le.",
+   "vi": "Bên ngoài đổ mưa rồi."
+  },
+  {
+   "kind": "order",
+   "pieces": [
+    "没来",
+    "就",
+    "小林",
+    "大家都来了"
+   ],
+   "zh": "大家都来了，就小林没来。",
+   "py": "Dàjiā dōu lái le, jiù Xiǎo Lín méi lái.",
+   "vi": "Mọi người đều đến rồi, chỉ có Tiểu Lâm không đến."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "下雨的时候，你或者带伞，___穿雨衣。",
+   "options": [
+    "或者",
+    "还是"
+   ],
+   "correct": 0,
+   "zh": "下雨的时候，你或者带伞，或者穿雨衣。",
+   "py": "Xià yǔ de shíhou, nǐ huòzhě dài sǎn, huòzhě chuān yǔyī.",
+   "vi": "Lúc trời mưa, bạn hoặc mang ô, hoặc mặc áo mưa.",
+   "whyVi": "Câu trần thuật liệt kê lựa chọn dùng 或者……或者."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "雨太大了，船停了___。",
+   "options": [
+    "下来",
+    "下去"
+   ],
+   "correct": 0,
+   "zh": "雨太大了，船停了下来。",
+   "py": "Yǔ tài dà le, chuán tíng le xiàlai.",
+   "vi": "Mưa to quá, thuyền dừng lại.",
+   "gl": [
+    [
+     "停",
+     "tíng",
+     "dừng",
+     4
+    ]
+   ],
+   "whyVi": "停下来 là \"dừng lại\"."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "天气慢慢热___了。",
+   "options": [
+    "起来",
+    "下来"
+   ],
+   "correct": 0,
+   "zh": "天气慢慢热起来了。",
+   "py": "Tiānqì mànmàn rè qǐlai le.",
+   "vi": "Trời dần nóng lên.",
+   "whyVi": "Tính từ + 起来: bắt đầu nóng và tiếp tục nóng."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Mùa này thời tiết thay đổi rất nhanh.",
+   "zh": "这个季节天气变化很快。",
+   "py": "Zhège jìjié tiānqì biànhuà hěn kuài.",
+   "vi": "Mùa này thời tiết thay đổi rất nhanh."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Lá đã chuyển sang màu vàng.",
+   "zh": "叶子变成了黄色。",
+   "py": "Yèzi biànchéng le huángsè.",
+   "vi": "Lá đã chuyển sang màu vàng."
+  }
+ ],
+ "questions": [
+  {
+   "qZh": "他们为什么要带伞？",
+   "qPy": "Tāmen wèi shénme yào dài sǎn?",
+   "zh": "因为这个季节天气变化很快，明天可能会下雨。",
+   "py": "Yīnwèi zhège jìjié tiānqì biànhuà hěn kuài, míngtiān kěnéng huì xià yǔ.",
+   "vi": "Vì mùa này thời tiết thay đổi rất nhanh, mai có thể mưa."
+  },
+  {
+   "qZh": "小林家有几把伞？",
+   "qPy": "Xiǎo Lín jiā yǒu jǐ bǎ sǎn?",
+   "zh": "就一把。",
+   "py": "Jiù yì bǎ.",
+   "vi": "Chỉ có một cái."
+  },
+  {
+   "qZh": "北京的秋天怎么样？",
+   "qPy": "Běijīng de qiūtiān zěnmeyàng?",
+   "zh": "天气凉快，叶子变成了红色和黄色。",
+   "py": "Tiānqì liángkuai, yèzi biànchéng le hóngsè hé huángsè.",
+   "vi": "Trời mát mẻ, lá chuyển sang màu đỏ và màu vàng."
+  }
+ ],
+ "reading": {
+  "titleVi": "Bốn mùa ở Bắc Kinh",
+  "lines": [
+   {
+    "zh": "北京的四季变化很大。",
+    "py": "Běijīng de sìjì biànhuà hěn dà.",
+    "vi": "Bốn mùa ở Bắc Kinh thay đổi rất rõ."
+   },
+   {
+    "zh": "春天，公园里的花都开了，可是常常刮风。",
+    "py": "Chūntiān, gōngyuán lǐ de huā dōu kāi le, kěshì chángcháng guā fēng.",
+    "vi": "Mùa xuân, hoa trong công viên nở hết, nhưng hay có gió.",
+    "gl": [
+     [
+      "可是",
+      "kěshì",
+      "nhưng",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "夏天很热，有时候会突然下起大雨来。",
+    "py": "Xiàtiān hěn rè, yǒu shíhou huì tūrán xià qǐ dà yǔ lái.",
+    "vi": "Mùa hè rất nóng, có khi đột nhiên đổ mưa to."
+   },
+   {
+    "zh": "秋天最好，天气凉快，叶子也变成了红色和黄色。",
+    "py": "Qiūtiān zuì hǎo, tiānqì liángkuai, yèzi yě biànchéng le hóngsè hé huángsè.",
+    "vi": "Mùa thu là đẹp nhất, trời mát mẻ, lá cũng chuyển sang màu đỏ và màu vàng."
+   },
+   {
+    "zh": "冬天很冷，街上的人也少了。",
+    "py": "Dōngtiān hěn lěng, jiē shàng de rén yě shǎo le.",
+    "vi": "Mùa đông rất lạnh, người trên phố cũng ít đi."
+   },
+   {
+    "zh": "我最喜欢秋天，每个周末或者去公园，或者去爬山。",
+    "py": "Wǒ zuì xǐhuan qiūtiān, měi ge zhōumò huòzhě qù gōngyuán, huòzhě qù pá shān.",
+    "vi": "Tôi thích nhất mùa thu, cuối tuần nào cũng hoặc đi công viên, hoặc đi leo núi.",
+    "gl": [
+     [
+      "周末",
+      "zhōumò",
+      "cuối tuần",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "我常常把好看的叶子留下来，放在书里。",
+    "py": "Wǒ chángcháng bǎ hǎokàn de yèzi liúxia lái, fàng zài shū lǐ.",
+    "vi": "Tôi hay giữ lại những chiếc lá đẹp, kẹp vào trong sách.",
+    "gl": [
+     [
+      "留下",
+      "liúxia",
+      "để lại",
+      4
+     ],
+     [
+      "放",
+      "fàng",
+      "đặt, để, cất",
+      3
+     ]
+    ]
+   }
+  ]
+ }
+}
