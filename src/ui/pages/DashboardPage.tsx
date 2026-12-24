@@ -1,5 +1,5 @@
 import { catalogueReadingHref, watchingHref } from "./notebookResume";
-import { loadCurriculumV3Index, type CurriculumV3Summary } from "@infra/data/curriculumV3";
+import { loadCurriculumV3Index, loadTextbookCourse, type CurriculumV3Summary } from "@infra/data/curriculumV3";
 import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, BookOpen, Brain, Headphones, Layers, PenLine, type LucideIcon } from "lucide-react";
@@ -35,13 +35,15 @@ interface TodaySnapshot {
   openLessons: LessonProgressRecord[];
   /** Any lesson ever opened: a profile with none is new and may pick a starting level. */
   anyLesson: boolean;
+  /** Finished lessons, to suggest the first lesson not finished yet. */
+  done: Set<string>;
   learnedWords: number;
   reading?: ContentStateRecord;
   watching?: ContentStateRecord;
 }
 
 async function readSnapshot(): Promise<TodaySnapshot> {
-  const [due, openErrors, lessons, anyLesson, learnedWords, reading, watching] = await Promise.all([
+  const [due, openErrors, lessons, anyLesson, learnedWords, reading, watching, done] = await Promise.all([
     db.fsrsCards.where("dueAt").belowOrEqual(new Date().toISOString()).count(),
     db.errors.filter((record) => record.status !== "resolved").toArray(),
     db.lessonProgress.filter((record) => record.completedAt === null).toArray(),
@@ -50,10 +52,11 @@ async function readSnapshot(): Promise<TodaySnapshot> {
     db.contentStates.orderBy("updatedAt").reverse().filter((record) =>
       record.consumptionStatus === "reading" && !!catalogueReadingHref(record.contentType, record.contentId)).first(),
     db.contentStates.orderBy("updatedAt").reverse().filter((record) =>
-      record.consumptionStatus === "watching" && record.contentType === "video" && !!watchingHref(record.contentId)).first()
+      record.consumptionStatus === "watching" && record.contentType === "video" && !!watchingHref(record.contentId)).first(),
+    db.lessonProgress.filter((record) => record.completedAt !== null).primaryKeys()
   ]);
   const topError = [...openErrors].sort((a, b) => (b.occurrences - a.occurrences) || b.detectedAt.localeCompare(a.detectedAt))[0];
-  return { due, errors: openErrors.length, topError, anyLesson, learnedWords, openLessons: lessons.sort((a, b) => b.lastStudiedAt.localeCompare(a.lastStudiedAt)), reading, watching };
+  return { due, errors: openErrors.length, topError, anyLesson, done: new Set(done.map(String)), learnedWords, openLessons: lessons.sort((a, b) => b.lastStudiedAt.localeCompare(a.lastStudiedAt)), reading, watching };
 }
 
 interface ReadingChoice { id: string; titleVi: string; titleZh: string; hskLevel: number }
@@ -118,7 +121,8 @@ function useBackgroundLeft(on: boolean) {
 
 export const DashboardPage: React.FC = () => {
   const [lessons,setLessons] = useState<CurriculumV3Summary[] | null>(null);
-  useEffect(()=>{ let active=true; void loadCurriculumV3Index().then(data=>{if(active)setLessons(data.lessons);}).catch(()=>{if(active)setLessons([]);});return ()=>{active=false;}; },[]);
+  // HSK 3 follows 新HSK教程3: its lessons come first, so they are the ones suggested at level 3.
+  useEffect(()=>{ let active=true; void Promise.all([loadCurriculumV3Index(), loadTextbookCourse().catch(()=>null)]).then(([data,book])=>{if(active)setLessons([...(book?.lessons??[]),...data.lessons]);}).catch(()=>{if(active)setLessons([]);});return ()=>{active=false;}; },[]);
   const { prefs, loaded, updatePrefs } = useAppState();
   const [duration, setDuration] = useState<number>(() => minutes.some((n) => n === prefs.dailyMinutes) ? prefs.dailyMinutes : 15);
   // The saved daily time arrives with the preferences, after the first render.
@@ -147,7 +151,11 @@ export const DashboardPage: React.FC = () => {
   const level = prefs.currentEstimatedLevel;
   // A learner who studied the HSK 2.0 levels 1-2 lists starts at HSK 3: unfinished level 1-2 lessons do not lead.
   const fromOldHsk2 = prefs.priorStudy === "hsk2_2010";
-  const lesson = snapshot?.openLessons.find((l) => !fromOldHsk2 || l.hskLevel >= 3);
+  // At HSK 3 an unfinished lesson of the earlier HanPath path does not lead; it is listed below the plan instead.
+  const textbookLevel = level === 3 && Boolean(lessons?.some((l) => l.id.startsWith("nhsk2026-")));
+  const leads = (l: LessonProgressRecord) => (!fromOldHsk2 || l.hskLevel >= 3) && !(textbookLevel && l.lessonId.startsWith("hp3-h3-"));
+  const lesson = snapshot?.openLessons.find(leads);
+  const oldOpen = textbookLevel ? snapshot?.openLessons.find((l) => l.lessonId.startsWith("hp3-h3-")) : undefined;
   const background = useBackgroundLeft(loaded && fromOldHsk2);
   const backgroundLeft = background.left;
   // Everything the first screen shows is read before it is drawn, so nothing moves once it appears.
@@ -160,7 +168,8 @@ export const DashboardPage: React.FC = () => {
   const choices = [...stories.map((r) => ({ ...r, to: "/stories/" + encodeURIComponent(r.id) })),
     ...ideas.map((r) => ({ ...r, to: "/what-if?id=" + encodeURIComponent(r.id) }))];
   const choice = choices.sort((a,b) => Math.abs(a.hskLevel - level) - Math.abs(b.hskLevel - level))[0];
-  const candidate = snapshot && lessons ? lessons.find(item => item.id === lesson?.lessonId) ?? (!lesson ? lessons.find(item => item.level === level) : undefined) : undefined;
+  const candidate = snapshot && lessons ? lessons.find(item => item.id === lesson?.lessonId)
+    ?? (!lesson ? lessons.find(item => item.level === level && !snapshot.done.has(item.id)) ?? lessons.find(item => item.level === level) : undefined) : undefined;
   const [unavailablePlate, setUnavailablePlate] = useState<string>();
   // A timed session is not a specific lesson. Do not pair it with a suggested lesson's picture.
   const matchedPlate = !saved && snapshot && candidate ? lessonPlates[candidate.id] : undefined;
@@ -168,7 +177,7 @@ export const DashboardPage: React.FC = () => {
   const resume = saved ? `/study-plan?mode=daily&mins=${saved.durationMins}` : lesson ? "/lessons/" + encodeURIComponent(lesson.lessonId) : candidate ? "/lessons/" + encodeURIComponent(candidate.id) : "/hsk/" + level;
   const status = unavailable ? "Không đọc được tiến độ trên thiết bị này." : "Đang đọc tiến độ trên thiết bị…";
   // A 3.0 lesson in progress says where it reopens and shows its five parts.
-  const place = !saved && lesson?.lessonId.startsWith("hp3-") ? lesson : undefined;
+  const place = !saved && (lesson?.lessonId.startsWith("hp3-") || lesson?.lessonId.startsWith("nhsk2026-")) ? lesson : undefined;
   const done = place ? partsDone(place) : 0;
   const summary = saved ? `Phiên ${saved.durationMins} phút, bước ${saved.stepIdx + 1} trong ${saved.totalSteps}.`
     : place ? `Mở lại đúng chỗ đang học: ${lessonPlace(place)}.` : lesson ? "Mở lại bài tại vị trí đã lưu."
@@ -181,7 +190,7 @@ export const DashboardPage: React.FC = () => {
     {!ready ? <div className="hp-home-grid"><p className="hp-folio-summary" role="status">{status}</p></div> : <>
     <div className="hp-home-grid">
       <section aria-labelledby="today-lesson" className="hp-home-lesson">
-        <p className="hp-folio-kicker">{saved ? "Phiên học đang dở" : candidate ? `HSK ${candidate.level} · Bài ${candidate.ordinal}${lesson ? " · đang học" : ""}` : lesson ? lessonLabel(lesson) : `Giáo trình HSK ${level}`}</p>
+        <p className="hp-folio-kicker">{saved ? "Phiên học đang dở" : candidate ? `HSK ${candidate.level}${candidate.id.startsWith("nhsk2026-") ? " · 新HSK教程3" : ""} · Bài ${candidate.ordinal}${lesson ? " · đang học" : ""}` : lesson ? lessonLabel(lesson) : `Giáo trình HSK ${level}`}</p>
         <h2 id="today-lesson">{saved ? saved.stepTitleVi : candidate?.titleVi ?? (lesson ? lessonLabel(lesson) : snapshot ? "Mở giáo trình của bạn" : "Đang mở bài học…")}</h2>
         {!saved && candidate && <p className="hp-folio-zh" lang="zh-Hans">{candidate.titleZh}</p>}
         <p className="hp-folio-summary">{summary}</p>
@@ -198,7 +207,8 @@ export const DashboardPage: React.FC = () => {
         <h2 id="today-plan">Ôn, luyện và đọc</h2>
         <ul className="hp-home-tasks">
           <Task to="/review" icon={Brain} title="Ôn tập" detail={snapshot ? snapshot.due ? `${snapshot.due} thẻ đến hạn` : "Không có thẻ đến hạn" : undefined} due={Boolean(snapshot?.due)} />
-          {backgroundLeft !== null && backgroundLeft > 0 && <Task to="/words/background" icon={Layers} title={`Từ nền HSK 1-2: còn ${backgroundLeft} từ chưa xem`} />}
+          {backgroundLeft !== null && backgroundLeft > 0 && <Task to="/words/background" icon={Layers} title="Bù HSK 1–2" detail={`Còn ${backgroundLeft} từ chưa xem, học song song với HSK 3`} />}
+          {oldOpen && <Task to={"/lessons/" + oldOpen.lessonId} icon={BookOpen} title="Bài HanPath 3.0 đang dở" detail={lessonLabel(oldOpen)} />}
           {snapshot?.topError && <Task to={"/errors?entry=" + encodeURIComponent(snapshot.topError.id)} icon={PenLine} title="Sửa lỗi đã ghi" detail={ERROR_CATEGORY_LABELS_VI[snapshot.topError.category]} />}
           <Task to={lesson ? "/practice?set=lesson:"+lesson.lessonId : "/practice?set=learned"} icon={Headphones} title="Nghe và đọc theo" detail={lesson ? "Câu của bài đang học" : "Câu của từ đã học"} />
           {snapshot && snapshot.learnedWords > 0 && lesson && <Task to="/practice?set=learned" icon={Headphones} title={`Đọc câu của ${snapshot.learnedWords} từ đã học`} />}

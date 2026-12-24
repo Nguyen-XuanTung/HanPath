@@ -4,7 +4,7 @@ import { Volume2 } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import type { HskLevel } from "@domain/schemas";
 import { scheduleLearnedWords } from "@domain/fsrs/learnedWords";
-import { setWordKnown, wordStates, type WordState } from "@domain/learner/knownWords";
+import { setWordKnown, setWordsLater, wordStates, type WordState } from "@domain/learner/knownWords";
 import { normalizeYiBu } from "@domain/pinyin/sandhi";
 import { loadBackgroundWords, loadWordSentences, type BackgroundWord, type BankSentence } from "@infra/data/learnData";
 import { useAppState } from "@ui/context/AppStateContext";
@@ -32,7 +32,11 @@ export function useWordStates(ids: string[]) {
 export interface PeekWord { id: string; w: string; py: string; vi: string; L: number }
 
 /** A quick look at one word: sound, meaning, one easy sentence, then "known" or "learn", and back to the page. */
-export function WordPeek({ w, state, onChange }: { w: PeekWord; state?: WordState; onChange: (msg: string) => void }) {
+export function WordPeek({ w, state, onChange, later, firstUse }: {
+  w: PeekWord; state?: WordState; onChange: (msg: string) => void;
+  /** On the bridge page: the word was put off, and the textbook lesson that first uses it. */
+  later?: boolean; firstUse?: { id: string; n: number };
+}) {
   const [sentence, setSentence] = useState<BankSentence | null>(null);
   const [busy, setBusy] = useState(false);
   useEffect(() => {
@@ -50,6 +54,7 @@ export function WordPeek({ w, state, onChange }: { w: PeekWord; state?: WordStat
     <p className="hp-bg-word"><span lang="zh-Hans">{w.w}</span> <span lang="zh-Latn" className="hp-sent-py">{w.py}</span>
       <button type="button" className="hp-icon-btn" aria-label={"Nghe " + w.w} onClick={() => speakOnce(w.w, 0.75)}><Volume2 size={18} aria-hidden="true" /></button></p>
     <p>{w.vi} <span className="hp-muted">· HSK {w.L}</span></p>
+    {firstUse && <p className="hp-muted">Giáo trình dùng từ này lần đầu ở <Link className="hp-link" to={"/lessons/" + firstUse.id}>bài {firstUse.n}</Link>.</p>}
     {sentence && <div className="hp-bg-sent">
       <p lang="zh-Hans" className="hp-sent-zh">{sentence.zh} <button type="button" className="hp-icon-btn" aria-label={"Nghe câu: " + sentence.zh} onClick={() => speakOnce(sentence.zh, 0.85)}><Volume2 size={17} aria-hidden="true" /></button></p>
       <p className="hp-sent-py">{normalizeYiBu(sentence.zh, sentence.py)}</p>
@@ -62,6 +67,7 @@ export function WordPeek({ w, state, onChange }: { w: PeekWord; state?: WordStat
         : <>
           <button type="button" className="hp-btn" disabled={busy} onClick={() => void act(() => setWordKnown(db, { id: w.id, level }, true), `Đã ghi ${w.w} là từ bạn biết. Từ này không vào lịch ôn.`)}>Biết rồi</button>
           <button type="button" className="hp-btn-ghost" disabled={busy} onClick={() => void act(() => scheduleLearnedWords(db, [{ id: w.id, level }]), `Đã thêm ${w.w} vào lịch ôn.`)}>Học từ này</button>
+          {later !== undefined && <button type="button" className="hp-btn-ghost" disabled={busy} onClick={() => void act(() => setWordsLater(db, [{ id: w.id, level }], !later), later ? `Đã đưa ${w.w} trở lại danh sách.` : `Đã để ${w.w} sang sau.`)}>{later ? "Bỏ để sau" : "Để sau"}</button>}
         </>}
       <Link className="hp-link" to={"/word/" + w.id}>Xem đầy đủ</Link>
     </p>
@@ -82,6 +88,7 @@ export function LessonBackground({ lessonId, level }: { lessonId: string; level:
   const [compounds, setCompounds] = useState<BackgroundWord[]>([]);
   const [open, setOpen] = useState("");
   const [msg, setMsg] = useState("");
+  const [more, setMore] = useState(false);
   useEffect(() => {
     if (!on) return;
     let live = true;
@@ -98,6 +105,8 @@ export function LessonBackground({ lessonId, level }: { lessonId: string; level:
   const left = (list: BackgroundWord[]) => list.filter((w) => !states.has(w.id) || w.id === open);
   const unmarked = (list: BackgroundWord[]) => list.filter((w) => !states.has(w.id)).length;
   const pending = left(items), pendingCompounds = left(compounds);
+  // A textbook lesson shows at most 8 words first; the rest wait behind "Xem thêm".
+  const firstEight = more ? pending : pending.slice(0, 8);
   if (!pending.length && !pendingCompounds.length) return msg ? <p role="status" className="hp-muted">{msg}</p> : null;
   const done = (m: string) => { setMsg(m); setOpen(""); reload(); };
   const chips = (list: BackgroundWord[], label: string) => <>
@@ -108,10 +117,11 @@ export function LessonBackground({ lessonId, level }: { lessonId: string; level:
     {list.some((w) => w.id === open) && <WordPeek w={list.find((w) => w.id === open)!} state={states.get(open)} onChange={done} />}
   </>;
   return <details className="hp-bg">
-    <summary>Từ nền HSK 1-2 trong bài <span className="hp-ra-count">{unmarked(pending) + unmarked(pendingCompounds)} từ</span></summary>
+    <summary>{lessonId.startsWith("nhsk2026-") ? "Bù HSK 1–2: từ bài này dùng" : "Từ nền HSK 1-2 trong bài"} <span className="hp-ra-count">{unmarked(pending) + unmarked(pendingCompounds)} từ</span></summary>
     {pending.length > 0 && <>
-      <p className="hp-muted">Giáo trình HSK 2 cũ chưa dạy những từ này, còn hội thoại, bài đọc hoặc câu ví dụ của bài có dùng. Bấm một từ để xem nhanh.</p>
-      {chips(pending, "Từ nền trong bài")}
+      <p className="hp-muted">{lessonId.startsWith("nhsk2026-") ? "HSK 2 cũ chưa dạy những từ này; bài này dùng chúng lần đầu trong hội thoại, bài đọc hoặc câu ví dụ. Xem trước khi học bài. Bấm một từ để xem nhanh." : "Giáo trình HSK 2 cũ chưa dạy những từ này, còn hội thoại, bài đọc hoặc câu ví dụ của bài có dùng. Bấm một từ để xem nhanh."}</p>
+      {chips(firstEight, "Từ nền trong bài")}
+      {pending.length > firstEight.length && <button type="button" className="hp-btn-ghost" onClick={() => setMore(true)}>Xem thêm {pending.length - firstEight.length} từ</button>}
     </>}
     {pendingCompounds.length > 0 && <details className="hp-bg-more">
       <summary>Từ ghép từ chữ đã học <span className="hp-ra-count">{unmarked(pendingCompounds)} từ</span></summary>
@@ -119,6 +129,6 @@ export function LessonBackground({ lessonId, level }: { lessonId: string; level:
       {chips(pendingCompounds, "Từ ghép từ chữ đã học")}
     </details>}
     <p role="status" className="hp-muted">{msg}</p>
-    <Link className="hp-link" to="/words/background">Xem toàn bộ từ nền HSK 1-2</Link>
+    <Link className="hp-link" to="/words/background">Mở phần Bù HSK 1–2</Link>
   </details>;
 }

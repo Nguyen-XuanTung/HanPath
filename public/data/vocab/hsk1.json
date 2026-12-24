@@ -23787,6 +23787,30 @@
             "register": "neutral"
           }
         ]
+      },
+      {
+        "senseId": "v-97-s4",
+        "pos": "动",
+        "viMeaning": "kê (thuốc); viết, xuất (giấy tờ, hóa đơn)",
+        "usageContext": "Bác sĩ kê thuốc (开药), người bán xuất hóa đơn (开发票).",
+        "register": "neutral",
+        "collocations": [
+          "开药",
+          "开发票"
+        ],
+        "commonPhrases": [
+          "医生给我开了药"
+        ],
+        "examples": [
+          {
+            "id": "ex-v97-s4-1",
+            "zh": "医生给我开了一些药。",
+            "pinyin": "Yīshēng gěi wǒ kāi le yìxiē yào.",
+            "vi": "Bác sĩ kê cho tôi một ít thuốc.",
+            "level": 3,
+            "register": "neutral"
+          }
+        ]
       }
     ],
     "simplified": "开",
@@ -23797,7 +23821,7 @@
       "nuanceVi": "\"开\" vừa dùng làm ngoại động từ có tân ngữ (\"开电视\", \"开那辆车\"), vừa dùng làm nội động từ khi chủ ngữ tự mở hoặc tự chạy (\"商店九点开\", \"火车开了\"). Nghĩa trái ngược với \"开\" là \"关\" (guān, đóng/tắt).",
       "spokenVsWrittenVi": "Dùng cực kỳ rộng rãi trong văn nói. Trong văn viết chuyên ngành giao thông, hành động lái xe thường được diễn đạt trang trọng hơn bằng \"驾驶\" (jiàshǐ)."
     },
-    "viMeaning": "mở (cửa, cửa hàng), bật (đèn, ti vi), lái (xe), khởi hành (xe, tàu)",
+    "viMeaning": "mở (cửa, cửa hàng), bật (đèn, ti vi), lái (xe), khởi hành (xe, tàu); kê (thuốc)",
     "syllabusNumber": 97,
     "legacyHsk2Level": 1,
     "homographIndex": null,

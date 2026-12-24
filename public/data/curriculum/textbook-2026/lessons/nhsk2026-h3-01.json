@@ -1,0 +1,672 @@
+{
+ "id": "nhsk2026-h3-01",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath",
+  "basis": "Từ và điểm ngôn ngữ của bài 1 sách 新HSK教程3 (2026); câu, hội thoại và bài đọc HanPath viết mới, không chép từ sách",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Tả dáng người",
+   "vocabIds": [
+    "v-930",
+    "v-895",
+    "v-968",
+    "v-827",
+    "v-769",
+    "v-839",
+    "v-706"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Hành lý bị thất lạc",
+   "vocabIds": [
+    "v-909",
+    "v-596",
+    "v-893",
+    "v-666",
+    "v-665",
+    "v-985",
+    "v-969",
+    "v-674",
+    "v-11001"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Nhận ra người cần đón",
+   "vocabIds": [
+    "v-939",
+    "v-966",
+    "v-982",
+    "v-605",
+    "v-861",
+    "v-784"
+   ]
+  },
+  {
+   "id": "g4",
+   "titleVi": "Tìm lại đồ, nhờ giúp",
+   "vocabIds": [
+    "v-617",
+    "v-539",
+    "v-578",
+    "v-514",
+    "v-972"
+   ]
+  }
+ ],
+ "points": [
+  {
+   "n": 1,
+   "noteVi": "Nhận xét dựa vào cái nhìn thấy, như tiếng Việt \"trông có vẻ\". Sau 看上去/看起来 thường là tính từ có 很, 挺, 有点儿, hoặc 像… (giống…). 看上去 chủ yếu dựa vào mắt nhìn; 看起来 rộng hơn, còn dùng để đoán tình hình (看起来要下雨了).",
+   "examples": [
+    {
+     "zh": "你妹妹看上去很年轻。",
+     "py": "Nǐ mèimei kàn shàngqu hěn niánqīng.",
+     "vi": "Em gái bạn trông rất trẻ."
+    },
+    {
+     "zh": "他看起来有点儿着急。",
+     "py": "Tā kàn qǐlai yǒudiǎnr zháojí.",
+     "vi": "Anh ấy trông có vẻ hơi sốt ruột."
+    },
+    {
+     "zh": "这个箱子看上去不太大。",
+     "py": "Zhège xiāngzi kàn shàngqu bú tài dà.",
+     "vi": "Chiếc vali này trông không to lắm."
+    },
+    {
+     "zh": "天看起来要下雨了。",
+     "py": "Tiān kàn qǐlai yào xià yǔ le.",
+     "vi": "Trời trông như sắp mưa."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "她看上去瘦。",
+     "zh": "她看上去很瘦。",
+     "py": "Tā kàn shàngqu hěn shòu.",
+     "vi": "Cô ấy trông rất gầy.",
+     "whyVi": "Sau 看上去 tính từ thường có 很, 挺, 有点儿 đi kèm; để tính từ đứng một mình thì câu nghe như chưa nói xong."
+    }
+   ],
+   "contrast": [
+    {
+     "zh": "他长得很像他爸爸。",
+     "py": "Tā zhǎng de hěn xiàng tā bàba.",
+     "vi": "Anh ấy trông rất giống bố.",
+     "noteVi": "长得 + miêu tả nói về dáng vẻ vốn có (mặt mũi, vóc người); 看上去 là ấn tượng lúc nhìn, có thể sai."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "noteVi": "Trong câu kể, 哪儿, 什么, 谁 không dùng để hỏi mà chỉ một nơi, một vật, một người không rõ hoặc không cần nói rõ: \"đâu đó, cái gì đó, ai đó\". Hay đi với 好像, 想, 要 và câu có 吗. Trong câu phủ định thì thành \"không… đâu cả, không… gì cả\" (没去哪儿). Khi đọc không nhấn vào từ để hỏi.",
+   "examples": [
+    {
+     "zh": "我好像在哪儿见过他。",
+     "py": "Wǒ hǎoxiàng zài nǎr jiàn guo tā.",
+     "vi": "Hình như tôi đã gặp anh ấy ở đâu đó."
+    },
+    {
+     "zh": "你想喝点儿什么吗？",
+     "py": "Nǐ xiǎng hē diǎnr shénme ma?",
+     "vi": "Bạn có muốn uống chút gì không?"
+    },
+    {
+     "zh": "我的护照好像丢在什么地方了。",
+     "py": "Wǒ de hùzhào hǎoxiàng diū zài shénme dìfang le.",
+     "vi": "Hộ chiếu của tôi hình như rơi ở chỗ nào đó rồi.",
+     "gl": [
+      [
+       "地方",
+       "dìfang",
+       "nơi, chỗ, địa điểm",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "周末我没去哪儿，在家休息。",
+     "py": "Zhōumò wǒ méi qù nǎr, zài jiā xiūxi.",
+     "vi": "Cuối tuần tôi không đi đâu cả, ở nhà nghỉ ngơi.",
+     "gl": [
+      [
+       "周末",
+       "zhōumò",
+       "cuối tuần",
+       3
+      ]
+     ]
+    }
+   ],
+   "wrong": [],
+   "contrast": [
+    {
+     "zh": "你明天去哪儿？",
+     "py": "Nǐ míngtiān qù nǎr?",
+     "vi": "Ngày mai bạn đi đâu?",
+     "noteVi": "Câu hỏi thật: 哪儿 được nhấn và người nghe phải trả lời một nơi. So với 我想去哪儿走走 \"tôi muốn đi đâu đó dạo một chút\", không ai phải trả lời."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "noteVi": "Khi nhiều thành phần cùng bổ nghĩa cho một danh từ, tiếng Trung đặt tất cả trước danh từ; tiếng Việt lại đặt phần lớn sau danh từ, nên người Việt hay đảo. Thứ tự thường gặp: của ai / 这那 + số lượng → cụm có 的 (ở đâu, làm gì) → tính từ → danh từ: 那个站在中间的短头发女孩.",
+   "examples": [
+    {
+     "zh": "那个站在中间的短头发女孩是我妹妹。",
+     "py": "Nàge zhàn zài zhōngjiān de duǎn tóufa nǚ hái shì wǒ mèimei.",
+     "vi": "Cô gái tóc ngắn đứng ở giữa kia là em gái tôi."
+    },
+    {
+     "zh": "我丢了一个黑色的大箱子。",
+     "py": "Wǒ diū le yí ge hēisè de dà xiāngzi.",
+     "vi": "Tôi bị mất một chiếc vali to màu đen."
+    },
+    {
+     "zh": "这是我昨天在机场照的照片。",
+     "py": "Zhè shì wǒ zuótiān zài jīchǎng zhào de zhàopiàn.",
+     "vi": "Đây là tấm ảnh tôi chụp ở sân bay hôm qua.",
+     "gl": [
+      [
+       "照",
+       "zhào",
+       "soi",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "她是一个很年轻的汉语老师。",
+     "py": "Tā shì yí ge hěn niánqīng de Hànyǔ lǎoshī.",
+     "vi": "Cô ấy là một cô giáo tiếng Trung rất trẻ."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "我丢了一个箱子黑色的。",
+     "zh": "我丢了一个黑色的箱子。",
+     "py": "Wǒ diū le yí ge hēisè de xiāngzi.",
+     "vi": "Tôi bị mất một chiếc vali màu đen.",
+     "whyVi": "Định ngữ luôn đứng trước danh từ; không đặt \"màu đen\" ra sau như tiếng Việt."
+    },
+    {
+     "bad": "她是我的朋友很好。",
+     "zh": "她是我很好的朋友。",
+     "py": "Tā shì wǒ hěn hǎo de péngyou.",
+     "vi": "Cô ấy là người bạn rất thân của tôi.",
+     "whyVi": "\"Của tôi\" và \"rất tốt\" đều đứng trước 朋友: 我 + 很好的 + 朋友."
+    }
+   ],
+   "contrast": []
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Ai ra sân bay đón A Lan?",
+   "contextVi": "A Minh phải lên lớp nên gọi điện nhờ Tiểu Lâm ra sân bay đón em gái.",
+   "lines": [
+    {
+     "sp": "阿明",
+     "zh": "小林，明天下午你有时间吗？",
+     "py": "Xiǎo Lín, míngtiān xiàwǔ nǐ yǒu shíjiān ma?",
+     "vi": "Tiểu Lâm, chiều mai cậu có rảnh không?"
+    },
+    {
+     "sp": "小林",
+     "zh": "有啊，什么事？",
+     "py": "Yǒu a, shénme shì?",
+     "vi": "Có chứ, việc gì thế?"
+    },
+    {
+     "sp": "阿明",
+     "zh": "我妹妹阿兰明天从河内来，可是我要上课。你能去机场接她吗？",
+     "py": "Wǒ mèimei Ā Lán míngtiān cóng Hénèi lái, kěshì wǒ yào shàngkè. Nǐ néng qù jīchǎng jiē tā ma?",
+     "vi": "Em gái mình là A Lan mai từ Hà Nội sang, nhưng mình phải lên lớp. Cậu ra sân bay đón em ấy được không?",
+     "gl": [
+      [
+       "可是",
+       "kěshì",
+       "nhưng",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "没问题。但是我没见过她，她长什么样？",
+     "py": "Méi wèntí. Dànshì wǒ méi jiàn guo tā, tā zhǎng shénme yàng?",
+     "vi": "Không vấn đề gì. Nhưng mình chưa gặp em ấy, em ấy trông thế nào?",
+     "gl": [
+      [
+       "样",
+       "yàng",
+       "loại",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "阿明",
+     "zh": "她身高一米六，很瘦，短头发。",
+     "py": "Tā shēngāo yì mǐ liù, hěn shòu, duǎn tóufa.",
+     "vi": "Em ấy cao một mét sáu, rất gầy, tóc ngắn."
+    },
+    {
+     "sp": "小林",
+     "zh": "我以为她也很高呢。有她的照片吗？",
+     "py": "Wǒ yǐwéi tā yě hěn gāo ne. Yǒu tā de zhàopiàn ma?",
+     "vi": "Mình cứ tưởng em ấy cũng cao cơ. Có ảnh em ấy không?"
+    },
+    {
+     "sp": "阿明",
+     "zh": "有，我现在就发给你。她看上去很年轻，大家都说她长得不像我。",
+     "py": "Yǒu, wǒ xiànzài jiù fā gěi nǐ. Tā kàn shàngqu hěn niánqīng, dàjiā dōu shuō tā zhǎng de bú xiàng wǒ.",
+     "vi": "Có, mình gửi cậu ngay đây. Em ấy trông rất trẻ, ai cũng bảo em ấy trông không giống mình.",
+     "gl": [
+      [
+       "发",
+       "fā",
+       "gửi, đăng",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "我看到照片了。她的飞机几点到？",
+     "py": "Wǒ kàn dào zhàopiàn le. Tā de fēijī jǐ diǎn dào?",
+     "vi": "Mình thấy ảnh rồi. Máy bay của em ấy mấy giờ đến?"
+    },
+    {
+     "sp": "阿明",
+     "zh": "下午三点。她的行李不多，带了一个箱子。",
+     "py": "Xiàwǔ sān diǎn. Tā de xíngli bù duō, dài le yí ge xiāngzi.",
+     "vi": "Ba giờ chiều. Hành lý của em ấy không nhiều, mang theo một chiếc vali."
+    },
+    {
+     "sp": "小林",
+     "zh": "好，我三点在机场等她。",
+     "py": "Hǎo, wǒ sān diǎn zài jīchǎng děng tā.",
+     "vi": "Được, ba giờ mình đợi em ấy ở sân bay."
+    }
+   ]
+  },
+  {
+   "titleVi": "Chiếc vali không thấy đâu",
+   "contextVi": "Ở sân bay, A Lan đợi mãi không thấy vali; Tiểu Lâm đưa em đến quầy phục vụ.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "你好，你是阿兰吧？我是阿明的朋友小林。",
+     "py": "Nǐ hǎo, nǐ shì Ā Lán ba? Wǒ shì Ā Míng de péngyou Xiǎo Lín.",
+     "vi": "Chào em, em là A Lan phải không? Anh là Tiểu Lâm, bạn của anh Minh."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "你好！谢谢你来接我。",
+     "py": "Nǐ hǎo! Xièxie nǐ lái jiē wǒ.",
+     "vi": "Chào anh! Cảm ơn anh đã đến đón em."
+    },
+    {
+     "sp": "小林",
+     "zh": "你看起来很着急，怎么了？",
+     "py": "Nǐ kàn qǐlai hěn zháojí, zěnme le?",
+     "vi": "Trông em có vẻ cuống lắm, sao thế?"
+    },
+    {
+     "sp": "阿兰",
+     "zh": "我的箱子不见了！别人的行李都到了，我等了很长时间。",
+     "py": "Wǒ de xiāngzi bújiàn le! Biérén de xíngli dōu dào le, wǒ děng le hěn cháng shíjiān.",
+     "vi": "Vali của em không thấy đâu! Hành lý của người khác đều đến cả rồi, em đợi lâu lắm rồi.",
+     "gl": [
+      [
+       "别人",
+       "biérén",
+       "người khác, những người khác",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "别着急，我们去服务台问问。",
+     "py": "Bié zháojí, wǒmen qù fúwùtái wènwen.",
+     "vi": "Đừng cuống, mình đến quầy phục vụ hỏi xem."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "你好，我的行李好像丢了。",
+     "py": "Nǐ hǎo, wǒ de xíngli hǎoxiàng diū le.",
+     "vi": "Chào chị, hành lý của em hình như bị mất rồi."
+    },
+    {
+     "sp": "服务员",
+     "zh": "请问您是从哪儿来的？有行李号码吗？",
+     "py": "Qǐngwèn nín shì cóng nǎr lái de? Yǒu xíngli hàomǎ ma?",
+     "vi": "Xin hỏi chị bay từ đâu đến? Có số hành lý không ạ?"
+    },
+    {
+     "sp": "阿兰",
+     "zh": "我从河内来。号码在这儿。",
+     "py": "Wǒ cóng Hénèi lái. Hàomǎ zài zhèr.",
+     "vi": "Em từ Hà Nội đến. Số đây ạ."
+    },
+    {
+     "sp": "服务员",
+     "zh": "是什么样的箱子？",
+     "py": "Shì shénme yàng de xiāngzi?",
+     "vi": "Là chiếc vali như thế nào ạ?",
+     "gl": [
+      [
+       "样",
+       "yàng",
+       "loại",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "一个黑色的大箱子，上面有我的名字。",
+     "py": "Yí ge hēisè de dà xiāngzi, shàngmiàn yǒu wǒ de míngzi.",
+     "vi": "Một chiếc vali to màu đen, bên trên có tên em."
+    },
+    {
+     "sp": "服务员",
+     "zh": "箱子里有重要的东西吗？",
+     "py": "Xiāngzi lǐ yǒu zhòngyào de dōngxi ma?",
+     "vi": "Trong vali có đồ gì quan trọng không ạ?"
+    },
+    {
+     "sp": "阿兰",
+     "zh": "有一些书和衣服。还好，护照在我这儿。",
+     "py": "Yǒu yìxiē shū hé yīfu. Hái hǎo, hùzhào zài wǒ zhèr.",
+     "vi": "Có ít sách và quần áo. May mà hộ chiếu em vẫn cầm theo."
+    },
+    {
+     "sp": "服务员",
+     "zh": "我们发现您的箱子在下一班飞机上，晚上八点能到。",
+     "py": "Wǒmen fāxiàn nín de xiāngzi zài xià yì bān fēijī shàng, wǎnshang bā diǎn néng dào.",
+     "vi": "Chúng tôi thấy vali của chị ở trên chuyến bay sau, tám giờ tối sẽ tới."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "太好了！谢谢你们的帮助！",
+     "py": "Tài hǎo le! Xièxie nǐmen de bāngzhù!",
+     "vi": "Tốt quá! Cảm ơn sự giúp đỡ của các anh chị!"
+    },
+    {
+     "sp": "小林",
+     "zh": "你应该很累了吧？我们回去休息一下，晚上我带你来拿。",
+     "py": "Nǐ yīnggāi hěn lèi le ba? Wǒmen huíqu xiūxi yíxià, wǎnshang wǒ dài nǐ lái ná.",
+     "vi": "Chắc em mệt lắm rồi nhỉ? Mình về nghỉ một chút, tối anh đưa em đến lấy."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Bạn ra sân bay đón một người chưa gặp bao giờ; gọi hỏi dáng người.",
+   "zh": "她长什么样？多高？",
+   "py": "Tā zhǎng shénme yàng? Duō gāo?",
+   "vi": "Cô ấy trông thế nào? Cao bao nhiêu?",
+   "gl": [
+    [
+     "样",
+     "yàng",
+     "loại",
+     6
+    ]
+   ]
+  },
+  {
+   "promptVi": "Vali của bạn không thấy đâu; nói với quầy phục vụ.",
+   "zh": "你好，我的箱子不见了，能帮我找一下吗？",
+   "py": "Nǐ hǎo, wǒ de xiāngzi bújiàn le, néng bāng wǒ zhǎo yíxià ma?",
+   "vi": "Chào anh, vali của tôi không thấy đâu, anh giúp tôi tìm được không?"
+  },
+  {
+   "promptVi": "Bạn thấy bạn mình trông mệt.",
+   "zh": "你看上去很累，休息一下吧。",
+   "py": "Nǐ kàn shàngqu hěn lèi, xiūxi yíxià ba.",
+   "vi": "Trông bạn mệt lắm, nghỉ một chút đi."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "他看上去很___。",
+   "frameVi": "Tả ấn tượng khi nhìn một người.",
+   "slots": [
+    {
+     "zh": "年轻",
+     "py": "Tā kàn shàngqu hěn niánqīng.",
+     "vi": "Anh ấy trông rất trẻ."
+    },
+    {
+     "zh": "着急",
+     "py": "Tā kàn shàngqu hěn zháojí.",
+     "vi": "Anh ấy trông rất sốt ruột."
+    },
+    {
+     "zh": "瘦",
+     "py": "Tā kàn shàngqu hěn shòu.",
+     "vi": "Anh ấy trông rất gầy."
+    }
+   ]
+  },
+  {
+   "frameZh": "我好像在___见过她。",
+   "frameVi": "Nơi không rõ dùng 哪儿; nơi biết rõ thì nói thẳng ra.",
+   "slots": [
+    {
+     "zh": "哪儿",
+     "py": "Wǒ hǎoxiàng zài nǎr jiàn guo tā.",
+     "vi": "Hình như tôi đã gặp cô ấy ở đâu đó."
+    },
+    {
+     "zh": "机场",
+     "py": "Wǒ hǎoxiàng zài jīchǎng jiàn guo tā.",
+     "vi": "Hình như tôi đã gặp cô ấy ở sân bay."
+    },
+    {
+     "zh": "学校",
+     "py": "Wǒ hǎoxiàng zài xuéxiào jiàn guo tā.",
+     "vi": "Hình như tôi đã gặp cô ấy ở trường."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "order",
+   "pieces": [
+    "黑色的",
+    "我",
+    "丢了",
+    "一个",
+    "大箱子"
+   ],
+   "zh": "我丢了一个黑色的大箱子。",
+   "py": "Wǒ diū le yí ge hēisè de dà xiāngzi.",
+   "vi": "Tôi bị mất một chiếc vali to màu đen."
+  },
+  {
+   "kind": "order",
+   "pieces": [
+    "站在中间的",
+    "很年轻",
+    "看上去",
+    "那个",
+    "女孩"
+   ],
+   "zh": "那个站在中间的女孩看上去很年轻。",
+   "py": "Nàge zhàn zài zhōngjiān de nǚ hái kàn shàngqu hěn niánqīng.",
+   "vi": "Cô gái đứng ở giữa kia trông rất trẻ."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "你妹妹看上去___。",
+   "options": [
+    "很年轻",
+    "年轻"
+   ],
+   "correct": 0,
+   "zh": "你妹妹看上去很年轻。",
+   "py": "Nǐ mèimei kàn shàngqu hěn niánqīng.",
+   "vi": "Em gái bạn trông rất trẻ.",
+   "whyVi": "Sau 看上去 tính từ thường cần 很, 挺, 有点儿 đi kèm."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "我___他是老师，可是他是学生。",
+   "options": [
+    "以为",
+    "觉得"
+   ],
+   "correct": 0,
+   "zh": "我以为他是老师，可是他是学生。",
+   "py": "Wǒ yǐwéi tā shì lǎoshī, kěshì tā shì xuésheng.",
+   "vi": "Tôi cứ tưởng anh ấy là giáo viên, nhưng anh ấy là học sinh.",
+   "gl": [
+    [
+     "可是",
+     "kěshì",
+     "nhưng",
+     3
+    ]
+   ],
+   "whyVi": "以为 dùng khi điều mình nghĩ hóa ra sai; 觉得 chỉ là \"thấy, nghĩ\", không ngầm báo mình sai."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "我好像在___见过你。",
+   "options": [
+    "哪儿",
+    "什么"
+   ],
+   "correct": 0,
+   "zh": "我好像在哪儿见过你。",
+   "py": "Wǒ hǎoxiàng zài nǎr jiàn guo nǐ.",
+   "vi": "Hình như tôi đã gặp bạn ở đâu đó.",
+   "whyVi": "Chỉ một nơi không rõ dùng 哪儿."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Bạn có muốn ăn chút gì không?",
+   "zh": "你想吃点儿什么吗？",
+   "py": "Nǐ xiǎng chī diǎnr shénme ma?",
+   "vi": "Bạn có muốn ăn chút gì không?",
+   "whyVi": "什么 ở đây không hỏi \"cái gì\"; câu hỏi là 吗."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Anh ấy cao một mét tám, tóc ngắn, trông rất trẻ.",
+   "zh": "他身高一米八，短头发，看上去很年轻。",
+   "py": "Tā shēngāo yì mǐ bā, duǎn tóufa, kàn shàngqu hěn niánqīng.",
+   "vi": "Anh ấy cao một mét tám, tóc ngắn, trông rất trẻ."
+  }
+ ],
+ "questions": [
+  {
+   "qZh": "阿兰长什么样？",
+   "qPy": "Ā Lán zhǎng shénme yàng?",
+   "qGl": [
+    [
+     "样",
+     "yàng",
+     "loại",
+     6
+    ]
+   ],
+   "zh": "她身高一米六，很瘦，短头发。",
+   "py": "Tā shēngāo yì mǐ liù, hěn shòu, duǎn tóufa.",
+   "vi": "Cô ấy cao một mét sáu, rất gầy, tóc ngắn."
+  },
+  {
+   "qZh": "阿兰的箱子什么时候能到？",
+   "qPy": "Ā Lán de xiāngzi shénme shíhou néng dào?",
+   "zh": "晚上八点能到。",
+   "py": "Wǎnshang bā diǎn néng dào.",
+   "vi": "Tám giờ tối sẽ tới."
+  },
+  {
+   "qZh": "照片上哪个女孩是阿兰？",
+   "qPy": "Zhàopiàn shàng nǎge nǚ hái shì Ā Lán?",
+   "zh": "站在中间的那个短头发女孩。",
+   "py": "Zhàn zài zhōngjiān de nàge duǎn tóufa nǚ hái.",
+   "vi": "Cô gái tóc ngắn đứng ở giữa."
+  }
+ ],
+ "reading": {
+  "titleVi": "Nhật ký của A Lan: ngày đầu ở Bắc Kinh",
+  "lines": [
+   {
+    "zh": "今天我到北京了。",
+    "py": "Jīntiān wǒ dào Běijīng le.",
+    "vi": "Hôm nay tôi đã đến Bắc Kinh."
+   },
+   {
+    "zh": "我以为哥哥会来机场接我，可是来的是他的朋友小林。",
+    "py": "Wǒ yǐwéi gēge huì lái jīchǎng jiē wǒ, kěshì lái de shì tā de péngyou Xiǎo Lín.",
+    "vi": "Tôi cứ tưởng anh trai sẽ ra sân bay đón tôi, nhưng người đến lại là bạn anh ấy, Tiểu Lâm.",
+    "gl": [
+     [
+      "可是",
+      "kěshì",
+      "nhưng",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "小林个子很高，看上去有一米八。",
+    "py": "Xiǎo Lín gèzi hěn gāo, kàn shàngqu yǒu yì mǐ bā.",
+    "vi": "Tiểu Lâm rất cao, trông phải tới một mét tám."
+   },
+   {
+    "zh": "下了飞机，我发现我的箱子不见了，非常着急。",
+    "py": "Xià le fēijī, wǒ fāxiàn wǒ de xiāngzi bújiàn le, fēicháng zháojí.",
+    "vi": "Xuống máy bay, tôi phát hiện vali của mình không thấy đâu, rất sốt ruột."
+   },
+   {
+    "zh": "小林带我去服务台，他们很快就找到了我的箱子。",
+    "py": "Xiǎo Lín dài wǒ qù fúwùtái, tāmen hěn kuài jiù zhǎo dào le wǒ de xiāngzi.",
+    "vi": "Tiểu Lâm đưa tôi đến quầy phục vụ, họ tìm ra vali của tôi rất nhanh."
+   },
+   {
+    "zh": "晚上，哥哥来看我。我们站在学校门口照了很多照片。",
+    "py": "Wǎnshang, gēge lái kàn wǒ. Wǒmen zhàn zài xuéxiào ménkǒu zhào le hěn duō zhàopiàn.",
+    "vi": "Buổi tối, anh trai đến thăm tôi. Chúng tôi đứng ở cổng trường chụp rất nhiều ảnh.",
+    "gl": [
+     [
+      "照",
+      "zhào",
+      "soi",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "照片上，站在中间的那个短头发女孩是我。",
+    "py": "Zhàopiàn shàng, zhàn zài zhōngjiān de nàge duǎn tóufa nǚ hái shì wǒ.",
+    "vi": "Trong ảnh, cô gái tóc ngắn đứng ở giữa chính là tôi."
+   },
+   {
+    "zh": "哥哥说我长高了，也瘦了。我觉得他好像也累了很多。",
+    "py": "Gēge shuō wǒ zhǎng gāo le, yě shòu le. Wǒ juéde tā hǎoxiàng yě lèi le hěn duō.",
+    "vi": "Anh trai nói tôi cao lên rồi, cũng gầy đi. Tôi thấy hình như anh ấy cũng mệt mỏi hơn nhiều."
+   },
+   {
+    "zh": "明天，哥哥要带我去学校看看。",
+    "py": "Míngtiān, gēge yào dài wǒ qù xuéxiào kànkan.",
+    "vi": "Ngày mai anh trai sẽ dẫn tôi đi xem trường."
+   }
+  ]
+ }
+}

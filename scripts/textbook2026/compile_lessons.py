@@ -1,0 +1,326 @@
+"""Compile the HanPath lessons written for 新HSK教程3 (content/textbook-2026/hsk3-lessons.txt) into
+public/data/curriculum/textbook-2026/lessons/<lessonId>.json, then run scripts/v4/finalize.ts on them.
+
+The source uses the 4.0 lesson language (scripts/v4/compile_overlays.py) with these additions:
+
+  === nhsk2026-h3-01
+  group g1 Tiêu đề: v-1 v-2 ...            groups in book order, at most 10 words, covering the lesson's words once
+  point 1: Vietnamese note for language point 1 of the book (numbers follow the book's contents page)
+  - 中文 | Việt                            an example of the point (after a point line)
+  wrong: 错句 | 对句 | Việt của câu đúng | vì sao sai
+  vs: 中文 | Việt | what this sentence shows next to the point (a contrast)
+  order: 我 / 昨天 / 去了 / 图书馆。 | Việt     pieces in the right order; they are shuffled for the exercise
+  choose: 他七点___到了。 | *就 / 才 | Việt | why     one gap, options separated by "/", the right one starred
+  translate: Việt | 中文 | note
+  ask: 问题？ | 答案。 | Việt của câu trả lời        a question on the dialogue or reading
+
+Every line is HanPath's own writing: nothing is copied from the book. A word is glossed when the learner has not met
+it by this lesson: known words are HSK 1-2 (the base the course builds on) and the words of this and earlier
+textbook lessons; the bridge words for HSK 2.0 learners are shown before the lesson, so they are not glossed.
+
+Run: python scripts/textbook2026/compile_lessons.py [nhsk2026-h3-01 ...]
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import os
+import re
+import subprocess
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
+sys.path.insert(0, os.path.join(ROOT, "scripts", "v4"))
+import compile_overlays as co  # noqa: E402  (pinyin, segmentation and glosses of the 4.0 compiler)
+
+sys.stdout.reconfigure(encoding="utf-8")
+DATA = os.path.join(ROOT, "public", "data")
+SRC = os.path.join(ROOT, "content", "textbook-2026", "hsk3-lessons.txt")
+OUT_DIR = os.path.join(DATA, "curriculum", "textbook-2026", "lessons")
+REVIEW = co.REVIEW
+
+# Entries HanPath added for the course (服务台, 哈哈...) take part in segmentation and pinyin like HSK words.
+EXTRA_VOCAB = co.load("vocab/extra.json")
+for v in EXTRA_VOCAB:
+    w = v["simplified"]
+    r = re.sub(r"\s+", " ", v["pinyinDisplay"].replace("…", "")).strip()
+    co.READINGS.setdefault(w, set()).add(r)
+    co.BY_READING.setdefault((w, r), (v["hskLevel"], co.short_meaning(v["viMeaning"])))
+    co.LEVEL.setdefault(w, v["hskLevel"])
+    co.MEANING.setdefault(w, co.short_meaning(v["viMeaning"]))
+    if len(w) > 1 and len(co.READINGS[w]) == 1:
+        co.DICT[w] = r
+    co.BY_ID[v["id"]] = v
+co.MAXLEN = max(co.MAXLEN, max(len(v["simplified"]) for v in EXTRA_VOCAB))
+
+BOOK = co.load("curriculum/textbook-2026/hsk3.json")
+LESSONS = {l["id"]: l for l in BOOK["lessons"]}
+ORDER = [l["id"] for l in BOOK["lessons"]]
+HANDBOOK = {g["id"]: g for n in range(1, 7) for g in co.load(f"grammar/handbook-hsk{n}.json")}
+
+
+def reading_of(v) -> str:
+    return re.sub(r"\s+", " ", v["pinyinDisplay"].replace("…", "")).strip()
+
+
+BASE = {(v["simplified"], reading_of(v)) for v in co.VOCAB if v["hskLevel"] <= 2}
+
+
+def known_at(lid: str) -> set[tuple[str, str]]:
+    out = set(BASE)
+    for x in ORDER[:ORDER.index(lid) + 1]:
+        for i in LESSONS[x]["newVocabIds"]:
+            v = co.BY_ID[i]
+            out.add((v["simplified"], reading_of(v)))
+    return out
+
+
+def gloss(zh: str, py: str, known: set[tuple[str, str]]):
+    seen, gl = set(), []
+    for w, _ in co.segment(zh):
+        if w in seen or w not in co.LEVEL:
+            continue
+        r = co.reading_in_line(w, py)
+        if r is None or (w, r) in known:
+            continue
+        lv, meaning = co.BY_READING[(w, r)]
+        seen.add(w)
+        gl.append([w, co.DICT.get(w, r) if len(co.READINGS[w]) == 1 else r, meaning, lv])
+    return gl
+
+
+def shuffled(pieces: list[str]) -> list[str]:
+    """A fixed order that differs from the answer (the same every build)."""
+    key = lambda p: hashlib.sha1(("|".join(pieces) + p).encode("utf-8")).hexdigest()
+    out = sorted(pieces, key=key)
+    if out == pieces and len(pieces) > 1:
+        out = out[1:] + out[:1]
+    return out
+
+
+def compile_block(b):
+    lid = b["id"]
+    lesson = LESSONS.get(lid)
+    if not lesson:
+        raise SystemExit(f"unknown textbook lesson {lid}")
+    known = known_at(lid)
+    o = {"id": lid, "reviewStatus": REVIEW,
+         "provenance": {"author": "HanPath", "basis": f"Từ và điểm ngôn ngữ của bài {lesson['ordinal']} sách 新HSK教程3 (2026); câu, hội thoại và bài đọc HanPath viết mới, không chép từ sách", "nativeReview": False},
+         "sessions": [], "points": [], "dialogues": [], "reflexes": [], "frames": [], "exercises": [], "questions": []}
+    report = {"poly": [], "above": set(), "errors": []}
+    mode, target = None, None
+
+    def make_line(zh: str, vi: str, sp: str | None = None, given: str | None = None):
+        py = given or co.to_pinyin(zh)
+        line = {"sp": sp, "zh": zh, "py": py, "vi": vi} if sp else {"zh": zh, "py": py, "vi": vi}
+        gl = gloss(zh, py, known)
+        if gl:
+            line["gl"] = gl
+            report["above"].update(g[0] for g in gl)
+        if not given and any(c in co.POLY for c in zh):
+            singles = [w for w, p in co.segment(zh) if p == "" and w in co.POLY]
+            if singles:
+                report["poly"].append(f"{zh} => {py}  [{''.join(singles)}]")
+        return line
+
+    for n, line in b["lines"]:
+        where = f"hsk3-lessons.txt:{n}"
+        if line.startswith("group "):
+            h, ids = line[6:].split(":", 1)
+            gid, title = h.split(" ", 1)
+            o["sessions"].append({"id": gid, "titleVi": title.strip(), "vocabIds": ids.split()})
+            mode = None
+        elif re.match(r"^point \d+:", line):
+            num, note = line[6:].split(":", 1)
+            target = {"n": int(num), "noteVi": note.strip(), "examples": [], "wrong": [], "contrast": []}
+            o["points"].append(target)
+            mode = "point"
+        elif line.startswith("- ") and mode == "point":
+            body, given = co.split_py(line[2:])
+            zh, _, vi = body.partition("|")
+            target["examples"].append(make_line(zh.strip(), vi.strip(), None, given))
+        elif line.startswith("wrong:") and mode == "point":
+            body, given = co.split_py(line.split(":", 1)[1])
+            parts = [p.strip() for p in body.split("|")]
+            if len(parts) != 4:
+                report["errors"].append(f"{where} wrong needs 错句 | 对句 | Việt | vì sao")
+                continue
+            target["wrong"].append({"bad": parts[0], **make_line(parts[1], parts[2], None, given), "whyVi": parts[3]})
+        elif line.startswith("vs:") and mode == "point":
+            body, given = co.split_py(line.split(":", 1)[1])
+            parts = [p.strip() for p in body.split("|")]
+            if len(parts) != 3:
+                report["errors"].append(f"{where} vs needs 中文 | Việt | ghi chú")
+                continue
+            target["contrast"].append({**make_line(parts[0], parts[1], None, given), "noteVi": parts[2]})
+        elif line.startswith("dialogue:"):
+            title, _, ctx = line.split(":", 1)[1].partition("|")
+            target = {"titleVi": title.strip(), "contextVi": ctx.strip(), "lines": []}
+            if not ctx.strip():
+                target.pop("contextVi")
+            o["dialogues"].append(target)
+            mode = "dialogue"
+        elif line.startswith("reading:"):
+            o["reading"] = {"titleVi": line.split(":", 1)[1].strip(), "lines": []}
+            target, mode = o["reading"], "reading"
+        elif line.startswith("reflex:"):
+            body, given = co.split_py(line.split(":", 1)[1])
+            parts = [p.strip() for p in body.split("|")]
+            if len(parts) < 3:
+                report["errors"].append(f"{where} reflex needs prompt | zh | vi")
+                continue
+            r = {"promptVi": parts[0], **make_line(parts[1], parts[2], None, given)}
+            if len(parts) > 3 and parts[3]:
+                r["noteVi"] = parts[3]
+            o["reflexes"].append(r)
+            mode = None
+        elif line.startswith("frame:"):
+            fz, _, fv = line.split(":", 1)[1].partition("|")
+            target = {"frameZh": fz.strip(), "frameVi": fv.strip(), "slots": []}
+            if target["frameZh"].count("___") != 1:
+                report["errors"].append(f"{where} frame needs exactly one ___")
+            o["frames"].append(target)
+            mode = "frame"
+        elif line.startswith("- ") and mode == "frame":
+            body, given = co.split_py(line[2:])
+            slot, _, vi = body.partition("|")
+            ln = make_line(target["frameZh"].replace("___", slot.strip()), vi.strip(), None, given)
+            target["slots"].append({"zh": slot.strip(), "py": ln["py"], "vi": ln["vi"], **({"gl": ln["gl"]} if "gl" in ln else {})})
+        elif line.startswith("order:"):
+            body, given = co.split_py(line.split(":", 1)[1])
+            seq, _, vi = body.partition("|")
+            pieces = [p.strip() for p in seq.split("/") if p.strip()]
+            zh = "".join(pieces)
+            pieces = [re.sub(r"[。！？，]+$", "", p) for p in pieces]
+            if len(pieces) < 3 or not vi.strip():
+                report["errors"].append(f"{where} order needs 3+ pieces and Việt")
+                continue
+            o["exercises"].append({"kind": "order", "pieces": shuffled(pieces), **make_line(zh, vi.strip(), None, given)})
+            mode = None
+        elif line.startswith("choose:"):
+            body, given = co.split_py(line.split(":", 1)[1])
+            parts = [p.strip() for p in body.split("|")]
+            if len(parts) != 4 or parts[0].count("___") != 1:
+                report["errors"].append(f"{where} choose needs 句子(___) | *A / B | Việt | vì sao")
+                continue
+            opts = [x.strip() for x in parts[1].split("/")]
+            right = [k for k, x in enumerate(opts) if x.startswith("*")]
+            if len(right) != 1 or len(opts) < 2:
+                report["errors"].append(f"{where} choose needs exactly one starred option")
+                continue
+            opts = [x.lstrip("*") for x in opts]
+            full = parts[0].replace("___", opts[right[0]])
+            o["exercises"].append({"kind": "choose", "gapZh": parts[0], "options": opts, "correct": right[0],
+                                   **make_line(full, parts[2], None, given), "whyVi": parts[3]})
+            mode = None
+        elif line.startswith("translate:"):
+            body, given = co.split_py(line.split(":", 1)[1])
+            parts = [p.strip() for p in body.split("|")]
+            if len(parts) < 2:
+                report["errors"].append(f"{where} translate needs Việt | 中文")
+                continue
+            ex = {"kind": "translate", "promptVi": parts[0], **make_line(parts[1], parts[0], None, given)}
+            if len(parts) > 2 and parts[2]:
+                ex["whyVi"] = parts[2]
+            o["exercises"].append(ex)
+            mode = None
+        elif line.startswith("ask:"):
+            body, given = co.split_py(line.split(":", 1)[1])
+            parts = [p.strip() for p in body.split("|")]
+            if len(parts) != 3:
+                report["errors"].append(f"{where} ask needs 问题 | 答案 | Việt")
+                continue
+            q = make_line(parts[0], "", None, None)
+            a = make_line(parts[1], parts[2], None, given)
+            o["questions"].append({"qZh": q["zh"], "qPy": q["py"], **({"qGl": q["gl"]} if "gl" in q else {}), **a})
+            mode = None
+        elif mode == "dialogue":
+            body, given = co.split_py(line)
+            m = re.match(r"^([^:：|]{1,12})[:：]\s*(.+?)\s*\|\s*(.+)$", body)
+            if not m:
+                report["errors"].append(f"{where} dialogue line needs 'Speaker: 中文 | Việt'")
+                continue
+            target["lines"].append(make_line(m.group(2), m.group(3), m.group(1).strip(), given))
+        elif mode == "reading":
+            body, given = co.split_py(line)
+            zh, _, vi = body.partition("|")
+            if not vi.strip():
+                report["errors"].append(f"{where} reading line needs '中文 | Việt'")
+                continue
+            target["lines"].append(make_line(zh.strip(), vi.strip(), None, given))
+        else:
+            report["errors"].append(f"{where} unexpected line: {line[:40]}")
+
+    want = lesson["newVocabIds"]
+    ids = [i for s in o["sessions"] for i in s["vocabIds"]]
+    if ids != want:
+        missing = [co.BY_ID[i]["simplified"] for i in want if i not in ids]
+        extra = [i for i in ids if i not in want]
+        report["errors"].append(f"groups must list the lesson words once, in book order: missing {missing} extra {extra}"
+                                + ("" if missing or extra else " (order differs)"))
+    for s in o["sessions"]:
+        if len(s["vocabIds"]) > 10:
+            report["errors"].append(f"group {s['id']} has {len(s['vocabIds'])} words")
+    # Every language point of the book has a note and examples; with the handbook entries there are 4-8 or more.
+    book_points = {p["n"]: p for p in lesson["book"]["points"]}
+    have = {p["n"] for p in o["points"]}
+    for n in book_points:
+        if n not in have:
+            report["errors"].append(f"point {n} ({book_points[n]['nameZh']}) has no note")
+    for p in o["points"]:
+        bp = book_points.get(p["n"])
+        if not bp:
+            report["errors"].append(f"point {p['n']} is not in the book's contents")
+            continue
+        hb = sum(len(u.get("examples", [])) for i in bp["grammarIds"] for u in HANDBOOK.get(i, {}).get("usages", []))
+        if len(p["examples"]) < 2 or len(p["examples"]) + hb < 4:
+            report["errors"].append(f"point {p['n']}: {len(p['examples'])} examples here and {hb} in the handbook")
+        if not (p["wrong"] or p["contrast"] or any(HANDBOOK.get(i, {}).get("commonErrors") for i in bp["grammarIds"])):
+            report["errors"].append(f"point {p['n']}: no wrong/contrast pair here or in the handbook")
+    o["points"].sort(key=lambda p: p["n"])
+    if not o["dialogues"] or "reading" not in o:
+        report["errors"].append("needs at least one dialogue and a reading")
+    text = " ".join(l["zh"] for d in o["dialogues"] for l in d["lines"]) + " " + " ".join(l["zh"] for l in o.get("reading", {}).get("lines", []))
+    unused = [co.BY_ID[i]["simplified"] for i in want if co.BY_ID[i]["simplified"] not in text]
+    for k in ("frames", "exercises", "questions", "reflexes"):
+        if not o[k]:
+            o.pop(k)
+    return o, report, unused, len(want)
+
+
+def main(only):
+    os.makedirs(OUT_DIR, exist_ok=True)
+    written, failed = [], False
+    for b in co.parse(SRC):
+        if only and b["id"] not in only:
+            continue
+        o, rep, unused, total = compile_block(b)
+        nex = sum(len(p["examples"]) for p in o["points"])
+        print(f"--- {o['id']}: {len(o['sessions'])} groups, {len(o['points'])} points ({nex} examples), "
+              f"{sum(len(d['lines']) for d in o['dialogues'])} dialogue lines, {len(o.get('reading', {}).get('lines', []))} reading lines, "
+              f"{len(o.get('exercises', []))} exercises; lesson words in the texts {total - len(unused)}/{total}")
+        for e in rep["errors"]:
+            print("  ERROR", e)
+            failed = True
+        for p in rep["poly"]:
+            print("  check", p)
+        if rep["above"]:
+            print("  glossed:", " ".join(sorted(rep["above"])))
+        if unused:
+            print("  not in dialogue/reading:", " ".join(unused))
+        with open(os.path.join(OUT_DIR, o["id"] + ".json"), "w", encoding="utf-8", newline="\n") as fh:
+            json.dump(o, fh, ensure_ascii=False, indent=1)
+            fh.write("\n")
+        written.append(o["id"])
+    have = {f[:-5] for f in os.listdir(OUT_DIR) if f.endswith(".json") and f != "index.json"}
+    with open(os.path.join(OUT_DIR, "index.json"), "w", encoding="utf-8", newline="\n") as fh:
+        json.dump({"lessons": [l for l in ORDER if l in have]}, fh, ensure_ascii=False, indent=1)
+        fh.write("\n")
+    r = subprocess.run(["node", os.path.join(ROOT, "scripts", "v4", "finalize.ts"), "--dir=textbook-2026/lessons", *written], cwd=ROOT)
+    if failed or r.returncode:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main(set(sys.argv[1:]))

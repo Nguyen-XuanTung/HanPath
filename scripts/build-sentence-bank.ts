@@ -33,7 +33,7 @@ const root = new URL("../public/data/", import.meta.url);
 const read = (p: string): Raw => JSON.parse(readFileSync(new URL(p, root), "utf8"));
 
 interface Pooled { zh: string; py: string; vi: string; src: "vocab" | "grammar" | "dialogue" | "lesson"; ref: string; sp?: string; ownerIds: Set<string>; senseOf: Map<string, string>; level: number }
-interface Entry { id: string; w: string; L: number; py: string; pos: string; senses: number; vi: string; raw: Raw }
+interface Entry { id: string; w: string; L: number; py: string; pos: string; senses: number; vi: string; raw: Raw; extra?: true }
 
 const HAN = /\p{Script=Han}/u;
 const hanCount = (s: string) => Array.from(s).filter((c) => HAN.test(c)).length;
@@ -59,10 +59,14 @@ const entries: Entry[] = [];
 for (let L = 1; L <= 6; L++) for (const v of read(`vocab/hsk${L}.json`) as Raw[]) {
   entries.push({ id: v.id, w: v.simplified, L, py: v.pinyinDisplay ?? "", pos: v.pos ?? "", senses: (v.senses ?? []).length, vi: v.viMeaning ?? "", raw: v });
 }
+// Entries HanPath wrote for words of 新HSK教程3 that the HSK lists lack (服务台, 充电宝): level 0 (no HSK level in glosses);
+// they belong to the textbook track only.
+const extraVocab = existsSync(new URL("vocab/extra.json", root)) ? read("vocab/extra.json") as Raw[] : [];
+for (const v of extraVocab) entries.push({ id: v.id, w: v.simplified, L: 0, py: v.pinyinDisplay ?? "", pos: v.pos ?? "", senses: (v.senses ?? []).length, vi: v.viMeaning ?? "", raw: v, extra: true });
 const byWord = new Map<string, Entry[]>();
 for (const e of entries) byWord.set(e.w, [...(byWord.get(e.w) ?? []), e]);
 const wordLevel = new Map<string, number>();
-for (const e of entries) wordLevel.set(e.w, Math.min(wordLevel.get(e.w) ?? 9, e.L));
+for (const e of entries) if (!e.extra) wordLevel.set(e.w, Math.min(wordLevel.get(e.w) ?? 9, e.L));
 const maxLen = Math.max(...entries.map((e) => e.w.length));
 /**
  * Erhua words are often written without 儿 (面条 for 面条儿, 聊天 for 聊天儿, 小偷 for 小偷儿). Where no entry has the
@@ -202,10 +206,11 @@ function add(r: Raw | undefined, src: Pooled["src"], ref: string, level: number,
 }
 for (const e of entries) {
   const v = e.raw;
-  for (const s of v.senses ?? []) for (const x of s.examples ?? []) add(x, "vocab", x.id ?? e.id, e.L, e.id, s.senseId);
-  for (const x of v.examples ?? []) add(x, "vocab", x.id ?? e.id, e.L, e.id);
-  add(v.basicExample, "vocab", v.basicExample?.id ?? e.id, e.L, e.id);
-  add(v.advancedExample, "vocab", v.advancedExample?.id ?? e.id, e.L, e.id);
+  const L = e.L || 3;
+  for (const s of v.senses ?? []) for (const x of s.examples ?? []) add(x, "vocab", x.id ?? e.id, L, e.id, s.senseId);
+  for (const x of v.examples ?? []) add(x, "vocab", x.id ?? e.id, L, e.id);
+  add(v.basicExample, "vocab", v.basicExample?.id ?? e.id, L, e.id);
+  add(v.advancedExample, "vocab", v.advancedExample?.id ?? e.id, L, e.id);
 }
 for (let L = 1; L <= 6; L++) {
   for (const g of read(`grammar/handbook-hsk${L}.json`) as Raw[]) {
@@ -232,6 +237,19 @@ for (const id of overlayIndex.lessons as string[]) {
   for (const d of o.dialogues ?? []) for (const x of d.lines ?? []) line(x, x.sp);
   for (const x of o.reading?.lines ?? []) line(x);
   for (const x of o.reflexes ?? []) if (/\p{Script=Han}{3}/u.test(x.zh)) line(x);
+}
+
+// Lessons written for 新HSK教程3 (scripts/textbook2026/compile_lessons.py): texts, and the examples of each language point.
+const textbook = existsSync(new URL("curriculum/textbook-2026/hsk3.json", root)) ? read("curriculum/textbook-2026/hsk3.json") : { lessons: [] };
+const textbookLessons = textbook.lessons as Raw[];
+const textbookOverlays = existsSync(new URL("curriculum/textbook-2026/lessons/index.json", root)) ? read("curriculum/textbook-2026/lessons/index.json").lessons as string[] : [];
+for (const id of textbookOverlays) {
+  const o = read(`curriculum/textbook-2026/lessons/${id}.json`);
+  const line = (x: Raw, sp?: string) => add({ zh: x.zh, pinyin: x.py, vi: x.vi }, "lesson", id, 3, undefined, undefined, sp);
+  for (const d of o.dialogues ?? []) for (const x of d.lines ?? []) line(x, x.sp);
+  for (const x of o.reading?.lines ?? []) line(x);
+  for (const x of o.reflexes ?? []) if (/\p{Script=Han}{3}/u.test(x.zh)) line(x);
+  for (const pt of o.points ?? []) for (const x of [...pt.examples, ...pt.wrong, ...pt.contrast]) line(x);
 }
 
 // Sentences written for words that lacked easy ones (content/v4/sentences, compiled by scripts/v4/compile_sentences.py).
@@ -401,6 +419,7 @@ const levelOfPos = lessonOrder.map((id) => lessonLevel.get(id)!);
 /** Earliest lesson that teaches each written form. */
 const firstPos = new Map<string, number>();
 for (const e of entries) {
+  if (e.extra) continue;
   const p = lessonPos.get(lessonOf.get(e.id) ?? "");
   if (p === undefined) throw new Error("word without lesson: " + e.id);
   firstPos.set(e.w, Math.min(firstPos.get(e.w) ?? 9999, p));
@@ -414,6 +433,38 @@ const knownCharsAt: Array<Set<string>> = [];
   const acc = new Set<string>();
   for (let p = 0; p < lessonOrder.length; p++) { for (const w of byPos.get(p) ?? []) for (const c of w) acc.add(c); knownCharsAt.push(new Set(acc)); }
 }
+
+/**
+ * A learner's path through the lessons: what each position has taught. The HanPath 3.0 path is lessonOrder; the
+ * 新HSK教程3 path is the HSK 1-2 lessons (the course builds on HSK 1-2) and then the 18 lessons of the book, so a word
+ * of the book is read against the words of earlier book lessons, and an HSK 3 word the book has not taught yet is new.
+ */
+interface Track { name: string; order: string[]; levelOfPos: number[]; firstPos: Map<string, number>; knownCharsAt: Array<Set<string>>; idPos: (id: string) => number; grammarPos: Map<string, number> }
+function knownChars(order: string[], fp: Map<string, number>) {
+  const byPos = new Map<number, string[]>();
+  for (const [w, p] of fp) byPos.set(p, [...(byPos.get(p) ?? []), w]);
+  const acc = new Set<string>(), out: Array<Set<string>> = [];
+  for (let p = 0; p < order.length; p++) { for (const w of byPos.get(p) ?? []) for (const c of w) acc.add(c); out.push(new Set(acc)); }
+  return out;
+}
+const MAIN: Track = { name: "hp3", order: lessonOrder, levelOfPos, firstPos, knownCharsAt, idPos: (id) => lessonPos.get(lessonOf.get(id) ?? "") ?? 9999, grammarPos };
+const TEXTBOOK: Track = (() => {
+  const order = [...lessonOrder.filter((id) => lessonLevel.get(id)! <= 2), ...textbookLessons.map((l) => String(l.id))];
+  const pos = new Map(order.map((id, i) => [id, i]));
+  const ids = new Map<string, number>();
+  for (const e of entries) if (!e.extra && e.L <= 2) ids.set(e.id, lessonPos.get(lessonOf.get(e.id)!)!);
+  for (const l of textbookLessons) for (const id of l.newVocabIds as string[]) ids.set(id, Math.min(ids.get(id) ?? 9999, pos.get(l.id)!));
+  // Every written form has a position; a word this path never teaches is at 9999, so it stays new.
+  const fp = new Map<string, number>();
+  for (const e of entries) fp.set(e.w, Math.min(fp.get(e.w) ?? 9999, ids.get(e.id) ?? 9999));
+  for (const [base, e] of erhuaOf) fp.set(base, fp.get(e.w)!);
+  const gp = new Map<string, number>();
+  for (const [g, p] of grammarPos) if (p < 30) gp.set(g, p);
+  for (const l of textbookLessons) for (const g of l.grammarIds as string[]) if (!gp.has(g)) gp.set(g, pos.get(l.id)!);
+  return { name: "textbook2026", order, levelOfPos: order.map((id) => lessonLevel.get(id) ?? 3), firstPos: fp,
+    knownCharsAt: knownChars(order, new Map([...fp].filter(([, p]) => p < 9999))), idPos: (id) => ids.get(id) ?? 9999, grammarPos: gp };
+})();
+if (textbookLessons.length && lessonOrder.slice(0, 30).some((id) => (lessonLevel.get(id) ?? 9) > 2)) throw new Error("the textbook track expects 30 HSK 1-2 lessons first");
 
 // ---- proper names: Han characters read as part of a capitalised pinyin word (Wáng, Dàwèi)
 // 1 = inside a sentence, 2 = at a sentence start, where a capital does not prove a name.
@@ -479,7 +530,7 @@ for (const [key, p] of pool) for (const [owner, senseId] of p.senseOf) {
 // ---- grammar constructions whose words a learner may know before the construction is taught (越……越……,
 // 不是……吗？, 对……来说): read from the headwords of grammar/hsk1-6.json, placed at the first lesson that teaches them.
 // Single grammar words (把, 被, 即使) are vocabulary and already count as untaught words until their lesson.
-interface Construction { rx: RegExp; pos: number; label: string }
+interface Construction { rx: RegExp; pos: number; label: string; at: Map<Track, number> }
 const constructions: Construction[] = [];
 {
   const byRx = new Map<string, Construction>();
@@ -520,10 +571,16 @@ const constructions: Construction[] = [];
       // The lesson that teaches 越 or 既 as a word shows them in 越……越 and 既……又: a construction is also met from the
       // first lesson teaching one of its words of the construction's level or above (not 不是 in 不是……吗, an HSK 1 word).
       const lv = g.introLevel ?? g.hskLevel;
-      const viaWord = Math.min(...parts.flatMap((q) => q.alts).filter((w) => (wordLevel.get(w) ?? 0) >= lv).map((w) => firstPos.get(w) ?? 9999));
-      const at = Math.min(pos, viaWord);
+      const placed = new Map<Track, number>();
+      for (const tr of [MAIN, TEXTBOOK]) {
+        const own = tr.grammarPos.get(g.id) ?? (tr === MAIN ? pos : tr.levelOfPos.findIndex((l) => l === (g.introLevel ?? g.hskLevel)));
+        const viaWord = Math.min(...parts.flatMap((q) => q.alts).filter((w) => (wordLevel.get(w) ?? 0) >= lv).map((w) => tr.firstPos.get(w) ?? 9999));
+        placed.set(tr, Math.min(own < 0 ? 9999 : own, viaWord));
+      }
+      const at = placed.get(MAIN)!;
       const prev = byRx.get(rx);
-      if (!prev || at < prev.pos) byRx.set(rx, { rx: new RegExp(rx, "u"), pos: at, label: a.replace(/\s+/g, "") });
+      if (!prev) byRx.set(rx, { rx: new RegExp(rx, "u"), pos: at, label: a.replace(/\s+/g, ""), at: placed });
+      else for (const [tr, p] of placed) if (p < prev.at.get(tr)!) { prev.at.set(tr, p); if (tr === MAIN) prev.pos = p; }
     }
   }
   constructions.push(...byRx.values());
@@ -552,11 +609,11 @@ interface Reading { cov: number; unknown: string[]; skeleton: string; weight: nu
  * the words not yet taught (weighted by how far above the lesson's level they are), and the grammar
  * constructions taught only in a later lesson.
  */
-function readAt(key: string, pos: number): Reading {
+function readAt(key: string, pos: number, tr: Track = MAIN): Reading {
   const info = tokenInfo.get(key)!;
   const mask = nameMask.get(key)!;
-  const kc = knownCharsAt[pos]!;
-  const L = levelOfPos[pos]!;
+  const kc = tr.knownCharsAt[pos]!;
+  const L = tr.levelOfPos[pos]!;
   let known = 0, total = 0, k = 0, weight = 0;
   const unknown: string[] = [];
   let skeleton = "";
@@ -564,8 +621,8 @@ function readAt(key: string, pos: number): Reading {
     const len = Array.from(t.w).length;
     total += len;
     // Same form and reading, other word (content/v4/homographs.txt): 两 "lạng" is taught at hp3-h4-10, long after 两 "hai".
-    const chosen = t.ids.length && t.ids.every((id) => homographs.has(id)) ? t.ids.map((id) => lessonPos.get(lessonOf.get(id) ?? "") ?? 9999) : [];
-    const fp = chosen.length ? Math.min(...chosen) : firstPos.get(t.w);
+    const chosen = t.ids.length && t.ids.every((id) => homographs.has(id)) ? t.ids.map((id) => tr.idPos(id)) : [];
+    const fp = chosen.length ? Math.min(...chosen) : tr.firstPos.get(t.w);
     const ms = mask.slice(k, k + len);
     const isName = ms.length === len && (ms.every((x) => x === 1) || (ms.every((x) => x > 0) && fp === undefined));
     // A compound no entry owns (尺码, 上海) reads as known once all its characters are.
@@ -581,7 +638,7 @@ function readAt(key: string, pos: number): Reading {
     skeleton += isName ? "N" : t.w;
     k += len;
   }
-  const grammar = (constructionsIn.get(key) ?? []).filter((c) => c.pos > pos).map((c) => c.label);
+  const grammar = (constructionsIn.get(key) ?? []).filter((c) => (c.at.get(tr) ?? c.pos) > pos).map((c) => c.label);
   return { cov: total ? known / total : 1, unknown, skeleton, weight, grammar };
 }
 
@@ -600,10 +657,10 @@ const clauseCount = (zh: string) => 1 + (zh.replace(/[，,；;：:]+\s*$/, "").m
 const LEANS = new Set(["那么", "所以", "但是", "可是", "不过", "而且", "然后", "因此", "于是", "另外", "还有"]);
 const REPLY = /^(对|是啊|是的|好的|好吧|那)[，,！!]|^那(我|你|咱|就)/;
 interface Difficulty extends Reading { n: number; clauses: number; leans: number; score: number; basic: boolean }
-function difficultyAt(key: string, pos: number): Difficulty {
-  const r = readAt(key, pos);
+function difficultyAt(key: string, pos: number, tr: Track = MAIN): Difficulty {
+  const r = readAt(key, pos, tr);
   const zh = pool.get(key)!.zh;
-  const L = levelOfPos[pos]!;
+  const L = tr.levelOfPos[pos]!;
   const n = hanCount(zh), clauses = clauseCount(zh);
   const first = tokenInfo.get(key)!.tokens[0]?.w ?? "";
   // Two speakers in one line (A: …… B: ……) also read as a scene more than as one sentence.
@@ -687,19 +744,25 @@ const shardBytes: number[] = [];
 const wordsByLesson = new Map<string, Entry[]>();
 /** Per lesson: the sentences its word pages show first (three per word), then all of them. */
 const shownFirst = new Map<string, string[]>(), shownAll = new Map<string, string[]>();
-for (const e of entries) wordsByLesson.set(lessonOf.get(e.id)!, [...(wordsByLesson.get(lessonOf.get(e.id)!) ?? []), e]);
+for (const e of entries) if (!e.extra) wordsByLesson.set(lessonOf.get(e.id)!, [...(wordsByLesson.get(lessonOf.get(e.id)!) ?? []), e]);
+// The 3.0 lessons, then the lessons of 新HSK教程3 read on their own track (their files sit beside the 3.0 ones).
+const jobs = [
+  ...lessonOrder.map((lesson) => ({ lesson, ws: wordsByLesson.get(lesson) ?? [], pos: lessonPos.get(lesson)!, L: lessonLevel.get(lesson)!, tr: MAIN })),
+  ...textbookLessons.map((l) => ({ lesson: String(l.id), ws: (l.newVocabIds as string[]).map((id) => entryById.get(id)!), pos: TEXTBOOK.order.indexOf(String(l.id)), L: 3, tr: TEXTBOOK }))
+];
+const textbookIndex: Record<string, string[]> = {};
+/** Textbook lessons: words with fewer than 3 basic sentences, and first sentences with a word not taught yet. */
+const textbookAudit = { words: 0, wordsUnder3Basic: [] as string[], firstUntaught: 0, firstChars: 0 };
 
-for (const lesson of lessonOrder) {
-  const ws = wordsByLesson.get(lesson);
-  if (!ws?.length) continue;
-  const pos = lessonPos.get(lesson)!;
-  const L = lessonLevel.get(lesson)!;
+for (const { lesson, ws, pos, L, tr } of jobs) {
+  if (!ws.length) continue;
+  const main = tr === MAIN;
   const sentences: Raw[] = [];
   const index = new Map<string, number>();
   const words: Record<string, Array<number | [number, string]>> = {};
   const basicCount: Record<string, number> = {};
   const readings = new Map<string, Difficulty>();
-  const reading = (k: string) => readings.get(k) ?? readings.set(k, difficultyAt(k, pos)).get(k)!;
+  const reading = (k: string) => readings.get(k) ?? readings.set(k, difficultyAt(k, pos, tr)).get(k)!;
   const put = (key: string) => {
     if (index.has(key)) return index.get(key)!;
     const p = pool.get(key)!;
@@ -719,7 +782,7 @@ for (const lesson of lessonOrder) {
     if (gl.length) row.gl = gl;
     sentences.push(row);
     index.set(key, sentences.length - 1);
-    stats.bySource[p.src] = (stats.bySource[p.src] ?? 0) + 1;
+    if (main) stats.bySource[p.src] = (stats.bySource[p.src] ?? 0) + 1;
     return sentences.length - 1;
   };
   for (const e of ws) {
@@ -774,6 +837,13 @@ for (const lesson of lessonOrder) {
       const sense = pool.get(k)!.senseOf.get(e.id);
       return sense ? [i, sense] : i;
     });
+    if (!main) {
+      textbookAudit.words++;
+      if (basicCount[e.id]! < 3) textbookAudit.wordsUnder3Basic.push(`${lesson}:${e.w}`);
+      if (ordered[0]?.r.unknown.length) textbookAudit.firstUntaught++;
+      textbookAudit.firstChars += ordered[0]?.n ?? 0;
+      continue;
+    }
     stats.words++; stats.own += ordered.filter((c) => c.own).length; stats.added += ordered.filter((c) => !c.own).length; stats.perWord.push(ordered.length);
     if (e.L >= 3) {
       audit.words++; audit.refs += ordered.length; audit.basicRefs += basicCount[e.id]!;
@@ -795,9 +865,10 @@ for (const lesson of lessonOrder) {
       });
     }
   }
-  stats.sentences += sentences.length;
   const body = JSON.stringify({ version: 3, lesson, level: L, words, basic: basicCount, sentences });
   writeFileSync(new URL(`sentences/lessons/${lesson}.json`, root), body);
+  if (!main) { textbookIndex[lesson] = ws.map((e) => e.id); continue; }
+  stats.sentences += sentences.length;
   shardIndex[lesson] = ws.map((e) => e.id); shardBytes.push(body.length);
 }
 // Authored sentences must contain their word, align with their pinyin and be basic at the word's lesson.
@@ -819,11 +890,12 @@ console.log("segmentation rules", segRules.length, "opaque words", opaqueWords.s
 // HSK 3.0 dropped (唱歌, 火车站...), are in content/v4/hsk2-2010-levels-1-2.txt.
 // tier 1: several characters, all met in the old lists (他们, 洗手间); tier 2: one character met inside an old word,
 // now a word of its own (说 from 说话, 站 from 火车站); tier 3: a character the old lists never had (楼, 舒服).
-const oldList = (e: Entry) => typeof e.raw.legacyHsk2Level === "number" && e.raw.legacyHsk2Level <= 2;
 const oldWords = readFileSync(new URL("../content/v4/hsk2-2010-levels-1-2.txt", import.meta.url), "utf8")
   .split(/\r?\n/).map((s) => s.trim()).filter((s) => s && !s.startsWith("#"));
+// The old lists themselves decide: 哪儿/那儿/这儿 are written 哪/那/这 in the tags but were taught (哪（哪儿）in the 2012 list).
+const oldList = (e: Entry) => (typeof e.raw.legacyHsk2Level === "number" && e.raw.legacyHsk2Level <= 2) || oldWords.includes(e.w);
 const oldChars = new Set(oldWords.join(""));
-const supplement = entries.filter((e) => e.L <= 2 && !oldList(e));
+const supplement = entries.filter((e) => !e.extra && e.L <= 2 && !oldList(e));
 const tierOf = (w: string) => (!Array.from(w).every((c) => oldChars.has(c)) ? 3 : Array.from(w).length === 1 ? 2 : 1);
 const supplementIds = new Set(supplement.map((e) => e.id));
 const lessonLines = new Map<string, string[]>();
@@ -869,6 +941,50 @@ const compoundsByLesson: Record<string, string[]> = {};
     for (const id of take) left.delete(id);
   });
 }
+// The 新HSK教程3 path shows each word once, in the first book lesson that uses it (its texts, else the first three
+// sentences of its word pages, else any of them); tier 1 words at most COMPOUNDS_PER_LESSON a lesson. The bridge page
+// groups the words by the book lesson that first needs them: learn them in the order the book will use them.
+const textbookFirstUse: Record<string, string> = {};
+const textbookGroups: Array<{ id: string; from: number | null; to: number | null; vocabIds: string[] }> = [];
+{
+  const tb = textbookLessons.map((l) => String(l.id));
+  const first = new Map<string, string>();
+  for (const lesson of tb) for (const k of lessonLines.get(lesson) ?? []) for (const t of tokenInfo.get(k)?.tokens ?? []) for (const id of t.ids)
+    if (supplementIds.has(id) && !first.has(id)) first.set(id, lesson);
+  for (const shown of [shownFirst, shownAll]) for (const e of supplement) {
+    if (first.has(e.id)) continue;
+    const lesson = tb.find((l) => (shown.get(l) ?? []).some((k) => tokenInfo.get(k)!.tokens.some((t) => t.ids.includes(e.id))));
+    if (lesson) first.set(e.id, lesson);
+  }
+  for (const lesson of tb) {
+    const here = supplement.filter((e) => first.get(e.id) === lesson);
+    const main = here.filter((e) => tierOf(e.w) >= 2).map((e) => e.id);
+    const compounds = here.filter((e) => tierOf(e.w) === 1).map((e) => e.id).slice(0, COMPOUNDS_PER_LESSON);
+    if (main.length) backgroundByLesson[lesson] = main;
+    if (compounds.length) compoundsByLesson[lesson] = compounds;
+  }
+  for (const [id, lesson] of first) textbookFirstUse[id] = lesson;
+  const at = (e: Entry) => { const l = first.get(e.id); return l ? tb.indexOf(l) : 99; };
+  const sorted = [...supplement].sort((a, b) => at(a) - at(b) || lessonPos.get(lessonOf.get(a.id)!)! - lessonPos.get(lessonOf.get(b.id)!)!);
+  // Buckets by first lesson, merged while under 8 words and split above 12.
+  let cur: Entry[] = [];
+  const flush = () => {
+    if (!cur.length) return;
+    const parts = Math.ceil(cur.length / 12), size = Math.ceil(cur.length / parts);
+    for (let i = 0; i < cur.length; i += size) {
+      const chunk = cur.slice(i, i + size);
+      const ls = chunk.map(at).filter((n) => n < 99);
+      textbookGroups.push({ id: "b" + String(textbookGroups.length + 1).padStart(2, "0"), from: ls.length ? Math.min(...ls) + 1 : null, to: ls.length ? Math.max(...ls) + 1 : null, vocabIds: chunk.map((e) => e.id) });
+    }
+    cur = [];
+  };
+  for (const e of sorted) {
+    if (cur.length >= 8 && at(e) !== at(cur[cur.length - 1]!)) flush();
+    if (cur.length && (at(e) === 99) !== (at(cur[cur.length - 1]!) === 99)) flush();
+    cur.push(e);
+  }
+  flush();
+}
 const backgroundFile = {
   version: 1,
   builtBy: "scripts/build-sentence-bank.ts",
@@ -878,6 +994,9 @@ const backgroundFile = {
   words: supplement.map((e) => ({ id: e.id, w: e.w, py: e.py, vi: shortVi(e.vi), L: e.L, lesson: lessonOf.get(e.id), tier: tierOf(e.w) })),
   lessons: backgroundByLesson,
   compounds: compoundsByLesson,
+  textbookFirstUse,
+  textbookGroups,
+  textbookAbout: "新HSK教程3: lessons and compounds of nhsk2026-h3-NN hold each word once, at its first use; groups follow that order (from/to: book lessons, null: no book lesson uses them)",
   compoundsAbout: `the one lesson that shows each tier 1 word, at most ${COMPOUNDS_PER_LESSON} a lesson unless a word has no later lesson that uses it`
 };
 writeFileSync(new URL("curriculum/v4/background-hsk2.json", root), JSON.stringify(backgroundFile));
@@ -889,11 +1008,13 @@ writeFileSync(new URL("curriculum/v4/background-hsk2.json", root), JSON.stringif
     "| placed by word-page sentences:", fromSentences, "| in no lesson:", unplaced.join(" ") || "none",
     "| tier 1 words shown:", Object.values(compoundsByLesson).flat().length, "max a lesson:", Math.max(...Object.values(compoundsByLesson).map((x) => x.length)));
 }
-writeFileSync(new URL("curriculum/lesson-words.json", root), JSON.stringify({ version: 1, lessons: shardIndex }));
+console.log("textbook track:", Object.keys(textbookIndex).length, "lessons,", textbookAudit.words, "words; fewer than 3 basic sentences:", textbookAudit.wordsUnder3Basic.length,
+  textbookAudit.wordsUnder3Basic.join(" "), "| first sentence with an untaught word:", textbookAudit.firstUntaught, "| bridge words placed:", Object.keys(textbookFirstUse).length, "of", supplement.length, "in", textbookGroups.length, "groups");
+writeFileSync(new URL("curriculum/lesson-words.json", root), JSON.stringify({ version: 1, lessons: shardIndex, textbook2026: textbookIndex }));
 // Full vocabulary entries per lesson, same content as vocab/hskN.json.
 rmSync(new URL("vocab/lessons/", root), { recursive: true, force: true });
 mkdirSync(new URL("vocab/lessons/", root), { recursive: true });
-for (const [lesson, ids] of Object.entries(shardIndex)) {
+for (const [lesson, ids] of [...Object.entries(shardIndex), ...Object.entries(textbookIndex)]) {
   writeFileSync(new URL(`vocab/lessons/${lesson}.json`, root), JSON.stringify(ids.map((id) => entryById.get(id)!.raw)));
 }
 const per = stats.perWord.sort((a, b) => a - b);
@@ -910,6 +1031,10 @@ const manifest = {
   words: stats.words, ownSentences: stats.own, addedSentences: stats.added, sentenceRows: stats.sentences, droppedNameSwaps: stats.droppedNameSwaps,
   perWord: { min: per[0], median: per[Math.floor(per.length / 2)], max: per[per.length - 1] },
   authoredSentences: authored.length, authoredProblems: authoredProblems.length,
+  textbook2026: { lessons: Object.keys(textbookIndex).length, words: textbookAudit.words, wordsWithFewerThan3Basic: textbookAudit.wordsUnder3Basic.length,
+    firstSentenceWithUntaughtWords: textbookAudit.words ? +(textbookAudit.firstUntaught / textbookAudit.words).toFixed(3) : 0,
+    firstSentenceMeanChars: textbookAudit.words ? +(textbookAudit.firstChars / textbookAudit.words).toFixed(1) : 0,
+    about: "新HSK教程3 lessons read on their own track: HSK 1-2 lessons, then the book's lessons in order" },
   hsk3to6: { words: audit.words, sentenceRefs: audit.refs, basicShare: +(audit.basicRefs / audit.refs).toFixed(3), wordsWithoutBasic: audit.wordsNoBasic, wordsWithFewerThan3Basic: audit.wordsUnder3Basic },
   hsk3to6FirstView: {
     about: "the first three sentences of each word page",

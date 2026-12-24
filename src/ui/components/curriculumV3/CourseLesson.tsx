@@ -9,14 +9,15 @@ import { scheduleLearnedWords } from "@domain/fsrs/learnedWords";
 import { knownIds } from "@domain/learner/knownWords";
 import { LessonBackground } from "@ui/components/learn/BackgroundWords";
 import { loadCurriculumV3Lesson, loadCurriculumV3Index, type CurriculumV3Lesson, type CurriculumV3Section } from "@infra/data/curriculumV3";
-import { loadVocabForIds } from "@infra/data/vocabLoader";
+import { loadVocabForLesson } from "@infra/data/vocabLoader";
 import { getCurriculumV3Targets } from "@domain/sync/curriculumV3Migration";
 import { InteractiveReader } from "@ui/components/reader/InteractiveReader";
 import { PicturePractice } from "@ui/components/visualLearning";
 import { useAppState } from "@ui/context/AppStateContext";
 import { loadLessonOverlay, loadWordNotes, type LessonOverlay, type WordNote } from "@infra/data/learnData";
 import { WordStudy } from "@ui/components/learn/WordStudy";
-import { GrammarFocus, useLessonGrammar } from "@ui/components/learn/GrammarFocus";
+import { Frame, GrammarFocus, useLessonGrammar } from "@ui/components/learn/GrammarFocus";
+import { TextbookFolio, TextbookGrammar, TextbookNames, TextbookPractice } from "./TextbookParts";
 import { ReadAloud, useSentenceView, ViewToggles } from "@ui/components/learn/ReadAloud";
 import { lessonDialogueLines, lessonGroups, lessonReadingLines } from "@ui/components/learn/practiceSets";
 import { speakOnce } from "@ui/components/learn/speech";
@@ -125,13 +126,15 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
   const [orders,setOrders]=useState<Record<number,number[]>>({});
   const [attempts,setAttempts]=useState<Record<number,string>>({});
   const [revealed,setRevealed]=useState<Record<number,boolean>>({});
-  const focus=useLessonGrammar(lesson,overlay,step===1);
+  // Lessons of 新HSK教程3 show every language point of the book instead of one handbook entry.
+  const textbook=Boolean(lesson.book);
+  const focus=useLessonGrammar(lesson,overlay,step===1&&!textbook);
   const section=lesson.sections[step]!;
   const group=groups[session]!;
   const item=vocab.get(group.vocabIds[word]??"");
   useEffect(()=>{let live=true;setWordState("loading");
-    void loadVocabForIds(lesson.newVocabIds,level).then(rows=>{if(live){setVocab(new Map(rows.map(x=>[x.id,x])));setWordState(rows.length?"ready":"failed");}}).catch(()=>{if(live)setWordState("failed");});
-    return()=>{live=false;};},[lesson.newVocabIds,level,wordTry]);
+    void loadVocabForLesson(lesson.id,lesson.newVocabIds,level).then(rows=>{if(live){setVocab(new Map(rows.map(x=>[x.id,x])));setWordState(rows.length?"ready":"failed");}}).catch(()=>{if(live)setWordState("failed");});
+    return()=>{live=false;};},[lesson.id,lesson.newVocabIds,level,wordTry]);
   useEffect(()=>{let live=true;void loadWordNotes().then(n=>{if(live)setNotes(n);}).catch(()=>undefined);return()=>{live=false;};},[]);
   useEffect(()=>{ if(step===0) document.querySelector(".hp-chapter-body")?.scrollIntoView({block:"start",behavior:"auto"}); },[step,session,word]);
 
@@ -174,7 +177,9 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
   const response=val(section,"modelAnswerZh","sampleAnswerZh","basicAnswerZh","shortAnswerZh","answerZh");
   const lastWord=word===group.vocabIds.length-1;
   const rawFocus=lesson.sections[0]?.content.focusVocabIds;
-  const wordRole=item&&Array.isArray(rawFocus)&&rawFocus.includes(item.id)
+  const bookWord=item?lesson.book?.words.find(w=>w.id===item.id):undefined;
+  const BOOK_ROLE={ext:"Từ mở rộng của sách, trên cấp HSK 3",add:"Sách dùng từ này nhưng đề cương HSK không có; HanPath soạn mục từ",old:"Từ HSK 1–2, sách dạy thêm cách dùng này",bridge:"Từ HSK 1–2 mới so với chuẩn cũ",new:undefined} as const;
+  const wordRole=bookWord?BOOK_ROLE[bookWord.kind]:item&&Array.isArray(rawFocus)&&rawFocus.includes(item.id)
     ? "Từ trọng tâm của bài"
     : lesson.id==="hp3-h6-03"&&item?.id==="v-4017"
       ? "Từ học bổ sung. Hội thoại và bài đọc về chọn mẫu không sử dụng từ này."
@@ -192,9 +197,11 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
       <p className="hp-chapter-folio">HSK {level} <span aria-hidden="true">/</span> Bài {String(lesson.ordinal).padStart(2,"0")}</p>
       <h1 id="course-lesson-title">{lesson.titleVi}</h1>
       <p lang="zh-Hans" className="hp-chapter-subtitle">{lesson.titleZh}</p>
+      <TextbookFolio lesson={lesson}/>
       <p className="hp-chapter-goal">{lesson.goalVi}</p>
       <p><Link className="hp-link" to={"/practice?set=lesson:"+lesson.id}><Headphones size={16} aria-hidden="true"/>&nbsp;Nghe và đọc theo cả bài</Link></p>
       <LessonBackground lessonId={lesson.id} level={level}/>
+      <TextbookNames lesson={lesson}/>
     </header>
     <nav aria-label="Các phần của bài" className="hp-chapter-toc">{lesson.sections.map((s,i)=><button type="button" key={s.id} aria-current={i===step?"step":undefined} onClick={()=>{setGroupDone(null);void move(i);}}><span className="hp-chapter-index" aria-hidden="true">0{i+1}</span>{STEP_TITLES[i]??s.titleVi}{done.includes(s.id)&&<><Check size={14} strokeWidth={2.5} className="hp-chapter-done" aria-hidden="true"/><span className="sr-only"> · Đã học</span></>}</button>)}</nav>
     <article className="hp-chapter-body"><div className="hp-chapter-running"><h2>{STEP_TITLES[step]??section.titleVi}</h2>
@@ -211,14 +218,18 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
         {i+1}. {g.titleVi}{done.includes(g.id)?" (đã xong)":""}</button>)}</div>
       <div className="hp-group-list" role="group" aria-label={"Các từ trong nhóm "+group.titleVi}>{group.vocabIds.map((id,i)=><button key={id} type="button" className="hp-chip" lang="zh-Hans" aria-pressed={i===word} aria-label={(vocab.get(id)?.simplified??id)+", từ "+(i+1)} onClick={()=>void move(0,session,i)}>{vocab.get(id)?.simplified??"…"}</button>)}</div>
       <p aria-live="polite" className="hp-muted">Từ {word+1} trong {group.vocabIds.length}{wordRole?" · "+wordRole:""}</p>
-      {item?<WordStudy key={item.id} v={item} note={notes[item.id]}/>
+      {item?<WordStudy key={item.id} v={item} note={notes[item.id]} focus={textbook?{lessonId:lesson.id,...(bookWord?.sense?{sense:bookWord.sense}:{}),...(bookWord?.noteVi?{noteVi:bookWord.noteVi}:{})}:undefined}/>
         :wordState==="loading"?<p>Đang mở từ vựng…</p>:<p role="alert">Chưa tải được từ vựng. <button type="button" className={button} onClick={()=>setWordTry(n=>n+1)}>Thử lại</button></p>}
       <div className="hp-group-nav"><button type="button" className="hp-btn-ghost" disabled={word===0&&session===0} onClick={()=>void (word>0?move(0,session,word-1):move(0,session-1,groups[session-1]!.vocabIds.length-1))}>Từ trước</button>
         {lastWord?<button type="button" className="hp-btn" disabled={!item} onClick={()=>void finishGroup()}>{mode==="review"?(session<groups.length-1?"Nhóm tiếp":"Sang ngữ pháp"):"Xong nhóm này"}</button>:
         <button type="button" className="hp-btn" disabled={!item} onClick={()=>void move(0,session,word+1)}>Từ tiếp</button>}</div>
       {mode==="full"&&item&&<details className="hp-chapter-further"><summary>Luyện bằng hình ảnh</summary><div className={touchControls+" [&_button]:m-1 [&_button]:rounded-md [&_button]:border [&_button]:px-3"}><PicturePractice level={level} vocabIds={group.vocabIds}/></div></details>}
     </>}
-    {step===1&&<>
+    {step===1&&textbook&&<>
+      <TextbookGrammar lesson={lesson} overlay={overlay}/>
+      {overlay?.frames?.length?<section className="hp-block"><h3>Tự thay vào</h3>{overlay.frames.map(f=><Frame key={f.frameZh} f={f}/>)}</section>:null}
+    </>}
+    {step===1&&!textbook&&<>
       {focus===undefined&&<p role="status">Đang mở ngữ pháp…</p>}
       {focus?<GrammarFocus g={focus} level={level} overlay={overlay} from={lesson.titleVi}/>:focus===null&&<><p lang="zh-Hans" className="text-xl">{val(section,"pattern","patternZh")}</p><p>{val(section,"explanationVi")}</p>
         {section.lines.map((l,i)=><blockquote key={i}><p lang="zh-Hans">{l.zh}</p><p>{l.vi}</p><button type="button" className="hp-icon-btn" aria-label={"Nghe "+l.zh} onClick={()=>speakOnce(l.zh,0.8)}><Volume2 size={18} aria-hidden="true"/></button></blockquote>)}</>}
@@ -231,6 +242,7 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
       {question&&<p>{question}</p>}{response&&<details><summary className="min-h-11 cursor-pointer py-2.5">Xem một cách trả lời</summary><p lang="zh-Hans">{response}</p></details>}</>}
     {step===4&&<>
       {overlay?.reflexes?.length?<section className="hp-block"><h3>Gặp tình huống, nói ngay</h3><p className="hp-muted">Đọc tình huống, tự nói thành tiếng, rồi mới mở câu mẫu để so.</p><Reflexes items={overlay.reflexes}/></section>:null}
+      {textbook&&overlay&&<TextbookPractice overlay={overlay}/>}
       {section.exercises.length>0&&<h3>Bài tập của bài</h3>}
       {section.exercises.map((ex,i)=>{
       const order=orders[i]??[];

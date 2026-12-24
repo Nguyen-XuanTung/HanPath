@@ -1,0 +1,603 @@
+{
+ "id": "nhsk2026-h3-02",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath",
+  "basis": "Từ và điểm ngôn ngữ của bài 2 sách 新HSK教程3 (2026); câu, hội thoại và bài đọc HanPath viết mới, không chép từ sách",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Vào quán, gọi đồ uống",
+   "vocabIds": [
+    "v-545",
+    "v-949",
+    "v-610",
+    "v-732",
+    "v-1432",
+    "v-938",
+    "v-664",
+    "v-632",
+    "v-956"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Bát đũa và món ăn",
+   "vocabIds": [
+    "v-845",
+    "v-741",
+    "v-825",
+    "v-869",
+    "v-766",
+    "v-814",
+    "v-553",
+    "v-692",
+    "v-941",
+    "v-687"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Đồ ăn mang về",
+   "vocabIds": [
+    "v-967",
+    "v-540",
+    "v-913",
+    "v-866",
+    "v-619",
+    "v-580",
+    "v-975",
+    "v-620",
+    "v-699"
+   ]
+  }
+ ],
+ "points": [
+  {
+   "n": 1,
+   "noteVi": "Nói một người, một vật có cùng lúc hai đặc điểm: \"vừa… vừa…\". Hai vế thường cùng chiều, cùng tốt (又便宜又好吃) hoặc cùng không tốt (又饿又渴). Sau mỗi 又 là tính từ hoặc động từ, thường không thêm 很.",
+   "examples": [
+    {
+     "zh": "我又饿又渴，我们快点儿点菜吧。",
+     "py": "Wǒ yòu è yòu kě, wǒmen kuài diǎnr diǎn cài ba.",
+     "vi": "Mình vừa đói vừa khát, mình gọi món nhanh đi."
+    },
+    {
+     "zh": "这家饭馆的菜又便宜又好吃。",
+     "py": "Zhè jiā fànguǎn de cài yòu piányi yòu hǎochī.",
+     "vi": "Món ở quán này vừa rẻ vừa ngon."
+    },
+    {
+     "zh": "方便面又方便又简单。",
+     "py": "Fāngbiànmiàn yòu fāngbiàn yòu jiǎndān.",
+     "vi": "Mì ăn liền vừa tiện vừa đơn giản."
+    }
+   ],
+   "wrong": [],
+   "contrast": [
+    {
+     "zh": "他今天又来了。",
+     "py": "Tā jīntiān yòu lái le.",
+     "vi": "Hôm nay anh ấy lại đến.",
+     "noteVi": "又 đứng một mình trước động từ nghĩa là \"lại\" (việc đã xảy ra lặp lại), không phải \"vừa… vừa…\"."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "noteVi": "Từ để hỏi + 都 (hoặc 也) nghĩa là \"bất cứ… cũng\": 谁都 (ai cũng), 什么都 (cái gì cũng), 哪儿都 (đâu cũng). Câu phủ định hay dùng 也: 什么也不想吃 \"chẳng muốn ăn gì cả\". 都/也 luôn đứng sau từ để hỏi, ngay trước động từ.",
+   "examples": [
+    {
+     "zh": "我太饿了，什么都想吃。",
+     "py": "Wǒ tài è le, shénme dōu xiǎng chī.",
+     "vi": "Mình đói quá, cái gì cũng muốn ăn."
+    },
+    {
+     "zh": "这个菜很简单，谁都会做。",
+     "py": "Zhège cài hěn jiǎndān, shéi dōu huì zuò.",
+     "vi": "Món này rất đơn giản, ai cũng biết làm."
+    },
+    {
+     "zh": "他不饿，什么也不想吃。",
+     "py": "Tā bú è, shénme yě bù xiǎng chī.",
+     "vi": "Anh ấy không đói, chẳng muốn ăn gì cả."
+    },
+    {
+     "zh": "周末哪儿都有很多人。",
+     "py": "Zhōumò nǎr dōu yǒu hěn duō rén.",
+     "vi": "Cuối tuần đâu đâu cũng đông người.",
+     "gl": [
+      [
+       "周末",
+       "zhōumò",
+       "cuối tuần",
+       3
+      ]
+     ]
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "都谁喜欢吃蛋糕。",
+     "zh": "谁都喜欢吃蛋糕。",
+     "py": "Shéi dōu xǐhuan chī dàngāo.",
+     "vi": "Ai cũng thích ăn bánh ngọt.",
+     "whyVi": "都 đứng sau từ để hỏi, ngay trước động từ; không đặt 都 lên đầu câu."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 3,
+   "noteVi": "Hai từ để hỏi giống nhau ở hai vế chỉ cùng một người, một vật: \"muốn… gì thì… nấy\". Vế sau thường có 就. Tiếng Việt nói \"món đó, chỗ đó\", tiếng Trung lặp lại đúng từ để hỏi: 你想吃什么就点什么.",
+   "examples": [
+    {
+     "zh": "你想喝什么就点什么。",
+     "py": "Nǐ xiǎng hē shénme jiù diǎn shénme.",
+     "vi": "Bạn muốn uống gì thì gọi cái đó."
+    },
+    {
+     "zh": "你想去哪儿，我们就去哪儿。",
+     "py": "Nǐ xiǎng qù nǎr, wǒmen jiù qù nǎr.",
+     "vi": "Bạn muốn đi đâu thì mình đi đó."
+    },
+    {
+     "zh": "谁先到，谁就先点菜。",
+     "py": "Shéi xiān dào, shéi jiù xiān diǎn cài.",
+     "vi": "Ai đến trước thì người đó gọi món trước.",
+     "gl": [
+      [
+       "先",
+       "xiān",
+       "trước, trước tiên",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "你什么时候有时间，我们就什么时候去。",
+     "py": "Nǐ shénme shíhou yǒu shíjiān, wǒmen jiù shénme shíhou qù.",
+     "vi": "Lúc nào bạn rảnh thì lúc đó mình đi."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "你想吃什么就点那个。",
+     "zh": "你想吃什么就点什么。",
+     "py": "Nǐ xiǎng chī shénme jiù diǎn shénme.",
+     "vi": "Bạn muốn ăn gì thì gọi món đó.",
+     "whyVi": "Vế sau lặp lại đúng từ để hỏi của vế trước, không thay bằng 那个."
+    }
+   ],
+   "contrast": []
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Bữa cơm cảm ơn",
+   "contextVi": "Để cảm ơn Tiểu Lâm, A Minh mời anh ấy và A Lan đi ăn ở một quán gần trường.",
+   "lines": [
+    {
+     "sp": "服务员",
+     "zh": "你们好！几位？",
+     "py": "Nǐmen hǎo! Jǐ wèi?",
+     "vi": "Chào các anh chị! Mấy người ạ?"
+    },
+    {
+     "sp": "阿明",
+     "zh": "三位。",
+     "py": "Sān wèi.",
+     "vi": "Ba người."
+    },
+    {
+     "sp": "服务员",
+     "zh": "这边请。这是菜单。",
+     "py": "Zhèbiān qǐng. Zhè shì càidān.",
+     "vi": "Mời đi lối này. Đây là thực đơn."
+    },
+    {
+     "sp": "阿明",
+     "zh": "小林，今天我请你，你想吃什么就点什么，别客气。",
+     "py": "Xiǎo Lín, jīntiān wǒ qǐng nǐ, nǐ xiǎng chī shénme jiù diǎn shénme, bié kèqi.",
+     "vi": "Tiểu Lâm, hôm nay mình mời cậu, cậu muốn ăn gì thì gọi món đó, đừng khách sáo."
+    },
+    {
+     "sp": "小林",
+     "zh": "好，那我不客气了。我又饿又渴！",
+     "py": "Hǎo, nà wǒ bú kèqi le. Wǒ yòu è yòu kě!",
+     "vi": "Được, vậy mình không khách sáo nữa. Mình vừa đói vừa khát!"
+    },
+    {
+     "sp": "阿兰",
+     "zh": "我也是。我们点饮料吧。",
+     "py": "Wǒ yě shì. Wǒmen diǎn yǐnliào ba.",
+     "vi": "Em cũng thế. Mình gọi đồ uống trước đi."
+    },
+    {
+     "sp": "阿明",
+     "zh": "来三杯茶。小林，这家的鸡做得很好吃，你尝尝。",
+     "py": "Lái sān bēi chá. Xiǎo Lín, zhè jiā de jī zuò de hěn hǎochī, nǐ chángchang.",
+     "vi": "Cho ba cốc trà. Tiểu Lâm, món gà quán này làm ngon lắm, cậu nếm thử đi."
+    },
+    {
+     "sp": "小林",
+     "zh": "好啊，我什么都吃。",
+     "py": "Hǎo a, wǒ shénme dōu chī.",
+     "vi": "Được thôi, món gì mình cũng ăn."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "服务员，请再给我们一双筷子和一个勺子。",
+     "py": "Fúwùyuán, qǐng zài gěi wǒmen yì shuāng kuàizi hé yí ge sháozi.",
+     "vi": "Anh ơi, cho bọn em thêm một đôi đũa và một cái thìa."
+    },
+    {
+     "sp": "服务员",
+     "zh": "好的，马上来。",
+     "py": "Hǎo de, mǎshàng lái.",
+     "vi": "Vâng, có ngay ạ."
+    },
+    {
+     "sp": "服务员",
+     "zh": "这是你们的鸡和米饭，请慢用。",
+     "py": "Zhè shì nǐmen de jī hé mǐfàn, qǐng màn yòng.",
+     "vi": "Đây là món gà và cơm của anh chị, mời anh chị dùng bữa."
+    },
+    {
+     "sp": "小林",
+     "zh": "这家店的服务员都很热情。",
+     "py": "Zhè jiā diàn de fúwùyuán dōu hěn rèqíng.",
+     "vi": "Nhân viên quán này ai cũng niềm nở."
+    },
+    {
+     "sp": "阿明",
+     "zh": "是啊，我来过很多次。好久没来了，菜还是这么好吃。",
+     "py": "Shì a, wǒ lái guo hěn duō cì. Hǎojiǔ méi lái le, cài háishi zhème hǎochī.",
+     "vi": "Đúng vậy, mình đến đây nhiều lần rồi. Lâu lắm rồi không đến, món ăn vẫn ngon như thế."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "我想再要一碗米饭。",
+     "py": "Wǒ xiǎng zài yào yì wǎn mǐfàn.",
+     "vi": "Em muốn thêm một bát cơm nữa."
+    }
+   ]
+  },
+  {
+   "titleVi": "Gọi đồ ăn về nhà",
+   "contextVi": "Buổi tối, A Lan đói nhưng lười ra ngoài; hai anh em đặt đồ ăn qua điện thoại.",
+   "lines": [
+    {
+     "sp": "阿兰",
+     "zh": "哥，我饿了。家里有什么吃的吗？",
+     "py": "Gē, wǒ è le. Jiā lǐ yǒu shénme chī de ma?",
+     "vi": "Anh ơi, em đói rồi. Nhà có gì ăn không?"
+    },
+    {
+     "sp": "阿明",
+     "zh": "只有两包方便面。",
+     "py": "Zhǐyǒu liǎng bāo fāngbiànmiàn.",
+     "vi": "Chỉ có hai gói mì ăn liền.",
+     "gl": [
+      [
+       "只有",
+       "zhǐyǒu",
+       "chỉ có",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "又吃方便面？我们点外卖吧，很方便。",
+     "py": "Yòu chī fāngbiànmiàn? Wǒmen diǎn wàimài ba, hěn fāngbiàn.",
+     "vi": "Lại ăn mì gói à? Mình gọi đồ ăn về đi, tiện lắm."
+    },
+    {
+     "sp": "阿明",
+     "zh": "好，你选吧。你想吃什么就点什么。",
+     "py": "Hǎo, nǐ xuǎn ba. Nǐ xiǎng chī shénme jiù diǎn shénme.",
+     "vi": "Được, em chọn đi. Em muốn ăn gì thì gọi món đó."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "你看，这张照片上的蛋糕看上去很好吃。",
+     "py": "Nǐ kàn, zhè zhāng zhàopiàn shàng de dàngāo kàn shàngqu hěn hǎochī.",
+     "vi": "Anh xem, cái bánh trong tấm ảnh này trông ngon quá."
+    },
+    {
+     "sp": "阿明",
+     "zh": "我记得这家店的蛋糕很好吃，我们买一个小的吧。",
+     "py": "Wǒ jìde zhè jiā diàn de dàngāo hěn hǎochī, wǒmen mǎi yí ge xiǎo de ba.",
+     "vi": "Anh nhớ bánh của quán này ngon lắm, mình mua một cái nhỏ đi."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "要不要买饮料？",
+     "py": "Yào bu yào mǎi yǐnliào?",
+     "vi": "Có mua đồ uống không anh?"
+    },
+    {
+     "sp": "阿明",
+     "zh": "不用，家里有茶。",
+     "py": "Búyòng, jiā lǐ yǒu chá.",
+     "vi": "Không cần, nhà có trà."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "好，我点了。三十分钟就到。",
+     "py": "Hǎo, wǒ diǎn le. Sānshí fēnzhōng jiù dào.",
+     "vi": "Được, em gọi rồi. Ba mươi phút là tới."
+    },
+    {
+     "sp": "阿明",
+     "zh": "点外卖真简单。",
+     "py": "Diǎn wàimài zhēn jiǎndān.",
+     "vi": "Gọi đồ ăn về đúng là đơn giản."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Bạn mời bạn bè gọi món thoải mái.",
+   "zh": "你们想吃什么就点什么，别客气。",
+   "py": "Nǐmen xiǎng chī shénme jiù diǎn shénme, bié kèqi.",
+   "vi": "Các bạn muốn ăn gì thì gọi món đó, đừng khách sáo."
+  },
+  {
+   "promptVi": "Bạn cần thêm một đôi đũa.",
+   "zh": "服务员，请再给我一双筷子。",
+   "py": "Fúwùyuán, qǐng zài gěi wǒ yì shuāng kuàizi.",
+   "vi": "Anh ơi, cho tôi thêm một đôi đũa."
+  },
+  {
+   "promptVi": "Bạn đói và khát sau một ngày dài.",
+   "zh": "我又饿又渴，我们去吃饭吧。",
+   "py": "Wǒ yòu è yòu kě, wǒmen qù chī fàn ba.",
+   "vi": "Mình vừa đói vừa khát, mình đi ăn đi."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "这家店的菜又___。",
+   "frameVi": "Hai đặc điểm cùng chiều.",
+   "slots": [
+    {
+     "zh": "便宜又好吃",
+     "py": "Zhè jiā diàn de cài yòu piányi yòu hǎochī.",
+     "vi": "Món ở quán này vừa rẻ vừa ngon."
+    },
+    {
+     "zh": "简单又好吃",
+     "py": "Zhè jiā diàn de cài yòu jiǎndān yòu hǎochī.",
+     "vi": "Món ở quán này vừa đơn giản vừa ngon."
+    },
+    {
+     "zh": "好看又好吃",
+     "py": "Zhè jiā diàn de cài yòu hǎokàn yòu hǎochī.",
+     "vi": "Món ở quán này vừa đẹp mắt vừa ngon."
+    }
+   ]
+  },
+  {
+   "frameZh": "你想___。",
+   "frameVi": "Lặp lại cùng một từ để hỏi ở hai vế.",
+   "slots": [
+    {
+     "zh": "吃什么就点什么",
+     "py": "Nǐ xiǎng chī shénme jiù diǎn shénme.",
+     "vi": "Bạn muốn ăn gì thì gọi món đó."
+    },
+    {
+     "zh": "去哪儿就去哪儿",
+     "py": "Nǐ xiǎng qù nǎr jiù qù nǎr.",
+     "vi": "Bạn muốn đi đâu thì đi đó."
+    },
+    {
+     "zh": "什么时候来就什么时候来",
+     "py": "Nǐ xiǎng shénme shíhou lái jiù shénme shíhou lái.",
+     "vi": "Bạn muốn lúc nào đến thì đến lúc đó."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "order",
+   "pieces": [
+    "我们",
+    "就去哪儿",
+    "你",
+    "想去哪儿"
+   ],
+   "zh": "你想去哪儿，我们就去哪儿。",
+   "py": "Nǐ xiǎng qù nǎr, wǒmen jiù qù nǎr.",
+   "vi": "Bạn muốn đi đâu thì chúng ta đi đó."
+  },
+  {
+   "kind": "order",
+   "pieces": [
+    "又好吃",
+    "饭馆的菜",
+    "又便宜",
+    "这家"
+   ],
+   "zh": "这家饭馆的菜又便宜又好吃。",
+   "py": "Zhè jiā fànguǎn de cài yòu piányi yòu hǎochī.",
+   "vi": "Món ở quán này vừa rẻ vừa ngon."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "我太累了，___都不想做。",
+   "options": [
+    "什么",
+    "哪儿",
+    "谁"
+   ],
+   "correct": 0,
+   "zh": "我太累了，什么都不想做。",
+   "py": "Wǒ tài lèi le, shénme dōu bù xiǎng zuò.",
+   "vi": "Tôi mệt quá, chẳng muốn làm gì cả.",
+   "whyVi": "Cái mình không muốn làm là một việc, nên dùng 什么 + 都 + 不."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "他昨天来了，今天___来了。",
+   "options": [
+    "又",
+    "再"
+   ],
+   "correct": 0,
+   "zh": "他昨天来了，今天又来了。",
+   "py": "Tā zuótiān lái le, jīntiān yòu lái le.",
+   "vi": "Hôm qua anh ấy đến, hôm nay lại đến.",
+   "whyVi": "Việc đã xảy ra lặp lại dùng 又; 再 dùng cho việc sẽ làm lại."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "你想喝什么，就喝___。",
+   "options": [
+    "什么",
+    "那个"
+   ],
+   "correct": 0,
+   "zh": "你想喝什么，就喝什么。",
+   "py": "Nǐ xiǎng hē shénme, jiù hē shénme.",
+   "vi": "Bạn muốn uống gì thì uống cái đó.",
+   "whyVi": "Vế sau lặp lại đúng từ để hỏi của vế trước."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Món này vừa đơn giản vừa ngon, ai cũng biết làm.",
+   "zh": "这个菜又简单又好吃，谁都会做。",
+   "py": "Zhège cài yòu jiǎndān yòu hǎochī, shéi dōu huì zuò.",
+   "vi": "Món này vừa đơn giản vừa ngon, ai cũng biết làm."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Không cần đâu, tôi tự chọn được.",
+   "zh": "不用了，我自己能选。",
+   "py": "Búyòng le, wǒ zìjǐ néng xuǎn.",
+   "vi": "Không cần đâu, tôi tự chọn được."
+  }
+ ],
+ "questions": [
+  {
+   "qZh": "他们点了什么饮料？",
+   "qPy": "Tāmen diǎn le shénme yǐnliào?",
+   "zh": "他们点了三杯茶。",
+   "py": "Tāmen diǎn le sān bēi chá.",
+   "vi": "Họ gọi ba cốc trà."
+  },
+  {
+   "qZh": "阿兰为什么不想吃方便面？",
+   "qPy": "Ā Lán wèi shénme bù xiǎng chī fāngbiànmiàn?",
+   "zh": "因为他们常常吃方便面。",
+   "py": "Yīnwèi tāmen chángcháng chī fāngbiànmiàn.",
+   "vi": "Vì họ hay ăn mì gói.",
+   "gl": [
+    [
+     "常常",
+     "chángcháng",
+     "thường xuyên, hay",
+     3
+    ]
+   ]
+  },
+  {
+   "qZh": "阿明最喜欢做什么菜？",
+   "qPy": "Ā Míng zuì xǐhuan zuò shénme cài?",
+   "zh": "他最喜欢做鸡蛋汤。",
+   "py": "Tā zuì xǐhuan zuò jīdàn tāng.",
+   "vi": "Anh ấy thích nấu canh trứng nhất.",
+   "gl": [
+    [
+     "汤",
+     "tāng",
+     "canh, súp, nước dùng",
+     4
+    ]
+   ]
+  }
+ ],
+ "reading": {
+  "titleVi": "Bữa tối \"đơn giản\" của A Minh",
+  "lines": [
+   {
+    "zh": "来了中国，我发现有的中国菜很简单，谁都能做。",
+    "py": "Lái le Zhōngguó, wǒ fāxiàn yǒude Zhōngguó cài hěn jiǎndān, shéi dōu néng zuò.",
+    "vi": "Sang Trung Quốc rồi, tôi phát hiện có những món Trung Quốc rất đơn giản, ai cũng làm được."
+   },
+   {
+    "zh": "我最喜欢做鸡蛋汤，又简单又好吃。",
+    "py": "Wǒ zuì xǐhuan zuò jīdàn tāng, yòu jiǎndān yòu hǎochī.",
+    "vi": "Tôi thích nấu canh trứng nhất, vừa đơn giản vừa ngon.",
+    "gl": [
+     [
+      "汤",
+      "tāng",
+      "canh, súp, nước dùng",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "忙的时候，我就吃一碗方便面，也常常点外卖。",
+    "py": "Máng de shíhou, wǒ jiù chī yì wǎn fāngbiànmiàn, yě chángcháng diǎn wàimài.",
+    "vi": "Lúc bận, tôi ăn một bát mì ăn liền, cũng hay gọi đồ ăn về.",
+    "gl": [
+     [
+      "常常",
+      "chángcháng",
+      "thường xuyên, hay",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "外卖很方便，想吃什么就点什么。",
+    "py": "Wàimài hěn fāngbiàn, xiǎng chī shénme jiù diǎn shénme.",
+    "vi": "Đồ ăn gọi về rất tiện, muốn ăn gì thì gọi món đó."
+   },
+   {
+    "zh": "可是妹妹说，外卖不能天天吃。",
+    "py": "Kěshì mèimei shuō, wàimài bù néng tiān tiān chī.",
+    "vi": "Nhưng em gái tôi nói, không thể ngày nào cũng ăn đồ gọi về.",
+    "gl": [
+     [
+      "可是",
+      "kěshì",
+      "nhưng",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "现在她来了，我们常常一起去超市买菜。",
+    "py": "Xiànzài tā lái le, wǒmen chángcháng yìqǐ qù chāoshì mǎi cài.",
+    "vi": "Giờ em ấy sang rồi, chúng tôi hay cùng nhau đi siêu thị mua thức ăn.",
+    "gl": [
+     [
+      "常常",
+      "chángcháng",
+      "thường xuyên, hay",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "她做饭，我就在旁边洗碗。",
+    "py": "Tā zuò fàn, wǒ jiù zài pángbiān xǐ wǎn.",
+    "vi": "Em ấy nấu cơm, tôi ở bên cạnh rửa bát."
+   },
+   {
+    "zh": "朋友们来我们家吃饭，她做的菜谁都说好吃。",
+    "py": "Péngyoumen lái wǒmen jiā chī fàn, tā zuò de cài shéi dōu shuō hǎochī.",
+    "vi": "Bạn bè đến nhà chúng tôi ăn cơm, món em ấy nấu ai cũng khen ngon."
+   }
+  ]
+ }
+}

@@ -25,16 +25,19 @@ const FIRST = 5;
 /** At the first lessons few words are known yet: the first view still shows this many sentences. */
 const AT_LEAST = 3;
 
-export function useWordSentences(v: VocabEntry | null) {
+/** A word met in a lesson of 新HSK教程3: the meaning the book teaches there and a note on its use in the lesson. */
+export interface LessonWordContext { lessonId: string; sense?: string; noteVi?: string }
+
+export function useWordSentences(v: VocabEntry | null, lessonId?: string) {
   const [state, setState] = useState<{ id: string; list: BankSentence[] | null; failed: boolean }>({ id: "", list: null, failed: false });
   useEffect(() => {
     if (!v) return;
     let on = true;
     setState({ id: v.id, list: null, failed: false });
-    void loadWordSentences(v.id, v.hskLevel).then((list) => { if (on) setState({ id: v.id, list, failed: false }); })
+    void loadWordSentences(v.id, v.hskLevel, lessonId).then((list) => { if (on) setState({ id: v.id, list, failed: false }); })
       .catch(() => { if (on) setState({ id: v.id, list: null, failed: true }); });
     return () => { on = false; };
-  }, [v]);
+  }, [v, lessonId]);
   return state.id === v?.id ? state : { id: "", list: null, failed: false };
 }
 
@@ -52,9 +55,14 @@ function useWordMarks(v: VocabEntry) {
 
 /** What a learner needs at first sight: the word, its sound, Hán Việt, meaning (beside its picture, if it has one), then
  * how to remember it and one usage line. */
-export function WordHead({ v, note, memory, visual }: { v: VocabEntry; note?: WordNote; memory?: ReactNode; visual?: ReactNode }) {
+export function WordHead({ v, note, memory, visual, focus }: { v: VocabEntry; note?: WordNote; memory?: ReactNode; visual?: ReactNode; focus?: LessonWordContext }) {
   const { hard, known, toggleHard, toggleKnown } = useWordMarks(v);
-  const meaning = v.senses.length > 1 ? v.senses.map((s) => s.viMeaning).join("; ") : v.viMeaning;
+  // In a lesson the meaning the lesson teaches comes first; the others follow on a quieter line.
+  const taught = focus?.sense && v.senses.length > 1 ? v.senses.find((s) => s.senseId === focus.sense) : undefined;
+  const meaning = taught ? taught.viMeaning : v.senses.length > 1 ? v.senses.map((s) => s.viMeaning).join("; ") : v.viMeaning;
+  const others = taught ? v.senses.filter((s) => s !== taught).map((s) => s.viMeaning).join("; ") : "";
+  // Entries written for the course (服务台, 联欢) are outside HSK 1-6: say so instead of a level.
+  const levelText = v.curriculumSource === "textbook_2026_extension" ? v.levelLabel || "Ngoài đề cương HSK" : "HSK " + v.hskLevel;
   return <header className="hp-word-head">
     <div className="hp-word-main">
       <h2 className="hp-word-zh" lang="zh-Hans">{v.simplified}</h2>
@@ -62,11 +70,13 @@ export function WordHead({ v, note, memory, visual }: { v: VocabEntry; note?: Wo
         <p className="hp-word-py" lang="zh-Latn">{v.pinyinDisplay}
           <button type="button" className="hp-icon-btn" aria-label={"Nghe " + v.simplified} onClick={() => speakOnce(v.simplified, 0.75)}><Volume2 size={20} /></button>
         </p>
-        <p className="hp-word-meta">{v.hanViet && <span>Hán Việt: <b>{v.hanViet}</b></span>}{v.posVi && <span>{v.posVi}</span>}<span>HSK {v.hskLevel}</span></p>
+        <p className="hp-word-meta">{v.hanViet && <span>Hán Việt: <b>{v.hanViet}</b></span>}{v.posVi && <span>{v.posVi}</span>}<span>{levelText}</span></p>
       </div>
     </div>
     {visual && <div className="hp-word-visual">{visual}</div>}
-    <p className="hp-word-vi">{meaning}</p>
+    <p className="hp-word-vi">{taught && <span className="hp-word-taught">Nghĩa trong bài: </span>}{meaning}</p>
+    {others && <p className="hp-muted">Nghĩa khác: {others}</p>}
+    {focus?.noteVi && <p className="hp-word-usage"><b>Trong bài:</b> {focus.noteVi}</p>}
     {(note?.hanVietTrap || v.hanVietWarning) && <p className="hp-trap"><b>Dễ hiểu nhầm theo Hán Việt.</b> {note?.hanVietTrap ?? v.hanVietWarning}</p>}
     {memory}
     {note?.usageVi && <p className="hp-word-usage">{note.usageVi}</p>}
@@ -132,8 +142,8 @@ export function WordUse({ v }: { v: VocabEntry }) {
 }
 
 /** The sentence list of one word: easy sentences first, the rest on demand, and a way to read all of them aloud. */
-export function WordSentences({ v, initial = FIRST }: { v: VocabEntry; initial?: number }) {
-  const { list, failed } = useWordSentences(v);
+export function WordSentences({ v, initial = FIRST, focus }: { v: VocabEntry; initial?: number; focus?: LessonWordContext }) {
+  const { list, failed } = useWordSentences(v, focus?.lessonId);
   const sv = useSentenceView();
   const [all, setAll] = useState(false);
   const [more, setMore] = useState(false);
@@ -141,6 +151,9 @@ export function WordSentences({ v, initial = FIRST }: { v: VocabEntry; initial?:
   const items = useMemo(() => list ?? [], [list]);
   const saved = useSavedSentences(items, v.hskLevel, "word:" + v.id);
   const senses = v.senses.filter((s) => items.some((x) => x.sense === s.senseId));
+  // The meaning a lesson teaches is picked first when sentences are tied to it; "Tất cả" still shows every sentence.
+  const [picked, setPicked] = useState(false);
+  if (!picked && list && focus?.sense && senses.some((s) => s.senseId === focus.sense)) { setPicked(true); setSense(focus.sense); }
   const shown = sense ? items.filter((x) => x.sense === sense) : items;
   // Basic sentences use words and grammar already taught by this lesson; extended ones are longer or harder and
   // carry glosses. The bank lists each part easiest first.
@@ -230,14 +243,14 @@ export function WordDepth({ v, note, map, open = false }: { v: VocabEntry; note?
 }
 
 /** Full word study block used inside lessons and on /word/:id. */
-export function WordStudy({ v, note, showVisual = true }: { v: VocabEntry; note?: WordNote; showVisual?: boolean }) {
+export function WordStudy({ v, note, showVisual = true, focus }: { v: VocabEntry; note?: WordNote; showVisual?: boolean; focus?: LessonWordContext }) {
   const chars = useMemo(() => Array.from(new Set(Array.from(v.simplified).filter((c) => HAN.test(c)))), [v.simplified]);
   const { map } = useHanzi(chars);
   return <article className="hp-word" data-vocab-id={v.id}>
-    <WordHead v={v} note={note} memory={<WordMemory v={v} map={map} />}
+    <WordHead v={v} note={note} focus={focus} memory={<WordMemory v={v} map={map} />}
       visual={showVisual && !note?.hideVisual ? <VocabularyVisual level={v.hskLevel} vocabId={v.id} /> : undefined} />
     <WordUse v={v} />
-    <WordSentences v={v} />
+    <WordSentences v={v} focus={focus} />
     <WordFamilies v={v} />
     <WordDepth v={v} note={note} map={map} />
   </article>;

@@ -5394,6 +5394,30 @@
             "register": "spoken"
           }
         ]
+      },
+      {
+        "senseId": "v-326-s3",
+        "pos": "名",
+        "viMeaning": "lỗi, cái sai (của ai)",
+        "usageContext": "Dùng như danh từ sau 的: 是我的错 (là lỗi của tôi).",
+        "register": "spoken",
+        "collocations": [
+          "我的错",
+          "谁的错"
+        ],
+        "commonPhrases": [
+          "这不是你的错"
+        ],
+        "examples": [
+          {
+            "id": "ex-326-s3-1",
+            "zh": "这不是你的错。",
+            "pinyin": "Zhè bú shì nǐ de cuò.",
+            "vi": "Đây không phải lỗi của bạn.",
+            "level": 3,
+            "register": "spoken"
+          }
+        ]
       }
     ],
     "simplified": "错",
@@ -5404,7 +5428,7 @@
       "nuanceVi": "Khi dùng độc lập hoặc làm bổ ngữ sau động từ, 错 mang nghĩa sai sót. Riêng cụm 不错 lại đảo sắc thái thành khen ngợi khá hay, khá tốt.",
       "spokenVsWrittenVi": "Rất phổ biến trong khẩu ngữ lớp học và đời sống; trong văn viết trang trọng chỉ lỗi lầm thường dùng 错误."
     },
-    "viMeaning": "sai, nhầm, không đúng; (trong 不错) khá, tốt",
+    "viMeaning": "sai, nhầm, không đúng; (trong 不错) khá, tốt; lỗi (danh từ)",
     "syllabusNumber": 326,
     "legacyHsk2Level": 2,
     "homographIndex": null,

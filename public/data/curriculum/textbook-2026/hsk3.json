@@ -1,0 +1,6916 @@
+{
+ "version": 1,
+ "builtBy": "scripts/textbook2026/build_hsk3.py",
+ "book": {
+  "titleZh": "新HSK教程3",
+  "titleEn": "New HSK Course 3",
+  "publisher": "外语教学与研究出版社 (FLTRP)",
+  "editor": "郭风岚",
+  "isbn": "9787521368031",
+  "year": 2026,
+  "printing": "2026-02, lần 1",
+  "pages": 197,
+  "lessons": 18,
+  "points": 63
+ },
+ "sources": {
+  "O": {
+   "labelVi": "Mục lục và bài 1 trong bản xem thử chính thức của nhà sách (Browse Inside)",
+   "url": "https://www.cypressbooks.com/samples/9787521368031.pdf",
+   "checked": "2026-12-24"
+  },
+  "H": {
+   "labelVi": "Danh sách từ theo bài của hanzipress.com (nguồn phụ)",
+   "url": "https://www.hanzipress.com/textbook/nhsk/nhsk3",
+   "checked": "2026-12-24"
+  },
+  "C": {
+   "labelVi": "Trang bài học của chinesemocktest.com (nguồn phụ, có mẫu câu của từng điểm ngữ pháp)",
+   "url": "https://chinesemocktest.com/course/hsk3",
+   "checked": "2026-12-24"
+  },
+  "P": {
+   "labelVi": "Giới thiệu của nhà xuất bản: 18 bài, 500 từ theo đề cương và một ít từ mở rộng, 63 điểm ngôn ngữ",
+   "url": "https://heep.fltrp.com/contents/475469828451340288",
+   "checked": "2026-12-24"
+  },
+  "S": {
+   "labelVi": "Đề cương HSK 2025 (中外语言交流合作中心, áp dụng 07/2026): danh mục từ và ngữ pháp",
+   "url": "https://www.chinesetest.cn/HSK",
+   "checked": "2026-12-24"
+  }
+ },
+ "verificationAbout": {
+  "official": "đối chiếu với trang sách trong bản xem thử chính thức",
+  "secondary": "hai nguồn phụ độc lập khớp nhau; chưa đối chiếu trang sách"
+ },
+ "lessons": [
+  {
+   "id": "nhsk2026-h3-01",
+   "level": 3,
+   "ordinal": 1,
+   "titleZh": "我们去机场接你们",
+   "titleVi": "Chúng mình ra sân bay đón các bạn",
+   "goalVi": "Tả dáng người (cao, gầy, tóc ngắn, trông trẻ) để nhận ra người mình đón ở sân bay; báo mất hành lý và nhờ quầy phục vụ giúp.",
+   "newVocabIds": [
+    "v-930",
+    "v-895",
+    "v-968",
+    "v-827",
+    "v-769",
+    "v-839",
+    "v-706",
+    "v-909",
+    "v-596",
+    "v-893",
+    "v-666",
+    "v-665",
+    "v-985",
+    "v-969",
+    "v-674",
+    "v-11001",
+    "v-939",
+    "v-966",
+    "v-982",
+    "v-605",
+    "v-861",
+    "v-784",
+    "v-617",
+    "v-539",
+    "v-578",
+    "v-514",
+    "v-972"
+   ],
+   "hanziIds": [],
+   "grammarIds": [
+    "syl-g-3-182",
+    "syl-g-3-181",
+    "syl-g-3-150",
+    "syl-g-3-197"
+   ],
+   "sourceUnitIds": [],
+   "sections": [
+    {
+     "id": "nhsk2026-h3-01-s1",
+     "kind": "vocabulary",
+     "titleVi": "Từ mới",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-01-s2",
+     "kind": "grammar",
+     "titleVi": "Ngữ pháp",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-01-s3",
+     "kind": "speaking",
+     "titleVi": "Hội thoại",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-01-s4",
+     "kind": "readingListening",
+     "titleVi": "Bài đọc",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-01-s5",
+     "kind": "practice",
+     "titleVi": "Tự nói",
+     "references": []
+    }
+   ],
+   "sessions": [
+    {
+     "id": "nhsk2026-h3-01-v01",
+     "vocabIds": [
+      "v-930",
+      "v-895",
+      "v-968",
+      "v-827",
+      "v-769",
+      "v-839",
+      "v-706"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-01-v02",
+     "vocabIds": [
+      "v-909",
+      "v-596",
+      "v-893",
+      "v-666",
+      "v-665",
+      "v-985",
+      "v-969",
+      "v-674",
+      "v-11001"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-01-v03",
+     "vocabIds": [
+      "v-939",
+      "v-966",
+      "v-982",
+      "v-605",
+      "v-861",
+      "v-784"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-01-v04",
+     "vocabIds": [
+      "v-617",
+      "v-539",
+      "v-578",
+      "v-514",
+      "v-972"
+     ]
+    }
+   ],
+   "book": {
+    "lesson": 1,
+    "page": 1,
+    "titleEn": "We will pick you up at the airport",
+    "words": [
+     {
+      "id": "v-930",
+      "w": "以为",
+      "py": "yǐwéi",
+      "kind": "new",
+      "src": "OHC"
+     },
+     {
+      "id": "v-895",
+      "w": "像",
+      "py": "xiàng",
+      "kind": "new",
+      "src": "OHC"
+     },
+     {
+      "id": "v-968",
+      "w": "长",
+      "py": "zhǎng",
+      "kind": "new",
+      "src": "OHC",
+      "sense": "v-968-s1"
+     },
+     {
+      "id": "v-827",
+      "w": "身高",
+      "py": "shēngāo",
+      "kind": "new",
+      "src": "OHC"
+     },
+     {
+      "id": "v-769",
+      "w": "米",
+      "py": "mǐ",
+      "kind": "new",
+      "src": "OHC"
+     },
+     {
+      "id": "v-839",
+      "w": "瘦",
+      "py": "shòu",
+      "kind": "new",
+      "src": "OHC"
+     },
+     {
+      "id": "v-706",
+      "w": "接",
+      "py": "jiē",
+      "kind": "new",
+      "src": "OHC"
+     },
+     {
+      "id": "v-909",
+      "w": "行李",
+      "py": "xíngli",
+      "kind": "new",
+      "src": "OHC"
+     },
+     {
+      "id": "v-596",
+      "w": "丢",
+      "py": "diū",
+      "kind": "new",
+      "src": "OHC"
+     },
+     {
+      "id": "v-893",
+      "w": "箱子",
+      "py": "xiāngzi",
+      "kind": "new",
+      "src": "OHC"
+     },
+     {
+      "id": "v-666",
+      "w": "号码",
+      "py": "hàomǎ",
+      "kind": "new",
+      "src": "OHC"
+     },
+     {
+      "id": "v-665",
+      "w": "好像",
+      "py": "hǎoxiàng",
+      "kind": "new",
+      "src": "OHC",
+      "sense": "s-2"
+     },
+     {
+      "id": "v-985",
+      "w": "重要",
+      "py": "zhòngyào",
+      "kind": "new",
+      "src": "OHC"
+     },
+     {
+      "id": "v-969",
+      "w": "着急",
+      "py": "zháojí",
+      "kind": "new",
+      "src": "OHC"
+     },
+     {
+      "id": "v-674",
+      "w": "护照",
+      "py": "hùzhào",
+      "kind": "new",
+      "src": "OHC"
+     },
+     {
+      "id": "v-11001",
+      "w": "服务台",
+      "py": "fúwùtái",
+      "kind": "add",
+      "src": "OHC"
+     },
+     {
+      "id": "v-939",
+      "w": "应该",
+      "py": "yīnggāi",
+      "kind": "new",
+      "src": "OHC"
+     },
+     {
+      "id": "v-966",
+      "w": "站",
+      "py": "zhàn",
+      "kind": "new",
+      "src": "OHC"
+     },
+     {
+      "id": "v-982",
+      "w": "中间",
+      "py": "zhōngjiān",
+      "kind": "new",
+      "src": "OHC"
+     },
+     {
+      "id": "v-605",
+      "w": "短",
+      "py": "duǎn",
+      "kind": "new",
+      "src": "OHC"
+     },
+     {
+      "id": "v-861",
+      "w": "头发",
+      "py": "tóufa",
+      "kind": "new",
+      "src": "OHC"
+     },
+     {
+      "id": "v-784",
+      "w": "年轻",
+      "py": "niánqīng",
+      "kind": "new",
+      "src": "OHC"
+     },
+     {
+      "id": "v-617",
+      "w": "发现",
+      "py": "fāxiàn",
+      "kind": "new",
+      "src": "OHC"
+     },
+     {
+      "id": "v-539",
+      "w": "不见",
+      "py": "bújiàn",
+      "kind": "new",
+      "src": "OHC"
+     },
+     {
+      "id": "v-578",
+      "w": "带",
+      "py": "dài",
+      "kind": "new",
+      "src": "OHC"
+     },
+     {
+      "id": "v-514",
+      "w": "帮助",
+      "py": "bāngzhù",
+      "kind": "new",
+      "src": "OHC"
+     },
+     {
+      "id": "v-972",
+      "w": "照片",
+      "py": "zhàopiàn",
+      "kind": "new",
+      "src": "OHC"
+     }
+    ],
+    "names": [],
+    "points": [
+     {
+      "n": 1,
+      "nameZh": "固定短语“看上去/看起来”",
+      "nameVi": "Cụm cố định 看上去 / 看起来",
+      "pattern": "Người/vật + 看上去/看起来 + miêu tả",
+      "grammarIds": [
+       "syl-g-3-182",
+       "syl-g-3-181"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 2,
+      "nameZh": "疑问代词的非疑问用法（1）",
+      "nameVi": "Từ để hỏi không dùng để hỏi (1): chỉ người/vật/nơi không xác định",
+      "pattern": "哪儿/什么/谁/哪 + danh từ trong câu kể",
+      "grammarIds": [
+       "syl-g-3-150"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 3,
+      "nameZh": "多项定语",
+      "nameVi": "Nhiều định ngữ trước một danh từ",
+      "pattern": "thời gian/nơi chốn + hành động/trạng thái + đặc điểm + danh từ",
+      "grammarIds": [
+       "syl-g-3-197"
+      ],
+      "comparisonIds": []
+     }
+    ],
+    "verification": {
+     "title": "official",
+     "points": "official",
+     "patterns": "official",
+     "words": "official"
+    }
+   }
+  },
+  {
+   "id": "nhsk2026-h3-02",
+   "level": 3,
+   "ordinal": 2,
+   "titleZh": "你们想吃什么就点什么",
+   "titleVi": "Các bạn muốn ăn gì thì gọi món đó",
+   "goalVi": "Gọi món và đồ uống ở quán, mời khách ăn uống; nói \"muốn ăn gì thì gọi nấy\", \"ai cũng thích\"; đặt đồ ăn mang về.",
+   "newVocabIds": [
+    "v-545",
+    "v-949",
+    "v-610",
+    "v-732",
+    "v-1432",
+    "v-938",
+    "v-664",
+    "v-632",
+    "v-956",
+    "v-845",
+    "v-741",
+    "v-825",
+    "v-869",
+    "v-766",
+    "v-814",
+    "v-553",
+    "v-692",
+    "v-941",
+    "v-687",
+    "v-967",
+    "v-540",
+    "v-913",
+    "v-866",
+    "v-619",
+    "v-580",
+    "v-975",
+    "v-620",
+    "v-699"
+   ],
+   "hanziIds": [],
+   "grammarIds": [
+    "syl-g-3-226",
+    "gh-3-non-interrogative-wh",
+    "syl-g-3-149"
+   ],
+   "sourceUnitIds": [],
+   "sections": [
+    {
+     "id": "nhsk2026-h3-02-s1",
+     "kind": "vocabulary",
+     "titleVi": "Từ mới",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-02-s2",
+     "kind": "grammar",
+     "titleVi": "Ngữ pháp",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-02-s3",
+     "kind": "speaking",
+     "titleVi": "Hội thoại",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-02-s4",
+     "kind": "readingListening",
+     "titleVi": "Bài đọc",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-02-s5",
+     "kind": "practice",
+     "titleVi": "Tự nói",
+     "references": []
+    }
+   ],
+   "sessions": [
+    {
+     "id": "nhsk2026-h3-02-v01",
+     "vocabIds": [
+      "v-545",
+      "v-949",
+      "v-610",
+      "v-732",
+      "v-1432",
+      "v-938",
+      "v-664",
+      "v-632",
+      "v-956"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-02-v02",
+     "vocabIds": [
+      "v-845",
+      "v-741",
+      "v-825",
+      "v-869",
+      "v-766",
+      "v-814",
+      "v-553",
+      "v-692",
+      "v-941",
+      "v-687"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-02-v03",
+     "vocabIds": [
+      "v-967",
+      "v-540",
+      "v-913",
+      "v-866",
+      "v-619",
+      "v-580",
+      "v-975",
+      "v-620",
+      "v-699"
+     ]
+    }
+   ],
+   "book": {
+    "lesson": 2,
+    "page": 10,
+    "titleEn": "You can order whatever you feel like",
+    "words": [
+     {
+      "id": "v-545",
+      "w": "菜单",
+      "py": "càidān",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-949",
+      "w": "又",
+      "py": "yòu",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-610",
+      "w": "饿",
+      "py": "è",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-732",
+      "w": "渴",
+      "py": "kě",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-1432",
+      "w": "客气",
+      "py": "kèqi",
+      "kind": "ext",
+      "src": "HC"
+     },
+     {
+      "id": "v-938",
+      "w": "饮料",
+      "py": "yǐnliào",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-664",
+      "w": "好久",
+      "py": "hǎojiǔ",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-632",
+      "w": "服务",
+      "py": "fúwù",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-956",
+      "w": "员",
+      "py": "yuán",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-845",
+      "w": "双",
+      "py": "shuāng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-741",
+      "w": "筷子",
+      "py": "kuàizi",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-825",
+      "w": "勺子",
+      "py": "sháozi",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-869",
+      "w": "碗",
+      "py": "wǎn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-766",
+      "w": "马上",
+      "py": "mǎshàng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-814",
+      "w": "热情",
+      "py": "rèqíng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-553",
+      "w": "尝",
+      "py": "cháng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-692",
+      "w": "记",
+      "py": "jì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-941",
+      "w": "用",
+      "py": "yòng",
+      "kind": "new",
+      "src": "HC",
+      "noteVi": "请用……, 您慢用: mời dùng (lịch sự, khi mời ăn uống)"
+     },
+     {
+      "id": "v-687",
+      "w": "鸡",
+      "py": "jī",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-967",
+      "w": "张",
+      "py": "zhāng",
+      "kind": "new",
+      "src": "HC",
+      "sense": "v-967-s1"
+     },
+     {
+      "id": "v-540",
+      "w": "不用",
+      "py": "búyòng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-913",
+      "w": "选",
+      "py": "xuǎn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-866",
+      "w": "外卖",
+      "py": "wàimài",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-619",
+      "w": "方便",
+      "py": "fāngbiàn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-580",
+      "w": "蛋糕",
+      "py": "dàngāo",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-975",
+      "w": "只",
+      "py": "zhǐ",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-620",
+      "w": "方便面",
+      "py": "fāngbiànmiàn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-699",
+      "w": "简单",
+      "py": "jiǎndān",
+      "kind": "new",
+      "src": "HC"
+     }
+    ],
+    "names": [],
+    "points": [
+     {
+      "n": 1,
+      "nameZh": "并列复句“又……又……”",
+      "nameVi": "Câu ghép song song 又……又……",
+      "pattern": "又 + tính từ + 又 + tính từ",
+      "grammarIds": [
+       "syl-g-3-226"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 2,
+      "nameZh": "疑问代词的非疑问用法（2）",
+      "nameVi": "Từ để hỏi không dùng để hỏi (2): 疑问代词 + 都",
+      "pattern": "từ để hỏi + 都 + miêu tả/hành động",
+      "grammarIds": [
+       "gh-3-non-interrogative-wh"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 3,
+      "nameZh": "疑问代词的非疑问用法（3）",
+      "nameVi": "Từ để hỏi không dùng để hỏi (3): hai từ để hỏi chỉ cùng một thứ",
+      "pattern": "từ để hỏi …，(chủ ngữ) + 就 … cùng từ để hỏi",
+      "grammarIds": [
+       "syl-g-3-149"
+      ],
+      "comparisonIds": []
+     }
+    ],
+    "verification": {
+     "title": "official",
+     "points": "official",
+     "patterns": "secondary",
+     "words": "secondary"
+    }
+   }
+  },
+  {
+   "id": "nhsk2026-h3-03",
+   "level": 3,
+   "ordinal": 3,
+   "titleZh": "这个小区挺好的",
+   "titleVi": "Khu nhà này khá tốt",
+   "goalVi": "Nói về chỗ ở: đổi nhà, khen khu nhà \"khá tốt\", đồ dùng trong nhà, chuyển nhà; phân biệt 就 (sớm, dễ) và 才 (muộn, khó).",
+   "newVocabIds": [
+    "v-565",
+    "v-962",
+    "v-680",
+    "v-623",
+    "v-897",
+    "v-679",
+    "v-858",
+    "v-739",
+    "v-887",
+    "v-549",
+    "v-675",
+    "v-588",
+    "v-652",
+    "v-536",
+    "v-877",
+    "v-571",
+    "v-509",
+    "v-510",
+    "v-907",
+    "v-678",
+    "v-857",
+    "v-936",
+    "v-544",
+    "v-976",
+    "v-507",
+    "v-912"
+   ],
+   "hanziIds": [],
+   "grammarIds": [
+    "gh-3-ting",
+    "syl-g-3-204",
+    "gh-3-cai"
+   ],
+   "sourceUnitIds": [],
+   "sections": [
+    {
+     "id": "nhsk2026-h3-03-s1",
+     "kind": "vocabulary",
+     "titleVi": "Từ mới",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-03-s2",
+     "kind": "grammar",
+     "titleVi": "Ngữ pháp",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-03-s3",
+     "kind": "speaking",
+     "titleVi": "Hội thoại",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-03-s4",
+     "kind": "readingListening",
+     "titleVi": "Bài đọc",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-03-s5",
+     "kind": "practice",
+     "titleVi": "Tự nói",
+     "references": []
+    }
+   ],
+   "sessions": [
+    {
+     "id": "nhsk2026-h3-03-v01",
+     "vocabIds": [
+      "v-565",
+      "v-962",
+      "v-680",
+      "v-623",
+      "v-897",
+      "v-679",
+      "v-858",
+      "v-739",
+      "v-887"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-03-v02",
+     "vocabIds": [
+      "v-549",
+      "v-675",
+      "v-588",
+      "v-652",
+      "v-536",
+      "v-877",
+      "v-571",
+      "v-509",
+      "v-510"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-03-v03",
+     "vocabIds": [
+      "v-907",
+      "v-678",
+      "v-857",
+      "v-936",
+      "v-544",
+      "v-976",
+      "v-507",
+      "v-912"
+     ]
+    }
+   ],
+   "book": {
+    "lesson": 3,
+    "page": 19,
+    "titleEn": "This neighborhood is pretty nice",
+    "words": [
+     {
+      "id": "v-565",
+      "w": "初中",
+      "py": "chūzhōng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-962",
+      "w": "咱们",
+      "py": "zánmen",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-680",
+      "w": "换",
+      "py": "huàn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-623",
+      "w": "房子",
+      "py": "fángzi",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-897",
+      "w": "小区",
+      "py": "xiǎoqū",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-679",
+      "w": "环境",
+      "py": "huánjìng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-858",
+      "w": "挺",
+      "py": "tǐng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-739",
+      "w": "空调",
+      "py": "kōngtiáo",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-887",
+      "w": "洗衣机",
+      "py": "xǐyījī",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-549",
+      "w": "层",
+      "py": "céng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-675",
+      "w": "花园",
+      "py": "huāyuán",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-588",
+      "w": "灯",
+      "py": "dēng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-652",
+      "w": "关",
+      "py": "guān",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-536",
+      "w": "冰箱",
+      "py": "bīngxiāng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-877",
+      "w": "卫生间",
+      "py": "wèishēngjiān",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-571",
+      "w": "打扫",
+      "py": "dǎsǎo",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-509",
+      "w": "搬家",
+      "py": "bānjiā",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-510",
+      "w": "办",
+      "py": "bàn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-907",
+      "w": "信用卡",
+      "py": "xìnyòngkǎ",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-678",
+      "w": "还",
+      "py": "huán",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-857",
+      "w": "听说",
+      "py": "tīngshuō",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-936",
+      "w": "银行",
+      "py": "yínháng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-544",
+      "w": "才",
+      "py": "cái",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-976",
+      "w": "纸",
+      "py": "zhǐ",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-507",
+      "w": "搬",
+      "py": "bān",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-912",
+      "w": "需要",
+      "py": "xūyào",
+      "kind": "new",
+      "src": "HC"
+     }
+    ],
+    "names": [],
+    "points": [
+     {
+      "n": 1,
+      "nameZh": "程度副词“挺”",
+      "nameVi": "Phó từ mức độ 挺",
+      "pattern": "挺 + tính từ / động từ tâm lý + 的",
+      "grammarIds": [
+       "gh-3-ting"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 2,
+      "nameZh": "程度补语（1）",
+      "nameVi": "Bổ ngữ mức độ (1): ……坏了",
+      "pattern": "tính từ + 坏了",
+      "grammarIds": [
+       "syl-g-3-204"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 3,
+      "nameZh": "“就”和“才”",
+      "nameVi": "So sánh 就 và 才",
+      "pattern": "就 / 才 + cụm động từ",
+      "grammarIds": [
+       "gh-3-cai"
+      ],
+      "comparisonIds": [
+       "cmp-006"
+      ]
+     }
+    ],
+    "verification": {
+     "title": "official",
+     "points": "official",
+     "patterns": "secondary",
+     "words": "secondary"
+    }
+   }
+  },
+  {
+   "id": "nhsk2026-h3-04",
+   "level": 3,
+   "ordinal": 4,
+   "titleZh": "这家宾馆跟别的都不一样",
+   "titleVi": "Khách sạn này không giống những nơi khác",
+   "goalVi": "Kể chuyện kỳ nghỉ (biển, thảo nguyên, cưỡi ngựa), đặt khách sạn; so sánh giống và khác, nói \"ngoài... ra\" và \"một... cũng không\".",
+   "newVocabIds": [
+    "v-696",
+    "v-661",
+    "v-3710",
+    "v-1964",
+    "v-797",
+    "v-764",
+    "v-918",
+    "v-959",
+    "v-922",
+    "v-735",
+    "v-802",
+    "v-533",
+    "v-851",
+    "v-531",
+    "v-925",
+    "v-785",
+    "v-896",
+    "v-677",
+    "v-847",
+    "v-870",
+    "v-719",
+    "v-566",
+    "v-929",
+    "v-890",
+    "v-934",
+    "v-636",
+    "v-767"
+   ],
+   "hanziIds": [],
+   "grammarIds": [
+    "syl-g-3-188",
+    "gh-3-compare-yiyang",
+    "gh-3-chule-yiwai"
+   ],
+   "sourceUnitIds": [],
+   "sections": [
+    {
+     "id": "nhsk2026-h3-04-s1",
+     "kind": "vocabulary",
+     "titleVi": "Từ mới",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-04-s2",
+     "kind": "grammar",
+     "titleVi": "Ngữ pháp",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-04-s3",
+     "kind": "speaking",
+     "titleVi": "Hội thoại",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-04-s4",
+     "kind": "readingListening",
+     "titleVi": "Bài đọc",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-04-s5",
+     "kind": "practice",
+     "titleVi": "Tự nói",
+     "references": []
+    }
+   ],
+   "sessions": [
+    {
+     "id": "nhsk2026-h3-04-v01",
+     "vocabIds": [
+      "v-696",
+      "v-661",
+      "v-3710",
+      "v-1964",
+      "v-797",
+      "v-764",
+      "v-918",
+      "v-959",
+      "v-922"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-04-v02",
+     "vocabIds": [
+      "v-735",
+      "v-802",
+      "v-533",
+      "v-851",
+      "v-531",
+      "v-925",
+      "v-785",
+      "v-896",
+      "v-677"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-04-v03",
+     "vocabIds": [
+      "v-847",
+      "v-870",
+      "v-719",
+      "v-566",
+      "v-929",
+      "v-890",
+      "v-934",
+      "v-636",
+      "v-767"
+     ]
+    }
+   ],
+   "book": {
+    "lesson": 4,
+    "page": 29,
+    "titleEn": "This hotel is unlike any other",
+    "words": [
+     {
+      "id": "v-696",
+      "w": "假期",
+      "py": "jiàqī",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-661",
+      "w": "海",
+      "py": "hǎi",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-3710",
+      "w": "草原",
+      "py": "cǎoyuán",
+      "kind": "ext",
+      "src": "HC"
+     },
+     {
+      "id": "v-1964",
+      "w": "主意",
+      "py": "zhǔyi",
+      "kind": "ext",
+      "src": "HC"
+     },
+     {
+      "id": "v-797",
+      "w": "骑",
+      "py": "qí",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-764",
+      "w": "马",
+      "py": "mǎ",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-918",
+      "w": "羊",
+      "py": "yáng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-959",
+      "w": "月亮",
+      "py": "yuèliang",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-922",
+      "w": "一定",
+      "py": "yídìng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-735",
+      "w": "刻",
+      "py": "kè",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-802",
+      "w": "起飞",
+      "py": "qǐfēi",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-533",
+      "w": "宾馆",
+      "py": "bīnguǎn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-851",
+      "w": "特别",
+      "py": "tèbié",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-531",
+      "w": "别的",
+      "py": "biéde",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-925",
+      "w": "一样",
+      "py": "yíyàng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-785",
+      "w": "牛",
+      "py": "niú",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-896",
+      "w": "相机",
+      "py": "xiàngjī",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-677",
+      "w": "欢迎",
+      "py": "huānyíng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-847",
+      "w": "司机",
+      "py": "sījī",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-870",
+      "w": "晚点",
+      "py": "wǎndiǎn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-719",
+      "w": "久",
+      "py": "jiǔ",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-566",
+      "w": "除了",
+      "py": "chúle",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-929",
+      "w": "以外",
+      "py": "yǐwài",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-890",
+      "w": "先",
+      "py": "xiān",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-934",
+      "w": "一直",
+      "py": "yìzhí",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-636",
+      "w": "干净",
+      "py": "gānjìng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-767",
+      "w": "满意",
+      "py": "mǎnyì",
+      "kind": "new",
+      "src": "HC"
+     }
+    ],
+    "names": [],
+    "points": [
+     {
+      "n": 1,
+      "nameZh": "固定格式“一……也/都+不/没……”",
+      "nameVi": "Khung 一……也/都 + 不/没……",
+      "pattern": "一 + lượng từ + danh từ + 也/都 + 不/没 …",
+      "grammarIds": [
+       "syl-g-3-188"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 2,
+      "nameZh": "比较句（9）",
+      "nameVi": "Câu so sánh (9): A 跟 B（不）一样",
+      "pattern": "A 跟 B（不）一样（+ tính từ）",
+      "grammarIds": [
+       "gh-3-compare-yiyang"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 3,
+      "nameZh": "固定格式“除了……（以外），……都/还/也……”",
+      "nameVi": "Khung 除了……（以外），……都/还/也……",
+      "pattern": "除了……（以外），……都 / 还 / 也……",
+      "grammarIds": [
+       "gh-3-chule-yiwai"
+      ],
+      "comparisonIds": []
+     }
+    ],
+    "verification": {
+     "title": "official",
+     "points": "official",
+     "patterns": "secondary",
+     "words": "secondary"
+    }
+   }
+  },
+  {
+   "id": "nhsk2026-h3-05",
+   "level": 3,
+   "ordinal": 5,
+   "titleZh": "这样的照片才好看",
+   "titleVi": "Ảnh như thế này mới đẹp",
+   "goalVi": "Nói về chụp ảnh, leo núi, sở thích; nhấn mức độ bằng 得很; tả \"cái nào cũng\" bằng lượng từ lặp; kể việc vừa xong là làm ngay việc khác.",
+   "newVocabIds": [
+    "v-994",
+    "v-983",
+    "v-789",
+    "v-823",
+    "v-608",
+    "v-970",
+    "v-901",
+    "v-577",
+    "v-791",
+    "v-637",
+    "v-973",
+    "v-778",
+    "v-521",
+    "v-846",
+    "v-849",
+    "v-842",
+    "v-640",
+    "v-593",
+    "v-837",
+    "v-630",
+    "v-942",
+    "v-777",
+    "v-11002",
+    "v-935",
+    "v-910",
+    "v-683",
+    "v-712"
+   ],
+   "hanziIds": [],
+   "grammarIds": [
+    "gh-3-dehen",
+    "syl-g-3-156",
+    "syl-g-3-219"
+   ],
+   "sourceUnitIds": [],
+   "sections": [
+    {
+     "id": "nhsk2026-h3-05-s1",
+     "kind": "vocabulary",
+     "titleVi": "Từ mới",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-05-s2",
+     "kind": "grammar",
+     "titleVi": "Ngữ pháp",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-05-s3",
+     "kind": "speaking",
+     "titleVi": "Hội thoại",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-05-s4",
+     "kind": "readingListening",
+     "titleVi": "Bài đọc",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-05-s5",
+     "kind": "practice",
+     "titleVi": "Tự nói",
+     "references": []
+    }
+   ],
+   "sessions": [
+    {
+     "id": "nhsk2026-h3-05-v01",
+     "vocabIds": [
+      "v-994",
+      "v-983",
+      "v-789",
+      "v-823",
+      "v-608",
+      "v-970",
+      "v-901",
+      "v-577",
+      "v-791"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-05-v02",
+     "vocabIds": [
+      "v-637",
+      "v-973",
+      "v-778",
+      "v-521",
+      "v-846",
+      "v-849",
+      "v-842",
+      "v-640",
+      "v-593"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-05-v03",
+     "vocabIds": [
+      "v-837",
+      "v-630",
+      "v-942",
+      "v-777",
+      "v-11002",
+      "v-935",
+      "v-910",
+      "v-683",
+      "v-712"
+     ]
+    }
+   ],
+   "book": {
+    "lesson": 5,
+    "page": 38,
+    "titleEn": "Photos like these are the best",
+    "words": [
+     {
+      "id": "v-994",
+      "w": "总是",
+      "py": "zǒngshì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-983",
+      "w": "终于",
+      "py": "zhōngyú",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-789",
+      "w": "爬",
+      "py": "pá",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-823",
+      "w": "山",
+      "py": "shān",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-608",
+      "w": "锻炼",
+      "py": "duànliàn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-970",
+      "w": "照",
+      "py": "zhào",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-901",
+      "w": "鞋",
+      "py": "xié",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-577",
+      "w": "大衣",
+      "py": "dàyī",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-791",
+      "w": "拍照",
+      "py": "pāizhào",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-637",
+      "w": "感兴趣",
+      "py": "gǎn xìngqù",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-973",
+      "w": "照相",
+      "py": "zhàoxiàng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-778",
+      "w": "难看",
+      "py": "nánkàn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-521",
+      "w": "比较",
+      "py": "bǐjiào",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-846",
+      "w": "水平",
+      "py": "shuǐpíng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-849",
+      "w": "太阳",
+      "py": "tàiyáng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-842",
+      "w": "树",
+      "py": "shù",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-640",
+      "w": "干",
+      "py": "gàn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-593",
+      "w": "电",
+      "py": "diàn",
+      "kind": "new",
+      "src": "HC",
+      "sense": "v-593-s1"
+     },
+     {
+      "id": "v-837",
+      "w": "收到",
+      "py": "shōudào",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-630",
+      "w": "封",
+      "py": "fēng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-942",
+      "w": "邮件",
+      "py": "yóujiàn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-777",
+      "w": "难过",
+      "py": "nánguò",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-11002",
+      "w": "哈哈",
+      "py": "hāhā",
+      "kind": "add",
+      "src": "HC"
+     },
+     {
+      "id": "v-935",
+      "w": "音乐",
+      "py": "yīnyuè",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-910",
+      "w": "兴趣",
+      "py": "xìngqù",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-683",
+      "w": "会",
+      "py": "huì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-712",
+      "w": "结束",
+      "py": "jiéshù",
+      "kind": "new",
+      "src": "HC"
+     }
+    ],
+    "names": [],
+    "points": [
+     {
+      "n": 1,
+      "nameZh": "程度补语（2）",
+      "nameVi": "Bổ ngữ mức độ (2): ……得很",
+      "pattern": "tính từ + 得很",
+      "grammarIds": [
+       "gh-3-dehen"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 2,
+      "nameZh": "量词重叠",
+      "nameVi": "Lặp lượng từ",
+      "pattern": "lượng từ lặp + (都) + miêu tả",
+      "grammarIds": [
+       "syl-g-3-156"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 3,
+      "nameZh": "存现句（3）",
+      "nameVi": "Câu tồn hiện (3): xuất hiện, biến mất",
+      "pattern": "nơi chốn + động từ + bổ ngữ + (了) + số lượng + người/vật",
+      "grammarIds": [
+       "syl-g-3-219"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 4,
+      "nameZh": "紧缩复句“……了……就……”",
+      "nameVi": "Câu ghép rút gọn ……了……就……",
+      "pattern": "việc 1 + 了 + 就 + việc 2",
+      "grammarIds": [],
+      "comparisonIds": []
+     }
+    ],
+    "verification": {
+     "title": "official",
+     "points": "official",
+     "patterns": "secondary",
+     "words": "secondary"
+    }
+   }
+  },
+  {
+   "id": "nhsk2026-h3-06",
+   "level": 3,
+   "ordinal": 6,
+   "titleZh": "高铁上还可以点外卖",
+   "titleVi": "Trên tàu cao tốc còn gọi được đồ ăn ngoài",
+   "goalVi": "Đi tàu cao tốc: lên kế hoạch, sợ trễ giờ, soát vé, sạc điện thoại, gọi đồ ăn; nói \"đến lúc phải...\", \"nếu... thì...\", \"ngày càng\".",
+   "newVocabIds": [
+    "v-635",
+    "v-572",
+    "v-644",
+    "v-908",
+    "v-763",
+    "v-898",
+    "v-561",
+    "v-670",
+    "v-671",
+    "v-691",
+    "v-819",
+    "v-927",
+    "v-613",
+    "v-11003",
+    "v-556",
+    "v-958",
+    "v-628",
+    "v-698",
+    "v-844",
+    "v-700",
+    "v-594",
+    "v-625",
+    "v-822",
+    "v-504",
+    "v-914",
+    "v-525"
+   ],
+   "hanziIds": [],
+   "grammarIds": [
+    "syl-g-3-193",
+    "gh-3-ruguo-jiu",
+    "gh-3-yuelaiyue"
+   ],
+   "sourceUnitIds": [],
+   "sections": [
+    {
+     "id": "nhsk2026-h3-06-s1",
+     "kind": "vocabulary",
+     "titleVi": "Từ mới",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-06-s2",
+     "kind": "grammar",
+     "titleVi": "Ngữ pháp",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-06-s3",
+     "kind": "speaking",
+     "titleVi": "Hội thoại",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-06-s4",
+     "kind": "readingListening",
+     "titleVi": "Bài đọc",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-06-s5",
+     "kind": "practice",
+     "titleVi": "Tự nói",
+     "references": []
+    }
+   ],
+   "sessions": [
+    {
+     "id": "nhsk2026-h3-06-v01",
+     "vocabIds": [
+      "v-635",
+      "v-572",
+      "v-644",
+      "v-908",
+      "v-763",
+      "v-898",
+      "v-561",
+      "v-670",
+      "v-671"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-06-v02",
+     "vocabIds": [
+      "v-691",
+      "v-819",
+      "v-927",
+      "v-613",
+      "v-11003",
+      "v-556",
+      "v-958",
+      "v-628",
+      "v-698"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-06-v03",
+     "vocabIds": [
+      "v-844",
+      "v-700",
+      "v-594",
+      "v-625",
+      "v-822",
+      "v-504",
+      "v-914",
+      "v-525"
+     ]
+    }
+   ],
+   "book": {
+    "lesson": 6,
+    "page": 47,
+    "titleEn": "You can even order takeout on a high-speed train",
+    "words": [
+     {
+      "id": "v-635",
+      "w": "该",
+      "py": "gāi",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-572",
+      "w": "打算",
+      "py": "dǎsuàn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-644",
+      "w": "高铁",
+      "py": "gāotiě",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-908",
+      "w": "行",
+      "py": "xíng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-763",
+      "w": "路口",
+      "py": "lùkǒu",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-898",
+      "w": "小心",
+      "py": "xiǎoxīn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-561",
+      "w": "迟到",
+      "py": "chídào",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-670",
+      "w": "红绿灯",
+      "py": "hóng-lǜdēng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-671",
+      "w": "后来",
+      "py": "hòulái",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-691",
+      "w": "急",
+      "py": "jí",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-819",
+      "w": "如果",
+      "py": "rúguǒ",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-927",
+      "w": "以前",
+      "py": "yǐqián",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-613",
+      "w": "耳机",
+      "py": "ěrjī",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-11003",
+      "w": "充电宝",
+      "py": "chōngdiànbǎo",
+      "kind": "add",
+      "src": "HC"
+     },
+     {
+      "id": "v-556",
+      "w": "常用",
+      "py": "cháng yòng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-958",
+      "w": "越",
+      "py": "yuè",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-628",
+      "w": "分开",
+      "py": "fēnkāi",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-698",
+      "w": "检查",
+      "py": "jiǎnchá",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-844",
+      "w": "刷",
+      "py": "shuā",
+      "kind": "new",
+      "src": "HC",
+      "sense": "s-v-844-1"
+     },
+     {
+      "id": "v-700",
+      "w": "检票",
+      "py": "jiǎnpiào",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-594",
+      "w": "电梯",
+      "py": "diàntī",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-625",
+      "w": "放假",
+      "py": "fàngjià",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-822",
+      "w": "沙发",
+      "py": "shāfā",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-504",
+      "w": "安静",
+      "py": "ānjìng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-914",
+      "w": "选择",
+      "py": "xuǎnzé",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-525",
+      "w": "必须",
+      "py": "bìxū",
+      "kind": "new",
+      "src": "HC"
+     }
+    ],
+    "names": [
+     {
+      "w": "北京南站",
+      "py": "Běijīng Nánzhàn",
+      "vi": "ga Nam Bắc Kinh",
+      "src": "C"
+     }
+    ],
+    "points": [
+     {
+      "n": 1,
+      "nameZh": "固定格式“该……了”",
+      "nameVi": "Khung 该……了",
+      "pattern": "chủ ngữ + 该 + việc + 了",
+      "grammarIds": [
+       "syl-g-3-193"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 2,
+      "nameZh": "假设复句“如果……，就……”",
+      "nameVi": "Câu giả thiết 如果……，就……",
+      "pattern": "如果 + điều kiện，(chủ ngữ) + 就 + kết quả",
+      "grammarIds": [
+       "gh-3-ruguo-jiu"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 3,
+      "nameZh": "固定短语“越来越”",
+      "nameVi": "Cụm cố định 越来越",
+      "pattern": "越来越 + tính từ / động từ tâm lý",
+      "grammarIds": [
+       "gh-3-yuelaiyue"
+      ],
+      "comparisonIds": []
+     }
+    ],
+    "verification": {
+     "title": "official",
+     "points": "official",
+     "patterns": "secondary",
+     "words": "secondary"
+    }
+   }
+  },
+  {
+   "id": "nhsk2026-h3-07",
+   "level": 3,
+   "ordinal": 7,
+   "titleZh": "那条裙子比短裤更好看",
+   "titleVi": "Chiếc váy kia đẹp hơn quần soóc",
+   "goalVi": "Mua xe đạp, quần áo, hoa quả: thử đồ, hỏi cỡ, cân kí, tính tiền; nói \"không hơn\" bằng 不比, \"cực kỳ\" bằng 极了, \"không những... mà còn\".",
+   "newVocabIds": [
+    "v-754",
+    "v-991",
+    "v-721",
+    "v-502",
+    "v-833",
+    "v-681",
+    "v-606",
+    "v-575",
+    "v-668",
+    "v-812",
+    "v-646",
+    "v-724",
+    "v-883",
+    "v-905",
+    "v-855",
+    "v-647",
+    "v-534",
+    "v-690",
+    "v-716",
+    "v-891",
+    "v-923",
+    "v-768",
+    "v-709",
+    "v-538",
+    "v-611",
+    "v-828",
+    "v-728"
+   ],
+   "hanziIds": [],
+   "grammarIds": [
+    "gh-2-particle-zhe",
+    "syl-g-3-217",
+    "gh-3-jile",
+    "gh-3-budan-erqie"
+   ],
+   "sourceUnitIds": [],
+   "sections": [
+    {
+     "id": "nhsk2026-h3-07-s1",
+     "kind": "vocabulary",
+     "titleVi": "Từ mới",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-07-s2",
+     "kind": "grammar",
+     "titleVi": "Ngữ pháp",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-07-s3",
+     "kind": "speaking",
+     "titleVi": "Hội thoại",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-07-s4",
+     "kind": "readingListening",
+     "titleVi": "Bài đọc",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-07-s5",
+     "kind": "practice",
+     "titleVi": "Tự nói",
+     "references": []
+    }
+   ],
+   "sessions": [
+    {
+     "id": "nhsk2026-h3-07-v01",
+     "vocabIds": [
+      "v-754",
+      "v-991",
+      "v-721",
+      "v-502",
+      "v-833",
+      "v-681",
+      "v-606",
+      "v-575",
+      "v-668"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-07-v02",
+     "vocabIds": [
+      "v-812",
+      "v-646",
+      "v-724",
+      "v-883",
+      "v-905",
+      "v-855",
+      "v-647",
+      "v-534",
+      "v-690"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-07-v03",
+     "vocabIds": [
+      "v-716",
+      "v-891",
+      "v-923",
+      "v-768",
+      "v-709",
+      "v-538",
+      "v-611",
+      "v-828",
+      "v-728"
+     ]
+    }
+   ],
+   "book": {
+    "lesson": 7,
+    "page": 57,
+    "titleEn": "That skirt looks better than the shorts",
+    "words": [
+     {
+      "id": "v-754",
+      "w": "辆",
+      "py": "liàng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-991",
+      "w": "自行车",
+      "py": "zìxíngchē",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-721",
+      "w": "旧",
+      "py": "jiù",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-502",
+      "w": "矮",
+      "py": "ǎi",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-833",
+      "w": "试",
+      "py": "shì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-681",
+      "w": "黄色",
+      "py": "huángsè",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-606",
+      "w": "短裤",
+      "py": "duǎnkù",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-575",
+      "w": "大小",
+      "py": "dàxiǎo",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-668",
+      "w": "合适",
+      "py": "héshì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-812",
+      "w": "裙子",
+      "py": "qúnzi",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-646",
+      "w": "更",
+      "py": "gèng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-724",
+      "w": "决定",
+      "py": "juédìng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-883",
+      "w": "西瓜",
+      "py": "xīguā",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-905",
+      "w": "新鲜",
+      "py": "xīnxiān",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-855",
+      "w": "甜",
+      "py": "tián",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-647",
+      "w": "公斤",
+      "py": "gōngjīn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-534",
+      "w": "冰",
+      "py": "bīng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-690",
+      "w": "极",
+      "py": "jí",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-716",
+      "w": "斤",
+      "py": "jīn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-891",
+      "w": "香蕉",
+      "py": "xiāngjiāo",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-923",
+      "w": "一共",
+      "py": "yígòng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-768",
+      "w": "毛",
+      "py": "máo",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-709",
+      "w": "结婚",
+      "py": "jiéhūn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-538",
+      "w": "不但",
+      "py": "búdàn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-611",
+      "w": "而且",
+      "py": "érqiě",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-828",
+      "w": "声",
+      "py": "shēng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-728",
+      "w": "开机",
+      "py": "kāijī",
+      "kind": "new",
+      "src": "HC"
+     }
+    ],
+    "names": [],
+    "points": [
+     {
+      "n": 1,
+      "nameZh": "连动句（2）",
+      "nameVi": "Câu liên động (2): động từ 1 + 着 + động từ 2",
+      "pattern": "động từ 1 + 着 + (tân ngữ) + động từ 2",
+      "grammarIds": [
+       "gh-2-particle-zhe"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 2,
+      "nameZh": "比较句（10）",
+      "nameVi": "Câu so sánh (10): A 不比 B + tính từ",
+      "pattern": "A + 不比 + B + tính từ",
+      "grammarIds": [
+       "syl-g-3-217"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 3,
+      "nameZh": "程度补语（3）",
+      "nameVi": "Bổ ngữ mức độ (3): ……极了",
+      "pattern": "tính từ / động từ tâm lý + 极了",
+      "grammarIds": [
+       "gh-3-jile"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 4,
+      "nameZh": "递进复句“不但……，而且……”",
+      "nameVi": "Câu tăng tiến 不但……，而且……",
+      "pattern": "不但…，而且…",
+      "grammarIds": [
+       "gh-3-budan-erqie"
+      ],
+      "comparisonIds": []
+     }
+    ],
+    "verification": {
+     "title": "official",
+     "points": "official",
+     "patterns": "secondary",
+     "words": "secondary"
+    }
+   }
+  },
+  {
+   "id": "nhsk2026-h3-08",
+   "level": 3,
+   "ordinal": 8,
+   "titleZh": "今天我出院了",
+   "titleVi": "Hôm nay tôi ra viện rồi",
+   "goalVi": "Nói về ốm đau và sức khỏe: cảm sốt, nằm viện, ra viện, kê thuốc; nói một việc đã xong được bao lâu; khuyên giữ thói quen tốt.",
+   "newVocabIds": [
+    "v-998",
+    "v-554",
+    "v-854",
+    "v-885",
+    "v-793",
+    "v-701",
+    "v-926",
+    "v-950",
+    "v-612",
+    "v-639",
+    "v-615",
+    "v-1149",
+    "v-655",
+    "v-988",
+    "v-862",
+    "v-989",
+    "v-579",
+    "v-864",
+    "v-537",
+    "v-552",
+    "v-587",
+    "v-729",
+    "v-564",
+    "v-97",
+    "v-984",
+    "v-621",
+    "v-800",
+    "v-902"
+   ],
+   "hanziIds": [],
+   "grammarIds": [
+    "syl-g-3-201",
+    "syl-g-3-146",
+    "syl-g-3-147",
+    "syl-g-3-205",
+    "syl-g-3-191"
+   ],
+   "sourceUnitIds": [],
+   "sections": [
+    {
+     "id": "nhsk2026-h3-08-s1",
+     "kind": "vocabulary",
+     "titleVi": "Từ mới",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-08-s2",
+     "kind": "grammar",
+     "titleVi": "Ngữ pháp",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-08-s3",
+     "kind": "speaking",
+     "titleVi": "Hội thoại",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-08-s4",
+     "kind": "readingListening",
+     "titleVi": "Bài đọc",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-08-s5",
+     "kind": "practice",
+     "titleVi": "Tự nói",
+     "references": []
+    }
+   ],
+   "sessions": [
+    {
+     "id": "nhsk2026-h3-08-v01",
+     "vocabIds": [
+      "v-998",
+      "v-554",
+      "v-854",
+      "v-885",
+      "v-793",
+      "v-701",
+      "v-926",
+      "v-950",
+      "v-612",
+      "v-639"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-08-v02",
+     "vocabIds": [
+      "v-615",
+      "v-1149",
+      "v-655",
+      "v-988",
+      "v-862",
+      "v-989",
+      "v-579",
+      "v-864",
+      "v-537",
+      "v-552"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-08-v03",
+     "vocabIds": [
+      "v-587",
+      "v-729",
+      "v-564",
+      "v-97",
+      "v-984",
+      "v-621",
+      "v-800",
+      "v-902"
+     ]
+    }
+   ],
+   "book": {
+    "lesson": 8,
+    "page": 67,
+    "titleEn": "Today I was discharged from the hospital",
+    "words": [
+     {
+      "id": "v-998",
+      "w": "最近",
+      "py": "zuìjìn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-554",
+      "w": "常",
+      "py": "cháng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-854",
+      "w": "体育馆",
+      "py": "tǐyùguǎn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-885",
+      "w": "习惯",
+      "py": "xíguàn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-793",
+      "w": "胖",
+      "py": "pàng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-701",
+      "w": "健康",
+      "py": "jiànkāng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-926",
+      "w": "以后",
+      "py": "yǐhòu",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-950",
+      "w": "羽毛球",
+      "py": "yǔmáoqiú",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-612",
+      "w": "耳朵",
+      "py": "ěrduo",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-639",
+      "w": "感冒",
+      "py": "gǎnmào",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-615",
+      "w": "发烧",
+      "py": "fāshāo",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-1149",
+      "w": "低",
+      "py": "dī",
+      "kind": "ext",
+      "src": "HC"
+     },
+     {
+      "id": "v-655",
+      "w": "关心",
+      "py": "guānxīn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-988",
+      "w": "注意",
+      "py": "zhùyì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-862",
+      "w": "突然",
+      "py": "tūrán",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-989",
+      "w": "住院",
+      "py": "zhùyuàn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-579",
+      "w": "担心",
+      "py": "dānxīn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-864",
+      "w": "腿",
+      "py": "tuǐ",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-537",
+      "w": "病人",
+      "py": "bìngrén",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-552",
+      "w": "差不多",
+      "py": "chàbuduō",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-587",
+      "w": "得",
+      "py": "děi",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-729",
+      "w": "开心",
+      "py": "kāixīn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-564",
+      "w": "出院",
+      "py": "chūyuàn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-97",
+      "w": "开",
+      "py": "kāi",
+      "kind": "old",
+      "src": "HC",
+      "sense": "v-97-s4"
+     },
+     {
+      "id": "v-984",
+      "w": "种",
+      "py": "zhǒng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-621",
+      "w": "方法",
+      "py": "fāngfǎ",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-800",
+      "w": "其他",
+      "py": "qítā",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-902",
+      "w": "心里",
+      "py": "xīnlǐ",
+      "kind": "new",
+      "src": "HC"
+     }
+    ],
+    "names": [],
+    "points": [
+     {
+      "n": 1,
+      "nameZh": "趋向补语的引申用法（1）",
+      "nameVi": "Nghĩa mở rộng của bổ ngữ xu hướng (1): ……下去",
+      "pattern": "động từ / tính từ + 下去",
+      "grammarIds": [
+       "syl-g-3-201"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 2,
+      "nameZh": "离合词（2）",
+      "nameVi": "Từ ly hợp (2)",
+      "pattern": "động từ + bổ ngữ + phần sau; 跟 + người + từ ly hợp",
+      "grammarIds": [
+       "syl-g-3-146",
+       "syl-g-3-147"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 3,
+      "nameZh": "时量补语（2）",
+      "nameVi": "Bổ ngữ thời lượng (2): đã bao lâu kể từ khi việc xong",
+      "pattern": "việc đã xong + khoảng thời gian + 了",
+      "grammarIds": [
+       "syl-g-3-205"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 4,
+      "nameZh": "固定格式“……以前/以后/前/后”",
+      "nameVi": "Khung ……以前/以后/前/后",
+      "pattern": "thời gian / sự việc + 以前/前/以后/后",
+      "grammarIds": [
+       "syl-g-3-191"
+      ],
+      "comparisonIds": []
+     }
+    ],
+    "verification": {
+     "title": "official",
+     "points": "official",
+     "patterns": "secondary",
+     "words": "secondary"
+    }
+   }
+  },
+  {
+   "id": "nhsk2026-h3-09",
+   "level": 3,
+   "ordinal": 9,
+   "titleZh": "打不好没关系",
+   "titleVi": "Chơi chưa giỏi cũng không sao",
+   "goalVi": "Nói về thể thao ở trường: tập luyện, thi đấu, hồi hộp, thành tích; nói mục đích với 为了, \"làm được/không làm được\", \"càng... càng...\".",
+   "newVocabIds": [
+    "v-899",
+    "v-725",
+    "v-811",
+    "v-876",
+    "v-960",
+    "v-780",
+    "v-751",
+    "v-546",
+    "v-872",
+    "v-524",
+    "v-752",
+    "v-663",
+    "v-688",
+    "v-978",
+    "v-794",
+    "v-81",
+    "v-1391",
+    "v-987",
+    "v-840",
+    "v-940",
+    "v-585",
+    "v-853",
+    "v-835",
+    "v-961",
+    "v-584",
+    "v-559"
+   ],
+   "hanziIds": [],
+   "grammarIds": [
+    "syl-g-3-234",
+    "gh-3-comp-potential",
+    "gh-3-yue-yue"
+   ],
+   "sourceUnitIds": [],
+   "sections": [
+    {
+     "id": "nhsk2026-h3-09-s1",
+     "kind": "vocabulary",
+     "titleVi": "Từ mới",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-09-s2",
+     "kind": "grammar",
+     "titleVi": "Ngữ pháp",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-09-s3",
+     "kind": "speaking",
+     "titleVi": "Hội thoại",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-09-s4",
+     "kind": "readingListening",
+     "titleVi": "Bài đọc",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-09-s5",
+     "kind": "practice",
+     "titleVi": "Tự nói",
+     "references": []
+    }
+   ],
+   "sessions": [
+    {
+     "id": "nhsk2026-h3-09-v01",
+     "vocabIds": [
+      "v-899",
+      "v-725",
+      "v-811",
+      "v-876",
+      "v-960",
+      "v-780",
+      "v-751",
+      "v-546",
+      "v-872"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-09-v02",
+     "vocabIds": [
+      "v-524",
+      "v-752",
+      "v-663",
+      "v-688",
+      "v-978",
+      "v-794",
+      "v-81",
+      "v-1391",
+      "v-987"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-09-v03",
+     "vocabIds": [
+      "v-840",
+      "v-940",
+      "v-585",
+      "v-853",
+      "v-835",
+      "v-961",
+      "v-584",
+      "v-559"
+     ]
+    }
+   ],
+   "book": {
+    "lesson": 9,
+    "page": 76,
+    "titleEn": "It doesn't matter if you don't play well",
+    "words": [
+     {
+      "id": "v-899",
+      "w": "校园",
+      "py": "xiàoyuán",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-725",
+      "w": "卡",
+      "py": "kǎ",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-811",
+      "w": "球场",
+      "py": "qiúchǎng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-876",
+      "w": "为了",
+      "py": "wèile",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-960",
+      "w": "运动会",
+      "py": "yùndònghuì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-780",
+      "w": "男生",
+      "py": "nánshēng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-751",
+      "w": "练",
+      "py": "liàn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-546",
+      "w": "参加",
+      "py": "cānjiā",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-872",
+      "w": "网球",
+      "py": "wǎngqiú",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-524",
+      "w": "比赛",
+      "py": "bǐsài",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-752",
+      "w": "练习",
+      "py": "liànxí",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-663",
+      "w": "好多",
+      "py": "hǎoduō",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-688",
+      "w": "几乎",
+      "py": "jīhū",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-978",
+      "w": "只是",
+      "py": "zhǐshì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-794",
+      "w": "啤酒",
+      "py": "píjiǔ",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-81",
+      "w": "回",
+      "py": "huí",
+      "kind": "old",
+      "src": "HC",
+      "sense": "v-81-s2"
+     },
+     {
+      "id": "v-1391",
+      "w": "紧张",
+      "py": "jǐnzhāng",
+      "kind": "ext",
+      "src": "HC"
+     },
+     {
+      "id": "v-987",
+      "w": "主要",
+      "py": "zhǔyào",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-840",
+      "w": "受到",
+      "py": "shòudào",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-940",
+      "w": "影响",
+      "py": "yǐngxiǎng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-585",
+      "w": "得分",
+      "py": "défēn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-853",
+      "w": "体育",
+      "py": "tǐyù",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-835",
+      "w": "世界",
+      "py": "shìjiè",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-961",
+      "w": "运动员",
+      "py": "yùndòngyuán",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-584",
+      "w": "得到",
+      "py": "dédào",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-559",
+      "w": "成绩",
+      "py": "chéngjì",
+      "kind": "new",
+      "src": "HC"
+     }
+    ],
+    "names": [
+     {
+      "w": "奥运会",
+      "py": "Àoyùnhuì",
+      "vi": "Thế vận hội Olympic",
+      "src": "C"
+     },
+     {
+      "w": "刘长春",
+      "py": "Liú Chángchūn",
+      "vi": "Lưu Trường Xuân, vận động viên Trung Quốc đầu tiên dự Olympic (1932)",
+      "src": "C"
+     }
+    ],
+    "points": [
+     {
+      "n": 1,
+      "nameZh": "目的复句“为了……，……”",
+      "nameVi": "Câu chỉ mục đích 为了……，……",
+      "pattern": "为了 + mục đích，chủ ngữ + hành động",
+      "grammarIds": [
+       "syl-g-3-234"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 2,
+      "nameZh": "可能补语",
+      "nameVi": "Bổ ngữ khả năng",
+      "pattern": "động từ + 得/不 + bổ ngữ kết quả/xu hướng",
+      "grammarIds": [
+       "gh-3-comp-potential"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 3,
+      "nameZh": "固定格式“越A越B”",
+      "nameVi": "Khung 越A越B",
+      "pattern": "越 + A，越 + B",
+      "grammarIds": [
+       "gh-3-yue-yue"
+      ],
+      "comparisonIds": []
+     }
+    ],
+    "verification": {
+     "title": "official",
+     "points": "official",
+     "patterns": "secondary",
+     "words": "secondary"
+    }
+   }
+  },
+  {
+   "id": "nhsk2026-h3-10",
+   "level": 3,
+   "ordinal": 10,
+   "titleZh": "你明天再把书还给我",
+   "titleVi": "Mai bạn hãy trả sách cho mình",
+   "goalVi": "Nói chuyện học trên lớp: ghi chép, bài tập, ôn tập, nhờ trả sách; dùng câu chữ 把 để đặt đồ vào chỗ và đưa đồ cho người khác.",
+   "newVocabIds": [
+    "v-843",
+    "v-817",
+    "v-520",
+    "v-807",
+    "v-669",
+    "v-506",
+    "v-1000",
+    "v-527",
+    "v-852",
+    "v-749",
+    "v-775",
+    "v-920",
+    "v-551",
+    "v-634",
+    "v-867",
+    "v-581",
+    "v-953",
+    "v-512",
+    "v-921",
+    "v-609",
+    "v-771",
+    "v-703",
+    "v-722",
+    "v-723",
+    "v-783",
+    "v-672",
+    "v-932",
+    "v-786"
+   ],
+   "hanziIds": [],
+   "grammarIds": [
+    "syl-g-3-208",
+    "syl-g-3-194",
+    "syl-g-3-209"
+   ],
+   "sourceUnitIds": [],
+   "sections": [
+    {
+     "id": "nhsk2026-h3-10-s1",
+     "kind": "vocabulary",
+     "titleVi": "Từ mới",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-10-s2",
+     "kind": "grammar",
+     "titleVi": "Ngữ pháp",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-10-s3",
+     "kind": "speaking",
+     "titleVi": "Hội thoại",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-10-s4",
+     "kind": "readingListening",
+     "titleVi": "Bài đọc",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-10-s5",
+     "kind": "practice",
+     "titleVi": "Tự nói",
+     "references": []
+    }
+   ],
+   "sessions": [
+    {
+     "id": "nhsk2026-h3-10-v01",
+     "vocabIds": [
+      "v-843",
+      "v-817",
+      "v-520",
+      "v-807",
+      "v-669",
+      "v-506",
+      "v-1000",
+      "v-527",
+      "v-852",
+      "v-749"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-10-v02",
+     "vocabIds": [
+      "v-775",
+      "v-920",
+      "v-551",
+      "v-634",
+      "v-867",
+      "v-581",
+      "v-953",
+      "v-512",
+      "v-921",
+      "v-609"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-10-v03",
+     "vocabIds": [
+      "v-771",
+      "v-703",
+      "v-722",
+      "v-723",
+      "v-783",
+      "v-672",
+      "v-932",
+      "v-786"
+     ]
+    }
+   ],
+   "book": {
+    "lesson": 10,
+    "page": 86,
+    "titleEn": "You can return the book to me tomorrow",
+    "words": [
+     {
+      "id": "v-843",
+      "w": "数学",
+      "py": "shùxué",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-817",
+      "w": "认真",
+      "py": "rènzhēn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-520",
+      "w": "笔记",
+      "py": "bǐjì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-807",
+      "w": "清楚",
+      "py": "qīngchu",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-669",
+      "w": "黑板",
+      "py": "hēibǎn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-506",
+      "w": "把",
+      "py": "bǎ",
+      "kind": "new",
+      "src": "HC",
+      "sense": "v-506-s1"
+     },
+     {
+      "id": "v-1000",
+      "w": "作业",
+      "py": "zuòyè",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-527",
+      "w": "遍",
+      "py": "biàn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-852",
+      "w": "提高",
+      "py": "tígāo",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-749",
+      "w": "历史",
+      "py": "lìshǐ",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-775",
+      "w": "难",
+      "py": "nán",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-920",
+      "w": "要求",
+      "py": "yāoqiú",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-551",
+      "w": "差",
+      "py": "chà",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-634",
+      "w": "复习",
+      "py": "fùxí",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-867",
+      "w": "外语",
+      "py": "wàiyǔ",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-581",
+      "w": "当然",
+      "py": "dāngrán",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-953",
+      "w": "遇到",
+      "py": "yùdào",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-512",
+      "w": "办公室",
+      "py": "bàngōngshì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-921",
+      "w": "页",
+      "py": "yè",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-609",
+      "w": "对话",
+      "py": "duìhuà",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-771",
+      "w": "明白",
+      "py": "míngbai",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-703",
+      "w": "讲",
+      "py": "jiǎng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-722",
+      "w": "句",
+      "py": "jù",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-723",
+      "w": "句子",
+      "py": "jùzi",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-783",
+      "w": "年级",
+      "py": "niánjí",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-672",
+      "w": "后年",
+      "py": "hòunián",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-932",
+      "w": "一般",
+      "py": "yìbān",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-786",
+      "w": "努力",
+      "py": "nǔlì",
+      "kind": "new",
+      "src": "HC"
+     }
+    ],
+    "names": [],
+    "points": [
+     {
+      "n": 1,
+      "nameZh": "“把”字句（1）",
+      "nameVi": "Câu chữ 把 (1): đưa vật đến một nơi",
+      "pattern": "chủ ngữ + 把 + vật xác định + động từ + 在/到 + nơi",
+      "grammarIds": [
+       "syl-g-3-208"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 2,
+      "nameZh": "固定格式“在……上/中/下”",
+      "nameVi": "Khung 在……上/中/下",
+      "pattern": "在 + lĩnh vực + 上 / tình huống + 中 / điều kiện + 下",
+      "grammarIds": [
+       "syl-g-3-194"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 3,
+      "nameZh": "“把”字句（2）",
+      "nameVi": "Câu chữ 把 (2): đưa vật cho ai",
+      "pattern": "chủ ngữ + 把 + vật xác định + động từ + 给 + người nhận",
+      "grammarIds": [
+       "syl-g-3-209"
+      ],
+      "comparisonIds": []
+     }
+    ],
+    "verification": {
+     "title": "official",
+     "points": "official",
+     "patterns": "secondary",
+     "words": "secondary"
+    }
+   }
+  },
+  {
+   "id": "nhsk2026-h3-11",
+   "level": 3,
+   "ordinal": 11,
+   "titleZh": "看来我没办法解决这个问题",
+   "titleVi": "Xem ra mình không giải quyết được việc này",
+   "goalVi": "Nói chuyện công việc: họp, xin nghỉ, gửi email, tìm cách giải quyết; chọn 还是 hay 或者; kết luận bằng 看来; nói \"đối với ai mà nói\".",
+   "newVocabIds": [
+    "v-684",
+    "v-718",
+    "v-727",
+    "v-673",
+    "v-590",
+    "v-834",
+    "v-614",
+    "v-522",
+    "v-686",
+    "v-831",
+    "v-730",
+    "v-511",
+    "v-713",
+    "v-977",
+    "v-532",
+    "v-808",
+    "v-859",
+    "v-911",
+    "v-790",
+    "v-945",
+    "v-957",
+    "v-560",
+    "v-747",
+    "v-689",
+    "v-829",
+    "v-875",
+    "v-685"
+   ],
+   "hanziIds": [],
+   "grammarIds": [
+    "syl-g-3-178",
+    "syl-g-3-210",
+    "syl-g-3-187"
+   ],
+   "sourceUnitIds": [],
+   "sections": [
+    {
+     "id": "nhsk2026-h3-11-s1",
+     "kind": "vocabulary",
+     "titleVi": "Từ mới",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-11-s2",
+     "kind": "grammar",
+     "titleVi": "Ngữ pháp",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-11-s3",
+     "kind": "speaking",
+     "titleVi": "Hội thoại",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-11-s4",
+     "kind": "readingListening",
+     "titleVi": "Bài đọc",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-11-s5",
+     "kind": "practice",
+     "titleVi": "Tự nói",
+     "references": []
+    }
+   ],
+   "sessions": [
+    {
+     "id": "nhsk2026-h3-11-v01",
+     "vocabIds": [
+      "v-684",
+      "v-718",
+      "v-727",
+      "v-673",
+      "v-590",
+      "v-834",
+      "v-614",
+      "v-522",
+      "v-686"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-11-v02",
+     "vocabIds": [
+      "v-831",
+      "v-730",
+      "v-511",
+      "v-713",
+      "v-977",
+      "v-532",
+      "v-808",
+      "v-859",
+      "v-911"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-11-v03",
+     "vocabIds": [
+      "v-790",
+      "v-945",
+      "v-957",
+      "v-560",
+      "v-747",
+      "v-689",
+      "v-829",
+      "v-875",
+      "v-685"
+     ]
+    }
+   ],
+   "book": {
+    "lesson": 11,
+    "page": 95,
+    "titleEn": "It seems I can't solve this problem",
+    "words": [
+     {
+      "id": "v-684",
+      "w": "会议",
+      "py": "huìyì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-718",
+      "w": "经理",
+      "py": "jīnglǐ",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-727",
+      "w": "开会",
+      "py": "kāihuì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-673",
+      "w": "后天",
+      "py": "hòutiān",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-590",
+      "w": "地点",
+      "py": "dìdiǎn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-834",
+      "w": "室",
+      "py": "shì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-614",
+      "w": "发",
+      "py": "fā",
+      "kind": "new",
+      "src": "HC",
+      "sense": "v-614-s1"
+     },
+     {
+      "id": "v-522",
+      "w": "笔记本",
+      "py": "bǐjìběn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-686",
+      "w": "或者",
+      "py": "huòzhě",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-831",
+      "w": "声音",
+      "py": "shēngyīn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-730",
+      "w": "看来",
+      "py": "kànlái",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-511",
+      "w": "办法",
+      "py": "bànfǎ",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-713",
+      "w": "解决",
+      "py": "jiějué",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-977",
+      "w": "只能",
+      "py": "zhǐ néng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-532",
+      "w": "别人",
+      "py": "biérén",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-808",
+      "w": "请假",
+      "py": "qǐngjià",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-859",
+      "w": "同事",
+      "py": "tóngshì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-911",
+      "w": "休假",
+      "py": "xiūjià",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-790",
+      "w": "怕",
+      "py": "pà",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-945",
+      "w": "邮箱",
+      "py": "yóuxiāng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-957",
+      "w": "愿意",
+      "py": "yuànyì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-560",
+      "w": "城市",
+      "py": "chéngshì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-747",
+      "w": "离开",
+      "py": "líkāi",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-689",
+      "w": "机会",
+      "py": "jīhuì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-829",
+      "w": "生活",
+      "py": "shēnghuó",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-875",
+      "w": "为",
+      "py": "wèi",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-685",
+      "w": "或",
+      "py": "huò",
+      "kind": "new",
+      "src": "HC"
+     }
+    ],
+    "names": [
+     {
+      "w": "老张",
+      "py": "Lǎo Zhāng",
+      "vi": "anh/bác Trương (gọi thân mật người họ Trương)",
+      "src": "C"
+     }
+    ],
+    "points": [
+     {
+      "n": 1,
+      "nameZh": "“还是”和“或者”",
+      "nameVi": "So sánh 还是 và 或者",
+      "pattern": "A 还是 B？ / A 或者 B",
+      "grammarIds": [],
+      "comparisonIds": [
+       "cmp-022"
+      ]
+     },
+     {
+      "n": 2,
+      "nameZh": "固定短语“看来”",
+      "nameVi": "Cụm cố định 看来",
+      "pattern": "(dấu hiệu,) 看来 + kết luận",
+      "grammarIds": [
+       "syl-g-3-178"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 3,
+      "nameZh": "“把”字句（3）",
+      "nameVi": "Câu chữ 把 (3): kết quả của hành động",
+      "pattern": "chủ ngữ + 把 + vật xác định + động từ + bổ ngữ kết quả",
+      "grammarIds": [
+       "syl-g-3-210"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 4,
+      "nameZh": "固定格式“对……来说”",
+      "nameVi": "Khung 对……来说",
+      "pattern": "对 + người/nhóm + 来说，+ nhận định",
+      "grammarIds": [
+       "syl-g-3-187"
+      ],
+      "comparisonIds": []
+     }
+    ],
+    "verification": {
+     "title": "official",
+     "points": "official",
+     "patterns": "secondary",
+     "words": "secondary"
+    }
+   }
+  },
+  {
+   "id": "nhsk2026-h3-12",
+   "level": 3,
+   "ordinal": 12,
+   "titleZh": "这个季节天气变化很快",
+   "titleVi": "Mùa này thời tiết thay đổi rất nhanh",
+   "goalVi": "Nói về thời tiết và bốn mùa, mượn ô, đổi kế hoạch; liệt kê lựa chọn bằng 或者……或者……; dùng 起来, 下来 với nghĩa bắt đầu và giữ lại.",
+   "newVocabIds": [
+    "v-707",
+    "v-726",
+    "v-648",
+    "v-567",
+    "v-649",
+    "v-591",
+    "v-642",
+    "v-651",
+    "v-629",
+    "v-904",
+    "v-820",
+    "v-715",
+    "v-506",
+    "v-952",
+    "v-526",
+    "v-694",
+    "v-529",
+    "v-601",
+    "v-557",
+    "v-657",
+    "v-848",
+    "v-568",
+    "v-889",
+    "v-753",
+    "v-810",
+    "v-1864",
+    "v-528"
+   ],
+   "hanziIds": [],
+   "grammarIds": [
+    "syl-g-3-224",
+    "syl-g-3-200",
+    "syl-g-3-158",
+    "syl-g-3-201"
+   ],
+   "sourceUnitIds": [],
+   "sections": [
+    {
+     "id": "nhsk2026-h3-12-s1",
+     "kind": "vocabulary",
+     "titleVi": "Từ mới",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-12-s2",
+     "kind": "grammar",
+     "titleVi": "Ngữ pháp",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-12-s3",
+     "kind": "speaking",
+     "titleVi": "Hội thoại",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-12-s4",
+     "kind": "readingListening",
+     "titleVi": "Bài đọc",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-12-s5",
+     "kind": "practice",
+     "titleVi": "Tự nói",
+     "references": []
+    }
+   ],
+   "sessions": [
+    {
+     "id": "nhsk2026-h3-12-v01",
+     "vocabIds": [
+      "v-707",
+      "v-726",
+      "v-648",
+      "v-567",
+      "v-649",
+      "v-591",
+      "v-642",
+      "v-651",
+      "v-629"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-12-v02",
+     "vocabIds": [
+      "v-904",
+      "v-820",
+      "v-715",
+      "v-506",
+      "v-952",
+      "v-526",
+      "v-694",
+      "v-529",
+      "v-601"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-12-v03",
+     "vocabIds": [
+      "v-557",
+      "v-657",
+      "v-848",
+      "v-568",
+      "v-889",
+      "v-753",
+      "v-810",
+      "v-1864",
+      "v-528"
+     ]
+    }
+   ],
+   "book": {
+    "lesson": 12,
+    "page": 104,
+    "titleEn": "The weather changes rapidly in this season",
+    "words": [
+     {
+      "id": "v-707",
+      "w": "街",
+      "py": "jiē",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-726",
+      "w": "开花",
+      "py": "kāihuā",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-648",
+      "w": "公园",
+      "py": "gōngyuán",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-567",
+      "w": "船",
+      "py": "chuán",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-649",
+      "w": "工作日",
+      "py": "gōngzuòrì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-591",
+      "w": "地方",
+      "py": "dìfang",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-642",
+      "w": "刚才",
+      "py": "gāngcái",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-651",
+      "w": "刮",
+      "py": "guā",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-629",
+      "w": "风",
+      "py": "fēng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-904",
+      "w": "新闻",
+      "py": "xīnwén",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-820",
+      "w": "伞",
+      "py": "sǎn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-715",
+      "w": "借",
+      "py": "jiè",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-506",
+      "w": "把",
+      "py": "bǎ",
+      "kind": "new",
+      "src": "HC",
+      "sense": "v-506-s2"
+     },
+     {
+      "id": "v-952",
+      "w": "雨衣",
+      "py": "yǔyī",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-526",
+      "w": "变",
+      "py": "biàn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-694",
+      "w": "季节",
+      "py": "jìjié",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-529",
+      "w": "变化",
+      "py": "biànhuà",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-601",
+      "w": "冬天",
+      "py": "dōngtiān",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-557",
+      "w": "常常",
+      "py": "chángcháng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-657",
+      "w": "关注",
+      "py": "guānzhù",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-848",
+      "w": "四季",
+      "py": "sìjì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-568",
+      "w": "春天",
+      "py": "chūntiān",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-889",
+      "w": "夏天",
+      "py": "xiàtiān",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-753",
+      "w": "凉快",
+      "py": "liángkuai",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-810",
+      "w": "秋天",
+      "py": "qiūtiān",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-1864",
+      "w": "叶子",
+      "py": "yèzi",
+      "kind": "ext",
+      "src": "HC"
+     },
+     {
+      "id": "v-528",
+      "w": "变成",
+      "py": "biànchéng",
+      "kind": "new",
+      "src": "HC"
+     }
+    ],
+    "names": [],
+    "points": [
+     {
+      "n": 1,
+      "nameZh": "选择复句“或者……，或者……”",
+      "nameVi": "Câu lựa chọn 或者……，或者……",
+      "pattern": "或者 + A，或者 + B",
+      "grammarIds": [
+       "syl-g-3-224"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 2,
+      "nameZh": "趋向补语的引申用法（2）",
+      "nameVi": "Nghĩa mở rộng của bổ ngữ xu hướng (2): ……起来",
+      "pattern": "động từ/tính từ + 起来；động từ + 起 + tân ngữ + 来",
+      "grammarIds": [
+       "syl-g-3-200"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 3,
+      "nameZh": "范围副词“就”",
+      "nameVi": "Phó từ phạm vi 就",
+      "pattern": "chủ ngữ + 就 + động từ + số lượng；就 + ngoại lệ",
+      "grammarIds": [
+       "syl-g-3-158"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 4,
+      "nameZh": "趋向补语的引申用法（3）",
+      "nameVi": "Nghĩa mở rộng của bổ ngữ xu hướng (3): ……下来",
+      "pattern": "động từ + 下来",
+      "grammarIds": [
+       "syl-g-3-201"
+      ],
+      "comparisonIds": []
+     }
+    ],
+    "verification": {
+     "title": "official",
+     "points": "official",
+     "patterns": "secondary",
+     "words": "secondary"
+    }
+   }
+  },
+  {
+   "id": "nhsk2026-h3-13",
+   "level": 3,
+   "ordinal": 13,
+   "titleZh": "我的新邻居来自英国",
+   "titleVi": "Hàng xóm mới của tôi đến từ nước Anh",
+   "goalVi": "Mời và đi làm khách nhà hàng xóm: quà, món ăn, khác biệt Nam Bắc; nói \"nếu... thì\" bằng ……的话, \"vừa... vừa...\" bằng 一边.",
+   "newVocabIds": [
+    "v-809",
+    "v-776",
+    "v-518",
+    "v-1992",
+    "v-541",
+    "v-695",
+    "v-586",
+    "v-999",
+    "v-758",
+    "v-626",
+    "v-720",
+    "v-624",
+    "v-737",
+    "v-871",
+    "v-748",
+    "v-676",
+    "v-792",
+    "v-933",
+    "v-756",
+    "v-743",
+    "v-631",
+    "v-974",
+    "v-592",
+    "v-33",
+    "v-638",
+    "v-599",
+    "v-878"
+   ],
+   "hanziIds": [],
+   "grammarIds": [
+    "syl-g-3-231",
+    "syl-g-3-210",
+    "gh-3-yibian-yibian"
+   ],
+   "sourceUnitIds": [],
+   "sections": [
+    {
+     "id": "nhsk2026-h3-13-s1",
+     "kind": "vocabulary",
+     "titleVi": "Từ mới",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-13-s2",
+     "kind": "grammar",
+     "titleVi": "Ngữ pháp",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-13-s3",
+     "kind": "speaking",
+     "titleVi": "Hội thoại",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-13-s4",
+     "kind": "readingListening",
+     "titleVi": "Bài đọc",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-13-s5",
+     "kind": "practice",
+     "titleVi": "Tự nói",
+     "references": []
+    }
+   ],
+   "sessions": [
+    {
+     "id": "nhsk2026-h3-13-v01",
+     "vocabIds": [
+      "v-809",
+      "v-776",
+      "v-518",
+      "v-1992",
+      "v-541",
+      "v-695",
+      "v-586",
+      "v-999",
+      "v-758"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-13-v02",
+     "vocabIds": [
+      "v-626",
+      "v-720",
+      "v-624",
+      "v-737",
+      "v-871",
+      "v-748",
+      "v-676",
+      "v-792",
+      "v-933"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-13-v03",
+     "vocabIds": [
+      "v-756",
+      "v-743",
+      "v-631",
+      "v-974",
+      "v-592",
+      "v-33",
+      "v-638",
+      "v-599",
+      "v-878"
+     ]
+    }
+   ],
+   "book": {
+    "lesson": 13,
+    "page": 115,
+    "titleEn": "My new neighbors come from the UK",
+    "words": [
+     {
+      "id": "v-809",
+      "w": "请客",
+      "py": "qǐngkè",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-776",
+      "w": "南方",
+      "py": "nánfāng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-518",
+      "w": "北方",
+      "py": "běifāng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-1992",
+      "w": "做法",
+      "py": "zuòfǎ",
+      "kind": "ext",
+      "src": "HC"
+     },
+     {
+      "id": "v-541",
+      "w": "不同",
+      "py": "bù tóng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-695",
+      "w": "加",
+      "py": "jiā",
+      "kind": "new",
+      "src": "HC",
+      "sense": "v-695-s1"
+     },
+     {
+      "id": "v-586",
+      "w": "的话",
+      "py": "dehuà",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-999",
+      "w": "做客",
+      "py": "zuòkè",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-758",
+      "w": "邻居",
+      "py": "línjū",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-626",
+      "w": "放心",
+      "py": "fàngxīn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-720",
+      "w": "酒",
+      "py": "jiǔ",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-624",
+      "w": "放",
+      "py": "fàng",
+      "kind": "new",
+      "src": "HC",
+      "sense": "v-624-s1"
+     },
+     {
+      "id": "v-737",
+      "w": "客人",
+      "py": "kèrén",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-871",
+      "w": "晚会",
+      "py": "wǎnhuì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-748",
+      "w": "礼物",
+      "py": "lǐwù",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-676",
+      "w": "画家",
+      "py": "huàjiā",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-792",
+      "w": "盘子",
+      "py": "pánzi",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-933",
+      "w": "一边",
+      "py": "yìbiān",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-756",
+      "w": "聊天儿",
+      "py": "liáotiānr",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-743",
+      "w": "来自",
+      "py": "láizì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-631",
+      "w": "夫妻",
+      "py": "fūqī",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-974",
+      "w": "直到",
+      "py": "zhídào",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-592",
+      "w": "地图",
+      "py": "dìtú",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-33",
+      "w": "点",
+      "py": "diǎn",
+      "kind": "old",
+      "src": "HC",
+      "sense": "v-33-s3"
+     },
+     {
+      "id": "v-638",
+      "w": "感到",
+      "py": "gǎndào",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-599",
+      "w": "东方",
+      "py": "dōngfāng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-878",
+      "w": "文化",
+      "py": "wénhuà",
+      "kind": "new",
+      "src": "HC"
+     }
+    ],
+    "names": [
+     {
+      "w": "英国",
+      "py": "Yīngguó",
+      "vi": "nước Anh",
+      "src": "C"
+     }
+    ],
+    "points": [
+     {
+      "n": 1,
+      "nameZh": "假设复句“……的话，就……”",
+      "nameVi": "Câu giả thiết ……的话，就……",
+      "pattern": "điều kiện + 的话，chủ ngữ + 就 + kết quả",
+      "grammarIds": [
+       "syl-g-3-231"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 2,
+      "nameZh": "“把”字句（4）",
+      "nameVi": "Câu chữ 把 (4): hướng đi, hoặc 得 + miêu tả",
+      "pattern": "把 + vật + động từ + hướng；把 + vật + động từ + 得 + miêu tả",
+      "grammarIds": [
+       "syl-g-3-210"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 3,
+      "nameZh": "并列复句“一边……，一边……”",
+      "nameVi": "Câu song song 一边……，一边……",
+      "pattern": "一边 + việc 1，一边 + việc 2",
+      "grammarIds": [
+       "gh-3-yibian-yibian"
+      ],
+      "comparisonIds": []
+     }
+    ],
+    "verification": {
+     "title": "official",
+     "points": "official",
+     "patterns": "secondary",
+     "words": "secondary"
+    }
+   }
+  },
+  {
+   "id": "nhsk2026-h3-14",
+   "level": 3,
+   "ordinal": 14,
+   "titleZh": "这本书被别人借走了",
+   "titleVi": "Cuốn sách này bị người khác mượn mất rồi",
+   "goalVi": "Mượn sách ở thư viện, kể chuyện ở trường và người nổi tiếng; nói việc bị làm bằng 被; kể trình tự bằng 先……再/然后; gạt đi lo lắng bằng X什么.",
+   "newVocabIds": [
+    "v-569",
+    "v-996",
+    "v-708",
+    "v-863",
+    "v-519",
+    "v-773",
+    "v-650",
+    "v-813",
+    "v-516",
+    "v-874",
+    "v-595",
+    "v-788",
+    "v-530",
+    "v-710",
+    "v-964",
+    "v-900",
+    "v-770",
+    "v-266",
+    "v-892",
+    "v-903",
+    "v-508",
+    "v-856",
+    "v-760",
+    "v-997",
+    "v-924",
+    "v-873",
+    "v-1673"
+   ],
+   "hanziIds": [],
+   "grammarIds": [
+    "gh-3-bei-sentence",
+    "gh-3-xian-ranhou",
+    "syl-g-3-192"
+   ],
+   "sourceUnitIds": [],
+   "sections": [
+    {
+     "id": "nhsk2026-h3-14-s1",
+     "kind": "vocabulary",
+     "titleVi": "Từ mới",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-14-s2",
+     "kind": "grammar",
+     "titleVi": "Ngữ pháp",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-14-s3",
+     "kind": "speaking",
+     "titleVi": "Hội thoại",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-14-s4",
+     "kind": "readingListening",
+     "titleVi": "Bài đọc",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-14-s5",
+     "kind": "practice",
+     "titleVi": "Tự nói",
+     "references": []
+    }
+   ],
+   "sessions": [
+    {
+     "id": "nhsk2026-h3-14-v01",
+     "vocabIds": [
+      "v-569",
+      "v-996",
+      "v-708",
+      "v-863",
+      "v-519",
+      "v-773",
+      "v-650",
+      "v-813",
+      "v-516"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-14-v02",
+     "vocabIds": [
+      "v-874",
+      "v-595",
+      "v-788",
+      "v-530",
+      "v-710",
+      "v-964",
+      "v-900",
+      "v-770",
+      "v-266"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-14-v03",
+     "vocabIds": [
+      "v-892",
+      "v-903",
+      "v-508",
+      "v-856",
+      "v-760",
+      "v-997",
+      "v-924",
+      "v-873",
+      "v-1673"
+     ]
+    }
+   ],
+   "book": {
+    "lesson": 14,
+    "page": 124,
+    "titleEn": "This book is checked out",
+    "words": [
+     {
+      "id": "v-569",
+      "w": "词典",
+      "py": "cídiǎn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-996",
+      "w": "最好",
+      "py": "zuìhǎo",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-708",
+      "w": "节",
+      "py": "jié",
+      "kind": "new",
+      "src": "HC",
+      "sense": "v-708-s1"
+     },
+     {
+      "id": "v-863",
+      "w": "图书馆",
+      "py": "túshūguǎn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-519",
+      "w": "被",
+      "py": "bèi",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-773",
+      "w": "名人",
+      "py": "míngrén",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-650",
+      "w": "故事",
+      "py": "gùshi",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-813",
+      "w": "然后",
+      "py": "ránhòu",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-516",
+      "w": "报纸",
+      "py": "bàozhǐ",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-874",
+      "w": "忘记",
+      "py": "wàngjì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-595",
+      "w": "电子书",
+      "py": "diànzǐshū",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-788",
+      "w": "女生",
+      "py": "nǚshēng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-530",
+      "w": "表演",
+      "py": "biǎoyǎn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-710",
+      "w": "节目",
+      "py": "jiémù",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-964",
+      "w": "怎么办",
+      "py": "zěnme bàn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-900",
+      "w": "校长",
+      "py": "xiàozhǎng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-770",
+      "w": "面前",
+      "py": "miànqián",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-266",
+      "w": "有些",
+      "py": "yǒuxiē",
+      "kind": "bridge",
+      "src": "HC",
+      "sense": "v-266-s2"
+     },
+     {
+      "id": "v-892",
+      "w": "相信",
+      "py": "xiāngxìn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-903",
+      "w": "新年",
+      "py": "xīnnián",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-508",
+      "w": "班级",
+      "py": "bānjí",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-856",
+      "w": "跳",
+      "py": "tiào",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-760",
+      "w": "留学生",
+      "py": "liúxuéshēng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-997",
+      "w": "最后",
+      "py": "zuìhòu",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-924",
+      "w": "一块儿",
+      "py": "yíkuàir",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-873",
+      "w": "网站",
+      "py": "wǎngzhàn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-1673",
+      "w": "视频",
+      "py": "shìpín",
+      "kind": "ext",
+      "src": "HC"
+     }
+    ],
+    "names": [],
+    "points": [
+     {
+      "n": 1,
+      "nameZh": "被动句（1）",
+      "nameVi": "Câu bị động (1) với 被",
+      "pattern": "người/vật chịu tác động + 被 + (người làm) + động từ + kết quả",
+      "grammarIds": [
+       "gh-3-bei-sentence"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 2,
+      "nameZh": "承接复句“先……，再/然后……”",
+      "nameVi": "Câu nối tiếp 先……，再/然后……",
+      "pattern": "先 + việc 1，再 / 然后 + việc 2",
+      "grammarIds": [
+       "gh-3-xian-ranhou"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 3,
+      "nameZh": "固定格式“×什么（啊）”",
+      "nameVi": "Khung X什么（啊）: gạt đi một lo lắng",
+      "pattern": "lời lo lắng / nhận xét + 什么（啊）",
+      "grammarIds": [
+       "syl-g-3-192"
+      ],
+      "comparisonIds": []
+     }
+    ],
+    "verification": {
+     "title": "official",
+     "points": "official",
+     "patterns": "secondary",
+     "words": "secondary"
+    }
+   }
+  },
+  {
+   "id": "nhsk2026-h3-15",
+   "level": 3,
+   "ordinal": 15,
+   "titleZh": "我是半个南京人",
+   "titleVi": "Tôi là nửa người Nam Kinh",
+   "goalVi": "Giới thiệu thành phố mình sống, danh lam, người dân; nói căn cứ bằng 根据, quan điểm bằng 在……看来; tả \"từng người một\", \"chẳng mấy chốc\".",
+   "newVocabIds": [
+    "v-744",
+    "v-607",
+    "v-633",
+    "v-765",
+    "v-795",
+    "v-627",
+    "v-944",
+    "v-746",
+    "v-645",
+    "v-757",
+    "v-734",
+    "v-928",
+    "v-947",
+    "v-1401",
+    "v-943",
+    "v-865",
+    "v-755",
+    "v-667",
+    "v-654",
+    "v-919",
+    "v-881",
+    "v-717",
+    "v-548",
+    "v-954"
+   ],
+   "hanziIds": [],
+   "grammarIds": [
+    "syl-g-3-169",
+    "syl-g-3-175",
+    "syl-g-3-179",
+    "syl-g-3-177"
+   ],
+   "sourceUnitIds": [],
+   "sections": [
+    {
+     "id": "nhsk2026-h3-15-s1",
+     "kind": "vocabulary",
+     "titleVi": "Từ mới",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-15-s2",
+     "kind": "grammar",
+     "titleVi": "Ngữ pháp",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-15-s3",
+     "kind": "speaking",
+     "titleVi": "Hội thoại",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-15-s4",
+     "kind": "readingListening",
+     "titleVi": "Bài đọc",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-15-s5",
+     "kind": "practice",
+     "titleVi": "Tự nói",
+     "references": []
+    }
+   ],
+   "sessions": [
+    {
+     "id": "nhsk2026-h3-15-v01",
+     "vocabIds": [
+      "v-744",
+      "v-607",
+      "v-633",
+      "v-765",
+      "v-795",
+      "v-627",
+      "v-944",
+      "v-746"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-15-v02",
+     "vocabIds": [
+      "v-645",
+      "v-757",
+      "v-734",
+      "v-928",
+      "v-947",
+      "v-1401",
+      "v-943",
+      "v-865"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-15-v03",
+     "vocabIds": [
+      "v-755",
+      "v-667",
+      "v-654",
+      "v-919",
+      "v-881",
+      "v-717",
+      "v-548",
+      "v-954"
+     ]
+    }
+   ],
+   "book": {
+    "lesson": 15,
+    "page": 133,
+    "titleEn": "I am basically half a Nanjing local",
+    "words": [
+     {
+      "id": "v-744",
+      "w": "蓝",
+      "py": "lán",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-607",
+      "w": "段",
+      "py": "duàn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-633",
+      "w": "附近",
+      "py": "fùjìn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-765",
+      "w": "马路",
+      "py": "mǎlù",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-795",
+      "w": "平时",
+      "py": "píngshí",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-627",
+      "w": "放学",
+      "py": "fàngxué",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-944",
+      "w": "游戏",
+      "py": "yóuxì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-746",
+      "w": "老人",
+      "py": "lǎorén",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-645",
+      "w": "根据",
+      "py": "gēnjù",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-757",
+      "w": "了解",
+      "py": "liǎojiě",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-734",
+      "w": "可是",
+      "py": "kěshì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-928",
+      "w": "以上",
+      "py": "yǐshàng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-947",
+      "w": "有名",
+      "py": "yǒumíng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-1401",
+      "w": "景点",
+      "py": "jǐngdiǎn",
+      "kind": "ext",
+      "src": "HC"
+     },
+     {
+      "id": "v-943",
+      "w": "游客",
+      "py": "yóukè",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-865",
+      "w": "外地",
+      "py": "wàidì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-755",
+      "w": "聊",
+      "py": "liáo",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-667",
+      "w": "河",
+      "py": "hé",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-654",
+      "w": "关系",
+      "py": "guānxì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-919",
+      "w": "养",
+      "py": "yǎng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-881",
+      "w": "西北",
+      "py": "xīběi",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-717",
+      "w": "经过",
+      "py": "jīngguò",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-548",
+      "w": "草地",
+      "py": "cǎodì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-954",
+      "w": "遇见",
+      "py": "yùjiàn",
+      "kind": "new",
+      "src": "HC"
+     }
+    ],
+    "names": [
+     {
+      "w": "南京",
+      "py": "Nánjīng",
+      "vi": "Nam Kinh, thành phố ở miền đông Trung Quốc",
+      "src": "C"
+     },
+     {
+      "w": "黄河",
+      "py": "Huáng Hé",
+      "vi": "sông Hoàng Hà",
+      "src": "C"
+     }
+    ],
+    "points": [
+     {
+      "n": 1,
+      "nameZh": "介词“根据”",
+      "nameVi": "Giới từ 根据",
+      "pattern": "根据 + thông tin/lý do + hành động",
+      "grammarIds": [
+       "syl-g-3-169"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 2,
+      "nameZh": "数量重叠“数词+量词+数词+量词”",
+      "nameVi": "Lặp số lượng: số + lượng + số + lượng",
+      "pattern": "số + lượng từ + số + lượng từ + (地) + động từ",
+      "grammarIds": [
+       "syl-g-3-175"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 3,
+      "nameZh": "固定短语“在……看来”",
+      "nameVi": "Cụm cố định 在……看来",
+      "pattern": "在 + người/nhóm + 看来，+ quan điểm",
+      "grammarIds": [
+       "syl-g-3-179"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 4,
+      "nameZh": "固定短语“不一会儿”",
+      "nameVi": "Cụm cố định 不一会儿",
+      "pattern": "不一会儿，(chủ ngữ) + 就 + sự việc",
+      "grammarIds": [
+       "syl-g-3-177"
+      ],
+      "comparisonIds": []
+     }
+    ],
+    "verification": {
+     "title": "official",
+     "points": "official",
+     "patterns": "secondary",
+     "words": "secondary"
+    }
+   }
+  },
+  {
+   "id": "nhsk2026-h3-16",
+   "level": 3,
+   "ordinal": 16,
+   "titleZh": "我听说有的熊猫出国了",
+   "titleVi": "Tôi nghe nói có những con gấu trúc đã ra nước ngoài",
+   "goalVi": "Nói về động vật, gấu trúc, vườn thú; tả việc thay đổi \"lúc thì... lúc thì...\"; giới thiệu chủ đề bằng 关于; so sánh hơn kém bao nhiêu.",
+   "newVocabIds": [
+    "v-963",
+    "v-733",
+    "v-471",
+    "v-705",
+    "v-971",
+    "v-665",
+    "v-815",
+    "v-986",
+    "v-604",
+    "v-603",
+    "v-576",
+    "v-798",
+    "v-799",
+    "v-3539",
+    "v-4108",
+    "v-1598",
+    "v-5132",
+    "v-656",
+    "v-515",
+    "v-967",
+    "v-995",
+    "v-826",
+    "v-513",
+    "v-750",
+    "v-574",
+    "v-886"
+   ],
+   "hanziIds": [],
+   "grammarIds": [
+    "syl-g-3-225",
+    "syl-g-3-165",
+    "syl-g-3-183",
+    "syl-g-3-218"
+   ],
+   "sourceUnitIds": [],
+   "sections": [
+    {
+     "id": "nhsk2026-h3-16-s1",
+     "kind": "vocabulary",
+     "titleVi": "Từ mới",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-16-s2",
+     "kind": "grammar",
+     "titleVi": "Ngữ pháp",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-16-s3",
+     "kind": "speaking",
+     "titleVi": "Hội thoại",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-16-s4",
+     "kind": "readingListening",
+     "titleVi": "Bài đọc",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-16-s5",
+     "kind": "practice",
+     "titleVi": "Tự nói",
+     "references": []
+    }
+   ],
+   "sessions": [
+    {
+     "id": "nhsk2026-h3-16-v01",
+     "vocabIds": [
+      "v-963",
+      "v-733",
+      "v-471",
+      "v-705",
+      "v-971",
+      "v-665",
+      "v-815",
+      "v-986",
+      "v-604"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-16-v02",
+     "vocabIds": [
+      "v-603",
+      "v-576",
+      "v-798",
+      "v-799",
+      "v-3539",
+      "v-4108",
+      "v-1598",
+      "v-5132",
+      "v-656"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-16-v03",
+     "vocabIds": [
+      "v-515",
+      "v-967",
+      "v-995",
+      "v-826",
+      "v-513",
+      "v-750",
+      "v-574",
+      "v-886"
+     ]
+    }
+   ],
+   "book": {
+    "lesson": 16,
+    "page": 144,
+    "titleEn": "I heard that some pandas have gone abroad",
+    "words": [
+     {
+      "id": "v-963",
+      "w": "脏",
+      "py": "zāng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-733",
+      "w": "可爱",
+      "py": "kě’ài",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-471",
+      "w": "一会儿",
+      "py": "yíhuìr",
+      "kind": "bridge",
+      "src": "HC"
+     },
+     {
+      "id": "v-705",
+      "w": "脚",
+      "py": "jiǎo",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-971",
+      "w": "照顾",
+      "py": "zhàogù",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-665",
+      "w": "好像",
+      "py": "hǎoxiàng",
+      "kind": "new",
+      "src": "HC",
+      "sense": "s-1"
+     },
+     {
+      "id": "v-815",
+      "w": "认得",
+      "py": "rènde",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-986",
+      "w": "周末",
+      "py": "zhōumò",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-604",
+      "w": "动物园",
+      "py": "dòngwùyuán",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-603",
+      "w": "动物",
+      "py": "dòngwù",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-576",
+      "w": "大熊猫",
+      "py": "dàxióngmāo",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-798",
+      "w": "奇怪",
+      "py": "qíguài",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-799",
+      "w": "其实",
+      "py": "qíshí",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-3539",
+      "w": "竹子",
+      "py": "zhúzi",
+      "kind": "ext",
+      "src": "HC"
+     },
+     {
+      "id": "v-4108",
+      "w": "国宝",
+      "py": "guóbǎo",
+      "kind": "ext",
+      "src": "HC"
+     },
+     {
+      "id": "v-1598",
+      "w": "全",
+      "py": "quán",
+      "kind": "ext",
+      "src": "HC"
+     },
+     {
+      "id": "v-5132",
+      "w": "野生",
+      "py": "yěshēng",
+      "kind": "ext",
+      "src": "HC"
+     },
+     {
+      "id": "v-656",
+      "w": "关于",
+      "py": "guānyú",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-515",
+      "w": "饱",
+      "py": "bǎo",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-967",
+      "w": "张",
+      "py": "zhāng",
+      "kind": "new",
+      "src": "HC",
+      "sense": "v-967-s2"
+     },
+     {
+      "id": "v-995",
+      "w": "嘴",
+      "py": "zuǐ",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-826",
+      "w": "身边",
+      "py": "shēnbiān",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-513",
+      "w": "半天",
+      "py": "bàntiān",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-750",
+      "w": "脸",
+      "py": "liǎn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-574",
+      "w": "大人",
+      "py": "dàren",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-886",
+      "w": "喜爱",
+      "py": "xǐ’ài",
+      "kind": "new",
+      "src": "HC"
+     }
+    ],
+    "names": [],
+    "points": [
+     {
+      "n": 1,
+      "nameZh": "并列复句“一会儿……，一会儿……”",
+      "nameVi": "Câu song song 一会儿……，一会儿……",
+      "pattern": "一会儿 + A，一会儿 + B",
+      "grammarIds": [
+       "syl-g-3-225"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 2,
+      "nameZh": "介词“关于”",
+      "nameVi": "Giới từ 关于",
+      "pattern": "关于 + chủ đề，+ nhận định；关于 + chủ đề + 的 + danh từ",
+      "grammarIds": [
+       "syl-g-3-165"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 3,
+      "nameZh": "固定短语“一般来说”",
+      "nameVi": "Cụm cố định 一般来说",
+      "pattern": "一般来说，+ điều thường đúng",
+      "grammarIds": [
+       "syl-g-3-183"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 4,
+      "nameZh": "比较句（11）",
+      "nameVi": "Câu so sánh (11): A 比 B 多/少/早/晚 + động từ + số lượng",
+      "pattern": "A + 比 + B + 多/少/早/晚 + động từ + số lượng",
+      "grammarIds": [
+       "syl-g-3-218"
+      ],
+      "comparisonIds": []
+     }
+    ],
+    "verification": {
+     "title": "official",
+     "points": "official",
+     "patterns": "secondary",
+     "words": "secondary"
+    }
+   }
+  },
+  {
+   "id": "nhsk2026-h3-17",
+   "level": 3,
+   "ordinal": 17,
+   "titleZh": "我要多向认真的人学习",
+   "titleVi": "Tôi phải học hỏi nhiều hơn từ những người chăm chỉ",
+   "goalVi": "Nói về học hỏi người khác và tính cách: chăm chỉ, thông minh, nóng giận, sai lầm; dùng 向, câu hỏi tu từ 不是……吗, \"chỉ có... mới...\".",
+   "newVocabIds": [
+    "v-894",
+    "v-761",
+    "v-662",
+    "v-830",
+    "v-555",
+    "v-570",
+    "v-326",
+    "v-816",
+    "v-582",
+    "v-1332",
+    "v-860",
+    "v-731",
+    "v-879",
+    "v-946",
+    "v-653",
+    "v-806",
+    "v-759",
+    "v-658",
+    "v-523",
+    "v-550",
+    "v-948",
+    "v-818",
+    "v-682",
+    "v-622",
+    "v-980",
+    "v-1927",
+    "v-781"
+   ],
+   "hanziIds": [],
+   "grammarIds": [
+    "syl-g-3-166",
+    "syl-g-3-207",
+    "gh-3-geng",
+    "gh-3-zhiyou-cai"
+   ],
+   "sourceUnitIds": [],
+   "sections": [
+    {
+     "id": "nhsk2026-h3-17-s1",
+     "kind": "vocabulary",
+     "titleVi": "Từ mới",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-17-s2",
+     "kind": "grammar",
+     "titleVi": "Ngữ pháp",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-17-s3",
+     "kind": "speaking",
+     "titleVi": "Hội thoại",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-17-s4",
+     "kind": "readingListening",
+     "titleVi": "Bài đọc",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-17-s5",
+     "kind": "practice",
+     "titleVi": "Tự nói",
+     "references": []
+    }
+   ],
+   "sessions": [
+    {
+     "id": "nhsk2026-h3-17-v01",
+     "vocabIds": [
+      "v-894",
+      "v-761",
+      "v-662",
+      "v-830",
+      "v-555",
+      "v-570",
+      "v-326",
+      "v-816",
+      "v-582"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-17-v02",
+     "vocabIds": [
+      "v-1332",
+      "v-860",
+      "v-731",
+      "v-879",
+      "v-946",
+      "v-653",
+      "v-806",
+      "v-759",
+      "v-658"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-17-v03",
+     "vocabIds": [
+      "v-523",
+      "v-550",
+      "v-948",
+      "v-818",
+      "v-682",
+      "v-622",
+      "v-980",
+      "v-1927",
+      "v-781"
+     ]
+    }
+   ],
+   "book": {
+    "lesson": 17,
+    "page": 154,
+    "titleEn": "I will learn from people who are careful",
+    "words": [
+     {
+      "id": "v-894",
+      "w": "向",
+      "py": "xiàng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-761",
+      "w": "楼梯",
+      "py": "lóutī",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-662",
+      "w": "害怕",
+      "py": "hàipà",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-830",
+      "w": "生气",
+      "py": "shēngqì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-555",
+      "w": "常见",
+      "py": "cháng jiàn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-570",
+      "w": "聪明",
+      "py": "cōngmíng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-326",
+      "w": "错",
+      "py": "cuò",
+      "kind": "old",
+      "src": "HC",
+      "sense": "v-326-s3"
+     },
+     {
+      "id": "v-816",
+      "w": "认为",
+      "py": "rènwéi",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-582",
+      "w": "到处",
+      "py": "dàochù",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-1332",
+      "w": "继续",
+      "py": "jìxù",
+      "kind": "ext",
+      "src": "HC"
+     },
+     {
+      "id": "v-860",
+      "w": "同意",
+      "py": "tóngyì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-731",
+      "w": "可",
+      "py": "kě",
+      "kind": "new",
+      "src": "HC",
+      "sense": "v-731-s1"
+     },
+     {
+      "id": "v-879",
+      "w": "屋子",
+      "py": "wūzi",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-946",
+      "w": "有关",
+      "py": "yǒuguān",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-653",
+      "w": "关机",
+      "py": "guānjī",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-806",
+      "w": "前天",
+      "py": "qiántiān",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-759",
+      "w": "留学",
+      "py": "liúxué",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-658",
+      "w": "国家",
+      "py": "guójiā",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-523",
+      "w": "比如",
+      "py": "bǐrú",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-550",
+      "w": "查",
+      "py": "chá",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-948",
+      "w": "有用",
+      "py": "yǒuyòng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-818",
+      "w": "容易",
+      "py": "róngyì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-682",
+      "w": "回答",
+      "py": "huídá",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-622",
+      "w": "方向",
+      "py": "fāngxiàng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-980",
+      "w": "只有",
+      "py": "zhǐyǒu",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-1927",
+      "w": "真正",
+      "py": "zhēnzhèng",
+      "kind": "ext",
+      "src": "HC"
+     },
+     {
+      "id": "v-781",
+      "w": "难题",
+      "py": "nántí",
+      "kind": "new",
+      "src": "HC"
+     }
+    ],
+    "names": [],
+    "points": [
+     {
+      "n": 1,
+      "nameZh": "介词“向”",
+      "nameVi": "Giới từ 向",
+      "pattern": "向 + hướng / người + hành động",
+      "grammarIds": [
+       "syl-g-3-166"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 2,
+      "nameZh": "反问句“不是……吗？”",
+      "nameVi": "Câu hỏi tu từ 不是……吗？",
+      "pattern": "不是 + điều người nói cho là đúng + 吗？",
+      "grammarIds": [
+       "syl-g-3-207"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 3,
+      "nameZh": "递进复句“……，更……”",
+      "nameVi": "Câu tăng tiến ……，更……",
+      "pattern": "ý 1，+ 更 + ý mạnh hơn",
+      "grammarIds": [
+       "gh-3-geng"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 4,
+      "nameZh": "条件复句“只有……，才……”",
+      "nameVi": "Câu điều kiện 只有……，才……",
+      "pattern": "只有 + điều kiện cần，+ 才 + kết quả",
+      "grammarIds": [
+       "gh-3-zhiyou-cai"
+      ],
+      "comparisonIds": []
+     }
+    ],
+    "verification": {
+     "title": "official",
+     "points": "official",
+     "patterns": "secondary",
+     "words": "secondary"
+    }
+   }
+  },
+  {
+   "id": "nhsk2026-h3-18",
+   "level": 3,
+   "ordinal": 18,
+   "titleZh": "我学会了包饺子",
+   "titleVi": "Tôi đã học được cách gói sủi cảo",
+   "goalVi": "Nói về ngày lễ, Tết, gói sủi cảo, tốt nghiệp và mục tiêu; nói số ước chừng, phân biệt 刚才 và 刚刚, \"chỉ cần... là...\", \"từ... trở đi\".",
+   "newVocabIds": [
+    "v-965",
+    "v-659",
+    "v-708",
+    "v-711",
+    "v-7974",
+    "v-573",
+    "v-501",
+    "v-841",
+    "v-836",
+    "v-993",
+    "v-801",
+    "v-702",
+    "v-742",
+    "v-643",
+    "v-562",
+    "v-542",
+    "v-616",
+    "v-641",
+    "v-979",
+    "v-915",
+    "v-1029",
+    "v-563",
+    "v-660",
+    "v-602",
+    "v-697",
+    "v-868",
+    "v-1517",
+    "v-618"
+   ],
+   "hanziIds": [],
+   "grammarIds": [
+    "syl-g-3-237",
+    "gh-3-gangcai",
+    "gh-3-zhiyao-jiu",
+    "syl-g-3-186"
+   ],
+   "sourceUnitIds": [],
+   "sections": [
+    {
+     "id": "nhsk2026-h3-18-s1",
+     "kind": "vocabulary",
+     "titleVi": "Từ mới",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-18-s2",
+     "kind": "grammar",
+     "titleVi": "Ngữ pháp",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-18-s3",
+     "kind": "speaking",
+     "titleVi": "Hội thoại",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-18-s4",
+     "kind": "readingListening",
+     "titleVi": "Bài đọc",
+     "references": []
+    },
+    {
+     "id": "nhsk2026-h3-18-s5",
+     "kind": "practice",
+     "titleVi": "Tự nói",
+     "references": []
+    }
+   ],
+   "sessions": [
+    {
+     "id": "nhsk2026-h3-18-v01",
+     "vocabIds": [
+      "v-965",
+      "v-659",
+      "v-708",
+      "v-711",
+      "v-7974",
+      "v-573",
+      "v-501",
+      "v-841",
+      "v-836",
+      "v-993"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-18-v02",
+     "vocabIds": [
+      "v-801",
+      "v-702",
+      "v-742",
+      "v-643",
+      "v-562",
+      "v-542",
+      "v-616",
+      "v-641",
+      "v-979",
+      "v-915"
+     ]
+    },
+    {
+     "id": "nhsk2026-h3-18-v03",
+     "vocabIds": [
+      "v-1029",
+      "v-563",
+      "v-660",
+      "v-602",
+      "v-697",
+      "v-868",
+      "v-1517",
+      "v-618"
+     ]
+    }
+   ],
+   "book": {
+    "lesson": 18,
+    "page": 163,
+    "titleEn": "I've learned how to make jiaozi",
+    "words": [
+     {
+      "id": "v-965",
+      "w": "怎样",
+      "py": "zěnyàng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-659",
+      "w": "过节",
+      "py": "guòjié",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-708",
+      "w": "节",
+      "py": "jié",
+      "kind": "new",
+      "src": "HC",
+      "sense": "v-708-s2"
+     },
+     {
+      "id": "v-711",
+      "w": "节日",
+      "py": "jiérì",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-7974",
+      "w": "联欢",
+      "py": "liánhuān",
+      "kind": "add",
+      "src": "HC"
+     },
+     {
+      "id": "v-573",
+      "w": "大概",
+      "py": "dàgài",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-501",
+      "w": "阿姨",
+      "py": "āyí",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-841",
+      "w": "叔叔",
+      "py": "shūshu",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-836",
+      "w": "收",
+      "py": "shōu",
+      "kind": "new",
+      "src": "HC",
+      "sense": "v-836-s1"
+     },
+     {
+      "id": "v-993",
+      "w": "总",
+      "py": "zǒng",
+      "kind": "new",
+      "src": "HC",
+      "sense": "v-993-s1"
+     },
+     {
+      "id": "v-801",
+      "w": "起",
+      "py": "qǐ",
+      "kind": "new",
+      "src": "HC",
+      "noteVi": "sau động từ (说起, 想起, 谈起): nhắc đến, nhớ tới"
+     },
+     {
+      "id": "v-702",
+      "w": "见面",
+      "py": "jiànmiàn",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-742",
+      "w": "矿泉水",
+      "py": "kuàngquánshuǐ",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-643",
+      "w": "刚刚",
+      "py": "gānggāng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-562",
+      "w": "出发",
+      "py": "chūfā",
+      "kind": "new",
+      "src": "C"
+     },
+     {
+      "id": "v-542",
+      "w": "不久",
+      "py": "bùjiǔ",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-616",
+      "w": "发生",
+      "py": "fāshēng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-641",
+      "w": "刚",
+      "py": "gāng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-979",
+      "w": "只要",
+      "py": "zhǐyào",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-915",
+      "w": "学期",
+      "py": "xuéqī",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-1029",
+      "w": "毕业",
+      "py": "bìyè",
+      "kind": "ext",
+      "src": "HC"
+     },
+     {
+      "id": "v-563",
+      "w": "出生",
+      "py": "chūshēng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-660",
+      "w": "过去",
+      "py": "guòqù",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-602",
+      "w": "懂得",
+      "py": "dǒngde",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-697",
+      "w": "坚持",
+      "py": "jiānchí",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-868",
+      "w": "完成",
+      "py": "wánchéng",
+      "kind": "new",
+      "src": "HC"
+     },
+     {
+      "id": "v-1517",
+      "w": "目标",
+      "py": "mùbiāo",
+      "kind": "ext",
+      "src": "HC"
+     },
+     {
+      "id": "v-618",
+      "w": "发展",
+      "py": "fāzhǎn",
+      "kind": "new",
+      "src": "HC"
+     }
+    ],
+    "names": [
+     {
+      "w": "春节",
+      "py": "Chūnjié",
+      "vi": "Tết Nguyên đán",
+      "src": "C"
+     }
+    ],
+    "points": [
+     {
+      "n": 1,
+      "nameZh": "概数表达法",
+      "nameVi": "Cách nói số ước chừng: hai số liền nhau",
+      "pattern": "hai số liền nhau + lượng từ / đơn vị thời gian",
+      "grammarIds": [
+       "syl-g-3-237"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 2,
+      "nameZh": "“刚才”和“刚刚”",
+      "nameVi": "So sánh 刚才 và 刚刚",
+      "pattern": "刚才 (+ 的 + danh từ)；chủ ngữ + 刚刚 + động từ",
+      "grammarIds": [
+       "gh-3-gangcai"
+      ],
+      "comparisonIds": [
+       "cmp-004",
+       "cmp-055"
+      ]
+     },
+     {
+      "n": 3,
+      "nameZh": "条件复句“只要……，就……”",
+      "nameVi": "Câu điều kiện 只要……，就……",
+      "pattern": "只要 + điều kiện，就 + kết quả",
+      "grammarIds": [
+       "gh-3-zhiyao-jiu"
+      ],
+      "comparisonIds": []
+     },
+     {
+      "n": 4,
+      "nameZh": "固定格式“从……起”",
+      "nameVi": "Khung 从……起",
+      "pattern": "从 + thời điểm + 起，+ việc bắt đầu",
+      "grammarIds": [
+       "syl-g-3-186"
+      ],
+      "comparisonIds": []
+     }
+    ],
+    "verification": {
+     "title": "official",
+     "points": "official",
+     "patterns": "secondary",
+     "words": "secondary"
+    }
+   }
+  }
+ ],
+ "coverage": {
+  "bookWords": 483,
+  "bookNames": 8,
+  "mapped": 483,
+  "added": 4,
+  "bookPoints": 63,
+  "pointsMapped": 62,
+  "syllabusLevel3": 500,
+  "syllabusLevel3InBook": 452,
+  "syllabusLevel3NotInBook": [
+   "v-503",
+   "v-505",
+   "v-517",
+   "v-535",
+   "v-543",
+   "v-547",
+   "v-558",
+   "v-583",
+   "v-589",
+   "v-597",
+   "v-598",
+   "v-600",
+   "v-693",
+   "v-704",
+   "v-714",
+   "v-736",
+   "v-738",
+   "v-740",
+   "v-745",
+   "v-762",
+   "v-772",
+   "v-774",
+   "v-779",
+   "v-782",
+   "v-787",
+   "v-796",
+   "v-803",
+   "v-804",
+   "v-805",
+   "v-821",
+   "v-824",
+   "v-832",
+   "v-838",
+   "v-850",
+   "v-880",
+   "v-882",
+   "v-884",
+   "v-888",
+   "v-906",
+   "v-916",
+   "v-917",
+   "v-931",
+   "v-937",
+   "v-951",
+   "v-955",
+   "v-981",
+   "v-990",
+   "v-992"
+  ],
+  "aboutCounts": "Nhà xuất bản ghi 500 từ theo đề cương cấp 3 và một ít từ mở rộng. Danh sách theo bài (2 nguồn phụ khớp nhau) có 483 từ, trong đó có từ đã học với nghĩa mới, từ cấp 1–2 và từ cấp 4 trở lên. Các từ cấp 3 của đề cương mà danh sách không có nằm ở mục riêng.",
+  "lessons": [
+   {
+    "lesson": 1,
+    "words": 27,
+    "names": 0,
+    "points": 3,
+    "pointsMapped": 3,
+    "new": 26,
+    "ext": 0,
+    "old": 0,
+    "bridge": 0,
+    "add": 1,
+    "wordsVerified": "official",
+    "conflicts": []
+   },
+   {
+    "lesson": 2,
+    "words": 28,
+    "names": 0,
+    "points": 3,
+    "pointsMapped": 3,
+    "new": 27,
+    "ext": 1,
+    "old": 0,
+    "bridge": 0,
+    "add": 0,
+    "wordsVerified": "secondary",
+    "conflicts": []
+   },
+   {
+    "lesson": 3,
+    "words": 26,
+    "names": 0,
+    "points": 3,
+    "pointsMapped": 3,
+    "new": 26,
+    "ext": 0,
+    "old": 0,
+    "bridge": 0,
+    "add": 0,
+    "wordsVerified": "secondary",
+    "conflicts": []
+   },
+   {
+    "lesson": 4,
+    "words": 27,
+    "names": 0,
+    "points": 3,
+    "pointsMapped": 3,
+    "new": 25,
+    "ext": 2,
+    "old": 0,
+    "bridge": 0,
+    "add": 0,
+    "wordsVerified": "secondary",
+    "conflicts": []
+   },
+   {
+    "lesson": 5,
+    "words": 27,
+    "names": 0,
+    "points": 4,
+    "pointsMapped": 3,
+    "new": 26,
+    "ext": 0,
+    "old": 0,
+    "bridge": 0,
+    "add": 1,
+    "wordsVerified": "secondary",
+    "conflicts": []
+   },
+   {
+    "lesson": 6,
+    "words": 26,
+    "names": 1,
+    "points": 3,
+    "pointsMapped": 3,
+    "new": 25,
+    "ext": 0,
+    "old": 0,
+    "bridge": 0,
+    "add": 1,
+    "wordsVerified": "secondary",
+    "conflicts": []
+   },
+   {
+    "lesson": 7,
+    "words": 27,
+    "names": 0,
+    "points": 4,
+    "pointsMapped": 4,
+    "new": 27,
+    "ext": 0,
+    "old": 0,
+    "bridge": 0,
+    "add": 0,
+    "wordsVerified": "secondary",
+    "conflicts": []
+   },
+   {
+    "lesson": 8,
+    "words": 28,
+    "names": 0,
+    "points": 4,
+    "pointsMapped": 4,
+    "new": 26,
+    "ext": 1,
+    "old": 1,
+    "bridge": 0,
+    "add": 0,
+    "wordsVerified": "secondary",
+    "conflicts": []
+   },
+   {
+    "lesson": 9,
+    "words": 26,
+    "names": 2,
+    "points": 3,
+    "pointsMapped": 3,
+    "new": 24,
+    "ext": 1,
+    "old": 1,
+    "bridge": 0,
+    "add": 0,
+    "wordsVerified": "secondary",
+    "conflicts": []
+   },
+   {
+    "lesson": 10,
+    "words": 28,
+    "names": 0,
+    "points": 3,
+    "pointsMapped": 3,
+    "new": 28,
+    "ext": 0,
+    "old": 0,
+    "bridge": 0,
+    "add": 0,
+    "wordsVerified": "secondary",
+    "conflicts": []
+   },
+   {
+    "lesson": 11,
+    "words": 27,
+    "names": 1,
+    "points": 4,
+    "pointsMapped": 4,
+    "new": 27,
+    "ext": 0,
+    "old": 0,
+    "bridge": 0,
+    "add": 0,
+    "wordsVerified": "secondary",
+    "conflicts": []
+   },
+   {
+    "lesson": 12,
+    "words": 27,
+    "names": 0,
+    "points": 4,
+    "pointsMapped": 4,
+    "new": 26,
+    "ext": 1,
+    "old": 0,
+    "bridge": 0,
+    "add": 0,
+    "wordsVerified": "secondary",
+    "conflicts": []
+   },
+   {
+    "lesson": 13,
+    "words": 27,
+    "names": 1,
+    "points": 3,
+    "pointsMapped": 3,
+    "new": 25,
+    "ext": 1,
+    "old": 1,
+    "bridge": 0,
+    "add": 0,
+    "wordsVerified": "secondary",
+    "conflicts": []
+   },
+   {
+    "lesson": 14,
+    "words": 27,
+    "names": 0,
+    "points": 3,
+    "pointsMapped": 3,
+    "new": 25,
+    "ext": 1,
+    "old": 0,
+    "bridge": 1,
+    "add": 0,
+    "wordsVerified": "secondary",
+    "conflicts": []
+   },
+   {
+    "lesson": 15,
+    "words": 24,
+    "names": 2,
+    "points": 4,
+    "pointsMapped": 4,
+    "new": 23,
+    "ext": 1,
+    "old": 0,
+    "bridge": 0,
+    "add": 0,
+    "wordsVerified": "secondary",
+    "conflicts": []
+   },
+   {
+    "lesson": 16,
+    "words": 26,
+    "names": 0,
+    "points": 4,
+    "pointsMapped": 4,
+    "new": 21,
+    "ext": 4,
+    "old": 0,
+    "bridge": 1,
+    "add": 0,
+    "wordsVerified": "secondary",
+    "conflicts": []
+   },
+   {
+    "lesson": 17,
+    "words": 27,
+    "names": 0,
+    "points": 4,
+    "pointsMapped": 4,
+    "new": 24,
+    "ext": 2,
+    "old": 1,
+    "bridge": 0,
+    "add": 0,
+    "wordsVerified": "secondary",
+    "conflicts": []
+   },
+   {
+    "lesson": 18,
+    "words": 28,
+    "names": 1,
+    "points": 4,
+    "pointsMapped": 4,
+    "new": 25,
+    "ext": 2,
+    "old": 0,
+    "bridge": 0,
+    "add": 1,
+    "wordsVerified": "secondary",
+    "conflicts": [
+     "出发"
+    ]
+   }
+  ]
+ }
+}

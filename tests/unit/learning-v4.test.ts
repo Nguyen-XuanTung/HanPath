@@ -204,11 +204,14 @@ describe("v4 lesson overlays", () => {
       const bg = data("curriculum/v4/background-hsk2.json") as { words: Array<{ id: string; w: string; tier: number }>; lessons: Record<string, string[]>; compounds: Record<string, string[]> };
       const form = new Map(bg.words.map((w) => [w.id, w.w]));
       const tier1 = bg.words.filter((w) => w.tier === 1).map((w) => w.id);
-      const shown = Object.values(bg.compounds).flat();
-      expect(tier1.length).toBe(127);
+      // The 3.0 path; the lessons of 新HSK教程3 have their own entries (tests/unit/textbook2026.test.ts).
+      const hp3 = Object.entries(bg.compounds).filter(([l]) => l.startsWith("hp3-"));
+      const shown = hp3.flatMap(([, ids]) => ids);
+      // 哪儿, 那儿, 这儿 are not background words: the 2012 list has them (哪（哪儿）), the tags only 哪/那/这.
+      expect(tier1.length).toBe(124);
       expect([...shown].sort()).toEqual([...tier1].sort());
       expect(Object.values(bg.compounds).filter((ids) => ids.length > 4)).toEqual([]);
-      for (const [lesson, ids] of Object.entries(bg.compounds)) {
+      for (const [lesson, ids] of hp3) {
         const f = file(lesson);
         const inPages = new Set(Object.values(f.words).flatMap((rs) => rs.slice(0, 3).map((r) => f.sentences[Array.isArray(r) ? r[0] : r]!.zh)));
         for (const id of ids) {

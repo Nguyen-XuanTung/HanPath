@@ -62,8 +62,26 @@ export interface LessonOverlay {
   reading?: { titleVi: string; lines: LessonOverlayLine[] };
   reflexes?: Array<{ promptVi: string; zh: string; py: string; vi?: string; noteVi?: string }>;
   frames?: Array<{ frameZh: string; frameVi: string; slots: Array<{ zh: string; py: string; vi: string }>; before?: string; after?: string }>;
+  /** Lessons of 新HSK教程3: a note and examples for each language point of the book, by its number in the book. */
+  points?: LessonPointNote[];
+  exercises?: LessonOverlayExercise[];
+  /** Questions on the dialogues and the reading, with an answer. */
+  questions?: Array<LessonOverlayLine & { qZh: string; qPy: string; qGl?: LessonOverlayLine["gl"] }>;
   reviewStatus: string;
 }
+export interface LessonPointNote {
+  n: number;
+  noteVi: string;
+  examples: LessonOverlayLine[];
+  /** A sentence Vietnamese learners say, its correction and why. */
+  wrong: Array<LessonOverlayLine & { bad: string; whyVi: string }>;
+  /** A sentence that looks alike but works differently. */
+  contrast: Array<LessonOverlayLine & { noteVi: string }>;
+}
+export type LessonOverlayExercise = LessonOverlayLine & (
+  | { kind: "order"; pieces: string[] }
+  | { kind: "choose"; gapZh: string; options: string[]; correct: number; whyVi: string }
+  | { kind: "translate"; promptVi: string; whyVi?: string });
 
 export interface WordSet { id: string; titleVi: string; introVi: string; groups: Array<{ titleVi: string; noteVi?: string; vocabIds: string[] }> }
 
@@ -79,10 +97,14 @@ async function json<T>(url: string): Promise<T> {
 
 /** lesson id -> word ids (about 60 KB); tells which lesson file holds a word's sentences and entry. */
 export const loadLessonWords = cached(async () => {
-  const idx = await json<{ lessons: Record<string, string[]> }>("/data/curriculum/lesson-words.json");
+  const idx = await json<{ lessons: Record<string, string[]>; textbook2026?: Record<string, string[]> }>("/data/curriculum/lesson-words.json");
   const lessonOf = new Map<string, string>();
   for (const [lesson, ids] of Object.entries(idx.lessons)) for (const id of ids) lessonOf.set(id, lesson);
-  return { lessons: idx.lessons, lessonOf };
+  /** Lessons of 新HSK教程3 and their words (words HanPath added for the course are only there). */
+  const textbook = idx.textbook2026 ?? {};
+  const textbookOf = new Map<string, string>();
+  for (const [lesson, ids] of Object.entries(textbook)) for (const id of ids) if (!textbookOf.has(id)) textbookOf.set(id, lesson);
+  return { lessons: idx.lessons, lessonOf, textbook, textbookOf };
 });
 const lessonFiles = new Map<string, () => Promise<SentenceLessonFile>>();
 function sentenceFile(lesson: string) {
@@ -103,9 +125,12 @@ export interface BackgroundWord {
  * Background words for learners who studied HSK 2.0 levels 1-2: the HSK 3-6 lessons whose texts use them, and for
  * tier 1 words the one lesson that shows each (compounds).
  */
+/** Bridge words grouped by the 新HSK教程3 lesson that first uses them (from/to: lesson numbers; null: no lesson uses them). */
+export interface BridgeGroup { id: string; from: number | null; to: number | null; vocabIds: string[] }
 export const loadBackgroundWords = cached(async () => {
-  const f = await json<{ words: BackgroundWord[]; lessons: Record<string, string[]>; compounds?: Record<string, string[]> }>("/data/curriculum/v4/background-hsk2.json");
-  return { words: f.words, byId: new Map(f.words.map((w) => [w.id, w])), lessons: f.lessons, compounds: f.compounds ?? {} };
+  const f = await json<{ words: BackgroundWord[]; lessons: Record<string, string[]>; compounds?: Record<string, string[]>; textbookFirstUse?: Record<string, string>; textbookGroups?: BridgeGroup[] }>("/data/curriculum/v4/background-hsk2.json");
+  return { words: f.words, byId: new Map(f.words.map((w) => [w.id, w])), lessons: f.lessons, compounds: f.compounds ?? {},
+    firstUse: f.textbookFirstUse ?? {}, groups: f.textbookGroups ?? [] };
 });
 export const loadWordSets = cached(() => json<WordSet[]>("/data/curriculum/v4/word-sets.json"));
 
@@ -143,9 +168,11 @@ export async function loadHanziSlim(chars: string[]): Promise<Map<string, SlimHa
  * Sentences for one word: basic ones (read with words already taught) first, then extended ones (x: 1).
  * Notes written for HanPath come after the data sentences.
  */
-export async function loadWordSentences(vocabId: string, _level?: HskLevel): Promise<BankSentence[]> {
+export async function loadWordSentences(vocabId: string, _level?: HskLevel, lessonId?: string): Promise<BankSentence[]> {
   const notesP = loadWordNotes().catch(() => ({} as Record<string, WordNote>));
-  const lesson = (await loadLessonWords()).lessonOf.get(vocabId);
+  const words = await loadLessonWords();
+  // In a lesson of 新HSK教程3 the sentences are ranked against what that course has taught by then.
+  const lesson = lessonId && words.textbook[lessonId]?.includes(vocabId) ? lessonId : words.lessonOf.get(vocabId) ?? words.textbookOf.get(vocabId);
   if (!lesson) throw new Error("Chưa có câu cho từ " + vocabId);
   const [file, notes] = await Promise.all([sentenceFile(lesson), notesP]);
   const rows = (file.words[vocabId] ?? []).map((ref) => {
@@ -159,7 +186,12 @@ export async function loadWordSentences(vocabId: string, _level?: HskLevel): Pro
   return [...rows, ...extra];
 }
 
+const loadTextbookOverlayIndex = cached(() => json<{ lessons: string[] }>("/data/curriculum/textbook-2026/lessons/index.json"));
 export async function loadLessonOverlay(lessonId: string): Promise<LessonOverlay | null> {
+  if (lessonId.startsWith("nhsk2026-")) {
+    const index = await loadTextbookOverlayIndex().catch(() => ({ lessons: [] as string[] }));
+    return index.lessons.includes(lessonId) ? json<LessonOverlay>(`/data/curriculum/textbook-2026/lessons/${lessonId}.json`) : null;
+  }
   const index = await loadOverlayIndex().catch(() => ({ lessons: [] as string[] }));
   if (!index.lessons.includes(lessonId)) return null;
   return json<LessonOverlay>(`/data/curriculum/v4/lessons/${lessonId}.json`);

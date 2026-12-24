@@ -47,7 +47,7 @@ export function handbookSentences(g: GrammarHandbookDetail): BankSentence[] {
 }
 
 /** A substitution drill authored for one lesson: each choice fills the gap and the whole sentence is shown. */
-function Frame({ f }: { f: NonNullable<LessonOverlay["frames"]>[number] }) {
+export function Frame({ f }: { f: NonNullable<LessonOverlay["frames"]>[number] }) {
   const [i, setI] = useState(0);
   const slot = f.slots[i] ?? f.slots[0];
   if (!slot) return null;

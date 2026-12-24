@@ -95,7 +95,11 @@ export const DailyReviewPage: React.FC = () => {
     void Promise.all([
       ownCards,
       db.errors.toArray(),
-      fetch("/data/vocab/hsk-all.json").then((r) => r.json() as Promise<VocabEntry[]>),
+      // Words HanPath added for 新HSK教程3 (服务台, 充电宝) live in vocab/extra.json, outside the HSK lists.
+      Promise.all([
+        fetch("/data/vocab/hsk-all.json").then((r) => r.json() as Promise<VocabEntry[]>),
+        fetch("/data/vocab/extra.json").then((r) => (r.ok ? (r.json() as Promise<VocabEntry[]>) : [])).catch(() => [] as VocabEntry[])
+      ]).then(([all, extra]) => [...all, ...extra]),
       fetch("/data/hanzi/hsk-all.json").then((r) => r.json() as Promise<HanziEntry[]>),
       fetch("/data/confusables.json")
         .then((r) => (r.ok ? (r.json() as Promise<ConfusableGroup[]>) : []))

@@ -48,7 +48,7 @@ type StudyMode = "full" | "quick" | "review";
 
 export const LessonPlayerPage: React.FC = () => {
   const { lessonId = "" } = useParams();
-  if (lessonId.startsWith("hp3-")) return <CourseLesson key={lessonId} id={lessonId}/>;
+  if (lessonId.startsWith("hp3-") || lessonId.startsWith("nhsk2026-")) return <CourseLesson key={lessonId} id={lessonId}/>;
   return <><LegacyCourseLinks id={lessonId}/><LegacyLessonPlayer key={lessonId}/></>;
 };
 const LegacyLessonPlayer: React.FC = () => {

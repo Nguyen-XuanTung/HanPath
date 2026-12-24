@@ -1,0 +1,168 @@
+# Bài HanPath theo giáo trình 新HSK教程3 (2026). Từ và điểm ngôn ngữ theo sách (content/textbook-2026/hsk3-book.txt);
+# mọi câu, hội thoại, bài đọc, bài tập dưới đây do HanPath viết mới, không chép từ sách. Chưa có người bản ngữ duyệt.
+# Biên dịch: python scripts/textbook2026/compile_lessons.py   (cú pháp ở đầu tệp script)
+# Nhóm từ đi theo thứ tự từ mới của sách; bài 1 theo đúng các khối từ của sách (①–⑦, ⑧–⑯, ⑰–㉒, 23–27).
+
+=== nhsk2026-h3-01
+group g1 Tả dáng người: v-930 v-895 v-968 v-827 v-769 v-839 v-706
+group g2 Hành lý bị thất lạc: v-909 v-596 v-893 v-666 v-665 v-985 v-969 v-674 v-11001
+group g3 Nhận ra người cần đón: v-939 v-966 v-982 v-605 v-861 v-784
+group g4 Tìm lại đồ, nhờ giúp: v-617 v-539 v-578 v-514 v-972
+point 1: Nhận xét dựa vào cái nhìn thấy, như tiếng Việt "trông có vẻ". Sau 看上去/看起来 thường là tính từ có 很, 挺, 有点儿, hoặc 像… (giống…). 看上去 chủ yếu dựa vào mắt nhìn; 看起来 rộng hơn, còn dùng để đoán tình hình (看起来要下雨了).
+- 你妹妹看上去很年轻。 | Em gái bạn trông rất trẻ.
+- 他看起来有点儿着急。 | Anh ấy trông có vẻ hơi sốt ruột.
+- 这个箱子看上去不太大。 | Chiếc vali này trông không to lắm.
+- 天看起来要下雨了。 | Trời trông như sắp mưa.
+wrong: 她看上去瘦。 | 她看上去很瘦。 | Cô ấy trông rất gầy. | Sau 看上去 tính từ thường có 很, 挺, 有点儿 đi kèm; để tính từ đứng một mình thì câu nghe như chưa nói xong.
+vs: 他长得很像他爸爸。 | Anh ấy trông rất giống bố. | 长得 + miêu tả nói về dáng vẻ vốn có (mặt mũi, vóc người); 看上去 là ấn tượng lúc nhìn, có thể sai.
+point 2: Trong câu kể, 哪儿, 什么, 谁 không dùng để hỏi mà chỉ một nơi, một vật, một người không rõ hoặc không cần nói rõ: "đâu đó, cái gì đó, ai đó". Hay đi với 好像, 想, 要 và câu có 吗. Trong câu phủ định thì thành "không… đâu cả, không… gì cả" (没去哪儿). Khi đọc không nhấn vào từ để hỏi.
+- 我好像在哪儿见过他。 | Hình như tôi đã gặp anh ấy ở đâu đó.
+- 你想喝点儿什么吗？ | Bạn có muốn uống chút gì không?
+- 我的护照好像丢在什么地方了。 | Hộ chiếu của tôi hình như rơi ở chỗ nào đó rồi.
+- 周末我没去哪儿，在家休息。 | Cuối tuần tôi không đi đâu cả, ở nhà nghỉ ngơi.
+vs: 你明天去哪儿？ | Ngày mai bạn đi đâu? | Câu hỏi thật: 哪儿 được nhấn và người nghe phải trả lời một nơi. So với 我想去哪儿走走 "tôi muốn đi đâu đó dạo một chút", không ai phải trả lời.
+point 3: Khi nhiều thành phần cùng bổ nghĩa cho một danh từ, tiếng Trung đặt tất cả trước danh từ; tiếng Việt lại đặt phần lớn sau danh từ, nên người Việt hay đảo. Thứ tự thường gặp: của ai / 这那 + số lượng → cụm có 的 (ở đâu, làm gì) → tính từ → danh từ: 那个站在中间的短头发女孩.
+- 那个站在中间的短头发女孩是我妹妹。 | Cô gái tóc ngắn đứng ở giữa kia là em gái tôi.
+- 我丢了一个黑色的大箱子。 | Tôi bị mất một chiếc vali to màu đen.
+- 这是我昨天在机场照的照片。 | Đây là tấm ảnh tôi chụp ở sân bay hôm qua.
+- 她是一个很年轻的汉语老师。 | Cô ấy là một cô giáo tiếng Trung rất trẻ.
+wrong: 我丢了一个箱子黑色的。 | 我丢了一个黑色的箱子。 | Tôi bị mất một chiếc vali màu đen. | Định ngữ luôn đứng trước danh từ; không đặt "màu đen" ra sau như tiếng Việt.
+wrong: 她是我的朋友很好。 | 她是我很好的朋友。 | Cô ấy là người bạn rất thân của tôi. | "Của tôi" và "rất tốt" đều đứng trước 朋友: 我 + 很好的 + 朋友.
+
+dialogue: Ai ra sân bay đón A Lan? | A Minh phải lên lớp nên gọi điện nhờ Tiểu Lâm ra sân bay đón em gái.
+阿明: 小林，明天下午你有时间吗？ | Tiểu Lâm, chiều mai cậu có rảnh không?
+小林: 有啊，什么事？ | Có chứ, việc gì thế?
+阿明: 我妹妹阿兰明天从河内来，可是我要上课。你能去机场接她吗？ | Em gái mình là A Lan mai từ Hà Nội sang, nhưng mình phải lên lớp. Cậu ra sân bay đón em ấy được không?
+小林: 没问题。但是我没见过她，她长什么样？ | Không vấn đề gì. Nhưng mình chưa gặp em ấy, em ấy trông thế nào?
+阿明: 她身高一米六，很瘦，短头发。 | Em ấy cao một mét sáu, rất gầy, tóc ngắn.
+小林: 我以为她也很高呢。有她的照片吗？ | Mình cứ tưởng em ấy cũng cao cơ. Có ảnh em ấy không?
+阿明: 有，我现在就发给你。她看上去很年轻，大家都说她长得不像我。 | Có, mình gửi cậu ngay đây. Em ấy trông rất trẻ, ai cũng bảo em ấy trông không giống mình.
+小林: 我看到照片了。她的飞机几点到？ | Mình thấy ảnh rồi. Máy bay của em ấy mấy giờ đến?
+阿明: 下午三点。她的行李不多，带了一个箱子。 | Ba giờ chiều. Hành lý của em ấy không nhiều, mang theo một chiếc vali.
+小林: 好，我三点在机场等她。 | Được, ba giờ mình đợi em ấy ở sân bay.
+dialogue: Chiếc vali không thấy đâu | Ở sân bay, A Lan đợi mãi không thấy vali; Tiểu Lâm đưa em đến quầy phục vụ.
+小林: 你好，你是阿兰吧？我是阿明的朋友小林。 | Chào em, em là A Lan phải không? Anh là Tiểu Lâm, bạn của anh Minh.
+阿兰: 你好！谢谢你来接我。 | Chào anh! Cảm ơn anh đã đến đón em.
+小林: 你看起来很着急，怎么了？ | Trông em có vẻ cuống lắm, sao thế?
+阿兰: 我的箱子不见了！别人的行李都到了，我等了很长时间。 | Vali của em không thấy đâu! Hành lý của người khác đều đến cả rồi, em đợi lâu lắm rồi.
+小林: 别着急，我们去服务台问问。 | Đừng cuống, mình đến quầy phục vụ hỏi xem.
+阿兰: 你好，我的行李好像丢了。 | Chào chị, hành lý của em hình như bị mất rồi.
+服务员: 请问您是从哪儿来的？有行李号码吗？ | Xin hỏi chị bay từ đâu đến? Có số hành lý không ạ?
+阿兰: 我从河内来。号码在这儿。 | Em từ Hà Nội đến. Số đây ạ.
+服务员: 是什么样的箱子？ | Là chiếc vali như thế nào ạ?
+阿兰: 一个黑色的大箱子，上面有我的名字。 | Một chiếc vali to màu đen, bên trên có tên em.
+服务员: 箱子里有重要的东西吗？ | Trong vali có đồ gì quan trọng không ạ?
+阿兰: 有一些书和衣服。还好，护照在我这儿。 | Có ít sách và quần áo. May mà hộ chiếu em vẫn cầm theo.
+服务员: 我们发现您的箱子在下一班飞机上，晚上八点能到。 | Chúng tôi thấy vali của chị ở trên chuyến bay sau, tám giờ tối sẽ tới.
+阿兰: 太好了！谢谢你们的帮助！ | Tốt quá! Cảm ơn sự giúp đỡ của các anh chị!
+小林: 你应该很累了吧？我们回去休息一下，晚上我带你来拿。 | Chắc em mệt lắm rồi nhỉ? Mình về nghỉ một chút, tối anh đưa em đến lấy.
+reading: Nhật ký của A Lan: ngày đầu ở Bắc Kinh
+今天我到北京了。 | Hôm nay tôi đã đến Bắc Kinh.
+我以为哥哥会来机场接我，可是来的是他的朋友小林。 | Tôi cứ tưởng anh trai sẽ ra sân bay đón tôi, nhưng người đến lại là bạn anh ấy, Tiểu Lâm.
+小林个子很高，看上去有一米八。 | Tiểu Lâm rất cao, trông phải tới một mét tám.
+下了飞机，我发现我的箱子不见了，非常着急。 | Xuống máy bay, tôi phát hiện vali của mình không thấy đâu, rất sốt ruột.
+小林带我去服务台，他们很快就找到了我的箱子。 | Tiểu Lâm đưa tôi đến quầy phục vụ, họ tìm ra vali của tôi rất nhanh.
+晚上，哥哥来看我。我们站在学校门口照了很多照片。 | Buổi tối, anh trai đến thăm tôi. Chúng tôi đứng ở cổng trường chụp rất nhiều ảnh.
+照片上，站在中间的那个短头发女孩是我。 | Trong ảnh, cô gái tóc ngắn đứng ở giữa chính là tôi.
+哥哥说我长高了，也瘦了。我觉得他好像也累了很多。 | Anh trai nói tôi cao lên rồi, cũng gầy đi. Tôi thấy hình như anh ấy cũng mệt mỏi hơn nhiều.
+明天，哥哥要带我去学校看看。 | Ngày mai anh trai sẽ dẫn tôi đi xem trường.
+ask: 阿兰长什么样？ | 她身高一米六，很瘦，短头发。 | Cô ấy cao một mét sáu, rất gầy, tóc ngắn.
+ask: 阿兰的箱子什么时候能到？ | 晚上八点能到。 | Tám giờ tối sẽ tới.
+ask: 照片上哪个女孩是阿兰？ | 站在中间的那个短头发女孩。 | Cô gái tóc ngắn đứng ở giữa.
+reflex: Bạn ra sân bay đón một người chưa gặp bao giờ; gọi hỏi dáng người. | 她长什么样？多高？ | Cô ấy trông thế nào? Cao bao nhiêu?
+reflex: Vali của bạn không thấy đâu; nói với quầy phục vụ. | 你好，我的箱子不见了，能帮我找一下吗？ | Chào anh, vali của tôi không thấy đâu, anh giúp tôi tìm được không?
+reflex: Bạn thấy bạn mình trông mệt. | 你看上去很累，休息一下吧。 | Trông bạn mệt lắm, nghỉ một chút đi.
+frame: 他看上去很___。 | Tả ấn tượng khi nhìn một người.
+- 年轻 | Anh ấy trông rất trẻ.
+- 着急 | Anh ấy trông rất sốt ruột.
+- 瘦 | Anh ấy trông rất gầy.
+frame: 我好像在___见过她。 | Nơi không rõ dùng 哪儿; nơi biết rõ thì nói thẳng ra.
+- 哪儿 | Hình như tôi đã gặp cô ấy ở đâu đó.
+- 机场 | Hình như tôi đã gặp cô ấy ở sân bay.
+- 学校 | Hình như tôi đã gặp cô ấy ở trường.
+order: 我 / 丢了 / 一个 / 黑色的 / 大箱子。 | Tôi bị mất một chiếc vali to màu đen.
+order: 那个 / 站在中间的 / 女孩 / 看上去 / 很年轻。 | Cô gái đứng ở giữa kia trông rất trẻ.
+choose: 你妹妹看上去___。 | *很年轻 / 年轻 | Em gái bạn trông rất trẻ. | Sau 看上去 tính từ thường cần 很, 挺, 有点儿 đi kèm.
+choose: 我___他是老师，可是他是学生。 | *以为 / 觉得 | Tôi cứ tưởng anh ấy là giáo viên, nhưng anh ấy là học sinh. | 以为 dùng khi điều mình nghĩ hóa ra sai; 觉得 chỉ là "thấy, nghĩ", không ngầm báo mình sai.
+choose: 我好像在___见过你。 | *哪儿 / 什么 | Hình như tôi đã gặp bạn ở đâu đó. | Chỉ một nơi không rõ dùng 哪儿.
+translate: Bạn có muốn ăn chút gì không? | 你想吃点儿什么吗？ | 什么 ở đây không hỏi "cái gì"; câu hỏi là 吗.
+translate: Anh ấy cao một mét tám, tóc ngắn, trông rất trẻ. | 他身高一米八，短头发，看上去很年轻。
+
+=== nhsk2026-h3-02
+group g1 Vào quán, gọi đồ uống: v-545 v-949 v-610 v-732 v-1432 v-938 v-664 v-632 v-956
+group g2 Bát đũa và món ăn: v-845 v-741 v-825 v-869 v-766 v-814 v-553 v-692 v-941 v-687
+group g3 Đồ ăn mang về: v-967 v-540 v-913 v-866 v-619 v-580 v-975 v-620 v-699
+point 1: Nói một người, một vật có cùng lúc hai đặc điểm: "vừa… vừa…". Hai vế thường cùng chiều, cùng tốt (又便宜又好吃) hoặc cùng không tốt (又饿又渴). Sau mỗi 又 là tính từ hoặc động từ, thường không thêm 很.
+- 我又饿又渴，我们快点儿点菜吧。 | Mình vừa đói vừa khát, mình gọi món nhanh đi.
+- 这家饭馆的菜又便宜又好吃。 | Món ở quán này vừa rẻ vừa ngon.
+- 方便面又方便又简单。 | Mì ăn liền vừa tiện vừa đơn giản.
+vs: 他今天又来了。 | Hôm nay anh ấy lại đến. | 又 đứng một mình trước động từ nghĩa là "lại" (việc đã xảy ra lặp lại), không phải "vừa… vừa…".
+point 2: Từ để hỏi + 都 (hoặc 也) nghĩa là "bất cứ… cũng": 谁都 (ai cũng), 什么都 (cái gì cũng), 哪儿都 (đâu cũng). Câu phủ định hay dùng 也: 什么也不想吃 "chẳng muốn ăn gì cả". 都/也 luôn đứng sau từ để hỏi, ngay trước động từ.
+- 我太饿了，什么都想吃。 | Mình đói quá, cái gì cũng muốn ăn.
+- 这个菜很简单，谁都会做。 | Món này rất đơn giản, ai cũng biết làm.
+- 他不饿，什么也不想吃。 | Anh ấy không đói, chẳng muốn ăn gì cả.
+- 周末哪儿都有很多人。 | Cuối tuần đâu đâu cũng đông người.
+wrong: 都谁喜欢吃蛋糕。 | 谁都喜欢吃蛋糕。 | Ai cũng thích ăn bánh ngọt. | 都 đứng sau từ để hỏi, ngay trước động từ; không đặt 都 lên đầu câu.
+point 3: Hai từ để hỏi giống nhau ở hai vế chỉ cùng một người, một vật: "muốn… gì thì… nấy". Vế sau thường có 就. Tiếng Việt nói "món đó, chỗ đó", tiếng Trung lặp lại đúng từ để hỏi: 你想吃什么就点什么.
+- 你想喝什么就点什么。 | Bạn muốn uống gì thì gọi cái đó.
+- 你想去哪儿，我们就去哪儿。 | Bạn muốn đi đâu thì mình đi đó.
+- 谁先到，谁就先点菜。 | Ai đến trước thì người đó gọi món trước.
+- 你什么时候有时间，我们就什么时候去。 | Lúc nào bạn rảnh thì lúc đó mình đi.
+wrong: 你想吃什么就点那个。 | 你想吃什么就点什么。 | Bạn muốn ăn gì thì gọi món đó. | Vế sau lặp lại đúng từ để hỏi của vế trước, không thay bằng 那个.
+
+dialogue: Bữa cơm cảm ơn | Để cảm ơn Tiểu Lâm, A Minh mời anh ấy và A Lan đi ăn ở một quán gần trường.
+服务员: 你们好！几位？ | Chào các anh chị! Mấy người ạ?
+阿明: 三位。 | Ba người.
+服务员: 这边请。这是菜单。 | Mời đi lối này. Đây là thực đơn.
+阿明: 小林，今天我请你，你想吃什么就点什么，别客气。 | Tiểu Lâm, hôm nay mình mời cậu, cậu muốn ăn gì thì gọi món đó, đừng khách sáo.
+小林: 好，那我不客气了。我又饿又渴！ | Được, vậy mình không khách sáo nữa. Mình vừa đói vừa khát!
+阿兰: 我也是。我们点饮料吧。 | Em cũng thế. Mình gọi đồ uống trước đi.
+阿明: 来三杯茶。小林，这家的鸡做得很好吃，你尝尝。 | Cho ba cốc trà. Tiểu Lâm, món gà quán này làm ngon lắm, cậu nếm thử đi.
+小林: 好啊，我什么都吃。 | Được thôi, món gì mình cũng ăn.
+阿兰: 服务员，请再给我们一双筷子和一个勺子。 | Anh ơi, cho bọn em thêm một đôi đũa và một cái thìa.
+服务员: 好的，马上来。 | Vâng, có ngay ạ.
+服务员: 这是你们的鸡和米饭，请慢用。 | Đây là món gà và cơm của anh chị, mời anh chị dùng bữa.
+小林: 这家店的服务员都很热情。 | Nhân viên quán này ai cũng niềm nở.
+阿明: 是啊，我来过很多次。好久没来了，菜还是这么好吃。 | Đúng vậy, mình đến đây nhiều lần rồi. Lâu lắm rồi không đến, món ăn vẫn ngon như thế.
+阿兰: 我想再要一碗米饭。 | Em muốn thêm một bát cơm nữa.
+dialogue: Gọi đồ ăn về nhà | Buổi tối, A Lan đói nhưng lười ra ngoài; hai anh em đặt đồ ăn qua điện thoại.
+阿兰: 哥，我饿了。家里有什么吃的吗？ | Anh ơi, em đói rồi. Nhà có gì ăn không?
+阿明: 只有两包方便面。 | Chỉ có hai gói mì ăn liền.
+阿兰: 又吃方便面？我们点外卖吧，很方便。 | Lại ăn mì gói à? Mình gọi đồ ăn về đi, tiện lắm.
+阿明: 好，你选吧。你想吃什么就点什么。 | Được, em chọn đi. Em muốn ăn gì thì gọi món đó.
+阿兰: 你看，这张照片上的蛋糕看上去很好吃。 | Anh xem, cái bánh trong tấm ảnh này trông ngon quá.
+阿明: 我记得这家店的蛋糕很好吃，我们买一个小的吧。 | Anh nhớ bánh của quán này ngon lắm, mình mua một cái nhỏ đi.
+阿兰: 要不要买饮料？ | Có mua đồ uống không anh?
+阿明: 不用，家里有茶。 | Không cần, nhà có trà.
+阿兰: 好，我点了。三十分钟就到。 | Được, em gọi rồi. Ba mươi phút là tới.
+阿明: 点外卖真简单。 | Gọi đồ ăn về đúng là đơn giản.
+reading: Bữa tối "đơn giản" của A Minh
+来了中国，我发现有的中国菜很简单，谁都能做。 | Sang Trung Quốc rồi, tôi phát hiện có những món Trung Quốc rất đơn giản, ai cũng làm được.
+我最喜欢做鸡蛋汤，又简单又好吃。 | Tôi thích nấu canh trứng nhất, vừa đơn giản vừa ngon.
+忙的时候，我就吃一碗方便面，也常常点外卖。 | Lúc bận, tôi ăn một bát mì ăn liền, cũng hay gọi đồ ăn về.
+外卖很方便，想吃什么就点什么。 | Đồ ăn gọi về rất tiện, muốn ăn gì thì gọi món đó.
+可是妹妹说，外卖不能天天吃。 | Nhưng em gái tôi nói, không thể ngày nào cũng ăn đồ gọi về.
+现在她来了，我们常常一起去超市买菜。 | Giờ em ấy sang rồi, chúng tôi hay cùng nhau đi siêu thị mua thức ăn.
+她做饭，我就在旁边洗碗。 | Em ấy nấu cơm, tôi ở bên cạnh rửa bát.
+朋友们来我们家吃饭，她做的菜谁都说好吃。 | Bạn bè đến nhà chúng tôi ăn cơm, món em ấy nấu ai cũng khen ngon.
+ask: 他们点了什么饮料？ | 他们点了三杯茶。 | Họ gọi ba cốc trà.
+ask: 阿兰为什么不想吃方便面？ | 因为他们常常吃方便面。 | Vì họ hay ăn mì gói.
+ask: 阿明最喜欢做什么菜？ | 他最喜欢做鸡蛋汤。 | Anh ấy thích nấu canh trứng nhất.
+reflex: Bạn mời bạn bè gọi món thoải mái. | 你们想吃什么就点什么，别客气。 | Các bạn muốn ăn gì thì gọi món đó, đừng khách sáo.
+reflex: Bạn cần thêm một đôi đũa. | 服务员，请再给我一双筷子。 | Anh ơi, cho tôi thêm một đôi đũa.
+reflex: Bạn đói và khát sau một ngày dài. | 我又饿又渴，我们去吃饭吧。 | Mình vừa đói vừa khát, mình đi ăn đi.
+frame: 这家店的菜又___。 | Hai đặc điểm cùng chiều.
+- 便宜又好吃 | Món ở quán này vừa rẻ vừa ngon.
+- 简单又好吃 | Món ở quán này vừa đơn giản vừa ngon.
+- 好看又好吃 | Món ở quán này vừa đẹp mắt vừa ngon.
+frame: 你想___。 | Lặp lại cùng một từ để hỏi ở hai vế.
+- 吃什么就点什么 | Bạn muốn ăn gì thì gọi món đó.
+- 去哪儿就去哪儿 | Bạn muốn đi đâu thì đi đó.
+- 什么时候来就什么时候来 | Bạn muốn lúc nào đến thì đến lúc đó.
+order: 你 / 想去哪儿， / 我们 / 就去哪儿。 | Bạn muốn đi đâu thì chúng ta đi đó.
+order: 这家 / 饭馆的菜 / 又便宜 / 又好吃。 | Món ở quán này vừa rẻ vừa ngon.
+choose: 我太累了，___都不想做。 | *什么 / 哪儿 / 谁 | Tôi mệt quá, chẳng muốn làm gì cả. | Cái mình không muốn làm là một việc, nên dùng 什么 + 都 + 不.
+choose: 他昨天来了，今天___来了。 | *又 / 再 | Hôm qua anh ấy đến, hôm nay lại đến. | Việc đã xảy ra lặp lại dùng 又; 再 dùng cho việc sẽ làm lại.
+choose: 你想喝什么，就喝___。 | *什么 / 那个 | Bạn muốn uống gì thì uống cái đó. | Vế sau lặp lại đúng từ để hỏi của vế trước.
+translate: Món này vừa đơn giản vừa ngon, ai cũng biết làm. | 这个菜又简单又好吃，谁都会做。
+translate: Không cần đâu, tôi tự chọn được. | 不用了，我自己能选。

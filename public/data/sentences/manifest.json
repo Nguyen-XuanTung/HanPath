@@ -14,8 +14,8 @@
   "difficulty": "Read at the lesson that teaches the word. A sentence is basic (no x flag) when at least 90% of its Han characters belong to words taught up to the lesson, to proper names, or to characters already met inside taught words; it uses no grammar construction taught in a later lesson (constructions such as 越……越…… come from the headwords of grammar/hsk1-6.json, met at the first lesson that teaches them or one of their words); and it is no longer than 90% of the vocabulary's extended examples at that level. Order inside basic and extended: words not yet taught (weighted by level), later constructions, length beyond 90% of the simple examples, clauses beyond two, lines that lean on the line before. h = words not yet taught; gl = glosses for them. words[id] lists basic sentences first; basic[id] counts them.",
   "shardBytes": {
     "count": 95,
-    "max": 289285,
-    "total": 11087040
+    "max": 288879,
+    "total": 11094893
   },
   "excluded": [
     "readings.json (templated)",
@@ -25,9 +25,9 @@
   ],
   "pinyinConvention": "tone marks; 一/不 written with spoken tone when text and pinyin align",
   "words": 5400,
-  "ownSentences": 18482,
-  "addedSentences": 20385,
-  "sentenceRows": 35098,
+  "ownSentences": 18484,
+  "addedSentences": 20427,
+  "sentenceRows": 35148,
   "droppedNameSwaps": 15,
   "perWord": {
     "min": 3,
@@ -36,9 +36,17 @@
   },
   "authoredSentences": 1141,
   "authoredProblems": 0,
+  "textbook2026": {
+    "lessons": 18,
+    "words": 483,
+    "wordsWithFewerThan3Basic": 55,
+    "firstSentenceWithUntaughtWords": 0.05,
+    "firstSentenceMeanChars": 9.6,
+    "about": "新HSK教程3 lessons read on their own track: HSK 1-2 lessons, then the book's lessons in order"
+  },
   "hsk3to6": {
     "words": 4900,
-    "sentenceRefs": 34446,
+    "sentenceRefs": 34481,
     "basicShare": 0.809,
     "wordsWithoutBasic": 0,
     "wordsWithFewerThan3Basic": 0
@@ -46,9 +54,9 @@
   "hsk3to6FirstView": {
     "about": "the first three sentences of each word page",
     "meanChars": 17.8,
-    "withUntaughtWords": 0.161,
+    "withUntaughtWords": 0.16,
     "withUntaughtConstruction": 0,
-    "longerThanComfortable": 0.366,
+    "longerThanComfortable": 0.365,
     "threeOrMoreClauses": 0.137,
     "leaningOnContext": 0.011,
     "wordsRepeatingTheWordAfter": 0.071,
@@ -60,6 +68,6 @@
   "rejected": {
     "noPinyinOrVi": 0,
     "placeholder": 9,
-    "length": 626
+    "length": 627
   }
 }

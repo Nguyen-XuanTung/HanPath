@@ -71,12 +71,32 @@ export async function loadVocabForIds(ids: string[], levelHint?: HskLevel): Prom
   return ids.map((id) => found.get(id)).filter((v): v is VocabEntry => Boolean(v));
 }
 
+/** Entries of one lesson of 新HSK教程3 (its own file, which also holds the entries HanPath added for the course). */
+export async function loadVocabForLesson(lessonId: string, ids: string[], levelHint?: HskLevel): Promise<VocabEntry[]> {
+  if (!lessonId.startsWith("nhsk2026-")) return loadVocabForIds(ids, levelHint);
+  const found = new Map<string, VocabEntry>();
+  try { for (const v of await lessonFile(lessonId)) found.set(v.id, v); } catch { /* fall back below */ }
+  const missing = ids.filter((id) => !found.has(id));
+  if (missing.length) for (const v of await loadVocabForIds(missing, levelHint)) found.set(v.id, v);
+  return ids.map((id) => found.get(id)).filter((v): v is VocabEntry => Boolean(v));
+}
+
+let extraCache: Promise<VocabEntry[]> | null = null;
+/** Entries HanPath wrote for words of 新HSK教程3 that the HSK lists lack (服务台, 充电宝...): vocab/extra.json. */
+export function loadExtraVocab(): Promise<VocabEntry[]> {
+  extraCache ??= fetch("/data/vocab/extra.json")
+    .then((r) => (r.ok ? (r.json() as Promise<VocabEntry[]>) : Promise.reject(new Error(String(r.status)))))
+    .catch((e: unknown) => { extraCache = null; throw e; });
+  return extraCache;
+}
+
 export async function loadVocabById(
   vocabId: string,
   levelHint?: HskLevel,
   byLesson = true
 ): Promise<VocabEntry | null> {
   for (const list of levelCache.values()) { const hit = list.find((v) => v.id === vocabId); if (hit) return hit; }
+  if (Number(vocabId.slice(2)) > 11000) return (await loadExtraVocab().catch(() => [])).find((v) => v.id === vocabId) ?? null;
   if (byLesson) {
     try {
       const lesson = (await wordLessons()).get(vocabId);
@@ -94,7 +114,7 @@ export async function loadVocabById(
     const match = list.find((v) => v.id === vocabId);
     if (match) return match;
   }
-  return null;
+  return (await loadExtraVocab().catch(() => [])).find((v) => v.id === vocabId) ?? null;
 }
 
 export async function loadAllVocabCached(): Promise<VocabEntry[]> {

@@ -29,3 +29,9 @@ li[data-status="done"] .hp-catalog-status { color: var(--text-muted); font-weigh
 .hp-catalog-resume small:first-child { color: var(--brand-jade); font-weight: 700; }
 .hp-catalog-resume b { font-size: 1.1rem; font-weight: 650; }
 .hp-catalog-resume > svg { flex: none; color: var(--brand-jade); }
+/* HSK 3: the textbook lessons first, then the earlier HanPath path and the sources, folded. */
+.hp-catalog-intro { font-size: 0.92rem; line-height: 1.5; color: var(--text-secondary); margin: 0 0 0.5rem; }
+.hp-catalog-more { margin-top: 1.25rem; border-top: 1px solid var(--border-subtle); padding-top: 0.25rem; }
+.hp-catalog-more > summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 650; color: var(--text-primary); }
+.hp-catalog-more > summary:focus-visible { outline: 2px solid var(--brand-jade); outline-offset: 2px; }
+.hp-catalog-more .hp-plain { font-size: 0.9rem; line-height: 1.5; color: var(--text-secondary); }

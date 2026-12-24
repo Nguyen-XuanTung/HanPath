@@ -2,10 +2,20 @@ import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import type { VocabEntry } from "@domain/schemas";
 import { loadWordSets, type WordSet } from "@infra/data/learnData";
+import { loadTextbookCourse } from "@infra/data/curriculumV3";
 import { loadVocabById } from "@infra/data/vocabLoader";
 import { WordStudy } from "@ui/components/learn/WordStudy";
 import { useWordNotes } from "./WordPage";
 import "@ui/components/learn/learn.css";
+
+/** HSK 3 syllabus words that 新HSK教程3 does not teach, so a learner following the book can still meet them. */
+async function notInBookSet(): Promise<WordSet> {
+  const ids = (await loadTextbookCourse()).coverage.syllabusLevel3NotInBook;
+  const groups: WordSet["groups"] = [];
+  for (let i = 0; i < ids.length; i += 12) groups.push({ titleVi: `Nhóm ${groups.length + 1}`, vocabIds: ids.slice(i, i + 12) });
+  return { id: "hsk3-not-in-book", titleVi: "Từ HSK 3 sách không dạy", groups,
+    introVi: `Đề cương HSK 3 có ${ids.length} từ không nằm trong danh sách từ mới của 新HSK教程3. Đề thi vẫn có thể dùng chúng; học dần khi đã xong vài bài. Trong lộ trình HanPath 3.0 trước đây, các từ này đều có bài.` };
+}
 
 /** A small set of words that teach something together: polysemy, confusable words, honest whole-word cases. */
 export default function WordSetPage() {
@@ -16,7 +26,7 @@ export default function WordSetPage() {
   const [open, setOpen] = useState<string>("");
   useEffect(() => {
     let on = true;
-    void loadWordSets().then(async (all) => {
+    void (setId === "hsk3-not-in-book" ? notInBookSet().then((s) => [s]) : loadWordSets()).then(async (all) => {
       const s = all.find((x) => x.id === setId) ?? null;
       if (!on) return;
       setSet(s);

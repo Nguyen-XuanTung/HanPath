@@ -4,7 +4,7 @@ import { listSavedSentences } from "@domain/sentences/savedSentences";
 import { loadCurriculumV3Lesson, type CurriculumV3Lesson } from "@infra/data/curriculumV3";
 import { loadGrammarHandbookById } from "@infra/data/grammarLoader";
 import { loadLessonOverlay, loadWordSentences, type BankSentence, type LessonOverlay, type LessonOverlayLine } from "@infra/data/learnData";
-import { loadVocabById, loadVocabForIds } from "@infra/data/vocabLoader";
+import { loadVocabById, loadVocabForLesson } from "@infra/data/vocabLoader";
 import { handbookSentences } from "./GrammarFocus";
 
 export interface PracticeSet {
@@ -31,13 +31,12 @@ export function lineToSentence(l: LessonOverlayLine, lessonId: string): BankSent
 }
 
 /** The easiest sentences of a word: the bank lists basic sentences first, easiest first. */
-async function easiest(v: VocabEntry, n: number) {
-  const all = await loadWordSentences(v.id, v.hskLevel).catch(() => [] as BankSentence[]);
+async function easiest(v: VocabEntry, n: number, lessonId?: string) {
+  const all = await loadWordSentences(v.id, v.hskLevel, lessonId).catch(() => [] as BankSentence[]);
   const easy = all.filter((s) => !s.x);
   return (easy.length >= n ? easy : all).slice(0, n);
 }
 
-const wordsOf = (ids: string[], level: HskLevel) => loadVocabForIds(ids, level);
 
 function addUnique(set: PracticeSet, items: BankSentence[], term?: string) {
   const seen = new Set(set.sentences.map((s) => s.zh));
@@ -99,13 +98,13 @@ export async function resolvePracticeSet(id: string): Promise<PracticeSet | null
       const g = groups[n];
       if (!g) return null;
       const set: PracticeSet = { id, title: `${lesson.titleVi}: ${g.titleVi}`, subtitle: "Câu của các từ trong nhóm, câu dễ trước", level, sentences: [], terms: {}, backTo: back };
-      for (const v of await wordsOf(g.vocabIds, level)) addUnique(set, await easiest(v, 4), v.simplified);
+      for (const v of await loadVocabForLesson(lesson.id, g.vocabIds, level)) addUnique(set, await easiest(v, 4, lesson.id), v.simplified);
       return set;
     }
     const set: PracticeSet = { id, title: lesson.titleVi, subtitle: "Hội thoại, bài đọc và câu của từ mới", level, sentences: [], terms: {}, backTo: back };
     addUnique(set, lessonDialogueLines(lesson, overlay));
     addUnique(set, lessonReadingLines(lesson, overlay));
-    for (const v of await wordsOf(lesson.newVocabIds, level)) addUnique(set, await easiest(v, 2), v.simplified);
+    for (const v of await loadVocabForLesson(lesson.id, lesson.newVocabIds, level)) addUnique(set, await easiest(v, 2, lesson.id), v.simplified);
     return set;
   }
   if (kind === "saved") {

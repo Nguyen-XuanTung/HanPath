@@ -1,0 +1,647 @@
+[
+  {
+    "antonyms": [],
+    "collocationItems": [
+      {
+        "zh": "去服务台问问",
+        "pinyin": "qù fúwùtái wènwen",
+        "vi": "ra quầy phục vụ hỏi thử"
+      },
+      {
+        "zh": "在服务台",
+        "pinyin": "zài fúwùtái",
+        "vi": "ở quầy lễ tân"
+      },
+      {
+        "zh": "服务台的人",
+        "pinyin": "fúwùtái de rén",
+        "vi": "người ở quầy phục vụ"
+      }
+    ],
+    "collocations": [
+      "去服务台问问",
+      "在服务台",
+      "服务台的人"
+    ],
+    "commonMistake": null,
+    "compoundAnalysis": {
+      "kind": "compositional",
+      "summaryVi": "服务 (phục vụ) + 台 (quầy, bục): quầy nơi nhân viên phục vụ khách.",
+      "parts": [
+        {
+          "segment": "服务",
+          "pinyin": "fúwù",
+          "meaningVi": "phục vụ"
+        },
+        {
+          "segment": "台",
+          "pinyin": "tái",
+          "meaningVi": "quầy, bục"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "id": "v-11001-ex1",
+        "zh": "服务台在哪儿？",
+        "pinyin": "Fúwùtái zài nǎr?",
+        "vi": "Quầy phục vụ ở đâu?",
+        "level": 3,
+        "register": "neutral",
+        "kind": "simple"
+      },
+      {
+        "id": "v-11001-ex2",
+        "zh": "我们去服务台问问吧。",
+        "pinyin": "Wǒmen qù fúwùtái wènwen ba.",
+        "vi": "Chúng mình ra quầy phục vụ hỏi thử đi.",
+        "level": 3,
+        "register": "neutral",
+        "kind": "conversational"
+      },
+      {
+        "id": "v-11001-ex3",
+        "zh": "我的行李丢了，服务台的人说会帮我找。",
+        "pinyin": "Wǒ de xíngli diū le, fúwùtái de rén shuō huì bāng wǒ zhǎo.",
+        "vi": "Hành lý của tôi bị mất, người ở quầy phục vụ nói sẽ giúp tôi tìm.",
+        "level": 3,
+        "register": "neutral",
+        "kind": "extended"
+      }
+    ],
+    "hanViet": "phục vụ đài",
+    "hskLevel": 3,
+    "id": "v-11001",
+    "lessonId": null,
+    "memoryTipVi": "台 là cái bục, cái quầy. Quầy nơi người ta 服务 (phục vụ) khách là 服务台.",
+    "nearSynonyms": [],
+    "pinyinDisplay": "fúwùtái",
+    "pos": "名",
+    "posVi": "Danh từ",
+    "provenance": {
+      "sourceId": "hanpath-textbook-2026",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked",
+      "notes": "Soạn cho từ mới của 新HSK教程3 (2026) chưa có trong dữ liệu HSK 1-6; chưa có người bản ngữ duyệt."
+    },
+    "senses": [
+      {
+        "senseId": "v-11001-s1",
+        "pos": "名",
+        "viMeaning": "quầy phục vụ, quầy lễ tân, quầy thông tin",
+        "usageContext": "Quầy ở khách sạn, sân bay, nhà ga, siêu thị, nơi khách đến hỏi hoặc nhờ giúp.",
+        "register": "neutral",
+        "collocations": [],
+        "commonPhrases": [],
+        "examples": [
+          {
+            "id": "v-11001-ex1",
+            "zh": "服务台在哪儿？",
+            "pinyin": "Fúwùtái zài nǎr?",
+            "vi": "Quầy phục vụ ở đâu?",
+            "level": 3,
+            "register": "neutral",
+            "kind": "simple"
+          },
+          {
+            "id": "v-11001-ex2",
+            "zh": "我们去服务台问问吧。",
+            "pinyin": "Wǒmen qù fúwùtái wènwen ba.",
+            "vi": "Chúng mình ra quầy phục vụ hỏi thử đi.",
+            "level": 3,
+            "register": "neutral",
+            "kind": "conversational"
+          },
+          {
+            "id": "v-11001-ex3",
+            "zh": "我的行李丢了，服务台的人说会帮我找。",
+            "pinyin": "Wǒ de xíngli diū le, fúwùtái de rén shuō huì bāng wǒ zhǎo.",
+            "vi": "Hành lý của tôi bị mất, người ở quầy phục vụ nói sẽ giúp tôi tìm.",
+            "level": 3,
+            "register": "neutral",
+            "kind": "extended"
+          }
+        ]
+      }
+    ],
+    "simplified": "服务台",
+    "traditional": "服务台",
+    "usageDetails": {
+      "measureWords": [
+        "个 (gè)"
+      ],
+      "sentencePositionVi": "Thường làm tân ngữ sau 去, 到, 在 (去服务台), hoặc đứng trước 的 (服务台的人).",
+      "nuanceVi": "Ở khách sạn, 服务台 là quầy lễ tân; ở sân bay, nhà ga là quầy thông tin."
+    },
+    "viMeaning": "quầy phục vụ, quầy lễ tân, quầy thông tin",
+    "syllabusNumber": null,
+    "legacyHsk2Level": null,
+    "homographIndex": null,
+    "levelLabel": "Ngoài đề cương HSK",
+    "pinyinNumbered": "fu2wu4tai2",
+    "pinyinPlain": "fuwutai",
+    "componentChars": [
+      "服",
+      "务",
+      "台"
+    ],
+    "audioType": "tts",
+    "hanVietWarning": null,
+    "curriculumSource": "textbook_2026_extension",
+    "commonPhrases": [],
+    "basicExample": {
+      "id": "v-11001-ex1",
+      "zh": "服务台在哪儿？",
+      "pinyin": "Fúwùtái zài nǎr?",
+      "vi": "Quầy phục vụ ở đâu?",
+      "level": 3,
+      "register": "neutral"
+    },
+    "advancedExample": {
+      "id": "v-11001-ex3",
+      "zh": "我的行李丢了，服务台的人说会帮我找。",
+      "pinyin": "Wǒ de xíngli diū le, fúwùtái de rén shuō huì bāng wǒ zhǎo.",
+      "vi": "Hành lý của tôi bị mất, người ở quầy phục vụ nói sẽ giúp tôi tìm.",
+      "level": 3,
+      "register": "neutral"
+    }
+  },
+  {
+    "antonyms": [],
+    "collocationItems": [
+      {
+        "zh": "哈哈大笑",
+        "pinyin": "hāhā dà xiào",
+        "vi": "cười ha hả"
+      }
+    ],
+    "collocations": [
+      "哈哈大笑"
+    ],
+    "commonMistake": null,
+    "compoundAnalysis": {
+      "kind": "reduplication",
+      "summaryVi": "Từ tượng thanh mô phỏng tiếng cười: chữ 哈 lặp lại hai lần.",
+      "parts": [
+        {
+          "segment": "哈",
+          "pinyin": "hā",
+          "meaningVi": "tiếng cười"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "id": "v-11002-ex1",
+        "zh": "哈哈，你说得对！",
+        "pinyin": "Hāhā, nǐ shuō de duì!",
+        "vi": "Ha ha, bạn nói đúng đấy!",
+        "level": 3,
+        "register": "neutral",
+        "kind": "simple"
+      },
+      {
+        "id": "v-11002-ex2",
+        "zh": "哈哈，这张照片太有意思了。",
+        "pinyin": "Hāhā, zhè zhāng zhàopiàn tài yǒu yìsi le.",
+        "vi": "Ha ha, tấm ảnh này thú vị quá.",
+        "level": 3,
+        "register": "neutral",
+        "kind": "conversational"
+      },
+      {
+        "id": "v-11002-ex3",
+        "zh": "他看了我们小时候的照片，哈哈大笑。",
+        "pinyin": "Tā kàn le wǒmen xiǎo shíhou de zhàopiàn, hāhā dà xiào.",
+        "vi": "Anh ấy xem ảnh hồi nhỏ của chúng tôi, cười ha hả.",
+        "level": 3,
+        "register": "neutral",
+        "kind": "extended"
+      }
+    ],
+    "hanViet": null,
+    "hskLevel": 3,
+    "id": "v-11002",
+    "lessonId": null,
+    "memoryTipVi": null,
+    "nearSynonyms": [],
+    "pinyinDisplay": "hāhā",
+    "pos": "叹",
+    "posVi": "Thán từ, từ tượng thanh",
+    "provenance": {
+      "sourceId": "hanpath-textbook-2026",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked",
+      "notes": "Soạn cho từ mới của 新HSK教程3 (2026) chưa có trong dữ liệu HSK 1-6; chưa có người bản ngữ duyệt."
+    },
+    "senses": [
+      {
+        "senseId": "v-11002-s1",
+        "pos": "叹",
+        "viMeaning": "ha ha (tiếng cười)",
+        "usageContext": "Mô phỏng tiếng cười to, vui vẻ; đứng đầu câu hoặc trước 大笑.",
+        "register": "neutral",
+        "collocations": [],
+        "commonPhrases": [],
+        "examples": [
+          {
+            "id": "v-11002-ex1",
+            "zh": "哈哈，你说得对！",
+            "pinyin": "Hāhā, nǐ shuō de duì!",
+            "vi": "Ha ha, bạn nói đúng đấy!",
+            "level": 3,
+            "register": "neutral",
+            "kind": "simple"
+          },
+          {
+            "id": "v-11002-ex2",
+            "zh": "哈哈，这张照片太有意思了。",
+            "pinyin": "Hāhā, zhè zhāng zhàopiàn tài yǒu yìsi le.",
+            "vi": "Ha ha, tấm ảnh này thú vị quá.",
+            "level": 3,
+            "register": "neutral",
+            "kind": "conversational"
+          },
+          {
+            "id": "v-11002-ex3",
+            "zh": "他看了我们小时候的照片，哈哈大笑。",
+            "pinyin": "Tā kàn le wǒmen xiǎo shíhou de zhàopiàn, hāhā dà xiào.",
+            "vi": "Anh ấy xem ảnh hồi nhỏ của chúng tôi, cười ha hả.",
+            "level": 3,
+            "register": "neutral",
+            "kind": "extended"
+          }
+        ]
+      }
+    ],
+    "simplified": "哈哈",
+    "traditional": "哈哈",
+    "usageDetails": {
+      "measureWords": [],
+      "sentencePositionVi": "Đứng đầu câu, ngăn với phần sau bằng dấu phẩy (哈哈，……), hoặc trước 大笑.",
+      "nuanceVi": "Dùng trong khẩu ngữ và tin nhắn."
+    },
+    "viMeaning": "ha ha (tiếng cười)",
+    "syllabusNumber": null,
+    "legacyHsk2Level": null,
+    "homographIndex": null,
+    "levelLabel": "Ngoài đề cương HSK",
+    "pinyinNumbered": "ha1ha1",
+    "pinyinPlain": "haha",
+    "componentChars": [
+      "哈",
+      "哈"
+    ],
+    "audioType": "tts",
+    "hanVietWarning": null,
+    "curriculumSource": "textbook_2026_extension",
+    "commonPhrases": [],
+    "basicExample": {
+      "id": "v-11002-ex1",
+      "zh": "哈哈，你说得对！",
+      "pinyin": "Hāhā, nǐ shuō de duì!",
+      "vi": "Ha ha, bạn nói đúng đấy!",
+      "level": 3,
+      "register": "neutral"
+    },
+    "advancedExample": {
+      "id": "v-11002-ex3",
+      "zh": "他看了我们小时候的照片，哈哈大笑。",
+      "pinyin": "Tā kàn le wǒmen xiǎo shíhou de zhàopiàn, hāhā dà xiào.",
+      "vi": "Anh ấy xem ảnh hồi nhỏ của chúng tôi, cười ha hả.",
+      "level": 3,
+      "register": "neutral"
+    }
+  },
+  {
+    "antonyms": [],
+    "collocationItems": [
+      {
+        "zh": "带充电宝",
+        "pinyin": "dài chōngdiànbǎo",
+        "vi": "mang sạc dự phòng"
+      },
+      {
+        "zh": "借充电宝",
+        "pinyin": "jiè chōngdiànbǎo",
+        "vi": "mượn sạc dự phòng"
+      },
+      {
+        "zh": "用充电宝充电",
+        "pinyin": "yòng chōngdiànbǎo chōngdiàn",
+        "vi": "sạc bằng sạc dự phòng"
+      }
+    ],
+    "collocations": [
+      "带充电宝",
+      "借充电宝",
+      "用充电宝充电"
+    ],
+    "commonMistake": null,
+    "compoundAnalysis": {
+      "kind": "compositional",
+      "summaryVi": "充电 (sạc điện) + 宝 (vật quý; ở đây gọi một đồ dùng tiện lợi): đồ dùng để sạc điện.",
+      "parts": [
+        {
+          "segment": "充电",
+          "pinyin": "chōngdiàn",
+          "meaningVi": "sạc điện"
+        },
+        {
+          "segment": "宝",
+          "pinyin": "bǎo",
+          "meaningVi": "vật quý"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "id": "v-11003-ex1",
+        "zh": "你带充电宝了吗？",
+        "pinyin": "Nǐ dài chōngdiànbǎo le ma?",
+        "vi": "Bạn có mang sạc dự phòng không?",
+        "level": 3,
+        "register": "neutral",
+        "kind": "simple"
+      },
+      {
+        "id": "v-11003-ex2",
+        "zh": "我的手机没电了，可以借你的充电宝吗？",
+        "pinyin": "Wǒ de shǒujī méi diàn le, kěyǐ jiè nǐ de chōngdiànbǎo ma?",
+        "vi": "Điện thoại mình hết pin rồi, cho mình mượn sạc dự phòng được không?",
+        "level": 3,
+        "register": "neutral",
+        "kind": "conversational"
+      },
+      {
+        "id": "v-11003-ex3",
+        "zh": "坐飞机的时候，充电宝不能放在要托运的箱子里。",
+        "pinyin": "Zuò fēijī de shíhou, chōngdiànbǎo bù néng fàng zài yào tuōyùn de xiāngzi lǐ.",
+        "vi": "Khi đi máy bay, sạc dự phòng không được để trong vali ký gửi.",
+        "level": 3,
+        "register": "neutral",
+        "kind": "extended"
+      }
+    ],
+    "hanViet": "sung điện bảo",
+    "hskLevel": 3,
+    "id": "v-11003",
+    "lessonId": null,
+    "memoryTipVi": "宝 là \"báu vật\": khi điện thoại hết pin, cục 充电宝 đúng là báu vật.",
+    "nearSynonyms": [],
+    "pinyinDisplay": "chōngdiànbǎo",
+    "pos": "名",
+    "posVi": "Danh từ",
+    "provenance": {
+      "sourceId": "hanpath-textbook-2026",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked",
+      "notes": "Soạn cho từ mới của 新HSK教程3 (2026) chưa có trong dữ liệu HSK 1-6; chưa có người bản ngữ duyệt."
+    },
+    "senses": [
+      {
+        "senseId": "v-11003-s1",
+        "pos": "名",
+        "viMeaning": "sạc dự phòng",
+        "usageContext": "Cục pin mang theo để sạc điện thoại khi ra ngoài.",
+        "register": "neutral",
+        "collocations": [],
+        "commonPhrases": [],
+        "examples": [
+          {
+            "id": "v-11003-ex1",
+            "zh": "你带充电宝了吗？",
+            "pinyin": "Nǐ dài chōngdiànbǎo le ma?",
+            "vi": "Bạn có mang sạc dự phòng không?",
+            "level": 3,
+            "register": "neutral",
+            "kind": "simple"
+          },
+          {
+            "id": "v-11003-ex2",
+            "zh": "我的手机没电了，可以借你的充电宝吗？",
+            "pinyin": "Wǒ de shǒujī méi diàn le, kěyǐ jiè nǐ de chōngdiànbǎo ma?",
+            "vi": "Điện thoại mình hết pin rồi, cho mình mượn sạc dự phòng được không?",
+            "level": 3,
+            "register": "neutral",
+            "kind": "conversational"
+          },
+          {
+            "id": "v-11003-ex3",
+            "zh": "坐飞机的时候，充电宝不能放在要托运的箱子里。",
+            "pinyin": "Zuò fēijī de shíhou, chōngdiànbǎo bù néng fàng zài yào tuōyùn de xiāngzi lǐ.",
+            "vi": "Khi đi máy bay, sạc dự phòng không được để trong vali ký gửi.",
+            "level": 3,
+            "register": "neutral",
+            "kind": "extended"
+          }
+        ]
+      }
+    ],
+    "simplified": "充电宝",
+    "traditional": "充电宝",
+    "usageDetails": {
+      "measureWords": [
+        "个 (gè)"
+      ],
+      "sentencePositionVi": "Làm tân ngữ của 带, 借, 用, 买.",
+      "nuanceVi": "Từ khẩu ngữ mới, rất thông dụng."
+    },
+    "viMeaning": "sạc dự phòng",
+    "syllabusNumber": null,
+    "legacyHsk2Level": null,
+    "homographIndex": null,
+    "levelLabel": "Ngoài đề cương HSK",
+    "pinyinNumbered": "chong1dian4bao3",
+    "pinyinPlain": "chongdianbao",
+    "componentChars": [
+      "充",
+      "电",
+      "宝"
+    ],
+    "audioType": "tts",
+    "hanVietWarning": null,
+    "curriculumSource": "textbook_2026_extension",
+    "commonPhrases": [],
+    "basicExample": {
+      "id": "v-11003-ex1",
+      "zh": "你带充电宝了吗？",
+      "pinyin": "Nǐ dài chōngdiànbǎo le ma?",
+      "vi": "Bạn có mang sạc dự phòng không?",
+      "level": 3,
+      "register": "neutral"
+    },
+    "advancedExample": {
+      "id": "v-11003-ex3",
+      "zh": "坐飞机的时候，充电宝不能放在要托运的箱子里。",
+      "pinyin": "Zuò fēijī de shíhou, chōngdiànbǎo bù néng fàng zài yào tuōyùn de xiāngzi lǐ.",
+      "vi": "Khi đi máy bay, sạc dự phòng không được để trong vali ký gửi.",
+      "level": 3,
+      "register": "neutral"
+    }
+  },
+  {
+    "antonyms": [],
+    "collocationItems": [
+      {
+        "zh": "联欢会",
+        "pinyin": "liánhuānhuì",
+        "vi": "buổi liên hoan"
+      },
+      {
+        "zh": "春节联欢晚会",
+        "pinyin": "Chūnjié liánhuān wǎnhuì",
+        "vi": "chương trình mừng Xuân (đêm giao thừa)"
+      },
+      {
+        "zh": "一起联欢",
+        "pinyin": "yìqǐ liánhuān",
+        "vi": "cùng nhau liên hoan"
+      }
+    ],
+    "collocations": [
+      "联欢会",
+      "春节联欢晚会",
+      "一起联欢"
+    ],
+    "commonMistake": null,
+    "compoundAnalysis": {
+      "kind": "compositional",
+      "summaryVi": "联 (liên: nối, cùng nhau) + 欢 (hoan: vui): cùng nhau vui.",
+      "parts": [
+        {
+          "segment": "联",
+          "pinyin": "lián",
+          "meaningVi": "cùng nhau, liên kết"
+        },
+        {
+          "segment": "欢",
+          "pinyin": "huān",
+          "meaningVi": "vui"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "id": "v-7974-ex1",
+        "zh": "新年的时候，我们班一起联欢。",
+        "pinyin": "Xīnnián de shíhou, wǒmen bān yìqǐ liánhuān.",
+        "vi": "Dịp năm mới, lớp chúng tôi liên hoan cùng nhau.",
+        "level": 3,
+        "register": "neutral",
+        "kind": "simple"
+      },
+      {
+        "id": "v-7974-ex2",
+        "zh": "学校下个星期有一个联欢会。",
+        "pinyin": "Xuéxiào xià ge xīngqī yǒu yí ge liánhuānhuì.",
+        "vi": "Tuần sau trường có một buổi liên hoan.",
+        "level": 3,
+        "register": "neutral",
+        "kind": "conversational"
+      },
+      {
+        "id": "v-7974-ex3",
+        "zh": "春节的晚上，很多中国人一边包饺子，一边看联欢晚会。",
+        "pinyin": "Chūnjié de wǎnshang, hěn duō Zhōngguórén yìbiān bāo jiǎozi, yìbiān kàn liánhuān wǎnhuì.",
+        "vi": "Tối giao thừa, nhiều người Trung Quốc vừa gói sủi cảo vừa xem chương trình mừng Xuân.",
+        "level": 3,
+        "register": "neutral",
+        "kind": "extended"
+      }
+    ],
+    "hanViet": "liên hoan",
+    "hskLevel": 3,
+    "id": "v-7974",
+    "lessonId": null,
+    "memoryTipVi": null,
+    "nearSynonyms": [],
+    "pinyinDisplay": "liánhuān",
+    "pos": "动",
+    "posVi": "Động từ",
+    "provenance": {
+      "sourceId": "hanpath-textbook-2026",
+      "sourceVersion": "2026-12",
+      "verificationStatus": "automated_checked",
+      "notes": "Soạn cho từ mới của 新HSK教程3 (2026) chưa có trong dữ liệu HSK 1-6; chưa có người bản ngữ duyệt."
+    },
+    "senses": [
+      {
+        "senseId": "v-7974-s1",
+        "pos": "动",
+        "viMeaning": "liên hoan, cùng nhau vui chơi (mừng lễ, mừng dịp vui)",
+        "usageContext": "Nhiều người tụ họp, biểu diễn, chơi trò chơi mừng một dịp: năm mới, Tết, cuối học kỳ.",
+        "register": "neutral",
+        "collocations": [],
+        "commonPhrases": [],
+        "examples": [
+          {
+            "id": "v-7974-ex1",
+            "zh": "新年的时候，我们班一起联欢。",
+            "pinyin": "Xīnnián de shíhou, wǒmen bān yìqǐ liánhuān.",
+            "vi": "Dịp năm mới, lớp chúng tôi liên hoan cùng nhau.",
+            "level": 3,
+            "register": "neutral",
+            "kind": "simple"
+          },
+          {
+            "id": "v-7974-ex2",
+            "zh": "学校下个星期有一个联欢会。",
+            "pinyin": "Xuéxiào xià ge xīngqī yǒu yí ge liánhuānhuì.",
+            "vi": "Tuần sau trường có một buổi liên hoan.",
+            "level": 3,
+            "register": "neutral",
+            "kind": "conversational"
+          },
+          {
+            "id": "v-7974-ex3",
+            "zh": "春节的晚上，很多中国人一边包饺子，一边看联欢晚会。",
+            "pinyin": "Chūnjié de wǎnshang, hěn duō Zhōngguórén yìbiān bāo jiǎozi, yìbiān kàn liánhuān wǎnhuì.",
+            "vi": "Tối giao thừa, nhiều người Trung Quốc vừa gói sủi cảo vừa xem chương trình mừng Xuân.",
+            "level": 3,
+            "register": "neutral",
+            "kind": "extended"
+          }
+        ]
+      }
+    ],
+    "simplified": "联欢",
+    "traditional": "联欢",
+    "usageDetails": {
+      "measureWords": [],
+      "sentencePositionVi": "Thường đi sau 一起, hoặc đứng trước 会/晚会 thành danh từ (联欢会, 联欢晚会).",
+      "nuanceVi": "\"Liên hoan\" trong tiếng Việt thường là ăn uống; 联欢 nghiêng về biểu diễn, ca hát, chơi trò chơi cùng nhau."
+    },
+    "viMeaning": "liên hoan, cùng nhau vui chơi (mừng lễ, mừng dịp vui)",
+    "syllabusNumber": 7974,
+    "legacyHsk2Level": null,
+    "homographIndex": null,
+    "levelLabel": "HSK 7–9",
+    "pinyinNumbered": "lian2huan1",
+    "pinyinPlain": "lianhuan",
+    "componentChars": [
+      "联",
+      "欢"
+    ],
+    "audioType": "tts",
+    "hanVietWarning": null,
+    "curriculumSource": "textbook_2026_extension",
+    "commonPhrases": [],
+    "basicExample": {
+      "id": "v-7974-ex1",
+      "zh": "新年的时候，我们班一起联欢。",
+      "pinyin": "Xīnnián de shíhou, wǒmen bān yìqǐ liánhuān.",
+      "vi": "Dịp năm mới, lớp chúng tôi liên hoan cùng nhau.",
+      "level": 3,
+      "register": "neutral"
+    },
+    "advancedExample": {
+      "id": "v-7974-ex3",
+      "zh": "春节的晚上，很多中国人一边包饺子，一边看联欢晚会。",
+      "pinyin": "Chūnjié de wǎnshang, hěn duō Zhōngguórén yìbiān bāo jiǎozi, yìbiān kàn liánhuān wǎnhuì.",
+      "vi": "Tối giao thừa, nhiều người Trung Quốc vừa gói sủi cảo vừa xem chương trình mừng Xuân.",
+      "level": 3,
+      "register": "neutral"
+    }
+  }
+]

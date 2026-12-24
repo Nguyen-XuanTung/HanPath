@@ -55,11 +55,12 @@ describe("background words for learners of the HSK 2.0 levels 1-2 lists", () => 
   const old = readFileSync(path.resolve(__dirname, "../../content/v4/hsk2-2010-levels-1-2.txt"), "utf8").split(/\r?\n/).filter((s) => s && !s.startsWith("#"));
 
   it("lists the HSK 3.0 level 1-2 words missing from the old lists, and only those", () => {
-    expect(old.length).toBe(297);
+    // 300 words: the 2012 list writes 哪（哪儿）, 那（那儿）, 这（这儿）; the file lists both forms.
+    expect(old.length).toBe(300);
     const level12 = [1, 2].flatMap((l) => data(`vocab/hsk${l}.json`) as Array<{ id: string; simplified: string; legacyHsk2Level: number | null }>);
-    const missing = level12.filter((v) => !(typeof v.legacyHsk2Level === "number" && v.legacyHsk2Level <= 2)).map((v) => v.id).sort();
+    const missing = level12.filter((v) => !(typeof v.legacyHsk2Level === "number" && v.legacyHsk2Level <= 2) && !old.includes(v.simplified)).map((v) => v.id).sort();
     expect(bg.words.map((w) => w.id).sort()).toEqual(missing);
-    expect(bg.words.length).toBe(228);
+    expect(bg.words.length).toBe(225);
     for (const w of bg.words) expect(old.includes(w.w), w.w).toBe(false);
   });
 
@@ -71,10 +72,10 @@ describe("background words for learners of the HSK 2.0 levels 1-2 lists", () => 
     }
   });
 
-  it("only HSK 3-6 lessons point at background words, and only at listed ones", () => {
+  it("only HSK 3-6 lessons and the lessons of 新HSK教程3 point at background words, and only at listed ones", () => {
     const ids = new Set(bg.words.map((w) => w.id));
     for (const [lesson, list] of Object.entries(bg.lessons)) {
-      expect(lesson).toMatch(/^hp3-h[3-6]-\d\d$/);
+      expect(lesson).toMatch(/^(hp3-h[3-6]|nhsk2026-h3)-\d\d$/);
       for (const id of list) expect(ids.has(id), lesson + " " + id).toBe(true);
     }
   });

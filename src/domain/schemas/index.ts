@@ -127,7 +127,7 @@ export const VocabEntrySchema = z.object({
   visualCategory: z.string().optional(),
   lessonId: z.string().optional(),
   curriculumSource: z
-    .enum(["hsk_core", "communicative_supplement", "discovery", "personal"])
+    .enum(["hsk_core", "communicative_supplement", "discovery", "personal", "textbook_2026_extension"])
     .optional(),
   compoundAnalysis: z
     .object({
