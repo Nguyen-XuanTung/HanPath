@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 
-// HSK 3 following 新HSK教程3 (2026): catalog, a lesson's grammar and practice, and Bù HSK 1–2.
+// HSK 3 following 新HSK教程3 (2026): catalog, a lesson's grammar and practice, and Bù HSK 1-2.
 async function rows(page: Page, store: string) {
   return page.evaluate(async (name) => {
     const db = await new Promise<IDBDatabase>((ok, bad) => { const r = indexedDB.open("hanpath_db"); r.onsuccess = () => ok(r.result); r.onerror = () => bad(r.error); });
@@ -37,11 +37,11 @@ test("a textbook lesson teaches every point of the book and its exercises check 
   await expect(ex.getByText("Đúng.", { exact: true })).toBeVisible();
 });
 
-test("Bù HSK 1–2: knowing or putting off a word adds a tag and no review card", async ({ page }) => {
+test("Bù HSK 1-2: knowing or putting off a word adds a tag and no review card", async ({ page }) => {
   await page.goto("/words/background");
   const prior = page.getByRole("button", { name: "Tôi đã học HSK 2 cũ" });
   if (await prior.count()) await prior.click();
-  await expect(page.getByRole("heading", { name: "Bù HSK 1–2" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Bù HSK 1-2" })).toBeVisible();
   const group = page.locator("details[open]").first();
   await group.locator(".hp-chip").first().click();
   await group.locator(".hp-bg-card").getByRole("button", { name: "Để sau" }).click();

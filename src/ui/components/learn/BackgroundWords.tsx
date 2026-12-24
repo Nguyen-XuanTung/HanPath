@@ -117,7 +117,7 @@ export function LessonBackground({ lessonId, level }: { lessonId: string; level:
     {list.some((w) => w.id === open) && <WordPeek w={list.find((w) => w.id === open)!} state={states.get(open)} onChange={done} />}
   </>;
   return <details className="hp-bg">
-    <summary>{lessonId.startsWith("nhsk2026-") ? "Bù HSK 1–2: từ bài này dùng" : "Từ nền HSK 1-2 trong bài"} <span className="hp-ra-count">{unmarked(pending) + unmarked(pendingCompounds)} từ</span></summary>
+    <summary>{lessonId.startsWith("nhsk2026-") ? "Bù HSK 1-2: từ bài này dùng" : "Từ nền HSK 1-2 trong bài"} <span className="hp-ra-count">{unmarked(pending) + unmarked(pendingCompounds)} từ</span></summary>
     {pending.length > 0 && <>
       <p className="hp-muted">{lessonId.startsWith("nhsk2026-") ? "HSK 2 cũ chưa dạy những từ này; bài này dùng chúng lần đầu trong hội thoại, bài đọc hoặc câu ví dụ. Xem trước khi học bài. Bấm một từ để xem nhanh." : "Giáo trình HSK 2 cũ chưa dạy những từ này, còn hội thoại, bài đọc hoặc câu ví dụ của bài có dùng. Bấm một từ để xem nhanh."}</p>
       {chips(firstEight, "Từ nền trong bài")}
@@ -129,6 +129,6 @@ export function LessonBackground({ lessonId, level }: { lessonId: string; level:
       {chips(pendingCompounds, "Từ ghép từ chữ đã học")}
     </details>}
     <p role="status" className="hp-muted">{msg}</p>
-    <Link className="hp-link" to="/words/background">Mở phần Bù HSK 1–2</Link>
+    <Link className="hp-link" to="/words/background">Mở phần Bù HSK 1-2</Link>
   </details>;
 }

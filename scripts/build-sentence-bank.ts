@@ -8,7 +8,7 @@
  * against what the vocabulary's own examples use at that level; the clauses; and lines that lean on the
  * line before them;
  * and the full vocabulary entries are copied per lesson too (vocab/lessons/<lessonId>.json),
- * so a lesson or word page loads one small file instead of a 2–11 MB level file.
+ * so a lesson or word page loads one small file instead of a 2-11 MB level file.
  * curriculum/lesson-words.json maps each lesson to its word ids for both.
  * No sentence is written or translated here.
  *
@@ -767,8 +767,8 @@ for (const [key, info] of tokenInfo) {
 }
 
 const stats = { words: 0, sentences: 0, own: 0, added: 0, droppedNameSwaps: 0, bySource: { vocab: 0, grammar: 0, dialogue: 0, lesson: 0 } as Record<string, number>, perWord: [] as number[] };
-const audit = { refs: 0, basicRefs: 0, wordsNoBasic: 0, wordsUnder3Basic: 0, words: 0 }; // HSK 3–6 words
-/** The first three sentences a word page shows (basic ones first, then extended ones in list order), HSK 3–6 words. */
+const audit = { refs: 0, basicRefs: 0, wordsNoBasic: 0, wordsUnder3Basic: 0, words: 0 }; // HSK 3-6 words
+/** The first three sentences a word page shows (basic ones first, then extended ones in list order), HSK 3-6 words. */
 const firstView = { repeatedUse: 0, sentences: 0, chars: 0, untaughtWords: 0, untaughtConstruction: 0, overComfy: 0, threeClauses: 0, leans: 0, words: 0, firstUntaught: 0, firstChars: 0 };
 const rank = { vocab: 0, lesson: 1, grammar: 2, dialogue: 3 } as const;
 

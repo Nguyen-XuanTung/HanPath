@@ -127,7 +127,7 @@ describe("sentence track of 新HSK教程3", () => {
   });
 });
 
-describe("Bù HSK 1–2 for the course", () => {
+describe("Bù HSK 1-2 for the course", () => {
   const bg = data("curriculum/v4/background-hsk2.json") as { words: Array<{ id: string; tier: number }>; lessons: Record<string, string[]>; compounds: Record<string, string[]>; textbookFirstUse: Record<string, string>; textbookGroups: Array<{ vocabIds: string[]; from: number | null; to: number | null }> };
   it("groups hold every bridge word once, in the order the book first needs them", () => {
     const all = bg.textbookGroups.flatMap((g) => g.vocabIds);

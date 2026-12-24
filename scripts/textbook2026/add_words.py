@@ -91,7 +91,7 @@ EXTRA = [
           [("新年的时候，我们班一起联欢。", "Xīnnián de shíhou, wǒmen bān yìqǐ liánhuān.", "Dịp năm mới, lớp chúng tôi liên hoan cùng nhau.", "simple"),
            ("学校下个星期有一个联欢会。", "Xuéxiào xià ge xīngqī yǒu yí ge liánhuānhuì.", "Tuần sau trường có một buổi liên hoan.", "conversational"),
            ("春节的晚上，很多中国人一边包饺子，一边看联欢晚会。", "Chūnjié de wǎnshang, hěn duō Zhōngguórén yìbiān bāo jiǎozi, yìbiān kàn liánhuān wǎnhuì.", "Tối giao thừa, nhiều người Trung Quốc vừa gói sủi cảo vừa xem chương trình mừng Xuân.", "extended")],
-          "HSK 7–9"),
+          "HSK 7-9"),
 ]
 
 SENSES = {
@@ -106,7 +106,9 @@ SENSES = {
               "examples": [{"id": "ex-326-s3-1", "zh": "这不是你的错。", "pinyin": "Zhè bú shì nǐ de cuò.",
                             "vi": "Đây không phải lỗi của bạn.", "level": 3, "register": "spoken"}]},
 }
-MEANING_ADD = {"v-97": "; kê (thuốc)", "v-326": "; lỗi (danh từ)"}
+# An earlier run also appended the new sense to viMeaning; the summary stays as it was (the visual cards and
+# glosses use it), and the taught sense is shown from senses[] on the lesson's word page. Removed if present.
+MEANING_ADDED_BEFORE = {"v-97": "; kê (thuốc)", "v-326": "; lỗi (danh từ)"}
 
 
 def layout(raw, d):
@@ -128,8 +130,10 @@ def patch(name):
         s = SENSES.get(v["id"])
         if s and all(x["senseId"] != s["senseId"] for x in v["senses"]):
             v["senses"].append(s)
-            if not v["viMeaning"].endswith(MEANING_ADD[v["id"]]):
-                v["viMeaning"] += MEANING_ADD[v["id"]]
+            changed += 1
+        suffix = MEANING_ADDED_BEFORE.get(v["id"])
+        if suffix and v["viMeaning"].endswith(suffix):
+            v["viMeaning"] = v["viMeaning"][: -len(suffix)]
             changed += 1
     if changed:
         with open(path, "w", encoding="utf-8", newline="\n") as fh:

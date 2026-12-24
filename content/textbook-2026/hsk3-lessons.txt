@@ -1,7 +1,7 @@
 # Bài HanPath theo giáo trình 新HSK教程3 (2026). Từ và điểm ngôn ngữ theo sách (content/textbook-2026/hsk3-book.txt);
 # mọi câu, hội thoại, bài đọc, bài tập dưới đây do HanPath viết mới, không chép từ sách. Chưa có người bản ngữ duyệt.
 # Biên dịch: python scripts/textbook2026/compile_lessons.py   (cú pháp ở đầu tệp script)
-# Nhóm từ đi theo thứ tự từ mới của sách; bài 1 theo đúng các khối từ của sách (①–⑦, ⑧–⑯, ⑰–㉒, 23–27).
+# Nhóm từ đi theo thứ tự từ mới của sách; bài 1 theo đúng các khối từ của sách (①-⑦, ⑧-⑯, ⑰-㉒, 23-27).
 
 === nhsk2026-h3-01
 group g1 Tả dáng người: v-930 v-895 v-968 v-827 v-769 v-839 v-706

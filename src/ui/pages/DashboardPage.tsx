@@ -207,7 +207,7 @@ export const DashboardPage: React.FC = () => {
         <h2 id="today-plan">Ôn, luyện và đọc</h2>
         <ul className="hp-home-tasks">
           <Task to="/review" icon={Brain} title="Ôn tập" detail={snapshot ? snapshot.due ? `${snapshot.due} thẻ đến hạn` : "Không có thẻ đến hạn" : undefined} due={Boolean(snapshot?.due)} />
-          {backgroundLeft !== null && backgroundLeft > 0 && <Task to="/words/background" icon={Layers} title="Bù HSK 1–2" detail={`Còn ${backgroundLeft} từ chưa xem, học song song với HSK 3`} />}
+          {backgroundLeft !== null && backgroundLeft > 0 && <Task to="/words/background" icon={Layers} title="Bù HSK 1-2" detail={`Còn ${backgroundLeft} từ chưa xem, học song song với HSK 3`} />}
           {oldOpen && <Task to={"/lessons/" + oldOpen.lessonId} icon={BookOpen} title="Bài HanPath 3.0 đang dở" detail={lessonLabel(oldOpen)} />}
           {snapshot?.topError && <Task to={"/errors?entry=" + encodeURIComponent(snapshot.topError.id)} icon={PenLine} title="Sửa lỗi đã ghi" detail={ERROR_CATEGORY_LABELS_VI[snapshot.topError.category]} />}
           <Task to={lesson ? "/practice?set=lesson:"+lesson.lessonId : "/practice?set=learned"} icon={Headphones} title="Nghe và đọc theo" detail={lesson ? "Câu của bài đang học" : "Câu của từ đã học"} />

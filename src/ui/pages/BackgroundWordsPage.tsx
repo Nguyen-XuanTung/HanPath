@@ -15,10 +15,10 @@ const TIERS: Array<{ tier: 1 | 2 | 3; titleVi: string; noteVi: string }> = [
   { tier: 1, titleVi: "Ghép từ những chữ đã học", noteVi: "Mọi chữ đều có trong danh sách cũ (他们, 洗手间, 白天), nhưng biết từng chữ chưa chắc đã biết cả từ (个子 là “vóc dáng”, 经常 là “thường xuyên”)." }
 ];
 
-const groupTitle = (g: BridgeGroup) => g.from === null ? "Giáo trình chưa dùng đến" : g.from === g.to ? `Cần cho bài ${g.from}` : `Cần cho bài ${g.from}–${g.to}`;
+const groupTitle = (g: BridgeGroup) => g.from === null ? "Giáo trình chưa dùng đến" : g.from === g.to ? `Cần cho bài ${g.from}` : `Cần cho bài ${g.from}-${g.to}`;
 
 /**
- * Bù HSK 1–2: the HSK 1-2 words of the current syllabus that the HSK 2.0 level 1-2 lists did not have, for a learner
+ * Bù HSK 1-2: the HSK 1-2 words of the current syllabus that the HSK 2.0 level 1-2 lists did not have, for a learner
  * who studied those lists and goes on with HSK 3. Grouped by the 新HSK教程3 lesson that first uses them, so they can be
  * learned alongside the course. Nothing is marked known or put in the review schedule without the learner's tap.
  */
@@ -41,7 +41,7 @@ export default function BackgroundWordsPage() {
   const reloadLater = useCallback(() => { if (words) void laterIds(db, words.map((w) => w.id)).then(setLater).catch(() => undefined); }, [words]);
   useEffect(reloadLater, [reloadLater]);
   const reload = () => { reloadStates(); reloadLater(); };
-  if (failed) return <div className="hp-learn"><h1>Bù HSK 1–2</h1><p className="hp-note">Không tải được danh sách. Kiểm tra kết nối rồi mở lại trang.</p></div>;
+  if (failed) return <div className="hp-learn"><h1>Bù HSK 1-2</h1><p className="hp-note">Không tải được danh sách. Kiểm tra kết nối rồi mở lại trang.</p></div>;
   if (!data || !words || !states) return <div className="hp-learn"><p className="hp-note" aria-busy="true">Đang tải…</p></div>;
   const counts = { known: 0, learning: 0 };
   for (const s of states.values()) counts[s]++;
@@ -83,7 +83,7 @@ export default function BackgroundWordsPage() {
   });
   const byId = data.byId;
   return <div className="hp-learn">
-    <h1>Bù HSK 1–2</h1>
+    <h1>Bù HSK 1-2</h1>
     <p className="hp-learn-sub">Danh sách HSK 1-2 cũ (2010) có 300 từ; HSK 1-2 theo đề cương mới có 500 từ. {words.length} từ dưới đây không có trong danh sách cũ.
       Học song song với HSK 3, không cần xong trước: mỗi bài của giáo trình sẽ đưa ra những từ bài đó dùng lần đầu, ngay trên đầu bài.</p>
     {prefs.priorStudy !== "hsk2_2010"

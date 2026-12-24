@@ -175,7 +175,7 @@ def main():
         "syllabusLevel3": len(syllabus3), "syllabusLevel3InBook": len(syllabus3 & in_book),
         "syllabusLevel3NotInBook": not_in_book,
         "aboutCounts": "Nhà xuất bản ghi 500 từ theo đề cương cấp 3 và một ít từ mở rộng. Danh sách theo bài (2 nguồn phụ khớp nhau) có 483 từ, "
-                       "trong đó có từ đã học với nghĩa mới, từ cấp 1–2 và từ cấp 4 trở lên. Các từ cấp 3 của đề cương mà danh sách không có nằm ở mục riêng.",
+                       "trong đó có từ đã học với nghĩa mới, từ cấp 1-2 và từ cấp 4 trở lên. Các từ cấp 3 của đề cương mà danh sách không có nằm ở mục riêng.",
         "lessons": rows,
     }
     if errors:

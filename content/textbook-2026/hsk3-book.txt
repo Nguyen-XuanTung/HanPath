@@ -3,20 +3,20 @@
 #
 # Nguồn (mã dùng ở cột src):
 #   O  Mục lục chính thức trong bản xem thử "Browse Inside" của nhà sách Cypress (https://www.cypressbooks.com/samples/9787521368031.pdf):
-#      trang 目录 VIII–X (18 bài, tên bài, trang, 63 điểm 小语讲堂) và các trang bài 1 (27 từ mới, đúng thứ tự). Truy cập 2026-12-24.
+#      trang 目录 VIII-X (18 bài, tên bài, trang, 63 điểm 小语讲堂) và các trang bài 1 (27 từ mới, đúng thứ tự). Truy cập 2026-12-24.
 #   H  hanzipress.com, danh sách từ theo bài /textbook/nhsk/nhsk3/nhsk3-lNN (483 từ, không có tên riêng). Truy cập 2026-12-24.
 #   C  chinesemocktest.com /course/hsk3/lesson-N (491 mục, có tên riêng; mẫu câu cụ thể của từng điểm ngữ pháp). Truy cập 2026-12-24.
 #   P  Trang giới thiệu của nhà xuất bản (https://heep.fltrp.com/contents/475469828451340288): 18 bài, 500 từ theo đề cương "略有扩展", 63 điểm.
-#   S  Đề cương 中文水平考试 HSK 考试大纲 (中外语言交流合作中心, 2025-11, áp dụng 2026-07), danh mục từ cấp 1–3 và ngữ pháp cấp 3.
-# H và C khớp nhau 483/483 từ, cùng thứ tự; bài 1 khớp O 27/27. Từ bài 2 đến 18 chưa đối chiếu với trang sách (cần trang 词语表 174–182).
+#   S  Đề cương 中文水平考试 HSK 考试大纲 (中外语言交流合作中心, 2025-11, áp dụng 2026-07), danh mục từ cấp 1-3 và ngữ pháp cấp 3.
+# H và C khớp nhau 483/483 từ, cùng thứ tự; bài 1 khớp O 27/27. Từ bài 2 đến 18 chưa đối chiếu với trang sách (cần trang 词语表 174-182).
 #
 # Cú pháp:
 #   === NN | 中文标题 | Tiêu đề tiếng Việt | English title | trang
 #   goal: mục tiêu của bài (HanPath viết)
 #   point N | tên điểm trong mục lục (O) | tên tiếng Việt | id sổ tay ngữ pháp/so sánh | mẫu câu (C)
 #   word | chữ | pinyin | id từ | loại | src | ghi chú
-#     loại: new = từ cấp 3 đề cương; ext = từ mở rộng (cấp 4+ hoặc ngoài đề cương); old = từ cấp 1–2 đã có trong danh sách cũ, sách dạy nghĩa mới;
-#           bridge = từ cấp 1–2 mới (không có trong danh sách HSK 2.0 cũ); add = chưa có mục từ, HanPath soạn thêm
+#     loại: new = từ cấp 3 đề cương; ext = từ mở rộng (cấp 4+ hoặc ngoài đề cương); old = từ cấp 1-2 đã có trong danh sách cũ, sách dạy nghĩa mới;
+#           bridge = từ cấp 1-2 mới (không có trong danh sách HSK 2.0 cũ); add = chưa có mục từ, HanPath soạn thêm
 #   name | chữ | pinyin | nghĩa | src     tên riêng (C ghi, H không ghi)
 
 === 01 | 我们去机场接你们 | Chúng mình ra sân bay đón các bạn | We will pick you up at the airport | 1
@@ -601,7 +601,7 @@ word | 怎样 | zěnyàng | v-965 | new | HC
 word | 过节 | guòjié | v-659 | new | HC
 word | 节 | jié | v-708 | new | HC | sense=v-708-s2
 word | 节日 | jiérì | v-711 | new | HC
-word | 联欢 | liánhuān | v-7974 | add | HC | đề cương cấp 7–9 (số 7974); HanPath soạn mục từ
+word | 联欢 | liánhuān | v-7974 | add | HC | đề cương cấp 7-9 (số 7974); HanPath soạn mục từ
 word | 大概 | dàgài | v-573 | new | HC
 name | 春节 | Chūnjié | Tết Nguyên đán | C
 word | 阿姨 | āyí | v-501 | new | HC

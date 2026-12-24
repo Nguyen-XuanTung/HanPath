@@ -178,7 +178,7 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
   const lastWord=word===group.vocabIds.length-1;
   const rawFocus=lesson.sections[0]?.content.focusVocabIds;
   const bookWord=item?lesson.book?.words.find(w=>w.id===item.id):undefined;
-  const BOOK_ROLE={ext:"Từ mở rộng của sách, trên cấp HSK 3",add:"Sách dùng từ này nhưng đề cương HSK không có; HanPath soạn mục từ",old:"Từ HSK 1–2, sách dạy thêm cách dùng này",bridge:"Từ HSK 1–2 mới so với chuẩn cũ",new:undefined} as const;
+  const BOOK_ROLE={ext:"Từ mở rộng của sách, trên cấp HSK 3",add:"Sách dùng từ này nhưng đề cương HSK không có; HanPath soạn mục từ",old:"Từ HSK 1-2, sách dạy thêm cách dùng này",bridge:"Từ HSK 1-2 mới so với chuẩn cũ",new:undefined} as const;
   const wordRole=bookWord?BOOK_ROLE[bookWord.kind]:item&&Array.isArray(rawFocus)&&rawFocus.includes(item.id)
     ? "Từ trọng tâm của bài"
     : lesson.id==="hp3-h6-03"&&item?.id==="v-4017"
