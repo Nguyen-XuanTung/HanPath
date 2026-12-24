@@ -525,6 +525,20 @@
    "vi": "Mãi đến mười một giờ tối."
   }
  ],
+ "sentences": [
+  {
+   "v": "v-1992",
+   "zh": "你知道这个菜的做法吗？",
+   "py": "Nǐ zhīdào zhège cài de zuòfǎ ma?",
+   "vi": "Bạn có biết cách làm món này không?"
+  },
+  {
+   "v": "v-1992",
+   "zh": "我不知道它的做法。",
+   "py": "Wǒ bù zhīdào tā de zuòfǎ.",
+   "vi": "Tôi không biết cách làm nó."
+  }
+ ],
  "reading": {
   "titleVi": "Hàng xóm đến từ nước Anh",
   "lines": [

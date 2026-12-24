@@ -539,6 +539,20 @@
    ]
   }
  ],
+ "sentences": [
+  {
+   "v": "v-1927",
+   "zh": "他是我真正的朋友。",
+   "py": "Tā shì wǒ zhēnzhèng de péngyou.",
+   "vi": "Anh ấy là người bạn thật sự của tôi."
+  },
+  {
+   "v": "v-1927",
+   "zh": "我真正明白了这个问题。",
+   "py": "Wǒ zhēnzhèng míngbai le zhège wèntí.",
+   "vi": "Tôi thật sự hiểu vấn đề này rồi."
+  }
+ ],
  "reading": {
   "titleVi": "Học hỏi người khác",
   "lines": [

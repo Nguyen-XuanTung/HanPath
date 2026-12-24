@@ -87,6 +87,11 @@ choose: 我___他是老师，可是他是学生。 | *以为 / 觉得 | Tôi c�
 choose: 我好像在___见过你。 | *哪儿 / 什么 | Hình như tôi đã gặp bạn ở đâu đó. | Chỉ một nơi không rõ dùng 哪儿.
 translate: Bạn có muốn ăn chút gì không? | 你想吃点儿什么吗？ | 什么 ở đây không hỏi "cái gì"; câu hỏi là 吗.
 translate: Anh ấy cao một mét tám, tóc ngắn, trông rất trẻ. | 他身高一米八，短头发，看上去很年轻。
+sentence: v-930 | 我以为你不来了。 | Mình tưởng cậu không đến nữa.
+sentence: v-930 | 我以为今天是星期六。 | Tôi tưởng hôm nay là thứ bảy.
+sentence: v-930 | 他以为我是老师。 | Anh ấy tưởng tôi là giáo viên.
+sentence: v-982 | 我坐在他们中间。 | Tôi ngồi giữa họ.
+sentence: v-982 | 桌子中间有一个杯子。 | Giữa bàn có một cái cốc.
 
 === nhsk2026-h3-02
 group g1 Vào quán, gọi đồ uống: v-545 v-949 v-610 v-732 v-1432 v-938 v-664 v-632 v-956
@@ -166,6 +171,10 @@ choose: 他昨天来了，今天___来了。 | *又 / 再 | Hôm qua anh ấy đ
 choose: 你想喝什么，就喝___。 | *什么 / 那个 | Bạn muốn uống gì thì uống cái đó. | Vế sau lặp lại đúng từ để hỏi của vế trước.
 translate: Món này vừa đơn giản vừa ngon, ai cũng biết làm. | 这个菜又简单又好吃，谁都会做。
 translate: Không cần đâu, tôi tự chọn được. | 不用了，我自己能选。
+sentence: v-825 | 请给我一个勺子。 | Cho tôi một cái thìa.
+sentence: v-825 | 这个勺子太小了。 | Cái thìa này nhỏ quá.
+sentence: v-620 | 我晚上吃了方便面。 | Tối nay tôi ăn mì ăn liền.
+sentence: v-620 | 他每天都吃方便面。 | Ngày nào anh ấy cũng ăn mì ăn liền.
 
 === nhsk2026-h3-03
 group g1 Tìm nhà mới: v-565 v-962 v-680 v-623 v-897 v-679 v-858 v-739 v-887
@@ -247,6 +256,9 @@ choose: 路上车太多，我两个小时___到。 | *才 / 就 | Đường đô
 choose: 搬了一天家，大家都累___了。 | *坏 / 好 | Chuyển nhà cả ngày, ai cũng mệt rã rời. | 累坏了 là "mệt chết đi được".
 translate: Nghe nói bạn sắp chuyển nhà à? | 听说你要搬家了？
 translate: Ra ngoài đừng quên tắt đèn và điều hòa. | 出去的时候别忘了关灯和空调。
+sentence: v-887 | 我家的洗衣机坏了。 | Máy giặt nhà tôi hỏng rồi.
+sentence: v-887 | 洗衣机在卫生间里。 | Máy giặt ở trong nhà vệ sinh.
+sentence: v-887 | 我们买了新的洗衣机。 | Chúng tôi mua máy giặt mới rồi.
 
 === nhsk2026-h3-04
 group g1 Kế hoạch kỳ nghỉ: v-696 v-661 v-3710 v-1964 v-797 v-764 v-918 v-959 v-922
@@ -324,6 +336,13 @@ choose: 除了小林，大家___去过海边。 | *都 / 还 | Trừ Tiểu Lâm
 choose: 我的相机跟你的___。 | *一样 / 一起 | Máy ảnh của tôi giống của bạn. | So sánh giống nhau: 跟……一样; 一起 là "cùng nhau".
 translate: Tôi không biết một chữ nào. | 我一个字也不认识。
 translate: Khách sạn này khác hẳn các khách sạn khác. | 这家宾馆跟别的宾馆都不一样。
+sentence: v-696 | 假期你去哪儿了？ | Kỳ nghỉ bạn đi đâu?
+sentence: v-696 | 这个假期我在家休息。 | Kỳ nghỉ này tôi ở nhà nghỉ ngơi.
+sentence: v-696 | 假期我想去海边。 | Kỳ nghỉ tôi muốn đi biển.
+sentence: v-3710 | 草原上有很多马。 | Trên thảo nguyên có rất nhiều ngựa.
+sentence: v-3710 | 我想去草原骑马。 | Tôi muốn lên thảo nguyên cưỡi ngựa.
+sentence: v-959 | 今天的月亮很大。 | Mặt trăng hôm nay rất to.
+sentence: v-959 | 月亮出来了。 | Mặt trăng lên rồi.
 
 === nhsk2026-h3-05
 group g1 Leo núi cuối tuần: v-994 v-983 v-789 v-823 v-608 v-970 v-901 v-577 v-791
@@ -409,6 +428,16 @@ choose: 我吃___早饭就去锻炼。 | *了 / 过 | Tôi ăn sáng xong là đ
 choose: 前面走过来___。 | *一个人 / 那个人 | Phía trước có một người đi tới. | Người xuất hiện trong câu tồn hiện thường chưa xác định.
 translate: Tôi không hứng thú với âm nhạc lắm. | 我对音乐不太感兴趣。
 translate: Cuối cùng cũng nhận được thư của bạn rồi! | 终于收到你的邮件了！
+sentence: v-637 | 我对音乐很感兴趣。 | Tôi rất hứng thú với âm nhạc.
+sentence: v-637 | 你对什么感兴趣？ | Bạn hứng thú với cái gì?
+sentence: v-593 | 手机没电了。 | Điện thoại hết pin rồi.
+sentence: v-593 | 我的电脑没有电了。 | Máy tính của tôi hết pin rồi.
+sentence: v-593 | 家里没电了。 | Nhà mất điện rồi.
+sentence: v-593 | 我的手机快没电了。 | Điện thoại của tôi sắp hết pin rồi.
+sentence: v-630 | 我给妈妈写了一封信。 | Tôi viết cho mẹ một bức thư.
+sentence: v-630 | 我收到了一封邮件。 | Tôi nhận được một email.
+sentence: v-712 | 电影结束了。 | Phim kết thúc rồi.
+sentence: v-712 | 考试几点结束？ | Mấy giờ thì thi xong?
 
 === nhsk2026-h3-06
 group g1 Lên kế hoạch, sợ trễ giờ: v-635 v-572 v-644 v-908 v-763 v-898 v-561 v-670 v-671
@@ -484,6 +513,17 @@ choose: 如果明天下雨，我们___不去了。 | *就 / 才 | Nếu mai tr�
 choose: 天气___冷了。 | *越来越 / 越来越很 | Trời ngày càng lạnh. | Sau 越来越 không thêm 很.
 translate: Trên tàu rất yên tĩnh, nghe nhạc phải dùng tai nghe. | 车上很安静，听音乐必须用耳机。
 translate: Qua ngã tư phải cẩn thận. | 过路口的时候要小心。
+sentence: v-613 | 我的耳机坏了。 | Tai nghe của tôi hỏng rồi.
+sentence: v-613 | 你有耳机吗？ | Bạn có tai nghe không?
+sentence: v-556 | 这个字很常用。 | Chữ này rất thông dụng.
+sentence: v-556 | 这是我常用的杯子。 | Đây là cái cốc tôi hay dùng.
+sentence: v-556 | 这个电脑我不常用。 | Cái máy tính này tôi không hay dùng.
+sentence: v-628 | 我们分开走吧。 | Chúng ta chia nhau ra đi nhé.
+sentence: v-628 | 他们分开很多年了。 | Họ xa nhau nhiều năm rồi.
+sentence: v-628 | 这两个箱子要分开。 | Hai cái thùng này phải để riêng ra.
+sentence: v-844 | 坐地铁可以刷手机。 | Đi tàu điện ngầm có thể quẹt điện thoại.
+sentence: v-844 | 在这儿刷手机就行。 | Quẹt điện thoại ở đây là được.
+sentence: v-844 | 我买东西都刷手机。 | Tôi mua đồ toàn quẹt điện thoại.
 
 === nhsk2026-h3-07
 group g1 Mua xe đạp, thử đồ: v-754 v-991 v-721 v-502 v-833 v-681 v-606 v-575 v-668
@@ -562,6 +602,8 @@ choose: 今天热___。 | *极了 / 很极 | Hôm nay nóng kinh khủng. | Tín
 choose: 她笑___说谢谢。 | *着 / 了 | Cô ấy cười nói cảm ơn. | Động từ 1 + 着 + động từ 2: vừa cười vừa nói.
 translate: Tổng cộng bao nhiêu tiền? | 一共多少钱？
 translate: Chiếc váy này không những đẹp mà còn vừa vặn. | 这条裙子不但好看，而且很合适。
+sentence: v-728 | 手机开机了。 | Điện thoại bật lên rồi.
+sentence: v-728 | 这个电脑开机很慢。 | Cái máy tính này khởi động rất chậm.
 
 === nhsk2026-h3-08
 group g1 Thói quen tốt: v-998 v-554 v-854 v-885 v-793 v-701 v-926 v-950
@@ -717,6 +759,15 @@ choose: 菜太多了，我吃___完。 | *不 / 没 | Nhiều món quá, tôi ă
 choose: 他___练越好。 | *越 / 更 | Anh ấy càng tập càng giỏi. | 越 A 越 B.
 translate: Tôi càng căng thẳng càng chơi kém. | 我越紧张越打不好。
 translate: Trận đấu bị mưa ảnh hưởng. | 比赛受到了下雨的影响。
+sentence: v-794 | 他喜欢喝啤酒。 | Anh ấy thích uống bia.
+sentence: v-794 | 我不喝啤酒。 | Tôi không uống bia.
+sentence: v-840 | 他受到了很多人的帮助。 | Anh ấy nhận được sự giúp đỡ của nhiều người.
+sentence: v-840 | 我们受到了大家的欢迎。 | Chúng tôi được mọi người chào đón.
+sentence: v-835 | 世界很大。 | Thế giới rất rộng lớn.
+sentence: v-835 | 我想去看看世界。 | Tôi muốn đi ngắm thế giới.
+sentence: v-835 | 他是世界第一。 | Anh ấy là số một thế giới.
+sentence: v-584 | 他得到了第一名。 | Anh ấy được giải nhất.
+sentence: v-584 | 我得到了很多帮助。 | Tôi nhận được nhiều sự giúp đỡ.
 
 === nhsk2026-h3-10
 group g1 Giờ toán: v-843 v-817 v-520 v-807 v-669 v-506 v-1000 v-527 v-852
@@ -1019,6 +1070,8 @@ choose: 妈妈把房间打扫___很干净。 | *得 / 了 | Mẹ dọn phòng r�
 choose: 她一边做菜，___跟客人说话。 | *一边 / 一起 | Cô ấy vừa nấu ăn vừa nói chuyện với khách. | 一边……一边……
 translate: Hàng xóm mới của tôi đến từ nước Anh. | 我的新邻居来自英国。
 translate: Cách nấu món ăn miền Nam và miền Bắc khác nhau. | 南方菜和北方菜的做法不同。
+sentence: v-1992 | 你知道这个菜的做法吗？ | Bạn có biết cách làm món này không?
+sentence: v-1992 | 我不知道它的做法。 | Tôi không biết cách làm nó.
 
 === nhsk2026-h3-14
 group g1 Ở thư viện: v-569 v-996 v-708 v-863 v-519 v-773 v-650 v-813 v-516
@@ -1241,6 +1294,12 @@ choose: ___来说，周末动物园的人很多。 | *一般 / 关于 | Thông t
 choose: 他比我___来了半个小时。 | *晚 / 很晚 | Anh ấy đến muộn hơn tôi nửa tiếng. | 比 + 晚 + động từ + số lượng.
 translate: Về việc này, mai chúng ta nói tiếp nhé. | 关于这件事，我们明天再说吧。
 translate: Thực ra gấu trúc rất thông minh. | 其实大熊猫很聪明。
+sentence: v-4108 | 大熊猫是国宝。 | Gấu trúc là quốc bảo.
+sentence: v-4108 | 大熊猫是中国的国宝。 | Gấu trúc là quốc bảo của Trung Quốc.
+sentence: v-4108 | 国宝很可爱。 | Quốc bảo rất đáng yêu.
+sentence: v-5132 | 这里有野生的大熊猫。 | Ở đây có gấu trúc hoang dã.
+sentence: v-5132 | 野生动物不多了。 | Động vật hoang dã không còn nhiều.
+sentence: v-5132 | 我没见过野生的马。 | Tôi chưa từng thấy ngựa hoang.
 
 === nhsk2026-h3-17
 group g1 Học từ người khác: v-894 v-761 v-662 v-830 v-555 v-570 v-326 v-816 v-582
@@ -1316,6 +1375,8 @@ choose: 你___去留学了吗？ | *不是 / 是不是 | Chẳng phải bạn đ
 choose: 一直___前走，就到了。 | *向 / 在 | Cứ đi thẳng về phía trước là đến. | 向 + hướng + động từ.
 translate: Mắc lỗi là chuyện rất thường gặp. | 犯错是很常见的事。
 translate: Thầy ấy là thầy giáo của tôi, hơn thế còn là bạn của tôi. | 他是我的老师，更是我的朋友。
+sentence: v-1927 | 他是我真正的朋友。 | Anh ấy là người bạn thật sự của tôi.
+sentence: v-1927 | 我真正明白了这个问题。 | Tôi thật sự hiểu vấn đề này rồi.
 
 === nhsk2026-h3-18
 group g1 Ngày lễ: v-965 v-659 v-708 v-711 v-7974 v-573 v-501 v-841 v-836 v-993

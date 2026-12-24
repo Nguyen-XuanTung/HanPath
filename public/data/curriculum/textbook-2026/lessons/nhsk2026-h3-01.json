@@ -603,6 +603,38 @@
    "vi": "Cô gái tóc ngắn đứng ở giữa."
   }
  ],
+ "sentences": [
+  {
+   "v": "v-930",
+   "zh": "我以为你不来了。",
+   "py": "Wǒ yǐwéi nǐ bù lái le.",
+   "vi": "Mình tưởng cậu không đến nữa."
+  },
+  {
+   "v": "v-930",
+   "zh": "我以为今天是星期六。",
+   "py": "Wǒ yǐwéi jīntiān shì xīngqīliù.",
+   "vi": "Tôi tưởng hôm nay là thứ bảy."
+  },
+  {
+   "v": "v-930",
+   "zh": "他以为我是老师。",
+   "py": "Tā yǐwéi wǒ shì lǎoshī.",
+   "vi": "Anh ấy tưởng tôi là giáo viên."
+  },
+  {
+   "v": "v-982",
+   "zh": "我坐在他们中间。",
+   "py": "Wǒ zuò zài tāmen zhōngjiān.",
+   "vi": "Tôi ngồi giữa họ."
+  },
+  {
+   "v": "v-982",
+   "zh": "桌子中间有一个杯子。",
+   "py": "Zhuōzi zhōngjiān yǒu yí ge bēizi.",
+   "vi": "Giữa bàn có một cái cốc."
+  }
+ ],
  "reading": {
   "titleVi": "Nhật ký của A Lan: ngày đầu ở Bắc Kinh",
   "lines": [

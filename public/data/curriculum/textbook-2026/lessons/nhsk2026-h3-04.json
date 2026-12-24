@@ -587,6 +587,50 @@
    "vi": "Họ còn xem rất nhiều bò và cừu."
   }
  ],
+ "sentences": [
+  {
+   "v": "v-696",
+   "zh": "假期你去哪儿了？",
+   "py": "Jiàqī nǐ qù nǎr le?",
+   "vi": "Kỳ nghỉ bạn đi đâu?"
+  },
+  {
+   "v": "v-696",
+   "zh": "这个假期我在家休息。",
+   "py": "Zhège jiàqī wǒ zài jiā xiūxi.",
+   "vi": "Kỳ nghỉ này tôi ở nhà nghỉ ngơi."
+  },
+  {
+   "v": "v-696",
+   "zh": "假期我想去海边。",
+   "py": "Jiàqī wǒ xiǎng qù hǎibiān.",
+   "vi": "Kỳ nghỉ tôi muốn đi biển."
+  },
+  {
+   "v": "v-3710",
+   "zh": "草原上有很多马。",
+   "py": "Cǎoyuán shàng yǒu hěn duō mǎ.",
+   "vi": "Trên thảo nguyên có rất nhiều ngựa."
+  },
+  {
+   "v": "v-3710",
+   "zh": "我想去草原骑马。",
+   "py": "Wǒ xiǎng qù cǎoyuán qí mǎ.",
+   "vi": "Tôi muốn lên thảo nguyên cưỡi ngựa."
+  },
+  {
+   "v": "v-959",
+   "zh": "今天的月亮很大。",
+   "py": "Jīntiān de yuèliang hěn dà.",
+   "vi": "Mặt trăng hôm nay rất to."
+  },
+  {
+   "v": "v-959",
+   "zh": "月亮出来了。",
+   "py": "Yuèliang chūlai le.",
+   "vi": "Mặt trăng lên rồi."
+  }
+ ],
  "reading": {
   "titleVi": "Kỳ nghỉ trên thảo nguyên",
   "lines": [

@@ -538,6 +538,20 @@
    "vi": "Tổng cộng hai mươi lăm đồng sáu hào."
   }
  ],
+ "sentences": [
+  {
+   "v": "v-728",
+   "zh": "手机开机了。",
+   "py": "Shǒujī kāijī le.",
+   "vi": "Điện thoại bật lên rồi."
+  },
+  {
+   "v": "v-728",
+   "zh": "这个电脑开机很慢。",
+   "py": "Zhège diànnǎo kāijī hěn màn.",
+   "vi": "Cái máy tính này khởi động rất chậm."
+  }
+ ],
  "reading": {
   "titleVi": "Một ngày đi chợ",
   "lines": [

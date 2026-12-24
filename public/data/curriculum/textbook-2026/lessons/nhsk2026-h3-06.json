@@ -549,6 +549,74 @@
    ]
   }
  ],
+ "sentences": [
+  {
+   "v": "v-613",
+   "zh": "我的耳机坏了。",
+   "py": "Wǒ de ěrjī huài le.",
+   "vi": "Tai nghe của tôi hỏng rồi."
+  },
+  {
+   "v": "v-613",
+   "zh": "你有耳机吗？",
+   "py": "Nǐ yǒu ěrjī ma?",
+   "vi": "Bạn có tai nghe không?"
+  },
+  {
+   "v": "v-556",
+   "zh": "这个字很常用。",
+   "py": "Zhège zì hěn cháng yòng.",
+   "vi": "Chữ này rất thông dụng."
+  },
+  {
+   "v": "v-556",
+   "zh": "这是我常用的杯子。",
+   "py": "Zhè shì wǒ cháng yòng de bēizi.",
+   "vi": "Đây là cái cốc tôi hay dùng."
+  },
+  {
+   "v": "v-556",
+   "zh": "这个电脑我不常用。",
+   "py": "Zhège diànnǎo wǒ bù cháng yòng.",
+   "vi": "Cái máy tính này tôi không hay dùng."
+  },
+  {
+   "v": "v-628",
+   "zh": "我们分开走吧。",
+   "py": "Wǒmen fēnkāi zǒu ba.",
+   "vi": "Chúng ta chia nhau ra đi nhé."
+  },
+  {
+   "v": "v-628",
+   "zh": "他们分开很多年了。",
+   "py": "Tāmen fēnkāi hěn duō nián le.",
+   "vi": "Họ xa nhau nhiều năm rồi."
+  },
+  {
+   "v": "v-628",
+   "zh": "这两个箱子要分开。",
+   "py": "Zhè liǎng ge xiāngzi yào fēnkāi.",
+   "vi": "Hai cái thùng này phải để riêng ra."
+  },
+  {
+   "v": "v-844",
+   "zh": "坐地铁可以刷手机。",
+   "py": "Zuò dìtiě kěyǐ shuā shǒujī.",
+   "vi": "Đi tàu điện ngầm có thể quẹt điện thoại."
+  },
+  {
+   "v": "v-844",
+   "zh": "在这儿刷手机就行。",
+   "py": "Zài zhèr shuā shǒujī jiù xíng.",
+   "vi": "Quẹt điện thoại ở đây là được."
+  },
+  {
+   "v": "v-844",
+   "zh": "我买东西都刷手机。",
+   "py": "Wǒ mǎi dōngxi dōu shuā shǒujī.",
+   "vi": "Tôi mua đồ toàn quẹt điện thoại."
+  }
+ ],
  "reading": {
   "titleVi": "Tàu cao tốc",
   "lines": [

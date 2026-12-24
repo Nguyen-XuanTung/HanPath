@@ -612,6 +612,76 @@
    "vi": "Cô ấy ăn sáng xong là ra ngoài chụp ảnh."
   }
  ],
+ "sentences": [
+  {
+   "v": "v-637",
+   "zh": "我对音乐很感兴趣。",
+   "py": "Wǒ duì yīnyuè hěn gǎn xìngqù.",
+   "vi": "Tôi rất hứng thú với âm nhạc."
+  },
+  {
+   "v": "v-637",
+   "zh": "你对什么感兴趣？",
+   "py": "Nǐ duì shénme gǎn xìngqù?",
+   "vi": "Bạn hứng thú với cái gì?"
+  },
+  {
+   "v": "v-593",
+   "zh": "手机没电了。",
+   "py": "Shǒujī méi diàn le.",
+   "vi": "Điện thoại hết pin rồi."
+  },
+  {
+   "v": "v-593",
+   "zh": "我的电脑没有电了。",
+   "py": "Wǒ de diànnǎo méiyǒu diàn le.",
+   "vi": "Máy tính của tôi hết pin rồi."
+  },
+  {
+   "v": "v-593",
+   "zh": "家里没电了。",
+   "py": "Jiā lǐ méi diàn le.",
+   "vi": "Nhà mất điện rồi."
+  },
+  {
+   "v": "v-593",
+   "zh": "我的手机快没电了。",
+   "py": "Wǒ de shǒujī kuài méi diàn le.",
+   "vi": "Điện thoại của tôi sắp hết pin rồi."
+  },
+  {
+   "v": "v-630",
+   "zh": "我给妈妈写了一封信。",
+   "py": "Wǒ gěi māma xiě le yì fēng xìn.",
+   "vi": "Tôi viết cho mẹ một bức thư.",
+   "gl": [
+    [
+     "信",
+     "xìn",
+     "thư, thư từ",
+     3
+    ]
+   ]
+  },
+  {
+   "v": "v-630",
+   "zh": "我收到了一封邮件。",
+   "py": "Wǒ shōudào le yì fēng yóujiàn.",
+   "vi": "Tôi nhận được một email."
+  },
+  {
+   "v": "v-712",
+   "zh": "电影结束了。",
+   "py": "Diànyǐng jiéshù le.",
+   "vi": "Phim kết thúc rồi."
+  },
+  {
+   "v": "v-712",
+   "zh": "考试几点结束？",
+   "py": "Kǎoshì jǐ diǎn jiéshù?",
+   "vi": "Mấy giờ thì thi xong?"
+  }
+ ],
  "reading": {
   "titleVi": "Sở thích mới của A Lan",
   "lines": [

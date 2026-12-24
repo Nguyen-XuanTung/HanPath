@@ -24,6 +24,7 @@ for (const id of args.filter((a) => !a.startsWith("--"))) {
   for (const d of o.dialogues ?? []) for (const l of d.lines) fix(l);
   for (const l of o.reading?.lines ?? []) fix(l);
   for (const l of o.reflexes ?? []) fix(l);
+  for (const l of o.sentences ?? []) fix(l);
   for (const f of o.frames ?? []) for (const s of f.slots) fix(s, f.frameZh.replace("___", s.zh));
   for (const p of o.points ?? []) for (const l of [...p.examples, ...p.wrong, ...p.contrast]) fix(l);
   for (const l of o.exercises ?? []) fix(l);

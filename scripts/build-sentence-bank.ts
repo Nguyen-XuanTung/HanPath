@@ -66,7 +66,10 @@ for (const v of extraVocab) entries.push({ id: v.id, w: v.simplified, L: 0, py: 
 const byWord = new Map<string, Entry[]>();
 for (const e of entries) byWord.set(e.w, [...(byWord.get(e.w) ?? []), e]);
 const wordLevel = new Map<string, number>();
-for (const e of entries) if (!e.extra) wordLevel.set(e.w, Math.min(wordLevel.get(e.w) ?? 9, e.L));
+// Words the textbook added (服务台, 哈哈) segment as words; outside the HSK lists they weigh as level 7.
+/** On a track that does not teach them, such words read as known once their characters are (like 尺码). */
+const extraWords = new Set(entries.filter((e) => e.extra).map((e) => e.w));
+for (const e of entries) wordLevel.set(e.w, Math.min(wordLevel.get(e.w) ?? 9, e.extra ? 7 : e.L));
 const maxLen = Math.max(...entries.map((e) => e.w.length));
 /**
  * Erhua words are often written without 儿 (面条 for 面条儿, 聊天 for 聊天儿, 小偷 for 小偷儿). Where no entry has the
@@ -250,6 +253,8 @@ for (const id of textbookOverlays) {
   for (const x of o.reading?.lines ?? []) line(x);
   for (const x of o.reflexes ?? []) if (/\p{Script=Han}{3}/u.test(x.zh)) line(x);
   for (const pt of o.points ?? []) for (const x of [...pt.examples, ...pt.wrong, ...pt.contrast]) line(x);
+  // Easy sentences written for one word of the lesson: like content/v4/sentences, owned by that word.
+  for (const x of o.sentences ?? []) add({ zh: x.zh, pinyin: x.py, vi: x.vi }, "vocab", "tb:" + x.v, 3, x.v);
 }
 
 // Sentences written for words that lacked easy ones (content/v4/sentences, compiled by scripts/v4/compile_sentences.py).
@@ -656,7 +661,7 @@ function readAt(key: string, pos: number, tr: Track = MAIN): Reading {
     const ms = mask.slice(k, k + len);
     const isName = ms.length === len && (ms.every((x) => x === 1) || (ms.every((x) => x > 0) && fp === undefined));
     // A compound no entry owns (尺码, 上海) reads as known once all its characters are.
-    const seen = inSplit.has(ti) || (fp !== undefined && fp <= pos) || (fp === undefined && (len === 1 || opaqueWords.has(t.w)) && Array.from(t.w).every((c) => kc.has(c)));
+    const seen = inSplit.has(ti) || (fp !== undefined && fp <= pos) || (fp === undefined && (len === 1 || opaqueWords.has(t.w) || extraWords.has(t.w)) && Array.from(t.w).every((c) => kc.has(c)));
     if (isName || seen) known += len;
     else if (!unknown.includes(t.w)) {
       unknown.push(t.w);

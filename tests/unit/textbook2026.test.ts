@@ -66,6 +66,7 @@ describe("lessons written for 新HSK教程3", () => {
     expect(index.lessons).toEqual(order.filter((id) => index.lessons.includes(id)));
     expect(index.lessons.length).toBeGreaterThan(0);
   });
+  it("all 18 lessons are written", () => expect(index.lessons).toEqual(lessons.map((l) => l.id)));
   for (const id of index.lessons) {
     it(`${id}: groups in book order, a note for every point, aligned pinyin, not marked as native reviewed`, () => {
       const l = lessons.find((x) => x.id === id)!;
@@ -77,7 +78,7 @@ describe("lessons written for 新HSK教程3", () => {
       const lines = [
         ...o.dialogues.flatMap((d: { lines: unknown[] }) => d.lines), ...o.reading.lines, ...(o.reflexes ?? []),
         ...o.points.flatMap((p: { examples: unknown[]; wrong: unknown[]; contrast: unknown[] }) => [...p.examples, ...p.wrong, ...p.contrast]),
-        ...(o.exercises ?? []), ...(o.questions ?? [])
+        ...(o.exercises ?? []), ...(o.questions ?? []), ...(o.sentences ?? [])
       ] as Array<{ zh: string; py: string }>;
       for (const x of lines) {
         expect(alignHanziPinyin(x.zh, x.py), x.zh).not.toBeNull();
@@ -99,6 +100,27 @@ describe("sentence track of 新HSK教程3", () => {
       expect(existsSync(path.join(ROOT, `vocab/lessons/${l.id}.json`))).toBe(true);
     }
     expect(without).toEqual([]);
+  });
+  it("every word of the book has at least three easy sentences at its lesson, and the 3.0 track still does", () => {
+    const m = data("sentences/manifest.json");
+    expect(m.textbook2026.words).toBe(lessons.reduce((n, l) => n + l.newVocabIds.length, 0));
+    expect(m.textbook2026.wordsWithFewerThan3Basic).toBe(0);
+    expect(m.hsk3to6.wordsWithFewerThan3Basic).toBe(0);
+    expect(m.authoredProblems).toBe(0);
+    for (const l of lessons) {
+      const f = data(`sentences/lessons/${l.id}.json`) as { basic: Record<string, number> };
+      for (const id of l.newVocabIds) expect(f.basic[id] ?? 0, `${l.id} ${id}`).toBeGreaterThanOrEqual(3);
+    }
+  });
+  it("glosses in the lessons read the old trouble spots right", () => {
+    // 才能 before a verb is 才 + 能; 他的话 is not 的话 "if"; 发了两天烧 is 发烧; 几千万 is a number; 再见面 is 再 + 见面.
+    for (const id of lessons.map((l) => l.id)) {
+      const o = JSON.stringify(data(`curriculum/textbook-2026/lessons/${id}.json`));
+      for (const bad of ['["才能"', '["千万"', '["天真"', '["再见"']) expect(o.includes(bad), `${id} ${bad}`).toBe(false);
+    }
+    const l8 = data("curriculum/textbook-2026/lessons/nhsk2026-h3-08.json");
+    const fever = l8.points.flatMap((p: { examples: Array<{ zh: string; gl?: string[][] }> }) => p.examples).find((x: { zh: string }) => x.zh.startsWith("他发了两天烧"));
+    expect(fever.gl ?? []).toEqual([]);
   });
   it("the 3.0 index keeps only 3.0 lessons", () => {
     for (const lesson of Object.keys(idx.lessons)) expect(lesson).toMatch(/^hp3-h[1-6]-\d\d$/);

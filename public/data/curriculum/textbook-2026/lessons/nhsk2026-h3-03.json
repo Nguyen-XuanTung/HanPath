@@ -559,6 +559,26 @@
    "vi": "Anh ấy đợi hơn một tiếng mới làm xong."
   }
  ],
+ "sentences": [
+  {
+   "v": "v-887",
+   "zh": "我家的洗衣机坏了。",
+   "py": "Wǒ jiā de xǐyījī huài le.",
+   "vi": "Máy giặt nhà tôi hỏng rồi."
+  },
+  {
+   "v": "v-887",
+   "zh": "洗衣机在卫生间里。",
+   "py": "Xǐyījī zài wèishēngjiān lǐ.",
+   "vi": "Máy giặt ở trong nhà vệ sinh."
+  },
+  {
+   "v": "v-887",
+   "zh": "我们买了新的洗衣机。",
+   "py": "Wǒmen mǎi le xīn de xǐyījī.",
+   "vi": "Chúng tôi mua máy giặt mới rồi."
+  }
+ ],
  "reading": {
   "titleVi": "Nhà mới của Tiểu Lâm",
   "lines": [

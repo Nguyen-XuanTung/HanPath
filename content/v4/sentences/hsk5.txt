@@ -238,6 +238,8 @@ v-2232 | 这家饭店的价格很大众。 | Giá ở nhà hàng này rất bìn
 v-2344 | 他去中国访问了一个星期。 | Ông ấy sang Trung Quốc thăm một tuần.
 v-2360 | 球迷们疯狂了。 | Các cổ động viên phát cuồng.
 v-2360 | 他疯狂地爱上了她。 | Anh ấy yêu cô ấy say đắm.
+v-2459 | 哈，原来你在这儿！ | Ha, hóa ra cậu ở đây!
+v-2459 | 哈，我知道了！ | A ha, tôi biết rồi!
 v-2364 | 他否认了这件事。 | Anh ấy đã phủ nhận chuyện này.
 v-2535 | 我们急需一名翻译。 | Chúng tôi đang cần gấp một phiên dịch.
 v-2619 | 近日天气很冷。 | Mấy ngày gần đây trời rất lạnh.

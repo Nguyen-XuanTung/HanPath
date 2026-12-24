@@ -284,7 +284,7 @@ def compile_block(b):
     known = known_at(lid)
     o = {"id": lid, "reviewStatus": REVIEW,
          "provenance": {"author": "HanPath", "basis": f"Từ và điểm ngôn ngữ của bài {lesson['ordinal']} sách 新HSK教程3 (2026); câu, hội thoại và bài đọc HanPath viết mới, không chép từ sách", "nativeReview": False},
-         "sessions": [], "points": [], "dialogues": [], "reflexes": [], "frames": [], "exercises": [], "questions": []}
+         "sessions": [], "points": [], "dialogues": [], "reflexes": [], "frames": [], "exercises": [], "questions": [], "sentences": []}
     report = {"poly": [], "above": set(), "errors": []}
     mode, target = None, None
 
@@ -341,6 +341,17 @@ def compile_block(b):
         elif line.startswith("reading:"):
             o["reading"] = {"titleVi": line.split(":", 1)[1].strip(), "lines": []}
             target, mode = o["reading"], "reading"
+        elif line.startswith("sentence:"):
+            # An easy sentence for a word page (the bank attaches it to every word it contains); not shown in the lesson.
+            body, given = co.split_py(line.split(":", 1)[1])
+            parts = [p.strip() for p in body.split("|")]
+            if len(parts) != 3 or parts[0] not in co.BY_ID:
+                report["errors"].append(f"{where} sentence needs v-id | 中文 | Việt")
+                continue
+            if co.BY_ID[parts[0]]["simplified"] not in parts[1]:
+                report["errors"].append(f"{where} sentence does not contain {co.BY_ID[parts[0]]['simplified']}")
+            o["sentences"].append({"v": parts[0], **make_line(parts[1], parts[2], None, given)})
+            mode = None
         elif line.startswith("reflex:"):
             body, given = co.split_py(line.split(":", 1)[1])
             parts = [p.strip() for p in body.split("|")]
@@ -460,7 +471,7 @@ def compile_block(b):
         report["errors"].append("needs at least one dialogue and a reading")
     text = " ".join(l["zh"] for d in o["dialogues"] for l in d["lines"]) + " " + " ".join(l["zh"] for l in o.get("reading", {}).get("lines", []))
     unused = [co.BY_ID[i]["simplified"] for i in want if co.BY_ID[i]["simplified"] not in text]
-    for k in ("frames", "exercises", "questions", "reflexes"):
+    for k in ("frames", "exercises", "questions", "reflexes", "sentences"):
         if not o[k]:
             o.pop(k)
     return o, report, unused, len(want)

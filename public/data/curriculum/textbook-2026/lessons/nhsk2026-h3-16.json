@@ -575,6 +575,44 @@
    ]
   }
  ],
+ "sentences": [
+  {
+   "v": "v-4108",
+   "zh": "大熊猫是国宝。",
+   "py": "Dàxióngmāo shì guóbǎo.",
+   "vi": "Gấu trúc là quốc bảo."
+  },
+  {
+   "v": "v-4108",
+   "zh": "大熊猫是中国的国宝。",
+   "py": "Dàxióngmāo shì Zhōngguó de guóbǎo.",
+   "vi": "Gấu trúc là quốc bảo của Trung Quốc."
+  },
+  {
+   "v": "v-4108",
+   "zh": "国宝很可爱。",
+   "py": "Guóbǎo hěn kě'ài.",
+   "vi": "Quốc bảo rất đáng yêu."
+  },
+  {
+   "v": "v-5132",
+   "zh": "这里有野生的大熊猫。",
+   "py": "Zhèlǐ yǒu yěshēng de dàxióngmāo.",
+   "vi": "Ở đây có gấu trúc hoang dã."
+  },
+  {
+   "v": "v-5132",
+   "zh": "野生动物不多了。",
+   "py": "Yěshēng dòngwù bù duō le.",
+   "vi": "Động vật hoang dã không còn nhiều."
+  },
+  {
+   "v": "v-5132",
+   "zh": "我没见过野生的马。",
+   "py": "Wǒ méi jiàn guo yěshēng de mǎ.",
+   "vi": "Tôi chưa từng thấy ngựa hoang."
+  }
+ ],
  "reading": {
   "titleVi": "Gấu trúc",
   "lines": [

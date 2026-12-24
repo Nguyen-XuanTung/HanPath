@@ -523,6 +523,32 @@
    ]
   }
  ],
+ "sentences": [
+  {
+   "v": "v-825",
+   "zh": "请给我一个勺子。",
+   "py": "Qǐng gěi wǒ yí ge sháozi.",
+   "vi": "Cho tôi một cái thìa."
+  },
+  {
+   "v": "v-825",
+   "zh": "这个勺子太小了。",
+   "py": "Zhège sháozi tài xiǎo le.",
+   "vi": "Cái thìa này nhỏ quá."
+  },
+  {
+   "v": "v-620",
+   "zh": "我晚上吃了方便面。",
+   "py": "Wǒ wǎnshang chī le fāngbiànmiàn.",
+   "vi": "Tối nay tôi ăn mì ăn liền."
+  },
+  {
+   "v": "v-620",
+   "zh": "他每天都吃方便面。",
+   "py": "Tā měi tiān dōu chī fāngbiànmiàn.",
+   "vi": "Ngày nào anh ấy cũng ăn mì ăn liền."
+  }
+ ],
  "reading": {
   "titleVi": "Bữa tối \"đơn giản\" của A Minh",
   "lines": [

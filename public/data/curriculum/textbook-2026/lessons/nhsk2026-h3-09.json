@@ -608,6 +608,62 @@
    "vi": "Anh ấy được giải nhì."
   }
  ],
+ "sentences": [
+  {
+   "v": "v-794",
+   "zh": "他喜欢喝啤酒。",
+   "py": "Tā xǐhuan hē píjiǔ.",
+   "vi": "Anh ấy thích uống bia."
+  },
+  {
+   "v": "v-794",
+   "zh": "我不喝啤酒。",
+   "py": "Wǒ bù hē píjiǔ.",
+   "vi": "Tôi không uống bia."
+  },
+  {
+   "v": "v-840",
+   "zh": "他受到了很多人的帮助。",
+   "py": "Tā shòudào le hěn duō rén de bāngzhù.",
+   "vi": "Anh ấy nhận được sự giúp đỡ của nhiều người."
+  },
+  {
+   "v": "v-840",
+   "zh": "我们受到了大家的欢迎。",
+   "py": "Wǒmen shòudào le dàjiā de huānyíng.",
+   "vi": "Chúng tôi được mọi người chào đón."
+  },
+  {
+   "v": "v-835",
+   "zh": "世界很大。",
+   "py": "Shìjiè hěn dà.",
+   "vi": "Thế giới rất rộng lớn."
+  },
+  {
+   "v": "v-835",
+   "zh": "我想去看看世界。",
+   "py": "Wǒ xiǎng qù kànkan shìjiè.",
+   "vi": "Tôi muốn đi ngắm thế giới."
+  },
+  {
+   "v": "v-835",
+   "zh": "他是世界第一。",
+   "py": "Tā shì shìjiè dì yī.",
+   "vi": "Anh ấy là số một thế giới."
+  },
+  {
+   "v": "v-584",
+   "zh": "他得到了第一名。",
+   "py": "Tā děi dào le dì yī míng.",
+   "vi": "Anh ấy được giải nhất."
+  },
+  {
+   "v": "v-584",
+   "zh": "我得到了很多帮助。",
+   "py": "Wǒ děi dào le hěn duō bāngzhù.",
+   "vi": "Tôi nhận được nhiều sự giúp đỡ."
+  }
+ ],
  "reading": {
   "titleVi": "Thể thao ở trường",
   "lines": [
