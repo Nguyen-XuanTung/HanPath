@@ -1,0 +1,726 @@
+{
+ "id": "nhsk2026-h3-10",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath",
+  "basis": "Từ và điểm ngôn ngữ của bài 10 sách 新HSK教程3 (2026); câu, hội thoại và bài đọc HanPath viết mới, không chép từ sách",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Giờ toán",
+   "vocabIds": [
+    "v-843",
+    "v-817",
+    "v-520",
+    "v-807",
+    "v-669",
+    "v-506",
+    "v-1000",
+    "v-527",
+    "v-852"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Môn khó",
+   "vocabIds": [
+    "v-749",
+    "v-775",
+    "v-920",
+    "v-551",
+    "v-634",
+    "v-867",
+    "v-581",
+    "v-953",
+    "v-512",
+    "v-921"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Ôn tập và cố gắng",
+   "vocabIds": [
+    "v-609",
+    "v-771",
+    "v-703",
+    "v-722",
+    "v-723",
+    "v-783",
+    "v-672",
+    "v-932",
+    "v-786"
+   ]
+  }
+ ],
+ "points": [
+  {
+   "n": 1,
+   "noteVi": "Câu chữ 把 (1): chủ ngữ + 把 + vật (đã xác định) + động từ + 在 / 到 + nơi chốn: đặt, mang vật đến một chỗ. Vật đã biết là cái nào (这本书, 你的作业), không dùng \"một cái nào đó\". Tiếng Việt nói \"để sách lên bàn\", tiếng Trung đưa vật lên trước động từ bằng 把.",
+   "examples": [
+    {
+     "zh": "请把书放在桌子上。",
+     "py": "Qǐng bǎ shū fàng zài zhuōzi shàng.",
+     "vi": "Hãy để sách lên bàn.",
+     "gl": [
+      [
+       "放",
+       "fàng",
+       "đặt, để, cất",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "我把作业放到老师的办公室了。",
+     "py": "Wǒ bǎ zuòyè fàng dào lǎoshī de bàngōngshì le.",
+     "vi": "Tôi đã để bài tập ở văn phòng của thầy rồi.",
+     "gl": [
+      [
+       "放",
+       "fàng",
+       "đặt, để, cất",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "请你把这个句子写在黑板上。",
+     "py": "Qǐng nǐ bǎ zhège jùzi xiě zài hēibǎn shàng.",
+     "vi": "Em hãy viết câu này lên bảng."
+    },
+    {
+     "zh": "他把车开到了学校门口。",
+     "py": "Tā bǎ chē kāi dào le xuéxiào ménkǒu.",
+     "vi": "Anh ấy lái xe đến cổng trường."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "我放书在桌子上了。",
+     "zh": "我把书放在桌子上了。",
+     "py": "Wǒ bǎ shū fàng zài zhuōzi shàng le.",
+     "vi": "Tôi để sách lên bàn rồi.",
+     "gl": [
+      [
+       "放",
+       "fàng",
+       "đặt, để, cất",
+       3
+      ]
+     ],
+     "whyVi": "Động từ có 在 + nơi chốn phía sau thì vật đưa lên trước bằng 把, không đặt giữa động từ và 在."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 2,
+   "noteVi": "在 + lĩnh vực + 上: \"về mặt…\" (在学习上); 在 + quá trình, tình huống + 中: \"trong…\" (在生活中); 在 + điều kiện + 下: \"dưới…, nhờ…\" (在老师的帮助下). Cụm này đứng đầu câu hoặc trước động từ.",
+   "examples": [
+    {
+     "zh": "在学习上，老师对我们要求很高。",
+     "py": "Zài xuéxí shàng, lǎoshī duì wǒmen yāoqiú hěn gāo.",
+     "vi": "Về mặt học tập, thầy yêu cầu chúng tôi rất cao."
+    },
+    {
+     "zh": "在生活中，我们会遇到很多问题。",
+     "py": "Zài shēnghuó zhōng, wǒmen huì yùdào hěn duō wèntí.",
+     "vi": "Trong cuộc sống, chúng ta sẽ gặp nhiều vấn đề.",
+     "gl": [
+      [
+       "生活",
+       "shēnghuó",
+       "cuộc sống, đời sống",
+       3
+      ],
+      [
+       "中",
+       "zhōng",
+       "giữa",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "在老师的帮助下，我的成绩提高了很多。",
+     "py": "Zài lǎoshī de bāngzhù xià, wǒ de chéngjì tígāo le hěn duō.",
+     "vi": "Nhờ thầy giúp đỡ, thành tích của tôi tiến bộ nhiều."
+    },
+    {
+     "zh": "在这个问题上，我们的想法不一样。",
+     "py": "Zài zhège wèntí shàng, wǒmen de xiǎngfǎ bù yíyàng.",
+     "vi": "Về vấn đề này, suy nghĩ của chúng tôi khác nhau.",
+     "gl": [
+      [
+       "想法",
+       "xiǎngfǎ",
+       "cách nghĩ",
+       4
+      ]
+     ]
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "在老师的帮助，我的成绩提高了。",
+     "zh": "在老师的帮助下，我的成绩提高了。",
+     "py": "Zài lǎoshī de bāngzhù xià, wǒ de chéngjì tígāo le.",
+     "vi": "Nhờ thầy giúp đỡ, thành tích của tôi tiến bộ.",
+     "whyVi": "Cụm 在……下 phải có 下 ở cuối."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 3,
+   "noteVi": "Câu chữ 把 (2): chủ ngữ + 把 + vật + động từ + 给 + người nhận: đưa, trả, cho mượn vật cho ai. Động từ thường là 还, 借, 送, 交, 发.",
+   "examples": [
+    {
+     "zh": "你明天再把书还给我。",
+     "py": "Nǐ míngtiān zài bǎ shū huán gěi wǒ.",
+     "vi": "Mai bạn hãy trả sách cho mình."
+    },
+    {
+     "zh": "我把笔记借给小林了。",
+     "py": "Wǒ bǎ bǐjì jiè gěi Xiǎo Lín le.",
+     "vi": "Tôi đã cho Tiểu Lâm mượn vở ghi rồi.",
+     "gl": [
+      [
+       "借",
+       "jiè",
+       "mượn",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "请把作业交给老师。",
+     "py": "Qǐng bǎ zuòyè jiāo gěi lǎoshī.",
+     "vi": "Hãy nộp bài tập cho thầy.",
+     "gl": [
+      [
+       "交",
+       "jiāo",
+       "nộp",
+       4
+      ]
+     ]
+    },
+    {
+     "zh": "妈妈把这件衣服送给了我。",
+     "py": "Māma bǎ zhè jiàn yīfu sòng gěi le wǒ.",
+     "vi": "Mẹ tặng chiếc áo này cho tôi."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "我借给小林笔记了。",
+     "zh": "我把笔记借给小林了。",
+     "py": "Wǒ bǎ bǐjì jiè gěi Xiǎo Lín le.",
+     "vi": "Tôi đã cho Tiểu Lâm mượn vở ghi rồi.",
+     "gl": [
+      [
+       "借",
+       "jiè",
+       "mượn",
+       3
+      ]
+     ],
+     "whyVi": "Vật đã xác định (vở ghi của mình) đưa lên trước bằng 把, người nhận đứng sau 给."
+    }
+   ],
+   "contrast": [
+    {
+     "zh": "我借了小林的笔记。",
+     "py": "Wǒ jiè le Xiǎo Lín de bǐjì.",
+     "vi": "Tôi mượn vở ghi của Tiểu Lâm.",
+     "gl": [
+      [
+       "借",
+       "jiè",
+       "mượn",
+       3
+      ]
+     ],
+     "noteVi": "借 + vật là \"mượn\"; 把 + vật + 借给 + người là \"cho mượn\"."
+    }
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Sau giờ toán",
+   "contextVi": "Hết giờ toán, A Lan hỏi bạn cùng lớp Tiểu Mỹ.",
+   "lines": [
+    {
+     "sp": "阿兰",
+     "zh": "小美，你的数学笔记记得真清楚！",
+     "py": "Xiǎo Měi, nǐ de shùxué bǐjì jìde zhēn qīngchu!",
+     "vi": "Tiểu Mỹ, vở ghi toán của cậu rõ ràng thật!"
+    },
+    {
+     "sp": "小美",
+     "zh": "老师把题都写在黑板上了，我写得很认真。",
+     "py": "Lǎoshī bǎ tí dōu xiě zài hēibǎn shàng le, wǒ xiě de hěn rènzhēn.",
+     "vi": "Cô viết hết bài lên bảng, mình chép rất cẩn thận."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "今天老师讲得太快了，好几个地方我没明白。",
+     "py": "Jīntiān lǎoshī jiǎng de tài kuài le, hǎo jǐ ge dìfang wǒ méi míngbai.",
+     "vi": "Hôm nay cô giảng nhanh quá, mấy chỗ mình chưa hiểu.",
+     "gl": [
+      [
+       "地方",
+       "dìfang",
+       "nơi, chỗ, địa điểm",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小美",
+     "zh": "我的笔记你可以拿去看。",
+     "py": "Wǒ de bǐjì nǐ kěyǐ ná qù kàn.",
+     "vi": "Vở ghi của mình cậu cứ cầm về xem."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "太好了，谢谢！你明天要用吗？",
+     "py": "Tài hǎo le, xièxie! Nǐ míngtiān yào yòng ma?",
+     "vi": "Tốt quá, cảm ơn! Mai cậu có cần dùng không?"
+    },
+    {
+     "sp": "小美",
+     "zh": "明天没有数学课，你后天再把笔记还给我吧。",
+     "py": "Míngtiān méiyǒu shùxué kè, nǐ hòutiān zài bǎ bǐjì huán gěi wǒ ba.",
+     "vi": "Mai không có giờ toán, ngày kia cậu trả vở cho mình nhé.",
+     "gl": [
+      [
+       "后天",
+       "hòutiān",
+       "ngày kia, ngày mốt",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "好。对了，作业是第几页？",
+     "py": "Hǎo. Duì le, zuòyè shì dì jǐ yè?",
+     "vi": "Được. À phải, bài tập là trang mấy?"
+    },
+    {
+     "sp": "小美",
+     "zh": "第三十二页。老师要求我们做完以后把作业放在她的办公室。",
+     "py": "Dì sānshí'èr yè. Lǎoshī yāoqiú wǒmen zuò wán yǐhòu bǎ zuòyè fàng zài tā de bàngōngshì.",
+     "vi": "Trang ba mươi hai. Cô yêu cầu làm xong thì để bài tập ở văn phòng của cô.",
+     "gl": [
+      [
+       "放",
+       "fàng",
+       "đặt, để, cất",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titleVi": "Học ngoại ngữ thế nào",
+   "contextVi": "A Lan nói chuyện với thầy Lý ở văn phòng.",
+   "lines": [
+    {
+     "sp": "阿兰",
+     "zh": "李老师，我的外语成绩很差，怎么办？",
+     "py": "Lǐ lǎoshī, wǒ de wàiyǔ chéngjì hěn chà, zěnme bàn?",
+     "vi": "Thầy Lý ơi, điểm ngoại ngữ của em kém lắm, phải làm sao ạ?",
+     "gl": [
+      [
+       "怎么办",
+       "zěnme bàn",
+       "phải làm sao đây",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "李老师",
+     "zh": "别着急。你一般怎么复习？",
+     "py": "Bié zháojí. Nǐ yìbān zěnme fùxí?",
+     "vi": "Đừng lo. Em thường ôn tập thế nào?"
+    },
+    {
+     "sp": "阿兰",
+     "zh": "我一般只看书，可是遇到难的句子就不想看了。",
+     "py": "Wǒ yìbān zhǐ kàn shū, kěshì yùdào nán de jùzi jiù bù xiǎng kàn le.",
+     "vi": "Em thường chỉ đọc sách, nhưng gặp câu khó là không muốn đọc nữa.",
+     "gl": [
+      [
+       "可是",
+       "kěshì",
+       "nhưng",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "李老师",
+     "zh": "学外语当然难。你可以每天把课文的对话读三遍。",
+     "py": "Xué wàiyǔ dāngrán nán. Nǐ kěyǐ měi tiān bǎ kèwén de duìhuà dú sān biàn.",
+     "vi": "Học ngoại ngữ đương nhiên khó. Em có thể mỗi ngày đọc đoạn hội thoại trong bài ba lần.",
+     "gl": [
+      [
+       "课文",
+       "kèwén",
+       "bài khóa",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "读三遍就能提高吗？",
+     "py": "Dú sān biàn jiù néng tígāo ma?",
+     "vi": "Đọc ba lần là tiến bộ được ạ?"
+    },
+    {
+     "sp": "李老师",
+     "zh": "读的时候要想明白每句话的意思。在学习上，方法很重要。",
+     "py": "Dú de shíhou yào xiǎng míngbai měi jù huà de yìsi. Zài xuéxí shàng, fāngfǎ hěn zhòngyào.",
+     "vi": "Lúc đọc phải hiểu rõ ý mỗi câu. Về mặt học tập, phương pháp rất quan trọng."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "我明白了。我现在是二年级的学生，后年就毕业了，我一定努力。",
+     "py": "Wǒ míngbai le. Wǒ xiànzài shì èr niánjí de xuésheng, hòunián jiù bìyè le, wǒ yídìng nǔlì.",
+     "vi": "Em hiểu rồi. Em giờ là sinh viên năm hai, năm sau nữa là tốt nghiệp rồi, em nhất định cố gắng.",
+     "gl": [
+      [
+       "毕业",
+       "bìyè",
+       "tốt nghiệp, hoàn thành bậc học",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "李老师",
+     "zh": "好！遇到问题就来办公室找我。",
+     "py": "Hǎo! Yùdào wèntí jiù lái bàngōngshì zhǎo wǒ.",
+     "vi": "Tốt! Gặp vấn đề thì đến văn phòng tìm thầy."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Bạn mượn vở ghi và hẹn mai trả.",
+   "zh": "我明天把笔记还给你。",
+   "py": "Wǒ míngtiān bǎ bǐjì huán gěi nǐ.",
+   "vi": "Mai mình trả vở ghi cho cậu."
+  },
+  {
+   "promptVi": "Bạn chưa hiểu, xin thầy giảng lại một lần.",
+   "zh": "老师，我没听明白，您能再讲一遍吗？",
+   "py": "Lǎoshī, wǒ méi tīng míngbai, nín néng zài jiǎng yí biàn ma?",
+   "vi": "Thưa thầy, em chưa hiểu, thầy giảng lại một lần được không ạ?"
+  },
+  {
+   "promptVi": "Bạn hỏi bài tập ở trang nào.",
+   "zh": "作业是第几页？",
+   "py": "Zuòyè shì dì jǐ yè?",
+   "vi": "Bài tập ở trang mấy?"
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "请把书放在___。",
+   "frameVi": "把 + vật + 放在 + nơi chốn.",
+   "slots": [
+    {
+     "zh": "桌子上",
+     "py": "Qǐng bǎ shū fàng zài zhuōzi shàng.",
+     "vi": "Hãy để sách lên bàn.",
+     "gl": [
+      [
+       "放",
+       "fàng",
+       "đặt, để, cất",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "我的包里",
+     "py": "Qǐng bǎ shū fàng zài wǒ de bāo lǐ.",
+     "vi": "Hãy để sách vào túi của tôi.",
+     "gl": [
+      [
+       "放",
+       "fàng",
+       "đặt, để, cất",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "老师的办公室",
+     "py": "Qǐng bǎ shū fàng zài lǎoshī de bàngōngshì.",
+     "vi": "Hãy để sách ở văn phòng của thầy.",
+     "gl": [
+      [
+       "放",
+       "fàng",
+       "đặt, để, cất",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "frameZh": "你明天把___还给我吧。",
+   "frameVi": "把 + vật + 还给 + người.",
+   "slots": [
+    {
+     "zh": "书",
+     "py": "Nǐ míngtiān bǎ shū huán gěi wǒ ba.",
+     "vi": "Mai bạn trả sách cho mình nhé."
+    },
+    {
+     "zh": "笔记",
+     "py": "Nǐ míngtiān bǎ bǐjì huán gěi wǒ ba.",
+     "vi": "Mai bạn trả vở ghi cho mình nhé."
+    },
+    {
+     "zh": "雨伞",
+     "py": "Nǐ míngtiān bǎ yǔ sǎn huán gěi wǒ ba.",
+     "vi": "Mai bạn trả ô cho mình nhé.",
+     "gl": [
+      [
+       "伞",
+       "sǎn",
+       "cái ô",
+       3
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "order",
+   "pieces": [
+    "把这个句子",
+    "写在",
+    "请",
+    "黑板上"
+   ],
+   "zh": "请把这个句子写在黑板上。",
+   "py": "Qǐng bǎ zhège jùzi xiě zài hēibǎn shàng.",
+   "vi": "Hãy viết câu này lên bảng."
+  },
+  {
+   "kind": "order",
+   "pieces": [
+    "很多",
+    "提高了",
+    "我的成绩",
+    "在老师的帮助下"
+   ],
+   "zh": "在老师的帮助下，我的成绩提高了很多。",
+   "py": "Zài lǎoshī de bāngzhù xià, wǒ de chéngjì tígāo le hěn duō.",
+   "vi": "Nhờ thầy giúp đỡ, thành tích của tôi tiến bộ nhiều."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "我___作业放在办公室了。",
+   "options": [
+    "把",
+    "被"
+   ],
+   "correct": 0,
+   "zh": "我把作业放在办公室了。",
+   "py": "Wǒ bǎ zuòyè fàng zài bàngōngshì le.",
+   "vi": "Tôi đã để bài tập ở văn phòng rồi.",
+   "gl": [
+    [
+     "放",
+     "fàng",
+     "đặt, để, cất",
+     3
+    ]
+   ],
+   "whyVi": "Câu chữ 把: 把 + vật + động từ + 在 + nơi chốn."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "在学习___，他对自己要求很高。",
+   "options": [
+    "上",
+    "下"
+   ],
+   "correct": 0,
+   "zh": "在学习上，他对自己要求很高。",
+   "py": "Zài xuéxí shàng, tā duì zìjǐ yāoqiú hěn gāo.",
+   "vi": "Về mặt học tập, anh ấy yêu cầu bản thân rất cao.",
+   "whyVi": "在 + lĩnh vực + 上: \"về mặt\"."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "请把这本书还___图书馆。",
+   "options": [
+    "给",
+    "在"
+   ],
+   "correct": 0,
+   "zh": "请把这本书还给图书馆。",
+   "py": "Qǐng bǎ zhè běn shū huán gěi túshūguǎn.",
+   "vi": "Hãy trả quyển sách này cho thư viện.",
+   "gl": [
+    [
+     "图书馆",
+     "túshūguǎn",
+     "thư viện",
+     3
+    ]
+   ],
+   "whyVi": "还给 + nơi nhận / người nhận."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Mai bạn hãy trả sách cho mình.",
+   "zh": "你明天把书还给我吧。",
+   "py": "Nǐ míngtiān bǎ shū huán gěi wǒ ba.",
+   "vi": "Mai bạn hãy trả sách cho mình."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Học ngoại ngữ đương nhiên khó, nhưng chỉ cần cố gắng là tiến bộ được.",
+   "zh": "学外语当然难，可是只要努力就能提高。",
+   "py": "Xué wàiyǔ dāngrán nán, kěshì zhǐyào nǔlì jiù néng tígāo.",
+   "vi": "Học ngoại ngữ đương nhiên khó, nhưng chỉ cần cố gắng là tiến bộ được.",
+   "gl": [
+    [
+     "可是",
+     "kěshì",
+     "nhưng",
+     3
+    ],
+    [
+     "只要",
+     "zhǐyào",
+     "chỉ cần",
+     3
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "qZh": "小美的笔记为什么很清楚？",
+   "qPy": "Xiǎo Měi de bǐjì wèi shénme hěn qīngchu?",
+   "zh": "因为她写得很认真。",
+   "py": "Yīnwèi tā xiě de hěn rènzhēn.",
+   "vi": "Vì cô ấy chép rất cẩn thận."
+  },
+  {
+   "qZh": "阿兰什么时候把笔记还给小美？",
+   "qPy": "Ā Lán shénme shíhou bǎ bǐjì huán gěi Xiǎo Měi?",
+   "zh": "后天。",
+   "py": "Hòutiān.",
+   "vi": "Ngày kia.",
+   "gl": [
+    [
+     "后天",
+     "hòutiān",
+     "ngày kia, ngày mốt",
+     3
+    ]
+   ]
+  },
+  {
+   "qZh": "李老师让阿兰怎么复习？",
+   "qPy": "Lǐ lǎoshī ràng Ā Lán zěnme fùxí?",
+   "zh": "每天把课文的对话读三遍。",
+   "py": "Měi tiān bǎ kèwén de duìhuà dú sān biàn.",
+   "vi": "Mỗi ngày đọc đoạn hội thoại trong bài ba lần.",
+   "gl": [
+    [
+     "课文",
+     "kèwén",
+     "bài khóa",
+     3
+    ]
+   ]
+  }
+ ],
+ "reading": {
+  "titleVi": "Môn học khó nhất",
+  "lines": [
+   {
+    "zh": "上了大学以后，我觉得最难的是历史课。",
+    "py": "Shàng le dàxué yǐhòu, wǒ juéde zuì nán de shì lìshǐ kè.",
+    "vi": "Lên đại học rồi, tôi thấy khó nhất là môn lịch sử."
+   },
+   {
+    "zh": "老师讲得很好，可是要记的东西太多了。",
+    "py": "Lǎoshī jiǎng de hěn hǎo, kěshì yào jì de dōngxi tài duō le.",
+    "vi": "Thầy giảng rất hay, nhưng có quá nhiều thứ phải nhớ.",
+    "gl": [
+     [
+      "可是",
+      "kěshì",
+      "nhưng",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "开始的时候，我的成绩很一般，有时候还很差。",
+    "py": "Kāishǐ de shíhou, wǒ de chéngjì hěn yìbān, yǒu shíhou hái hěn chà.",
+    "vi": "Lúc đầu, thành tích của tôi rất bình thường, có lúc còn kém."
+   },
+   {
+    "zh": "后来，我上课的时候认真记笔记，下课以后把笔记再看一遍。",
+    "py": "Hòulái, wǒ shàngkè de shíhou rènzhēn jì bǐjì, xiàkè yǐhòu bǎ bǐjì zài kàn yí biàn.",
+    "vi": "Sau đó, trong giờ tôi chăm chú ghi chép, tan học thì xem lại vở ghi một lượt."
+   },
+   {
+    "zh": "遇到不明白的地方，我就去办公室问老师。",
+    "py": "Yùdào bù míngbai de dìfang, wǒ jiù qù bàngōngshì wèn lǎoshī.",
+    "vi": "Gặp chỗ không hiểu, tôi liền đến văn phòng hỏi thầy.",
+    "gl": [
+     [
+      "地方",
+      "dìfang",
+      "nơi, chỗ, địa điểm",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "在老师的帮助下，我的成绩越来越好了。",
+    "py": "Zài lǎoshī de bāngzhù xià, wǒ de chéngjì yuè lái yuè hǎo le.",
+    "vi": "Nhờ thầy giúp đỡ, thành tích của tôi ngày càng tốt."
+   },
+   {
+    "zh": "我知道，学习没有很快的方法，只要努力，就能提高。",
+    "py": "Wǒ zhīdào, xuéxí méiyǒu hěn kuài de fāngfǎ, zhǐyào nǔlì, jiù néng tígāo.",
+    "vi": "Tôi biết, học tập không có cách nào nhanh, chỉ cần cố gắng là sẽ tiến bộ.",
+    "gl": [
+     [
+      "只要",
+      "zhǐyào",
+      "chỉ cần",
+      3
+     ]
+    ]
+   }
+  ]
+ }
+}

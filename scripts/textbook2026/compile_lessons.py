@@ -177,9 +177,35 @@ def segment_ruled(text: str):
 
 co.segment = segment_ruled
 
+
+# 不 inside a potential complement is neutral: 听不懂 tīng bu dǒng, 看不清楚 kàn bu qīngchu, 吃不完 chī bu wán.
+POTENTIAL_VERB = set("听看吃买找做走回坐拿搬用打写说记想睡起爬放修开关住等来去学读穿")
+POTENTIAL_COMP = {"懂", "见", "完", "到", "了", "动", "清楚", "上", "下", "好", "出", "开", "起", "住", "惯", "着",
+                  "下去", "下来", "上来", "上去", "回来", "回去", "过来", "进去", "出来", "出去", "起来"}
+_char_reading = co.char_reading
+
+
+def char_reading_potential(tokens, k):
+    w = tokens[k][0]
+    if w == "不" and 0 < k < len(tokens) - 1:
+        prev, nxt = tokens[k - 1][0], tokens[k + 1][0]
+        if prev and prev[-1] in POTENTIAL_VERB and nxt in POTENTIAL_COMP:
+            return "bu"
+    return _char_reading(tokens, k)
+
+
+co.char_reading = char_reading_potential
+
 BOOK = co.load("curriculum/textbook-2026/hsk3.json")
 LESSONS = {l["id"]: l for l in BOOK["lessons"]}
 ORDER = [l["id"] for l in BOOK["lessons"]]
+# The book's proper names (刘长春, 奥运会, 北京南站) are one token with their own capitalised pinyin and are never
+# glossed (they have no LEVEL entry).
+for _l in BOOK["lessons"]:
+    for _n in _l["book"].get("names", []):
+        if len(_n["w"]) > 1:
+            co.DICT[_n["w"]] = _n["py"]
+            co.MAXLEN = max(co.MAXLEN, len(_n["w"]))
 HANDBOOK = {g["id"]: g for n in range(1, 7) for g in co.load(f"grammar/handbook-hsk{n}.json")}
 
 

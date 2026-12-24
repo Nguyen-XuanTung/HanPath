@@ -1,0 +1,669 @@
+{
+ "id": "nhsk2026-h3-11",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath",
+  "basis": "Từ và điểm ngôn ngữ của bài 11 sách 新HSK教程3 (2026); câu, hội thoại và bài đọc HanPath viết mới, không chép từ sách",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Cuộc họp",
+   "vocabIds": [
+    "v-684",
+    "v-718",
+    "v-727",
+    "v-673",
+    "v-590",
+    "v-834",
+    "v-614",
+    "v-522",
+    "v-686"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Gặp sự cố",
+   "vocabIds": [
+    "v-831",
+    "v-730",
+    "v-511",
+    "v-713",
+    "v-977",
+    "v-532",
+    "v-808",
+    "v-859",
+    "v-911"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Chọn cuộc sống",
+   "vocabIds": [
+    "v-790",
+    "v-945",
+    "v-957",
+    "v-560",
+    "v-747",
+    "v-689",
+    "v-829",
+    "v-875",
+    "v-685"
+   ]
+  }
+ ],
+ "points": [
+  {
+   "n": 1,
+   "noteVi": "还是 và 或者 đều là \"hay, hoặc\". 还是 dùng trong câu hỏi lựa chọn: 你喝茶还是咖啡？ Câu có 不知道, 问, 想 + câu hỏi gián tiếp cũng dùng 还是. 或者 dùng trong câu trần thuật: 明天或者后天都可以.",
+   "examples": [
+    {
+     "zh": "会议在今天还是明天？",
+     "py": "Huìyì zài jīntiān háishi míngtiān?",
+     "vi": "Cuộc họp vào hôm nay hay ngày mai?"
+    },
+    {
+     "zh": "你可以发邮件或者打电话。",
+     "py": "Nǐ kěyǐ fā yóujiàn huòzhě dǎ diànhuà.",
+     "vi": "Bạn có thể gửi email hoặc gọi điện."
+    },
+    {
+     "zh": "我们后天或者星期五开会。",
+     "py": "Wǒmen hòutiān huòzhě xīngqīwǔ kāihuì.",
+     "vi": "Chúng ta họp vào ngày kia hoặc thứ sáu."
+    },
+    {
+     "zh": "我不知道他今天来还是明天来。",
+     "py": "Wǒ bù zhīdào tā jīntiān lái háishi míngtiān lái.",
+     "vi": "Tôi không biết anh ấy đến hôm nay hay ngày mai."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "你喝茶或者咖啡？",
+     "zh": "你喝茶还是咖啡？",
+     "py": "Nǐ hē chá háishi kāfēi?",
+     "vi": "Bạn uống trà hay cà phê?",
+     "whyVi": "Câu hỏi bắt chọn một trong hai dùng 还是."
+    }
+   ],
+   "contrast": [
+    {
+     "zh": "我不知道他去还是不去。",
+     "py": "Wǒ bù zhīdào tā qù háishi bú qù.",
+     "vi": "Tôi không biết anh ấy đi hay không đi.",
+     "noteVi": "Câu không có dấu hỏi nhưng chứa câu hỏi gián tiếp (不知道…) vẫn dùng 还是."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "noteVi": "看来 = \"xem ra, có vẻ\": người nói dựa vào điều nhìn thấy, nghe thấy để kết luận. Thường đứng đầu vế sau: (dấu hiệu)，看来 + kết luận. Đã có 看来 thì không thêm 我觉得. Khác 看起来 (bài 1): 看起来 + tính từ tả vẻ bên ngoài của người, vật.",
+   "examples": [
+    {
+     "zh": "他还没来，看来他不来了。",
+     "py": "Tā hái méi lái, kànlái tā bù lái le.",
+     "vi": "Anh ấy vẫn chưa đến, xem ra anh ấy không đến nữa."
+    },
+    {
+     "zh": "电脑没有声音，看来是坏了。",
+     "py": "Diànnǎo méiyǒu shēngyīn, kànlái shì huài le.",
+     "vi": "Máy tính không có tiếng, xem ra hỏng rồi."
+    },
+    {
+     "zh": "天这么黑，看来要下雨了。",
+     "py": "Tiān zhème hēi, kànlái yào xià yǔ le.",
+     "vi": "Trời tối thế này, có vẻ sắp mưa rồi.",
+     "gl": [
+      [
+       "黑",
+       "hēi",
+       "đen, màu đen",
+       5
+      ]
+     ]
+    },
+    {
+     "zh": "看来我没办法解决这个问题，只能问别人了。",
+     "py": "Kànlái wǒ méi bànfǎ jiějué zhège wèntí, zhǐ néng wèn biérén le.",
+     "vi": "Xem ra tôi không giải quyết được vấn đề này, đành phải hỏi người khác."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "看来我觉得他不来了。",
+     "zh": "看来他不来了。",
+     "py": "Kànlái tā bù lái le.",
+     "vi": "Xem ra anh ấy không đến nữa.",
+     "whyVi": "看来 đã là lời phán đoán, không thêm 我觉得."
+    }
+   ],
+   "contrast": [
+    {
+     "zh": "他看起来很累。",
+     "py": "Tā kàn qǐlai hěn lèi.",
+     "vi": "Trông anh ấy rất mệt.",
+     "noteVi": "看起来 + tính từ: tả vẻ ngoài; 看来 + cả một kết luận."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "noteVi": "Câu chữ 把 (3): chủ ngữ + 把 + vật + động từ + bổ ngữ kết quả (完, 好, 坏, 清楚…): làm cho vật ra sao. Trong câu 把, sau động từ phải có thêm thành phần (bổ ngữ, 了, nơi chốn…), không để động từ đứng trơ.",
+   "examples": [
+    {
+     "zh": "我把作业做完了。",
+     "py": "Wǒ bǎ zuòyè zuò wán le.",
+     "vi": "Tôi làm xong bài tập rồi."
+    },
+    {
+     "zh": "我一定把这个问题解决好。",
+     "py": "Wǒ yídìng bǎ zhège wèntí jiějué hǎo.",
+     "vi": "Tôi nhất định giải quyết ổn thỏa vấn đề này."
+    },
+    {
+     "zh": "请把声音开大一点儿。",
+     "py": "Qǐng bǎ shēngyīn kāi dà yìdiǎnr.",
+     "vi": "Làm ơn mở to tiếng lên một chút."
+    },
+    {
+     "zh": "他把我的笔记本电脑弄坏了。",
+     "py": "Tā bǎ wǒ de bǐjìběn diànnǎo nòng huài le.",
+     "vi": "Anh ấy làm hỏng máy tính xách tay của tôi.",
+     "gl": [
+      [
+       "弄",
+       "nòng",
+       "làm, xử lý, sửa sang",
+       4
+      ]
+     ]
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "我把作业做。",
+     "zh": "我把作业做完了。",
+     "py": "Wǒ bǎ zuòyè zuò wán le.",
+     "vi": "Tôi làm xong bài tập rồi.",
+     "whyVi": "Câu 把 không để động từ đứng trơ: thêm bổ ngữ kết quả (完) và 了."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 4,
+   "noteVi": "对 + người / nhóm + 来说，+ nhận định: \"đối với … mà nói\": nhận định đúng với người đó. Đừng nhầm với 对……说 (nói với ai).",
+   "examples": [
+    {
+     "zh": "对我来说，这个问题有点儿难。",
+     "py": "Duì wǒ lái shuō, zhège wèntí yǒudiǎnr nán.",
+     "vi": "Đối với tôi, vấn đề này hơi khó."
+    },
+    {
+     "zh": "对新同事来说，这是一个好机会。",
+     "py": "Duì xīn tóngshì lái shuō, zhè shì yí ge hǎo jīhuì.",
+     "vi": "Đối với đồng nghiệp mới, đây là một cơ hội tốt."
+    },
+    {
+     "zh": "对很多年轻人来说，在大城市生活不容易。",
+     "py": "Duì hěn duō niánqīng rén lái shuō, zài dà chéngshì shēnghuó bù róngyì.",
+     "vi": "Đối với nhiều người trẻ, sống ở thành phố lớn không dễ.",
+     "gl": [
+      [
+       "容易",
+       "róngyì",
+       "dễ dàng",
+       3
+      ]
+     ]
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "对我说，汉语不难。",
+     "zh": "对我来说，汉语不难。",
+     "py": "Duì wǒ lái shuō, Hànyǔ bù nán.",
+     "vi": "Đối với tôi, tiếng Trung không khó.",
+     "whyVi": "\"Đối với … mà nói\" là 对……来说, thiếu 来 thành \"nói với tôi\"."
+    }
+   ],
+   "contrast": [
+    {
+     "zh": "他对我说：\"明天开会。\"",
+     "py": "Tā duì wǒ shuō: \"míngtiān kāihuì. \"",
+     "vi": "Anh ấy nói với tôi: \"Mai họp.\"",
+     "noteVi": "对 + người + 说 là \"nói với ai\"."
+    }
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Cuộc họp ngày kia",
+   "contextVi": "Giám đốc Trương dặn Tiểu Lâm chuẩn bị cuộc họp.",
+   "lines": [
+    {
+     "sp": "老张",
+     "zh": "小林，后天上午我们开会，你通知一下大家。",
+     "py": "Xiǎo Lín, hòutiān shàngwǔ wǒmen kāihuì, nǐ tōngzhī yíxià dàjiā.",
+     "vi": "Tiểu Lâm, sáng ngày kia chúng ta họp, cậu báo mọi người nhé.",
+     "gl": [
+      [
+       "通知",
+       "tōngzhī",
+       "thông báo",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "好的，张经理。会议地点在哪儿？",
+     "py": "Hǎo de, Zhāng jīnglǐ. Huìyì dìdiǎn zài nǎr?",
+     "vi": "Vâng, giám đốc Trương. Địa điểm họp ở đâu ạ?"
+    },
+    {
+     "sp": "老张",
+     "zh": "三楼的会议室。你把时间和地点发到大家的邮箱里。",
+     "py": "Sān lóu de huìyì shì. Nǐ bǎ shíjiān hé dìdiǎn fā dào dàjiā de yóuxiāng lǐ.",
+     "vi": "Phòng họp tầng ba. Cậu gửi thời gian và địa điểm vào hộp thư của mọi người."
+    },
+    {
+     "sp": "小林",
+     "zh": "是九点还是十点？",
+     "py": "Shì jiǔ diǎn háishi shí diǎn?",
+     "vi": "Chín giờ hay mười giờ ạ?"
+    },
+    {
+     "sp": "老张",
+     "zh": "九点或者九点半都行，你问问大家。",
+     "py": "Jiǔ diǎn huòzhě jiǔ diǎn bàn dōu xíng, nǐ wènwen dàjiā.",
+     "vi": "Chín giờ hoặc chín rưỡi đều được, cậu hỏi mọi người xem."
+    },
+    {
+     "sp": "小林",
+     "zh": "好。经理，我的笔记本电脑没有声音了，开会的时候可能用不了。",
+     "py": "Hǎo. Jīnglǐ, wǒ de bǐjìběn diànnǎo méiyǒu shēngyīn le, kāihuì de shíhou kěnéng yòng bu liǎo.",
+     "vi": "Vâng. Giám đốc ơi, máy tính xách tay của em mất tiếng rồi, lúc họp có thể không dùng được."
+    },
+    {
+     "sp": "老张",
+     "zh": "你先自己看看。",
+     "py": "Nǐ xiān zìjǐ kànkan.",
+     "vi": "Cậu tự xem trước đã."
+    },
+    {
+     "sp": "小林",
+     "zh": "我看了半天，看来我没办法解决这个问题。",
+     "py": "Wǒ kàn le bàntiān, kànlái wǒ méi bànfǎ jiějué zhège wèntí.",
+     "vi": "Em xem mãi rồi, xem ra em không giải quyết được vấn đề này.",
+     "gl": [
+      [
+       "半天",
+       "bàntiān",
+       "nửa ngày",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "老张",
+     "zh": "那只能请别人帮忙了。小王对电脑很了解，你去问问他。",
+     "py": "Nà zhǐ néng qǐng biérén bāngmáng le. Xiǎo Wáng duì diànnǎo hěn liǎojiě, nǐ qù wènwen tā.",
+     "vi": "Vậy đành nhờ người khác giúp thôi. Tiểu Vương rành máy tính lắm, cậu đi hỏi cậu ấy xem.",
+     "gl": [
+      [
+       "了解",
+       "liǎojiě",
+       "hiểu rõ, nắm được, tìm hiểu",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titleVi": "Xin nghỉ phép",
+   "contextVi": "Sau cuộc họp, Tiểu Lâm nói chuyện với một đồng nghiệp.",
+   "lines": [
+    {
+     "sp": "同事",
+     "zh": "小林，下个星期我想请假。",
+     "py": "Xiǎo Lín, xià ge xīngqī wǒ xiǎng qǐngjià.",
+     "vi": "Tiểu Lâm, tuần sau mình muốn xin nghỉ."
+    },
+    {
+     "sp": "小林",
+     "zh": "你要休假吗？去哪儿？",
+     "py": "Nǐ yào xiūjià ma? Qù nǎr?",
+     "vi": "Cậu định đi nghỉ à? Đi đâu thế?"
+    },
+    {
+     "sp": "同事",
+     "zh": "回老家。我妈妈希望我离开北京，回家乡工作。",
+     "py": "Huí lǎojiā. Wǒ māma xīwàng wǒ líkāi Běijīng, huí jiāxiāng gōngzuò.",
+     "vi": "Về quê. Mẹ mình mong mình rời Bắc Kinh, về quê làm việc.",
+     "gl": [
+      [
+       "老家",
+       "lǎojiā",
+       "quê nhà",
+       4
+      ],
+      [
+       "家乡",
+       "jiāxiāng",
+       "quê hương",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "你愿意回去吗？",
+     "py": "Nǐ yuànyì huíqu ma?",
+     "vi": "Cậu có muốn về không?"
+    },
+    {
+     "sp": "同事",
+     "zh": "我也不知道。对我来说，北京的机会多，可是生活太累了。",
+     "py": "Wǒ yě bù zhīdào. Duì wǒ lái shuō, Běijīng de jīhuì duō, kěshì shēnghuó tài lèi le.",
+     "vi": "Mình cũng không biết. Với mình, Bắc Kinh nhiều cơ hội, nhưng cuộc sống mệt quá.",
+     "gl": [
+      [
+       "可是",
+       "kěshì",
+       "nhưng",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "你怕回去以后找不到好工作吧？",
+     "py": "Nǐ pà huíqu yǐhòu zhǎo bu dào hǎo gōngzuò ba?",
+     "vi": "Cậu sợ về rồi không tìm được việc tốt à?"
+    },
+    {
+     "sp": "同事",
+     "zh": "是啊。不过小城市或大城市都有好的地方。",
+     "py": "Shì a. Búguò xiǎo chéngshì huò dà chéngshì dōu yǒu hǎo de dìfang.",
+     "vi": "Đúng vậy. Nhưng thành phố nhỏ hay thành phố lớn đều có cái hay.",
+     "gl": [
+      [
+       "不过",
+       "búguò",
+       "nhưng mà",
+       4
+      ],
+      [
+       "地方",
+       "dìfang",
+       "nơi, chỗ, địa điểm",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "不管你怎么选择，我都为你高兴。",
+     "py": "Bùguǎn nǐ zěnme xuǎnzé, wǒ dōu wèi nǐ gāoxìng.",
+     "vi": "Dù cậu chọn thế nào, mình cũng mừng cho cậu.",
+     "gl": [
+      [
+       "不管",
+       "bùguǎn",
+       "bất kể",
+       4
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi cuộc họp chín giờ hay mười giờ.",
+   "zh": "会议是九点还是十点？",
+   "py": "Huìyì shì jiǔ diǎn háishi shí diǎn?",
+   "vi": "Cuộc họp chín giờ hay mười giờ?"
+  },
+  {
+   "promptVi": "Bạn đã thử mà không sửa được, đành nhờ người khác.",
+   "zh": "看来我没办法，只能请别人帮忙了。",
+   "py": "Kànlái wǒ méi bànfǎ, zhǐ néng qǐng biérén bāngmáng le.",
+   "vi": "Xem ra mình chịu, đành nhờ người khác giúp thôi."
+  },
+  {
+   "promptVi": "Bạn nói với giám đốc là muốn xin nghỉ.",
+   "zh": "经理，我下个星期想请两天假。",
+   "py": "Jīnglǐ, wǒ xià ge xīngqī xiǎng qǐng liǎng tiān jiǎ.",
+   "vi": "Giám đốc ơi, tuần sau em muốn xin nghỉ hai ngày."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "你喝茶还是___？",
+   "frameVi": "Câu hỏi lựa chọn: 还是.",
+   "slots": [
+    {
+     "zh": "咖啡",
+     "py": "Nǐ hē chá háishi kāfēi?",
+     "vi": "Bạn uống trà hay cà phê?"
+    },
+    {
+     "zh": "水",
+     "py": "Nǐ hē chá háishi shuǐ?",
+     "vi": "Bạn uống trà hay nước lọc?"
+    },
+    {
+     "zh": "牛奶",
+     "py": "Nǐ hē chá háishi niúnǎi?",
+     "vi": "Bạn uống trà hay sữa?"
+    }
+   ]
+  },
+  {
+   "frameZh": "对我来说，___。",
+   "frameVi": "对……来说: đối với ai.",
+   "slots": [
+    {
+     "zh": "数学很难",
+     "py": "Duì wǒ lái shuō, shùxué hěn nán.",
+     "vi": "Đối với tôi, toán rất khó."
+    },
+    {
+     "zh": "这是一个好机会",
+     "py": "Duì wǒ lái shuō, zhè shì yí ge hǎo jīhuì.",
+     "vi": "Đối với tôi, đây là một cơ hội tốt."
+    },
+    {
+     "zh": "健康最重要",
+     "py": "Duì wǒ lái shuō, jiànkāng zuì zhòngyào.",
+     "vi": "Đối với tôi, sức khỏe là quan trọng nhất."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "order",
+   "pieces": [
+    "大家",
+    "你",
+    "发给",
+    "把时间和地点"
+   ],
+   "zh": "你把时间和地点发给大家。",
+   "py": "Nǐ bǎ shíjiān hé dìdiǎn fā gěi dàjiā.",
+   "vi": "Bạn gửi thời gian và địa điểm cho mọi người."
+  },
+  {
+   "kind": "order",
+   "pieces": [
+    "他",
+    "看来",
+    "不来了",
+    "他还没来"
+   ],
+   "zh": "他还没来，看来他不来了。",
+   "py": "Tā hái méi lái, kànlái tā bù lái le.",
+   "vi": "Anh ấy vẫn chưa đến, xem ra anh ấy không đến nữa."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "你去___我去？",
+   "options": [
+    "还是",
+    "或者"
+   ],
+   "correct": 0,
+   "zh": "你去还是我去？",
+   "py": "Nǐ qù háishi wǒ qù?",
+   "vi": "Bạn đi hay tôi đi?",
+   "whyVi": "Câu hỏi lựa chọn dùng 还是."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "明天___后天都可以。",
+   "options": [
+    "或者",
+    "还是"
+   ],
+   "correct": 0,
+   "zh": "明天或者后天都可以。",
+   "py": "Míngtiān huòzhě hòutiān dōu kěyǐ.",
+   "vi": "Mai hoặc ngày kia đều được.",
+   "whyVi": "Câu trần thuật dùng 或者."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "我把作业做___了。",
+   "options": [
+    "完",
+    "到"
+   ],
+   "correct": 0,
+   "zh": "我把作业做完了。",
+   "py": "Wǒ bǎ zuòyè zuò wán le.",
+   "vi": "Tôi làm xong bài tập rồi.",
+   "whyVi": "Câu 把 + động từ + bổ ngữ kết quả 完."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Đối với tôi, đây là một cơ hội tốt.",
+   "zh": "对我来说，这是一个好机会。",
+   "py": "Duì wǒ lái shuō, zhè shì yí ge hǎo jīhuì.",
+   "vi": "Đối với tôi, đây là một cơ hội tốt."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Máy tính không có tiếng, xem ra hỏng rồi.",
+   "zh": "电脑没有声音，看来是坏了。",
+   "py": "Diànnǎo méiyǒu shēngyīn, kànlái shì huài le.",
+   "vi": "Máy tính không có tiếng, xem ra hỏng rồi."
+  }
+ ],
+ "questions": [
+  {
+   "qZh": "会议在哪儿开？",
+   "qPy": "Huìyì zài nǎr kāi?",
+   "zh": "在三楼的会议室。",
+   "py": "Zài sān lóu de huìyì shì.",
+   "vi": "Ở phòng họp tầng ba."
+  },
+  {
+   "qZh": "小林的电脑怎么了？",
+   "qPy": "Xiǎo Lín de diànnǎo zěnme le?",
+   "zh": "他的电脑没有声音了。",
+   "py": "Tā de diànnǎo méiyǒu shēngyīn le.",
+   "vi": "Máy tính của anh ấy mất tiếng."
+  },
+  {
+   "qZh": "对同事来说，北京怎么样？",
+   "qPy": "Duì tóngshì lái shuō, Běijīng zěnmeyàng?",
+   "zh": "机会多，可是生活太累了。",
+   "py": "Jīhuì duō, kěshì shēnghuó tài lèi le.",
+   "vi": "Nhiều cơ hội, nhưng cuộc sống mệt quá.",
+   "gl": [
+    [
+     "可是",
+     "kěshì",
+     "nhưng",
+     3
+    ]
+   ]
+  }
+ ],
+ "reading": {
+  "titleVi": "Một email của Tiểu Lâm",
+  "lines": [
+   {
+    "zh": "张经理：您好！",
+    "py": "Zhāng jīnglǐ: nín hǎo!",
+    "vi": "Giám đốc Trương: Chào anh!"
+   },
+   {
+    "zh": "后天的会议九点开始，地点在三楼会议室。",
+    "py": "Hòutiān de huìyì jiǔ diǎn kāishǐ, dìdiǎn zài sān lóu huìyì shì.",
+    "vi": "Cuộc họp ngày kia bắt đầu lúc chín giờ, địa điểm ở phòng họp tầng ba."
+   },
+   {
+    "zh": "我已经把时间和地点发给了大家。",
+    "py": "Wǒ yǐjīng bǎ shíjiān hé dìdiǎn fā gěi le dàjiā.",
+    "vi": "Em đã gửi thời gian và địa điểm cho mọi người rồi."
+   },
+   {
+    "zh": "我的笔记本电脑没有声音了，我自己看了很久，看来我没办法解决这个问题。",
+    "py": "Wǒ de bǐjìběn diànnǎo méiyǒu shēngyīn le, wǒ zìjǐ kàn le hěn jiǔ, kànlái wǒ méi bànfǎ jiějué zhège wèntí.",
+    "vi": "Máy tính xách tay của em mất tiếng, em tự xem rất lâu, xem ra em không giải quyết được."
+   },
+   {
+    "zh": "小王说，明天他能帮我把电脑修好。",
+    "py": "Xiǎo Wáng shuō, míngtiān tā néng bāng wǒ bǎ diànnǎo xiū hǎo.",
+    "vi": "Tiểu Vương nói mai cậu ấy có thể giúp em sửa xong máy tính.",
+    "gl": [
+     [
+      "修",
+      "xiū",
+      "sửa, sửa chữa",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "如果明天还修不好，开会的时候我只能用别人的电脑了。",
+    "py": "Rúguǒ míngtiān hái xiū bu hǎo, kāihuì de shíhou wǒ zhǐ néng yòng biérén de diànnǎo le.",
+    "vi": "Nếu mai vẫn chưa sửa được, lúc họp em đành dùng máy của người khác.",
+    "gl": [
+     [
+      "修",
+      "xiū",
+      "sửa, sửa chữa",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "另外，同事小李下个星期想请假，他会给您发邮件。",
+    "py": "Lìngwài, tóngshì Xiǎo Lǐ xià ge xīngqī xiǎng qǐngjià, tā huì gěi nín fā yóujiàn.",
+    "vi": "Ngoài ra, đồng nghiệp Tiểu Lý tuần sau muốn xin nghỉ, cậu ấy sẽ gửi email cho anh.",
+    "gl": [
+     [
+      "另外",
+      "lìngwài",
+      "ngoài ra",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "小林",
+    "py": "Xiǎo Lín",
+    "vi": "Tiểu Lâm"
+   }
+  ]
+ }
+}

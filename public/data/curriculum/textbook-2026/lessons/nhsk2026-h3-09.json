@@ -1,0 +1,673 @@
+{
+ "id": "nhsk2026-h3-09",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath",
+  "basis": "Từ và điểm ngôn ngữ của bài 9 sách 新HSK教程3 (2026); câu, hội thoại và bài đọc HanPath viết mới, không chép từ sách",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Sân trường, hội thao",
+   "vocabIds": [
+    "v-899",
+    "v-725",
+    "v-811",
+    "v-876",
+    "v-960",
+    "v-780",
+    "v-751",
+    "v-546",
+    "v-872"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Thi đấu",
+   "vocabIds": [
+    "v-524",
+    "v-752",
+    "v-663",
+    "v-688",
+    "v-978",
+    "v-794",
+    "v-81",
+    "v-1391",
+    "v-987"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Thành tích",
+   "vocabIds": [
+    "v-840",
+    "v-940",
+    "v-585",
+    "v-853",
+    "v-835",
+    "v-961",
+    "v-584",
+    "v-559"
+   ]
+  }
+ ],
+ "points": [
+  {
+   "n": 1,
+   "noteVi": "为了 + mục đích，(chủ ngữ) + việc làm: \"để…, vì muốn…\". Vế có 为了 thường đứng trước. 为了 nói mục đích (muốn đạt điều gì), 因为 nói lý do (vì đã có chuyện gì).",
+   "examples": [
+    {
+     "zh": "为了参加运动会，他每天练两个小时。",
+     "py": "Wèile cānjiā yùndònghuì, tā měi tiān liàn liǎng ge xiǎoshí.",
+     "vi": "Để tham gia hội thao, ngày nào anh ấy cũng tập hai tiếng."
+    },
+    {
+     "zh": "为了身体健康，我每天去球场跑步。",
+     "py": "Wèile shēntǐ jiànkāng, wǒ měi tiān qù qiúchǎng pǎobù.",
+     "vi": "Để khỏe mạnh, ngày nào tôi cũng ra sân chạy bộ."
+    },
+    {
+     "zh": "为了看这场比赛，我们很早就到了。",
+     "py": "Wèile kàn zhè chǎng bǐsài, wǒmen hěn zǎo jiù dào le.",
+     "vi": "Để xem trận đấu này, chúng tôi đến từ rất sớm.",
+     "gl": [
+      [
+       "场",
+       "chǎng",
+       "trận, buổi, suất, vở",
+       4
+      ]
+     ]
+    },
+    {
+     "zh": "为了得到好成绩，大家都练习得很认真。",
+     "py": "Wèile dédào hǎo chéngjì, dàjiā dōu liànxí de hěn rènzhēn.",
+     "vi": "Để đạt thành tích tốt, mọi người đều luyện tập rất chăm chỉ.",
+     "gl": [
+      [
+       "认真",
+       "rènzhēn",
+       "nghiêm túc",
+       3
+      ]
+     ]
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "因为参加比赛，他每天练习。",
+     "zh": "为了参加比赛，他每天练习。",
+     "py": "Wèile cānjiā bǐsài, tā měi tiān liànxí.",
+     "vi": "Để tham gia thi đấu, ngày nào anh ấy cũng luyện tập.",
+     "whyVi": "Thi đấu là điều anh ấy muốn đạt (mục đích), nên dùng 为了, không dùng 因为."
+    }
+   ],
+   "contrast": [
+    {
+     "zh": "因为下雨，比赛没有开始。",
+     "py": "Yīnwèi xià yǔ, bǐsài méiyǒu kāishǐ.",
+     "vi": "Vì trời mưa nên trận đấu chưa bắt đầu.",
+     "noteVi": "因为 nói lý do, chuyện đã xảy ra; vế sau có thể có 所以."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "noteVi": "Bổ ngữ khả năng: động từ + 得 / 不 + bổ ngữ kết quả hoặc xu hướng: 听得懂 \"nghe hiểu được\", 听不懂 \"nghe không hiểu\", 打不好 \"chơi không tốt được\", 吃不完 \"ăn không hết\". Tiếng Việt nói \"không thể nghe hiểu\", tiếng Trung thường dùng 听不懂 chứ không dùng 不能听懂.",
+   "examples": [
+    {
+     "zh": "老师说得太快，我听不懂。",
+     "py": "Lǎoshī shuō de tài kuài, wǒ tīng bu dǒng.",
+     "vi": "Thầy nói nhanh quá, tôi nghe không hiểu."
+    },
+    {
+     "zh": "球场太远了，我看不见。",
+     "py": "Qiúchǎng tài yuǎn le, wǒ kàn bújiàn.",
+     "vi": "Sân xa quá, tôi không nhìn thấy."
+    },
+    {
+     "zh": "这么多菜，我们吃不完。",
+     "py": "Zhème duō cài, wǒmen chī bu wán.",
+     "vi": "Nhiều món thế này, chúng ta ăn không hết."
+    },
+    {
+     "zh": "我刚学网球，打不好，没关系。",
+     "py": "Wǒ gāng xué wǎngqiú, dǎ bu hǎo, méi guānxi.",
+     "vi": "Tôi mới học quần vợt, chơi chưa tốt, không sao.",
+     "gl": [
+      [
+       "刚",
+       "gāng",
+       "vừa, vừa mới, mới",
+       3
+      ]
+     ]
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "我不能听懂他的话。",
+     "zh": "我听不懂他的话。",
+     "py": "Wǒ tīng bu dǒng tā de huà.",
+     "vi": "Tôi nghe không hiểu lời anh ấy.",
+     "whyVi": "\"Không … được\" do khả năng thì dùng động từ + 不 + bổ ngữ, không dùng 不能 + động từ + bổ ngữ."
+    }
+   ],
+   "contrast": [
+    {
+     "zh": "我没听懂。",
+     "py": "Wǒ méi tīng dǒng.",
+     "vi": "Tôi đã không nghe hiểu.",
+     "noteVi": "没听懂: lần này đã không hiểu; 听不懂: không có khả năng hiểu."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "noteVi": "越 A 越 B: B tăng theo A, \"càng A càng B\". A thường là động từ, B là tính từ hoặc động từ: 越练越好, 越看越喜欢. Hai vế có hai chủ ngữ thì mỗi chủ ngữ đứng trước 越 của nó. Trước tính từ sau 越 không thêm 很.",
+   "examples": [
+    {
+     "zh": "他越练越好。",
+     "py": "Tā yuè liàn yuè hǎo.",
+     "vi": "Anh ấy càng tập càng giỏi."
+    },
+    {
+     "zh": "我越紧张，越打不好。",
+     "py": "Wǒ yuè jǐnzhāng, yuè dǎ bu hǎo.",
+     "vi": "Tôi càng căng thẳng càng chơi kém."
+    },
+    {
+     "zh": "这本书我越看越喜欢。",
+     "py": "Zhè běn shū wǒ yuè kàn yuè xǐhuan.",
+     "vi": "Quyển sách này tôi càng đọc càng thích."
+    },
+    {
+     "zh": "雨越下越大，比赛只能停了。",
+     "py": "Yǔ yuè xià yuè dà, bǐsài zhǐ néng tíng le.",
+     "vi": "Mưa càng lúc càng to, trận đấu đành phải dừng.",
+     "gl": [
+      [
+       "只能",
+       "zhǐ néng",
+       "chỉ có thể",
+       3
+      ],
+      [
+       "停",
+       "tíng",
+       "dừng",
+       4
+      ]
+     ]
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "他越练越很好。",
+     "zh": "他越练越好。",
+     "py": "Tā yuè liàn yuè hǎo.",
+     "vi": "Anh ấy càng tập càng giỏi.",
+     "whyVi": "Sau 越 không thêm 很."
+    }
+   ],
+   "contrast": [
+    {
+     "zh": "天气越来越冷了。",
+     "py": "Tiānqì yuè lái yuè lěng le.",
+     "vi": "Trời ngày càng lạnh.",
+     "noteVi": "越来越 (bài 6): thay đổi theo thời gian; 越 A 越 B: B thay đổi theo A."
+    }
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Hội thao của trường",
+   "contextVi": "Tiểu Lâm gặp A Minh ở sân bóng trong trường.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "阿明，你每天都来球场练习吗？",
+     "py": "Ā Míng, nǐ měi tiān dōu lái qiúchǎng liànxí ma?",
+     "vi": "A Minh, ngày nào cậu cũng ra sân luyện tập à?"
+    },
+    {
+     "sp": "阿明",
+     "zh": "是啊，为了参加下个月的运动会，我几乎每天都来。",
+     "py": "Shì a, wèile cānjiā xià ge yuè de yùndònghuì, wǒ jīhū měi tiān dōu lái.",
+     "vi": "Ừ, để tham gia hội thao tháng sau, gần như ngày nào mình cũng ra."
+    },
+    {
+     "sp": "小林",
+     "zh": "你参加什么比赛？",
+     "py": "Nǐ cānjiā shénme bǐsài?",
+     "vi": "Cậu thi môn gì?"
+    },
+    {
+     "sp": "阿明",
+     "zh": "网球。我们学院只有两个男生参加。",
+     "py": "Wǎngqiú. Wǒmen xuéyuàn zhǐyǒu liǎng ge nánshēng cānjiā.",
+     "vi": "Quần vợt. Khoa mình chỉ có hai bạn nam tham gia.",
+     "gl": [
+      [
+       "学院",
+       "xuéyuàn",
+       "học viện, khoa",
+       4
+      ],
+      [
+       "只有",
+       "zhǐyǒu",
+       "chỉ có",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "你打得怎么样？",
+     "py": "Nǐ dǎ de zěnmeyàng?",
+     "vi": "Cậu chơi thế nào?"
+    },
+    {
+     "sp": "阿明",
+     "zh": "还可以，只是比赛的时候容易紧张，一紧张就打不好。",
+     "py": "Hái kěyǐ, zhǐshì bǐsài de shíhou róngyì jǐnzhāng, yì jǐnzhāng jiù dǎ bu hǎo.",
+     "vi": "Cũng được, chỉ là lúc thi dễ căng thẳng, hễ căng thẳng là chơi không tốt.",
+     "gl": [
+      [
+       "容易",
+       "róngyì",
+       "dễ dàng",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "我也想跟你练练，可是我打得不好。",
+     "py": "Wǒ yě xiǎng gēn nǐ liàn liàn, kěshì wǒ dǎ de bù hǎo.",
+     "vi": "Mình cũng muốn tập với cậu, nhưng mình chơi không giỏi.",
+     "gl": [
+      [
+       "可是",
+       "kěshì",
+       "nhưng",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "阿明",
+     "zh": "打不好没关系，越练越好。用校园卡就能进球场。",
+     "py": "Dǎ bu hǎo méi guānxi, yuè liàn yuè hǎo. Yòng xiàoyuán kǎ jiù néng jìn qiúchǎng.",
+     "vi": "Chơi chưa giỏi không sao, càng tập càng giỏi. Dùng thẻ sinh viên là vào được sân."
+    },
+    {
+     "sp": "小林",
+     "zh": "太好了！明天下课以后我就来。",
+     "py": "Tài hǎo le! Míngtiān xiàkè yǐhòu wǒ jiù lái.",
+     "vi": "Tốt quá! Mai tan học mình đến ngay."
+    }
+   ]
+  },
+  {
+   "titleVi": "Sau trận đấu",
+   "contextVi": "Hội thao kết thúc, hai người nói chuyện về trận đấu.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "阿明，比赛怎么样？",
+     "py": "Ā Míng, bǐsài zěnmeyàng?",
+     "vi": "A Minh, trận đấu thế nào?"
+    },
+    {
+     "sp": "阿明",
+     "zh": "别提了，下午下雨，比赛受到了很大的影响。",
+     "py": "Bié tí le, xiàwǔ xià yǔ, bǐsài shòudào le hěn dà de yǐngxiǎng.",
+     "vi": "Đừng nhắc nữa, chiều trời mưa, trận đấu bị ảnh hưởng nhiều lắm.",
+     "gl": [
+      [
+       "提",
+       "tí",
+       "xách",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "你得了几分？",
+     "py": "Nǐ dé le jǐ fēn?",
+     "vi": "Cậu được mấy điểm?"
+    },
+    {
+     "sp": "阿明",
+     "zh": "第一场我得分很多，第二场雨越下越大，球场上的人都看不清楚。",
+     "py": "Dì yī chǎng wǒ défēn hěn duō, dì èr chǎng yǔ yuè xià yuè dà, qiúchǎng shàng de rén dōu kàn bu qīngchu.",
+     "vi": "Trận đầu mình ghi nhiều điểm, trận thứ hai mưa càng lúc càng to, người trên sân nhìn không rõ.",
+     "gl": [
+      [
+       "场",
+       "chǎng",
+       "trận, buổi, suất, vở",
+       4
+      ],
+      [
+       "清楚",
+       "qīngchu",
+       "rõ ràng",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "那最后的成绩呢？",
+     "py": "Nà zuìhòu de chéngjì ne?",
+     "vi": "Thế kết quả cuối cùng thì sao?",
+     "gl": [
+      [
+       "最后",
+       "zuìhòu",
+       "cuối cùng, sau cùng",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "阿明",
+     "zh": "得到了第二名，我挺满意的。这是我第一回参加运动会。",
+     "py": "Dédào le dì èr míng, wǒ tǐng mǎnyì de. Zhè shì wǒ dì yī huí cānjiā yùndònghuì.",
+     "vi": "Được giải nhì, mình khá hài lòng. Đây là lần đầu mình dự hội thao."
+    },
+    {
+     "sp": "小林",
+     "zh": "太棒了！晚上好多同学一起吃饭，你来吗？",
+     "py": "Tài bàng le! Wǎnshang hǎoduō tóngxué yìqǐ chī fàn, nǐ lái ma?",
+     "vi": "Tuyệt quá! Tối nay nhiều bạn cùng đi ăn, cậu đến không?",
+     "gl": [
+      [
+       "棒",
+       "bàng",
+       "tuyệt vời",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "阿明",
+     "zh": "来！不过我明天还要练习，不喝啤酒了。",
+     "py": "Lái! Búguò wǒ míngtiān hái yào liànxí, bù hē píjiǔ le.",
+     "vi": "Có! Nhưng mai mình còn phải tập, không uống bia đâu.",
+     "gl": [
+      [
+       "不过",
+       "búguò",
+       "nhưng mà",
+       4
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Bạn của bạn sợ mình chơi không giỏi.",
+   "zh": "打不好没关系，越练越好。",
+   "py": "Dǎ bu hǎo méi guānxi, yuè liàn yuè hǎo.",
+   "vi": "Chơi chưa giỏi không sao, càng tập càng giỏi."
+  },
+  {
+   "promptVi": "Thầy nói nhanh quá, bạn nói mình nghe không hiểu.",
+   "zh": "老师，您说得太快了，我听不懂。",
+   "py": "Lǎoshī, nín shuō de tài kuài le, wǒ tīng bu dǒng.",
+   "vi": "Thưa thầy, thầy nói nhanh quá, em nghe không hiểu."
+  },
+  {
+   "promptVi": "Bạn chúc mừng bạn mình được giải.",
+   "zh": "太棒了！祝贺你！",
+   "py": "Tài bàng le! Zhùhè nǐ!",
+   "vi": "Tuyệt quá! Chúc mừng bạn!",
+   "gl": [
+    [
+     "棒",
+     "bàng",
+     "tuyệt vời",
+     4
+    ],
+    [
+     "祝贺",
+     "zhùhè",
+     "chúc mừng",
+     4
+    ]
+   ]
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "为了___，我每天都练习。",
+   "frameVi": "为了 + mục đích.",
+   "slots": [
+    {
+     "zh": "参加比赛",
+     "py": "Wèile cānjiā bǐsài, wǒ měi tiān dōu liànxí.",
+     "vi": "Để tham gia thi đấu, ngày nào tôi cũng luyện tập."
+    },
+    {
+     "zh": "提高成绩",
+     "py": "Wèile tígāo chéngjì, wǒ měi tiān dōu liànxí.",
+     "vi": "Để nâng cao thành tích, ngày nào tôi cũng luyện tập.",
+     "gl": [
+      [
+       "提高",
+       "tígāo",
+       "nâng cao",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "身体健康",
+     "py": "Wèile shēntǐ jiànkāng, wǒ měi tiān dōu liànxí.",
+     "vi": "Để khỏe mạnh, ngày nào tôi cũng luyện tập."
+    }
+   ]
+  },
+  {
+   "frameZh": "这本书我越看越___。",
+   "frameVi": "越 A 越 B.",
+   "slots": [
+    {
+     "zh": "喜欢",
+     "py": "Zhè běn shū wǒ yuè kàn yuè xǐhuan.",
+     "vi": "Quyển sách này tôi càng đọc càng thích."
+    },
+    {
+     "zh": "明白",
+     "py": "Zhè běn shū wǒ yuè kàn yuè míngbai.",
+     "vi": "Quyển sách này tôi càng đọc càng hiểu.",
+     "gl": [
+      [
+       "明白",
+       "míngbai",
+       "hiểu rõ, nắm được",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "想看",
+     "py": "Zhè běn shū wǒ yuè kàn yuè xiǎng kàn.",
+     "vi": "Quyển sách này tôi càng đọc càng muốn đọc."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "order",
+   "pieces": [
+    "参加比赛",
+    "为了",
+    "每天都练习",
+    "他"
+   ],
+   "zh": "为了参加比赛，他每天都练习。",
+   "py": "Wèile cānjiā bǐsài, tā měi tiān dōu liànxí.",
+   "vi": "Để tham gia thi đấu, ngày nào anh ấy cũng luyện tập."
+  },
+  {
+   "kind": "order",
+   "pieces": [
+    "我",
+    "听不懂",
+    "老师说得太快"
+   ],
+   "zh": "老师说得太快，我听不懂。",
+   "py": "Lǎoshī shuō de tài kuài, wǒ tīng bu dǒng.",
+   "vi": "Thầy nói nhanh quá, tôi nghe không hiểu."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "___看比赛，我们很早就到了。",
+   "options": [
+    "为了",
+    "因为"
+   ],
+   "correct": 0,
+   "zh": "为了看比赛，我们很早就到了。",
+   "py": "Wèile kàn bǐsài, wǒmen hěn zǎo jiù dào le.",
+   "vi": "Để xem trận đấu, chúng tôi đến từ rất sớm.",
+   "whyVi": "Xem trận đấu là mục đích: 为了."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "菜太多了，我吃___完。",
+   "options": [
+    "不",
+    "没"
+   ],
+   "correct": 0,
+   "zh": "菜太多了，我吃不完。",
+   "py": "Cài tài duō le, wǒ chī bu wán.",
+   "vi": "Nhiều món quá, tôi ăn không hết.",
+   "whyVi": "Bổ ngữ khả năng: động từ + 不 + bổ ngữ."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "他___练越好。",
+   "options": [
+    "越",
+    "更"
+   ],
+   "correct": 0,
+   "zh": "他越练越好。",
+   "py": "Tā yuè liàn yuè hǎo.",
+   "vi": "Anh ấy càng tập càng giỏi.",
+   "whyVi": "越 A 越 B."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Tôi càng căng thẳng càng chơi kém.",
+   "zh": "我越紧张越打不好。",
+   "py": "Wǒ yuè jǐnzhāng yuè dǎ bu hǎo.",
+   "vi": "Tôi càng căng thẳng càng chơi kém."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Trận đấu bị mưa ảnh hưởng.",
+   "zh": "比赛受到了下雨的影响。",
+   "py": "Bǐsài shòudào le xià yǔ de yǐngxiǎng.",
+   "vi": "Trận đấu bị mưa ảnh hưởng."
+  }
+ ],
+ "questions": [
+  {
+   "qZh": "阿明为什么每天来球场练习？",
+   "qPy": "Ā Míng wèi shénme měi tiān lái qiúchǎng liànxí?",
+   "zh": "为了参加下个月的运动会。",
+   "py": "Wèile cānjiā xià ge yuè de yùndònghuì.",
+   "vi": "Để tham gia hội thao tháng sau."
+  },
+  {
+   "qZh": "比赛为什么受到了影响？",
+   "qPy": "Bǐsài wèi shénme shòudào le yǐngxiǎng?",
+   "zh": "因为下午下雨了。",
+   "py": "Yīnwèi xiàwǔ xià yǔ le.",
+   "vi": "Vì chiều trời mưa."
+  },
+  {
+   "qZh": "阿明得到了第几名？",
+   "qPy": "Ā Míng dédào le dì jǐ míng?",
+   "zh": "他得到了第二名。",
+   "py": "Tā děi dào le dì èr míng.",
+   "vi": "Anh ấy được giải nhì."
+  }
+ ],
+ "reading": {
+  "titleVi": "Thể thao ở trường",
+  "lines": [
+   {
+    "zh": "我们学校的体育活动很多，每年秋天都有运动会。",
+    "py": "Wǒmen xuéxiào de tǐyù huódòng hěn duō, měi nián qiūtiān dōu yǒu yùndònghuì.",
+    "vi": "Trường chúng tôi có nhiều hoạt động thể thao, mùa thu năm nào cũng có hội thao.",
+    "gl": [
+     [
+      "活动",
+      "huódòng",
+      "cử động, vận động nhẹ",
+      4
+     ],
+     [
+      "秋天",
+      "qiūtiān",
+      "mùa thu",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "运动会上，同学们参加跑步、网球和很多别的比赛。",
+    "py": "Yùndònghuì shàng, tóngxuémen cānjiā pǎobù, wǎngqiú hé hěn duō biéde bǐsài.",
+    "vi": "Ở hội thao, các bạn thi chạy, quần vợt và nhiều môn khác."
+   },
+   {
+    "zh": "为了得到好成绩，大家都练得很认真。",
+    "py": "Wèile dédào hǎo chéngjì, dàjiā dōu liàn de hěn rènzhēn.",
+    "vi": "Để đạt thành tích tốt, ai cũng tập rất chăm chỉ.",
+    "gl": [
+     [
+      "认真",
+      "rènzhēn",
+      "nghiêm túc",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "我们参加运动会主要是为了锻炼身体，成绩不是最重要的。",
+    "py": "Wǒmen cānjiā yùndònghuì zhǔyào shì wèile duànliàn shēntǐ, chéngjì bú shì zuì zhòngyào de.",
+    "vi": "Chúng tôi dự hội thao chủ yếu là để rèn luyện sức khỏe, thành tích không phải điều quan trọng nhất."
+   },
+   {
+    "zh": "很多年以前，刘长春是第一个参加奥运会的中国运动员。",
+    "py": "Hěn duō nián yǐqián, Liú Chángchūn shì dì yī ge cānjiā Àoyùnhuì de Zhōngguó yùndòngyuán.",
+    "vi": "Nhiều năm trước, Lưu Trường Xuân là vận động viên Trung Quốc đầu tiên dự Thế vận hội."
+   },
+   {
+    "zh": "现在，中国有好多运动员在世界比赛上得到了好成绩。",
+    "py": "Xiànzài, Zhōngguó yǒu hǎoduō yùndòngyuán zài shìjiè bǐsài shàng dédào le hǎo chéngjì.",
+    "vi": "Bây giờ, Trung Quốc có rất nhiều vận động viên đạt thành tích tốt ở các giải thế giới."
+   },
+   {
+    "zh": "我想，打得好打不好没关系，参加了就很开心。",
+    "py": "Wǒ xiǎng, dǎ de hǎo dǎ bu hǎo méi guānxi, cānjiā le jiù hěn kāixīn.",
+    "vi": "Tôi nghĩ, chơi giỏi hay không không quan trọng, được tham gia là vui rồi."
+   }
+  ]
+ }
+}

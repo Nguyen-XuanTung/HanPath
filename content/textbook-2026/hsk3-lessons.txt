@@ -642,3 +642,231 @@ choose: 我住了一个星期的___。 | *院 / 医院 | Tôi nằm viện một
 choose: 这种药你得吃___，不能不吃。 | *下去 / 下来 | Loại thuốc này bạn phải uống tiếp, không được bỏ. | Động từ + 下去 là "tiếp tục".
 translate: Bác sĩ kê cho tôi một ít thuốc. | 医生给我开了一些药。
 translate: Bạn đừng lo, tôi đỡ nhiều rồi. | 你别担心，我好多了。
+
+=== nhsk2026-h3-09
+group g1 Sân trường, hội thao: v-899 v-725 v-811 v-876 v-960 v-780 v-751 v-546 v-872
+group g2 Thi đấu: v-524 v-752 v-663 v-688 v-978 v-794 v-81 v-1391 v-987
+group g3 Thành tích: v-840 v-940 v-585 v-853 v-835 v-961 v-584 v-559
+point 1: 为了 + mục đích，(chủ ngữ) + việc làm: "để…, vì muốn…". Vế có 为了 thường đứng trước. 为了 nói mục đích (muốn đạt điều gì), 因为 nói lý do (vì đã có chuyện gì).
+- 为了参加运动会，他每天练两个小时。 | Để tham gia hội thao, ngày nào anh ấy cũng tập hai tiếng.
+- 为了身体健康，我每天去球场跑步。 | Để khỏe mạnh, ngày nào tôi cũng ra sân chạy bộ.
+- 为了看这场比赛，我们很早就到了。 | Để xem trận đấu này, chúng tôi đến từ rất sớm.
+- 为了得到好成绩，大家都练习得很认真。 | Để đạt thành tích tốt, mọi người đều luyện tập rất chăm chỉ.
+wrong: 因为参加比赛，他每天练习。 | 为了参加比赛，他每天练习。 | Để tham gia thi đấu, ngày nào anh ấy cũng luyện tập. | Thi đấu là điều anh ấy muốn đạt (mục đích), nên dùng 为了, không dùng 因为.
+vs: 因为下雨，比赛没有开始。 | Vì trời mưa nên trận đấu chưa bắt đầu. | 因为 nói lý do, chuyện đã xảy ra; vế sau có thể có 所以.
+point 2: Bổ ngữ khả năng: động từ + 得 / 不 + bổ ngữ kết quả hoặc xu hướng: 听得懂 "nghe hiểu được", 听不懂 "nghe không hiểu", 打不好 "chơi không tốt được", 吃不完 "ăn không hết". Tiếng Việt nói "không thể nghe hiểu", tiếng Trung thường dùng 听不懂 chứ không dùng 不能听懂.
+- 老师说得太快，我听不懂。 | Thầy nói nhanh quá, tôi nghe không hiểu.
+- 球场太远了，我看不见。 | Sân xa quá, tôi không nhìn thấy.
+- 这么多菜，我们吃不完。 | Nhiều món thế này, chúng ta ăn không hết.
+- 我刚学网球，打不好，没关系。 | Tôi mới học quần vợt, chơi chưa tốt, không sao.
+wrong: 我不能听懂他的话。 | 我听不懂他的话。 | Tôi nghe không hiểu lời anh ấy. | "Không … được" do khả năng thì dùng động từ + 不 + bổ ngữ, không dùng 不能 + động từ + bổ ngữ.
+vs: 我没听懂。 | Tôi đã không nghe hiểu. | 没听懂: lần này đã không hiểu; 听不懂: không có khả năng hiểu.
+point 3: 越 A 越 B: B tăng theo A, "càng A càng B". A thường là động từ, B là tính từ hoặc động từ: 越练越好, 越看越喜欢. Hai vế có hai chủ ngữ thì mỗi chủ ngữ đứng trước 越 của nó. Trước tính từ sau 越 không thêm 很.
+- 他越练越好。 | Anh ấy càng tập càng giỏi.
+- 我越紧张，越打不好。 | Tôi càng căng thẳng càng chơi kém.
+- 这本书我越看越喜欢。 | Quyển sách này tôi càng đọc càng thích.
+- 雨越下越大，比赛只能停了。 | Mưa càng lúc càng to, trận đấu đành phải dừng.
+wrong: 他越练越很好。 | 他越练越好。 | Anh ấy càng tập càng giỏi. | Sau 越 không thêm 很.
+vs: 天气越来越冷了。 | Trời ngày càng lạnh. | 越来越 (bài 6): thay đổi theo thời gian; 越 A 越 B: B thay đổi theo A.
+
+dialogue: Hội thao của trường | Tiểu Lâm gặp A Minh ở sân bóng trong trường.
+小林: 阿明，你每天都来球场练习吗？ | A Minh, ngày nào cậu cũng ra sân luyện tập à?
+阿明: 是啊，为了参加下个月的运动会，我几乎每天都来。 | Ừ, để tham gia hội thao tháng sau, gần như ngày nào mình cũng ra.
+小林: 你参加什么比赛？ | Cậu thi môn gì?
+阿明: 网球。我们学院只有两个男生参加。 | Quần vợt. Khoa mình chỉ có hai bạn nam tham gia.
+小林: 你打得怎么样？ | Cậu chơi thế nào?
+阿明: 还可以，只是比赛的时候容易紧张，一紧张就打不好。 | Cũng được, chỉ là lúc thi dễ căng thẳng, hễ căng thẳng là chơi không tốt.
+小林: 我也想跟你练练，可是我打得不好。 | Mình cũng muốn tập với cậu, nhưng mình chơi không giỏi.
+阿明: 打不好没关系，越练越好。用校园卡就能进球场。 | Chơi chưa giỏi không sao, càng tập càng giỏi. Dùng thẻ sinh viên là vào được sân.
+小林: 太好了！明天下课以后我就来。 | Tốt quá! Mai tan học mình đến ngay.
+dialogue: Sau trận đấu | Hội thao kết thúc, hai người nói chuyện về trận đấu.
+小林: 阿明，比赛怎么样？ | A Minh, trận đấu thế nào?
+阿明: 别提了，下午下雨，比赛受到了很大的影响。 | Đừng nhắc nữa, chiều trời mưa, trận đấu bị ảnh hưởng nhiều lắm.
+小林: 你得了几分？ | Cậu được mấy điểm? || Nǐ dé le jǐ fēn?
+阿明: 第一场我得分很多，第二场雨越下越大，球场上的人都看不清楚。 | Trận đầu mình ghi nhiều điểm, trận thứ hai mưa càng lúc càng to, người trên sân nhìn không rõ. || Dì yī chǎng wǒ défēn hěn duō, dì èr chǎng yǔ yuè xià yuè dà, qiúchǎng shàng de rén dōu kàn bu qīngchu.
+小林: 那最后的成绩呢？ | Thế kết quả cuối cùng thì sao?
+阿明: 得到了第二名，我挺满意的。这是我第一回参加运动会。 | Được giải nhì, mình khá hài lòng. Đây là lần đầu mình dự hội thao.
+小林: 太棒了！晚上好多同学一起吃饭，你来吗？ | Tuyệt quá! Tối nay nhiều bạn cùng đi ăn, cậu đến không?
+阿明: 来！不过我明天还要练习，不喝啤酒了。 | Có! Nhưng mai mình còn phải tập, không uống bia đâu.
+reading: Thể thao ở trường
+我们学校的体育活动很多，每年秋天都有运动会。 | Trường chúng tôi có nhiều hoạt động thể thao, mùa thu năm nào cũng có hội thao.
+运动会上，同学们参加跑步、网球和很多别的比赛。 | Ở hội thao, các bạn thi chạy, quần vợt và nhiều môn khác.
+为了得到好成绩，大家都练得很认真。 | Để đạt thành tích tốt, ai cũng tập rất chăm chỉ.
+我们参加运动会主要是为了锻炼身体，成绩不是最重要的。 | Chúng tôi dự hội thao chủ yếu là để rèn luyện sức khỏe, thành tích không phải điều quan trọng nhất.
+很多年以前，刘长春是第一个参加奥运会的中国运动员。 | Nhiều năm trước, Lưu Trường Xuân là vận động viên Trung Quốc đầu tiên dự Thế vận hội.
+现在，中国有好多运动员在世界比赛上得到了好成绩。 | Bây giờ, Trung Quốc có rất nhiều vận động viên đạt thành tích tốt ở các giải thế giới.
+我想，打得好打不好没关系，参加了就很开心。 | Tôi nghĩ, chơi giỏi hay không không quan trọng, được tham gia là vui rồi.
+ask: 阿明为什么每天来球场练习？ | 为了参加下个月的运动会。 | Để tham gia hội thao tháng sau.
+ask: 比赛为什么受到了影响？ | 因为下午下雨了。 | Vì chiều trời mưa.
+ask: 阿明得到了第几名？ | 他得到了第二名。 | Anh ấy được giải nhì.
+reflex: Bạn của bạn sợ mình chơi không giỏi. | 打不好没关系，越练越好。 | Chơi chưa giỏi không sao, càng tập càng giỏi.
+reflex: Thầy nói nhanh quá, bạn nói mình nghe không hiểu. | 老师，您说得太快了，我听不懂。 | Thưa thầy, thầy nói nhanh quá, em nghe không hiểu.
+reflex: Bạn chúc mừng bạn mình được giải. | 太棒了！祝贺你！ | Tuyệt quá! Chúc mừng bạn!
+frame: 为了___，我每天都练习。 | 为了 + mục đích.
+- 参加比赛 | Để tham gia thi đấu, ngày nào tôi cũng luyện tập.
+- 提高成绩 | Để nâng cao thành tích, ngày nào tôi cũng luyện tập.
+- 身体健康 | Để khỏe mạnh, ngày nào tôi cũng luyện tập.
+frame: 这本书我越看越___。 | 越 A 越 B.
+- 喜欢 | Quyển sách này tôi càng đọc càng thích.
+- 明白 | Quyển sách này tôi càng đọc càng hiểu.
+- 想看 | Quyển sách này tôi càng đọc càng muốn đọc.
+order: 为了 / 参加比赛， / 他 / 每天都练习。 | Để tham gia thi đấu, ngày nào anh ấy cũng luyện tập.
+order: 老师说得太快， / 我 / 听不懂。 | Thầy nói nhanh quá, tôi nghe không hiểu.
+choose: ___看比赛，我们很早就到了。 | *为了 / 因为 | Để xem trận đấu, chúng tôi đến từ rất sớm. | Xem trận đấu là mục đích: 为了.
+choose: 菜太多了，我吃___完。 | *不 / 没 | Nhiều món quá, tôi ăn không hết. | Bổ ngữ khả năng: động từ + 不 + bổ ngữ.
+choose: 他___练越好。 | *越 / 更 | Anh ấy càng tập càng giỏi. | 越 A 越 B.
+translate: Tôi càng căng thẳng càng chơi kém. | 我越紧张越打不好。
+translate: Trận đấu bị mưa ảnh hưởng. | 比赛受到了下雨的影响。
+
+=== nhsk2026-h3-10
+group g1 Giờ toán: v-843 v-817 v-520 v-807 v-669 v-506 v-1000 v-527 v-852
+group g2 Môn khó: v-749 v-775 v-920 v-551 v-634 v-867 v-581 v-953 v-512 v-921
+group g3 Ôn tập và cố gắng: v-609 v-771 v-703 v-722 v-723 v-783 v-672 v-932 v-786
+point 1: Câu chữ 把 (1): chủ ngữ + 把 + vật (đã xác định) + động từ + 在 / 到 + nơi chốn: đặt, mang vật đến một chỗ. Vật đã biết là cái nào (这本书, 你的作业), không dùng "một cái nào đó". Tiếng Việt nói "để sách lên bàn", tiếng Trung đưa vật lên trước động từ bằng 把.
+- 请把书放在桌子上。 | Hãy để sách lên bàn.
+- 我把作业放到老师的办公室了。 | Tôi đã để bài tập ở văn phòng của thầy rồi.
+- 请你把这个句子写在黑板上。 | Em hãy viết câu này lên bảng.
+- 他把车开到了学校门口。 | Anh ấy lái xe đến cổng trường.
+wrong: 我放书在桌子上了。 | 我把书放在桌子上了。 | Tôi để sách lên bàn rồi. | Động từ có 在 + nơi chốn phía sau thì vật đưa lên trước bằng 把, không đặt giữa động từ và 在.
+point 2: 在 + lĩnh vực + 上: "về mặt…" (在学习上); 在 + quá trình, tình huống + 中: "trong…" (在生活中); 在 + điều kiện + 下: "dưới…, nhờ…" (在老师的帮助下). Cụm này đứng đầu câu hoặc trước động từ.
+- 在学习上，老师对我们要求很高。 | Về mặt học tập, thầy yêu cầu chúng tôi rất cao.
+- 在生活中，我们会遇到很多问题。 | Trong cuộc sống, chúng ta sẽ gặp nhiều vấn đề.
+- 在老师的帮助下，我的成绩提高了很多。 | Nhờ thầy giúp đỡ, thành tích của tôi tiến bộ nhiều.
+- 在这个问题上，我们的想法不一样。 | Về vấn đề này, suy nghĩ của chúng tôi khác nhau.
+wrong: 在老师的帮助，我的成绩提高了。 | 在老师的帮助下，我的成绩提高了。 | Nhờ thầy giúp đỡ, thành tích của tôi tiến bộ. | Cụm 在……下 phải có 下 ở cuối.
+point 3: Câu chữ 把 (2): chủ ngữ + 把 + vật + động từ + 给 + người nhận: đưa, trả, cho mượn vật cho ai. Động từ thường là 还, 借, 送, 交, 发.
+- 你明天再把书还给我。 | Mai bạn hãy trả sách cho mình.
+- 我把笔记借给小林了。 | Tôi đã cho Tiểu Lâm mượn vở ghi rồi.
+- 请把作业交给老师。 | Hãy nộp bài tập cho thầy.
+- 妈妈把这件衣服送给了我。 | Mẹ tặng chiếc áo này cho tôi.
+wrong: 我借给小林笔记了。 | 我把笔记借给小林了。 | Tôi đã cho Tiểu Lâm mượn vở ghi rồi. | Vật đã xác định (vở ghi của mình) đưa lên trước bằng 把, người nhận đứng sau 给.
+vs: 我借了小林的笔记。 | Tôi mượn vở ghi của Tiểu Lâm. | 借 + vật là "mượn"; 把 + vật + 借给 + người là "cho mượn".
+
+dialogue: Sau giờ toán | Hết giờ toán, A Lan hỏi bạn cùng lớp Tiểu Mỹ.
+阿兰: 小美，你的数学笔记记得真清楚！ | Tiểu Mỹ, vở ghi toán của cậu rõ ràng thật!
+小美: 老师把题都写在黑板上了，我写得很认真。 | Cô viết hết bài lên bảng, mình chép rất cẩn thận.
+阿兰: 今天老师讲得太快了，好几个地方我没明白。 | Hôm nay cô giảng nhanh quá, mấy chỗ mình chưa hiểu.
+小美: 我的笔记你可以拿去看。 | Vở ghi của mình cậu cứ cầm về xem.
+阿兰: 太好了，谢谢！你明天要用吗？ | Tốt quá, cảm ơn! Mai cậu có cần dùng không?
+小美: 明天没有数学课，你后天再把笔记还给我吧。 | Mai không có giờ toán, ngày kia cậu trả vở cho mình nhé.
+阿兰: 好。对了，作业是第几页？ | Được. À phải, bài tập là trang mấy?
+小美: 第三十二页。老师要求我们做完以后把作业放在她的办公室。 | Trang ba mươi hai. Cô yêu cầu làm xong thì để bài tập ở văn phòng của cô.
+dialogue: Học ngoại ngữ thế nào | A Lan nói chuyện với thầy Lý ở văn phòng.
+阿兰: 李老师，我的外语成绩很差，怎么办？ | Thầy Lý ơi, điểm ngoại ngữ của em kém lắm, phải làm sao ạ?
+李老师: 别着急。你一般怎么复习？ | Đừng lo. Em thường ôn tập thế nào?
+阿兰: 我一般只看书，可是遇到难的句子就不想看了。 | Em thường chỉ đọc sách, nhưng gặp câu khó là không muốn đọc nữa.
+李老师: 学外语当然难。你可以每天把课文的对话读三遍。 | Học ngoại ngữ đương nhiên khó. Em có thể mỗi ngày đọc đoạn hội thoại trong bài ba lần.
+阿兰: 读三遍就能提高吗？ | Đọc ba lần là tiến bộ được ạ?
+李老师: 读的时候要想明白每句话的意思。在学习上，方法很重要。 | Lúc đọc phải hiểu rõ ý mỗi câu. Về mặt học tập, phương pháp rất quan trọng.
+阿兰: 我明白了。我现在是二年级的学生，后年就毕业了，我一定努力。 | Em hiểu rồi. Em giờ là sinh viên năm hai, năm sau nữa là tốt nghiệp rồi, em nhất định cố gắng.
+李老师: 好！遇到问题就来办公室找我。 | Tốt! Gặp vấn đề thì đến văn phòng tìm thầy.
+reading: Môn học khó nhất
+上了大学以后，我觉得最难的是历史课。 | Lên đại học rồi, tôi thấy khó nhất là môn lịch sử.
+老师讲得很好，可是要记的东西太多了。 | Thầy giảng rất hay, nhưng có quá nhiều thứ phải nhớ.
+开始的时候，我的成绩很一般，有时候还很差。 | Lúc đầu, thành tích của tôi rất bình thường, có lúc còn kém.
+后来，我上课的时候认真记笔记，下课以后把笔记再看一遍。 | Sau đó, trong giờ tôi chăm chú ghi chép, tan học thì xem lại vở ghi một lượt.
+遇到不明白的地方，我就去办公室问老师。 | Gặp chỗ không hiểu, tôi liền đến văn phòng hỏi thầy.
+在老师的帮助下，我的成绩越来越好了。 | Nhờ thầy giúp đỡ, thành tích của tôi ngày càng tốt.
+我知道，学习没有很快的方法，只要努力，就能提高。 | Tôi biết, học tập không có cách nào nhanh, chỉ cần cố gắng là sẽ tiến bộ.
+ask: 小美的笔记为什么很清楚？ | 因为她写得很认真。 | Vì cô ấy chép rất cẩn thận.
+ask: 阿兰什么时候把笔记还给小美？ | 后天。 | Ngày kia.
+ask: 李老师让阿兰怎么复习？ | 每天把课文的对话读三遍。 | Mỗi ngày đọc đoạn hội thoại trong bài ba lần.
+reflex: Bạn mượn vở ghi và hẹn mai trả. | 我明天把笔记还给你。 | Mai mình trả vở ghi cho cậu.
+reflex: Bạn chưa hiểu, xin thầy giảng lại một lần. | 老师，我没听明白，您能再讲一遍吗？ | Thưa thầy, em chưa hiểu, thầy giảng lại một lần được không ạ?
+reflex: Bạn hỏi bài tập ở trang nào. | 作业是第几页？ | Bài tập ở trang mấy?
+frame: 请把书放在___。 | 把 + vật + 放在 + nơi chốn.
+- 桌子上 | Hãy để sách lên bàn.
+- 我的包里 | Hãy để sách vào túi của tôi.
+- 老师的办公室 | Hãy để sách ở văn phòng của thầy.
+frame: 你明天把___还给我吧。 | 把 + vật + 还给 + người.
+- 书 | Mai bạn trả sách cho mình nhé.
+- 笔记 | Mai bạn trả vở ghi cho mình nhé.
+- 雨伞 | Mai bạn trả ô cho mình nhé.
+order: 请 / 把这个句子 / 写在 / 黑板上。 | Hãy viết câu này lên bảng.
+order: 在老师的帮助下， / 我的成绩 / 提高了 / 很多。 | Nhờ thầy giúp đỡ, thành tích của tôi tiến bộ nhiều.
+choose: 我___作业放在办公室了。 | *把 / 被 | Tôi đã để bài tập ở văn phòng rồi. | Câu chữ 把: 把 + vật + động từ + 在 + nơi chốn.
+choose: 在学习___，他对自己要求很高。 | *上 / 下 | Về mặt học tập, anh ấy yêu cầu bản thân rất cao. | 在 + lĩnh vực + 上: "về mặt".
+choose: 请把这本书还___图书馆。 | *给 / 在 | Hãy trả quyển sách này cho thư viện. | 还给 + nơi nhận / người nhận.
+translate: Mai bạn hãy trả sách cho mình. | 你明天把书还给我吧。
+translate: Học ngoại ngữ đương nhiên khó, nhưng chỉ cần cố gắng là tiến bộ được. | 学外语当然难，可是只要努力就能提高。
+
+=== nhsk2026-h3-11
+group g1 Cuộc họp: v-684 v-718 v-727 v-673 v-590 v-834 v-614 v-522 v-686
+group g2 Gặp sự cố: v-831 v-730 v-511 v-713 v-977 v-532 v-808 v-859 v-911
+group g3 Chọn cuộc sống: v-790 v-945 v-957 v-560 v-747 v-689 v-829 v-875 v-685
+point 1: 还是 và 或者 đều là "hay, hoặc". 还是 dùng trong câu hỏi lựa chọn: 你喝茶还是咖啡？ Câu có 不知道, 问, 想 + câu hỏi gián tiếp cũng dùng 还是. 或者 dùng trong câu trần thuật: 明天或者后天都可以.
+- 会议在今天还是明天？ | Cuộc họp vào hôm nay hay ngày mai?
+- 你可以发邮件或者打电话。 | Bạn có thể gửi email hoặc gọi điện.
+- 我们后天或者星期五开会。 | Chúng ta họp vào ngày kia hoặc thứ sáu.
+- 我不知道他今天来还是明天来。 | Tôi không biết anh ấy đến hôm nay hay ngày mai.
+wrong: 你喝茶或者咖啡？ | 你喝茶还是咖啡？ | Bạn uống trà hay cà phê? | Câu hỏi bắt chọn một trong hai dùng 还是.
+vs: 我不知道他去还是不去。 | Tôi không biết anh ấy đi hay không đi. | Câu không có dấu hỏi nhưng chứa câu hỏi gián tiếp (不知道…) vẫn dùng 还是.
+point 2: 看来 = "xem ra, có vẻ": người nói dựa vào điều nhìn thấy, nghe thấy để kết luận. Thường đứng đầu vế sau: (dấu hiệu)，看来 + kết luận. Đã có 看来 thì không thêm 我觉得. Khác 看起来 (bài 1): 看起来 + tính từ tả vẻ bên ngoài của người, vật.
+- 他还没来，看来他不来了。 | Anh ấy vẫn chưa đến, xem ra anh ấy không đến nữa.
+- 电脑没有声音，看来是坏了。 | Máy tính không có tiếng, xem ra hỏng rồi.
+- 天这么黑，看来要下雨了。 | Trời tối thế này, có vẻ sắp mưa rồi.
+- 看来我没办法解决这个问题，只能问别人了。 | Xem ra tôi không giải quyết được vấn đề này, đành phải hỏi người khác.
+wrong: 看来我觉得他不来了。 | 看来他不来了。 | Xem ra anh ấy không đến nữa. | 看来 đã là lời phán đoán, không thêm 我觉得.
+vs: 他看起来很累。 | Trông anh ấy rất mệt. | 看起来 + tính từ: tả vẻ ngoài; 看来 + cả một kết luận.
+point 3: Câu chữ 把 (3): chủ ngữ + 把 + vật + động từ + bổ ngữ kết quả (完, 好, 坏, 清楚…): làm cho vật ra sao. Trong câu 把, sau động từ phải có thêm thành phần (bổ ngữ, 了, nơi chốn…), không để động từ đứng trơ.
+- 我把作业做完了。 | Tôi làm xong bài tập rồi.
+- 我一定把这个问题解决好。 | Tôi nhất định giải quyết ổn thỏa vấn đề này.
+- 请把声音开大一点儿。 | Làm ơn mở to tiếng lên một chút.
+- 他把我的笔记本电脑弄坏了。 | Anh ấy làm hỏng máy tính xách tay của tôi.
+wrong: 我把作业做。 | 我把作业做完了。 | Tôi làm xong bài tập rồi. | Câu 把 không để động từ đứng trơ: thêm bổ ngữ kết quả (完) và 了.
+point 4: 对 + người / nhóm + 来说，+ nhận định: "đối với … mà nói": nhận định đúng với người đó. Đừng nhầm với 对……说 (nói với ai).
+- 对我来说，这个问题有点儿难。 | Đối với tôi, vấn đề này hơi khó.
+- 对新同事来说，这是一个好机会。 | Đối với đồng nghiệp mới, đây là một cơ hội tốt.
+- 对很多年轻人来说，在大城市生活不容易。 | Đối với nhiều người trẻ, sống ở thành phố lớn không dễ.
+wrong: 对我说，汉语不难。 | 对我来说，汉语不难。 | Đối với tôi, tiếng Trung không khó. | "Đối với … mà nói" là 对……来说, thiếu 来 thành "nói với tôi".
+vs: 他对我说："明天开会。" | Anh ấy nói với tôi: "Mai họp." | 对 + người + 说 là "nói với ai".
+
+dialogue: Cuộc họp ngày kia | Giám đốc Trương dặn Tiểu Lâm chuẩn bị cuộc họp.
+老张: 小林，后天上午我们开会，你通知一下大家。 | Tiểu Lâm, sáng ngày kia chúng ta họp, cậu báo mọi người nhé.
+小林: 好的，张经理。会议地点在哪儿？ | Vâng, giám đốc Trương. Địa điểm họp ở đâu ạ?
+老张: 三楼的会议室。你把时间和地点发到大家的邮箱里。 | Phòng họp tầng ba. Cậu gửi thời gian và địa điểm vào hộp thư của mọi người.
+小林: 是九点还是十点？ | Chín giờ hay mười giờ ạ?
+老张: 九点或者九点半都行，你问问大家。 | Chín giờ hoặc chín rưỡi đều được, cậu hỏi mọi người xem.
+小林: 好。经理，我的笔记本电脑没有声音了，开会的时候可能用不了。 | Vâng. Giám đốc ơi, máy tính xách tay của em mất tiếng rồi, lúc họp có thể không dùng được.
+老张: 你先自己看看。 | Cậu tự xem trước đã.
+小林: 我看了半天，看来我没办法解决这个问题。 | Em xem mãi rồi, xem ra em không giải quyết được vấn đề này.
+老张: 那只能请别人帮忙了。小王对电脑很了解，你去问问他。 | Vậy đành nhờ người khác giúp thôi. Tiểu Vương rành máy tính lắm, cậu đi hỏi cậu ấy xem.
+dialogue: Xin nghỉ phép | Sau cuộc họp, Tiểu Lâm nói chuyện với một đồng nghiệp.
+同事: 小林，下个星期我想请假。 | Tiểu Lâm, tuần sau mình muốn xin nghỉ.
+小林: 你要休假吗？去哪儿？ | Cậu định đi nghỉ à? Đi đâu thế?
+同事: 回老家。我妈妈希望我离开北京，回家乡工作。 | Về quê. Mẹ mình mong mình rời Bắc Kinh, về quê làm việc.
+小林: 你愿意回去吗？ | Cậu có muốn về không?
+同事: 我也不知道。对我来说，北京的机会多，可是生活太累了。 | Mình cũng không biết. Với mình, Bắc Kinh nhiều cơ hội, nhưng cuộc sống mệt quá.
+小林: 你怕回去以后找不到好工作吧？ | Cậu sợ về rồi không tìm được việc tốt à?
+同事: 是啊。不过小城市或大城市都有好的地方。 | Đúng vậy. Nhưng thành phố nhỏ hay thành phố lớn đều có cái hay.
+小林: 不管你怎么选择，我都为你高兴。 | Dù cậu chọn thế nào, mình cũng mừng cho cậu.
+reading: Một email của Tiểu Lâm
+张经理：您好！ | Giám đốc Trương: Chào anh!
+后天的会议九点开始，地点在三楼会议室。 | Cuộc họp ngày kia bắt đầu lúc chín giờ, địa điểm ở phòng họp tầng ba.
+我已经把时间和地点发给了大家。 | Em đã gửi thời gian và địa điểm cho mọi người rồi.
+我的笔记本电脑没有声音了，我自己看了很久，看来我没办法解决这个问题。 | Máy tính xách tay của em mất tiếng, em tự xem rất lâu, xem ra em không giải quyết được.
+小王说，明天他能帮我把电脑修好。 | Tiểu Vương nói mai cậu ấy có thể giúp em sửa xong máy tính.
+如果明天还修不好，开会的时候我只能用别人的电脑了。 | Nếu mai vẫn chưa sửa được, lúc họp em đành dùng máy của người khác.
+另外，同事小李下个星期想请假，他会给您发邮件。 | Ngoài ra, đồng nghiệp Tiểu Lý tuần sau muốn xin nghỉ, cậu ấy sẽ gửi email cho anh.
+小林 | Tiểu Lâm
+ask: 会议在哪儿开？ | 在三楼的会议室。 | Ở phòng họp tầng ba.
+ask: 小林的电脑怎么了？ | 他的电脑没有声音了。 | Máy tính của anh ấy mất tiếng.
+ask: 对同事来说，北京怎么样？ | 机会多，可是生活太累了。 | Nhiều cơ hội, nhưng cuộc sống mệt quá.
+reflex: Hỏi cuộc họp chín giờ hay mười giờ. | 会议是九点还是十点？ | Cuộc họp chín giờ hay mười giờ?
+reflex: Bạn đã thử mà không sửa được, đành nhờ người khác. | 看来我没办法，只能请别人帮忙了。 | Xem ra mình chịu, đành nhờ người khác giúp thôi.
+reflex: Bạn nói với giám đốc là muốn xin nghỉ. | 经理，我下个星期想请两天假。 | Giám đốc ơi, tuần sau em muốn xin nghỉ hai ngày.
+frame: 你喝茶还是___？ | Câu hỏi lựa chọn: 还是.
+- 咖啡 | Bạn uống trà hay cà phê?
+- 水 | Bạn uống trà hay nước lọc?
+- 牛奶 | Bạn uống trà hay sữa?
+frame: 对我来说，___。 | 对……来说: đối với ai.
+- 数学很难 | Đối với tôi, toán rất khó.
+- 这是一个好机会 | Đối với tôi, đây là một cơ hội tốt.
+- 健康最重要 | Đối với tôi, sức khỏe là quan trọng nhất.
+order: 你 / 把时间和地点 / 发给 / 大家。 | Bạn gửi thời gian và địa điểm cho mọi người.
+order: 他还没来， / 看来 / 他 / 不来了。 | Anh ấy vẫn chưa đến, xem ra anh ấy không đến nữa.
+choose: 你去___我去？ | *还是 / 或者 | Bạn đi hay tôi đi? | Câu hỏi lựa chọn dùng 还是.
+choose: 明天___后天都可以。 | *或者 / 还是 | Mai hoặc ngày kia đều được. | Câu trần thuật dùng 或者.
+choose: 我把作业做___了。 | *完 / 到 | Tôi làm xong bài tập rồi. | Câu 把 + động từ + bổ ngữ kết quả 完.
+translate: Đối với tôi, đây là một cơ hội tốt. | 对我来说，这是一个好机会。
+translate: Máy tính không có tiếng, xem ra hỏng rồi. | 电脑没有声音，看来是坏了。
