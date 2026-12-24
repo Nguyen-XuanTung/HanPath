@@ -26,7 +26,12 @@ test.describe("HanPath HSK 1-6 Vocabulary & Curriculum Reconstruction (VC19)", (
     expect(legacy).toHaveLength(295);
     for (const [lv, vocabCount, totalUnits, coreCount, revCount] of expected) {
       await page.goto(`/hsk/${lv}`);
-      const catalog = page.getByRole("region", { name: `Giáo trình HSK ${lv}` });
+      // HSK 3 follows 新HSK教程3 (18 lessons); its 15 HanPath 3.0 lessons stay in a folded list below.
+      if (lv === 3) {
+        await expect(page.getByRole("region", { name: "新HSK教程3, 18 bài" }).getByRole("link")).toHaveCount(18);
+        await page.locator("details.hp-catalog-more > summary", { hasText: "Lộ trình trước đây" }).click();
+      }
+      const catalog = page.getByRole("region", { name: lv === 3 ? "HanPath 3.0, HSK 3" : `Giáo trình HSK ${lv}` });
       const count = lv === 6 ? 20 : 15;
       await expect(catalog.getByText(`${count} bài · ${vocabCount.toLocaleString("vi-VN")} từ mới`)).toBeVisible();
       const links = catalog.getByRole("link");
