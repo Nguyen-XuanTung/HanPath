@@ -14,8 +14,8 @@
   "difficulty": "Read at the lesson that teaches the word. A sentence is basic (no x flag) when at least 90% of its Han characters belong to words taught up to the lesson, to proper names, or to characters already met inside taught words; it uses no grammar construction taught in a later lesson (constructions such as 越……越…… come from the headwords of grammar/hsk1-6.json, met at the first lesson that teaches them or one of their words); and it is no longer than 90% of the vocabulary's extended examples at that level. Order inside basic and extended: words not yet taught (weighted by level), later constructions, length beyond 90% of the simple examples, clauses beyond two, lines that lean on the line before. h = words not yet taught; gl = glosses for them. words[id] lists basic sentences first; basic[id] counts them.",
   "shardBytes": {
     "count": 95,
-    "max": 288655,
-    "total": 11123615
+    "max": 288634,
+    "total": 11142467
   },
   "excluded": [
     "readings.json (templated)",
@@ -26,8 +26,8 @@
   "pinyinConvention": "tone marks; 一/不 written with spoken tone when text and pinyin align",
   "words": 5400,
   "ownSentences": 18484,
-  "addedSentences": 20614,
-  "sentenceRows": 35361,
+  "addedSentences": 20702,
+  "sentenceRows": 35458,
   "droppedNameSwaps": 15,
   "perWord": {
     "min": 3,
@@ -39,14 +39,14 @@
   "textbook2026": {
     "lessons": 18,
     "words": 483,
-    "wordsWithFewerThan3Basic": 31,
-    "firstSentenceWithUntaughtWords": 0.027,
+    "wordsWithFewerThan3Basic": 28,
+    "firstSentenceWithUntaughtWords": 0.023,
     "firstSentenceMeanChars": 9.2,
     "about": "新HSK教程3 lessons read on their own track: HSK 1-2 lessons, then the book's lessons in order"
   },
   "hsk3to6": {
     "words": 4900,
-    "sentenceRefs": 34644,
+    "sentenceRefs": 34723,
     "basicShare": 0.811,
     "wordsWithoutBasic": 0,
     "wordsWithFewerThan3Basic": 0
@@ -54,9 +54,9 @@
   "hsk3to6FirstView": {
     "about": "the first three sentences of each word page",
     "meanChars": 17.7,
-    "withUntaughtWords": 0.158,
+    "withUntaughtWords": 0.157,
     "withUntaughtConstruction": 0,
-    "longerThanComfortable": 0.361,
+    "longerThanComfortable": 0.359,
     "threeOrMoreClauses": 0.135,
     "leaningOnContext": 0.011,
     "wordsRepeatingTheWordAfter": 0.07,

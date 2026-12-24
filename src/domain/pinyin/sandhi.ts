@@ -148,7 +148,9 @@ export function normalizeYiBu(zh: string, pinyin: string): string {
     if (ch === "不") {
       target = nextTone === 4 ? 2 : nextTone === 0 ? tone : 4;
     } else {
-      if (YI_KEEP_BEFORE.has(prevChar) || NUMERAL.has(prevChar) || NUMERAL.has(nextChar) || prevChar === nextChar) continue;
+      // 看一看 keeps its neutral or written 一; 一个一个, 一段一段 repeat a numeral phrase, so the second 一 changes too.
+      const repeatedMeasure = prevChar === nextChar && c >= 2 && chars[c - 2] === "一" && at[c - 2] === at[c]! - 2;
+      if (YI_KEEP_BEFORE.has(prevChar) || NUMERAL.has(prevChar) || NUMERAL.has(nextChar) || (prevChar === nextChar && !repeatedMeasure)) continue;
       if (YI_KEEP_NEXT.has(nextChar)) continue;
       if (nextChar === "点" && chars[c + 2] !== "儿") continue;
       if (nextChar === "年" && chars[c + 2] === "级") continue;

@@ -1091,3 +1091,308 @@ choose: 昨天我先去了图书馆，___去吃饭了。 | *然后 / 再 | Hôm 
 choose: 你急___？还有十分钟呢。 | *什么 / 怎么 | Bạn vội gì? Vẫn còn mười phút cơ mà. | Động từ + 什么: gạt đi.
 translate: Tốt nhất bạn nên đọc sách điện tử. | 你最好看电子书。
 translate: Mình tin bạn sẽ không quên đâu. | 我相信你不会忘记的。
+
+=== nhsk2026-h3-15
+group g1 Khu phố nơi tôi sống: v-744 v-607 v-633 v-765 v-795 v-627 v-944 v-746
+group g2 Danh lam và du khách: v-645 v-757 v-734 v-928 v-947 v-1401 v-943 v-865
+group g3 Sông và bãi cỏ: v-755 v-667 v-654 v-919 v-881 v-717 v-548 v-954
+point 1: 根据 + thông tin, căn cứ + việc làm / kết luận: "theo, dựa vào". Căn cứ là thứ khách quan (bản tin, bản đồ, trình độ, hiểu biết). Muốn nói ý kiến riêng của một người thì dùng 在……看来 (điểm 3), không dùng 根据 + người.
+- 根据新闻，明天会下雨。 | Theo bản tin, mai sẽ mưa.
+- 根据地图，这个景点就在附近。 | Theo bản đồ, điểm tham quan này ở ngay gần đây.
+- 老师根据我们的水平，选了这本书。 | Thầy dựa vào trình độ của chúng tôi để chọn quyển sách này.
+- 根据我的了解，南京人很热情。 | Theo tôi biết, người Nam Kinh rất nhiệt tình.
+wrong: 根据我，南京很漂亮。 | 在我看来，南京很漂亮。 | Theo tôi, Nam Kinh rất đẹp. | Ý kiến riêng dùng 在……看来; 根据 cần một căn cứ (根据我的了解 thì được).
+point 2: Số + lượng từ + số + lượng từ (+ 地) + động từ: "từng … một", lần lượt: 一个一个地, 一段一段地, 一口一口地. 地 đặt sau cả cụm lặp, trước động từ.
+- 游客们一个一个地走上了船。 | Du khách lần lượt từng người một bước lên thuyền.
+- 老师让我们一段一段地读。 | Thầy bảo chúng tôi đọc từng đoạn một.
+- 孩子们一个一个地走过马路。 | Bọn trẻ từng đứa một đi qua đường.
+wrong: 请一个地一个地进来。 | 请一个一个地进来。 | Mời từng người một vào. | 地 chỉ đặt một lần, sau cả cụm 一个一个.
+point 3: 在 + người / nhóm + 看来，+ quan điểm: "theo … thì, trong mắt …". Nói ý kiến của người đó. Đã có 在……看来 thì không thêm 我觉得. Khác 看来 đứng một mình (bài 11): "xem ra", kết luận từ dấu hiệu.
+- 在我看来，南京是最好住的城市。 | Theo tôi, Nam Kinh là thành phố dễ sống nhất.
+- 在老人们看来，这条河很重要。 | Trong mắt người già, con sông này rất quan trọng.
+- 在外地游客看来，这里的东西不贵。 | Theo du khách nơi khác, đồ ở đây không đắt.
+wrong: 在我看来，我觉得这里很好。 | 在我看来，这里很好。 | Theo tôi, ở đây rất tốt. | 在我看来 đã là "theo tôi", không thêm 我觉得.
+point 4: 不一会儿，(chủ ngữ) + 就 + việc: "chẳng mấy chốc, một lát sau đã…". Thường đứng đầu vế, vế sau có 就 và cuối câu hay có 了.
+- 不一会儿，天就黑了。 | Chẳng mấy chốc trời đã tối.
+- 我们一边走一边聊，不一会儿就到了河边。 | Chúng tôi vừa đi vừa trò chuyện, chẳng mấy chốc đã đến bờ sông.
+- 他吃得很快，不一会儿就吃完了。 | Anh ấy ăn rất nhanh, chẳng mấy chốc đã ăn xong.
+wrong: 不一会儿，他来了。 | 不一会儿，他就来了。 | Chẳng mấy chốc anh ấy đã đến. | Vế sau 不一会儿 thường có 就 trước động từ.
+
+dialogue: Nửa người Nam Kinh | A Lan hỏi Tiểu Lâm về thành phố anh từng sống.
+阿兰: 小林，听说你在南京住了很多年？ | Anh Lâm, nghe nói anh sống ở Nam Kinh nhiều năm?
+小林: 对，我在南京住了十年以上，我是半个南京人。 | Ừ, anh sống ở Nam Kinh hơn mười năm, anh là nửa người Nam Kinh.
+阿兰: 你老家不是在西北吗？ | Quê anh chẳng phải ở tây bắc sao?
+小林: 是啊，黄河就经过我们那儿。可是我小学和中学都是在南京上的。 | Đúng vậy, sông Hoàng Hà chảy qua chỗ anh. Nhưng tiểu học và trung học anh đều học ở Nam Kinh.
+阿兰: 南京有哪些有名的景点？ | Nam Kinh có những điểm tham quan nổi tiếng nào?
+小林: 很多，每年有很多外地游客去玩儿。根据我的了解，一年有几千万游客。 | Nhiều lắm, năm nào cũng có nhiều du khách nơi khác đến chơi. Theo anh biết, một năm có mấy chục triệu du khách.
+阿兰: 你最喜欢哪儿？ | Anh thích chỗ nào nhất?
+小林: 我家附近的那段河边。平时放学以后，我常常跟朋友在草地上玩游戏。 | Đoạn bờ sông gần nhà anh. Ngày thường tan học, anh hay chơi trò chơi với bạn trên bãi cỏ.
+阿兰: 在我看来，有河的城市都很美。 | Theo em, thành phố nào có sông cũng đẹp.
+dialogue: Đi dạo ven sông | Lần này Tiểu Lâm đưa A Lan về Nam Kinh chơi.
+阿兰: 今天天气真好，天特别蓝！ | Hôm nay đẹp trời thật, trời xanh quá!
+小林: 是啊，我们过了马路就是河边。 | Đúng vậy, qua đường là đến bờ sông rồi.
+阿兰: 你看，草地上有很多老人在聊天儿。 | Anh xem, trên bãi cỏ có nhiều cụ già đang trò chuyện.
+小林: 他们有的养花，有的养鸟，每天都来这儿。 | Các cụ người thì trồng hoa, người thì nuôi chim, ngày nào cũng đến đây.
+阿兰: 那位老人好像认识你。 | Cụ kia hình như quen anh.
+小林: 他是我以前的邻居！我们的关系一直很好。没想到在这儿遇见他。 | Cụ là hàng xóm cũ của anh! Quan hệ giữa bọn anh lúc nào cũng tốt. Không ngờ lại gặp cụ ở đây.
+阿兰: 你们聊吧，我去河边拍几张照片。 | Hai người nói chuyện đi, em ra bờ sông chụp mấy tấm ảnh.
+小林: 好，我们一会儿在船上见。 | Được, lát nữa gặp nhau trên thuyền nhé.
+reading: Tôi là nửa người Nam Kinh
+我的老家在西北，可是我在南京住了十年以上，所以我说我是半个南京人。 | Quê tôi ở tây bắc, nhưng tôi sống ở Nam Kinh hơn mười năm, nên tôi nói tôi là nửa người Nam Kinh.
+南京是一个很有名的城市，有很多景点，每年都有很多外地游客。 | Nam Kinh là một thành phố rất nổi tiếng, có nhiều điểm tham quan, năm nào cũng có nhiều du khách nơi khác.
+可是我最喜欢的，是我家附近的一段小河。 | Nhưng nơi tôi thích nhất là một đoạn sông nhỏ gần nhà.
+小时候，放学以后，我和朋友们一个一个地跑到河边，在草地上玩游戏。 | Hồi nhỏ, tan học, tôi và các bạn từng đứa một chạy ra bờ sông, chơi trò chơi trên bãi cỏ.
+河边总有很多老人，他们一边喝茶，一边聊天儿。 | Bờ sông lúc nào cũng có nhiều cụ già, các cụ vừa uống trà vừa trò chuyện.
+在他们看来，这条河就是他们的家。 | Trong mắt các cụ, con sông này chính là nhà của họ.
+现在我每次回南京，都要去河边走走，不一会儿就能遇见老朋友。 | Bây giờ mỗi lần về Nam Kinh, tôi đều ra bờ sông dạo, chẳng mấy chốc là gặp bạn cũ.
+ask: 小林在南京住了多长时间？ | 十年以上。 | Hơn mười năm.
+ask: 小林小时候放学以后常常做什么？ | 跟朋友在草地上玩游戏。 | Chơi trò chơi với bạn trên bãi cỏ.
+ask: 小林在河边遇见了谁？ | 他以前的邻居。 | Hàng xóm cũ của anh ấy.
+reflex: Bạn nói theo bản đồ thì chỗ đó ở gần đây. | 根据地图，那个地方就在附近。 | Theo bản đồ, chỗ đó ở ngay gần đây.
+reflex: Bạn nêu ý kiến của mình về một thành phố. | 在我看来，这是一个很好住的城市。 | Theo tôi, đây là một thành phố rất dễ sống.
+reflex: Bất ngờ gặp người quen ngoài đường. | 没想到在这儿遇见你！ | Không ngờ lại gặp bạn ở đây!
+frame: 根据___，明天会下雨。 | 根据 + căn cứ.
+- 新闻 | Theo bản tin, mai sẽ mưa.
+- 天气预报 | Theo dự báo thời tiết, mai sẽ mưa.
+- 网上的消息 | Theo tin trên mạng, mai sẽ mưa.
+frame: 在我看来，___。 | 在……看来: ý kiến của ai.
+- 南京很好住 | Theo tôi, Nam Kinh rất dễ sống.
+- 这个景点最有意思 | Theo tôi, điểm tham quan này thú vị nhất.
+- 学汉语不难 | Theo tôi, học tiếng Trung không khó.
+order: 游客们 / 一个一个地 / 走上了 / 船。 | Du khách lần lượt từng người một bước lên thuyền.
+order: 不一会儿， / 天 / 就 / 黑了。 | Chẳng mấy chốc trời đã tối.
+choose: ___地图，景点就在附近。 | *根据 / 看来 | Theo bản đồ, điểm tham quan ở ngay gần đây. | Căn cứ khách quan (bản đồ): 根据.
+choose: 在我___，南京是最好住的城市。 | *看来 / 来说 | Theo tôi, Nam Kinh là thành phố dễ sống nhất. | 在……看来: ý kiến của ai.
+choose: 他吃得很快，不一会儿___吃完了。 | *就 / 才 | Anh ấy ăn rất nhanh, chẳng mấy chốc đã ăn xong. | 不一会儿……就……
+translate: Ngày thường tan học tôi hay chơi trò chơi với bạn. | 平时放学以后，我常常跟朋友玩游戏。
+translate: Năm nào cũng có nhiều du khách nơi khác đến đây. | 每年都有很多外地游客来这儿。
+
+=== nhsk2026-h3-16
+group g1 Đi vườn thú: v-963 v-733 v-471 v-705 v-971 v-665 v-815 v-986 v-604
+group g2 Gấu trúc: v-603 v-576 v-798 v-799 v-3539 v-4108 v-1598 v-5132 v-656
+group g3 Ăn no và dáng vẻ: v-515 v-967 v-995 v-826 v-513 v-750 v-574 v-886
+point 1: 一会儿 A，一会儿 B: "lúc thì A, lúc thì B", hai việc hay trạng thái thay nhau, không cùng lúc. Khác 一边……一边…… (bài 13) là hai việc làm cùng một lúc.
+- 大熊猫一会儿吃竹子，一会儿睡觉。 | Gấu trúc lúc thì ăn tre, lúc thì ngủ.
+- 这几天天气一会儿冷，一会儿热。 | Mấy hôm nay trời lúc lạnh lúc nóng.
+- 孩子一会儿哭，一会儿笑。 | Đứa bé lúc khóc lúc cười.
+wrong: 大熊猫一边吃竹子，一边睡觉。 | 大熊猫一会儿吃竹子，一会儿睡觉。 | Gấu trúc lúc thì ăn tre, lúc thì ngủ. | Ăn và ngủ không thể cùng lúc, chúng thay nhau: dùng 一会儿……一会儿……
+point 2: 关于 + chủ đề: "về…". Đứng đầu câu: 关于这个问题，…; hoặc làm định ngữ: 关于 + chủ đề + 的 + danh từ (一本关于动物的书). Không đặt cụm 关于 sau danh từ như tiếng Việt "cuốn sách về gấu trúc".
+- 关于大熊猫，我知道得不多。 | Về gấu trúc, tôi biết không nhiều.
+- 我看了一本关于动物的书。 | Tôi đọc một cuốn sách về động vật.
+- 关于这件事，我们明天再说吧。 | Về việc này, mai chúng ta nói tiếp nhé.
+wrong: 我看了一本书关于大熊猫。 | 我看了一本关于大熊猫的书。 | Tôi đọc một cuốn sách về gấu trúc. | Cụm 关于……的 đứng trước danh từ (书).
+point 3: 一般来说，+ điều thường đúng: "nói chung, thông thường". Nói quy luật, thói quen, không dùng cho một việc cụ thể sắp làm.
+- 一般来说，大熊猫每天要吃很多竹子。 | Nói chung, gấu trúc mỗi ngày phải ăn rất nhiều tre.
+- 一般来说，周末动物园的人很多。 | Thông thường, cuối tuần vườn thú rất đông người.
+- 一般来说，大人比孩子睡得少。 | Nói chung, người lớn ngủ ít hơn trẻ con.
+wrong: 一般来说，我明天去动物园。 | 一般来说，我周末去动物园。 | Thông thường, cuối tuần tôi đi vườn thú. | 一般来说 nói thói quen, quy luật, không dùng cho một việc cụ thể (明天).
+point 4: A + 比 + B + 早 / 晚 / 多 / 少 + động từ + số lượng: A hơn B bao nhiêu. 早, 晚, 多, 少 đứng trước động từ; số lượng đứng sau động từ.
+- 我比你早到了十分钟。 | Tôi đến sớm hơn bạn mười phút.
+- 今天比昨天多来了一千个游客。 | Hôm nay du khách đến nhiều hơn hôm qua một nghìn người.
+- 弟弟比哥哥少吃了一碗饭。 | Em trai ăn ít hơn anh trai một bát cơm.
+- 他比我晚来了半个小时。 | Anh ấy đến muộn hơn tôi nửa tiếng.
+wrong: 他比我来早十分钟。 | 他比我早来十分钟。 | Anh ấy đến sớm hơn tôi mười phút. | 早 đứng trước động từ (来), số lượng đứng sau.
+
+dialogue: Đi xem gấu trúc | Cuối tuần, A Lan và Tiểu Mỹ đến vườn thú.
+小美: 阿兰，周末动物园的人真多！ | A Lan, cuối tuần vườn thú đông người thật!
+阿兰: 一般来说，周末人都很多。我们先去看大熊猫吧。 | Thông thường cuối tuần đều đông. Mình đi xem gấu trúc trước đi.
+小美: 你看，那只大熊猫一会儿吃竹子，一会儿睡觉。 | Cậu xem, con gấu trúc kia lúc thì ăn tre, lúc thì ngủ.
+阿兰: 太可爱了！它身上有点儿脏，好像一个大孩子。 | Đáng yêu quá! Người nó hơi bẩn, giống một đứa trẻ to xác.
+小美: 照顾它的叔叔来了，它马上跑了过去。 | Chú chăm sóc nó đến rồi, nó chạy ngay lại.
+阿兰: 真奇怪，它认得照顾它的人吗？ | Lạ thật, nó nhận ra người chăm sóc nó à?
+小美: 当然认得。其实大熊猫很聪明。 | Tất nhiên nhận ra. Thực ra gấu trúc rất thông minh.
+阿兰: 我听说有的大熊猫出国了，去了别的国家。 | Mình nghe nói có những con gấu trúc đã ra nước ngoài, đến các nước khác.
+小美: 是啊，全世界的人都喜爱大熊猫。 | Đúng vậy, người trên khắp thế giới đều yêu thích gấu trúc.
+dialogue: Hỏi về gấu trúc | Ở khu gấu trúc, A Lan hỏi chú chăm sóc.
+阿兰: 叔叔，大熊猫一天吃多少竹子？ | Chú ơi, gấu trúc một ngày ăn bao nhiêu tre ạ?
+叔叔: 一般来说，一天要吃十几公斤。 | Nói chung, một ngày phải ăn mười mấy ký.
+阿兰: 它吃饱了就睡觉吗？ | Nó ăn no là ngủ ạ?
+叔叔: 对。你看，它张着嘴，睡了半天了。 | Đúng. Cháu xem, nó há miệng ngủ cả buổi rồi.
+阿兰: 它的脸白白的，脚黑黑的，真好看。 | Mặt nó trắng trắng, chân đen đen, đẹp thật.
+叔叔: 那只小的是它的孩子，比它晚出生了八年，现在还离不开妈妈身边。 | Con nhỏ kia là con của nó, sinh sau nó tám năm, giờ vẫn chưa rời mẹ được.
+阿兰: 野生的大熊猫多吗？ | Gấu trúc hoang dã có nhiều không ạ?
+叔叔: 不多。大熊猫是中国的国宝，大人和孩子都应该保护它们。 | Không nhiều. Gấu trúc là quốc bảo của Trung Quốc, người lớn và trẻ con đều nên bảo vệ chúng.
+reading: Gấu trúc
+大熊猫是中国的国宝，全世界的人都很喜爱它。 | Gấu trúc là quốc bảo của Trung Quốc, người trên khắp thế giới đều rất yêu thích nó.
+它的脸是白的，眼睛和脚是黑的，看起来非常可爱。 | Mặt nó màu trắng, mắt và chân màu đen, trông vô cùng đáng yêu.
+关于大熊猫，有一件事很多人不知道：它们每天要吃十几公斤竹子。 | Về gấu trúc, có một chuyện nhiều người không biết: mỗi ngày chúng phải ăn mười mấy ký tre.
+一般来说，大熊猫一会儿吃，一会儿睡，一天睡十个小时以上。 | Thông thường, gấu trúc lúc ăn lúc ngủ, một ngày ngủ hơn mười tiếng.
+在动物园里，有专门的人照顾它们。 | Trong vườn thú có người chuyên chăm sóc chúng.
+现在，野生的大熊猫比过去多了很多。 | Bây giờ, gấu trúc hoang dã đã nhiều hơn trước kia nhiều.
+有的大熊猫还出国了，去别的国家住几年，然后再回来。 | Có những con gấu trúc còn ra nước ngoài, đến nước khác ở vài năm rồi mới về.
+ask: 大熊猫一天吃多少竹子？ | 十几公斤。 | Mười mấy ký.
+ask: 大熊猫认得照顾它的人吗？ | 认得。 | Có, nhận ra.
+ask: 大熊猫的脸是什么颜色的？ | 是白的。 | Màu trắng.
+reflex: Khen một con vật đáng yêu. | 它太可爱了！ | Nó đáng yêu quá!
+reflex: Bạn thấy chuyện lạ. | 真奇怪！ | Lạ thật!
+reflex: Hỏi một con vật ăn gì. | 它一般吃什么？ | Nó thường ăn gì?
+frame: 他一会儿看书，一会儿___。 | 一会儿 A，一会儿 B: thay nhau.
+- 听音乐 | Anh ấy lúc đọc sách, lúc nghe nhạc.
+- 睡觉 | Anh ấy lúc đọc sách, lúc ngủ.
+- 玩手机 | Anh ấy lúc đọc sách, lúc chơi điện thoại.
+frame: 我看了一本关于___的书。 | 关于 + chủ đề + 的 + danh từ.
+- 动物 | Tôi đọc một cuốn sách về động vật.
+- 中国历史 | Tôi đọc một cuốn sách về lịch sử Trung Quốc.
+- 大熊猫 | Tôi đọc một cuốn sách về gấu trúc.
+order: 我 / 比你 / 早到了 / 十分钟。 | Tôi đến sớm hơn bạn mười phút.
+order: 我看了 / 一本 / 关于动物的 / 书。 | Tôi đọc một cuốn sách về động vật.
+choose: 大熊猫一会儿吃竹子，___睡觉。 | *一会儿 / 一边 | Gấu trúc lúc thì ăn tre, lúc thì ngủ. | Hai việc thay nhau: 一会儿……一会儿……
+choose: ___来说，周末动物园的人很多。 | *一般 / 关于 | Thông thường, cuối tuần vườn thú rất đông người. | 一般来说: nói chung.
+choose: 他比我___来了半个小时。 | *晚 / 很晚 | Anh ấy đến muộn hơn tôi nửa tiếng. | 比 + 晚 + động từ + số lượng.
+translate: Về việc này, mai chúng ta nói tiếp nhé. | 关于这件事，我们明天再说吧。
+translate: Thực ra gấu trúc rất thông minh. | 其实大熊猫很聪明。
+
+=== nhsk2026-h3-17
+group g1 Học từ người khác: v-894 v-761 v-662 v-830 v-555 v-570 v-326 v-816 v-582
+group g2 Kiên nhẫn: v-1332 v-860 v-731 v-879 v-946 v-653 v-806 v-759 v-658
+group g3 Tìm câu trả lời: v-523 v-550 v-948 v-818 v-682 v-622 v-980 v-1927 v-781
+point 1: 向 + hướng / người + động từ: "về phía, hướng về, với": 向前走, 向左拐, 向他学习 "học hỏi anh ấy", 向老师问好. Cụm 向 đứng trước động từ, không đặt sau như tiếng Việt "học hỏi từ anh ấy".
+- 一直向前走，就到图书馆了。 | Cứ đi thẳng về phía trước là đến thư viện.
+- 我要多向认真的人学习。 | Tôi phải học hỏi nhiều hơn từ những người chăm chỉ.
+- 他向我笑了笑。 | Anh ấy mỉm cười với tôi.
+- 请向你爸爸妈妈问好。 | Cho tôi gửi lời hỏi thăm bố mẹ bạn.
+wrong: 我要学习向他。 | 我要向他学习。 | Tôi phải học hỏi anh ấy. | Cụm 向 + người đứng trước động từ (学习).
+point 2: 不是……吗？: câu hỏi tu từ, người nói tin điều đó là đúng và ngạc nhiên hoặc muốn nhắc: 你不是去留学了吗？ "Chẳng phải bạn đi du học rồi sao?". Không dùng 是不是 cùng với 吗.
+- 你不是去留学了吗？怎么回来了？ | Chẳng phải bạn đi du học rồi sao? Sao lại về rồi?
+- 这不是你的词典吗？ | Đây chẳng phải từ điển của bạn sao?
+- 你不是说今天不来吗？ | Chẳng phải bạn nói hôm nay không đến sao?
+- 他不是很聪明吗？怎么这个问题回答不了？ | Chẳng phải anh ấy rất thông minh sao? Sao câu này lại không trả lời được?
+wrong: 你是不是去留学了吗？ | 你不是去留学了吗？ | Chẳng phải bạn đi du học rồi sao? | 是不是 đã là câu hỏi, không thêm 吗; câu tu từ dùng 不是……吗.
+point 3: Ý 1，更 + ý 2: ý sau mạnh hơn, quan trọng hơn ý trước: 他是我的老师，更是我的朋友. Hay gặp 更重要的是 "quan trọng hơn là", 更要 "càng phải".
+- 他是我的老师，更是我的朋友。 | Thầy ấy là thầy giáo của tôi, hơn thế còn là bạn của tôi.
+- 学汉语要多听，更要多说。 | Học tiếng Trung phải nghe nhiều, càng phải nói nhiều.
+- 这个方法很有用，更重要的是很容易。 | Cách này rất hữu ích, quan trọng hơn là rất dễ.
+vs: 他比我更聪明。 | Anh ấy thông minh hơn tôi. | 更 trong câu so sánh (bài 7) chỉ mức độ cao hơn; ở đây 更 nối ý sau mạnh hơn ý trước.
+point 4: 只有 + điều kiện duy nhất，(chủ ngữ) + 才 + kết quả: "chỉ có … mới …", thiếu điều kiện đó thì không được. 只有 đi với 才; 只要 (bài 18) đi với 就.
+- 只有多练习，才能说好汉语。 | Chỉ có luyện tập nhiều mới nói giỏi tiếng Trung được.
+- 只有认真查词典，才能真正明白这个词。 | Chỉ có chăm chỉ tra từ điển mới thật sự hiểu từ này.
+- 只有爸爸妈妈同意，孩子才能去。 | Chỉ khi bố mẹ đồng ý thì con mới được đi.
+- 只有你自己回答，老师才知道你懂没懂。 | Chỉ khi bạn tự trả lời, thầy mới biết bạn hiểu hay chưa.
+wrong: 只有多练习，就能说好汉语。 | 只有多练习，才能说好汉语。 | Chỉ có luyện tập nhiều mới nói giỏi tiếng Trung được. | 只有 đi với 才, không đi với 就.
+
+dialogue: Bạn đã về nước | A Lan gặp lại anh Đại Vĩ, anh trai của Tiểu Mỹ.
+阿兰: 大伟，你不是去留学了吗？怎么回来了？ | Anh Đại Vĩ, chẳng phải anh đi du học rồi sao? Sao lại về rồi?
+大伟: 前天刚回来，放假了。 | Hôm kia anh vừa về, được nghỉ rồi.
+阿兰: 我给你打电话，你总是关机。 | Em gọi điện cho anh, lúc nào anh cũng tắt máy.
+大伟: 对不起，在那个国家我换了手机。 | Xin lỗi, ở nước đó anh đổi điện thoại rồi.
+阿兰: 在国外学习容易吗？ | Học ở nước ngoài có dễ không?
+大伟: 不容易。开始的时候我常常听不懂，遇到难题就害怕。 | Không dễ. Lúc đầu anh hay nghe không hiểu, gặp bài khó là sợ.
+阿兰: 后来呢？ | Sau đó thì sao?
+大伟: 后来我发现，班上最聪明的同学每天都去图书馆查资料，我就向他学习。只有多问多查，才能真正学会。 | Sau đó anh phát hiện, bạn giỏi nhất lớp ngày nào cũng lên thư viện tra tài liệu, anh liền học theo bạn ấy. Chỉ có hỏi nhiều tra nhiều mới thật sự học được.
+阿兰: 我同意。我也要多向认真的人学习。 | Em đồng ý. Em cũng phải học hỏi nhiều hơn từ những người chăm chỉ.
+dialogue: Đừng giận | Tiểu Mỹ đang giận em trai.
+阿兰: 小美，你怎么生气了？ | Tiểu Mỹ, sao cậu giận thế?
+小美: 我弟弟把屋子里弄得到处都是书，楼梯上也有。我说了他，他可一点儿也不听。 | Em trai mình bày sách khắp phòng, trên cầu thang cũng có. Mình nói nó, thế mà nó chẳng nghe chút nào.
+阿兰: 他还小，犯错是很常见的事。 | Em ấy còn nhỏ, mắc lỗi là chuyện rất thường gặp.
+小美: 你说得对，我不应该这么生气。 | Cậu nói đúng, mình không nên giận như vậy.
+阿兰: 他认为看书很有用，这是好事啊。 | Em ấy cho rằng đọc sách rất có ích, đó là chuyện tốt mà.
+小美: 是啊。他在看一本有关方向的书，比如怎么用地图找路。 | Đúng vậy. Nó đang đọc một cuốn sách liên quan đến phương hướng, chẳng hạn cách dùng bản đồ tìm đường.
+阿兰: 那你别管他了，让他继续看吧。 | Thế cậu đừng quản em ấy nữa, để em ấy đọc tiếp đi.
+reading: Học hỏi người khác
+我认为，每个人都有可以学习的地方。 | Tôi cho rằng, ai cũng có điểm đáng học hỏi.
+大伟去国外留学以后，遇到了很多难题，比如听不懂课，不认识路。 | Sau khi Đại Vĩ ra nước ngoài du học, anh ấy gặp rất nhiều khó khăn, chẳng hạn nghe giảng không hiểu, không biết đường.
+他没有害怕，而是向身边的同学学习。 | Anh ấy không sợ, mà học hỏi các bạn bên cạnh.
+他发现，聪明的人很多，可是认真的人更少，也更了不起。 | Anh ấy phát hiện, người thông minh thì nhiều, nhưng người chăm chỉ thì ít hơn, cũng đáng nể hơn.
+遇到不明白的问题，他就去查书，或者回答老师的问题。 | Gặp câu hỏi không hiểu, anh ấy liền đi tra sách, hoặc trả lời câu hỏi của thầy.
+只有一步一步地走，才能找到自己的方向。 | Chỉ có đi từng bước một mới tìm được hướng đi của mình.
+ask: 大伟为什么总是关机？ | 因为他在那个国家换了手机。 | Vì ở nước đó anh ấy đổi điện thoại rồi.
+ask: 大伟向谁学习？ | 向班上最聪明、最认真的同学学习。 | Học theo bạn giỏi nhất, chăm chỉ nhất lớp.
+ask: 小美为什么生气？ | 因为弟弟把屋子里弄得到处都是书。 | Vì em trai bày sách khắp phòng.
+reflex: Gặp người tưởng đã đi xa, bạn ngạc nhiên. | 你不是去留学了吗？ | Chẳng phải bạn đi du học rồi sao?
+reflex: Khuyên bạn đừng giận. | 别生气了，这是很常见的事。 | Đừng giận nữa, chuyện này thường gặp mà.
+reflex: Bạn nói muốn học hỏi bạn mình. | 我要多向你学习。 | Mình phải học hỏi bạn nhiều hơn.
+frame: 只有___，才能说好汉语。 | 只有……才……: điều kiện duy nhất.
+- 多练习 | Chỉ có luyện tập nhiều mới nói giỏi tiếng Trung được.
+- 多跟中国人聊天儿 | Chỉ có trò chuyện nhiều với người Trung Quốc mới nói giỏi tiếng Trung được.
+- 每天坚持 | Chỉ có ngày nào cũng kiên trì mới nói giỏi tiếng Trung được.
+frame: 你不是___吗？ | 不是……吗: hỏi tu từ.
+- 去留学了 | Chẳng phải bạn đi du học rồi sao?
+- 说今天不来 | Chẳng phải bạn nói hôm nay không đến sao?
+- 喜欢看书 | Chẳng phải bạn thích đọc sách sao?
+order: 我要 / 多 / 向认真的人 / 学习。 | Tôi phải học hỏi nhiều hơn từ những người chăm chỉ.
+order: 只有多练习， / 才能 / 说好 / 汉语。 | Chỉ có luyện tập nhiều mới nói giỏi tiếng Trung được.
+choose: 只有多练习，___能说好汉语。 | *才 / 就 | Chỉ có luyện tập nhiều mới nói giỏi tiếng Trung được. | 只有……才……
+choose: 你___去留学了吗？ | *不是 / 是不是 | Chẳng phải bạn đi du học rồi sao? | Câu tu từ: 不是……吗.
+choose: 一直___前走，就到了。 | *向 / 在 | Cứ đi thẳng về phía trước là đến. | 向 + hướng + động từ.
+translate: Mắc lỗi là chuyện rất thường gặp. | 犯错是很常见的事。
+translate: Thầy ấy là thầy giáo của tôi, hơn thế còn là bạn của tôi. | 他是我的老师，更是我的朋友。
+
+=== nhsk2026-h3-18
+group g1 Ngày lễ: v-965 v-659 v-708 v-711 v-7974 v-573 v-501 v-841 v-836 v-993
+group g2 Gặp mặt, lên đường: v-801 v-702 v-742 v-643 v-562 v-542 v-616 v-641 v-979
+group g3 Tốt nghiệp và mục tiêu: v-915 v-1029 v-563 v-660 v-602 v-697 v-868 v-1517 v-618
+point 1: Số ước chừng: hai số liền nhau + lượng từ: 三四个, 七八岁, 十五六个, 两三天, 二三十个. Hai số liền nhau đã là ước chừng, không thêm 多 phía sau (có thể thêm 大概 ở trước khi nói chuyện).
+- 我们包了七八十个饺子。 | Chúng tôi gói bảy tám chục cái sủi cảo.
+- 联欢会来了二三十个人。 | Buổi liên hoan có hai ba chục người đến.
+- 那个孩子十一二岁。 | Đứa trẻ đó mười một mười hai tuổi.
+- 坐火车两三天就到了。 | Đi tàu hỏa hai ba ngày là tới.
+wrong: 我们包了三四十多个饺子。 | 我们包了三四十个饺子。 | Chúng tôi gói ba bốn chục cái sủi cảo. | Hai số liền nhau đã là ước chừng, không thêm 多.
+point 2: 刚才 và 刚刚 đều liên quan đến lúc vừa qua. 刚才 là danh từ chỉ thời gian ("lúc nãy"): đứng trước hoặc sau chủ ngữ, đi được với 的 + danh từ (刚才的电话) và với 没/不. 刚刚 (và 刚) là phó từ ("vừa mới"): chỉ đứng sau chủ ngữ, trước động từ, không đi với 的 + danh từ.
+- 刚才的电话是谁打的？ | Cuộc điện thoại lúc nãy là ai gọi?
+- 我刚刚到家，你就来了。 | Tôi vừa mới về đến nhà thì bạn đến.
+- 刚才你去哪儿了？ | Lúc nãy bạn đi đâu thế?
+- 他刚来北京两个月。 | Anh ấy mới đến Bắc Kinh được hai tháng.
+wrong: 刚刚的电话是谁打的？ | 刚才的电话是谁打的？ | Cuộc điện thoại lúc nãy là ai gọi? | 刚刚 là phó từ, không đi với 的 + danh từ; dùng 刚才.
+wrong: 刚刚我没在家。 | 刚才我没在家。 | Lúc nãy tôi không ở nhà. | Đứng trước chủ ngữ và đi với 没 là 刚才.
+point 3: 只要 + điều kiện，(chủ ngữ) + 就 + kết quả: "chỉ cần … là …", có điều kiện này là đủ. Khác 只有……才…… (bài 17): điều kiện duy nhất, bắt buộc.
+- 只要坚持，就能完成目标。 | Chỉ cần kiên trì là hoàn thành được mục tiêu.
+- 只要你来，我就很高兴。 | Chỉ cần bạn đến là tôi vui rồi.
+- 只要有时间，我就去看叔叔阿姨。 | Chỉ cần có thời gian là tôi đi thăm chú dì.
+wrong: 只要多练习，才能学会。 | 只要多练习，就能学会。 | Chỉ cần luyện tập nhiều là học được. | 只要 đi với 就; 只有 mới đi với 才.
+vs: 只有多练习，才能学会。 | Chỉ có luyện tập nhiều mới học được. | 只有……才: không luyện thì không được; 只要……就: luyện là đủ.
+point 4: 从 + thời điểm + 起，+ việc bắt đầu và kéo dài: "từ … trở đi". Giống 从……开始. Không thêm 来 sau 起.
+- 从明天起，我每天跑步。 | Từ mai trở đi, ngày nào tôi cũng chạy bộ.
+- 从这个学期起，我开始学做饭。 | Từ học kỳ này trở đi, tôi bắt đầu học nấu ăn.
+- 从出生起，他就住在这儿。 | Từ khi sinh ra, anh ấy đã sống ở đây.
+wrong: 从明天起来，我每天跑步。 | 从明天起，我每天跑步。 | Từ mai trở đi, ngày nào tôi cũng chạy bộ. | 从……起 không có 来; 起来 là "đứng dậy, bắt đầu" khác.
+
+dialogue: Ăn Tết ở nhà bạn | Tết Nguyên đán, A Lan đến nhà Tiểu Mỹ.
+小美: 阿兰，春节你怎样过节？ | A Lan, Tết cậu đón Tết thế nào?
+阿兰: 我第一次在中国过春节，还不知道怎么过。 | Mình lần đầu ăn Tết ở Trung Quốc, vẫn chưa biết đón thế nào.
+小美: 来我家吧！我们家每年都包饺子，大概有二三十个人。 | Đến nhà mình đi! Nhà mình năm nào cũng gói sủi cảo, chừng hai ba chục người.
+阿兰: 这么多人！都是谁？ | Đông thế! Những ai vậy?
+小美: 叔叔、阿姨，还有他们的孩子。晚上我们还一起看联欢晚会。 | Chú, dì, còn có con của họ. Buổi tối nhà mình còn cùng xem chương trình liên hoan.
+阿兰: 太好了！我带点儿什么去？ | Tốt quá! Mình mang gì đến nhỉ?
+小美: 什么都不用带，买几瓶矿泉水就行。 | Không cần mang gì cả, mua mấy chai nước khoáng là được.
+阿兰: 好。可是我还没包过饺子。 | Được. Nhưng mình chưa gói sủi cảo bao giờ.
+小美: 没关系，只要你想学，我就教你。 | Không sao, chỉ cần cậu muốn học là mình dạy cậu.
+阿兰: 中国的节日真多，可是我最喜欢春节。 | Ngày lễ ở Trung Quốc nhiều thật, nhưng mình thích Tết nhất.
+dialogue: Mục tiêu năm mới | Tối giao thừa, hai người nói chuyện.
+阿兰: 刚才阿姨给了我一个红包，我收到了很多礼物。 | Lúc nãy dì cho mình một bao lì xì, mình nhận được nhiều quà lắm.
+小美: 春节就是这样。你饺子包得怎么样了？ | Tết là thế đấy. Sủi cảo cậu gói thế nào rồi?
+阿兰: 我刚刚学会了包饺子！我们包了七八十个。 | Mình vừa mới học được cách gói sủi cảo! Bọn mình gói bảy tám chục cái.
+小美: 太棒了！对了，你明年有什么目标？ | Tuyệt quá! À phải, sang năm cậu có mục tiêu gì?
+阿兰: 这个学期我要学完三级的课，从下个学期起开始学四级。 | Học kỳ này mình phải học xong bài cấp 3, từ học kỳ sau bắt đầu học cấp 4.
+小美: 只要坚持，就一定能完成。 | Chỉ cần kiên trì là nhất định hoàn thành được.
+阿兰: 你呢？你不是明年就要毕业了吗？ | Còn cậu? Chẳng phải sang năm cậu tốt nghiệp rồi sao?
+小美: 是啊。毕业以后，我想去南方发展。 | Đúng vậy. Tốt nghiệp xong, mình muốn vào miền Nam lập nghiệp.
+reading: Tôi đã học được cách gói sủi cảo
+今年是我第一次在中国过春节。 | Năm nay là lần đầu tôi ăn Tết ở Trung Quốc.
+小美的家里来了二三十个人，叔叔阿姨们一见面就聊了起来。 | Nhà Tiểu Mỹ có hai ba chục người đến, các chú các dì vừa gặp nhau là trò chuyện rôm rả.
+小美的叔叔是在北方出生的，他说过去过节的时候，家里总是很热闹。 | Chú của Tiểu Mỹ sinh ra ở miền Bắc, chú nói ngày trước mỗi dịp lễ, nhà lúc nào cũng rất náo nhiệt.
+小美的妈妈教我包饺子，开始我总包不好，不久就包得很好了。 | Mẹ Tiểu Mỹ dạy tôi gói sủi cảo, lúc đầu tôi cứ gói không đẹp, chẳng bao lâu đã gói rất đẹp.
+大家一边包饺子，一边说起过去一年发生的事。 | Mọi người vừa gói sủi cảo vừa kể lại những chuyện đã xảy ra trong năm qua.
+我刚出发去中国的时候，什么都不懂。 | Lúc tôi vừa lên đường sang Trung Quốc, tôi chẳng hiểu gì cả.
+现在，我不但学会了很多汉语，也懂得了怎样跟中国朋友一起生活。 | Giờ đây, tôi không những học được nhiều tiếng Trung, mà còn hiểu được cách sống cùng bạn bè Trung Quốc.
+从明天起，我要定一个新的目标，然后一步一步地完成它。 | Từ mai trở đi, tôi sẽ đặt một mục tiêu mới, rồi từng bước hoàn thành nó.
+ask: 小美家过春节大概有多少人？ | 大概二三十个人。 | Chừng hai ba chục người.
+ask: 阿兰她们包了多少个饺子？ | 七八十个。 | Bảy tám chục cái.
+ask: 阿兰从什么时候起开始学四级？ | 从下个学期起。 | Từ học kỳ sau.
+reflex: Chúc bạn năm mới. | 新年快乐！ | Chúc mừng năm mới!
+reflex: Khích lệ bạn kiên trì. | 只要坚持，就一定能完成。 | Chỉ cần kiên trì là nhất định hoàn thành được.
+reflex: Hỏi ai vừa gọi điện lúc nãy. | 刚才的电话是谁打的？ | Cuộc điện thoại lúc nãy là ai gọi?
+frame: 只要___，就一定能完成。 | 只要……就……: chỉ cần … là ….
+- 坚持 | Chỉ cần kiên trì là nhất định hoàn thành được.
+- 努力 | Chỉ cần cố gắng là nhất định hoàn thành được.
+- 大家一起做 | Chỉ cần mọi người cùng làm là nhất định hoàn thành được.
+frame: 从___起，我每天跑步。 | 从……起: từ … trở đi.
+- 明天 | Từ mai trở đi, ngày nào tôi cũng chạy bộ.
+- 下个月 | Từ tháng sau trở đi, ngày nào tôi cũng chạy bộ.
+- 这个学期 | Từ học kỳ này trở đi, ngày nào tôi cũng chạy bộ.
+order: 我们 / 包了 / 七八十个 / 饺子。 | Chúng tôi gói bảy tám chục cái sủi cảo.
+order: 只要 / 坚持， / 就能 / 完成目标。 | Chỉ cần kiên trì là hoàn thành được mục tiêu.
+choose: ___的电话是谁打的？ | *刚才 / 刚刚 | Cuộc điện thoại lúc nãy là ai gọi? | Có 的 + danh từ: dùng 刚才.
+choose: 只要你来，我___很高兴。 | *就 / 才 | Chỉ cần bạn đến là tôi vui rồi. | 只要……就……
+choose: 从明天___，我每天跑步。 | *起 / 起来 | Từ mai trở đi, ngày nào tôi cũng chạy bộ. | 从……起.
+translate: Chỉ cần có thời gian là tôi đi thăm chú dì. | 只要有时间，我就去看叔叔阿姨。
+translate: Tôi vừa mới học được cách gói sủi cảo. | 我刚刚学会了包饺子。

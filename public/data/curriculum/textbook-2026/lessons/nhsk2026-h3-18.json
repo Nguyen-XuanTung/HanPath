@@ -1,0 +1,636 @@
+{
+ "id": "nhsk2026-h3-18",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath",
+  "basis": "Từ và điểm ngôn ngữ của bài 18 sách 新HSK教程3 (2026); câu, hội thoại và bài đọc HanPath viết mới, không chép từ sách",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Ngày lễ",
+   "vocabIds": [
+    "v-965",
+    "v-659",
+    "v-708",
+    "v-711",
+    "v-7974",
+    "v-573",
+    "v-501",
+    "v-841",
+    "v-836",
+    "v-993"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Gặp mặt, lên đường",
+   "vocabIds": [
+    "v-801",
+    "v-702",
+    "v-742",
+    "v-643",
+    "v-562",
+    "v-542",
+    "v-616",
+    "v-641",
+    "v-979"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Tốt nghiệp và mục tiêu",
+   "vocabIds": [
+    "v-915",
+    "v-1029",
+    "v-563",
+    "v-660",
+    "v-602",
+    "v-697",
+    "v-868",
+    "v-1517",
+    "v-618"
+   ]
+  }
+ ],
+ "points": [
+  {
+   "n": 1,
+   "noteVi": "Số ước chừng: hai số liền nhau + lượng từ: 三四个, 七八岁, 十五六个, 两三天, 二三十个. Hai số liền nhau đã là ước chừng, không thêm 多 phía sau (có thể thêm 大概 ở trước khi nói chuyện).",
+   "examples": [
+    {
+     "zh": "我们包了七八十个饺子。",
+     "py": "Wǒmen bāo le qībāshí ge jiǎozi.",
+     "vi": "Chúng tôi gói bảy tám chục cái sủi cảo."
+    },
+    {
+     "zh": "联欢会来了二三十个人。",
+     "py": "Liánhuān huì lái le èrsānshí ge rén.",
+     "vi": "Buổi liên hoan có hai ba chục người đến."
+    },
+    {
+     "zh": "那个孩子十一二岁。",
+     "py": "Nàge háizi shíyī'èr suì.",
+     "vi": "Đứa trẻ đó mười một mười hai tuổi."
+    },
+    {
+     "zh": "坐火车两三天就到了。",
+     "py": "Zuò huǒchē liǎng sān tiān jiù dào le.",
+     "vi": "Đi tàu hỏa hai ba ngày là tới."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "我们包了三四十多个饺子。",
+     "zh": "我们包了三四十个饺子。",
+     "py": "Wǒmen bāo le sānsìshí ge jiǎozi.",
+     "vi": "Chúng tôi gói ba bốn chục cái sủi cảo.",
+     "whyVi": "Hai số liền nhau đã là ước chừng, không thêm 多."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 2,
+   "noteVi": "刚才 và 刚刚 đều liên quan đến lúc vừa qua. 刚才 là danh từ chỉ thời gian (\"lúc nãy\"): đứng trước hoặc sau chủ ngữ, đi được với 的 + danh từ (刚才的电话) và với 没/不. 刚刚 (và 刚) là phó từ (\"vừa mới\"): chỉ đứng sau chủ ngữ, trước động từ, không đi với 的 + danh từ.",
+   "examples": [
+    {
+     "zh": "刚才的电话是谁打的？",
+     "py": "Gāngcái de diànhuà shì shéi dǎ de?",
+     "vi": "Cuộc điện thoại lúc nãy là ai gọi?"
+    },
+    {
+     "zh": "我刚刚到家，你就来了。",
+     "py": "Wǒ gānggāng dào jiā, nǐ jiù lái le.",
+     "vi": "Tôi vừa mới về đến nhà thì bạn đến."
+    },
+    {
+     "zh": "刚才你去哪儿了？",
+     "py": "Gāngcái nǐ qù nǎr le?",
+     "vi": "Lúc nãy bạn đi đâu thế?"
+    },
+    {
+     "zh": "他刚来北京两个月。",
+     "py": "Tā gāng lái Běijīng liǎng ge yuè.",
+     "vi": "Anh ấy mới đến Bắc Kinh được hai tháng."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "刚刚的电话是谁打的？",
+     "zh": "刚才的电话是谁打的？",
+     "py": "Gāngcái de diànhuà shì shéi dǎ de?",
+     "vi": "Cuộc điện thoại lúc nãy là ai gọi?",
+     "whyVi": "刚刚 là phó từ, không đi với 的 + danh từ; dùng 刚才."
+    },
+    {
+     "bad": "刚刚我没在家。",
+     "zh": "刚才我没在家。",
+     "py": "Gāngcái wǒ méi zài jiā.",
+     "vi": "Lúc nãy tôi không ở nhà.",
+     "whyVi": "Đứng trước chủ ngữ và đi với 没 là 刚才."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 3,
+   "noteVi": "只要 + điều kiện，(chủ ngữ) + 就 + kết quả: \"chỉ cần … là …\", có điều kiện này là đủ. Khác 只有……才…… (bài 17): điều kiện duy nhất, bắt buộc.",
+   "examples": [
+    {
+     "zh": "只要坚持，就能完成目标。",
+     "py": "Zhǐyào jiānchí, jiù néng wánchéng mùbiāo.",
+     "vi": "Chỉ cần kiên trì là hoàn thành được mục tiêu."
+    },
+    {
+     "zh": "只要你来，我就很高兴。",
+     "py": "Zhǐyào nǐ lái, wǒ jiù hěn gāoxìng.",
+     "vi": "Chỉ cần bạn đến là tôi vui rồi."
+    },
+    {
+     "zh": "只要有时间，我就去看叔叔阿姨。",
+     "py": "Zhǐyào yǒu shíjiān, wǒ jiù qù kàn shūshu āyí.",
+     "vi": "Chỉ cần có thời gian là tôi đi thăm chú dì."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "只要多练习，才能学会。",
+     "zh": "只要多练习，就能学会。",
+     "py": "Zhǐyào duō liànxí, jiù néng xuéhuì.",
+     "vi": "Chỉ cần luyện tập nhiều là học được.",
+     "gl": [
+      [
+       "学会",
+       "xuéhuì",
+       "hội học thuật, hiệp hội chuyên ngành",
+       6
+      ]
+     ],
+     "whyVi": "只要 đi với 就; 只有 mới đi với 才."
+    }
+   ],
+   "contrast": [
+    {
+     "zh": "只有多练习，才能学会。",
+     "py": "Zhǐyǒu duō liànxí, cái néng xuéhuì.",
+     "vi": "Chỉ có luyện tập nhiều mới học được.",
+     "gl": [
+      [
+       "学会",
+       "xuéhuì",
+       "hội học thuật, hiệp hội chuyên ngành",
+       6
+      ]
+     ],
+     "noteVi": "只有……才: không luyện thì không được; 只要……就: luyện là đủ."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "noteVi": "从 + thời điểm + 起，+ việc bắt đầu và kéo dài: \"từ … trở đi\". Giống 从……开始. Không thêm 来 sau 起.",
+   "examples": [
+    {
+     "zh": "从明天起，我每天跑步。",
+     "py": "Cóng míngtiān qǐ, wǒ měi tiān pǎobù.",
+     "vi": "Từ mai trở đi, ngày nào tôi cũng chạy bộ."
+    },
+    {
+     "zh": "从这个学期起，我开始学做饭。",
+     "py": "Cóng zhège xuéqī qǐ, wǒ kāishǐ xué zuò fàn.",
+     "vi": "Từ học kỳ này trở đi, tôi bắt đầu học nấu ăn."
+    },
+    {
+     "zh": "从出生起，他就住在这儿。",
+     "py": "Cóng chūshēng qǐ, tā jiù zhù zài zhèr.",
+     "vi": "Từ khi sinh ra, anh ấy đã sống ở đây."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "从明天起来，我每天跑步。",
+     "zh": "从明天起，我每天跑步。",
+     "py": "Cóng míngtiān qǐ, wǒ měi tiān pǎobù.",
+     "vi": "Từ mai trở đi, ngày nào tôi cũng chạy bộ.",
+     "whyVi": "从……起 không có 来; 起来 là \"đứng dậy, bắt đầu\" khác."
+    }
+   ],
+   "contrast": []
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Ăn Tết ở nhà bạn",
+   "contextVi": "Tết Nguyên đán, A Lan đến nhà Tiểu Mỹ.",
+   "lines": [
+    {
+     "sp": "小美",
+     "zh": "阿兰，春节你怎样过节？",
+     "py": "Ā Lán, Chūnjié nǐ zěnyàng guòjié?",
+     "vi": "A Lan, Tết cậu đón Tết thế nào?"
+    },
+    {
+     "sp": "阿兰",
+     "zh": "我第一次在中国过春节，还不知道怎么过。",
+     "py": "Wǒ dì yī cì zài Zhōngguó guo Chūnjié, hái bù zhīdào zěnme guo.",
+     "vi": "Mình lần đầu ăn Tết ở Trung Quốc, vẫn chưa biết đón thế nào."
+    },
+    {
+     "sp": "小美",
+     "zh": "来我家吧！我们家每年都包饺子，大概有二三十个人。",
+     "py": "Lái wǒ jiā ba! Wǒmen jiā měi nián dōu bāo jiǎozi, dàgài yǒu èrsānshí ge rén.",
+     "vi": "Đến nhà mình đi! Nhà mình năm nào cũng gói sủi cảo, chừng hai ba chục người."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "这么多人！都是谁？",
+     "py": "Zhème duō rén! Dōu shì shéi?",
+     "vi": "Đông thế! Những ai vậy?"
+    },
+    {
+     "sp": "小美",
+     "zh": "叔叔、阿姨，还有他们的孩子。晚上我们还一起看联欢晚会。",
+     "py": "Shūshu, āyí, hái yǒu tāmen de háizi. Wǎnshang wǒmen hái yìqǐ kàn liánhuān wǎnhuì.",
+     "vi": "Chú, dì, còn có con của họ. Buổi tối nhà mình còn cùng xem chương trình liên hoan."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "太好了！我带点儿什么去？",
+     "py": "Tài hǎo le! Wǒ dài diǎnr shénme qù?",
+     "vi": "Tốt quá! Mình mang gì đến nhỉ?"
+    },
+    {
+     "sp": "小美",
+     "zh": "什么都不用带，买几瓶矿泉水就行。",
+     "py": "Shénme dōu búyòng dài, mǎi jǐ píng kuàngquánshuǐ jiù xíng.",
+     "vi": "Không cần mang gì cả, mua mấy chai nước khoáng là được."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "好。可是我还没包过饺子。",
+     "py": "Hǎo. Kěshì wǒ hái méi bāo guo jiǎozi.",
+     "vi": "Được. Nhưng mình chưa gói sủi cảo bao giờ."
+    },
+    {
+     "sp": "小美",
+     "zh": "没关系，只要你想学，我就教你。",
+     "py": "Méi guānxi, zhǐyào nǐ xiǎng xué, wǒ jiù jiāo nǐ.",
+     "vi": "Không sao, chỉ cần cậu muốn học là mình dạy cậu."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "中国的节日真多，可是我最喜欢春节。",
+     "py": "Zhōngguó de jiérì zhēn duō, kěshì wǒ zuì xǐhuan Chūnjié.",
+     "vi": "Ngày lễ ở Trung Quốc nhiều thật, nhưng mình thích Tết nhất."
+    }
+   ]
+  },
+  {
+   "titleVi": "Mục tiêu năm mới",
+   "contextVi": "Tối giao thừa, hai người nói chuyện.",
+   "lines": [
+    {
+     "sp": "阿兰",
+     "zh": "刚才阿姨给了我一个红包，我收到了很多礼物。",
+     "py": "Gāngcái āyí gěi le wǒ yí ge hóngbāo, wǒ shōudào le hěn duō lǐwù.",
+     "vi": "Lúc nãy dì cho mình một bao lì xì, mình nhận được nhiều quà lắm.",
+     "gl": [
+      [
+       "红包",
+       "hóngbāo",
+       "bao lì xì",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小美",
+     "zh": "春节就是这样。你饺子包得怎么样了？",
+     "py": "Chūnjié jiùshì zhèyàng. Nǐ jiǎozi bāo de zěnmeyàng le?",
+     "vi": "Tết là thế đấy. Sủi cảo cậu gói thế nào rồi?",
+     "gl": [
+      [
+       "就是",
+       "jiùshì",
+       "chính là",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "我刚刚学会了包饺子！我们包了七八十个。",
+     "py": "Wǒ gānggāng xuéhuì le bāo jiǎozi! Wǒmen bāo le qībāshí ge.",
+     "vi": "Mình vừa mới học được cách gói sủi cảo! Bọn mình gói bảy tám chục cái.",
+     "gl": [
+      [
+       "学会",
+       "xuéhuì",
+       "hội học thuật, hiệp hội chuyên ngành",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小美",
+     "zh": "太棒了！对了，你明年有什么目标？",
+     "py": "Tài bàng le! Duì le, nǐ míngnián yǒu shénme mùbiāo?",
+     "vi": "Tuyệt quá! À phải, sang năm cậu có mục tiêu gì?",
+     "gl": [
+      [
+       "棒",
+       "bàng",
+       "tuyệt vời",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "这个学期我要学完三级的课，从下个学期起开始学四级。",
+     "py": "Zhège xuéqī wǒ yào xué wán sān jí de kè, cóng xià ge xuéqī qǐ kāishǐ xué sì jí.",
+     "vi": "Học kỳ này mình phải học xong bài cấp 3, từ học kỳ sau bắt đầu học cấp 4.",
+     "gl": [
+      [
+       "级",
+       "jí",
+       "cấp, bậc, hạng",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "小美",
+     "zh": "只要坚持，就一定能完成。",
+     "py": "Zhǐyào jiānchí, jiù yídìng néng wánchéng.",
+     "vi": "Chỉ cần kiên trì là nhất định hoàn thành được."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "你呢？你不是明年就要毕业了吗？",
+     "py": "Nǐ ne? Nǐ bú shì míngnián jiù yào bìyè le ma?",
+     "vi": "Còn cậu? Chẳng phải sang năm cậu tốt nghiệp rồi sao?"
+    },
+    {
+     "sp": "小美",
+     "zh": "是啊。毕业以后，我想去南方发展。",
+     "py": "Shì a. Bìyè yǐhòu, wǒ xiǎng qù nánfāng fāzhǎn.",
+     "vi": "Đúng vậy. Tốt nghiệp xong, mình muốn vào miền Nam lập nghiệp."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Chúc bạn năm mới.",
+   "zh": "新年快乐！",
+   "py": "Xīnnián kuàilè!",
+   "vi": "Chúc mừng năm mới!"
+  },
+  {
+   "promptVi": "Khích lệ bạn kiên trì.",
+   "zh": "只要坚持，就一定能完成。",
+   "py": "Zhǐyào jiānchí, jiù yídìng néng wánchéng.",
+   "vi": "Chỉ cần kiên trì là nhất định hoàn thành được."
+  },
+  {
+   "promptVi": "Hỏi ai vừa gọi điện lúc nãy.",
+   "zh": "刚才的电话是谁打的？",
+   "py": "Gāngcái de diànhuà shì shéi dǎ de?",
+   "vi": "Cuộc điện thoại lúc nãy là ai gọi?"
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "只要___，就一定能完成。",
+   "frameVi": "只要……就……: chỉ cần … là ….",
+   "slots": [
+    {
+     "zh": "坚持",
+     "py": "Zhǐyào jiānchí, jiù yídìng néng wánchéng.",
+     "vi": "Chỉ cần kiên trì là nhất định hoàn thành được."
+    },
+    {
+     "zh": "努力",
+     "py": "Zhǐyào nǔlì, jiù yídìng néng wánchéng.",
+     "vi": "Chỉ cần cố gắng là nhất định hoàn thành được."
+    },
+    {
+     "zh": "大家一起做",
+     "py": "Zhǐyào dàjiā yìqǐ zuò, jiù yídìng néng wánchéng.",
+     "vi": "Chỉ cần mọi người cùng làm là nhất định hoàn thành được."
+    }
+   ]
+  },
+  {
+   "frameZh": "从___起，我每天跑步。",
+   "frameVi": "从……起: từ … trở đi.",
+   "slots": [
+    {
+     "zh": "明天",
+     "py": "Cóng míngtiān qǐ, wǒ měi tiān pǎobù.",
+     "vi": "Từ mai trở đi, ngày nào tôi cũng chạy bộ."
+    },
+    {
+     "zh": "下个月",
+     "py": "Cóng xià ge yuè qǐ, wǒ měi tiān pǎobù.",
+     "vi": "Từ tháng sau trở đi, ngày nào tôi cũng chạy bộ."
+    },
+    {
+     "zh": "这个学期",
+     "py": "Cóng zhège xuéqī qǐ, wǒ měi tiān pǎobù.",
+     "vi": "Từ học kỳ này trở đi, ngày nào tôi cũng chạy bộ."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "order",
+   "pieces": [
+    "包了",
+    "我们",
+    "七八十个",
+    "饺子"
+   ],
+   "zh": "我们包了七八十个饺子。",
+   "py": "Wǒmen bāo le qībāshí ge jiǎozi.",
+   "vi": "Chúng tôi gói bảy tám chục cái sủi cảo."
+  },
+  {
+   "kind": "order",
+   "pieces": [
+    "坚持",
+    "就能",
+    "完成目标",
+    "只要"
+   ],
+   "zh": "只要坚持，就能完成目标。",
+   "py": "Zhǐyào jiānchí, jiù néng wánchéng mùbiāo.",
+   "vi": "Chỉ cần kiên trì là hoàn thành được mục tiêu."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "___的电话是谁打的？",
+   "options": [
+    "刚才",
+    "刚刚"
+   ],
+   "correct": 0,
+   "zh": "刚才的电话是谁打的？",
+   "py": "Gāngcái de diànhuà shì shéi dǎ de?",
+   "vi": "Cuộc điện thoại lúc nãy là ai gọi?",
+   "whyVi": "Có 的 + danh từ: dùng 刚才."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "只要你来，我___很高兴。",
+   "options": [
+    "就",
+    "才"
+   ],
+   "correct": 0,
+   "zh": "只要你来，我就很高兴。",
+   "py": "Zhǐyào nǐ lái, wǒ jiù hěn gāoxìng.",
+   "vi": "Chỉ cần bạn đến là tôi vui rồi.",
+   "whyVi": "只要……就……"
+  },
+  {
+   "kind": "choose",
+   "gapZh": "从明天___，我每天跑步。",
+   "options": [
+    "起",
+    "起来"
+   ],
+   "correct": 0,
+   "zh": "从明天起，我每天跑步。",
+   "py": "Cóng míngtiān qǐ, wǒ měi tiān pǎobù.",
+   "vi": "Từ mai trở đi, ngày nào tôi cũng chạy bộ.",
+   "whyVi": "从……起."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Chỉ cần có thời gian là tôi đi thăm chú dì.",
+   "zh": "只要有时间，我就去看叔叔阿姨。",
+   "py": "Zhǐyào yǒu shíjiān, wǒ jiù qù kàn shūshu āyí.",
+   "vi": "Chỉ cần có thời gian là tôi đi thăm chú dì."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Tôi vừa mới học được cách gói sủi cảo.",
+   "zh": "我刚刚学会了包饺子。",
+   "py": "Wǒ gānggāng xuéhuì le bāo jiǎozi.",
+   "vi": "Tôi vừa mới học được cách gói sủi cảo.",
+   "gl": [
+    [
+     "学会",
+     "xuéhuì",
+     "hội học thuật, hiệp hội chuyên ngành",
+     6
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "qZh": "小美家过春节大概有多少人？",
+   "qPy": "Xiǎo Měi jiā guo Chūnjié dàgài yǒu duōshao rén?",
+   "zh": "大概二三十个人。",
+   "py": "Dàgài èrsānshí ge rén.",
+   "vi": "Chừng hai ba chục người."
+  },
+  {
+   "qZh": "阿兰她们包了多少个饺子？",
+   "qPy": "Ā Lán tāmen bāo le duōshao ge jiǎozi?",
+   "zh": "七八十个。",
+   "py": "Qībāshí ge.",
+   "vi": "Bảy tám chục cái."
+  },
+  {
+   "qZh": "阿兰从什么时候起开始学四级？",
+   "qPy": "Ā Lán cóng shénme shíhou qǐ kāishǐ xué sì jí?",
+   "qGl": [
+    [
+     "级",
+     "jí",
+     "cấp, bậc, hạng",
+     5
+    ]
+   ],
+   "zh": "从下个学期起。",
+   "py": "Cóng xià ge xuéqī qǐ.",
+   "vi": "Từ học kỳ sau."
+  }
+ ],
+ "reading": {
+  "titleVi": "Tôi đã học được cách gói sủi cảo",
+  "lines": [
+   {
+    "zh": "今年是我第一次在中国过春节。",
+    "py": "Jīnnián shì wǒ dì yī cì zài Zhōngguó guo Chūnjié.",
+    "vi": "Năm nay là lần đầu tôi ăn Tết ở Trung Quốc."
+   },
+   {
+    "zh": "小美的家里来了二三十个人，叔叔阿姨们一见面就聊了起来。",
+    "py": "Xiǎo Měi de jiā lǐ lái le èrsānshí ge rén, shūshu āyímen yí jiànmiàn jiù liáo le qǐlai.",
+    "vi": "Nhà Tiểu Mỹ có hai ba chục người đến, các chú các dì vừa gặp nhau là trò chuyện rôm rả."
+   },
+   {
+    "zh": "小美的叔叔是在北方出生的，他说过去过节的时候，家里总是很热闹。",
+    "py": "Xiǎo Měi de shūshu shì zài běifāng chūshēng de, tā shuō guòqu guòjié de shíhou, jiā lǐ zǒngshì hěn rènao.",
+    "vi": "Chú của Tiểu Mỹ sinh ra ở miền Bắc, chú nói ngày trước mỗi dịp lễ, nhà lúc nào cũng rất náo nhiệt.",
+    "gl": [
+     [
+      "热闹",
+      "rènao",
+      "náo nhiệt",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "小美的妈妈教我包饺子，开始我总包不好，不久就包得很好了。",
+    "py": "Xiǎo Měi de māma jiāo wǒ bāo jiǎozi, kāishǐ wǒ zǒng bāo bu hǎo, bùjiǔ jiù bāo de hěn hǎo le.",
+    "vi": "Mẹ Tiểu Mỹ dạy tôi gói sủi cảo, lúc đầu tôi cứ gói không đẹp, chẳng bao lâu đã gói rất đẹp."
+   },
+   {
+    "zh": "大家一边包饺子，一边说起过去一年发生的事。",
+    "py": "Dàjiā yìbiān bāo jiǎozi, yìbiān shuō qǐ guòqu yì nián fāshēng de shì.",
+    "vi": "Mọi người vừa gói sủi cảo vừa kể lại những chuyện đã xảy ra trong năm qua."
+   },
+   {
+    "zh": "我刚出发去中国的时候，什么都不懂。",
+    "py": "Wǒ gāng chūfā qù Zhōngguó de shíhou, shénme dōu bù dǒng.",
+    "vi": "Lúc tôi vừa lên đường sang Trung Quốc, tôi chẳng hiểu gì cả."
+   },
+   {
+    "zh": "现在，我不但学会了很多汉语，也懂得了怎样跟中国朋友一起生活。",
+    "py": "Xiànzài, wǒ búdàn xuéhuì le hěn duō Hànyǔ, yě dǒngde le zěnyàng gēn Zhōngguó péngyou yìqǐ shēnghuó.",
+    "vi": "Giờ đây, tôi không những học được nhiều tiếng Trung, mà còn hiểu được cách sống cùng bạn bè Trung Quốc.",
+    "gl": [
+     [
+      "学会",
+      "xuéhuì",
+      "hội học thuật, hiệp hội chuyên ngành",
+      6
+     ]
+    ]
+   },
+   {
+    "zh": "从明天起，我要定一个新的目标，然后一步一步地完成它。",
+    "py": "Cóng míngtiān qǐ, wǒ yào dìng yí ge xīn de mùbiāo, ránhòu yí bù yí bù de wánchéng tā.",
+    "vi": "Từ mai trở đi, tôi sẽ đặt một mục tiêu mới, rồi từng bước hoàn thành nó.",
+    "gl": [
+     [
+      "定",
+      "dìng",
+      "quyết định, ấn định",
+      4
+     ]
+    ]
+   }
+  ]
+ }
+}

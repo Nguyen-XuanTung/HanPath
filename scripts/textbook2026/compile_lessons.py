@@ -141,6 +141,9 @@ def _best_ruled(run: str, off: int, cut: set, inner: set):
                     continue
                 if w[0] in "一二" and i > 0 and run[i - 1] in "零十百千万":
                     continue
+                # After a numeral these are numbers, not adverbs (几千万 is 几 千 万), as in the sentence bank.
+                if w in ("十分", "千万", "万一") and i > 0 and run[i - 1] in "零一二三四五六七八九十百千万两几":
+                    continue
             cost = (1.0 if len(w) > 1 else 1.2) + 0.15 * co.LEVEL.get(w, 1)
             if best[i] + cost < best[j]:
                 best[j], back[j] = best[i] + cost, i
@@ -179,7 +182,7 @@ co.segment = segment_ruled
 
 
 # 不 inside a potential complement is neutral: 听不懂 tīng bu dǒng, 看不清楚 kàn bu qīngchu, 吃不完 chī bu wán.
-POTENTIAL_VERB = set("听看吃买找做走回坐拿搬用打写说记想睡起爬放修开关住等来去学读穿")
+POTENTIAL_VERB = set("听看吃买找做走回坐拿搬用打写说记想睡起爬放修开关住等来去学读穿离包跑进出猜醒带认")
 POTENTIAL_COMP = {"懂", "见", "完", "到", "了", "动", "清楚", "上", "下", "好", "出", "开", "起", "住", "惯", "着",
                   "下去", "下来", "上来", "上去", "回来", "回去", "过来", "进去", "出来", "出去", "起来"}
 _char_reading = co.char_reading
@@ -187,6 +190,12 @@ _char_reading = co.char_reading
 
 def char_reading_potential(tokens, k):
     w = tokens[k][0]
+    t = lambda i: tokens[i][0] if 0 <= i < len(tokens) else ""
+    # 一段一段地, 一个一个地: the second 一 is the numeral (yí duàn yí duàn), not 看一看's neutral yi, and 地 is de.
+    if w == "一" and t(k - 2) == "一" and t(k - 1) == t(k + 1):
+        return "yī"
+    if w == "地" and t(k - 4) == "一" and t(k - 2) == "一" and t(k - 3) == t(k - 1):
+        return "de"
     if w == "不" and 0 < k < len(tokens) - 1:
         prev, nxt = tokens[k - 1][0], tokens[k + 1][0]
         if prev and prev[-1] in POTENTIAL_VERB and nxt in POTENTIAL_COMP:

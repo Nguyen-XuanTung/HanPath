@@ -1,0 +1,593 @@
+{
+ "id": "nhsk2026-h3-17",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath",
+  "basis": "Từ và điểm ngôn ngữ của bài 17 sách 新HSK教程3 (2026); câu, hội thoại và bài đọc HanPath viết mới, không chép từ sách",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Học từ người khác",
+   "vocabIds": [
+    "v-894",
+    "v-761",
+    "v-662",
+    "v-830",
+    "v-555",
+    "v-570",
+    "v-326",
+    "v-816",
+    "v-582"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Kiên nhẫn",
+   "vocabIds": [
+    "v-1332",
+    "v-860",
+    "v-731",
+    "v-879",
+    "v-946",
+    "v-653",
+    "v-806",
+    "v-759",
+    "v-658"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Tìm câu trả lời",
+   "vocabIds": [
+    "v-523",
+    "v-550",
+    "v-948",
+    "v-818",
+    "v-682",
+    "v-622",
+    "v-980",
+    "v-1927",
+    "v-781"
+   ]
+  }
+ ],
+ "points": [
+  {
+   "n": 1,
+   "noteVi": "向 + hướng / người + động từ: \"về phía, hướng về, với\": 向前走, 向左拐, 向他学习 \"học hỏi anh ấy\", 向老师问好. Cụm 向 đứng trước động từ, không đặt sau như tiếng Việt \"học hỏi từ anh ấy\".",
+   "examples": [
+    {
+     "zh": "一直向前走，就到图书馆了。",
+     "py": "Yìzhí xiàng qián zǒu, jiù dào túshūguǎn le.",
+     "vi": "Cứ đi thẳng về phía trước là đến thư viện."
+    },
+    {
+     "zh": "我要多向认真的人学习。",
+     "py": "Wǒ yào duō xiàng rènzhēn de rén xuéxí.",
+     "vi": "Tôi phải học hỏi nhiều hơn từ những người chăm chỉ."
+    },
+    {
+     "zh": "他向我笑了笑。",
+     "py": "Tā xiàng wǒ xiào le xiào.",
+     "vi": "Anh ấy mỉm cười với tôi."
+    },
+    {
+     "zh": "请向你爸爸妈妈问好。",
+     "py": "Qǐng xiàng nǐ bàba māma wèn hǎo.",
+     "vi": "Cho tôi gửi lời hỏi thăm bố mẹ bạn."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "我要学习向他。",
+     "zh": "我要向他学习。",
+     "py": "Wǒ yào xiàng tā xuéxí.",
+     "vi": "Tôi phải học hỏi anh ấy.",
+     "whyVi": "Cụm 向 + người đứng trước động từ (学习)."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 2,
+   "noteVi": "不是……吗？: câu hỏi tu từ, người nói tin điều đó là đúng và ngạc nhiên hoặc muốn nhắc: 你不是去留学了吗？ \"Chẳng phải bạn đi du học rồi sao?\". Không dùng 是不是 cùng với 吗.",
+   "examples": [
+    {
+     "zh": "你不是去留学了吗？怎么回来了？",
+     "py": "Nǐ bú shì qù liúxué le ma? Zěnme huílai le?",
+     "vi": "Chẳng phải bạn đi du học rồi sao? Sao lại về rồi?"
+    },
+    {
+     "zh": "这不是你的词典吗？",
+     "py": "Zhè bú shì nǐ de cídiǎn ma?",
+     "vi": "Đây chẳng phải từ điển của bạn sao?"
+    },
+    {
+     "zh": "你不是说今天不来吗？",
+     "py": "Nǐ bú shì shuō jīntiān bù lái ma?",
+     "vi": "Chẳng phải bạn nói hôm nay không đến sao?"
+    },
+    {
+     "zh": "他不是很聪明吗？怎么这个问题回答不了？",
+     "py": "Tā bú shì hěn cōngming ma? Zěnme zhège wèntí huídá bu liǎo?",
+     "vi": "Chẳng phải anh ấy rất thông minh sao? Sao câu này lại không trả lời được?"
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "你是不是去留学了吗？",
+     "zh": "你不是去留学了吗？",
+     "py": "Nǐ bú shì qù liúxué le ma?",
+     "vi": "Chẳng phải bạn đi du học rồi sao?",
+     "whyVi": "是不是 đã là câu hỏi, không thêm 吗; câu tu từ dùng 不是……吗."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 3,
+   "noteVi": "Ý 1，更 + ý 2: ý sau mạnh hơn, quan trọng hơn ý trước: 他是我的老师，更是我的朋友. Hay gặp 更重要的是 \"quan trọng hơn là\", 更要 \"càng phải\".",
+   "examples": [
+    {
+     "zh": "他是我的老师，更是我的朋友。",
+     "py": "Tā shì wǒ de lǎoshī, gèng shì wǒ de péngyou.",
+     "vi": "Thầy ấy là thầy giáo của tôi, hơn thế còn là bạn của tôi."
+    },
+    {
+     "zh": "学汉语要多听，更要多说。",
+     "py": "Xué Hànyǔ yào duō tīng, gèng yào duō shuō.",
+     "vi": "Học tiếng Trung phải nghe nhiều, càng phải nói nhiều."
+    },
+    {
+     "zh": "这个方法很有用，更重要的是很容易。",
+     "py": "Zhège fāngfǎ hěn yǒuyòng, gèng zhòngyào de shì hěn róngyì.",
+     "vi": "Cách này rất hữu ích, quan trọng hơn là rất dễ."
+    }
+   ],
+   "wrong": [],
+   "contrast": [
+    {
+     "zh": "他比我更聪明。",
+     "py": "Tā bǐ wǒ gèng cōngming.",
+     "vi": "Anh ấy thông minh hơn tôi.",
+     "noteVi": "更 trong câu so sánh (bài 7) chỉ mức độ cao hơn; ở đây 更 nối ý sau mạnh hơn ý trước."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "noteVi": "只有 + điều kiện duy nhất，(chủ ngữ) + 才 + kết quả: \"chỉ có … mới …\", thiếu điều kiện đó thì không được. 只有 đi với 才; 只要 (bài 18) đi với 就.",
+   "examples": [
+    {
+     "zh": "只有多练习，才能说好汉语。",
+     "py": "Zhǐyǒu duō liànxí, cái néng shuō hǎo Hànyǔ.",
+     "vi": "Chỉ có luyện tập nhiều mới nói giỏi tiếng Trung được."
+    },
+    {
+     "zh": "只有认真查词典，才能真正明白这个词。",
+     "py": "Zhǐyǒu rènzhēn chá cídiǎn, cái néng zhēnzhèng míngbai zhège cí.",
+     "vi": "Chỉ có chăm chỉ tra từ điển mới thật sự hiểu từ này."
+    },
+    {
+     "zh": "只有爸爸妈妈同意，孩子才能去。",
+     "py": "Zhǐyǒu bàba māma tóngyì, háizi cái néng qù.",
+     "vi": "Chỉ khi bố mẹ đồng ý thì con mới được đi."
+    },
+    {
+     "zh": "只有你自己回答，老师才知道你懂没懂。",
+     "py": "Zhǐyǒu nǐ zìjǐ huídá, lǎoshī cái zhīdào nǐ dǒng méi dǒng.",
+     "vi": "Chỉ khi bạn tự trả lời, thầy mới biết bạn hiểu hay chưa."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "只有多练习，就能说好汉语。",
+     "zh": "只有多练习，才能说好汉语。",
+     "py": "Zhǐyǒu duō liànxí, cái néng shuō hǎo Hànyǔ.",
+     "vi": "Chỉ có luyện tập nhiều mới nói giỏi tiếng Trung được.",
+     "whyVi": "只有 đi với 才, không đi với 就."
+    }
+   ],
+   "contrast": []
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Bạn đã về nước",
+   "contextVi": "A Lan gặp lại anh Đại Vĩ, anh trai của Tiểu Mỹ.",
+   "lines": [
+    {
+     "sp": "阿兰",
+     "zh": "大伟，你不是去留学了吗？怎么回来了？",
+     "py": "Dà wěi, nǐ bú shì qù liúxué le ma? Zěnme huílai le?",
+     "vi": "Anh Đại Vĩ, chẳng phải anh đi du học rồi sao? Sao lại về rồi?"
+    },
+    {
+     "sp": "大伟",
+     "zh": "前天刚回来，放假了。",
+     "py": "Qiántiān gāng huílai, fàngjià le.",
+     "vi": "Hôm kia anh vừa về, được nghỉ rồi.",
+     "gl": [
+      [
+       "刚",
+       "gāng",
+       "vừa, vừa mới, mới",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "我给你打电话，你总是关机。",
+     "py": "Wǒ gěi nǐ dǎ diànhuà, nǐ zǒngshì guānjī.",
+     "vi": "Em gọi điện cho anh, lúc nào anh cũng tắt máy."
+    },
+    {
+     "sp": "大伟",
+     "zh": "对不起，在那个国家我换了手机。",
+     "py": "Duìbuqǐ, zài nàge guójiā wǒ huàn le shǒujī.",
+     "vi": "Xin lỗi, ở nước đó anh đổi điện thoại rồi."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "在国外学习容易吗？",
+     "py": "Zài guó wài xuéxí róngyì ma?",
+     "vi": "Học ở nước ngoài có dễ không?"
+    },
+    {
+     "sp": "大伟",
+     "zh": "不容易。开始的时候我常常听不懂，遇到难题就害怕。",
+     "py": "Bù róngyì. Kāishǐ de shíhou wǒ chángcháng tīng bu dǒng, yùdào nántí jiù hàipà.",
+     "vi": "Không dễ. Lúc đầu anh hay nghe không hiểu, gặp bài khó là sợ."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "后来呢？",
+     "py": "Hòulái ne?",
+     "vi": "Sau đó thì sao?"
+    },
+    {
+     "sp": "大伟",
+     "zh": "后来我发现，班上最聪明的同学每天都去图书馆查资料，我就向他学习。只有多问多查，才能真正学会。",
+     "py": "Hòulái wǒ fāxiàn, bān shàng zuì cōngming de tóngxué měi tiān dōu qù túshūguǎn chá zīliào, wǒ jiù xiàng tā xuéxí. Zhǐyǒu duō wèn duō chá, cái néng zhēnzhèng xuéhuì.",
+     "vi": "Sau đó anh phát hiện, bạn giỏi nhất lớp ngày nào cũng lên thư viện tra tài liệu, anh liền học theo bạn ấy. Chỉ có hỏi nhiều tra nhiều mới thật sự học được.",
+     "gl": [
+      [
+       "资料",
+       "zīliào",
+       "tài liệu",
+       4
+      ],
+      [
+       "学会",
+       "xuéhuì",
+       "hội học thuật, hiệp hội chuyên ngành",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "我同意。我也要多向认真的人学习。",
+     "py": "Wǒ tóngyì. Wǒ yě yào duō xiàng rènzhēn de rén xuéxí.",
+     "vi": "Em đồng ý. Em cũng phải học hỏi nhiều hơn từ những người chăm chỉ."
+    }
+   ]
+  },
+  {
+   "titleVi": "Đừng giận",
+   "contextVi": "Tiểu Mỹ đang giận em trai.",
+   "lines": [
+    {
+     "sp": "阿兰",
+     "zh": "小美，你怎么生气了？",
+     "py": "Xiǎo Měi, nǐ zěnme shēngqì le?",
+     "vi": "Tiểu Mỹ, sao cậu giận thế?"
+    },
+    {
+     "sp": "小美",
+     "zh": "我弟弟把屋子里弄得到处都是书，楼梯上也有。我说了他，他可一点儿也不听。",
+     "py": "Wǒ dìdi bǎ wūzi lǐ lòng de dàochù dōu shì shū, lóutī shàng yě yǒu. Wǒ shuō le tā, tā kě yìdiǎnr yě bù tīng.",
+     "vi": "Em trai mình bày sách khắp phòng, trên cầu thang cũng có. Mình nói nó, thế mà nó chẳng nghe chút nào.",
+     "gl": [
+      [
+       "弄",
+       "nòng",
+       "làm, xử lý, sửa sang",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "他还小，犯错是很常见的事。",
+     "py": "Tā hái xiǎo, fàn cuò shì hěn cháng jiàn de shì.",
+     "vi": "Em ấy còn nhỏ, mắc lỗi là chuyện rất thường gặp.",
+     "gl": [
+      [
+       "犯",
+       "fàn",
+       "phạm",
+       6
+      ]
+     ]
+    },
+    {
+     "sp": "小美",
+     "zh": "你说得对，我不应该这么生气。",
+     "py": "Nǐ shuō de duì, wǒ bù yīnggāi zhème shēngqì.",
+     "vi": "Cậu nói đúng, mình không nên giận như vậy."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "他认为看书很有用，这是好事啊。",
+     "py": "Tā rènwéi kàn shū hěn yǒuyòng, zhè shì hǎo shì a.",
+     "vi": "Em ấy cho rằng đọc sách rất có ích, đó là chuyện tốt mà."
+    },
+    {
+     "sp": "小美",
+     "zh": "是啊。他在看一本有关方向的书，比如怎么用地图找路。",
+     "py": "Shì a. Tā zài kàn yì běn yǒuguān fāngxiàng de shū, bǐrú zěnme yòng dìtú zhǎo lù.",
+     "vi": "Đúng vậy. Nó đang đọc một cuốn sách liên quan đến phương hướng, chẳng hạn cách dùng bản đồ tìm đường."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "那你别管他了，让他继续看吧。",
+     "py": "Nà nǐ bié guǎn tā le, ràng tā jìxù kàn ba.",
+     "vi": "Thế cậu đừng quản em ấy nữa, để em ấy đọc tiếp đi.",
+     "gl": [
+      [
+       "管",
+       "guǎn",
+       "quản lý, trông coi, lo liệu",
+       4
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Gặp người tưởng đã đi xa, bạn ngạc nhiên.",
+   "zh": "你不是去留学了吗？",
+   "py": "Nǐ bú shì qù liúxué le ma?",
+   "vi": "Chẳng phải bạn đi du học rồi sao?"
+  },
+  {
+   "promptVi": "Khuyên bạn đừng giận.",
+   "zh": "别生气了，这是很常见的事。",
+   "py": "Bié shēngqì le, zhè shì hěn cháng jiàn de shì.",
+   "vi": "Đừng giận nữa, chuyện này thường gặp mà."
+  },
+  {
+   "promptVi": "Bạn nói muốn học hỏi bạn mình.",
+   "zh": "我要多向你学习。",
+   "py": "Wǒ yào duō xiàng nǐ xuéxí.",
+   "vi": "Mình phải học hỏi bạn nhiều hơn."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "只有___，才能说好汉语。",
+   "frameVi": "只有……才……: điều kiện duy nhất.",
+   "slots": [
+    {
+     "zh": "多练习",
+     "py": "Zhǐyǒu duō liànxí, cái néng shuō hǎo Hànyǔ.",
+     "vi": "Chỉ có luyện tập nhiều mới nói giỏi tiếng Trung được."
+    },
+    {
+     "zh": "多跟中国人聊天儿",
+     "py": "Zhǐyǒu duō gēn Zhōngguó rén liáotiānr, cái néng shuō hǎo Hànyǔ.",
+     "vi": "Chỉ có trò chuyện nhiều với người Trung Quốc mới nói giỏi tiếng Trung được."
+    },
+    {
+     "zh": "每天坚持",
+     "py": "Zhǐyǒu měi tiān jiānchí, cái néng shuō hǎo Hànyǔ.",
+     "vi": "Chỉ có ngày nào cũng kiên trì mới nói giỏi tiếng Trung được.",
+     "gl": [
+      [
+       "坚持",
+       "jiānchí",
+       "kiên trì",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "frameZh": "你不是___吗？",
+   "frameVi": "不是……吗: hỏi tu từ.",
+   "slots": [
+    {
+     "zh": "去留学了",
+     "py": "Nǐ bú shì qù liúxué le ma?",
+     "vi": "Chẳng phải bạn đi du học rồi sao?"
+    },
+    {
+     "zh": "说今天不来",
+     "py": "Nǐ bú shì shuō jīntiān bù lái ma?",
+     "vi": "Chẳng phải bạn nói hôm nay không đến sao?"
+    },
+    {
+     "zh": "喜欢看书",
+     "py": "Nǐ bú shì xǐhuan kàn shū ma?",
+     "vi": "Chẳng phải bạn thích đọc sách sao?"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "order",
+   "pieces": [
+    "学习",
+    "多",
+    "我要",
+    "向认真的人"
+   ],
+   "zh": "我要多向认真的人学习。",
+   "py": "Wǒ yào duō xiàng rènzhēn de rén xuéxí.",
+   "vi": "Tôi phải học hỏi nhiều hơn từ những người chăm chỉ."
+  },
+  {
+   "kind": "order",
+   "pieces": [
+    "说好",
+    "才能",
+    "汉语",
+    "只有多练习"
+   ],
+   "zh": "只有多练习，才能说好汉语。",
+   "py": "Zhǐyǒu duō liànxí, cái néng shuō hǎo Hànyǔ.",
+   "vi": "Chỉ có luyện tập nhiều mới nói giỏi tiếng Trung được."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "只有多练习，___能说好汉语。",
+   "options": [
+    "才",
+    "就"
+   ],
+   "correct": 0,
+   "zh": "只有多练习，才能说好汉语。",
+   "py": "Zhǐyǒu duō liànxí, cái néng shuō hǎo Hànyǔ.",
+   "vi": "Chỉ có luyện tập nhiều mới nói giỏi tiếng Trung được.",
+   "whyVi": "只有……才……"
+  },
+  {
+   "kind": "choose",
+   "gapZh": "你___去留学了吗？",
+   "options": [
+    "不是",
+    "是不是"
+   ],
+   "correct": 0,
+   "zh": "你不是去留学了吗？",
+   "py": "Nǐ bú shì qù liúxué le ma?",
+   "vi": "Chẳng phải bạn đi du học rồi sao?",
+   "whyVi": "Câu tu từ: 不是……吗."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "一直___前走，就到了。",
+   "options": [
+    "向",
+    "在"
+   ],
+   "correct": 0,
+   "zh": "一直向前走，就到了。",
+   "py": "Yìzhí xiàng qián zǒu, jiù dào le.",
+   "vi": "Cứ đi thẳng về phía trước là đến.",
+   "whyVi": "向 + hướng + động từ."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Mắc lỗi là chuyện rất thường gặp.",
+   "zh": "犯错是很常见的事。",
+   "py": "Fàn cuò shì hěn cháng jiàn de shì.",
+   "vi": "Mắc lỗi là chuyện rất thường gặp.",
+   "gl": [
+    [
+     "犯",
+     "fàn",
+     "phạm",
+     6
+    ]
+   ]
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Thầy ấy là thầy giáo của tôi, hơn thế còn là bạn của tôi.",
+   "zh": "他是我的老师，更是我的朋友。",
+   "py": "Tā shì wǒ de lǎoshī, gèng shì wǒ de péngyou.",
+   "vi": "Thầy ấy là thầy giáo của tôi, hơn thế còn là bạn của tôi."
+  }
+ ],
+ "questions": [
+  {
+   "qZh": "大伟为什么总是关机？",
+   "qPy": "Dà wěi wèi shénme zǒngshì guānjī?",
+   "zh": "因为他在那个国家换了手机。",
+   "py": "Yīnwèi tā zài nàge guójiā huàn le shǒujī.",
+   "vi": "Vì ở nước đó anh ấy đổi điện thoại rồi."
+  },
+  {
+   "qZh": "大伟向谁学习？",
+   "qPy": "Dà wěi xiàng shéi xuéxí?",
+   "zh": "向班上最聪明、最认真的同学学习。",
+   "py": "Xiàng bān shàng zuì cōngming, zuì rènzhēn de tóngxué xuéxí.",
+   "vi": "Học theo bạn giỏi nhất, chăm chỉ nhất lớp."
+  },
+  {
+   "qZh": "小美为什么生气？",
+   "qPy": "Xiǎo Měi wèi shénme shēngqì?",
+   "zh": "因为弟弟把屋子里弄得到处都是书。",
+   "py": "Yīnwèi dìdi bǎ wūzi lǐ lòng de dàochù dōu shì shū.",
+   "vi": "Vì em trai bày sách khắp phòng.",
+   "gl": [
+    [
+     "弄",
+     "nòng",
+     "làm, xử lý, sửa sang",
+     4
+    ]
+   ]
+  }
+ ],
+ "reading": {
+  "titleVi": "Học hỏi người khác",
+  "lines": [
+   {
+    "zh": "我认为，每个人都有可以学习的地方。",
+    "py": "Wǒ rènwéi, měi ge rén dōu yǒu kěyǐ xuéxí de dìfang.",
+    "vi": "Tôi cho rằng, ai cũng có điểm đáng học hỏi."
+   },
+   {
+    "zh": "大伟去国外留学以后，遇到了很多难题，比如听不懂课，不认识路。",
+    "py": "Dà wěi qù guó wài liúxué yǐhòu, yùdào le hěn duō nántí, bǐrú tīng bu dǒng kè, bú rènshi lù.",
+    "vi": "Sau khi Đại Vĩ ra nước ngoài du học, anh ấy gặp rất nhiều khó khăn, chẳng hạn nghe giảng không hiểu, không biết đường."
+   },
+   {
+    "zh": "他没有害怕，而是向身边的同学学习。",
+    "py": "Tā méiyǒu hàipà, ér shì xiàng shēnbiān de tóngxué xuéxí.",
+    "vi": "Anh ấy không sợ, mà học hỏi các bạn bên cạnh.",
+    "gl": [
+     [
+      "而",
+      "ér",
+      "nhưng, mà, còn",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "他发现，聪明的人很多，可是认真的人更少，也更了不起。",
+    "py": "Tā fāxiàn, cōngming de rén hěn duō, kěshì rènzhēn de rén gèng shǎo, yě gèng liǎobuqǐ.",
+    "vi": "Anh ấy phát hiện, người thông minh thì nhiều, nhưng người chăm chỉ thì ít hơn, cũng đáng nể hơn.",
+    "gl": [
+     [
+      "了不起",
+      "liǎobuqǐ",
+      "phi thường",
+      5
+     ]
+    ]
+   },
+   {
+    "zh": "遇到不明白的问题，他就去查书，或者回答老师的问题。",
+    "py": "Yùdào bù míngbai de wèntí, tā jiù qù chá shū, huòzhě huídá lǎoshī de wèntí.",
+    "vi": "Gặp câu hỏi không hiểu, anh ấy liền đi tra sách, hoặc trả lời câu hỏi của thầy."
+   },
+   {
+    "zh": "只有一步一步地走，才能找到自己的方向。",
+    "py": "Zhǐyǒu yí bù yí bù de zǒu, cái néng zhǎo dào zìjǐ de fāngxiàng.",
+    "vi": "Chỉ có đi từng bước một mới tìm được hướng đi của mình."
+   }
+  ]
+ }
+}

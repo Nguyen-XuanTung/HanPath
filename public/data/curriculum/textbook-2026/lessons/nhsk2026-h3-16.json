@@ -1,0 +1,648 @@
+{
+ "id": "nhsk2026-h3-16",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath",
+  "basis": "Từ và điểm ngôn ngữ của bài 16 sách 新HSK教程3 (2026); câu, hội thoại và bài đọc HanPath viết mới, không chép từ sách",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Đi vườn thú",
+   "vocabIds": [
+    "v-963",
+    "v-733",
+    "v-471",
+    "v-705",
+    "v-971",
+    "v-665",
+    "v-815",
+    "v-986",
+    "v-604"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Gấu trúc",
+   "vocabIds": [
+    "v-603",
+    "v-576",
+    "v-798",
+    "v-799",
+    "v-3539",
+    "v-4108",
+    "v-1598",
+    "v-5132",
+    "v-656"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Ăn no và dáng vẻ",
+   "vocabIds": [
+    "v-515",
+    "v-967",
+    "v-995",
+    "v-826",
+    "v-513",
+    "v-750",
+    "v-574",
+    "v-886"
+   ]
+  }
+ ],
+ "points": [
+  {
+   "n": 1,
+   "noteVi": "一会儿 A，一会儿 B: \"lúc thì A, lúc thì B\", hai việc hay trạng thái thay nhau, không cùng lúc. Khác 一边……一边…… (bài 13) là hai việc làm cùng một lúc.",
+   "examples": [
+    {
+     "zh": "大熊猫一会儿吃竹子，一会儿睡觉。",
+     "py": "Dàxióngmāo yíhuìr chī zhúzi, yíhuìr shuìjiào.",
+     "vi": "Gấu trúc lúc thì ăn tre, lúc thì ngủ."
+    },
+    {
+     "zh": "这几天天气一会儿冷，一会儿热。",
+     "py": "Zhè jǐ tiān tiānqì yíhuìr lěng, yíhuìr rè.",
+     "vi": "Mấy hôm nay trời lúc lạnh lúc nóng."
+    },
+    {
+     "zh": "孩子一会儿哭，一会儿笑。",
+     "py": "Háizi yíhuìr kū, yíhuìr xiào.",
+     "vi": "Đứa bé lúc khóc lúc cười.",
+     "gl": [
+      [
+       "哭",
+       "kū",
+       "khóc",
+       3
+      ]
+     ]
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "大熊猫一边吃竹子，一边睡觉。",
+     "zh": "大熊猫一会儿吃竹子，一会儿睡觉。",
+     "py": "Dàxióngmāo yíhuìr chī zhúzi, yíhuìr shuìjiào.",
+     "vi": "Gấu trúc lúc thì ăn tre, lúc thì ngủ.",
+     "whyVi": "Ăn và ngủ không thể cùng lúc, chúng thay nhau: dùng 一会儿……一会儿……"
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 2,
+   "noteVi": "关于 + chủ đề: \"về…\". Đứng đầu câu: 关于这个问题，…; hoặc làm định ngữ: 关于 + chủ đề + 的 + danh từ (一本关于动物的书). Không đặt cụm 关于 sau danh từ như tiếng Việt \"cuốn sách về gấu trúc\".",
+   "examples": [
+    {
+     "zh": "关于大熊猫，我知道得不多。",
+     "py": "Guānyú dàxióngmāo, wǒ zhīdào de bù duō.",
+     "vi": "Về gấu trúc, tôi biết không nhiều."
+    },
+    {
+     "zh": "我看了一本关于动物的书。",
+     "py": "Wǒ kàn le yì běn guānyú dòngwù de shū.",
+     "vi": "Tôi đọc một cuốn sách về động vật."
+    },
+    {
+     "zh": "关于这件事，我们明天再说吧。",
+     "py": "Guānyú zhè jiàn shì, wǒmen míngtiān zàishuō ba.",
+     "vi": "Về việc này, mai chúng ta nói tiếp nhé.",
+     "gl": [
+      [
+       "再说",
+       "zàishuō",
+       "để sau hãy tính, bàn sau",
+       4
+      ]
+     ]
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "我看了一本书关于大熊猫。",
+     "zh": "我看了一本关于大熊猫的书。",
+     "py": "Wǒ kàn le yì běn guānyú dàxióngmāo de shū.",
+     "vi": "Tôi đọc một cuốn sách về gấu trúc.",
+     "whyVi": "Cụm 关于……的 đứng trước danh từ (书)."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 3,
+   "noteVi": "一般来说，+ điều thường đúng: \"nói chung, thông thường\". Nói quy luật, thói quen, không dùng cho một việc cụ thể sắp làm.",
+   "examples": [
+    {
+     "zh": "一般来说，大熊猫每天要吃很多竹子。",
+     "py": "Yìbān lái shuō, dàxióngmāo měi tiān yào chī hěn duō zhúzi.",
+     "vi": "Nói chung, gấu trúc mỗi ngày phải ăn rất nhiều tre."
+    },
+    {
+     "zh": "一般来说，周末动物园的人很多。",
+     "py": "Yìbān lái shuō, zhōumò dòngwùyuán de rén hěn duō.",
+     "vi": "Thông thường, cuối tuần vườn thú rất đông người."
+    },
+    {
+     "zh": "一般来说，大人比孩子睡得少。",
+     "py": "Yìbān lái shuō, dàren bǐ háizi shuì de shǎo.",
+     "vi": "Nói chung, người lớn ngủ ít hơn trẻ con."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "一般来说，我明天去动物园。",
+     "zh": "一般来说，我周末去动物园。",
+     "py": "Yìbān lái shuō, wǒ zhōumò qù dòngwùyuán.",
+     "vi": "Thông thường, cuối tuần tôi đi vườn thú.",
+     "whyVi": "一般来说 nói thói quen, quy luật, không dùng cho một việc cụ thể (明天)."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 4,
+   "noteVi": "A + 比 + B + 早 / 晚 / 多 / 少 + động từ + số lượng: A hơn B bao nhiêu. 早, 晚, 多, 少 đứng trước động từ; số lượng đứng sau động từ.",
+   "examples": [
+    {
+     "zh": "我比你早到了十分钟。",
+     "py": "Wǒ bǐ nǐ zǎo dào le shí fēnzhōng.",
+     "vi": "Tôi đến sớm hơn bạn mười phút."
+    },
+    {
+     "zh": "今天比昨天多来了一千个游客。",
+     "py": "Jīntiān bǐ zuótiān duō lái le yì qiān ge yóukè.",
+     "vi": "Hôm nay du khách đến nhiều hơn hôm qua một nghìn người."
+    },
+    {
+     "zh": "弟弟比哥哥少吃了一碗饭。",
+     "py": "Dìdi bǐ gēge shǎo chī le yì wǎn fàn.",
+     "vi": "Em trai ăn ít hơn anh trai một bát cơm."
+    },
+    {
+     "zh": "他比我晚来了半个小时。",
+     "py": "Tā bǐ wǒ wǎn lái le bàn ge xiǎoshí.",
+     "vi": "Anh ấy đến muộn hơn tôi nửa tiếng."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "他比我来早十分钟。",
+     "zh": "他比我早来十分钟。",
+     "py": "Tā bǐ wǒ zǎo lái shí fēnzhōng.",
+     "vi": "Anh ấy đến sớm hơn tôi mười phút.",
+     "whyVi": "早 đứng trước động từ (来), số lượng đứng sau."
+    }
+   ],
+   "contrast": []
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Đi xem gấu trúc",
+   "contextVi": "Cuối tuần, A Lan và Tiểu Mỹ đến vườn thú.",
+   "lines": [
+    {
+     "sp": "小美",
+     "zh": "阿兰，周末动物园的人真多！",
+     "py": "Ā Lán, zhōumò dòngwùyuán de rén zhēn duō!",
+     "vi": "A Lan, cuối tuần vườn thú đông người thật!"
+    },
+    {
+     "sp": "阿兰",
+     "zh": "一般来说，周末人都很多。我们先去看大熊猫吧。",
+     "py": "Yìbān lái shuō, zhōumò rén dōu hěn duō. Wǒmen xiān qù kàn dàxióngmāo ba.",
+     "vi": "Thông thường cuối tuần đều đông. Mình đi xem gấu trúc trước đi."
+    },
+    {
+     "sp": "小美",
+     "zh": "你看，那只大熊猫一会儿吃竹子，一会儿睡觉。",
+     "py": "Nǐ kàn, nà zhī dàxióngmāo yíhuìr chī zhúzi, yíhuìr shuìjiào.",
+     "vi": "Cậu xem, con gấu trúc kia lúc thì ăn tre, lúc thì ngủ."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "太可爱了！它身上有点儿脏，好像一个大孩子。",
+     "py": "Tài kě'ài le! Tā shēn shàng yǒudiǎnr zāng, hǎoxiàng yí ge dà háizi.",
+     "vi": "Đáng yêu quá! Người nó hơi bẩn, giống một đứa trẻ to xác.",
+     "gl": [
+      [
+       "身",
+       "shēn",
+       "cơ thể, thân thể, bản thân",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小美",
+     "zh": "照顾它的叔叔来了，它马上跑了过去。",
+     "py": "Zhàogù tā de shūshu lái le, tā mǎshàng pǎo le guòqu.",
+     "vi": "Chú chăm sóc nó đến rồi, nó chạy ngay lại.",
+     "gl": [
+      [
+       "叔叔",
+       "shūshu",
+       "chú",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "真奇怪，它认得照顾它的人吗？",
+     "py": "Zhēn qíguài, tā rènde zhàogù tā de rén ma?",
+     "vi": "Lạ thật, nó nhận ra người chăm sóc nó à?"
+    },
+    {
+     "sp": "小美",
+     "zh": "当然认得。其实大熊猫很聪明。",
+     "py": "Dāngrán rènde. Qíshí dàxióngmāo hěn cōngming.",
+     "vi": "Tất nhiên nhận ra. Thực ra gấu trúc rất thông minh.",
+     "gl": [
+      [
+       "聪明",
+       "cōngming",
+       "thông minh, lanh lợi, sáng dạ",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "我听说有的大熊猫出国了，去了别的国家。",
+     "py": "Wǒ tīngshuō yǒude dàxióngmāo chūguó le, qù le biéde guójiā.",
+     "vi": "Mình nghe nói có những con gấu trúc đã ra nước ngoài, đến các nước khác.",
+     "gl": [
+      [
+       "国家",
+       "guójiā",
+       "quốc gia, đất nước, nhà nước",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小美",
+     "zh": "是啊，全世界的人都喜爱大熊猫。",
+     "py": "Shì a, quán shìjiè de rén dōu xǐ'ài dàxióngmāo.",
+     "vi": "Đúng vậy, người trên khắp thế giới đều yêu thích gấu trúc."
+    }
+   ]
+  },
+  {
+   "titleVi": "Hỏi về gấu trúc",
+   "contextVi": "Ở khu gấu trúc, A Lan hỏi chú chăm sóc.",
+   "lines": [
+    {
+     "sp": "阿兰",
+     "zh": "叔叔，大熊猫一天吃多少竹子？",
+     "py": "Shūshu, dàxióngmāo yì tiān chī duōshao zhúzi?",
+     "vi": "Chú ơi, gấu trúc một ngày ăn bao nhiêu tre ạ?",
+     "gl": [
+      [
+       "叔叔",
+       "shūshu",
+       "chú",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "叔叔",
+     "zh": "一般来说，一天要吃十几公斤。",
+     "py": "Yìbān lái shuō, yì tiān yào chī shí jǐ gōngjīn.",
+     "vi": "Nói chung, một ngày phải ăn mười mấy ký."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "它吃饱了就睡觉吗？",
+     "py": "Tā chī bǎo le jiù shuìjiào ma?",
+     "vi": "Nó ăn no là ngủ ạ?"
+    },
+    {
+     "sp": "叔叔",
+     "zh": "对。你看，它张着嘴，睡了半天了。",
+     "py": "Duì. Nǐ kàn, tā zhāng zhe zuǐ, shuì le bàntiān le.",
+     "vi": "Đúng. Cháu xem, nó há miệng ngủ cả buổi rồi."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "它的脸白白的，脚黑黑的，真好看。",
+     "py": "Tā de liǎn báibái de, jiǎo hēi hēi de, zhēn hǎokàn.",
+     "vi": "Mặt nó trắng trắng, chân đen đen, đẹp thật.",
+     "gl": [
+      [
+       "白白",
+       "báibái",
+       "uổng công, vô ích, hoài công",
+       6
+      ],
+      [
+       "黑",
+       "hēi",
+       "đen, màu đen",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "叔叔",
+     "zh": "那只小的是它的孩子，比它晚出生了八年，现在还离不开妈妈身边。",
+     "py": "Nà zhī xiǎo de shì tā de háizi, bǐ tā wǎn chūshēng le bā nián, xiànzài hái lí bu kāi māma shēnbiān.",
+     "vi": "Con nhỏ kia là con của nó, sinh sau nó tám năm, giờ vẫn chưa rời mẹ được.",
+     "gl": [
+      [
+       "出生",
+       "chūshēng",
+       "được sinh ra, chào đời",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "野生的大熊猫多吗？",
+     "py": "Yěshēng de dàxióngmāo duō ma?",
+     "vi": "Gấu trúc hoang dã có nhiều không ạ?"
+    },
+    {
+     "sp": "叔叔",
+     "zh": "不多。大熊猫是中国的国宝，大人和孩子都应该保护它们。",
+     "py": "Bù duō. Dàxióngmāo shì Zhōngguó de guóbǎo, dàren hé háizi dōu yīnggāi bǎohù tāmen.",
+     "vi": "Không nhiều. Gấu trúc là quốc bảo của Trung Quốc, người lớn và trẻ con đều nên bảo vệ chúng.",
+     "gl": [
+      [
+       "保护",
+       "bǎohù",
+       "bảo vệ",
+       4
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Khen một con vật đáng yêu.",
+   "zh": "它太可爱了！",
+   "py": "Tā tài kě'ài le!",
+   "vi": "Nó đáng yêu quá!"
+  },
+  {
+   "promptVi": "Bạn thấy chuyện lạ.",
+   "zh": "真奇怪！",
+   "py": "Zhēn qíguài!",
+   "vi": "Lạ thật!"
+  },
+  {
+   "promptVi": "Hỏi một con vật ăn gì.",
+   "zh": "它一般吃什么？",
+   "py": "Tā yìbān chī shénme?",
+   "vi": "Nó thường ăn gì?"
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "他一会儿看书，一会儿___。",
+   "frameVi": "一会儿 A，一会儿 B: thay nhau.",
+   "slots": [
+    {
+     "zh": "听音乐",
+     "py": "Tā yíhuìr kàn shū, yíhuìr tīng yīnyuè.",
+     "vi": "Anh ấy lúc đọc sách, lúc nghe nhạc."
+    },
+    {
+     "zh": "睡觉",
+     "py": "Tā yíhuìr kàn shū, yíhuìr shuìjiào.",
+     "vi": "Anh ấy lúc đọc sách, lúc ngủ."
+    },
+    {
+     "zh": "玩手机",
+     "py": "Tā yíhuìr kàn shū, yíhuìr wán shǒujī.",
+     "vi": "Anh ấy lúc đọc sách, lúc chơi điện thoại."
+    }
+   ]
+  },
+  {
+   "frameZh": "我看了一本关于___的书。",
+   "frameVi": "关于 + chủ đề + 的 + danh từ.",
+   "slots": [
+    {
+     "zh": "动物",
+     "py": "Wǒ kàn le yì běn guānyú dòngwù de shū.",
+     "vi": "Tôi đọc một cuốn sách về động vật."
+    },
+    {
+     "zh": "中国历史",
+     "py": "Wǒ kàn le yì běn guānyú Zhōngguó lìshǐ de shū.",
+     "vi": "Tôi đọc một cuốn sách về lịch sử Trung Quốc."
+    },
+    {
+     "zh": "大熊猫",
+     "py": "Wǒ kàn le yì běn guānyú dàxióngmāo de shū.",
+     "vi": "Tôi đọc một cuốn sách về gấu trúc."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "order",
+   "pieces": [
+    "十分钟",
+    "早到了",
+    "比你",
+    "我"
+   ],
+   "zh": "我比你早到了十分钟。",
+   "py": "Wǒ bǐ nǐ zǎo dào le shí fēnzhōng.",
+   "vi": "Tôi đến sớm hơn bạn mười phút."
+  },
+  {
+   "kind": "order",
+   "pieces": [
+    "书",
+    "一本",
+    "关于动物的",
+    "我看了"
+   ],
+   "zh": "我看了一本关于动物的书。",
+   "py": "Wǒ kàn le yì běn guānyú dòngwù de shū.",
+   "vi": "Tôi đọc một cuốn sách về động vật."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "大熊猫一会儿吃竹子，___睡觉。",
+   "options": [
+    "一会儿",
+    "一边"
+   ],
+   "correct": 0,
+   "zh": "大熊猫一会儿吃竹子，一会儿睡觉。",
+   "py": "Dàxióngmāo yíhuìr chī zhúzi, yíhuìr shuìjiào.",
+   "vi": "Gấu trúc lúc thì ăn tre, lúc thì ngủ.",
+   "whyVi": "Hai việc thay nhau: 一会儿……一会儿……"
+  },
+  {
+   "kind": "choose",
+   "gapZh": "___来说，周末动物园的人很多。",
+   "options": [
+    "一般",
+    "关于"
+   ],
+   "correct": 0,
+   "zh": "一般来说，周末动物园的人很多。",
+   "py": "Yìbān lái shuō, zhōumò dòngwùyuán de rén hěn duō.",
+   "vi": "Thông thường, cuối tuần vườn thú rất đông người.",
+   "whyVi": "一般来说: nói chung."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "他比我___来了半个小时。",
+   "options": [
+    "晚",
+    "很晚"
+   ],
+   "correct": 0,
+   "zh": "他比我晚来了半个小时。",
+   "py": "Tā bǐ wǒ wǎn lái le bàn ge xiǎoshí.",
+   "vi": "Anh ấy đến muộn hơn tôi nửa tiếng.",
+   "whyVi": "比 + 晚 + động từ + số lượng."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Về việc này, mai chúng ta nói tiếp nhé.",
+   "zh": "关于这件事，我们明天再说吧。",
+   "py": "Guānyú zhè jiàn shì, wǒmen míngtiān zàishuō ba.",
+   "vi": "Về việc này, mai chúng ta nói tiếp nhé.",
+   "gl": [
+    [
+     "再说",
+     "zàishuō",
+     "để sau hãy tính, bàn sau",
+     4
+    ]
+   ]
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Thực ra gấu trúc rất thông minh.",
+   "zh": "其实大熊猫很聪明。",
+   "py": "Qíshí dàxióngmāo hěn cōngming.",
+   "vi": "Thực ra gấu trúc rất thông minh.",
+   "gl": [
+    [
+     "聪明",
+     "cōngming",
+     "thông minh, lanh lợi, sáng dạ",
+     3
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "qZh": "大熊猫一天吃多少竹子？",
+   "qPy": "Dàxióngmāo yì tiān chī duōshao zhúzi?",
+   "zh": "十几公斤。",
+   "py": "Shí jǐ gōngjīn.",
+   "vi": "Mười mấy ký."
+  },
+  {
+   "qZh": "大熊猫认得照顾它的人吗？",
+   "qPy": "Dàxióngmāo rènde zhàogù tā de rén ma?",
+   "zh": "认得。",
+   "py": "Rènde.",
+   "vi": "Có, nhận ra."
+  },
+  {
+   "qZh": "大熊猫的脸是什么颜色的？",
+   "qPy": "Dàxióngmāo de liǎn shì shénme yánsè de?",
+   "zh": "是白的。",
+   "py": "Shì bái de.",
+   "vi": "Màu trắng.",
+   "gl": [
+    [
+     "白",
+     "bái",
+     "trắng, trống không",
+     5
+    ]
+   ]
+  }
+ ],
+ "reading": {
+  "titleVi": "Gấu trúc",
+  "lines": [
+   {
+    "zh": "大熊猫是中国的国宝，全世界的人都很喜爱它。",
+    "py": "Dàxióngmāo shì Zhōngguó de guóbǎo, quán shìjiè de rén dōu hěn xǐ'ài tā.",
+    "vi": "Gấu trúc là quốc bảo của Trung Quốc, người trên khắp thế giới đều rất yêu thích nó."
+   },
+   {
+    "zh": "它的脸是白的，眼睛和脚是黑的，看起来非常可爱。",
+    "py": "Tā de liǎn shì bái de, yǎnjing hé jiǎo shì hēi de, kàn qǐlai fēicháng kě'ài.",
+    "vi": "Mặt nó màu trắng, mắt và chân màu đen, trông vô cùng đáng yêu.",
+    "gl": [
+     [
+      "白",
+      "bái",
+      "trắng, trống không",
+      5
+     ],
+     [
+      "黑",
+      "hēi",
+      "đen, màu đen",
+      5
+     ]
+    ]
+   },
+   {
+    "zh": "关于大熊猫，有一件事很多人不知道：它们每天要吃十几公斤竹子。",
+    "py": "Guānyú dàxióngmāo, yǒu yí jiàn shì hěn duō rén bù zhīdào: tāmen měi tiān yào chī shí jǐ gōngjīn zhúzi.",
+    "vi": "Về gấu trúc, có một chuyện nhiều người không biết: mỗi ngày chúng phải ăn mười mấy ký tre."
+   },
+   {
+    "zh": "一般来说，大熊猫一会儿吃，一会儿睡，一天睡十个小时以上。",
+    "py": "Yìbān lái shuō, dàxióngmāo yíhuìr chī, yíhuìr shuì, yì tiān shuì shí ge xiǎoshí yǐshàng.",
+    "vi": "Thông thường, gấu trúc lúc ăn lúc ngủ, một ngày ngủ hơn mười tiếng."
+   },
+   {
+    "zh": "在动物园里，有专门的人照顾它们。",
+    "py": "Zài dòngwùyuán lǐ, yǒu zhuānmén de rén zhàogù tāmen.",
+    "vi": "Trong vườn thú có người chuyên chăm sóc chúng.",
+    "gl": [
+     [
+      "专门",
+      "zhuānmén",
+      "chuyên để, riêng để",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "现在，野生的大熊猫比过去多了很多。",
+    "py": "Xiànzài, yěshēng de dàxióngmāo bǐ guòqu duō le hěn duō.",
+    "vi": "Bây giờ, gấu trúc hoang dã đã nhiều hơn trước kia nhiều."
+   },
+   {
+    "zh": "有的大熊猫还出国了，去别的国家住几年，然后再回来。",
+    "py": "Yǒude dàxióngmāo hái chūguó le, qù biéde guójiā zhù jǐ nián, ránhòu zài huílai.",
+    "vi": "Có những con gấu trúc còn ra nước ngoài, đến nước khác ở vài năm rồi mới về.",
+    "gl": [
+     [
+      "国家",
+      "guójiā",
+      "quốc gia, đất nước, nhà nước",
+      3
+     ]
+    ]
+   }
+  ]
+ }
+}

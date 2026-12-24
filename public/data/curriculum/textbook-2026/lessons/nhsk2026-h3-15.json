@@ -1,0 +1,602 @@
+{
+ "id": "nhsk2026-h3-15",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath",
+  "basis": "Từ và điểm ngôn ngữ của bài 15 sách 新HSK教程3 (2026); câu, hội thoại và bài đọc HanPath viết mới, không chép từ sách",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Khu phố nơi tôi sống",
+   "vocabIds": [
+    "v-744",
+    "v-607",
+    "v-633",
+    "v-765",
+    "v-795",
+    "v-627",
+    "v-944",
+    "v-746"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Danh lam và du khách",
+   "vocabIds": [
+    "v-645",
+    "v-757",
+    "v-734",
+    "v-928",
+    "v-947",
+    "v-1401",
+    "v-943",
+    "v-865"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Sông và bãi cỏ",
+   "vocabIds": [
+    "v-755",
+    "v-667",
+    "v-654",
+    "v-919",
+    "v-881",
+    "v-717",
+    "v-548",
+    "v-954"
+   ]
+  }
+ ],
+ "points": [
+  {
+   "n": 1,
+   "noteVi": "根据 + thông tin, căn cứ + việc làm / kết luận: \"theo, dựa vào\". Căn cứ là thứ khách quan (bản tin, bản đồ, trình độ, hiểu biết). Muốn nói ý kiến riêng của một người thì dùng 在……看来 (điểm 3), không dùng 根据 + người.",
+   "examples": [
+    {
+     "zh": "根据新闻，明天会下雨。",
+     "py": "Gēnjù xīnwén, míngtiān huì xià yǔ.",
+     "vi": "Theo bản tin, mai sẽ mưa."
+    },
+    {
+     "zh": "根据地图，这个景点就在附近。",
+     "py": "Gēnjù dìtú, zhège jǐngdiǎn jiù zài fùjìn.",
+     "vi": "Theo bản đồ, điểm tham quan này ở ngay gần đây."
+    },
+    {
+     "zh": "老师根据我们的水平，选了这本书。",
+     "py": "Lǎoshī gēnjù wǒmen de shuǐpíng, xuǎn le zhè běn shū.",
+     "vi": "Thầy dựa vào trình độ của chúng tôi để chọn quyển sách này."
+    },
+    {
+     "zh": "根据我的了解，南京人很热情。",
+     "py": "Gēnjù wǒ de liǎojiě, Nánjīng rén hěn rèqíng.",
+     "vi": "Theo tôi biết, người Nam Kinh rất nhiệt tình."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "根据我，南京很漂亮。",
+     "zh": "在我看来，南京很漂亮。",
+     "py": "Zài wǒ kànlái, Nánjīng hěn piàoliang.",
+     "vi": "Theo tôi, Nam Kinh rất đẹp.",
+     "whyVi": "Ý kiến riêng dùng 在……看来; 根据 cần một căn cứ (根据我的了解 thì được)."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 2,
+   "noteVi": "Số + lượng từ + số + lượng từ (+ 地) + động từ: \"từng … một\", lần lượt: 一个一个地, 一段一段地, 一口一口地. 地 đặt sau cả cụm lặp, trước động từ.",
+   "examples": [
+    {
+     "zh": "游客们一个一个地走上了船。",
+     "py": "Yóukèmen yí ge yí ge de zǒu shàng le chuán.",
+     "vi": "Du khách lần lượt từng người một bước lên thuyền."
+    },
+    {
+     "zh": "老师让我们一段一段地读。",
+     "py": "Lǎoshī ràng wǒmen yí duàn yí duàn de dú.",
+     "vi": "Thầy bảo chúng tôi đọc từng đoạn một."
+    },
+    {
+     "zh": "孩子们一个一个地走过马路。",
+     "py": "Háizimen yí ge yí ge de zǒu guo mǎlù.",
+     "vi": "Bọn trẻ từng đứa một đi qua đường."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "请一个地一个地进来。",
+     "zh": "请一个一个地进来。",
+     "py": "Qǐng yí ge yí ge de jìnlai.",
+     "vi": "Mời từng người một vào.",
+     "whyVi": "地 chỉ đặt một lần, sau cả cụm 一个一个."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 3,
+   "noteVi": "在 + người / nhóm + 看来，+ quan điểm: \"theo … thì, trong mắt …\". Nói ý kiến của người đó. Đã có 在……看来 thì không thêm 我觉得. Khác 看来 đứng một mình (bài 11): \"xem ra\", kết luận từ dấu hiệu.",
+   "examples": [
+    {
+     "zh": "在我看来，南京是最好住的城市。",
+     "py": "Zài wǒ kànlái, Nánjīng shì zuì hǎo zhù de chéngshì.",
+     "vi": "Theo tôi, Nam Kinh là thành phố dễ sống nhất."
+    },
+    {
+     "zh": "在老人们看来，这条河很重要。",
+     "py": "Zài lǎorénmen kànlái, zhè tiáo hé hěn zhòngyào.",
+     "vi": "Trong mắt người già, con sông này rất quan trọng."
+    },
+    {
+     "zh": "在外地游客看来，这里的东西不贵。",
+     "py": "Zài wàidì yóukè kànlái, zhèlǐ de dōngxi bú guì.",
+     "vi": "Theo du khách nơi khác, đồ ở đây không đắt."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "在我看来，我觉得这里很好。",
+     "zh": "在我看来，这里很好。",
+     "py": "Zài wǒ kànlái, zhèlǐ hěn hǎo.",
+     "vi": "Theo tôi, ở đây rất tốt.",
+     "whyVi": "在我看来 đã là \"theo tôi\", không thêm 我觉得."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 4,
+   "noteVi": "不一会儿，(chủ ngữ) + 就 + việc: \"chẳng mấy chốc, một lát sau đã…\". Thường đứng đầu vế, vế sau có 就 và cuối câu hay có 了.",
+   "examples": [
+    {
+     "zh": "不一会儿，天就黑了。",
+     "py": "Bù yíhuìr, tiān jiù hēi le.",
+     "vi": "Chẳng mấy chốc trời đã tối.",
+     "gl": [
+      [
+       "黑",
+       "hēi",
+       "đen, màu đen",
+       5
+      ]
+     ]
+    },
+    {
+     "zh": "我们一边走一边聊，不一会儿就到了河边。",
+     "py": "Wǒmen yìbiān zǒu yìbiān liáo, bù yíhuìr jiù dào le hébiān.",
+     "vi": "Chúng tôi vừa đi vừa trò chuyện, chẳng mấy chốc đã đến bờ sông."
+    },
+    {
+     "zh": "他吃得很快，不一会儿就吃完了。",
+     "py": "Tā chī de hěn kuài, bù yíhuìr jiù chī wán le.",
+     "vi": "Anh ấy ăn rất nhanh, chẳng mấy chốc đã ăn xong."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "不一会儿，他来了。",
+     "zh": "不一会儿，他就来了。",
+     "py": "Bù yíhuìr, tā jiù lái le.",
+     "vi": "Chẳng mấy chốc anh ấy đã đến.",
+     "whyVi": "Vế sau 不一会儿 thường có 就 trước động từ."
+    }
+   ],
+   "contrast": []
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Nửa người Nam Kinh",
+   "contextVi": "A Lan hỏi Tiểu Lâm về thành phố anh từng sống.",
+   "lines": [
+    {
+     "sp": "阿兰",
+     "zh": "小林，听说你在南京住了很多年？",
+     "py": "Xiǎo Lín, tīngshuō nǐ zài Nánjīng zhù le hěn duō nián?",
+     "vi": "Anh Lâm, nghe nói anh sống ở Nam Kinh nhiều năm?"
+    },
+    {
+     "sp": "小林",
+     "zh": "对，我在南京住了十年以上，我是半个南京人。",
+     "py": "Duì, wǒ zài Nánjīng zhù le shí nián yǐshàng, wǒ shì bàn ge Nánjīng rén.",
+     "vi": "Ừ, anh sống ở Nam Kinh hơn mười năm, anh là nửa người Nam Kinh."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "你老家不是在西北吗？",
+     "py": "Nǐ lǎojiā bú shì zài xīběi ma?",
+     "vi": "Quê anh chẳng phải ở tây bắc sao?",
+     "gl": [
+      [
+       "老家",
+       "lǎojiā",
+       "quê nhà",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "是啊，黄河就经过我们那儿。可是我小学和中学都是在南京上的。",
+     "py": "Shì a, Huáng Hé jiù jīngguò wǒmen nàr. Kěshì wǒ xiǎoxué hé zhōngxué dōu shì zài Nánjīng shàng de.",
+     "vi": "Đúng vậy, sông Hoàng Hà chảy qua chỗ anh. Nhưng tiểu học và trung học anh đều học ở Nam Kinh."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "南京有哪些有名的景点？",
+     "py": "Nánjīng yǒu nǎxiē yǒumíng de jǐngdiǎn?",
+     "vi": "Nam Kinh có những điểm tham quan nổi tiếng nào?"
+    },
+    {
+     "sp": "小林",
+     "zh": "很多，每年有很多外地游客去玩儿。根据我的了解，一年有几千万游客。",
+     "py": "Hěn duō, měi nián yǒu hěn duō wàidì yóukè qù wánr. Gēnjù wǒ de liǎojiě, yì nián yǒu jǐ qiān wàn yóukè.",
+     "vi": "Nhiều lắm, năm nào cũng có nhiều du khách nơi khác đến chơi. Theo anh biết, một năm có mấy chục triệu du khách."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "你最喜欢哪儿？",
+     "py": "Nǐ zuì xǐhuan nǎr?",
+     "vi": "Anh thích chỗ nào nhất?"
+    },
+    {
+     "sp": "小林",
+     "zh": "我家附近的那段河边。平时放学以后，我常常跟朋友在草地上玩游戏。",
+     "py": "Wǒ jiā fùjìn de nà duàn hébiān. Píngshí fàngxué yǐhòu, wǒ chángcháng gēn péngyou zài cǎodì shàng wán yóuxì.",
+     "vi": "Đoạn bờ sông gần nhà anh. Ngày thường tan học, anh hay chơi trò chơi với bạn trên bãi cỏ."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "在我看来，有河的城市都很美。",
+     "py": "Zài wǒ kànlái, yǒu hé de chéngshì dōu hěn měi.",
+     "vi": "Theo em, thành phố nào có sông cũng đẹp.",
+     "gl": [
+      [
+       "美",
+       "měi",
+       "đẹp",
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titleVi": "Đi dạo ven sông",
+   "contextVi": "Lần này Tiểu Lâm đưa A Lan về Nam Kinh chơi.",
+   "lines": [
+    {
+     "sp": "阿兰",
+     "zh": "今天天气真好，天特别蓝！",
+     "py": "Jīntiān tiānqì zhēn hǎo, tiān tèbié lán!",
+     "vi": "Hôm nay đẹp trời thật, trời xanh quá!"
+    },
+    {
+     "sp": "小林",
+     "zh": "是啊，我们过了马路就是河边。",
+     "py": "Shì a, wǒmen guo le mǎlù jiùshì hébiān.",
+     "vi": "Đúng vậy, qua đường là đến bờ sông rồi.",
+     "gl": [
+      [
+       "就是",
+       "jiùshì",
+       "chính là",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "你看，草地上有很多老人在聊天儿。",
+     "py": "Nǐ kàn, cǎo dìshang yǒu hěn duō lǎorén zài liáotiānr.",
+     "vi": "Anh xem, trên bãi cỏ có nhiều cụ già đang trò chuyện.",
+     "gl": [
+      [
+       "草",
+       "cǎo",
+       "cỏ, ngọn cỏ",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "他们有的养花，有的养鸟，每天都来这儿。",
+     "py": "Tāmen yǒude yǎng huā, yǒude yǎng niǎo, měi tiān dōu lái zhèr.",
+     "vi": "Các cụ người thì trồng hoa, người thì nuôi chim, ngày nào cũng đến đây."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "那位老人好像认识你。",
+     "py": "Nà wèi lǎorén hǎoxiàng rènshi nǐ.",
+     "vi": "Cụ kia hình như quen anh."
+    },
+    {
+     "sp": "小林",
+     "zh": "他是我以前的邻居！我们的关系一直很好。没想到在这儿遇见他。",
+     "py": "Tā shì wǒ yǐqián de línjū! Wǒmen de guānxi yìzhí hěn hǎo. Méi xiǎng dào zài zhèr yùjiàn tā.",
+     "vi": "Cụ là hàng xóm cũ của anh! Quan hệ giữa bọn anh lúc nào cũng tốt. Không ngờ lại gặp cụ ở đây."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "你们聊吧，我去河边拍几张照片。",
+     "py": "Nǐmen liáo ba, wǒ qù hébiān pāi jǐ zhāng zhàopiàn.",
+     "vi": "Hai người nói chuyện đi, em ra bờ sông chụp mấy tấm ảnh."
+    },
+    {
+     "sp": "小林",
+     "zh": "好，我们一会儿在船上见。",
+     "py": "Hǎo, wǒmen yíhuìr zài chuán shàng jiàn.",
+     "vi": "Được, lát nữa gặp nhau trên thuyền nhé."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Bạn nói theo bản đồ thì chỗ đó ở gần đây.",
+   "zh": "根据地图，那个地方就在附近。",
+   "py": "Gēnjù dìtú, nàge dìfang jiù zài fùjìn.",
+   "vi": "Theo bản đồ, chỗ đó ở ngay gần đây."
+  },
+  {
+   "promptVi": "Bạn nêu ý kiến của mình về một thành phố.",
+   "zh": "在我看来，这是一个很好住的城市。",
+   "py": "Zài wǒ kànlái, zhè shì yí ge hěn hǎo zhù de chéngshì.",
+   "vi": "Theo tôi, đây là một thành phố rất dễ sống."
+  },
+  {
+   "promptVi": "Bất ngờ gặp người quen ngoài đường.",
+   "zh": "没想到在这儿遇见你！",
+   "py": "Méi xiǎng dào zài zhèr yùjiàn nǐ!",
+   "vi": "Không ngờ lại gặp bạn ở đây!"
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "根据___，明天会下雨。",
+   "frameVi": "根据 + căn cứ.",
+   "slots": [
+    {
+     "zh": "新闻",
+     "py": "Gēnjù xīnwén, míngtiān huì xià yǔ.",
+     "vi": "Theo bản tin, mai sẽ mưa."
+    },
+    {
+     "zh": "天气预报",
+     "py": "Gēnjù tiānqì yùbào, míngtiān huì xià yǔ.",
+     "vi": "Theo dự báo thời tiết, mai sẽ mưa.",
+     "gl": [
+      [
+       "预报",
+       "yùbào",
+       "dự báo",
+       5
+      ]
+     ]
+    },
+    {
+     "zh": "网上的消息",
+     "py": "Gēnjù wǎngshang de xiāoxi, míngtiān huì xià yǔ.",
+     "vi": "Theo tin trên mạng, mai sẽ mưa.",
+     "gl": [
+      [
+       "消息",
+       "xiāoxi",
+       "tin tức",
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "frameZh": "在我看来，___。",
+   "frameVi": "在……看来: ý kiến của ai.",
+   "slots": [
+    {
+     "zh": "南京很好住",
+     "py": "Zài wǒ kànlái, Nánjīng hěn hǎo zhù.",
+     "vi": "Theo tôi, Nam Kinh rất dễ sống."
+    },
+    {
+     "zh": "这个景点最有意思",
+     "py": "Zài wǒ kànlái, zhège jǐngdiǎn zuì yǒu yìsi.",
+     "vi": "Theo tôi, điểm tham quan này thú vị nhất."
+    },
+    {
+     "zh": "学汉语不难",
+     "py": "Zài wǒ kànlái, xué Hànyǔ bù nán.",
+     "vi": "Theo tôi, học tiếng Trung không khó."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "order",
+   "pieces": [
+    "船",
+    "一个一个地",
+    "游客们",
+    "走上了"
+   ],
+   "zh": "游客们一个一个地走上了船。",
+   "py": "Yóukèmen yí ge yí ge de zǒu shàng le chuán.",
+   "vi": "Du khách lần lượt từng người một bước lên thuyền."
+  },
+  {
+   "kind": "order",
+   "pieces": [
+    "天",
+    "黑了",
+    "不一会儿",
+    "就"
+   ],
+   "zh": "不一会儿，天就黑了。",
+   "py": "Bù yíhuìr, tiān jiù hēi le.",
+   "vi": "Chẳng mấy chốc trời đã tối.",
+   "gl": [
+    [
+     "黑",
+     "hēi",
+     "đen, màu đen",
+     5
+    ]
+   ]
+  },
+  {
+   "kind": "choose",
+   "gapZh": "___地图，景点就在附近。",
+   "options": [
+    "根据",
+    "看来"
+   ],
+   "correct": 0,
+   "zh": "根据地图，景点就在附近。",
+   "py": "Gēnjù dìtú, jǐngdiǎn jiù zài fùjìn.",
+   "vi": "Theo bản đồ, điểm tham quan ở ngay gần đây.",
+   "whyVi": "Căn cứ khách quan (bản đồ): 根据."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "在我___，南京是最好住的城市。",
+   "options": [
+    "看来",
+    "来说"
+   ],
+   "correct": 0,
+   "zh": "在我看来，南京是最好住的城市。",
+   "py": "Zài wǒ kànlái, Nánjīng shì zuì hǎo zhù de chéngshì.",
+   "vi": "Theo tôi, Nam Kinh là thành phố dễ sống nhất.",
+   "whyVi": "在……看来: ý kiến của ai."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "他吃得很快，不一会儿___吃完了。",
+   "options": [
+    "就",
+    "才"
+   ],
+   "correct": 0,
+   "zh": "他吃得很快，不一会儿就吃完了。",
+   "py": "Tā chī de hěn kuài, bù yíhuìr jiù chī wán le.",
+   "vi": "Anh ấy ăn rất nhanh, chẳng mấy chốc đã ăn xong.",
+   "whyVi": "不一会儿……就……"
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Ngày thường tan học tôi hay chơi trò chơi với bạn.",
+   "zh": "平时放学以后，我常常跟朋友玩游戏。",
+   "py": "Píngshí fàngxué yǐhòu, wǒ chángcháng gēn péngyou wán yóuxì.",
+   "vi": "Ngày thường tan học tôi hay chơi trò chơi với bạn."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Năm nào cũng có nhiều du khách nơi khác đến đây.",
+   "zh": "每年都有很多外地游客来这儿。",
+   "py": "Měi nián dōu yǒu hěn duō wàidì yóukè lái zhèr.",
+   "vi": "Năm nào cũng có nhiều du khách nơi khác đến đây."
+  }
+ ],
+ "questions": [
+  {
+   "qZh": "小林在南京住了多长时间？",
+   "qPy": "Xiǎo Lín zài Nánjīng zhù le duō cháng shíjiān?",
+   "zh": "十年以上。",
+   "py": "Shí nián yǐshàng.",
+   "vi": "Hơn mười năm."
+  },
+  {
+   "qZh": "小林小时候放学以后常常做什么？",
+   "qPy": "Xiǎo Lín xiǎoshíhou fàngxué yǐhòu chángcháng zuò shénme?",
+   "zh": "跟朋友在草地上玩游戏。",
+   "py": "Gēn péngyou zài cǎodì shàng wán yóuxì.",
+   "vi": "Chơi trò chơi với bạn trên bãi cỏ."
+  },
+  {
+   "qZh": "小林在河边遇见了谁？",
+   "qPy": "Xiǎo Lín zài hébiān yùjiàn le shéi?",
+   "zh": "他以前的邻居。",
+   "py": "Tā yǐqián de línjū.",
+   "vi": "Hàng xóm cũ của anh ấy."
+  }
+ ],
+ "reading": {
+  "titleVi": "Tôi là nửa người Nam Kinh",
+  "lines": [
+   {
+    "zh": "我的老家在西北，可是我在南京住了十年以上，所以我说我是半个南京人。",
+    "py": "Wǒ de lǎojiā zài xīběi, kěshì wǒ zài Nánjīng zhù le shí nián yǐshàng, suǒyǐ wǒ shuō wǒ shì bàn ge Nánjīng rén.",
+    "vi": "Quê tôi ở tây bắc, nhưng tôi sống ở Nam Kinh hơn mười năm, nên tôi nói tôi là nửa người Nam Kinh.",
+    "gl": [
+     [
+      "老家",
+      "lǎojiā",
+      "quê nhà",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "南京是一个很有名的城市，有很多景点，每年都有很多外地游客。",
+    "py": "Nánjīng shì yí ge hěn yǒumíng de chéngshì, yǒu hěn duō jǐngdiǎn, měi nián dōu yǒu hěn duō wàidì yóukè.",
+    "vi": "Nam Kinh là một thành phố rất nổi tiếng, có nhiều điểm tham quan, năm nào cũng có nhiều du khách nơi khác."
+   },
+   {
+    "zh": "可是我最喜欢的，是我家附近的一段小河。",
+    "py": "Kěshì wǒ zuì xǐhuan de, shì wǒ jiā fùjìn de yí duàn xiǎo hé.",
+    "vi": "Nhưng nơi tôi thích nhất là một đoạn sông nhỏ gần nhà."
+   },
+   {
+    "zh": "小时候，放学以后，我和朋友们一个一个地跑到河边，在草地上玩游戏。",
+    "py": "Xiǎoshíhou, fàngxué yǐhòu, wǒ hé péngyoumen yí ge yí ge de pǎo dào hébiān, zài cǎodì shàng wán yóuxì.",
+    "vi": "Hồi nhỏ, tan học, tôi và các bạn từng đứa một chạy ra bờ sông, chơi trò chơi trên bãi cỏ."
+   },
+   {
+    "zh": "河边总有很多老人，他们一边喝茶，一边聊天儿。",
+    "py": "Hébiān zǒng yǒu hěn duō lǎorén, tāmen yìbiān hē chá, yìbiān liáotiānr.",
+    "vi": "Bờ sông lúc nào cũng có nhiều cụ già, các cụ vừa uống trà vừa trò chuyện.",
+    "gl": [
+     [
+      "总",
+      "zǒng",
+      "luôn luôn, lúc nào cũng",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "在他们看来，这条河就是他们的家。",
+    "py": "Zài tāmen kànlái, zhè tiáo hé jiùshì tāmen de jiā.",
+    "vi": "Trong mắt các cụ, con sông này chính là nhà của họ.",
+    "gl": [
+     [
+      "就是",
+      "jiùshì",
+      "chính là",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "现在我每次回南京，都要去河边走走，不一会儿就能遇见老朋友。",
+    "py": "Xiànzài wǒ měi cì huí Nánjīng, dōu yào qù hébiān zǒuzou, bù yíhuìr jiù néng yùjiàn lǎo péngyou.",
+    "vi": "Bây giờ mỗi lần về Nam Kinh, tôi đều ra bờ sông dạo, chẳng mấy chốc là gặp bạn cũ.",
+    "gl": [
+     [
+      "老",
+      "lǎo",
+      "già, cũ, lâu năm",
+      3
+     ]
+    ]
+   }
+  ]
+ }
+}

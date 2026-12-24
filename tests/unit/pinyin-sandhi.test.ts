@@ -38,8 +38,15 @@ describe("一 and 不 tone change", () => {
     expect(normalizeYiBu("统一", "tǒngyī")).toBe("tǒngyī");
     expect(normalizeYiBu("对不起", "duìbuqǐ")).toBe("duìbuqǐ");
     expect(normalizeYiBu("看一看", "kàn yi kàn")).toBe("kàn yi kàn");
+    expect(normalizeYiBu("看一看", "kàn yī kàn")).toBe("kàn yī kàn");
     expect(normalizeYiBu("一点儿", "yìdiǎnr")).toBe("yìdiǎnr");
     expect(normalizeYiBu("一点钟", "yī diǎn zhōng")).toBe("yī diǎn zhōng");
+  });
+
+  it("changes both 一 of a repeated numeral phrase", () => {
+    expect(normalizeYiBu("一段一段地读", "yī duàn yī duàn de dú")).toBe("yí duàn yí duàn de dú");
+    expect(normalizeYiBu("一个一个地进来", "yī ge yī ge de jìnlai")).toBe("yí ge yí ge de jìnlai");
+    expect(normalizeYiBu("一口一口地吃", "yī kǒu yī kǒu de chī")).toBe("yì kǒu yì kǒu de chī");
   });
 
   it("returns the original text when it cannot align", () => {
