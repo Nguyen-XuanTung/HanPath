@@ -15,7 +15,7 @@
   "shardBytes": {
     "count": 95,
     "max": 288879,
-    "total": 11094893
+    "total": 11104853
   },
   "excluded": [
     "readings.json (templated)",
@@ -26,8 +26,8 @@
   "pinyinConvention": "tone marks; 一/不 written with spoken tone when text and pinyin align",
   "words": 5400,
   "ownSentences": 18484,
-  "addedSentences": 20427,
-  "sentenceRows": 35148,
+  "addedSentences": 20481,
+  "sentenceRows": 35213,
   "droppedNameSwaps": 15,
   "perWord": {
     "min": 3,
@@ -39,14 +39,14 @@
   "textbook2026": {
     "lessons": 18,
     "words": 483,
-    "wordsWithFewerThan3Basic": 55,
-    "firstSentenceWithUntaughtWords": 0.05,
-    "firstSentenceMeanChars": 9.6,
+    "wordsWithFewerThan3Basic": 45,
+    "firstSentenceWithUntaughtWords": 0.037,
+    "firstSentenceMeanChars": 9.5,
     "about": "新HSK教程3 lessons read on their own track: HSK 1-2 lessons, then the book's lessons in order"
   },
   "hsk3to6": {
     "words": 4900,
-    "sentenceRefs": 34481,
+    "sentenceRefs": 34528,
     "basicShare": 0.809,
     "wordsWithoutBasic": 0,
     "wordsWithFewerThan3Basic": 0
@@ -56,10 +56,10 @@
     "meanChars": 17.8,
     "withUntaughtWords": 0.16,
     "withUntaughtConstruction": 0,
-    "longerThanComfortable": 0.365,
+    "longerThanComfortable": 0.364,
     "threeOrMoreClauses": 0.137,
     "leaningOnContext": 0.011,
-    "wordsRepeatingTheWordAfter": 0.071,
+    "wordsRepeatingTheWordAfter": 0.07,
     "firstSentence": {
       "meanChars": 13.1,
       "withUntaughtWords": 0.03

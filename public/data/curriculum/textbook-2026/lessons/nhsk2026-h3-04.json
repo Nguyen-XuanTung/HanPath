@@ -1,0 +1,697 @@
+{
+ "id": "nhsk2026-h3-04",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath",
+  "basis": "Từ và điểm ngôn ngữ của bài 4 sách 新HSK教程3 (2026); câu, hội thoại và bài đọc HanPath viết mới, không chép từ sách",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Kế hoạch kỳ nghỉ",
+   "vocabIds": [
+    "v-696",
+    "v-661",
+    "v-3710",
+    "v-1964",
+    "v-797",
+    "v-764",
+    "v-918",
+    "v-959",
+    "v-922"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Đến nơi nghỉ",
+   "vocabIds": [
+    "v-735",
+    "v-802",
+    "v-533",
+    "v-851",
+    "v-531",
+    "v-925",
+    "v-785",
+    "v-896",
+    "v-677"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Đi đường và khách sạn",
+   "vocabIds": [
+    "v-847",
+    "v-870",
+    "v-719",
+    "v-566",
+    "v-929",
+    "v-890",
+    "v-934",
+    "v-636",
+    "v-767"
+   ]
+  }
+ ],
+ "points": [
+  {
+   "n": 1,
+   "noteVi": "一 + lượng từ + danh từ + 也/都 + 不/没 + động từ: \"không… một… nào\", phủ định trọn vẹn. Cụm \"một + lượng từ + danh từ\" được đưa lên trước động từ, khác tiếng Việt: 我一张照片也没拍 \"tôi không chụp một tấm ảnh nào\". 也 dùng nhiều hơn 都. Với tính từ thì nói 一点儿也不 + tính từ.",
+   "examples": [
+    {
+     "zh": "草原上一个人也没有。",
+     "py": "Cǎoyuán shàng yí ge rén yě méiyǒu.",
+     "vi": "Trên thảo nguyên không có một bóng người."
+    },
+    {
+     "zh": "假期我一天也没休息。",
+     "py": "Jiàqī wǒ yì tiān yě méi xiūxi.",
+     "vi": "Kỳ nghỉ tôi không nghỉ ngày nào."
+    },
+    {
+     "zh": "他一口饭也没吃就走了。",
+     "py": "Tā yì kǒu fàn yě méi chī jiù zǒu le.",
+     "vi": "Anh ấy chưa ăn miếng cơm nào đã đi rồi."
+    },
+    {
+     "zh": "骑了一天马，我一点儿也不累。",
+     "py": "Qí le yì tiān mǎ, wǒ yìdiǎnr yě bú lèi.",
+     "vi": "Cưỡi ngựa cả ngày mà tôi chẳng mệt chút nào."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "我没拍一张照片也。",
+     "zh": "我一张照片也没拍。",
+     "py": "Wǒ yì zhāng zhàopiàn yě méi pāi.",
+     "vi": "Tôi không chụp một tấm ảnh nào.",
+     "gl": [
+      [
+       "拍",
+       "pāi",
+       "vỗ, đập nhẹ, chụp, quay",
+       4
+      ]
+     ],
+     "whyVi": "\"一 + lượng từ + danh từ\" đứng trước 也/都 và động từ, không để ở sau như tiếng Việt."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 2,
+   "noteVi": "A 跟 B 一样 = A giống B. Muốn nói giống ở mặt nào thì thêm tính từ sau 一样: 跟我一样高 \"cao bằng tôi\". Phủ định đặt 不 trước 一样: A 跟 B 不一样. Trước tính từ sau 一样 không thêm 很.",
+   "examples": [
+    {
+     "zh": "这家宾馆跟别的宾馆不一样。",
+     "py": "Zhè jiā bīnguǎn gēn biéde bīnguǎn bù yíyàng.",
+     "vi": "Khách sạn này không giống các khách sạn khác."
+    },
+    {
+     "zh": "我的相机跟你的一样。",
+     "py": "Wǒ de xiàngjī gēn nǐ de yíyàng.",
+     "vi": "Máy ảnh của tôi giống của bạn."
+    },
+    {
+     "zh": "弟弟跟哥哥一样高。",
+     "py": "Dìdi gēn gēge yíyàng gāo.",
+     "vi": "Em trai cao bằng anh trai."
+    },
+    {
+     "zh": "草原上的月亮跟城市里的不一样。",
+     "py": "Cǎoyuán shàng de yuèliang gēn chéngshì lǐ de bù yíyàng.",
+     "vi": "Mặt trăng trên thảo nguyên khác mặt trăng ở thành phố.",
+     "gl": [
+      [
+       "城市",
+       "chéngshì",
+       "thành phố, đô thị",
+       3
+      ]
+     ]
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "他跟我一样很高。",
+     "zh": "他跟我一样高。",
+     "py": "Tā gēn wǒ yíyàng gāo.",
+     "vi": "Anh ấy cao bằng tôi.",
+     "whyVi": "Tính từ đứng ngay sau 一样, không thêm 很."
+    },
+    {
+     "bad": "我的相机一样你的。",
+     "zh": "我的相机跟你的一样。",
+     "py": "Wǒ de xiàngjī gēn nǐ de yíyàng.",
+     "vi": "Máy ảnh của tôi giống của bạn.",
+     "whyVi": "Cần 跟 (hoặc 和) nối hai bên được so sánh; 一样 đứng sau cùng."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 3,
+   "noteVi": "除了 A（以外）có hai nghĩa, nhìn vế sau để biết. Vế sau có 都: \"trừ A ra, (những cái khác) đều…\" (loại A ra). Vế sau có 还 hoặc 也: \"ngoài A ra, còn…\" (thêm vào A). 以外 có thể bỏ.",
+   "examples": [
+    {
+     "zh": "除了小林以外，大家都去过海边。",
+     "py": "Chúle Xiǎo Lín yǐwài, dàjiā dōu qù guo hǎibiān.",
+     "vi": "Trừ Tiểu Lâm ra, mọi người đều đã đến biển."
+    },
+    {
+     "zh": "除了骑马，我们还看了牛和羊。",
+     "py": "Chúle qí mǎ, wǒmen hái kàn le niú hé yáng.",
+     "vi": "Ngoài cưỡi ngựa, chúng tôi còn xem bò và cừu."
+    },
+    {
+     "zh": "除了星期一，这个公园每天都开门。",
+     "py": "Chúle xīngqīyī, zhège gōngyuán měi tiān dōu kāi mén.",
+     "vi": "Trừ thứ hai ra, công viên này ngày nào cũng mở cửa.",
+     "gl": [
+      [
+       "公园",
+       "gōngyuán",
+       "công viên",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "除了相机，我也带了很多衣服。",
+     "py": "Chúle xiàngjī, wǒ yě dài le hěn duō yīfu.",
+     "vi": "Ngoài máy ảnh, tôi cũng mang theo nhiều quần áo."
+    }
+   ],
+   "wrong": [],
+   "contrast": [
+    {
+     "zh": "除了海边，我们哪儿也没去。",
+     "py": "Chúle hǎibiān, wǒmen nǎr yě méi qù.",
+     "vi": "Ngoài biển ra, chúng tôi chẳng đi đâu cả.",
+     "noteVi": "Vế sau phủ định với 也/都: chỉ có biển, không có nơi nào khác. So với 除了海边，我们还去了草原: thêm thảo nguyên vào."
+    }
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Kỳ nghỉ đi đâu?",
+   "contextVi": "Sắp đến kỳ nghỉ, Tiểu Lâm và A Lan bàn chuyện đi chơi.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "快放假了，你有什么打算？",
+     "py": "Kuài fàngjià le, nǐ yǒu shénme dǎsuan?",
+     "vi": "Sắp được nghỉ rồi, em có dự định gì không?",
+     "gl": [
+      [
+       "放假",
+       "fàngjià",
+       "nghỉ lễ, được nghỉ",
+       3
+      ],
+      [
+       "打算",
+       "dǎsuan",
+       "dự định",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "我还没想好。你呢？",
+     "py": "Wǒ hái méi xiǎng hǎo. Nǐ ne?",
+     "vi": "Em chưa nghĩ ra. Còn anh?"
+    },
+    {
+     "sp": "小林",
+     "zh": "我想去北方的草原看看。",
+     "py": "Wǒ xiǎng qù běifāng de cǎoyuán kànkan.",
+     "vi": "Anh muốn đi xem thảo nguyên ở phía bắc.",
+     "gl": [
+      [
+       "北方",
+       "běifāng",
+       "miền bắc, phương bắc",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "好主意！草原上能骑马吗？",
+     "py": "Hǎo zhǔyi! Cǎoyuán shàng néng qí mǎ ma?",
+     "vi": "Ý hay đấy! Trên thảo nguyên cưỡi ngựa được không?"
+    },
+    {
+     "sp": "小林",
+     "zh": "当然能。除了骑马，还可以看牛和羊。",
+     "py": "Dāngrán néng. Chúle qí mǎ, hái kěyǐ kàn niú hé yáng.",
+     "vi": "Tất nhiên được. Ngoài cưỡi ngựa, còn có thể xem bò và cừu.",
+     "gl": [
+      [
+       "当然",
+       "dāngrán",
+       "đương nhiên, tất nhiên, dĩ nhiên",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "听说草原上的月亮特别大，跟城市里的不一样。",
+     "py": "Tīngshuō cǎoyuán shàng de yuèliang tèbié dà, gēn chéngshì lǐ de bù yíyàng.",
+     "vi": "Nghe nói mặt trăng trên thảo nguyên rất to, không giống ở thành phố.",
+     "gl": [
+      [
+       "城市",
+       "chéngshì",
+       "thành phố, đô thị",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "是啊，晚上一个人也没有，非常安静。",
+     "py": "Shì a, wǎnshang yí ge rén yě méiyǒu, fēicháng ānjìng.",
+     "vi": "Đúng vậy, buổi tối không có một bóng người, rất yên tĩnh.",
+     "gl": [
+      [
+       "安静",
+       "ānjìng",
+       "yên tĩnh, yên ắng, bình tĩnh",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "我也想去！我一定要带上我的相机。",
+     "py": "Wǒ yě xiǎng qù! Wǒ yídìng yào dài shàng wǒ de xiàngjī.",
+     "vi": "Em cũng muốn đi! Em nhất định phải mang máy ảnh theo."
+    },
+    {
+     "sp": "小林",
+     "zh": "好，那咱们一起去。我先看看机票。",
+     "py": "Hǎo, nà zánmen yìqǐ qù. Wǒ xiān kànkan jīpiào.",
+     "vi": "Được, vậy mình cùng đi. Anh xem vé máy bay trước đã."
+    }
+   ]
+  },
+  {
+   "titleVi": "Đến khách sạn",
+   "contextVi": "Máy bay đến muộn; tài xế của khách sạn đợi họ ở sân bay.",
+   "lines": [
+    {
+     "sp": "司机",
+     "zh": "欢迎欢迎！你们是小林和阿兰吧？",
+     "py": "Huānyíng huānyíng! Nǐmen shì Xiǎo Lín hé Ā Lán ba?",
+     "vi": "Chào mừng, chào mừng! Hai bạn là Tiểu Lâm và A Lan phải không?"
+    },
+    {
+     "sp": "小林",
+     "zh": "对。对不起，飞机晚点了，让您等了这么久。",
+     "py": "Duì. Duìbuqǐ, fēijī wǎndiǎn le, ràng nín děng le zhème jiǔ.",
+     "vi": "Vâng. Xin lỗi, máy bay trễ giờ, để chú đợi lâu thế."
+    },
+    {
+     "sp": "司机",
+     "zh": "没关系。飞机几点起飞的？",
+     "py": "Méi guānxi. Fēijī jǐ diǎn qǐfēi de?",
+     "vi": "Không sao. Máy bay mấy giờ cất cánh?"
+    },
+    {
+     "sp": "阿兰",
+     "zh": "应该两点起飞，可是三点一刻才起飞。",
+     "py": "Yīnggāi liǎng diǎn qǐfēi, kěshì sān diǎn yí kè cái qǐfēi.",
+     "vi": "Đáng lẽ hai giờ cất cánh, nhưng ba giờ mười lăm mới cất cánh.",
+     "gl": [
+      [
+       "可是",
+       "kěshì",
+       "nhưng",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "司机",
+     "zh": "你们一直在机场等？",
+     "py": "Nǐmen yìzhí zài jīchǎng děng?",
+     "vi": "Các bạn đợi ở sân bay suốt à?"
+    },
+    {
+     "sp": "小林",
+     "zh": "是啊，除了等，什么都不能做。",
+     "py": "Shì a, chúle děng, shénme dōu bù néng zuò.",
+     "vi": "Vâng, ngoài ngồi đợi ra chẳng làm được gì cả."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "这家宾馆真特别，房间外面就是草原！",
+     "py": "Zhè jiā bīnguǎn zhēn tèbié, fángjiān wàimiàn jiùshì cǎoyuán!",
+     "vi": "Khách sạn này đặc biệt thật, ngoài phòng là thảo nguyên luôn!",
+     "gl": [
+      [
+       "就是",
+       "jiùshì",
+       "chính là",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "房间也很干净，我挺满意的。",
+     "py": "Fángjiān yě hěn gānjìng, wǒ tǐng mǎnyì de.",
+     "vi": "Phòng cũng rất sạch, anh khá hài lòng."
+    },
+    {
+     "sp": "司机",
+     "zh": "除了你们以外，今天还有两个客人从上海来。",
+     "py": "Chúle nǐmen yǐwài, jīntiān hái yǒu liǎng ge kèrén cóng Shànghǎi lái.",
+     "vi": "Ngoài các bạn ra, hôm nay còn có hai vị khách từ Thượng Hải đến.",
+     "gl": [
+      [
+       "客人",
+       "kèrén",
+       "khách, khách đến thăm, khách hàng",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "师傅，晚上我们想看月亮，去哪儿最好？",
+     "py": "Shīfu, wǎnshang wǒmen xiǎng kàn yuèliang, qù nǎr zuì hǎo?",
+     "vi": "Chú ơi, buổi tối bọn cháu muốn ngắm trăng, đi đâu là đẹp nhất ạ?",
+     "gl": [
+      [
+       "师傅",
+       "shīfu",
+       "sư phụ, thầy dạy nghề, thợ lành nghề",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "司机",
+     "zh": "你们先休息，晚上我带你们去。",
+     "py": "Nǐmen xiān xiūxi, wǎnshang wǒ dài nǐmen qù.",
+     "vi": "Các bạn nghỉ trước đi, tối chú đưa đi."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Bạn của bạn nêu một ý hay.",
+   "zh": "好主意！就这么办。",
+   "py": "Hǎo zhǔyi! Jiù zhème bàn.",
+   "vi": "Ý hay đấy! Cứ làm thế đi."
+  },
+  {
+   "promptVi": "Máy bay trễ, bạn xin lỗi người ra đón.",
+   "zh": "对不起，飞机晚点了，让你等了这么久。",
+   "py": "Duìbuqǐ, fēijī wǎndiǎn le, ràng nǐ děng le zhème jiǔ.",
+   "vi": "Xin lỗi, máy bay trễ giờ, để bạn đợi lâu thế."
+  },
+  {
+   "promptVi": "Bạn nói phòng khách sạn rất sạch, bạn hài lòng.",
+   "zh": "房间很干净，我很满意。",
+   "py": "Fángjiān hěn gānjìng, wǒ hěn mǎnyì.",
+   "vi": "Phòng rất sạch, tôi rất hài lòng."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "除了骑马，我们还___。",
+   "frameVi": "Ngoài A ra còn B: thêm việc khác vào.",
+   "slots": [
+    {
+     "zh": "看了牛和羊",
+     "py": "Chúle qí mǎ, wǒmen hái kàn le niú hé yáng.",
+     "vi": "Ngoài cưỡi ngựa, chúng tôi còn xem bò và cừu."
+    },
+    {
+     "zh": "去了海边",
+     "py": "Chúle qí mǎ, wǒmen hái qù le hǎibiān.",
+     "vi": "Ngoài cưỡi ngựa, chúng tôi còn đi biển."
+    },
+    {
+     "zh": "照了很多照片",
+     "py": "Chúle qí mǎ, wǒmen hái zhào le hěn duō zhàopiàn.",
+     "vi": "Ngoài cưỡi ngựa, chúng tôi còn chụp rất nhiều ảnh.",
+     "gl": [
+      [
+       "照",
+       "zhào",
+       "soi",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "frameZh": "我___也没有。",
+   "frameVi": "Một … cũng không có.",
+   "slots": [
+    {
+     "zh": "一张照片",
+     "py": "Wǒ yì zhāng zhàopiàn yě méiyǒu.",
+     "vi": "Tôi không có một tấm ảnh nào."
+    },
+    {
+     "zh": "一点儿时间",
+     "py": "Wǒ yìdiǎnr shíjiān yě méiyǒu.",
+     "vi": "Tôi chẳng có chút thời gian nào."
+    },
+    {
+     "zh": "一块钱",
+     "py": "Wǒ yí kuài qián yě méiyǒu.",
+     "vi": "Tôi không có lấy một đồng."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "order",
+   "pieces": [
+    "没有",
+    "也",
+    "一个人",
+    "草原上"
+   ],
+   "zh": "草原上一个人也没有。",
+   "py": "Cǎoyuán shàng yí ge rén yě méiyǒu.",
+   "vi": "Trên thảo nguyên không có một bóng người."
+  },
+  {
+   "kind": "order",
+   "pieces": [
+    "大家",
+    "小林以外",
+    "都去过",
+    "除了"
+   ],
+   "zh": "除了小林以外，大家都去过。",
+   "py": "Chúle Xiǎo Lín yǐwài, dàjiā dōu qù guo.",
+   "vi": "Trừ Tiểu Lâm ra, mọi người đều đã đi rồi."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "除了骑马，我们___看了月亮。",
+   "options": [
+    "还",
+    "都"
+   ],
+   "correct": 0,
+   "zh": "除了骑马，我们还看了月亮。",
+   "py": "Chúle qí mǎ, wǒmen hái kàn le yuèliang.",
+   "vi": "Ngoài cưỡi ngựa, chúng tôi còn ngắm trăng.",
+   "whyVi": "Thêm một việc nữa: dùng 还."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "除了小林，大家___去过海边。",
+   "options": [
+    "都",
+    "还"
+   ],
+   "correct": 0,
+   "zh": "除了小林，大家都去过海边。",
+   "py": "Chúle Xiǎo Lín, dàjiā dōu qù guo hǎibiān.",
+   "vi": "Trừ Tiểu Lâm ra, mọi người đều đã đến biển.",
+   "whyVi": "Loại một người ra, những người khác đều thế: dùng 都."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "我的相机跟你的___。",
+   "options": [
+    "一样",
+    "一起"
+   ],
+   "correct": 0,
+   "zh": "我的相机跟你的一样。",
+   "py": "Wǒ de xiàngjī gēn nǐ de yíyàng.",
+   "vi": "Máy ảnh của tôi giống của bạn.",
+   "whyVi": "So sánh giống nhau: 跟……一样; 一起 là \"cùng nhau\"."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Tôi không biết một chữ nào.",
+   "zh": "我一个字也不认识。",
+   "py": "Wǒ yí ge zì yě bú rènshi.",
+   "vi": "Tôi không biết một chữ nào."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Khách sạn này khác hẳn các khách sạn khác.",
+   "zh": "这家宾馆跟别的宾馆都不一样。",
+   "py": "Zhè jiā bīnguǎn gēn biéde bīnguǎn dōu bù yíyàng.",
+   "vi": "Khách sạn này khác hẳn các khách sạn khác."
+  }
+ ],
+ "questions": [
+  {
+   "qZh": "他们去哪儿过假期了？",
+   "qPy": "Tāmen qù nǎr guo jiàqī le?",
+   "zh": "他们去了北方的草原。",
+   "py": "Tāmen qù le běifāng de cǎoyuán.",
+   "vi": "Họ đi thảo nguyên ở phía bắc.",
+   "gl": [
+    [
+     "北方",
+     "běifāng",
+     "miền bắc, phương bắc",
+     3
+    ]
+   ]
+  },
+  {
+   "qZh": "飞机几点起飞的？",
+   "qPy": "Fēijī jǐ diǎn qǐfēi de?",
+   "zh": "三点一刻才起飞。",
+   "py": "Sān diǎn yí kè cái qǐfēi.",
+   "vi": "Ba giờ mười lăm mới cất cánh."
+  },
+  {
+   "qZh": "除了骑马，他们还做了什么？",
+   "qPy": "Chúle qí mǎ, tāmen hái zuò le shénme?",
+   "zh": "他们还看了很多牛和羊。",
+   "py": "Tāmen hái kàn le hěn duō niú hé yáng.",
+   "vi": "Họ còn xem rất nhiều bò và cừu."
+  }
+ ],
+ "reading": {
+  "titleVi": "Kỳ nghỉ trên thảo nguyên",
+  "lines": [
+   {
+    "zh": "这个假期，我和小林去了北方的草原。",
+    "py": "Zhège jiàqī, wǒ hé Xiǎo Lín qù le běifāng de cǎoyuán.",
+    "vi": "Kỳ nghỉ này, tôi và Tiểu Lâm đi thảo nguyên ở phía bắc.",
+    "gl": [
+     [
+      "北方",
+      "běifāng",
+      "miền bắc, phương bắc",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "除了骑马，我们还看了很多牛和羊。",
+    "py": "Chúle qí mǎ, wǒmen hái kàn le hěn duō niú hé yáng.",
+    "vi": "Ngoài cưỡi ngựa, chúng tôi còn xem rất nhiều bò và cừu."
+   },
+   {
+    "zh": "草原跟海边一样漂亮，而且又安静又干净。",
+    "py": "Cǎoyuán gēn hǎibiān yíyàng piàoliang, érqiě yòu ānjìng yòu gānjìng.",
+    "vi": "Thảo nguyên đẹp như bờ biển, mà lại vừa yên tĩnh vừa sạch sẽ.",
+    "gl": [
+     [
+      "而且",
+      "érqiě",
+      "mà còn, hơn nữa, vả lại",
+      3
+     ],
+     [
+      "安静",
+      "ānjìng",
+      "yên tĩnh, yên ắng, bình tĩnh",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "那儿的宾馆跟别的地方不一样，在房间里就能看到马。",
+    "py": "Nàr de bīnguǎn gēn biéde dìfang bù yíyàng, zài fángjiān lǐ jiù néng kàn dào mǎ.",
+    "vi": "Khách sạn ở đó không giống những nơi khác, ngồi trong phòng cũng thấy ngựa.",
+    "gl": [
+     [
+      "地方",
+      "dìfang",
+      "nơi, chỗ, địa điểm",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "晚上，草原上一个人也没有，天上的月亮特别大。",
+    "py": "Wǎnshang, cǎoyuán shàng yí ge rén yě méiyǒu, tiānshàng de yuèliang tèbié dà.",
+    "vi": "Buổi tối, trên thảo nguyên không có một bóng người, mặt trăng trên trời rất to.",
+    "gl": [
+     [
+      "天上",
+      "tiānshàng",
+      "trên trời",
+      5
+     ]
+    ]
+   },
+   {
+    "zh": "我们照了很多照片。",
+    "py": "Wǒmen zhào le hěn duō zhàopiàn.",
+    "vi": "Chúng tôi chụp rất nhiều ảnh.",
+    "gl": [
+     [
+      "照",
+      "zhào",
+      "soi",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "司机师傅一直很热情，每天都来问我们对房间满意不满意。",
+    "py": "Sījī shīfu yìzhí hěn rèqíng, měi tiān dōu lái wèn wǒmen duì fángjiān mǎnyì bu mǎnyì.",
+    "vi": "Bác tài xế lúc nào cũng niềm nở, ngày nào cũng đến hỏi chúng tôi có hài lòng với phòng không.",
+    "gl": [
+     [
+      "师傅",
+      "shīfu",
+      "sư phụ, thầy dạy nghề, thợ lành nghề",
+      4
+     ]
+    ]
+   },
+   {
+    "zh": "下次放假，我一定还要再去。",
+    "py": "Xià cì fàngjià, wǒ yídìng hái yào zài qù.",
+    "vi": "Lần nghỉ sau, nhất định tôi còn muốn đi nữa.",
+    "gl": [
+     [
+      "放假",
+      "fàngjià",
+      "nghỉ lễ, được nghỉ",
+      3
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,645 @@
+{
+ "id": "nhsk2026-h3-03",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath",
+  "basis": "Từ và điểm ngôn ngữ của bài 3 sách 新HSK教程3 (2026); câu, hội thoại và bài đọc HanPath viết mới, không chép từ sách",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Tìm nhà mới",
+   "vocabIds": [
+    "v-565",
+    "v-962",
+    "v-680",
+    "v-623",
+    "v-897",
+    "v-679",
+    "v-858",
+    "v-739",
+    "v-887"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Trong nhà",
+   "vocabIds": [
+    "v-549",
+    "v-675",
+    "v-588",
+    "v-652",
+    "v-536",
+    "v-877",
+    "v-571",
+    "v-509"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Thủ tục và chuyển đồ",
+   "vocabIds": [
+    "v-510",
+    "v-907",
+    "v-678",
+    "v-857",
+    "v-936",
+    "v-544",
+    "v-976",
+    "v-507",
+    "v-912"
+   ]
+  }
+ ],
+ "points": [
+  {
+   "n": 1,
+   "noteVi": "挺 + tính từ (hoặc động từ chỉ cảm xúc như 喜欢) nghĩa là \"khá, rất\", dùng nhiều khi nói chuyện, nhẹ hơn 非常. Cuối câu thường có 的: 挺好的. 挺 đã là từ chỉ mức độ nên không đi cùng 很.",
+   "examples": [
+    {
+     "zh": "这个小区挺好的。",
+     "py": "Zhège xiǎoqū tǐng hǎo de.",
+     "vi": "Khu nhà này khá tốt."
+    },
+    {
+     "zh": "新房子的环境挺安静的。",
+     "py": "Xīn fángzi de huánjìng tǐng ānjìng de.",
+     "vi": "Môi trường quanh nhà mới khá yên tĩnh.",
+     "gl": [
+      [
+       "安静",
+       "ānjìng",
+       "yên tĩnh, yên ắng, bình tĩnh",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "他汉语说得挺好的。",
+     "py": "Tā Hànyǔ shuō de tǐng hǎo de.",
+     "vi": "Anh ấy nói tiếng Trung khá giỏi."
+    },
+    {
+     "zh": "我挺喜欢这个花园的。",
+     "py": "Wǒ tǐng xǐhuan zhège huāyuán de.",
+     "vi": "Tôi khá thích khu vườn này."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "这个房子挺很大的。",
+     "zh": "这个房子挺大的。",
+     "py": "Zhège fángzi tǐng dà de.",
+     "vi": "Căn nhà này khá to.",
+     "whyVi": "挺 và 很 đều chỉ mức độ, dùng một từ thôi."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 2,
+   "noteVi": "Tính từ hoặc động từ chỉ cảm giác + 坏了 = \"… chết đi được\", mức độ rất cao, dùng khi nói chuyện: 累坏了, 饿坏了, 急坏了, 高兴坏了. Thường nói về cảm giác, tâm trạng của người, không dùng để tả đồ vật (không nói 大坏了).",
+   "examples": [
+    {
+     "zh": "搬了一天家，我累坏了。",
+     "py": "Bān le yì tiān jiā, wǒ lèi huài le.",
+     "vi": "Chuyển nhà cả ngày, tôi mệt chết đi được."
+    },
+    {
+     "zh": "一天没吃饭，孩子饿坏了。",
+     "py": "Yì tiān méi chī fàn, háizi è huài le.",
+     "vi": "Cả ngày không ăn cơm, đứa bé đói lả."
+    },
+    {
+     "zh": "听说有了新房子，妈妈高兴坏了。",
+     "py": "Tīngshuō yǒu le xīn fángzi, māma gāoxìng huài le.",
+     "vi": "Nghe nói có nhà mới, mẹ mừng quýnh lên."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "这个房子大坏了。",
+     "zh": "这个房子非常大。",
+     "py": "Zhège fángzi fēicháng dà.",
+     "vi": "Căn nhà này rất to.",
+     "whyVi": "坏了 chỉ đi với cảm giác, trạng thái của người (累, 饿, 急, 高兴), không đi với tính từ tả đồ vật như 大."
+    }
+   ],
+   "contrast": [
+    {
+     "zh": "冰箱坏了。",
+     "py": "Bīngxiāng huài le.",
+     "vi": "Tủ lạnh hỏng rồi.",
+     "noteVi": "坏了 đứng một mình là \"hỏng rồi\"; đứng sau 累, 饿 mới là chỉ mức độ."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "noteVi": "就 và 才 đứng trước động từ, cho biết người nói thấy sự việc sớm hay muộn. 就: sớm, nhanh, dễ hơn mình nghĩ, cuối câu thường có 了. 才: muộn, chậm, khó hơn mình nghĩ, cuối câu không có 了. Cùng một giờ có thể nói 七点就来了 (thấy sớm) hoặc 七点才来 (thấy muộn).",
+   "examples": [
+    {
+     "zh": "他早上六点就起床了。",
+     "py": "Tā zǎoshang liù diǎn jiù qǐchuáng le.",
+     "vi": "Mới sáu giờ sáng anh ấy đã dậy rồi."
+    },
+    {
+     "zh": "我等了一个小时，他才来。",
+     "py": "Wǒ děng le yí ge xiǎoshí, tā cái lái.",
+     "vi": "Tôi đợi một tiếng anh ấy mới đến."
+    },
+    {
+     "zh": "银行九点才开门。",
+     "py": "Yínháng jiǔ diǎn cái kāi mén.",
+     "vi": "Chín giờ ngân hàng mới mở cửa."
+    },
+    {
+     "zh": "坐地铁二十分钟就到了。",
+     "py": "Zuò dìtiě èrshí fēnzhōng jiù dào le.",
+     "vi": "Đi tàu điện ngầm hai mươi phút là tới."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "他十点才来了。",
+     "zh": "他十点才来。",
+     "py": "Tā shí diǎn cái lái.",
+     "vi": "Mười giờ anh ấy mới đến.",
+     "whyVi": "Câu có 才 (thấy muộn) không thêm 了 ở cuối."
+    }
+   ],
+   "contrast": [
+    {
+     "zh": "他七点就来了。",
+     "py": "Tā qī diǎn jiù lái le.",
+     "vi": "Mới bảy giờ anh ấy đã đến rồi.",
+     "noteVi": "Cùng mốc bảy giờ: có 就…了 là người nói thấy sớm; nói 七点才来 là thấy muộn."
+    }
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Đổi nhà",
+   "contextVi": "Tiểu Lâm định đổi nhà, kể với A Minh về căn hộ mới.",
+   "lines": [
+    {
+     "sp": "阿明",
+     "zh": "听说你要换房子了？",
+     "py": "Tīngshuō nǐ yào huàn fángzi le?",
+     "vi": "Nghe nói cậu sắp đổi nhà à?"
+    },
+    {
+     "sp": "小林",
+     "zh": "是啊，现在的房子离公司太远了，我每天六点就要起床。",
+     "py": "Shì a, xiànzài de fángzi lí gōngsī tài yuǎn le, wǒ měi tiān liù diǎn jiù yào qǐchuáng.",
+     "vi": "Ừ, nhà bây giờ xa công ty quá, ngày nào mình cũng phải dậy từ sáu giờ."
+    },
+    {
+     "sp": "阿明",
+     "zh": "新房子在哪儿？",
+     "py": "Xīn fángzi zài nǎr?",
+     "vi": "Nhà mới ở đâu?"
+    },
+    {
+     "sp": "小林",
+     "zh": "在学校旁边的一个小区，环境挺好的，还有一个大花园。",
+     "py": "Zài xuéxiào pángbiān de yí ge xiǎoqū, huánjìng tǐng hǎo de, hái yǒu yí ge dà huāyuán.",
+     "vi": "Ở một khu nhà cạnh trường, môi trường khá tốt, còn có một khu vườn lớn."
+    },
+    {
+     "sp": "阿明",
+     "zh": "住几层？",
+     "py": "Zhù jǐ céng?",
+     "vi": "Ở tầng mấy?"
+    },
+    {
+     "sp": "小林",
+     "zh": "十二层。房子不大，但是有空调、冰箱和洗衣机，什么都不用买。",
+     "py": "Shí'èr céng. Fángzi bú dà, dànshì yǒu kōngtiáo, bīngxiāng hé xǐyījī, shénme dōu búyòng mǎi.",
+     "vi": "Tầng mười hai. Nhà không to, nhưng có điều hòa, tủ lạnh và máy giặt, chẳng cần mua gì cả."
+    },
+    {
+     "sp": "阿明",
+     "zh": "卫生间大不大？",
+     "py": "Wèishēngjiān dà bu dà?",
+     "vi": "Nhà vệ sinh có rộng không?"
+    },
+    {
+     "sp": "小林",
+     "zh": "挺大的。我昨天去看了，很喜欢。",
+     "py": "Tǐng dà de. Wǒ zuótiān qù kàn le, hěn xǐhuan.",
+     "vi": "Khá rộng. Hôm qua mình đi xem rồi, thích lắm."
+    },
+    {
+     "sp": "阿明",
+     "zh": "什么时候搬家？咱们一起去帮你。",
+     "py": "Shénme shíhou bānjiā? Zánmen yìqǐ qù bāng nǐ.",
+     "vi": "Bao giờ chuyển nhà? Bọn mình cùng đến giúp cậu."
+    },
+    {
+     "sp": "小林",
+     "zh": "下个星期六。太好了，谢谢你们！",
+     "py": "Xià ge xīngqīliù. Tài hǎo le, xièxie nǐmen!",
+     "vi": "Thứ bảy tuần sau. Tốt quá, cảm ơn các cậu!"
+    }
+   ]
+  },
+  {
+   "titleVi": "Ngày chuyển nhà",
+   "contextVi": "A Minh và A Lan đến giúp Tiểu Lâm chuyển đồ.",
+   "lines": [
+    {
+     "sp": "阿兰",
+     "zh": "小林，我们来了！还需要搬什么？",
+     "py": "Xiǎo Lín, wǒmen lái le! Hái xūyào bān shénme?",
+     "vi": "Anh Lâm, bọn em đến rồi! Còn cần chuyển gì nữa?"
+    },
+    {
+     "sp": "小林",
+     "zh": "你们这么早就来了！冰箱已经搬上去了，你们帮我搬这些箱子吧。",
+     "py": "Nǐmen zhème zǎo jiù lái le! Bīngxiāng yǐjīng bān shàngqu le, nǐmen bāng wǒ bān zhèxiē xiāngzi ba.",
+     "vi": "Các em đến sớm thế! Tủ lạnh chuyển lên rồi, các em giúp anh chuyển mấy thùng này nhé."
+    },
+    {
+     "sp": "阿明",
+     "zh": "这个箱子里是什么？挺重的。",
+     "py": "Zhège xiāngzi lǐ shì shénme? Tǐng zhòng de.",
+     "vi": "Thùng này đựng gì thế? Khá nặng đấy.",
+     "gl": [
+      [
+       "重",
+       "zhòng",
+       "nặng",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "都是书，还有我初中的照片。",
+     "py": "Dōu shì shū, hái yǒu wǒ chūzhōng de zhàopiàn.",
+     "vi": "Toàn sách, còn có ảnh hồi cấp hai của mình."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "我累坏了！咱们休息一下吧。",
+     "py": "Wǒ lèi huài le! Zánmen xiūxi yíxià ba.",
+     "vi": "Em mệt chết đi được! Mình nghỉ một chút đi."
+    },
+    {
+     "sp": "小林",
+     "zh": "好。我去关灯，你们坐一会儿。",
+     "py": "Hǎo. Wǒ qù guān dēng, nǐmen zuò yíhuìr.",
+     "vi": "Được. Anh đi tắt đèn, các em ngồi một lát."
+    },
+    {
+     "sp": "阿明",
+     "zh": "房子打扫好了吗？",
+     "py": "Fángzi dǎsǎo hǎo le ma?",
+     "vi": "Nhà dọn xong chưa?"
+    },
+    {
+     "sp": "小林",
+     "zh": "还没有。下午我还要去银行办一张信用卡。",
+     "py": "Hái méiyǒu. Xiàwǔ wǒ hái yào qù yínháng bàn yì zhāng xìnyòngkǎ.",
+     "vi": "Chưa. Chiều mình còn phải đến ngân hàng làm một cái thẻ tín dụng."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "银行几点开门？",
+     "py": "Yínháng jǐ diǎn kāi mén?",
+     "vi": "Ngân hàng mấy giờ mở cửa?"
+    },
+    {
+     "sp": "小林",
+     "zh": "九点就开了，可是人很多，上次我等了一个多小时才办好。",
+     "py": "Jiǔ diǎn jiù kāi le, kěshì rén hěn duō, shàng cì wǒ děng le yí ge duō xiǎoshí cái bàn hǎo.",
+     "vi": "Chín giờ đã mở rồi, nhưng đông người lắm, lần trước anh đợi hơn một tiếng mới làm xong.",
+     "gl": [
+      [
+       "可是",
+       "kěshì",
+       "nhưng",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "阿明",
+     "zh": "对了，上个月我借你的那本书，你什么时候还我？",
+     "py": "Duì le, shàng ge yuè wǒ jiè nǐ de nà běn shū, nǐ shénme shíhou huán wǒ?",
+     "vi": "À phải, quyển sách tháng trước mình cho cậu mượn, bao giờ cậu trả mình?",
+     "gl": [
+      [
+       "借",
+       "jiè",
+       "mượn",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "书就在这个箱子里，我现在就还你。",
+     "py": "Shū jiù zài zhège xiāngzi lǐ, wǒ xiànzài jiù huán nǐ.",
+     "vi": "Sách ở ngay trong thùng này, mình trả cậu luôn bây giờ."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "小林，你需要纸吗？我帮你写一下每个箱子里有什么。",
+     "py": "Xiǎo Lín, nǐ xūyào zhǐ ma? Wǒ bāng nǐ xiě yíxià měi ge xiāngzi lǐ yǒu shénme.",
+     "vi": "Anh Lâm, anh cần giấy không? Em ghi giúp anh mỗi thùng đựng gì."
+    },
+    {
+     "sp": "小林",
+     "zh": "需要，谢谢！",
+     "py": "Xūyào, xièxie!",
+     "vi": "Cần chứ, cảm ơn em!"
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Bạn khen khu nhà của bạn mình.",
+   "zh": "你们这个小区挺好的。",
+   "py": "Nǐmen zhège xiǎoqū tǐng hǎo de.",
+   "vi": "Khu nhà của các bạn khá tốt đấy."
+  },
+  {
+   "promptVi": "Chuyển nhà xong, bạn mệt rã rời.",
+   "zh": "我累坏了，休息一下吧。",
+   "py": "Wǒ lèi huài le, xiūxi yíxià ba.",
+   "vi": "Mình mệt chết đi được, nghỉ một chút đi."
+  },
+  {
+   "promptVi": "Bạn hỏi bạn bao giờ chuyển nhà và ngỏ ý giúp.",
+   "zh": "你什么时候搬家？咱们一起去帮你。",
+   "py": "Nǐ shénme shíhou bānjiā? Zánmen yìqǐ qù bāng nǐ.",
+   "vi": "Bao giờ bạn chuyển nhà? Bọn mình cùng đến giúp bạn."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "这个小区挺___的。",
+   "frameVi": "挺 + tính từ + 的: nhận xét \"khá…\".",
+   "slots": [
+    {
+     "zh": "安静",
+     "py": "Zhège xiǎoqū tǐng ānjìng de.",
+     "vi": "Khu nhà này khá yên tĩnh.",
+     "gl": [
+      [
+       "安静",
+       "ānjìng",
+       "yên tĩnh, yên ắng, bình tĩnh",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "方便",
+     "py": "Zhège xiǎoqū tǐng fāngbiàn de.",
+     "vi": "Khu nhà này khá tiện."
+    },
+    {
+     "zh": "大",
+     "py": "Zhège xiǎoqū tǐng dà de.",
+     "vi": "Khu nhà này khá rộng."
+    }
+   ]
+  },
+  {
+   "frameZh": "我等了半天，他___。",
+   "frameVi": "才: muộn hơn mình mong.",
+   "slots": [
+    {
+     "zh": "才来",
+     "py": "Wǒ děng le bàntiān, tā cái lái.",
+     "vi": "Tôi đợi mãi anh ấy mới đến.",
+     "gl": [
+      [
+       "半天",
+       "bàntiān",
+       "nửa ngày",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "才回电话",
+     "py": "Wǒ děng le bàntiān, tā cái huí diànhuà.",
+     "vi": "Tôi đợi mãi anh ấy mới gọi lại.",
+     "gl": [
+      [
+       "半天",
+       "bàntiān",
+       "nửa ngày",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "才开门",
+     "py": "Wǒ děng le bàntiān, tā cái kāi mén.",
+     "vi": "Tôi đợi mãi anh ấy mới mở cửa.",
+     "gl": [
+      [
+       "半天",
+       "bàntiān",
+       "nửa ngày",
+       3
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "order",
+   "pieces": [
+    "环境",
+    "挺好的",
+    "小区的",
+    "这个"
+   ],
+   "zh": "这个小区的环境挺好的。",
+   "py": "Zhège xiǎoqū de huánjìng tǐng hǎo de.",
+   "vi": "Môi trường của khu nhà này khá tốt."
+  },
+  {
+   "kind": "order",
+   "pieces": [
+    "他才来",
+    "等了",
+    "我",
+    "一个小时"
+   ],
+   "zh": "我等了一个小时，他才来。",
+   "py": "Wǒ děng le yí ge xiǎoshí, tā cái lái.",
+   "vi": "Tôi đợi một tiếng anh ấy mới đến."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "地铁很快，二十分钟___到了。",
+   "options": [
+    "就",
+    "才"
+   ],
+   "correct": 0,
+   "zh": "地铁很快，二十分钟就到了。",
+   "py": "Dìtiě hěn kuài, èrshí fēnzhōng jiù dào le.",
+   "vi": "Tàu điện ngầm nhanh, hai mươi phút là tới.",
+   "whyVi": "Nhanh hơn mình nghĩ, cuối câu có 了: dùng 就."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "路上车太多，我两个小时___到。",
+   "options": [
+    "才",
+    "就"
+   ],
+   "correct": 0,
+   "zh": "路上车太多，我两个小时才到。",
+   "py": "Lùshang chē tài duō, wǒ liǎng ge xiǎoshí cái dào.",
+   "vi": "Đường đông xe quá, hai tiếng tôi mới tới.",
+   "whyVi": "Lâu hơn mình nghĩ, cuối câu không có 了: dùng 才."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "搬了一天家，大家都累___了。",
+   "options": [
+    "坏",
+    "好"
+   ],
+   "correct": 0,
+   "zh": "搬了一天家，大家都累坏了。",
+   "py": "Bān le yì tiān jiā, dàjiā dōu lèi huài le.",
+   "vi": "Chuyển nhà cả ngày, ai cũng mệt rã rời.",
+   "whyVi": "累坏了 là \"mệt chết đi được\"."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Nghe nói bạn sắp chuyển nhà à?",
+   "zh": "听说你要搬家了？",
+   "py": "Tīngshuō nǐ yào bānjiā le?",
+   "vi": "Nghe nói bạn sắp chuyển nhà à?"
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Ra ngoài đừng quên tắt đèn và điều hòa.",
+   "zh": "出去的时候别忘了关灯和空调。",
+   "py": "Chūqu de shíhou bié wàng le guān dēng hé kōngtiáo.",
+   "vi": "Ra ngoài đừng quên tắt đèn và điều hòa."
+  }
+ ],
+ "questions": [
+  {
+   "qZh": "小林为什么要换房子？",
+   "qPy": "Xiǎo Lín wèi shénme yào huàn fángzi?",
+   "zh": "因为现在的房子离公司太远了。",
+   "py": "Yīnwèi xiànzài de fángzi lí gōngsī tài yuǎn le.",
+   "vi": "Vì nhà bây giờ cách công ty xa quá."
+  },
+  {
+   "qZh": "小林的新家在几层？",
+   "qPy": "Xiǎo Lín de xīn jiā zài jǐ céng?",
+   "zh": "在十二层。",
+   "py": "Zài shí'èr céng.",
+   "vi": "Ở tầng mười hai."
+  },
+  {
+   "qZh": "上次小林去银行等了多长时间？",
+   "qPy": "Shàng cì Xiǎo Lín qù yínháng děng le duō cháng shíjiān?",
+   "zh": "他等了一个多小时才办好。",
+   "py": "Tā děng le yí ge duō xiǎoshí cái bàn hǎo.",
+   "vi": "Anh ấy đợi hơn một tiếng mới làm xong."
+  }
+ ],
+ "reading": {
+  "titleVi": "Nhà mới của Tiểu Lâm",
+  "lines": [
+   {
+    "zh": "上个周末我搬家了。",
+    "py": "Shàng ge zhōumò wǒ bānjiā le.",
+    "vi": "Cuối tuần trước tôi đã chuyển nhà.",
+    "gl": [
+     [
+      "周末",
+      "zhōumò",
+      "cuối tuần",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "新家在一个很大的小区里，环境挺好的。",
+    "py": "Xīn jiā zài yí ge hěn dà de xiǎoqū lǐ, huánjìng tǐng hǎo de.",
+    "vi": "Nhà mới ở trong một khu nhà rất lớn, môi trường khá tốt."
+   },
+   {
+    "zh": "我住十二层，能看到楼下的花园。",
+    "py": "Wǒ zhù shí'èr céng, néng kàn dào lóuxià de huāyuán.",
+    "vi": "Tôi ở tầng mười hai, có thể nhìn thấy khu vườn dưới nhà."
+   },
+   {
+    "zh": "以前的房子离公司很远，我坐一个半小时的车才能到公司。",
+    "py": "Yǐqián de fángzi lí gōngsī hěn yuǎn, wǒ zuò yí ge bàn xiǎoshí de chē cái néng dào gōngsī.",
+    "vi": "Nhà cũ cách công ty rất xa, tôi đi xe một tiếng rưỡi mới đến được công ty.",
+    "gl": [
+     [
+      "以前",
+      "yǐqián",
+      "trước đây",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "现在住得近了，走路十五分钟就到了。",
+    "py": "Xiànzài zhù de jìn le, zǒulù shíwǔ fēnzhōng jiù dào le.",
+    "vi": "Bây giờ ở gần rồi, đi bộ mười lăm phút là tới."
+   },
+   {
+    "zh": "朋友们来帮我搬家，大家都累坏了。",
+    "py": "Péngyoumen lái bāng wǒ bānjiā, dàjiā dōu lèi huài le.",
+    "vi": "Bạn bè đến giúp tôi chuyển nhà, ai cũng mệt rã rời."
+   },
+   {
+    "zh": "晚上，我请他们吃饭，大家吃得又多又开心。",
+    "py": "Wǎnshang, wǒ qǐng tāmen chī fàn, dàjiā chī de yòu duō yòu kāixīn.",
+    "vi": "Buổi tối, tôi mời họ ăn cơm, mọi người ăn vừa nhiều vừa vui.",
+    "gl": [
+     [
+      "开心",
+      "kāixīn",
+      "vui vẻ",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "我觉得，有好朋友在身边，住在哪儿都很开心。",
+    "py": "Wǒ juéde, yǒu hǎo péngyou zài shēnbiān, zhù zài nǎr dōu hěn kāixīn.",
+    "vi": "Tôi thấy, có bạn tốt ở bên, ở đâu cũng vui.",
+    "gl": [
+     [
+      "身边",
+      "shēnbiān",
+      "bên cạnh, bên mình, xung quanh mình",
+      3
+     ],
+     [
+      "开心",
+      "kāixīn",
+      "vui vẻ",
+      3
+     ]
+    ]
+   }
+  ]
+ }
+}

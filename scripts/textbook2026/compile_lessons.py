@@ -54,6 +54,129 @@ for v in EXTRA_VOCAB:
     co.BY_ID[v["id"]] = v
 co.MAXLEN = max(co.MAXLEN, max(len(v["simplified"]) for v in EXTRA_VOCAB))
 
+
+# The sentence bank's segmentation rules (content/v4/segmentation.txt) apply here too, so pinyin and glosses
+# split 才能说好 as 才 + 能, 不得以任何理由 as 不得 + 以, like the bank does. Same reading of the rule file as
+# build-sentence-bank.ts; a kept word that is no entry only blocks a boundary when an entry owns it.
+def _load_seg_rules():
+    rules = []
+    with open(os.path.join(ROOT, "content", "v4", "segmentation.txt"), encoding="utf-8") as f:
+        for raw in f:
+            for item in re.sub(r"#.*", "", raw).split():
+                src, units, opened, cuts, keeps = "", 0, -1, [], []
+                i = 0
+                while i < len(item):
+                    c = item[i]
+                    if c == "|":
+                        cuts.append(units)
+                    elif c == "{":
+                        opened = units
+                    elif c == "}":
+                        keeps.append((opened, units))
+                        opened = -1
+                    elif c == "[":
+                        j = item.index("]", i)
+                        src += item[i:j + 1]
+                        i = j
+                        units += 1
+                    elif c == "^" and i == 0:
+                        src += "^"
+                    elif c == "$" and i == len(item) - 1:
+                        src += "$"
+                    else:
+                        src += re.escape(c)
+                        units += 1
+                    i += 1
+                weight = units + (1 if src.startswith("^") else 0) + (1 if src.endswith("$") else 0)
+                rules.append((re.compile(src), cuts, keeps, weight))
+    return rules
+
+
+SEG_RULES = _load_seg_rules()
+
+
+def _constraints(text: str):
+    before, h = [], 0
+    for ch in text:
+        before.append(h)
+        if co.HAN.match(ch):
+            h += 1
+    before.append(h)
+    cut_w, inner_w = {}, {}
+    for rx, cuts, keeps, weight in SEG_RULES:
+        pos = 0
+        while True:
+            m = rx.search(text, pos)
+            if not m:
+                break
+            at = m.start()
+            for c in cuts:
+                p = before[at + c]
+                cut_w[p] = max(cut_w.get(p, 0), weight)
+            for a, b in keeps:
+                for p in range(before[at + a] + 1, before[at + b]):
+                    inner_w[p] = max(inner_w.get(p, 0), weight)
+            pos = at + 1
+    cut = {p for p, w in cut_w.items() if w >= inner_w.get(p, 0)}
+    inner = {p for p, w in inner_w.items() if w > cut_w.get(p, 0)}
+    return cut, inner
+
+
+def _best_ruled(run: str, off: int, cut: set, inner: set):
+    """co._best with the rule boundaries: no word crosses a cut, no word boundary falls inside a kept word."""
+    n = len(run)
+    best = [0.0] + [float("inf")] * n
+    back = [0] * (n + 1)
+    for j in range(1, n + 1):
+        if off + j in inner and j < n:
+            continue
+        for i in range(max(0, j - co.MAXLEN), j):
+            if i > 0 and off + i in inner:
+                continue
+            w = run[i:j]
+            if len(w) > 1:
+                if w not in co.DICT or any(off + p in cut for p in range(i + 1, j)):
+                    continue
+                if w[0] == "个" and i > 0 and run[i - 1] in "零一二三四五六七八九十百千万多两几这那每哪":
+                    continue
+                if w[0] in "一二" and i > 0 and run[i - 1] in "零十百千万":
+                    continue
+            cost = (1.0 if len(w) > 1 else 1.2) + 0.15 * co.LEVEL.get(w, 1)
+            if best[i] + cost < best[j]:
+                best[j], back[j] = best[i] + cost, i
+    if best[n] == float("inf"):
+        return co._best(run)
+    out, j = [], n
+    while j > 0:
+        out.insert(0, run[back[j]:j])
+        j = back[j]
+    return out
+
+
+def segment_ruled(text: str):
+    cut, inner = _constraints(text)
+    out, run, start, h = [], "", 0, 0
+
+    def flush():
+        nonlocal run
+        if run:
+            out.extend((w, co.DICT[w] if len(w) > 1 else "") for w in _best_ruled(run, start, cut, inner))
+            run = ""
+    for ch in text:
+        if co.HAN.match(ch):
+            if not run:
+                start = h
+            run += ch
+            h += 1
+        else:
+            flush()
+            out.append((ch, None))
+    flush()
+    return out
+
+
+co.segment = segment_ruled
+
 BOOK = co.load("curriculum/textbook-2026/hsk3.json")
 LESSONS = {l["id"]: l for l in BOOK["lessons"]}
 ORDER = [l["id"] for l in BOOK["lessons"]]

@@ -1,0 +1,758 @@
+{
+ "id": "nhsk2026-h3-05",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath",
+  "basis": "Từ và điểm ngôn ngữ của bài 5 sách 新HSK教程3 (2026); câu, hội thoại và bài đọc HanPath viết mới, không chép từ sách",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Leo núi cuối tuần",
+   "vocabIds": [
+    "v-994",
+    "v-983",
+    "v-789",
+    "v-823",
+    "v-608",
+    "v-970",
+    "v-901",
+    "v-577",
+    "v-791"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Sở thích chụp ảnh",
+   "vocabIds": [
+    "v-637",
+    "v-973",
+    "v-778",
+    "v-521",
+    "v-846",
+    "v-849",
+    "v-842",
+    "v-640",
+    "v-593"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Thư và tin vui",
+   "vocabIds": [
+    "v-837",
+    "v-630",
+    "v-942",
+    "v-777",
+    "v-11002",
+    "v-935",
+    "v-910",
+    "v-683",
+    "v-712"
+   ]
+  }
+ ],
+ "points": [
+  {
+   "n": 1,
+   "noteVi": "Tính từ (hoặc động từ chỉ cảm xúc) + 得很 = \"… lắm\", nhấn mạnh hơn 很 + tính từ, dùng nhiều khi nói chuyện: 好得很, 累得很, 高兴得很. 得 đọc nhẹ (de). Đã có 得很 thì không thêm 很 phía trước.",
+   "examples": [
+    {
+     "zh": "山上的空气好得很。",
+     "py": "Shān shàng de kōngqì hǎo de hěn.",
+     "vi": "Không khí trên núi trong lành lắm.",
+     "gl": [
+      [
+       "空气",
+       "kōngqì",
+       "không khí",
+       4
+      ]
+     ]
+    },
+    {
+     "zh": "爬了一天山，我累得很。",
+     "py": "Pá le yì tiān shān, wǒ lèi de hěn.",
+     "vi": "Leo núi cả ngày, tôi mệt lắm."
+    },
+    {
+     "zh": "他的照相水平高得很。",
+     "py": "Tā de zhàoxiàng shuǐpíng gāo de hěn.",
+     "vi": "Trình độ chụp ảnh của anh ấy cao lắm."
+    },
+    {
+     "zh": "今天的太阳大得很。",
+     "py": "Jīntiān de tàiyáng dà de hěn.",
+     "vi": "Hôm nay nắng to lắm."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "他的水平很高得很。",
+     "zh": "他的水平高得很。",
+     "py": "Tā de shuǐpíng gāo de hěn.",
+     "vi": "Trình độ của anh ấy cao lắm.",
+     "whyVi": "Đã có 得很 sau tính từ thì không thêm 很 phía trước."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 2,
+   "noteVi": "Lượng từ lặp lại (张张, 个个, 件件) nghĩa là \"cái nào cũng, ai cũng\": 照片张张都很好看 \"tấm nào cũng đẹp\". Thường đứng trước 都 và trước động từ. Không đặt lượng từ lặp sau động từ làm tân ngữ.",
+   "examples": [
+    {
+     "zh": "他拍的照片，张张都很好看。",
+     "py": "Tā pāi de zhàopiàn, zhāng zhāng dōu hěn hǎokàn.",
+     "vi": "Ảnh anh ấy chụp, tấm nào cũng đẹp.",
+     "gl": [
+      [
+       "拍",
+       "pāi",
+       "vỗ, đập nhẹ, chụp, quay",
+       4
+      ]
+     ]
+    },
+    {
+     "zh": "我们班的同学个个都喜欢音乐。",
+     "py": "Wǒmen bān de tóngxué ge ge dōu xǐhuan yīnyuè.",
+     "vi": "Bạn cùng lớp tôi ai cũng thích âm nhạc."
+    },
+    {
+     "zh": "妈妈买的衣服，件件都很漂亮。",
+     "py": "Māma mǎi de yīfu, jiàn jiàn dōu hěn piàoliang.",
+     "vi": "Quần áo mẹ mua, cái nào cũng đẹp."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "我喜欢张张照片。",
+     "zh": "这些照片我张张都喜欢。",
+     "py": "Zhèxiē zhàopiàn wǒ zhāng zhāng dōu xǐhuan.",
+     "vi": "Những tấm ảnh này tấm nào tôi cũng thích.",
+     "whyVi": "Lượng từ lặp đứng trước động từ (thường với 都), không đặt sau động từ làm tân ngữ."
+    }
+   ],
+   "contrast": [
+    {
+     "zh": "他天天去公园锻炼。",
+     "py": "Tā tiān tiān qù gōngyuán duànliàn.",
+     "vi": "Ngày nào anh ấy cũng ra công viên tập thể dục.",
+     "gl": [
+      [
+       "公园",
+       "gōngyuán",
+       "công viên",
+       3
+      ]
+     ],
+     "noteVi": "天天 (ngày ngày), 人人 (người người) lặp danh từ, cũng nghĩa là \"… nào cũng\"."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "noteVi": "Câu tồn hiện: nơi chốn + động từ + bổ ngữ (过来, 下来, 走…) hoặc 了 + số lượng + người/vật. Câu này cho biết ở một nơi có người/vật xuất hiện hay rời đi. Người/vật đứng sau động từ và thường chưa xác định (一个人, 几个人), khác tiếng Việt hay mở đầu bằng \"có\".",
+   "examples": [
+    {
+     "zh": "前面走过来一个人。",
+     "py": "Qiánmiàn zǒu guòlai yí ge rén.",
+     "vi": "Phía trước có một người đi tới."
+    },
+    {
+     "zh": "山上下来了几个人。",
+     "py": "Shān shàng xiàlai le jǐ ge rén.",
+     "vi": "Trên núi có mấy người đi xuống."
+    },
+    {
+     "zh": "我们楼里搬来了一家新邻居。",
+     "py": "Wǒmen lóu lǐ bān lái le yì jiā xīn línjū.",
+     "vi": "Tòa nhà chúng tôi có một gia đình hàng xóm mới chuyển đến.",
+     "gl": [
+      [
+       "邻居",
+       "línjū",
+       "hàng xóm, người ở cạnh nhà",
+       3
+      ]
+     ]
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "前面走过来那个人。",
+     "zh": "前面走过来一个人。",
+     "py": "Qiánmiàn zǒu guòlai yí ge rén.",
+     "vi": "Phía trước có một người đi tới.",
+     "whyVi": "Người/vật xuất hiện trong câu tồn hiện thường chưa xác định (\"một người\"), không dùng 那个人 mà cả hai đã biết."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 4,
+   "noteVi": "Việc 1 + 了 + (chủ ngữ) + 就 + việc 2: xong việc 1 là làm ngay việc 2. Hai việc nói liền, thường không có dấu phẩy: 下了课就去. Dùng cho việc sẽ làm, thói quen hoặc việc đã xảy ra. 了 đứng ngay sau động từ thứ nhất; việc xảy ra trước luôn đứng trước, không đặt cụm \"sau khi…\" ra sau như tiếng Việt.",
+   "examples": [
+    {
+     "zh": "我下了课就去找你。",
+     "py": "Wǒ xià le kè jiù qù zhǎo nǐ.",
+     "vi": "Tan học là mình đi tìm cậu ngay."
+    },
+    {
+     "zh": "他每天吃了早饭就去锻炼。",
+     "py": "Tā měi tiān chī le zǎofàn jiù qù duànliàn.",
+     "vi": "Ngày nào anh ấy cũng ăn sáng xong là đi tập ngay."
+    },
+    {
+     "zh": "我看了邮件就给你回电话。",
+     "py": "Wǒ kàn le yóujiàn jiù gěi nǐ huí diànhuà.",
+     "vi": "Đọc thư xong là mình gọi lại cho cậu ngay."
+    },
+    {
+     "zh": "昨天他到了北京就给我打了电话。",
+     "py": "Zuótiān tā dào le Běijīng jiù gěi wǒ dǎ le diànhuà.",
+     "vi": "Hôm qua vừa đến Bắc Kinh là anh ấy gọi điện cho tôi."
+    },
+    {
+     "zh": "开完了会，我们就回家。",
+     "py": "Kāi wán le huì, wǒmen jiù huí jiā.",
+     "vi": "Họp xong là chúng tôi về nhà."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "我去找你下了课以后。",
+     "zh": "我下了课就去找你。",
+     "py": "Wǒ xià le kè jiù qù zhǎo nǐ.",
+     "vi": "Tan học là mình đi tìm cậu ngay.",
+     "whyVi": "Việc xảy ra trước (下课) đứng trước trong câu; dùng 了……就…… thay cho cụm \"sau khi…\" đặt cuối."
+    }
+   ],
+   "contrast": [
+    {
+     "zh": "我吃了饭，看了一会儿书。",
+     "py": "Wǒ chī le fàn, kàn le yíhuìr shū.",
+     "vi": "Tôi ăn cơm, rồi đọc sách một lúc.",
+     "noteVi": "Không có 就 thì chỉ kể hai việc nối nhau; có 就 thì nhấn việc sau đến ngay."
+    }
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Đi leo núi",
+   "contextVi": "A Minh rủ em gái cuối tuần đi leo núi.",
+   "lines": [
+    {
+     "sp": "阿明",
+     "zh": "阿兰，周末你总是在家，跟我们去爬山吧。",
+     "py": "Ā Lán, zhōumò nǐ zǒngshì zài jiā, gēn wǒmen qù pá shān ba.",
+     "vi": "A Lan, cuối tuần em toàn ở nhà, đi leo núi với bọn anh đi.",
+     "gl": [
+      [
+       "周末",
+       "zhōumò",
+       "cuối tuần",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "爬山？太累了。",
+     "py": "Pá shān? Tài lèi le.",
+     "vi": "Leo núi á? Mệt lắm."
+    },
+    {
+     "sp": "阿明",
+     "zh": "爬山能锻炼身体，山上的空气也好得很。",
+     "py": "Pá shān néng duànliàn shēntǐ, shān shàng de kōngqì yě hǎo de hěn.",
+     "vi": "Leo núi rèn luyện sức khỏe được, không khí trên núi cũng trong lành lắm.",
+     "gl": [
+      [
+       "空气",
+       "kōngqì",
+       "không khí",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "我对爬山不太感兴趣，我比较喜欢拍照。",
+     "py": "Wǒ duì pá shān bú tài gǎn xìngqù, wǒ bǐjiào xǐhuan pāizhào.",
+     "vi": "Em không hứng thú với leo núi lắm, em thích chụp ảnh hơn."
+    },
+    {
+     "sp": "阿明",
+     "zh": "那太好了！山上有很多树，早上的太阳也很美。",
+     "py": "Nà tài hǎo le! Shān shàng yǒu hěn duō shù, zǎoshang de tàiyáng yě hěn měi.",
+     "vi": "Thế thì tốt quá! Trên núi có nhiều cây, nắng buổi sáng cũng đẹp lắm.",
+     "gl": [
+      [
+       "美",
+       "měi",
+       "đẹp",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "好吧，可是我没有爬山的鞋。",
+     "py": "Hǎo ba, kěshì wǒ méiyǒu pá shān de xié.",
+     "vi": "Thôi được, nhưng em không có giày leo núi.",
+     "gl": [
+      [
+       "可是",
+       "kěshì",
+       "nhưng",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "阿明",
+     "zh": "穿运动鞋就行。山上冷，别忘了带大衣。",
+     "py": "Chuān yùndòng xié jiù xíng. Shān shàng lěng, bié wàng le dài dàyī.",
+     "vi": "Đi giày thể thao là được. Trên núi lạnh, đừng quên mang áo khoác.",
+     "gl": [
+      [
+       "行",
+       "xíng",
+       "được, ổn, giỏi",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "好。明天我吃了早饭就去找你。",
+     "py": "Hǎo. Míngtiān wǒ chī le zǎofàn jiù qù zhǎo nǐ.",
+     "vi": "Vâng. Mai em ăn sáng xong là sang tìm anh ngay."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "终于到山上了！我累得很。",
+     "py": "Zhōngyú dào shān shàng le! Wǒ lèi de hěn.",
+     "vi": "Cuối cùng cũng lên đến núi rồi! Em mệt lắm."
+    },
+    {
+     "sp": "阿明",
+     "zh": "你看，那边走过来一个人，好像在照相。",
+     "py": "Nǐ kàn, nàbiān zǒu guòlai yí ge rén, hǎoxiàng zài zhàoxiàng.",
+     "vi": "Em xem, đằng kia có một người đi tới, hình như đang chụp ảnh."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "他拍的照片一定很好看。我的照相水平不高，照得很难看。",
+     "py": "Tā pāi de zhàopiàn yídìng hěn hǎokàn. Wǒ de zhàoxiàng shuǐpíng bù gāo, zhào de hěn nánkàn.",
+     "vi": "Ảnh người ấy chụp chắc đẹp lắm. Trình độ chụp ảnh của em không cao, chụp xấu lắm.",
+     "gl": [
+      [
+       "拍",
+       "pāi",
+       "vỗ, đập nhẹ, chụp, quay",
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titleVi": "Một bức thư",
+   "contextVi": "Vài ngày sau, A Lan nhận được một email.",
+   "lines": [
+    {
+     "sp": "阿兰",
+     "zh": "哥，我收到了一封邮件！",
+     "py": "Gē, wǒ shōudào le yì fēng yóujiàn!",
+     "vi": "Anh ơi, em nhận được một email!"
+    },
+    {
+     "sp": "阿明",
+     "zh": "谁写的？你看起来不太高兴，怎么了？",
+     "py": "Shéi xiě de? Nǐ kàn qǐlai bú tài gāoxìng, zěnme le?",
+     "vi": "Ai viết thế? Trông em không vui lắm, sao vậy?"
+    },
+    {
+     "sp": "阿兰",
+     "zh": "照片比赛结束了，我没有拿到第一名。",
+     "py": "Zhàopiàn bǐsài jiéshù le, wǒ méiyǒu ná dào dì yī míng.",
+     "vi": "Cuộc thi ảnh kết thúc rồi, em không được giải nhất.",
+     "gl": [
+      [
+       "比赛",
+       "bǐsài",
+       "thi đấu, tranh tài",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "阿明",
+     "zh": "别难过，第二名也很好啊！",
+     "py": "Bié nánguò, dì èr míng yě hěn hǎo a!",
+     "vi": "Đừng buồn, giải nhì cũng tốt mà!"
+    },
+    {
+     "sp": "阿兰",
+     "zh": "哈哈，你说得对。他们还请我下个月去参加一个会。",
+     "py": "Hāhā, nǐ shuō de duì. Tāmen hái qǐng wǒ xià ge yuè qù cānjiā yí ge huì.",
+     "vi": "Ha ha, anh nói đúng. Họ còn mời em tháng sau đi dự một buổi họp mặt.",
+     "gl": [
+      [
+       "参加",
+       "cānjiā",
+       "tham gia, tham dự",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "阿明",
+     "zh": "太好了！你干什么都很认真。",
+     "py": "Tài hǎo le! Nǐ gàn shénme dōu hěn rènzhēn.",
+     "vi": "Tốt quá! Em làm gì cũng nghiêm túc.",
+     "gl": [
+      [
+       "认真",
+       "rènzhēn",
+       "nghiêm túc",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "我的手机没电了，用一下你的吧。",
+     "py": "Wǒ de shǒujī méi diàn le, yòng yíxià nǐ de ba.",
+     "vi": "Điện thoại em hết pin rồi, cho em dùng nhờ của anh nhé."
+    },
+    {
+     "sp": "阿明",
+     "zh": "给你。对了，晚上有一个音乐会，你有兴趣吗？",
+     "py": "Gěi nǐ. Duì le, wǎnshang yǒu yí ge yīnyuè huì, nǐ yǒu xìngqù ma?",
+     "vi": "Đây. À phải, tối nay có một buổi hòa nhạc, em có hứng thú không?"
+    },
+    {
+     "sp": "阿兰",
+     "zh": "有！听了音乐会我就回来写邮件。",
+     "py": "Yǒu! Tīng le yīnyuè huì wǒ jiù huílai xiě yóujiàn.",
+     "vi": "Có ạ! Nghe hòa nhạc xong em về viết thư ngay."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Rủ bạn cuối tuần đi leo núi.",
+   "zh": "周末咱们一起去爬山吧。",
+   "py": "Zhōumò zánmen yìqǐ qù pá shān ba.",
+   "vi": "Cuối tuần mình cùng đi leo núi nhé.",
+   "gl": [
+    [
+     "周末",
+     "zhōumò",
+     "cuối tuần",
+     3
+    ]
+   ]
+  },
+  {
+   "promptVi": "An ủi một người đang buồn.",
+   "zh": "别难过，下次一定可以。",
+   "py": "Bié nánguò, xià cì yídìng kěyǐ.",
+   "vi": "Đừng buồn, lần sau nhất định được."
+  },
+  {
+   "promptVi": "Điện thoại hết pin, bạn mượn của bạn mình.",
+   "zh": "我的手机没电了，能用一下你的吗？",
+   "py": "Wǒ de shǒujī méi diàn le, néng yòng yíxià nǐ de ma?",
+   "vi": "Điện thoại mình hết pin rồi, cho mình dùng nhờ của bạn được không?"
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "今天___得很。",
+   "frameVi": "Tính từ + 得很: nhấn mạnh \"… lắm\".",
+   "slots": [
+    {
+     "zh": "热",
+     "py": "Jīntiān rè de hěn.",
+     "vi": "Hôm nay nóng lắm."
+    },
+    {
+     "zh": "冷",
+     "py": "Jīntiān lěng de hěn.",
+     "vi": "Hôm nay lạnh lắm."
+    },
+    {
+     "zh": "忙",
+     "py": "Jīntiān máng de hěn.",
+     "vi": "Hôm nay bận lắm."
+    }
+   ]
+  },
+  {
+   "frameZh": "我吃了早饭就___。",
+   "frameVi": "Xong việc này là làm ngay việc kia.",
+   "slots": [
+    {
+     "zh": "去锻炼",
+     "py": "Wǒ chī le zǎofàn jiù qù duànliàn.",
+     "vi": "Tôi ăn sáng xong là đi tập ngay."
+    },
+    {
+     "zh": "出去照相",
+     "py": "Wǒ chī le zǎofàn jiù chūqu zhàoxiàng.",
+     "vi": "Tôi ăn sáng xong là ra ngoài chụp ảnh ngay."
+    },
+    {
+     "zh": "去上课",
+     "py": "Wǒ chī le zǎofàn jiù qù shàngkè.",
+     "vi": "Tôi ăn sáng xong là đi học ngay."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "order",
+   "pieces": [
+    "很好看",
+    "都",
+    "张张",
+    "他拍的照片"
+   ],
+   "zh": "他拍的照片张张都很好看。",
+   "py": "Tā pāi de zhàopiàn zhāng zhāng dōu hěn hǎokàn.",
+   "vi": "Ảnh anh ấy chụp, tấm nào cũng đẹp.",
+   "gl": [
+    [
+     "拍",
+     "pāi",
+     "vỗ, đập nhẹ, chụp, quay",
+     4
+    ]
+   ]
+  },
+  {
+   "kind": "order",
+   "pieces": [
+    "就",
+    "我",
+    "去找你",
+    "下了课"
+   ],
+   "zh": "我下了课就去找你。",
+   "py": "Wǒ xià le kè jiù qù zhǎo nǐ.",
+   "vi": "Tan học là mình đi tìm cậu ngay."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "爬完山，我累___。",
+   "options": [
+    "得很",
+    "很得"
+   ],
+   "correct": 0,
+   "zh": "爬完山，我累得很。",
+   "py": "Pá wán shān, wǒ lèi de hěn.",
+   "vi": "Leo núi xong tôi mệt lắm.",
+   "whyVi": "Tính từ + 得很."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "我吃___早饭就去锻炼。",
+   "options": [
+    "了",
+    "过"
+   ],
+   "correct": 0,
+   "zh": "我吃了早饭就去锻炼。",
+   "py": "Wǒ chī le zǎofàn jiù qù duànliàn.",
+   "vi": "Tôi ăn sáng xong là đi tập ngay.",
+   "whyVi": "Xong việc 1 rồi làm ngay việc 2: động từ + 了 + … + 就."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "前面走过来___。",
+   "options": [
+    "一个人",
+    "那个人"
+   ],
+   "correct": 0,
+   "zh": "前面走过来一个人。",
+   "py": "Qiánmiàn zǒu guòlai yí ge rén.",
+   "vi": "Phía trước có một người đi tới.",
+   "whyVi": "Người xuất hiện trong câu tồn hiện thường chưa xác định."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Tôi không hứng thú với âm nhạc lắm.",
+   "zh": "我对音乐不太感兴趣。",
+   "py": "Wǒ duì yīnyuè bú tài gǎn xìngqù.",
+   "vi": "Tôi không hứng thú với âm nhạc lắm."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Cuối cùng cũng nhận được thư của bạn rồi!",
+   "zh": "终于收到你的邮件了！",
+   "py": "Zhōngyú shōudào nǐ de yóujiàn le!",
+   "vi": "Cuối cùng cũng nhận được thư của bạn rồi!"
+  }
+ ],
+ "questions": [
+  {
+   "qZh": "阿兰为什么不想去爬山？",
+   "qPy": "Ā Lán wèi shénme bù xiǎng qù pá shān?",
+   "zh": "因为她对爬山不太感兴趣。",
+   "py": "Yīnwèi tā duì pá shān bú tài gǎn xìngqù.",
+   "vi": "Vì cô ấy không hứng thú với leo núi lắm."
+  },
+  {
+   "qZh": "阿兰收到了什么？",
+   "qPy": "Ā Lán shōudào le shénme?",
+   "zh": "她收到了一封邮件。",
+   "py": "Tā shōudào le yì fēng yóujiàn.",
+   "vi": "Cô ấy nhận được một email."
+  },
+  {
+   "qZh": "每个周末阿兰做什么？",
+   "qPy": "Měi ge zhōumò Ā Lán zuò shénme?",
+   "qGl": [
+    [
+     "周末",
+     "zhōumò",
+     "cuối tuần",
+     3
+    ]
+   ],
+   "zh": "她吃了早饭就出去照相。",
+   "py": "Tā chī le zǎofàn jiù chūqu zhàoxiàng.",
+   "vi": "Cô ấy ăn sáng xong là ra ngoài chụp ảnh."
+  }
+ ],
+ "reading": {
+  "titleVi": "Sở thích mới của A Lan",
+  "lines": [
+   {
+    "zh": "以前我对什么都不太感兴趣，总是在家看手机。",
+    "py": "Yǐqián wǒ duì shénme dōu bú tài gǎn xìngqù, zǒngshì zài jiā kàn shǒujī.",
+    "vi": "Trước đây tôi chẳng hứng thú với cái gì lắm, lúc nào cũng ở nhà xem điện thoại.",
+    "gl": [
+     [
+      "以前",
+      "yǐqián",
+      "trước đây",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "来了北京，我开始喜欢拍照。",
+    "py": "Lái le Běijīng, wǒ kāishǐ xǐhuan pāizhào.",
+    "vi": "Đến Bắc Kinh, tôi bắt đầu thích chụp ảnh."
+   },
+   {
+    "zh": "每个周末，我吃了早饭就出去照相。",
+    "py": "Měi ge zhōumò, wǒ chī le zǎofàn jiù chūqu zhàoxiàng.",
+    "vi": "Cuối tuần nào tôi cũng ăn sáng xong là ra ngoài chụp ảnh.",
+    "gl": [
+     [
+      "周末",
+      "zhōumò",
+      "cuối tuần",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "开始的时候，我的水平不高，照片张张都很难看。",
+    "py": "Kāishǐ de shíhou, wǒ de shuǐpíng bù gāo, zhàopiàn zhāng zhāng dōu hěn nánkàn.",
+    "vi": "Lúc đầu trình độ tôi không cao, tấm ảnh nào cũng xấu."
+   },
+   {
+    "zh": "哥哥说，多照就好了。",
+    "py": "Gēge shuō, duō zhào jiù hǎo le.",
+    "vi": "Anh trai bảo, chụp nhiều là được."
+   },
+   {
+    "zh": "上个星期，我参加了学校的照片比赛。",
+    "py": "Shàng ge xīngqī, wǒ cānjiā le xuéxiào de zhàopiàn bǐsài.",
+    "vi": "Tuần trước, tôi tham gia cuộc thi ảnh của trường.",
+    "gl": [
+     [
+      "参加",
+      "cānjiā",
+      "tham gia, tham dự",
+      3
+     ],
+     [
+      "比赛",
+      "bǐsài",
+      "thi đấu, tranh tài",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "我拍的是山上的太阳和一棵老树。",
+    "py": "Wǒ pāi de shì shān shàng de tàiyáng hé yì kē lǎo shù.",
+    "vi": "Tôi chụp mặt trời trên núi và một cây cổ thụ.",
+    "gl": [
+     [
+      "拍",
+      "pāi",
+      "vỗ, đập nhẹ, chụp, quay",
+      4
+     ],
+     [
+      "棵",
+      "kē",
+      "cây",
+      4
+     ],
+     [
+      "老",
+      "lǎo",
+      "già, cũ, lâu năm",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "比赛结束了，我没拿到第一名，可是收到了老师的一封邮件。",
+    "py": "Bǐsài jiéshù le, wǒ méi ná dào dì yī míng, kěshì shōudào le lǎoshī de yì fēng yóujiàn.",
+    "vi": "Cuộc thi kết thúc, tôi không được giải nhất, nhưng nhận được một bức thư của thầy giáo.",
+    "gl": [
+     [
+      "比赛",
+      "bǐsài",
+      "thi đấu, tranh tài",
+      3
+     ],
+     [
+      "可是",
+      "kěshì",
+      "nhưng",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "老师说，我的照片里有音乐。我听了高兴得很。",
+    "py": "Lǎoshī shuō, wǒ de zhàopiàn lǐ yǒu yīnyuè. Wǒ tīng le gāoxìng de hěn.",
+    "vi": "Thầy nói, trong ảnh của tôi có âm nhạc. Tôi nghe xong vui lắm."
+   },
+   {
+    "zh": "现在，我终于有了一个自己的兴趣。",
+    "py": "Xiànzài, wǒ zhōngyú yǒu le yí ge zìjǐ de xìngqù.",
+    "vi": "Giờ đây, cuối cùng tôi cũng có một sở thích của riêng mình."
+   }
+  ]
+ }
+}

@@ -166,3 +166,246 @@ choose: 他昨天来了，今天___来了。 | *又 / 再 | Hôm qua anh ấy đ
 choose: 你想喝什么，就喝___。 | *什么 / 那个 | Bạn muốn uống gì thì uống cái đó. | Vế sau lặp lại đúng từ để hỏi của vế trước.
 translate: Món này vừa đơn giản vừa ngon, ai cũng biết làm. | 这个菜又简单又好吃，谁都会做。
 translate: Không cần đâu, tôi tự chọn được. | 不用了，我自己能选。
+
+=== nhsk2026-h3-03
+group g1 Tìm nhà mới: v-565 v-962 v-680 v-623 v-897 v-679 v-858 v-739 v-887
+group g2 Trong nhà: v-549 v-675 v-588 v-652 v-536 v-877 v-571 v-509
+group g3 Thủ tục và chuyển đồ: v-510 v-907 v-678 v-857 v-936 v-544 v-976 v-507 v-912
+point 1: 挺 + tính từ (hoặc động từ chỉ cảm xúc như 喜欢) nghĩa là "khá, rất", dùng nhiều khi nói chuyện, nhẹ hơn 非常. Cuối câu thường có 的: 挺好的. 挺 đã là từ chỉ mức độ nên không đi cùng 很.
+- 这个小区挺好的。 | Khu nhà này khá tốt.
+- 新房子的环境挺安静的。 | Môi trường quanh nhà mới khá yên tĩnh.
+- 他汉语说得挺好的。 | Anh ấy nói tiếng Trung khá giỏi.
+- 我挺喜欢这个花园的。 | Tôi khá thích khu vườn này.
+wrong: 这个房子挺很大的。 | 这个房子挺大的。 | Căn nhà này khá to. | 挺 và 很 đều chỉ mức độ, dùng một từ thôi.
+point 2: Tính từ hoặc động từ chỉ cảm giác + 坏了 = "… chết đi được", mức độ rất cao, dùng khi nói chuyện: 累坏了, 饿坏了, 急坏了, 高兴坏了. Thường nói về cảm giác, tâm trạng của người, không dùng để tả đồ vật (không nói 大坏了).
+- 搬了一天家，我累坏了。 | Chuyển nhà cả ngày, tôi mệt chết đi được.
+- 一天没吃饭，孩子饿坏了。 | Cả ngày không ăn cơm, đứa bé đói lả.
+- 听说有了新房子，妈妈高兴坏了。 | Nghe nói có nhà mới, mẹ mừng quýnh lên.
+wrong: 这个房子大坏了。 | 这个房子非常大。 | Căn nhà này rất to. | 坏了 chỉ đi với cảm giác, trạng thái của người (累, 饿, 急, 高兴), không đi với tính từ tả đồ vật như 大.
+vs: 冰箱坏了。 | Tủ lạnh hỏng rồi. | 坏了 đứng một mình là "hỏng rồi"; đứng sau 累, 饿 mới là chỉ mức độ.
+point 3: 就 và 才 đứng trước động từ, cho biết người nói thấy sự việc sớm hay muộn. 就: sớm, nhanh, dễ hơn mình nghĩ, cuối câu thường có 了. 才: muộn, chậm, khó hơn mình nghĩ, cuối câu không có 了. Cùng một giờ có thể nói 七点就来了 (thấy sớm) hoặc 七点才来 (thấy muộn).
+- 他早上六点就起床了。 | Mới sáu giờ sáng anh ấy đã dậy rồi.
+- 我等了一个小时，他才来。 | Tôi đợi một tiếng anh ấy mới đến.
+- 银行九点才开门。 | Chín giờ ngân hàng mới mở cửa.
+- 坐地铁二十分钟就到了。 | Đi tàu điện ngầm hai mươi phút là tới.
+wrong: 他十点才来了。 | 他十点才来。 | Mười giờ anh ấy mới đến. | Câu có 才 (thấy muộn) không thêm 了 ở cuối.
+vs: 他七点就来了。 | Mới bảy giờ anh ấy đã đến rồi. | Cùng mốc bảy giờ: có 就…了 là người nói thấy sớm; nói 七点才来 là thấy muộn.
+
+dialogue: Đổi nhà | Tiểu Lâm định đổi nhà, kể với A Minh về căn hộ mới.
+阿明: 听说你要换房子了？ | Nghe nói cậu sắp đổi nhà à?
+小林: 是啊，现在的房子离公司太远了，我每天六点就要起床。 | Ừ, nhà bây giờ xa công ty quá, ngày nào mình cũng phải dậy từ sáu giờ.
+阿明: 新房子在哪儿？ | Nhà mới ở đâu?
+小林: 在学校旁边的一个小区，环境挺好的，还有一个大花园。 | Ở một khu nhà cạnh trường, môi trường khá tốt, còn có một khu vườn lớn.
+阿明: 住几层？ | Ở tầng mấy?
+小林: 十二层。房子不大，但是有空调、冰箱和洗衣机，什么都不用买。 | Tầng mười hai. Nhà không to, nhưng có điều hòa, tủ lạnh và máy giặt, chẳng cần mua gì cả.
+阿明: 卫生间大不大？ | Nhà vệ sinh có rộng không?
+小林: 挺大的。我昨天去看了，很喜欢。 | Khá rộng. Hôm qua mình đi xem rồi, thích lắm.
+阿明: 什么时候搬家？咱们一起去帮你。 | Bao giờ chuyển nhà? Bọn mình cùng đến giúp cậu.
+小林: 下个星期六。太好了，谢谢你们！ | Thứ bảy tuần sau. Tốt quá, cảm ơn các cậu!
+dialogue: Ngày chuyển nhà | A Minh và A Lan đến giúp Tiểu Lâm chuyển đồ.
+阿兰: 小林，我们来了！还需要搬什么？ | Anh Lâm, bọn em đến rồi! Còn cần chuyển gì nữa?
+小林: 你们这么早就来了！冰箱已经搬上去了，你们帮我搬这些箱子吧。 | Các em đến sớm thế! Tủ lạnh chuyển lên rồi, các em giúp anh chuyển mấy thùng này nhé.
+阿明: 这个箱子里是什么？挺重的。 | Thùng này đựng gì thế? Khá nặng đấy.
+小林: 都是书，还有我初中的照片。 | Toàn sách, còn có ảnh hồi cấp hai của mình.
+阿兰: 我累坏了！咱们休息一下吧。 | Em mệt chết đi được! Mình nghỉ một chút đi.
+小林: 好。我去关灯，你们坐一会儿。 | Được. Anh đi tắt đèn, các em ngồi một lát.
+阿明: 房子打扫好了吗？ | Nhà dọn xong chưa?
+小林: 还没有。下午我还要去银行办一张信用卡。 | Chưa. Chiều mình còn phải đến ngân hàng làm một cái thẻ tín dụng.
+阿兰: 银行几点开门？ | Ngân hàng mấy giờ mở cửa?
+小林: 九点就开了，可是人很多，上次我等了一个多小时才办好。 | Chín giờ đã mở rồi, nhưng đông người lắm, lần trước anh đợi hơn một tiếng mới làm xong.
+阿明: 对了，上个月我借你的那本书，你什么时候还我？ | À phải, quyển sách tháng trước mình cho cậu mượn, bao giờ cậu trả mình? || Duì le, shàng ge yuè wǒ jiè nǐ de nà běn shū, nǐ shénme shíhou huán wǒ?
+小林: 书就在这个箱子里，我现在就还你。 | Sách ở ngay trong thùng này, mình trả cậu luôn bây giờ. || Shū jiù zài zhège xiāngzi lǐ, wǒ xiànzài jiù huán nǐ.
+阿兰: 小林，你需要纸吗？我帮你写一下每个箱子里有什么。 | Anh Lâm, anh cần giấy không? Em ghi giúp anh mỗi thùng đựng gì.
+小林: 需要，谢谢！ | Cần chứ, cảm ơn em!
+reading: Nhà mới của Tiểu Lâm
+上个周末我搬家了。 | Cuối tuần trước tôi đã chuyển nhà.
+新家在一个很大的小区里，环境挺好的。 | Nhà mới ở trong một khu nhà rất lớn, môi trường khá tốt.
+我住十二层，能看到楼下的花园。 | Tôi ở tầng mười hai, có thể nhìn thấy khu vườn dưới nhà.
+以前的房子离公司很远，我坐一个半小时的车才能到公司。 | Nhà cũ cách công ty rất xa, tôi đi xe một tiếng rưỡi mới đến được công ty.
+现在住得近了，走路十五分钟就到了。 | Bây giờ ở gần rồi, đi bộ mười lăm phút là tới.
+朋友们来帮我搬家，大家都累坏了。 | Bạn bè đến giúp tôi chuyển nhà, ai cũng mệt rã rời.
+晚上，我请他们吃饭，大家吃得又多又开心。 | Buổi tối, tôi mời họ ăn cơm, mọi người ăn vừa nhiều vừa vui.
+我觉得，有好朋友在身边，住在哪儿都很开心。 | Tôi thấy, có bạn tốt ở bên, ở đâu cũng vui.
+ask: 小林为什么要换房子？ | 因为现在的房子离公司太远了。 | Vì nhà bây giờ cách công ty xa quá.
+ask: 小林的新家在几层？ | 在十二层。 | Ở tầng mười hai.
+ask: 上次小林去银行等了多长时间？ | 他等了一个多小时才办好。 | Anh ấy đợi hơn một tiếng mới làm xong.
+reflex: Bạn khen khu nhà của bạn mình. | 你们这个小区挺好的。 | Khu nhà của các bạn khá tốt đấy.
+reflex: Chuyển nhà xong, bạn mệt rã rời. | 我累坏了，休息一下吧。 | Mình mệt chết đi được, nghỉ một chút đi.
+reflex: Bạn hỏi bạn bao giờ chuyển nhà và ngỏ ý giúp. | 你什么时候搬家？咱们一起去帮你。 | Bao giờ bạn chuyển nhà? Bọn mình cùng đến giúp bạn.
+frame: 这个小区挺___的。 | 挺 + tính từ + 的: nhận xét "khá…".
+- 安静 | Khu nhà này khá yên tĩnh.
+- 方便 | Khu nhà này khá tiện.
+- 大 | Khu nhà này khá rộng.
+frame: 我等了半天，他___。 | 才: muộn hơn mình mong.
+- 才来 | Tôi đợi mãi anh ấy mới đến.
+- 才回电话 | Tôi đợi mãi anh ấy mới gọi lại.
+- 才开门 | Tôi đợi mãi anh ấy mới mở cửa.
+order: 这个 / 小区的 / 环境 / 挺好的。 | Môi trường của khu nhà này khá tốt.
+order: 我 / 等了 / 一个小时， / 他才来。 | Tôi đợi một tiếng anh ấy mới đến.
+choose: 地铁很快，二十分钟___到了。 | *就 / 才 | Tàu điện ngầm nhanh, hai mươi phút là tới. | Nhanh hơn mình nghĩ, cuối câu có 了: dùng 就.
+choose: 路上车太多，我两个小时___到。 | *才 / 就 | Đường đông xe quá, hai tiếng tôi mới tới. | Lâu hơn mình nghĩ, cuối câu không có 了: dùng 才.
+choose: 搬了一天家，大家都累___了。 | *坏 / 好 | Chuyển nhà cả ngày, ai cũng mệt rã rời. | 累坏了 là "mệt chết đi được".
+translate: Nghe nói bạn sắp chuyển nhà à? | 听说你要搬家了？
+translate: Ra ngoài đừng quên tắt đèn và điều hòa. | 出去的时候别忘了关灯和空调。
+
+=== nhsk2026-h3-04
+group g1 Kế hoạch kỳ nghỉ: v-696 v-661 v-3710 v-1964 v-797 v-764 v-918 v-959 v-922
+group g2 Đến nơi nghỉ: v-735 v-802 v-533 v-851 v-531 v-925 v-785 v-896 v-677
+group g3 Đi đường và khách sạn: v-847 v-870 v-719 v-566 v-929 v-890 v-934 v-636 v-767
+point 1: 一 + lượng từ + danh từ + 也/都 + 不/没 + động từ: "không… một… nào", phủ định trọn vẹn. Cụm "một + lượng từ + danh từ" được đưa lên trước động từ, khác tiếng Việt: 我一张照片也没拍 "tôi không chụp một tấm ảnh nào". 也 dùng nhiều hơn 都. Với tính từ thì nói 一点儿也不 + tính từ.
+- 草原上一个人也没有。 | Trên thảo nguyên không có một bóng người.
+- 假期我一天也没休息。 | Kỳ nghỉ tôi không nghỉ ngày nào.
+- 他一口饭也没吃就走了。 | Anh ấy chưa ăn miếng cơm nào đã đi rồi.
+- 骑了一天马，我一点儿也不累。 | Cưỡi ngựa cả ngày mà tôi chẳng mệt chút nào.
+wrong: 我没拍一张照片也。 | 我一张照片也没拍。 | Tôi không chụp một tấm ảnh nào. | "一 + lượng từ + danh từ" đứng trước 也/都 và động từ, không để ở sau như tiếng Việt.
+point 2: A 跟 B 一样 = A giống B. Muốn nói giống ở mặt nào thì thêm tính từ sau 一样: 跟我一样高 "cao bằng tôi". Phủ định đặt 不 trước 一样: A 跟 B 不一样. Trước tính từ sau 一样 không thêm 很.
+- 这家宾馆跟别的宾馆不一样。 | Khách sạn này không giống các khách sạn khác.
+- 我的相机跟你的一样。 | Máy ảnh của tôi giống của bạn.
+- 弟弟跟哥哥一样高。 | Em trai cao bằng anh trai.
+- 草原上的月亮跟城市里的不一样。 | Mặt trăng trên thảo nguyên khác mặt trăng ở thành phố.
+wrong: 他跟我一样很高。 | 他跟我一样高。 | Anh ấy cao bằng tôi. | Tính từ đứng ngay sau 一样, không thêm 很.
+wrong: 我的相机一样你的。 | 我的相机跟你的一样。 | Máy ảnh của tôi giống của bạn. | Cần 跟 (hoặc 和) nối hai bên được so sánh; 一样 đứng sau cùng.
+point 3: 除了 A（以外）có hai nghĩa, nhìn vế sau để biết. Vế sau có 都: "trừ A ra, (những cái khác) đều…" (loại A ra). Vế sau có 还 hoặc 也: "ngoài A ra, còn…" (thêm vào A). 以外 có thể bỏ.
+- 除了小林以外，大家都去过海边。 | Trừ Tiểu Lâm ra, mọi người đều đã đến biển.
+- 除了骑马，我们还看了牛和羊。 | Ngoài cưỡi ngựa, chúng tôi còn xem bò và cừu.
+- 除了星期一，这个公园每天都开门。 | Trừ thứ hai ra, công viên này ngày nào cũng mở cửa.
+- 除了相机，我也带了很多衣服。 | Ngoài máy ảnh, tôi cũng mang theo nhiều quần áo.
+vs: 除了海边，我们哪儿也没去。 | Ngoài biển ra, chúng tôi chẳng đi đâu cả. | Vế sau phủ định với 也/都: chỉ có biển, không có nơi nào khác. So với 除了海边，我们还去了草原: thêm thảo nguyên vào.
+
+dialogue: Kỳ nghỉ đi đâu? | Sắp đến kỳ nghỉ, Tiểu Lâm và A Lan bàn chuyện đi chơi.
+小林: 快放假了，你有什么打算？ | Sắp được nghỉ rồi, em có dự định gì không?
+阿兰: 我还没想好。你呢？ | Em chưa nghĩ ra. Còn anh?
+小林: 我想去北方的草原看看。 | Anh muốn đi xem thảo nguyên ở phía bắc.
+阿兰: 好主意！草原上能骑马吗？ | Ý hay đấy! Trên thảo nguyên cưỡi ngựa được không?
+小林: 当然能。除了骑马，还可以看牛和羊。 | Tất nhiên được. Ngoài cưỡi ngựa, còn có thể xem bò và cừu.
+阿兰: 听说草原上的月亮特别大，跟城市里的不一样。 | Nghe nói mặt trăng trên thảo nguyên rất to, không giống ở thành phố.
+小林: 是啊，晚上一个人也没有，非常安静。 | Đúng vậy, buổi tối không có một bóng người, rất yên tĩnh.
+阿兰: 我也想去！我一定要带上我的相机。 | Em cũng muốn đi! Em nhất định phải mang máy ảnh theo.
+小林: 好，那咱们一起去。我先看看机票。 | Được, vậy mình cùng đi. Anh xem vé máy bay trước đã.
+dialogue: Đến khách sạn | Máy bay đến muộn; tài xế của khách sạn đợi họ ở sân bay.
+司机: 欢迎欢迎！你们是小林和阿兰吧？ | Chào mừng, chào mừng! Hai bạn là Tiểu Lâm và A Lan phải không?
+小林: 对。对不起，飞机晚点了，让您等了这么久。 | Vâng. Xin lỗi, máy bay trễ giờ, để chú đợi lâu thế.
+司机: 没关系。飞机几点起飞的？ | Không sao. Máy bay mấy giờ cất cánh?
+阿兰: 应该两点起飞，可是三点一刻才起飞。 | Đáng lẽ hai giờ cất cánh, nhưng ba giờ mười lăm mới cất cánh.
+司机: 你们一直在机场等？ | Các bạn đợi ở sân bay suốt à?
+小林: 是啊，除了等，什么都不能做。 | Vâng, ngoài ngồi đợi ra chẳng làm được gì cả.
+阿兰: 这家宾馆真特别，房间外面就是草原！ | Khách sạn này đặc biệt thật, ngoài phòng là thảo nguyên luôn!
+小林: 房间也很干净，我挺满意的。 | Phòng cũng rất sạch, anh khá hài lòng.
+司机: 除了你们以外，今天还有两个客人从上海来。 | Ngoài các bạn ra, hôm nay còn có hai vị khách từ Thượng Hải đến.
+阿兰: 师傅，晚上我们想看月亮，去哪儿最好？ | Chú ơi, buổi tối bọn cháu muốn ngắm trăng, đi đâu là đẹp nhất ạ?
+司机: 你们先休息，晚上我带你们去。 | Các bạn nghỉ trước đi, tối chú đưa đi.
+reading: Kỳ nghỉ trên thảo nguyên
+这个假期，我和小林去了北方的草原。 | Kỳ nghỉ này, tôi và Tiểu Lâm đi thảo nguyên ở phía bắc.
+除了骑马，我们还看了很多牛和羊。 | Ngoài cưỡi ngựa, chúng tôi còn xem rất nhiều bò và cừu.
+草原跟海边一样漂亮，而且又安静又干净。 | Thảo nguyên đẹp như bờ biển, mà lại vừa yên tĩnh vừa sạch sẽ.
+那儿的宾馆跟别的地方不一样，在房间里就能看到马。 | Khách sạn ở đó không giống những nơi khác, ngồi trong phòng cũng thấy ngựa.
+晚上，草原上一个人也没有，天上的月亮特别大。 | Buổi tối, trên thảo nguyên không có một bóng người, mặt trăng trên trời rất to.
+我们照了很多照片。 | Chúng tôi chụp rất nhiều ảnh.
+司机师傅一直很热情，每天都来问我们对房间满意不满意。 | Bác tài xế lúc nào cũng niềm nở, ngày nào cũng đến hỏi chúng tôi có hài lòng với phòng không.
+下次放假，我一定还要再去。 | Lần nghỉ sau, nhất định tôi còn muốn đi nữa.
+ask: 他们去哪儿过假期了？ | 他们去了北方的草原。 | Họ đi thảo nguyên ở phía bắc.
+ask: 飞机几点起飞的？ | 三点一刻才起飞。 | Ba giờ mười lăm mới cất cánh.
+ask: 除了骑马，他们还做了什么？ | 他们还看了很多牛和羊。 | Họ còn xem rất nhiều bò và cừu.
+reflex: Bạn của bạn nêu một ý hay. | 好主意！就这么办。 | Ý hay đấy! Cứ làm thế đi.
+reflex: Máy bay trễ, bạn xin lỗi người ra đón. | 对不起，飞机晚点了，让你等了这么久。 | Xin lỗi, máy bay trễ giờ, để bạn đợi lâu thế.
+reflex: Bạn nói phòng khách sạn rất sạch, bạn hài lòng. | 房间很干净，我很满意。 | Phòng rất sạch, tôi rất hài lòng.
+frame: 除了骑马，我们还___。 | Ngoài A ra còn B: thêm việc khác vào.
+- 看了牛和羊 | Ngoài cưỡi ngựa, chúng tôi còn xem bò và cừu.
+- 去了海边 | Ngoài cưỡi ngựa, chúng tôi còn đi biển.
+- 照了很多照片 | Ngoài cưỡi ngựa, chúng tôi còn chụp rất nhiều ảnh.
+frame: 我___也没有。 | Một … cũng không có.
+- 一张照片 | Tôi không có một tấm ảnh nào.
+- 一点儿时间 | Tôi chẳng có chút thời gian nào.
+- 一块钱 | Tôi không có lấy một đồng.
+order: 草原上 / 一个人 / 也 / 没有。 | Trên thảo nguyên không có một bóng người.
+order: 除了 / 小林以外， / 大家 / 都去过。 | Trừ Tiểu Lâm ra, mọi người đều đã đi rồi.
+choose: 除了骑马，我们___看了月亮。 | *还 / 都 | Ngoài cưỡi ngựa, chúng tôi còn ngắm trăng. | Thêm một việc nữa: dùng 还.
+choose: 除了小林，大家___去过海边。 | *都 / 还 | Trừ Tiểu Lâm ra, mọi người đều đã đến biển. | Loại một người ra, những người khác đều thế: dùng 都.
+choose: 我的相机跟你的___。 | *一样 / 一起 | Máy ảnh của tôi giống của bạn. | So sánh giống nhau: 跟……一样; 一起 là "cùng nhau".
+translate: Tôi không biết một chữ nào. | 我一个字也不认识。
+translate: Khách sạn này khác hẳn các khách sạn khác. | 这家宾馆跟别的宾馆都不一样。
+
+=== nhsk2026-h3-05
+group g1 Leo núi cuối tuần: v-994 v-983 v-789 v-823 v-608 v-970 v-901 v-577 v-791
+group g2 Sở thích chụp ảnh: v-637 v-973 v-778 v-521 v-846 v-849 v-842 v-640 v-593
+group g3 Thư và tin vui: v-837 v-630 v-942 v-777 v-11002 v-935 v-910 v-683 v-712
+point 1: Tính từ (hoặc động từ chỉ cảm xúc) + 得很 = "… lắm", nhấn mạnh hơn 很 + tính từ, dùng nhiều khi nói chuyện: 好得很, 累得很, 高兴得很. 得 đọc nhẹ (de). Đã có 得很 thì không thêm 很 phía trước.
+- 山上的空气好得很。 | Không khí trên núi trong lành lắm.
+- 爬了一天山，我累得很。 | Leo núi cả ngày, tôi mệt lắm.
+- 他的照相水平高得很。 | Trình độ chụp ảnh của anh ấy cao lắm.
+- 今天的太阳大得很。 | Hôm nay nắng to lắm.
+wrong: 他的水平很高得很。 | 他的水平高得很。 | Trình độ của anh ấy cao lắm. | Đã có 得很 sau tính từ thì không thêm 很 phía trước.
+point 2: Lượng từ lặp lại (张张, 个个, 件件) nghĩa là "cái nào cũng, ai cũng": 照片张张都很好看 "tấm nào cũng đẹp". Thường đứng trước 都 và trước động từ. Không đặt lượng từ lặp sau động từ làm tân ngữ.
+- 他拍的照片，张张都很好看。 | Ảnh anh ấy chụp, tấm nào cũng đẹp.
+- 我们班的同学个个都喜欢音乐。 | Bạn cùng lớp tôi ai cũng thích âm nhạc.
+- 妈妈买的衣服，件件都很漂亮。 | Quần áo mẹ mua, cái nào cũng đẹp.
+wrong: 我喜欢张张照片。 | 这些照片我张张都喜欢。 | Những tấm ảnh này tấm nào tôi cũng thích. | Lượng từ lặp đứng trước động từ (thường với 都), không đặt sau động từ làm tân ngữ.
+vs: 他天天去公园锻炼。 | Ngày nào anh ấy cũng ra công viên tập thể dục. | 天天 (ngày ngày), 人人 (người người) lặp danh từ, cũng nghĩa là "… nào cũng".
+point 3: Câu tồn hiện: nơi chốn + động từ + bổ ngữ (过来, 下来, 走…) hoặc 了 + số lượng + người/vật. Câu này cho biết ở một nơi có người/vật xuất hiện hay rời đi. Người/vật đứng sau động từ và thường chưa xác định (一个人, 几个人), khác tiếng Việt hay mở đầu bằng "có".
+- 前面走过来一个人。 | Phía trước có một người đi tới.
+- 山上下来了几个人。 | Trên núi có mấy người đi xuống.
+- 我们楼里搬来了一家新邻居。 | Tòa nhà chúng tôi có một gia đình hàng xóm mới chuyển đến.
+wrong: 前面走过来那个人。 | 前面走过来一个人。 | Phía trước có một người đi tới. | Người/vật xuất hiện trong câu tồn hiện thường chưa xác định ("một người"), không dùng 那个人 mà cả hai đã biết.
+point 4: Việc 1 + 了 + (chủ ngữ) + 就 + việc 2: xong việc 1 là làm ngay việc 2. Hai việc nói liền, thường không có dấu phẩy: 下了课就去. Dùng cho việc sẽ làm, thói quen hoặc việc đã xảy ra. 了 đứng ngay sau động từ thứ nhất; việc xảy ra trước luôn đứng trước, không đặt cụm "sau khi…" ra sau như tiếng Việt.
+- 我下了课就去找你。 | Tan học là mình đi tìm cậu ngay.
+- 他每天吃了早饭就去锻炼。 | Ngày nào anh ấy cũng ăn sáng xong là đi tập ngay.
+- 我看了邮件就给你回电话。 | Đọc thư xong là mình gọi lại cho cậu ngay.
+- 昨天他到了北京就给我打了电话。 | Hôm qua vừa đến Bắc Kinh là anh ấy gọi điện cho tôi.
+- 开完了会，我们就回家。 | Họp xong là chúng tôi về nhà.
+wrong: 我去找你下了课以后。 | 我下了课就去找你。 | Tan học là mình đi tìm cậu ngay. | Việc xảy ra trước (下课) đứng trước trong câu; dùng 了……就…… thay cho cụm "sau khi…" đặt cuối.
+vs: 我吃了饭，看了一会儿书。 | Tôi ăn cơm, rồi đọc sách một lúc. | Không có 就 thì chỉ kể hai việc nối nhau; có 就 thì nhấn việc sau đến ngay.
+
+dialogue: Đi leo núi | A Minh rủ em gái cuối tuần đi leo núi.
+阿明: 阿兰，周末你总是在家，跟我们去爬山吧。 | A Lan, cuối tuần em toàn ở nhà, đi leo núi với bọn anh đi.
+阿兰: 爬山？太累了。 | Leo núi á? Mệt lắm.
+阿明: 爬山能锻炼身体，山上的空气也好得很。 | Leo núi rèn luyện sức khỏe được, không khí trên núi cũng trong lành lắm.
+阿兰: 我对爬山不太感兴趣，我比较喜欢拍照。 | Em không hứng thú với leo núi lắm, em thích chụp ảnh hơn.
+阿明: 那太好了！山上有很多树，早上的太阳也很美。 | Thế thì tốt quá! Trên núi có nhiều cây, nắng buổi sáng cũng đẹp lắm.
+阿兰: 好吧，可是我没有爬山的鞋。 | Thôi được, nhưng em không có giày leo núi.
+阿明: 穿运动鞋就行。山上冷，别忘了带大衣。 | Đi giày thể thao là được. Trên núi lạnh, đừng quên mang áo khoác.
+阿兰: 好。明天我吃了早饭就去找你。 | Vâng. Mai em ăn sáng xong là sang tìm anh ngay.
+阿兰: 终于到山上了！我累得很。 | Cuối cùng cũng lên đến núi rồi! Em mệt lắm.
+阿明: 你看，那边走过来一个人，好像在照相。 | Em xem, đằng kia có một người đi tới, hình như đang chụp ảnh.
+阿兰: 他拍的照片一定很好看。我的照相水平不高，照得很难看。 | Ảnh người ấy chụp chắc đẹp lắm. Trình độ chụp ảnh của em không cao, chụp xấu lắm.
+dialogue: Một bức thư | Vài ngày sau, A Lan nhận được một email.
+阿兰: 哥，我收到了一封邮件！ | Anh ơi, em nhận được một email!
+阿明: 谁写的？你看起来不太高兴，怎么了？ | Ai viết thế? Trông em không vui lắm, sao vậy?
+阿兰: 照片比赛结束了，我没有拿到第一名。 | Cuộc thi ảnh kết thúc rồi, em không được giải nhất.
+阿明: 别难过，第二名也很好啊！ | Đừng buồn, giải nhì cũng tốt mà!
+阿兰: 哈哈，你说得对。他们还请我下个月去参加一个会。 | Ha ha, anh nói đúng. Họ còn mời em tháng sau đi dự một buổi họp mặt.
+阿明: 太好了！你干什么都很认真。 | Tốt quá! Em làm gì cũng nghiêm túc.
+阿兰: 我的手机没电了，用一下你的吧。 | Điện thoại em hết pin rồi, cho em dùng nhờ của anh nhé.
+阿明: 给你。对了，晚上有一个音乐会，你有兴趣吗？ | Đây. À phải, tối nay có một buổi hòa nhạc, em có hứng thú không?
+阿兰: 有！听了音乐会我就回来写邮件。 | Có ạ! Nghe hòa nhạc xong em về viết thư ngay.
+reading: Sở thích mới của A Lan
+以前我对什么都不太感兴趣，总是在家看手机。 | Trước đây tôi chẳng hứng thú với cái gì lắm, lúc nào cũng ở nhà xem điện thoại.
+来了北京，我开始喜欢拍照。 | Đến Bắc Kinh, tôi bắt đầu thích chụp ảnh.
+每个周末，我吃了早饭就出去照相。 | Cuối tuần nào tôi cũng ăn sáng xong là ra ngoài chụp ảnh.
+开始的时候，我的水平不高，照片张张都很难看。 | Lúc đầu trình độ tôi không cao, tấm ảnh nào cũng xấu.
+哥哥说，多照就好了。 | Anh trai bảo, chụp nhiều là được.
+上个星期，我参加了学校的照片比赛。 | Tuần trước, tôi tham gia cuộc thi ảnh của trường.
+我拍的是山上的太阳和一棵老树。 | Tôi chụp mặt trời trên núi và một cây cổ thụ.
+比赛结束了，我没拿到第一名，可是收到了老师的一封邮件。 | Cuộc thi kết thúc, tôi không được giải nhất, nhưng nhận được một bức thư của thầy giáo.
+老师说，我的照片里有音乐。我听了高兴得很。 | Thầy nói, trong ảnh của tôi có âm nhạc. Tôi nghe xong vui lắm.
+现在，我终于有了一个自己的兴趣。 | Giờ đây, cuối cùng tôi cũng có một sở thích của riêng mình.
+ask: 阿兰为什么不想去爬山？ | 因为她对爬山不太感兴趣。 | Vì cô ấy không hứng thú với leo núi lắm.
+ask: 阿兰收到了什么？ | 她收到了一封邮件。 | Cô ấy nhận được một email.
+ask: 每个周末阿兰做什么？ | 她吃了早饭就出去照相。 | Cô ấy ăn sáng xong là ra ngoài chụp ảnh.
+reflex: Rủ bạn cuối tuần đi leo núi. | 周末咱们一起去爬山吧。 | Cuối tuần mình cùng đi leo núi nhé.
+reflex: An ủi một người đang buồn. | 别难过，下次一定可以。 | Đừng buồn, lần sau nhất định được.
+reflex: Điện thoại hết pin, bạn mượn của bạn mình. | 我的手机没电了，能用一下你的吗？ | Điện thoại mình hết pin rồi, cho mình dùng nhờ của bạn được không?
+frame: 今天___得很。 | Tính từ + 得很: nhấn mạnh "… lắm".
+- 热 | Hôm nay nóng lắm.
+- 冷 | Hôm nay lạnh lắm.
+- 忙 | Hôm nay bận lắm.
+frame: 我吃了早饭就___。 | Xong việc này là làm ngay việc kia.
+- 去锻炼 | Tôi ăn sáng xong là đi tập ngay.
+- 出去照相 | Tôi ăn sáng xong là ra ngoài chụp ảnh ngay.
+- 去上课 | Tôi ăn sáng xong là đi học ngay.
+order: 他拍的照片 / 张张 / 都 / 很好看。 | Ảnh anh ấy chụp, tấm nào cũng đẹp.
+order: 我 / 下了课 / 就 / 去找你。 | Tan học là mình đi tìm cậu ngay.
+choose: 爬完山，我累___。 | *得很 / 很得 | Leo núi xong tôi mệt lắm. | Tính từ + 得很.
+choose: 我吃___早饭就去锻炼。 | *了 / 过 | Tôi ăn sáng xong là đi tập ngay. | Xong việc 1 rồi làm ngay việc 2: động từ + 了 + … + 就.
+choose: 前面走过来___。 | *一个人 / 那个人 | Phía trước có một người đi tới. | Người xuất hiện trong câu tồn hiện thường chưa xác định.
+translate: Tôi không hứng thú với âm nhạc lắm. | 我对音乐不太感兴趣。
+translate: Cuối cùng cũng nhận được thư của bạn rồi! | 终于收到你的邮件了！
