@@ -364,6 +364,8 @@ function glossOf(sense: string): string {
 }
 
 const tokenInfo = new Map<string, { tokens: Array<{ w: string; ids: string[]; start: number }> }>();
+/** Separable words written apart in a sentence (发了两天烧): token indexes of their two characters. */
+const splitWords = new Map<string, Array<{ a: number; b: number; w: string }>>();
 for (const [key, p] of pool) {
   const aligned = alignHanziPinyin(p.zh, p.py);
   const han = Array.from(p.zh).filter((c) => HAN.test(c));
@@ -400,6 +402,26 @@ for (const [key, p] of pool) {
     tokens.push({ w: t.w, ids, start: t.start });
   }
   tokenInfo.set(key, { tokens });
+  // A separable word opened up (发了两天烧, 住了一个星期的院, 见了面): its two characters are that word, not 发 "gửi"
+  // and 烧 "nấu". The gap stays inside one clause, holds 了/过/a number/的, and does not repeat either character.
+  const pairs: Array<{ a: number; b: number; w: string }> = [];
+  for (let i = 0; i < tokens.length; i++) {
+    const A = tokens[i]!;
+    if (Array.from(A.w).length !== 1) continue;
+    let gap = "";
+    for (let j = i + 1; j < tokens.length; j++) {
+      const prev = tokens[j - 1]!;
+      if (!joined.has(prev.start + Array.from(prev.w).length - 1)) break;
+      const B = tokens[j]!;
+      if (gap && Array.from(B.w).length === 1 && byWord.has(A.w + B.w) && /[了过一二两三四五六七八九十几个天次的]/u.test(gap) && !gap.includes(A.w) && !gap.includes(B.w)) {
+        pairs.push({ a: i, b: j, w: A.w + B.w });
+        break;
+      }
+      gap += B.w;
+      if (Array.from(gap).length > 6) break;
+    }
+  }
+  if (pairs.length) splitWords.set(key, pairs);
 }
 
 // ---- lesson positions: what a learner has met when they open a lesson
@@ -617,7 +639,12 @@ function readAt(key: string, pos: number, tr: Track = MAIN): Reading {
   let known = 0, total = 0, k = 0, weight = 0;
   const unknown: string[] = [];
   let skeleton = "";
-  for (const t of info.tokens) {
+  const inSplit = new Set<number>();
+  for (const sp of splitWords.get(key) ?? []) {
+    const fw = tr.firstPos.get(sp.w);
+    if (fw !== undefined && fw <= pos) { inSplit.add(sp.a); inSplit.add(sp.b); }
+  }
+  for (const [ti, t] of info.tokens.entries()) {
     const len = Array.from(t.w).length;
     total += len;
     // Same form and reading, other word (content/v4/homographs.txt): 两 "lạng" is taught at hp3-h4-10, long after 两 "hai".
@@ -626,7 +653,7 @@ function readAt(key: string, pos: number, tr: Track = MAIN): Reading {
     const ms = mask.slice(k, k + len);
     const isName = ms.length === len && (ms.every((x) => x === 1) || (ms.every((x) => x > 0) && fp === undefined));
     // A compound no entry owns (尺码, 上海) reads as known once all its characters are.
-    const seen = (fp !== undefined && fp <= pos) || (fp === undefined && (len === 1 || opaqueWords.has(t.w)) && Array.from(t.w).every((c) => kc.has(c)));
+    const seen = inSplit.has(ti) || (fp !== undefined && fp <= pos) || (fp === undefined && (len === 1 || opaqueWords.has(t.w)) && Array.from(t.w).every((c) => kc.has(c)));
     if (isName || seen) known += len;
     else if (!unknown.includes(t.w)) {
       unknown.push(t.w);

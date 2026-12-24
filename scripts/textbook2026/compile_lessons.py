@@ -199,10 +199,26 @@ def known_at(lid: str) -> set[tuple[str, str]]:
     return out
 
 
+# A separable word opened up (发了两天烧, 住了一个星期的院) is the word the learner knows: its two characters are
+# not glossed as words of their own (发 "gửi", 烧 "nấu"). Gap of 1-6 characters inside one clause.
+def split_parts(zh: str, known: set[tuple[str, str]]) -> set[str]:
+    out = set()
+    for w, _ in known:
+        if len(w) == 2 and w[0] in zh and w[1] in zh:
+            for m in re.finditer(re.escape(w[0]) + r"([\u3400-\u9fff]{1,6}?)" + re.escape(w[1]), zh):
+                gap = m.group(1)
+                if w[0] in gap or w[1] in gap:  # 照了一张照片 is 照 + 照片, not 照……片
+                    continue
+                if any(c in "了过一二两三四五六七八九十几个天次的" for c in gap):
+                    out.update((w[0], w[1]))
+    return out
+
+
 def gloss(zh: str, py: str, known: set[tuple[str, str]]):
     seen, gl = set(), []
+    inside = split_parts(zh, known)
     for w, _ in co.segment(zh):
-        if w in seen or w not in co.LEVEL:
+        if w in seen or w not in co.LEVEL or w in inside:
             continue
         r = co.reading_in_line(w, py)
         if r is None or (w, r) in known:

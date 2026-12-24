@@ -1,0 +1,640 @@
+{
+ "id": "nhsk2026-h3-06",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath",
+  "basis": "Từ và điểm ngôn ngữ của bài 6 sách 新HSK教程3 (2026); câu, hội thoại và bài đọc HanPath viết mới, không chép từ sách",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Lên kế hoạch, sợ trễ giờ",
+   "vocabIds": [
+    "v-635",
+    "v-572",
+    "v-644",
+    "v-908",
+    "v-763",
+    "v-898",
+    "v-561",
+    "v-670",
+    "v-671"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Trên tàu",
+   "vocabIds": [
+    "v-691",
+    "v-819",
+    "v-927",
+    "v-613",
+    "v-11003",
+    "v-556",
+    "v-958",
+    "v-628"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Soát vé, ngày nghỉ",
+   "vocabIds": [
+    "v-698",
+    "v-844",
+    "v-700",
+    "v-594",
+    "v-625",
+    "v-822",
+    "v-504",
+    "v-914",
+    "v-525"
+   ]
+  }
+ ],
+ "points": [
+  {
+   "n": 1,
+   "noteVi": "(Chủ ngữ) + 该 + việc + 了 = \"đến lúc phải… rồi\": thời điểm làm việc đó đã tới. 了 đứng cuối câu. 该你了 là \"đến lượt bạn rồi\". Không có 了 thì 该 chỉ là \"nên\".",
+   "examples": [
+    {
+     "zh": "十点了，该睡觉了。",
+     "py": "Shí diǎn le, gāi shuìjiào le.",
+     "vi": "Mười giờ rồi, đến giờ đi ngủ rồi."
+    },
+    {
+     "zh": "快走吧，该检票了。",
+     "py": "Kuài zǒu ba, gāi jiǎnpiào le.",
+     "vi": "Đi nhanh lên, đến giờ soát vé rồi."
+    },
+    {
+     "zh": "我们该走了，要不然会迟到的。",
+     "py": "Wǒmen gāi zǒu le, yàobùrán huì chídào de.",
+     "vi": "Chúng ta phải đi rồi, không thì sẽ muộn mất."
+    },
+    {
+     "zh": "我已经说完了，该你了。",
+     "py": "Wǒ yǐjīng shuō wán le, gāi nǐ le.",
+     "vi": "Tôi nói xong rồi, đến lượt bạn."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "该了睡觉。",
+     "zh": "该睡觉了。",
+     "py": "Gāi shuìjiào le.",
+     "vi": "Đến giờ đi ngủ rồi.",
+     "whyVi": "了 đứng ở cuối câu, sau việc phải làm."
+    }
+   ],
+   "contrast": [
+    {
+     "zh": "你该多休息。",
+     "py": "Nǐ gāi duō xiūxi.",
+     "vi": "Bạn nên nghỉ ngơi nhiều.",
+     "noteVi": "Không có 了 ở cuối, 该 là \"nên\", không phải \"đến lúc\"."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "noteVi": "如果 + điều kiện，(chủ ngữ) + 就 + kết quả: \"nếu… thì…\". 就 đứng sau chủ ngữ của vế sau, trước động từ, khác chữ \"thì\" tiếng Việt đứng trước chủ ngữ. Vế sau là lời khuyên hay đề nghị thì có thể bỏ 就.",
+   "examples": [
+    {
+     "zh": "如果你累了，就在沙发上休息一下。",
+     "py": "Rúguǒ nǐ lèi le, jiù zài shāfā shàng xiūxi yíxià.",
+     "vi": "Nếu bạn mệt thì nằm sô pha nghỉ một lát."
+    },
+    {
+     "zh": "如果明天下雨，我们就不去了。",
+     "py": "Rúguǒ míngtiān xià yǔ, wǒmen jiù bú qù le.",
+     "vi": "Nếu mai trời mưa thì chúng ta không đi nữa."
+    },
+    {
+     "zh": "如果坐高铁，两个小时就到了。",
+     "py": "Rúguǒ zuò gāotiě, liǎng ge xiǎoshí jiù dào le.",
+     "vi": "Nếu đi tàu cao tốc thì hai tiếng là tới."
+    },
+    {
+     "zh": "如果你没带充电宝，就用我的吧。",
+     "py": "Rúguǒ nǐ méi dài chōngdiànbǎo, jiù yòng wǒ de ba.",
+     "vi": "Nếu bạn không mang sạc dự phòng thì dùng của tôi đi."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "如果明天下雨，就我们不去了。",
+     "zh": "如果明天下雨，我们就不去了。",
+     "py": "Rúguǒ míngtiān xià yǔ, wǒmen jiù bú qù le.",
+     "vi": "Nếu mai trời mưa thì chúng ta không đi nữa.",
+     "whyVi": "就 là phó từ, đứng sau chủ ngữ 我们 và trước động từ."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 3,
+   "noteVi": "越来越 + tính từ (hoặc động từ chỉ tâm lý như 喜欢) = \"ngày càng…\". Cuối câu thường có 了. Không thêm 很, 非常 trước tính từ vì 越来越 đã chỉ mức độ tăng dần.",
+   "examples": [
+    {
+     "zh": "天气越来越冷了。",
+     "py": "Tiānqì yuè lái yuè lěng le.",
+     "vi": "Trời ngày càng lạnh."
+    },
+    {
+     "zh": "坐高铁的人越来越多。",
+     "py": "Zuò gāotiě de rén yuè lái yuè duō.",
+     "vi": "Người đi tàu cao tốc ngày càng đông."
+    },
+    {
+     "zh": "我越来越喜欢这个城市了。",
+     "py": "Wǒ yuè lái yuè xǐhuan zhège chéngshì le.",
+     "vi": "Tôi ngày càng thích thành phố này.",
+     "gl": [
+      [
+       "城市",
+       "chéngshì",
+       "thành phố, đô thị",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "他的汉语越来越好了。",
+     "py": "Tā de Hànyǔ yuè lái yuè hǎo le.",
+     "vi": "Tiếng Trung của anh ấy ngày càng giỏi."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "天气越来越很冷。",
+     "zh": "天气越来越冷了。",
+     "py": "Tiānqì yuè lái yuè lěng le.",
+     "vi": "Trời ngày càng lạnh.",
+     "whyVi": "Sau 越来越 không thêm 很."
+    }
+   ],
+   "contrast": [
+    {
+     "zh": "雨越下越大。",
+     "py": "Yǔ yuè xià yuè dà.",
+     "vi": "Mưa càng lúc càng to.",
+     "noteVi": "越 + động từ + 越 + tính từ: mức độ tăng theo việc đang diễn ra; 越来越 không cần động từ."
+    }
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Đi tàu cao tốc lên Thượng Hải",
+   "contextVi": "Sáng sớm, A Minh và Tiểu Lâm hẹn nhau ra ga Nam Bắc Kinh.",
+   "lines": [
+    {
+     "sp": "阿明",
+     "zh": "小林，七点了，该出发了。",
+     "py": "Xiǎo Lín, qī diǎn le, gāi chūfā le.",
+     "vi": "Tiểu Lâm, bảy giờ rồi, phải đi thôi.",
+     "gl": [
+      [
+       "出发",
+       "chūfā",
+       "xuất phát",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "别急，高铁九点才开。",
+     "py": "Bié jí, gāotiě jiǔ diǎn cái kāi.",
+     "vi": "Đừng vội, chín giờ tàu cao tốc mới chạy."
+    },
+    {
+     "sp": "阿明",
+     "zh": "去北京南站路上车多，如果迟到了，就坐不上车了。",
+     "py": "Qù Běijīng nán zhàn lùshang chē duō, rúguǒ chídào le, jiù zuò bú shàng chē le.",
+     "vi": "Đường ra ga Nam Bắc Kinh đông xe, nếu muộn thì không lên kịp tàu đâu.",
+     "gl": [
+      [
+       "南",
+       "nán",
+       "phía nam, hướng nam",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "行，我们走吧。你打算在上海住几天？",
+     "py": "Xíng, wǒmen zǒu ba. Nǐ dǎsuan zài Shànghǎi zhù jǐ tiān?",
+     "vi": "Được, mình đi thôi. Cậu định ở Thượng Hải mấy ngày?"
+    },
+    {
+     "sp": "阿明",
+     "zh": "三天。以前我常常坐飞机去，后来有了高铁，我就一直坐高铁。",
+     "py": "Sān tiān. Yǐqián wǒ chángcháng zuò fēijī qù, hòulái yǒu le gāotiě, wǒ jiù yìzhí zuò gāotiě.",
+     "vi": "Ba ngày. Trước đây mình hay đi máy bay, sau này có tàu cao tốc, mình đi tàu cao tốc suốt.",
+     "gl": [
+      [
+       "常常",
+       "chángcháng",
+       "thường xuyên, hay",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "坐高铁的人越来越多了。",
+     "py": "Zuò gāotiě de rén yuè lái yuè duō le.",
+     "vi": "Người đi tàu cao tốc ngày càng đông rồi."
+    },
+    {
+     "sp": "阿明",
+     "zh": "前面的路口红绿灯很多，开车要小心。",
+     "py": "Qiánmiàn de lùkǒu hóng-lǜdēng hěn duō, kāichē yào xiǎoxīn.",
+     "vi": "Ngã tư phía trước nhiều đèn giao thông, lái xe phải cẩn thận."
+    },
+    {
+     "sp": "小林",
+     "zh": "放心吧，我们一定不会迟到的。",
+     "py": "Fàngxīn ba, wǒmen yídìng bú huì chídào de.",
+     "vi": "Yên tâm đi, chúng ta nhất định không muộn đâu.",
+     "gl": [
+      [
+       "放心",
+       "fàngxīn",
+       "yên tâm",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titleVi": "Trên tàu",
+   "contextVi": "Lên tàu rồi, hai người nói chuyện về đồ ăn và điện thoại.",
+   "lines": [
+    {
+     "sp": "阿明",
+     "zh": "进站的时候，刷身份证就行，真方便。",
+     "py": "Jìn zhàn de shíhou, shuā shēnfènzhèng jiù xíng, zhēn fāngbiàn.",
+     "vi": "Lúc vào ga, quẹt chứng minh thư là được, tiện thật.",
+     "gl": [
+      [
+       "身份证",
+       "shēnfènzhèng",
+       "thẻ căn cước, chứng minh nhân dân",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "是啊，以前必须买纸票，还要检票。",
+     "py": "Shì a, yǐqián bìxū mǎi zhǐ piào, hái yào jiǎnpiào.",
+     "vi": "Đúng vậy, trước đây phải mua vé giấy, còn phải soát vé nữa."
+    },
+    {
+     "sp": "阿明",
+     "zh": "糟糕，我的手机快没电了。",
+     "py": "Zāogāo, wǒ de shǒujī kuài méi diàn le.",
+     "vi": "Gay rồi, điện thoại mình sắp hết pin.",
+     "gl": [
+      [
+       "糟糕",
+       "zāogāo",
+       "tồi tệ, hỏng bét, gay go, xui xẻo",
+       5
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "我带了充电宝，这是我常用的，你用吧。",
+     "py": "Wǒ dài le chōngdiànbǎo, zhè shì wǒ cháng yòng de, nǐ yòng ba.",
+     "vi": "Mình mang sạc dự phòng, cái mình hay dùng đây, cậu dùng đi."
+    },
+    {
+     "sp": "阿明",
+     "zh": "谢谢。我想听一会儿音乐。",
+     "py": "Xièxie. Wǒ xiǎng tīng yíhuìr yīnyuè.",
+     "vi": "Cảm ơn. Mình muốn nghe nhạc một lúc."
+    },
+    {
+     "sp": "小林",
+     "zh": "车上很安静，听音乐必须用耳机。",
+     "py": "Chē shàng hěn ānjìng, tīng yīnyuè bìxū yòng ěrjī.",
+     "vi": "Trên tàu rất yên tĩnh, nghe nhạc phải dùng tai nghe."
+    },
+    {
+     "sp": "阿明",
+     "zh": "我饿了，车上有饭吗？",
+     "py": "Wǒ è le, chē shàng yǒu fàn ma?",
+     "vi": "Mình đói rồi, trên tàu có cơm không?"
+    },
+    {
+     "sp": "小林",
+     "zh": "有。如果你不想吃车上的饭，还可以选择点外卖。",
+     "py": "Yǒu. Rúguǒ nǐ bù xiǎng chī chē shàng de fàn, hái kěyǐ xuǎnzé diǎn wàimài.",
+     "vi": "Có. Nếu cậu không muốn ăn cơm trên tàu, còn có thể chọn gọi đồ ăn ngoài."
+    },
+    {
+     "sp": "阿明",
+     "zh": "在高铁上还可以点外卖？",
+     "py": "Zài gāotiě shàng hái kěyǐ diǎn wàimài?",
+     "vi": "Trên tàu cao tốc còn gọi được đồ ăn ngoài à?"
+    },
+    {
+     "sp": "小林",
+     "zh": "当然可以。外卖会送到你的座位上。",
+     "py": "Dāngrán kěyǐ. Wàimài huì sòng dào nǐ de zuòwèi shàng.",
+     "vi": "Tất nhiên được. Đồ ăn sẽ được đưa đến tận chỗ ngồi của cậu.",
+     "gl": [
+      [
+       "当然",
+       "dāngrán",
+       "đương nhiên, tất nhiên, dĩ nhiên",
+       3
+      ],
+      [
+       "座位",
+       "zuòwèi",
+       "chỗ ngồi, ghế ngồi",
+       4
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Đến giờ rồi, bạn giục bạn mình đi.",
+   "zh": "该走了，要不然会迟到的。",
+   "py": "Gāi zǒu le, yàobùrán huì chídào de.",
+   "vi": "Phải đi rồi, không thì muộn mất."
+  },
+  {
+   "promptVi": "Bạn của bạn đang sốt ruột.",
+   "zh": "别急，还有时间。",
+   "py": "Bié jí, hái yǒu shíjiān.",
+   "vi": "Đừng vội, vẫn còn thời gian."
+  },
+  {
+   "promptVi": "Bạn cho bạn mình mượn sạc dự phòng.",
+   "zh": "我带了充电宝，你用吧。",
+   "py": "Wǒ dài le chōngdiànbǎo, nǐ yòng ba.",
+   "vi": "Mình có mang sạc dự phòng, cậu dùng đi."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "十点了，该___了。",
+   "frameVi": "Đến lúc phải … rồi.",
+   "slots": [
+    {
+     "zh": "睡觉",
+     "py": "Shí diǎn le, gāi shuìjiào le.",
+     "vi": "Mười giờ rồi, đến giờ đi ngủ rồi."
+    },
+    {
+     "zh": "出发",
+     "py": "Shí diǎn le, gāi chūfā le.",
+     "vi": "Mười giờ rồi, phải xuất phát rồi.",
+     "gl": [
+      [
+       "出发",
+       "chūfā",
+       "xuất phát",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "回家",
+     "py": "Shí diǎn le, gāi huí jiā le.",
+     "vi": "Mười giờ rồi, phải về nhà rồi."
+    }
+   ]
+  },
+  {
+   "frameZh": "如果明天下雨，我们就___。",
+   "frameVi": "Nếu … thì …: 就 đứng sau chủ ngữ.",
+   "slots": [
+    {
+     "zh": "不去了",
+     "py": "Rúguǒ míngtiān xià yǔ, wǒmen jiù bú qù le.",
+     "vi": "Nếu mai trời mưa thì chúng ta không đi nữa."
+    },
+    {
+     "zh": "在家看电影",
+     "py": "Rúguǒ míngtiān xià yǔ, wǒmen jiù zài jiā kàn diànyǐng.",
+     "vi": "Nếu mai trời mưa thì chúng ta ở nhà xem phim."
+    },
+    {
+     "zh": "坐地铁去",
+     "py": "Rúguǒ míngtiān xià yǔ, wǒmen jiù zuò dìtiě qù.",
+     "vi": "Nếu mai trời mưa thì chúng ta đi tàu điện ngầm."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "order",
+   "pieces": [
+    "多了",
+    "越来越",
+    "坐高铁的人"
+   ],
+   "zh": "坐高铁的人越来越多了。",
+   "py": "Zuò gāotiě de rén yuè lái yuè duō le.",
+   "vi": "Người đi tàu cao tốc ngày càng đông."
+  },
+  {
+   "kind": "order",
+   "pieces": [
+    "你累了",
+    "就",
+    "如果",
+    "休息一下"
+   ],
+   "zh": "如果你累了，就休息一下。",
+   "py": "Rúguǒ nǐ lèi le, jiù xiūxi yíxià.",
+   "vi": "Nếu bạn mệt thì nghỉ một lát."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "七点了，我们该出发___。",
+   "options": [
+    "了",
+    "过"
+   ],
+   "correct": 0,
+   "zh": "七点了，我们该出发了。",
+   "py": "Qī diǎn le, wǒmen gāi chūfā le.",
+   "vi": "Bảy giờ rồi, chúng ta phải xuất phát rồi.",
+   "gl": [
+    [
+     "出发",
+     "chūfā",
+     "xuất phát",
+     3
+    ]
+   ],
+   "whyVi": "该……了: 了 ở cuối câu."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "如果明天下雨，我们___不去了。",
+   "options": [
+    "就",
+    "才"
+   ],
+   "correct": 0,
+   "zh": "如果明天下雨，我们就不去了。",
+   "py": "Rúguǒ míngtiān xià yǔ, wǒmen jiù bú qù le.",
+   "vi": "Nếu mai trời mưa thì chúng ta không đi nữa.",
+   "whyVi": "如果……就……"
+  },
+  {
+   "kind": "choose",
+   "gapZh": "天气___冷了。",
+   "options": [
+    "越来越",
+    "越来越很"
+   ],
+   "correct": 0,
+   "zh": "天气越来越冷了。",
+   "py": "Tiānqì yuè lái yuè lěng le.",
+   "vi": "Trời ngày càng lạnh.",
+   "whyVi": "Sau 越来越 không thêm 很."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Trên tàu rất yên tĩnh, nghe nhạc phải dùng tai nghe.",
+   "zh": "车上很安静，听音乐必须用耳机。",
+   "py": "Chē shàng hěn ānjìng, tīng yīnyuè bìxū yòng ěrjī.",
+   "vi": "Trên tàu rất yên tĩnh, nghe nhạc phải dùng tai nghe."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Qua ngã tư phải cẩn thận.",
+   "zh": "过路口的时候要小心。",
+   "py": "Guò lùkǒu de shíhou yào xiǎoxīn.",
+   "vi": "Qua ngã tư phải cẩn thận."
+  }
+ ],
+ "questions": [
+  {
+   "qZh": "高铁几点开？",
+   "qPy": "Gāotiě jǐ diǎn kāi?",
+   "zh": "高铁九点开。",
+   "py": "Gāotiě jiǔ diǎn kāi.",
+   "vi": "Tàu cao tốc chín giờ chạy."
+  },
+  {
+   "qZh": "阿明的手机怎么了？",
+   "qPy": "Ā Míng de shǒujī zěnme le?",
+   "zh": "他的手机快没电了。",
+   "py": "Tā de shǒujī kuài méi diàn le.",
+   "vi": "Điện thoại của anh ấy sắp hết pin."
+  },
+  {
+   "qZh": "在高铁上可以点外卖吗？",
+   "qPy": "Zài gāotiě shàng kěyǐ diǎn wàimài ma?",
+   "zh": "可以，外卖会送到座位上。",
+   "py": "Kěyǐ, wàimài huì sòng dào zuòwèi shàng.",
+   "vi": "Được, đồ ăn sẽ được đưa đến tận chỗ ngồi.",
+   "gl": [
+    [
+     "座位",
+     "zuòwèi",
+     "chỗ ngồi, ghế ngồi",
+     4
+    ]
+   ]
+  }
+ ],
+ "reading": {
+  "titleVi": "Tàu cao tốc",
+  "lines": [
+   {
+    "zh": "以前去上海，我总是坐飞机。",
+    "py": "Yǐqián qù Shànghǎi, wǒ zǒngshì zuò fēijī.",
+    "vi": "Trước đây đi Thượng Hải, tôi toàn đi máy bay."
+   },
+   {
+    "zh": "后来有了高铁，我就越来越喜欢坐高铁了。",
+    "py": "Hòulái yǒu le gāotiě, wǒ jiù yuè lái yuè xǐhuan zuò gāotiě le.",
+    "vi": "Sau này có tàu cao tốc, tôi ngày càng thích đi tàu cao tốc."
+   },
+   {
+    "zh": "坐高铁不用很早去车站，也不用检查很长时间。",
+    "py": "Zuò gāotiě búyòng hěn zǎo qù chēzhàn, yě búyòng jiǎnchá hěn cháng shíjiān.",
+    "vi": "Đi tàu cao tốc không cần ra ga quá sớm, cũng không phải kiểm tra lâu."
+   },
+   {
+    "zh": "车站里有电梯，带着大箱子也很方便。",
+    "py": "Chēzhàn lǐ yǒu diàntī, dài zhe dà xiāngzi yě hěn fāngbiàn.",
+    "vi": "Trong ga có thang máy, mang theo va li to cũng rất tiện."
+   },
+   {
+    "zh": "车上很安静，我常常看书或者听音乐。",
+    "py": "Chē shàng hěn ānjìng, wǒ chángcháng kàn shū huòzhě tīng yīnyuè.",
+    "vi": "Trên tàu rất yên tĩnh, tôi hay đọc sách hoặc nghe nhạc.",
+    "gl": [
+     [
+      "常常",
+      "chángcháng",
+      "thường xuyên, hay",
+      3
+     ],
+     [
+      "或者",
+      "huòzhě",
+      "hoặc",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "这次放假，我和朋友的座位是分开的，可是我们一点儿也不急，下车以后再见面。",
+    "py": "Zhè cì fàngjià, wǒ hé péngyou de zuòwèi shì fēnkāi de, kěshì wǒmen yìdiǎnr yě bù jí, xià chē yǐhòu zài jiànmiàn.",
+    "vi": "Kỳ nghỉ lần này, chỗ ngồi của tôi và bạn bị tách riêng, nhưng chúng tôi chẳng sốt ruột chút nào, xuống tàu rồi gặp nhau.",
+    "gl": [
+     [
+      "座位",
+      "zuòwèi",
+      "chỗ ngồi, ghế ngồi",
+      4
+     ],
+     [
+      "可是",
+      "kěshì",
+      "nhưng",
+      3
+     ],
+     [
+      "以后",
+      "yǐhòu",
+      "sau này",
+      3
+     ],
+     [
+      "见面",
+      "jiànmiàn",
+      "gặp mặt, gặp nhau",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "回到家，我坐在沙发上想：如果下次还去上海，我一定还选择高铁。",
+    "py": "Huí dào jiā, wǒ zuò zài shāfā shàng xiǎng: rúguǒ xià cì hái qù Shànghǎi, wǒ yídìng hái xuǎnzé gāotiě.",
+    "vi": "Về đến nhà, tôi ngồi trên sô pha nghĩ: nếu lần sau lại đi Thượng Hải, nhất định tôi vẫn chọn tàu cao tốc."
+   }
+  ]
+ }
+}

@@ -1,0 +1,619 @@
+{
+ "id": "nhsk2026-h3-07",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath",
+  "basis": "Từ và điểm ngôn ngữ của bài 7 sách 新HSK教程3 (2026); câu, hội thoại và bài đọc HanPath viết mới, không chép từ sách",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Mua xe đạp, thử đồ",
+   "vocabIds": [
+    "v-754",
+    "v-991",
+    "v-721",
+    "v-502",
+    "v-833",
+    "v-681",
+    "v-606",
+    "v-575",
+    "v-668"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Chọn váy, mua dưa hấu",
+   "vocabIds": [
+    "v-812",
+    "v-646",
+    "v-724",
+    "v-883",
+    "v-905",
+    "v-855",
+    "v-647",
+    "v-534",
+    "v-690"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Tính tiền và tin vui",
+   "vocabIds": [
+    "v-716",
+    "v-891",
+    "v-923",
+    "v-768",
+    "v-709",
+    "v-538",
+    "v-611",
+    "v-828",
+    "v-728"
+   ]
+  }
+ ],
+ "points": [
+  {
+   "n": 1,
+   "noteVi": "Động từ 1 + 着 + (tân ngữ) + động từ 2: việc 1 là cách làm việc 2, hai việc diễn ra cùng lúc: 笑着说 \"cười nói\", 骑着自行车去 \"đạp xe đi\", 站着吃 \"đứng ăn\". 着 đứng ngay sau động từ thứ nhất.",
+   "examples": [
+    {
+     "zh": "他每天骑着自行车去上班。",
+     "py": "Tā měi tiān qí zhe zìxíngchē qù shàngbān.",
+     "vi": "Ngày nào anh ấy cũng đạp xe đi làm."
+    },
+    {
+     "zh": "她笑着说这条裙子真好看。",
+     "py": "Tā xiào zhe shuō zhè tiáo qúnzi zhēn hǎokàn.",
+     "vi": "Cô ấy cười nói chiếc váy này đẹp thật."
+    },
+    {
+     "zh": "不远，我们走着去吧。",
+     "py": "Bù yuǎn, wǒmen zǒu zhe qù ba.",
+     "vi": "Không xa, chúng ta đi bộ đi."
+    },
+    {
+     "zh": "别站着吃饭，坐下来吃吧。",
+     "py": "Bié zhàn zhe chī fàn, zuò xiàlai chī ba.",
+     "vi": "Đừng đứng ăn cơm, ngồi xuống mà ăn."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "他骑自行车着去上班。",
+     "zh": "他骑着自行车去上班。",
+     "py": "Tā qí zhe zìxíngchē qù shàngbān.",
+     "vi": "Anh ấy đạp xe đi làm.",
+     "whyVi": "着 đứng ngay sau động từ thứ nhất (骑), trước tân ngữ."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 2,
+   "noteVi": "A + 不比 + B + tính từ = \"A không … hơn B\": thường dùng để cãi lại một ý kiến, A có thể bằng B. 不 đứng trước 比. Khác 没有: A 没有 B 贵 là A rẻ hơn B.",
+   "examples": [
+    {
+     "zh": "这辆自行车不比那辆贵。",
+     "py": "Zhè liàng zìxíngchē bù bǐ nà liàng guì.",
+     "vi": "Chiếc xe đạp này không đắt hơn chiếc kia."
+    },
+    {
+     "zh": "谁说我矮？我不比你矮。",
+     "py": "Shéi shuō wǒ ǎi? Wǒ bù bǐ nǐ ǎi.",
+     "vi": "Ai bảo tôi lùn? Tôi có lùn hơn cậu đâu."
+    },
+    {
+     "zh": "这里的西瓜不比超市的贵，而且更新鲜。",
+     "py": "Zhèlǐ de xīguā bù bǐ chāoshì de guì, érqiě gēng xīnxiān.",
+     "vi": "Dưa hấu ở đây không đắt hơn ở siêu thị, mà còn tươi hơn."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "这条裙子比那条不贵。",
+     "zh": "这条裙子不比那条贵。",
+     "py": "Zhè tiáo qúnzi bù bǐ nà tiáo guì.",
+     "vi": "Chiếc váy này không đắt hơn chiếc kia.",
+     "whyVi": "不 đặt trước 比, không đặt trước tính từ."
+    }
+   ],
+   "contrast": [
+    {
+     "zh": "这条裙子没有那条贵。",
+     "py": "Zhè tiáo qúnzi méiyǒu nà tiáo guì.",
+     "vi": "Chiếc váy này không đắt bằng chiếc kia.",
+     "noteVi": "没有: chiếc này rẻ hơn hẳn; 不比: chiếc này không đắt hơn, có thể giá như nhau."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "noteVi": "Tính từ (hoặc động từ chỉ tâm lý) + 极了 = \"… cực kỳ, … vô cùng\", hay dùng khi nói chuyện. Đã có 极了 thì không thêm 很, 非常 phía trước.",
+   "examples": [
+    {
+     "zh": "这个西瓜甜极了。",
+     "py": "Zhège xīguā tián jí le.",
+     "vi": "Quả dưa hấu này ngọt cực kỳ."
+    },
+    {
+     "zh": "今天热极了。",
+     "py": "Jīntiān rè jí le.",
+     "vi": "Hôm nay nóng kinh khủng."
+    },
+    {
+     "zh": "听说你要结婚了，我高兴极了。",
+     "py": "Tīngshuō nǐ yào jiéhūn le, wǒ gāoxìng jí le.",
+     "vi": "Nghe nói bạn sắp cưới, tôi mừng vô cùng."
+    },
+    {
+     "zh": "这条裙子大小合适极了。",
+     "py": "Zhè tiáo qúnzi dàxiǎo héshì jí le.",
+     "vi": "Chiếc váy này vừa như in."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "这个西瓜很甜极了。",
+     "zh": "这个西瓜甜极了。",
+     "py": "Zhège xīguā tián jí le.",
+     "vi": "Quả dưa hấu này ngọt cực kỳ.",
+     "whyVi": "Có 极了 thì bỏ 很."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 4,
+   "noteVi": "不但……，而且……: \"không những…, mà còn…\", vế sau nói thêm một điều hơn nữa. Hai vế cùng chủ ngữ thì chủ ngữ đứng trước 不但. Hai vế khác chủ ngữ thì 不但 đứng trước chủ ngữ thứ nhất. Vế sau hay có 也, 还.",
+   "examples": [
+    {
+     "zh": "这里的香蕉不但新鲜，而且很便宜。",
+     "py": "Zhèlǐ de xiāngjiāo búdàn xīnxiān, érqiě hěn piányi.",
+     "vi": "Chuối ở đây không những tươi mà còn rẻ."
+    },
+    {
+     "zh": "他不但会说汉语，而且说得很好。",
+     "py": "Tā búdàn huì shuō Hànyǔ, érqiě shuō de hěn hǎo.",
+     "vi": "Anh ấy không những biết nói tiếng Trung mà còn nói rất giỏi."
+    },
+    {
+     "zh": "不但我喜欢这条裙子，而且我妈妈也喜欢。",
+     "py": "Búdàn wǒ xǐhuan zhè tiáo qúnzi, érqiě wǒ māma yě xǐhuan.",
+     "vi": "Không chỉ tôi thích chiếc váy này mà mẹ tôi cũng thích."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "不但这条裙子好看，而且很便宜。",
+     "zh": "这条裙子不但好看，而且很便宜。",
+     "py": "Zhè tiáo qúnzi búdàn hǎokàn, érqiě hěn piányi.",
+     "vi": "Chiếc váy này không những đẹp mà còn rẻ.",
+     "whyVi": "Hai vế cùng chủ ngữ (这条裙子): chủ ngữ đứng trước 不但."
+    }
+   ],
+   "contrast": []
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Mua xe đạp và quần áo",
+   "contextVi": "Cuối tuần, A Lan rủ Tiểu Lâm đi chợ.",
+   "lines": [
+    {
+     "sp": "阿兰",
+     "zh": "小林，你那辆自行车太旧了，该换一辆了。",
+     "py": "Xiǎo Lín, nǐ nà liàng zìxíngchē tài jiù le, gāi huàn yí liàng le.",
+     "vi": "Anh Lâm, chiếc xe đạp của anh cũ quá rồi, phải đổi chiếc khác thôi."
+    },
+    {
+     "sp": "小林",
+     "zh": "我也这么想。你看这辆黄色的怎么样？",
+     "py": "Wǒ yě zhème xiǎng. Nǐ kàn zhè liàng huángsè de zěnmeyàng?",
+     "vi": "Anh cũng nghĩ vậy. Em xem chiếc màu vàng này thế nào?"
+    },
+    {
+     "sp": "阿兰",
+     "zh": "有点儿矮，你个子高，可以试试那辆。",
+     "py": "Yǒudiǎnr ǎi, nǐ gèzi gāo, kěyǐ shìshi nà liàng.",
+     "vi": "Hơi thấp, anh cao, có thể thử chiếc kia."
+    },
+    {
+     "sp": "小林",
+     "zh": "那辆比这辆贵吧？",
+     "py": "Nà liàng bǐ zhè liàng guì ba?",
+     "vi": "Chiếc kia đắt hơn chiếc này nhỉ?"
+    },
+    {
+     "sp": "阿兰",
+     "zh": "不比这辆贵，而且大小很合适。",
+     "py": "Bù bǐ zhè liàng guì, érqiě dàxiǎo hěn héshì.",
+     "vi": "Không đắt hơn chiếc này đâu, mà cỡ cũng rất vừa."
+    },
+    {
+     "sp": "小林",
+     "zh": "好，我决定买那辆。你不是要买短裤吗？",
+     "py": "Hǎo, wǒ juédìng mǎi nà liàng. Nǐ bú shì yào mǎi duǎnkù ma?",
+     "vi": "Được, anh quyết định mua chiếc đó. Chẳng phải em định mua quần soóc à?"
+    },
+    {
+     "sp": "阿兰",
+     "zh": "我试了一条短裤，可是我觉得那条裙子比短裤更好看。",
+     "py": "Wǒ shì le yì tiáo duǎnkù, kěshì wǒ juéde nà tiáo qúnzi bǐ duǎnkù gèng hǎokàn.",
+     "vi": "Em thử một chiếc quần soóc rồi, nhưng em thấy chiếc váy kia đẹp hơn quần soóc.",
+     "gl": [
+      [
+       "可是",
+       "kěshì",
+       "nhưng",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "小林",
+     "zh": "那就买裙子吧。",
+     "py": "Nà jiù mǎi qúnzi ba.",
+     "vi": "Thế thì mua váy đi."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "好。下个月我朋友结婚，我就穿着这条裙子去。",
+     "py": "Hǎo. Xià ge yuè wǒ péngyou jiéhūn, wǒ jiù chuān zhe zhè tiáo qúnzi qù.",
+     "vi": "Vâng. Tháng sau bạn em cưới, em sẽ mặc chiếc váy này đi."
+    }
+   ]
+  },
+  {
+   "titleVi": "Mua hoa quả",
+   "contextVi": "Hai người dừng lại ở một sạp hoa quả.",
+   "lines": [
+    {
+     "sp": "小林",
+     "zh": "师傅，这个西瓜怎么卖？",
+     "py": "Shīfu, zhège xīguā zěnme mài?",
+     "vi": "Bác ơi, quả dưa hấu này bán thế nào?",
+     "gl": [
+      [
+       "师傅",
+       "shīfu",
+       "sư phụ, thầy dạy nghề, thợ lành nghề",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "师傅",
+     "zh": "两块五一斤。这些西瓜不但新鲜，而且甜极了。",
+     "py": "Liǎng kuài wǔyī jīn. Zhèxiē xīguā búdàn xīnxiān, érqiě tián jí le.",
+     "vi": "Hai đồng rưỡi một cân. Chỗ dưa này không những tươi mà còn ngọt cực kỳ."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "有冰西瓜吗？今天热极了。",
+     "py": "Yǒu bīng xīguā ma? Jīntiān rè jí le.",
+     "vi": "Có dưa hấu ướp lạnh không ạ? Hôm nay nóng quá."
+    },
+    {
+     "sp": "师傅",
+     "zh": "有，在冰箱里。这个大的有四公斤。",
+     "py": "Yǒu, zài bīngxiāng lǐ. Zhège dà de yǒu sì gōngjīn.",
+     "vi": "Có, ở trong tủ lạnh. Quả to này nặng bốn ký."
+    },
+    {
+     "sp": "小林",
+     "zh": "就要这个吧。再来两斤香蕉。",
+     "py": "Jiù yào zhège ba. Zài lái liǎng jīn xiāngjiāo.",
+     "vi": "Lấy quả này đi. Thêm hai cân chuối nữa."
+    },
+    {
+     "sp": "师傅",
+     "zh": "一共二十五块六毛。",
+     "py": "Yígòng èrshíwǔ kuài liù máo.",
+     "vi": "Tổng cộng hai mươi lăm đồng sáu hào."
+    },
+    {
+     "sp": "小林",
+     "zh": "我用手机付钱。我的手机刚开机，请等一下。",
+     "py": "Wǒ yòng shǒujī fù qián. Wǒ de shǒujī gāng kāijī, qǐng děng yíxià.",
+     "vi": "Cháu trả bằng điện thoại. Điện thoại cháu vừa mới bật, bác đợi một chút ạ.",
+     "gl": [
+      [
+       "付",
+       "fù",
+       "trả",
+       4
+      ],
+      [
+       "刚",
+       "gāng",
+       "vừa, vừa mới, mới",
+       3
+      ]
+     ]
+    },
+    {
+     "sp": "阿兰",
+     "zh": "小林，我朋友结婚的时候，你也跟我一起去吧。",
+     "py": "Xiǎo Lín, wǒ péngyou jiéhūn de shíhou, nǐ yě gēn wǒ yìqǐ qù ba.",
+     "vi": "Anh Lâm, lúc bạn em cưới, anh cũng đi cùng em nhé."
+    },
+    {
+     "sp": "小林",
+     "zh": "好啊，到时候跟我说一声。",
+     "py": "Hǎo a, dào shíhou gēn wǒ shuō yì shēng.",
+     "vi": "Được thôi, đến lúc đó báo anh một tiếng."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Hỏi người bán xem có được mặc thử không.",
+   "zh": "我可以试一下吗？",
+   "py": "Wǒ kěyǐ shì yíxià ma?",
+   "vi": "Tôi mặc thử một chút được không?"
+  },
+  {
+   "promptVi": "Khen quả dưa hấu rất ngọt.",
+   "zh": "这个西瓜甜极了！",
+   "py": "Zhège xīguā tián jí le!",
+   "vi": "Quả dưa hấu này ngọt cực kỳ!"
+  },
+  {
+   "promptVi": "Nhờ bạn đến lúc đó báo mình một tiếng.",
+   "zh": "到时候跟我说一声。",
+   "py": "Dào shíhou gēn wǒ shuō yì shēng.",
+   "vi": "Đến lúc đó báo mình một tiếng nhé."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "今天___极了。",
+   "frameVi": "Tính từ + 极了: cực kỳ.",
+   "slots": [
+    {
+     "zh": "热",
+     "py": "Jīntiān rè jí le.",
+     "vi": "Hôm nay nóng kinh khủng."
+    },
+    {
+     "zh": "累",
+     "py": "Jīntiān lèi jí le.",
+     "vi": "Hôm nay mệt cực kỳ."
+    },
+    {
+     "zh": "开心",
+     "py": "Jīntiān kāixīn jí le.",
+     "vi": "Hôm nay vui vô cùng.",
+     "gl": [
+      [
+       "开心",
+       "kāixīn",
+       "vui vẻ",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "frameZh": "这里的水果不但新鲜，而且___。",
+   "frameVi": "Không những … mà còn ….",
+   "slots": [
+    {
+     "zh": "很便宜",
+     "py": "Zhèlǐ de shuǐguǒ búdàn xīnxiān, érqiě hěn piányi.",
+     "vi": "Hoa quả ở đây không những tươi mà còn rẻ."
+    },
+    {
+     "zh": "很甜",
+     "py": "Zhèlǐ de shuǐguǒ búdàn xīnxiān, érqiě hěn tián.",
+     "vi": "Hoa quả ở đây không những tươi mà còn ngọt."
+    },
+    {
+     "zh": "种类很多",
+     "py": "Zhèlǐ de shuǐguǒ búdàn xīnxiān, érqiě zhǒnglèi hěn duō.",
+     "vi": "Hoa quả ở đây không những tươi mà còn nhiều loại.",
+     "gl": [
+      [
+       "种类",
+       "zhǒnglèi",
+       "chủng loại",
+       5
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "order",
+   "pieces": [
+    "上班",
+    "去",
+    "骑着自行车",
+    "他"
+   ],
+   "zh": "他骑着自行车去上班。",
+   "py": "Tā qí zhe zìxíngchē qù shàngbān.",
+   "vi": "Anh ấy đạp xe đi làm."
+  },
+  {
+   "kind": "order",
+   "pieces": [
+    "不比",
+    "贵",
+    "那辆",
+    "这辆自行车"
+   ],
+   "zh": "这辆自行车不比那辆贵。",
+   "py": "Zhè liàng zìxíngchē bù bǐ nà liàng guì.",
+   "vi": "Chiếc xe đạp này không đắt hơn chiếc kia."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "这条裙子比短裤___好看。",
+   "options": [
+    "更",
+    "很"
+   ],
+   "correct": 0,
+   "zh": "这条裙子比短裤更好看。",
+   "py": "Zhè tiáo qúnzi bǐ duǎnkù gèng hǎokàn.",
+   "vi": "Chiếc váy này đẹp hơn quần soóc.",
+   "whyVi": "Trong câu so sánh 比, dùng 更, không dùng 很."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "今天热___。",
+   "options": [
+    "极了",
+    "很极"
+   ],
+   "correct": 0,
+   "zh": "今天热极了。",
+   "py": "Jīntiān rè jí le.",
+   "vi": "Hôm nay nóng kinh khủng.",
+   "whyVi": "Tính từ + 极了."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "她笑___说谢谢。",
+   "options": [
+    "着",
+    "了"
+   ],
+   "correct": 0,
+   "zh": "她笑着说谢谢。",
+   "py": "Tā xiào zhe shuō xièxie.",
+   "vi": "Cô ấy cười nói cảm ơn.",
+   "whyVi": "Động từ 1 + 着 + động từ 2: vừa cười vừa nói."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Tổng cộng bao nhiêu tiền?",
+   "zh": "一共多少钱？",
+   "py": "Yígòng duōshao qián?",
+   "vi": "Tổng cộng bao nhiêu tiền?"
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Chiếc váy này không những đẹp mà còn vừa vặn.",
+   "zh": "这条裙子不但好看，而且很合适。",
+   "py": "Zhè tiáo qúnzi búdàn hǎokàn, érqiě hěn héshì.",
+   "vi": "Chiếc váy này không những đẹp mà còn vừa vặn."
+  }
+ ],
+ "questions": [
+  {
+   "qZh": "小林为什么要换自行车？",
+   "qPy": "Xiǎo Lín wèi shénme yào huàn zìxíngchē?",
+   "zh": "因为他的自行车太旧了。",
+   "py": "Yīnwèi tā de zìxíngchē tài jiù le.",
+   "vi": "Vì xe đạp của anh ấy cũ quá rồi."
+  },
+  {
+   "qZh": "阿兰最后买了什么？",
+   "qPy": "Ā Lán zuìhòu mǎi le shénme?",
+   "qGl": [
+    [
+     "最后",
+     "zuìhòu",
+     "cuối cùng, sau cùng",
+     3
+    ]
+   ],
+   "zh": "她买了一条裙子。",
+   "py": "Tā mǎi le yì tiáo qúnzi.",
+   "vi": "Cô ấy mua một chiếc váy."
+  },
+  {
+   "qZh": "西瓜和香蕉一共多少钱？",
+   "qPy": "Xīguā hé xiāngjiāo yígòng duōshao qián?",
+   "zh": "一共二十五块六毛。",
+   "py": "Yígòng èrshíwǔ kuài liù máo.",
+   "vi": "Tổng cộng hai mươi lăm đồng sáu hào."
+  }
+ ],
+ "reading": {
+  "titleVi": "Một ngày đi chợ",
+  "lines": [
+   {
+    "zh": "上个周末，我跟小林去买东西。",
+    "py": "Shàng ge zhōumò, wǒ gēn Xiǎo Lín qù mǎi dōngxi.",
+    "vi": "Cuối tuần trước, tôi với Tiểu Lâm đi mua đồ.",
+    "gl": [
+     [
+      "周末",
+      "zhōumò",
+      "cuối tuần",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "小林的自行车太旧了，他决定换一辆新的。",
+    "py": "Xiǎo Lín de zìxíngchē tài jiù le, tā juédìng huàn yí liàng xīn de.",
+    "vi": "Xe đạp của Tiểu Lâm cũ quá rồi, anh ấy quyết định đổi chiếc mới."
+   },
+   {
+    "zh": "新车不比旧车贵多少，可是好骑多了。",
+    "py": "Xīn chē bù bǐ jiù chē guì duōshao, kěshì hǎo qí duō le.",
+    "vi": "Xe mới không đắt hơn xe cũ bao nhiêu, nhưng dễ đi hơn nhiều.",
+    "gl": [
+     [
+      "可是",
+      "kěshì",
+      "nhưng",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "我试了一条黄色的短裤和一条裙子，最后买了裙子。",
+    "py": "Wǒ shì le yì tiáo huángsè de duǎnkù hé yì tiáo qúnzi, zuìhòu mǎi le qúnzi.",
+    "vi": "Tôi thử một chiếc quần soóc màu vàng và một chiếc váy, cuối cùng mua váy.",
+    "gl": [
+     [
+      "最后",
+      "zuìhòu",
+      "cuối cùng, sau cùng",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "回家的路上，我们买了一个大西瓜，又冰又甜。",
+    "py": "Huí jiā de lùshang, wǒmen mǎi le yí ge dà xīguā, yòu bīng yòu tián.",
+    "vi": "Trên đường về nhà, chúng tôi mua một quả dưa hấu to, vừa mát lạnh vừa ngọt."
+   },
+   {
+    "zh": "小林骑着新自行车，我坐在后面，手里拿着西瓜和香蕉。",
+    "py": "Xiǎo Lín qí zhe xīn zìxíngchē, wǒ zuò zài hòumiàn, shǒu lǐ ná zhe xīguā hé xiāngjiāo.",
+    "vi": "Tiểu Lâm đạp chiếc xe mới, tôi ngồi phía sau, tay cầm dưa hấu và chuối."
+   },
+   {
+    "zh": "到家以后，我们笑着吃西瓜，开心极了。",
+    "py": "Dào jiā yǐhòu, wǒmen xiào zhe chī xīguā, kāixīn jí le.",
+    "vi": "Về đến nhà, chúng tôi cười nói ăn dưa hấu, vui vô cùng.",
+    "gl": [
+     [
+      "以后",
+      "yǐhòu",
+      "sau này",
+      3
+     ],
+     [
+      "开心",
+      "kāixīn",
+      "vui vẻ",
+      3
+     ]
+    ]
+   }
+  ]
+ }
+}

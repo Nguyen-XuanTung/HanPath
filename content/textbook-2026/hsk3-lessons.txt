@@ -409,3 +409,236 @@ choose: 我吃___早饭就去锻炼。 | *了 / 过 | Tôi ăn sáng xong là đ
 choose: 前面走过来___。 | *一个人 / 那个人 | Phía trước có một người đi tới. | Người xuất hiện trong câu tồn hiện thường chưa xác định.
 translate: Tôi không hứng thú với âm nhạc lắm. | 我对音乐不太感兴趣。
 translate: Cuối cùng cũng nhận được thư của bạn rồi! | 终于收到你的邮件了！
+
+=== nhsk2026-h3-06
+group g1 Lên kế hoạch, sợ trễ giờ: v-635 v-572 v-644 v-908 v-763 v-898 v-561 v-670 v-671
+group g2 Trên tàu: v-691 v-819 v-927 v-613 v-11003 v-556 v-958 v-628
+group g3 Soát vé, ngày nghỉ: v-698 v-844 v-700 v-594 v-625 v-822 v-504 v-914 v-525
+point 1: (Chủ ngữ) + 该 + việc + 了 = "đến lúc phải… rồi": thời điểm làm việc đó đã tới. 了 đứng cuối câu. 该你了 là "đến lượt bạn rồi". Không có 了 thì 该 chỉ là "nên".
+- 十点了，该睡觉了。 | Mười giờ rồi, đến giờ đi ngủ rồi.
+- 快走吧，该检票了。 | Đi nhanh lên, đến giờ soát vé rồi.
+- 我们该走了，要不然会迟到的。 | Chúng ta phải đi rồi, không thì sẽ muộn mất.
+- 我已经说完了，该你了。 | Tôi nói xong rồi, đến lượt bạn.
+wrong: 该了睡觉。 | 该睡觉了。 | Đến giờ đi ngủ rồi. | 了 đứng ở cuối câu, sau việc phải làm.
+vs: 你该多休息。 | Bạn nên nghỉ ngơi nhiều. | Không có 了 ở cuối, 该 là "nên", không phải "đến lúc".
+point 2: 如果 + điều kiện，(chủ ngữ) + 就 + kết quả: "nếu… thì…". 就 đứng sau chủ ngữ của vế sau, trước động từ, khác chữ "thì" tiếng Việt đứng trước chủ ngữ. Vế sau là lời khuyên hay đề nghị thì có thể bỏ 就.
+- 如果你累了，就在沙发上休息一下。 | Nếu bạn mệt thì nằm sô pha nghỉ một lát.
+- 如果明天下雨，我们就不去了。 | Nếu mai trời mưa thì chúng ta không đi nữa.
+- 如果坐高铁，两个小时就到了。 | Nếu đi tàu cao tốc thì hai tiếng là tới.
+- 如果你没带充电宝，就用我的吧。 | Nếu bạn không mang sạc dự phòng thì dùng của tôi đi.
+wrong: 如果明天下雨，就我们不去了。 | 如果明天下雨，我们就不去了。 | Nếu mai trời mưa thì chúng ta không đi nữa. | 就 là phó từ, đứng sau chủ ngữ 我们 và trước động từ.
+point 3: 越来越 + tính từ (hoặc động từ chỉ tâm lý như 喜欢) = "ngày càng…". Cuối câu thường có 了. Không thêm 很, 非常 trước tính từ vì 越来越 đã chỉ mức độ tăng dần.
+- 天气越来越冷了。 | Trời ngày càng lạnh.
+- 坐高铁的人越来越多。 | Người đi tàu cao tốc ngày càng đông.
+- 我越来越喜欢这个城市了。 | Tôi ngày càng thích thành phố này.
+- 他的汉语越来越好了。 | Tiếng Trung của anh ấy ngày càng giỏi.
+wrong: 天气越来越很冷。 | 天气越来越冷了。 | Trời ngày càng lạnh. | Sau 越来越 không thêm 很.
+vs: 雨越下越大。 | Mưa càng lúc càng to. | 越 + động từ + 越 + tính từ: mức độ tăng theo việc đang diễn ra; 越来越 không cần động từ.
+
+dialogue: Đi tàu cao tốc lên Thượng Hải | Sáng sớm, A Minh và Tiểu Lâm hẹn nhau ra ga Nam Bắc Kinh.
+阿明: 小林，七点了，该出发了。 | Tiểu Lâm, bảy giờ rồi, phải đi thôi.
+小林: 别急，高铁九点才开。 | Đừng vội, chín giờ tàu cao tốc mới chạy.
+阿明: 去北京南站路上车多，如果迟到了，就坐不上车了。 | Đường ra ga Nam Bắc Kinh đông xe, nếu muộn thì không lên kịp tàu đâu.
+小林: 行，我们走吧。你打算在上海住几天？ | Được, mình đi thôi. Cậu định ở Thượng Hải mấy ngày?
+阿明: 三天。以前我常常坐飞机去，后来有了高铁，我就一直坐高铁。 | Ba ngày. Trước đây mình hay đi máy bay, sau này có tàu cao tốc, mình đi tàu cao tốc suốt.
+小林: 坐高铁的人越来越多了。 | Người đi tàu cao tốc ngày càng đông rồi.
+阿明: 前面的路口红绿灯很多，开车要小心。 | Ngã tư phía trước nhiều đèn giao thông, lái xe phải cẩn thận.
+小林: 放心吧，我们一定不会迟到的。 | Yên tâm đi, chúng ta nhất định không muộn đâu.
+dialogue: Trên tàu | Lên tàu rồi, hai người nói chuyện về đồ ăn và điện thoại.
+阿明: 进站的时候，刷身份证就行，真方便。 | Lúc vào ga, quẹt chứng minh thư là được, tiện thật.
+小林: 是啊，以前必须买纸票，还要检票。 | Đúng vậy, trước đây phải mua vé giấy, còn phải soát vé nữa.
+阿明: 糟糕，我的手机快没电了。 | Gay rồi, điện thoại mình sắp hết pin.
+小林: 我带了充电宝，这是我常用的，你用吧。 | Mình mang sạc dự phòng, cái mình hay dùng đây, cậu dùng đi.
+阿明: 谢谢。我想听一会儿音乐。 | Cảm ơn. Mình muốn nghe nhạc một lúc.
+小林: 车上很安静，听音乐必须用耳机。 | Trên tàu rất yên tĩnh, nghe nhạc phải dùng tai nghe.
+阿明: 我饿了，车上有饭吗？ | Mình đói rồi, trên tàu có cơm không?
+小林: 有。如果你不想吃车上的饭，还可以选择点外卖。 | Có. Nếu cậu không muốn ăn cơm trên tàu, còn có thể chọn gọi đồ ăn ngoài.
+阿明: 在高铁上还可以点外卖？ | Trên tàu cao tốc còn gọi được đồ ăn ngoài à?
+小林: 当然可以。外卖会送到你的座位上。 | Tất nhiên được. Đồ ăn sẽ được đưa đến tận chỗ ngồi của cậu.
+reading: Tàu cao tốc
+以前去上海，我总是坐飞机。 | Trước đây đi Thượng Hải, tôi toàn đi máy bay.
+后来有了高铁，我就越来越喜欢坐高铁了。 | Sau này có tàu cao tốc, tôi ngày càng thích đi tàu cao tốc.
+坐高铁不用很早去车站，也不用检查很长时间。 | Đi tàu cao tốc không cần ra ga quá sớm, cũng không phải kiểm tra lâu.
+车站里有电梯，带着大箱子也很方便。 | Trong ga có thang máy, mang theo va li to cũng rất tiện.
+车上很安静，我常常看书或者听音乐。 | Trên tàu rất yên tĩnh, tôi hay đọc sách hoặc nghe nhạc.
+这次放假，我和朋友的座位是分开的，可是我们一点儿也不急，下车以后再见面。 | Kỳ nghỉ lần này, chỗ ngồi của tôi và bạn bị tách riêng, nhưng chúng tôi chẳng sốt ruột chút nào, xuống tàu rồi gặp nhau.
+回到家，我坐在沙发上想：如果下次还去上海，我一定还选择高铁。 | Về đến nhà, tôi ngồi trên sô pha nghĩ: nếu lần sau lại đi Thượng Hải, nhất định tôi vẫn chọn tàu cao tốc.
+ask: 高铁几点开？ | 高铁九点开。 | Tàu cao tốc chín giờ chạy.
+ask: 阿明的手机怎么了？ | 他的手机快没电了。 | Điện thoại của anh ấy sắp hết pin.
+ask: 在高铁上可以点外卖吗？ | 可以，外卖会送到座位上。 | Được, đồ ăn sẽ được đưa đến tận chỗ ngồi.
+reflex: Đến giờ rồi, bạn giục bạn mình đi. | 该走了，要不然会迟到的。 | Phải đi rồi, không thì muộn mất.
+reflex: Bạn của bạn đang sốt ruột. | 别急，还有时间。 | Đừng vội, vẫn còn thời gian.
+reflex: Bạn cho bạn mình mượn sạc dự phòng. | 我带了充电宝，你用吧。 | Mình có mang sạc dự phòng, cậu dùng đi.
+frame: 十点了，该___了。 | Đến lúc phải … rồi.
+- 睡觉 | Mười giờ rồi, đến giờ đi ngủ rồi.
+- 出发 | Mười giờ rồi, phải xuất phát rồi.
+- 回家 | Mười giờ rồi, phải về nhà rồi.
+frame: 如果明天下雨，我们就___。 | Nếu … thì …: 就 đứng sau chủ ngữ.
+- 不去了 | Nếu mai trời mưa thì chúng ta không đi nữa.
+- 在家看电影 | Nếu mai trời mưa thì chúng ta ở nhà xem phim.
+- 坐地铁去 | Nếu mai trời mưa thì chúng ta đi tàu điện ngầm.
+order: 坐高铁的人 / 越来越 / 多了。 | Người đi tàu cao tốc ngày càng đông.
+order: 如果 / 你累了， / 就 / 休息一下。 | Nếu bạn mệt thì nghỉ một lát.
+choose: 七点了，我们该出发___。 | *了 / 过 | Bảy giờ rồi, chúng ta phải xuất phát rồi. | 该……了: 了 ở cuối câu.
+choose: 如果明天下雨，我们___不去了。 | *就 / 才 | Nếu mai trời mưa thì chúng ta không đi nữa. | 如果……就……
+choose: 天气___冷了。 | *越来越 / 越来越很 | Trời ngày càng lạnh. | Sau 越来越 không thêm 很.
+translate: Trên tàu rất yên tĩnh, nghe nhạc phải dùng tai nghe. | 车上很安静，听音乐必须用耳机。
+translate: Qua ngã tư phải cẩn thận. | 过路口的时候要小心。
+
+=== nhsk2026-h3-07
+group g1 Mua xe đạp, thử đồ: v-754 v-991 v-721 v-502 v-833 v-681 v-606 v-575 v-668
+group g2 Chọn váy, mua dưa hấu: v-812 v-646 v-724 v-883 v-905 v-855 v-647 v-534 v-690
+group g3 Tính tiền và tin vui: v-716 v-891 v-923 v-768 v-709 v-538 v-611 v-828 v-728
+point 1: Động từ 1 + 着 + (tân ngữ) + động từ 2: việc 1 là cách làm việc 2, hai việc diễn ra cùng lúc: 笑着说 "cười nói", 骑着自行车去 "đạp xe đi", 站着吃 "đứng ăn". 着 đứng ngay sau động từ thứ nhất.
+- 他每天骑着自行车去上班。 | Ngày nào anh ấy cũng đạp xe đi làm.
+- 她笑着说这条裙子真好看。 | Cô ấy cười nói chiếc váy này đẹp thật.
+- 不远，我们走着去吧。 | Không xa, chúng ta đi bộ đi.
+- 别站着吃饭，坐下来吃吧。 | Đừng đứng ăn cơm, ngồi xuống mà ăn.
+wrong: 他骑自行车着去上班。 | 他骑着自行车去上班。 | Anh ấy đạp xe đi làm. | 着 đứng ngay sau động từ thứ nhất (骑), trước tân ngữ.
+point 2: A + 不比 + B + tính từ = "A không … hơn B": thường dùng để cãi lại một ý kiến, A có thể bằng B. 不 đứng trước 比. Khác 没有: A 没有 B 贵 là A rẻ hơn B.
+- 这辆自行车不比那辆贵。 | Chiếc xe đạp này không đắt hơn chiếc kia.
+- 谁说我矮？我不比你矮。 | Ai bảo tôi lùn? Tôi có lùn hơn cậu đâu.
+- 这里的西瓜不比超市的贵，而且更新鲜。 | Dưa hấu ở đây không đắt hơn ở siêu thị, mà còn tươi hơn.
+wrong: 这条裙子比那条不贵。 | 这条裙子不比那条贵。 | Chiếc váy này không đắt hơn chiếc kia. | 不 đặt trước 比, không đặt trước tính từ.
+vs: 这条裙子没有那条贵。 | Chiếc váy này không đắt bằng chiếc kia. | 没有: chiếc này rẻ hơn hẳn; 不比: chiếc này không đắt hơn, có thể giá như nhau.
+point 3: Tính từ (hoặc động từ chỉ tâm lý) + 极了 = "… cực kỳ, … vô cùng", hay dùng khi nói chuyện. Đã có 极了 thì không thêm 很, 非常 phía trước.
+- 这个西瓜甜极了。 | Quả dưa hấu này ngọt cực kỳ.
+- 今天热极了。 | Hôm nay nóng kinh khủng.
+- 听说你要结婚了，我高兴极了。 | Nghe nói bạn sắp cưới, tôi mừng vô cùng.
+- 这条裙子大小合适极了。 | Chiếc váy này vừa như in.
+wrong: 这个西瓜很甜极了。 | 这个西瓜甜极了。 | Quả dưa hấu này ngọt cực kỳ. | Có 极了 thì bỏ 很.
+point 4: 不但……，而且……: "không những…, mà còn…", vế sau nói thêm một điều hơn nữa. Hai vế cùng chủ ngữ thì chủ ngữ đứng trước 不但. Hai vế khác chủ ngữ thì 不但 đứng trước chủ ngữ thứ nhất. Vế sau hay có 也, 还.
+- 这里的香蕉不但新鲜，而且很便宜。 | Chuối ở đây không những tươi mà còn rẻ.
+- 他不但会说汉语，而且说得很好。 | Anh ấy không những biết nói tiếng Trung mà còn nói rất giỏi.
+- 不但我喜欢这条裙子，而且我妈妈也喜欢。 | Không chỉ tôi thích chiếc váy này mà mẹ tôi cũng thích.
+wrong: 不但这条裙子好看，而且很便宜。 | 这条裙子不但好看，而且很便宜。 | Chiếc váy này không những đẹp mà còn rẻ. | Hai vế cùng chủ ngữ (这条裙子): chủ ngữ đứng trước 不但.
+
+dialogue: Mua xe đạp và quần áo | Cuối tuần, A Lan rủ Tiểu Lâm đi chợ.
+阿兰: 小林，你那辆自行车太旧了，该换一辆了。 | Anh Lâm, chiếc xe đạp của anh cũ quá rồi, phải đổi chiếc khác thôi.
+小林: 我也这么想。你看这辆黄色的怎么样？ | Anh cũng nghĩ vậy. Em xem chiếc màu vàng này thế nào?
+阿兰: 有点儿矮，你个子高，可以试试那辆。 | Hơi thấp, anh cao, có thể thử chiếc kia.
+小林: 那辆比这辆贵吧？ | Chiếc kia đắt hơn chiếc này nhỉ?
+阿兰: 不比这辆贵，而且大小很合适。 | Không đắt hơn chiếc này đâu, mà cỡ cũng rất vừa.
+小林: 好，我决定买那辆。你不是要买短裤吗？ | Được, anh quyết định mua chiếc đó. Chẳng phải em định mua quần soóc à?
+阿兰: 我试了一条短裤，可是我觉得那条裙子比短裤更好看。 | Em thử một chiếc quần soóc rồi, nhưng em thấy chiếc váy kia đẹp hơn quần soóc.
+小林: 那就买裙子吧。 | Thế thì mua váy đi.
+阿兰: 好。下个月我朋友结婚，我就穿着这条裙子去。 | Vâng. Tháng sau bạn em cưới, em sẽ mặc chiếc váy này đi.
+dialogue: Mua hoa quả | Hai người dừng lại ở một sạp hoa quả.
+小林: 师傅，这个西瓜怎么卖？ | Bác ơi, quả dưa hấu này bán thế nào?
+师傅: 两块五一斤。这些西瓜不但新鲜，而且甜极了。 | Hai đồng rưỡi một cân. Chỗ dưa này không những tươi mà còn ngọt cực kỳ.
+阿兰: 有冰西瓜吗？今天热极了。 | Có dưa hấu ướp lạnh không ạ? Hôm nay nóng quá.
+师傅: 有，在冰箱里。这个大的有四公斤。 | Có, ở trong tủ lạnh. Quả to này nặng bốn ký.
+小林: 就要这个吧。再来两斤香蕉。 | Lấy quả này đi. Thêm hai cân chuối nữa.
+师傅: 一共二十五块六毛。 | Tổng cộng hai mươi lăm đồng sáu hào.
+小林: 我用手机付钱。我的手机刚开机，请等一下。 | Cháu trả bằng điện thoại. Điện thoại cháu vừa mới bật, bác đợi một chút ạ.
+阿兰: 小林，我朋友结婚的时候，你也跟我一起去吧。 | Anh Lâm, lúc bạn em cưới, anh cũng đi cùng em nhé.
+小林: 好啊，到时候跟我说一声。 | Được thôi, đến lúc đó báo anh một tiếng.
+reading: Một ngày đi chợ
+上个周末，我跟小林去买东西。 | Cuối tuần trước, tôi với Tiểu Lâm đi mua đồ.
+小林的自行车太旧了，他决定换一辆新的。 | Xe đạp của Tiểu Lâm cũ quá rồi, anh ấy quyết định đổi chiếc mới.
+新车不比旧车贵多少，可是好骑多了。 | Xe mới không đắt hơn xe cũ bao nhiêu, nhưng dễ đi hơn nhiều.
+我试了一条黄色的短裤和一条裙子，最后买了裙子。 | Tôi thử một chiếc quần soóc màu vàng và một chiếc váy, cuối cùng mua váy.
+回家的路上，我们买了一个大西瓜，又冰又甜。 | Trên đường về nhà, chúng tôi mua một quả dưa hấu to, vừa mát lạnh vừa ngọt.
+小林骑着新自行车，我坐在后面，手里拿着西瓜和香蕉。 | Tiểu Lâm đạp chiếc xe mới, tôi ngồi phía sau, tay cầm dưa hấu và chuối.
+到家以后，我们笑着吃西瓜，开心极了。 | Về đến nhà, chúng tôi cười nói ăn dưa hấu, vui vô cùng.
+ask: 小林为什么要换自行车？ | 因为他的自行车太旧了。 | Vì xe đạp của anh ấy cũ quá rồi.
+ask: 阿兰最后买了什么？ | 她买了一条裙子。 | Cô ấy mua một chiếc váy.
+ask: 西瓜和香蕉一共多少钱？ | 一共二十五块六毛。 | Tổng cộng hai mươi lăm đồng sáu hào.
+reflex: Hỏi người bán xem có được mặc thử không. | 我可以试一下吗？ | Tôi mặc thử một chút được không?
+reflex: Khen quả dưa hấu rất ngọt. | 这个西瓜甜极了！ | Quả dưa hấu này ngọt cực kỳ!
+reflex: Nhờ bạn đến lúc đó báo mình một tiếng. | 到时候跟我说一声。 | Đến lúc đó báo mình một tiếng nhé.
+frame: 今天___极了。 | Tính từ + 极了: cực kỳ.
+- 热 | Hôm nay nóng kinh khủng.
+- 累 | Hôm nay mệt cực kỳ.
+- 开心 | Hôm nay vui vô cùng.
+frame: 这里的水果不但新鲜，而且___。 | Không những … mà còn ….
+- 很便宜 | Hoa quả ở đây không những tươi mà còn rẻ.
+- 很甜 | Hoa quả ở đây không những tươi mà còn ngọt.
+- 种类很多 | Hoa quả ở đây không những tươi mà còn nhiều loại.
+order: 他 / 骑着自行车 / 去 / 上班。 | Anh ấy đạp xe đi làm.
+order: 这辆自行车 / 不比 / 那辆 / 贵。 | Chiếc xe đạp này không đắt hơn chiếc kia.
+choose: 这条裙子比短裤___好看。 | *更 / 很 | Chiếc váy này đẹp hơn quần soóc. | Trong câu so sánh 比, dùng 更, không dùng 很.
+choose: 今天热___。 | *极了 / 很极 | Hôm nay nóng kinh khủng. | Tính từ + 极了.
+choose: 她笑___说谢谢。 | *着 / 了 | Cô ấy cười nói cảm ơn. | Động từ 1 + 着 + động từ 2: vừa cười vừa nói.
+translate: Tổng cộng bao nhiêu tiền? | 一共多少钱？
+translate: Chiếc váy này không những đẹp mà còn vừa vặn. | 这条裙子不但好看，而且很合适。
+
+=== nhsk2026-h3-08
+group g1 Thói quen tốt: v-998 v-554 v-854 v-885 v-793 v-701 v-926 v-950
+group g2 Bị ốm, nằm viện: v-612 v-639 v-615 v-1149 v-655 v-988 v-862 v-989 v-579 v-864
+group g3 Ra viện: v-537 v-552 v-587 v-729 v-564 v-97 v-984 v-621 v-800 v-902
+point 1: Động từ (hoặc tính từ) + 下去 ngoài nghĩa "đi xuống" còn có nghĩa "tiếp tục": 说下去 "nói tiếp", 住下去 "ở tiếp", 热下去 "còn nóng mãi". 下去 đứng ngay sau động từ.
+- 你说下去，我在听。 | Bạn nói tiếp đi, tôi đang nghe.
+- 这种药你得吃下去，不能不吃。 | Loại thuốc này bạn phải uống tiếp, không được bỏ.
+- 打羽毛球对身体很好，你要一直打下去。 | Chơi cầu lông rất tốt cho sức khỏe, bạn phải chơi mãi.
+- 如果天气再这样热下去，我就不想出门了。 | Nếu trời còn nóng thế này mãi thì tôi chẳng muốn ra ngoài nữa.
+wrong: 请你下去说。 | 请你说下去。 | Mời bạn nói tiếp. | "Tiếp tục làm" là động từ + 下去; 下去说 là "đi xuống rồi nói".
+vs: 他从楼上走下去了。 | Anh ấy từ trên lầu đi xuống rồi. | Ở đây 下去 là hướng đi xuống, nghĩa gốc.
+point 2: Từ ly hợp như 见面, 结婚, 住院, 发烧, 睡觉 gồm động từ + phần sau. 了, 过, thời gian đặt giữa hai phần: 住了一个星期的院, 发了两天烧. Từ ly hợp không mang thêm tân ngữ phía sau; người cùng làm thì đưa lên trước bằng 跟: 跟你见面, 跟他结婚.
+- 我住了一个星期的院。 | Tôi nằm viện một tuần.
+- 他发了两天烧，今天好多了。 | Anh ấy sốt hai ngày, hôm nay đỡ nhiều rồi.
+- 明天我跟医生见面。 | Mai tôi gặp bác sĩ.
+- 她跟小林结婚了。 | Cô ấy cưới Tiểu Lâm rồi.
+wrong: 我想见面你。 | 我想跟你见面。 | Tôi muốn gặp bạn. | 见面 không mang tân ngữ; người gặp đưa lên trước với 跟.
+wrong: 她结婚小林了。 | 她跟小林结婚了。 | Cô ấy cưới Tiểu Lâm rồi. | 结婚 không mang tân ngữ: 跟 + người + 结婚.
+point 3: Động từ chỉ việc xảy ra một lần là xong (来, 到, 出院, 结婚, 离开) + khoảng thời gian + 了: tính từ lúc việc xảy ra đến giờ được bao lâu. 我出院一个星期了 = tôi ra viện được một tuần rồi. Khoảng thời gian đứng sau cả động từ lẫn tân ngữ, 了 ở cuối.
+- 我出院一个星期了。 | Tôi ra viện được một tuần rồi.
+- 他来中国三年了。 | Anh ấy đến Trung Quốc được ba năm rồi.
+- 他们结婚十年了。 | Họ cưới nhau được mười năm rồi.
+wrong: 我来了中国三年。 | 我来中国三年了。 | Tôi đến Trung Quốc được ba năm rồi. | Khoảng thời gian đứng sau tân ngữ (中国), 了 ở cuối câu.
+vs: 我住了一个星期的院。 | Tôi nằm viện một tuần. | 住院 kéo dài cả thời gian đó: thời gian chen giữa từ ly hợp. 出院一个星期了 là tính từ lúc ra viện.
+point 4: Thời gian / việc + 以前 (前) / 以后 (后): "trước khi…, sau khi…". 以前, 以后 đứng sau việc, ngược với tiếng Việt "trước khi ăn" nói thành 吃饭以前. 前, 后 ngắn hơn, hay đi sau động từ một hai chữ hoặc con số: 睡觉前, 三天后.
+- 睡觉以前别看手机。 | Trước khi ngủ đừng xem điện thoại.
+- 吃饭前要洗手。 | Trước khi ăn phải rửa tay.
+- 出院以后，他每天去体育馆锻炼。 | Sau khi ra viện, ngày nào anh ấy cũng đến nhà thi đấu tập luyện.
+- 三天后，他就出院了。 | Ba ngày sau, anh ấy ra viện.
+wrong: 以前吃饭，要洗手。 | 吃饭以前要洗手。 | Trước khi ăn phải rửa tay. | 以前 đứng sau việc (吃饭), không đứng trước như "trước khi" tiếng Việt.
+
+dialogue: Đi thăm người bệnh | A Lan bị đau chân khi chơi cầu lông và phải nằm viện; A Minh đến thăm.
+阿明: 阿兰，你的腿怎么样了？大家都很关心你。 | A Lan, chân em sao rồi? Mọi người đều rất quan tâm em.
+阿兰: 好多了。那天在体育馆打羽毛球，腿突然疼得走不了路。 | Đỡ nhiều rồi. Hôm đó chơi cầu lông ở nhà thi đấu, chân em đột nhiên đau đến không đi được.
+阿明: 你住院几天了？ | Em nằm viện mấy ngày rồi?
+阿兰: 差不多一个星期了。医生说我明天就能出院了。 | Gần một tuần rồi. Bác sĩ nói mai em ra viện được rồi.
+阿明: 太好了！妈妈担心坏了，每天都给我打电话。 | Tốt quá! Mẹ lo lắm, ngày nào cũng gọi điện cho anh.
+阿兰: 你跟妈妈说，别担心。 | Anh nói với mẹ là đừng lo.
+阿明: 出院以后，你还得注意休息。 | Ra viện rồi em vẫn phải chú ý nghỉ ngơi. || Chūyuàn yǐhòu, nǐ hái děi zhùyì xiūxi.
+阿兰: 知道了。在医院里住了这么多天，我心里急坏了。 | Em biết rồi. Ở trong viện bao nhiêu ngày, trong lòng em sốt ruột lắm.
+dialogue: Bị cảm | Một tuần sau, đến lượt A Minh bị ốm.
+阿兰: 哥，你最近怎么了？总是不太开心。 | Anh ơi, dạo này anh sao thế? Lúc nào cũng không vui lắm.
+阿明: 我感冒了，还有点儿发烧，耳朵也疼。 | Anh bị cảm, còn hơi sốt, tai cũng đau.
+阿兰: 你看医生了吗？ | Anh đi khám chưa?
+阿明: 看了。医生给我开了两种药。 | Khám rồi. Bác sĩ kê cho anh hai loại thuốc.
+阿兰: 最近天气冷，温度很低，很多人都感冒了。 | Dạo này trời lạnh, nhiệt độ thấp, nhiều người bị cảm lắm.
+阿明: 我以前不常生病，现在越来越胖，身体也不太健康了。 | Trước đây anh ít ốm, giờ ngày càng béo, sức khỏe cũng kém đi.
+阿兰: 那你得改改你的习惯了。每天少玩儿手机，多锻炼。 | Thế thì anh phải sửa thói quen rồi. Mỗi ngày bớt chơi điện thoại, tập thể dục nhiều vào.
+阿明: 你说得对。病好了以后，我跟你一起去打羽毛球。 | Em nói đúng. Khỏi ốm rồi anh đi chơi cầu lông với em.
+reading: Hôm nay tôi ra viện
+今天我出院了。 | Hôm nay tôi ra viện.
+我在医院住了一个星期的院。 | Tôi đã nằm viện một tuần.
+那天打羽毛球的时候，我的腿突然疼了起来，一点儿也走不了。 | Hôm đó lúc chơi cầu lông, chân tôi đột nhiên đau lên, chẳng đi được chút nào.
+住院的时候，很多朋友来看我，我心里很开心。 | Lúc nằm viện, nhiều bạn đến thăm tôi, trong lòng tôi rất vui.
+同房间的病人是一位老奶奶，她每天都跟我说话，还教我做了一种健康的饭。 | Người bệnh cùng phòng là một bà cụ, ngày nào bà cũng nói chuyện với tôi, còn dạy tôi nấu một món ăn tốt cho sức khỏe.
+医生说，以后要有好的习惯：睡觉以前不看手机，吃饭不要太多。 | Bác sĩ nói sau này phải có thói quen tốt: trước khi ngủ không xem điện thoại, ăn đừng quá no.
+锻炼身体的方法有很多，打羽毛球是其中一种，可是不能太累。 | Có rất nhiều cách rèn luyện sức khỏe, chơi cầu lông là một cách trong đó, nhưng không được quá sức.
+我想，健康比其他的事情都重要。 | Tôi nghĩ, sức khỏe quan trọng hơn mọi chuyện khác.
+ask: 阿兰的腿是怎么疼的？ | 她在体育馆打羽毛球的时候，腿突然疼了。 | Lúc chơi cầu lông ở nhà thi đấu, chân cô ấy đột nhiên đau.
+ask: 阿兰住了多长时间的院？ | 她住了一个星期的院。 | Cô ấy nằm viện một tuần.
+ask: 医生给阿明开了什么？ | 医生给他开了两种药。 | Bác sĩ kê cho anh ấy hai loại thuốc.
+reflex: Bạn hỏi thăm một người bạn đang ốm. | 你身体怎么样了？好点儿了吗？ | Sức khỏe bạn sao rồi? Đỡ hơn chưa?
+reflex: Khuyên người vừa ra viện. | 出院以后要注意休息。 | Ra viện rồi phải chú ý nghỉ ngơi.
+reflex: Bạn kể mình bị cảm, hơi sốt. | 我感冒了，还有点儿发烧。 | Mình bị cảm, còn hơi sốt.
+frame: 你说下去，___。 | Động từ + 下去: tiếp tục.
+- 我在听 | Bạn nói tiếp đi, tôi đang nghe.
+- 我不着急 | Bạn nói tiếp đi, tôi không vội.
+- 大家都想知道 | Bạn nói tiếp đi, mọi người đều muốn biết.
+frame: 我来北京___了。 | Việc đã xảy ra + khoảng thời gian + 了.
+- 三个月 | Tôi đến Bắc Kinh được ba tháng rồi.
+- 一年 | Tôi đến Bắc Kinh được một năm rồi.
+- 两个星期 | Tôi đến Bắc Kinh được hai tuần rồi.
+order: 我 / 想 / 跟你 / 见面。 | Tôi muốn gặp bạn.
+order: 睡觉以前 / 别 / 看 / 手机。 | Trước khi ngủ đừng xem điện thoại.
+choose: 他来中国三年___。 | *了 / 过 | Anh ấy đến Trung Quốc được ba năm rồi. | Việc đã xảy ra + thời gian + 了.
+choose: 我住了一个星期的___。 | *院 / 医院 | Tôi nằm viện một tuần. | 住院 tách ra: 住 + thời gian + 的 + 院.
+choose: 这种药你得吃___，不能不吃。 | *下去 / 下来 | Loại thuốc này bạn phải uống tiếp, không được bỏ. | Động từ + 下去 là "tiếp tục".
+translate: Bác sĩ kê cho tôi một ít thuốc. | 医生给我开了一些药。
+translate: Bạn đừng lo, tôi đỡ nhiều rồi. | 你别担心，我好多了。

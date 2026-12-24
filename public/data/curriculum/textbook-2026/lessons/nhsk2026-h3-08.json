@@ -1,0 +1,608 @@
+{
+ "id": "nhsk2026-h3-08",
+ "reviewStatus": "authored_by_claude_not_native_reviewed",
+ "provenance": {
+  "author": "HanPath",
+  "basis": "Từ và điểm ngôn ngữ của bài 8 sách 新HSK教程3 (2026); câu, hội thoại và bài đọc HanPath viết mới, không chép từ sách",
+  "nativeReview": false
+ },
+ "sessions": [
+  {
+   "id": "g1",
+   "titleVi": "Thói quen tốt",
+   "vocabIds": [
+    "v-998",
+    "v-554",
+    "v-854",
+    "v-885",
+    "v-793",
+    "v-701",
+    "v-926",
+    "v-950"
+   ]
+  },
+  {
+   "id": "g2",
+   "titleVi": "Bị ốm, nằm viện",
+   "vocabIds": [
+    "v-612",
+    "v-639",
+    "v-615",
+    "v-1149",
+    "v-655",
+    "v-988",
+    "v-862",
+    "v-989",
+    "v-579",
+    "v-864"
+   ]
+  },
+  {
+   "id": "g3",
+   "titleVi": "Ra viện",
+   "vocabIds": [
+    "v-537",
+    "v-552",
+    "v-587",
+    "v-729",
+    "v-564",
+    "v-97",
+    "v-984",
+    "v-621",
+    "v-800",
+    "v-902"
+   ]
+  }
+ ],
+ "points": [
+  {
+   "n": 1,
+   "noteVi": "Động từ (hoặc tính từ) + 下去 ngoài nghĩa \"đi xuống\" còn có nghĩa \"tiếp tục\": 说下去 \"nói tiếp\", 住下去 \"ở tiếp\", 热下去 \"còn nóng mãi\". 下去 đứng ngay sau động từ.",
+   "examples": [
+    {
+     "zh": "你说下去，我在听。",
+     "py": "Nǐ shuō xiàqu, wǒ zài tīng.",
+     "vi": "Bạn nói tiếp đi, tôi đang nghe."
+    },
+    {
+     "zh": "这种药你得吃下去，不能不吃。",
+     "py": "Zhè zhǒng yào nǐ děi chī xiàqu, bù néng bù chī.",
+     "vi": "Loại thuốc này bạn phải uống tiếp, không được bỏ."
+    },
+    {
+     "zh": "打羽毛球对身体很好，你要一直打下去。",
+     "py": "Dǎ yǔmáoqiú duì shēntǐ hěn hǎo, nǐ yào yìzhí dǎ xiàqu.",
+     "vi": "Chơi cầu lông rất tốt cho sức khỏe, bạn phải chơi mãi."
+    },
+    {
+     "zh": "如果天气再这样热下去，我就不想出门了。",
+     "py": "Rúguǒ tiānqì zài zhèyàng rè xiàqu, wǒ jiù bù xiǎng chūmén le.",
+     "vi": "Nếu trời còn nóng thế này mãi thì tôi chẳng muốn ra ngoài nữa."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "请你下去说。",
+     "zh": "请你说下去。",
+     "py": "Qǐng nǐ shuō xiàqu.",
+     "vi": "Mời bạn nói tiếp.",
+     "whyVi": "\"Tiếp tục làm\" là động từ + 下去; 下去说 là \"đi xuống rồi nói\"."
+    }
+   ],
+   "contrast": [
+    {
+     "zh": "他从楼上走下去了。",
+     "py": "Tā cóng lóushàng zǒu xiàqu le.",
+     "vi": "Anh ấy từ trên lầu đi xuống rồi.",
+     "noteVi": "Ở đây 下去 là hướng đi xuống, nghĩa gốc."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "noteVi": "Từ ly hợp như 见面, 结婚, 住院, 发烧, 睡觉 gồm động từ + phần sau. 了, 过, thời gian đặt giữa hai phần: 住了一个星期的院, 发了两天烧. Từ ly hợp không mang thêm tân ngữ phía sau; người cùng làm thì đưa lên trước bằng 跟: 跟你见面, 跟他结婚.",
+   "examples": [
+    {
+     "zh": "我住了一个星期的院。",
+     "py": "Wǒ zhù le yí ge xīngqī de yuàn.",
+     "vi": "Tôi nằm viện một tuần."
+    },
+    {
+     "zh": "他发了两天烧，今天好多了。",
+     "py": "Tā fā le liǎng tiān shāo, jīntiān hǎo duō le.",
+     "vi": "Anh ấy sốt hai ngày, hôm nay đỡ nhiều rồi."
+    },
+    {
+     "zh": "明天我跟医生见面。",
+     "py": "Míngtiān wǒ gēn yīshēng jiànmiàn.",
+     "vi": "Mai tôi gặp bác sĩ.",
+     "gl": [
+      [
+       "见面",
+       "jiànmiàn",
+       "gặp mặt, gặp nhau",
+       3
+      ]
+     ]
+    },
+    {
+     "zh": "她跟小林结婚了。",
+     "py": "Tā gēn Xiǎo Lín jiéhūn le.",
+     "vi": "Cô ấy cưới Tiểu Lâm rồi."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "我想见面你。",
+     "zh": "我想跟你见面。",
+     "py": "Wǒ xiǎng gēn nǐ jiànmiàn.",
+     "vi": "Tôi muốn gặp bạn.",
+     "gl": [
+      [
+       "见面",
+       "jiànmiàn",
+       "gặp mặt, gặp nhau",
+       3
+      ]
+     ],
+     "whyVi": "见面 không mang tân ngữ; người gặp đưa lên trước với 跟."
+    },
+    {
+     "bad": "她结婚小林了。",
+     "zh": "她跟小林结婚了。",
+     "py": "Tā gēn Xiǎo Lín jiéhūn le.",
+     "vi": "Cô ấy cưới Tiểu Lâm rồi.",
+     "whyVi": "结婚 không mang tân ngữ: 跟 + người + 结婚."
+    }
+   ],
+   "contrast": []
+  },
+  {
+   "n": 3,
+   "noteVi": "Động từ chỉ việc xảy ra một lần là xong (来, 到, 出院, 结婚, 离开) + khoảng thời gian + 了: tính từ lúc việc xảy ra đến giờ được bao lâu. 我出院一个星期了 = tôi ra viện được một tuần rồi. Khoảng thời gian đứng sau cả động từ lẫn tân ngữ, 了 ở cuối.",
+   "examples": [
+    {
+     "zh": "我出院一个星期了。",
+     "py": "Wǒ chūyuàn yí ge xīngqī le.",
+     "vi": "Tôi ra viện được một tuần rồi."
+    },
+    {
+     "zh": "他来中国三年了。",
+     "py": "Tā lái Zhōngguó sān nián le.",
+     "vi": "Anh ấy đến Trung Quốc được ba năm rồi."
+    },
+    {
+     "zh": "他们结婚十年了。",
+     "py": "Tāmen jiéhūn shí nián le.",
+     "vi": "Họ cưới nhau được mười năm rồi."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "我来了中国三年。",
+     "zh": "我来中国三年了。",
+     "py": "Wǒ lái Zhōngguó sān nián le.",
+     "vi": "Tôi đến Trung Quốc được ba năm rồi.",
+     "whyVi": "Khoảng thời gian đứng sau tân ngữ (中国), 了 ở cuối câu."
+    }
+   ],
+   "contrast": [
+    {
+     "zh": "我住了一个星期的院。",
+     "py": "Wǒ zhù le yí ge xīngqī de yuàn.",
+     "vi": "Tôi nằm viện một tuần.",
+     "noteVi": "住院 kéo dài cả thời gian đó: thời gian chen giữa từ ly hợp. 出院一个星期了 là tính từ lúc ra viện."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "noteVi": "Thời gian / việc + 以前 (前) / 以后 (后): \"trước khi…, sau khi…\". 以前, 以后 đứng sau việc, ngược với tiếng Việt \"trước khi ăn\" nói thành 吃饭以前. 前, 后 ngắn hơn, hay đi sau động từ một hai chữ hoặc con số: 睡觉前, 三天后.",
+   "examples": [
+    {
+     "zh": "睡觉以前别看手机。",
+     "py": "Shuìjiào yǐqián bié kàn shǒujī.",
+     "vi": "Trước khi ngủ đừng xem điện thoại."
+    },
+    {
+     "zh": "吃饭前要洗手。",
+     "py": "Chī fàn qián yào xǐ shǒu.",
+     "vi": "Trước khi ăn phải rửa tay."
+    },
+    {
+     "zh": "出院以后，他每天去体育馆锻炼。",
+     "py": "Chūyuàn yǐhòu, tā měi tiān qù tǐyùguǎn duànliàn.",
+     "vi": "Sau khi ra viện, ngày nào anh ấy cũng đến nhà thi đấu tập luyện."
+    },
+    {
+     "zh": "三天后，他就出院了。",
+     "py": "Sān tiān hòu, tā jiù chūyuàn le.",
+     "vi": "Ba ngày sau, anh ấy ra viện."
+    }
+   ],
+   "wrong": [
+    {
+     "bad": "以前吃饭，要洗手。",
+     "zh": "吃饭以前要洗手。",
+     "py": "Chī fàn yǐqián yào xǐ shǒu.",
+     "vi": "Trước khi ăn phải rửa tay.",
+     "whyVi": "以前 đứng sau việc (吃饭), không đứng trước như \"trước khi\" tiếng Việt."
+    }
+   ],
+   "contrast": []
+  }
+ ],
+ "dialogues": [
+  {
+   "titleVi": "Đi thăm người bệnh",
+   "contextVi": "A Lan bị đau chân khi chơi cầu lông và phải nằm viện; A Minh đến thăm.",
+   "lines": [
+    {
+     "sp": "阿明",
+     "zh": "阿兰，你的腿怎么样了？大家都很关心你。",
+     "py": "Ā Lán, nǐ de tuǐ zěnmeyàng le? Dàjiā dōu hěn guānxīn nǐ.",
+     "vi": "A Lan, chân em sao rồi? Mọi người đều rất quan tâm em."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "好多了。那天在体育馆打羽毛球，腿突然疼得走不了路。",
+     "py": "Hǎo duō le. Nà tiān zài tǐyùguǎn dǎ yǔmáoqiú, tuǐ tūrán téng de zǒu bu liǎo lù.",
+     "vi": "Đỡ nhiều rồi. Hôm đó chơi cầu lông ở nhà thi đấu, chân em đột nhiên đau đến không đi được."
+    },
+    {
+     "sp": "阿明",
+     "zh": "你住院几天了？",
+     "py": "Nǐ zhùyuàn jǐ tiān le?",
+     "vi": "Em nằm viện mấy ngày rồi?"
+    },
+    {
+     "sp": "阿兰",
+     "zh": "差不多一个星期了。医生说我明天就能出院了。",
+     "py": "Chàbuduō yí ge xīngqī le. Yīshēng shuō wǒ míngtiān jiù néng chūyuàn le.",
+     "vi": "Gần một tuần rồi. Bác sĩ nói mai em ra viện được rồi."
+    },
+    {
+     "sp": "阿明",
+     "zh": "太好了！妈妈担心坏了，每天都给我打电话。",
+     "py": "Tài hǎo le! Māma dānxīn huài le, měi tiān dōu gěi wǒ dǎ diànhuà.",
+     "vi": "Tốt quá! Mẹ lo lắm, ngày nào cũng gọi điện cho anh."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "你跟妈妈说，别担心。",
+     "py": "Nǐ gēn māma shuō, bié dānxīn.",
+     "vi": "Anh nói với mẹ là đừng lo."
+    },
+    {
+     "sp": "阿明",
+     "zh": "出院以后，你还得注意休息。",
+     "py": "Chūyuàn yǐhòu, nǐ hái děi zhùyì xiūxi.",
+     "vi": "Ra viện rồi em vẫn phải chú ý nghỉ ngơi."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "知道了。在医院里住了这么多天，我心里急坏了。",
+     "py": "Zhīdào le. Zài yīyuàn lǐ zhù le zhème duō tiān, wǒ xīnlǐ jí huài le.",
+     "vi": "Em biết rồi. Ở trong viện bao nhiêu ngày, trong lòng em sốt ruột lắm."
+    }
+   ]
+  },
+  {
+   "titleVi": "Bị cảm",
+   "contextVi": "Một tuần sau, đến lượt A Minh bị ốm.",
+   "lines": [
+    {
+     "sp": "阿兰",
+     "zh": "哥，你最近怎么了？总是不太开心。",
+     "py": "Gē, nǐ zuìjìn zěnme le? Zǒngshì bú tài kāixīn.",
+     "vi": "Anh ơi, dạo này anh sao thế? Lúc nào cũng không vui lắm."
+    },
+    {
+     "sp": "阿明",
+     "zh": "我感冒了，还有点儿发烧，耳朵也疼。",
+     "py": "Wǒ gǎnmào le, hái yǒudiǎnr fāshāo, ěrduo yě téng.",
+     "vi": "Anh bị cảm, còn hơi sốt, tai cũng đau."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "你看医生了吗？",
+     "py": "Nǐ kàn yīshēng le ma?",
+     "vi": "Anh đi khám chưa?"
+    },
+    {
+     "sp": "阿明",
+     "zh": "看了。医生给我开了两种药。",
+     "py": "Kàn le. Yīshēng gěi wǒ kāi le liǎng zhǒng yào.",
+     "vi": "Khám rồi. Bác sĩ kê cho anh hai loại thuốc."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "最近天气冷，温度很低，很多人都感冒了。",
+     "py": "Zuìjìn tiānqì lěng, wēndù hěn dī, hěn duō rén dōu gǎnmào le.",
+     "vi": "Dạo này trời lạnh, nhiệt độ thấp, nhiều người bị cảm lắm.",
+     "gl": [
+      [
+       "温度",
+       "wēndù",
+       "nhiệt độ",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "阿明",
+     "zh": "我以前不常生病，现在越来越胖，身体也不太健康了。",
+     "py": "Wǒ yǐqián bù cháng shēngbìng, xiànzài yuè lái yuè pàng, shēntǐ yě bú tài jiànkāng le.",
+     "vi": "Trước đây anh ít ốm, giờ ngày càng béo, sức khỏe cũng kém đi."
+    },
+    {
+     "sp": "阿兰",
+     "zh": "那你得改改你的习惯了。每天少玩儿手机，多锻炼。",
+     "py": "Nà nǐ děi gǎi gǎi nǐ de xíguàn le. Měi tiān shǎo wánr shǒujī, duō duànliàn.",
+     "vi": "Thế thì anh phải sửa thói quen rồi. Mỗi ngày bớt chơi điện thoại, tập thể dục nhiều vào.",
+     "gl": [
+      [
+       "改",
+       "gǎi",
+       "sửa",
+       4
+      ]
+     ]
+    },
+    {
+     "sp": "阿明",
+     "zh": "你说得对。病好了以后，我跟你一起去打羽毛球。",
+     "py": "Nǐ shuō de duì. Bìng hǎo le yǐhòu, wǒ gēn nǐ yìqǐ qù dǎ yǔmáoqiú.",
+     "vi": "Em nói đúng. Khỏi ốm rồi anh đi chơi cầu lông với em."
+    }
+   ]
+  }
+ ],
+ "reflexes": [
+  {
+   "promptVi": "Bạn hỏi thăm một người bạn đang ốm.",
+   "zh": "你身体怎么样了？好点儿了吗？",
+   "py": "Nǐ shēntǐ zěnmeyàng le? Hǎo diǎnr le ma?",
+   "vi": "Sức khỏe bạn sao rồi? Đỡ hơn chưa?"
+  },
+  {
+   "promptVi": "Khuyên người vừa ra viện.",
+   "zh": "出院以后要注意休息。",
+   "py": "Chūyuàn yǐhòu yào zhùyì xiūxi.",
+   "vi": "Ra viện rồi phải chú ý nghỉ ngơi."
+  },
+  {
+   "promptVi": "Bạn kể mình bị cảm, hơi sốt.",
+   "zh": "我感冒了，还有点儿发烧。",
+   "py": "Wǒ gǎnmào le, hái yǒudiǎnr fāshāo.",
+   "vi": "Mình bị cảm, còn hơi sốt."
+  }
+ ],
+ "frames": [
+  {
+   "frameZh": "你说下去，___。",
+   "frameVi": "Động từ + 下去: tiếp tục.",
+   "slots": [
+    {
+     "zh": "我在听",
+     "py": "Nǐ shuō xiàqu, wǒ zài tīng.",
+     "vi": "Bạn nói tiếp đi, tôi đang nghe."
+    },
+    {
+     "zh": "我不着急",
+     "py": "Nǐ shuō xiàqu, wǒ bù zháojí.",
+     "vi": "Bạn nói tiếp đi, tôi không vội."
+    },
+    {
+     "zh": "大家都想知道",
+     "py": "Nǐ shuō xiàqu, dàjiā dōu xiǎng zhīdào.",
+     "vi": "Bạn nói tiếp đi, mọi người đều muốn biết."
+    }
+   ]
+  },
+  {
+   "frameZh": "我来北京___了。",
+   "frameVi": "Việc đã xảy ra + khoảng thời gian + 了.",
+   "slots": [
+    {
+     "zh": "三个月",
+     "py": "Wǒ lái Běijīng sān ge yuè le.",
+     "vi": "Tôi đến Bắc Kinh được ba tháng rồi."
+    },
+    {
+     "zh": "一年",
+     "py": "Wǒ lái Běijīng yì nián le.",
+     "vi": "Tôi đến Bắc Kinh được một năm rồi."
+    },
+    {
+     "zh": "两个星期",
+     "py": "Wǒ lái Běijīng liǎng ge xīngqī le.",
+     "vi": "Tôi đến Bắc Kinh được hai tuần rồi."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "order",
+   "pieces": [
+    "我",
+    "见面",
+    "想",
+    "跟你"
+   ],
+   "zh": "我想跟你见面。",
+   "py": "Wǒ xiǎng gēn nǐ jiànmiàn.",
+   "vi": "Tôi muốn gặp bạn.",
+   "gl": [
+    [
+     "见面",
+     "jiànmiàn",
+     "gặp mặt, gặp nhau",
+     3
+    ]
+   ]
+  },
+  {
+   "kind": "order",
+   "pieces": [
+    "看",
+    "别",
+    "手机",
+    "睡觉以前"
+   ],
+   "zh": "睡觉以前别看手机。",
+   "py": "Shuìjiào yǐqián bié kàn shǒujī.",
+   "vi": "Trước khi ngủ đừng xem điện thoại."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "他来中国三年___。",
+   "options": [
+    "了",
+    "过"
+   ],
+   "correct": 0,
+   "zh": "他来中国三年了。",
+   "py": "Tā lái Zhōngguó sān nián le.",
+   "vi": "Anh ấy đến Trung Quốc được ba năm rồi.",
+   "whyVi": "Việc đã xảy ra + thời gian + 了."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "我住了一个星期的___。",
+   "options": [
+    "院",
+    "医院"
+   ],
+   "correct": 0,
+   "zh": "我住了一个星期的院。",
+   "py": "Wǒ zhù le yí ge xīngqī de yuàn.",
+   "vi": "Tôi nằm viện một tuần.",
+   "whyVi": "住院 tách ra: 住 + thời gian + 的 + 院."
+  },
+  {
+   "kind": "choose",
+   "gapZh": "这种药你得吃___，不能不吃。",
+   "options": [
+    "下去",
+    "下来"
+   ],
+   "correct": 0,
+   "zh": "这种药你得吃下去，不能不吃。",
+   "py": "Zhè zhǒng yào nǐ děi chī xiàqu, bù néng bù chī.",
+   "vi": "Loại thuốc này bạn phải uống tiếp, không được bỏ.",
+   "whyVi": "Động từ + 下去 là \"tiếp tục\"."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Bác sĩ kê cho tôi một ít thuốc.",
+   "zh": "医生给我开了一些药。",
+   "py": "Yīshēng gěi wǒ kāi le yìxiē yào.",
+   "vi": "Bác sĩ kê cho tôi một ít thuốc."
+  },
+  {
+   "kind": "translate",
+   "promptVi": "Bạn đừng lo, tôi đỡ nhiều rồi.",
+   "zh": "你别担心，我好多了。",
+   "py": "Nǐ bié dānxīn, wǒ hǎo duō le.",
+   "vi": "Bạn đừng lo, tôi đỡ nhiều rồi."
+  }
+ ],
+ "questions": [
+  {
+   "qZh": "阿兰的腿是怎么疼的？",
+   "qPy": "Ā Lán de tuǐ shì zěnme téng de?",
+   "zh": "她在体育馆打羽毛球的时候，腿突然疼了。",
+   "py": "Tā zài tǐyùguǎn dǎ yǔmáoqiú de shíhou, tuǐ tūrán téng le.",
+   "vi": "Lúc chơi cầu lông ở nhà thi đấu, chân cô ấy đột nhiên đau."
+  },
+  {
+   "qZh": "阿兰住了多长时间的院？",
+   "qPy": "Ā Lán zhù le duō cháng shíjiān de yuàn?",
+   "zh": "她住了一个星期的院。",
+   "py": "Tā zhù le yí ge xīngqī de yuàn.",
+   "vi": "Cô ấy nằm viện một tuần."
+  },
+  {
+   "qZh": "医生给阿明开了什么？",
+   "qPy": "Yīshēng gěi Ā Míng kāi le shénme?",
+   "zh": "医生给他开了两种药。",
+   "py": "Yīshēng gěi tā kāi le liǎng zhǒng yào.",
+   "vi": "Bác sĩ kê cho anh ấy hai loại thuốc."
+  }
+ ],
+ "reading": {
+  "titleVi": "Hôm nay tôi ra viện",
+  "lines": [
+   {
+    "zh": "今天我出院了。",
+    "py": "Jīntiān wǒ chūyuàn le.",
+    "vi": "Hôm nay tôi ra viện."
+   },
+   {
+    "zh": "我在医院住了一个星期的院。",
+    "py": "Wǒ zài yīyuàn zhù le yí ge xīngqī de yuàn.",
+    "vi": "Tôi đã nằm viện một tuần."
+   },
+   {
+    "zh": "那天打羽毛球的时候，我的腿突然疼了起来，一点儿也走不了。",
+    "py": "Nà tiān dǎ yǔmáoqiú de shíhou, wǒ de tuǐ tūrán téng le qǐlai, yìdiǎnr yě zǒu bu liǎo.",
+    "vi": "Hôm đó lúc chơi cầu lông, chân tôi đột nhiên đau lên, chẳng đi được chút nào."
+   },
+   {
+    "zh": "住院的时候，很多朋友来看我，我心里很开心。",
+    "py": "Zhùyuàn de shíhou, hěn duō péngyou lái kàn wǒ, wǒ xīnlǐ hěn kāixīn.",
+    "vi": "Lúc nằm viện, nhiều bạn đến thăm tôi, trong lòng tôi rất vui."
+   },
+   {
+    "zh": "同房间的病人是一位老奶奶，她每天都跟我说话，还教我做了一种健康的饭。",
+    "py": "Tóng fángjiān de bìngrén shì yí wèi lǎo nǎinai, tā měi tiān dōu gēn wǒ shuōhuà, hái jiāo wǒ zuò le yì zhǒng jiànkāng de fàn.",
+    "vi": "Người bệnh cùng phòng là một bà cụ, ngày nào bà cũng nói chuyện với tôi, còn dạy tôi nấu một món ăn tốt cho sức khỏe.",
+    "gl": [
+     [
+      "同",
+      "tóng",
+      "giống, cùng",
+      5
+     ],
+     [
+      "老",
+      "lǎo",
+      "già, cũ, lâu năm",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "医生说，以后要有好的习惯：睡觉以前不看手机，吃饭不要太多。",
+    "py": "Yīshēng shuō, yǐhòu yào yǒu hǎo de xíguàn: shuìjiào yǐqián bú kàn shǒujī, chī fàn búyào tài duō.",
+    "vi": "Bác sĩ nói sau này phải có thói quen tốt: trước khi ngủ không xem điện thoại, ăn đừng quá no."
+   },
+   {
+    "zh": "锻炼身体的方法有很多，打羽毛球是其中一种，可是不能太累。",
+    "py": "Duànliàn shēntǐ de fāngfǎ yǒu hěn duō, dǎ yǔmáoqiú shì qízhōng yì zhǒng, kěshì bù néng tài lèi.",
+    "vi": "Có rất nhiều cách rèn luyện sức khỏe, chơi cầu lông là một cách trong đó, nhưng không được quá sức.",
+    "gl": [
+     [
+      "其中",
+      "qízhōng",
+      "trong đó",
+      4
+     ],
+     [
+      "可是",
+      "kěshì",
+      "nhưng",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "我想，健康比其他的事情都重要。",
+    "py": "Wǒ xiǎng, jiànkāng bǐ qítā de shìqing dōu zhòngyào.",
+    "vi": "Tôi nghĩ, sức khỏe quan trọng hơn mọi chuyện khác."
+   }
+  ]
+ }
+}
