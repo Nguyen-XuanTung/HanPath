@@ -26,11 +26,11 @@ describe("Thực hành giao tiếp, lộ trình HSK 3.0", () => {
   const turns: Record<number, [number, number]> = { 1: [4, 8], 2: [5, 10], 4: [6, 12], 5: [6, 12], 6: [6, 12] };
   const linesOf = (p: Practice) => p.scenes.flatMap((s) => s.lines.flatMap((x) => [x, ...(x.alt ?? [])]));
 
-  it("covers the lessons of HSK 1-2 with ids of real 3.0 lessons, and never the book's HSK 3 lessons", () => {
+  it("covers the lessons of HSK 1-2 and 4 with ids of real 3.0 lessons, and never the book's HSK 3 lessons", () => {
     const v4 = data("curriculum/v4/index.json") as { lessons: Array<{ id: string } | string> };
     const ids = new Set(v4.lessons.map((l) => (typeof l === "string" ? l : l.id)));
     for (const id of index.lessons) expect(ids.has(id), id).toBe(true);
-    for (const lv of [1, 2]) expect(index.lessons.filter((id) => id.startsWith(`hp3-h${lv}-`)), `HSK ${lv}`).toHaveLength(15);
+    for (const lv of [1, 2, 4]) expect(index.lessons.filter((id) => id.startsWith(`hp3-h${lv}-`)), `HSK ${lv}`).toHaveLength(15);
     expect(index.lessons.some((id) => id.startsWith("nhsk2026-"))).toBe(false);
   });
 
@@ -121,6 +121,27 @@ describe("Thực hành giao tiếp, lộ trình HSK 3.0", () => {
     expect(tap("hp3-h2-07", "好啊，我做什么？", "好")[1]).toMatch(/đồng ý/);
     expect(tap("hp3-h2-08", "回去。你呢？你在哪儿过年？", "呢")[1]).toMatch(/^còn/);
     expect(tap("hp3-h2-09", "不用打电话，我回来以后叫我妻子告诉你。", "叫")[1]).toMatch(/^bảo/);
+    expect(tap("hp3-h1-15", "有。我很喜欢这个房间，我想住这儿。", "住")[1]).toMatch(/^sống/);
+  });
+  it("HSK 4: taps read numbers, measures, complements and set phrases in their line", () => {
+    expect(tap("hp3-h4-07", "二十分钟左右。您可以先在大厅坐一会儿。", "左右")[1]).toMatch(/^khoảng/);
+    expect(tap("hp3-h4-08", "不是，原来他在那儿工作。", "原来")[1]).toMatch(/^hóa ra/);
+    expect(tap("hp3-h4-08", "你的寒假过得怎么样？", "过")).toEqual(expect.arrayContaining(["guò"]));
+    expect(tap("hp3-h4-08", "你的寒假过得怎么样？", "过")[1]).toMatch(/trải qua/);
+    expect(tap("hp3-h4-06", "你老家离这儿多远？", "多")[1]).toMatch(/^bao nhiêu/);
+    expect(tap("hp3-h4-14", "你看，你一直在进步。无论多难，都别放弃。", "多")[1]).toMatch(/^bao nhiêu/);
+    expect(tap("hp3-h4-09", "那这样吧，这个月我先多给你一百，下个月你自己算一算怎么用。", "多")[1]).toMatch(/thêm/);
+    expect(tap("hp3-h4-11", "下次聚会，我直接给你打电话。", "下")[1]).toMatch(/^sau/);
+    expect(tap("hp3-h4-06", "我记得放在桌子上，可是房间太乱了。", "上")[1]).toMatch(/^trên/);
+    expect(tap("hp3-h4-12", "去公园散散步，然后找个地方喝咖啡。", "散")[1]).toBe("đi dạo");
+    expect(tap("hp3-h4-13", "然后把西红柿切成小块。", "成")[1]).toMatch(/^thành/);
+    expect(tap("hp3-h4-13", "带点儿水果就行，不用太客气。", "点")[1]).toBe("chút, ít");
+    expect(tap("hp3-h4-13", "好，我记住了。真羡慕你们家这么热闹。", "住")[1]).not.toMatch(/sống/);
+    expect(tap("hp3-h4-13", "先炒鸡蛋，炒熟了拿出来，再炒西红柿。", "熟")[0]).toBe("shú");
+    expect(tap("hp3-h4-14", "可是我对自己没有信心。", "对")[1]).toMatch(/^đối với/);
+    expect(tap("hp3-h4-10", "贵是贵一点儿，不过就是多花一百块，我也觉得值得。", "就是")[1]).toMatch(/^dù/);
+    expect(tap("hp3-h4-11", "不客气。有什么想法，随便来找我就是了。", "就是")[1]).toMatch(/là được/);
+    expect(tap("hp3-h4-02", "好，我相信你下次能达到九十分。", "分")[1]).toMatch(/điểm/);
   });
 });
 
