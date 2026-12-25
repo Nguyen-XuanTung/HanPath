@@ -1,6 +1,6 @@
-import React, { useEffect, useMemo, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import { CheckCircle2, Filter, GitBranch, Layers } from "lucide-react";
+import { CheckCircle2, Filter, GitBranch, Layers, Volume2 } from "lucide-react";
 import { readerCardContent } from "@domain/reader/readerReviewCard";
 import { db } from "@db/hanpathDb";
 import { useAppState } from "@ui/context/AppStateContext";
@@ -34,8 +34,11 @@ import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
 import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { HanziStrokePad } from "@ui/components/HanziStrokePad";
 import { KnowledgeMapDrawer } from "@ui/components/KnowledgeMapDrawer";
-import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
+import { PinyinText } from "@ui/components/Primitives";
+import { speakOnce } from "@ui/components/learn/speech";
 import { VisualAssetFigure } from "@ui/components/VisualAssetFigure";
+import "@ui/components/learn/learn.css";
+import "./pages.css";
 
 type ReviewDeckFilter =
   | "due_today"
@@ -427,75 +430,67 @@ export const DailyReviewPage: React.FC = () => {
     setSessionCount((n) => n + 1);
   };
 
+  const hint = (text: string) => <p className="hp-rv-hint">{text}</p>;
   const renderCardBody = () => {
     if (!currentCard) return null;
-    if (readerCard) return <div className="space-y-2 text-center"><p>Nhớ lại nghĩa tiếng Việt của đoạn đã lưu:</p><p lang="zh-Hans" className="font-hanzi text-2xl">{readerCard.zh}</p></div>;
+    if (readerCard) return <>{hint("Câu đã lưu này nghĩa là gì?")}<p lang="zh-Hans" className="hp-rv-zh is-line">{readerCard.zh}</p></>;
     if (!currentVocab && currentChunk) {
       return (
-        <div className="space-y-2 text-center">
-          <Badge tone="jade">Cụm từ theo ngữ cảnh</Badge>
-          <p className="text-xs text-[var(--text-muted)]">
-            {currentCard.dimension === "meaning_recall"
-              ? "Nhớ lại cụm tiếng Trung diễn đạt ý sau:"
-              : "Đọc cả cụm và nhớ lại nghĩa theo ngữ cảnh (không dịch từng chữ):"}
-          </p>
+        <>
+          {hint(currentCard.dimension === "meaning_recall"
+            ? "Cụm từ theo ngữ cảnh: nói ý sau bằng tiếng Trung"
+            : "Cụm từ theo ngữ cảnh: hiểu cả cụm, đừng dịch từng chữ")}
           {currentCard.dimension === "meaning_recall" ? (
-            <p className="text-xl font-semibold">{currentChunk.idiomaticVi}</p>
+            <p className="hp-rv-vi">{currentChunk.idiomaticVi}</p>
           ) : (
-            <p className="font-hanzi text-4xl font-medium">{currentChunk.zh}</p>
+            <p lang="zh-Hans" className="hp-rv-zh is-line">{currentChunk.zh}</p>
           )}
-        </div>
+        </>
       );
     }
 
     if (!currentVocab && currentPlaybook) {
       const t1 = currentPlaybook.tiers[0];
       return (
-        <div className="space-y-2 text-center">
-          <Badge tone="amber">Bộ khung Playbook: {currentPlaybook.functionLabelVi}</Badge>
-          <p className="text-xs text-[var(--text-muted)]">
-            {currentCard.dimension === "meaning_recall" || currentCard.dimension === "active_production"
-              ? `Nhớ lại khung câu cho mục đích "${currentPlaybook.titleVi}":`
-              : "Nhìn khung câu và đặt lại một biến thể đúng trật tự từ:"}
-          </p>
+        <>
+          {hint(currentCard.dimension === "meaning_recall" || currentCard.dimension === "active_production"
+            ? "Nhớ lại khung câu cho ý này"
+            : "Đặt một câu khác theo đúng trật tự của khung")}
           {currentCard.dimension === "meaning_recall" ? (
-            <p className="text-base font-semibold">{currentPlaybook.titleVi}</p>
+            <p className="hp-rv-vi">{currentPlaybook.titleVi}</p>
           ) : (
-            <p className="font-hanzi text-2xl font-semibold">{t1.patternZh}</p>
+            <p lang="zh-Hans" className="hp-rv-zh is-line is-form">{t1.patternZh}</p>
           )}
-        </div>
+          <p className="hp-rv-sub">Khung câu · {currentPlaybook.functionLabelVi}</p>
+        </>
       );
     }
 
     if (!currentVocab && currentGrammar) {
       return (
-        <div className="space-y-2 text-center">
-          <Badge tone="jade">Ngữ pháp: {currentGrammar.functionalGroupLabelVi ?? currentGrammar.category}</Badge>
-          <p className="text-xs text-[var(--text-muted)]">
-            {currentCard.dimension === "meaning_recall"
-              ? "Nhớ lại cấu trúc & công thức diễn đạt ý sau:"
-              : "Nhớ lại cách dùng, sắc thái và đặt ví dụ cho cấu trúc:"}
-          </p>
+        <>
+          {hint(currentCard.dimension === "meaning_recall"
+            ? "Cấu trúc nào diễn đạt ý này?"
+            : "Cấu trúc này dùng khi nào? Thử đặt một câu.")}
           {currentCard.dimension === "meaning_recall" ? (
-            <p className="text-base font-semibold">{currentGrammar.simpleMeaningVi}</p>
+            <p className="hp-rv-vi">{currentGrammar.simpleMeaningVi}</p>
           ) : (
             <>
-              <p className="font-hanzi text-3xl font-bold">{currentGrammar.hanziHeadword ?? currentGrammar.pattern}</p>
-              {currentGrammar.pinyin && <PinyinText pinyin={currentGrammar.pinyin} className="block text-sm font-semibold" />}
+              <p lang="zh-Hans" className="hp-rv-zh is-line is-form">{currentGrammar.hanziHeadword ?? currentGrammar.pattern}</p>
+              {currentGrammar.pinyin && <PinyinText pinyin={currentGrammar.pinyin} className="block text-base" />}
             </>
           )}
-        </div>
+          <p className="hp-rv-sub">{currentGrammar.functionalGroupLabelVi ?? currentGrammar.category}</p>
+        </>
       );
     }
 
     if (!currentVocab && currentHanzi) {
       return (
-        <div className="space-y-3 text-center">
-          <p className="text-xs text-[var(--text-muted)]">
-            {currentCard.dimension === "hanzi_writing"
-              ? `Nhớ và viết lại chữ Hán theo âm ${currentHanzi.pinyin.join(", ")} (${currentHanzi.viMeaning}):`
-              : "Nhớ nghĩa và bộ thủ của chữ Hán sau:"}
-          </p>
+        <>
+          {hint(currentCard.dimension === "hanzi_writing"
+            ? `Viết chữ đọc là ${currentHanzi.pinyin.join(", ")}, nghĩa "${currentHanzi.viMeaning}"`
+            : "Chữ này nghĩa là gì, thuộc bộ nào?")}
           {currentCard.dimension === "hanzi_writing" ? (
             <div className="flex flex-col items-center gap-2">
               <HanziStrokePad
@@ -503,14 +498,14 @@ export const DailyReviewPage: React.FC = () => {
                 levelHint={currentHanzi.writingLevel ?? currentHanzi.recognitionLevel}
                 mode={writingBlindMode ? "blind" : "faded"}
               />
-              <Button size="sm" variant="secondary" onClick={() => setWritingBlindMode((b) => !b)}>
-                {writingBlindMode ? "Bật nét mờ gợi ý" : "Tắt gợi ý (viết tự nhớ)"}
-              </Button>
+              <button type="button" className="hp-btn-ghost" aria-pressed={!writingBlindMode} onClick={() => setWritingBlindMode((b) => !b)}>
+                {writingBlindMode ? "Hiện nét mờ gợi ý" : "Tắt gợi ý, tự viết"}
+              </button>
             </div>
           ) : (
-            <p className="font-hanzi text-6xl font-medium">{currentHanzi.char}</p>
+            <p lang="zh-Hans" className="hp-rv-zh">{currentHanzi.char}</p>
           )}
-        </div>
+        </>
       );
     }
 
@@ -519,157 +514,116 @@ export const DailyReviewPage: React.FC = () => {
 
     if (dim === "meaning_recall") {
       return (
-        <div className="space-y-2 text-center">
-          <p className="text-xs text-[var(--text-muted)]">Nhìn nghĩa tiếng Việt, hãy nhớ lại chữ Hán và Pinyin:</p>
-          <p className="text-xl font-semibold">{currentVocab.viMeaning}</p>
-          <Badge tone="neutral">{currentVocab.posVi}</Badge>
-        </div>
+        <>
+          {hint("Từ tiếng Trung nào có nghĩa này? Nhớ cả chữ và pinyin.")}
+          <p className="hp-rv-vi">{currentVocab.viMeaning}</p>
+          <p className="hp-rv-sub">{currentVocab.posVi}</p>
+        </>
       );
     }
 
     if (dim === "pinyin_recall") {
       return (
-        <div className="space-y-2 text-center">
-          <p className="text-xs text-[var(--text-muted)]">Nhìn mặt chữ và gõ chính xác Pinyin (ví dụ: xue2 xi2 hoặc xué xí):</p>
-          <p className="font-hanzi text-5xl font-medium">{currentVocab.simplified}</p>
-          <p className="text-sm text-[var(--text-secondary)]">{currentVocab.viMeaning}</p>
-        </div>
+        <>
+          {hint("Gõ pinyin của từ này, có dấu hoặc số thanh (xué xí hoặc xue2 xi2)")}
+          <p lang="zh-Hans" className="hp-rv-zh">{currentVocab.simplified}</p>
+          <p className="hp-rv-sub">{currentVocab.viMeaning}</p>
+        </>
       );
     }
 
     if (dim === "tone_accuracy") {
       return (
-        <div className="space-y-3 text-center">
-          <p className="text-xs text-[var(--text-muted)]">
-            Chọn mẫu thanh điệu đúng cho âm tiết "{currentVocab.pinyinPlain}" (5 = thanh nhẹ):
-          </p>
-          <p className="font-hanzi text-5xl font-medium">{currentVocab.simplified}</p>
-          <div className="flex flex-wrap justify-center gap-2">
+        <>
+          {hint(`Chọn thanh điệu của "${currentVocab.pinyinPlain}" (5 là thanh nhẹ)`)}
+          <p lang="zh-Hans" className="hp-rv-zh">{currentVocab.simplified}</p>
+          <div className="hp-rv-options" role="group" aria-label="Mẫu thanh điệu">
             {toneOptions.map((opt) => (
-              <button
-                key={opt}
-                type="button"
-                onClick={() => setSelectedOption(opt)}
-                className={`cursor-pointer rounded-lg border px-4 py-2 text-sm font-semibold ${
-                  selectedOption === opt
-                    ? "border-[var(--brand-jade)] bg-[var(--brand-jade-soft)] text-[var(--brand-jade)]"
-                    : "border-[var(--border-strong)] bg-[var(--bg-canvas)]"
-                }`}
-              >
+              <button key={opt} type="button" className="hp-choice" aria-pressed={selectedOption === opt} onClick={() => setSelectedOption(opt)}>
                 Thanh {opt}
               </button>
             ))}
           </div>
-        </div>
+        </>
       );
     }
 
     if (dim === "hanzi_writing") {
       const targetChar = currentVocab.componentChars[0] ?? Array.from(currentVocab.simplified)[0] ?? "好";
       return (
-        <div className="space-y-3 text-center">
-          <p className="text-xs text-[var(--text-muted)]">
-            Viết chữ Hán tương ứng với "{currentVocab.pinyinDisplay}" ({currentVocab.viMeaning}):
-          </p>
+        <>
+          {hint(`Viết chữ đầu của từ "${currentVocab.pinyinDisplay}" (${currentVocab.viMeaning})`)}
           <div className="flex flex-col items-center gap-2">
-            <HanziStrokePad
-              char={targetChar}
-              levelHint={currentVocab.hskLevel}
-              mode={writingBlindMode ? "blind" : "faded"}
-            />
-            <Button size="sm" variant="secondary" onClick={() => setWritingBlindMode((b) => !b)}>
+            <HanziStrokePad char={targetChar} levelHint={currentVocab.hskLevel} mode={writingBlindMode ? "blind" : "faded"} />
+            <button type="button" className="hp-btn-ghost" aria-pressed={!writingBlindMode} onClick={() => setWritingBlindMode((b) => !b)}>
               {writingBlindMode ? "Hiện nét mờ gợi ý" : "Tắt gợi ý nét"}
-            </Button>
+            </button>
           </div>
-        </div>
+        </>
       );
     }
 
     if (dim === "listening_recognition") {
       return (
-        <div className="space-y-3 text-center">
-          <p className="text-xs text-[var(--text-muted)]">
-            {prefs.includeListening
-              ? "Nghe phát âm mẫu (TTS) và chọn từ đúng bên dưới:"
-              : "Đang tắt luyện nghe: nhìn gợi ý nghĩa và chọn từ Hán tương ứng:"}
-          </p>
+        <>
+          {hint(prefs.includeListening ? "Nghe rồi chọn từ đúng" : "Đang tắt luyện nghe: chọn từ có nghĩa này")}
           {prefs.includeListening ? (
-            <div className="flex justify-center">
-              <AudioButton textZh={currentVocab.simplified} label="Nghe âm mẫu (TTS)" />
-            </div>
+            <button type="button" className="hp-say" aria-label="Nghe từ cần chọn" onClick={() => speakOnce(currentVocab.simplified, 0.8)}>
+              <Volume2 size={22} aria-hidden="true" />
+            </button>
           ) : (
-            <p className="text-base font-medium">{currentVocab.viMeaning}</p>
+            <p className="hp-rv-vi">{currentVocab.viMeaning}</p>
           )}
-          <div className="grid gap-2 sm:grid-cols-2">
+          <div className="hp-rv-options is-grid" role="group" aria-label="Chọn từ">
             {listeningOptions.map((opt) => (
-              <button
-                key={opt.id}
-                type="button"
-                onClick={() => setSelectedOption(opt.id)}
-                className={`cursor-pointer rounded-lg border p-2.5 text-sm ${
-                  selectedOption === opt.id
-                    ? "border-[var(--brand-jade)] bg-[var(--brand-jade-soft)] font-semibold"
-                    : "border-[var(--border-strong)] bg-[var(--bg-canvas)]"
-                }`}
-              >
-                <span className="font-hanzi text-lg">{opt.simplified}</span>
-                {revealed && <span className="ml-2 text-xs text-[var(--text-muted)]">({opt.viMeaning.split(";")[0]})</span>}
+              <button key={opt.id} type="button" className="hp-choice" aria-pressed={selectedOption === opt.id} onClick={() => setSelectedOption(opt.id)}>
+                <span lang="zh-Hans" className="hp-zh text-[1.5rem] font-normal">{opt.simplified}</span>
+                {revealed && <small>{opt.viMeaning.split(";")[0]}</small>}
               </button>
             ))}
           </div>
-        </div>
+        </>
       );
     }
 
     if (dim === "contextual_usage" && transferPrompt) {
       return (
-        <div className="space-y-3 text-center">
-          <Badge tone="amber">Kiểm tra chuyển hóa ngữ cảnh mới</Badge>
-          <p className="text-xs text-[var(--text-muted)]">
-            Chọn từ phù hợp nhất điền vào chỗ trống trong ngữ cảnh mới dưới đây:
-          </p>
-          <p className="font-hanzi text-2xl font-medium">{transferPrompt.maskedZh}</p>
-          <p className="text-xs text-[var(--text-secondary)]">{transferPrompt.contextVi}</p>
-          <div className="flex flex-wrap justify-center gap-2 pt-1">
+        <>
+          {hint("Câu mới: chọn từ điền vào chỗ trống")}
+          <p lang="zh-Hans" className="hp-rv-zh is-line">{transferPrompt.maskedZh}</p>
+          <p className="hp-rv-sub">{transferPrompt.contextVi}</p>
+          <div className="hp-rv-options" role="group" aria-label="Chọn từ điền vào chỗ trống">
             {transferPrompt.options.map((opt) => (
-              <button
-                key={opt}
-                type="button"
-                onClick={() => setSelectedOption(opt)}
-                className={`font-hanzi cursor-pointer rounded-lg border px-4 py-2 text-lg ${
-                  selectedOption === opt
-                    ? "border-[var(--brand-jade)] bg-[var(--brand-jade-soft)] font-semibold"
-                    : "border-[var(--border-strong)] bg-[var(--bg-canvas)]"
-                }`}
-              >
+              <button key={opt} type="button" lang="zh-Hans" className="hp-choice is-zh" aria-pressed={selectedOption === opt} onClick={() => setSelectedOption(opt)}>
                 {opt}
               </button>
             ))}
           </div>
-        </div>
+        </>
       );
     }
 
     if (dim === "active_production") {
       return (
-        <div className="space-y-2 text-center">
-          <Badge tone="jade">Chiều sản sinh chủ động</Badge>
-          <p className="text-xs text-[var(--text-muted)]">
-            Tự đặt một câu hoàn chỉnh bằng tiếng Trung có chứa từ "{currentVocab.simplified}" ({currentVocab.viMeaning}):
-          </p>
-          <p className="font-hanzi text-4xl font-medium">{currentVocab.simplified}</p>
-        </div>
+        <>
+          {hint(`Đặt một câu tiếng Trung của riêng bạn có từ này (${currentVocab.viMeaning})`)}
+          <p lang="zh-Hans" className="hp-rv-zh">{currentVocab.simplified}</p>
+        </>
       );
     }
 
     // hanzi_recognition default
     return (
-      <div className="space-y-2 text-center">
-        <p className="text-xs text-[var(--text-muted)]">Nhìn mặt chữ Hán và nhớ lại nghĩa tiếng Việt cùng Pinyin:</p>
-        <p className="font-hanzi text-5xl font-medium">{currentVocab.simplified}</p>
-        {prefs.includeListening && <AudioButton textZh={currentVocab.simplified} label="Nghe âm mẫu (TTS)" />}
+      <>
+        {hint("Từ này nghĩa là gì, đọc thế nào?")}
+        <p lang="zh-Hans" className="hp-rv-zh">{currentVocab.simplified}</p>
+        {prefs.includeListening && (
+          <button type="button" className="hp-say" aria-label={"Nghe " + currentVocab.simplified} onClick={() => speakOnce(currentVocab.simplified, 0.8)}>
+            <Volume2 size={22} aria-hidden="true" />
+          </button>
+        )}
         {currentVocab.assetPath && (
-          <div className="mx-auto max-w-[180px] pt-2 text-left">
+          <div className="mx-auto w-full max-w-[180px] pt-1 text-left">
             <VisualAssetFigure
               assetId={currentVocab.assetId}
               assetPath={currentVocab.assetPath}
@@ -679,7 +633,7 @@ export const DailyReviewPage: React.FC = () => {
             />
           </div>
         )}
-      </div>
+      </>
     );
   };
 
@@ -701,26 +655,25 @@ export const DailyReviewPage: React.FC = () => {
         <span>Lọc thẻ và hồ sơ trí nhớ</span>
         {filtering && <span className="hp-review-active">Đang lọc: {activeFilter}</span>}
       </summary>
-      <div className="space-y-4 pt-2">
+      <div className="space-y-5 pt-2">
         <div className="space-y-2">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--text-secondary)]">
-              <Layers className="h-3.5 w-3.5 text-[var(--brand-jade)]" aria-hidden="true" />
-              Hồ sơ 8 chiều trí nhớ FSRS (bấm vào chiều để lọc ôn chuyên sâu)
-            </span>
+            <p className="inline-flex items-center gap-1.5 text-sm font-semibold text-[var(--text-secondary)]">
+              <Layers className="h-4 w-4 text-[var(--brand-jade)]" aria-hidden="true" />
+              Hồ sơ 8 chiều trí nhớ FSRS: chọn một chiều để chỉ ôn chiều đó
+            </p>
             {dimFilter !== "all" && (
-              <Button size="sm" variant="secondary" onClick={() => setDimFilter("all")}>
-                Bỏ lọc theo chiều
-              </Button>
+              <button type="button" className="hp-link" onClick={() => setDimFilter("all")}>Bỏ lọc theo chiều</button>
             )}
           </div>
-          <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="hp-review-dims">
             {shownDims.map((dim) => {
               const st = dimProfile[dim];
               return (
                 <button
                   key={dim}
                   type="button"
+                  className="hp-review-dim"
                   aria-pressed={dimFilter === dim}
                   onClick={() => {
                     const nextDim = dimFilter === dim ? "all" : dim;
@@ -730,35 +683,25 @@ export const DailyReviewPage: React.FC = () => {
                     }
                     resetAnswer();
                   }}
-                  className={`min-h-11 cursor-pointer rounded-lg border p-2 text-left text-xs transition-colors ${
-                    dimFilter === dim
-                      ? "border-[var(--brand-jade)] bg-[var(--brand-jade-soft)]"
-                      : "border-[var(--border-subtle)] bg-[var(--bg-canvas)] hover:border-[var(--border-strong)]"
-                  }`}
                 >
-                  <div className="flex items-center justify-between font-semibold">
-                    <span>{SKILL_DIMENSION_LABELS_VI[dim]}</span>
-                    <span className="text-[var(--brand-jade)]">{st.due}/{st.total}</span>
-                  </div>
-                  <p className="mt-0.5 text-[11px] text-[var(--text-muted)]">
-                    Ổn định TB: {st.avgStability} ngày · Vững: {st.stableCount}
-                  </p>
+                  <span>{SKILL_DIMENSION_LABELS_VI[dim]}<span>{st.due}/{st.total}</span></span>
+                  <small>đến hạn/tổng · ổn định trung bình {st.avgStability} ngày · {st.stableCount} thẻ vững</small>
                 </button>
               );
             })}
           </div>
           {shownDims.length < ALL_SKILL_DIMENSIONS.length && (
-            <p className="text-xs text-[var(--text-muted)]">Chiều chưa có thẻ nào không hiện ở đây.</p>
+            <p className="hp-meta">Chiều chưa có thẻ nào không hiện ở đây.</p>
           )}
         </div>
-        <div className="space-y-2">
-          <p className="text-xs font-semibold text-[var(--text-secondary)]">Ôn theo nhóm</p>
-          <div className="flex flex-wrap gap-2" role="group" aria-label="Nhóm thẻ ôn">
+        <div>
+          <p className="text-sm font-semibold text-[var(--text-secondary)]">Ôn theo nhóm</p>
+          <div className="hp-chips" role="group" aria-label="Nhóm thẻ ôn">
             {DECK_OPTIONS.map((opt) => (
-              <Button
+              <button
                 key={opt.id}
-                size="sm"
-                variant={deck === opt.id ? "primary" : "secondary"}
+                type="button"
+                className="hp-chip"
                 aria-pressed={deck === opt.id}
                 onClick={() => {
                   setDeck(opt.id);
@@ -766,7 +709,7 @@ export const DailyReviewPage: React.FC = () => {
                 }}
               >
                 {opt.labelVi}
-              </Button>
+              </button>
             ))}
           </div>
         </div>
@@ -774,60 +717,77 @@ export const DailyReviewPage: React.FC = () => {
     </details>
   );
 
+  const reviewedShare = sessionCount + filteredQueue.length > 0 ? sessionCount / (sessionCount + filteredQueue.length) : 0;
+  const answerRef = useRef<HTMLDivElement>(null);
+  const promptRef = useRef<HTMLDivElement>(null);
+  // After checking, focus moves to the answer (keys 1 to 4 grade from there); after grading, to the next card.
+  useEffect(() => { if (revealed) answerRef.current?.focus(); }, [revealed]);
+  useEffect(() => { if (sessionCount > 0) promptRef.current?.focus({ preventScroll: true }); }, [sessionCount]);
+  const grades: Array<[FSRSGrade, string, string]> = [[1, "Quên", "is-again"], [2, "Khó", ""], [3, "Nhớ tốt", "is-good"], [4, "Rất dễ", ""]];
+  const onCardKey = (e: React.KeyboardEvent) => {
+    const target = e.target as HTMLElement;
+    if (!revealed || e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName)) return;
+    const g = Number(e.key);
+    if (g >= 1 && g <= 4) { e.preventDefault(); void handleGrade(g as FSRSGrade); }
+  };
+
   return (
-    <div className="hp-review space-y-5">
-      <PageHeader
-        title="Ôn tập"
-        subtitle={loadState === "loading" ? "Đang mở thẻ ôn…" : cards.length === 0 ? "Chưa có thẻ ôn nào." : `${budget.dueCount} thẻ đến hạn · đã ôn ${sessionCount} thẻ trong phiên này`}
-        actions={
-          <Link className="inline-flex min-h-11 items-center text-sm text-[var(--brand-jade)] underline" to="/practice?set=saved">Câu đã lưu</Link>
-        }
-      />
-      {loadState === "ready" && budget.throttledByBacklog && (
-        <p className="mx-auto max-w-2xl text-sm text-[var(--accent-seal)]">{budget.reasonVi}</p>
+    <div className="hp-page hp-review">
+      <header className="hp-page-head">
+        <div>
+          <h1>Ôn tập</h1>
+          <p className="hp-page-meta">{loadState === "loading" ? "Đang mở thẻ ôn…" : cards.length === 0 ? "Chưa có thẻ ôn nào."
+            : `${budget.dueCount} thẻ đến hạn${sessionCount ? ` · đã ôn ${sessionCount} thẻ trong phiên này` : ""}`}</p>
+        </div>
+        <div className="hp-page-actions"><Link className="hp-link" to="/practice?set=saved">Câu đã lưu</Link></div>
+      </header>
+      <div>
+      {loadState === "ready" && sessionCount > 0 && (
+        <div className="hp-rv-bar" role="progressbar" aria-label="Tiến độ phiên ôn" aria-valuemin={0} aria-valuemax={sessionCount + filteredQueue.length} aria-valuenow={sessionCount}>
+          <span style={{ width: `${Math.round(reviewedShare * 100)}%` }} />
+        </div>
       )}
+      {loadState === "ready" && budget.throttledByBacklog && <p className="hp-callout">{budget.reasonVi}</p>}
 
       {loadState === "loading" ? (
-        <Card className="mx-auto max-w-2xl"><p role="status" className="text-sm text-[var(--text-secondary)]">Đang mở thẻ ôn…</p></Card>
+        <div className="hp-sheet"><p role="status" className="hp-meta">Đang mở thẻ ôn…</p></div>
       ) : loadState === "failed" ? (
-        <Card className="mx-auto max-w-2xl space-y-2"><p role="alert" className="font-semibold">Không mở được dữ liệu ôn tập.</p>
-          <p className="text-sm text-[var(--text-secondary)]">Thẻ ôn vẫn được giữ trên thiết bị. Kiểm tra kết nối rồi tải lại trang.</p></Card>
+        <div className="hp-sheet space-y-1"><p role="alert" className="font-semibold">Không mở được dữ liệu ôn tập.</p>
+          <p className="hp-meta">Thẻ ôn vẫn được giữ trên thiết bị. Kiểm tra kết nối rồi tải lại trang.</p></div>
       ) : currentCard && (currentVocab || currentHanzi || readerCard || currentChunk || currentPlaybook || currentGrammar) ? (
-        <Card className="mx-auto max-w-2xl space-y-5">
-          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border-subtle)] pb-3">
-            <div className="flex flex-wrap items-center gap-2">
-              <Badge tone="jade">HSK {currentCard.hskLevel}</Badge>
-              <Badge tone="neutral">{SKILL_DIMENSION_LABELS_VI[currentCard.dimension]}</Badge>
-              {currentCard.reps > 0 && <span className="text-xs text-[var(--text-muted)]">Lần ôn thứ {currentCard.reps + 1}</span>}
-            </div>
-            <span className="text-xs text-[var(--text-muted)]">Còn {filteredQueue.length} thẻ</span>
+        <section className="hp-sheet hp-rv-card" key={currentCard.key} aria-label="Thẻ ôn" onKeyDown={onCardKey}>
+          <div className="hp-rv-top">
+            <span><b>{SKILL_DIMENSION_LABELS_VI[currentCard.dimension]}</b> · HSK {currentCard.hskLevel}{currentCard.reps > 0 ? ` · lần ôn thứ ${currentCard.reps + 1}` : ""}</span>
+            <span>Còn {filteredQueue.length} thẻ</span>
           </div>
 
-          {renderCardBody()}
+          <div className="hp-rv-ask" ref={promptRef} tabIndex={-1}>{renderCardBody()}</div>
 
           {(currentCard.dimension === "hanzi_recognition" ||
             currentCard.dimension === "meaning_recall" ||
             currentCard.dimension === "pinyin_recall" ||
-            currentCard.dimension === "active_production") && (
-            <div>
-              <label className="block text-xs font-medium" htmlFor="review-recall-input">
+            currentCard.dimension === "active_production") && !revealed && (
+            <div className="hp-rv-entry">
+              <label htmlFor="review-recall-input">
                 {currentCard.dimension === "pinyin_recall"
-                  ? "Nhập Pinyin chuẩn (có dấu hoặc số thanh điệu)"
+                  ? "Pinyin (có dấu hoặc số thanh)"
                   : currentCard.dimension === "active_production"
-                  ? "Viết câu tiếng Trung hoàn chỉnh của riêng bạn"
-                  : "Gõ câu trả lời hoặc tự nhẩm trước khi kiểm tra"}
+                  ? "Câu tiếng Trung của bạn"
+                  : "Gõ câu trả lời, hoặc chỉ nhẩm trong đầu"}
               </label>
               <input
                 id="review-recall-input"
                 type="text"
+                className="hp-input"
+                autoComplete="off"
                 value={recallInput}
                 onChange={(e) => setRecallInput(e.target.value)}
+                onKeyDown={(e) => { if (e.key === "Enter") { e.preventDefault(); verifyCurrentDimensionInput(); } }}
                 placeholder={
                   currentCard.dimension === "pinyin_recall"
                     ? "Ví dụ: ni3 hao3 hoặc nǐ hǎo"
                     : "Gõ nghĩa, chữ Hán hoặc câu đặt thử..."
                 }
-                className="font-hanzi mt-1 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-canvas)] px-3 py-2 text-sm"
               />
             </div>
           )}
@@ -843,26 +803,12 @@ export const DailyReviewPage: React.FC = () => {
               correctAnswer={currentVocab.simplified}
               correctAnswerPinyin={currentVocab.pinyinDisplay}
               correctAnswerVi={currentVocab.viMeaning}
-              fullSentenceZh={
-                currentCard.dimension === "contextual_usage" && transferPrompt
-                  ? transferPrompt.fullZh
-                  : undefined
-              }
-              fullSentenceVi={
-                currentCard.dimension === "contextual_usage" && transferPrompt
-                  ? transferPrompt.contextVi
-                  : undefined
-              }
+              fullSentenceZh={currentCard.dimension === "contextual_usage" && transferPrompt ? transferPrompt.fullZh : undefined}
+              fullSentenceVi={currentCard.dimension === "contextual_usage" && transferPrompt ? transferPrompt.contextVi : undefined}
               explanationVi={interactiveFeedback.msg}
               similarExamples={
                 currentVocab.basicExample
-                  ? [
-                      {
-                        zh: currentVocab.basicExample.zh,
-                        pinyin: currentVocab.basicExample.pinyin,
-                        vi: currentVocab.basicExample.vi
-                      }
-                    ]
+                  ? [{ zh: currentVocab.basicExample.zh, pinyin: currentVocab.basicExample.pinyin, vi: currentVocab.basicExample.vi }]
                   : undefined
               }
               onRetry={() => {
@@ -875,189 +821,99 @@ export const DailyReviewPage: React.FC = () => {
           )}
 
           {!revealed ? (
-            <div className="flex justify-center">
-              <Button className="min-h-[48px] w-full sm:w-auto" onClick={verifyCurrentDimensionInput}>
-                Kiểm tra đáp án và chấm mức nhớ
-              </Button>
-            </div>
+            <button type="button" className="hp-btn hp-rv-check" onClick={verifyCurrentDimensionInput}>
+              Kiểm tra đáp án và chấm mức nhớ
+            </button>
           ) : (
-            <div className="space-y-4 border-t border-[var(--border-subtle)] pt-4">
+            <div className="hp-rv-answer" ref={answerRef} tabIndex={-1} aria-label="Đáp án">
               {currentVocab ? (
-                <div className="space-y-3 rounded-lg bg-[var(--bg-canvas)] p-4">
-                  <div className="flex flex-wrap items-start justify-between gap-2">
-                    <Badge tone="neutral">{currentVocab.posVi}</Badge>
-                    {currentVocab.basicExample && (
-                      <Button
-                        size="sm"
-                        variant="secondary"
-                        onClick={() => setKnowledgeSentence(currentVocab.basicExample!.zh)}
-                      >
-                        <GitBranch className="h-3.5 w-3.5" />
-                        Bản đồ kiến thức
-                      </Button>
-                    )}
-                  </div>
-                  <ChineseTextBlock
-                    zh={currentVocab.simplified}
-                    pinyin={currentVocab.pinyinDisplay}
-                    vi={currentVocab.viMeaning}
-                    mode="full"
-                    allowModeToggle
-                    showAudio
-                    size="lg"
-                  />
-                  {currentVocab.basicExample && (
-                    <ChineseTextBlock
-                      label="Ví dụ ngữ cảnh"
-                      zh={currentVocab.basicExample.zh}
-                      pinyin={currentVocab.basicExample.pinyin}
-                      vi={currentVocab.basicExample.vi}
-                      mode="full"
-                      showAudio
-                      size="sm"
-                    />
-                  )}
-                </div>
-              ) : readerCard ? (<p lang="vi" className="rounded-lg p-4">{readerCard.vi}</p>) : currentChunk ? (
-                <div className="space-y-3 rounded-lg bg-[var(--bg-canvas)] p-4">
-                  <ChineseTextBlock
-                    label="Cụm từ ngữ cảnh"
-                    zh={currentChunk.zh}
-                    pinyin={currentChunk.pinyin}
-                    vi={currentChunk.idiomaticVi}
-                    mode="full"
-                    allowModeToggle
-                    showAudio
-                    size="lg"
-                  />
-                  {currentChunk.literalTrapVi && (
-                    <p className="text-xs text-[var(--accent-seal)]">
-                      Tránh dịch từng chữ: {currentChunk.literalTrapVi}
-                    </p>
-                  )}
-                  <ChineseTextBlock
-                    label="Ví dụ chuyển hóa"
-                    zh={currentChunk.primaryExample.zh}
-                    pinyin={currentChunk.primaryExample.pinyin}
-                    vi={currentChunk.primaryExample.vi}
-                    mode="full"
-                    showAudio
-                    size="sm"
-                  />
-                </div>
-              ) : currentPlaybook ? (
-                <div className="space-y-3 rounded-lg bg-[var(--bg-canvas)] p-4">
-                  <ChineseTextBlock
-                    label={`Khung: ${currentPlaybook.titleVi}`}
-                    zh={currentPlaybook.tiers[0].exampleZh}
-                    pinyin={currentPlaybook.tiers[0].examplePinyin}
-                    vi={currentPlaybook.tiers[0].exampleVi}
-                    mode="full"
-                    allowModeToggle
-                    showAudio
-                    size="md"
-                  />
-                  <p className="text-xs text-[var(--text-secondary)]">
-                    Khung: <span className="font-hanzi font-semibold">{currentPlaybook.tiers[0].patternZh}</span>. {currentPlaybook.coreRuleVi}
-                  </p>
-                </div>
-              ) : currentGrammar ? (
-                <div className="space-y-3 rounded-lg bg-[var(--bg-canvas)] p-4">
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="font-hanzi text-lg font-bold text-[var(--brand-jade)]">
-                      {currentGrammar.hanziHeadword ?? currentGrammar.pattern}
+                <>
+                  <div className="hp-rv-answer-head">
+                    <span className="hp-meta">{currentVocab.posVi}</span>
+                    <span className="flex flex-wrap gap-x-4">
+                      <Link className="hp-link" to={"/word/" + encodeURIComponent(currentVocab.id)}>Mở trang từ</Link>
+                      {currentVocab.basicExample && (
+                        <button type="button" className="hp-link" onClick={() => setKnowledgeSentence(currentVocab.basicExample!.zh)}>
+                          <GitBranch className="mr-1 h-4 w-4" aria-hidden="true" />
+                          Bản đồ kiến thức
+                        </button>
+                      )}
                     </span>
-                    <Link
-                      to={`/grammar?id=${currentGrammar.id}`}
-                      className="text-xs font-semibold text-[var(--brand-jade)] hover:underline"
-                    >
-                      Mở bài đầy đủ trong Cẩm nang
-                    </Link>
                   </div>
-                  <p className="text-xs font-medium text-[var(--text-primary)]">{currentGrammar.simpleMeaningVi}</p>
-                  <p className="font-mono-code rounded bg-[var(--bg-surface)] px-2.5 py-1.5 text-xs text-[var(--brand-jade)]">
-                    {currentGrammar.structureFormula}
-                  </p>
-                  {currentGrammar.easyExamples[0] && (
-                    <ChineseTextBlock
-                      label="Ví dụ tiêu biểu"
-                      zh={currentGrammar.easyExamples[0].zh}
-                      pinyin={currentGrammar.easyExamples[0].pinyin}
-                      vi={currentGrammar.easyExamples[0].vi}
-                      mode="full"
-                      allowModeToggle
-                      showAudio
-                      size="sm"
-                    />
+                  <ChineseTextBlock zh={currentVocab.simplified} pinyin={currentVocab.pinyinDisplay} vi={currentVocab.viMeaning} mode="full" allowModeToggle showAudio size="lg" />
+                  {currentVocab.basicExample && (
+                    <ChineseTextBlock label="Ví dụ" zh={currentVocab.basicExample.zh} pinyin={currentVocab.basicExample.pinyin} vi={currentVocab.basicExample.vi} mode="full" showAudio size="sm" />
                   )}
-                </div>
+                </>
+              ) : readerCard ? (<p lang="vi" className="hp-rv-vi text-center">{readerCard.vi}</p>) : currentChunk ? (
+                <>
+                  <ChineseTextBlock label="Cụm từ" zh={currentChunk.zh} pinyin={currentChunk.pinyin} vi={currentChunk.idiomaticVi} mode="full" allowModeToggle showAudio size="lg" />
+                  {currentChunk.literalTrapVi && <p className="hp-callout">Đừng dịch từng chữ: {currentChunk.literalTrapVi}</p>}
+                  <ChineseTextBlock label="Câu ví dụ" zh={currentChunk.primaryExample.zh} pinyin={currentChunk.primaryExample.pinyin} vi={currentChunk.primaryExample.vi} mode="full" showAudio size="sm" />
+                </>
+              ) : currentPlaybook ? (
+                <>
+                  <ChineseTextBlock label={`Khung: ${currentPlaybook.titleVi}`} zh={currentPlaybook.tiers[0].exampleZh} pinyin={currentPlaybook.tiers[0].examplePinyin} vi={currentPlaybook.tiers[0].exampleVi} mode="full" allowModeToggle showAudio size="md" />
+                  <p className="hp-meta">
+                    Khung: <span lang="zh-Hans" className="hp-zh hp-seal text-base">{currentPlaybook.tiers[0].patternZh}</span>. {currentPlaybook.coreRuleVi}
+                  </p>
+                </>
+              ) : currentGrammar ? (
+                <>
+                  <div className="hp-rv-answer-head">
+                    <span lang="zh-Hans" className="hp-zh hp-seal text-xl">{currentGrammar.hanziHeadword ?? currentGrammar.pattern}</span>
+                    <Link to={`/grammar?id=${currentGrammar.id}`} className="hp-link">Mở bài trong sổ tay ngữ pháp</Link>
+                  </div>
+                  <p className="font-semibold">{currentGrammar.simpleMeaningVi}</p>
+                  <p className="font-mono-code rounded-lg bg-[var(--bg-subtle)] px-3 py-2 text-sm text-[var(--text-primary)]">{currentGrammar.structureFormula}</p>
+                  {currentGrammar.easyExamples[0] && (
+                    <ChineseTextBlock label="Ví dụ" zh={currentGrammar.easyExamples[0].zh} pinyin={currentGrammar.easyExamples[0].pinyin} vi={currentGrammar.easyExamples[0].vi} mode="full" allowModeToggle showAudio size="sm" />
+                  )}
+                </>
               ) : (
                 currentHanzi && (
-                  <ChineseTextBlock
-                    label={`Bộ ${currentHanzi.radical} (${currentHanzi.strokeCount} nét)`}
-                    zh={currentHanzi.char}
-                    pinyin={currentHanzi.pinyin.join(", ")}
-                    vi={currentHanzi.viMeaning}
-                    mode="full"
-                    allowModeToggle
-                    showAudio
-                    size="lg"
-                  />
+                  <ChineseTextBlock label={`Bộ ${currentHanzi.radical} (${currentHanzi.strokeCount} nét)`} zh={currentHanzi.char} pinyin={currentHanzi.pinyin.join(", ")} vi={currentHanzi.viMeaning} mode="full" allowModeToggle showAudio size="lg" />
                 )
               )}
 
-              <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
-                {(
-                  [
-                    [1, "Quên (10 phút)", "danger"],
-                    [2, "Khó", "secondary"],
-                    [3, "Nhớ tốt", "primary"],
-                    [4, "Rất dễ", "secondary"]
-                  ] as Array<[FSRSGrade, string, "danger" | "secondary" | "primary"]>
-                ).map(([g, label, variant]) => {
+              <div className="hp-rv-grades" role="group" aria-label="Bạn nhớ thẻ này thế nào?">
+                {grades.map(([g, label, tone]) => {
                   const preview = scheduleFSRSReview(currentCard, g);
                   return (
-                    <Button
-                      key={g}
-                      variant={variant}
-                      size="sm"
-                      onClick={() => void handleGrade(g)}
-                      className="min-h-[52px] flex-col py-2.5"
-                    >
-                      <span>{label}</span>
-                      <span className="text-[10px] opacity-80">
-                        {preview.scheduledDays === 0 ? "hôm nay" : `+${preview.scheduledDays} ngày`}
-                      </span>
-                    </Button>
+                    <button key={g} type="button" className={"hp-rv-grade " + tone} aria-keyshortcuts={String(g)} onClick={() => void handleGrade(g)}>
+                      <span>{label} <span className="hp-rv-key" aria-hidden="true">{g}</span></span>
+                      <small>{g === 1 ? "gặp lại sau 10 phút" : preview.scheduledDays === 0 ? "gặp lại hôm nay" : `gặp lại sau ${preview.scheduledDays} ngày`}</small>
+                    </button>
                   );
                 })}
               </div>
             </div>
           )}
-        </Card>
+        </section>
       ) : (
-        <Card className="mx-auto max-w-2xl space-y-2 text-center">
-          <CheckCircle2 className="mx-auto h-8 w-8 text-[var(--brand-jade)]" aria-hidden="true" />
+        <div className="hp-sheet hp-rv-done">
+          <CheckCircle2 className="h-8 w-8 text-[var(--brand-jade)]" aria-hidden="true" />
           {cards.length === 0 ? <>
             <p className="font-semibold">Chưa có thẻ ôn nào</p>
-            <p className="text-sm text-[var(--text-secondary)]">Thẻ ôn được tạo khi bạn học xong một nhóm từ trong bài và bấm “Xong nhóm này”.</p>
-            <p className="flex flex-wrap justify-center gap-x-4">
-              <Link className="inline-flex min-h-11 items-center font-semibold text-[var(--brand-jade)] underline" to="/">Học tiếp bài đang học</Link>
-              <Link className="inline-flex min-h-11 items-center text-[var(--brand-jade)] underline" to="/practice?set=saved">Câu đã lưu</Link>
+            <p className="hp-meta">Thẻ ôn được tạo khi bạn học xong một nhóm từ trong bài và bấm “Xong nhóm này”.</p>
+            <p className="hp-row">
+              <Link className="hp-btn" to="/">Học tiếp bài đang học</Link>
+              <Link className="hp-link" to="/practice?set=saved">Câu đã lưu</Link>
             </p>
           </> : <>
             <p className="font-semibold">{filtering ? "Không có thẻ nào trong bộ lọc này" : "Đã ôn hết thẻ đến hạn"}</p>
-            <p className="text-sm text-[var(--text-secondary)]">{budget.reasonVi}</p>
-            <p className="flex flex-wrap justify-center gap-x-4">
-              {filtering && <button type="button" className="inline-flex min-h-11 items-center font-semibold text-[var(--brand-jade)] underline" onClick={() => { setDeck("due_today"); setDimFilter("all"); resetAnswer(); }}>Bỏ lọc</button>}
-              <Link className="inline-flex min-h-11 items-center text-[var(--brand-jade)] underline" to="/practice?set=learned">Đọc câu của từ đã học</Link>
-              <Link className="inline-flex min-h-11 items-center text-[var(--brand-jade)] underline" to="/practice?set=saved">Câu đã lưu</Link>
+            <p className="hp-meta">{budget.reasonVi}</p>
+            <p className="hp-row">
+              {filtering && <button type="button" className="hp-btn-ghost" onClick={() => { setDeck("due_today"); setDimFilter("all"); resetAnswer(); }}>Bỏ lọc</button>}
+              <Link className="hp-link" to="/practice?set=learned">Đọc câu của từ đã học</Link>
+              <Link className="hp-link" to="/practice?set=saved">Câu đã lưu</Link>
             </p>
           </>}
-        </Card>
+        </div>
       )}
+      </div>
 
-      {tools}
+      <div className="mt-5">{tools}</div>
 
       <KnowledgeMapDrawer sentenceZh={knowledgeSentence} onClose={() => setKnowledgeSentence(null)} />
     </div>
