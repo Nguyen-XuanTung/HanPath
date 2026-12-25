@@ -17,8 +17,10 @@ import { HSK_2_0_REFERENCE, HSK_3_0_SPEC } from "@domain/syllabus/examSpecs";
 import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
 import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { HanziStrokePad } from "@ui/components/HanziStrokePad";
-import { AudioButton, Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
+import { speakOnce } from "@ui/components/learn/speech";
 import { useAppState } from "@ui/context/AppStateContext";
+import "@ui/components/learn/learn.css";
+import "./pages.css";
 
 type CenterTab = "mock_60" | "hskk" | "specs";
 
@@ -110,7 +112,7 @@ const HSKK_PROMPTS: Record<
 };
 
 export const ExamCenterPage: React.FC = () => {
-  const { prefs } = useAppState();
+  const { prefs, loaded } = useAppState();
   const [tab, setTab] = useState<CenterTab>("mock_60");
   const [pool, setPool] = useState<ExamPoolQuestion[]>([]);
   const [unseenPool, setUnseenPool] = useState<ExamPoolQuestion[]>([]);
@@ -139,6 +141,12 @@ export const ExamCenterPage: React.FC = () => {
   const [hskkAudioUrl, setHskkAudioUrl] = useState<string | null>(null);
   const [hskkNotes, setHskkNotes] = useState<Record<string, string>>({});
   const recorderRef = useRef<MediaRecorder | null>(null);
+
+  // The level starts from the learner's level once preferences are read (a direct load renders before that).
+  const levelTouched = useRef(false);
+  useEffect(() => {
+    if (loaded && !levelTouched.current) setSelectedLevel(prefs.currentEstimatedLevel);
+  }, [loaded, prefs.currentEstimatedLevel]);
 
   useEffect(() => {
     void Promise.all([
@@ -316,7 +324,7 @@ export const ExamCenterPage: React.FC = () => {
       setHskkRecording(true);
     } catch {
       setHskkMicError(
-        "Không truy cập được micro (hoặc bị từ chối quyền). Em vẫn có thể chuẩn bị bài nói và ghi chép câu trả lời vào ô bên dưới."
+        "Không mở được micro (có thể quyền bị từ chối). Bạn vẫn có thể chuẩn bị bài nói và ghi dàn ý vào ô bên dưới."
       );
     }
   };
@@ -328,612 +336,463 @@ export const ExamCenterPage: React.FC = () => {
   };
 
   const levelSpec = HSK_3_0_SPEC.levels[selectedLevel];
+  const hasCjk = (s: string) => /[\u3400-\u9fff]/.test(s);
+  const answeredCount = activeExam ? Object.values(answers).filter((v) => v.trim().length > 0).length : 0;
+  const unseenRetake = checkExamRetakeStatus(`hsk${selectedLevel}-unseen-assessment`, priorAttempts);
+  const activeWarning = activeExam ? checkExamRetakeStatus(activeExam.descriptor.examId, priorAttempts).warningVi : undefined;
+  const wrongIds = gradedResult ? new Set(gradedResult.wrongQuestions.map((w) => w.id)) : null;
+
+  const leaveExam = () => {
+    if (!gradedResult && answeredCount > 0 && !window.confirm("Thoát đề? Các câu đã làm sẽ không được chấm.")) return;
+    setActiveExam(null);
+    setGradedResult(null);
+  };
 
   return (
-    <div className="space-y-6">
-      <PageHeader
-        title="Trung tâm luyện thi HSK 3.0"
-        subtitle="60 bộ đề thi thử bám sát đề cương công bố 11/2025, kèm thi nói HSKK Sơ/Trung/Cao cấp, chế độ thi máy và mô phỏng thi giấy."
-        actions={<Badge tone="jade">60 đề thi thử HSK 1 đến 6</Badge>}
-      />
+    <div className="hp-page hp-exams">
+      {!activeExam && (
+        <>
+          <header className="hp-page-head">
+            <div>
+              <h1>Trung tâm luyện thi HSK 3.0</h1>
+              <p className="hp-page-meta">Đề thi thử theo đề cương HSK 3.0 (11/2025), thi nói HSKK và bảng đối chiếu với chuẩn cũ.</p>
+            </div>
+          </header>
+          <div className="hp-toggles hp-exam-tabs" role="group" aria-label="Phần của trung tâm luyện thi">
+            <button type="button" aria-pressed={tab === "mock_60"} onClick={() => setTab("mock_60")}>
+              <FileCheck2 size={16} aria-hidden="true" />Đề thi thử
+            </button>
+            <button type="button" aria-pressed={tab === "hskk"} onClick={() => setTab("hskk")}>
+              <Mic size={16} aria-hidden="true" />Thi nói HSKK
+            </button>
+            <button type="button" aria-pressed={tab === "specs"} onClick={() => setTab("specs")}>
+              <Scale size={16} aria-hidden="true" />HSK 3.0 và 2.0
+            </button>
+          </div>
+        </>
+      )}
 
-      <Card padding="sm" className="border-amber-200 bg-amber-50/70 text-xs text-amber-900 dark:border-amber-900/40 dark:bg-amber-950/30 dark:text-amber-200">
-        {EXAM_DISCLAIMER_VI}
-      </Card>
+      {tab === "mock_60" && !activeExam && (
+        <div className="hp-exam-lobby">
+          <div className="hp-chips" role="group" aria-label="Cấp HSK">
+            {([1, 2, 3, 4, 5, 6] as HskLevel[]).map((lv) => (
+              <button key={lv} type="button" className="hp-chip" aria-pressed={selectedLevel === lv} onClick={() => { levelTouched.current = true; setSelectedLevel(lv); }}>
+                HSK {lv}
+              </button>
+            ))}
+          </div>
+          <p className="hp-meta hp-exam-spec">
+            HSK {selectedLevel}: {levelSpec.totalQuestions} câu, {levelSpec.totalMinutes} phút, thang điểm tham khảo {levelSpec.maxScore} (đạt từ {levelSpec.passReferenceScore}). {levelSpec.computerVsPaperNotesVi}
+          </p>
 
-      <div className="flex flex-wrap gap-2">
-        <Button
-          size="sm"
-          variant={tab === "mock_60" ? "primary" : "secondary"}
-          onClick={() => setTab("mock_60")}
-        >
-          <FileCheck2 className="h-3.5 w-3.5" />
-          60 bộ đề thi thử và Luyện kỹ năng
-        </Button>
-        <Button
-          size="sm"
-          variant={tab === "hskk" ? "primary" : "secondary"}
-          onClick={() => setTab("hskk")}
-        >
-          <Mic className="h-3.5 w-3.5" />
-          Thi nói HSKK (Sơ / Trung / Cao cấp)
-        </Button>
-        <Button
-          size="sm"
-          variant={tab === "specs" ? "primary" : "secondary"}
-          onClick={() => setTab("specs")}
-        >
-          <Scale className="h-3.5 w-3.5" />
-          Đối chiếu HSK 3.0 và HSK 2.0
-        </Button>
-      </div>
+          <section className="hp-sheet hp-exam-quick" aria-labelledby="exam-quick-title">
+            <div>
+              <h2 id="exam-quick-title">Luyện nhanh theo kỹ năng</h2>
+              <p className="hp-meta">10 câu HSK {selectedLevel}, khoảng 10 phút, chấm và chữa ngay sau khi nộp.</p>
+            </div>
+            <div className="hp-exam-quick-go">
+              <label className="hp-field">
+                <span className="hp-label">Kỹ năng</span>
+                <select
+                  aria-label="Chọn kỹ năng luyện nhanh 10 câu"
+                  value={quickSkill}
+                  onChange={(e) => setQuickSkill(e.target.value as "reading" | "writing" | "listening")}
+                  className="hp-input"
+                >
+                  <option value="reading">Đọc</option>
+                  {selectedLevel >= 2 && <option value="writing">Viết</option>}
+                  <option value="listening">Nghe</option>
+                </select>
+              </label>
+              <button type="button" className="hp-btn" disabled={pool.length === 0} onClick={handleStartQuickTypeDrill}>
+                Luyện nhanh 10 câu
+              </button>
+            </div>
+          </section>
 
-      {tab === "mock_60" && (
-        <div className="space-y-6">
-          {!activeExam ? (
-            <>
-              {/* Bộ chọn cấp độ, chế độ thi máy/giấy, hình thức luyện */}
-              <Card className="space-y-4">
-                <div className="flex flex-wrap items-center justify-between gap-3">
-                  <div className="flex flex-wrap gap-1.5">
-                    {([1, 2, 3, 4, 5, 6] as HskLevel[]).map((lv) => (
-                      <Button
-                        key={lv}
-                        size="sm"
-                        variant={selectedLevel === lv ? "primary" : "secondary"}
-                        onClick={() => setSelectedLevel(lv)}
-                      >
-                        HSK {lv}
-                      </Button>
-                    ))}
-                  </div>
-
-                  <div className="flex flex-wrap gap-2 text-xs">
-                    <select
-                      aria-label="Hình thức mô phỏng thi"
-                      value={examMode}
-                      onChange={(e) => setExamMode(e.target.value as "computer" | "paper_sim")}
-                      className="rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1.5"
-                    >
-                      <option value="computer">Thi trên máy tính (gõ Pinyin)</option>
-                      <option value="paper_sim">Mô phỏng thi trên giấy (bổ sung bảng nét)</option>
-                    </select>
-                    <select
-                      aria-label="Phạm vi đề"
-                      value={sectionOnly}
-                      onChange={(e) =>
-                        setSectionOnly(
-                          e.target.value as "all" | "listening" | "reading" | "writing"
-                        )
-                      }
-                      className="rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1.5"
-                    >
-                      <option value="all">Toàn bài thi ({levelSpec.totalQuestions} câu)</option>
-                      <option value="listening">Chỉ luyện phần Nghe</option>
-                      <option value="reading">Chỉ luyện phần Đọc</option>
-                      {selectedLevel >= 2 && <option value="writing">Chỉ luyện phần Viết</option>}
-                    </select>
-                  </div>
-                </div>
-
-                <p className="text-xs text-[var(--text-secondary)]">
-                  HSK {selectedLevel}: {levelSpec.totalQuestions} câu, {levelSpec.totalMinutes} phút, thang điểm tham khảo {levelSpec.maxScore} (đạt từ {levelSpec.passReferenceScore}).{" "}
-                  {levelSpec.computerVsPaperNotesVi}
-                </p>
-
-                <details className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 text-xs">
-                  <summary className="cursor-pointer font-semibold text-[var(--text-primary)]">
-                    Chiến thuật làm bài và bẫy thường gặp ở HSK {selectedLevel}
-                  </summary>
-                  <div className="mt-2 space-y-1 text-[var(--text-secondary)]">
-                    <p>
-                      <strong>Chiến thuật:</strong> {HSK_TIPS_VI[selectedLevel].strategyVi}
-                    </p>
-                    <p>
-                      <strong>Bẫy thường gặp:</strong> {HSK_TIPS_VI[selectedLevel].trapsVi}
-                    </p>
-                  </div>
-                </details>
-
-                <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 text-xs">
-                  <div>
-                    <p className="font-semibold text-[var(--text-primary)]">
-                      Luyện nhanh 10 câu theo dạng (HSK {selectedLevel})
-                    </p>
-                    <p className="text-[var(--text-muted)]">
-                      Tập trung ngay vào một kỹ năng thay vì phải mở trọn bộ đề dài.
-                    </p>
-                  </div>
-                  <div className="flex flex-wrap items-center gap-2">
-                    <select
-                      aria-label="Chọn kỹ năng luyện nhanh 10 câu"
-                      value={quickSkill}
-                      onChange={(e) =>
-                        setQuickSkill(e.target.value as "reading" | "writing" | "listening")
-                      }
-                      className="rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1.5 text-xs"
-                    >
-                      <option value="reading">Kỹ năng Đọc</option>
-                      {selectedLevel >= 2 && <option value="writing">Kỹ năng Viết</option>}
-                      <option value="listening">Kỹ năng Nghe</option>
-                    </select>
-                    <Button
-                      size="sm"
-                      variant="secondary"
-                      disabled={pool.length === 0}
-                      onClick={handleStartQuickTypeDrill}
-                    >
-                      Luyện nhanh 10 câu
-                    </Button>
-                  </div>
-                </div>
-
-                <div className="flex flex-col gap-3 rounded-xl border border-[var(--brand-jade)]/40 bg-[var(--brand-jade-soft)]/30 p-3.5 sm:flex-row sm:items-center sm:justify-between">
-                  <div>
-                    <div className="flex flex-wrap items-center gap-2">
-                      <Badge tone="jade">Đánh giá độc lập</Badge>
-                      {checkExamRetakeStatus(`hsk${selectedLevel}-unseen-assessment`, priorAttempts).isRetake && (
-                        <Badge tone="amber">
-                          Đã làm {checkExamRetakeStatus(`hsk${selectedLevel}-unseen-assessment`, priorAttempts).previousAttempts} lần
-                        </Badge>
-                      )}
-                    </div>
-                    <p className="mt-1 text-sm font-semibold">
-                      Đề đánh giá độc lập HSK {selectedLevel} (chưa từng gặp trong luyện tập)
-                    </p>
-                    <p className="text-xs text-[var(--text-secondary)]">
-                      Ngân hàng tách biệt hoàn toàn với 60 bộ đề thi thử và bài tập hằng ngày để đo độ chuyển hóa kiến thức thực chất.
-                    </p>
-                  </div>
-                  <Button
-                    size="sm"
-                    onClick={handleStartUnseenAssessment}
-                    disabled={unseenPool.length === 0}
-                    className="shrink-0"
+          <section className="hp-section" aria-labelledby="exam-sets-title">
+            <div className="hp-exam-sets-head">
+              <h2 id="exam-sets-title" className="hp-section-title">Đề thi thử HSK {selectedLevel}</h2>
+              <div className="hp-exam-options">
+                <label className="hp-field">
+                  <span className="hp-label">Hình thức</span>
+                  <select
+                    aria-label="Hình thức mô phỏng thi"
+                    value={examMode}
+                    onChange={(e) => setExamMode(e.target.value as "computer" | "paper_sim")}
+                    className="hp-input"
                   >
-                    Làm đề đánh giá độc lập
-                  </Button>
-                </div>
-
-                <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
-                  {setsForLevel.map((s) => {
-                    const retake = checkExamRetakeStatus(s.examId, priorAttempts);
-                    return (
-                      <Card key={s.examId} padding="sm" className="flex flex-col justify-between gap-2 bg-[var(--bg-subtle)]">
-                        <div>
-                          <div className="flex items-center justify-between gap-1">
-                            <span className="text-xs font-bold">{s.titleVi}</span>
-                            {retake.isRetake && (
-                              <Badge tone="amber">Lần {retake.previousAttempts + 1}</Badge>
-                            )}
-                          </div>
-                          <div className="mt-0.5 text-[11px] text-[var(--text-muted)]">
-                            {s.totalQuestions} câu | {s.totalMinutes} phút
-                          </div>
-                        </div>
-                        <Button
-                          size="sm"
-                          disabled={pool.length === 0}
-                          onClick={() => handleStartExam(s.setNumber)}
-                        >
-                          {retake.isRetake ? "Làm lại đề này" : "Bắt đầu làm đề"}
-                        </Button>
-                      </Card>
-                    );
-                  })}
-                </div>
-              </Card>
-            </>
-          ) : (
-            <div className="space-y-5">
-              {checkExamRetakeStatus(activeExam.descriptor.examId, priorAttempts).warningVi && !gradedResult && (
-                <Card padding="sm" className="border-amber-400/60 bg-amber-50/70 text-xs text-amber-900 dark:bg-amber-950/30 dark:text-amber-200">
-                  {checkExamRetakeStatus(activeExam.descriptor.examId, priorAttempts).warningVi}
-                </Card>
-              )}
-              {/* Thanh trạng thái phòng thi */}
-              <Card padding="sm" className="flex flex-wrap items-center justify-between gap-3">
-                <div className="flex flex-wrap items-center gap-2">
-                  <Badge tone="jade">{activeExam.descriptor.titleVi}</Badge>
-                  <Badge tone="neutral">
-                    {examMode === "computer" ? "Thi trên máy" : "Mô phỏng thi giấy"}
-                  </Badge>
-                  <span className="text-xs text-[var(--text-secondary)]">
-                    Đã trả lời {Object.values(answers).filter((v) => v.trim().length > 0).length}/
-                    {activeExam.allQuestions.length} câu
-                  </span>
-                </div>
-                <div className="flex items-center gap-3">
-                  <span className="inline-flex items-center gap-1 rounded-md bg-[var(--bg-subtle)] px-2.5 py-1 text-xs font-mono font-semibold">
-                    <Clock className="h-3.5 w-3.5" />
-                    {formatTimer(secondsLeft)}
-                  </span>
-                  {!gradedResult && (
-                    <Button size="sm" onClick={() => void handleSubmitExam()}>
-                      Nộp bài và chấm điểm
-                    </Button>
-                  )}
-                  <Button
-                    size="sm"
-                    variant="secondary"
-                    onClick={() => {
-                      setActiveExam(null);
-                      setGradedResult(null);
-                    }}
+                    <option value="computer">Thi trên máy (gõ pinyin)</option>
+                    <option value="paper_sim">Mô phỏng thi giấy (có ô viết chữ)</option>
+                  </select>
+                </label>
+                <label className="hp-field">
+                  <span className="hp-label">Phạm vi</span>
+                  <select
+                    aria-label="Phạm vi đề"
+                    value={sectionOnly}
+                    onChange={(e) => setSectionOnly(e.target.value as "all" | "listening" | "reading" | "writing")}
+                    className="hp-input"
                   >
-                    Thoát đề
-                  </Button>
-                </div>
-              </Card>
-
-              {/* Kết quả sau thi */}
-              {gradedResult && (
-                <Card className="space-y-4 border-[var(--brand-jade)]">
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <h2 className="text-lg font-bold">
-                      Kết quả ước lượng: {gradedResult.scores.total}/{activeExam.descriptor.maxScore}
-                    </h2>
-                    <Badge tone={gradedResult.passedReference ? "jade" : "seal"}>
-                      {gradedResult.passedReference
-                        ? "Đạt mốc tham khảo nội bộ"
-                        : "Chưa đạt mốc tham khảo"}
-                    </Badge>
-                  </div>
-                  <p className="text-xs text-[var(--text-muted)]">{gradedResult.disclaimerVi}</p>
-
-                  <div className="grid gap-3 sm:grid-cols-3">
-                    {gradedResult.sectionDiagnostics.map((sd) => (
-                      <div
-                        key={sd.skill}
-                        className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-subtle)] p-3 text-xs"
-                      >
-                        <div className="font-semibold">{sd.titleVi}</div>
-                        <div className="mt-1 text-lg font-bold text-[var(--brand-jade)]">
-                          {sd.score}/{sd.maxScore}
-                        </div>
-                        <div className="text-[var(--text-muted)]">
-                          Đúng {sd.correctCount}/{sd.totalCount} câu
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-
-                  {gradedResult.wrongQuestions.length > 0 && (
-                    <div className="flex flex-wrap items-center gap-3">
-                      <Button
-                        size="sm"
-                        disabled={savedToErrorNotebook}
-                        onClick={() => void handlePushErrorsToNotebook()}
-                      >
-                        <CheckCircle2 className="h-3.5 w-3.5" />
-                        {savedToErrorNotebook
-                          ? "Đã chuyển toàn bộ câu sai vào Sổ tay lỗi sai"
-                          : `Đưa ${gradedResult.wrongQuestions.length} câu sai vào Sổ tay lỗi sai`}
-                      </Button>
-                      <Link to="/errors" className="text-xs font-medium text-[var(--brand-jade)] underline">
-                        Mở Sổ tay lỗi sai để luyện sửa ngay
-                      </Link>
-                    </div>
-                  )}
-                </Card>
-              )}
-
-              {/* Chuyển phần Nghe / Đọc / Viết */}
-              <div className="flex flex-wrap gap-2">
-                {activeExam.sections.map((sec) => (
-                  <Button
-                    key={sec.sectionSpec.id}
-                    size="sm"
-                    variant={activeSkillTab === sec.sectionSpec.skill ? "primary" : "secondary"}
-                    onClick={() => setActiveSkillTab(sec.sectionSpec.skill)}
-                  >
-                    {sec.sectionSpec.titleVi} ({sec.questions.length} câu)
-                  </Button>
-                ))}
-              </div>
-
-              {/* Danh sách câu hỏi của phần đang mở */}
-              <div className="space-y-4">
-                {activeExam.sections
-                  .filter((s) => s.sectionSpec.skill === activeSkillTab)
-                  .flatMap((s) => s.questions)
-                  .map((q, idx) => {
-                    const userVal = answers[q.id] ?? "";
-                    const played = listenPlayCounts[q.id] ?? 0;
-                    const isListening = q.skill === "listening";
-                    const isHanziFill = q.questionType === "hanzi_fill";
-                    const isEssay =
-                      q.questionType === "essay" ||
-                      q.questionType === "summary_essay" ||
-                      q.questionType === "argument_essay";
-
-                    return (
-                      <Card key={q.id} className="space-y-3">
-                        <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
-                          <span className="font-semibold text-[var(--brand-jade)]">
-                            Câu {idx + 1} (Phần {q.partNumber})
-                          </span>
-                          <span className="text-[var(--text-muted)]">{q.questionType}</span>
-                        </div>
-
-                        <p className="text-sm font-medium">{q.promptVi}</p>
-
-                        {isListening ? (
-                          <div className="space-y-2 rounded-lg bg-[var(--bg-subtle)] p-3">
-                            <Button
-                              size="sm"
-                              variant="secondary"
-                              disabled={!gradedResult && played >= 2}
-                              onClick={() => handlePlayListeningPrompt(q)}
-                            >
-                              <Volume2 className="h-3.5 w-3.5" />
-                              {gradedResult
-                                ? "Nghe lại câu này (chữa bài)"
-                                : `Phát câu nghe TTS (${played}/2 lượt)`}
-                            </Button>
-                            {gradedResult && (
-                              <ChineseTextBlock
-                                label="Transcript sau khi nộp bài"
-                                zh={q.stimulusZh}
-                                pinyin={q.pinyin}
-                                vi={q.stimulusVi}
-                                mode="full"
-                                allowModeToggle
-                                showAudio
-                                size="sm"
-                              />
-                            )}
-                          </div>
-                        ) : (
-                          <ChineseTextBlock
-                            zh={q.stimulusZh}
-                            pinyin={gradedResult ? q.pinyin : undefined}
-                            vi={gradedResult ? q.stimulusVi : undefined}
-                            examLock={!gradedResult}
-                            mode={gradedResult ? "full" : "hanzi_only"}
-                            allowModeToggle={Boolean(gradedResult)}
-                            showAudio={Boolean(gradedResult)}
-                            size="md"
-                          />
-                        )}
-
-                        {q.options.length > 0 ? (
-                          <div className="grid gap-2 sm:grid-cols-2">
-                            {q.options.map((opt) => (
-                              <button
-                                key={opt}
-                                type="button"
-                                disabled={Boolean(gradedResult)}
-                                onClick={() =>
-                                  setAnswers((prev) => ({ ...prev, [q.id]: opt }))
-                                }
-                                className={`cursor-pointer rounded-lg border px-3 py-2 text-left text-xs transition-colors ${
-                                  userVal === opt
-                                    ? "border-[var(--brand-jade)] bg-[var(--brand-jade-soft)]/50 font-medium"
-                                    : "border-[var(--border-subtle)] hover:bg-[var(--bg-subtle)]"
-                                }`}
-                              >
-                                {opt}
-                              </button>
-                            ))}
-                          </div>
-                        ) : isEssay ? (
-                          <textarea
-                            rows={4}
-                            disabled={Boolean(gradedResult)}
-                            value={userVal}
-                            onChange={(e) =>
-                              setAnswers((prev) => ({ ...prev, [q.id]: e.target.value }))
-                            }
-                            placeholder="Nhập đoạn văn hoặc bài luận tiếng Trung của em..."
-                            className="w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] p-3 text-sm"
-                          />
-                        ) : (
-                          <div className="space-y-3">
-                            <input
-                              type="text"
-                              disabled={Boolean(gradedResult)}
-                              value={userVal}
-                              onChange={(e) =>
-                                setAnswers((prev) => ({ ...prev, [q.id]: e.target.value }))
-                              }
-                              placeholder={
-                                isHanziFill
-                                  ? "Nhập đúng 1 chữ Hán tương ứng..."
-                                  : "Nhập câu trả lời..."
-                              }
-                              className="w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-2 text-sm font-zh"
-                            />
-                            {examMode === "paper_sim" && isHanziFill && q.correctAnswer.length === 1 && (
-                              <div className="max-w-xs">
-                                <div className="mb-1 text-[11px] text-[var(--text-muted)]">
-                                  Bảng luyện viết nháp (chế độ mô phỏng giấy)
-                                </div>
-                                <HanziStrokePad
-                                  char={q.correctAnswer}
-                                  levelHint={selectedLevel}
-                                  mode="blind"
-                                />
-                              </div>
-                            )}
-                          </div>
-                        )}
-
-                        {gradedResult && (() => {
-                          const wrongSet = new Set(gradedResult.wrongQuestions.map((w) => w.id));
-                          const isQCorrect = !wrongSet.has(q.id);
-                          const rState = retryState[q.id];
-                          return (
-                            <div className="space-y-3">
-                              <CorrectiveFeedbackCard
-                                isCorrect={isQCorrect}
-                                promptVi={q.promptVi}
-                                stimulusZh={q.stimulusZh}
-                                stimulusPinyin={q.pinyin}
-                                stimulusVi={q.stimulusVi}
-                                userAnswer={userVal || "(bỏ trống)"}
-                                correctAnswer={q.correctAnswer}
-                                correctAnswerPinyin={q.correctAnswerPinyin}
-                                correctAnswerVi={q.correctAnswerVi}
-                                fullSentenceZh={q.fullSentenceZh}
-                                fullSentencePinyin={q.fullSentencePinyin}
-                                fullSentenceVi={q.fullSentenceVi}
-                                optionsMeta={q.optionsMeta}
-                                explanationVi={q.explanationVi}
-                                similarExamples={q.similarExample ? [q.similarExample] : undefined}
-                                retryLabelVi="Luyện lại câu này"
-                                onRetry={() =>
-                                  setRetryState((prev) => ({
-                                    ...prev,
-                                    [q.id]: { open: true, val: "", ok: null }
-                                  }))
-                                }
-                                links={[
-                                  {
-                                    labelVi: "Ôn từ liên quan",
-                                    to: `/vocabulary?q=${encodeURIComponent(q.correctAnswer.slice(0, 4))}`
-                                  },
-                                  { labelVi: "Xem mẫu ngữ pháp", to: "/grammar" },
-                                  { labelVi: `Bài học HSK ${selectedLevel}`, to: `/hsk/${selectedLevel}` }
-                                ]}
-                              />
-
-                              {rState?.open && (
-                                <div className="space-y-2 rounded-lg border border-[var(--brand-jade)]/45 bg-[var(--bg-canvas)] p-3 text-xs">
-                                  <p className="font-semibold text-[var(--brand-jade)]">
-                                    Luyện lại trực tiếp câu hỏi này:
-                                  </p>
-                                  {q.options.length > 0 ? (
-                                    <div className="grid gap-1.5 sm:grid-cols-2">
-                                      {q.options.map((opt) => (
-                                        <button
-                                          key={opt}
-                                          type="button"
-                                          onClick={() => {
-                                            const ok = opt.trim() === q.correctAnswer.trim();
-                                            setRetryState((prev) => ({
-                                              ...prev,
-                                              [q.id]: { open: true, val: opt, ok }
-                                            }));
-                                          }}
-                                          className={`cursor-pointer rounded border px-2.5 py-1.5 text-left ${
-                                            rState.val === opt
-                                              ? rState.ok
-                                                ? "border-[var(--brand-jade)] bg-[var(--brand-jade-soft)] font-semibold"
-                                                : "border-[var(--accent-seal)] bg-[var(--accent-seal-soft)]"
-                                              : "border-[var(--border-subtle)] bg-[var(--bg-surface)]"
-                                          }`}
-                                        >
-                                          {opt}
-                                        </button>
-                                      ))}
-                                    </div>
-                                  ) : (
-                                    <div className="flex flex-wrap gap-2">
-                                      <input
-                                        type="text"
-                                        value={rState.val}
-                                        onChange={(e) =>
-                                          setRetryState((prev) => ({
-                                            ...prev,
-                                            [q.id]: { open: true, val: e.target.value, ok: null }
-                                          }))
-                                        }
-                                        placeholder="Gõ lại đáp án chuẩn..."
-                                        className="font-hanzi min-w-0 flex-1 rounded border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1.5"
-                                      />
-                                      <Button
-                                        size="sm"
-                                        onClick={() => {
-                                          const ok =
-                                            rState.val.replace(/\s+/g, "") ===
-                                            q.correctAnswer.replace(/\s+/g, "");
-                                          setRetryState((prev) => ({
-                                            ...prev,
-                                            [q.id]: { open: true, val: rState.val, ok }
-                                          }));
-                                        }}
-                                      >
-                                        Kiểm tra lại
-                                      </Button>
-                                    </div>
-                                  )}
-                                  {rState.ok !== null && (
-                                    <p
-                                      className={`font-semibold ${
-                                        rState.ok ? "text-[var(--brand-jade)]" : "text-[var(--accent-seal)]"
-                                      }`}
-                                    >
-                                      {rState.ok
-                                        ? "Chính xác! Bạn đã nắm được câu này."
-                                        : "Chưa khớp. Đối chiếu lại phần đáp án và Pinyin bên trên rồi thử lại."}
-                                    </p>
-                                  )}
-                                </div>
-                              )}
-                            </div>
-                          );
-                        })()}
-                      </Card>
-                    );
-                  })}
+                    <option value="all">Toàn bài ({levelSpec.totalQuestions} câu)</option>
+                    <option value="listening">Chỉ phần Nghe</option>
+                    <option value="reading">Chỉ phần Đọc</option>
+                    {selectedLevel >= 2 && <option value="writing">Chỉ phần Viết</option>}
+                  </select>
+                </label>
               </div>
             </div>
-          )}
+            <ol className="hp-exam-sets">
+              {setsForLevel.map((s) => {
+                const retake = checkExamRetakeStatus(s.examId, priorAttempts);
+                return (
+                  <li key={s.examId}>
+                    <span className="hp-exam-set-no" aria-hidden="true">{String(s.setNumber).padStart(2, "0")}</span>
+                    <span className="hp-item-text">
+                      <b>{s.titleVi}</b>
+                      <small className="hp-meta">
+                        {s.totalQuestions} câu · {s.totalMinutes} phút{retake.isRetake ? ` · đã làm ${retake.previousAttempts} lần` : ""}
+                      </small>
+                    </span>
+                    <button type="button" className="hp-btn-ghost" disabled={pool.length === 0} onClick={() => handleStartExam(s.setNumber)}>
+                      {retake.isRetake ? "Làm lại đề này" : "Bắt đầu làm đề"}
+                    </button>
+                  </li>
+                );
+              })}
+            </ol>
+          </section>
+
+          <section className="hp-section hp-exam-unseen" aria-labelledby="exam-unseen-title">
+            <div>
+              <h2 id="exam-unseen-title">Đề đánh giá độc lập HSK {selectedLevel}</h2>
+              <p className="hp-meta">
+                Câu hỏi từ một ngân hàng riêng, không có trong 60 đề thi thử và bài luyện hằng ngày: đo được bạn dùng được kiến thức ở câu chưa gặp hay chưa.
+                {unseenRetake.isRetake ? ` Bạn đã làm ${unseenRetake.previousAttempts} lần.` : ""}
+              </p>
+            </div>
+            <button type="button" className="hp-btn-ghost" onClick={handleStartUnseenAssessment} disabled={unseenPool.length === 0}>
+              Làm đề đánh giá độc lập
+            </button>
+          </section>
+
+          <details className="hp-exam-tips">
+            <summary>Chiến thuật làm bài và bẫy thường gặp ở HSK {selectedLevel}</summary>
+            <p><b>Chiến thuật.</b> {HSK_TIPS_VI[selectedLevel].strategyVi}</p>
+            <p><b>Bẫy thường gặp.</b> {HSK_TIPS_VI[selectedLevel].trapsVi}</p>
+          </details>
+
+          <p className="hp-exam-disclaimer">{EXAM_DISCLAIMER_VI}</p>
         </div>
       )}
 
-      {tab === "hskk" && (
-        <div className="space-y-5">
-          <Card className="space-y-4">
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              <div className="flex flex-wrap gap-2">
-                {(["beginner", "intermediate", "advanced"] as const).map((tier) => (
-                  <Button
-                    key={tier}
-                    size="sm"
-                    variant={hskkTier === tier ? "primary" : "secondary"}
-                    onClick={() => setHskkTier(tier)}
-                  >
-                    {HSK_3_0_SPEC.hskkTiers[tier].titleVi}
-                  </Button>
-                ))}
-              </div>
-              <Badge tone="neutral">
-                {HSK_3_0_SPEC.hskkTiers[hskkTier].totalMinutes} phút | Đạt từ{" "}
-                {HSK_3_0_SPEC.hskkTiers[hskkTier].passScore}/
-                {HSK_3_0_SPEC.hskkTiers[hskkTier].maxScore}
-              </Badge>
-            </div>
+      {tab === "mock_60" && activeExam && (
+        <div className="hp-exam-room">
+          {activeWarning && !gradedResult && <p className="hp-callout">{activeWarning}</p>}
 
-            <div className="grid gap-3 md:grid-cols-3">
-              {HSK_3_0_SPEC.hskkTiers[hskkTier].parts.map((p) => (
-                <div
-                  key={p.partNumber}
-                  className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-subtle)] p-3 text-xs"
-                >
-                  <div className="font-semibold">Phần {p.partNumber}: {p.titleVi}</div>
-                  <div className="mt-0.5 text-[var(--text-muted)]">{p.itemCount} mục thi</div>
+          <div className="hp-exam-bar">
+            <div className="hp-exam-bar-text">
+              <b>{activeExam.descriptor.titleVi}</b>
+              <span className="hp-meta">
+                {examMode === "computer" ? "Thi trên máy" : "Mô phỏng thi giấy"} · đã trả lời {answeredCount}/{activeExam.allQuestions.length}
+              </span>
+            </div>
+            <span className="hp-exam-timer" role="timer" aria-label={`Thời gian còn lại ${formatTimer(secondsLeft)}`}>
+              <Clock size={16} aria-hidden="true" />
+              {formatTimer(secondsLeft)}
+            </span>
+            <div className="hp-exam-bar-actions">
+              {!gradedResult && (
+                <button type="button" className="hp-btn" onClick={() => void handleSubmitExam()}>
+                  Nộp bài và chấm điểm
+                </button>
+              )}
+              <button type="button" className="hp-btn-ghost" onClick={leaveExam}>
+                Thoát đề
+              </button>
+            </div>
+          </div>
+
+          {gradedResult && (
+            <section className="hp-sheet hp-exam-result" aria-labelledby="exam-result-title">
+              <h2 id="exam-result-title">
+                Kết quả ước lượng: {gradedResult.scores.total}/{activeExam.descriptor.maxScore}
+              </h2>
+              <p className={gradedResult.passedReference ? "hp-exam-pass" : "hp-exam-fail"}>
+                {gradedResult.passedReference ? "Đạt mốc tham khảo nội bộ" : "Chưa đạt mốc tham khảo"}
+              </p>
+              <ul className="hp-exam-diag">
+                {gradedResult.sectionDiagnostics.map((sd) => (
+                  <li key={sd.skill}>
+                    <span>{sd.titleVi}</span>
+                    <b>{sd.score}/{sd.maxScore}</b>
+                    <small className="hp-meta">đúng {sd.correctCount}/{sd.totalCount} câu</small>
+                  </li>
+                ))}
+              </ul>
+              {gradedResult.wrongQuestions.length > 0 && (
+                <div className="hp-exam-result-next">
+                  <button
+                    type="button"
+                    className="hp-btn"
+                    disabled={savedToErrorNotebook}
+                    onClick={() => void handlePushErrorsToNotebook()}
+                  >
+                    <CheckCircle2 size={16} aria-hidden="true" />
+                    {savedToErrorNotebook
+                      ? "Đã chuyển toàn bộ câu sai vào Sổ tay lỗi sai"
+                      : `Đưa ${gradedResult.wrongQuestions.length} câu sai vào Sổ tay lỗi sai`}
+                  </button>
+                  <Link to="/errors" className="hp-link">Mở Sổ tay lỗi sai</Link>
                 </div>
+              )}
+              <p className="hp-exam-disclaimer">{gradedResult.disclaimerVi}</p>
+            </section>
+          )}
+
+          {activeExam.sections.length > 1 && (
+            <div className="hp-toggles hp-exam-tabs" role="group" aria-label="Phần thi">
+              {activeExam.sections.map((sec) => (
+                <button
+                  key={sec.sectionSpec.id}
+                  type="button"
+                  aria-pressed={activeSkillTab === sec.sectionSpec.skill}
+                  onClick={() => setActiveSkillTab(sec.sectionSpec.skill)}
+                >
+                  {sec.sectionSpec.titleVi} ({sec.questions.length})
+                </button>
               ))}
             </div>
+          )}
 
-            <div className="flex flex-wrap items-center gap-3">
-              <Button size="sm" onClick={() => void handleToggleHskkMic()}>
-                <Mic className="h-3.5 w-3.5" />
-                {hskkRecording ? "Dừng ghi âm câu trả lời" : "Ghi âm phần trả lời nói"}
-              </Button>
-              {hskkAudioUrl && <audio controls src={hskkAudioUrl} className="h-8" />}
-            </div>
-            {hskkMicError && <p className="text-xs text-[var(--accent-seal)]">{hskkMicError}</p>}
-          </Card>
+          <ol className="hp-exam-qs">
+            {activeExam.sections
+              .filter((s) => s.sectionSpec.skill === activeSkillTab)
+              .flatMap((s) => s.questions)
+              .map((q, idx) => {
+                const userVal = answers[q.id] ?? "";
+                const played = listenPlayCounts[q.id] ?? 0;
+                const isListening = q.skill === "listening";
+                const isHanziFill = q.questionType === "hanzi_fill";
+                const isEssay =
+                  q.questionType === "essay" ||
+                  q.questionType === "summary_essay" ||
+                  q.questionType === "argument_essay";
+                const rState = retryState[q.id];
 
-          <div className="grid gap-4 md:grid-cols-2">
+                return (
+                  <li key={q.id} className="hp-exam-q">
+                    <p className="hp-exam-q-no">Câu {idx + 1}<span>Phần {q.partNumber}</span></p>
+                    <p className="hp-exam-q-ask">{q.promptVi}</p>
+
+                    {isListening ? (
+                      <div className="hp-exam-listen">
+                        <button
+                          type="button"
+                          className="hp-btn-ghost"
+                          disabled={!gradedResult && played >= 2}
+                          onClick={() => handlePlayListeningPrompt(q)}
+                        >
+                          <Volume2 size={17} aria-hidden="true" />
+                          {gradedResult ? "Nghe lại câu này" : played >= 2 ? "Đã nghe đủ 2 lượt" : `Nghe (còn ${2 - played} lượt)`}
+                        </button>
+                        {gradedResult && (
+                          <ChineseTextBlock
+                            label="Lời nghe"
+                            zh={q.stimulusZh}
+                            pinyin={q.pinyin}
+                            vi={q.stimulusVi}
+                            mode="full"
+                            allowModeToggle
+                            showAudio
+                            size="sm"
+                          />
+                        )}
+                      </div>
+                    ) : (
+                      <ChineseTextBlock
+                        zh={q.stimulusZh}
+                        pinyin={gradedResult ? q.pinyin : undefined}
+                        vi={gradedResult ? q.stimulusVi : undefined}
+                        examLock={!gradedResult}
+                        mode={gradedResult ? "full" : "hanzi_only"}
+                        allowModeToggle={Boolean(gradedResult)}
+                        showAudio={Boolean(gradedResult)}
+                        size="md"
+                      />
+                    )}
+
+                    {q.options.length > 0 ? (
+                      <div className="hp-choices" role="group" aria-label={`Đáp án câu ${idx + 1}`}>
+                        {q.options.map((opt) => {
+                          const mark = gradedResult
+                            ? opt.trim() === q.correctAnswer.trim() ? " is-right" : userVal === opt ? " is-wrong" : ""
+                            : "";
+                          return (
+                            <button
+                              key={opt}
+                              type="button"
+                              disabled={Boolean(gradedResult)}
+                              aria-pressed={userVal === opt}
+                              lang={hasCjk(opt) ? "zh-Hans" : undefined}
+                              className={`hp-choice${hasCjk(opt) ? " is-zh" : ""}${mark}`}
+                              onClick={() => setAnswers((prev) => ({ ...prev, [q.id]: opt }))}
+                            >
+                              {opt}
+                            </button>
+                          );
+                        })}
+                      </div>
+                    ) : isEssay ? (
+                      <textarea
+                        rows={5}
+                        lang="zh-Hans"
+                        aria-label={`Bài viết câu ${idx + 1}`}
+                        disabled={Boolean(gradedResult)}
+                        value={userVal}
+                        onChange={(e) => setAnswers((prev) => ({ ...prev, [q.id]: e.target.value }))}
+                        placeholder="Viết bằng tiếng Trung..."
+                        className="hp-input is-zh"
+                      />
+                    ) : (
+                      <div className="hp-exam-fill">
+                        <input
+                          type="text"
+                          lang="zh-Hans"
+                          aria-label={`Câu trả lời câu ${idx + 1}`}
+                          disabled={Boolean(gradedResult)}
+                          value={userVal}
+                          onChange={(e) => setAnswers((prev) => ({ ...prev, [q.id]: e.target.value }))}
+                          placeholder={isHanziFill ? "Một chữ Hán" : "Câu trả lời"}
+                          className="hp-input is-zh"
+                        />
+                        {examMode === "paper_sim" && isHanziFill && q.correctAnswer.length === 1 && (
+                          <div className="hp-exam-pad">
+                            <p className="hp-meta">Ô viết nháp (mô phỏng thi giấy)</p>
+                            <HanziStrokePad char={q.correctAnswer} levelHint={selectedLevel} mode="blind" />
+                          </div>
+                        )}
+                      </div>
+                    )}
+
+                    {gradedResult && wrongIds && (
+                      <>
+                        <CorrectiveFeedbackCard
+                          isCorrect={!wrongIds.has(q.id)}
+                          promptVi={q.promptVi}
+                          stimulusZh={q.stimulusZh}
+                          stimulusPinyin={q.pinyin}
+                          stimulusVi={q.stimulusVi}
+                          userAnswer={userVal || "(bỏ trống)"}
+                          correctAnswer={q.correctAnswer}
+                          correctAnswerPinyin={q.correctAnswerPinyin}
+                          correctAnswerVi={q.correctAnswerVi}
+                          fullSentenceZh={q.fullSentenceZh}
+                          fullSentencePinyin={q.fullSentencePinyin}
+                          fullSentenceVi={q.fullSentenceVi}
+                          optionsMeta={q.optionsMeta}
+                          explanationVi={q.explanationVi}
+                          similarExamples={q.similarExample ? [q.similarExample] : undefined}
+                          retryLabelVi="Luyện lại câu này"
+                          onRetry={() => setRetryState((prev) => ({ ...prev, [q.id]: { open: true, val: "", ok: null } }))}
+                          links={[
+                            { labelVi: "Ôn từ liên quan", to: `/vocabulary?q=${encodeURIComponent(q.correctAnswer.slice(0, 4))}` },
+                            { labelVi: "Xem mẫu ngữ pháp", to: "/grammar" },
+                            { labelVi: `Bài học HSK ${selectedLevel}`, to: `/hsk/${selectedLevel}` }
+                          ]}
+                        />
+
+                        {rState?.open && (
+                          <div className="hp-exam-retry">
+                            <p className="hp-exam-retry-title">Luyện lại trực tiếp câu hỏi này:</p>
+                            {q.options.length > 0 ? (
+                              <div className="hp-choices">
+                                {q.options.map((opt) => (
+                                  <button
+                                    key={opt}
+                                    type="button"
+                                    aria-pressed={rState.val === opt}
+                                    lang={hasCjk(opt) ? "zh-Hans" : undefined}
+                                    className={`hp-choice${hasCjk(opt) ? " is-zh" : ""}${rState.val === opt ? (rState.ok ? " is-right" : " is-wrong") : ""}`}
+                                    onClick={() => {
+                                      const ok = opt.trim() === q.correctAnswer.trim();
+                                      setRetryState((prev) => ({ ...prev, [q.id]: { open: true, val: opt, ok } }));
+                                    }}
+                                  >
+                                    {opt}
+                                  </button>
+                                ))}
+                              </div>
+                            ) : (
+                              <div className="hp-exam-retry-row">
+                                <input
+                                  type="text"
+                                  lang="zh-Hans"
+                                  aria-label="Gõ lại đáp án"
+                                  value={rState.val}
+                                  onChange={(e) => setRetryState((prev) => ({ ...prev, [q.id]: { open: true, val: e.target.value, ok: null } }))}
+                                  placeholder="Gõ lại đáp án đúng"
+                                  className="hp-input is-zh"
+                                />
+                                <button
+                                  type="button"
+                                  className="hp-btn-ghost"
+                                  onClick={() => {
+                                    const ok = rState.val.replace(/\s+/g, "") === q.correctAnswer.replace(/\s+/g, "");
+                                    setRetryState((prev) => ({ ...prev, [q.id]: { open: true, val: rState.val, ok } }));
+                                  }}
+                                >
+                                  Kiểm tra lại
+                                </button>
+                              </div>
+                            )}
+                            {rState.ok !== null && (
+                              <p role="status" className={rState.ok ? "hp-exam-pass" : "hp-exam-fail"}>
+                                {rState.ok ? "Đúng rồi." : "Chưa khớp. Xem lại đáp án và pinyin ở trên rồi thử lại."}
+                              </p>
+                            )}
+                          </div>
+                        )}
+                      </>
+                    )}
+                  </li>
+                );
+              })}
+          </ol>
+        </div>
+      )}
+
+      {tab === "hskk" && !activeExam && (
+        <div className="hp-exam-hskk">
+          <div className="hp-chips" role="group" aria-label="Cấp HSKK">
+            {(["beginner", "intermediate", "advanced"] as const).map((tier) => (
+              <button key={tier} type="button" className="hp-chip" aria-pressed={hskkTier === tier} onClick={() => setHskkTier(tier)}>
+                {HSK_3_0_SPEC.hskkTiers[tier].titleVi}
+              </button>
+            ))}
+          </div>
+          <p className="hp-meta">
+            {HSK_3_0_SPEC.hskkTiers[hskkTier].totalMinutes} phút, đạt từ {HSK_3_0_SPEC.hskkTiers[hskkTier].passScore}/{HSK_3_0_SPEC.hskkTiers[hskkTier].maxScore}.
+            {" "}Gồm: {HSK_3_0_SPEC.hskkTiers[hskkTier].parts.map((p) => `phần ${p.partNumber} ${p.titleVi.toLowerCase()} (${p.itemCount} mục)`).join("; ")}.
+          </p>
+
+          <div className="hp-exam-record">
+            <button type="button" className={hskkRecording ? "hp-chip is-rec" : "hp-btn"} onClick={() => void handleToggleHskkMic()}>
+              <Mic size={16} aria-hidden="true" />
+              {hskkRecording ? "Dừng ghi âm câu trả lời" : "Ghi âm phần trả lời nói"}
+            </button>
+            {hskkAudioUrl && <audio controls src={hskkAudioUrl} />}
+          </div>
+          {hskkMicError && <p className="hp-callout" role="alert">{hskkMicError}</p>}
+
+          <div className="hp-exam-prompts">
             {HSKK_PROMPTS[hskkTier].map((item) => (
-              <Card key={item.id} className="space-y-3">
-                <div className="flex items-center justify-between gap-2">
-                  <Badge tone="jade">{item.partTitle}</Badge>
-                  <AudioButton textZh={item.promptZh} />
+              <section key={item.id} className="hp-sheet-quiet hp-exam-prompt" aria-label={item.partTitle}>
+                <div className="hp-exam-prompt-head">
+                  <p className="hp-exam-q-no">{item.partTitle}</p>
+                  <button type="button" className="hp-say" aria-label="Nghe đề" onClick={() => speakOnce(item.promptZh, 0.85)}>
+                    <Volume2 size={20} aria-hidden="true" />
+                  </button>
                 </div>
                 <ChineseTextBlock
                   zh={item.promptZh}
@@ -943,71 +802,62 @@ export const ExamCenterPage: React.FC = () => {
                   allowModeToggle
                   size="sm"
                 />
-                <p className="text-xs text-[var(--text-muted)]">Gợi ý: {item.guideVi}</p>
-                <textarea
-                  rows={3}
-                  value={hskkNotes[item.id] ?? ""}
-                  onChange={(e) =>
-                    setHskkNotes((prev) => ({ ...prev, [item.id]: e.target.value }))
-                  }
-                  placeholder="Ghi dàn ý hoặc nội dung em đã nói bằng tiếng Trung để tự kiểm tra..."
-                  className="w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] p-2.5 text-xs"
-                />
-              </Card>
+                <p className="hp-meta">Gợi ý: {item.guideVi}</p>
+                <label className="hp-field">
+                  <span className="hp-label">Dàn ý hoặc câu bạn đã nói</span>
+                  <textarea
+                    rows={3}
+                    lang="zh-Hans"
+                    value={hskkNotes[item.id] ?? ""}
+                    onChange={(e) => setHskkNotes((prev) => ({ ...prev, [item.id]: e.target.value }))}
+                    className="hp-input is-zh"
+                  />
+                </label>
+              </section>
             ))}
           </div>
         </div>
       )}
 
-      {tab === "specs" && (
-        <Card className="space-y-4">
-          <h2 className="text-base font-semibold">
-            Bảng đối chiếu chuẩn HSK 3.0 (11/2025) và HSK 2.0 cũ (2012)
-          </h2>
-          <p className="text-xs text-[var(--text-secondary)]">
-            HanPath sử dụng đề cương kỳ thi HSK mới công bố tháng 11/2025 làm chương trình chính và tách bạch hoàn toàn với số lượng từ của giáo trình HSK 2.0 cũ.
-          </p>
-          <div className="overflow-x-auto">
-            <table className="w-full text-left text-xs">
+      {tab === "specs" && !activeExam && (
+        <section className="hp-exam-specs" aria-labelledby="exam-specs-title">
+          <h2 id="exam-specs-title" className="hp-section-title">HSK 3.0 (11/2025) và HSK 2.0 (2012), số tích lũy đến mỗi cấp</h2>
+          <p className="hp-meta">HanPath theo đề cương HSK 3.0; số từ của chuẩn cũ chỉ để đối chiếu.</p>
+          <div className="hp-table-wrap" role="region" aria-label="Bảng đối chiếu HSK 3.0 và HSK 2.0" tabIndex={0}>
+            <table className="hp-table">
               <thead>
-                <tr className="border-b border-[var(--border-subtle)] text-[var(--text-muted)]">
-                  <th className="py-2 pr-3">Cấp</th>
-                  <th className="py-2 pr-3">Từ HSK 3.0</th>
-                  <th className="py-2 pr-3">Từ HSK 2.0 cũ</th>
-                  <th className="py-2 pr-3">Chữ nhận diện</th>
-                  <th className="py-2 pr-3">Chữ viết tay</th>
-                  <th className="py-2 pr-3">Số câu / Phút</th>
-                  <th className="py-2">HSKK đi kèm</th>
+                <tr>
+                  <th scope="col">Cấp</th>
+                  <th scope="col">Từ HSK 3.0</th>
+                  <th scope="col">Từ HSK 2.0</th>
+                  <th scope="col">Chữ nhận diện</th>
+                  <th scope="col">Chữ viết tay</th>
+                  <th scope="col">Câu / phút</th>
+                  <th scope="col">HSKK đi kèm</th>
                 </tr>
               </thead>
               <tbody>
                 {([1, 2, 3, 4, 5, 6] as HskLevel[]).map((lv) => {
                   const sp = HSK_3_0_SPEC.levels[lv];
                   return (
-                    <tr key={lv} className="border-b border-[var(--border-subtle)]">
-                      <td className="py-2 pr-3 font-semibold">HSK {lv}</td>
-                      <td className="py-2 pr-3 font-bold text-[var(--brand-jade)]">
-                        {sp.cumulativeVocab.toLocaleString("vi-VN")}
-                      </td>
-                      <td className="py-2 pr-3 text-[var(--text-muted)]">
-                        {HSK_2_0_REFERENCE.cumulativeVocab[lv].toLocaleString("vi-VN")}
-                      </td>
-                      <td className="py-2 pr-3">{sp.cumulativeRecognitionChars.toLocaleString("vi-VN")}</td>
-                      <td className="py-2 pr-3">{sp.cumulativeWritingChars.toLocaleString("vi-VN")}</td>
-                      <td className="py-2 pr-3">
-                        {sp.totalQuestions} câu / {sp.totalMinutes} phút
-                      </td>
-                      <td className="py-2">{sp.pairedHskk}</td>
+                    <tr key={lv}>
+                      <th scope="row">HSK {lv}</th>
+                      <td><b>{sp.cumulativeVocab.toLocaleString("vi-VN")}</b></td>
+                      <td>{HSK_2_0_REFERENCE.cumulativeVocab[lv].toLocaleString("vi-VN")}</td>
+                      <td>{sp.cumulativeRecognitionChars.toLocaleString("vi-VN")}</td>
+                      <td>{sp.cumulativeWritingChars.toLocaleString("vi-VN")}</td>
+                      <td>{sp.totalQuestions} / {sp.totalMinutes}</td>
+                      <td>{sp.pairedHskk}</td>
                     </tr>
                   );
                 })}
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-[var(--text-muted)]">
-            Tham khảo nguồn chính thức tại {HSK_3_0_SPEC.sourceUrl} (phiên bản {HSK_3_0_SPEC.version}).
+          <p className="hp-exam-disclaimer">
+            Nguồn: {HSK_3_0_SPEC.sourceUrl} (phiên bản {HSK_3_0_SPEC.version}).
           </p>
-        </Card>
+        </section>
       )}
     </div>
   );
