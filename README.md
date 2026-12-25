@@ -19,6 +19,7 @@ Bản đang chạy: https://hanpath.hanpath.workers.dev
 - Người đã học HSK 2 theo chuẩn cũ (2010) chọn một lần ở trang đầu và bắt đầu từ HSK 3. 225 từ HSK 1-2 chuẩn mới mà danh sách cũ không có được nhắc ở bài cần dùng; danh sách đủ ở `/words/background`. Ứng dụng không tự đánh dấu từ là đã biết.
 - Ôn tập FSRS ở `/review`. "Xong nhóm này" tạo một thẻ cho mỗi từ chưa có thẻ và không ghi đè thẻ cũ.
 - Dữ liệu: 5.400 từ, 1.940 chữ Hán, 571 mục ngữ pháp, câu ví dụ có pinyin và nghĩa tiếng Việt.
+- Giao diện: chữ Hán là phần nổi bật nhất (mỗi chữ trong một ô điền cách), pinyin, Hán Việt và nghĩa tách cấp rõ; trang đầu đưa thẳng vào bài đang học; có chế độ sáng và tối.
 
 ## Nguồn và mức thẩm định
 
