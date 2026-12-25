@@ -30,6 +30,7 @@
 .hp-chapter-body{margin-top:1rem;line-height:1.63}
 .hp-chapter-body>*+*{margin-top:1rem}
 /* Every part but the words reads in one comfortable column. */
+.hp-chapter-body{scroll-margin-top:calc(45px + 3.5rem + env(safe-area-inset-top,0px))}
 .hp-chapter-body>:not(.hp-vocab){max-width:46rem}
 .hp-chapter-running{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;justify-content:space-between}
 .hp-chapter-running h2{font-family:var(--font-ui);font-weight:700;line-height:1.25;font-size:clamp(1.15rem,2vw,1.4rem)}
@@ -40,6 +41,8 @@
 
 /* Words: groups and the words of the group in a rail, the word itself beside it (one column on a phone). */
 .hp-vocab{display:grid;gap:.75rem;animation:hp-fade .25s var(--ease-out) both;scroll-margin-top:calc(45px + 3.5rem + env(safe-area-inset-top,0px))}
+/* While its words load, the words area keeps a phone screen of height so the lesson can open scrolled to it. */
+@media (max-width:63.99rem){.hp-vocab{min-height:calc(100vh - 45px - 3.5rem);min-height:calc(100dvh - 45px - 3.5rem - env(safe-area-inset-top,0px))}}
 .hp-vocab-rail{min-width:0}
 .hp-vocab-groups .hp-chip{gap:.5rem;padding-left:.45rem}
 .hp-vocab-gn{display:inline-grid;place-items:center;flex:none;width:1.45rem;height:1.45rem;border-radius:50%;font-size:.72rem;font-weight:700;background:var(--bg-subtle);color:var(--text-secondary)}
@@ -74,6 +77,15 @@
   .hp-chapter-toc button{white-space:nowrap;flex:none;min-height:42px}
   .hp-chapter-body{margin-top:.6rem}
   .hp-chapter-body>*+*{margin-top:.6rem}
+}
+/* A phone shows all five parts without sideways scrolling: the current part by name, the others by number
+   (their names stay readable to screen readers). */
+@media(max-width:39.99rem){
+  .hp-chapter-toc{justify-content:space-between;overflow-x:visible}
+  .hp-chapter-toc button{justify-content:center;padding:.3rem}
+  .hp-chapter-toc button:not([aria-current]) .hp-chapter-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .hp-chapter-toc button[aria-current]{flex:1 1 auto;min-width:0;justify-content:flex-start;padding-right:.7rem}
+  .hp-chapter-toc button[aria-current] .hp-chapter-label{white-space:normal;line-height:1.15}
 }
 .hp-chapter-source{font-size:.8rem;line-height:1.45;color:var(--text-muted);margin:.35rem 0 0}
 .hp-chapter-toc{scroll-margin-top:calc(45px + env(safe-area-inset-top,0px))}

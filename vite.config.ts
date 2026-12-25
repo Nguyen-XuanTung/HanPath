@@ -121,6 +121,9 @@ export default defineConfig({
   },
   server: {
     port: 5173,
+    // Claude Code keeps temporary worktrees (whole copies of the repo) in .claude/: watching them reloads the page
+    // on every file they write.
+    watch: { ignored: ["**/.claude/**"] },
     proxy: {
       "/api": {
         target: "http://localhost:8787",

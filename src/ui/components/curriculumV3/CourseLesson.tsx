@@ -1,7 +1,7 @@
 import "./chapter.css";
 import { stepTitles } from "./lessonSteps";
 import { ChapterGrammar } from "./ChapterReferences";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { db, type LessonProgressRecord } from "@db/hanpathDb";
 import type { HskLevel, VocabEntry } from "@domain/schemas";
@@ -115,7 +115,7 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
   const [mode,setMode]=useState<"quick"|"full"|"review">(initial?.studyMode??"full");
   const [positions,setPositions]=useState<Record<string,number>>(initial?.sectionPositions??{});
   const titles=stepTitles(lesson.id);
-  const moveLock=useRef(false);
+  const saveQueue=useRef<Promise<void>>(Promise.resolve());
   // The group row scrolls sideways; keep the current group in view.
   const groupRow=useRef<HTMLDivElement>(null);
   useEffect(()=>{
@@ -142,18 +142,35 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
     void loadVocabForLesson(lesson.id,lesson.newVocabIds,level).then(rows=>{if(live){setVocab(new Map(rows.map(x=>[x.id,x])));setWordState(rows.length?"ready":"failed");}}).catch(()=>{if(live)setWordState("failed");});
     return()=>{live=false;};},[lesson.id,lesson.newVocabIds,level,wordTry]);
   useEffect(()=>{let live=true;void loadWordNotes().then(n=>{if(live)setNotes(n);}).catch(()=>undefined);return()=>{live=false;};},[]);
-  // A new word opens at the top of the words area (groups and word strip in view, under the sticky parts bar).
-  // Run again once the word has loaded: before that the page may be too short to scroll.
+  // On a phone the lesson opens on the words area (groups and word strip under the sticky parts bar). It scrolls
+  // there before the first paint: scrolling once the words had loaded moved the parts bar under the learner's
+  // finger while they tapped it. The words area keeps a phone screen of height while loading (chapter.css).
+  useLayoutEffect(()=>{
+    if(step===0&&!asked&&window.matchMedia("(max-width: 63.99rem)").matches) document.querySelector(".hp-vocab")?.scrollIntoView({block:"start",behavior:"auto"});
+  // eslint-disable-next-line react-hooks/exhaustive-deps -- once, when the lesson opens
+  },[]);
+  // A word the learner moves to opens at the top of the words area, once it has loaded.
+  const wantWordTop=useRef(false);
   const itemId=item?.id;
-  useEffect(()=>{ if(step===0&&itemId) document.querySelector(".hp-vocab")?.scrollIntoView({block:"start",behavior:"auto"}); },[step,session,word,itemId]);
+  useEffect(()=>{ if(step===0&&itemId&&wantWordTop.current){wantWordTop.current=false;document.querySelector(".hp-vocab")?.scrollIntoView({block:"start",behavior:"auto"});} },[step,session,word,itemId]);
   // Another part opens with its first line right under the parts bar, not under the lesson head.
   const opened=useRef(false);
-  useEffect(()=>{ if(step===0)return; if(!opened.current&&!asked){opened.current=true;return;} opened.current=true;
-    document.querySelector(".hp-chapter-toc")?.scrollIntoView({block:"start",behavior:"auto"}); },[step,asked]);
+  useLayoutEffect(()=>{ const first=!opened.current; opened.current=true;
+    if(step===0||(first&&!asked))return;
+    // The body, not the sticky bar itself: a stuck bar already counts as in view and nothing would scroll.
+    document.querySelector(".hp-chapter-body")?.scrollIntoView({block:"start",behavior:"auto"}); },[step,asked]);
 
-  async function move(nextStep=step,nextSession=session,nextWord=word,marks:string[]=[],nextMode=mode) {
-    if(moveLock.current)return;
-    moveLock.current=true;setSaving(true);
+  /** Shows the part or word at once and saves the position behind it, in order: a tap while an earlier save
+   *  is still running is never dropped. */
+  function move(nextStep=step,nextSession=session,nextWord=word,marks:string[]=[],nextMode=mode) {
+    if(nextStep===0&&(step!==0||nextSession!==session||nextWord!==word))wantWordTop.current=true;
+    setStep(nextStep);setSession(nextSession);setWord(nextWord);setMode(nextMode);
+    const run=saveQueue.current.then(()=>save(nextStep,nextSession,nextWord,marks,nextMode));
+    saveQueue.current=run;
+    return run;
+  }
+  async function save(nextStep:number,nextSession:number,nextWord:number,marks:string[],nextMode:typeof mode) {
+    setSaving(true);
     const now=new Date().toISOString();
     try {
       const written=await db.transaction("rw",db.lessonProgress,async()=>{
@@ -166,10 +183,9 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
           completedSections:[...ids],completedAt:old?.completedAt??(complete?now:null),lastStudiedAt:now,
           score:old?.score??0,studyMode:nextMode,sectionPositions:{...old?.sectionPositions,vocabSession:nextSession,vocabWord:nextWord}};
         await db.lessonProgress.put(row);return row;});
-      setStep(nextStep);setSession(nextSession);setWord(nextWord);setMode(nextMode);
       setDone(written.completedSections??[]);setPositions(written.sectionPositions??{});setNotice(marks.length?(written.completedAt?"Đã hoàn thành bài.":"Đã lưu phần vừa học."):"");
-    }catch{setNotice("Chưa lưu được tiến độ. Vị trí cũ vẫn được giữ; hãy thử chuyển lại.");}
-    finally{moveLock.current=false;setSaving(false);}
+    }catch{setNotice("Chưa lưu được vị trí này. Lần sau bài có thể mở lại ở chỗ cũ.");}
+    finally{setSaving(false);}
   }
   /** Practice scenes: the open scene (pairScene) and how many times each part was spoken (pair2A: 3). Merged into the row. */
   async function savePractice(key:string){
@@ -230,7 +246,7 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
       <LessonBackground lessonId={lesson.id} level={level}/>
       <TextbookNames lesson={lesson}/>
     </header>
-    <nav aria-label="Các phần của bài" className="hp-chapter-toc">{lesson.sections.map((s,i)=><button type="button" key={s.id} aria-current={i===step?"step":undefined} className={done.includes(s.id)?"is-done":undefined} onClick={()=>{setGroupDone(null);void move(i);}}><span className="hp-chapter-index" aria-hidden="true">{done.includes(s.id)?<Check size={13} strokeWidth={3}/>:i+1}</span>{titles[i]??s.titleVi}{done.includes(s.id)&&<span className="sr-only"> · Đã học</span>}</button>)}</nav>
+    <nav aria-label="Các phần của bài" className="hp-chapter-toc">{lesson.sections.map((s,i)=><button type="button" key={s.id} aria-current={i===step?"step":undefined} className={done.includes(s.id)?"is-done":undefined} onClick={()=>{setGroupDone(null);void move(i);}}><span className="hp-chapter-index" aria-hidden="true">{done.includes(s.id)?<Check size={13} strokeWidth={3}/>:i+1}</span><span className="hp-chapter-label">{titles[i]??s.titleVi}</span>{done.includes(s.id)&&<span className="sr-only"> · Đã học</span>}</button>)}</nav>
     <article className="hp-chapter-body"><div className="hp-chapter-running"><h2>{titles[step]??section.titleVi}</h2>
       <label className="hp-chapter-mode"><span className="sr-only">Cách học</span><select value={mode} onChange={e=>void move(e.target.value==="quick"?0:step,session,word,[],e.target.value as typeof mode)}>
         <option value="full">Học đầy đủ</option><option value="quick">Học nhanh một nhóm từ</option><option value="review">Đọc tự do</option>
