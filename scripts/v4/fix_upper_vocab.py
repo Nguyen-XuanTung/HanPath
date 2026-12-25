@@ -1,4 +1,5 @@
-"""Fix wrong readings, Hán Việt and a few sense errors in the HSK 4-6 dictionary, found by audit_upper_vocab.py.
+"""Fix wrong readings, Hán Việt and a few sense errors in the HSK 4-6 dictionary. Found by aligning every example
+with its pinyin (src/domain/pinyin/sandhi.ts) and comparing each syllable with pypinyin, then checking by hand.
 
 Every change is conditional: a pinyin fix applies only where the example's Chinese contains the given text and its
 pinyin still has the old syllables; a field fix only where the field still has the old text. Running it again
@@ -138,6 +139,10 @@ FIELDS = [
     ("v-4725", "memoryTipVi", "\"Tài\" (赛) là thi đấu", "\"Tái\" (赛, như 比赛) là thi đấu"),
     ("v-3834", "memoryTipVi", "Đặt món này \"đắp\" lên cạnh món kia để \"phối\" cho hợp mắt, đó chính là 搭配 (phối đồ, hợp rơ).",
      "搭 (đáp: ghép thêm) món này cạnh món kia rồi 配 (phối) cho hợp mắt, đó chính là 搭配 (phối đồ, kết hợp)."),
+    # 腰: the tip garbled the history of 要 (说文解字: 要，身中也, the original character for the waist).
+    ("v-3335", "memoryTipVi",
+     "Chữ 腰 đọc Hán Việt là \"yêu\" (như trong \"yêu cầu\" ban đầu là vùng giữa, \"thắt đáy lưng ong\", \"yêu đới\" là thắt lưng). Thấy bộ 月 (cơ thể) ghép với 要 (quan trọng) là nhớ ngay phần eo lưng nâng đỡ trọng tâm cơ thể.",
+     "Chữ 腰 đọc Hán Việt là \"yêu\". Bên trái là bộ 月 (dạng gọn của 肉, chỉ cơ thể), bên phải là 要 gợi âm yāo. Theo 说文解字, 要 vốn là chữ chỉ eo; khi 要 được mượn sang nghĩa \"cần, muốn\", người ta thêm 月 để viết riêng chữ 腰. Mẹo nhớ: eo là chỗ quan trọng (要) của cơ thể (月)."),
     # 晕 yūn: the "carsick" sense is read yùn (晕车 yùnchē, as in the entry 晕车 itself).
     ("v-5233", "viMeaning", "chóng mặt, choáng váng (tính từ); ngất xỉu, say tàu xe (động từ)",
      "chóng mặt, choáng váng (tính từ); ngất xỉu (động từ); say tàu xe đọc là yùn (晕车 yùnchē)"),
