@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { AlertTriangle, BookMarked, CheckCircle2, GitBranch, Plus, RefreshCw } from "lucide-react";
+import { BookMarked, GitBranch, Plus, RefreshCw, Volume2 } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import {
   ERROR_CATEGORY_LABELS_VI,
@@ -11,16 +11,18 @@ import {
   type TransferDrill
 } from "@domain/error-notebook/errorRemediationEngine";
 import type { ErrorCategory, ErrorEntry, HskLevel, VocabEntry } from "@domain/schemas";
-import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
 import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { KnowledgeMapDrawer } from "@ui/components/KnowledgeMapDrawer";
 import { PlaybookQuickDrawer } from "@ui/components/PlaybookQuickDrawer";
-import { Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
+import { PinyinText } from "@ui/components/Primitives";
+import { speakOnce } from "@ui/components/learn/speech";
+import "@ui/components/learn/learn.css";
+import "./pages.css";
 
 export const ErrorNotebookPage: React.FC = () => {
   const [errors, setErrors] = useState<ErrorEntry[]>([]);
   const [vocabPool, setVocabPool] = useState<VocabEntry[]>([]);
-  const [statusFilter, setStatusFilter] = useState<"all" | ErrorEntry["status"]>("all");
+  const [statusFilter, setStatusFilter] = useState<"all" | "active" | ErrorEntry["status"]>("active");
   const [categoryFilter, setCategoryFilter] = useState<"all" | ErrorCategory>("all");
   const [levelFilter, setLevelFilter] = useState<"all" | HskLevel>("all");
 
@@ -31,6 +33,7 @@ export const ErrorNotebookPage: React.FC = () => {
   const [drillFeedback, setDrillFeedback] = useState<string | null>(null);
   const [knowledgeSentence, setKnowledgeSentence] = useState<string | null>(null);
   const [playbookOpen, setPlaybookOpen] = useState(false);
+  const drillHeadingRef = useRef<HTMLHeadingElement>(null);
 
   // Ghi nhận lỗi thủ công
   const [manualInput, setManualInput] = useState("");
@@ -56,7 +59,7 @@ export const ErrorNotebookPage: React.FC = () => {
   const filtered = useMemo(
     () =>
       errors.filter((e) => {
-        if (statusFilter !== "all" && e.status !== statusFilter) return false;
+        if (statusFilter === "active" ? e.status === "resolved" : statusFilter !== "all" && e.status !== statusFilter) return false;
         if (categoryFilter !== "all" && e.category !== categoryFilter) return false;
         if (levelFilter !== "all" && e.hskLevel !== levelFilter) return false;
         return true;
@@ -96,11 +99,11 @@ export const ErrorNotebookPage: React.FC = () => {
     if (passedAll) {
       setDrillFeedback(
         updated.status === "resolved"
-          ? "Chính xác toàn bộ! Lỗi này đã chuyển sang trạng thái Đã khắc phục."
-          : "Tốt lắm! Em đã vượt qua lượt luyện đầu tiên. Lỗi chuyển sang Đang củng cố để ôn thêm một lần nữa trước khi đóng hẳn."
+          ? "Đúng cả 3 câu. Lỗi này đã khắc phục."
+          : "Đúng cả 3 câu. Lỗi chuyển sang Đang củng cố: đúng thêm một lượt nữa thì đóng."
       );
     } else {
-      setDrillFeedback("Vẫn còn câu chưa đúng quy tắc. Hãy đọc giải thích bên dưới và thử lại.");
+      setDrillFeedback("Còn câu chưa đúng. Đọc phần giải thích dưới từng câu rồi thử lại.");
     }
   };
 
@@ -133,241 +136,223 @@ export const ErrorNotebookPage: React.FC = () => {
 
   const lesson = activeError ? buildRemedialLesson(activeError) : null;
 
+  const statusVi: Record<ErrorEntry["status"], string> = {
+    open: "Cần sửa",
+    practicing: "Đang củng cố",
+    resolved: "Đã khắc phục"
+  };
+  const activeCount = summary.openCount + summary.practicingCount;
+  const metaParts = [
+    summary.openCount ? `${summary.openCount} lỗi cần sửa` : "",
+    summary.practicingCount ? `${summary.practicingCount} đang củng cố` : "",
+    summary.resolvedCount ? `${summary.resolvedCount} đã khắc phục` : ""
+  ].filter(Boolean);
+
+  // Exam answers store the gloss inside the answer, "哪 (nào)": show the Chinese alone when the gloss is shown below.
+  const bare = (zh: string, vi?: string): string => {
+    const m = /^(.+?)\s*\(([^()]+)\)$/.exec(zh);
+    return m?.[1] && m[2] && vi && m[2].trim() === vi.trim() ? m[1] : zh;
+  };
+  const isBlank = (s: string) => !s.trim() || s.trim().toLowerCase() === "(bỏ trống)";
+  const hasCjk = (s: string) => /[\u3400-\u9fff]/.test(s);
+
+  const startDrill = (err: ErrorEntry) => {
+    handleStartRemediation(err);
+    requestAnimationFrame(() => {
+      const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches
+        || document.documentElement.dataset.reducedMotion === "true";
+      document.getElementById("adaptive-error-drill")?.scrollIntoView?.({ block: "start", behavior: reduce ? "auto" : "smooth" });
+      drillHeadingRef.current?.focus({ preventScroll: true });
+    });
+  };
+
   return (
-    <div className="space-y-6">
-      <PageHeader
-        title="Sổ tay lỗi sai thông minh"
-        subtitle="Tổng hợp mọi lỗi từ Kiểm tra đầu vào, Đọc, Viết, Ghép câu và Thi thử. Sinh bài tập biến thể mới thay vì lặp lại nguyên văn câu cũ."
-        actions={
-          <div className="flex flex-wrap gap-2">
-            <Button variant="secondary" size="sm" onClick={() => setPlaybookOpen(true)}>
-              <BookMarked className="h-3.5 w-3.5" />
-              Mở Playbook hỗ trợ
-            </Button>
-            <Link to="/workbook">
-              <Button variant="secondary" size="sm">
-                In bài luyện lỗi khổ A4
-              </Button>
-            </Link>
-          </div>
-        }
-      />
-
-      {/* Thống kê nhanh */}
-      <div className="grid gap-3 sm:grid-cols-4">
-        <Card padding="sm">
-          <div className="text-xs text-[var(--text-muted)]">Tổng số lỗi đã ghi</div>
-          <div className="mt-1 text-2xl font-bold">{summary.total}</div>
-        </Card>
-        <Card padding="sm">
-          <div className="text-xs text-[var(--text-muted)]">Chưa xử lý</div>
-          <div className="mt-1 text-2xl font-bold text-[var(--accent-seal)]">{summary.openCount}</div>
-        </Card>
-        <Card padding="sm">
-          <div className="text-xs text-[var(--text-muted)]">Đang củng cố</div>
-          <div className="mt-1 text-2xl font-bold text-amber-600">{summary.practicingCount}</div>
-        </Card>
-        <Card padding="sm">
-          <div className="text-xs text-[var(--text-muted)]">Đã khắc phục</div>
-          <div className="mt-1 text-2xl font-bold text-[var(--brand-jade)]">
-            {summary.resolvedCount}
-          </div>
-        </Card>
-      </div>
-
-      {/* Bộ lọc */}
-      <Card padding="sm" className="flex flex-wrap items-center gap-3">
-        <select
-          aria-label="Lọc trạng thái lỗi"
-          value={statusFilter}
-          onChange={(e) => setStatusFilter(e.target.value as "all" | ErrorEntry["status"])}
-          className="rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs"
-        >
-          <option value="all">Tất cả trạng thái</option>
-          <option value="open">Chưa xử lý</option>
-          <option value="practicing">Đang củng cố</option>
-          <option value="resolved">Đã khắc phục</option>
-        </select>
-
-        <select
-          aria-label="Lọc nhóm lỗi"
-          value={categoryFilter}
-          onChange={(e) => setCategoryFilter(e.target.value as "all" | ErrorCategory)}
-          className="rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs"
-        >
-          <option value="all">Mọi nhóm lỗi</option>
-          {Object.entries(ERROR_CATEGORY_LABELS_VI).map(([k, v]) => (
-            <option key={k} value={k}>
-              {v}
-            </option>
-          ))}
-        </select>
-
-        <select
-          aria-label="Lọc cấp độ HSK"
-          value={levelFilter}
-          onChange={(e) =>
-            setLevelFilter(e.target.value === "all" ? "all" : (Number(e.target.value) as HskLevel))
-          }
-          className="rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs"
-        >
-          <option value="all">HSK 1 đến 6</option>
-          {[1, 2, 3, 4, 5, 6].map((lv) => (
-            <option key={lv} value={lv}>
-              HSK {lv}
-            </option>
-          ))}
-        </select>
-      </Card>
-
-      <div className="grid gap-6 lg:grid-cols-[1fr_1.1fr]">
-        {/* Danh sách lỗi */}
-        <div className="space-y-3">
-          {filtered.length === 0 ? (
-            <Card className="space-y-2 text-sm text-[var(--text-secondary)]">
-              <p>Chưa có lỗi nào khớp bộ lọc hiện tại.</p>
-              <p className="text-xs text-[var(--text-muted)]">
-                Lỗi sẽ tự động lưu vào đây khi em làm sai trong Kiểm tra đầu vào, Luyện viết, Ghép câu, Đọc hiểu hoặc Thi thử.
-              </p>
-            </Card>
-          ) : (
-            filtered.map((err) => (
-              <Card
-                key={err.id}
-                className={`space-y-2 ${
-                  activeError?.id === err.id ? "border-[var(--brand-jade)]" : ""
-                }`}
-              >
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <div className="flex flex-wrap items-center gap-1.5">
-                    <Badge tone={err.status === "resolved" ? "jade" : err.status === "practicing" ? "amber" : "seal"}>
-                      {err.status === "resolved"
-                        ? "Đã khắc phục"
-                        : err.status === "practicing"
-                          ? "Đang củng cố"
-                          : "Cần sửa"}
-                    </Badge>
-                    <Badge tone="neutral">HSK {err.hskLevel}</Badge>
-                    <span className="text-xs font-medium text-[var(--text-secondary)]">
-                      {ERROR_CATEGORY_LABELS_VI[err.category]}
-                    </span>
-                  </div>
-                  <span className="text-xs text-[var(--text-muted)]">
-                    Lặp {err.occurrences} lần
-                  </span>
-                </div>
-
-                <div className="grid gap-2.5 sm:grid-cols-2">
-                  <ChineseTextBlock
-                    label="Đã viết / chọn"
-                    zh={err.originalInput}
-                    pinyin={err.originalPinyin}
-                    vi={err.originalVi}
-                    mode="full"
-                    tone="seal"
-                    size="sm"
-                  />
-                  <ChineseTextBlock
-                    label="Đáp án đúng"
-                    zh={err.correctedAnswer}
-                    pinyin={err.correctedPinyin}
-                    vi={err.correctedVi}
-                    mode="full"
-                    tone="jade"
-                    showAudio
-                    size="sm"
-                  />
-                </div>
-
-                {err.sourceSentenceZh && (
-                  <ChineseTextBlock
-                    label="Ngữ cảnh gốc"
-                    zh={err.sourceSentenceZh}
-                    pinyin={err.sourceSentencePinyin}
-                    vi={err.sourceSentenceVi}
-                    mode="full"
-                    showAudio
-                    size="sm"
-                  />
-                )}
-
-                <p className="text-xs text-[var(--text-secondary)]">{err.explanationVi}</p>
-
-                <div className="flex flex-wrap items-center justify-end gap-2 pt-1">
-                  <Button
-                    size="sm"
-                    variant="secondary"
-                    onClick={() => setKnowledgeSentence(err.correctedAnswer)}
-                  >
-                    <GitBranch className="h-3.5 w-3.5" />
-                    Truy ngược kiến thức gốc
-                  </Button>
-                  <Button size="sm" variant="primary" onClick={() => handleStartRemediation(err)}>
-                    <RefreshCw className="h-3.5 w-3.5" />
-                    Luyện 3 bài tập biến thể mới
-                  </Button>
-                </div>
-              </Card>
-            ))
-          )}
+    <div className="hp-page hp-errors-page">
+      <header className="hp-page-head">
+        <div>
+          <h1>Sổ tay lỗi sai</h1>
+          <p className="hp-page-meta">
+            {errors.length === 0
+              ? "Lỗi trong Kiểm tra đầu vào, Luyện viết, Ghép câu, Đọc hiểu và Thi thử tự lưu vào đây."
+              : metaParts.join(" · ")}
+          </p>
         </div>
+        <div className="hp-page-actions">
+          <button type="button" className="hp-textbtn" onClick={() => setPlaybookOpen(true)}>
+            <BookMarked size={16} aria-hidden="true" />
+            Mở Playbook hỗ trợ
+          </button>
+          <Link to="/workbook" className="hp-link">In bài luyện A4</Link>
+        </div>
+      </header>
 
-        {/* Khung khắc phục & bài tập chuyển hóa + form thêm nhanh */}
-        <div className="space-y-5">
-          <span id="adaptive-error-drill" />
-          {activeError && lesson ? (
-            <Card className="space-y-4">
-              <div className="flex items-center justify-between gap-2">
-                <h2 className="text-base font-semibold">{lesson.titleVi}</h2>
-                <Badge tone="jade">Chống học vẹt</Badge>
+      <div className={`hp-err-grid${activeError ? " has-drill" : ""}`}>
+        <section className="hp-err-list" aria-label="Danh sách lỗi">
+          {errors.length > 0 && (
+            <div className="hp-err-filters">
+              <div className="hp-toggles" role="group" aria-label="Lọc trạng thái lỗi">
+                <button type="button" aria-pressed={statusFilter === "active"} onClick={() => setStatusFilter("active")}>
+                  Cần luyện ({activeCount})
+                </button>
+                <button type="button" aria-pressed={statusFilter === "resolved"} onClick={() => setStatusFilter("resolved")}>
+                  Đã khắc phục ({summary.resolvedCount})
+                </button>
+                <button type="button" aria-pressed={statusFilter === "all"} onClick={() => setStatusFilter("all")}>
+                  Tất cả
+                </button>
               </div>
-              <div className="space-y-2 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-subtle)] p-3 text-xs">
-                <p>
-                  <strong>Nguyên nhân hay gặp ở người Việt: </strong>
-                  {lesson.rootCauseVi}
-                </p>
-                <p>
-                  <strong>Cấu trúc chuẩn: </strong>
-                  {lesson.structuralRuleVi}
-                </p>
-                <p>
-                  <strong>Mẹo nhớ ngắn: </strong>
-                  {lesson.contrastiveTipVi}
-                </p>
+              <div className="hp-err-selects">
+                <select
+                  aria-label="Lọc nhóm lỗi"
+                  value={categoryFilter}
+                  onChange={(e) => setCategoryFilter(e.target.value as "all" | ErrorCategory)}
+                  className="hp-input"
+                >
+                  <option value="all">Mọi nhóm lỗi</option>
+                  {Object.entries(ERROR_CATEGORY_LABELS_VI).map(([k, v]) => (
+                    <option key={k} value={k}>{v}</option>
+                  ))}
+                </select>
+                <select
+                  aria-label="Lọc cấp độ HSK"
+                  value={levelFilter}
+                  onChange={(e) => setLevelFilter(e.target.value === "all" ? "all" : (Number(e.target.value) as HskLevel))}
+                  className="hp-input"
+                >
+                  <option value="all">Mọi cấp</option>
+                  {[1, 2, 3, 4, 5, 6].map((lv) => (
+                    <option key={lv} value={lv}>HSK {lv}</option>
+                  ))}
+                </select>
               </div>
+            </div>
+          )}
 
-              <div className="space-y-3">
-                <div className="text-xs font-semibold text-[var(--text-primary)]">
-                  3 câu luyện chuyển hóa (dùng ngữ cảnh và từ vựng mới)
-                </div>
-                {drills.map((d, idx) => (
-                  <div
-                    key={d.id}
-                    className="space-y-2 rounded-lg border border-[var(--border-subtle)] p-3"
-                  >
-                    <div className="text-xs font-medium">
-                      Câu {idx + 1}: {d.promptVi}
+          {filtered.length === 0 ? (
+            <div className="hp-empty">
+              {errors.length === 0 ? (
+                <>
+                  <b>Chưa có lỗi nào.</b>
+                  Khi làm sai một câu, lỗi đó được ghi lại cùng đáp án đúng. Bạn cũng có thể tự ghi lỗi gặp khi học ngoài app ở mục bên dưới.
+                </>
+              ) : statusFilter === "active" && categoryFilter === "all" && levelFilter === "all" ? (
+                <><b>Không còn lỗi cần luyện.</b>Mọi lỗi đã ghi đều đã khắc phục.</>
+              ) : (
+                <>Không có lỗi khớp bộ lọc.</>
+              )}
+            </div>
+          ) : (
+            <ol className="hp-err-items">
+              {filtered.map((err) => {
+                const wrong = bare(err.originalInput, err.originalVi);
+                const right = bare(err.correctedAnswer, err.correctedVi);
+                return (
+                  <li key={err.id} className={`hp-err${activeError?.id === err.id ? " is-active" : ""}`}>
+                    <p className="hp-err-top">
+                      <span className={`hp-err-status is-${err.status}`}>{statusVi[err.status]}</span>
+                      <span>{ERROR_CATEGORY_LABELS_VI[err.category]}</span>
+                      <span>HSK {err.hskLevel}</span>
+                      {err.occurrences > 1 && <span>lặp {err.occurrences} lần</span>}
+                    </p>
+                    <div className="hp-err-pair">
+                      <div className="hp-err-wrong">
+                        <span className="hp-err-label">Bạn viết</span>
+                        {isBlank(err.originalInput) ? (
+                          <span className="hp-err-blank">Bỏ trống</span>
+                        ) : (
+                          <>
+                            <s lang={hasCjk(wrong) ? "zh-Hans" : undefined} className={hasCjk(wrong) ? "hp-zh" : undefined}>{wrong}</s>
+                            {err.originalPinyin && <span className="hp-err-py">{err.originalPinyin}</span>}
+                          </>
+                        )}
+                      </div>
+                      <div className="hp-err-right">
+                        <span className="hp-err-label">Đáp án đúng</span>
+                        <div className="hp-err-answer">
+                          <span lang={hasCjk(right) ? "zh-Hans" : undefined} className={hasCjk(right) ? "hp-zh" : undefined}>{right}</span>
+                          {hasCjk(right) && (
+                            <button type="button" className="hp-icon-btn" aria-label={`Nghe ${right}`} onClick={() => speakOnce(right, 0.85)}>
+                              <Volume2 size={18} aria-hidden="true" />
+                            </button>
+                          )}
+                        </div>
+                        {err.correctedPinyin && <PinyinText pinyin={err.correctedPinyin} className="hp-err-py" />}
+                        {err.correctedVi && <span className="hp-err-vi">{err.correctedVi}</span>}
+                      </div>
                     </div>
-                    <ChineseTextBlock
-                      zh={d.promptZh}
-                      pinyin={d.promptPinyin}
-                      vi={d.promptZhVi}
-                      mode="full"
-                      size="sm"
-                    />
-                    <div className="grid gap-1.5 sm:grid-cols-2">
+
+                    {err.sourceSentenceZh && (
+                      <div className="hp-err-context">
+                        <span className="hp-err-label">Câu gốc</span>
+                        <p lang="zh-Hans" className="hp-zh">
+                          {err.sourceSentenceZh}
+                          <button type="button" className="hp-icon-btn" aria-label="Nghe câu gốc" onClick={() => speakOnce(err.sourceSentenceZh ?? "", 0.85)}>
+                            <Volume2 size={17} aria-hidden="true" />
+                          </button>
+                        </p>
+                        {err.sourceSentenceVi && <p className="hp-err-vi">{err.sourceSentenceVi}</p>}
+                      </div>
+                    )}
+
+                    <p className="hp-err-why">{err.explanationVi}</p>
+
+                    {err.status !== "resolved" || activeError?.id === err.id ? (
+                      <div className="hp-err-actions">
+                        <button type="button" className="hp-btn" onClick={() => startDrill(err)}>
+                          <RefreshCw size={16} aria-hidden="true" />
+                          Luyện 3 bài tập biến thể mới
+                        </button>
+                        <button type="button" className="hp-textbtn" onClick={() => setKnowledgeSentence(err.correctedAnswer)}>
+                          <GitBranch size={16} aria-hidden="true" />
+                          Truy ngược kiến thức gốc
+                        </button>
+                      </div>
+                    ) : (
+                      <div className="hp-err-actions">
+                        <button type="button" className="hp-textbtn" onClick={() => startDrill(err)}>
+                          <RefreshCw size={16} aria-hidden="true" />
+                          Luyện 3 bài tập biến thể mới
+                        </button>
+                      </div>
+                    )}
+                  </li>
+                );
+              })}
+            </ol>
+          )}
+        </section>
+
+        <div className="hp-err-side" id="adaptive-error-drill">
+          {activeError && lesson ? (
+            <section className="hp-sheet hp-err-drill" aria-labelledby="err-drill-title">
+              <p className="hp-err-kicker">Chống học vẹt</p>
+              <h2 id="err-drill-title" ref={drillHeadingRef} tabIndex={-1}>{lesson.titleVi}</h2>
+              <dl className="hp-err-rule">
+                <div><dt>Vì sao người Việt hay sai</dt><dd>{lesson.rootCauseVi}</dd></div>
+                <div><dt>Cấu trúc đúng</dt><dd>{lesson.structuralRuleVi}</dd></div>
+                <div className="is-tip"><dt>Cách nhớ</dt><dd>{lesson.contrastiveTipVi}</dd></div>
+              </dl>
+
+              <h3 className="hp-err-drills-title">
+                3 câu luyện chuyển hóa
+                <small>cùng cấu trúc, ngữ cảnh và từ khác câu đã sai</small>
+              </h3>
+              <ol className="hp-err-drills">
+                {drills.map((d, idx) => (
+                  <li key={d.id}>
+                    <p className="hp-err-drill-ask"><b>Câu {idx + 1}.</b> {d.promptVi}</p>
+                    <p lang="zh-Hans" className="hp-zh hp-err-drill-zh">{d.promptZh}</p>
+                    {d.promptPinyin && <PinyinText pinyin={d.promptPinyin} className="hp-err-py" />}
+                    {d.promptZhVi && <p className="hp-err-vi">{d.promptZhVi}</p>}
+                    <div className="hp-choices" role="group" aria-label={`Chọn đáp án câu ${idx + 1}`}>
                       {d.options.map((opt) => (
                         <button
                           key={opt}
                           type="button"
-                          onClick={() =>
-                            setDrillAnswers((prev) => ({ ...prev, [d.id]: opt }))
-                          }
-                          className={`cursor-pointer rounded-md border px-2.5 py-1.5 text-left text-xs transition-colors ${
-                            drillAnswers[d.id] === opt
-                              ? "border-[var(--brand-jade)] bg-[var(--brand-jade-soft)]/50 font-medium"
-                              : "border-[var(--border-subtle)] hover:bg-[var(--bg-subtle)]"
-                          }`}
+                          aria-pressed={drillAnswers[d.id] === opt}
+                          lang={hasCjk(opt) ? "zh-Hans" : undefined}
+                          className={`hp-choice${hasCjk(opt) ? " is-zh" : ""}`}
+                          onClick={() => setDrillAnswers((prev) => ({ ...prev, [d.id]: opt }))}
                         >
                           {opt}
                         </button>
@@ -396,84 +381,87 @@ export const ErrorNotebookPage: React.FC = () => {
                         }}
                       />
                     )}
-                  </div>
+                  </li>
                 ))}
-              </div>
+              </ol>
 
-              {drillFeedback && (
-                <div className="flex items-center gap-2 rounded-lg bg-[var(--bg-subtle)] p-3 text-xs font-medium">
-                  <CheckCircle2 className="h-4 w-4 text-[var(--brand-jade)] shrink-0" />
-                  <span>{drillFeedback}</span>
-                </div>
-              )}
+              {drillFeedback && <p className="hp-status" role="status">{drillFeedback}</p>}
 
-              <Button
+              <button
+                type="button"
+                className="hp-btn"
                 onClick={() => void handleSubmitDrills()}
                 disabled={drills.some((d) => !drillAnswers[d.id])}
               >
                 Kiểm tra bài chuyển hóa
-              </Button>
-            </Card>
-          ) : (
-            <Card className="space-y-2">
-              <div className="flex items-center gap-2 text-sm font-semibold">
-                <AlertTriangle className="h-4 w-4 text-[var(--brand-jade)]" />
-                <span>Chọn một lỗi bên trái để luyện khắc phục</span>
-              </div>
-              <p className="text-xs text-[var(--text-secondary)]">
-                HanPath không kiểm tra lại bằng câu em vừa làm sai mà thay bằng 3 tình huống mới cùng cấu trúc để đảm bảo em hiểu thật sự.
-              </p>
-            </Card>
-          )}
+              </button>
+            </section>
+          ) : errors.length > 0 ? (
+            <p className="hp-err-hint">
+              Chọn <b>Luyện 3 bài tập biến thể mới</b> ở một lỗi. Bài luyện không hỏi lại câu đã sai mà dùng 3 câu mới cùng cấu trúc.
+            </p>
+          ) : null}
+        </div>
 
-          {/* Ghi nhận lỗi thủ công từ việc học bên ngoài */}
-          <Card>
-            <h3 className="text-sm font-semibold">Ghi thêm lỗi gặp khi tự học</h3>
-            <form onSubmit={(e) => void handleAddManualError(e)} className="mt-3 space-y-2.5">
-              <div className="grid gap-2 sm:grid-cols-2">
+        <section className="hp-err-add" aria-labelledby="err-add-title">
+          <h2 id="err-add-title" className="hp-section-title">Ghi lỗi tự gặp khi học</h2>
+          <form onSubmit={(e) => void handleAddManualError(e)} className="hp-form">
+            <div className="hp-form-row">
+              <label className="hp-field">
+                <span className="hp-label">Bạn đã viết</span>
                 <input
                   type="text"
+                  lang="zh-Hans"
                   value={manualInput}
                   onChange={(e) => setManualInput(e.target.value)}
-                  placeholder="Câu hoặc từ em viết nhầm"
-                  className="rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs"
+                  placeholder="一个书"
+                  className="hp-input is-zh"
                 />
+              </label>
+              <label className="hp-field">
+                <span className="hp-label">Sửa lại thành</span>
                 <input
                   type="text"
+                  lang="zh-Hans"
                   value={manualCorrect}
                   onChange={(e) => setManualCorrect(e.target.value)}
-                  placeholder="Cách sửa đúng"
-                  className="rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs"
+                  placeholder="一本书"
+                  className="hp-input is-zh"
                 />
-              </div>
-              <div className="grid gap-2 sm:grid-cols-2">
+              </label>
+            </div>
+            <div className="hp-form-row">
+              <label className="hp-field">
+                <span className="hp-label">Nhóm lỗi</span>
                 <select
-                  aria-label="Nhóm lỗi"
                   value={manualCategory}
                   onChange={(e) => setManualCategory(e.target.value as ErrorCategory)}
-                  className="rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs"
+                  className="hp-input"
                 >
                   {Object.entries(ERROR_CATEGORY_LABELS_VI).map(([k, v]) => (
-                    <option key={k} value={k}>
-                      {v}
-                    </option>
+                    <option key={k} value={k}>{v}</option>
                   ))}
                 </select>
+              </label>
+              <label className="hp-field">
+                <span className="hp-label">Vì sao sai <small>(không bắt buộc)</small></span>
                 <input
                   type="text"
                   value={manualExplain}
                   onChange={(e) => setManualExplain(e.target.value)}
-                  placeholder="Ghi chú nguyên nhân ngắn gọn"
-                  className="rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs"
+                  placeholder="书 dùng lượng từ 本"
+                  className="hp-input"
                 />
-              </div>
-              <Button type="submit" size="sm" variant="secondary">
-                <Plus className="h-3.5 w-3.5" />
+              </label>
+            </div>
+            <div>
+              <button type="submit" className="hp-btn-ghost" disabled={!manualInput.trim() || !manualCorrect.trim()}>
+                <Plus size={16} aria-hidden="true" />
                 Lưu vào Sổ tay lỗi sai
-              </Button>
-            </form>
-          </Card>
-        </div>
+              </button>
+            </div>
+          </form>
+        </section>
       </div>
       <KnowledgeMapDrawer sentenceZh={knowledgeSentence} onClose={() => setKnowledgeSentence(null)} />
       <PlaybookQuickDrawer

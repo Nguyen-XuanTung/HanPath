@@ -96,10 +96,10 @@ test("Daily Discovery changes the actual edition and keeps its deep link",async(
 
 test("Today opens practice for an error genuinely entered in the notebook",async({page})=>{
   await page.goto("/errors");
-  await page.getByPlaceholder("Câu hoặc từ em viết nhầm").fill("一个书");
-  await page.getByPlaceholder("Cách sửa đúng").fill("一本书");
+  await page.getByLabel("Bạn đã viết").fill("一个书");
+  await page.getByLabel("Sửa lại thành").fill("一本书");
   await page.getByRole("button",{name:"Lưu vào Sổ tay lỗi sai"}).click();
-  await expect(page.getByPlaceholder("Câu hoặc từ em viết nhầm")).toHaveValue("");
+  await expect(page.getByLabel("Bạn đã viết")).toHaveValue("");
   await page.goto("/");
   const repair=page.locator('a[href^="/errors?entry="]');
   await expect(repair).toHaveCount(1); const link=await repair.getAttribute("href");
