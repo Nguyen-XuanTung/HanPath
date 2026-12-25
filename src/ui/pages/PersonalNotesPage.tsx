@@ -1,9 +1,10 @@
 import { Link } from "react-router-dom";
 import { cinemaNoteLink } from "./notebookResume";
-import React, { useEffect, useMemo, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Plus, Search, Trash2 } from "lucide-react";
 import { db, type PersonalNoteRecord } from "@db/hanpathDb";
-import { Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
+import "@ui/components/learn/learn.css";
+import "./pages.css";
 
 const ENTITY_LABELS: Record<PersonalNoteRecord["entityType"], string> = {
   vocab: "Từ vựng",
@@ -20,6 +21,20 @@ const ENTITY_LABELS: Record<PersonalNoteRecord["entityType"], string> = {
   chunk: "Cụm từ ngữ cảnh"
 };
 
+/** Tags the app adds when a sentence is saved from a reader (source ids, passage numbers, links): not shown as tags. */
+const isPersonalTag = (tag: string) =>
+  tag !== "reader" && !/^\d+$/.test(tag) && !tag.includes(":") && !tag.startsWith("/") && !/^[a-z]+-\d/.test(tag);
+const hasCjk = (t: string) => /[\u3400-\u9fff]/.test(t);
+/** WenKai for a title that is Chinese; a Vietnamese title with one character in it stays in the UI font. */
+const isChinese = (t: string) => {
+  const chars = [...t.replace(/[\s\p{P}]/gu, "")];
+  return chars.length > 0 && chars.filter((c) => hasCjk(c)).length / chars.length > 0.6;
+};
+/** Notes saved from a reader repeat the sentence and its translation; each line is shown once. */
+const uniqueLines = (text: string) => [...new Set(text.split("\n").map((l) => l.trim()).filter(Boolean))].join("\n");
+/** A reference worth showing: a word or a short label, not an internal id or a JSON key. */
+const readableRef = (ref: string) => ref !== "tu-do" && ref.length <= 24 && !/[[\]{}":]/.test(ref) && !/^(v|hp|c|l|gram|story|ser)-/.test(ref);
+
 export const PersonalNotesPage: React.FC = () => {
   const [notes, setNotes] = useState<PersonalNoteRecord[]>([]);
   const [query, setQuery] = useState("");
@@ -32,6 +47,9 @@ export const PersonalNotesPage: React.FC = () => {
   const [entityId, setEntityId] = useState("");
   const [tagsRaw, setTagsRaw] = useState("");
   const [editingId, setEditingId] = useState<string | null>(null);
+  // The form is open beside the list on a wide screen; on a phone the notes come first and the form opens on demand.
+  const [formOpen, setFormOpen] = useState(() => typeof window !== "undefined" && window.matchMedia?.("(min-width: 64rem)").matches === true);
+  const titleRef = useRef<HTMLInputElement>(null);
 
   const loadNotes = async () => {
     const rows = await db.notes.orderBy("updatedAt").reverse().toArray();
@@ -45,7 +63,7 @@ export const PersonalNotesPage: React.FC = () => {
   const allTags = useMemo(() => {
     const set = new Set<string>();
     for (const n of notes) {
-      for (const t of n.tags) set.add(t);
+      for (const t of n.tags) if (isPersonalTag(t)) set.add(t);
     }
     return [...set].sort();
   }, [notes]);
@@ -104,205 +122,194 @@ export const PersonalNotesPage: React.FC = () => {
     setEntityType(n.entityType);
     setEntityId(n.entityId);
     setTagsRaw(n.tags.join(", "));
+    setFormOpen(true);
+    requestAnimationFrame(() => {
+      titleRef.current?.scrollIntoView?.({ block: "center" });
+      titleRef.current?.focus({ preventScroll: true });
+    });
   };
 
-  const handleDelete = async (id: string) => {
-    await db.notes.delete(id);
-    if (editingId === id) resetForm();
+  const handleDelete = async (n: PersonalNoteRecord) => {
+    if (!window.confirm(`Xoá ghi chú "${n.title}"?`)) return;
+    await db.notes.delete(n.id);
+    if (editingId === n.id) resetForm();
     await loadNotes();
   };
 
+  const form = (
+    <form onSubmit={(e) => void handleSave(e)} className="hp-form">
+      <label className="hp-field">
+        <span>Tiêu đề</span>
+        <input
+          ref={titleRef}
+          id="note-title"
+          type="text"
+          value={title}
+          onChange={(e) => setTitle(e.target.value)}
+          placeholder="Ví dụ: Phân biệt 二 và 两 khi đếm"
+          className="hp-input"
+        />
+      </label>
+      <label className="hp-field">
+        <span>Nội dung</span>
+        <textarea
+          id="note-content"
+          rows={5}
+          value={content}
+          onChange={(e) => setContent(e.target.value)}
+          placeholder="Câu tự đặt, điểm dễ nhầm, cách bạn nhớ"
+          className="hp-input"
+        />
+      </label>
+      <div className="hp-form-row">
+        <label className="hp-field">
+          <span>Loại</span>
+          <select
+            id="note-type"
+            value={entityType}
+            onChange={(e) => setEntityType(e.target.value as PersonalNoteRecord["entityType"])}
+            className="hp-input"
+          >
+            {Object.entries(ENTITY_LABELS).map(([k, v]) => (
+              <option key={k} value={k}>{v}</option>
+            ))}
+          </select>
+        </label>
+        <label className="hp-field">
+          <span>Từ hoặc chữ liên quan</span>
+          <input
+            id="note-ref"
+            type="text"
+            value={entityId}
+            onChange={(e) => setEntityId(e.target.value)}
+            placeholder="把, 明, HSK 2"
+            className="hp-input"
+          />
+        </label>
+      </div>
+      <label className="hp-field">
+        <span>Thẻ <small>(cách nhau bằng dấu phẩy)</small></span>
+        <input
+          id="note-tags"
+          type="text"
+          value={tagsRaw}
+          onChange={(e) => setTagsRaw(e.target.value)}
+          placeholder="hsk2, luong-tu, hay-nham"
+          className="hp-input"
+        />
+      </label>
+      <div className="hp-row">
+        <button type="submit" className="hp-btn" disabled={!title.trim() || !content.trim()}>
+          <Plus size={16} aria-hidden="true" />
+          {editingId ? "Lưu thay đổi" : "Thêm ghi chú"}
+        </button>
+        {editingId && (
+          <button type="button" className="hp-btn-ghost" onClick={resetForm}>Hủy sửa</button>
+        )}
+      </div>
+    </form>
+  );
+
   return (
-    <div className="space-y-6">
-      <PageHeader
-        title="Ghi chú cá nhân"
-        subtitle="Lưu mẹo nhớ, điểm dễ nhầm và ví dụ tự đặt gắn với từ vựng, chữ Hán, ngữ pháp hoặc bài đọc. Dữ liệu nằm trong IndexedDB và đi kèm bản sao lưu."
-      />
+    <div className="hp-page hp-notes-page">
+      <header className="hp-page-head">
+        <div>
+          <h1>Ghi chú cá nhân</h1>
+          <p className="hp-page-meta">
+            {notes.length ? `${notes.length} ghi chú. ` : ""}Mẹo nhớ, điểm dễ nhầm và câu tự đặt; câu lưu khi đọc truyện cũng nằm ở đây. Ghi chú có trong bản sao lưu.
+          </p>
+        </div>
+      </header>
 
-      <div className="grid gap-6 lg:grid-cols-[360px_1fr]">
-        <Card className="h-fit space-y-3">
-          <h2 className="text-sm font-semibold">
-            {editingId ? "Cập nhật ghi chú" : "Tạo ghi chú mới"}
-          </h2>
-          <form onSubmit={(e) => void handleSave(e)} className="space-y-3">
-            <div>
-              <label htmlFor="note-title" className="text-xs font-medium text-[var(--text-secondary)]">
-                Tiêu đề
+      <div className="hp-notes-grid">
+        <section className="hp-notes-list" aria-label="Danh sách ghi chú">
+          {notes.length > 0 && (
+            <div className="hp-notes-filters">
+              <label className="hp-search">
+                <Search size={17} aria-hidden="true" />
+                <input
+                  type="search"
+                  value={query}
+                  onChange={(e) => setQuery(e.target.value)}
+                  aria-label="Tìm trong ghi chú"
+                  placeholder="Tìm tiêu đề, nội dung hoặc từ khóa..."
+                  className="hp-input"
+                />
               </label>
-              <input
-                id="note-title"
-                type="text"
-                value={title}
-                onChange={(e) => setTitle(e.target.value)}
-                placeholder="Ví dụ: Phân biệt 二 và 两 khi đếm"
-                className="mt-1 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-2 text-xs"
-              />
-            </div>
-
-            <div className="grid gap-2 sm:grid-cols-2">
-              <div>
-                <label htmlFor="note-type" className="text-xs font-medium text-[var(--text-secondary)]">
-                  Phân loại
-                </label>
-                <select
-                  id="note-type"
-                  value={entityType}
-                  onChange={(e) => setEntityType(e.target.value as PersonalNoteRecord["entityType"])}
-                  className="mt-1 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-2 text-xs"
-                >
-                  {Object.entries(ENTITY_LABELS).map(([k, v]) => (
-                    <option key={k} value={k}>
-                      {v}
-                    </option>
+              <select
+                aria-label="Lọc theo phân loại"
+                value={typeFilter}
+                onChange={(e) => setTypeFilter(e.target.value as "all" | PersonalNoteRecord["entityType"])}
+                className="hp-input"
+              >
+                <option value="all">Mọi loại</option>
+                {Object.entries(ENTITY_LABELS).map(([k, v]) => (
+                  <option key={k} value={k}>{v}</option>
+                ))}
+              </select>
+              {allTags.length > 0 && (
+                <select aria-label="Lọc theo thẻ" value={tagFilter} onChange={(e) => setTagFilter(e.target.value)} className="hp-input">
+                  <option value="all">Mọi thẻ</option>
+                  {allTags.map((t) => (
+                    <option key={t} value={t}>#{t}</option>
                   ))}
                 </select>
-              </div>
-              <div>
-                <label htmlFor="note-ref" className="text-xs font-medium text-[var(--text-secondary)]">
-                  Mã hoặc từ liên quan
-                </label>
-                <input
-                  id="note-ref"
-                  type="text"
-                  value={entityId}
-                  onChange={(e) => setEntityId(e.target.value)}
-                  placeholder="Ví dụ: 把, 明, HSK 2"
-                  className="mt-1 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-2 text-xs"
-                />
-              </div>
-            </div>
-
-            <div>
-              <label htmlFor="note-content" className="text-xs font-medium text-[var(--text-secondary)]">
-                Nội dung ghi chú
-              </label>
-              <textarea
-                id="note-content"
-                rows={4}
-                value={content}
-                onChange={(e) => setContent(e.target.value)}
-                placeholder="Viết lại ví dụ hoặc lưu ý tự kiểm chứng của em..."
-                className="mt-1 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] p-2.5 text-xs"
-              />
-            </div>
-
-            <div>
-              <label htmlFor="note-tags" className="text-xs font-medium text-[var(--text-secondary)]">
-                Thẻ (cách nhau bằng dấu phẩy)
-              </label>
-              <input
-                id="note-tags"
-                type="text"
-                value={tagsRaw}
-                onChange={(e) => setTagsRaw(e.target.value)}
-                placeholder="hsk2, luong-tu, hay-nham"
-                className="mt-1 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-2 text-xs"
-              />
-            </div>
-
-            <div className="flex flex-wrap gap-2">
-              <Button type="submit" size="sm">
-                <Plus className="h-3.5 w-3.5" />
-                {editingId ? "Lưu thay đổi" : "Thêm ghi chú"}
-              </Button>
-              {editingId && (
-                <Button type="button" size="sm" variant="secondary" onClick={resetForm}>
-                  Hủy sửa
-                </Button>
               )}
             </div>
-          </form>
-        </Card>
-
-        <div className="space-y-4">
-          <Card padding="sm" className="flex flex-wrap items-center gap-2.5">
-            <div className="relative flex-1 min-w-[200px]">
-              <Search className="absolute left-2.5 top-2.5 h-3.5 w-3.5 text-[var(--text-muted)]" />
-              <input
-                type="text"
-                value={query}
-                onChange={(e) => setQuery(e.target.value)}
-                placeholder="Tìm tiêu đề, nội dung hoặc từ khóa..."
-                className="w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] py-1.5 pl-8 pr-3 text-xs"
-              />
-            </div>
-
-            <select
-              aria-label="Lọc theo phân loại"
-              value={typeFilter}
-              onChange={(e) =>
-                setTypeFilter(e.target.value as "all" | PersonalNoteRecord["entityType"])
-              }
-              className="rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1.5 text-xs"
-            >
-              <option value="all">Tất cả loại</option>
-              {Object.entries(ENTITY_LABELS).map(([k, v]) => (
-                <option key={k} value={k}>
-                  {v}
-                </option>
-              ))}
-            </select>
-
-            <select
-              aria-label="Lọc theo thẻ"
-              value={tagFilter}
-              onChange={(e) => setTagFilter(e.target.value)}
-              className="rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1.5 text-xs"
-            >
-              <option value="all">Mọi thẻ ({allTags.length})</option>
-              {allTags.map((t) => (
-                <option key={t} value={t}>
-                  #{t}
-                </option>
-              ))}
-            </select>
-          </Card>
+          )}
 
           {filtered.length === 0 ? (
-            <Card className="text-sm text-[var(--text-secondary)]">
-              Chưa có ghi chú nào. Em có thể tạo ghi chú từ biểu mẫu bên trái hoặc khi đọc bài trong Đọc hiểu.
-            </Card>
-          ) : (
-            <div className="grid gap-3">
-              {filtered.map((n) => (
-                <Card key={n.id} className="space-y-2">
-                  <div className="flex flex-wrap items-start justify-between gap-2">
-                    <div className="space-y-1">
-                      <div className="flex flex-wrap items-center gap-1.5">
-                        <Badge tone="jade">{ENTITY_LABELS[n.entityType]}</Badge>
-                        <Badge tone="neutral">{n.entityId}</Badge>
-                        {n.tags.some(tag => /^cinema:local-[a-z0-9]+-[0-9]+$/.test(tag)) && <span>Chọn lại video trên thiết bị để xem tiếp.</span>}
-                        {n.tags.map((tag) => { const source = cinemaNoteLink(tag); return source ? <Link key={tag} className="underline" to={source.href}>Xem lại {source.title} tại {source.seconds}s</Link> : (
-                          <span
-                            key={tag}
-                            className="rounded bg-[var(--bg-subtle)] px-1.5 py-0.5 text-[11px] text-[var(--text-muted)]"
-                          >
-                            #{tag}
-                          </span>
-                        ); })}
-                      </div>
-                      <h3 className="text-sm font-semibold">{n.title}</h3>
-                    </div>
-                    <div className="flex items-center gap-1.5">
-                      <Button size="sm" variant="ghost" onClick={() => handleEdit(n)}>
-                        Sửa
-                      </Button>
-                      <Button size="sm" variant="ghost" onClick={() => void handleDelete(n.id)}>
-                        <Trash2 className="h-3.5 w-3.5 text-[var(--accent-seal)]" />
-                      </Button>
-                    </div>
-                  </div>
-                  <p className="whitespace-pre-wrap text-xs leading-relaxed text-[var(--text-secondary)]">
-                    {n.content}
-                  </p>
-                  <div className="text-[11px] text-[var(--text-muted)]">
-                    Cập nhật: {new Date(n.updatedAt).toLocaleString("vi-VN")}
-                  </div>
-                </Card>
-              ))}
+            <div className="hp-empty">
+              {notes.length === 0 ? (
+                <><b>Chưa có ghi chú nào.</b>Viết ghi chú ở mục bên cạnh, hoặc lưu một câu khi đọc truyện.</>
+              ) : (
+                <>Không có ghi chú khớp bộ lọc.</>
+              )}
             </div>
+          ) : (
+            <ul className="hp-notes">
+              {filtered.map((n) => {
+                const story = n.tags.map((t) => /^story:([a-z0-9-]+)$/.exec(t)?.[1]).find(Boolean);
+                const ownTags = n.tags.filter(isPersonalTag);
+                return (
+                  <li key={n.id} className={editingId === n.id ? "is-editing" : undefined}>
+                    <div className="hp-notes-top">
+                      <p className="hp-notes-kicker">
+                        {ENTITY_LABELS[n.entityType]}
+                        {readableRef(n.entityId) && <> · <span lang={hasCjk(n.entityId) ? "zh-Hans" : undefined}>{n.entityId}</span></>}
+                        <span> · {new Date(n.updatedAt).toLocaleDateString("vi-VN")}</span>
+                      </p>
+                      <div className="hp-notes-actions">
+                        <button type="button" className="hp-textbtn" onClick={() => handleEdit(n)}>Sửa</button>
+                        <button type="button" className="hp-icon-btn hp-dict-delete" aria-label={`Xoá ghi chú ${n.title}`} onClick={() => void handleDelete(n)}>
+                          <Trash2 size={17} aria-hidden="true" />
+                        </button>
+                      </div>
+                    </div>
+                    <h2 lang={isChinese(n.title) ? "zh-Hans" : undefined} className={isChinese(n.title) ? "hp-zh is-zh" : undefined}>{n.title}</h2>
+                    <p className="hp-notes-body">{uniqueLines(n.content)}</p>
+                    {(story || ownTags.length > 0 || n.tags.some((t) => cinemaNoteLink(t) || /^cinema:local-[a-z0-9]+-[0-9]+$/.test(t))) && (
+                      <p className="hp-notes-links">
+                        {story && <Link className="hp-link" to={`/stories/${story}`}>Mở truyện</Link>}
+                        {n.tags.map((tag) => {
+                          const source = cinemaNoteLink(tag);
+                          return source ? <Link key={tag} className="hp-link" to={source.href}>Xem lại {source.title} tại {source.seconds}s</Link> : null;
+                        })}
+                        {n.tags.some((tag) => /^cinema:local-[a-z0-9]+-[0-9]+$/.test(tag)) && <span className="hp-meta">Chọn lại video trên thiết bị để xem tiếp.</span>}
+                        {ownTags.map((tag) => <span key={tag} className="hp-tag">#{tag}</span>)}
+                      </p>
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
           )}
-        </div>
+        </section>
+
+        <details className="hp-notes-form" open={formOpen} onToggle={(e) => setFormOpen((e.currentTarget as HTMLDetailsElement).open)}>
+          <summary>{editingId ? "Sửa ghi chú" : "Viết ghi chú mới"}</summary>
+          {form}
+        </details>
       </div>
     </div>
   );
