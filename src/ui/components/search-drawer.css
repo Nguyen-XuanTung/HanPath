@@ -1,0 +1,59 @@
+/* Global search panel (Ctrl+K). Self-contained: it is part of the app shell, so it does not pull in the page styles.
+   Paper, ink and jade tokens from theme.css; the Chinese in WenKai and larger than the Vietnamese. */
+.hp-find { position: fixed; inset: 0; z-index: 50; display: flex; justify-content: flex-end; }
+.hp-find-scrim { position: fixed; inset: 0; background: rgb(0 0 0 / .4); animation: hp-fade .15s var(--ease-out); }
+.hp-find-panel { position: relative; z-index: 1; display: flex; flex-direction: column; width: 100%; max-width: 34rem; height: 100%; background: var(--bg-canvas); border-left: 1px solid var(--border-subtle); box-shadow: var(--shadow-lift); color: var(--text-primary); animation: hp-rise .2s var(--ease-out); }
+.hp-find-head { display: flex; align-items: center; justify-content: space-between; gap: .5rem; padding: .35rem .5rem .35rem 1rem; background: var(--bg-surface); border-bottom: 1px solid var(--border-subtle); }
+.hp-find-head h2 { margin: 0; font-size: 1rem; font-weight: 700; display: flex; align-items: center; gap: .6rem; }
+.hp-find-head kbd { font: 600 .72rem/1 var(--font-ui); color: var(--text-secondary); border: 1px solid var(--border-strong); border-bottom-width: 2px; border-radius: 5px; padding: .2rem .35rem; }
+@media (max-width: 40rem) { .hp-find-head kbd { display: none; } }
+.hp-find-close { display: inline-grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 999px; background: transparent; color: var(--text-secondary); cursor: pointer; }
+.hp-find-close:hover { background: var(--bg-subtle); color: var(--text-primary); }
+.hp-find :focus-visible { outline: 2px solid var(--brand-jade); outline-offset: 2px; }
+.hp-find-controls { display: grid; gap: .6rem; padding: .8rem 1rem; border-bottom: 1px solid var(--border-subtle); }
+.hp-find-search { position: relative; display: block; }
+.hp-find-search > svg { position: absolute; left: .8rem; top: 50%; transform: translateY(-50%); color: var(--text-secondary); pointer-events: none; }
+.hp-find-search input { width: 100%; min-height: 48px; padding: .5rem .8rem .5rem 2.5rem; border: 1px solid var(--border-strong); border-radius: 12px; background: var(--bg-surface); color: var(--text-primary); font: inherit; font-size: 1.02rem; }
+.hp-find-search input::placeholder { color: var(--text-muted); opacity: 1; }
+.hp-find-search input:focus-visible { outline: 2px solid var(--brand-jade); outline-offset: 1px; border-color: var(--brand-jade); }
+.hp-find-filters { display: flex; flex-wrap: wrap; gap: .35rem; }
+.hp-find-filters button { flex: 0 0 auto; white-space: nowrap; min-height: 38px; padding: 0 .75rem; border: 1px solid var(--border-subtle); border-radius: 10px; background: var(--bg-surface); color: var(--text-secondary); font: inherit; font-size: .88rem; font-weight: 550; cursor: pointer; }
+.hp-find-filters button:hover { border-color: var(--border-strong); color: var(--text-primary); }
+.hp-find-filters button[aria-pressed="true"] { background: var(--brand-jade-soft); color: var(--brand-jade); border-color: var(--brand-jade); }
+.hp-find-results { flex: 1; overflow-y: auto; padding: .4rem 1rem 1rem; }
+.hp-find-note { margin: .6rem 0; color: var(--text-secondary); font-size: .93rem; line-height: 1.5; }
+.hp-find-list { list-style: none; margin: 0; padding: 0; }
+.hp-find-list > li { padding: .75rem 0 .6rem; border-bottom: 1px solid var(--border-subtle); }
+.hp-find-kind { margin: 0 0 .1rem; font-size: .76rem; font-weight: 700; letter-spacing: .02em; color: var(--text-secondary); }
+.hp-find-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .6rem; align-items: start; }
+.hp-find-text { display: grid; gap: .1rem; min-width: 0; }
+.hp-find-text p { margin: 0; }
+.hp-find-zh { font-family: var(--font-hanzi); font-size: 1.75rem; line-height: 1.25; color: var(--text-primary); overflow-wrap: anywhere; }
+.hp-find-zh.is-long { font-size: 1.25rem; line-height: 1.5; }
+.hp-find-zh-line { font-family: var(--font-hanzi); font-size: 1.1rem; line-height: 1.5; }
+.hp-find-title { font-size: 1.02rem; font-weight: 650; line-height: 1.4; }
+.hp-find-py { font-size: .98rem; }
+.hp-find-sub { font-size: .93rem; line-height: 1.5; color: var(--text-secondary); }
+.hp-find-hv { font-size: .8rem; font-weight: 650; letter-spacing: .03em; color: var(--accent-gold); text-transform: uppercase; }
+.hp-find-hv b { font-size: .9rem; }
+.hp-find-trap { display: block; text-transform: none; letter-spacing: 0; font-weight: 500; font-size: .88rem; color: var(--text-primary); border-left: 3px solid var(--accent-seal); padding-left: .5rem; margin-top: .2rem; }
+.hp-find-tip { font-size: .9rem; line-height: 1.5; padding: .35rem .6rem; margin-top: .3rem !important; border-left: 3px solid var(--accent-gold); background: var(--accent-gold-soft); border-radius: 0 8px 8px 0; }
+.hp-find-tip b { color: var(--accent-gold); font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; }
+.hp-find-tip small { color: var(--text-secondary); }
+.hp-find-say { display: inline-grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--brand-jade); color: #fff; cursor: pointer; }
+[data-theme="dark"] .hp-find-say { color: #0c1412; }
+.hp-find-say:hover { background: var(--brand-jade-hover); }
+.hp-find-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem 1rem; margin: .25rem 0 0; }
+.hp-find-link { display: inline-flex; align-items: center; gap: .3rem; min-height: 44px; padding: 0; border: 0; background: none; color: var(--brand-jade); font: inherit; font-size: .93rem; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.hp-find-save { display: inline-flex; align-items: center; gap: .3rem; min-height: 38px; padding: 0 .7rem; border: 1px solid var(--border-strong); border-radius: 10px; background: var(--bg-surface); color: var(--text-primary); font: inherit; font-size: .88rem; font-weight: 600; cursor: pointer; }
+.hp-find-save[aria-pressed="true"] { border-color: var(--brand-jade); color: var(--brand-jade); background: var(--brand-jade-soft); cursor: default; }
+.hp-find-usage { margin: .5rem 0 .4rem; padding: .7rem .85rem; border-radius: 12px; background: var(--bg-surface); border: 1px solid var(--border-subtle); }
+.hp-find-usage h3 { margin: 0 0 .3rem; font-size: .8rem; font-weight: 700; color: var(--text-secondary); letter-spacing: .02em; }
+.hp-find-usage-item + .hp-find-usage-item { border-top: 1px solid var(--border-subtle); margin-top: .5rem; padding-top: .5rem; }
+.hp-find-usage-item p { margin: 0; }
+.hp-find-usage-word { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .6rem; }
+.hp-find-usage-word .hp-find-zh { font-size: 1.4rem; }
+.hp-find-usage-word small { color: var(--text-secondary); font-size: .8rem; }
+.hp-find-usage-ex { margin-top: .35rem; padding-left: .6rem; border-left: 3px solid var(--grid-line, var(--border-subtle)); font-size: .92rem; line-height: 1.5; }
+.hp-find-formula { color: var(--accent-seal); font-weight: 600; }
+.hp-find-foot { margin: .6rem 0 0; }

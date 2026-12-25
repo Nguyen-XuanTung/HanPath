@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { Check, ExternalLink, Plus, Search, X } from "lucide-react";
+import { ArrowRight, Check, Plus, Search, Volume2, X } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import { scheduleLearnedWords } from "@domain/fsrs/learnedWords";
 import { lookupWordGrammarUsages } from "@domain/grammar/grammarContextDetector";
@@ -14,7 +14,9 @@ import {
 import { loadGrammarWordUsageIndex } from "@infra/data/grammarLoader";
 import { loadAllVocabCached, loadVocabForLevel } from "@infra/data/vocabLoader";
 import { useAppState } from "@ui/context/AppStateContext";
-import { AudioButton, Badge, PinyinText } from "./Primitives";
+import { PinyinText } from "./Primitives";
+import { speakOnce } from "./learn/speech";
+import "./search-drawer.css";
 
 type SearchFilterTab = "all" | "vocab_chunk" | "playbook_grammar" | "story" | "video" | "knowledge";
 
@@ -30,6 +32,32 @@ export const GlobalDictionaryDrawer: React.FC = () => {
   const [wordUsageIndex, setWordUsageIndex] = useState<GrammarWordUsageEntry[]>([]);
   const [loading, setLoading] = useState(false);
   const [savedIds, setSavedIds] = useState<Record<string, boolean>>({});
+  const panelRef = useRef<HTMLDivElement>(null);
+  const openerRef = useRef<Element | null>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
+
+  // Focus returns to whatever opened the panel (the search button, or the page under Ctrl+K).
+  useEffect(() => {
+    if (!dictOpen) return;
+    openerRef.current = document.activeElement;
+    inputRef.current?.focus();
+    return () => {
+      const el = openerRef.current;
+      if (el instanceof HTMLElement && document.contains(el)) el.focus({ preventScroll: true });
+    };
+  }, [dictOpen]);
+
+  const onPanelKey = (e: React.KeyboardEvent) => {
+    if (e.key === "Escape") { e.stopPropagation(); setDictOpen(false); return; }
+    if (e.key !== "Tab" || !panelRef.current) return;
+    // Keep Tab inside the panel while it is open (it is a modal dialog).
+    const items = panelRef.current.querySelectorAll<HTMLElement>("a[href], button:not([disabled]), input, select, textarea, [tabindex]:not([tabindex='-1'])");
+    const first = items[0];
+    const last = items[items.length - 1];
+    if (!first || !last) return;
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  };
 
   useEffect(() => {
     if (!dictOpen || (vocabPool.length > 0 && coreIndex.length > 0)) return;
@@ -131,220 +159,151 @@ export const GlobalDictionaryDrawer: React.FC = () => {
 
   if (!dictOpen) return null;
 
+  const close = () => setDictOpen(false);
+  const go = (to: string) => { close(); navigate(to); };
+  const filters = [
+    ["all", "Tất cả"],
+    ["vocab_chunk", "Từ và cụm"],
+    ["playbook_grammar", "Khung câu, ngữ pháp"],
+    ["story", "Truyện"],
+    ["video", "Video"],
+    ["knowledge", "Kiến thức"]
+  ] as const;
+  const isZh = (t: string) => /[\u3400-\u9fff]/.test(t);
+  const openLabel = (kind: string) =>
+    kind === "story" || kind === "serial" ? "Đọc truyện"
+      : kind === "video" ? "Xem video"
+      : kind === "grammar" ? "Mở điểm ngữ pháp"
+      : kind === "lesson" ? "Mở bài"
+      : "Mở";
+
   return (
-    <div
-      className="fixed inset-0 z-50 flex justify-end bg-black/40"
-      role="dialog"
-      aria-modal="true"
-      aria-label="Tìm kiếm toàn cục và từ điển nhanh"
-    >
-      <div className="fixed inset-0" onClick={() => setDictOpen(false)} aria-hidden="true" />
-      <div className="pb-safe relative z-10 flex h-full w-full max-w-lg flex-col border-l border-[var(--border-subtle)] bg-[var(--bg-canvas)] shadow-xl">
-        <div className="flex items-center justify-between border-b border-[var(--border-subtle)] bg-[var(--bg-surface)] px-4 py-3">
-          <div className="flex items-center gap-2">
-            <Search className="h-4 w-4 text-[var(--brand-jade)]" />
-            <h2 className="text-sm font-semibold">Tìm kiếm & Từ điển (Ctrl+K)</h2>
-          </div>
-          <button
-            type="button"
-            onClick={() => setDictOpen(false)}
-            className="min-h-[36px] cursor-pointer rounded-md p-1.5 text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)]"
-            aria-label="Đóng bảng tra cứu"
-          >
-            <X className="h-4 w-4" />
+    <div className="hp-find" role="dialog" aria-modal="true" aria-label="Tìm kiếm toàn cục và từ điển nhanh" onKeyDown={onPanelKey}>
+      <div className="hp-find-scrim" onClick={close} aria-hidden="true" />
+      <div className="hp-find-panel pb-safe" ref={panelRef}>
+        <div className="hp-find-head">
+          <h2>Tìm trong HanPath <kbd>Ctrl K</kbd></h2>
+          <button type="button" onClick={close} className="hp-find-close" aria-label="Đóng bảng tra cứu">
+            <X size={20} aria-hidden="true" />
           </button>
         </div>
 
-        <div className="space-y-2.5 border-b border-[var(--border-subtle)] p-3.5 sm:p-4">
-          <input
-            type="search"
-            autoFocus
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder="Nhập chữ Hán, pinyin (ba3 / nihao), tiếng Việt có/không dấu, truyện, video..."
-            className="w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-2 text-sm text-[var(--text-primary)]"
-          />
-
-          <div className="flex flex-wrap gap-1.5 text-xs">
-            {(
-              [
-                ["all", "Tất cả"],
-                ["vocab_chunk", "Từ & Cụm"],
-                ["playbook_grammar", "Khung & Ngữ pháp"],
-                ["story", "Truyện"],
-                ["video", "Video"],
-                ["knowledge", "Kiến thức"]
-              ] as const
-            ).map(([k, label]) => (
-              <button
-                key={k}
-                type="button"
-                onClick={() => setKindFilter(k)}
-                className={`min-h-[32px] cursor-pointer rounded-lg border px-2.5 py-1 text-[11px] font-medium ${
-                  kindFilter === k
-                    ? "border-[var(--brand-jade)] bg-[var(--brand-jade)] text-white"
-                    : "border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-secondary)]"
-                }`}
-              >
+        <div className="hp-find-controls">
+          <label className="hp-find-search">
+            <Search size={18} aria-hidden="true" />
+            <input
+              ref={inputRef}
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              aria-label="Từ khoá tìm kiếm"
+              placeholder="Nhập chữ Hán, pinyin (ba3 / nihao), tiếng Việt có/không dấu, truyện, video..."
+            />
+          </label>
+          <div className="hp-find-filters" role="group" aria-label="Loại kết quả">
+            {filters.map(([k, label]) => (
+              <button key={k} type="button" aria-pressed={kindFilter === k} onClick={() => setKindFilter(k)}>
                 {label}
               </button>
             ))}
           </div>
-
-          <div className="flex items-center justify-between text-xs text-[var(--text-muted)]">
-            <span>
-              {combinedItems.length > 0
-                ? `${combinedItems.length} mục từ, khung, truyện & video sẵn sàng`
-                : "Đang nạp chỉ mục..."}
-            </span>
-            <Link
-              to="/dictionary"
-              onClick={() => setDictOpen(false)}
-              className="inline-flex items-center gap-1 font-medium text-[var(--brand-jade)] hover:underline"
-            >
-              Mở Từ điển đầy đủ
-              <ExternalLink className="h-3 w-3" />
-            </Link>
-          </div>
         </div>
 
-        <div className="flex-1 space-y-2 overflow-y-auto p-3.5 sm:p-4">
-          {loading && <p className="text-sm text-[var(--text-secondary)]">Đang nạp chỉ mục tìm kiếm...</p>}
-          {!loading && matches.length === 0 && (
-            <p className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-3 text-xs text-[var(--text-secondary)]">
-              Chưa thấy mục khớp từ khóa "{query}". Hãy thử đổi từ khóa ngắn hơn (ví dụ: 了, ba3, so thich, truyen HSK 2).
+        <div className="hp-find-results">
+          {loading && <p className="hp-find-note" role="status">Đang nạp chỉ mục tìm kiếm...</p>}
+          {!loading && query.trim() !== "" && matches.length === 0 && (
+            <p className="hp-find-note">
+              Không thấy mục nào khớp "{query}". Thử từ khoá ngắn hơn: 了, ba3, so thich, truyen HSK 2.
             </p>
           )}
           {!loading && wordGrammarUsages.length > 0 && (
-            <div className="space-y-2 rounded-lg border border-[var(--brand-jade)]/45 bg-[var(--brand-jade-soft)]/30 p-3">
-              <div className="flex items-center justify-between gap-2">
-                <p className="text-xs font-bold text-[var(--brand-jade)]">Cách dùng và ngữ pháp</p>
-                <Badge tone="jade">{wordGrammarUsages.length} mục liên quan</Badge>
-              </div>
+            <section className="hp-find-usage" aria-label="Cách dùng và ngữ pháp">
+              <h3>Cách dùng và ngữ pháp</h3>
               {wordGrammarUsages.slice(0, 2).map((wu) => (
-                <div key={`${wu.primaryGrammarId}-${wu.word}`} className="space-y-1.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-2.5 text-xs">
-                  <div className="flex flex-wrap items-center justify-between gap-1.5">
-                    <div className="flex items-center gap-1.5">
-                      <span className="font-hanzi text-base font-bold text-[var(--text-primary)]">{wu.word}</span>
-                      <PinyinText pinyin={wu.pinyin} className="text-xs font-semibold" />
-                      <Badge tone="neutral">HSK {wu.hskLevel}</Badge>
-                    </div>
-                    <div className="flex items-center gap-1.5">
-                      {wu.comparisonIds[0] && (
-                        <button
-                          type="button"
-                          onClick={() => {
-                            setDictOpen(false);
-                            navigate(`/grammar?tab=comparisons&cmp=${wu.comparisonIds[0]}`);
-                          }}
-                          className="cursor-pointer rounded border border-[var(--border-strong)] px-2 py-0.5 text-[11px] font-medium hover:border-[var(--brand-jade)]"
-                        >
-                          Phân biệt
-                        </button>
-                      )}
-                      <button
-                        type="button"
-                        onClick={() => {
-                          setDictOpen(false);
-                          navigate(`/grammar?id=${wu.primaryGrammarId}`);
-                        }}
-                        className="cursor-pointer rounded bg-[var(--brand-jade)] px-2 py-0.5 text-[11px] font-semibold text-white"
-                      >
-                        Mở cẩm nang
-                      </button>
-                    </div>
-                  </div>
-                  <p className="text-[var(--text-secondary)]">{wu.quickSummaryVi}</p>
+                <div key={`${wu.primaryGrammarId}-${wu.word}`} className="hp-find-usage-item">
+                  <p className="hp-find-usage-word">
+                    <span lang="zh-Hans" className="hp-find-zh">{wu.word}</span>
+                    <PinyinText pinyin={wu.pinyin} />
+                    <small>HSK {wu.hskLevel}</small>
+                  </p>
+                  <p className="hp-find-sub">{wu.quickSummaryVi}</p>
                   {wu.usages.slice(0, 2).map((u, idx) => (
-                    <div key={`${wu.word}-u-${idx}`} className="rounded bg-[var(--bg-canvas)] px-2 py-1">
-                      <p className="font-medium text-[var(--text-primary)]">
-                        {u.usageTitleVi} · <span className="font-mono-code text-[11px] text-[var(--brand-jade)]">{u.formulaText}</span>
-                      </p>
-                      <p className="font-hanzi text-xs">{u.exampleZh} <span className="text-[var(--text-muted)]">({u.exampleVi})</span></p>
+                    <div key={`${wu.word}-u-${idx}`} className="hp-find-usage-ex">
+                      <p><b>{u.usageTitleVi}</b> · <span className="hp-find-formula">{u.formulaText}</span></p>
+                      <p><span lang="zh-Hans" className="hp-find-zh-line">{u.exampleZh}</span> <span className="hp-find-sub">{u.exampleVi}</span></p>
                     </div>
                   ))}
+                  <p className="hp-find-actions">
+                    <button type="button" className="hp-find-link" onClick={() => go(`/grammar?id=${wu.primaryGrammarId}`)}>Mở cẩm nang</button>
+                    {wu.comparisonIds[0] && (
+                      <button type="button" className="hp-find-link" onClick={() => go(`/grammar?tab=comparisons&cmp=${wu.comparisonIds[0]}`)}>Phân biệt</button>
+                    )}
+                  </p>
                 </div>
               ))}
-            </div>
+            </section>
           )}
-          {matches.map((item) => {
-            const vocabObj = item.kind === "vocab" ? (hydratedById[item.id] ?? vocabById.get(item.id)) : undefined;
-            const headword = vocabObj
-              ? prefs.scriptVariant === "traditional"
-                ? vocabObj.traditional
-                : vocabObj.simplified
-              : item.zh || item.title;
-            const isSaved = Boolean(savedIds[item.id]);
-
-            return (
-              <div
-                key={`${item.kind}-${item.id}`}
-                className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-3"
-              >
-                <div className="flex items-start justify-between gap-2">
-                  <div className="min-w-0 flex-1">
-                    <div className="flex flex-wrap items-center gap-1.5">
-                      <Badge tone={item.kind === "vocab" || item.kind === "chunk" ? "jade" : "amber"}>
-                        {SEARCH_KIND_LABELS_VI[item.kind]}
-                      </Badge>
-                      <Badge tone="neutral">HSK {item.hsk}</Badge>
+          {matches.length > 0 && (
+            <ul className="hp-find-list">
+              {matches.map((item) => {
+                const vocabObj = item.kind === "vocab" ? (hydratedById[item.id] ?? vocabById.get(item.id)) : undefined;
+                const headword = vocabObj
+                  ? prefs.scriptVariant === "traditional" ? vocabObj.traditional : vocabObj.simplified
+                  : item.zh || item.title;
+                const big = item.kind === "vocab" ? headword : item.title;
+                const isSaved = Boolean(savedIds[item.id]);
+                return (
+                  <li key={`${item.kind}-${item.id}`}>
+                    <p className="hp-find-kind">{SEARCH_KIND_LABELS_VI[item.kind]} · HSK {item.hsk}</p>
+                    <div className="hp-find-row">
+                      <div className="hp-find-text">
+                        <p lang={isZh(big) ? "zh-Hans" : undefined} className={!isZh(big) ? "hp-find-title" : big.length > 6 ? "hp-find-zh is-long" : "hp-find-zh"}>{big}</p>
+                        {item.kind !== "vocab" && item.zh && item.zh !== item.title && (
+                          <p lang="zh-Hans" className="hp-find-zh-line">{item.zh}</p>
+                        )}
+                        {item.py && <PinyinText pinyin={vocabObj ? vocabObj.pinyinDisplay : item.py} className="hp-find-py" />}
+                        <p className="hp-find-sub">{item.sub}</p>
+                        {vocabObj?.hanViet && (
+                          <p className="hp-find-hv">
+                            Hán Việt <b>{vocabObj.hanViet}</b>
+                            {vocabObj.hanVietWarning && <span className="hp-find-trap"> Dễ hiểu nhầm: {vocabObj.hanVietWarning}</span>}
+                          </p>
+                        )}
+                        {vocabObj?.memoryTipVi && (
+                          <p className="hp-find-tip"><b>Mẹo nhớ</b> <small>(liên tưởng)</small> {vocabObj.memoryTipVi}</p>
+                        )}
+                      </div>
+                      {item.zh && (
+                        <button type="button" className="hp-find-say" aria-label={`Nghe ${item.zh}`} onClick={() => speakOnce(item.zh ?? "", 0.85)}>
+                          <Volume2 size={18} aria-hidden="true" />
+                        </button>
+                      )}
                     </div>
-                    <p className="font-hanzi mt-1 text-lg font-medium text-[var(--text-primary)]">
-                      {item.kind === "vocab" ? headword : item.title}
+                    <p className="hp-find-actions">
+                      {vocabObj ? (
+                        <>
+                          <Link className="hp-find-link" to={`/word/${encodeURIComponent(vocabObj.id)}`} onClick={close}>
+                            Mở trang từ <ArrowRight size={15} aria-hidden="true" />
+                          </Link>
+                          <button type="button" className="hp-find-save" aria-pressed={isSaved} disabled={isSaved} onClick={() => void handleSaveVocabToFsrs(vocabObj)}>
+                            {isSaved ? <Check size={15} aria-hidden="true" /> : <Plus size={15} aria-hidden="true" />}
+                            {isSaved ? "Đã lưu" : "Lưu ôn"}
+                          </button>
+                        </>
+                      ) : (
+                        <button type="button" className="hp-find-link" aria-label={`${openLabel(item.kind)}: ${item.title}`} onClick={() => go(item.to)}>
+                          {openLabel(item.kind)} <ArrowRight size={15} aria-hidden="true" />
+                        </button>
+                      )}
                     </p>
-                    {item.kind !== "vocab" && item.zh && item.zh !== item.title && (
-                      <p className="font-hanzi text-sm font-medium text-[var(--brand-jade)]">{item.zh}</p>
-                    )}
-                    {item.py && (
-                      <PinyinText pinyin={vocabObj ? vocabObj.pinyinDisplay : item.py} className="mt-0.5 block text-xs font-semibold" />
-                    )}
-                    <p className="mt-1 text-xs text-[var(--text-secondary)]">{item.sub}</p>
-                    {vocabObj?.compoundAnalysis?.summaryVi && (
-                      <p className="mt-0.5 text-[11px] text-[var(--text-secondary)]">
-                        Ghép từ: {vocabObj.compoundAnalysis.summaryVi}
-                      </p>
-                    )}
-                    {vocabObj?.memoryTipVi && (
-                      <p className="mt-0.5 text-[11px] text-amber-700 dark:text-amber-300">
-                        Mẹo nhớ: {vocabObj.memoryTipVi}
-                      </p>
-                    )}
-                    {vocabObj?.hanViet && (
-                      <p className="mt-0.5 text-[11px] text-[var(--text-muted)]">
-                        Hán Việt: {vocabObj.hanViet}
-                        {vocabObj.hanVietWarning ? ` (Lưu ý: ${vocabObj.hanVietWarning})` : ""}
-                      </p>
-                    )}
-                  </div>
-
-                  <div className="flex shrink-0 flex-col items-end gap-1.5">
-                    {item.zh && <AudioButton textZh={item.zh} label="Nghe" />}
-                    {vocabObj ? (
-                      <button
-                        type="button"
-                        onClick={() => void handleSaveVocabToFsrs(vocabObj)}
-                        className="inline-flex cursor-pointer items-center gap-1 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-2 py-1 text-[11px] font-medium text-[var(--brand-jade)] hover:border-[var(--brand-jade)]"
-                      >
-                        {isSaved ? <Check className="h-3 w-3" /> : <Plus className="h-3 w-3" />}
-                        {isSaved ? "Đã lưu" : "Lưu ôn"}
-                      </button>
-                    ) : (
-                      <button
-                        type="button"
-                        onClick={() => {
-                          setDictOpen(false);
-                          navigate(item.to);
-                        }}
-                        className="inline-flex cursor-pointer items-center gap-1 rounded-md border border-[var(--brand-jade)] bg-[var(--brand-jade-soft)]/50 px-2.5 py-1 text-[11px] font-semibold text-[var(--brand-jade)]"
-                      >
-                        Mở ngay <ExternalLink className="h-3 w-3" />
-                      </button>
-                    )}
-                  </div>
-                </div>
-              </div>
-            );
-          })}
+                  </li>
+                );
+              })}
+            </ul>
+          )}
+          <p className="hp-find-foot">
+            <Link to="/dictionary" onClick={close} className="hp-find-link">Mở Từ điển đầy đủ</Link>
+          </p>
         </div>
       </div>
     </div>
