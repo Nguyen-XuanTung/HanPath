@@ -446,10 +446,12 @@ export function lookupWordGrammarUsages(
   const exact = wordIndex.filter((w) => w.word === q || w.pinyin.toLowerCase() === q);
   if (exact.length > 0) return exact.slice(0, 4);
   const qPy = foldPlainPinyin(q);
+  // An entry inside the query counts only when it has two characters or more (虽然 in 虽然下雨): a one-character
+  // function word inside a compound is another word (个 in 个子, 地 in 地方, 了 in 了解).
   return wordIndex
     .filter(
       (w) =>
-        (q.length >= 1 && /[\u4e00-\u9fff]/.test(q) && (w.word.includes(q) || q.includes(w.word))) ||
+        (q.length >= 1 && /[\u4e00-\u9fff]/.test(q) && (w.word.includes(q) || (Array.from(w.word).length >= 2 && q.includes(w.word)))) ||
         (qPy.length >= 2 && foldPlainPinyin(w.pinyin) === qPy)
     )
     .slice(0, 3);
