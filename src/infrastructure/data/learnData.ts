@@ -187,7 +187,7 @@ export async function loadWordSentences(vocabId: string, _level?: HskLevel, less
 }
 
 const loadTextbookOverlayIndex = cached(() => json<{ lessons: string[] }>("/data/curriculum/textbook-2026/lessons/index.json"));
-/** "Thực hành giao tiếp" of a 新HSK教程3 lesson (scripts/textbook2026/compile_practice.py): dialogues for two people and exercise guides. */
+/** "Thực hành giao tiếp" of a lesson (scripts/textbook2026/compile_practice.py): dialogues for two people and exercise guides. */
 export type PracticeFn = "open" | "ask" | "answer" | "close";
 /** tk: the line's words. dk: index of a word -> its key in dict where that is not the word itself, for a word with another
  * reading or meaning here than in its first line (接#2 "nghe máy"), or one part of a separable word (睡 -> 睡觉). */
@@ -204,10 +204,14 @@ export interface LessonPractice {
   dict: Record<string, [string, string, number, string?]>;
   scenes: PracticeScene[]; guides: PracticeGuide[];
 }
-const loadPracticeIndex = cached(() => json<{ lessons: string[] }>("/data/curriculum/textbook-2026/practice/index.json"));
+/** Practice of the book lessons (nhsk2026-*) and of the HSK 3.0 lessons (hp3-*), each folder with its own index. */
+const practiceDir = (lessonId: string) => lessonId.startsWith("nhsk2026-") ? "/data/curriculum/textbook-2026/practice" : "/data/curriculum/v4/practice";
+const practiceIndex = { book: cached(() => json<{ lessons: string[] }>("/data/curriculum/textbook-2026/practice/index.json")),
+  v4: cached(() => json<{ lessons: string[] }>("/data/curriculum/v4/practice/index.json")) };
+/** null: the lesson has no practice. Throws when the files cannot be loaded, so the page can offer to try again. */
 export async function loadLessonPractice(lessonId: string): Promise<LessonPractice | null> {
-  const index = await loadPracticeIndex().catch(() => ({ lessons: [] as string[] }));
-  return index.lessons.includes(lessonId) ? json<LessonPractice>(`/data/curriculum/textbook-2026/practice/${lessonId}.json`) : null;
+  const index = await (lessonId.startsWith("nhsk2026-") ? practiceIndex.book : practiceIndex.v4)();
+  return index.lessons.includes(lessonId) ? json<LessonPractice>(`${practiceDir(lessonId)}/${lessonId}.json`) : null;
 }
 
 export async function loadLessonOverlay(lessonId: string): Promise<LessonOverlay | null> {

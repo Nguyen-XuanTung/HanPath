@@ -2,9 +2,10 @@ import type { LessonProgressRecord } from "@db/hanpathDb";
 
 /** The five parts of a 3.0 lesson, in the order of its table of contents. */
 export const STEP_TITLES = ["Từ mới", "Ngữ pháp", "Hội thoại", "Bài đọc", "Tự nói"] as const;
-/** Lessons of 新HSK教程3 end with "Thực hành giao tiếp": scenes for two people and exercise guides, then the exercises. */
+/** Lessons with practice end with "Thực hành giao tiếp": scenes for two people and exercise guides, then the exercises.
+ * That is every lesson but the earlier HSK 3 path (hp3-h3-*), which HSK 3 now studies in the book's lessons. */
 export const TEXTBOOK_STEP_TITLES = ["Từ mới", "Ngữ pháp", "Hội thoại", "Bài đọc", "Thực hành giao tiếp"] as const;
-export const stepTitles = (lessonId?: string): readonly string[] => (lessonId?.startsWith("nhsk2026-") ? TEXTBOOK_STEP_TITLES : STEP_TITLES);
+export const stepTitles = (lessonId?: string): readonly string[] => (lessonId && !lessonId.startsWith("hp3-h3-") ? TEXTBOOK_STEP_TITLES : STEP_TITLES);
 
 /** Where an unfinished 3.0 lesson reopens: the part, and in the first part the word group. */
 export function lessonPlace(p: Pick<LessonProgressRecord, "currentStep" | "sectionPositions"> & { lessonId?: string }): string {

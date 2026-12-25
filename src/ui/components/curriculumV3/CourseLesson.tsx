@@ -258,7 +258,7 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
     {step===3&&<><ScenePanel lesson={lesson} sourceId={section.id} lines={readingLines} passages={scenePassages("reading")} level={level} includeListening={prefs.includeListening} setId={"reading:"+lesson.id}/>
       {question&&<p>{question}</p>}{response&&<details><summary className="min-h-11 cursor-pointer py-2.5">Xem một cách trả lời</summary><p lang="zh-Hans">{response}</p></details>}</>}
     {step===4&&<>
-      {textbook&&<PairPractice lessonId={lesson.id} practiced={positions} scene={positions.pairScene??0}
+      {<PairPractice lessonId={lesson.id} practiced={positions} scene={positions.pairScene??0}
         onScene={n=>{setPositions(p=>({...p,pairScene:n}));void savePractice("pairScene:"+n);}} onPracticed={key=>void savePractice(key)}/>}
       {overlay?.reflexes?.length?<section className="hp-block"><h3>Gặp tình huống, nói ngay</h3><p className="hp-muted">Đọc tình huống, tự nói thành tiếng, rồi mới mở câu mẫu để so.</p><Reflexes items={overlay.reflexes}/></section>:null}
       {textbook&&overlay&&<TextbookPractice overlay={overlay}/>}

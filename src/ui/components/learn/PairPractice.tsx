@@ -250,7 +250,7 @@ function GuideLine({ l, rate }: { l: PracticeLine; rate: number }) {
   </li>;
 }
 
-function Guide({ g, scenes, onOpenScene }: { g: PracticeGuide; scenes: PracticeScene[]; onOpenScene: (n: number) => void }) {
+function Guide({ g, scenes, book, onOpenScene }: { g: PracticeGuide; scenes: PracticeScene[]; book: boolean; onOpenScene: (n: number) => void }) {
   const [shown, setShown] = useState(false);
   const rate = readRate();
   const model = g.scene === undefined ? undefined : scenes[g.scene];
@@ -258,7 +258,7 @@ function Guide({ g, scenes, onOpenScene }: { g: PracticeGuide; scenes: PracticeS
   const fill = g.type === "complete" && !!g.model?.some((l) => l.sp === "A");
   return <details className="hp-pair-guide">
     <summary><span className="hp-pair-type">{TYPE_LABEL[g.type]}</span> {g.titleVi}</summary>
-    <p className="hp-muted">Bài luyện HanPath soạn theo nội dung bài, không phải bài tập in trong sách.</p>
+    <p className="hp-muted">{book ? "Bài luyện HanPath soạn theo nội dung bài, không phải bài tập in trong sách." : "Bài luyện HanPath soạn theo từ và ngữ pháp của bài."}</p>
     <p><b>Yêu cầu.</b> {g.taskVi}</p>
     {g.use?.length ? <p className="hp-chips"><b>Dùng:</b> {g.use.map((u) => <span key={u} className="hp-chip is-static" lang="zh-Hans">{u}</span>)}</p> : null}
     <h5>Cách làm</h5>
@@ -283,18 +283,21 @@ function Guide({ g, scenes, onOpenScene }: { g: PracticeGuide; scenes: PracticeS
 }
 
 /**
- * "Thực hành giao tiếp" of a 新HSK教程3 lesson: two-person scenes to practise with a classmate (or with the device
- * reading the other part), then guides for the kinds of exercise the book sets. Loaded only when opened.
+ * "Thực hành giao tiếp" of a lesson: two-person scenes to practise with a classmate (or with the device reading the
+ * other part), then guides for kinds of exercise. Book lessons (新HSK教程3) and HSK 3.0 lessons; loaded only when
+ * opened, and nothing is shown for a lesson without practice.
  */
 export function PairPractice({ lessonId, practiced, scene, onScene, onPracticed }: {
   lessonId: string; practiced: Record<string, number>; scene: number; onScene: (n: number) => void; onPracticed: (key: string) => void;
 }) {
-  const [data, setData] = useState<LessonPractice | null | undefined>(undefined);
+  const [data, setData] = useState<LessonPractice | null | undefined | "error">(undefined);
   const [tryN, setTryN] = useState(0);
   const top = useRef<HTMLDivElement>(null);
-  useEffect(() => { let live = true; setData(undefined); void loadLessonPractice(lessonId).then((d) => { if (live) setData(d); }).catch(() => { if (live) setData(null); }); return () => { live = false; }; }, [lessonId, tryN]);
+  const book = lessonId.startsWith("nhsk2026-");
+  useEffect(() => { let live = true; setData(undefined); void loadLessonPractice(lessonId).then((d) => { if (live) setData(d); }).catch(() => { if (live) setData("error"); }); return () => { live = false; }; }, [lessonId, tryN]);
   if (data === undefined) return <p role="status">Đang mở phần thực hành…</p>;
-  if (data === null) return <p>Chưa tải được phần thực hành. <button type="button" className="hp-btn-ghost" onClick={() => setTryN((n) => n + 1)}>Thử lại</button></p>;
+  if (data === null) return null;
+  if (data === "error") return <p>Chưa tải được phần thực hành. <button type="button" className="hp-btn-ghost" onClick={() => setTryN((n) => n + 1)}>Thử lại</button></p>;
   const k = Math.min(Math.max(0, scene), data.scenes.length - 1);
   const open = (n: number) => { onScene(n); top.current?.scrollIntoView({ block: "start", behavior: "smooth" }); };
   return <>
@@ -308,9 +311,9 @@ export function PairPractice({ lessonId, practiced, scene, onScene, onPracticed 
     </section>
     {data.guides.length > 0 && <section className="hp-block">
       <h3>Hướng dẫn làm bài tập</h3>
-      <p className="hp-muted">Các bài luyện dưới đây giúp hiểu yêu cầu, biết dùng từ và cấu trúc nào, xem bài mẫu và lỗi hay gặp. Khi làm bài trong sách, áp dụng cùng cách.</p>
-      {data.guides.map((g) => <Guide key={g.titleVi} g={g} scenes={data.scenes} onOpenScene={open} />)}
-      <details className="hp-pair-guide"><summary>Cách làm từng dạng bài trong sách</summary>
+      <p className="hp-muted">Các bài luyện dưới đây giúp hiểu yêu cầu, biết dùng từ và cấu trúc nào, xem bài mẫu và lỗi hay gặp.{book ? " Khi làm bài trong sách, áp dụng cùng cách." : ""}</p>
+      {data.guides.map((g) => <Guide key={g.titleVi} g={g} scenes={data.scenes} book={book} onOpenScene={open} />)}
+      <details className="hp-pair-guide"><summary>{book ? "Cách làm từng dạng bài trong sách" : "Cách làm từng dạng bài"}</summary>
         <dl className="hp-pair-how">{TYPE_HOW.map(([t, how, err]) => <div key={t}><dt>{TYPE_LABEL[t]}</dt><dd>{how}</dd><dd className="hp-muted">Lỗi hay gặp: {err}</dd></div>)}</dl>
       </details>
     </section>}

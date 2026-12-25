@@ -35,12 +35,16 @@ export function buildOfflineManifest(root: string): OfflineManifest {
     ...Object.keys(sentenceIndex.textbook2026 ?? {}).flatMap(id => ["/data/sentences/lessons/" + id + ".json", "/data/vocab/lessons/" + id + ".json"])
   ];
   const overlayIndex: { lessons: string[] } = JSON.parse(read("/data/curriculum/v4/index.json").toString("utf8"));
+  // Practice (two-person scenes and guides) of the HSK 3.0 lessons, with their level.
+  const v4PracticeIndex: { lessons: string[] } = JSON.parse(read("/data/curriculum/v4/practice/index.json").toString("utf8"));
   const v4ForLevel = (level: number) => [
     "/data/curriculum/lesson-words.json", "/data/curriculum/v4/index.json", "/data/curriculum/v4/word-notes.json", "/data/curriculum/v4/word-sets.json", "/data/curriculum/v4/background-hsk2.json",
     ...Array.from({ length: 16 }, (_, k) => "/data/hanzi/slim/" + k.toString(16) + ".json"),
     ...Array.from({ length: 16 }, (_, k) => "/data/vocab/families/" + k.toString(16) + ".json"),
     ...Object.keys(sentenceIndex.lessons).filter(id => id.startsWith("hp3-h" + level + "-")).flatMap(id => ["/data/sentences/lessons/" + id + ".json", "/data/vocab/lessons/" + id + ".json"]),
     ...overlayIndex.lessons.filter(id => id.startsWith("hp3-h" + level + "-")).map(id => "/data/curriculum/v4/lessons/" + id + ".json"),
+    "/data/curriculum/v4/practice/index.json",
+    ...v4PracticeIndex.lessons.filter(id => id.startsWith("hp3-h" + level + "-")).map(id => "/data/curriculum/v4/practice/" + id + ".json"),
     ...(level === 3 ? textbookFiles : [])
   ];
   for(let level=1;level<=6;level++) pack("curriculum-"+level,"Giáo trình và từ vựng HSK "+level,"grammar",[
