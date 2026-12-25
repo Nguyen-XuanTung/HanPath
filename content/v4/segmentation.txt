@@ -24,6 +24,8 @@
 [我你他她它们师妈爸]的|话 是[我你他她]{的话}
 # 再见面 is 再 + 见面 (meet again), not 再见 + 面.
 再|见面
+# 听不见 is 听 + 不 + 见 (cannot hear), not 听 + 不见 "disappear".
+[听看]不|见
 # 小偷 is 小偷儿 written without 儿 (see erhuaOf): 小偷偷走 is 小偷 + 偷, not 小 + 偷偷.
 小偷|偷
 
@@ -46,3 +48,5 @@
 {大卫} {兵马俑} {北京} {南京} {西湖} {天津} {杭州} {西安} {香港} {长城} {长江} {黄河}
 # a character with another meaning than its own word: 尺 "thước" in 尺码 "cỡ", 牙 "răng" in 蓝牙
 {尺码} {草莓} {膝盖} {蓝牙} {气色} {代码} {便饭} {招牌} {走神} {抛锚} {平板} {划算} {记性} {香喷喷} {条款}
+# 会 in 音乐会 "buổi hòa nhạc" is neither 会 "biết" nor 会 "cuộc họp" as its word page teaches it
+{音乐会}

@@ -338,19 +338,45 @@ const homographStats = { tokens: 0, undecided: 0 };
  * (一直 "liên tục, suốt" when the line says "suốt", not "thẳng"). Short words such as "cho" or "dễ" never count: they
  * turn up in any sentence. */
 const glossStats = { otherSense: 0 };
-function glossVi(e: Entry, vi: string): string {
+const headOf = (m: string) => shortVi(m).split(",")[0]!.trim();
+/** The longest cue of a sense line found in the Vietnamese, after its -phrases are taken out; "" if none. */
+function bestCue(cues: string[], vi: string): string {
+  for (const not of cues.filter((x) => x.startsWith("-"))) vi = vi.split(not.slice(1).trim()).join(" ");
+  return cues.filter((c) => !c.startsWith("-") && wholeWords(c).test(vi)).reduce((a, c) => (c.length > a.length ? c : a), "");
+}
+function glossVi(e: Entry, vi: string, counted = false): string {
   const senses = ((e.raw.senses ?? []) as Raw[]).map((x) => String(x.viMeaning ?? "")).filter(Boolean);
   if (senses.length < 2) return shortVi(e.vi);
   const v = vi.normalize("NFC").toLowerCase();
   // Senses with cue words in homographs.txt: the longest cue found decides, else the sense marked *.
   const listed = senseCues.get(e.id);
   if (listed) {
-    const hits = listed.map((x) => Math.max(0, ...x.cues.filter((c) => wholeWords(c).test(v)).map((c) => c.length)));
+    const found = listed.map((x) => bestCue(x.cues, v));
+    const hits = found.map((c) => c.length);
     const top = Math.max(...hits);
-    const pick = top > 0 && hits.filter((h) => h === top).length === 1 ? listed[hits.indexOf(top)]! : listed.find((x) => x.preferred);
-    const k = pick ? ((e.raw.senses ?? []) as Raw[]).findIndex((x) => x.senseId === pick.sense) : -1;
-    if (k === 0) return shortVi(e.vi);
-    if (k > 0) return glossOf(String(e.raw.senses[k].viMeaning));
+    const i = top > 0 && hits.filter((h) => h === top).length === 1 ? hits.indexOf(top) : -1;
+    const all = (e.raw.senses ?? []) as Raw[];
+    /** The sense a line of homographs.txt names; v-506-s1 is the first sense also where the entry writes its ids another way (s-v506-1). */
+    const senseAt = (x: { sense: string } | undefined) => {
+      if (!x) return -1;
+      const n = all.findIndex((s) => s.senseId === x.sense), m = Number(/-s(\d+)$/.exec(x.sense)?.[1] ?? 0) - 1;
+      return n >= 0 ? n : m >= 0 && m < all.length ? m : -1;
+    };
+    // After a numeral or demonstrative, the measure-word sense, as rule 2 of chooseHomograph: 一把椅子 is "cái", not "đem, lấy".
+    const measure = counted ? all.findIndex((x) => String(x.pos ?? "").replace(/数量/g, "").includes("量")) : -1;
+    const byCue = i >= 0 ? senseAt(listed[i]) : -1;
+    const k = measure >= 0 ? measure : byCue >= 0 ? byCue : senseAt(listed.find((x) => x.preferred));
+    if (k >= 0) {
+      const meaning = String(all[k]!.viMeaning), cue = byCue === k ? found[i]! : "";
+      // 就 "chính là; chỉ" where the line says "chỉ": the part of the sense the cue names.
+      if (cue && !wholeWords(cue).test(shortVi(meaning).toLowerCase())) {
+        const later = meaning.split(/[;；]/).slice(1).find((x) => wholeWords(cue).test(x.normalize("NFC").toLowerCase()));
+        if (later) return glossOf(later);
+      }
+      // The headline is the first sense in most entries, not in all: 把 is headed "cái, chiếc", its first sense is "đem, lấy".
+      if (k === 0 && headOf(e.vi) === headOf(meaning)) return shortVi(e.vi);
+      return glossOf(meaning);
+    }
   }
   const phrases = (m: string) => m.normalize("NFC").toLowerCase().split(/[,;；，()（）/]/).map((x) => x.replace(/\p{Script=Han}+|\.+/gu, "").trim());
   // Two syllables or more first; then single words of four letters or more ("suốt", "nguội"), never "cho" or "dễ".
@@ -368,7 +394,8 @@ function glossOf(sense: string): string {
   return shortVi(sense);
 }
 
-const tokenInfo = new Map<string, { tokens: Array<{ w: string; ids: string[]; start: number }> }>();
+/** counted: the word follows a numeral or demonstrative and no measure word follows it (一把椅子, 这张), as in chooseHomograph. */
+const tokenInfo = new Map<string, { tokens: Array<{ w: string; ids: string[]; start: number; counted?: boolean }> }>();
 /** Directional complements an object can split: 下起雨来, 拿出书来. */
 const DIRECTIONAL = new Set(["起来", "下来", "上来", "过来", "回来", "进来", "出来", "下去", "上去", "过去", "回去", "进去", "出去"]);
 /** Separable words written apart in a sentence (发了两天烧): token indexes of their two characters. */
@@ -376,7 +403,7 @@ const splitWords = new Map<string, Array<{ a: number; b: number; w: string }>>()
 for (const [key, p] of pool) {
   const aligned = alignHanziPinyin(p.zh, p.py);
   const han = Array.from(p.zh).filter((c) => HAN.test(c));
-  const tokens: Array<{ w: string; ids: string[]; start: number }> = [];
+  const tokens: Array<{ w: string; ids: string[]; start: number; counted?: boolean }> = [];
   const segs = segment(p.zh);
   /** Han characters followed directly by another, with no punctuation between: the word after counts only then. */
   const joined = new Set<number>();
@@ -399,14 +426,17 @@ for (const [key, p] of pool) {
         return syllableTone(e.py) === syllableTone(sylls[0]!);
       }).map((e) => e.id);
     } else if (polyphone.has(t.w)) ids = [];
+    const end = t.start + Array.from(t.w).length - 1;
+    const prev = joined.has(t.start - 1) ? han[t.start - 1] : undefined, next = joined.has(end) ? segs[si + 1]?.w : undefined;
     if (ids.length > 1 && ids.every((id) => homographs.has(id))) {
       homographStats.tokens++;
       const taken = segs.filter((o) => o !== t && o.w.length > 1 && o.w.includes(t.w)).flatMap((o) => (byWord.get(o.w) ?? []).map((e) => e.vi)).join(" ; ").normalize("NFC").toLowerCase();
-      const end = t.start + Array.from(t.w).length - 1;
-      ids = chooseHomograph(ids, p, joined.has(t.start - 1) ? han[t.start - 1] : undefined, joined.has(end) ? segs[si + 1]?.w : undefined, taken);
+      ids = chooseHomograph(ids, p, prev, next, taken);
       if (!ids.length) homographStats.undecided++;
     }
-    tokens.push({ w: t.w, ids, start: t.start });
+    const countsNext = next !== undefined && (NUMBER_UNITS.has(next) || (byWord.get(next) ?? []).some((e) => mainlyMeasure(e.id)));
+    const counted = prev !== undefined && (NUM_BEFORE.has(prev) || DEM_BEFORE.has(prev)) && !countsNext;
+    tokens.push(counted ? { w: t.w, ids, start: t.start, counted } : { w: t.w, ids, start: t.start });
   }
   tokenInfo.set(key, { tokens });
   // A separable word opened up (发了两天烧, 住了一个星期的院, 见了面): its two characters are that word, not 发 "gửi"
@@ -807,7 +837,7 @@ for (const { lesson, ws, pos, L, tr } of jobs) {
     const gl = r.unknown.flatMap((w) => {
       const ids = new Set(tokens.filter((t) => t.w === w).flatMap((t) => t.ids));
       const e = (byWord.get(w) ?? []).filter((x) => ids.has(x.id)).sort((a, b) => a.L - b.L)[0];
-      return e ? [[w, w === e.w ? e.py : e.py.replace(/r$/, ""), glossVi(e, p.vi), e.L]] : [];
+      return e ? [[w, w === e.w ? e.py : e.py.replace(/r$/, ""), glossVi(e, p.vi, tokens.some((t) => t.w === w && t.counted)), e.L]] : [];
     }).slice(0, 5);
     const id = "s-" + createHash("sha1").update(norm(p.zh)).digest("hex").slice(0, 10);
     const row: Raw = { id, zh: p.zh, py: p.py, vi: p.vi, src: p.src, ref: p.ref };

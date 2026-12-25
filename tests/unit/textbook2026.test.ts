@@ -1,4 +1,4 @@
-import { readFileSync, existsSync } from "node:fs";
+import { readFileSync, existsSync, readdirSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { alignHanziPinyin, normalizeYiBu } from "@domain/pinyin/sandhi";
@@ -122,6 +122,19 @@ describe("sentence track of 新HSK教程3", () => {
     const fever = l8.points.flatMap((p: { examples: Array<{ zh: string; gl?: string[][] }> }) => p.examples).find((x: { zh: string }) => x.zh.startsWith("他发了两天烧"));
     expect(fever.gl ?? []).toEqual([]);
   });
+  it("sentence glosses take the sense the sentence uses (content/v4/homographs.txt)", () => {
+    // 把 after a numeral is a measure word ("cái"), elsewhere the 把 of 把-sentences ("đem, lấy"); 张 likewise "tờ".
+    const glosses = new Map<string, string[]>();
+    for (const f of readdirSync(path.join(ROOT, "sentences/lessons")).filter((x) => x.endsWith(".json"))) {
+      for (const s of data(`sentences/lessons/${f}`).sentences as Array<{ zh: string; gl?: string[][] }>) {
+        for (const g of s.gl ?? []) glosses.set(`${g[0]} ${s.zh}`, [...(glosses.get(`${g[0]} ${s.zh}`) ?? []), String(g[2])]);
+      }
+    }
+    const of = (w: string, zh: string) => glosses.get(`${w} ${zh}`)?.[0];
+    expect(of("把", "房间里有一把椅子。")).toMatch(/^cái/);
+    expect(of("把", "请大家五点前把作业交给我。")).toMatch(/^đem/);
+    expect(of("张", "这张机票一千多块钱。")).toBe("tấm");
+  });
   it("the 3.0 index keeps only 3.0 lessons", () => {
     for (const lesson of Object.keys(idx.lessons)) expect(lesson).toMatch(/^hp3-h[1-6]-\d\d$/);
   });
@@ -194,5 +207,57 @@ describe("Thực hành giao tiếp (two-person practice)", () => {
     for (const p of all) for (const f of p.marks.grammar) expect(["就", "在", "不", "也", "了", "都", "一"], `${p.id} ${f}`).not.toContain(f);
     expect(all[12]!.marks.grammar).toContain("的话……就");
     expect(all[13]!.marks.grammar).toContain("被");
+  });
+  type Entry = [string, string, number, string?];
+  const linesOf = (p: Practice) => p.scenes.flatMap((s) => s.lines.flatMap((x) => [x, ...(x.alt ?? [])])) as Array<Line & { dk?: Record<string, string> }>;
+  /** What the card says for the nth `word` of a line: its own key (dk) or the word. */
+  const tap = (lesson: number, zh: string, word: string, nth = 0): Entry => {
+    const p = all[lesson - 1]!;
+    const l = linesOf(p).find((x) => x.zh === zh);
+    expect(l, zh).toBeTruthy();
+    const k = l!.tk.flatMap((t, i) => (t === word ? [i] : []))[nth]!;
+    return p.dict[l!.dk?.[String(k)] ?? word] as Entry;
+  };
+  it("a tapped word shows the reading and meaning of its own line", () => {
+    expect(tap(1, "是的，我来接你。你现在在哪儿？", "接")[1]).toBe("đón");
+    expect(tap(3, "明天就还你。", "还")[0]).toBe("huán");
+    expect(tap(3, "知道了。对了，你借我的书什么时候还？", "还")[1]).toMatch(/^trả lại/);
+    expect(tap(6, "车不是十点半吗？还早呢。", "还")[0]).toBe("hái");
+    expect(tap(18, "时间过得真快！你叔叔总说想你。", "过")[0]).toBe("guò");
+    expect(tap(12, "我就一把伞，借给你雨衣吧。", "把")[1]).toMatch(/^cái/);
+    expect(tap(12, "我就一把伞，借给你雨衣吧。", "就")[1]).toBe("chỉ");
+    expect(tap(10, "能把你的笔记给我看看吗？", "把")[1]).toMatch(/^đem/);
+    expect(tap(9, "下个月学校有运动会，你参加吗？", "下")[1]).toMatch(/^sau/);
+    expect(tap(1, "我没见过她，只看过她的照片。她看上去很年轻，个子很高。", "上去")[1]).toMatch(/^trông/);
+    expect(tap(16, "关于野生动物的。你看，这只小动物一会儿跑，一会儿跳。", "一会儿")[1]).toMatch(/^lúc thì/);
+    expect(tap(18, "从明天起，我每天早上跑步。", "起")[1]).toMatch(/trở đi/);
+    expect(tap(11, "可以。别人发来的邮件，我都要回吗？", "回")[1]).toMatch(/^trả lời/);
+  });
+  it("separable words and verb complements written apart open the whole word", () => {
+    expect(tap(7, "对，朋友说话我听不见。", "见")[1]).toBe("nghe thấy");
+    expect(tap(9, "我们班的男生都比我快，我参加了也得不到好成绩。", "得")[0]).toBe("dédào");
+    expect(tap(9, "每天早上？我起不来。", "起")[0]).toBe("qǐlái");
+  });
+  it("every key a line names is in the dictionary, and a word read two ways in a lesson shows each line's reading", () => {
+    const plain = (s: string) => s.normalize("NFC").toLowerCase().replace(/[\s'’]/g, "");
+    for (const p of all) {
+      for (const l of linesOf(p)) {
+        const aligned = alignHanziPinyin(l.zh, l.py)!;
+        let at = 0;
+        l.tk.forEach((t, k) => {
+          const from = at; at += Array.from(t).filter((c) => /\p{Script=Han}/u.test(c)).length;
+          const key = l.dk?.[String(k)];
+          if (key) expect(p.dict[key], `${p.id} ${l.zh} ${key}`).toBeTruthy();
+          // A word with another reading elsewhere in the lesson (还 hái / huán): the card reads it as this line does.
+          // (A part of a separable word names the whole word: 睡 -> 睡觉.)
+          if ((key ?? t).split("#")[0] !== t || (!(key ?? t).includes("#") && !(`${t}#2` in p.dict))) return;
+          const e = p.dict[key ?? t] as Entry;
+          // 点 in 点儿 is read diǎnr with the 儿 after it: the card says diǎn.
+          const said = [...new Set(Array.from(t).map((_, i) => aligned.map[from + i]!))].map((s) => aligned.sylls[s]!)
+            .map((s) => (s.erhua && !t.endsWith("儿") ? s.text.replace(/r$/i, "") : s.text)).join("");
+          expect(plain(e[0]), `${p.id} ${l.zh} ${t}`).toBe(plain(said));
+        });
+      }
+    }
   });
 });

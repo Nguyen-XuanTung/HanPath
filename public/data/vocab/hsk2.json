@@ -25606,6 +25606,19 @@
             "register": "neutral"
           }
         ]
+      },
+      {
+        "senseId": "v-418-s3",
+        "pos": "动",
+        "viMeaning": "trông, xem ra (看起来: nhận xét qua vẻ ngoài)",
+        "usageContext": "Sau 看, 听 để nói ấn tượng: 看起来很好吃 (trông ngon), 听起来不错 (nghe hay đấy).",
+        "register": "neutral",
+        "collocations": [
+          "看起来",
+          "听起来"
+        ],
+        "commonPhrases": [],
+        "examples": []
       }
     ],
     "simplified": "起来",
@@ -27599,6 +27612,18 @@
             "kind": "extended"
           }
         ]
+      },
+      {
+        "senseId": "v-427-s2",
+        "pos": "动",
+        "viMeaning": "trông, xem ra (看上去: nhận xét qua vẻ ngoài)",
+        "usageContext": "Sau 看 để nói ấn tượng về người, vật: 她看上去很年轻 (cô ấy trông rất trẻ).",
+        "register": "neutral",
+        "collocations": [
+          "看上去"
+        ],
+        "commonPhrases": [],
+        "examples": []
       }
     ],
     "simplified": "上去",
@@ -36925,6 +36950,18 @@
             "register": "spoken"
           }
         ]
+      },
+      {
+        "senseId": "v-471-s3",
+        "pos": "副",
+        "viMeaning": "lúc thì… lúc thì… (一会儿A，一会儿B)",
+        "usageContext": "Hai việc thay nhau diễn ra: 一会儿跑，一会儿跳 (lúc thì chạy, lúc thì nhảy).",
+        "register": "neutral",
+        "collocations": [
+          "一会儿……一会儿……"
+        ],
+        "commonPhrases": [],
+        "examples": []
       }
     ],
     "simplified": "一会儿",

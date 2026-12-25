@@ -19850,6 +19850,20 @@
             "register": "neutral"
           }
         ]
+      },
+      {
+        "senseId": "v-81-s3",
+        "pos": "动",
+        "viMeaning": "trả lời (tin nhắn, thư); gọi lại (điện thoại)",
+        "usageContext": "Đáp lại người đã liên lạc: 回邮件 (trả lời email), 回电话 (gọi lại).",
+        "register": "spoken",
+        "collocations": [
+          "回邮件",
+          "回电话",
+          "回信"
+        ],
+        "commonPhrases": [],
+        "examples": []
       }
     ],
     "simplified": "回",
@@ -42663,6 +42677,21 @@
             "register": "spoken"
           }
         ]
+      },
+      {
+        "senseId": "v-175-s3",
+        "pos": "名",
+        "viMeaning": "trước (lần, tuần, tháng, học kỳ vừa qua)",
+        "usageContext": "Đứng trước 次, 个星期, 个月, 学期: 上次 (lần trước), 上个月 (tháng trước).",
+        "register": "neutral",
+        "collocations": [
+          "上次",
+          "上个星期",
+          "上个月",
+          "上学期"
+        ],
+        "commonPhrases": [],
+        "examples": []
       }
     ],
     "simplified": "上",
@@ -55206,6 +55235,20 @@
             "register": "spoken"
           }
         ]
+      },
+      {
+        "senseId": "v-226-s4",
+        "pos": "名",
+        "viMeaning": "sau, tới (lần, tuần, tháng kế tiếp)",
+        "usageContext": "Đứng trước 次, 个星期, 个月: 下次 (lần sau), 下个月 (tháng sau).",
+        "register": "neutral",
+        "collocations": [
+          "下次",
+          "下个星期",
+          "下个月"
+        ],
+        "commonPhrases": [],
+        "examples": []
       }
     ],
     "simplified": "下",

@@ -32,6 +32,7 @@ import os
 import re
 import subprocess
 import sys
+import unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -57,8 +58,213 @@ BG = co.load("curriculum/v4/background-hsk2.json")
 BRIDGE = {w["id"] for w in BG["words"] if w["tier"] != 1}
 FIRST_USE = BG["textbookFirstUse"]
 ID_OF = {}
+BY_FORM_READING: dict[tuple[str, str], list[dict]] = {}
 for v in [*co.VOCAB, *cl.EXTRA_VOCAB]:
     ID_OF.setdefault((v["simplified"], cl.reading_of(v)), v["id"])
+    BY_FORM_READING.setdefault((v["simplified"], cl.reading_of(v)), []).append(v)
+
+# Which entry and which sense a word has in a line: the rules of chooseHomograph and glossVi in
+# scripts/build-sentence-bank.ts, with the same rule file, content/v4/homographs.txt (entries with the same form and
+# reading: 会 "biết" / "cuộc họp"; senses of one entry: 接 "nghe máy" / "đón"). Keep the two in step.
+HOMOGRAPHS: dict[str, tuple[list[str], bool]] = {}
+SENSE_CUES: dict[str, list[tuple[str, list[str], bool]]] = {}
+for raw in open(os.path.join(cl.ROOT, "content", "v4", "homographs.txt"), encoding="utf-8"):
+    raw = raw.strip()
+    cues_of = lambda t: [c.strip().lower() for c in t.split(";") if c.strip()]
+    if m := re.match(r"^(v-\d+)\s+\S+\s*(\*)?\s*\|\s*(.*)$", raw):
+        HOMOGRAPHS[m[1]] = (cues_of(m[3]), bool(m[2]))
+    if m := re.match(r"^((v-\d+)-s\d+)\s+\S+\s*(\*)?\s*\|\s*(.*)$", raw):
+        SENSE_CUES.setdefault(m[2], []).append((m[1], cues_of(m[4]), bool(m[3])))
+NUM_BEFORE = set("零一二三四五六七八九十百千万两几半多")
+DEM_BEFORE = set("这那哪每某整")
+NUMBER_UNITS = set("百千万亿")
+POS = {v["id"]: v.get("pos", "") for v in [*co.VOCAB, *cl.EXTRA_VOCAB]}
+FORMS: dict[str, list[dict]] = {}
+for v in [*co.VOCAB, *cl.EXTRA_VOCAB]:
+    FORMS.setdefault(v["simplified"], []).append(v)
+is_measure = lambda i: "量" in POS.get(i, "")
+mainly_measure = lambda i: POS.get(i, "").startswith("量")
+only_measure = lambda i: all("量" in x for x in re.split(r"[、,，]", re.sub(r"[（）()]", "", POS.get(i, ""))))
+
+
+def whole(phrase: str, text: str) -> bool:
+    """A Vietnamese phrase found as whole words: "an" is not found in "bạn"."""
+    return re.search(r"(?<![^\W\d_])" + re.escape(phrase) + r"(?![^\W\d_])", text) is not None
+
+
+def cue_hit(i: str, vi: str, taken: str) -> int:
+    cues = HOMOGRAPHS[i][0]
+    for neg in [c for c in cues if c.startswith("-")]:
+        vi = " ".join(vi.split(neg[1:].strip()))
+    return max([len(c) for c in cues if not c.startswith("-") and whole(c, vi) and not whole(c, taken)] or [0])
+
+
+def choose_entry(ids: list[str], zh: str, vi: str, prev: str | None, nxt: str | None, taken: str) -> list[str]:
+    if len(ids) < 2 or not all(i in HOMOGRAPHS for i in ids):
+        return ids
+    c = ids
+    counts_next = nxt is not None and (nxt in NUMBER_UNITS or any(mainly_measure(v["id"]) for v in FORMS.get(nxt, [])))
+    rng = prev == "一" and "一两" in zh
+    measure_ctx = prev is not None and not counts_next and not rng and (
+        prev in NUM_BEFORE or (prev in DEM_BEFORE and not any("数" in POS.get(i, "") for i in c)))
+    if measure_ctx and any(is_measure(i) for i in c):
+        c = [i for i in c if is_measure(i)]
+    if (counts_next or rng) and any(not only_measure(i) for i in c):
+        c = [i for i in c if not only_measure(i)]
+    if len(c) == 1:
+        return c
+    v = unicodedata.normalize("NFC", vi).lower()
+    hits = [cue_hit(i, v, taken) for i in c]
+    if max(hits) > 0 and hits.count(max(hits)) == 1:
+        return [c[hits.index(max(hits))]]
+    preferred = [i for i in c if HOMOGRAPHS[i][1]]
+    if len(preferred) == 1:
+        return preferred
+    if not measure_ctx:
+        rest = [i for i in c if not only_measure(i)]
+        if len(rest) == 1:
+            return rest
+    return []
+
+
+head_of = lambda m: co.short_meaning(m).split(",")[0].strip()
+
+
+def best_cue(cues: list[str], vi: str) -> str:
+    """The longest cue of a sense line found in the Vietnamese, after the -phrases are taken out; "" if none."""
+    for neg in [c for c in cues if c.startswith("-")]:
+        vi = " ".join(vi.split(neg[1:].strip()))
+    return max([c for c in cues if not c.startswith("-") and whole(c, vi)], key=len, default="")
+
+
+def gloss_vi(e: dict, vi: str, counted: bool = False) -> str:
+    """The meaning a line uses: as glossVi, the sense with the longest cue of homographs.txt found in the Vietnamese,
+    else the sense marked *, else another sense whose words the Vietnamese uses and the first one's not."""
+    allsenses = e.get("senses", [])
+    senses = [x.get("viMeaning", "") for x in allsenses if x.get("viMeaning")]
+    if len(senses) < 2:
+        return co.short_meaning(e["viMeaning"])
+    v = unicodedata.normalize("NFC", vi).lower()
+    listed = SENSE_CUES.get(e["id"])
+    if listed:
+        found = [best_cue(cues, v) for _, cues, _ in listed]
+        hits = [len(c) for c in found]
+        top = max(hits)
+        i = hits.index(top) if top > 0 and hits.count(top) == 1 else -1
+        def sense_at(x):  # v-506-s1 is the first sense also where the entry writes its ids another way (s-v506-1)
+            if x is None:
+                return -1
+            n = next((n for n, s in enumerate(allsenses) if s.get("senseId") == x[0]), -1)
+            m = re.search(r"-s(\d+)$", x[0])
+            return n if n >= 0 else int(m[1]) - 1 if m and 0 < int(m[1]) <= len(allsenses) else -1
+        # After a numeral or demonstrative, the measure-word sense, as rule 2 of choose_entry: 一把伞 is "cái", not "đem, lấy".
+        measure = next((n for n, x in enumerate(allsenses) if "量" in (x.get("pos") or "").replace("数量", "")), -1) if counted else -1
+        by_cue = sense_at(listed[i]) if i >= 0 else -1
+        k = measure if measure >= 0 else by_cue if by_cue >= 0 else sense_at(next((x for x in listed if x[2]), None))
+        if k >= 0:
+            meaning, cue = allsenses[k]["viMeaning"], found[i] if by_cue == k else ""
+            if cue and not whole(cue, co.short_meaning(meaning).lower()):  # 就 "chính là; chỉ": the line says "chỉ"
+                later = next((x for x in re.split(r"[;；]", meaning)[1:] if whole(cue, unicodedata.normalize("NFC", x).lower())), None)
+                if later:
+                    return co.short_meaning(later)
+            if k == 0 and head_of(e["viMeaning"]) == head_of(meaning):
+                return co.short_meaning(e["viMeaning"])
+            return co.short_meaning(meaning)
+    phrases = lambda m: [re.sub(r"[\u3400-\u9fff]+|\.+", "", x).strip()
+                         for x in re.split(r"[,;；，()（）/]", unicodedata.normalize("NFC", m).lower())]
+    for ok in (lambda x: " " in x, lambda x: len(x) >= 4):
+        hit = lambda m: any(ok(x) and whole(x, v) for x in phrases(m))
+        if hit(senses[0]) or hit(re.split(r"[;；]", e["viMeaning"])[0]):
+            return co.short_meaning(e["viMeaning"])
+        others = [x for x in senses[1:] if hit(x)]
+        if len(others) > 1:
+            return co.short_meaning(e["viMeaning"])
+        if len(others) == 1:
+            return co.short_meaning(others[0])
+    return co.short_meaning(e["viMeaning"])
+
+
+# Separable words, as the vocabulary itself names them ("睡觉 là động từ ly hợp"), and directional complements.
+def says_separable(v: dict) -> bool:
+    """The entry's own notes call it ly hợp: in the sentence of a mention, the Chinese named is the word itself or
+    none ("Vì là động từ ly hợp"), not another word (帮忙 in the notes of 帮助), and it is no "khác với" contrast."""
+    t = json.dumps(v, ensure_ascii=False)
+    for m in re.finditer(r"ly hợp", t):
+        sentence = re.split(r'[.!?"]\s', t[max(0, m.start() - 120):m.start()])[-1]
+        if re.search(r"khác với|không phải", sentence):
+            continue
+        runs = re.findall(r"[\u3400-\u9fff]+", sentence)
+        if not runs or any(v["simplified"] in r for r in runs):
+            return True
+    return False
+
+
+# Verb + result 见/到 (听见, 得到), opened by 不/得 like a directional complement: 听不见, 得不到.
+RESULTATIVE = {v["simplified"] for v in co.VOCAB if len(v["simplified"]) == 2 and v["simplified"][1] in "见到"
+               and "动" in v.get("pos", "") and any("动" in POS.get(x["id"], "") for x in FORMS.get(v["simplified"][0], []))}
+SEPARABLE = {v["simplified"] for v in [*co.VOCAB, *cl.EXTRA_VOCAB]
+             if len(v["simplified"]) == 2 and "动" in v.get("pos", "") and says_separable(v)} | cl.DIRECTIONAL | RESULTATIVE
+
+
+def split_words(tokens: list[str], known: set[tuple[str, str]]) -> dict[int, str]:
+    """Token positions of a separable word opened up in the line -> that word: 住了几天院, 上了课, 起不来. As the
+    sentence bank: both parts are one-character tokens in one clause, the gap holds 了/过/a number/个/天/次/的 and
+    neither character. A directional complement opens only for 不/得 (起不来) or a short object after a verb (下起雨来),
+    a verb with its result only for 不/得 (听不见)."""
+    words = {w for w, _ in known} & SEPARABLE
+    out = {}
+    for i, a in enumerate(tokens):
+        if len(a) != 1 or not ("\u3400" <= a <= "\u9fff"):
+            continue
+        gap = ""
+        for j in range(i + 1, len(tokens)):
+            b = tokens[j]
+            if not all("\u3400" <= ch <= "\u9fff" for ch in b):
+                break
+            w = a + b
+            if gap and len(b) == 1 and w in words and a not in gap and b not in gap:
+                if w in RESULTATIVE and w not in cl.DIRECTIONAL:
+                    opened = gap in ("不", "得")
+                elif w in cl.DIRECTIONAL:
+                    opened = gap in ("不", "得") or (len(gap) <= 2 and i > 0 and not re.search(r"[了过个的一二两三四五六七八九十几天次是不]", gap))
+                else:
+                    opened = re.search(r"[了过一二两三四五六七八九十几个天次的]", gap) is not None
+                if opened:
+                    out[i], out[j] = w, w
+                    break
+            gap += b
+            if len(gap) > 6:
+                break
+    return out
+
+
+def word_in_line(tokens: list[str], k: int, zh: str, py: str, vi: str, undecided: list[str]):
+    """[pinyin, meaning, HSK level, id] of tokens[k] as the line uses it, or None if it is no dictionary word."""
+    w = tokens[k]
+    start = sum(len(t) for t in tokens[:k])
+    r = co.reading_in_line(w, py)
+    if r is None and w in co.READINGS:  # 的 de and 得 dé in one line: the clause of the word tells
+        zc, pc = re.split(r"[，。！？；：]", zh.rstrip("，。！？；：")), re.split(r"[,.!?;:]\s*", py.strip(" ,.!?;:"))
+        if len(zc) == len(pc):
+            r = co.reading_in_line(w, pc[len(re.split(r"[，。！？；：]", zh[:start])) - 1])
+        if r is None:
+            undecided.append(f"{w}: reading not told in {zh}")
+    cands = BY_FORM_READING.get((w, r), []) if r else []
+    if not cands:
+        return None
+    han = lambda ch: bool(ch) and "\u3400" <= ch <= "\u9fff"
+    prev = zh[start - 1] if start > 0 and han(zh[start - 1]) else None
+    nxt = tokens[k + 1] if k + 1 < len(tokens) and han(tokens[k + 1][:1]) else None
+    taken = " ; ".join(v["viMeaning"] for t in tokens if t != w and len(t) > 1 and w in t for v in FORMS.get(t, []))
+    ids = choose_entry([v["id"] for v in cands], zh, vi, prev, nxt, unicodedata.normalize("NFC", taken).lower())
+    if len(ids) != 1:
+        if len(cands) > 1:
+            undecided.append(f"{w} {r} in {zh}")
+        ids = [min(cands, key=lambda v: v["hskLevel"])["id"]]
+    e = next(v for v in cands if v["id"] == ids[0])
+    counts_next = nxt is not None and (nxt in NUMBER_UNITS or any(mainly_measure(v["id"]) for v in FORMS.get(nxt, [])))
+    counted = prev is not None and (prev in NUM_BEFORE or prev in DEM_BEFORE) and not counts_next
+    return [co.DICT.get(w, r) if len(co.READINGS[w]) == 1 else r, gloss_vi(e, vi, counted), e["hskLevel"], e["id"]]
 
 
 def familiar_at(lid: str) -> set[tuple[str, str]]:
@@ -101,7 +307,7 @@ def compile_block(b, all_texts):
          "provenance": {"author": "HanPath", "official": False, "nativeReview": False,
                         "basis": f"Tình huống và bài luyện HanPath soạn cho bài {lesson['ordinal']} sách 新HSK教程3 (2026), dùng từ và điểm ngữ pháp của bài; không chép hội thoại hay bài tập của sách"},
          "marks": {"words": lesson_words, "grammar": marks}, "dict": {}, "scenes": [], "guides": []}
-    rep = {"errors": [], "warnings": [], "poly": [], "rare": set(), "above": set()}
+    rep = {"errors": [], "warnings": [], "poly": [], "rare": set(), "above": set(), "undecided": []}
     line_target, guide = None, None
 
     def line(zh: str, vi: str, given: str | None, sp: str | None = None, where: str = ""):
@@ -121,16 +327,36 @@ def compile_block(b, all_texts):
             rep["errors"].append(f"{where} no Vietnamese")
         tokens = [w for w, _ in co.segment(zh)]
         out["tk"] = tokens
-        inside = cl.split_parts(zh, known)
-        for w in tokens:
-            if w in co.LEVEL and w not in o["dict"] and w not in inside:
-                r = co.reading_in_line(w, py)
-                if r and (w, r) in co.BY_READING:
-                    lv, meaning = co.BY_READING[(w, r)]
-                    entry = [co.DICT.get(w, r) if len(co.READINGS[w]) == 1 else r, meaning, lv]
-                    if (w, r) in ID_OF:
-                        entry.append(ID_OF[(w, r)])
-                    o["dict"][w] = entry
+        # Each word is looked up in its own line: 接 is "đón" in 我来接你 and "nghe máy" in 接电话. A word with another
+        # reading or meaning than its first one in the lesson gets its own key (接#2), named in the line's dk.
+        opened = split_words(tokens, known)
+        dk, seen_here = {}, {}
+        for k, w in enumerate(tokens):
+            if k in opened:
+                whole_word = opened[k]
+                e = min(FORMS[whole_word], key=lambda v: v["hskLevel"])
+                entry, base = [cl.reading_of(e), gloss_vi(e, vi), e["hskLevel"], e["id"]], whole_word
+            elif w in co.LEVEL:
+                entry, base = word_in_line(tokens, k, zh, py, vi, rep["undecided"]), w
+                if entry is None:
+                    if w in co.READINGS and len(co.READINGS[w]) > 1:  # the card would show another line's reading
+                        rep["errors"].append(f"{where} reading of {w} not told: write the pinyin with ||")
+                    continue
+            else:
+                continue
+            seen_here.setdefault(w, entry)
+            key, n = base, 1
+            while key in o["dict"] and o["dict"][key] != entry:
+                n += 1
+                key = f"{base}#{n}"
+            o["dict"][key] = entry
+            if key != w:
+                dk[str(k)] = key
+        if dk:
+            out["dk"] = dk
+        for g in out.get("gl", []):  # a gloss says what the word means here, like the card
+            if g[0] in seen_here:
+                g[2], g[3] = seen_here[g[0]][1], seen_here[g[0]][2]
         if not given and any(c in co.POLY for c in zh):
             singles = [w for w, p in co.segment(zh) if p == "" and w in co.POLY]
             if singles:
@@ -368,6 +594,8 @@ def main(only):
             failed = True
         for p in rep["poly"]:
             print("  check", p)
+        for u in rep["undecided"]:
+            print("  same reading, entry not decided (lowest level shown):", u)
         if rep["above"]:
             print("  glossed:", " ".join(sorted(rep["above"])))
         if unused:

@@ -9,8 +9,12 @@
 # Format: id form [*] | cue; cue; ...
 # A cue written -phrase is taken out of the Vietnamese before the cues are looked for: 生 in 实习生 is not "sinh"
 # although "thực tập sinh" holds the word.
-# A line whose id names a sense (v-934-s2) chooses the gloss shown under a sentence, for one entry whose senses
-# differ (一直 "thẳng" / "luôn"): the sense with the longest cue found wins, else the sense marked *.
+# A line whose id names a sense (v-934-s2) chooses the gloss shown under a sentence and the meaning of a word tapped in
+# the practice dialogues (scripts/textbook2026/compile_practice.py), for one entry whose senses differ (一直 "thẳng" /
+# "luôn"): the sense with the longest cue found wins, else the sense marked *. A -phrase is taken out first, as above.
+# sK is the K-th sense of the entry where it writes its sense ids another way (s-v376-3). If the cue found names a
+# later part of the sense (就 "chính là; chỉ" and the line says "chỉ"), that part is shown. Before any cue, a word
+# after a numeral or demonstrative, as in rule 2 (一把椅子, 这张), takes its measure-word sense.
 v-10 本 | quyển; cuốn
 v-2040 本 | vốn; vốn dĩ; lẽ ra; bản thân
 v-33 点 * | giờ; chút; ít; điểm; chấm; giọt
@@ -67,3 +71,130 @@ v-4451 料 | ngờ; đoán; liệu trước; dự liệu; lường
 # senses of one entry, for glosses
 v-934-s1 一直 | thẳng; về phía trước
 v-934-s2 一直 * | luôn; mãi; suốt; cứ; vẫn; liên tục; trước nay; trước giờ; hoài
+v-706-s1 接 | nghe máy; nghe điện thoại; bắt máy; nhận
+v-706-s2 接 * | đón
+v-506-s1 把 * | đem; lấy
+v-506-s2 把 | cái ô; chiếc ô; cây dù; chiếc dù; nắm
+v-967-s1 张 * | tờ; tấm; bức
+v-967-s2 张 | há; há miệng; mở miệng
+v-188-s1 是 * | là
+v-188-s2 是 | đúng rồi; đúng vậy; đúng thế; phải rồi; vâng; ừ
+v-271-s1 在 * | ở; tại
+v-271-s3 在 | đang
+v-4-s1 吧 * | nhé; đi; nào
+v-4-s2 吧 | phải không; chắc là; chắc; nhỉ; à; chứ
+v-222-s1 我们 * | chúng tôi; cả nhà mình; lớp mình; trường mình
+v-222-s2 我们 | chúng ta; chúng mình; tụi mình; mình
+v-99-s1 看 * | xem; nhìn; trông
+v-99-s2 看 | đọc
+v-99-s3 看 | thăm; khám
+v-252-s1 要 * | muốn; cần; gọi; lấy
+v-252-s2 要 | phải; sẽ; sắp; -phải không; -có phải; -chẳng phải; -không phải
+v-327-s1 打 * | chơi
+v-327-s2 打 | gọi; bắt xe; gọi xe
+v-327-s3 打 | đánh
+v-82-s1 会 * | biết
+v-82-s2 会 | sẽ; có thể
+v-298-s1 坐 * | ngồi
+v-298-s2 坐 | đi; bắt
+v-81-s1 回 * | về; quay lại; trở về
+v-81-s2 回 | lần; lượt; chuyến
+v-81-s3 回 | trả lời; gọi lại; hồi âm
+v-165-s1 请 * | xin
+v-165-s2 请 | mời; đãi; bao
+v-384-s1 快 * | nhanh; mau
+v-384-s2 快 | sắp; sắp sửa
+v-352-s1 还是 * | hay là
+v-352-s2 还是 | vẫn
+v-376-s1 就 * | thì
+v-376-s2 就 | đã
+v-376-s3 就 | chỉ; chính là; -chỉ cần
+v-136-s1 那 * | kia; đó; ấy
+v-136-s2 那 | vậy thì; thế thì; vậy; thế
+v-513-s1 半天 | nửa ngày
+v-513-s2 半天 * | một lúc lâu; lâu; mãi
+v-539-s1 不见 * | biến mất; không thấy; mất
+v-539-s2 不见 | không gặp
+v-359-s1 画 * | vẽ
+v-359-s2 画 | bức tranh; tranh; bức họa
+v-437-s1 送 * | tặng; biếu; quà
+v-437-s2 送 | tiễn; đưa
+v-437-s3 送 | giao
+v-703-s1 讲 * | kể; nói
+v-703-s2 讲 | giảng; giải thích
+v-458-s1 下来 | xuống đây; đi xuống; xuống dưới
+v-458-s2 下来 * | lại; xuống
+v-418-s1 起来 | dậy; đứng dậy; ngồi dậy; thức dậy
+v-418-s2 起来 * | bắt đầu; lên
+v-418-s3 起来 | trông; nghe có vẻ
+v-429-s1 身体 * | sức khỏe; khỏe
+v-429-s2 身体 | cơ thể; thân thể
+v-1432-s1 客气 | lịch sự; lễ phép; khéo
+v-1432-s2 客气 * | khách sáo; khách khí
+v-422-s1 让 * | để; bảo; cho; khiến
+v-422-s2 让 | nhường
+v-981-s1 中 * | giữa; bên trong; trong
+v-981-s2 中 | trong khi; đang trong
+v-981-s3 中 | trung quốc; tiếng trung
+v-80-s1 后 | phía sau; đằng sau
+v-80-s2 后 * | sau; sau này; sau khi
+v-522-s1 笔记本 * | sổ; sổ tay; vở
+v-522-s2 笔记本 | máy tính xách tay; laptop
+v-233-s1 想 * | muốn; định
+v-233-s2 想 | nhớ
+v-233-s3 想 | nghĩ; thấy; cho rằng
+v-44-s1 对 * | đúng; phải
+v-44-s2 对 | đối với; với
+v-44-s3 对 | hướng về
+v-44-s4 对 | đôi
+v-175-s1 上 * | trên; ở trên
+v-175-s2 上 | lên; đi lên; học đại học; vào tiểu học; vào học
+v-175-s3 上 | trước; lần trước; tuần trước; tháng trước; kỳ trước
+v-347-s1 过 * | qua; sang; băng qua
+v-347-s2 过 | trải qua; trôi qua; trôi; đón; ăn tết; bao lâu nữa
+v-67-s1 还 * | còn; nữa
+v-67-s2 还 | vẫn; chưa
+v-1542-s1 拍 | vỗ
+v-1542-s2 拍 * | chụp; quay
+v-1542-s3 拍 | vợt
+v-285-s1 真 * | thật; quá; thật là
+v-285-s2 真 | thật hay giả; không giả; hàng thật; chân thực
+v-966-s1 站 * | đứng
+v-966-s2 站 | dừng lại; dừng bước
+v-220-s1 问题 | câu hỏi; hỏi gì
+v-220-s2 问题 * | vấn đề; trục trặc
+v-16-s1 菜 | rau; rau củ; món rau; mua thức ăn; đi chợ
+v-16-s2 菜 * | món; đồ ăn; thức ăn
+v-692-s1 记 * | nhớ
+v-692-s2 记 | ghi; ghi lại; ghi chép
+v-683-s1 会 * | họp
+v-683-s2 会 | hiệp hội; đại hội
+v-226-s1 下 * | dưới
+v-226-s2 下 | xuống; tan; rơi
+v-226-s3 下 | lần; một chút
+v-226-s4 下 | sau; tới; lần sau; tuần sau; tháng sau
+v-427-s1 上去 * | đi lên; lên
+v-427-s2 上去 | trông
+v-471-s1 一会儿 * | một lúc; một lát; một chốc
+v-471-s2 一会儿 | lát nữa; chốc nữa
+v-471-s3 一会儿 | lúc thì
+v-801-s1 起 * | dậy; đứng lên
+v-801-s2 起 | vụ
+v-801-s3 起 | trở đi; bắt đầu từ
+v-91-s1 叫 * | tên
+v-91-s2 叫 | gọi; kêu; rủ
+v-91-s3 叫 | bị
+v-844-s1 刷 * | quẹt
+v-844-s2 刷 | chải; đánh răng
+v-652-s1 关 * | đóng; khép
+v-652-s2 关 | tắt; khóa
+v-460-s1 下去 * | đi xuống; xuống
+v-460-s2 下去 | tiếp tục; cứ
+v-544-s1 才 * | mới; -mới chỉ
+v-544-s2 才 | mới chỉ; chỉ mới; -chỉ có; -chỉ cần
+v-705-s1 脚 * | bàn chân; chân
+v-705-s2 脚 | chân núi; chân bàn; chân ghế; đế
+v-619-s1 方便 * | tiện lợi; thuận tiện; tiện
+v-619-s2 方便 | có tiện; tiện không; không tiện
+v-102-s1 可以 * | có thể; được phép; được không
+v-102-s2 可以 | cũng được; là được; tạm được; khá ổn; không tệ

@@ -3,8 +3,10 @@
 - public/data/vocab/extra.json: entries outside the HSK 1-6 lists (服务台, 哈哈, 充电宝, and 联欢 from levels 7-9).
   IDs follow the syllabus number where there is one (联欢 is 7974 in the 2025 syllabus); the others use 11001+, past the
   11,000 numbered syllabus words, so they can never meet a syllabus word.
-- Two senses the lessons use: 开 "kê (thuốc)" (v-97-s4) and 错 "lỗi" as a noun (v-326-s3), in hsk1/hsk2.json and
-  hsk-all.json.
+- Senses the lessons and their practice dialogues use: 开 "kê (thuốc)" (v-97-s4), 错 "lỗi" as a noun (v-326-s3),
+  上/下 "trước"/"sau" before 次, 个星期, 个月 (v-175-s3, v-226-s4), 回 "trả lời, gọi lại" (v-81-s3), and the meanings
+  of three points the book teaches: 看起来/看上去 (v-418-s3, v-427-s2), 一会儿……一会儿…… (v-471-s3) and 从……起
+  (v-801-s3). In hsk1/hsk2/hsk3.json and hsk-all.json.
 
 Idempotent: a second run changes nothing. Each file keeps its JSON layout.
 Run: python scripts/textbook2026/add_words.py
@@ -105,6 +107,28 @@ SENSES = {
               "collocations": ["我的错", "谁的错"], "commonPhrases": ["这不是你的错"],
               "examples": [{"id": "ex-326-s3-1", "zh": "这不是你的错。", "pinyin": "Zhè bú shì nǐ de cuò.",
                             "vi": "Đây không phải lỗi của bạn.", "level": 3, "register": "spoken"}]},
+    "v-175": {"senseId": "v-175-s3", "pos": "名", "viMeaning": "trước (lần, tuần, tháng, học kỳ vừa qua)",
+              "usageContext": "Đứng trước 次, 个星期, 个月, 学期: 上次 (lần trước), 上个月 (tháng trước).",
+              "register": "neutral", "collocations": ["上次", "上个星期", "上个月", "上学期"], "commonPhrases": [],
+              "examples": []},
+    "v-226": {"senseId": "v-226-s4", "pos": "名", "viMeaning": "sau, tới (lần, tuần, tháng kế tiếp)",
+              "usageContext": "Đứng trước 次, 个星期, 个月: 下次 (lần sau), 下个月 (tháng sau).",
+              "register": "neutral", "collocations": ["下次", "下个星期", "下个月"], "commonPhrases": [], "examples": []},
+    "v-81": {"senseId": "v-81-s3", "pos": "动", "viMeaning": "trả lời (tin nhắn, thư); gọi lại (điện thoại)",
+             "usageContext": "Đáp lại người đã liên lạc: 回邮件 (trả lời email), 回电话 (gọi lại).",
+             "register": "spoken", "collocations": ["回邮件", "回电话", "回信"], "commonPhrases": [], "examples": []},
+    "v-418": {"senseId": "v-418-s3", "pos": "动", "viMeaning": "trông, xem ra (看起来: nhận xét qua vẻ ngoài)",
+              "usageContext": "Sau 看, 听 để nói ấn tượng: 看起来很好吃 (trông ngon), 听起来不错 (nghe hay đấy).",
+              "register": "neutral", "collocations": ["看起来", "听起来"], "commonPhrases": [], "examples": []},
+    "v-427": {"senseId": "v-427-s2", "pos": "动", "viMeaning": "trông, xem ra (看上去: nhận xét qua vẻ ngoài)",
+              "usageContext": "Sau 看 để nói ấn tượng về người, vật: 她看上去很年轻 (cô ấy trông rất trẻ).",
+              "register": "neutral", "collocations": ["看上去"], "commonPhrases": [], "examples": []},
+    "v-471": {"senseId": "v-471-s3", "pos": "副", "viMeaning": "lúc thì… lúc thì… (一会儿A，一会儿B)",
+              "usageContext": "Hai việc thay nhau diễn ra: 一会儿跑，一会儿跳 (lúc thì chạy, lúc thì nhảy).",
+              "register": "neutral", "collocations": ["一会儿……一会儿……"], "commonPhrases": [], "examples": []},
+    "v-801": {"senseId": "v-801-s3", "pos": "动", "viMeaning": "trở đi, bắt đầu từ (从……起)",
+              "usageContext": "Sau mốc thời gian trong 从……起: 从明天起 (từ mai trở đi).",
+              "register": "neutral", "collocations": ["从……起", "从今天起"], "commonPhrases": [], "examples": []},
 }
 # An earlier run also appended the new sense to viMeaning; the summary stays as it was (the visual cards and
 # glosses use it), and the taught sense is shown from senses[] on the lesson's word page. Removed if present.
@@ -148,5 +172,5 @@ if old != body:
     with open(extra_path, "w", encoding="utf-8", newline="\n") as fh:
         fh.write(body)
 print("extra.json", "written" if old != body else "unchanged", len(EXTRA), "entries")
-for f in ("hsk1.json", "hsk2.json", "hsk-all.json"):
+for f in ("hsk1.json", "hsk2.json", "hsk3.json", "hsk-all.json"):
     print(f, "senses added:", patch(f))

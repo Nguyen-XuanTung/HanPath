@@ -80,3 +80,14 @@ test("Thực hành giao tiếp: speak one role with a classmate, the turn count 
   await expect(guide.getByText("Vì sao nói như vậy.")).toBeVisible();
   await expect(guide.getByText("Lượt của bạn: tự nói câu trả lời.")).toHaveCount(0);
 });
+
+test("Thực hành giao tiếp: a tapped word means what it means in its own line", async ({ page }) => {
+  await page.goto("/lessons/nhsk2026-h3-01");
+  await page.locator(".hp-chapter-toc button").nth(4).click();
+  const turn = page.locator(".hp-pair-turn").filter({ hasText: "是的，我来接你。" }).first();
+  await turn.locator("button.hp-pair-tok", { hasText: /^接$/ }).click();
+  const card = turn.locator(".hp-pair-peek");
+  await expect(card).toContainText("jiē");
+  await expect(card).toContainText("đón");
+  await expect(card).not.toContainText("nghe");
+});

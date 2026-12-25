@@ -43,15 +43,22 @@ function grammarMarks(zh: string, forms: string[]) {
 
 interface Look { practice: LessonPractice; words: Set<string>; onPeek: (w: string) => void }
 
+/** The dictionary key of the k-th word of a line: the word itself, or the key the line names for it (接#2 where 接
+ * means "nghe máy", 睡觉 for 睡 in 睡了十个小时觉). */
+const keyOf = (line: PracticeLine, k: number) => line.dk?.[String(k)] ?? line.tk[k]!;
+/** The word a key stands for: 接#2 is 接. */
+const wordOf = (key: string) => key.split("#")[0]!;
+
 /** A line in Chinese: dictionary words open a small card in place; lesson words and grammar forms are lightly marked. */
 function LineZh({ line, look }: { line: PracticeLine; look: Look }) {
   const marks = grammarMarks(line.zh, look.practice.marks.grammar);
   let pos = 0;
   const parts = line.tk.map((t, k) => {
     const from = pos; pos += t.length;
-    const cls = (look.words.has(t) ? " is-word" : "") + (marks.slice(from, pos).some(Boolean) ? " is-gram" : "");
-    return look.practice.dict[t]
-      ? <button key={k} type="button" className={"hp-pair-tok" + cls} onClick={() => look.onPeek(t)}>{t}</button>
+    const key = keyOf(line, k);
+    const cls = (look.words.has(t) || look.words.has(wordOf(key)) ? " is-word" : "") + (marks.slice(from, pos).some(Boolean) ? " is-gram" : "");
+    return look.practice.dict[key]
+      ? <button key={k} type="button" className={"hp-pair-tok" + cls} onClick={() => look.onPeek(key)}>{t}</button>
       : <span key={k} className={cls.trim() || undefined}>{t}</span>;
   });
   // Punctuation stays with the word before it: the word buttons are boxes, so a line could otherwise start with "，".
@@ -64,11 +71,12 @@ function Peek({ w, practice, onClose }: { w: string; practice: LessonPractice; o
   const e = practice.dict[w];
   if (!e) return null;
   const [py, vi, level, id] = e;
+  const word = wordOf(w);
   return <div className="hp-pair-peek" role="status">
-    <p><b lang="zh-Hans" className="hp-pair-peek-w">{w}</b> <span>{py}</span> <small>HSK {level}</small></p>
+    <p><b lang="zh-Hans" className="hp-pair-peek-w">{word}</b> <span>{py}</span> <small>HSK {level}</small></p>
     <p>{vi}</p>
     <p className="hp-row">
-      <button type="button" className="hp-icon-btn" aria-label={"Nghe " + w} onClick={() => speakOnce(w, 0.8)}><Volume2 size={17} aria-hidden="true" /></button>
+      <button type="button" className="hp-icon-btn" aria-label={"Nghe " + word} onClick={() => speakOnce(word, 0.8)}><Volume2 size={17} aria-hidden="true" /></button>
       {id && <Link className="hp-link" to={"/word/" + id}>Mở trang từ</Link>}
       <button type="button" className="hp-icon-btn" aria-label="Đóng" onClick={onClose}><X size={17} aria-hidden="true" /></button>
     </p>
@@ -111,13 +119,14 @@ function Bubble({ line, scene, view, look, rate, active, mine, peek, onPeek, chi
 /** The learner's turn in role practice: hidden until they ask for a hint or the line. */
 function MyTurn({ line, look, onDone }: { line: PracticeLine; look: Look; onDone: () => void }) {
   const [hint, setHint] = useState(false);
-  const keys = line.tk.filter((t) => look.words.has(t) || (look.practice.dict[t]?.[2] ?? 0) >= 3);
+  const keys = [...new Set(line.tk.map((_, k) => keyOf(line, k)))]
+    .filter((key) => look.practice.dict[key] && (look.words.has(wordOf(key)) || look.practice.dict[key]![2] >= 3));
   return <li className={"hp-pair-turn is-" + (line.sp ?? "A") + " is-mine"}>
     <div className="hp-pair-bubble">
       <p className="hp-pair-who"><span className="hp-pair-badge" aria-hidden="true">{line.sp}</span>Đến lượt bạn{line.fn && <span className="hp-pair-fn">{FN_LABEL[line.fn]}</span>}</p>
       <p className="hp-muted">Nói câu của bạn thành tiếng, rồi bấm “Nói xong” để xem câu mẫu và đi tiếp.</p>
       {hint && <div className="hp-pair-hint" role="status"><p>Ý cần nói: {line.vi}</p>
-        {keys.length > 0 && <p className="hp-chips">{keys.map((k) => <span key={k} className="hp-chip is-static"><span lang="zh-Hans">{k}</span> {look.practice.dict[k]?.[0]}</span>)}</p>}</div>}
+        {keys.length > 0 && <p className="hp-chips">{keys.map((k) => <span key={k} className="hp-chip is-static"><span lang="zh-Hans">{wordOf(k)}</span> {look.practice.dict[k]?.[0]}</span>)}</p>}</div>}
       <div className="hp-row">
         {!hint && <button type="button" className="hp-btn-ghost" onClick={() => setHint(true)}><Lightbulb size={16} aria-hidden="true" /> Gợi ý</button>}
         <button type="button" className="hp-btn" onClick={onDone}>Nói xong</button>

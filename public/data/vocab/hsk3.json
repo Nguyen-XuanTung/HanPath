@@ -64715,6 +64715,19 @@
             "register": "written"
           }
         ]
+      },
+      {
+        "senseId": "v-801-s3",
+        "pos": "动",
+        "viMeaning": "trở đi, bắt đầu từ (从……起)",
+        "usageContext": "Sau mốc thời gian trong 从……起: 从明天起 (từ mai trở đi).",
+        "register": "neutral",
+        "collocations": [
+          "从……起",
+          "从今天起"
+        ],
+        "commonPhrases": [],
+        "examples": []
       }
     ],
     "simplified": "起",

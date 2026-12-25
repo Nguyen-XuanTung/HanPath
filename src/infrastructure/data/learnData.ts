@@ -189,7 +189,9 @@ export async function loadWordSentences(vocabId: string, _level?: HskLevel, less
 const loadTextbookOverlayIndex = cached(() => json<{ lessons: string[] }>("/data/curriculum/textbook-2026/lessons/index.json"));
 /** "Thực hành giao tiếp" of a 新HSK教程3 lesson (scripts/textbook2026/compile_practice.py): dialogues for two people and exercise guides. */
 export type PracticeFn = "open" | "ask" | "answer" | "close";
-export interface PracticeLine extends LessonOverlayLine { sp?: "A" | "B"; fn?: PracticeFn; tk: string[]; alt?: PracticeLine[] }
+/** tk: the line's words. dk: index of a word -> its key in dict where that is not the word itself, for a word with another
+ * reading or meaning here than in its first line (接#2 "nghe máy"), or one part of a separable word (睡 -> 睡觉). */
+export interface PracticeLine extends LessonOverlayLine { sp?: "A" | "B"; fn?: PracticeFn; tk: string[]; dk?: Record<string, string>; alt?: PracticeLine[] }
 export interface PracticeScene { titleVi: string; contextVi: string; roles: { A: string; B: string }; lines: PracticeLine[]; unfamiliar: number }
 export type PracticeGuideType = "pair" | "picture" | "qa" | "complete" | "fill" | "order" | "read" | "retell" | "grammar";
 export interface PracticeGuide {
@@ -198,7 +200,7 @@ export interface PracticeGuide {
 }
 export interface LessonPractice {
   id: string; marks: { words: string[]; grammar: string[] };
-  /** word -> [pinyin, short meaning, HSK level, vocab id?] for every dictionary word of the lines */
+  /** key -> [pinyin, meaning in the line, HSK level, vocab id?] for every dictionary word of the lines (see PracticeLine.dk) */
   dict: Record<string, [string, string, number, string?]>;
   scenes: PracticeScene[]; guides: PracticeGuide[];
 }

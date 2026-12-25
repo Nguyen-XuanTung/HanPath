@@ -15,7 +15,7 @@
   "shardBytes": {
     "count": 95,
     "max": 288959,
-    "total": 11147296
+    "total": 11146712
   },
   "excluded": [
     "readings.json (templated)",
@@ -26,8 +26,8 @@
   "pinyinConvention": "tone marks; 一/不 written with spoken tone when text and pinyin align",
   "words": 5400,
   "ownSentences": 18546,
-  "addedSentences": 20677,
-  "sentenceRows": 35500,
+  "addedSentences": 20676,
+  "sentenceRows": 35499,
   "droppedNameSwaps": 15,
   "perWord": {
     "min": 3,
@@ -46,7 +46,7 @@
   },
   "hsk3to6": {
     "words": 4900,
-    "sentenceRefs": 34757,
+    "sentenceRefs": 34756,
     "basicShare": 0.812,
     "wordsWithoutBasic": 0,
     "wordsWithFewerThan3Basic": 0
