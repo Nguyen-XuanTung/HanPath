@@ -1127,7 +1127,8 @@ const slim: Raw[] = [];
 for (const h of read("hanzi/hsk-all.json") as Raw[]) {
   const verified = h.etymologyConfidence === "verified_source";
   slim.push({
-    c: h.char, py: h.pinyin, hv: h.hanViet ?? null, vi: h.viMeaning ?? "", d: h.decomposition ?? "", st: h.structureType ?? "",
+    // pinyin is a list in hsk-all.json (长 cháng, zhǎng); the word page shows one string.
+    c: h.char, py: ([] as unknown[]).concat(h.pinyin ?? []).filter(Boolean).join(", "), hv: h.hanViet ?? null, vi: h.viMeaning ?? "", d: h.decomposition ?? "", st: h.structureType ?? "",
     r: h.radical ?? "", rv: h.radicalMeaningVi ?? "", n: h.strokeCount ?? null,
     // Meaning and sound components are shown only when the data marks the analysis as sourced.
     sem: verified && h.etymologyType === "pictophonetic" ? h.semanticComponent ?? null : null,

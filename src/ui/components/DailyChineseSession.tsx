@@ -65,7 +65,7 @@ async function lessonDatasets(focus: FocusLesson, cards: FSRSCardState[], level:
   const chars = [...new Set(focus.newIds.flatMap((id) => byId.get(id)?.componentChars ?? []))];
   const slim = chars.length ? await loadHanziSlim(chars).catch(() => new Map()) : new Map();
   const hanzis = [...slim.values()].filter((h) => h.r && h.n).map((h) => ({
-    char: h.c, pinyin: [h.py], radical: h.r, strokeCount: h.n as number, viMeaning: h.vi || h.c, recognitionLevel: level
+    char: h.c, pinyin: h.py.split(", "), radical: h.r, strokeCount: h.n as number, viMeaning: h.vi || h.c, recognitionLevel: level
   }));
   return { topics: [], vocabs, hanzis, grammars: [], lessons: [], conversations: [], readings: [], writings: [], speakings: [] };
 }
