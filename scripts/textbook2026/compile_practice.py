@@ -218,7 +218,7 @@ def compile_block(b, all_texts):
             rep["errors"].append(f"scene {k}: mark one opening (mở) and one closing (kết) turn")
         unfamiliar = {g[0] for l in s["lines"] for g in l.get("gl", [])}
         chars = sum(len(re.sub(r"[^\u3400-\u9fff]", "", l["zh"])) for l in s["lines"]) / max(1, n)
-        used = {w for w in lesson_words if any(w in l["tk"] for l in s["lines"])}
+        used = {w for w in lesson_words if any(w in t for l in s["lines"] for t in l["tk"])}
         if len(used) < 3:
             rep["errors"].append(f"scene {k} uses {len(used)} words of the lesson (3+ wanted)")
         s["unfamiliar"] = len(unfamiliar)
@@ -251,7 +251,9 @@ def compile_block(b, all_texts):
         rep["errors"].append(f"{len(o['guides'])} guides (2+ wanted)")
     all_text = " ".join(texts)
     tokens = {w for s in o["scenes"] for l in s["lines"] for w in l["tk"]}
-    unused = [w for w in lesson_words if w not in tokens]
+    # A lesson word inside a longer token counts (服务 in 服务员, 尝 in 尝尝); those tokens are marked too.
+    unused = [w for w in lesson_words if not any(w in t for t in tokens)]
+    o["marks"]["words"] = sorted({t for t in tokens if t in lesson_words or (len(t) > 1 and any(w in t and (len(w) > 1 or t == w * 2) for w in lesson_words))})
     points_used = [p["n"] for p in lesson["book"]["points"] if any(k in all_text for k in point_keys(p["nameZh"]))]
     return o, rep, unused, points_used, diff
 

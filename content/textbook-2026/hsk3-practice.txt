@@ -93,3 +93,426 @@ model: 外面好像有谁在叫你。 | Bên ngoài hình như có ai đang gọ
 why: Trong câu kể, 哪儿, 什么, 谁 chỉ nơi, vật, người không xác định, giống "đâu đó, gì đó, ai đó". Câu thứ hai vẫn là câu hỏi nhưng 吗 hỏi "có muốn hay không", còn 什么 chỉ "thứ gì đó".
 also: 我们找个地方吃点儿东西吧。 | Mình tìm chỗ nào đó ăn chút gì đi. | Không dùng từ để hỏi vẫn nói được ý "chỗ nào đó".
 mistake: 我想买东西什么。 | 我想买点儿什么。 | Tôi muốn mua chút gì đó. | 什么 đứng ở chỗ tân ngữ hoặc trước danh từ, không đặt sau danh từ như "đồ gì đó" trong tiếng Việt.
+
+=== nhsk2026-h3-02
+scene: Xin thêm bát đũa | Ở quán ăn, bàn bạn thiếu bát, đũa và thìa. Bạn gọi phục vụ, rồi gọi thêm đồ uống. | khách | phục vụ
+A: 服务员，你好！请再给我们一张菜单。 | Phục vụ ơi! Cho chúng tôi thêm một tờ thực đơn. | mở
+B: 好的，给您。请问还有什么事？ | Vâng, gửi anh. Anh còn cần gì nữa không ạ?
+A: 我们这儿少一个碗，还少两双筷子。 | Bàn chúng tôi thiếu một cái bát, còn thiếu hai đôi đũa.
+B: 好的，我马上给你们拿。 | Vâng, tôi lấy ngay cho anh.
+A: 也请给我们两个勺子。 | Cho chúng tôi thêm hai cái thìa nữa.
+B: 两个勺子，是吗？ | Hai cái thìa phải không ạ? | hỏi lại
+A: 是的。我们又饿又渴，有什么饮料？ | Đúng rồi. Chúng tôi vừa đói vừa khát, có đồ uống gì?
+~ 有没有不太甜的饮料？ | Có đồ uống nào không ngọt lắm không?
+B: 有茶、咖啡，还有牛奶。 | Có trà, cà phê, còn có sữa.
+A: 来两杯茶吧，我只喝茶。 | Cho hai cốc trà nhé, tôi chỉ uống trà thôi.
+B: 好，我记一下：两杯茶。马上就来。 | Vâng, tôi ghi lại: hai cốc trà. Có ngay ạ. | kết
+
+scene: Mời bạn đến nhà ăn cơm | Bạn mời một người bạn đến nhà ăn tối. Chủ nhà mời khách ăn tự nhiên; khách khen món ăn và hỏi cách nấu. | chủ nhà | khách
+A: 快进来，菜都做好了。 | Vào đi, đồ ăn nấu xong cả rồi. | mở
+B: 这么多菜！你太客气了。 | Nhiều món thế! Bạn khách sáo quá.
+A: 别客气，你想吃什么就吃什么。 | Đừng khách sáo, bạn muốn ăn gì thì ăn nấy.
+B: 这个鸡看起来很好吃，我用筷子尝尝。 | Món gà này trông ngon quá, để mình gắp nếm thử.
+A: 怎么样？ | Thế nào? | hỏi lại
+B: 又好吃又好看！你是怎么做的？ | Vừa ngon vừa đẹp mắt! Bạn nấu thế nào vậy?
+A: 很简单，是我妈妈教我的。 | Đơn giản lắm, mẹ mình dạy mình đấy.
+B: 你能告诉我怎么做吗？我回家也做。 | Bạn chỉ mình cách nấu được không? Về nhà mình cũng nấu.
+A: 没问题。来，再吃一点儿。 | Không vấn đề gì. Nào, ăn thêm chút nữa đi.
+B: 不用了，我已经吃了很多了。 | Thôi, mình ăn nhiều lắm rồi.
+A: 那喝点儿饮料吧，什么饮料都有。 | Vậy uống chút gì đi, đồ uống gì cũng có.
+~ 那吃块蛋糕吧，就一点儿。 | Vậy ăn miếng bánh nhé, một chút thôi.
+B: 好，谢谢你这么热情！ | Được, cảm ơn bạn nhiệt tình thế! | kết
+
+scene: Chọn bánh sinh nhật | Hai bạn đi mua bánh sinh nhật cho Tiểu Nguyệt. Một người muốn chọn kỹ, người kia thấy cái nào cũng được. | bạn muốn chọn kỹ | bạn thấy cái nào cũng được
+A: 明天是小月的生日，我们给她买个蛋糕吧。 | Mai là sinh nhật Tiểu Nguyệt, mình mua cho bạn ấy cái bánh đi. | mở
+B: 好啊。你看，这儿的蛋糕哪个都很好看。 | Ừ. Bạn xem, bánh ở đây cái nào cũng đẹp.
+A: 你说选哪个？ | Bạn bảo chọn cái nào? | hỏi lại
+B: 我觉得哪个都可以，你选吧。 | Mình thấy cái nào cũng được, bạn chọn đi.
+A: 小月喜欢水果，这个上面有很多水果。 | Tiểu Nguyệt thích hoa quả, cái này bên trên có nhiều hoa quả.
+B: 那就买这个，又好看又好吃。 | Vậy mua cái này, vừa đẹp vừa ngon.
+A: 这个有点儿小，我们有八个人。 | Cái này hơi nhỏ, chúng mình có tám người.
+B: 我去问问有没有大一点儿的。 | Để mình đi hỏi xem có cái to hơn không.
+A: 好，我在这儿等你。 | Ừ, mình đợi ở đây.
+B: 有大的，下午五点来拿就可以。 | Có cái to, năm giờ chiều đến lấy là được. | kết
+
+scene: Gặp lại bạn cũ | Đi trên đường, bạn gặp lại một người bạn lâu ngày không gặp và rủ đi ăn. | người rủ đi ăn | bạn cũ
+A: 小王？好久不见！ | Tiểu Vương à? Lâu lắm không gặp! | mở
+B: 是你啊！好久不见，你怎么样？ | Là bạn à! Lâu lắm không gặp, bạn thế nào?
+A: 很好。你呢？工作忙吗？ | Tốt lắm. Còn bạn? Công việc bận không? | hỏi lại
+B: 有点儿忙，每天都点外卖，有时候吃方便面。 | Hơi bận, ngày nào cũng gọi đồ ăn ngoài, có hôm ăn mì ăn liền.
+A: 外卖很方便，但是不能经常吃。走，我们去吃饭吧，你想吃什么就点什么。 | Mì ăn liền không nên ăn thường xuyên. Đi, mình đi ăn đi, bạn muốn ăn gì thì gọi nấy.
+B: 你还是这么热情！吃什么都可以。 | Bạn vẫn nhiệt tình như vậy! Ăn gì cũng được.
+A: 前面有一家饭店，菜又便宜又好吃，服务也很好。 | Phía trước có một nhà hàng, món ăn vừa rẻ vừa ngon, phục vụ cũng tốt.
+B: 好啊。这次我请你吧。 | Được đấy. Lần này để mình mời nhé.
+A: 不用，今天我来。 | Không cần, hôm nay để mình.
+B: 那下次我请你。 | Vậy lần sau mình mời bạn. | kết
+
+guide: pair | Đóng vai: gọi món và nhờ phục vụ | A gọi món cho hai người: muốn ăn gì, uống gì, thiếu đồ gì thì xin thêm. B là phục vụ: đưa thực đơn, hỏi lại cho chắc, mang đồ ra.
+use: 服务员, 菜单, 又……又……, 饮料, 双, 碗, 勺子, 马上
+step: Gọi phục vụ và nói việc ngay: 服务员，请给我们菜单。
+step: Gọi món kèm số lượng và lượng từ: 一碗面条, 两杯茶, 一双筷子.
+step: B nhắc lại để chắc chắn: 两杯茶，是吗？
+step: Kết thúc: 好的，马上就来。 hoặc khách nói 谢谢.
+model: @1
+why: Ở quán, câu ngắn có số lượng và lượng từ là đủ rõ. Phục vụ nhắc lại món vừa nghe để tránh mang nhầm, đó là cách hỏi lại tự nhiên nhất. 来两杯茶 (cho hai cốc trà) là cách gọi món rất thường gặp khi nói.
+also: 我们要一个鸡，再要两碗米饭。 | Chúng tôi lấy một món gà, thêm hai bát cơm. | 要 dùng được cho mọi món; 再 nối món thứ hai.
+mistake: 请给我一个筷子。 | 请给我一双筷子。 | Cho tôi một đôi đũa. | Đũa đi theo đôi nên dùng 双; một chiếc đũa mới là 一根筷子, ít khi cần nói.
+
+guide: grammar | Mời người khác tự chọn: 想吃什么就点什么 | Nói ba câu mời người khác tự chọn theo ý mình: chọn món, chọn nơi đi, chọn thời gian. Từ để hỏi xuất hiện hai lần, ở cả hai vế.
+use: 什么……就……什么, 哪儿……就……哪儿, 什么时候……就……什么时候
+step: Vế đầu: 想/喜欢 + động từ + từ để hỏi (想吃什么).
+step: Vế sau: 就 + động từ + đúng từ để hỏi đó (就点什么).
+step: Đọc liền hai vế, không ngắt như hai câu hỏi.
+model: 你想吃什么就点什么。 | Bạn muốn ăn gì thì gọi nấy.
+model: 你想去哪儿就去哪儿。 | Bạn muốn đi đâu thì đi đó.
+model: 你什么时候有时间就什么时候来。 | Lúc nào bạn rảnh thì lúc đó đến.
+why: Từ để hỏi ở vế đầu và vế sau chỉ cùng một thứ, giống "gì thì nấy, đâu thì đó" trong tiếng Việt. Câu này dùng để mời và cho người nghe tự quyết nên nghe thân thiện.
+also: 谁想去谁就去。 | Ai muốn đi thì người đó đi. | Với 谁, chủ ngữ của vế sau cũng là 谁.
+mistake: 你想吃什么就点。 | 你想吃什么就点什么。 | Bạn muốn ăn gì thì gọi nấy. | Vế sau phải lặp lại từ để hỏi; thiếu 什么 thì câu chưa trọn.
+
+guide: complete | Hoàn thành hội thoại: trả lời bằng 又……又…… và 都 | Che các câu của B, đọc câu của A rồi tự nói câu trả lời của B. Mỗi câu của B dùng 又……又…… hoặc từ để hỏi + 都.
+use: 又……又……, 什么都, 哪个都
+step: Đọc câu của A, xem A hỏi gì: chọn món, khen món, hay so hai cách.
+step: Chọn khung: hai đặc điểm thì 又……又……; "cái nào cũng" thì 哪个都, "gì cũng" thì 什么都.
+step: Nói xong mới mở bài mẫu để so.
+model: A: 你想喝什么？ | Bạn muốn uống gì?
+model: B: 什么都可以，你选吧。 | Gì cũng được, bạn chọn đi.
+model: A: 这家店的蛋糕怎么样？ | Bánh của tiệm này thế nào?
+model: B: 又便宜又好吃。 | Vừa rẻ vừa ngon.
+model: A: 我们点外卖还是出去吃？ | Mình gọi đồ ăn về hay ra ngoài ăn?
+model: B: 点外卖吧，又方便又快。 | Gọi đồ ăn về đi, vừa tiện vừa nhanh.
+why: 又……又…… nối hai đặc điểm cùng chiều (đều tốt hoặc đều xấu). 什么都可以 là cách trả lời lịch sự khi để người kia chọn.
+also: 哪个都好吃。 | Cái nào cũng ngon. | Dùng khi đang nhìn mấy món cụ thể.
+mistake: 这个蛋糕又好吃又贵。 | 这个蛋糕又好吃又便宜。 | Cái bánh này vừa ngon vừa rẻ. | Hai đặc điểm sau 又……又…… phải cùng chiều; ngon mà đắt là hai chiều ngược, nên nói 好吃是好吃，就是有点儿贵.
+
+=== nhsk2026-h3-03
+scene: Đi xem phòng thuê | Bạn đến xem một căn hộ cho thuê. Bạn hỏi chủ nhà về tầng, đồ dùng trong nhà và khu chung cư. | người đi thuê nhà | chủ nhà
+A: 你好，我是来看房子的。 | Chào chị, em đến xem nhà. | mở
+B: 你好，请进。你要换房子吗？ | Chào em, mời vào. Em muốn đổi nhà à?
+A: 是的，我听说这个小区挺好的，想下个月搬家。 | Vâng, em nghe nói khu này khá tốt, định tháng sau chuyển nhà.
+B: 这个房子在五层，你看看。 | Căn này ở tầng năm, em xem đi.
+A: 房子挺大的。有空调吗？ | Căn nhà khá rộng. Có điều hòa không ạ?
+B: 有，冰箱和洗衣机也都有。 | Có, tủ lạnh và máy giặt cũng có đủ.
+A: 卫生间在哪儿？ | Nhà vệ sinh ở đâu ạ?
+B: 在那边，挺大的。 | Ở bên kia, khá rộng.
+A: 小区的环境怎么样？ | Môi trường trong khu thế nào ạ? | hỏi lại
+B: 挺好的，楼下有一个花园。 | Khá tốt, dưới nhà có một vườn hoa.
+A: 好，我想想，明天给你打电话。 | Vâng, em suy nghĩ đã, mai em gọi lại cho chị. | kết
+
+scene: Đèn nhà vệ sinh bị hỏng | Đèn nhà vệ sinh không sáng nữa, điều hòa cũng có vấn đề. Bạn gọi điện cho chủ nhà nhờ sửa. | người thuê nhà | chủ nhà
+A: 喂，王阿姨，我是五层的小李。 | Alô, cô Vương ơi, cháu là Tiểu Lý ở tầng năm. | mở
+B: 小李，有什么事吗？ | Tiểu Lý à, có chuyện gì thế?
+A: 卫生间的灯坏了，空调也不太好用。 | Đèn nhà vệ sinh hỏng rồi, điều hòa cũng không chạy tốt lắm.
+B: 灯什么时候坏的？ | Đèn hỏng từ lúc nào? | hỏi lại
+A: 昨天晚上就坏了。 | Tối qua đã hỏng rồi.
+B: 我今天下午有事，明天上午才能去。 | Chiều nay cô có việc, sáng mai mới qua được.
+A: 明天上午我要上课，十一点才回来。 | Sáng mai cháu có tiết, mười một giờ mới về.
+B: 那我十一点半去，可以吗？ | Vậy mười một rưỡi cô qua, được không? | hỏi lại
+A: 好，谢谢阿姨！ | Vâng, cháu cảm ơn cô! | kết
+
+scene: Làm thẻ ở ngân hàng | Bạn ra ngân hàng làm thẻ. Nhân viên hỏi giấy tờ và hẹn ngày lấy thẻ. | sinh viên | nhân viên ngân hàng
+A: 你好，我想在你们银行办一张信用卡。 | Chào chị, tôi muốn làm một thẻ tín dụng ở ngân hàng chị. | mở
+B: 你好。请问你带护照了吗？ | Chào anh. Anh có mang hộ chiếu không?
+A: 带了，给你。 | Có mang, gửi chị.
+B: 请在这张纸上写一下你的名字和电话号码。 | Anh viết tên và số điện thoại vào tờ giấy này.
+A: 写我的中国手机号码，可以吗？ | Viết số điện thoại Trung Quốc của tôi được không? | hỏi lại
+B: 可以。好了，你需要等一个星期。 | Được ạ. Xong rồi, anh cần đợi một tuần.
+A: 要一个星期才能拿到啊？ | Phải một tuần mới lấy được à?
+B: 是的。信用卡办好了，我们给你打电话。 | Vâng. Làm xong thẻ, chúng tôi sẽ gọi cho anh.
+A: 好的，谢谢。 | Vâng, cảm ơn chị. | kết
+
+scene: Ai dọn nhà vệ sinh? | Hai bạn ở chung một căn hộ, chia nhau việc dọn dẹp cuối tuần. Một người vừa đi làm về, mệt lắm. | bạn cùng phòng muốn dọn nhà | bạn cùng phòng vừa về
+A: 你回来了！咱们今天打扫一下房子吧。 | Bạn về rồi! Hôm nay mình dọn nhà một chút nhé. | mở
+B: 今天我累坏了，明天打扫可以吗？ | Hôm nay mình mệt rã rời, mai dọn được không? | hỏi lại
+A: 明天你一早就要出去，没有时间。 | Mai bạn sáng sớm đã phải đi rồi, không có thời gian đâu.
+B: 好吧。那我打扫卫生间，你打扫房间。 | Thôi được. Vậy mình dọn nhà vệ sinh, bạn dọn phòng.
+A: 好。冰箱也要打扫一下。 | Được. Tủ lạnh cũng phải lau dọn một chút.
+B: 冰箱挺好的，不用打扫。 | Tủ lạnh vẫn ổn mà, không cần dọn.
+A: 还有，你出门的时候要关灯。 | Còn nữa, lúc ra ngoài bạn phải tắt đèn.
+B: 知道了。对了，你借我的书什么时候还？ | Biết rồi. À này, sách bạn mượn của mình bao giờ trả? | hỏi lại || Zhīdào le. Duì le, nǐ jiè wǒ de shū shénme shíhou huán?
+A: 明天就还你。 | Mai trả bạn luôn. || Míngtiān jiù huán nǐ.
+B: 好，那我们快点儿开始吧！ | Được, vậy mình bắt đầu nhanh lên! | kết
+
+guide: pair | Đóng vai: đi xem nhà thuê | A đi xem nhà, cần hỏi được: tầng mấy, có những đồ dùng gì, khu nhà thế nào, giá ra sao. B là chủ nhà trả lời và giới thiệu điểm tốt.
+use: 层, 空调, 冰箱, 洗衣机, 卫生间, 小区, 环境, 挺……的
+step: Mở đầu: 你好，我是来看房子的。
+step: Hỏi từng điều một, câu ngắn: 有空调吗？ 卫生间在哪儿？
+step: Nhận xét bằng 挺……的: 房子挺大的, 环境挺好的.
+step: Kết thúc mà chưa quyết ngay: 我想想，明天给你打电话。
+model: @1
+why: Khi xem nhà, câu hỏi có/không (……有……吗？) và câu hỏi nơi chốn (……在哪儿？) là đủ dùng. 挺……的 khen nhẹ, tự nhiên trong lời nói; cuối câu thường có 的.
+also: 一个月多少钱？ | Một tháng bao nhiêu tiền? | Câu hỏi giá thuê, nên hỏi gần cuối.
+mistake: 这个房子挺大。 | 这个房子挺大的。 | Căn nhà này khá rộng. | Nói chuyện thường thêm 的 sau 挺 + tính từ; thiếu 的 nghe cụt.
+
+guide: grammar | Phân biệt 就 và 才 | Kể ba việc trong ngày của bạn: việc nào sớm hơn, dễ hơn mình nghĩ thì dùng 就; việc nào muộn hơn, khó hơn thì dùng 才.
+use: 就, 才, 了
+step: Nói thời gian hoặc điều kiện trước: 七点, 一个星期.
+step: Sớm, nhanh, dễ: 就 + động từ + 了 (七点就起床了).
+step: Muộn, chậm, khó: 才 + động từ, thường không có 了 (十点才起床).
+model: 他今天六点就起床了。 | Hôm nay anh ấy sáu giờ đã dậy rồi.
+model: 我等了一个小时，他才来。 | Tôi đợi một tiếng, anh ấy mới đến.
+model: 这张卡一个星期才能拿到。 | Thẻ này một tuần mới lấy được.
+why: 就 cho thấy người nói thấy việc xảy ra sớm hoặc dễ, 才 cho thấy muộn hoặc khó. Câu có 就 thường có 了 ở cuối; câu có 才 thường không có 了.
+also: 他十分钟就做完了。 | Anh ấy mười phút đã làm xong. | 就 đứng sau khoảng thời gian ngắn.
+mistake: 他十点才来了。 | 他十点才来。 | Mười giờ anh ấy mới đến. | Câu có 才 nói việc muộn hơn mong đợi, thường không thêm 了.
+
+guide: fill | Điền 挺 và bổ ngữ 坏了 | Điền một từ vào chỗ trống: 挺, 坏, 就, 才. Mỗi câu một từ.
+use: 挺, 坏了, 就, 才
+step: Trước tính từ, câu khen nhẹ có 的 ở cuối: chọn 挺.
+step: Sau tính từ chỉ cảm giác như 累, 饿, 渴 để nói "quá mức": chọn 坏了.
+step: Có thời gian ở trước: sớm thì 就, muộn thì 才.
+model: 这个小区的环境挺好的。 | Môi trường khu này khá tốt.
+model: 走了一天，我累坏了。 | Đi cả ngày, tôi mệt rã rời.
+model: 他八点就到了，我九点才到。 | Anh ấy tám giờ đã đến, tôi chín giờ mới đến.
+why: Từ đứng trước và sau chỗ trống cho biết cần từ gì: có 的 ở cuối và tính từ ở giữa thì là 挺; tính từ cảm giác đứng trước thì là 坏了.
+also: 饿坏了吧？快吃吧。 | Đói lả rồi phải không? Ăn nhanh đi. | 坏了 sau 饿 rất thường gặp khi nói.
+mistake: 我很累坏了。 | 我累坏了。 | Tôi mệt rã rời. | 坏了 đã nói mức độ rất cao, không dùng thêm 很.
+
+=== nhsk2026-h3-04
+scene: Nhận phòng khách sạn | Bạn đến khách sạn đã đặt trước. Lễ tân hỏi giấy tờ, đưa phòng và nói giờ ăn sáng. | khách | lễ tân
+A: 你好，我叫大卫，今天住你们宾馆。 | Chào chị, tôi tên là David, hôm nay tôi ở khách sạn này. | mở
+B: 欢迎！请给我看一下您的护照。 | Chào mừng anh! Cho tôi xem hộ chiếu của anh.
+A: 给你。房间在几层？ | Gửi chị. Phòng ở tầng mấy?
+B: 在八层，八零六号。 | Ở tầng tám, phòng 806.
+A: 早饭几点开始？ | Bữa sáng mấy giờ bắt đầu? | hỏi lại
+B: 七点一刻开始，在二层。 | Bảy giờ mười lăm bắt đầu, ở tầng hai.
+A: 房间里有空调吗？ | Trong phòng có điều hòa không?
+B: 有，房间也很干净。还有别的问题吗？ | Có, phòng cũng rất sạch. Anh còn hỏi gì nữa không?
+A: 没有了，谢谢！ | Không còn gì nữa, cảm ơn chị! | kết
+
+scene: Máy bay bị trễ | Bạn đang ở sân bay, máy bay trễ giờ. Bạn gọi điện báo cho người bạn sẽ ra đón mình. | người đi máy bay | người ra đón
+A: 喂，我的飞机晚点了。 | Alô, máy bay của mình bị trễ rồi. | mở
+B: 晚点了？要等多久？ | Trễ à? Phải đợi bao lâu? | hỏi lại
+A: 是两点的飞机，现在说四点一刻才能起飞。 | Chuyến hai giờ, giờ nói bốn giờ mười lăm mới cất cánh được.
+B: 那你到这儿要晚上八点了吧？ | Vậy bạn đến đây chắc tám giờ tối nhỉ?
+A: 是的。你别来接我了，我坐出租车去宾馆。 | Ừ. Bạn đừng ra đón nữa, mình đi taxi đến khách sạn.
+B: 没关系，我一定去接你。 | Không sao, mình nhất định ra đón bạn.
+A: 我不想让你等这么久。 | Mình không muốn để bạn đợi lâu thế.
+B: 别客气，我一直有时间。你上飞机的时候告诉我一下。 | Đừng khách sáo, mình lúc nào cũng rảnh. Lúc lên máy bay bạn báo mình một tiếng.
+A: 好，一会儿见！ | Được, lát gặp nhé! | kết
+
+scene: Phòng không như trong ảnh | Vào phòng khách sạn, bạn thấy phòng không giống ảnh trên mạng: không có nước nóng, điều hòa không chạy. Bạn xuống quầy lễ tân. | khách không hài lòng | lễ tân
+A: 你好，我对房间不太满意。 | Chào chị, tôi không hài lòng lắm với phòng. | mở
+B: 对不起，有什么问题？ | Xin lỗi anh, có vấn đề gì ạ?
+A: 房间跟照片上很不一样，空调也一直不能用。 | Phòng rất khác trong ảnh, điều hòa cũng không dùng được suốt từ nãy.
+B: 还有别的问题吗？ | Còn vấn đề gì khác không ạ? | hỏi lại
+A: 有，卫生间里一点儿热水也没有。 | Có, trong nhà vệ sinh không có một chút nước nóng nào.
+B: 真对不起！我先给您换一个房间，好吗？ | Thật xin lỗi anh! Tôi đổi cho anh một phòng khác trước nhé?
+A: 新房间跟这个一样大吗？ | Phòng mới rộng bằng phòng này không? | hỏi lại
+B: 比这个大，也很干净。 | Rộng hơn phòng này, cũng rất sạch.
+A: 好，谢谢你。 | Được, cảm ơn chị. | kết
+
+scene: Kể về kỳ nghỉ ở biển | Sau kỳ nghỉ, hai bạn gặp lại nhau. Một người vừa đi biển về, kể đã làm gì và khen chỗ ở. | bạn hỏi chuyện | bạn vừa đi biển về
+A: 假期你去哪儿玩儿了？ | Kỳ nghỉ bạn đi chơi đâu thế? | mở
+B: 我去海边了，玩儿得特别好。 | Mình đi biển, chơi vui lắm.
+A: 除了游泳以外，你还做什么了？ | Ngoài bơi ra, bạn còn làm gì nữa? | hỏi lại
+B: 还骑了马，晚上在海边看月亮。 | Còn cưỡi ngựa, buổi tối ngồi ngắm trăng ở bờ biển.
+A: 真好！住的宾馆怎么样？ | Hay thật! Khách sạn ở thế nào?
+B: 很干净，宾馆的司机也很热情，我很满意。 | Rất sạch, tài xế của khách sạn cũng nhiệt tình, mình rất hài lòng.
+A: 你带相机了吗？ | Bạn có mang máy ảnh không?
+B: 带了，但是一张照片也没拍。 | Có mang, nhưng chẳng chụp tấm nào cả.
+A: 为什么？ | Sao vậy?
+B: 玩儿得太高兴了，没时间拍！ | Chơi vui quá, chẳng có thời gian chụp!
+A: 下次假期我们一起去草原吧？ | Kỳ nghỉ sau mình cùng đi thảo nguyên nhé?
+B: 好主意！我想看看那儿的牛和羊。 | Ý hay đấy! Mình muốn xem bò với cừu ở đó. | kết
+~ 好主意！这次我一定多拍几张照片。 | Ý hay đấy! Lần này mình nhất định chụp nhiều ảnh.
+
+guide: pair | Đóng vai: phàn nàn với khách sạn | A là khách không hài lòng với phòng, phải nói rõ hai ba vấn đề. B là lễ tân: xin lỗi, hỏi lại, đưa cách giải quyết. Cả hai giữ lời lịch sự.
+use: 满意, 跟……不一样, 一……也没有, 先, 换, 干净
+step: Mở đầu nhẹ nhàng: 我对房间不太满意。
+step: Nói từng vấn đề, dùng 跟……不一样 khi so với ảnh, 一点儿……也没有 khi thiếu hẳn thứ gì.
+step: B hỏi lại 还有别的问题吗？ rồi đưa cách giải quyết bằng 先……: 我先给您换一个房间。
+step: A hỏi lại điều kiện của phòng mới, rồi cảm ơn.
+model: @3
+why: 不太满意 nói điều không hài lòng một cách mềm, hợp với người lạ. 一点儿热水也没有 nhấn là hoàn toàn không có, mạnh hơn 没有热水. Lễ tân dùng 先 để cho thấy đó là việc làm ngay, còn việc khác tính sau.
+also: 房间太小了，能换一个大一点儿的吗？ | Phòng nhỏ quá, đổi cho tôi phòng rộng hơn được không? | Đề nghị đổi phòng trực tiếp, vẫn lịch sự nhờ 能……吗.
+mistake: 房间不一样跟照片。 | 房间跟照片不一样。 | Phòng không giống ảnh. | 跟 + thứ để so phải đứng trước 一样 / 不一样, không đặt sau như tiếng Việt.
+
+guide: grammar | Nói "không... một chút nào" bằng 一……也不/没…… | Nói ba câu về chuyến đi của bạn, mỗi câu nhấn rằng hoàn toàn không có hoặc không làm.
+use: 一……也没, 一……也不, 一点儿……也不
+step: Bắt đầu bằng 一 + lượng từ + danh từ: 一张照片, 一个人, 一点儿水.
+step: Sau đó là 也 (hoặc 都) + 没/不 + động từ.
+step: Việc đã qua dùng 没; thói quen, ý muốn dùng 不.
+model: 我一张照片也没拍。 | Tôi chẳng chụp tấm ảnh nào.
+model: 宾馆里一个人也没有。 | Trong khách sạn không có một ai.
+model: 他一点儿也不累。 | Anh ấy không mệt chút nào.
+why: Cấu trúc này nhấn "hoàn toàn không", giống "không... nào", "chẳng... chút nào". Tân ngữ (一张照片) đưa lên trước động từ.
+also: 这个菜一点儿也不好吃。 | Món này chẳng ngon chút nào. | 一点儿 + 也不 + tính từ cũng rất hay dùng.
+mistake: 我没拍一张照片也。 | 我一张照片也没拍。 | Tôi chẳng chụp tấm ảnh nào. | 一 + lượng từ + danh từ phải đứng trước 也没 + động từ.
+
+guide: retell | Kể lại kỳ nghỉ bằng 除了……以外 | Kể lại một kỳ nghỉ của bạn trong 4-5 câu: đi đâu, làm những gì, ở đâu, cảm thấy thế nào. Ít nhất một câu dùng 除了……以外，还…….
+use: 假期, 除了……以外，还……, 特别, 满意, 先……然后……
+step: Câu đầu: thời gian và nơi đến (假期我去了……).
+step: Kể việc theo thứ tự bằng 先……然后…….
+step: Thêm việc bằng 除了……以外，还……; nhận xét bằng 特别, 满意.
+step: Câu cuối: cảm nghĩ hoặc kế hoạch lần sau.
+model: 假期我和朋友去了海边。 | Kỳ nghỉ tôi đi biển với bạn.
+model: 我们先游泳，然后在海边吃饭。 | Chúng tôi bơi trước, rồi ăn ở bờ biển.
+model: 除了游泳以外，我们还骑了马。 | Ngoài bơi ra, chúng tôi còn cưỡi ngựa.
+model: 宾馆特别干净，我很满意。 | Khách sạn rất sạch, tôi rất hài lòng.
+why: Kể theo thứ tự thời gian giúp người nghe dễ theo. 除了……以外，还…… thêm một việc vào những việc đã kể; nếu dùng 都 thì nghĩa thành "trừ... ra thì đều", nên cần chọn đúng.
+also: 除了我以外，大家都去了。 | Trừ tôi ra, mọi người đều đi. | 除了……都 nghĩa là loại trừ, khác với 除了……还.
+mistake: 除了游泳以外，我们也骑了马了。 | 除了游泳以外，我们还骑了马。 | Ngoài bơi ra, chúng tôi còn cưỡi ngựa. | Thêm một việc nữa dùng 还 là tự nhiên nhất; một câu chỉ cần một 了 sau động từ.
+
+=== nhsk2026-h3-05
+scene: Nhờ người chụp ảnh | Đang đi chơi trên núi, bạn nhờ một người qua đường chụp giúp một tấm ảnh. | khách du lịch | người qua đường
+A: 你好，能帮我们照张相吗？ | Chào anh, anh chụp giúp chúng tôi một tấm ảnh được không? | mở || Nǐ hǎo, néng bāng wǒmen zhào zhāng xiàng ma?
+B: 可以。在这儿照吗？ | Được. Chụp ở đây à? | hỏi lại
+A: 对，后面有山，还有树。 | Đúng, phía sau có núi, còn có cây.
+B: 太阳有点儿大，你们站过来一点儿。 | Nắng hơi to, các bạn đứng lại gần đây một chút.
+A: 这样可以吗？ | Thế này được chưa? | hỏi lại
+B: 可以。一、二、三！ | Được rồi. Một, hai, ba!
+A: 能再照一张吗？ | Chụp thêm một tấm được không?
+B: 没问题。你们看看，张张都很好看，没有一张难看的。 | Không vấn đề gì. Các bạn xem này, tấm nào cũng đẹp, chẳng có tấm nào xấu.
+A: 照得真好！谢谢你！ | Chụp đẹp quá! Cảm ơn anh! | kết
+
+scene: Rủ vào nhóm chụp ảnh | Một bạn thấy bạn cùng lớp chụp ảnh đẹp nên rủ tham gia nhóm chụp ảnh của trường. | bạn rủ | bạn chụp ảnh giỏi
+A: 你的照片照得好得很，你对拍照感兴趣吗？ | Ảnh bạn chụp đẹp lắm, bạn có hứng thú với chụp ảnh không? | mở
+B: 很感兴趣，但是我的水平不太高。 | Rất có hứng thú, nhưng trình độ mình chưa cao.
+A: 别客气。我们学校有很多人喜欢照相，你想跟我们一起去拍照吗？ | Đừng khiêm tốn. Trường mình nhiều người thích chụp ảnh, bạn muốn đi chụp cùng bọn mình không?
+B: 你们什么时候去？ | Các bạn đi lúc nào? | hỏi lại
+A: 每个星期六上午，大家一起去爬山、拍照。 | Sáng thứ bảy hằng tuần, mọi người cùng đi leo núi, chụp ảnh.
+B: 爬山也是很好的锻炼。 | Leo núi cũng là cách rèn luyện tốt.
+A: 是啊。这个星期六你有时间吗？ | Đúng thế. Thứ bảy này bạn có rảnh không?
+B: 有。我上了课就去找你。 | Có. Học xong mình đi tìm bạn ngay.
+A: 好，记得穿一双好走的鞋。 | Được, nhớ đi đôi giày dễ đi nhé.
+B: 要穿大衣吗？山上冷不冷？ | Có cần mặc áo khoác không? Trên núi có lạnh không? | hỏi lại
+A: 要，山上比较冷。 | Cần đấy, trên núi khá lạnh. | kết
+
+scene: Chưa nhận được email | Bạn gửi email cho đồng nghiệp từ sáng mà chưa thấy trả lời. Bạn gọi điện hỏi. | người gửi email | đồng nghiệp đang họp
+A: 喂，你收到我的邮件了吗？ | Alô, anh nhận được email của tôi chưa? | mở
+B: 哪封邮件？我今天还没看。 | Email nào? Hôm nay tôi chưa xem.
+A: 早上八点写的，是明天那个会的事。 | Viết lúc tám giờ sáng, về cuộc họp ngày mai.
+B: 对不起，我上午一直有会，手机也没电了。 | Xin lỗi, cả buổi sáng tôi có họp, điện thoại cũng hết pin rồi.
+A: 会什么时候结束？ | Lúc nào họp xong? | hỏi lại
+B: 四点。会结束了我就看。 | Bốn giờ. Họp xong tôi xem ngay.
+A: 好的，看了就给我回个电话。 | Vâng, xem xong thì gọi lại cho tôi nhé.
+B: 没问题。 | Không vấn đề gì. | kết
+
+scene: Bạn buồn vì không được chọn | Một bạn buồn vì không được chọn vào đội hát của trường. Người kia an ủi và rủ bạn ấy luyện tập tiếp. | bạn an ủi | bạn đang buồn
+A: 你在干什么？看起来很难过。 | Bạn đang làm gì thế? Trông buồn quá. | mở
+B: 学校的音乐会没选我。 | Buổi hòa nhạc của trường không chọn mình.
+A: 你唱得那么好，为什么没选你？ | Bạn hát hay thế, sao lại không chọn bạn? | hỏi lại
+B: 他们说我总是唱得太快。 | Họ bảo mình lúc nào cũng hát quá nhanh.
+A: 别难过，你可以每天跟我一起唱。 | Đừng buồn, ngày nào bạn cũng có thể hát cùng mình.
+B: 真的吗？你不忙吗？ | Thật không? Bạn không bận à?
+A: 不忙。下个月还有一个音乐会，你一定可以！ | Không bận. Tháng sau còn một buổi hòa nhạc nữa, bạn nhất định làm được!
+B: 哈哈，谢谢你，我终于高兴一点儿了。 | Ha ha, cảm ơn bạn, cuối cùng mình cũng vui lên được một chút. | kết
+
+guide: picture | Tả một bức ảnh phong cảnh | Chọn một bức ảnh phong cảnh trong điện thoại của bạn (hoặc tưởng tượng ảnh một ngọn núi). Tả cho bạn học: chỗ nào có gì, trời thế nào, ai trong ảnh, bạn thấy ảnh thế nào.
+use: 山上, 有, V + 着, 太阳, 树, 张张都, 得很
+step: Bắt đầu bằng nơi chốn rồi đến thứ có ở đó: 山上有很多树.
+step: Thứ đang ở trạng thái nào thì dùng nơi chốn + động từ + 着: 树下坐着两个人.
+step: Nói thời tiết, ánh sáng: 太阳很大.
+step: Nhận xét: 这张照片好看得很.
+model: 这是我在山上拍的照片。 | Đây là ảnh tôi chụp trên núi.
+model: 山上有很多树，树下坐着两个人。 | Trên núi có nhiều cây, dưới gốc cây có hai người đang ngồi.
+model: 那天太阳很大，天特别蓝。 | Hôm đó nắng to, trời rất xanh.
+model: 我拍了很多张，张张都好看得很。 | Tôi chụp nhiều tấm, tấm nào cũng đẹp lắm.
+why: Câu tồn tại đặt nơi chốn ở đầu câu (山上, 树下), người hoặc vật ở cuối. Tả ảnh theo thứ tự xa đến gần hoặc trên xuống dưới giúp người nghe hình dung.
+also: 照片上有三个人，中间的是我。 | Trong ảnh có ba người, người ở giữa là tôi. | Dùng 照片上 để chỉ "trong ảnh".
+mistake: 很多树有在山上。 | 山上有很多树。 | Trên núi có nhiều cây. | Câu "ở đâu có gì" đặt nơi chốn trước 有, người hoặc vật sau 有.
+
+guide: grammar | Việc này xong thì làm ngay việc kia: ……了……就…… | Kể lịch một ngày của bạn bằng ba câu, mỗi câu có hai việc nối nhau: xong việc thứ nhất là làm ngay việc thứ hai.
+use: 了, 就, 下了课, 吃了饭
+step: Việc thứ nhất: động từ + 了 + tân ngữ (下了课, 吃了饭).
+step: Việc thứ hai: 就 + động từ.
+step: Có thể nói về tương lai: 明天我下了课就去.
+model: 我每天吃了早饭就去学校。 | Ngày nào tôi ăn sáng xong là đi học ngay.
+model: 他回了家就开始做饭。 | Anh ấy về đến nhà là bắt đầu nấu cơm.
+model: 明天我下了课就去找你。 | Mai học xong là tôi đi tìm bạn ngay.
+why: 了 ở đây đánh dấu việc thứ nhất đã xong (kể cả khi nói về ngày mai), 就 cho biết việc thứ hai tiếp ngay sau. Không cần thêm 以后.
+also: 会结束了我就给你打电话。 | Họp xong là tôi gọi cho bạn ngay. | Chủ ngữ của hai việc có thể khác nhau.
+mistake: 我下课了以后就去找你了。 | 我下了课就去找你。 | Học xong là tôi đi tìm bạn ngay. | Việc chưa xảy ra không thêm 了 ở cuối câu; 了 đứng sau động từ thứ nhất là đủ.
+
+guide: qa | Hỏi và trả lời về sở thích | Hai người hỏi nhau về sở thích. Mỗi người hỏi ít nhất ba câu khác nhau và trả lời bằng câu đầy đủ.
+use: 对……感兴趣, 兴趣, 总是, 水平, 比较, 什么时候
+step: Hỏi chung: 你对什么感兴趣？
+step: Hỏi tiếp chi tiết: 你总是什么时候……？ 你的水平怎么样？
+step: Trả lời đúng vào từ để hỏi, giữ khung câu hỏi.
+model: A: 你对什么感兴趣？ | Bạn có hứng thú với cái gì?
+model: B: 我对音乐很感兴趣。 | Tôi rất có hứng thú với âm nhạc.
+model: A: 你总是什么时候听音乐？ | Bạn thường nghe nhạc lúc nào?
+model: B: 我总是在路上听。 | Tôi thường nghe trên đường.
+why: Câu trả lời thay đúng chỗ từ để hỏi (什么 thành 音乐, 什么时候 thành 在路上), nên người nghe biết ngay thông tin mới. 对……感兴趣 đặt thứ mình thích giữa 对 và 感兴趣.
+also: 我的兴趣是拍照。 | Sở thích của tôi là chụp ảnh. | Dùng 兴趣 làm danh từ.
+mistake: 我感兴趣音乐。 | 我对音乐感兴趣。 | Tôi có hứng thú với âm nhạc. | 感兴趣 không mang tân ngữ trực tiếp; thứ mình thích đi với 对 đứng trước.
+
+=== nhsk2026-h3-06
+scene: Hỏi đường trong ga tàu | Bạn mới đến ga tàu cao tốc, không biết cửa soát vé ở đâu. Bạn hỏi nhân viên. | hành khách | nhân viên nhà ga
+A: 请问，去上海的高铁在哪儿检票？ | Xin hỏi, tàu cao tốc đi Thượng Hải soát vé ở đâu? | mở
+B: 你坐几点的车？ | Anh đi chuyến mấy giờ? | hỏi lại
+A: 十点二十的。 | Chuyến mười giờ hai mươi.
+B: 在二层，你坐电梯上去，往左走。 | Ở tầng hai, anh đi thang máy lên rồi rẽ trái.
+A: 行李要检查吗？ | Hành lý có phải kiểm tra không? | hỏi lại
+B: 要，先检查行李，再检票。 | Có, kiểm tra hành lý trước rồi mới soát vé.
+A: 检票要用护照吗？ | Soát vé có cần hộ chiếu không?
+B: 要，刷护照就可以了。 | Có, quẹt hộ chiếu là được.
+A: 现在可以检票了吗？ | Bây giờ soát vé được chưa?
+B: 还没有，九点五十才开始。你别急。 | Chưa ạ, chín giờ năm mươi mới bắt đầu. Anh đừng vội.
+A: 好的，谢谢！ | Vâng, cảm ơn chị! | kết
+
+scene: Sắp trễ tàu | Hai bạn đi tàu cao tốc. Một người vẫn chưa chuẩn bị xong, người kia giục vì sợ trễ. | bạn giục đi | bạn chưa chuẩn bị xong
+A: 九点了，我们该走了。 | Chín giờ rồi, mình phải đi thôi. | mở
+B: 车不是十点半吗？还早呢。 | Tàu chẳng phải mười rưỡi à? Còn sớm mà. | hỏi lại
+A: 如果路上车多，我们就会迟到。 | Nếu trên đường đông xe, mình sẽ đến muộn.
+B: 行，行，我马上就好。 | Được rồi, được rồi, mình xong ngay đây.
+A: 你的充电宝和耳机带了吗？ | Sạc dự phòng với tai nghe bạn mang chưa?
+B: 带了。我们打车去吧，比较快。 | Mang rồi. Mình bắt taxi đi, nhanh hơn.
+A: 好。前面路口的红绿灯很长，要小心。 | Được. Đèn giao thông ở ngã tư phía trước rất lâu, phải cẩn thận.
+B: 别急，我们一定不会迟到。 | Đừng vội, mình nhất định không trễ đâu. | kết
+
+scene: Mượn sạc trên tàu | Trên tàu cao tốc, điện thoại của bạn sắp hết pin. Bạn hỏi người ngồi cạnh có sạc dự phòng không. | hành khách hết pin | người ngồi cạnh
+A: 不好意思，你有充电宝吗？我的手机快没电了。 | Xin lỗi, bạn có sạc dự phòng không? Điện thoại tôi sắp hết pin. | mở
+B: 有，你用吧。 | Có, bạn dùng đi.
+A: 谢谢！我一会儿就还你。 | Cảm ơn! Lát nữa tôi trả bạn ngay. || Xièxie! Wǒ yíhuìr jiù huán nǐ.
+B: 没关系，你慢慢用。你也坐到上海吗？ | Không sao, bạn cứ dùng. Bạn cũng đi đến Thượng Hải à? | hỏi lại
+A: 对。以前我经常坐飞机，后来觉得高铁比较方便，现在越来越喜欢坐高铁。 | Đúng. Trước đây tôi hay đi máy bay, sau thấy tàu cao tốc tiện hơn, giờ ngày càng thích đi tàu.
+B: 是啊，高铁又快又安静。 | Đúng vậy, tàu cao tốc vừa nhanh vừa yên tĩnh.
+A: 还可以在车上点外卖。 | Còn gọi được đồ ăn ngay trên tàu.
+B: 真的吗？我第一次知道。 | Thật à? Lần đầu tôi biết đấy.
+A: 好了，充电宝给你，太谢谢你了！ | Xong rồi, gửi bạn sạc, cảm ơn bạn nhiều! | kết
+
+scene: Kỳ nghỉ đi đâu, đi bằng gì? | Sắp được nghỉ lễ, hai bạn bàn nên đi đâu và chọn máy bay hay tàu cao tốc. | bạn thích tàu cao tốc | bạn thích máy bay
+A: 快放假了，你打算去哪儿？ | Sắp được nghỉ rồi, bạn định đi đâu? | mở
+B: 我想去上海，你呢？ | Mình muốn đi Thượng Hải, còn bạn?
+A: 我也想去！我们坐高铁去吧。 | Mình cũng muốn đi! Mình đi tàu cao tốc nhé.
+B: 坐飞机不是比较快吗？ | Đi máy bay chẳng phải nhanh hơn à? | hỏi lại
+A: 坐飞机要先去机场，如果路上车多，就会很慢。 | Đi máy bay phải ra sân bay trước, nếu đường đông xe thì sẽ rất chậm.
+B: 那高铁票好买吗？ | Thế vé tàu có dễ mua không?
+A: 放假的时候人很多，我们必须早点儿买。 | Lúc nghỉ lễ đông người lắm, mình phải mua sớm.
+B: 好，那就选择高铁，今天晚上就买票。 | Được, vậy chọn tàu cao tốc, tối nay mua vé luôn. | kết
+
+guide: pair | Đóng vai: hỏi đường trong nhà ga | A là hành khách không biết đi đâu; B là nhân viên. A phải hỏi được chỗ soát vé, cần giấy tờ gì, lúc nào bắt đầu soát vé. B chỉ đường bằng tầng, thang máy, trái phải.
+use: 检票, 电梯, 层, 往左/往右, 刷, 才, 别急
+step: Mở đầu bằng 请问 + điều cần hỏi.
+step: B hỏi lại thông tin để chỉ đúng: 你坐几点的车？
+step: Chỉ đường từng bước: 坐电梯上去 → 往左走 → 就到了.
+step: Kết thúc bằng lời cảm ơn; B có thể dặn 别急.
+model: @1
+why: Hỏi lại giờ tàu giúp nhân viên biết chỉ cửa nào. Chỉ đường bằng chuỗi động tác ngắn dễ nhớ hơn một câu dài. 才 trong 九点五十才开始 cho biết người hỏi đến sớm, phải đợi.
+also: 检票口在哪儿？ | Cửa soát vé ở đâu? | Câu hỏi ngắn hơn, dùng được ở mọi ga.
+mistake: 你往左走坐电梯上去。 | 你坐电梯上去，往左走。 | Bạn đi thang máy lên rồi rẽ trái. | Kể động tác theo đúng thứ tự xảy ra; tiếng Trung không đảo thứ tự như khi nói vội trong tiếng Việt.
+
+guide: grammar | Nói điều kiện và kết quả: 如果……，就…… | Nói ba câu khuyên bạn bè trước chuyến đi: nếu có chuyện gì thì nên làm gì.
+use: 如果……，就……, 该……了, 必须, 小心
+step: Vế đầu: 如果 + điều kiện.
+step: Vế sau: (chủ ngữ) + 就 + kết quả hoặc lời khuyên. 就 đứng sau chủ ngữ.
+step: Có thể bỏ 如果 khi nói nhanh, nhưng giữ 就.
+model: 如果路上车多，我们就会迟到。 | Nếu đường đông xe, chúng ta sẽ đến muộn.
+model: 如果手机没电了，你就用我的充电宝。 | Nếu điện thoại hết pin, bạn dùng sạc dự phòng của tôi.
+model: 如果你累了，就在车上睡一会儿。 | Nếu bạn mệt thì ngủ một lúc trên tàu.
+why: 如果 nêu giả định, 就 dẫn ra kết quả. Khi vế sau có chủ ngữ (我们, 你), 就 đứng sau chủ ngữ, không đứng trước.
+also: 九点了，我们该走了。 | Chín giờ rồi, chúng ta phải đi thôi. | 该……了 nói đến lúc phải làm việc gì.
+mistake: 如果路上车多，就我们会迟到。 | 如果路上车多，我们就会迟到。 | Nếu đường đông xe, chúng ta sẽ đến muộn. | 就 là phó từ, đứng sau chủ ngữ và trước động từ.
+
+guide: order | Sắp xếp câu có 越来越 và 该……了 | Xếp các mảnh sau thành câu đúng, rồi đọc to: 越来越 / 高铁 / 方便 / 了 ; 该 / 我们 / 上车 / 了.
+use: 越来越, 该……了
+step: Tìm chủ ngữ trước (高铁, 我们).
+step: 越来越 đứng ngay trước tính từ hoặc động từ tâm lý; 了 ở cuối cho biết thay đổi.
+step: 该 đứng sau chủ ngữ, trước động từ; 了 ở cuối câu.
+model: 高铁越来越方便了。 | Tàu cao tốc ngày càng tiện.
+model: 我们该上车了。 | Chúng ta phải lên tàu rồi.
+why: Trật tự cơ bản là chủ ngữ + phó từ + động từ/tính từ. 越来越 và 该 đều là phần đứng trước vị ngữ, còn 了 ở cuối câu báo tình hình đã đổi.
+also: 天气越来越冷了。 | Trời ngày càng lạnh. | Cùng khung, thay chủ ngữ và tính từ.
+mistake: 高铁越来越很方便。 | 高铁越来越方便了。 | Tàu cao tốc ngày càng tiện. | 越来越 đã chỉ mức độ tăng dần, không thêm 很.
