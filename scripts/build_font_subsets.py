@@ -10,6 +10,7 @@ Run: python scripts/build_font_subsets.py   (needs fonttools and brotli)
 from __future__ import annotations
 
 import collections
+import hashlib
 import glob
 import json
 import os
@@ -41,8 +42,12 @@ cuts = [0, 1200, 2600, len(ranked)]
 groups = [[ord(c) for c in ranked[a:b]] for a, b in zip(cuts, cuts[1:])]
 seen = {cp for g in groups for cp in g}
 groups.append(sorted(cp for cp in cmap if cp not in seen and cp > 0x2000))
-# Latin, punctuation and full-width forms ride with the first file.
-groups[0] = sorted(set(groups[0]) | {cp for cp in cmap if cp < 0x2000 or 0x3000 <= cp <= 0x303F or 0xFF00 <= cp <= 0xFFEF})
+# Latin, punctuation (… “ ” — ·), arrows, check marks, circled numbers, the ideographic description characters of
+# character breakdowns (⿰) and full-width forms ride with the first file. Left in the last file, one "…" on a page
+# downloaded its 2.5 MB of rare characters.
+SYMBOLS = [(0x2000, 0x206F), (0x2190, 0x21FF), (0x2460, 0x24FF), (0x25A0, 0x25FF), (0x2700, 0x27BF), (0x2FF0, 0x2FFF),
+           (0x3000, 0x303F), (0xFF00, 0xFFEF)]
+groups[0] = sorted(set(groups[0]) | {cp for cp in cmap if cp < 0x2000 or any(a <= cp <= b for a, b in SYMBOLS)})
 groups[-1] = [cp for cp in groups[-1] if cp not in set(groups[0])]
 
 os.makedirs(OUT, exist_ok=True)
@@ -75,9 +80,15 @@ for i, cps in enumerate(groups):
     f = TTFont(SRC)
     sub.populate(unicodes=cps)
     sub.subset(f)
-    name = f"wk-{i}.woff2"
     f.flavor = "woff2"
-    f.save(os.path.join(OUT, name))
+    tmp = os.path.join(OUT, f"wk-{i}.tmp")
+    f.save(tmp)
+    # The name carries the content hash: the service worker keeps fonts by URL for a year (vite.config.ts), so a
+    # changed file under the same name would never reach a device that has the old one.
+    with open(tmp, "rb") as fh:
+        digest = hashlib.sha256(fh.read()).hexdigest()[:8]
+    name = f"wk-{i}-{digest}.woff2"
+    os.replace(tmp, os.path.join(OUT, name))
     share = sum(count[chr(cp)] for cp in cps if chr(cp) in count) / total
     print(f"{name}: {len(cps)} code points, {os.path.getsize(os.path.join(OUT, name)) // 1024} KB, {share:.2%} of data characters")
     css.append("@font-face {\n  font-family: \"LXGW WenKai HSK\";\n"
