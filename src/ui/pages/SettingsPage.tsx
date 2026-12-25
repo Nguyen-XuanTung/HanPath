@@ -9,8 +9,36 @@ import {
   syncProgressWithCloud,
   type CloudSyncStatus
 } from "@infra/sync/cloudSync";
+import { buildInfo, checkForUpdate } from "@infra/pwa/buildInfo";
 import { Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
 import { useAppState } from "@ui/context/AppStateContext";
+
+const updateReplies = {
+  offline: "Đang ngoại tuyến. HanPath sẽ kiểm tra khi có mạng.",
+  unsupported: "Trình duyệt này không cài HanPath như ứng dụng, mỗi lần mở trang là bản mới nhất.",
+  current: "Bạn đang dùng bản mới nhất.",
+  updating: "Đang tải bản mới. Ứng dụng sẽ tự mở lại khi tải xong.",
+  failed: "Chưa kiểm tra được. Thử lại sau."
+} as const;
+
+/** Which build this device runs, and a way to look for a newer one now instead of at the next start. */
+function AppVersion() {
+  const [reply, setReply] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
+  const at = buildInfo.builtAt ? new Date(buildInfo.builtAt) : null;
+  const built = at && at.toLocaleDateString("vi-VN", { day: "2-digit", month: "2-digit", year: "numeric" }) + " " + at.toLocaleTimeString("vi-VN", { hour: "2-digit", minute: "2-digit" });
+  return (
+    <Card className="space-y-2">
+      <h2 className="text-base font-semibold">Phiên bản</h2>
+      <p className="text-sm">{built ? <>Bản dựng {built}{buildInfo.commit && <> · <code className="text-xs">{buildInfo.commit}</code></>}</> : "Bản đang phát triển"}</p>
+      <p className="text-xs text-[var(--text-secondary)]">HanPath tự cập nhật khi có mạng. Nếu bạn đang gõ dở, ứng dụng chờ bạn gửi hoặc xoá phần đó rồi mới tải lại.</p>
+      <div className="flex flex-wrap items-center gap-2">
+        <Button size="sm" variant="secondary" disabled={busy} onClick={async () => { setBusy(true); setReply(updateReplies[await checkForUpdate()]); setBusy(false); }}>Kiểm tra bản mới</Button>
+        <span role="status" className="text-xs text-[var(--text-secondary)]">{reply}</span>
+      </div>
+    </Card>
+  );
+}
 
 interface ServerAiConfigState {
   configured: boolean;
@@ -205,7 +233,7 @@ export const SettingsPage: React.FC = () => {
     if (items.length === 0) return;
     setPrefetchRunning(true);
     let ok = 0;
-    const cache = "caches" in window ? await caches.open("hanpath-visual-assets-v1") : null;
+    const cache = "caches" in window ? await caches.open("hanpath-visual-assets") : null;
     for (let i = 0; i < items.length; i += 10) {
       const batch = items.slice(i, i + 10);
       await Promise.all(
@@ -742,6 +770,7 @@ export const SettingsPage: React.FC = () => {
               </li>
             </ul>
           </Card>
+          <AppVersion />
         </div>
       </div>
     </div>

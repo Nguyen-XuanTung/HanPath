@@ -3,11 +3,16 @@ import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import { VitePWA } from "vite-plugin-pwa";
 import path from "node:path";
+import { execSync } from "node:child_process";
 
 import { buildOfflineManifest } from "./src/infrastructure/data/offlineV3Manifest";
 const offline = buildOfflineManifest(process.cwd());
+// Shown in Settings, so a learner (and the person fixing a bug) can tell which build a device runs.
+const git = (args: string) => { try { return execSync("git " + args, { stdio: ["ignore", "pipe", "ignore"] }).toString().trim(); } catch { return ""; } };
+const commit = git("rev-parse --short HEAD");
+const build = { commit: commit && git("status --porcelain --untracked-files=no") ? commit + "+" : commit, builtAt: new Date().toISOString() };
 export default defineConfig({
-  define: {__HANPATH_OFFLINE__:JSON.stringify(offline)},
+  define: {__HANPATH_OFFLINE__:JSON.stringify(offline), __HANPATH_BUILD__:JSON.stringify(build)},
   build: {
     rollupOptions: { output: {
       chunkFileNames: chunk => chunk.moduleIds.some(id => id.replaceAll("\\", "/").includes("/knowledgeMap/slices/"))

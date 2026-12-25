@@ -39,6 +39,7 @@ import { useAppState } from "@ui/context/AppStateContext";
 import { GlobalDictionaryDrawer } from "@ui/components/GlobalDictionaryDrawer";
 import { QuickStudyModal } from "@ui/components/QuickStudyModal";
 import { stopAllSpeech } from "@ui/components/learn/speech";
+import { UpdateNotice } from "./UpdateNotice";
 
 interface NavGroup {
   label: string;
@@ -227,7 +228,7 @@ export const AppShell: React.FC = () => {
       </dialog>
       <main id="hanpath-main" tabIndex={-1} className="mx-auto w-full max-w-6xl px-4 pb-24 pt-5 sm:px-6 lg:pb-10 lg:pt-8"><Outlet /></main>
       <MainNavigation mobile path={pathname} />
-      <GlobalDictionaryDrawer /><QuickStudyModal />
+      <GlobalDictionaryDrawer /><QuickStudyModal /><UpdateNotice />
     </div>
   );
 };
