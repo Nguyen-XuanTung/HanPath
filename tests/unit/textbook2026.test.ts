@@ -149,3 +149,50 @@ describe("Bù HSK 1-2 for the course", () => {
     }
   });
 });
+
+describe("Thực hành giao tiếp (two-person practice)", () => {
+  type Line = { sp?: string; zh: string; py: string; vi: string; tk: string[]; fn?: string; alt?: Line[] };
+  type Practice = { id: string; provenance: { official: boolean; nativeReview: boolean }; marks: { words: string[]; grammar: string[] }; dict: Record<string, unknown>; scenes: Array<{ lines: Line[]; unfamiliar: number; roles: { A: string; B: string } }>; guides: Array<{ type: string; steps: string[] }> };
+  const index = data("curriculum/textbook-2026/practice/index.json") as { lessons: string[] };
+  const all = index.lessons.map((id) => data(`curriculum/textbook-2026/practice/${id}.json`) as Practice);
+  it("every lesson of the book has 3-5 scenes and 2+ guides, written by HanPath and not claimed as the book's", () => {
+    expect(index.lessons).toEqual(lessons.map((l) => l.id));
+    for (const p of all) {
+      expect(p.scenes.length, p.id).toBeGreaterThanOrEqual(3);
+      expect(p.scenes.length, p.id).toBeLessThanOrEqual(5);
+      expect(p.guides.length, p.id).toBeGreaterThanOrEqual(2);
+      expect(p.provenance.official).toBe(false);
+      expect(p.provenance.nativeReview).toBe(false);
+      // no page or exercise number of the book: there are no exercise pages to check against
+      expect(JSON.stringify(p.guides), p.id).not.toMatch(/trang \d|bài tập (số )?\d|练习\d/i);
+    }
+  });
+  it("scenes: 6-12 turns, both roles speak, open and close, an ask-back turn per lesson, the first scene the easiest", () => {
+    for (const p of all) {
+      for (const s of p.scenes) {
+        expect(s.lines.length, p.id).toBeGreaterThanOrEqual(6);
+        expect(s.lines.length, p.id).toBeLessThanOrEqual(12);
+        expect(new Set(s.lines.map((l) => l.sp))).toEqual(new Set(["A", "B"]));
+        expect(s.lines[0]!.fn, p.id).toBe("open");
+        expect(s.lines.at(-1)!.fn, p.id).toBe("close");
+      }
+      expect(p.scenes.some((s) => s.lines.some((l) => l.fn === "ask")), p.id).toBe(true);
+      expect(p.scenes[0]!.unfamiliar, p.id).toBe(Math.min(...p.scenes.map((s) => s.unfamiliar)));
+    }
+  });
+  it("every line has Vietnamese and pinyin aligned to its hanzi, with 一/不 changed as spoken", () => {
+    for (const p of all) {
+      for (const l of p.scenes.flatMap((s) => s.lines.flatMap((x) => [x, ...(x.alt ?? [])]))) {
+        expect(l.vi, l.zh).toBeTruthy();
+        expect(l.tk.join(""), l.zh).toBe(l.zh);
+        expect(alignHanziPinyin(l.zh, l.py), l.zh).not.toBeNull();
+        expect(normalizeYiBu(l.zh, l.py), l.zh).toBe(l.py);
+      }
+    }
+  });
+  it("grammar marks are the lesson's forms, never a lone common word", () => {
+    for (const p of all) for (const f of p.marks.grammar) expect(["就", "在", "不", "也", "了", "都", "一"], `${p.id} ${f}`).not.toContain(f);
+    expect(all[12]!.marks.grammar).toContain("的话……就");
+    expect(all[13]!.marks.grammar).toContain("被");
+  });
+});

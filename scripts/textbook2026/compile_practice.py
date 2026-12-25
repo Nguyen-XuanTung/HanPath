@@ -96,7 +96,7 @@ def compile_block(b, all_texts):
         raise SystemExit(f"unknown textbook lesson {lid}")
     known = familiar_at(lid)
     lesson_words = [co.BY_ID[i]["simplified"] for i in lesson["newVocabIds"]]
-    marks = sorted({k for p in lesson["book"]["points"] for k in point_keys(p["nameZh"])}, key=len, reverse=True)
+    marks = sorted({f for p in lesson["book"]["points"] for f in point_forms(p["nameZh"])}, key=lambda f: (-len(f), f))
     o = {"id": lid, "reviewStatus": cl.REVIEW,
          "provenance": {"author": "HanPath", "official": False, "nativeReview": False,
                         "basis": f"Tình huống và bài luyện HanPath soạn cho bài {lesson['ordinal']} sách 新HSK教程3 (2026), dùng từ và điểm ngữ pháp của bài; không chép hội thoại hay bài tập của sách"},
@@ -249,23 +249,91 @@ def compile_block(b, all_texts):
                 g.pop(k)
     if len(o["guides"]) < 2:
         rep["errors"].append(f"{len(o['guides'])} guides (2+ wanted)")
-    all_text = " ".join(texts)
+    all_lines = [l["zh"] for s in o["scenes"] for l in s["lines"]]
     tokens = {w for s in o["scenes"] for l in s["lines"] for w in l["tk"]}
     # A lesson word inside a longer token counts (服务 in 服务员, 尝 in 尝尝); those tokens are marked too.
     unused = [w for w in lesson_words if not any(w in t for t in tokens)]
     o["marks"]["words"] = sorted({t for t in tokens if t in lesson_words or (len(t) > 1 and any(w in t and (len(w) > 1 or t == w * 2) for w in lesson_words))})
-    points_used = [p["n"] for p in lesson["book"]["points"] if any(k in all_text for k in point_keys(p["nameZh"]))]
+    points_used = [p["n"] for p in lesson["book"]["points"] if any(form_hits(t, point_forms(p["nameZh"])) for t in all_lines)]
     return o, rep, unused, points_used, diff
 
 
-def point_keys(name: str) -> list[str]:
-    """The fixed words of a language point (看上去, 越……越), as the lesson page highlights them."""
-    out = []
+# Pieces too common to mark on their own: 就 or 在 alone is in almost every line, mostly not as the lesson's point.
+STOP_ALONE = set("了的不没也都一还在上下中对吗啊就来起从再先前后又") | {"不是", "什么", "来说"}
+GRAMMAR_TERMS = ("数词", "量词", "名词", "动词", "形容词")
+
+
+def point_forms(name: str) -> list[str]:
+    """The forms of a language point that a line can show, for the light grammar mark in the practice dialogues.
+
+    A form is one word (看上去, 把) or pieces with a gap. "……" is a gap that may cross a comma, where the book's
+    pattern has one (如果……，就……); "…" stays inside one clause (在…上, 了…就, 对…来说). Optional pieces (以外) give
+    forms with and without them; a+b joins alternatives (也/都+不/没 gives 也不, 都没...). A piece that is not a
+    common word also stands alone (如果, 的话, 以外); common ones (就, 在, 也不) only count inside their pattern."""
+    common = lambda x: all(ch in STOP_ALONE for ch in x) or x in STOP_ALONE
+    forms: set[str] = {"被"} if name.startswith("被动句") else set()  # the one point named without its word
     for m in re.finditer(r"“([^”]+)”", name):
-        for piece in re.split(r"[／/+＋…（）()×]+", m.group(1)):
-            piece = re.sub(r"[^\u3400-\u9fff]", "", piece)
-            if piece:
-                out.append(piece)
+        q = m.group(1)
+        if any(t in q for t in GRAMMAR_TERMS):
+            continue
+        q = re.sub(r"[A-Za-z×]", "…", q)
+        pieces, wide = [], False  # wide: a comma in the gap before the next piece
+        for part in re.split(r"((?:…+|[，,？?])+)", q):
+            if re.fullmatch(r"(?:…+|[，,？?])+", part or "x"):
+                wide = wide or bool(re.search(r"[，,]", part))
+                continue
+            optional = bool(re.fullmatch(r"[（(][^）)]*[）)]", part.strip()))
+            part = part.strip("（）()") if optional else re.sub(r"[（(][^）)]*[）)]", "", part)
+            if not re.search(r"[\u3400-\u9fff]", part):
+                continue
+            alts = [""]
+            for seg in re.split(r"[+＋]", part):
+                choices = [c for c in re.split(r"[／/]", re.sub(r"[^\u3400-\u9fff／/]", "", seg)) if c]
+                alts = [x + c for x in alts for c in choices] if choices else alts
+            pieces.append((alts, optional, wide))
+            wide = False
+        combos = [[]]  # each: [(text, wide gap before it)]
+        for alts, optional, w in pieces:
+            taken = [c + [(a, w)] for c in combos for a in alts]
+            # skipping an optional piece hands its comma on to the gap after it
+            combos = taken + ([c + [None] for c in combos] if optional else [])
+        for c in combos:
+            out, carry = [], False
+            for x in c:
+                if x is None:
+                    carry = True
+                    continue
+                out.append((x[0], x[1] or carry))
+                carry = False
+            if len(out) == 1:
+                if not common(out[0][0]):
+                    forms.add(out[0][0])
+            elif out:
+                forms.add(out[0][0] + "".join(("……" if w else "…") + t for t, w in out[1:]))
+        for alts, _, _ in pieces:
+            forms.update(a for a in alts if len(a) > 1 and not common(a))
+    return sorted(forms)
+
+
+def form_hits(zh: str, forms: list[str]) -> list[tuple[int, int]]:
+    """Where the forms show in a line; the same rule as grammarMarks in PairPractice.tsx."""
+    out = []
+    for f in forms:
+        bits = re.split(r"(……|…)", f)
+        i = zh.find(bits[0])
+        while i >= 0:
+            hits, at = [(i, i + len(bits[0]))], i + len(bits[0])
+            for k in range(1, len(bits), 2):
+                wide, piece = bits[k] == "……", bits[k + 1]
+                j = zh.find(piece, at)
+                gap = zh[at:j] if j >= 0 else ""
+                if j < 0 or len(gap) > (12 if wide else 8) or re.search(r"[。！？；!?;]" if wide else r"[，,。！？；!?;]", gap):
+                    hits = []
+                    break
+                hits.append((j, j + len(piece)))
+                at = j + len(piece)
+            out += hits
+            i = zh.find(bits[0], i + 1)
     return out
 
 

@@ -15,10 +15,29 @@ const FN_LABEL: Record<PracticeFn, string> = { open: "Mở đầu", ask: "Hỏi 
 const RATES = [0.6, 0.8, 1] as const;
 const readRate = () => { try { const r = Number(localStorage.getItem("hanpath.ra.rate")); return (RATES as readonly number[]).includes(r) ? r : 0.8; } catch { return 0.8; } };
 
-/** Marks, inside a line, the characters of the lesson's grammar forms (看上去, 又……又). */
+/**
+ * Marks, inside a line, the characters of the lesson's grammar forms: a word (看上去) or pieces with a gap.
+ * "……" may cross a comma (如果……就), "…" stays in one clause (在…上). Same rule as form_hits in compile_practice.py.
+ */
 function grammarMarks(zh: string, forms: string[]) {
   const on = new Array<boolean>(zh.length).fill(false);
-  for (const f of forms) for (let i = zh.indexOf(f); i >= 0; i = zh.indexOf(f, i + 1)) on.fill(true, i, i + f.length);
+  for (const f of forms) {
+    const bits = f.split(/(……|…)/);
+    const first = bits[0]!;
+    for (let i = zh.indexOf(first); i >= 0; i = zh.indexOf(first, i + 1)) {
+      let hits: Array<[number, number]> = [[i, i + first.length]];
+      let at = i + first.length;
+      for (let k = 1; k < bits.length; k += 2) {
+        const wide = bits[k] === "……", piece = bits[k + 1]!;
+        const j = zh.indexOf(piece, at);
+        const gap = j < 0 ? "" : zh.slice(at, j);
+        if (j < 0 || gap.length > (wide ? 12 : 8) || (wide ? /[。！？；!?;]/ : /[，,。！？；!?;]/).test(gap)) { hits = []; break; }
+        hits.push([j, j + piece.length]);
+        at = j + piece.length;
+      }
+      for (const [a, b] of hits) on.fill(true, a, b);
+    }
+  }
   return on;
 }
 
@@ -28,13 +47,17 @@ interface Look { practice: LessonPractice; words: Set<string>; onPeek: (w: strin
 function LineZh({ line, look }: { line: PracticeLine; look: Look }) {
   const marks = grammarMarks(line.zh, look.practice.marks.grammar);
   let pos = 0;
-  return <p className="hp-pair-zh" lang="zh-Hans">{line.tk.map((t, k) => {
+  const parts = line.tk.map((t, k) => {
     const from = pos; pos += t.length;
     const cls = (look.words.has(t) ? " is-word" : "") + (marks.slice(from, pos).some(Boolean) ? " is-gram" : "");
     return look.practice.dict[t]
       ? <button key={k} type="button" className={"hp-pair-tok" + cls} onClick={() => look.onPeek(t)}>{t}</button>
       : <span key={k} className={cls.trim() || undefined}>{t}</span>;
-  })}</p>;
+  });
+  // Punctuation stays with the word before it: the word buttons are boxes, so a line could otherwise start with "，".
+  const groups: ReactNode[][] = [];
+  line.tk.forEach((t, k) => { if (groups.length && /^[\p{P}\s]+$/u.test(t)) groups.at(-1)!.push(parts[k]); else groups.push([parts[k]]); });
+  return <p className="hp-pair-zh" lang="zh-Hans">{groups.map((g, k) => <span key={k} className="hp-pair-w">{g}</span>)}</p>;
 }
 
 function Peek({ w, practice, onClose }: { w: string; practice: LessonPractice; onClose: () => void }) {
@@ -222,6 +245,8 @@ function Guide({ g, scenes, onOpenScene }: { g: PracticeGuide; scenes: PracticeS
   const [shown, setShown] = useState(false);
   const rate = readRate();
   const model = g.scene === undefined ? undefined : scenes[g.scene];
+  // "Complete the dialogue": A's lines are the prompts, so they stay in view; B's lines are the model answers.
+  const fill = g.type === "complete" && !!g.model?.some((l) => l.sp === "A");
   return <details className="hp-pair-guide">
     <summary><span className="hp-pair-type">{TYPE_LABEL[g.type]}</span> {g.titleVi}</summary>
     <p className="hp-muted">Bài luyện HanPath soạn theo nội dung bài, không phải bài tập in trong sách.</p>
@@ -229,11 +254,14 @@ function Guide({ g, scenes, onOpenScene }: { g: PracticeGuide; scenes: PracticeS
     {g.use?.length ? <p className="hp-chips"><b>Dùng:</b> {g.use.map((u) => <span key={u} className="hp-chip is-static" lang="zh-Hans">{u}</span>)}</p> : null}
     <h5>Cách làm</h5>
     <ol className="hp-pair-steps">{g.steps.map((s) => <li key={s}>{s}</li>)}</ol>
+    {fill && <ul className="hp-pair-guide-lines" aria-label="Câu cần đáp">{g.model!.map((l) => l.sp === "B" && !shown
+      ? <li key={l.zh} className="hp-pair-guide-line is-B"><p className="hp-muted"><span className="hp-pair-badge" aria-hidden="true">B</span> Lượt của bạn: tự nói câu trả lời.</p></li>
+      : <GuideLine key={l.zh} l={l} rate={rate} />)}</ul>}
     <p className="hp-muted">Tự nói hoặc viết trước, rồi mới mở bài mẫu để so.</p>
     <button type="button" className="hp-btn-ghost" aria-expanded={shown} onClick={() => setShown(!shown)}>{shown ? "Ẩn bài mẫu" : "Xem bài mẫu"}</button>
     {shown && <div className="hp-pair-model">
       {model && <p>Hội thoại mẫu là tình huống {g.scene! + 1}: <button type="button" className="hp-link" onClick={() => onOpenScene(g.scene!)}>{model.titleVi}</button></p>}
-      {g.model?.length ? <ul className="hp-pair-guide-lines">{g.model.map((l) => <GuideLine key={l.zh} l={l} rate={rate} />)}</ul> : null}
+      {g.model?.length && !fill ? <ul className="hp-pair-guide-lines">{g.model.map((l) => <GuideLine key={l.zh} l={l} rate={rate} />)}</ul> : null}
       <p><b>Vì sao nói như vậy.</b> {g.whyVi}</p>
       {g.also?.length ? <><h5>Cách nói khác cũng đúng</h5><ul className="hp-pair-guide-lines">{g.also.map((l) => <li key={l.zh}><ul className="hp-plain"><GuideLine l={l} rate={rate} /></ul><p className="hp-muted">{l.noteVi}</p></li>)}</ul></> : null}
       {g.mistakes?.length ? <><h5>Người Việt hay nói sai</h5><ul className="hp-errors">{g.mistakes.map((m) => <li key={m.bad}>

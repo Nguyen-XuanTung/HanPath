@@ -287,6 +287,7 @@ mark.hp-term { background: transparent; color: var(--accent-seal); font-weight: 
 .is-B .hp-pair-badge { background: var(--brand-jade); }
 .hp-pair-fn { font-size: 0.75rem; border: 1px solid var(--border-subtle); border-radius: 999px; padding: 0 0.45rem; color: var(--text-muted); white-space: nowrap; }
 .hp-pair-zh { font-family: var(--font-hanzi); font-size: 1.45rem; line-height: 1.6; margin: 0; color: var(--text-primary); overflow-wrap: anywhere; }
+.hp-pair-w { white-space: nowrap; }
 .hp-pair-tok { background: none; border: 0; padding: 0; margin: 0; font: inherit; color: inherit; cursor: pointer; border-radius: 3px; }
 .hp-chapter .hp-pair-tok { min-height: 0; min-width: 0; }
 .hp-pair-tok:hover { background: var(--bg-canvas); }

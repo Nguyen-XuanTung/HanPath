@@ -1226,3 +1226,244 @@ model: 不一会儿，他们就在咖啡馆里聊起来了。 | Chẳng mấy ch
 why: Kể lại cần đổi ngôi (我 thành 小林, 你 thành 同学) và dùng 了 cho việc đã xảy ra. 不一会儿，……就…… nối sang việc xảy ra rất nhanh sau đó.
 also: 过了一会儿，他们去了咖啡馆。 | Một lúc sau, họ đến quán cà phê. | Cách nói trung tính hơn 不一会儿.
 mistake: 不一会儿，他们去咖啡馆。 | 不一会儿，他们就去了咖啡馆。 | Chẳng mấy chốc họ đã đến quán cà phê. | Sau 不一会儿 thường có 就 và 了 vì việc đã xảy ra nhanh.
+
+=== nhsk2026-h3-16
+scene: Con mèo bẩn chân | Con mèo nhà bạn chạy ra ngoài chơi, về nhà chân bẩn. Hai anh em nói chuyện. | anh | em
+A: 你看，小猫的脚好脏！ | Em xem, chân con mèo bẩn quá! | mở
+B: 它刚才去外面玩儿了。 | Lúc nãy nó ra ngoài chơi.
+A: 我们给它洗洗吧。 | Mình rửa cho nó đi.
+B: 它怕水吗？ | Nó có sợ nước không? | hỏi lại
+A: 不怕。我每天照顾它，它认得我。 | Không sợ. Ngày nào anh cũng chăm nó, nó nhận ra anh.
+B: 洗好了！它现在真可爱。 | Rửa xong rồi! Bây giờ nó dễ thương thật.
+A: 它好像饿了，给它点儿吃的吧。 | Hình như nó đói rồi, cho nó ăn chút gì đi.
+B: 好。吃饱了它就要睡觉了，跟你一样！ | Được. Ăn no là nó đi ngủ ngay, giống hệt anh! | kết
+
+scene: Trông chó giúp hàng xóm | Cuối tuần nhà hàng xóm đi chơi xa, nhờ bạn cho con chó ăn. | hàng xóm | bạn
+A: 这个周末我们全家要出去玩儿，你能帮我照顾小狗吗？ | Cuối tuần này cả nhà mình đi chơi, bạn trông giúp con chó được không? | mở
+B: 可以啊。它一天吃几次？ | Được chứ. Một ngày nó ăn mấy lần? | hỏi lại
+A: 早上一次，晚上一次。别给它吃太多，它吃饱了还要吃。 | Sáng một lần, tối một lần. Đừng cho nó ăn nhiều quá, no rồi nó vẫn đòi ăn.
+B: 它认得我吗？ | Nó có nhận ra mình không?
+A: 认得，你来过我家很多次了。 | Nhận ra, bạn đến nhà mình nhiều lần rồi.
+B: 好的，你们放心去玩儿吧。 | Được, cả nhà yên tâm đi chơi đi.
+A: 太谢谢你了！回来请你吃饭。 | Cảm ơn bạn nhiều lắm! Về sẽ mời bạn ăn cơm. | kết
+
+scene: Ai đến lớp sớm hơn | Hai bạn cùng lớp so giờ đến trường và giờ đi ngủ. | bạn hay đến muộn | bạn hay đến sớm
+A: 你今天几点到学校的？ | Hôm nay bạn đến trường lúc mấy giờ? | mở
+B: 七点半。我比你早到了二十分钟。 | Bảy rưỡi. Mình đến sớm hơn bạn hai mươi phút.
+A: 你每天都来得这么早吗？ | Ngày nào bạn cũng đến sớm thế à? | hỏi lại
+B: 一般来说是这样。早上人少，我可以看半天书。 | Thường thì như vậy. Buổi sáng ít người, mình đọc sách được lâu.
+A: 奇怪，我比你多睡了二十分钟，可是还是很累。 | Lạ thật, mình ngủ nhiều hơn bạn hai mươi phút mà vẫn mệt.
+B: 你晚上几点睡？ | Tối bạn ngủ lúc mấy giờ?
+A: 十二点多。 | Hơn mười hai giờ.
+B: 其实不奇怪，你比我晚睡了两个小时。 | Thật ra chẳng lạ gì, bạn ngủ muộn hơn mình hai tiếng mà.
+A: 好吧，从今天开始我早点儿睡。 | Thôi được, từ hôm nay mình ngủ sớm hơn. | kết
+
+scene: Chương trình về động vật hoang dã | Hai bạn cùng xem một chương trình truyền hình về động vật hoang dã. | bạn tò mò | bạn thích động vật
+A: 这个节目是关于什么的？ | Chương trình này nói về cái gì? | mở
+B: 关于野生动物的。你看，这只小动物一会儿跑，一会儿跳。 | Về động vật hoang dã. Bạn xem, con vật nhỏ này lúc thì chạy, lúc thì nhảy.
+A: 真可爱！这是在哪儿？ | Dễ thương quá! Đây là ở đâu? | hỏi lại
+B: 在一个很远的地方。一般来说，野生动物很怕人。 | Ở một nơi rất xa. Thường thì động vật hoang dã rất sợ người.
+A: 奇怪，它好像不怕人。 | Lạ thật, hình như nó không sợ người.
+B: 其实它是在找吃的。 | Thật ra nó đang tìm đồ ăn.
+A: 找吃的要很长时间吗？ | Tìm đồ ăn có mất nhiều thời gian không?
+B: 对，有时候找半天也找不到。 | Có, có khi tìm cả buổi cũng không thấy.
+A: 看来野生动物每天都很忙。 | Xem ra động vật hoang dã ngày nào cũng bận rộn. | kết
+
+guide: grammar | So sánh hơn kém bao nhiêu: 比……早/晚/多 + động từ + số lượng | Nói ba câu so bạn với một người khác: đến sớm hơn bao lâu, ngủ muộn hơn bao lâu, học nhiều hơn bao lâu.
+use: A 比 B 早/晚/多/少 + động từ + số lượng
+step: A 比 B + 早/晚/多/少 (đứng trước động từ).
+step: Động từ + (了) + số lượng: 到了二十分钟, 睡了两个小时.
+step: Kiểm tra: số lượng đứng sau động từ, không đứng trước.
+model: 我比你早到了二十分钟。 | Tôi đến sớm hơn bạn hai mươi phút.
+model: 他比我晚睡了两个小时。 | Anh ấy ngủ muộn hơn tôi hai tiếng.
+model: 姐姐比我多学了一年中文。 | Chị tôi học tiếng Trung nhiều hơn tôi một năm.
+why: Tiếng Việt nói "đến sớm hơn hai mươi phút", tiếng Trung đưa 早 lên trước động từ và để số lượng sau động từ: 早到了二十分钟.
+also: 我比你早二十分钟到。 | Tôi đến sớm hơn bạn hai mươi phút. | Đặt số lượng trước động từ cũng gặp trong khẩu ngữ, nhưng cách trong bài này phổ biến hơn.
+mistake: 我比你到早了二十分钟。 | 我比你早到了二十分钟。 | Tôi đến sớm hơn bạn hai mươi phút. | 早 đứng trước động từ 到, không đứng sau.
+
+guide: picture | Tả con vật trong ảnh: 一会儿……一会儿…… | Chọn một tấm ảnh hoặc video ngắn về con vật (mèo, chó, gấu trúc). Nói 4 câu: con vật thế nào, nó làm gì, dùng 一会儿……一会儿…… và 好像.
+use: 一会儿……一会儿……, 好像, 可爱, 脸, 嘴, 脚
+step: Câu đầu: đây là con gì, trông thế nào (可爱, 脸, 脚).
+step: Câu 一会儿……一会儿……: nó đổi việc liên tục.
+step: Câu 好像: bạn đoán nó đang nghĩ gì, muốn gì.
+step: Câu cuối: cảm nghĩ của bạn.
+model: 这是我家的小猫，它的脸很小，很可爱。 | Đây là con mèo nhà tôi, mặt nó nhỏ, rất dễ thương.
+model: 它一会儿跑，一会儿跳。 | Nó lúc thì chạy, lúc thì nhảy.
+model: 现在它张着嘴，好像饿了。 | Bây giờ nó đang há miệng, hình như đói rồi.
+model: 我每天都照顾它。 | Ngày nào tôi cũng chăm sóc nó.
+why: 一会儿……一会儿…… tả hai việc thay nhau xảy ra, mỗi việc một lúc. 好像 cho biết đây là điều bạn đoán, không chắc chắn.
+also: 天气一会儿冷，一会儿热。 | Thời tiết lúc lạnh lúc nóng. | Cũng dùng cho trạng thái thay đổi liên tục.
+mistake: 它一边跑，一边跳。 | 它一会儿跑，一会儿跳。 | Nó lúc thì chạy, lúc thì nhảy. | 一边……一边…… là làm hai việc cùng lúc; chạy rồi nhảy thay nhau thì dùng 一会儿.
+
+guide: qa | Hỏi đáp với 关于 và 一般来说 | Hai người hỏi nhau về một chủ đề quen (động vật, thành phố, việc học). Người hỏi dùng 关于; người trả lời nói điều thường đúng bằng 一般来说 rồi thêm ý của mình.
+use: 关于, 一般来说, 其实, 奇怪
+step: Hỏi: 关于……，你知道什么？ hoặc 这是关于什么的？
+step: Trả lời điều chung: 一般来说，…….
+step: Thêm điều bất ngờ bằng 其实: 其实…….
+model: A: 关于猫，你知道什么？ | Về mèo, bạn biết gì?
+model: B: 一般来说，猫很怕水。其实我家的猫不怕。 | Thường thì mèo rất sợ nước. Thật ra mèo nhà tôi không sợ.
+why: 关于 đưa ra chủ đề. 一般来说 nói điều đúng với đa số; 其实 nói điều thật sự xảy ra, thường khác điều người ta nghĩ. Câu trả lời của mỗi người sẽ khác nhau.
+also: 关于这个问题，我想问问老师。 | Về vấn đề này, tôi muốn hỏi thầy. | 关于 + chủ đề đứng đầu câu.
+mistake: 我关于大熊猫知道很多。 | 关于大熊猫，我知道很多。 | Về gấu trúc, tôi biết nhiều. | 关于 + chủ đề thường đứng đầu câu, không đứng sau chủ ngữ.
+
+=== nhsk2026-h3-17
+scene: Hỏi đường trong tòa nhà | Bạn đến một tòa nhà để tìm văn phòng nhưng quên đường. Bạn hỏi một người ở đó. | người tìm đường | người làm ở đó
+A: 请问，办公室在哪儿？ | Xin hỏi, văn phòng ở đâu ạ? | mở
+B: 在三层。你向前走，然后向左走，就能看见楼梯。 | Ở tầng ba. Bạn đi thẳng, rồi rẽ trái là thấy cầu thang.
+A: 有电梯吗？ | Có thang máy không? | hỏi lại
+B: 有，可是今天电梯不能用。 | Có, nhưng hôm nay thang máy không dùng được.
+A: 好的，那我走楼梯。 | Được, vậy tôi đi cầu thang.
+B: 你上个星期不是来过吗？ | Tuần trước bạn chẳng đến rồi sao?
+A: 来过一次，可是我又走错了。 | Đến một lần, nhưng tôi lại đi nhầm rồi.
+B: 没关系，很多人都走错方向。我带你去吧。 | Không sao, nhiều người cũng đi nhầm hướng. Tôi dẫn bạn đi. | kết
+
+scene: Điện thoại tắt máy | Hôm qua bạn gọi cho người bạn nhiều lần mà không được. Hôm nay gặp lại, hai người nói chuyện. | bạn đã gọi điện | bạn tắt máy
+A: 昨天我给你打了好几次电话，你怎么关机了？ | Hôm qua mình gọi cho bạn mấy lần, sao bạn tắt máy thế? | mở
+B: 对不起，我的手机没电了。 | Xin lỗi, điện thoại mình hết pin.
+A: 我还怕你生气了。 | Mình còn sợ bạn giận.
+B: 没有！前天的事我早就忘了。 | Đâu có! Chuyện hôm kia mình quên lâu rồi.
+A: 那就好。你不是说今天要去图书馆查东西吗？ | Thế thì tốt. Chẳng phải bạn nói hôm nay đi thư viện tra cứu sao?
+B: 对，我在查和留学有关的东西。 | Đúng, mình đang tìm những thứ liên quan đến du học.
+A: 你想去哪个国家留学？ | Bạn muốn đi du học nước nào? | hỏi lại
+B: 还没想好。比如英国，可是太贵了。 | Chưa nghĩ xong. Ví dụ như nước Anh, nhưng đắt quá.
+A: 只有多问问去过的人，你才知道哪儿好。 | Chỉ có hỏi nhiều người đã đi rồi, bạn mới biết nơi nào tốt.
+B: 你说得对，我继续查吧。 | Bạn nói đúng, mình tra tiếp vậy. | kết
+
+scene: Nhờ bạn giảng bài khó | Bạn không làm được một bài tập khó. Bạn hỏi Tiểu Trần, người học giỏi trong lớp. | bạn gặp bài khó | Tiểu Trần
+A: 小陈，这个难题你能帮我看看吗？ | Tiểu Trần, bài khó này bạn xem giúp mình được không? | mở
+B: 可以。哪儿不懂？ | Được. Chỗ nào không hiểu? | hỏi lại
+A: 这儿。我想了半天，不知道怎么回答。 | Chỗ này. Mình nghĩ mãi mà không biết trả lời thế nào.
+B: 你先看看前面的问题，就明白了。 | Bạn xem câu hỏi ở trước đã, là hiểu ngay.
+A: 这么容易啊！你真聪明。 | Dễ thế à! Bạn thông minh thật.
+B: 不是我聪明，是我做过很多次。 | Không phải mình thông minh, mà là mình làm nhiều lần rồi.
+A: 只有多做，才能学好，对吧？ | Chỉ có làm nhiều mới học được, đúng không?
+B: 对。有问题再来找我。 | Đúng. Có vấn đề lại đến tìm mình.
+A: 我要多向你学习！ | Mình phải học hỏi bạn nhiều hơn! | kết
+
+scene: Dùng điện thoại ít đi | Hai bạn cùng phòng thấy mình dùng điện thoại quá nhiều và bàn cách thay đổi. | bạn muốn thay đổi | bạn cùng phòng
+A: 现在到处都是看手机的人。 | Bây giờ đâu đâu cũng là người xem điện thoại. | mở
+B: 是啊，这在学校里很常见。 | Phải, chuyện này ở trường rất thường thấy.
+A: 我认为手机用得太多不好。 | Mình cho rằng dùng điện thoại nhiều quá là không tốt.
+B: 我同意。可手机也很有用，比如查词典。 | Mình đồng ý. Nhưng điện thoại cũng rất có ích, ví dụ tra từ điển.
+A: 你一天用几个小时手机？ | Một ngày bạn dùng điện thoại mấy tiếng? | hỏi lại
+B: 四五个小时吧。你呢？ | Chắc bốn năm tiếng. Còn bạn?
+A: 差不多。我们晚上十点以后关机，怎么样？ | Cũng vậy. Tối sau mười giờ mình tắt máy, thế nào?
+B: 我有点儿害怕，没有手机怎么办？ | Mình hơi sợ, không có điện thoại thì làm sao?
+A: 怕什么！我们先试一个星期。 | Sợ gì! Mình thử một tuần trước đã.
+B: 好，我们一起试试。 | Được, mình cùng thử xem. | kết
+
+guide: grammar | Câu hỏi tu từ 不是……吗？ | Nói ba câu 不是……吗 để nhắc lại điều bạn tin là đúng: điều người kia đã nói, việc người kia đã làm, một sự thật ai cũng biết.
+use: 不是……吗？
+step: Nghĩ một điều bạn chắc là đúng: 你来过.
+step: Đặt 不是 trước phần đó và 吗 ở cuối: 你不是来过吗？
+step: Nói với giọng ngạc nhiên hoặc nhắc nhở, không phải giọng hỏi thật.
+model: 你上个星期不是来过吗？ | Tuần trước bạn chẳng đến rồi sao?
+model: 你不是说今天要去图书馆吗？ | Chẳng phải bạn nói hôm nay đi thư viện sao?
+model: 他不是去留学了吗？怎么还在这儿？ | Anh ấy chẳng phải đi du học rồi sao? Sao còn ở đây?
+why: 不是……吗 trông giống câu hỏi phủ định nhưng ý là khẳng định: "đúng là như thế mà". Người nói dùng nó khi thấy điều trái với điều mình biết.
+also: 你来过，对吧？ | Bạn đến rồi, đúng không? | Muốn hỏi thật để kiểm tra thì dùng ……，对吧？ cho nhẹ nhàng.
+mistake: 你不是来过吗？我不知道。 | 你来过吗？我不知道。 | Bạn đến rồi à? Tôi không biết. | Khi thật sự không biết thì hỏi bình thường; 不是……吗 chỉ dùng khi bạn đã biết câu trả lời.
+
+guide: pair | Đóng vai: hỏi và chỉ đường bằng 向 | A tìm một nơi (văn phòng, thư viện, nhà vệ sinh). B chỉ đường bằng 向 + hướng, và nhắc A bằng 不是……吗 nếu A từng đến.
+use: 向前, 向左, 向右, 楼梯, 方向, 不是……吗
+step: A hỏi: 请问，……在哪儿？
+step: B chỉ đường hai bước: 你向前走，然后向左走……
+step: A hỏi thêm một câu (thang máy, xa không).
+step: B nhắc bằng 不是……吗, rồi giúp: 我带你去吧。
+model: @1
+why: 向 + hướng đứng trước động từ đi lại (向前走, 向左走). Hai bước nối bằng 然后 giúp người nghe nhớ đường.
+also: 一直往前走，到路口向右。 | Đi thẳng, đến ngã tư thì rẽ phải. | 往 cũng chỉ hướng, rất hay gặp khi chỉ đường.
+mistake: 你走向前。 | 你向前走。 | Bạn đi thẳng về phía trước. | 向 + hướng đứng trước động từ 走.
+
+guide: fill | Đặt câu với 只有……才…… | Hoàn thành ba câu, mỗi câu nêu một điều kiện duy nhất để có kết quả: học ngôn ngữ, khỏe mạnh, hiểu một nơi.
+use: 只有……，才……
+step: Vế đầu: 只有 + điều kiện cần (không có thì không được).
+step: Vế sau: (chủ ngữ) + 才 + kết quả.
+step: Đọc lại: nếu bỏ điều kiện thì kết quả có còn không? Không còn thì câu đúng ý.
+model: 只有多做，才能学好。 | Chỉ có làm nhiều mới học được.
+model: 只有每天跑步，身体才会好。 | Chỉ có chạy bộ hằng ngày thì sức khỏe mới tốt.
+model: 只有去过那儿，你才知道那儿怎么样。 | Chỉ có đến đó rồi, bạn mới biết nơi đó thế nào.
+why: 只有……才…… nói điều kiện bắt buộc, không có cách khác. 才 đứng sau chủ ngữ của vế sau (身体才, 你才).
+also: 多问问去过的人，你就知道了。 | Hỏi nhiều người đã đi là bạn biết. | Điều kiện đủ (không bắt buộc) dùng ……就……; bài 18 học 只要……就…….
+mistake: 只有多做，就能学好。 | 只有多做，才能学好。 | Chỉ có làm nhiều mới học được. | 只有 đi với 才, không đi với 就.
+
+=== nhsk2026-h3-18
+scene: Chuẩn bị nước cho chuyến đi | Sáng nay cả nhóm đi chơi xa. Trước giờ đi, hai bạn kiểm tra đồ mang theo. | bạn mang nước | bạn tổ chức
+A: 我们几点出发？ | Mấy giờ mình xuất phát? | mở
+B: 大概八点。你带水了吗？ | Khoảng tám giờ. Bạn mang nước chưa? | hỏi lại
+A: 带了两瓶矿泉水。 | Mang hai chai nước khoáng rồi.
+B: 两瓶太少了吧？路上要走三四个小时。 | Hai chai ít quá nhỉ? Trên đường phải đi ba bốn tiếng.
+A: 那我再去买两三瓶。 | Vậy mình đi mua thêm hai ba chai.
+B: 快去快回，车就要来了。 | Đi nhanh về nhanh, xe sắp đến rồi.
+A: 好，我五分钟就回来！ | Được, năm phút mình về! | kết
+
+scene: Gặp lại cô chú | Bạn đến thăm một gia đình quen. Lâu lắm mới gặp lại cô. | bạn đến thăm | cô
+A: 阿姨好！好久不见。 | Cháu chào cô! Lâu lắm không gặp. | mở
+B: 是小月啊！我们上次见面的时候，你才这么高。 | Tiểu Nguyệt đấy à! Lần trước gặp nhau, cháu mới cao chừng này.
+A: 是啊，那时候我刚上小学。 | Vâng, hồi đó cháu vừa vào tiểu học.
+B: 你今年多大了？ | Năm nay cháu bao nhiêu tuổi rồi? | hỏi lại
+A: 二十岁了。 | Hai mươi tuổi rồi ạ.
+B: 时间过得真快！你叔叔总说想你。 | Thời gian trôi nhanh thật! Chú cháu cứ nói nhớ cháu.
+A: 叔叔呢？ | Chú đâu ạ?
+B: 他刚刚出去了，大概十几分钟就回来。 | Chú vừa mới ra ngoài, khoảng mười mấy phút là về.
+A: 那我等等他。 | Vậy cháu đợi chú.
+B: 好，来，先喝点儿茶。 | Được, nào, uống chút trà trước đi. | kết
+
+scene: Hẹn nhau chạy bộ | Một bạn quyết định chạy bộ mỗi sáng và rủ bạn cùng phòng. | bạn muốn chạy bộ | bạn cùng phòng
+A: 从明天起，我每天早上跑步。 | Từ mai trở đi, sáng nào mình cũng chạy bộ. | mở
+B: 你上学期也这么说，可是只跑了三天。 | Học kỳ trước bạn cũng nói thế, nhưng chỉ chạy được ba ngày.
+A: 这次不一样，我有目标了：每天跑半个小时。 | Lần này khác, mình có mục tiêu rồi: mỗi ngày chạy nửa tiếng.
+B: 只要你坚持，就能完成。 | Chỉ cần bạn kiên trì là làm được.
+A: 你能跟我一起跑吗？ | Bạn chạy cùng mình được không? | hỏi lại
+B: 好吧。几点起？ | Thôi được. Mấy giờ dậy?
+A: 六点半起，七点出发。 | Sáu rưỡi dậy, bảy giờ xuất phát.
+B: 太早了！七点起吧。 | Sớm quá! Bảy giờ dậy đi.
+A: 好，就七点。 | Được, bảy giờ nhé. | kết
+
+scene: Sắp tốt nghiệp | Hai bạn sắp tốt nghiệp nhớ lại bốn năm đại học và nói về dự định. | bạn Việt Nam | bạn cùng lớp
+A: 再过不久，我们就要毕业了。 | Chẳng bao lâu nữa chúng mình tốt nghiệp rồi. | mở
+B: 是啊，四年过得真快。 | Phải, bốn năm trôi nhanh thật.
+A: 你还记得我们刚认识的时候吗？ | Bạn còn nhớ lúc chúng mình mới quen không?
+B: 记得！那时候你一句中文都不会说。 | Nhớ chứ! Hồi đó bạn một câu tiếng Trung cũng không nói được.
+A: 过去四年，我懂得了一件事：只要每天学一点儿，就能学好。 | Bốn năm qua, mình hiểu ra một điều: chỉ cần mỗi ngày học một chút là sẽ học được.
+B: 你毕业以后想做什么？ | Tốt nghiệp rồi bạn muốn làm gì? | hỏi lại
+A: 我想回越南工作。越南发展得很快，机会很多。 | Mình muốn về Việt Nam làm việc. Việt Nam phát triển rất nhanh, nhiều cơ hội.
+B: 毕业以后我们也要常常见面。 | Tốt nghiệp rồi chúng mình cũng phải hay gặp nhau nhé.
+A: 一定！ | Nhất định! | kết
+
+guide: grammar | 刚才 hay 刚刚 | Nói hai câu với 刚才 và hai câu với 刚刚, rồi tự kiểm tra vị trí của từng từ.
+use: 刚才, 刚刚, 刚
+step: 刚才 là danh từ thời gian (lúc nãy): đứng trước hoặc sau chủ ngữ, có thể đi với 的 (刚才的电话).
+step: 刚刚 (= 刚) là phó từ (vừa mới): đứng sau chủ ngữ, ngay trước động từ.
+step: Sau 刚才 có thể có 不/没; sau 刚刚 thì không nói phủ định.
+model: 刚才的电话是谁打的？ | Cuộc điện thoại lúc nãy là ai gọi?
+model: 他刚才没在家。 | Lúc nãy anh ấy không có nhà.
+model: 他刚刚出去了。 | Anh ấy vừa mới ra ngoài.
+model: 我刚刚到。 | Tôi vừa mới đến.
+why: Cả hai đều nói việc vừa qua, nhưng 刚才 chỉ một thời điểm (như "lúc nãy") nên dùng được như danh từ; 刚刚 chỉ khoảng cách rất ngắn từ việc đó tới bây giờ, là phó từ.
+also: 他刚出去。 | Anh ấy vừa ra ngoài. | 刚 gọn hơn 刚刚, nghĩa như nhau.
+mistake: 刚刚的电话是谁打的？ | 刚才的电话是谁打的？ | Cuộc điện thoại lúc nãy là ai gọi? | 刚刚 là phó từ, không đứng trước 的 + danh từ; dùng 刚才.
+
+guide: qa | Hỏi đáp với số ước chừng | Hai người hỏi nhau về thói quen: học mấy tiếng, ngủ mấy tiếng, mua mấy thứ. Trả lời bằng hai số liền nhau (三四个, 十几).
+use: 两三, 三四, 四五, 十几, 大概
+step: Hỏi: 你每天……几个小时？
+step: Trả lời bằng hai số liền nhau + lượng từ: 三四个小时.
+step: Số lớn hơn mười thì dùng 十几, 二十几: 十几分钟.
+model: A: 你每天学习几个小时中文？ | Mỗi ngày bạn học tiếng Trung mấy tiếng?
+model: B: 大概两三个小时。 | Khoảng hai ba tiếng.
+model: A: 你们班有多少个学生？ | Lớp bạn có bao nhiêu sinh viên?
+model: B: 二十几个。 | Hai mươi mấy người.
+why: Hai số liền nhau (两三, 三四) cho biết con số không chính xác. 大概 thêm ý "khoảng", có thể đi cùng hoặc không.
+also: 差不多三个小时。 | Khoảng ba tiếng. | 差不多 + một số cũng là cách nói ước chừng.
+mistake: 大概两三个小时左右。 | 大概两三个小时。 | Khoảng hai ba tiếng. | 两三 đã là ước chừng; thêm cả 大概 và 左右 thì thừa.
+
+guide: pair | Đóng vai: đặt mục tiêu với 从……起 và 只要……就…… | A nói một mục tiêu bắt đầu từ một ngày cụ thể. B nghi ngờ, rồi động viên bằng 只要……就……; hai người hẹn cách làm.
+use: 从……起, 目标, 只要……就……, 坚持, 完成
+step: A nói: 从……起，我……
+step: B nhắc chuyện cũ hoặc hỏi lại.
+step: A nói mục tiêu rõ ràng (bao lâu, bao nhiêu).
+step: B động viên: 只要你坚持，就……; hai người hẹn giờ.
+model: @3
+why: 从……起 cho biết việc bắt đầu từ lúc nào và kéo dài về sau. 只要……就…… nói điều kiện đủ: có điều kiện này là có kết quả.
+also: 从下个星期开始，我每天学十个生词。 | Từ tuần sau, mỗi ngày tôi học mười từ mới. | 从……开始 nghĩa giống 从……起.
+mistake: 只要你坚持，才能完成。 | 只要你坚持，就能完成。 | Chỉ cần bạn kiên trì là làm được. | 只要 đi với 就; 只有 mới đi với 才.

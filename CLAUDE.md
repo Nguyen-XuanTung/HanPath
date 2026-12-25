@@ -103,6 +103,7 @@
   - Bộ biên dịch kiểm: 6-12 lượt, có lượt mở và kết, mỗi bài có lượt hỏi lại, tối đa 2 từ lạ mỗi lượt (được chú nghĩa), tình huống 1 dễ nhất, tối đa 2 từ HSK 5-6 mỗi bài, không trùng nhau hay trùng hội thoại của bài. Từ quen: HSK 1-2 trừ từ bù chưa giới thiệu (từ bù tầng 1 coi là quen), cộng từ sách tới bài đó. Vẫn đọc dòng `check`: 得 děi/dé, 觉 jiào trong 睡……觉, 相 xiàng trong 照相, 来 lái trong bổ ngữ khả năng phải ghi đè.
   - Hướng dẫn là bài luyện HanPath, không nhận là bài tập của sách và không ghi số trang, số bài tập khi chưa có trang sách.
   - Tiến độ luyện: `pairScene` và số lần nói từng vai (`pair2A`) trong `lessonProgress.sectionPositions`, không cần migration.
+  - Tô ngữ pháp trong lời thoại theo `point_forms` (mẫu có chỗ trống: `……` được qua dấu phẩy, `…` chỉ trong một vế); không tô từ đơn phổ biến (就, 在, 也不). `grammarMarks` trong `PairPractice.tsx` phải khớp `form_hits` trong script.
 - Giao diện: `curriculumV3/TextbookParts.tsx` (mọi điểm ngữ pháp của bài, bài tập, tên riêng, dòng nguồn); `CourseLesson` nhận ra bài sách qua `lesson.book`. `/words/hsk3-not-in-book`: 48 từ HSK 3 sách không dạy. Trang đầu, `focusLesson.ts` ưu tiên bài sách ở cấp 3.
 
 ## Soạn bài 4.0

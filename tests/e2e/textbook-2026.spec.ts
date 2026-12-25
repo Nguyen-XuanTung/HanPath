@@ -52,3 +52,31 @@ test("Bù HSK 1-2: knowing or putting off a word adds a tag and no review card",
   expect(tags).toEqual(["known", "later"]);
   expect(await rows(page, "fsrsCards")).toHaveLength(0);
 });
+
+test("Thực hành giao tiếp: speak one role with a classmate, the turn count is saved; a guide opens its model", async ({ page }) => {
+  await page.goto("/lessons/nhsk2026-h3-02");
+  await page.locator(".hp-chapter-toc button").nth(4).click();
+  await expect(page.getByRole("heading", { name: "Luyện nói với bạn học" })).toBeVisible();
+  const scenes = page.getByRole("group", { name: "Tình huống" }).getByRole("button");
+  await expect(scenes).toHaveCount(4);
+  await scenes.nth(1).click();
+  await page.getByRole("button", { name: "Tôi nói vai A" }).click();
+  await page.getByRole("combobox", { name: "Ai đọc vai kia" }).selectOption("friend");
+  const done = page.getByText(/Xong vai A\./);
+  for (let i = 0; i < 14 && !(await done.isVisible()); i++) {
+    const next = page.getByRole("button", { name: /^(Nói xong|Tiếp)$/ }).first();
+    await next.click();
+  }
+  await expect(done).toBeVisible();
+  await expect.poll(async () => {
+    const row = (await rows(page, "lessonProgress")).find((r) => r.lessonId === "nhsk2026-h3-02");
+    return (row?.sectionPositions as Record<string, number> | undefined)?.pair2A;
+  }).toBe(1);
+
+  const guide = page.locator("details.hp-pair-guide").filter({ has: page.locator("summary", { hasText: "trả lời bằng 又……又" }) });
+  await guide.locator("> summary").click();
+  await expect(guide.getByText("Lượt của bạn: tự nói câu trả lời.").first()).toBeVisible();
+  await guide.getByRole("button", { name: "Xem bài mẫu" }).click();
+  await expect(guide.getByText("Vì sao nói như vậy.")).toBeVisible();
+  await expect(guide.getByText("Lượt của bạn: tự nói câu trả lời.")).toHaveCount(0);
+});
