@@ -27,7 +27,7 @@ export function CurriculumCatalog({ level }: { level: HskLevel }) {
   }, [level, attempt]);
   if (failed) return <p role="alert">Không tải được mục lục. <button type="button" className="underline" onClick={() => setAttempt(n => n + 1)}>Thử lại</button></p>;
   if (!lessons) return <p role="status">Đang mở mục lục…</p>;
-  if (!course) return <LessonList lessons={lessons} progress={progress} label={"Giáo trình HSK " + level} />;
+  if (!course) return <LessonList lessons={lessons} progress={progress} label={"Giáo trình HSK " + level} intro={syllabusNote(level)} />;
   const oldStarted = lessons.filter(l => progress.has(l.id)).length;
   return <>
     <LessonList lessons={course.lessons} progress={progress} label="新HSK教程3, 18 bài"
@@ -39,6 +39,14 @@ export function CurriculumCatalog({ level }: { level: HskLevel }) {
     </details>
     <CourseSources course={course} />
   </>;
+}
+
+/** Levels without a textbook track: what the lessons follow, and why not a book (sources checked 2026-12-25). */
+function syllabusNote(level: HskLevel): ReactNode {
+  const book = level <= 2 ? <>Sách <span lang="zh-Hans">新HSK教程{level}</span> đã có nhưng chưa có danh sách từ theo bài để đối chiếu.</>
+    : level === 4 ? <>Sách <span lang="zh-Hans">新HSK教程4</span> (2026) đã xuất bản nhưng chưa có trang danh sách từ để đối chiếu.</>
+    : <>Chưa có sách <span lang="zh-Hans">新HSK教程{level}</span>.</>;
+  return <>Theo đề cương HSK 3.0: từ và ngữ pháp của cấp chia thành bài. {book} Hội thoại, bài đọc và bài luyện do HanPath viết.</>;
 }
 
 /** Where the lesson list comes from and how far it is checked; the syllabus words the book does not teach. */
