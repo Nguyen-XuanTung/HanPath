@@ -59,6 +59,32 @@ export function speakOnce(text: string, rate = 0.85) {
   return true;
 }
 
+/**
+ * Speaks one line and calls onEnd once when it is over (or, with no Chinese voice, after the time it would take to
+ * read it). Returns a function that cancels the call-back. Any other speech stops it too (stopAllSpeech); then onStop runs.
+ */
+export function speakLine(text: string, rate: number, onEnd: () => void, onStop?: () => void): () => void {
+  const s = synth();
+  const voice = s ? pickVoice() : null;
+  let over = false;
+  let watch = 0;
+  const est = estimateMs(text, rate);
+  const finish = () => { if (over) return; over = true; window.clearTimeout(watch); window.removeEventListener(STOP, stopped); onEnd(); };
+  const cancel = () => { over = true; window.clearTimeout(watch); window.removeEventListener(STOP, stopped); };
+  const stopped = () => { if (over) return; cancel(); onStop?.(); };
+  stopAllSpeech();
+  window.addEventListener(STOP, stopped);
+  watch = window.setTimeout(finish, voice ? est * 2 + 4000 : est);
+  if (s && voice) {
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "zh-CN"; u.voice = voice; u.rate = rate;
+    u.onend = finish;
+    u.onerror = (e) => { if (e.error !== "interrupted" && e.error !== "canceled") finish(); };
+    s.speak(u);
+  }
+  return () => { cancel(); if (voice) synth()?.cancel(); };
+}
+
 export type Pace = "flow" | "short" | "echo";
 export type Repeat = "off" | "one" | "all";
 export interface ReadItem { id: string; zh: string }

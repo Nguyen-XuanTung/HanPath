@@ -187,6 +187,27 @@ export async function loadWordSentences(vocabId: string, _level?: HskLevel, less
 }
 
 const loadTextbookOverlayIndex = cached(() => json<{ lessons: string[] }>("/data/curriculum/textbook-2026/lessons/index.json"));
+/** "Thực hành giao tiếp" of a 新HSK教程3 lesson (scripts/textbook2026/compile_practice.py): dialogues for two people and exercise guides. */
+export type PracticeFn = "open" | "ask" | "answer" | "close";
+export interface PracticeLine extends LessonOverlayLine { sp?: "A" | "B"; fn?: PracticeFn; tk: string[]; alt?: PracticeLine[] }
+export interface PracticeScene { titleVi: string; contextVi: string; roles: { A: string; B: string }; lines: PracticeLine[]; unfamiliar: number }
+export type PracticeGuideType = "pair" | "picture" | "qa" | "complete" | "fill" | "order" | "read" | "retell" | "grammar";
+export interface PracticeGuide {
+  type: PracticeGuideType; titleVi: string; taskVi: string; use?: string[]; steps: string[]; scene?: number;
+  model?: PracticeLine[]; whyVi: string; also?: Array<PracticeLine & { noteVi: string }>; mistakes?: Array<PracticeLine & { bad: string; whyVi: string }>;
+}
+export interface LessonPractice {
+  id: string; marks: { words: string[]; grammar: string[] };
+  /** word -> [pinyin, short meaning, HSK level, vocab id?] for every dictionary word of the lines */
+  dict: Record<string, [string, string, number, string?]>;
+  scenes: PracticeScene[]; guides: PracticeGuide[];
+}
+const loadPracticeIndex = cached(() => json<{ lessons: string[] }>("/data/curriculum/textbook-2026/practice/index.json"));
+export async function loadLessonPractice(lessonId: string): Promise<LessonPractice | null> {
+  const index = await loadPracticeIndex().catch(() => ({ lessons: [] as string[] }));
+  return index.lessons.includes(lessonId) ? json<LessonPractice>(`/data/curriculum/textbook-2026/practice/${lessonId}.json`) : null;
+}
+
 export async function loadLessonOverlay(lessonId: string): Promise<LessonOverlay | null> {
   if (lessonId.startsWith("nhsk2026-")) {
     const index = await loadTextbookOverlayIndex().catch(() => ({ lessons: [] as string[] }));

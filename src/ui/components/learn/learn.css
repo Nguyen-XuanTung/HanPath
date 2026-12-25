@@ -264,3 +264,64 @@ mark.hp-term { background: transparent; color: var(--accent-seal); font-weight: 
 .hp-bg-group > summary:focus-visible { outline: 2px solid var(--brand-jade); outline-offset: 2px; }
 /* Textbook point patterns mix Vietnamese labels and Chinese words: smaller than a pure Chinese formula. */
 .hp-grammar-pattern.is-mixed { font-size: 1rem; line-height: 1.5; font-family: var(--font-ui); }
+
+/* Thực hành giao tiếp (PairPractice): two-person scenes as a chat, A on the left, B on the right. */
+.hp-pair-head h4 { margin: 0.3rem 0 0.2rem; font-size: 1.1rem; }
+.hp-pair-head p { margin: 0.2rem 0; }
+.hp-pair-roles { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; font-size: 0.92rem; color: var(--text-secondary); }
+.hp-pair-roles b { display: inline-grid; place-items: center; width: 1.4rem; height: 1.4rem; margin-right: 0.3rem; border-radius: 50%; font-size: 0.75rem; background: var(--text-secondary); color: var(--bg-surface); }
+.hp-pair-roles span + span b { background: var(--brand-jade); }
+.hp-pair-controls { display: grid; gap: 0.5rem; margin: 0.6rem 0; }
+.hp-pair-controls .hp-toggles { flex-wrap: wrap; }
+.hp-pair-opts { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+.hp-pair-opts select { border: 1px solid var(--border-subtle); border-radius: 8px; background: var(--bg-surface); color: var(--text-primary); padding: 0 0.6rem; }
+.hp-pair-list { list-style: none; padding: 0; margin: 0.8rem 0; display: grid; gap: 0.7rem; }
+.hp-pair-turn { display: flex; justify-content: flex-start; }
+.hp-pair-turn.is-B { justify-content: flex-end; }
+.hp-pair-bubble { max-width: min(36rem, 92%); border: 1px solid var(--border-subtle); border-radius: 14px; border-top-left-radius: 4px; padding: 0.55rem 0.8rem; background: var(--bg-subtle); }
+.is-B > .hp-pair-bubble { border-radius: 14px; border-top-right-radius: 4px; background: var(--brand-jade-soft); }
+.hp-pair-turn.is-active > .hp-pair-bubble { outline: 2px solid var(--brand-jade); outline-offset: 1px; }
+.hp-pair-turn.is-mine > .hp-pair-bubble { border-style: dashed; border-color: var(--border-strong); background: transparent; }
+.hp-pair-who { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin: 0 0 0.2rem; font-size: 0.85rem; color: var(--text-secondary); }
+.hp-pair-badge { display: inline-grid; place-items: center; flex: none; width: 1.4rem; height: 1.4rem; border-radius: 50%; font-family: var(--font-ui); font-size: 0.75rem; font-weight: 700; background: var(--text-secondary); color: var(--bg-surface); }
+.is-B .hp-pair-badge { background: var(--brand-jade); }
+.hp-pair-fn { font-size: 0.75rem; border: 1px solid var(--border-subtle); border-radius: 999px; padding: 0 0.45rem; color: var(--text-muted); white-space: nowrap; }
+.hp-pair-zh { font-family: var(--font-hanzi); font-size: 1.45rem; line-height: 1.6; margin: 0; color: var(--text-primary); overflow-wrap: anywhere; }
+.hp-pair-tok { background: none; border: 0; padding: 0; margin: 0; font: inherit; color: inherit; cursor: pointer; border-radius: 3px; }
+.hp-chapter .hp-pair-tok { min-height: 0; min-width: 0; }
+.hp-pair-tok:hover { background: var(--bg-canvas); }
+.hp-pair-tok:focus-visible { outline: 2px solid var(--brand-jade); outline-offset: 1px; }
+.hp-pair-zh .is-word { box-shadow: inset 0 -0.38em 0 var(--accent-seal-soft); }
+.hp-pair-zh .is-gram { color: var(--accent-seal); font-weight: 600; }
+.hp-pair-tools { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; margin-top: 0.25rem; }
+.hp-pair-alts { list-style: none; padding: 0.5rem 0 0; margin: 0.4rem 0 0; border-top: 1px dashed var(--border-subtle); display: grid; gap: 0.6rem; }
+.hp-pair-alts .hp-pair-zh { font-size: 1.2rem; }
+.hp-pair-alts p { margin: 0; }
+.hp-pair-peek { border: 1px solid var(--border-strong); border-radius: 10px; padding: 0.45rem 0.7rem; margin: 0.4rem 0; background: var(--bg-surface); }
+.hp-pair-peek p { margin: 0.15rem 0; }
+.hp-pair-peek-w { font-family: var(--font-hanzi); font-size: 1.3rem; }
+.hp-pair-hint { border-left: 3px solid var(--accent-seal); padding: 0.2rem 0.6rem; margin: 0.4rem 0; }
+.hp-pair-hint p { margin: 0.2rem 0; }
+.hp-chip.is-static { cursor: default; }
+.hp-pair-frame { border: 1px solid var(--border-subtle); border-radius: 10px; padding: 0.6rem 0.8rem; margin-top: 0.6rem; }
+.hp-pair-frame h5 { margin: 0 0 0.4rem; font-size: 0.95rem; }
+.hp-pair-frame ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.4rem; }
+.hp-pair-frame [lang="zh-Hans"] { font-family: var(--font-hanzi); font-size: 1.1rem; }
+.hp-pair-guide { border: 1px solid var(--border-subtle); border-radius: 10px; padding: 0.2rem 0.8rem 0.4rem; margin: 0.5rem 0; }
+.hp-pair-guide > summary { font-weight: 600; padding: 0.5rem 0; }
+.hp-pair-type { display: block; font-size: 0.78rem; font-weight: 500; color: var(--accent-seal); }
+.hp-pair-guide h5 { margin: 0.7rem 0 0.3rem; font-size: 0.95rem; }
+.hp-pair-steps { padding-left: 1.3rem; margin: 0.2rem 0; }
+.hp-pair-steps li { margin: 0.2rem 0; }
+.hp-pair-guide-lines { list-style: none; padding: 0; margin: 0.4rem 0; display: grid; gap: 0.6rem; }
+.hp-pair-guide-line p { margin: 0; }
+.hp-pair-guide-line .hp-pair-badge { margin-right: 0.4rem; vertical-align: 0.2em; }
+.hp-pair-guide-line.is-B .hp-pair-badge { background: var(--brand-jade); }
+.hp-pair-model { margin-top: 0.5rem; }
+.hp-pair-how > div { margin: 0.6rem 0; }
+.hp-pair-how dt { font-weight: 600; }
+.hp-pair-how dd { margin: 0.1rem 0 0; }
+@media (max-width: 480px) {
+  .hp-pair-bubble { max-width: 96%; }
+  .hp-pair-zh { font-size: 1.35rem; }
+}

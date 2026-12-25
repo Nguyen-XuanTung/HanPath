@@ -23,12 +23,15 @@ export function buildOfflineManifest(root: string): OfflineManifest {
   }
   // 4.0: sentence files per lesson, lesson overlays, word notes and character cards.
   const sentenceIndex: { lessons: Record<string, string[]>; textbook2026?: Record<string, string[]> } = JSON.parse(read("/data/curriculum/lesson-words.json").toString("utf8"));
-  // 新HSK教程3: the course manifest, the lessons HanPath wrote for it, their own sentence and word files, and the
+  // 新HSK教程3: the course manifest, the lessons HanPath wrote for it and their practice files, their own sentence and word files, and the
   // words the course added (vocab/extra.json). They travel with HSK 3.
   const textbookIndex: { lessons: string[] } = JSON.parse(read("/data/curriculum/textbook-2026/lessons/index.json").toString("utf8"));
+  const practiceIndex: { lessons: string[] } = JSON.parse(read("/data/curriculum/textbook-2026/practice/index.json").toString("utf8"));
   const textbookFiles = [
     "/data/curriculum/textbook-2026/hsk3.json", "/data/curriculum/textbook-2026/lessons/index.json", "/data/vocab/extra.json",
     ...textbookIndex.lessons.map(id => "/data/curriculum/textbook-2026/lessons/" + id + ".json"),
+    "/data/curriculum/textbook-2026/practice/index.json",
+    ...practiceIndex.lessons.map(id => "/data/curriculum/textbook-2026/practice/" + id + ".json"),
     ...Object.keys(sentenceIndex.textbook2026 ?? {}).flatMap(id => ["/data/sentences/lessons/" + id + ".json", "/data/vocab/lessons/" + id + ".json"])
   ];
   const overlayIndex: { lessons: string[] } = JSON.parse(read("/data/curriculum/v4/index.json").toString("utf8"));

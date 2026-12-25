@@ -10,7 +10,7 @@ import { loadBackgroundWords } from "@infra/data/learnData";
 import { useAppState } from "@ui/context/AppStateContext";
 import { ERROR_CATEGORY_LABELS_VI } from "@domain/error-notebook/errorRemediationEngine";
 import type { ErrorEntry } from "@domain/schemas";
-import { lessonPlace, partsDone, STEP_TITLES } from "@ui/components/curriculumV3/lessonSteps";
+import { lessonPlace, partsDone, STEP_TITLES, stepTitles } from "@ui/components/curriculumV3/lessonSteps";
 
 interface DailyMark { dateKey: string; durationMins: number; stepIdx: number; totalSteps: number; stepTitleVi: string }
 const minutes = [5, 10, 15, 30] as const;
@@ -195,7 +195,7 @@ export const DashboardPage: React.FC = () => {
         {!saved && candidate && <p className="hp-folio-zh" lang="zh-Hans">{candidate.titleZh}</p>}
         <p className="hp-folio-summary">{summary}</p>
         {place && <ol className="hp-home-steps" aria-label={`Đã xong ${done} trong ${STEP_TITLES.length} phần`}>
-          {STEP_TITLES.map((t, i) => <li key={t} title={t} className={(place.completedSteps.includes(i + 1) ? "is-done" : "") + (place.currentStep === i + 1 ? " is-now" : "")}><span className="sr-only">{t}</span></li>)}
+          {stepTitles(place.lessonId).map((t, i) => <li key={t} title={t} className={(place.completedSteps.includes(i + 1) ? "is-done" : "") + (place.currentStep === i + 1 ? " is-now" : "")}><span className="sr-only">{t}</span></li>)}
         </ol>}
         <div className="hp-home-actions">
           <Link className="hp-folio-cta" to={resume}>{saved || lesson ? "Tiếp tục học" : candidate ? "Mở bài đầu tiên" : "Chọn bài học"} <ArrowRight size={17} aria-hidden="true" /></Link>

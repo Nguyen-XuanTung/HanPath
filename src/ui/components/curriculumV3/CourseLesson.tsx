@@ -1,5 +1,5 @@
 import "./chapter.css";
-import { STEP_TITLES } from "./lessonSteps";
+import { stepTitles } from "./lessonSteps";
 import { ChapterGrammar } from "./ChapterReferences";
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
@@ -22,6 +22,7 @@ import { ReadAloud, useSentenceView, ViewToggles } from "@ui/components/learn/Re
 import { lessonDialogueLines, lessonGroups, lessonReadingLines } from "@ui/components/learn/practiceSets";
 import { speakOnce } from "@ui/components/learn/speech";
 import { Reflexes } from "@ui/components/learn/Reflexes";
+import { PairPractice } from "@ui/components/learn/PairPractice";
 import { Check, Headphones, Volume2 } from "lucide-react";
 
 const touchControls="[&_button]:min-h-11 [&_button]:min-w-11 [&_button]:max-w-full [&_button]:whitespace-normal [&_button]:break-words [&_button:focus-visible]:outline [&_button:focus-visible]:outline-2 [&_button:focus-visible]:outline-offset-2";
@@ -109,6 +110,8 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
   const [word,setWord]=useState(clamp(initial?.sectionPositions?.vocabWord??0,(groups[session]?.vocabIds.length??1)-1));
   const [done,setDone]=useState<string[]>(initial?.completedSections??[]);
   const [mode,setMode]=useState<"quick"|"full"|"review">(initial?.studyMode??"full");
+  const [positions,setPositions]=useState<Record<string,number>>(initial?.sectionPositions??{});
+  const titles=stepTitles(lesson.id);
   const moveLock=useRef(false);
   // The group row scrolls sideways; keep the current group in view.
   const groupRow=useRef<HTMLDivElement>(null);
@@ -154,9 +157,23 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
           score:old?.score??0,studyMode:nextMode,sectionPositions:{...old?.sectionPositions,vocabSession:nextSession,vocabWord:nextWord}};
         await db.lessonProgress.put(row);return row;});
       setStep(nextStep);setSession(nextSession);setWord(nextWord);setMode(nextMode);
-      setDone(written.completedSections??[]);setNotice(marks.length?(written.completedAt?"Đã hoàn thành bài.":"Đã lưu phần vừa học."):"");
+      setDone(written.completedSections??[]);setPositions(written.sectionPositions??{});setNotice(marks.length?(written.completedAt?"Đã hoàn thành bài.":"Đã lưu phần vừa học."):"");
     }catch{setNotice("Chưa lưu được tiến độ. Vị trí cũ vẫn được giữ; hãy thử chuyển lại.");}
     finally{moveLock.current=false;setSaving(false);}
+  }
+  /** Practice scenes: the open scene (pairScene) and how many times each part was spoken (pair2A: 3). Merged into the row. */
+  async function savePractice(key:string){
+    const now=new Date().toISOString();
+    try{
+      const written=await db.transaction("rw",db.lessonProgress,async()=>{
+        const old=await db.lessonProgress.get(lesson.id);
+        const base:LessonProgressRecord=old??{lessonId:lesson.id,hskLevel:level,currentStep:step+1,completedSteps:[],completedSections:[],completedAt:null,lastStudiedAt:now,score:0,studyMode:mode};
+        const pos={...base.sectionPositions};
+        if(key.startsWith("pairScene:"))pos.pairScene=Number(key.slice(10));else pos[key]=(pos[key]??0)+1;
+        const row:LessonProgressRecord={...base,lastStudiedAt:now,sectionPositions:pos};
+        await db.lessonProgress.put(row);return row;});
+      setPositions(written.sectionPositions??{});
+    }catch{setNotice("Chưa lưu được phần luyện nói. Bạn vẫn luyện tiếp được.");}
   }
   async function finishGroup(){
     const index=session;
@@ -203,8 +220,8 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
       <LessonBackground lessonId={lesson.id} level={level}/>
       <TextbookNames lesson={lesson}/>
     </header>
-    <nav aria-label="Các phần của bài" className="hp-chapter-toc">{lesson.sections.map((s,i)=><button type="button" key={s.id} aria-current={i===step?"step":undefined} onClick={()=>{setGroupDone(null);void move(i);}}><span className="hp-chapter-index" aria-hidden="true">0{i+1}</span>{STEP_TITLES[i]??s.titleVi}{done.includes(s.id)&&<><Check size={14} strokeWidth={2.5} className="hp-chapter-done" aria-hidden="true"/><span className="sr-only"> · Đã học</span></>}</button>)}</nav>
-    <article className="hp-chapter-body"><div className="hp-chapter-running"><h2>{STEP_TITLES[step]??section.titleVi}</h2>
+    <nav aria-label="Các phần của bài" className="hp-chapter-toc">{lesson.sections.map((s,i)=><button type="button" key={s.id} aria-current={i===step?"step":undefined} onClick={()=>{setGroupDone(null);void move(i);}}><span className="hp-chapter-index" aria-hidden="true">0{i+1}</span>{titles[i]??s.titleVi}{done.includes(s.id)&&<><Check size={14} strokeWidth={2.5} className="hp-chapter-done" aria-hidden="true"/><span className="sr-only"> · Đã học</span></>}</button>)}</nav>
+    <article className="hp-chapter-body"><div className="hp-chapter-running"><h2>{titles[step]??section.titleVi}</h2>
       <label className="hp-chapter-mode"><span className="sr-only">Cách học</span><select value={mode} onChange={e=>void move(e.target.value==="quick"?0:step,session,word,[],e.target.value as typeof mode)}>
         <option value="full">Học đầy đủ</option><option value="quick">Học nhanh một nhóm từ</option><option value="review">Đọc tự do</option>
       </select></label></div>
@@ -241,6 +258,8 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
     {step===3&&<><ScenePanel lesson={lesson} sourceId={section.id} lines={readingLines} passages={scenePassages("reading")} level={level} includeListening={prefs.includeListening} setId={"reading:"+lesson.id}/>
       {question&&<p>{question}</p>}{response&&<details><summary className="min-h-11 cursor-pointer py-2.5">Xem một cách trả lời</summary><p lang="zh-Hans">{response}</p></details>}</>}
     {step===4&&<>
+      {textbook&&<PairPractice lessonId={lesson.id} practiced={positions} scene={positions.pairScene??0}
+        onScene={n=>{setPositions(p=>({...p,pairScene:n}));void savePractice("pairScene:"+n);}} onPracticed={key=>void savePractice(key)}/>}
       {overlay?.reflexes?.length?<section className="hp-block"><h3>Gặp tình huống, nói ngay</h3><p className="hp-muted">Đọc tình huống, tự nói thành tiếng, rồi mới mở câu mẫu để so.</p><Reflexes items={overlay.reflexes}/></section>:null}
       {textbook&&overlay&&<TextbookPractice overlay={overlay}/>}
       {section.exercises.length>0&&<h3>Bài tập của bài</h3>}
@@ -259,7 +278,7 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
       </section>;
     })}</>}
     {step>0&&mode!=="review"&&<div className="hp-row"><button type="button" className="hp-btn-ghost" disabled={done.includes(section.id)} onClick={()=>void move(step,session,word,[section.id])}>{done.includes(section.id)?"Đã học phần này":"Tôi đã học phần này"}</button>
-      {step<4&&<button type="button" className="hp-btn" onClick={()=>void move(step+1)}>Sang phần {STEP_TITLES[step+1]?.toLowerCase()}</button>}</div>}
+      {step<4&&<button type="button" className="hp-btn" onClick={()=>void move(step+1)}>Sang phần {titles[step+1]?.toLowerCase()}</button>}</div>}
     </article><p role="status">{notice}</p>
   </section>;
 }

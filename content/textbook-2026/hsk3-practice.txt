@@ -1,0 +1,95 @@
+# Thực hành giao tiếp cho 新HSK教程3: hội thoại hai người và hướng dẫn làm bài. HanPath tự viết, không chép sách.
+# Cú pháp ở đầu scripts/textbook2026/compile_practice.py. Biên dịch: python scripts/textbook2026/compile_practice.py
+# Tình huống đầu tiên của mỗi bài phải dễ nhất. Mỗi lượt nói tối đa 2 từ chưa học (được chú nghĩa).
+
+=== nhsk2026-h3-01
+scene: Gọi điện để nhận ra nhau | Bạn ra sân bay đón một người bạn của A Minh, hai người chưa gặp nhau bao giờ. Bạn gọi điện để biết người đó đứng ở đâu, trông thế nào. | người đi đón | người vừa xuống máy bay
+A: 喂，你好！请问你是小林吗？ | Alô, chào bạn! Xin hỏi bạn là Tiểu Lâm phải không? | mở
+B: 是我。你是阿明的朋友吧？ | Mình đây. Bạn là bạn của A Minh à?
+A: 是的，我来接你。你现在在哪儿？ | Đúng rồi, mình đến đón bạn. Bây giờ bạn ở đâu?
+B: 我在三号门口。 | Mình ở cửa số 3.
+A: 门口人很多，你今天穿什么衣服？ | Ở cửa đông người quá, hôm nay bạn mặc gì? | hỏi lại
+~ 你长什么样？ | Trông bạn thế nào?
+B: 我穿黑色的衣服，个子不高，头发短短的。 | Mình mặc đồ màu đen, người không cao, tóc ngắn.
+A: 是不是站在两个大箱子中间？ | Có phải bạn đang đứng giữa hai cái vali to không? | hỏi lại
+B: 是我，是我！你看见我了？ | Mình đây, mình đây! Bạn thấy mình rồi à?
+A: 看见了，我现在就去找你。 | Thấy rồi, mình đến chỗ bạn ngay đây.
+~ 你别动，我马上到。 | Bạn đứng yên đó, mình tới liền.
+B: 好，我在这儿等你。 | Được, mình đợi bạn ở đây. | kết
+
+scene: Hộ chiếu hình như bị mất | Vừa xuống máy bay, bạn không thấy hộ chiếu đâu. Bạn đến quầy phục vụ nhờ giúp. | hành khách | nhân viên quầy phục vụ
+A: 你好，请问这里是服务台吗？ | Chào chị, xin hỏi đây là quầy phục vụ phải không? | mở
+B: 是的，有什么事吗？ | Vâng, anh cần gì ạ?
+A: 我的护照好像丢了，我很着急。 | Hộ chiếu của tôi hình như mất rồi, tôi sốt ruột lắm.
+~ 我找不到我的护照了。 | Tôi không tìm thấy hộ chiếu nữa.
+B: 别着急。下飞机以后，你去过哪儿？ | Anh đừng lo. Sau khi xuống máy bay, anh đã đi những đâu? | hỏi lại
+A: 我去了一下商店，买了一些水果。 | Tôi có ghé cửa hàng, mua ít hoa quả.
+B: 请等一下，我给商店打个电话。 | Anh đợi một chút, tôi gọi điện cho cửa hàng.
+A: 好的，谢谢你。 | Vâng, cảm ơn chị.
+B: 商店的人发现了一本护照。你叫什么名字？ | Người ở cửa hàng thấy một quyển hộ chiếu. Anh tên là gì? | hỏi lại
+A: 我叫阿明。 | Tôi tên là A Minh.
+B: 是你的。护照很重要，你应该带上机票，去那边拿。 | Đúng của anh rồi. Hộ chiếu quan trọng lắm, anh nên mang theo vé máy bay qua bên kia lấy.
+A: 太好了！谢谢你的帮助！ | Tốt quá! Cảm ơn chị đã giúp! | kết
+
+scene: Vali không thấy đâu | Bạn đợi ở băng chuyền hành lý rất lâu mà vali không ra. Bạn tả chiếc vali cho nhân viên và để lại số điện thoại. | hành khách | nhân viên sân bay
+A: 你好，我的箱子不见了，你能帮帮我吗？ | Chào anh, vali của tôi không thấy đâu, anh giúp tôi được không? | mở
+B: 可以。你是从哪儿来的？ | Được ạ. Chị bay từ đâu đến?
+A: 我从北京来，等了一个小时，还是没有。 | Tôi từ Bắc Kinh đến, đợi một tiếng rồi mà vẫn không có.
+B: 你的行李箱是什么样的？ | Vali của chị trông thế nào? | hỏi lại
+A: 是一个黑色的大箱子，上面有我的名字。 | Là một chiếc vali to màu đen, trên đó có tên tôi.
+~ 是一个红色的小箱子，很新。 | Là một chiếc vali nhỏ màu đỏ, còn mới.
+B: 有照片吗？ | Chị có ảnh không?
+A: 有，你看，手机里有。 | Có, anh xem này, trong điện thoại có.
+B: 好的。请写一下你的电话号码，找到了我们给你打电话。 | Vâng. Chị viết giúp số điện thoại, tìm thấy chúng tôi sẽ gọi cho chị.
+A: 要等多长时间？ | Phải đợi bao lâu? | hỏi lại
+B: 一般一两天就能找到，你别着急。 | Thường một hai ngày là tìm thấy, chị đừng lo.
+A: 好的，谢谢！ | Vâng, cảm ơn anh! | kết
+
+scene: Nhận nhầm người | Bạn được nhờ đón cô giáo Vương nhưng chỉ xem ảnh của cô. Ở cửa ra, bạn chào nhầm một người khác, người đó giúp bạn tìm. | người đi đón | người bị nhận nhầm
+A: 你好！你是王老师吧？ | Chào chị! Chị là cô Vương phải không ạ? | mở
+B: 不是，我姓李。 | Không phải, tôi họ Lý.
+A: 对不起！我以为你是我要接的王老师。 | Xin lỗi chị! Tôi tưởng chị là cô Vương mà tôi phải đón.
+B: 没关系。王老师长什么样？我帮你看看。 | Không sao. Cô Vương trông thế nào? Tôi tìm giúp em.
+A: 我没见过她，只看过她的照片。她看上去很年轻，个子很高。 | Em chưa gặp cô, chỉ xem ảnh của cô thôi. Cô trông rất trẻ, người cao.
+B: 有多高？ | Cao khoảng bao nhiêu? | hỏi lại
+A: 身高一米七，很瘦，头发长长的。 | Cao một mét bảy, rất gầy, tóc dài.
+~ 她穿着白衣服，头发很长。 | Cô mặc áo trắng, tóc dài.
+B: 你看，那边站着一个人，看起来很像你说的王老师。 | Em xem, đằng kia có một người đang đứng, trông rất giống cô Vương em tả.
+A: 是她！太谢谢你了。 | Đúng là cô ấy! Cảm ơn chị nhiều lắm.
+B: 不客气，快去吧！ | Không có gì, em đi nhanh đi! | kết
+
+guide: pair | Đóng vai: báo mất đồ ở sân bay | Hai người đóng vai. A mất hộ chiếu, vé máy bay hoặc vali; B làm ở quầy phục vụ. A phải nói được mất gì, lần cuối thấy ở đâu, đồ trông thế nào; B hỏi lại cho rõ rồi hướng dẫn A làm gì tiếp.
+use: 丢, 不见, 好像, 着急, 服务台, 什么样的, 号码, 应该
+step: Mở đầu bằng lời chào và việc chính ngay câu đầu: 你好，我的护照好像丢了。
+step: B hỏi lại ba điều: lúc nào, ở đâu, trông thế nào (……是什么样的？).
+step: A tả đồ theo thứ tự: số lượng + màu + 的 + to/nhỏ + danh từ, ví dụ 一个黑色的大箱子.
+step: Kết thúc: để lại số điện thoại hoặc hẹn quay lại, rồi cảm ơn.
+model: @2
+why: Người nghe cần biết việc chính trước nên A nói 丢了 ngay câu đầu. 好像 làm câu mềm hơn khi chưa chắc đồ bị mất hay chỉ để quên. B hỏi 下飞机以后你去过哪儿？ để tìm lại đường đi của đồ, đó là câu hỏi lại tự nhiên nhất trong tình huống này.
+also: 我找不到我的机票了。 | Tôi không tìm thấy vé máy bay nữa. | Nhấn vào việc đã tìm mà không thấy, dùng được cho mọi đồ vật.
+also: 我的行李还没出来。 | Hành lý của tôi vẫn chưa ra. | Dùng khi đợi ở băng chuyền, chưa chắc là mất.
+mistake: 我的箱子是黑色大。 | 我的箱子是黑色的，很大。 | Vali của tôi màu đen, rất to. | Sau 是 phải là danh từ hoặc cụm có 的; tính từ làm vị ngữ thì không cần 是 (很大, không nói 是大).
+
+guide: picture | Tả người để bạn học đoán | Tưởng tượng một bức tranh: ở cửa ra sân bay có ba người đứng cạnh nhau. Bạn chọn một người và tả, bạn học nghe rồi đoán đó là ai. Khi sách cho tranh tả người, làm theo cùng cách này.
+use: 看上去, 看起来, 个子, 头发, 长, 短, 瘦, 年轻, 站在……中间
+step: Nói vị trí trước để người nghe tìm nhanh: 站在中间的那个人……
+step: Tả dáng người: 个子很高 / 个子不高, 很瘦.
+step: Tả tóc và quần áo: 头发短短的, 穿着白衣服.
+step: Nói ấn tượng chung bằng 看上去 / 看起来: 看上去很年轻.
+model: 站在中间的那个人个子很高，头发短短的。 | Người đứng giữa cao, tóc ngắn.
+model: 他穿着黑色的衣服，看上去很年轻。 | Anh ấy mặc đồ màu đen, trông rất trẻ.
+why: Tả từ vị trí đến dáng người rồi đến ấn tượng giúp người nghe lọc dần. 看上去 và 看起来 nói điều mình thấy từ bên ngoài, chưa chắc đúng, nên hợp khi tả người lạ.
+also: 左边那个女孩儿长得很像她妈妈。 | Cô bé bên trái trông rất giống mẹ. | 长得像 nói về khuôn mặt, dáng người giống ai đó.
+mistake: 他看上去年轻。 | 他看上去很年轻。 | Anh ấy trông rất trẻ. | Tính từ đứng làm vị ngữ thường cần 很 hoặc một từ chỉ mức độ; thiếu thì câu nghe như đang so sánh dở dang.
+
+guide: grammar | Dùng 哪儿, 什么, 谁 để nói "đâu đó, gì đó, ai đó" | Nói ba câu kể, mỗi câu dùng một trong ba từ 哪儿, 什么, 谁 nhưng không phải để hỏi. Gợi ý tình huống: gặp người quen quen, mời khách uống gì đó, nghe có ai gọi ngoài cửa.
+use: 好像, 哪儿, 什么, 谁, 一点儿
+step: Đặt từ để hỏi vào đúng chỗ của người, vật, nơi chốn trong câu, như khi hỏi.
+step: Thêm 好像 hoặc 一点儿 để người nghe hiểu là "không rõ, không xác định".
+step: Đọc lên với giọng kể, không lên giọng như câu hỏi.
+model: 我好像在哪儿见过你。 | Hình như tôi đã gặp bạn ở đâu rồi.
+model: 你想喝点儿什么吗？ | Bạn muốn uống gì đó không?
+model: 外面好像有谁在叫你。 | Bên ngoài hình như có ai đang gọi bạn.
+why: Trong câu kể, 哪儿, 什么, 谁 chỉ nơi, vật, người không xác định, giống "đâu đó, gì đó, ai đó". Câu thứ hai vẫn là câu hỏi nhưng 吗 hỏi "có muốn hay không", còn 什么 chỉ "thứ gì đó".
+also: 我们找个地方吃点儿东西吧。 | Mình tìm chỗ nào đó ăn chút gì đi. | Không dùng từ để hỏi vẫn nói được ý "chỗ nào đó".
+mistake: 我想买东西什么。 | 我想买点儿什么。 | Tôi muốn mua chút gì đó. | 什么 đứng ở chỗ tân ngữ hoặc trước danh từ, không đặt sau danh từ như "đồ gì đó" trong tiếng Việt.
