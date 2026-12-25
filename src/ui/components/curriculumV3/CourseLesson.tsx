@@ -2,7 +2,7 @@ import "./chapter.css";
 import { stepTitles } from "./lessonSteps";
 import { ChapterGrammar } from "./ChapterReferences";
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { db, type LessonProgressRecord } from "@db/hanpathDb";
 import type { HskLevel, VocabEntry } from "@domain/schemas";
 import { scheduleLearnedWords } from "@domain/fsrs/learnedWords";
@@ -105,7 +105,10 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
   const level=lesson.level as HskLevel;
   const {prefs}=useAppState();
   const groups=lessonGroups(lesson,overlay);
-  const [step,setStep]=useState(clamp((initial?.currentStep??1)-1,4));
+  // ?phan=5 opens a part directly (the home page's "Luyện nói hai người"); otherwise the saved part.
+  const [params]=useSearchParams();
+  const asked=Number(params.get("phan"));
+  const [step,setStep]=useState(asked>=1&&asked<=5?asked-1:clamp((initial?.currentStep??1)-1,4));
   const [session,setSession]=useState(clamp(initial?.sectionPositions?.vocabSession??0,groups.length-1));
   const [word,setWord]=useState(clamp(initial?.sectionPositions?.vocabWord??0,(groups[session]?.vocabIds.length??1)-1));
   const [done,setDone]=useState<string[]>(initial?.completedSections??[]);
@@ -139,7 +142,14 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
     void loadVocabForLesson(lesson.id,lesson.newVocabIds,level).then(rows=>{if(live){setVocab(new Map(rows.map(x=>[x.id,x])));setWordState(rows.length?"ready":"failed");}}).catch(()=>{if(live)setWordState("failed");});
     return()=>{live=false;};},[lesson.id,lesson.newVocabIds,level,wordTry]);
   useEffect(()=>{let live=true;void loadWordNotes().then(n=>{if(live)setNotes(n);}).catch(()=>undefined);return()=>{live=false;};},[]);
-  useEffect(()=>{ if(step===0) document.querySelector(".hp-chapter-body")?.scrollIntoView({block:"start",behavior:"auto"}); },[step,session,word]);
+  // A new word opens at the top of the words area (groups and word strip in view, under the sticky parts bar).
+  // Run again once the word has loaded: before that the page may be too short to scroll.
+  const itemId=item?.id;
+  useEffect(()=>{ if(step===0&&itemId) document.querySelector(".hp-vocab")?.scrollIntoView({block:"start",behavior:"auto"}); },[step,session,word,itemId]);
+  // Another part opens with its first line right under the parts bar, not under the lesson head.
+  const opened=useRef(false);
+  useEffect(()=>{ if(step===0)return; if(!opened.current&&!asked){opened.current=true;return;} opened.current=true;
+    document.querySelector(".hp-chapter-toc")?.scrollIntoView({block:"start",behavior:"auto"}); },[step,asked]);
 
   async function move(nextStep=step,nextSession=session,nextWord=word,marks:string[]=[],nextMode=mode) {
     if(moveLock.current)return;
@@ -210,17 +220,17 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
   };
   return <section aria-labelledby="course-lesson-title" aria-busy={saving} className="hp-chapter">
     <header className="hp-chapter-head">
-      <Link className="hp-chapter-back" to={'/hsk/'+level}>Mục lục HSK {level}</Link>
-      <p className="hp-chapter-folio">HSK {level} <span aria-hidden="true">/</span> Bài {String(lesson.ordinal).padStart(2,"0")}</p>
-      <h1 id="course-lesson-title">{lesson.titleVi}</h1>
+      <div className="hp-chapter-crumbs"><Link className="hp-chapter-back" to={'/hsk/'+level}>Mục lục HSK {level}</Link>
+        <p className="hp-chapter-folio">HSK {level} <span aria-hidden="true">/</span> Bài {String(lesson.ordinal).padStart(2,"0")}</p></div>
       <p lang="zh-Hans" className="hp-chapter-subtitle">{lesson.titleZh}</p>
+      <h1 id="course-lesson-title">{lesson.titleVi}</h1>
       <TextbookFolio lesson={lesson}/>
       <p className="hp-chapter-goal">{lesson.goalVi}</p>
       <p><Link className="hp-link" to={"/practice?set=lesson:"+lesson.id}><Headphones size={16} aria-hidden="true"/>&nbsp;Nghe và đọc theo cả bài</Link></p>
       <LessonBackground lessonId={lesson.id} level={level}/>
       <TextbookNames lesson={lesson}/>
     </header>
-    <nav aria-label="Các phần của bài" className="hp-chapter-toc">{lesson.sections.map((s,i)=><button type="button" key={s.id} aria-current={i===step?"step":undefined} onClick={()=>{setGroupDone(null);void move(i);}}><span className="hp-chapter-index" aria-hidden="true">0{i+1}</span>{titles[i]??s.titleVi}{done.includes(s.id)&&<><Check size={14} strokeWidth={2.5} className="hp-chapter-done" aria-hidden="true"/><span className="sr-only"> · Đã học</span></>}</button>)}</nav>
+    <nav aria-label="Các phần của bài" className="hp-chapter-toc">{lesson.sections.map((s,i)=><button type="button" key={s.id} aria-current={i===step?"step":undefined} className={done.includes(s.id)?"is-done":undefined} onClick={()=>{setGroupDone(null);void move(i);}}><span className="hp-chapter-index" aria-hidden="true">{done.includes(s.id)?<Check size={13} strokeWidth={3}/>:i+1}</span>{titles[i]??s.titleVi}{done.includes(s.id)&&<span className="sr-only"> · Đã học</span>}</button>)}</nav>
     <article className="hp-chapter-body"><div className="hp-chapter-running"><h2>{titles[step]??section.titleVi}</h2>
       <label className="hp-chapter-mode"><span className="sr-only">Cách học</span><select value={mode} onChange={e=>void move(e.target.value==="quick"?0:step,session,word,[],e.target.value as typeof mode)}>
         <option value="full">Học đầy đủ</option><option value="quick">Học nhanh một nhóm từ</option><option value="review">Đọc tự do</option>
@@ -230,18 +240,23 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
       <p className="hp-row" style={{margin:0}}><Link className="hp-btn" to={"/practice?set=group:"+lesson.id+":"+groupDone.index}><Headphones size={18} aria-hidden="true"/> Đọc liền các câu của nhóm vừa học</Link>
         <button type="button" className="hp-btn-ghost" onClick={()=>setGroupDone(null)}>Đóng</button></p>
     </div>}
-    {step===0&&<>
-      <div ref={groupRow} className="hp-chips hp-chips-row" role="group" aria-label="Nhóm từ">{groups.map((g,i)=><button key={g.id} type="button" className="hp-chip" aria-pressed={i===session} onClick={()=>{setGroupDone(null);void move(0,i,0);}}>
-        {i+1}. {g.titleVi}{done.includes(g.id)?" (đã xong)":""}</button>)}</div>
-      <div className="hp-group-list" role="group" aria-label={"Các từ trong nhóm "+group.titleVi}>{group.vocabIds.map((id,i)=><button key={id} type="button" className="hp-chip" lang="zh-Hans" aria-pressed={i===word} aria-label={(vocab.get(id)?.simplified??id)+", từ "+(i+1)} onClick={()=>void move(0,session,i)}>{vocab.get(id)?.simplified??"…"}</button>)}</div>
-      <p aria-live="polite" className="hp-muted">Từ {word+1} trong {group.vocabIds.length}{wordRole?" · "+wordRole:""}</p>
-      {item?<WordStudy key={item.id} v={item} note={notes[item.id]} focus={textbook?{lessonId:lesson.id,...(bookWord?.sense?{sense:bookWord.sense}:{}),...(bookWord?.noteVi?{noteVi:bookWord.noteVi}:{})}:undefined}/>
-        :wordState==="loading"?<p>Đang mở từ vựng…</p>:<p role="alert">Chưa tải được từ vựng. <button type="button" className={button} onClick={()=>setWordTry(n=>n+1)}>Thử lại</button></p>}
-      <div className="hp-group-nav"><button type="button" className="hp-btn-ghost" disabled={word===0&&session===0} onClick={()=>void (word>0?move(0,session,word-1):move(0,session-1,groups[session-1]!.vocabIds.length-1))}>Từ trước</button>
-        {lastWord?<button type="button" className="hp-btn" disabled={!item} onClick={()=>void finishGroup()}>{mode==="review"?(session<groups.length-1?"Nhóm tiếp":"Sang ngữ pháp"):"Xong nhóm này"}</button>:
-        <button type="button" className="hp-btn" disabled={!item} onClick={()=>void move(0,session,word+1)}>Từ tiếp</button>}</div>
-      {mode==="full"&&item&&<details className="hp-chapter-further"><summary>Luyện bằng hình ảnh</summary><div className={touchControls+" [&_button]:m-1 [&_button]:rounded-md [&_button]:border [&_button]:px-3"}><PicturePractice level={level} vocabIds={group.vocabIds}/></div></details>}
-    </>}
+    {step===0&&<div className="hp-vocab">
+      <aside className="hp-vocab-rail" aria-label="Nhóm từ và từ của bài">
+        <div ref={groupRow} className="hp-chips hp-chips-row hp-vocab-groups" role="group" aria-label="Nhóm từ">{groups.map((g,i)=><button key={g.id} type="button" className={"hp-chip"+(done.includes(g.id)?" is-done":"")} aria-pressed={i===session} onClick={()=>{setGroupDone(null);void move(0,i,0);}}>
+          <span className="hp-vocab-gn" aria-hidden="true">{done.includes(g.id)?<Check size={12} strokeWidth={3}/>:i+1}</span><span>{g.titleVi}</span>{done.includes(g.id)&&<span className="sr-only"> (đã xong)</span>}</button>)}</div>
+        <div className="hp-group-list" role="group" aria-label={"Các từ trong nhóm "+group.titleVi}>{group.vocabIds.map((id,i)=><button key={id} type="button" className={"hp-chip"+(i<word?" is-seen":"")} aria-pressed={i===word} aria-label={(vocab.get(id)?.simplified??id)+", từ "+(i+1)} onClick={()=>void move(0,session,i)}><span lang="zh-Hans" className="hp-vocab-zh">{vocab.get(id)?.simplified??"…"}</span><span className="hp-vocab-py" aria-hidden="true">{vocab.get(id)?.pinyinDisplay??""}</span></button>)}</div>
+      </aside>
+      <div className="hp-vocab-main">
+        <p aria-live="polite" className="hp-vocab-count">Từ {word+1} trong {group.vocabIds.length}{wordRole?" · "+wordRole:""}</p>
+        <div className="hp-vocab-bar" aria-hidden="true"><span style={{width:`${((word+1)/group.vocabIds.length)*100}%`}}/></div>
+        {item?<WordStudy key={item.id} v={item} note={notes[item.id]} focus={textbook?{lessonId:lesson.id,...(bookWord?.sense?{sense:bookWord.sense}:{}),...(bookWord?.noteVi?{noteVi:bookWord.noteVi}:{})}:undefined}/>
+          :wordState==="loading"?<p>Đang mở từ vựng…</p>:<p role="alert">Chưa tải được từ vựng. <button type="button" className={button} onClick={()=>setWordTry(n=>n+1)}>Thử lại</button></p>}
+        <div className="hp-group-nav"><button type="button" className="hp-btn-ghost" disabled={word===0&&session===0} onClick={()=>void (word>0?move(0,session,word-1):move(0,session-1,groups[session-1]!.vocabIds.length-1))}>Từ trước</button>
+          {lastWord?<button type="button" className="hp-btn" disabled={!item} onClick={()=>void finishGroup()}>{mode==="review"?(session<groups.length-1?"Nhóm tiếp":"Sang ngữ pháp"):"Xong nhóm này"}</button>:
+          <button type="button" className="hp-btn" disabled={!item} onClick={()=>void move(0,session,word+1)}>Từ tiếp</button>}</div>
+        {mode==="full"&&item&&<details className="hp-chapter-further"><summary>Luyện bằng hình ảnh</summary><div className={touchControls+" [&_button]:m-1 [&_button]:rounded-md [&_button]:border [&_button]:px-3"}><PicturePractice level={level} vocabIds={group.vocabIds}/></div></details>}
+      </div>
+    </div>}
     {step===1&&textbook&&<>
       <TextbookGrammar lesson={lesson} overlay={overlay}/>
       {overlay?.frames?.length?<section className="hp-block"><h3>Tự thay vào</h3>{overlay.frames.map(f=><Frame key={f.frameZh} f={f}/>)}</section>:null}

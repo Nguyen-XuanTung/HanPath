@@ -87,17 +87,21 @@ function LessonList({ lessons, progress, label, intro, resumeLink = true }: {
     <section aria-label={label} className="hp-catalog">
       {intro && <p className="hp-catalog-intro">{intro}</p>}
       <p className="hp-catalog-meta">{lessons.length} bài · {lessons.reduce((n, l) => n + l.vocabCount, 0).toLocaleString("vi-VN")} từ mới{finished > 0 && <> · đã xong {finished}</>}</p>
+      {progress.size > 0 && <ol className="hp-catalog-strip" aria-hidden="true">{lessons.map(l => { const p = progress.get(l.id);
+        return <li key={l.id} className={p?.completedAt ? "is-done" : p ? "is-open" : undefined} title={`Bài ${l.ordinal}`} />; })}</ol>}
       <ol className="hp-catalog-list">{lessons.map(l => {
         const p = progress.get(l.id);
         const status = p?.completedAt ? "done" : p ? "open" : "new";
         return <li key={l.id} data-status={status}><Link to={"/lessons/" + l.id} aria-current={p && p === open ? "step" : undefined}>
           <span className="hp-catalog-n" aria-hidden="true">{status === "done" ? <Check size={15} strokeWidth={2.5} /> : String(l.ordinal).padStart(2, "0")}</span>
           <span className="hp-catalog-body">
-            <h3>{l.titleVi} <span lang="zh-Hans">{l.titleZh}</span></h3>
+            <span className="hp-catalog-zh" lang="zh-Hans">{l.titleZh}</span>
+            <h3>{l.titleVi}</h3>
             <span className="hp-catalog-goal">{l.goalVi}</span>
             {status === "open" && p && <span className="hp-catalog-status">Đang học · {lessonPlace(p)}</span>}
             {status === "done" && <span className="hp-catalog-status">Đã hoàn thành</span>}
           </span>
+          <ArrowRight size={16} aria-hidden="true" className="hp-catalog-go" />
         </Link></li>;
       })}</ol>
     </section>

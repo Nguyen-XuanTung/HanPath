@@ -95,7 +95,9 @@ export function GrammarFocus({ g, level, overlay, from }: { g: GrammarHandbookDe
   return <article className="hp-grammar" data-grammar-id={g.id}>
     <header>
       <h3 className="hp-grammar-title">{g.titleVi}</h3>
-      {g.formulas.length ? g.formulas.slice(0, 2).map((f) => <Formula key={f.id} f={f} />) : <p className="hp-grammar-pattern" lang="zh-Hans">{g.pattern}</p>}
+      {g.formulas.length ? <>{g.formulas.slice(0, 2).map((f) => <Formula key={f.id} f={f} />)}
+        <p className="hp-formula-key" aria-hidden="true"><span className="is-fixed">chữ cố định</span><span className="is-required">thay từ của bạn</span>{g.formulas.slice(0, 2).some((f) => f.parts.some((x) => x.role === "optional")) && <span className="is-optional">có thể bỏ</span>}</p></>
+        : <p className="hp-grammar-pattern" lang="zh-Hans">{g.pattern}</p>}
       {overlay?.grammarNoteVi ? <p>{overlay.grammarNoteVi}</p> : firstUsage && <p>{firstUsage.meaningVi}</p>}
     </header>
     <section className="hp-block">

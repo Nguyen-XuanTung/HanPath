@@ -8,7 +8,7 @@ import { setWordHard } from "@domain/fsrs/learnedWords";
 import { KNOWN_TAG, setWordKnown } from "@domain/learner/knownWords";
 import { loadWordSentences, type BankSentence, type SlimHanzi, type WordNote } from "@infra/data/learnData";
 import { VocabularyVisual } from "../visualLearning";
-import { CharSemPho, CharStructure, HanziLayers, charParts, useHanzi } from "./HanziLayers";
+import { CharSemPho, CharTiles, HanziLayers, charParts, useHanzi } from "./HanziLayers";
 import { SentenceRow } from "./SentenceRow";
 import { WordFamilies } from "./WordFamilies";
 import { useSavedSentences, useSentenceView, ViewToggles } from "./ReadAloud";
@@ -63,14 +63,16 @@ export function WordHead({ v, note, memory, visual, focus }: { v: VocabEntry; no
   const others = taught ? v.senses.filter((s) => s !== taught).map((s) => s.viMeaning).join("; ") : "";
   // Entries written for the course (服务台, 联欢) are outside HSK 1-6: say so instead of a level.
   const levelText = v.curriculumSource === "textbook_2026_extension" ? v.levelLabel || "Ngoài đề cương HSK" : "HSK " + v.hskLevel;
+  // Each character sits in its own writing square; long words get smaller squares (data-len).
+  const glyphs = Array.from(v.simplified);
   return <header className="hp-word-head">
     <div className="hp-word-main">
-      <h2 className="hp-word-zh" lang="zh-Hans">{v.simplified}</h2>
-      <div>
-        <p className="hp-word-py" lang="zh-Latn">{v.pinyinDisplay}
-          <button type="button" className="hp-icon-btn" aria-label={"Nghe " + v.simplified} onClick={() => speakOnce(v.simplified, 0.75)}><Volume2 size={20} /></button>
+      <h2 className="hp-word-zh" lang="zh-Hans" data-len={Math.min(glyphs.length, 6)}>{glyphs.map((c, i) => HAN.test(c) ? <span key={i} className="hp-zi">{c}</span> : <span key={i}>{c}</span>)}</h2>
+      <div className="hp-word-sound">
+        <p className="hp-word-py"><span lang="zh-Latn">{v.pinyinDisplay}</span>
+          <button type="button" className="hp-say" aria-label={"Nghe " + v.simplified} onClick={() => speakOnce(v.simplified, 0.75)}><Volume2 size={20} aria-hidden="true" /></button>
         </p>
-        <p className="hp-word-meta">{v.hanViet && <span>Hán Việt: <b>{v.hanViet}</b></span>}{v.posVi && <span>{v.posVi}</span>}<span>{levelText}</span></p>
+        <p className="hp-word-meta">{v.hanViet && <span className="hp-word-hv">Hán Việt <b>{v.hanViet}</b></span>}{v.posVi && <span>{v.posVi}</span>}<span>{levelText}</span></p>
       </div>
     </div>
     {visual && <div className="hp-word-visual">{visual}</div>}
@@ -115,9 +117,9 @@ export function WordMemory({ v, map }: { v: VocabEntry; map: Map<string, SlimHan
   return <section className="hp-memory" aria-label={"Cấu tạo và mẹo nhớ " + v.simplified}>
     {parts.length > 0 && <div className="hp-memory-line"><span className="hp-memory-label">Cấu tạo</span>
       <span className="hp-parts">{parts.map((p, i) => <span key={p.segment + i} className="hp-part-step">{i > 0 && <span className="hp-parts-plus" aria-hidden="true">+</span>}
-        <span className="hp-part"><b lang="zh-Hans">{p.segment}</b> <span className="hp-muted" lang="zh-Latn">{p.pinyin}</span> <span className="hp-part-vi">{p.meaningVi}</span></span></span>)}</span></div>}
+        <span className="hp-part"><b lang="zh-Hans">{p.segment}</b><span className="hp-part-py" lang="zh-Latn">{p.pinyin}</span><span className="hp-part-vi">{p.meaningVi}</span></span></span>)}</span></div>}
     {showChar && h && map && <div className="hp-memory-line"><span className="hp-memory-label">Chữ <span lang="zh-Hans">{h.c}</span></span>
-      <p>{charParts(h).length >= 2 && <CharStructure h={h} map={map} />}{(h.sem || h.pho) && <span className="hp-muted"> <CharSemPho h={h} map={map} /></span>}</p></div>}
+      <div>{charParts(h).length >= 2 ? <CharTiles h={h} map={map} /> : <p className="hp-muted">Chữ đơn, không tách nhỏ hơn.</p>}{(h.sem || h.pho) && <p className="hp-memory-note"><CharSemPho h={h} map={map} /></p>}</div></div>}
     {pendingChar && <div className="hp-memory-line" aria-hidden="true"><span className="hp-memory-label">Chữ <span lang="zh-Hans">{chars[0]}</span></span><p className="hp-muted">…</p></div>}
     {note && <p className="hp-memory-note">{label && <b>{label}.</b>}{!repeats && <> {note}</>}</p>}
     {tip && <div className="hp-mnemonic"><p className="hp-mnemonic-label"><Lightbulb size={15} aria-hidden="true" /> Mẹo nhớ <span>(liên tưởng, không phải lịch sử chữ)</span></p><p>{tip}</p></div>}
@@ -168,8 +170,11 @@ export function WordSentences({ v, initial = FIRST, focus }: { v: VocabEntry; in
   if (!list) return <p className="hp-note" aria-busy="true">Đang tải câu ví dụ…</p>;
   return <section className="hp-block" aria-labelledby={"sent-" + v.id}>
     <div className="hp-block-head">
-      <h3 id={"sent-" + v.id}>Câu dùng {v.simplified} <span className="hp-ra-count">{items.length} câu</span></h3>
-      <ViewToggles {...sv} />
+      <h3 id={"sent-" + v.id}>Câu dùng <span lang="zh-Hans">{v.simplified}</span> <span className="hp-ra-count">{items.length} câu</span></h3>
+      <div className="hp-block-tools">
+        <ViewToggles {...sv} />
+        <Link className="hp-btn-ghost hp-play-all" to={"/practice?set=word:" + v.id}><Headphones size={17} aria-hidden="true" /> Nghe liên tục</Link>
+      </div>
     </div>
     {senses.length > 1 && <div className="hp-chips" role="group" aria-label="Lọc theo nghĩa">
       <button type="button" className="hp-chip" aria-pressed={!sense} onClick={() => setSense("")}>Tất cả</button>
@@ -190,9 +195,6 @@ export function WordSentences({ v, initial = FIRST, focus }: { v: VocabEntry; in
         <ol className="hp-sent-list">{extended.map(row)}</ol>
       </>}
     </div>}
-    <div className="hp-row">
-      <Link className="hp-btn" to={"/practice?set=word:" + v.id}><Headphones size={18} /> Nghe và đọc theo cả {items.length} câu</Link>
-    </div>
   </section>;
 }
 

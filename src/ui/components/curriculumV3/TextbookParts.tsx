@@ -55,6 +55,28 @@ function PointReference({ p, level, from }: { p: TextbookPoint; level: HskLevel;
   </details>;
 }
 
+const HAN_RUN = /(\p{Script=Han}+(?:[／/…·]+\p{Script=Han}+)*)/u;
+/** A book point's pattern ("又 + tính từ + 又 + tính từ") drawn as parts: the fixed Chinese words in cinnabar, the slots
+ * to fill outlined, bracketed parts dashed. Mixed parts keep their words, with the Chinese runs marked. */
+export function BookPattern({ pattern }: { pattern: string }) {
+  const parts = pattern.split(/\s\+\s/u);
+  return <div className="hp-formula">
+    <p className="hp-formula-parts" aria-label={pattern}>{parts.map((raw, i) => {
+      const t = raw.trim();
+      const optional = /^[(（].*[)）]$/u.test(t);
+      const text = optional ? t.slice(1, -1) : t;
+      const han = /\p{Script=Han}/u.test(text), latin = /\p{Script=Latin}/u.test(text);
+      const kind = optional ? "optional" : han && !latin ? "fixed" : !han ? "required" : "mixed";
+      return <span key={t + i} className="hp-formula-step" aria-hidden="true">
+        {i > 0 && <span className="hp-formula-plus">+</span>}
+        <span className={"hp-formula-part is-" + kind} lang={kind === "fixed" ? "zh-Hans" : undefined}>
+          {kind === "mixed" || kind === "optional" ? text.split(HAN_RUN).map((x, k) => k % 2 ? <span key={k} className="hp-formula-han" lang="zh-Hans">{x}</span> : x) : text}
+        </span></span>;
+    })}</p>
+    <p className="hp-formula-key" aria-hidden="true"><span className="is-fixed">chữ cố định</span><span className="is-required">thay từ của bạn</span>{parts.some((x) => /^[(（]/u.test(x.trim())) && <span className="is-optional">có thể bỏ</span>}</p>
+  </div>;
+}
+
 function PointView({ p, note, level, from, lessonId }: { p: TextbookPoint; note?: LessonPointNote; level: HskLevel; from: string; lessonId: string }) {
   const sv = useSentenceView();
   const examples = useMemo(() => (note?.examples ?? []).map((l, i) => asSentence(l, `${lessonId}:p${p.n}:${i}`)), [note, lessonId, p.n]);
@@ -64,7 +86,7 @@ function PointView({ p, note, level, from, lessonId }: { p: TextbookPoint; note?
     <header>
       <p className="hp-muted">Điểm {p.n} trong sách · <span lang="zh-Hans">{p.nameZh}</span></p>
       <h3 className="hp-grammar-title">{p.nameVi}</h3>
-      <p className="hp-grammar-pattern is-mixed">{p.pattern}</p>
+      <BookPattern pattern={p.pattern} />
       {note?.noteVi && <p>{note.noteVi}</p>}
     </header>
     {examples.length > 0 && <section className="hp-block">
@@ -180,5 +202,5 @@ export function TextbookNames({ lesson }: { lesson: CurriculumV3Lesson }) {
 export function TextbookFolio({ lesson }: { lesson: CurriculumV3Lesson }) {
   const b = lesson.book;
   if (!b) return null;
-  return <p className="hp-muted">新HSK教程3 · Bài {b.lesson} · trang {b.page}{b.verification.words === "official" ? "" : " · danh sách từ theo hai nguồn phụ khớp nhau, chưa đối chiếu trang sách"}</p>;
+  return <p className="hp-chapter-source">新HSK教程3 · Bài {b.lesson} · trang {b.page}{b.verification.words === "official" ? "" : " · danh sách từ theo hai nguồn phụ khớp nhau, chưa đối chiếu trang sách"}</p>;
 }

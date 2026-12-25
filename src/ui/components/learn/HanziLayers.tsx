@@ -39,6 +39,20 @@ export function CharStructure({ h, map }: { h: SlimHanzi; map: Map<string, SlimH
   return <>{parts.map(partLabel).join(" + ")}{op && SHAPES[op] ? <span className="hp-muted">, xếp {SHAPES[op]}</span> : null}</>;
 }
 
+/** The parts of one character as tiles that join: each part with its Hán Việt and meaning, and its role when the data
+ * names the meaning or sound part. Nothing is added beyond the decomposition and the sourced roles. */
+export function CharTiles({ h, map }: { h: SlimHanzi; map: Map<string, SlimHanzi> }) {
+  const op = Array.from(h.d).find((c) => IDS.test(c));
+  const parts = charParts(h);
+  if (parts.length < 2) return null;
+  return <span className="hp-parts">{parts.map((c, i) => { const p = map.get(c);
+    const role = c === h.sem ? "gợi nghĩa" : c === h.pho ? "gợi âm" : undefined;
+    return <span key={c + i} className="hp-part-step">{i > 0 && <span className="hp-parts-plus" aria-hidden="true">+</span>}
+      <span className={"hp-part" + (role ? " has-role" : "")}><b lang="zh-Hans">{c}</b>{p?.hv && <span className="hp-part-hv">{p.hv}</span>}
+        {p && <span className="hp-part-vi">{p.vi.split(/[;,；，]/)[0]}</span>}{role && <span className="hp-part-role">{role}</span>}</span></span>; })}
+    {op && SHAPES[op] ? <span className="hp-part-layout">xếp {SHAPES[op]}</span> : null}</span>;
+}
+
 /** Sourced meaning and sound parts, when the data marks the analysis as sourced. */
 export function CharSemPho({ h, map }: { h: SlimHanzi; map: Map<string, SlimHanzi> }) {
   if (!h.sem && !h.pho) return null;
