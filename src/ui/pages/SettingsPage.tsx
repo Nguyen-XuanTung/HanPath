@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { Cloud, Download, HardDriveDownload, ShieldAlert, ShieldCheck, Trash2, Upload } from "lucide-react";
-import { clearAllLocalData, exportBackup, importBackup } from "@db/backup";
+import { clearAllLocalData, exportBackup, importBackup, parseBackup } from "@db/backup";
 import type { HskLevel } from "@domain/schemas";
 import {
   fetchJsonSafe,
@@ -102,7 +102,9 @@ export const SettingsPage: React.FC = () => {
   const { prefs, updatePrefs } = useAppState();
 
   // Sao lưu và khôi phục
-  const [backupMessage, setBackupMessage] = useState<string | null>(null);
+  const [backupMessage, setBackupMessage] = useState<{ text: string; error?: boolean } | null>(null);
+  // A checked file waiting for the learner to confirm: restoring replaces everything on this device.
+  const [pendingRestore, setPendingRestore] = useState<{ text: string; summary: string } | null>(null);
 
   // Tải gói ngoại tuyến
   const [prefetchProgress, setPrefetchProgress] = useState<string | null>(null);
@@ -171,21 +173,40 @@ export const SettingsPage: React.FC = () => {
     a.download = `hanpath-backup-${new Date().toISOString().slice(0, 10)}.hanpath.json`;
     a.click();
     URL.revokeObjectURL(url);
-    setBackupMessage("Đã xuất tệp sao lưu .hanpath.json thành công.");
+    setBackupMessage({ text: "Đã xuất tệp sao lưu .hanpath.json." });
   };
 
   const handleImportBackup = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
+    e.target.value = "";
     if (!file) return;
+    setPendingRestore(null);
     try {
       const text = await file.text();
-      const res = await importBackup(text);
-      setBackupMessage(`Đã khôi phục ${res.importedRecords} bản ghi vào IndexedDB.`);
+      const { exportedAt, data } = parseBackup(text);
+      const day = new Date(exportedAt);
+      const parts = [
+        `${data.fsrsCards.length} thẻ ôn`,
+        `${data.lessonProgress.length} bài đã mở`,
+        `${data.notes.length} ghi chú`,
+        `${data.personalVocab?.length ?? 0} từ của tôi`
+      ];
+      setBackupMessage(null);
+      setPendingRestore({ text, summary: `Tệp xuất ngày ${Number.isNaN(day.getTime()) ? "không rõ" : day.toLocaleDateString("vi-VN")}: ${parts.join(", ")}.` });
     } catch (err) {
-      setBackupMessage(
-        err instanceof Error ? err.message : "Tệp sao lưu không đúng định dạng .hanpath.json."
-      );
+      setBackupMessage({ text: err instanceof Error ? err.message : "Tệp sao lưu không đúng định dạng .hanpath.json.", error: true });
     }
+  };
+
+  const confirmRestore = async () => {
+    if (!pendingRestore) return;
+    try {
+      const res = await importBackup(pendingRestore.text);
+      setBackupMessage({ text: `Đã khôi phục ${res.importedRecords} bản ghi.` });
+    } catch (err) {
+      setBackupMessage({ text: err instanceof Error ? err.message : "Chưa khôi phục được. Dữ liệu trên máy chưa bị thay đổi.", error: true });
+    }
+    setPendingRestore(null);
   };
 
   const handlePrefetchOffline = async () => {
@@ -303,9 +324,7 @@ export const SettingsPage: React.FC = () => {
     }
     await clearAllLocalData();
     setConfirmClearLocal(false);
-    setBackupMessage(
-      "Đã xóa sạch toàn bộ dữ liệu học tập cục bộ trong IndexedDB và bộ nhớ đệm PWA trên thiết bị này."
-    );
+    setBackupMessage({ text: "Đã xóa toàn bộ dữ liệu học tập và bộ nhớ đệm PWA trên thiết bị này." });
   };
 
   return (
@@ -511,7 +530,17 @@ export const SettingsPage: React.FC = () => {
               />
             </label>
           </div>
-          {backupMessage && <p className="text-xs text-[var(--brand-jade)]">{backupMessage}</p>}
+          {pendingRestore && (
+            <div role="alert" className="space-y-2 rounded-[var(--radius-s)] border border-[var(--accent-seal)] p-3 text-sm">
+              <p><strong>Khôi phục sẽ thay toàn bộ dữ liệu học trên máy này</strong> (thẻ ôn, tiến độ, ghi chú, từ đã lưu) bằng dữ liệu trong tệp.</p>
+              <p className="text-xs text-[var(--text-secondary)]">{pendingRestore.summary} Nếu chưa chắc, hãy xuất sao lưu hiện tại trước.</p>
+              <div className="flex flex-wrap gap-2">
+                <Button size="sm" variant="danger" onClick={() => void confirmRestore()}>Thay bằng dữ liệu trong tệp</Button>
+                <Button size="sm" variant="secondary" onClick={() => setPendingRestore(null)}>Huỷ</Button>
+              </div>
+            </div>
+          )}
+          {backupMessage && <p role={backupMessage.error ? "alert" : "status"} className={`text-xs ${backupMessage.error ? "text-[var(--accent-seal)]" : "text-[var(--brand-jade)]"}`}>{backupMessage.text}</p>}
 
           <div className="border-t border-[var(--border-subtle)] pt-3 space-y-2">
             <div className="text-xs font-semibold">Chuẩn bị học không cần mạng (PWA)</div>

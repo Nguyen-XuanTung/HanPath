@@ -67,7 +67,7 @@ export function CourseLesson({id}:{id:string}) {
   const [failed,setFailed]=useState(false);
   const [retry,setRetry]=useState(0);
   useEffect(()=>{let active=true;setData(undefined);setFailed(false);
-    void Promise.all([loadCurriculumV3Lesson(id),db.lessonProgress.get(id),loadLessonOverlay(id).catch(()=>null)]).then(([lesson,p,o])=>{
+    void Promise.all([loadCurriculumV3Lesson(id),db.lessonProgress.get(id),loadLessonOverlay(id)]).then(([lesson,p,o])=>{
       if(active){setRecord(p);setOverlay(o);setData(lesson);}
     }).catch(()=>{if(active)setFailed(true);});return()=>{active=false;};
   },[id,retry]);
@@ -201,7 +201,14 @@ function Chapter({lesson,initial,overlay}:{lesson:CurriculumV3Lesson;initial?:Le
       setPositions(written.sectionPositions??{});
     }catch{setNotice("Chưa lưu được phần luyện nói. Bạn vẫn luyện tiếp được.");}
   }
+  // A second tap while the first is still saving would schedule the same words again and report them as already there.
+  const finishing=useRef(false);
   async function finishGroup(){
+    if(finishing.current)return;
+    finishing.current=true;
+    try{await finishGroupOnce();}finally{finishing.current=false;}
+  }
+  async function finishGroupOnce(){
     const index=session;
     let added=0, skipped=0;
     if(mode!=="review"){

@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { BookmarkPlus, Trash2 } from "lucide-react";
 import { db, type BookmarkRecord } from "@db/hanpathDb";
+import { listBookmarks } from "@domain/learner/bookmarks";
 import { Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
 
 const TYPE_LABELS: Record<BookmarkRecord["entityType"], string> = {
@@ -28,8 +29,7 @@ export const BookmarksPage: React.FC = () => {
   const [collection, setCollection] = useState("Ôn cuối tuần");
 
   const reload = async () => {
-    const list = await db.bookmarks.orderBy("createdAt").reverse().toArray();
-    setBookmarks(list);
+    setBookmarks(await listBookmarks(db));
   };
 
   useEffect(() => {
