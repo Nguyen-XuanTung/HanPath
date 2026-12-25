@@ -116,3 +116,18 @@ select.hp-input { cursor: pointer; padding-right: 2rem; }
 .hp-review-dim > span > span { color: var(--brand-jade); font-variant-numeric: tabular-nums; }
 .hp-review-dim small { color: var(--text-secondary); font-size: .78rem; }
 @media (max-width: 30rem) { .hp-rv-grades { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Personal page (/me): notebooks beside what is being read and the display settings, then offline packs. */
+.hp-me-grid { display: grid; gap: 1.9rem; }
+.hp-me-display { display: grid; gap: 1rem; }
+.hp-me-setting { display: grid; gap: .5rem; }
+.hp-me-setting > span { display: grid; gap: .1rem; }
+.hp-me-setting small { color: var(--text-secondary); font-size: .85rem; line-height: 1.4; }
+.hp-me-setting .hp-chips { margin: 0; }
+.hp-me-stepper { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
+.hp-me-stepper output { min-width: 4.5rem; text-align: center; font-weight: 700; font-size: 1.05rem; font-variant-numeric: tabular-nums; }
+.hp-me-packs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); column-gap: 2rem; }
+.hp-me-pack { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding: .6rem .2rem; min-height: 64px; }
+.hp-me-pack > button { flex: none; }
+.hp-me-ready { color: var(--brand-jade); font-weight: 600; }
+@media (min-width: 64rem) { .hp-me-grid { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 2.5rem; align-items: start; } }
