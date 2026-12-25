@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Link } from "react-router-dom";
-import { Headphones, Lightbulb, Pause, Play, RotateCcw, Volume2, X } from "lucide-react";
+import { Headphones, Lightbulb, Mic, Pause, Play, RotateCcw, Volume2, X } from "lucide-react";
 import { normalizeYiBu } from "@domain/pinyin/sandhi";
 import type { LessonPractice, PracticeFn, PracticeGuide, PracticeGuideType, PracticeLine, PracticeScene } from "@infra/data/learnData";
 import { loadLessonPractice } from "@infra/data/learnData";
@@ -95,17 +95,18 @@ function Bubble({ line, scene, view, look, rate, active, mine, peek, onPeek, chi
   const [alts, setAlts] = useState(false);
   const sp = line.sp ?? "A";
   return <li className={"hp-pair-turn is-" + sp + (active ? " is-active" : "")} aria-current={active ? "true" : undefined}>
+    <span className="hp-pair-avatar" aria-hidden="true">{sp}</span>
     <div className="hp-pair-bubble">
-      <p className="hp-pair-who"><span className="hp-pair-badge" aria-hidden="true">{sp}</span>{mine ? "Bạn" : scene.roles[sp]}{line.fn && <span className="hp-pair-fn">{FN_LABEL[line.fn]}</span>}</p>
+      <p className="hp-pair-who"><span className="hp-pair-name">{mine ? "Bạn" : scene.roles[sp]}</span>{line.fn && <span className="hp-pair-fn">{FN_LABEL[line.fn]}</span>}
+        <button type="button" className="hp-icon-btn hp-pair-say" aria-label={"Nghe câu: " + line.zh} onClick={() => speakOnce(line.zh, rate)}><Volume2 size={18} aria-hidden="true" /></button></p>
       <LineZh line={line} look={{ ...look, onPeek: (w) => onPeek(peek === w ? null : w) }} />
       {view.showPinyin && <p className="hp-sent-py" lang="zh-Latn">{normalizeYiBu(line.zh, line.py)}</p>}
       {view.showVi && <p className="hp-sent-vi">{line.vi}</p>}
       <Gloss line={line} />
       {peek && <Peek w={peek} practice={look.practice} onClose={() => onPeek(null)} />}
-      <div className="hp-pair-tools">
-        <button type="button" className="hp-icon-btn" aria-label={"Nghe câu: " + line.zh} onClick={() => speakOnce(line.zh, rate)}><Volume2 size={18} aria-hidden="true" /></button>
-        {line.alt?.length ? <button type="button" className="hp-chip" aria-expanded={alts} onClick={() => setAlts(!alts)}>Cách nói khác ({line.alt.length})</button> : null}
-      </div>
+      {line.alt?.length ? <div className="hp-pair-tools">
+        <button type="button" className="hp-chip" aria-expanded={alts} onClick={() => setAlts(!alts)}>Cách nói khác ({line.alt.length})</button>
+      </div> : null}
       {alts && <ul className="hp-pair-alts">{line.alt!.map((a) => <li key={a.zh}>
         <LineZh line={a} look={{ ...look, onPeek: (w) => onPeek(peek === w ? null : w) }} />
         <p className="hp-sent-py" lang="zh-Latn">{normalizeYiBu(a.zh, a.py)}</p><p className="hp-sent-vi">{a.vi}</p><Gloss line={a} />
@@ -122,8 +123,9 @@ function MyTurn({ line, look, onDone }: { line: PracticeLine; look: Look; onDone
   const keys = [...new Set(line.tk.map((_, k) => keyOf(line, k)))]
     .filter((key) => look.practice.dict[key] && (look.words.has(wordOf(key)) || look.practice.dict[key]![2] >= 3));
   return <li className={"hp-pair-turn is-" + (line.sp ?? "A") + " is-mine"}>
+    <span className="hp-pair-avatar" aria-hidden="true"><Mic size={16} /></span>
     <div className="hp-pair-bubble">
-      <p className="hp-pair-who"><span className="hp-pair-badge" aria-hidden="true">{line.sp}</span>Đến lượt bạn{line.fn && <span className="hp-pair-fn">{FN_LABEL[line.fn]}</span>}</p>
+      <p className="hp-pair-who"><span className="hp-pair-name">Đến lượt bạn · vai {line.sp}</span>{line.fn && <span className="hp-pair-fn">{FN_LABEL[line.fn]}</span>}</p>
       <p className="hp-muted">Nói câu của bạn thành tiếng, rồi bấm “Nói xong” để xem câu mẫu và đi tiếp.</p>
       {hint && <div className="hp-pair-hint" role="status"><p>Ý cần nói: {line.vi}</p>
         {keys.length > 0 && <p className="hp-chips">{keys.map((k) => <span key={k} className="hp-chip is-static"><span lang="zh-Hans">{wordOf(k)}</span> {look.practice.dict[k]?.[0]}</span>)}</p>}</div>}
@@ -176,7 +178,7 @@ function SceneView({ scene, n, practice, practiced, onPracticed }: {
     <header className="hp-pair-head">
       <h4>{n + 1}. {scene.titleVi}</h4>
       <p>{scene.contextVi}</p>
-      <p className="hp-pair-roles"><span><b>A</b> {scene.roles.A}</span><span><b>B</b> {scene.roles.B}</span></p>
+      <p className="hp-pair-roles"><span className="is-A"><b aria-hidden="true">A</b> {scene.roles.A}</span><span className="is-B"><b aria-hidden="true">B</b> {scene.roles.B}</span></p>
       <p className="hp-muted">{n === 0 ? "Tình huống dễ nhất, đọc được ngay." : scene.unfamiliar ? `${scene.unfamiliar} từ chưa học, đã chú nghĩa dưới câu.` : "Chỉ dùng từ đã học."}
         {(times("A") || times("B")) ? ` Đã luyện: vai A ${times("A")} lần, vai B ${times("B")} lần.` : ""}</p>
     </header>
@@ -259,7 +261,7 @@ function Guide({ g, scenes, book, onOpenScene }: { g: PracticeGuide; scenes: Pra
   return <details className="hp-pair-guide">
     <summary><span className="hp-pair-type">{TYPE_LABEL[g.type]}</span> {g.titleVi}</summary>
     <p className="hp-muted">{book ? "Bài luyện HanPath soạn theo nội dung bài, không phải bài tập in trong sách." : "Bài luyện HanPath soạn theo từ và ngữ pháp của bài."}</p>
-    <p><b>Yêu cầu.</b> {g.taskVi}</p>
+    <p className="hp-guide-task"><b>Yêu cầu</b> {g.taskVi}</p>
     {g.use?.length ? <p className="hp-chips"><b>Dùng:</b> {g.use.map((u) => <span key={u} className="hp-chip is-static" lang="zh-Hans">{u}</span>)}</p> : null}
     <h5>Cách làm</h5>
     <ol className="hp-pair-steps">{g.steps.map((s) => <li key={s}>{s}</li>)}</ol>
@@ -304,7 +306,7 @@ export function PairPractice({ lessonId, practiced, scene, onScene, onPracticed 
     <section className="hp-block" aria-labelledby="pair-title">
       <div ref={top} />
       <h3 id="pair-title">Luyện nói với bạn học</h3>
-      <p className="hp-muted">Mỗi tình huống có vai A và B. Đọc cả hai vai trước, rồi chọn một vai để tự nói; máy hoặc bạn học nói vai còn lại. Chạm vào một từ để xem nghĩa mà không rời chỗ đang học.</p>
+      <p className="hp-muted">Đọc cả hai vai, rồi tự nói một vai; máy hoặc bạn học nói vai kia. Chạm một từ để xem nghĩa ngay tại chỗ.</p>
       <div className="hp-chips hp-chips-row" role="group" aria-label="Tình huống">{data.scenes.map((s, i) => <button key={s.titleVi} type="button" className="hp-chip" aria-pressed={i === k} onClick={() => onScene(i)}>
         {i + 1}. {s.titleVi}{(practiced[`pair${i + 1}A`] || practiced[`pair${i + 1}B`]) ? " (đã luyện)" : ""}</button>)}</div>
       <SceneView key={lessonId + k} scene={data.scenes[k]!} n={k} practice={data} practiced={practiced} onPracticed={onPracticed} />

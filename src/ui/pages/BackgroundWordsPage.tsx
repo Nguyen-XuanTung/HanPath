@@ -60,9 +60,9 @@ export default function BackgroundWordsPage() {
     return <details key={key} className="hp-block hp-bg-group" open={view === "kinds" || key === firstLeft || all.some((w) => w.id === open)}>
       <summary><span className="hp-bg-tier">{title}</span> <span className="hp-ra-count">{unmarked.length}/{all.length} chưa xem</span></summary>
       {note && <p className="hp-muted">{note}</p>}
-      <div className="hp-group-list">
+      <div className="hp-group-list hp-bg-words">
         {shown.map((w) => <button key={w.id} type="button" className="hp-chip" aria-expanded={open === w.id} aria-pressed={states.has(w.id)} onClick={() => setOpen(open === w.id ? "" : w.id)}>
-          <span lang="zh-Hans">{w.w}</span><small className="hp-muted" style={{ fontFamily: "var(--font-ui)" }}>&nbsp;{chipGloss(w.vi)}{later.has(w.id) && !states.has(w.id) ? " · để sau" : ""}</small></button>)}
+          <span lang="zh-Hans" className="hp-bg-zh">{w.w}</span><small className="hp-bg-vi">{chipGloss(w.vi)}{later.has(w.id) && !states.has(w.id) ? " · để sau" : ""}</small></button>)}
         {!shown.length && <p className="hp-muted">Đã xem hết nhóm này.</p>}
       </div>
       {peek && <WordPeek w={peek} state={states.get(peek.id)} later={later.has(peek.id)}
@@ -92,7 +92,9 @@ export default function BackgroundWordsPage() {
         <button type="button" className="hp-btn" onClick={() => void updatePrefs({ priorStudy: "hsk2_2010", currentEstimatedLevel: prefs.currentEstimatedLevel < 3 ? 3 : prefs.currentEstimatedLevel })}>Tôi đã học HSK 2 cũ</button>
       </section>
       : <p className="hp-muted">Bạn đã chọn: đã học HSK 1-2 theo giáo trình cũ. <button type="button" className="hp-link" onClick={() => void updatePrefs({ priorStudy: "none" })}>Bỏ chọn</button></p>}
-    <p><b>Đã biết {counts.known}</b> · đang ôn {counts.learning} · để sau {putOff} · chưa xem {left}</p>
+    {/* Progress over the whole list; only the counts that are not zero are named. */}
+    <div className="hp-bg-progress" aria-hidden="true">{([["is-known", counts.known], ["is-learning", counts.learning], ["is-later", putOff]] as const).map(([c, n]) => n > 0 && <span key={c} className={c} style={{ width: `${(n / words.length) * 100}%` }} />)}</div>
+    <p className="hp-bg-counts">{left === words.length ? <>Chưa xem từ nào trong {words.length} từ.</> : <><b>Còn {left} từ chưa xem.</b>{[[counts.known, "đã biết"], [counts.learning, "đang ôn"], [putOff, "để sau"]].filter(([n]) => Number(n) > 0).map(([n, t]) => <span key={String(t)}> · {t} {n}</span>)}</>}</p>
     <div className="hp-row">
       <div className="hp-toggles" role="group" aria-label="Cách xếp">
         <button type="button" aria-pressed={view === "lessons"} onClick={() => setView("lessons")}>Theo bài sẽ dùng</button>

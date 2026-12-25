@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import type { HskLevel } from "@domain/schemas";
 import { loadReaderLexicon, lookupReaderText, makeReaderSegmenter, selectRange, type ReaderGloss, type ReaderLexicon, type ReaderPassage } from "@domain/reader/model";
@@ -25,6 +25,14 @@ export interface InteractiveReaderProps {
 }
 function remembered(key: string) { try { return localStorage.getItem(key); } catch { return null; } }
 function remember(key: string, value: string) { try { localStorage.setItem(key, value); } catch { /* Reading also works without storage. */ } }
+
+/** Token positions grouped so punctuation stays with the word before it: word buttons are separate boxes, and a line
+ * could otherwise start with "。". */
+function groupPunct(tokens: string[]): number[][] {
+  const out: number[][] = [];
+  tokens.forEach((t, i) => { if (out.length && /^[\p{P}\u3000 ]+$/u.test(t)) out.at(-1)!.push(i); else out.push([i]); });
+  return out;
+}
 
 export function InteractiveReader(props: InteractiveReaderProps) {
   return <ReaderDocument key={props.sourceId} {...props} />;
@@ -182,16 +190,17 @@ function ReaderDocument({sourceId,sourceTitle,cinemaPosition,studioReview,level,
     {dictStatus==="error" && <p role="status">Từ điển chưa tải được. Bạn vẫn có thể đọc và tra chú thích của bài. <button type="button" onClick={()=>{setDictStatus("loading");setRetry(n=>n+1);}}>Tải lại từ điển</button></p>}
     {!hasMandarin&&<p className="hp-reader-hint">Thiết bị chưa cung cấp giọng tiếng Trung. Bạn vẫn có thể đọc và tra từ.</p>}
     {message && <p role="status">{message}</p>}
-    {rows.map(({p,tokens})=><article key={p.id} data-reader-passage={p.id} className="hp-reader-paragraph">
+    {rows.map(({p,tokens})=><Fragment key={p.id}>
       {p.scene&&<header className="hp-reader-scene"><h3>{p.scene.title}</h3>{p.scene.context&&<p>{p.scene.context}</p>}</header>}
+      <article data-reader-passage={p.id} className="hp-reader-paragraph" data-voice={p.speaker ? speakers.indexOf(p.speaker)%2 : undefined}>
       {p.speaker&&<p className="hp-reader-speaker" data-voice={speakers.indexOf(p.speaker)%2}>{p.speaker}</p>}
-      <p lang="zh-Hans" className="hp-reader-zh">{tokens.map((token,i)=>/\p{Script=Han}/u.test(token)?<button key={i} type="button" className="hp-reader-token" data-study={highlight?study[token]:undefined} aria-pressed={anchor?.p===p.id&&anchor.i===i} onClick={e=>openToken(p,tokens,i,e.currentTarget)}>{token}</button>:<span key={i}>{token}</span>)}</p>
+      <p lang="zh-Hans" className="hp-reader-zh">{groupPunct(tokens).map(group=><span key={group[0]} className={group.some(i=>tokens[i]!.includes("\n"))?undefined:"hp-reader-w"}>{group.map(i=>{const token=tokens[i]!;return /\p{Script=Han}/u.test(token)?<button key={i} type="button" className="hp-reader-token" data-study={highlight?study[token]:undefined} aria-pressed={anchor?.p===p.id&&anchor.i===i} onClick={e=>openToken(p,tokens,i,e.currentTarget)}>{token}</button>:<span key={i}>{token}</span>;})}</span>)}</p>
       {visiblePy&&p.pinyin&&<p lang="zh-Latn" className="hp-reader-py">{p.pinyin}</p>}
       {visibleVi&&p.vi&&<p lang="vi">{p.vi}</p>}
       {!visibleVi&&p.vi&&<button type="button" className="hp-reader-subtle" aria-expanded={tap===p.id} onClick={()=>setTap(tap===p.id?null:p.id)}>{tap===p.id?"Ẩn nghĩa":"Xem nghĩa câu"}</button>}
       {!visibleVi&&tap===p.id&&<p lang="vi">{p.vi}</p>}
       {sourceId.startsWith("story:") ? <details className="hp-reader-actions"><summary>Công cụ của câu</summary><button type="button" onClick={e=>openLookup(p.zh,p,e.currentTarget)}>Tra cả câu</button>{hasMandarin?<AudioButton textZh={p.zh} label="Nghe câu" />:null}</details> : <div className="hp-reader-actions"><button type="button" onClick={e=>openLookup(p.zh,p,e.currentTarget)}>Tra cả câu</button>{hasMandarin?<AudioButton textZh={p.zh} label="Nghe câu" />:null}</div>}
-    </article>)}
+    </article></Fragment>)}
     <dialog ref={panel} className="hp-reader-dialog" aria-label="Tra từ trong bài" onCancel={()=>setChosen(null)} onClose={()=>setChosen(null)}>
       {chosen&&answer&&<div><div className="hp-reader-head"><strong lang="zh-Hans">{chosen.text}</strong><button type="button" autoFocus onClick={()=>setChosen(null)}>Đóng</button></div>
         {answer.phrase && <p><b>{answer.phrase.label}:</b> {answer.phrase.pattern && <span lang="zh-Hans">{answer.phrase.pattern}: </span>}{answer.phrase.vi}{answer.phrase.pinyin && <small> · {answer.phrase.pinyin}</small>}</p>}{answer.context && <p><b>Nghĩa trong bài:</b> {answer.context.vi}</p>}
