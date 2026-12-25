@@ -1,4 +1,5 @@
 import type { HskLevel, VocabEntry } from "@domain/schemas";
+import { loadLessonWords } from "./learnData";
 
 const levelCache = new Map<HskLevel, VocabEntry[]>();
 let allCache: VocabEntry[] | null = null;
@@ -37,14 +38,10 @@ export async function loadVocabForLevels(levels: HskLevel[]): Promise<VocabEntry
 
 // Per-lesson copies of the entries (vocab/lessons/<lessonId>.json, built with the sentence bank),
 // so a lesson or word page loads about 100 to 700 KB instead of a whole level file.
-let lessonOfWord: Promise<Map<string, string>> | null = null;
 const lessonFiles = new Map<string, Promise<VocabEntry[]>>();
+// The same index the sentence bank loader reads (and caches): one request for both.
 function wordLessons(): Promise<Map<string, string>> {
-  lessonOfWord ??= fetch("/data/curriculum/lesson-words.json")
-    .then((r) => (r.ok ? (r.json() as Promise<{ lessons: Record<string, string[]> }>) : Promise.reject(new Error(String(r.status)))))
-    .then((idx) => new Map(Object.entries(idx.lessons).flatMap(([lesson, ids]) => ids.map((id) => [id, lesson] as const))))
-    .catch((e: unknown) => { lessonOfWord = null; throw e; });
-  return lessonOfWord;
+  return loadLessonWords().then((words) => words.lessonOf);
 }
 function lessonFile(lesson: string): Promise<VocabEntry[]> {
   let p = lessonFiles.get(lesson);
