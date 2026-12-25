@@ -185,9 +185,9 @@
    "lines": [
     {
      "sp": "阿兰",
-     "zh": "您好，我想借一本名人故事的书。",
-     "py": "Nín hǎo, wǒ xiǎng jiè yì běn míngrén gùshi de shū.",
-     "vi": "Chào cô, em muốn mượn một cuốn sách truyện danh nhân."
+     "zh": "您好，我想借一本书，叫名人故事。",
+     "py": "Nín hǎo, wǒ xiǎng jiè yì běn shū, jiào míngrén gùshi.",
+     "vi": "Chào cô, em muốn mượn một cuốn sách tên là Chuyện danh nhân."
     },
     {
      "sp": "老师",
@@ -209,15 +209,9 @@
     },
     {
      "sp": "阿兰",
-     "zh": "太好了。那我先在网站上看，然后再来借书。",
-     "py": "Tài hǎo le. Nà wǒ xiān zài wǎngzhàn shàng kàn, ránhòu zài lái jiè shū.",
-     "vi": "Tốt quá. Vậy em xem trên trang web trước, sau đó lại đến mượn sách."
-    },
-    {
-     "sp": "阿兰",
-     "zh": "今天的报纸在哪儿？",
-     "py": "Jīntiān de bàozhǐ zài nǎr?",
-     "vi": "Báo hôm nay ở đâu ạ?"
+     "zh": "太好了。那我先在网站上看，然后再来借书。今天的报纸在哪儿？",
+     "py": "Tài hǎo le. Nà wǒ xiān zài wǎngzhàn shàng kàn, ránhòu zài lái jiè shū. Jīntiān de bàozhǐ zài nǎr?",
+     "vi": "Tốt quá. Vậy em xem trên trang web trước, sau đó lại đến mượn sách. Báo hôm nay ở đâu ạ?"
     },
     {
      "sp": "老师",
@@ -226,10 +220,16 @@
      "vi": "Ở đằng kia. Đọc xong em để báo lại chỗ cũ nhé."
     },
     {
+     "sp": "阿兰",
+     "zh": "好的。",
+     "py": "Hǎo de.",
+     "vi": "Vâng ạ."
+    },
+    {
      "sp": "老师",
-     "zh": "好的。对了，你的词典忘记拿了。",
-     "py": "Hǎo de. Duì le, nǐ de cídiǎn wàngjì ná le.",
-     "vi": "Được. À phải, em quên cầm từ điển rồi."
+     "zh": "同学，你的词典忘记拿了！",
+     "py": "Tóngxué, nǐ de cídiǎn wàngjì ná le!",
+     "vi": "Em ơi, em quên cầm từ điển rồi!"
     },
     {
      "sp": "阿兰",
@@ -251,15 +251,15 @@
    "lines": [
     {
      "sp": "小美",
-     "zh": "阿兰，新年晚会上我们班级要表演一个节目。",
-     "py": "Ā Lán, xīnnián wǎnhuì shàng wǒmen bānjí yào biǎoyǎn yí ge jiémù.",
-     "vi": "A Lan, ở đêm văn nghệ năm mới, lớp mình phải biểu diễn một tiết mục."
+     "zh": "阿兰，新年晚会上每个班级都要表演一个节目。",
+     "py": "Ā Lán, xīnnián wǎnhuì shàng měi ge bānjí dōu yào biǎoyǎn yí ge jiémù.",
+     "vi": "A Lan, ở đêm văn nghệ năm mới, lớp nào cũng phải biểu diễn một tiết mục."
     },
     {
      "sp": "阿兰",
-     "zh": "表演什么？",
-     "py": "Biǎoyǎn shénme?",
-     "vi": "Biểu diễn gì?"
+     "zh": "我们班表演什么？",
+     "py": "Wǒmen bān biǎoyǎn shénme?",
+     "vi": "Lớp mình biểu diễn gì?"
     },
     {
      "sp": "小美",
@@ -464,9 +464,9 @@
   "titleVi": "Đêm văn nghệ năm mới",
   "lines": [
    {
-    "zh": "新年晚会那天，我们班级表演了一个跳舞的节目。",
-    "py": "Xīnnián wǎnhuì nà tiān, wǒmen bānjí biǎoyǎn le yí ge tiàowǔ de jiémù.",
-    "vi": "Hôm đêm văn nghệ năm mới, lớp chúng tôi biểu diễn một tiết mục nhảy múa."
+    "zh": "新年晚会那天，每个班级都有节目，我们班表演的是跳舞。",
+    "py": "Xīnnián wǎnhuì nà tiān, měi ge bānjí dōu yǒu jiémù, wǒmen bān biǎoyǎn de shì tiàowǔ.",
+    "vi": "Hôm đêm văn nghệ năm mới, lớp nào cũng có tiết mục, lớp chúng tôi biểu diễn nhảy múa."
    },
    {
     "zh": "表演以前，我有些紧张，我怕在校长面前忘记怎么跳。",

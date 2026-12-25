@@ -493,16 +493,16 @@
    "vi": "Họ gọi ba cốc trà."
   },
   {
-   "qZh": "阿兰为什么不想吃方便面？",
-   "qPy": "Ā Lán wèi shénme bù xiǎng chī fāngbiànmiàn?",
-   "zh": "因为他们常常吃方便面。",
-   "py": "Yīnwèi tāmen chángcháng chī fāngbiànmiàn.",
-   "vi": "Vì họ hay ăn mì gói.",
+   "qZh": "阿兰饿了，家里有什么吃的？",
+   "qPy": "Ā Lán è le, jiā lǐ yǒu shénme chī de?",
+   "zh": "只有两包方便面。",
+   "py": "Zhǐyǒu liǎng bāo fāngbiànmiàn.",
+   "vi": "Chỉ có hai gói mì ăn liền.",
    "gl": [
     [
-     "常常",
-     "chángcháng",
-     "thường xuyên, hay",
+     "只有",
+     "zhǐyǒu",
+     "chỉ có",
      3
     ]
    ]
@@ -553,8 +553,8 @@
   "titleVi": "Bữa tối \"đơn giản\" của A Minh",
   "lines": [
    {
-    "zh": "来了中国，我发现有的中国菜很简单，谁都能做。",
-    "py": "Lái le Zhōngguó, wǒ fāxiàn yǒude Zhōngguó cài hěn jiǎndān, shéi dōu néng zuò.",
+    "zh": "到了中国，我发现有的中国菜很简单，谁都能做。",
+    "py": "Dào le Zhōngguó, wǒ fāxiàn yǒude Zhōngguó cài hěn jiǎndān, shéi dōu néng zuò.",
     "vi": "Sang Trung Quốc rồi, tôi phát hiện có những món Trung Quốc rất đơn giản, ai cũng làm được."
    },
    {

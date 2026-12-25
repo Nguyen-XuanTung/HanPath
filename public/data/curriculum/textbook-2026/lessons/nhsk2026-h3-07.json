@@ -124,7 +124,7 @@
      "zh": "这条裙子没有那条贵。",
      "py": "Zhè tiáo qúnzi méiyǒu nà tiáo guì.",
      "vi": "Chiếc váy này không đắt bằng chiếc kia.",
-     "noteVi": "没有: chiếc này rẻ hơn hẳn; 不比: chiếc này không đắt hơn, có thể giá như nhau."
+     "noteVi": "没有: chiếc này rẻ hơn; 不比: chiếc này không đắt hơn, có thể giá như nhau."
     }
    ]
   },
@@ -199,7 +199,7 @@
  "dialogues": [
   {
    "titleVi": "Mua xe đạp và quần áo",
-   "contextVi": "Cuối tuần, A Lan rủ Tiểu Lâm đi chợ.",
+   "contextVi": "Cuối tuần, A Lan rủ Tiểu Lâm đi mua sắm.",
    "lines": [
     {
      "sp": "阿兰",
@@ -221,21 +221,29 @@
     },
     {
      "sp": "小林",
-     "zh": "那辆比这辆贵吧？",
-     "py": "Nà liàng bǐ zhè liàng guì ba?",
-     "vi": "Chiếc kia đắt hơn chiếc này nhỉ?"
+     "zh": "这辆大小很合适，可是比那辆黄色的贵吧？",
+     "py": "Zhè liàng dàxiǎo hěn héshì, kěshì bǐ nà liàng huángsè de guì ba?",
+     "vi": "Chiếc này cỡ rất vừa, nhưng đắt hơn chiếc màu vàng kia nhỉ?",
+     "gl": [
+      [
+       "可是",
+       "kěshì",
+       "nhưng",
+       3
+      ]
+     ]
     },
     {
      "sp": "阿兰",
-     "zh": "不比这辆贵，而且大小很合适。",
-     "py": "Bù bǐ zhè liàng guì, érqiě dàxiǎo hěn héshì.",
-     "vi": "Không đắt hơn chiếc này đâu, mà cỡ cũng rất vừa."
+     "zh": "不比那辆贵，两辆都是五百块。",
+     "py": "Bù bǐ nà liàng guì, liǎng liàng dōu shì wǔbǎi kuài.",
+     "vi": "Không đắt hơn chiếc kia đâu, hai chiếc đều năm trăm đồng."
     },
     {
      "sp": "小林",
-     "zh": "好，我决定买那辆。你不是要买短裤吗？",
-     "py": "Hǎo, wǒ juédìng mǎi nà liàng. Nǐ bú shì yào mǎi duǎnkù ma?",
-     "vi": "Được, anh quyết định mua chiếc đó. Chẳng phải em định mua quần soóc à?"
+     "zh": "好，我决定买这辆。你不是要买短裤吗？",
+     "py": "Hǎo, wǒ juédìng mǎi zhè liàng. Nǐ bú shì yào mǎi duǎnkù ma?",
+     "vi": "Được, anh quyết định mua chiếc này. Chẳng phải em định mua quần soóc à?"
     },
     {
      "sp": "阿兰",
@@ -468,16 +476,16 @@
   },
   {
    "kind": "choose",
-   "gapZh": "今天热___。",
+   "gapZh": "今天___。",
    "options": [
-    "极了",
-    "很极"
+    "很热极了",
+    "热极了"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "今天热极了。",
    "py": "Jīntiān rè jí le.",
    "vi": "Hôm nay nóng kinh khủng.",
-   "whyVi": "Tính từ + 极了."
+   "whyVi": "Tính từ + 极了; có 极了 thì không thêm 很."
   },
   {
    "kind": "choose",
@@ -553,7 +561,7 @@
   }
  ],
  "reading": {
-  "titleVi": "Một ngày đi chợ",
+  "titleVi": "Một ngày đi mua sắm",
   "lines": [
    {
     "zh": "上个周末，我跟小林去买东西。",
@@ -574,17 +582,9 @@
     "vi": "Xe đạp của Tiểu Lâm cũ quá rồi, anh ấy quyết định đổi chiếc mới."
    },
    {
-    "zh": "新车不比旧车贵多少，可是好骑多了。",
-    "py": "Xīn chē bù bǐ jiù chē guì duōshao, kěshì hǎo qí duō le.",
-    "vi": "Xe mới không đắt hơn xe cũ bao nhiêu, nhưng dễ đi hơn nhiều.",
-    "gl": [
-     [
-      "可是",
-      "kěshì",
-      "nhưng",
-      3
-     ]
-    ]
+    "zh": "他试了一辆高一点儿的，大小很合适，也不比别的车贵。",
+    "py": "Tā shì le yí liàng gāo yìdiǎnr de, dàxiǎo hěn héshì, yě bù bǐ biéde chē guì.",
+    "vi": "Anh ấy thử một chiếc cao hơn một chút, cỡ rất vừa, cũng không đắt hơn những chiếc khác."
    },
    {
     "zh": "我试了一条黄色的短裤和一条裙子，最后买了裙子。",

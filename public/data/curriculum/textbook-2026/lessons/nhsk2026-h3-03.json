@@ -290,9 +290,9 @@
     },
     {
      "sp": "小林",
-     "zh": "好。我去关灯，你们坐一会儿。",
-     "py": "Hǎo. Wǒ qù guān dēng, nǐmen zuò yíhuìr.",
-     "vi": "Được. Anh đi tắt đèn, các em ngồi một lát."
+     "zh": "好。我去关门，开空调，你们坐一会儿。",
+     "py": "Hǎo. Wǒ qù guān mén, kāi kōngtiáo, nǐmen zuò yíhuìr.",
+     "vi": "Được. Anh đi đóng cửa, bật điều hòa, các em ngồi một lát."
     },
     {
      "sp": "阿明",
@@ -637,6 +637,19 @@
       "开心",
       "kāixīn",
       "vui vẻ",
+      3
+     ]
+    ]
+   },
+   {
+    "zh": "吃完饭回到家，我打开灯，看着新家，心里很高兴。",
+    "py": "Chī wán fàn huí dào jiā, wǒ dǎkāi dēng, kàn zhe xīn jiā, xīnlǐ hěn gāoxìng.",
+    "vi": "Ăn xong về đến nhà, tôi bật đèn, nhìn ngôi nhà mới, trong lòng rất vui.",
+    "gl": [
+     [
+      "心里",
+      "xīnlǐ",
+      "trong lòng",
       3
      ]
     ]

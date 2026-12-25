@@ -187,7 +187,7 @@
  "dialogues": [
   {
    "titleVi": "Đi tàu cao tốc lên Thượng Hải",
-   "contextVi": "Sáng sớm, A Minh và Tiểu Lâm hẹn nhau ra ga Nam Bắc Kinh.",
+   "contextVi": "Sáng sớm, Tiểu Lâm lái xe cùng A Minh ra ga Nam Bắc Kinh; hai người cùng đi Thượng Hải.",
    "lines": [
     {
      "sp": "阿明",
@@ -217,9 +217,9 @@
     },
     {
      "sp": "小林",
-     "zh": "行，我们走吧。你打算在上海住几天？",
-     "py": "Xíng, wǒmen zǒu ba. Nǐ dǎsuan zài Shànghǎi zhù jǐ tiān?",
-     "vi": "Được, mình đi thôi. Cậu định ở Thượng Hải mấy ngày?"
+     "zh": "行，我们走吧。这次去上海，我打算只住两天，你呢？",
+     "py": "Xíng, wǒmen zǒu ba. Zhè cì qù Shànghǎi, wǒ dǎsuan zhǐ zhù liǎng tiān, nǐ ne?",
+     "vi": "Được, mình đi thôi. Lần này đi Thượng Hải, mình định chỉ ở hai ngày, còn cậu?"
     },
     {
      "sp": "阿明",
@@ -283,9 +283,9 @@
     },
     {
      "sp": "小林",
-     "zh": "是啊，以前必须买纸票，还要检票。",
-     "py": "Shì a, yǐqián bìxū mǎi zhǐ piào, hái yào jiǎnpiào.",
-     "vi": "Đúng vậy, trước đây phải mua vé giấy, còn phải soát vé nữa."
+     "zh": "是啊，以前检票必须用纸票。",
+     "py": "Shì a, yǐqián jiǎnpiào bìxū yòng zhǐ piào.",
+     "vi": "Đúng vậy, trước đây soát vé phải dùng vé giấy."
     },
     {
      "sp": "阿明",

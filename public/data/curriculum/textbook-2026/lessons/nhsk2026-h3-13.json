@@ -218,16 +218,22 @@
     },
     {
      "sp": "阿兰",
-     "zh": "我是南方人，喜欢吃甜一点儿的。",
-     "py": "Wǒ shì nánfāng rén, xǐhuan chī tián yìdiǎnr de.",
-     "vi": "Em là người miền Nam, thích ăn ngọt một chút."
+     "zh": "我喜欢吃甜一点儿的菜。",
+     "py": "Wǒ xǐhuan chī tián yìdiǎnr de cài.",
+     "vi": "Em thích ăn món hơi ngọt một chút."
     },
     {
      "sp": "邻居",
-     "zh": "听说南方和北方的做法很不同，北方菜常常加很多盐。",
-     "py": "Tīngshuō nánfāng hé běifāng de zuòfǎ hěn bù tóng, běifāng cài chángcháng jiā hěn duō yán.",
-     "vi": "Nghe nói cách nấu miền Nam và miền Bắc khác nhau lắm, món miền Bắc hay cho nhiều muối.",
+     "zh": "听说中国南方和北方的做法很不同，南方菜常常放糖，北方菜常常加很多盐。",
+     "py": "Tīngshuō Zhōngguó nánfāng hé běifāng de zuòfǎ hěn bù tóng, nánfāng cài chángcháng fàng táng, běifāng cài chángcháng jiā hěn duō yán.",
+     "vi": "Nghe nói cách nấu ở miền Nam và miền Bắc Trung Quốc khác nhau lắm, món miền Nam hay cho đường, món miền Bắc hay cho nhiều muối.",
      "gl": [
+      [
+       "糖",
+       "táng",
+       "đường",
+       3
+      ],
       [
        "盐",
        "yán",
@@ -238,9 +244,9 @@
     },
     {
      "sp": "阿兰",
-     "zh": "是的。不过你放心，我什么都吃。",
-     "py": "Shì de. Búguò nǐ fàngxīn, wǒ shénme dōu chī.",
-     "vi": "Vâng. Nhưng chị yên tâm, em ăn gì cũng được.",
+     "zh": "对，我也听说过。不过你放心，我什么都吃。",
+     "py": "Duì, wǒ yě tīngshuō guo. Búguò nǐ fàngxīn, wǒ shénme dōu chī.",
+     "vi": "Vâng, em cũng nghe nói rồi. Nhưng chị yên tâm, em ăn gì cũng được.",
      "gl": [
       [
        "不过",
@@ -437,13 +443,13 @@
    "gapZh": "明天下雨___，我们就在家吃饭。",
    "options": [
     "的话",
-    "以后"
+    "如果"
    ],
    "correct": 0,
    "zh": "明天下雨的话，我们就在家吃饭。",
    "py": "Míngtiān xià yǔ dehuà, wǒmen jiù zài jiā chī fàn.",
    "vi": "Mai mà mưa thì chúng ta ăn ở nhà.",
-   "whyVi": "Vế điều kiện kết thúc bằng 的话."
+   "whyVi": "Vế điều kiện kết thúc bằng 的话; 如果 thì đứng đầu vế (如果明天下雨)."
   },
   {
    "kind": "choose",

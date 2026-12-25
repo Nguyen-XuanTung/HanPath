@@ -350,17 +350,9 @@
     },
     {
      "sp": "叔叔",
-     "zh": "那只小的是它的孩子，比它晚出生了八年，现在还离不开妈妈身边。",
-     "py": "Nà zhī xiǎo de shì tā de háizi, bǐ tā wǎn chūshēng le bā nián, xiànzài hái lí bu kāi māma shēnbiān.",
-     "vi": "Con nhỏ kia là con của nó, sinh sau nó tám năm, giờ vẫn chưa rời mẹ được.",
-     "gl": [
-      [
-       "出生",
-       "chūshēng",
-       "được sinh ra, chào đời",
-       3
-      ]
-     ]
+     "zh": "那只小的是它的孩子，每天比妈妈多睡两个小时，现在还离不开妈妈身边。",
+     "py": "Nà zhī xiǎo de shì tā de háizi, měi tiān bǐ māma duō shuì liǎng ge xiǎoshí, xiànzài hái lí bu kāi māma shēnbiān.",
+     "vi": "Con nhỏ kia là con của nó, ngày nào cũng ngủ nhiều hơn mẹ hai tiếng, giờ vẫn chưa rời mẹ được."
     },
     {
      "sp": "阿兰",
@@ -465,14 +457,14 @@
   {
    "kind": "order",
    "pieces": [
-    "书",
-    "一本",
+    "我看了一本",
+    "昨天",
     "关于动物的",
-    "我看了"
+    "书"
    ],
-   "zh": "我看了一本关于动物的书。",
-   "py": "Wǒ kàn le yì běn guānyú dòngwù de shū.",
-   "vi": "Tôi đọc một cuốn sách về động vật."
+   "zh": "昨天我看了一本关于动物的书。",
+   "py": "Zuótiān wǒ kàn le yì běn guānyú dòngwù de shū.",
+   "vi": "Hôm qua tôi đọc một cuốn sách về động vật."
   },
   {
    "kind": "choose",

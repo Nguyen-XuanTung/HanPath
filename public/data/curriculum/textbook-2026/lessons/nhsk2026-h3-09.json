@@ -158,7 +158,7 @@
     {
      "zh": "我没听懂。",
      "py": "Wǒ méi tīng dǒng.",
-     "vi": "Tôi đã không nghe hiểu.",
+     "vi": "Câu vừa rồi tôi nghe không hiểu.",
      "noteVi": "没听懂: lần này đã không hiểu; 听不懂: không có khả năng hiểu."
     }
    ]
@@ -579,10 +579,10 @@
   },
   {
    "kind": "translate",
-   "promptVi": "Trận đấu bị mưa ảnh hưởng.",
-   "zh": "比赛受到了下雨的影响。",
-   "py": "Bǐsài shòudào le xià yǔ de yǐngxiǎng.",
-   "vi": "Trận đấu bị mưa ảnh hưởng."
+   "promptVi": "Trận đấu bị ảnh hưởng vì mưa to.",
+   "zh": "比赛受到了大雨的影响。",
+   "py": "Bǐsài shòudào le dà yǔ de yǐngxiǎng.",
+   "vi": "Trận đấu bị ảnh hưởng vì mưa to."
   }
  ],
  "questions": [
@@ -675,7 +675,7 @@
      [
       "活动",
       "huódòng",
-      "cử động, vận động nhẹ",
+      "hoạt động, sự kiện",
       4
      ],
      [

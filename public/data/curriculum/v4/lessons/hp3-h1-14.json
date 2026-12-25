@@ -82,8 +82,8 @@
     },
     {
      "sp": "小安",
-     "zh": "一个中国电影，听说很好玩儿。",
-     "py": "Yí ge Zhōngguó diànyǐng, tīngshuō hěn hǎowánr.",
+     "zh": "一个中国电影，听说很好看。",
+     "py": "Yí ge Zhōngguó diànyǐng, tīngshuō hěn hǎokàn.",
      "vi": "Một phim Trung Quốc, nghe nói hay lắm.",
      "gl": [
       [
@@ -337,8 +337,8 @@
     ]
    },
    {
-    "zh": "小美笑了：“不常常，今天是第一次。”",
-    "py": "Xiǎo Měi xiào le: “Bù chángcháng, jīntiān shì dì yī cì.”",
+    "zh": "小美笑了：“不常，今天是第一次。”",
+    "py": "Xiǎo Měi xiào le: “Bù cháng, jīntiān shì dì yī cì.”",
     "vi": "Tiểu Mỹ cười: “Không hay đâu, hôm nay là lần đầu.”",
     "gl": [
      [
@@ -348,9 +348,9 @@
       2
      ],
      [
-      "常常",
-      "chángcháng",
-      "thường xuyên, hay",
+      "常",
+      "cháng",
+      "thường, hay, thường xuyên",
       3
      ],
      [
@@ -362,14 +362,14 @@
     ]
    },
    {
-    "zh": "电影很好玩儿，大家都很高兴。",
-    "py": "Diànyǐng hěn hǎowánr, dàjiā dōu hěn gāoxìng.",
+    "zh": "电影很好看，大家都很高兴。",
+    "py": "Diànyǐng hěn hǎokàn, dàjiā dōu hěn gāoxìng.",
     "vi": "Phim rất hay, mọi người đều rất vui."
    },
    {
-    "zh": "看了电影，他们还去唱歌了。小美唱歌非常好听。",
-    "py": "Kàn le diànyǐng, tāmen hái qù chàng gē le. Xiǎo Měi chàng gē fēicháng hǎotīng.",
-    "vi": "Xem phim xong, họ còn đi hát nữa. Tiểu Mỹ hát rất hay."
+    "zh": "看了电影，他们还去唱歌了，很好玩儿。小美唱歌非常好听。",
+    "py": "Kàn le diànyǐng, tāmen hái qù chàng gē le, hěn hǎowánr. Xiǎo Měi chàng gē fēicháng hǎotīng.",
+    "vi": "Xem phim xong, họ còn đi hát nữa, vui lắm. Tiểu Mỹ hát rất hay."
    }
   ]
  }

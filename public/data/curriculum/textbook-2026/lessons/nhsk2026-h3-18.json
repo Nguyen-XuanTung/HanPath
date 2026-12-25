@@ -93,7 +93,7 @@
   },
   {
    "n": 2,
-   "noteVi": "刚才 và 刚刚 đều liên quan đến lúc vừa qua. 刚才 là danh từ chỉ thời gian (\"lúc nãy\"): đứng trước hoặc sau chủ ngữ, đi được với 的 + danh từ (刚才的电话) và với 没/不. 刚刚 (và 刚) là phó từ (\"vừa mới\"): chỉ đứng sau chủ ngữ, trước động từ, không đi với 的 + danh từ.",
+   "noteVi": "刚才 và 刚刚 đều liên quan đến lúc vừa qua. 刚才 là danh từ chỉ thời gian (\"lúc nãy\"): đứng trước hoặc sau chủ ngữ, đi được với 的 + danh từ (刚才的电话) và với 没/不. 刚刚 (và 刚) là phó từ (\"vừa mới\"): chỉ đứng sau chủ ngữ, trước động từ, không đi với 的 + danh từ. Khi nói chuyện, nhiều người cũng dùng 刚刚 như 刚才 (刚刚你去哪儿了?); bài thi theo cách phân biệt trên. 刚 thì luôn là phó từ.",
    "examples": [
     {
      "zh": "刚才的电话是谁打的？",
@@ -118,18 +118,18 @@
    ],
    "wrong": [
     {
-     "bad": "刚刚的电话是谁打的？",
+     "bad": "刚的电话是谁打的？",
      "zh": "刚才的电话是谁打的？",
      "py": "Gāngcái de diànhuà shì shéi dǎ de?",
      "vi": "Cuộc điện thoại lúc nãy là ai gọi?",
-     "whyVi": "刚刚 là phó từ, không đi với 的 + danh từ; dùng 刚才."
+     "whyVi": "刚 là phó từ, không đi với 的 + danh từ; dùng 刚才."
     },
     {
-     "bad": "刚刚我没在家。",
-     "zh": "刚才我没在家。",
-     "py": "Gāngcái wǒ méi zài jiā.",
+     "bad": "我刚没在家。",
+     "zh": "我刚才没在家。",
+     "py": "Wǒ gāngcái méi zài jiā.",
      "vi": "Lúc nãy tôi không ở nhà.",
-     "whyVi": "Đứng trước chủ ngữ và đi với 没 là 刚才."
+     "whyVi": "刚 không đi với 没 để nói \"lúc nãy không…\"; dùng 刚才."
     }
    ],
    "contrast": []
@@ -227,9 +227,9 @@
    "lines": [
     {
      "sp": "小美",
-     "zh": "阿兰，春节你怎样过节？",
-     "py": "Ā Lán, Chūnjié nǐ zěnyàng guòjié?",
-     "vi": "A Lan, Tết cậu đón Tết thế nào?"
+     "zh": "阿兰，春节你打算怎样过？",
+     "py": "Ā Lán, Chūnjié nǐ dǎsuan zěnyàng guo?",
+     "vi": "A Lan, Tết cậu định đón thế nào?"
     },
     {
      "sp": "阿兰",
@@ -239,9 +239,9 @@
     },
     {
      "sp": "小美",
-     "zh": "来我家吧！我们家每年都包饺子，大概有二三十个人。",
-     "py": "Lái wǒ jiā ba! Wǒmen jiā měi nián dōu bāo jiǎozi, dàgài yǒu èrsānshí ge rén.",
-     "vi": "Đến nhà mình đi! Nhà mình năm nào cũng gói sủi cảo, chừng hai ba chục người."
+     "zh": "来我家吧！每年春节，我们家大概有二三十个人一起包饺子。",
+     "py": "Lái wǒ jiā ba! Měi nián Chūnjié, wǒmen jiā dàgài yǒu èrsānshí ge rén yìqǐ bāo jiǎozi.",
+     "vi": "Đến nhà mình đi! Tết năm nào nhà mình cũng có chừng hai ba chục người cùng gói sủi cảo."
     },
     {
      "sp": "阿兰",
@@ -281,9 +281,9 @@
     },
     {
      "sp": "阿兰",
-     "zh": "中国的节日真多，可是我最喜欢春节。",
-     "py": "Zhōngguó de jiérì zhēn duō, kěshì wǒ zuì xǐhuan Chūnjié.",
-     "vi": "Ngày lễ ở Trung Quốc nhiều thật, nhưng mình thích Tết nhất."
+     "zh": "谢谢！听说春节是中国最重要的节日，我很想看看大家怎么过。",
+     "py": "Xièxie! Tīngshuō Chūnjié shì Zhōngguó zuì zhòngyào de jiérì, wǒ hěn xiǎng kànkan dàjiā zěnme guo.",
+     "vi": "Cảm ơn cậu! Nghe nói Tết là ngày lễ quan trọng nhất của Trung Quốc, mình rất muốn xem mọi người đón thế nào."
     }
    ]
   },
@@ -475,14 +475,14 @@
    "kind": "choose",
    "gapZh": "___的电话是谁打的？",
    "options": [
-    "刚刚",
+    "刚",
     "刚才"
    ],
    "correct": 1,
    "zh": "刚才的电话是谁打的？",
    "py": "Gāngcái de diànhuà shì shéi dǎ de?",
    "vi": "Cuộc điện thoại lúc nãy là ai gọi?",
-   "whyVi": "Có 的 + danh từ: dùng 刚才."
+   "whyVi": "Có 的 + danh từ: dùng 刚才; 刚 là phó từ."
   },
   {
    "kind": "choose",

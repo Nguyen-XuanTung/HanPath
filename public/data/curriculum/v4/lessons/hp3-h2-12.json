@@ -37,7 +37,7 @@
  ],
  "dialogues": [
   {
-   "titleVi": "Nhắn tin xin nghỉ",
+   "titleVi": "Gọi điện xin nghỉ",
    "contextVi": "Tiểu An gọi điện cho thầy Vương.",
    "lines": [
     {
@@ -74,8 +74,8 @@
     },
     {
      "sp": "小安",
-     "zh": "我在家可以看哪些题？",
-     "py": "Wǒ zài jiā kěyǐ kàn nǎxiē tí?",
+     "zh": "我在家可以做哪些题？",
+     "py": "Wǒ zài jiā kěyǐ zuò nǎxiē tí?",
      "vi": "Ở nhà em có thể làm những bài nào ạ?"
     },
     {
@@ -358,7 +358,7 @@
    {
     "zh": "我让他坐在我旁边，我们一起看一本书。",
     "py": "Wǒ ràng tā zuò zài wǒ pángbiān, wǒmen yìqǐ kàn yì běn shū.",
-    "vi": "Tôi nhường cho cậu ấy ngồi cạnh mình, hai đứa cùng xem một cuốn sách."
+    "vi": "Tôi cho cậu ấy ngồi cạnh mình, hai đứa cùng xem một cuốn sách."
    },
    {
     "zh": "因为他很聪明，所以老师教的题他都很快就懂了。",

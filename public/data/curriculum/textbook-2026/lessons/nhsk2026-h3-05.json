@@ -235,7 +235,7 @@
  "dialogues": [
   {
    "titleVi": "Đi leo núi",
-   "contextVi": "A Minh rủ em gái cuối tuần đi leo núi.",
+   "contextVi": "A Minh rủ em gái cuối tuần đi leo núi; hôm sau hai anh em lên đến đỉnh.",
    "lines": [
     {
      "sp": "阿明",
@@ -326,6 +326,12 @@
      "vi": "Vâng. Mai em ăn sáng xong là sang tìm anh ngay."
     },
     {
+     "sp": "阿明",
+     "zh": "好，明天见。",
+     "py": "Hǎo, míngtiān jiàn.",
+     "vi": "Được, mai gặp."
+    },
+    {
      "sp": "阿兰",
      "zh": "终于到山上了！我累得很。",
      "py": "Zhōngyú dào shān shàng le! Wǒ lèi de hěn.",
@@ -363,9 +369,9 @@
     },
     {
      "sp": "阿兰",
-     "zh": "照片比赛结束了，我没有拿到第一名。",
-     "py": "Zhàopiàn bǐsài jiéshù le, wǒ méiyǒu ná dào dì yī míng.",
-     "vi": "Cuộc thi ảnh kết thúc rồi, em không được giải nhất.",
+     "zh": "照片比赛结束了，我没有拿到第一名，是第二名。",
+     "py": "Zhàopiàn bǐsài jiéshù le, wǒ méiyǒu ná dào dì yī míng, shì dì èr míng.",
+     "vi": "Cuộc thi ảnh kết thúc rồi, em không được giải nhất, chỉ được giải nhì.",
      "gl": [
       [
        "比赛",
@@ -518,27 +524,27 @@
   {
    "kind": "order",
    "pieces": [
-    "就",
-    "我",
-    "去找你",
-    "下了课"
+    "邮件",
+    "我看了",
+    "就给你",
+    "回电话"
    ],
-   "zh": "我下了课就去找你。",
-   "py": "Wǒ xià le kè jiù qù zhǎo nǐ.",
-   "vi": "Tan học là mình đi tìm cậu ngay."
+   "zh": "我看了邮件就给你回电话。",
+   "py": "Wǒ kàn le yóujiàn jiù gěi nǐ huí diànhuà.",
+   "vi": "Đọc thư xong là mình gọi lại cho cậu ngay."
   },
   {
    "kind": "choose",
    "gapZh": "爬完山，我累___。",
    "options": [
-    "得很",
-    "很得"
+    "很",
+    "得很"
    ],
-   "correct": 0,
+   "correct": 1,
    "zh": "爬完山，我累得很。",
    "py": "Pá wán shān, wǒ lèi de hěn.",
    "vi": "Leo núi xong tôi mệt lắm.",
-   "whyVi": "Tính từ + 得很."
+   "whyVi": "Tính từ + 得很. Tiếng Việt nói \"mệt lắm\" nhưng không nói 累很: 很 đứng trước tính từ (很累), 得很 đứng sau."
   },
   {
    "kind": "choose",
@@ -699,9 +705,9 @@
     ]
    },
    {
-    "zh": "来了北京，我开始喜欢拍照。",
-    "py": "Lái le Běijīng, wǒ kāishǐ xǐhuan pāizhào.",
-    "vi": "Đến Bắc Kinh, tôi bắt đầu thích chụp ảnh."
+    "zh": "到了北京，我开始喜欢拍照。",
+    "py": "Dào le Běijīng, wǒ kāishǐ xǐhuan pāizhào.",
+    "vi": "Đến Bắc Kinh rồi, tôi bắt đầu thích chụp ảnh."
    },
    {
     "zh": "每个周末，我吃了早饭就出去照相。",
@@ -771,20 +777,14 @@
     ]
    },
    {
-    "zh": "比赛结束了，我没拿到第一名，可是收到了老师的一封邮件。",
-    "py": "Bǐsài jiéshù le, wǒ méi ná dào dì yī míng, kěshì shōudào le lǎoshī de yì fēng yóujiàn.",
-    "vi": "Cuộc thi kết thúc, tôi không được giải nhất, nhưng nhận được một bức thư của thầy giáo.",
+    "zh": "比赛结束了，我拿到了第二名，还收到了老师的一封邮件。",
+    "py": "Bǐsài jiéshù le, wǒ ná dào le dì èr míng, hái shōudào le lǎoshī de yì fēng yóujiàn.",
+    "vi": "Cuộc thi kết thúc, tôi được giải nhì, còn nhận được một bức thư của thầy giáo.",
     "gl": [
      [
       "比赛",
       "bǐsài",
       "thi đấu, tranh tài",
-      3
-     ],
-     [
-      "可是",
-      "kěshì",
-      "nhưng",
       3
      ]
     ]

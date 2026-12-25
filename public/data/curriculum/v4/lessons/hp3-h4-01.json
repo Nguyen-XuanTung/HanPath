@@ -176,14 +176,14 @@
     },
     {
      "sp": "小安",
-     "zh": "正式的经验还缺少一些，但是我给邻居的孩子上过半年课。",
-     "py": "Zhèngshì de jīngyàn hái quēshǎo yìxiē, dànshì wǒ gěi línjū de háizi shàng guo bàn nián kè.",
-     "vi": "Kinh nghiệm chính thức thì em còn thiếu, nhưng em đã dạy con nhà hàng xóm nửa năm."
+     "zh": "我还缺少正式的教学经验，但是我给邻居的孩子上过半年课。",
+     "py": "Wǒ hái quēshǎo zhèngshì de jiàoxué jīngyàn, dànshì wǒ gěi línjū de háizi shàng guo bàn nián kè.",
+     "vi": "Em còn thiếu kinh nghiệm giảng dạy chính thức, nhưng em đã dạy con nhà hàng xóm nửa năm."
     },
     {
      "sp": "经理",
-     "zh": "这个职位竞争很强，有二十多个人来应聘。",
-     "py": "Zhège zhíwèi jìngzhēng hěn qiáng, yǒu èrshí duō ge rén lái yìngpìn.",
+     "zh": "这个职位竞争很大，有二十多个人来应聘。",
+     "py": "Zhège zhíwèi jìngzhēng hěn dà, yǒu èrshí duō ge rén lái yìngpìn.",
      "vi": "Vị trí này cạnh tranh rất gắt, có hơn hai mươi người đến ứng tuyển.",
      "gl": [
       [
@@ -224,10 +224,10 @@
    "vi": "Khi nào tôi có thể bắt đầu làm việc?"
   },
   {
-   "promptVi": "Nói: kinh nghiệm chính thức của tôi còn thiếu.",
-   "zh": "我的正式经验还比较缺少。",
-   "py": "Wǒ de zhèngshì jīngyàn hái bǐjiào quēshǎo.",
-   "vi": "Kinh nghiệm chính thức của tôi còn thiếu."
+   "promptVi": "Nói: tôi còn thiếu kinh nghiệm giảng dạy chính thức.",
+   "zh": "我还缺少正式的教学经验。",
+   "py": "Wǒ hái quēshǎo zhèngshì de jiàoxué jīngyàn.",
+   "vi": "Tôi còn thiếu kinh nghiệm giảng dạy chính thức."
   },
   {
    "promptVi": "Nêu ví dụ: ví dụ, hồi đại học tôi làm thêm ở hiệu sách.",

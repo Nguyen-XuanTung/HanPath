@@ -234,7 +234,7 @@
       [
        "黑",
        "hēi",
-       "đen, màu đen",
+       "tối, tối om",
        5
       ]
      ],
@@ -310,9 +310,17 @@
     },
     {
      "sp": "小林",
-     "zh": "新闻说明天有大风，可能还会下雨。",
-     "py": "Xīnwén shuō míngtiān yǒu dà fēng, kěnéng hái huì xià yǔ.",
-     "vi": "Bản tin nói mai gió to, có thể còn mưa nữa."
+     "zh": "新闻说明天是晴天，可是下午可能会刮风。",
+     "py": "Xīnwén shuō míngtiān shì qíngtiān, kěshì xiàwǔ kěnéng huì guā fēng.",
+     "vi": "Bản tin nói mai trời nắng, nhưng buổi chiều có thể có gió.",
+     "gl": [
+      [
+       "可是",
+       "kěshì",
+       "nhưng",
+       3
+      ]
+     ]
     },
     {
      "sp": "阿兰",
@@ -594,9 +602,9 @@
   {
    "qZh": "他们为什么要带伞？",
    "qPy": "Tāmen wèi shénme yào dài sǎn?",
-   "zh": "因为这个季节天气变化很快，明天可能会下雨。",
-   "py": "Yīnwèi zhège jìjié tiānqì biànhuà hěn kuài, míngtiān kěnéng huì xià yǔ.",
-   "vi": "Vì mùa này thời tiết thay đổi rất nhanh, mai có thể mưa."
+   "zh": "因为这个季节天气变化很快。",
+   "py": "Yīnwèi zhège jìjié tiānqì biànhuà hěn kuài.",
+   "vi": "Vì mùa này thời tiết thay đổi rất nhanh."
   },
   {
    "qZh": "小林家有几把伞？",
@@ -608,8 +616,8 @@
   {
    "qZh": "北京的秋天怎么样？",
    "qPy": "Běijīng de qiūtiān zěnmeyàng?",
-   "zh": "天气凉快，叶子变成了红色和黄色。",
-   "py": "Tiānqì liángkuai, yèzi biànchéng le hóngsè hé huángsè.",
+   "zh": "天气凉快，叶子变成红色和黄色。",
+   "py": "Tiānqì liángkuai, yèzi biànchéng hóngsè hé huángsè.",
    "vi": "Trời mát mẻ, lá chuyển sang màu đỏ và màu vàng."
   }
  ],
@@ -640,8 +648,8 @@
     "vi": "Mùa hè rất nóng, có khi đột nhiên đổ mưa to."
    },
    {
-    "zh": "秋天最好，天气凉快，叶子也变成了红色和黄色。",
-    "py": "Qiūtiān zuì hǎo, tiānqì liángkuai, yèzi yě biànchéng le hóngsè hé huángsè.",
+    "zh": "秋天最好，天气凉快，叶子也变成红色和黄色。",
+    "py": "Qiūtiān zuì hǎo, tiānqì liángkuai, yèzi yě biànchéng hóngsè hé huángsè.",
     "vi": "Mùa thu là đẹp nhất, trời mát mẻ, lá cũng chuyển sang màu đỏ và màu vàng."
    },
    {

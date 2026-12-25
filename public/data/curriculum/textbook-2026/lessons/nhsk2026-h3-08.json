@@ -113,9 +113,9 @@
      "vi": "Anh ấy sốt hai ngày, hôm nay đỡ nhiều rồi."
     },
     {
-     "zh": "明天我跟医生见面。",
-     "py": "Míngtiān wǒ gēn yīshēng jiànmiàn.",
-     "vi": "Mai tôi gặp bác sĩ.",
+     "zh": "明天我跟朋友见面。",
+     "py": "Míngtiān wǒ gēn péngyou jiànmiàn.",
+     "vi": "Mai tôi gặp bạn.",
      "gl": [
       [
        "见面",
@@ -293,9 +293,9 @@
    "lines": [
     {
      "sp": "阿兰",
-     "zh": "哥，你最近怎么了？总是不太开心。",
-     "py": "Gē, nǐ zuìjìn zěnme le? Zǒngshì bú tài kāixīn.",
-     "vi": "Anh ơi, dạo này anh sao thế? Lúc nào cũng không vui lắm."
+     "zh": "哥，你最近怎么了？看上去很累。",
+     "py": "Gē, nǐ zuìjìn zěnme le? Kàn shàngqu hěn lèi.",
+     "vi": "Anh ơi, dạo này anh sao thế? Trông anh mệt lắm."
     },
     {
      "sp": "阿明",
@@ -470,16 +470,16 @@
   },
   {
    "kind": "choose",
-   "gapZh": "我住了一个星期的___。",
+   "gapZh": "她发了一天___，现在好多了。",
    "options": [
-    "院",
-    "医院"
+    "烧",
+    "发烧"
    ],
    "correct": 0,
-   "zh": "我住了一个星期的院。",
-   "py": "Wǒ zhù le yí ge xīngqī de yuàn.",
-   "vi": "Tôi nằm viện một tuần.",
-   "whyVi": "住院 tách ra: 住 + thời gian + 的 + 院."
+   "zh": "她发了一天烧，现在好多了。",
+   "py": "Tā fā le yì tiān shāo, xiànzài hǎo duō le.",
+   "vi": "Cô ấy sốt một ngày, giờ đỡ nhiều rồi.",
+   "whyVi": "发烧 tách ra: 发 + thời gian + 烧; không lặp lại 发."
   },
   {
    "kind": "choose",
@@ -511,11 +511,11 @@
  ],
  "questions": [
   {
-   "qZh": "阿兰的腿是怎么疼的？",
-   "qPy": "Ā Lán de tuǐ shì zěnme téng de?",
-   "zh": "她在体育馆打羽毛球的时候，腿突然疼了。",
-   "py": "Tā zài tǐyùguǎn dǎ yǔmáoqiú de shíhou, tuǐ tūrán téng le.",
-   "vi": "Lúc chơi cầu lông ở nhà thi đấu, chân cô ấy đột nhiên đau."
+   "qZh": "阿兰的腿是什么时候开始疼的？",
+   "qPy": "Ā Lán de tuǐ shì shénme shíhou kāishǐ téng de?",
+   "zh": "在体育馆打羽毛球的时候。",
+   "py": "Zài tǐyùguǎn dǎ yǔmáoqiú de shíhou.",
+   "vi": "Lúc chơi cầu lông ở nhà thi đấu."
   },
   {
    "qZh": "阿兰住了多长时间的院？",
@@ -541,14 +541,14 @@
     "vi": "Hôm nay tôi ra viện."
    },
    {
-    "zh": "我在医院住了一个星期的院。",
-    "py": "Wǒ zài yīyuàn zhù le yí ge xīngqī de yuàn.",
+    "zh": "我住了一个星期的院。",
+    "py": "Wǒ zhù le yí ge xīngqī de yuàn.",
     "vi": "Tôi đã nằm viện một tuần."
    },
    {
-    "zh": "那天打羽毛球的时候，我的腿突然疼了起来，一点儿也走不了。",
-    "py": "Nà tiān dǎ yǔmáoqiú de shíhou, wǒ de tuǐ tūrán téng le qǐlai, yìdiǎnr yě zǒu bu liǎo.",
-    "vi": "Hôm đó lúc chơi cầu lông, chân tôi đột nhiên đau lên, chẳng đi được chút nào."
+    "zh": "那天打羽毛球的时候，我的腿突然疼了起来，走不了路了。",
+    "py": "Nà tiān dǎ yǔmáoqiú de shíhou, wǒ de tuǐ tūrán téng le qǐlai, zǒu bu liǎo lù le.",
+    "vi": "Hôm đó lúc chơi cầu lông, chân tôi đột nhiên đau lên, không đi được nữa."
    },
    {
     "zh": "住院的时候，很多朋友来看我，我心里很开心。",
@@ -556,9 +556,9 @@
     "vi": "Lúc nằm viện, nhiều bạn đến thăm tôi, trong lòng tôi rất vui."
    },
    {
-    "zh": "同房间的病人是一位老奶奶，她每天都跟我说话，还教我做了一种健康的饭。",
-    "py": "Tóng fángjiān de bìngrén shì yí wèi lǎo nǎinai, tā měi tiān dōu gēn wǒ shuōhuà, hái jiāo wǒ zuò le yì zhǒng jiànkāng de fàn.",
-    "vi": "Người bệnh cùng phòng là một bà cụ, ngày nào bà cũng nói chuyện với tôi, còn dạy tôi nấu một món ăn tốt cho sức khỏe.",
+    "zh": "同房间的病人是一位老奶奶，她每天都跟我说话，还教我怎么做健康的菜。",
+    "py": "Tóng fángjiān de bìngrén shì yí wèi lǎo nǎinai, tā měi tiān dōu gēn wǒ shuōhuà, hái jiāo wǒ zěnme zuò jiànkāng de cài.",
+    "vi": "Người bệnh cùng phòng là một bà cụ, ngày nào bà cũng nói chuyện với tôi, còn dạy tôi cách nấu món ăn tốt cho sức khỏe.",
     "gl": [
      [
       "同",
@@ -575,9 +575,9 @@
     ]
    },
    {
-    "zh": "医生说，以后要有好的习惯：睡觉以前不看手机，吃饭不要太多。",
-    "py": "Yīshēng shuō, yǐhòu yào yǒu hǎo de xíguàn: shuìjiào yǐqián bú kàn shǒujī, chī fàn búyào tài duō.",
-    "vi": "Bác sĩ nói sau này phải có thói quen tốt: trước khi ngủ không xem điện thoại, ăn đừng quá no."
+    "zh": "医生说，以后要有好的习惯：睡觉以前不看手机，饭不要吃得太多。",
+    "py": "Yīshēng shuō, yǐhòu yào yǒu hǎo de xíguàn: shuìjiào yǐqián bú kàn shǒujī, fàn búyào chī de tài duō.",
+    "vi": "Bác sĩ nói sau này phải có thói quen tốt: trước khi ngủ không xem điện thoại, đừng ăn quá nhiều."
    },
    {
     "zh": "锻炼身体的方法有很多，打羽毛球是其中一种，可是不能太累。",

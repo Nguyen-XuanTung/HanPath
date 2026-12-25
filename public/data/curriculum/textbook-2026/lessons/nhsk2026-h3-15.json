@@ -161,7 +161,7 @@
       [
        "黑",
        "hēi",
-       "đen, màu đen",
+       "tối, tối om",
        5
       ]
      ]
@@ -246,9 +246,9 @@
     },
     {
      "sp": "小林",
-     "zh": "我家附近的那段河边。平时放学以后，我常常跟朋友在草地上玩游戏。",
-     "py": "Wǒ jiā fùjìn de nà duàn hébiān. Píngshí fàngxué yǐhòu, wǒ chángcháng gēn péngyou zài cǎodì shàng wán yóuxì.",
-     "vi": "Đoạn bờ sông gần nhà anh. Ngày thường tan học, anh hay chơi trò chơi với bạn trên bãi cỏ."
+     "zh": "我家附近的那段河边。小时候，我平时放学以后常常跟朋友在草地上玩游戏。",
+     "py": "Wǒ jiā fùjìn de nà duàn hébiān. Xiǎoshíhou, wǒ píngshí fàngxué yǐhòu chángcháng gēn péngyou zài cǎodì shàng wán yóuxì.",
+     "vi": "Đoạn bờ sông gần nhà anh. Hồi nhỏ, ngày thường tan học anh hay chơi trò chơi với bạn trên bãi cỏ."
     },
     {
      "sp": "阿兰",
@@ -293,16 +293,8 @@
     {
      "sp": "阿兰",
      "zh": "你看，草地上有很多老人在聊天儿。",
-     "py": "Nǐ kàn, cǎo dìshang yǒu hěn duō lǎorén zài liáotiānr.",
-     "vi": "Anh xem, trên bãi cỏ có nhiều cụ già đang trò chuyện.",
-     "gl": [
-      [
-       "草",
-       "cǎo",
-       "cỏ, ngọn cỏ",
-       3
-      ]
-     ]
+     "py": "Nǐ kàn, cǎodì shàng yǒu hěn duō lǎorén zài liáotiānr.",
+     "vi": "Anh xem, trên bãi cỏ có nhiều cụ già đang trò chuyện."
     },
     {
      "sp": "小林",
@@ -445,7 +437,7 @@
     [
      "黑",
      "hēi",
-     "đen, màu đen",
+     "tối, tối om",
      5
     ]
    ]
@@ -554,9 +546,9 @@
     "vi": "Nhưng nơi tôi thích nhất là một đoạn sông nhỏ gần nhà."
    },
    {
-    "zh": "小时候，放学以后，我和朋友们一个一个地跑到河边，在草地上玩游戏。",
-    "py": "Xiǎoshíhou, fàngxué yǐhòu, wǒ hé péngyoumen yí ge yí ge de pǎo dào hébiān, zài cǎodì shàng wán yóuxì.",
-    "vi": "Hồi nhỏ, tan học, tôi và các bạn từng đứa một chạy ra bờ sông, chơi trò chơi trên bãi cỏ."
+    "zh": "小时候，放学以后，朋友们一个一个地来到河边，我们一起在草地上玩游戏。",
+    "py": "Xiǎoshíhou, fàngxué yǐhòu, péngyoumen yí ge yí ge de lái dào hébiān, wǒmen yìqǐ zài cǎodì shàng wán yóuxì.",
+    "vi": "Hồi nhỏ, tan học, các bạn lần lượt từng đứa kéo ra bờ sông, chúng tôi cùng chơi trò chơi trên bãi cỏ."
    },
    {
     "zh": "河边总有很多老人，他们一边喝茶，一边聊天儿。",

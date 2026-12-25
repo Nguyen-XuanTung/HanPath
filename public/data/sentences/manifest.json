@@ -15,7 +15,7 @@
   "shardBytes": {
     "count": 95,
     "max": 288872,
-    "total": 11147546
+    "total": 11154304
   },
   "excluded": [
     "readings.json (templated)",
@@ -25,16 +25,16 @@
   ],
   "pinyinConvention": "tone marks; 一/不 written with spoken tone when text and pinyin align",
   "words": 5400,
-  "ownSentences": 18546,
-  "addedSentences": 20676,
-  "sentenceRows": 35499,
+  "ownSentences": 18574,
+  "addedSentences": 20675,
+  "sentenceRows": 35526,
   "droppedNameSwaps": 15,
   "perWord": {
     "min": 3,
     "median": 6,
-    "max": 24
+    "max": 27
   },
-  "authoredSentences": 1143,
+  "authoredSentences": 1144,
   "authoredProblems": 0,
   "textbook2026": {
     "lessons": 18,
@@ -46,7 +46,7 @@
   },
   "hsk3to6": {
     "words": 4900,
-    "sentenceRefs": 34756,
+    "sentenceRefs": 34754,
     "basicShare": 0.812,
     "wordsWithoutBasic": 0,
     "wordsWithFewerThan3Basic": 0
@@ -68,6 +68,6 @@
   "rejected": {
     "noPinyinOrVi": 0,
     "placeholder": 9,
-    "length": 628
+    "length": 629
   }
 }

@@ -226,9 +226,9 @@
     },
     {
      "sp": "大伟",
-     "zh": "对不起，在那个国家我换了手机。",
-     "py": "Duìbuqǐ, zài nàge guójiā wǒ huàn le shǒujī.",
-     "vi": "Xin lỗi, ở nước đó anh đổi điện thoại rồi."
+     "zh": "对不起，在那个国家我换了手机号码。",
+     "py": "Duìbuqǐ, zài nàge guójiā wǒ huàn le shǒujī hàomǎ.",
+     "vi": "Xin lỗi, ở nước đó anh đổi số điện thoại rồi."
     },
     {
      "sp": "阿兰",
@@ -322,15 +322,15 @@
     },
     {
      "sp": "阿兰",
-     "zh": "他认为看书很有用，这是好事啊。",
-     "py": "Tā rènwéi kàn shū hěn yǒuyòng, zhè shì hǎo shì a.",
-     "vi": "Em ấy cho rằng đọc sách rất có ích, đó là chuyện tốt mà."
+     "zh": "他喜欢看书，这是好事啊。看书很有用。",
+     "py": "Tā xǐhuan kàn shū, zhè shì hǎo shì a. Kàn shū hěn yǒuyòng.",
+     "vi": "Em ấy thích đọc sách, đó là chuyện tốt mà. Đọc sách rất có ích."
     },
     {
      "sp": "小美",
-     "zh": "是啊。他在看一本有关方向的书，比如怎么用地图找路。",
-     "py": "Shì a. Tā zài kàn yì běn yǒuguān fāngxiàng de shū, bǐrú zěnme yòng dìtú zhǎo lù.",
-     "vi": "Đúng vậy. Nó đang đọc một cuốn sách liên quan đến phương hướng, chẳng hạn cách dùng bản đồ tìm đường."
+     "zh": "是啊。他在看一本有关地图的书，书里说怎么用地图找方向。",
+     "py": "Shì a. Tā zài kàn yì běn yǒuguān dìtú de shū, shū lǐ shuō zěnme yòng dìtú zhǎo fāngxiàng.",
+     "vi": "Đúng vậy. Nó đang đọc một cuốn sách về bản đồ, trong sách nói cách dùng bản đồ để tìm phương hướng."
     },
     {
      "sp": "阿兰",
@@ -425,14 +425,14 @@
   {
    "kind": "order",
    "pieces": [
+    "我们",
+    "应该",
     "学习",
-    "多",
-    "我要",
-    "向认真的人"
+    "向他"
    ],
-   "zh": "我要多向认真的人学习。",
-   "py": "Wǒ yào duō xiàng rènzhēn de rén xuéxí.",
-   "vi": "Tôi phải học hỏi nhiều hơn từ những người chăm chỉ."
+   "zh": "我们应该向他学习。",
+   "py": "Wǒmen yīnggāi xiàng tā xuéxí.",
+   "vi": "Chúng ta nên học hỏi anh ấy."
   },
   {
    "kind": "order",
@@ -512,16 +512,16 @@
   {
    "qZh": "大伟为什么总是关机？",
    "qPy": "Dà wěi wèi shénme zǒngshì guānjī?",
-   "zh": "因为他在那个国家换了手机。",
-   "py": "Yīnwèi tā zài nàge guójiā huàn le shǒujī.",
-   "vi": "Vì ở nước đó anh ấy đổi điện thoại rồi."
+   "zh": "因为他在那个国家换了手机号码。",
+   "py": "Yīnwèi tā zài nàge guójiā huàn le shǒujī hàomǎ.",
+   "vi": "Vì ở nước đó anh ấy đổi số điện thoại rồi."
   },
   {
    "qZh": "大伟向谁学习？",
    "qPy": "Dà wěi xiàng shéi xuéxí?",
-   "zh": "向班上最聪明、最认真的同学学习。",
-   "py": "Xiàng bān shàng zuì cōngming, zuì rènzhēn de tóngxué xuéxí.",
-   "vi": "Học theo bạn giỏi nhất, chăm chỉ nhất lớp."
+   "zh": "向班上最聪明的同学学习。",
+   "py": "Xiàng bān shàng zuì cōngming de tóngxué xuéxí.",
+   "vi": "Học theo bạn giỏi nhất lớp."
   },
   {
    "qZh": "小美为什么生气？",
@@ -580,9 +580,9 @@
     ]
    },
    {
-    "zh": "他发现，聪明的人很多，可是认真的人更少，也更了不起。",
-    "py": "Tā fāxiàn, cōngming de rén hěn duō, kěshì rènzhēn de rén gèng shǎo, yě gèng liǎobuqǐ.",
-    "vi": "Anh ấy phát hiện, người thông minh thì nhiều, nhưng người chăm chỉ thì ít hơn, cũng đáng nể hơn.",
+    "zh": "他发现，聪明的人很多，可是认真的人不多，他觉得认真的人更了不起。",
+    "py": "Tā fāxiàn, cōngming de rén hěn duō, kěshì rènzhēn de rén bù duō, tā juéde rènzhēn de rén gèng liǎobuqǐ.",
+    "vi": "Anh ấy phát hiện, người thông minh thì nhiều, nhưng người chăm chỉ thì không nhiều; anh ấy thấy người chăm chỉ còn đáng nể hơn.",
     "gl": [
      [
       "了不起",
@@ -593,9 +593,9 @@
     ]
    },
    {
-    "zh": "遇到不明白的问题，他就去查书，或者回答老师的问题。",
-    "py": "Yùdào bù míngbai de wèntí, tā jiù qù chá shū, huòzhě huídá lǎoshī de wèntí.",
-    "vi": "Gặp câu hỏi không hiểu, anh ấy liền đi tra sách, hoặc trả lời câu hỏi của thầy."
+    "zh": "遇到不明白的问题，他就去查书，或者去问老师。上课的时候，他也常常回答老师的问题。",
+    "py": "Yùdào bù míngbai de wèntí, tā jiù qù chá shū, huòzhě qù wèn lǎoshī. Shàngkè de shíhou, tā yě chángcháng huídá lǎoshī de wèntí.",
+    "vi": "Gặp câu hỏi không hiểu, anh ấy liền đi tra sách, hoặc đi hỏi thầy. Trong giờ học, anh ấy cũng hay trả lời câu hỏi của thầy."
    },
    {
     "zh": "只有一步一步地走，才能找到自己的方向。",

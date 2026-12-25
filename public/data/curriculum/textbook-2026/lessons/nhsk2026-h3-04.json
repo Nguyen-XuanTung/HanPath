@@ -177,9 +177,9 @@
      ]
     },
     {
-     "zh": "除了相机，我也带了很多衣服。",
-     "py": "Chúle xiàngjī, wǒ yě dài le hěn duō yīfu.",
-     "vi": "Ngoài máy ảnh, tôi cũng mang theo nhiều quần áo."
+     "zh": "除了小林，阿兰也想去草原。",
+     "py": "Chúle Xiǎo Lín, Ā Lán yě xiǎng qù cǎoyuán.",
+     "vi": "Ngoài Tiểu Lâm ra, A Lan cũng muốn đi thảo nguyên."
     }
    ],
    "wrong": [],
@@ -550,10 +550,10 @@
   },
   {
    "kind": "translate",
-   "promptVi": "Khách sạn này khác hẳn các khách sạn khác.",
+   "promptVi": "Khách sạn này không giống khách sạn nào khác.",
    "zh": "这家宾馆跟别的宾馆都不一样。",
    "py": "Zhè jiā bīnguǎn gēn biéde bīnguǎn dōu bù yíyàng.",
-   "vi": "Khách sạn này khác hẳn các khách sạn khác."
+   "vi": "Khách sạn này không giống khách sạn nào khác."
   }
  ],
  "questions": [

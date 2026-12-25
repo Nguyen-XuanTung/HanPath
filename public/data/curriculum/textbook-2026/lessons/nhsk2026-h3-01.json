@@ -347,15 +347,15 @@
     },
     {
      "sp": "服务员",
-     "zh": "请问您是从哪儿来的？有行李号码吗？",
-     "py": "Qǐngwèn nín shì cóng nǎr lái de? Yǒu xíngli hàomǎ ma?",
-     "vi": "Xin hỏi chị bay từ đâu đến? Có số hành lý không ạ?"
+     "zh": "请问您是从哪儿来的？行李票上的号码是多少？",
+     "py": "Qǐngwèn nín shì cóng nǎr lái de? Xíngli piào shàng de hàomǎ shì duōshao?",
+     "vi": "Xin hỏi chị bay từ đâu đến? Số trên phiếu hành lý là bao nhiêu ạ?"
     },
     {
      "sp": "阿兰",
-     "zh": "我从河内来。号码在这儿。",
-     "py": "Wǒ cóng Hénèi lái. Hàomǎ zài zhèr.",
-     "vi": "Em từ Hà Nội đến. Số đây ạ."
+     "zh": "我从河内来。号码在这儿，您看。",
+     "py": "Wǒ cóng Hénèi lái. Hàomǎ zài zhèr, nín kàn.",
+     "vi": "Em từ Hà Nội đến. Số đây ạ, chị xem."
     },
     {
      "sp": "服务员",
@@ -499,14 +499,13 @@
   {
    "kind": "order",
    "pieces": [
-    "站在中间的",
     "很年轻",
     "看上去",
-    "那个",
-    "女孩"
+    "那个女孩",
+    "站在中间的"
    ],
-   "zh": "那个站在中间的女孩看上去很年轻。",
-   "py": "Nàge zhàn zài zhōngjiān de nǚ hái kàn shàngqu hěn niánqīng.",
+   "zh": "站在中间的那个女孩看上去很年轻。",
+   "py": "Zhàn zài zhōngjiān de nàge nǚ hái kàn shàngqu hěn niánqīng.",
    "vi": "Cô gái đứng ở giữa kia trông rất trẻ."
   },
   {
@@ -667,9 +666,9 @@
     "vi": "Xuống máy bay, tôi phát hiện vali của mình không thấy đâu, rất sốt ruột."
    },
    {
-    "zh": "小林带我去服务台，他们很快就找到了我的箱子。",
-    "py": "Xiǎo Lín dài wǒ qù fúwùtái, tāmen hěn kuài jiù zhǎo dào le wǒ de xiāngzi.",
-    "vi": "Tiểu Lâm đưa tôi đến quầy phục vụ, họ tìm ra vali của tôi rất nhanh."
+    "zh": "小林带我去服务台，他们说我的箱子晚上就能到。",
+    "py": "Xiǎo Lín dài wǒ qù fúwùtái, tāmen shuō wǒ de xiāngzi wǎnshang jiù néng dào.",
+    "vi": "Tiểu Lâm đưa tôi đến quầy phục vụ, họ nói tối nay vali của tôi sẽ tới."
    },
    {
     "zh": "晚上，哥哥来看我。我们站在学校门口照了很多照片。",
@@ -690,9 +689,9 @@
     "vi": "Trong ảnh, cô gái tóc ngắn đứng ở giữa chính là tôi."
    },
    {
-    "zh": "哥哥说我长高了，也瘦了。我觉得他好像也累了很多。",
-    "py": "Gēge shuō wǒ zhǎng gāo le, yě shòu le. Wǒ juéde tā hǎoxiàng yě lèi le hěn duō.",
-    "vi": "Anh trai nói tôi cao lên rồi, cũng gầy đi. Tôi thấy hình như anh ấy cũng mệt mỏi hơn nhiều."
+    "zh": "哥哥说我长高了，也瘦了。我看他好像也有点儿累。",
+    "py": "Gēge shuō wǒ zhǎng gāo le, yě shòu le. Wǒ kàn tā hǎoxiàng yě yǒudiǎnr lèi.",
+    "vi": "Anh trai nói tôi cao lên rồi, cũng gầy đi. Tôi thấy hình như anh ấy cũng hơi mệt."
    },
    {
     "zh": "明天，哥哥要带我去学校看看。",

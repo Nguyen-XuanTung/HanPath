@@ -59,8 +59,8 @@
    "noteVi": "还是 và 或者 đều là \"hay, hoặc\". 还是 dùng trong câu hỏi lựa chọn: 你喝茶还是咖啡？ Câu có 不知道, 问, 想 + câu hỏi gián tiếp cũng dùng 还是. 或者 dùng trong câu trần thuật: 明天或者后天都可以.",
    "examples": [
     {
-     "zh": "会议在今天还是明天？",
-     "py": "Huìyì zài jīntiān háishi míngtiān?",
+     "zh": "会议是今天还是明天？",
+     "py": "Huìyì shì jīntiān háishi míngtiān?",
      "vi": "Cuộc họp vào hôm nay hay ngày mai?"
     },
     {
@@ -290,14 +290,14 @@
     },
     {
      "sp": "老张",
-     "zh": "你先自己看看。",
-     "py": "Nǐ xiān zìjǐ kànkan.",
-     "vi": "Cậu tự xem trước đã."
+     "zh": "你自己看过了吗？",
+     "py": "Nǐ zìjǐ kàn guo le ma?",
+     "vi": "Cậu tự xem thử chưa?"
     },
     {
      "sp": "小林",
-     "zh": "我看了半天，看来我没办法解决这个问题。",
-     "py": "Wǒ kàn le bàntiān, kànlái wǒ méi bànfǎ jiějué zhège wèntí.",
+     "zh": "看了半天，看来我没办法解决这个问题。",
+     "py": "Kàn le bàntiān, kànlái wǒ méi bànfǎ jiějué zhège wèntí.",
      "vi": "Em xem mãi rồi, xem ra em không giải quyết được vấn đề này.",
      "gl": [
       [
@@ -503,14 +503,22 @@
   {
    "kind": "order",
    "pieces": [
-    "他",
+    "下雨了",
     "看来",
-    "不来了",
-    "他还没来"
+    "天这么黑",
+    "要"
    ],
-   "zh": "他还没来，看来他不来了。",
-   "py": "Tā hái méi lái, kànlái tā bù lái le.",
-   "vi": "Anh ấy vẫn chưa đến, xem ra anh ấy không đến nữa."
+   "zh": "天这么黑，看来要下雨了。",
+   "py": "Tiān zhème hēi, kànlái yào xià yǔ le.",
+   "vi": "Trời tối thế này, xem ra sắp mưa rồi.",
+   "gl": [
+    [
+     "黑",
+     "hēi",
+     "tối, tối om",
+     5
+    ]
+   ]
   },
   {
    "kind": "choose",
@@ -540,16 +548,16 @@
   },
   {
    "kind": "choose",
-   "gapZh": "我把作业做___了。",
+   "gapZh": "我已经把作业___。",
    "options": [
-    "到",
-    "完"
+    "做完了",
+    "做"
    ],
-   "correct": 1,
-   "zh": "我把作业做完了。",
-   "py": "Wǒ bǎ zuòyè zuò wán le.",
+   "correct": 0,
+   "zh": "我已经把作业做完了。",
+   "py": "Wǒ yǐjīng bǎ zuòyè zuò wán le.",
    "vi": "Tôi làm xong bài tập rồi.",
-   "whyVi": "Câu 把 + động từ + bổ ngữ kết quả 完."
+   "whyVi": "Trong câu 把, động từ không đứng một mình: cần bổ ngữ kết quả (做完) và 了."
   },
   {
    "kind": "translate",

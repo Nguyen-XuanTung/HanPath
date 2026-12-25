@@ -209,7 +209,7 @@
     {
      "sp": "小安",
      "zh": "到目前为止，只看分数确实看不出差别。可是分数只是一个方面。",
-     "py": "Dào mùqián wéizhǐ, zhǐ kàn fēnshù quèshí kàn bù chūchāi bié. Kěshì fēnshù zhǐshì yí ge fāngmiàn.",
+     "py": "Dào mùqián wéizhǐ, zhǐ kàn fēnshù quèshí kàn bu chū chābié. Kěshì fēnshù zhǐshì yí ge fāngmiàn.",
      "vi": "Tính đến nay, chỉ nhìn điểm thì quả thật không thấy khác biệt. Nhưng điểm số chỉ là một mặt."
     },
     {
@@ -255,7 +255,7 @@
   {
    "promptVi": "Nhận định: tính đến nay, chỉ nhìn điểm thì không thấy khác biệt.",
    "zh": "到目前为止，只看分数看不出差别。",
-   "py": "Dào mùqián wéizhǐ, zhǐ kàn fēnshù kàn bù chūchāi bié.",
+   "py": "Dào mùqián wéizhǐ, zhǐ kàn fēnshù kàn bu chū chābié.",
    "vi": "Tính đến nay, chỉ nhìn điểm thì không thấy khác biệt.",
    "noteVi": "到……为止"
   },
