@@ -26,11 +26,12 @@ describe("Thực hành giao tiếp, lộ trình HSK 3.0", () => {
   const turns: Record<number, [number, number]> = { 1: [4, 8], 2: [5, 10], 4: [6, 12], 5: [6, 12], 6: [6, 12] };
   const linesOf = (p: Practice) => p.scenes.flatMap((s) => s.lines.flatMap((x) => [x, ...(x.alt ?? [])]));
 
-  it("covers the lessons of HSK 1-2 and 4-5 with ids of real 3.0 lessons, and never the book's HSK 3 lessons", () => {
+  it("covers the lessons of HSK 1-2 and 4-6 with ids of real 3.0 lessons, and never the book's HSK 3 lessons", () => {
     const v4 = data("curriculum/v4/index.json") as { lessons: Array<{ id: string } | string> };
     const ids = new Set(v4.lessons.map((l) => (typeof l === "string" ? l : l.id)));
     for (const id of index.lessons) expect(ids.has(id), id).toBe(true);
     for (const lv of [1, 2, 4, 5]) expect(index.lessons.filter((id) => id.startsWith(`hp3-h${lv}-`)), `HSK ${lv}`).toHaveLength(15);
+    expect(index.lessons.filter((id) => id.startsWith("hp3-h6-")), "HSK 6").toHaveLength(20);
     expect(index.lessons.some((id) => id.startsWith("nhsk2026-"))).toBe(false);
   });
 
@@ -159,6 +160,19 @@ describe("Thực hành giao tiếp, lộ trình HSK 3.0", () => {
     expect(tap("hp3-h5-05", "你为什么不早说？我以为你睡得很熟。", "熟")[1]).toMatch(/^say/);
     expect(tap("hp3-h5-01", "那好吧，搬家的时候叫我，我来帮你。", "那")[1]).toMatch(/^vậy thì/);
     expect(tap("hp3-h1-04", "小林，那是谁？", "那")[1]).not.toMatch(/vậy thì/);
+  });
+  it("HSK 6: taps read set structures and complements in their line", () => {
+    expect(tap("hp3-h6-03", "对。研究归研究，结论能不能用在所有人身上，还得看样本。", "归")[1]).toMatch(/X归X/);
+    expect(tap("hp3-h6-03", "那就有一个问题：喝得起咖啡的人，可能收入高，更重视保健，看病也方便。", "起")[1]).toMatch(/nổi/);
+    expect(tap("hp3-h6-07", "最近的新闻净是坏消息，看得我心情都不好了。", "净")[1]).toMatch(/toàn/);
+    expect(tap("hp3-h6-07", "最近的新闻净是坏消息，看得我心情都不好了。", "坏")[1]).toMatch(/^xấu/);
+    expect(tap("hp3-h6-08", "平时穿大号，不过冬天里面要穿毛衣。", "号")[1]).toMatch(/^cỡ/);
+    expect(tap("hp3-h6-09", "非带不可，要不然新旧号码对不上。", "可")[1]).toMatch(/非……不可/);
+    expect(tap("hp3-h6-10", "那倒也是，第一次都这样。下次再去，肯定好多了。", "倒")[1]).toMatch(/ngược lại/);
+    expect(tap("hp3-h6-13", "爷爷也说下雨了！他说他全身都湿透了。", "透")[1]).toMatch(/hết mức/);
+    expect(tap("hp3-h6-14", "你出什么事了？", "出")[1]).toMatch(/xảy ra/);
+    expect(tap("hp3-h6-15", "对啊！她的话前后对不上。", "上")[1]).toMatch(/khớp/);
+    expect(tap("hp3-h6-04", "您好，这个吹风机上个月买的，现在打不开了。", "打")[0]).toBe("dǎkāi");
   });
 });
 
