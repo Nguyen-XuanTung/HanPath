@@ -59,9 +59,19 @@ export const GlobalDictionaryDrawer: React.FC = () => {
     else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
   };
 
+  // The indexes load once per mounted drawer. The guard must not depend on the pool state the
+  // load itself sets: an effect re-run would cancel the full word list (hsk-all.json) after it
+  // was downloaded, and only the current level's words were ever searchable.
+  const mounted = useRef(false);
+  const loadStarted = useRef(false);
   useEffect(() => {
-    if (!dictOpen || (vocabPool.length > 0 && coreIndex.length > 0)) return;
-    let active = true;
+    mounted.current = true;
+    return () => { mounted.current = false; };
+  }, []);
+
+  useEffect(() => {
+    if (!dictOpen || loadStarted.current) return;
+    loadStarted.current = true;
     setLoading(true);
     void Promise.all([
       loadVocabForLevel(prefs.currentEstimatedLevel),
@@ -73,7 +83,7 @@ export const GlobalDictionaryDrawer: React.FC = () => {
         .catch(() => [] as SearchIndexItem[]),
       loadGrammarWordUsageIndex().catch(() => [] as GrammarWordUsageEntry[])
     ]).then(([levelVocab, core, media, wordUsages]) => {
-      if (!active) return;
+      if (!mounted.current) return;
       if (levelVocab.length > 0) {
         setVocabPool(levelVocab);
         setHydratedById((prev) => ({
@@ -85,14 +95,17 @@ export const GlobalDictionaryDrawer: React.FC = () => {
       setMediaIndex(media);
       setWordUsageIndex(wordUsages);
       setLoading(false);
-      void loadAllVocabCached().then((allData) => {
-        if (active && allData.length > 0) setVocabPool(allData);
+      return loadAllVocabCached().then((allData) => {
+        if (!mounted.current) return;
+        if (allData.length > 0) setVocabPool(allData);
+        // Offline or a failed download: try again the next time the drawer opens.
+        if (allData.length === 0 || core.length === 0) loadStarted.current = false;
       });
+    }).catch(() => {
+      loadStarted.current = false;
+      if (mounted.current) setLoading(false);
     });
-    return () => {
-      active = false;
-    };
-  }, [dictOpen, prefs.currentEstimatedLevel, vocabPool.length, coreIndex.length]);
+  }, [dictOpen, prefs.currentEstimatedLevel]);
 
   // One meaning card per word, as a lesson gives; a card the word already has keeps its history.
   const handleSaveVocabToFsrs = async (item: VocabEntry) => {
