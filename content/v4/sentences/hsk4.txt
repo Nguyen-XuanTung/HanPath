@@ -27,6 +27,7 @@ v-1579 | 他的学习能力很强。 | Khả năng học của cậu ấy rất 
 v-1579 | 我的汉语比他强一点儿。 | Tiếng Trung của tôi khá hơn cậu ấy một chút.
 v-1602 | 我发烧了，全身都疼。 | Tôi bị sốt, đau khắp người.
 v-1605 | 他缺少工作经验。 | Anh ấy thiếu kinh nghiệm làm việc.
+v-1605 | 这个小学缺少老师。 | Trường tiểu học này thiếu giáo viên.
 v-1695 | 你哥哥真帅！ | Anh trai bạn đẹp trai thật!
 v-1695 | 这个小伙子长得很帅。 | Chàng trai này trông rất đẹp trai.
 v-1695 | 他戴眼镜也很帅。 | Anh ấy đeo kính cũng rất đẹp trai.

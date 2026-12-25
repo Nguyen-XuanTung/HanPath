@@ -13,7 +13,7 @@ B: 能，就是少一点儿。我们这儿晴天多，恰好适合用太阳能�
 A: 那我也去问问，既节能又省钱。 | Vậy tôi cũng đi hỏi xem, vừa tiết kiệm năng lượng vừa tiết kiệm tiền. | kết
 
 scene: Ong biến mất | Mùa xuân năm nay vườn ít ong hẳn. Hai bạn trong câu lạc bộ sinh thái đưa ra giả thuyết. | bạn A | bạn B
-A: 你发现没有？今年花园里的蜜蜂比去年少多了。 | Bạn có để ý không? Năm nay ong trong vườn ít hơn năm ngoái nhiều. | mở
+A: 你发现没有？今年花园里的蜜蜂比去年少多了。 | Bạn có để ý không? Năm nay ong trong vườn ít hơn năm ngoái nhiều. | mở || Nǐ fāxiàn méiyǒu? Jīnnián huāyuán lǐ de mìfēng bǐ qùnián shǎo duō le.
 B: 发现了。我猜是因为今年春天特别冷。 | Có. Mình đoán là vì mùa xuân năm nay đặc biệt lạnh.
 A: 有可能，可是上个月已经暖和了，蜜蜂还是没回来。 | Có thể, nhưng tháng trước đã ấm lên rồi, ong vẫn chưa quay lại.
 B: 那会不会跟旁边新开的农田有关系？他们喷了很多农药。 | Vậy có phải liên quan đến ruộng mới mở bên cạnh không? Họ phun rất nhiều thuốc trừ sâu.
@@ -368,11 +368,11 @@ step: Nói điều bắt buộc: 非 + động từ + 不可: 这个软件非要
 step: Nói biện pháp phòng ngừa: ……，以免……。
 step: Nói hệ quả: ……，从而……。
 model: A: 小区要装人脸识别门禁，你同意吗？ | Khu nhà muốn lắp cửa nhận diện khuôn mặt, bạn đồng ý không?
-model: B: 方便是方便，可是要先问清楚数据存在哪儿，以免信息泄露。 | Tiện thì tiện, nhưng phải hỏi rõ dữ liệu lưu ở đâu trước, để tránh lộ thông tin.
+model: B: 方便是方便，可是要先问清楚数据保存在哪儿，以免个人信息被乱用。 | Tiện thì tiện, nhưng phải hỏi rõ trước dữ liệu lưu ở đâu, để tránh thông tin cá nhân bị dùng bừa.
 model: A: 如果不同意，还能用门卡吗？ | Nếu không đồng ý, còn dùng thẻ được không?
 model: B: 应该可以。不能非刷脸不可，要给大家选择，从而保护每个人的隐私。 | Chắc là được. Không thể bắt buộc quét mặt, phải cho mọi người lựa chọn, từ đó bảo vệ quyền riêng tư của mỗi người.
 why: 非……不可 nhấn mạnh sự bắt buộc, thường hơi phàn nàn khi nói về yêu cầu của người khác. 以免 đứng đầu vế sau, nêu điều muốn tránh; 从而 nêu kết quả tích cực. Ba cấu trúc này giúp lập luận có trật tự.
-mistake: 以免信息泄露，要先问清楚。 | 要先问清楚，以免信息泄露。 | Phải hỏi rõ trước, để tránh lộ thông tin. | 以免 đứng ở đầu vế sau, sau biện pháp; không đặt lên đầu câu.
+mistake: 以免个人信息被乱用，要先问清楚。 | 要先问清楚，以免个人信息被乱用。 | Phải hỏi rõ trước, để tránh thông tin cá nhân bị dùng bừa. | 以免 đứng ở đầu vế sau, sau biện pháp; không đặt lên đầu câu.
 
 guide: pair | Làm thủ tục ở quầy giao dịch | A là khách làm thủ tục (ngân hàng, bưu điện, phòng quản lý), B là nhân viên. A nói việc cần làm; B yêu cầu giấy tờ, nói giờ đóng cửa và cách hẹn trước. Đổi vai.
 use: 出示, 截止, 预约, 窗口, 非……不可, 以免
@@ -390,7 +390,7 @@ A: 摔了十几次！看别人在雪上滑行，那么轻松，我以为很容�
 B: 有没有请教练？ | Có thuê huấn luyện viên không?
 A: 请了。教练是个高手，他说我太紧张了，身体太硬。 | Có thuê. Huấn luyện viên là một cao thủ, anh ấy nói mình căng thẳng quá, cơ thể cứng quá.
 B: 那倒也是，第一次都这样。下次再去，肯定好多了。 | Thì cũng đúng, lần đầu ai cũng vậy. Lần sau đi lại chắc chắn khá hơn nhiều.
-A: 到今天为止，我的腿还疼呢！ | Đến hôm nay chân mình vẫn còn đau đây! | kết
+A: 到今天为止，我的腿已经疼了好几天了！ | Tính đến hôm nay, chân mình đã đau mấy ngày rồi! | kết
 
 scene: Học thêm hay chơi thể thao | Hai phụ huynh bàn có nên cho con học thêm nhiều môn để lên lớp. | phụ huynh A | phụ huynh B
 A: 我给儿子报了三个补习班，周末全排满了。 | Tôi đăng ký cho con trai ba lớp học thêm, cuối tuần sắp xếp kín hết. | mở
@@ -474,7 +474,7 @@ A: 元宵和汤圆一样吗？ | Bánh trôi Nguyên tiêu và bánh trôi nư�
 B: 差不多，北方叫元宵，南方叫汤圆，都有团圆的意思。 | Gần như nhau, miền bắc gọi là nguyên tiêu, miền nam gọi là thang viên, đều mang ý nghĩa đoàn viên.
 A: 我第一次在中国过元宵节，特地给你父母带了点儿越南的茶叶。 | Lần đầu mình đón Tết Nguyên tiêu ở Trung Quốc, đặc biệt mang cho bố mẹ bạn ít trà Việt Nam.
 B: 你太客气了！他们一定很感激。 | Bạn khách sáo quá! Bố mẹ mình chắc chắn rất cảm kích.
-A: 也祝你们全家幸福、吉祥。 | Cũng chúc cả nhà bạn hạnh phúc, cát tường. | kết
+A: 祝你们全家幸福、吉祥。 | Chúc cả nhà bạn hạnh phúc, cát tường. | kết
 
 scene: Giữ tiếng địa phương | Hai sinh viên tranh luận: thành phố có nên chi tiền ghi âm, dạy tiếng địa phương và dân ca. | sinh viên A | sinh viên B
 A: 市里打算拿出一笔钱录方言和民歌，你觉得值得吗？ | Thành phố định bỏ ra một khoản tiền ghi âm tiếng địa phương và dân ca, bạn thấy có đáng không? | mở
@@ -511,15 +511,15 @@ why: Hỏi ý nghĩa của món ăn, đồ vật ngày lễ (元宵 tượng tr�
 === hp3-h6-13
 scene: Thăm di chỉ khảo cổ | Hai bạn đi thăm một di chỉ khảo cổ mới mở cửa. | bạn A | bạn B
 A: 这个遗址是哪个朝代的？ | Di chỉ này thuộc triều đại nào? | mở
-B: 牌子上写着，是两千多年前的，比很多朝代还早。 | Trên biển ghi là hơn hai nghìn năm trước, còn sớm hơn nhiều triều đại.
+B: 牌子上写着，是五千多年前的，那时候还没有朝代呢。 | Trên biển ghi là hơn năm nghìn năm trước, hồi đó còn chưa có triều đại nào.
 A: 那时候的人住在这样的房子里？ | Người thời đó sống trong những ngôi nhà như thế này à? | hỏi lại
 B: 对，考古学家在地下挖出了房子的痕迹，还有很多陶器。 | Đúng, các nhà khảo cổ đào được dấu vết nhà dưới đất, còn có nhiều đồ gốm.
 A: 古人没有机器，能做出这么好看的东西，真不简单。 | Người xưa không có máy móc, làm ra được đồ đẹp thế này, thật không đơn giản.
 B: 凡是来这儿的人，都会这么感叹。 | Phàm ai đến đây cũng đều cảm thán như vậy.
 A: 下次我们带上相机，拍些照片回去。 | Lần sau mình mang máy ảnh, chụp ít ảnh mang về. | kết
 
-scene: Hai ký ức về ngày dạm ngõ | Cháu hỏi ông bà về ngày dạm ngõ năm xưa, mỗi người nhớ một kiểu. | cháu | bà
-A: 奶奶，您和爷爷是怎么订婚的？ | Bà ơi, bà với ông dạm ngõ thế nào ạ? | mở
+scene: Hai ký ức về ngày đính hôn | Cháu hỏi ông bà về ngày đính hôn năm xưa, mỗi người nhớ một kiểu. | cháu | bà
+A: 奶奶，您和爷爷是怎么订婚的？ | Bà ơi, bà với ông đính hôn thế nào ạ? | mở
 B: 那年我二十岁，你爷爷骑着自行车，带了两斤糖来我家。 | Năm đó bà hai mươi tuổi, ông cháu đạp xe đạp, mang hai cân kẹo đến nhà bà.
 A: 可是爷爷说，他是坐车来的，还带了一块手表。 | Nhưng ông nói ông đi xe khách đến, còn mang một chiếc đồng hồ.
 B: 他记错了！手表是结婚的时候才送的。 | Ông nhớ nhầm rồi! Đồng hồ là lúc cưới mới tặng.
@@ -636,7 +636,7 @@ why: Câu bị động 被偷了 là cách nói tự nhiên khi bị mất trộ
 
 === hp3-h6-16
 scene: Lo lắng chờ kết quả thi | Bạn đang lo vì sắp có kết quả thi. Bạn thân an ủi. | người lo | bạn thân
-A: 明天就出成绩了，我焦虑得一晚上没睡着。 | Mai có điểm rồi, mình lo đến mức cả đêm không ngủ được. | mở
+A: 明天就出成绩了，我焦虑得一晚上没睡着。 | Mai có điểm rồi, mình lo đến mức cả đêm không ngủ được. | mở || Míngtiān jiù chū chéngjì le, wǒ jiāolǜ de yì wǎnshang méi shuì zháo.
 B: 你考完的时候不是说感觉还不错吗？ | Lúc thi xong bạn chẳng nói cảm thấy cũng được sao?
 A: 可是我越想越担忧，万一没通过怎么办？ | Nhưng mình càng nghĩ càng lo, lỡ không qua thì sao? | hỏi lại
 B: 没通过也不是世界末日，别灰心，还可以再考一次。 | Không qua cũng không phải tận thế, đừng nản lòng, vẫn có thể thi lại một lần.
@@ -816,12 +816,12 @@ A: 好吧，谢谢您。 | Thôi được, cảm ơn chị. | kết
 
 scene: Bảo vệ dự án ô dùng chung | Bạn trình bày kết quả thử nghiệm ô dùng chung ở trường trước hội đồng sinh viên và trả lời chất vấn. | người trình bày | thành viên hội đồng
 A: 我们的共享雨伞试行了一个月，借出去三百多次，基本达到了预期。 | Ô dùng chung của chúng tôi thử nghiệm một tháng, cho mượn hơn ba trăm lượt, cơ bản đạt kỳ vọng. | mở
-B: 借了三百次，还回来多少？ | Cho mượn ba trăm lần, trả lại bao nhiêu?
+B: 借了三百次，还回来多少？ | Cho mượn ba trăm lần, trả lại bao nhiêu? || Jiè le sānbǎi cì, huán huílai duōshao?
 A: 一百把伞，丢了十五把。 | Một trăm chiếc ô, mất mười lăm chiếc.
 B: 丢了百分之十五，这个成效未必算好吧？ | Mất mười lăm phần trăm, hiệu quả này chưa chắc đã gọi là tốt nhỉ? | hỏi lại
 A: 这确实是负面的地方。不过下雨天少了很多同学淋雨感冒，这个益处更大。 | Đây đúng là điểm tiêu cực. Nhưng ngày mưa bớt được nhiều bạn dầm mưa cảm lạnh, lợi ích này lớn hơn.
 B: 怎么减少丢伞？ | Làm sao giảm mất ô?
-A: 下个阶段要求扫码借伞，借了不还的，就暂停他借书的资格。 | Giai đoạn tới yêu cầu quét mã để mượn ô, ai mượn không trả thì tạm ngừng quyền mượn sách của người đó.
+A: 下个阶段要求扫码借伞，借了不还的，就暂停他借书的资格。 | Giai đoạn tới yêu cầu quét mã để mượn ô, ai mượn không trả thì tạm ngừng quyền mượn sách của người đó. || Xià ge jiēduàn yāoqiú sǎomǎ jiè sǎn, jiè le bù huán de, jiù zàntíng tā jiè shū de zīgé.
 B: 这样会不会太严格了？会有争议的。 | Như vậy có quá nghiêm không? Sẽ gây tranh cãi đấy.
 A: 严格也好，宽松也好，总要有一个办法。我们可以先提醒三次，再暂停。 | Nghiêm cũng được, lỏng cũng được, dù sao phải có một cách. Chúng tôi có thể nhắc ba lần trước rồi mới tạm ngừng.
 B: 这个方案比较全面。你们把数据整理好，下周正式交给学校。 | Phương án này khá toàn diện. Các bạn sắp xếp số liệu xong, tuần sau nộp chính thức cho trường. | kết

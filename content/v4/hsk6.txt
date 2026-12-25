@@ -275,7 +275,7 @@ reflex: Đề xuất lựa chọn: ít nhất nên cho mọi người một lự
 reflex: Phòng ngừa: hỏi rõ trước, để tránh sau này xảy ra chuyện. | 先问清楚，以免以后出问题。 | Hỏi rõ trước, để tránh sau này xảy ra chuyện. | 以免: để tránh.
 frame: 我们先问清楚，以免___。 | Để tránh...
 - 以后出问题 | Chúng ta hỏi rõ trước, để tránh sau này xảy ra chuyện.
-- 信息被泄露 | Chúng ta hỏi rõ trước, để tránh thông tin bị rò rỉ.
+- 个人信息被乱用 | Chúng ta hỏi rõ trước, để tránh thông tin cá nhân bị dùng bừa.
 - 大家误会 | Chúng ta hỏi rõ trước, để tránh mọi người hiểu lầm.
 
 === hp3-h6-10
@@ -284,7 +284,7 @@ note: 到……为止: tính đến... (mốc kết thúc), 到目前为止 = t�
 group auto
 dialogue: Lớp học theo dự án có hiệu quả không? | Hai trợ giảng bàn cách đánh giá.
 小林: 我们班试行项目式学习已经一个学期了，可是期末成绩跟别的班差不多。 | Lớp mình thử học theo dự án đã một học kỳ, nhưng điểm cuối kỳ gần như các lớp khác.
-小安: 到目前为止，只看分数确实看不出差别。可是分数只是一个方面。 | Tính đến nay, chỉ nhìn điểm thì quả thật không thấy khác biệt. Nhưng điểm số chỉ là một mặt.
+小安: 到目前为止，只看分数确实看不出差别。可是分数只是一个方面。 | Tính đến nay, chỉ nhìn điểm thì quả thật không thấy khác biệt. Nhưng điểm số chỉ là một mặt. || Dào mùqián wéizhǐ, zhǐ kàn fēnshù quèshí kàn bu chū chābié. Kěshì fēnshù zhǐshì yí ge fāngmiàn.
 小林: 那还能看什么？ | Thế còn có thể xem gì nữa?
 小安: 我建议加两个标准。第一，学生能不能独立完成一个小项目，比如做一份调查报告。 | Mình đề nghị thêm hai tiêu chuẩn. Thứ nhất, học sinh có tự hoàn thành được một dự án nhỏ không, ví dụ làm một bản báo cáo khảo sát.
 小林: 第二呢？ | Còn thứ hai?
@@ -299,7 +299,7 @@ reading: Người thầy không chỉ nhìn bảng xếp hạng
 他说：“击败别人只是一时的，超越过去的自己才能持久。” | Thầy nói: “Đánh bại người khác chỉ là nhất thời, vượt qua bản thân trước đây mới bền lâu.”
 后来我虽然只拿过一块铜牌，但是一直坚持跑步，到现在已经十多年了。 | Về sau tuy tôi chỉ từng giành một huy chương đồng, nhưng vẫn luôn kiên trì chạy bộ, đến nay đã hơn mười năm.
 在我心里，他是比任何冠军都更值得学习的榜样。 | Trong lòng tôi, thầy là tấm gương đáng học hỏi hơn bất kỳ nhà vô địch nào.
-reflex: Nhận định: tính đến nay, chỉ nhìn điểm thì không thấy khác biệt. | 到目前为止，只看分数看不出差别。 | Tính đến nay, chỉ nhìn điểm thì không thấy khác biệt. | 到……为止
+reflex: Nhận định: tính đến nay, chỉ nhìn điểm thì không thấy khác biệt. | 到目前为止，只看分数看不出差别。 | Tính đến nay, chỉ nhìn điểm thì không thấy khác biệt. | 到……为止 || Dào mùqián wéizhǐ, zhǐ kàn fēnshù kàn bu chū chābié.
 reflex: Tiêu chí thứ nhất: học sinh có tự hoàn thành một dự án nhỏ không. | 学生能不能独立完成一个小项目。 | Học sinh có tự hoàn thành được một dự án nhỏ không.
 reflex: Tiêu chí thứ hai: xem số lần học sinh chủ động đặt câu hỏi. | 看学生主动提问的次数。 | Xem số lần học sinh chủ động đặt câu hỏi.
 reflex: Giải thích: hai tiêu chuẩn này không trùng nhau. | 这两个标准不重复。 | Hai tiêu chuẩn này không trùng nhau.

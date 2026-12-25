@@ -7,7 +7,7 @@ scene: Mặc gì đi phỏng vấn | Tối trước buổi phỏng vấn, bạn 
 A: 明天面试，我穿什么好？ | Mai phỏng vấn, mình mặc gì thì hợp? | mở
 B: 穿那件外套吧，既正式又不太热。 | Mặc cái áo khoác đó đi, vừa lịch sự vừa không nóng quá.
 A: 要不要戴帽子？ | Có nên đội mũ không?
-B: 别戴了。面试的时候最好把帽子脱下来。 | Đừng đội. Lúc phỏng vấn tốt nhất bỏ mũ ra.
+B: 别戴了。面试的时候戴帽子不太礼貌。 | Đừng đội. Lúc phỏng vấn đội mũ không lịch sự lắm.
 A: 那皮鞋呢？我只有一双旧的。 | Còn giày da? Mình chỉ có một đôi cũ. | hỏi lại
 B: 旧的没关系，只要干净就行。第一印象很重要。 | Cũ không sao, miễn sạch là được. Ấn tượng đầu tiên rất quan trọng. | kết
 
@@ -186,7 +186,7 @@ A: 由于调查的人下个月就要放假，我不得不先做调查。 | Vì n
 B: 尽管这样，但是不看资料，你怎么知道问什么问题？ | Dù vậy, không xem tài liệu thì em làm sao biết hỏi gì?
 A: 我已经看了一部分，关键的问题都列出来了。 | Em đã xem một phần rồi, các câu hỏi quan trọng đều liệt kê ra rồi.
 B: 那你到底需要多长时间做调查？ | Vậy rốt cuộc em cần bao lâu để khảo sát?
-A: 两个星期。我保证这个月以前把报告写完。 | Hai tuần. Em bảo đảm viết xong báo cáo trong tháng này.
+A: 两个星期。我保证这个月底以前把报告写完。 | Hai tuần. Em bảo đảm viết xong báo cáo trước cuối tháng này.
 B: 好，就按你的计划。实际做的时候有问题，及时告诉我。 | Được, theo kế hoạch của em. Khi làm thực tế có vấn đề thì báo ngay cho thầy. | kết
 
 guide: grammar | Lý do và nhượng bộ: 由于, 即使……也, 尽管……但是 | Bạn phải xin đổi một hạn nộp. Nói lý do (由于), điều bạn vẫn làm dù khó (即使……也), và điều bạn thừa nhận nhưng vẫn giữ ý (尽管……但是).

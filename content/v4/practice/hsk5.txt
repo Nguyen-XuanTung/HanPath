@@ -202,7 +202,7 @@ model: B: 不是不愿意，是太忙了。不过你说得对，我应该注意�
 model: A: 毕竟我们是好朋友，再忙也可以发个消息啊。 | Dù sao chúng mình cũng là bạn thân, bận mấy cũng có thể nhắn một tin chứ.
 model: B: 好，以后我们彼此多联系。 | Được, sau này chúng mình liên lạc với nhau nhiều hơn.
 why: 毕竟 đưa ra một sự thật cả hai đều chấp nhận, làm lời đề nghị dễ nghe hơn. 彼此 (lẫn nhau) cho thấy bạn không chỉ đòi người kia thay đổi.
-mistake: 我们应该互相彼此照顾。 | 我们彼此应该照顾一下。 | Chúng ta nên quan tâm lẫn nhau. | 彼此 và 互相 cùng nghĩa "lẫn nhau", chỉ dùng một trong hai.
+mistake: 我们应该互相彼此照顾。 | 我们应该彼此照顾。 | Chúng ta nên quan tâm lẫn nhau. | 彼此 và 互相 cùng nghĩa "lẫn nhau", chỉ dùng một trong hai.
 
 guide: pair | Gọi điện hỏi thăm người lớn tuổi | A là ông bà hoặc họ hàng lớn tuổi, B là cháu. A trách nhẹ vì lâu không liên lạc; B xin lỗi, hỏi thăm sức khỏe, hẹn ngày đến. Đổi vai.
 use: 想念, 看望, 改天, 不要紧, 身体, 陪
@@ -268,14 +268,14 @@ A: 好，谢谢您，我马上去。 | Vâng, cảm ơn anh, tôi đi ngay. | k�
 
 scene: Tin "nghỉ thi" trong nhóm | Trong nhóm lớp có người gửi tin nói kỳ thi tuần sau bị hủy. Hai bạn bàn có nên tin không. | bạn A | bạn B
 A: 你看到群里的消息了吗？说下周的考试取消了！ | Bạn thấy tin trong nhóm chưa? Nói kỳ thi tuần sau bị hủy rồi! | mở
-B: 看到了，可是谁发的？ | Thấy rồi, nhưng ai gửi?
+B: 看到了，可是谁发的？ | Thấy rồi, nhưng ai gửi? | hỏi lại
 A: 不知道，好像是从别的班的群里转过来的。 | Không biết, hình như chuyển từ nhóm lớp khác sang.
 B: 据我所知，学校没有公布过这样的通知。 | Theo mình biết, trường chưa công bố thông báo nào như vậy.
 A: 可是大家都在说，好像是真的。 | Nhưng mọi người đều đang nói, hình như là thật.
 B: 说的人多不代表消息真实。我们先看一下学校的网站。 | Nhiều người nói không có nghĩa là tin đó thật. Mình xem trang web của trường trước đã.
 A: 网站上什么也没有。 | Trên trang web chẳng có gì cả.
 B: 那就直接问老师吧，比在群里猜来猜去好多了。 | Vậy hỏi thẳng thầy đi, tốt hơn nhiều so với đoán tới đoán lui trong nhóm.
-A: 老师立即回复了，说考试不取消！ | Thầy trả lời ngay rồi, nói kỳ thi không hủy! | hỏi lại
+A: 老师立即回复了，说考试不取消！ | Thầy trả lời ngay rồi, nói kỳ thi không hủy!
 B: 你看，我们没相信是对的。还是好好复习吧。 | Thấy chưa, mình không tin là đúng. Tốt hơn là ôn tập cho tốt đi. | kết
 
 guide: grammar | Theo…: 据; mức độ: ……得不得了 | Bạn nhận được một tin chưa rõ thật giả. Nói nguồn tin, nói cảm xúc của mọi người, rồi đề nghị cách kiểm tra.

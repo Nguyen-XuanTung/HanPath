@@ -12,8 +12,8 @@ dialogue: Buổi phỏng vấn đầu tiên | Tiểu An phỏng vấn vị trí 
 经理: 能举个例子吗？ | Em có thể nêu một ví dụ không?
 小安: 大学的时候我在一家书店打工，有个孩子每次都来问同一个问题，我每次都认真地回答他。 | Hồi đại học em làm thêm ở một hiệu sách, có một em bé lần nào cũng đến hỏi cùng một câu, lần nào em cũng trả lời em ấy cẩn thận.
 经理: 你有没有教学经验？ | Em có kinh nghiệm giảng dạy không?
-小安: 正式的经验还缺少一些，但是我给邻居的孩子上过半年课。 | Kinh nghiệm chính thức thì em còn thiếu, nhưng em đã dạy con nhà hàng xóm nửa năm.
-经理: 这个职位竞争很强，有二十多个人来应聘。 | Vị trí này cạnh tranh rất gắt, có hơn hai mươi người đến ứng tuyển.
+小安: 我还缺少正式的教学经验，但是我给邻居的孩子上过半年课。 | Em còn thiếu kinh nghiệm giảng dạy chính thức, nhưng em đã dạy con nhà hàng xóm nửa năm.
+经理: 这个职位竞争很大，有二十多个人来应聘。 | Vị trí này cạnh tranh rất gắt, có hơn hai mươi người đến ứng tuyển.
 小安: 我明白。请问通过面试以后，什么时候能开始工作？ | Em hiểu ạ. Cho em hỏi nếu qua phỏng vấn thì khi nào có thể bắt đầu làm việc?
 经理: 下个月一号。你今天的表现很好，给我留下了很深的印象。 | Ngày mùng một tháng sau. Hôm nay em thể hiện rất tốt, để lại cho tôi ấn tượng sâu sắc.
 reading: Hai ứng viên
@@ -26,7 +26,7 @@ reading: Hai ứng viên
 最后，两个人都进入了公司，因为经理认为，敢说出缺点也是一种能力。 | Cuối cùng, cả hai đều vào công ty, vì quản lý cho rằng dám nói ra khuyết điểm cũng là một loại năng lực.
 reflex: Giới thiệu: tôi vừa kiên nhẫn vừa cẩn thận. | 我既有耐心，又很细心。 | Tôi vừa kiên nhẫn vừa cẩn thận. | 既……又……: hai đặc điểm cùng có.
 reflex: Hỏi lại: khi nào tôi có thể bắt đầu làm việc? | 我什么时候能开始工作？ | Khi nào tôi có thể bắt đầu làm việc?
-reflex: Nói: kinh nghiệm chính thức của tôi còn thiếu. | 我的正式经验还比较缺少。 | Kinh nghiệm chính thức của tôi còn thiếu.
+reflex: Nói: tôi còn thiếu kinh nghiệm giảng dạy chính thức. | 我还缺少正式的教学经验。 | Tôi còn thiếu kinh nghiệm giảng dạy chính thức.
 reflex: Nêu ví dụ: ví dụ, hồi đại học tôi làm thêm ở hiệu sách. | 比如，大学的时候我在书店打过工。 | Ví dụ, hồi đại học tôi làm thêm ở hiệu sách.
 reflex: Nhận xét: anh ấy để lại cho tôi ấn tượng rất tốt. | 他给我留下了很好的印象。 | Anh ấy để lại cho tôi ấn tượng rất tốt.
 frame: 她既___，又很幽默。 | Vừa... vừa...
@@ -82,7 +82,7 @@ reading: Một hoạt động cảm động
 各个部门都积极参加，许多工人和青年职员也加入了进来。 | Các phòng ban đều tích cực tham gia, rất nhiều công nhân và nhân viên trẻ cũng tham gia vào.
 我们分成五个小组，每个组都有自己的任务和责任。 | Chúng tôi chia thành năm nhóm nhỏ, mỗi nhóm đều có nhiệm vụ và trách nhiệm riêng.
 有的组负责去老年中心，有的组去儿童医院，护士们也来帮忙。 | Có nhóm phụ trách đến trung tâm người cao tuổi, có nhóm đến bệnh viện nhi, các y tá cũng đến giúp.
-活动前后一共进行了三天，大家常常加班，可是没有人说累。 | Hoạt động kéo dài tổng cộng khoảng ba ngày, mọi người thường làm thêm giờ, nhưng không ai kêu mệt.
+活动前后一共进行了三天，大家常常加班，可是没有人说累。 | Hoạt động từ đầu đến cuối kéo dài tổng cộng ba ngày, mọi người thường làm thêm giờ, nhưng không ai kêu mệt.
 最让我感动的是一位老师傅，他把自己的奖金都送给了孩子们。 | Điều làm tôi cảm động nhất là một bác thợ cả, bác tặng toàn bộ tiền thưởng của mình cho các em.
 负责人在会上指出：“社会需要大家共同的关心，尤其是对老人和孩子。” | Người phụ trách chỉ ra trong cuộc họp: “Xã hội cần sự quan tâm chung của mọi người, đặc biệt là với người già và trẻ em.”
 reflex: Mở đầu cuộc họp: thưa các vị, hôm nay chúng ta bàn chuyện phân công. | 各位，今天我们商量一下分工。 | Thưa các vị, hôm nay chúng ta bàn chuyện phân công. | 各位: cách gọi trang trọng một nhóm.

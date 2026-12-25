@@ -430,12 +430,12 @@ grammar: gh-2-yinwei-suoyi
 note: 因为 nêu lý do, 所以 nêu kết quả: 因为我病了，所以没去上课. Khi nói nhanh có thể bỏ một vế. Hỏi lý do: 为什么. 题 là câu hỏi trong bài, đếm bằng 道: 三道题.
 group g1 Trường lớp: v-304 v-368 v-342 v-379 v-435 v-367 v-422
 group g2 Thi và bài tập: v-380 v-381 v-442 v-322 v-474 v-337 v-326 v-452
-dialogue: Nhắn tin xin nghỉ | Tiểu An gọi điện cho thầy Vương.
+dialogue: Gọi điện xin nghỉ | Tiểu An gọi điện cho thầy Vương.
 小安: 王老师，您好！我今天不舒服，能请假吗？ | Thầy Vương ơi, em chào thầy! Hôm nay em không khỏe, em xin nghỉ được không ạ?
 王老师: 可以。你好好休息。 | Được. Em nghỉ ngơi cho tốt nhé.
 小安: 今天上课教什么？ | Hôm nay lớp học gì ạ?
 王老师: 今天学二十个新词，下个星期考试。 | Hôm nay học hai mươi từ mới, tuần sau thi.
-小安: 我在家可以看哪些题？ | Ở nhà em có thể làm những bài nào ạ?
+小安: 我在家可以做哪些题？ | Ở nhà em có thể làm những bài nào ạ?
 王老师: 书上第三课的题。我让班长告诉你。 | Bài tập bài ba trong sách. Thầy sẽ bảo lớp trưởng nói với em.
 dialogue: Hỏi bài bạn | Hôm sau, Tiểu An hỏi Tiểu Lâm.
 小安: 昨天老师教的词你都懂了吗？ | Từ hôm qua thầy dạy bạn hiểu hết chưa?
@@ -449,7 +449,7 @@ reading: Ngày đầu đi học
 第一节课，他走错了教室。 | Tiết đầu tiên, cậu ấy vào nhầm phòng học.
 后来他找到我们班，可是又发现自己忘了带书包。 | Sau đó cậu ấy tìm được lớp tôi, nhưng lại phát hiện mình quên mang cặp sách.
 老师笑着说：“没关系，你先跟同学一起看吧。” | Thầy cười nói: “Không sao, em xem chung với bạn trước nhé.”
-我让他坐在我旁边，我们一起看一本书。 | Tôi nhường cho cậu ấy ngồi cạnh mình, hai đứa cùng xem một cuốn sách.
+我让他坐在我旁边，我们一起看一本书。 | Tôi cho cậu ấy ngồi cạnh mình, hai đứa cùng xem một cuốn sách.
 因为他很聪明，所以老师教的题他都很快就懂了。 | Vì cậu ấy rất thông minh, nên bài thầy dạy cậu ấy đều hiểu rất nhanh.
 reflex: Xin phép: hôm nay tôi xin nghỉ được không? | 我今天能请假吗？ | Hôm nay tôi xin nghỉ được không?
 reflex: Hỏi: hôm nay lớp học những gì? | 今天上课学了什么？ | Hôm nay lớp học những gì?
@@ -493,7 +493,7 @@ reading: Quán ăn gần trường
 学校旁边有一家小饭馆，我和朋友经常去。 | Cạnh trường có một quán ăn nhỏ, tôi và bạn bè hay đến đó.
 那里的鱼做得最好，肉菜也很好吃。 | Cá ở đó làm ngon nhất, món thịt cũng rất ngon.
 饭馆不大，只有六张桌子，每张桌子坐四位客人。 | Quán không lớn, chỉ có sáu bàn, mỗi bàn ngồi bốn khách.
-我们三个人一般点一条鱼、一个菜，一起吃。 | Ba chúng tôi thường gọi một con cá, một món rau, ăn chung.
+我们三个人一般点一条鱼、一个菜，一起吃。 | Ba chúng tôi thường gọi một con cá, thêm một món nữa, ăn chung.
 那里也有很多喝的，红茶、绿茶、奶茶什么的。 | Ở đó cũng có nhiều đồ uống, hồng trà, trà xanh, trà sữa các kiểu.
 老板总是问我：“今天喝红茶还是绿茶？” | Ông chủ lúc nào cũng hỏi tôi: “Hôm nay uống hồng trà hay trà xanh?”
 我每次都说：“还是奶茶吧！” | Lần nào tôi cũng nói: “Thôi, trà sữa đi!”

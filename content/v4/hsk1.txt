@@ -343,7 +343,7 @@ dialogue: Ở siêu thị | Tiểu Lâm chọn một cái cốc.
 小安: 我也买两个，一个给我妈妈。 | Mình cũng mua hai cái, một cái tặng mẹ.
 reading: Đi siêu thị
 学校外边有一家超市，东西不贵。 | Bên ngoài trường có một siêu thị, đồ không đắt.
-超市里卖水果、牛奶和面包，也卖杯子。 | Trong siêu thị bán trái cây, sữa và bánh mì, cũng bán cả cốc.
+超市里卖水果、牛奶和面包，也卖杯子。 | Trong siêu thị bán trái cây, sữa và bánh mì, cũng bán cả cốc. || Chāoshì lǐ mài shuǐguǒ, niúnǎi hé miànbāo, yě mài bēizi.
 今天我去超市买东西。 | Hôm nay tôi đi siêu thị mua đồ.
 我买了三个苹果、一杯牛奶和一个面包。 | Tôi mua ba quả táo, một cốc sữa và một cái bánh mì.
 苹果两块一个，牛奶五块，面包七块。 | Táo hai đồng một quả, sữa năm đồng, bánh mì bảy đồng.
@@ -560,7 +560,7 @@ dialogue: Rủ đi xem phim | Tiểu An gọi cho Tiểu Lâm.
 小林: 明天上午我有事，不能去。下午可以吗？ | Sáng mai mình có việc, không đi được. Buổi chiều được không?
 小安: 可以。下午三点在电影院见，怎么样？ | Được. Ba giờ chiều gặp ở rạp chiếu phim, thế nào?
 小林: 好！看什么电影？ | Được! Xem phim gì?
-小安: 一个中国电影，听说很好玩儿。 | Một phim Trung Quốc, nghe nói hay lắm.
+小安: 一个中国电影，听说很好看。 | Một phim Trung Quốc, nghe nói hay lắm.
 小林: 太好了。我女朋友也想去，可以吗？ | Tuyệt quá. Bạn gái mình cũng muốn đi, được không?
 小安: 当然可以！ | Tất nhiên là được!
 dialogue: Từ chối nhẹ nhàng | Tiểu Lâm rủ đi hát karaoke.
@@ -576,9 +576,9 @@ reading: Chủ nhật vui vẻ
 下午三点，两个人在电影院见了。 | Ba giờ chiều, hai người gặp nhau ở rạp chiếu phim.
 小林的女朋友也来了，她叫小美。 | Bạn gái của Lâm cũng đến, cô ấy tên là Tiểu Mỹ.
 小安问小美：“你男朋友常常请你看电影吗？” | An hỏi Tiểu Mỹ: “Bạn trai cậu có hay mời cậu đi xem phim không?”
-小美笑了：“不常常，今天是第一次。” | Tiểu Mỹ cười: “Không hay đâu, hôm nay là lần đầu.”
-电影很好玩儿，大家都很高兴。 | Phim rất hay, mọi người đều rất vui.
-看了电影，他们还去唱歌了。小美唱歌非常好听。 | Xem phim xong, họ còn đi hát nữa. Tiểu Mỹ hát rất hay.
+小美笑了：“不常，今天是第一次。” | Tiểu Mỹ cười: “Không hay đâu, hôm nay là lần đầu.”
+电影很好看，大家都很高兴。 | Phim rất hay, mọi người đều rất vui.
+看了电影，他们还去唱歌了，很好玩儿。小美唱歌非常好听。 | Xem phim xong, họ còn đi hát nữa, vui lắm. Tiểu Mỹ hát rất hay.
 reflex: Rủ: mai mình cùng đi xem phim nhé! | 明天一起去看电影吧！ | Mai mình cùng đi xem phim nhé! | 吧 cuối câu làm lời rủ mềm hơn.
 reflex: Từ chối: sáng mai tôi có việc. | 明天上午我有事。 | Sáng mai tôi có việc.
 reflex: Đề xuất: buổi chiều được không? | 下午可以吗？ | Buổi chiều được không?
