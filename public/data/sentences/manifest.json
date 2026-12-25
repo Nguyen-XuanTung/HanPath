@@ -15,7 +15,7 @@
   "shardBytes": {
     "count": 95,
     "max": 288872,
-    "total": 11147156
+    "total": 11147546
   },
   "excluded": [
     "readings.json (templated)",

@@ -143,8 +143,8 @@ def says_separable(v: dict) -> bool:
     return False
 
 
-# Verb + result 见/到 (听见, 得到), opened by 不/得 like a directional complement: 听不见, 得不到.
-RESULTATIVE = {v["simplified"] for v in co.VOCAB if len(v["simplified"]) == 2 and v["simplified"][1] in "见到"
+# Verb + result 见/到/开/懂 (听见, 得到, 打开, 听懂), opened by 不/得 like a directional complement: 听不见, 打不开.
+RESULTATIVE = {v["simplified"] for v in co.VOCAB if len(v["simplified"]) == 2 and v["simplified"][1] in "见到开懂"
                and "动" in v.get("pos", "") and any("动" in POS.get(x["id"], "") for x in FORMS.get(v["simplified"][0], []))}
 SEPARABLE = {v["simplified"] for v in [*co.VOCAB, *cl.EXTRA_VOCAB]
              if len(v["simplified"]) == 2 and "动" in v.get("pos", "") and says_separable(v)} | cl.DIRECTIONAL | RESULTATIVE
@@ -330,6 +330,32 @@ def particle_sense(e: dict, tokens: list[str], k: int, zh: str, start: int, vi: 
         return short_meaning(senses["v-82-s2"])
     if e["id"] in ("v-33", "v-336") and zh[start + 1:start + 2] == "儿" and not (start > 0 and zh[start - 1] in "零一二三四五六七八九十两几半"):
         return "chút, ít"  # 带点儿水果, 买点儿茶叶: not "giờ"
+    if e["id"] == "v-4099" and 0 < k < len(tokens) - 1 and tokens[k - 1] == tokens[k + 1]:
+        return "(X归X) … thì là …, nhưng… (nhận một ý rồi tách sang ý khác)"
+    if e["id"] == "v-4327" and (nxt_tok == "是" or pos_first(nxt_tok).startswith("动")) and nth(3):
+        return short_meaning(nth(3))  # 净是坏消息: "chỉ toàn, toàn là"
+    if e["id"] == "v-731" and prev_tok == "不" and "非" in re.split(r"[，。！？；：,.!?;:]", zh[:start])[-1]:
+        return "(非……不可) nhất định phải, không thể không"
+    if e["id"] == "v-731" and (pos_first(nxt_tok).startswith("形") or nxt_tok in ("得意", "真", "好", "不", "就", "别", "要")) and nth(2):
+        return short_meaning(nth(2))  # 他现在可得意了: "thật là"
+    if e["id"] == "v-76" and prev_tok in ("大", "小", "中", "加大", "特大"):
+        return "cỡ (quần áo, giày)"  # 大号, 加大号
+    if e["id"] == "v-1494" and (prev_tok in ("就", "很", "太", "真", "挺", "更", "多", "有点儿") or nxt_tok in ("了", "的")) and nth(2):
+        return short_meaning(nth(2))  # 掉下来就麻烦了: "phiền phức, rắc rối", not "làm phiền"
+    if e["simplified"] == "跳" and zh[max(0, start - 2):start] == "吓一":
+        return "(吓一跳) giật nảy mình"
+    if e["id"] == "v-175" and prev_tok in ("不", "得") and k > 1 and any("动" in v.get("pos", "") for v in FORMS.get(tokens[k - 2], [])):
+        return "(V不上/V得上) được, kịp, khớp (bổ ngữ khả năng)"  # 对不上, 赶得上
+    if e["id"] == "v-316" and re.match(r"(了|过)?(什么|大|点儿|了什么)?(事|问题|毛病|错)", zh[start + 1:]) and nth(2):
+        return short_meaning(nth(2))  # 出什么事了, 出过事故: "xảy ra"
+    if e["id"] == "v-207" and (prev_tok in ("那", "这", "哪", "每", "几", "前", "第", "当", "半", "整") or prev_tok[-1:] in "一二两三四五六七八九十") and nth(1):
+        return short_meaning(nth(1))  # 那天下着大雨: "ngày", not "trời"
+    if e["id"] == "v-4922" and k > 0 and (pos_first(prev_tok).startswith(("形", "动")) or prev_tok in ("湿", "熟", "坏", "看")) and nth(2):
+        return "(V/A + 透) hết mức, thấu, sũng"  # 湿透了, 看透
+    if e["id"] == "v-1139" and nxt_tok in ("是", "也", "没", "不", "挺", "很", "还", "真", "没有") and nth(3):
+        return short_meaning(nth(3))  # 我倒没想到, 那倒也是: "lại, ngược lại; cũng"
+    if e["id"] == "v-801" and prev_tok in ("得", "不") and k > 1 and pos_first(tokens[k - 2]).startswith("动"):
+        return "(V得起/V不起) nổi, đủ sức (tiền) để"  # 喝得起, 买不起
     if e["id"] == "v-294" and tokens[max(0, k - 2):k] == ["忍", "不"]:
         return "(忍不住) không nhịn được"
     if e["id"] == "v-294" and prev_tok == "记":

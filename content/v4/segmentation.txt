@@ -50,3 +50,5 @@
 {尺码} {草莓} {膝盖} {蓝牙} {气色} {代码} {便饭} {招牌} {走神} {抛锚} {平板} {划算} {记性} {香喷喷} {条款}
 # 会 in 音乐会 "buổi hòa nhạc" is neither 会 "biết" nor 会 "cuộc họp" as its word page teaches it
 {音乐会}
+# 一再说 is 一再 + 说, not 一 + 再说 "để sau hãy tính"
+一再|说

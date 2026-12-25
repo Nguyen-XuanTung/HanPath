@@ -101,7 +101,7 @@ v-81-s1 回 * | về; quay lại; trở về
 v-81-s2 回 | lần; lượt; chuyến
 v-81-s3 回 | trả lời; gọi lại; hồi âm
 v-165-s1 请 * | xin
-v-165-s2 请 | mời; đãi; bao
+v-165-s2 请 | mời; đãi; bao; thuê; nhờ
 v-384-s1 快 * | nhanh; mau
 v-384-s2 快 | sắp; sắp sửa
 v-352-s1 还是 * | hay là
@@ -281,3 +281,37 @@ v-2403-s1 根 * | rễ; gốc
 v-2403-s2 根 | cây; sợi; que; cái
 v-591-s1 地方 * | nơi; chỗ; địa điểm; vùng
 v-591-s2 地方 | điểm; chỗ chưa; chỗ cần
+v-1715-s1 抬 * | khiêng
+v-1715-s2 抬 | ngẩng; nâng lên; nhấc lên
+v-1974-s1 装 * | đựng; chứa; cho vào
+v-1974-s2 装 | lắp; lắp đặt; cài; cài đặt
+v-1974-s3 装 | giả vờ; làm bộ
+v-360-s1 坏 * | hỏng; hư; ôi thiu
+v-360-s2 坏 | xấu; tồi; không tốt
+v-1314-s1 火 * | lửa; ngọn lửa; cháy
+v-1314-s2 火 | giận; nổi nóng
+v-1314-s3 火 | nổi; nổi tiếng; đắt khách; hot
+v-2623-s1 精神 * | tinh thần; tâm trí
+v-2623-s2 精神 | tỉnh táo; khỏe khoắn; gọn gàng; tươi tỉnh
+v-3810-s1 窗口 * | quầy; quầy giao dịch
+v-3810-s2 窗口 | cửa sổ
+v-1435-s1 肯定 * | khẳng định; công nhận; ghi nhận
+v-1435-s3 肯定 | chắc chắn; nhất định; chắc là
+v-1482-s1 留 * | ở lại; giữ lại
+v-1482-s2 留 | để lại; để phần; giữ
+v-1700-s1 说明 * | giải thích; cho thấy; chứng tỏ
+v-1700-s2 说明 | bản hướng dẫn; hướng dẫn; chính sách; bản thuyết minh
+v-1547-s1 牌子 * | thương hiệu; nhãn hiệu; hãng
+v-1547-s2 牌子 | biển; biển hiệu; tấm bảng
+v-5224-s1 元宵 * | tết nguyên tiêu; rằm tháng giêng
+v-5224-s2 元宵 | bánh trôi
+v-1762-s1 完全 * | hoàn toàn; tuyệt đối
+v-1762-s2 完全 | hoàn chỉnh; trọn vẹn; đầy đủ
+v-1578-s1 前后 * | khoảng; tầm
+v-1578-s2 前后 | trước sau; trước và sau; đầu đuôi
+v-993-s1 总 * | luôn; lúc nào cũng; cứ; dù sao; kiểu gì
+v-993-s2 总 | tổng; tổng cộng; chung
+v-1708-s1 算 * | tính; tính toán
+v-1708-s2 算 | coi như; tính là; kể như; gọi là; coi là
+v-894-s1 向 * | hướng về; quay về
+v-894-s2 向 | về phía; đối với; với
