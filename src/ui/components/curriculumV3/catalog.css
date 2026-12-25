@@ -1,37 +1,51 @@
-/* HSK lesson list: order, status and the lesson to go back to. */
-.hp-catalog-meta { font-size: 0.875rem; color: var(--text-secondary); margin: 0 0 0.25rem; }
+/* HSK lesson list as a book's contents: a strip of lessons by status, then one row per lesson, the Chinese title first. */
+.hp-catalog-meta { font-size: 0.86rem; color: var(--text-secondary); margin: 0 0 0.45rem; }
+.hp-catalog-strip { list-style: none; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 3px; padding: 0; margin: 0 0 1rem; max-width: 34rem; }
+.hp-catalog-strip li { height: 6px; border-radius: 3px; background: var(--border-subtle); }
+.hp-catalog-strip li.is-done { background: var(--brand-jade); }
+.hp-catalog-strip li.is-open { background: var(--accent-seal); }
 .hp-catalog-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--border-subtle); }
 .hp-catalog-list > li { border-bottom: 1px solid var(--border-subtle); }
-.hp-catalog-list a { display: flex; gap: 0.85rem; align-items: flex-start; padding: 0.75rem 0.4rem; color: var(--text-primary); text-decoration: none; transition: background-color 0.15s; }
+.hp-catalog-list a { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 0.9rem; align-items: center; padding: 0.75rem 0.5rem; color: var(--text-primary); text-decoration: none; transition: background-color 0.15s; }
 .hp-catalog-list a:hover { background: var(--bg-subtle); }
-.hp-catalog-list a:hover h3 { color: var(--brand-jade); }
+.hp-catalog-list a:hover h3, .hp-catalog-list a:hover .hp-catalog-zh { color: var(--brand-jade); }
 .hp-catalog-list a:focus-visible, .hp-catalog-resume:focus-visible { outline: 2px solid var(--brand-jade); outline-offset: 2px; }
 .hp-catalog-n {
-  flex: none; display: inline-flex; align-items: center; justify-content: center; width: 2rem; height: 2rem; margin-top: 0.05rem;
-  border-radius: 999px; border: 1px solid var(--border-strong); font-size: 0.8rem; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--text-secondary);
+  flex: none; display: inline-flex; align-items: center; justify-content: center; width: 2.3rem; height: 2.3rem; align-self: start; margin-top: .1rem;
+  border-radius: 50%; border: 1px solid var(--border-strong); font-size: 0.82rem; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--text-secondary); background: var(--bg-surface);
 }
-li[data-status="open"] .hp-catalog-n { border: 2px solid var(--brand-jade); color: var(--brand-jade); }
+li[data-status="open"] > a { background: color-mix(in srgb, var(--accent-seal-soft) 70%, transparent); }
+li[data-status="open"] > a::before { content: ""; position: absolute; left: 0; top: .5rem; bottom: .5rem; width: 3px; border-radius: 3px; background: var(--accent-seal); }
+li[data-status="open"] .hp-catalog-n { border: 0; background: var(--accent-seal); color: #fff; }
 li[data-status="done"] .hp-catalog-n { border-color: var(--brand-jade); background: var(--brand-jade); color: var(--on-action, #fff); }
-.hp-catalog-body { display: block; min-width: 0; }
-.hp-catalog-body h3 { font-size: 1.02rem; font-weight: 650; line-height: 1.35; margin: 0; }
-.hp-catalog-body h3 span[lang] { font-family: var(--font-hanzi); font-weight: 400; font-size: 1.05rem; color: var(--text-secondary); margin-left: 0.2rem; white-space: nowrap; }
-.hp-catalog-goal { display: block; font-size: 0.88rem; line-height: 1.45; color: var(--text-secondary); margin-top: 0.15rem; }
-.hp-catalog-status { display: inline-block; margin-top: 0.3rem; font-size: 0.8rem; font-weight: 650; color: var(--brand-jade); }
-li[data-status="done"] .hp-catalog-status { color: var(--text-muted); font-weight: 500; }
+.hp-catalog-body { display: grid; gap: .05rem; min-width: 0; }
+.hp-catalog-zh { font-family: var(--font-hanzi); font-size: 1.32rem; line-height: 1.3; color: var(--text-primary); overflow-wrap: anywhere; transition: color .15s; }
+.hp-catalog-body h3 { font-size: 0.97rem; font-weight: 650; line-height: 1.35; margin: 0; color: var(--text-secondary); }
+.hp-catalog-goal { display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; font-size: 0.86rem; line-height: 1.45; color: var(--text-muted); margin-top: 0.1rem; }
+.hp-catalog-status { display: inline-block; margin-top: 0.25rem; font-size: 0.8rem; font-weight: 700; color: var(--accent-seal); }
+li[data-status="done"] .hp-catalog-status { color: var(--brand-jade); font-weight: 600; }
+.hp-catalog-go { color: var(--text-muted); }
+li[data-status="done"] .hp-catalog-zh { color: var(--text-secondary); }
 .hp-catalog-resume {
-  display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.8rem 1rem; margin: 0.25rem 0 1.25rem;
-  border: 1px solid var(--border-subtle); border-left: 3px solid var(--brand-jade); border-radius: 0 12px 12px 0; background: var(--bg-surface);
-  color: var(--text-primary); text-decoration: none; transition: background-color 0.15s;
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.95rem 1.1rem; margin: 0.25rem 0 1.25rem;
+  border-radius: var(--radius-m); background: var(--bg-surface); border: 1px solid var(--border-subtle); box-shadow: var(--shadow-paper);
+  color: var(--text-primary); text-decoration: none; transition: box-shadow .15s, transform .15s var(--ease-out); position: relative; overflow: hidden;
 }
-.hp-catalog-resume:hover { background: var(--brand-jade-soft); }
-.hp-catalog-resume > span { display: grid; gap: 0.1rem; min-width: 0; }
+.hp-catalog-resume::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 4px; background: var(--accent-seal); }
+.hp-catalog-resume:hover { box-shadow: var(--shadow-lift); transform: translateY(-1px); }
+.hp-catalog-resume > span { display: grid; gap: 0.12rem; min-width: 0; }
 .hp-catalog-resume small { font-size: 0.82rem; color: var(--text-secondary); }
-.hp-catalog-resume small:first-child { color: var(--brand-jade); font-weight: 700; }
-.hp-catalog-resume b { font-size: 1.1rem; font-weight: 650; }
+.hp-catalog-resume small:first-child { color: var(--accent-seal); font-weight: 700; letter-spacing: .02em; }
+.hp-catalog-resume b { font-size: 1.08rem; font-weight: 650; }
 .hp-catalog-resume > svg { flex: none; color: var(--brand-jade); }
-/* HSK 3: the textbook lessons first, then the earlier HanPath path and the sources, folded. */
-.hp-catalog-intro { font-size: 0.92rem; line-height: 1.5; color: var(--text-secondary); margin: 0 0 0.5rem; }
+.hp-catalog-intro { font-size: 0.92rem; line-height: 1.55; color: var(--text-secondary); margin: 0 0 0.5rem; max-width: 62ch; }
 .hp-catalog-more { margin-top: 1.25rem; border-top: 1px solid var(--border-subtle); padding-top: 0.25rem; }
 .hp-catalog-more > summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 650; color: var(--text-primary); }
 .hp-catalog-more > summary:focus-visible { outline: 2px solid var(--brand-jade); outline-offset: 2px; }
 .hp-catalog-more .hp-plain { font-size: 0.9rem; line-height: 1.5; color: var(--text-secondary); }
+@media (max-width: 40rem) {
+  .hp-catalog-list a { gap: .7rem; padding-inline: .35rem; }
+  .hp-catalog-zh { font-size: 1.2rem; }
+  .hp-catalog-go { display: none; }
+  .hp-catalog-list a { grid-template-columns: auto minmax(0, 1fr); }
+}

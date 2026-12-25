@@ -1,42 +1,79 @@
-.hp-chapter{color:var(--ink,var(--text-primary));margin-inline:auto;max-width:52rem;padding:0 0 4rem;--ch-muted:var(--caption,var(--text-secondary));--ch-rule:var(--rule,var(--border-subtle));--ch-accent:var(--action,var(--brand-jade));--ch-serif:Georgia,"Noto Serif CJK SC","Songti SC","SimSun",serif}
+/* A lesson: its Chinese title first, five parts as a stepper that stays in reach, then the part's content. */
+.hp-chapter{color:var(--ink,var(--text-primary));margin-inline:auto;max-width:66rem;padding:0 0 4rem;--ch-muted:var(--caption,var(--text-secondary));--ch-rule:var(--rule,var(--border-subtle));--ch-accent:var(--action,var(--brand-jade))}
 .hp-chapter :is(button,select,summary){min-height:44px;min-width:44px;max-width:100%;cursor:pointer}
 .hp-chapter :disabled{opacity:.5;cursor:default}
 .hp-chapter :focus-visible{outline:2px solid var(--ch-accent);outline-offset:2px}
-/* The lesson head stays short so the first word shows without scrolling. */
-.hp-chapter-head{padding-block:0 .6rem;max-width:var(--measure,62ch)}
-.hp-chapter-back,.hp-chapter-folio{color:var(--ch-muted)}
-.hp-chapter-back{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:.24em;font-size:.86rem}
-.hp-chapter-back,.hp-chapter-folio{display:inline-flex;align-items:center;margin:0}
-.hp-chapter-folio{margin-inline-start:.8rem;font-size:.8rem;font-weight:650;letter-spacing:.06em}.hp-chapter-folio span{margin-inline:.5em}
-.hp-chapter-head h1{font-family:var(--ch-serif);font-size:clamp(1.7rem,3.2vw,2.4rem);font-weight:550;line-height:1.15;margin:.1rem 0;text-wrap:balance}
-.hp-chapter-subtitle{font-family:var(--ch-serif);font-size:1.1rem;letter-spacing:.04em}
-.hp-chapter-goal{line-height:1.5;margin-top:.25rem;font-size:.94rem;color:var(--ch-muted)}
-.hp-chapter-goal+p{margin-top:.1rem}
-.hp-chapter-toc{display:flex;flex-wrap:wrap;gap:0 .9rem;border-block:1px solid var(--ch-rule)}
-.hp-chapter-toc button{display:inline-flex;align-items:center;gap:.35rem;font-size:.86rem;text-align:start;border-bottom:2px solid transparent}
-.hp-chapter-toc button[aria-current]{border-color:var(--ch-accent);color:var(--ch-accent);font-weight:650}
-.hp-chapter-index{font-variant-numeric:tabular-nums;color:var(--ch-muted)}
-.hp-chapter-index{font-size:.72em}.hp-chapter-body{margin-top:.7rem;line-height:1.63}
-.hp-chapter-body>*+*{margin-top:1rem}
-.hp-chapter-running{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
-.hp-chapter-running{justify-content:space-between}.hp-chapter-running h2{font-family:var(--ch-serif);font-weight:600;line-height:1.25}
-.hp-chapter-running h2{font-size:clamp(1.2rem,2vw,1.5rem)}
-.hp-chapter-mode{font-size:.86rem}.hp-chapter select{color:inherit;background-color:var(--paper,var(--bg-surface));padding-inline:.4rem}
-.hp-chapter-mode select{border:1px solid var(--ch-rule);border-radius:999px;padding-inline:.85rem .5rem;color:var(--ch-muted);transition:border-color .15s}.hp-chapter-mode select:hover{border-color:var(--border-strong);color:var(--ink,var(--text-primary))}
+
+/* Head: crumbs, the Chinese title large in WenKai, the Vietnamese title under it; short enough that the first word shows. */
+.hp-chapter-head{padding-block:0 .9rem;max-width:48rem}
+.hp-chapter-crumbs{display:flex;align-items:center;flex-wrap:wrap;gap:0 .9rem}
+.hp-chapter-back,.hp-chapter-folio{color:var(--ch-muted);margin:0;display:inline-flex;align-items:center}
+.hp-chapter-back{min-height:44px;text-decoration:underline;text-decoration-color:var(--border-strong);text-underline-offset:.24em;font-size:.86rem}
+.hp-chapter-back:hover{color:var(--ch-accent)}
+.hp-chapter-folio{font-size:.78rem;font-weight:700;letter-spacing:.06em}.hp-chapter-folio span{margin-inline:.45em}
+.hp-chapter-subtitle{font-family:var(--font-hanzi);font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.2;margin:.1rem 0 .15rem;color:var(--ink,var(--text-primary));text-wrap:balance;overflow-wrap:anywhere}
+.hp-chapter-head h1{font-family:var(--font-ui);font-size:clamp(1.05rem,2vw,1.3rem);font-weight:650;line-height:1.35;margin:0;color:var(--text-secondary);text-wrap:balance}
+.hp-chapter-goal{line-height:1.5;margin-top:.45rem;font-size:.94rem;color:var(--ch-muted);max-width:62ch}
+.hp-chapter-goal+p{margin-top:.15rem}
+
+/* Parts: numbered steps; the current one filled, finished ones ticked. Sticks under the app bar while scrolling. */
+.hp-chapter-toc{position:sticky;top:calc(45px + env(safe-area-inset-top,0px));z-index:12;display:flex;gap:.35rem;padding:.45rem 0;margin-inline:-.25rem;
+  background:color-mix(in srgb,var(--bg-canvas) 94%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--ch-rule)}
+.hp-chapter-toc button{display:inline-flex;align-items:center;gap:.45rem;font-size:.88rem;font-weight:600;text-align:start;padding:.3rem .75rem .3rem .35rem;border-radius:999px;color:var(--text-secondary);border:1px solid transparent;transition:background-color .15s,color .15s,border-color .15s}
+.hp-chapter-toc button:hover{background:var(--bg-subtle);color:var(--ink,var(--text-primary))}
+.hp-chapter-toc button[aria-current]{background:var(--bg-surface);color:var(--ink,var(--text-primary));border-color:var(--border-strong);box-shadow:0 1px 2px rgb(0 0 0 / .06)}
+.hp-chapter-index{display:inline-grid;place-items:center;flex:none;width:1.6rem;height:1.6rem;border-radius:50%;font-size:.75rem;font-weight:700;font-variant-numeric:tabular-nums;background:var(--bg-subtle);color:var(--text-secondary)}
+.hp-chapter-toc button[aria-current] .hp-chapter-index{background:var(--accent-seal);color:#fff}
+.hp-chapter-toc button.is-done .hp-chapter-index{background:var(--ch-accent);color:var(--on-action,#fff)}
 .hp-chapter-done{color:var(--ch-accent);flex:none}
-.hp-chapter-toc button:hover{color:var(--ch-accent)}
+
+.hp-chapter-body{margin-top:1rem;line-height:1.63}
+.hp-chapter-body>*+*{margin-top:1rem}
+/* Every part but the words reads in one comfortable column. */
+.hp-chapter-body>:not(.hp-vocab){max-width:46rem}
+.hp-chapter-running{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;justify-content:space-between}
+.hp-chapter-running h2{font-family:var(--font-ui);font-weight:700;line-height:1.25;font-size:clamp(1.15rem,2vw,1.4rem)}
+.hp-chapter-mode{font-size:.86rem}.hp-chapter select{color:inherit;background-color:var(--bg-surface);padding-inline:.4rem}
+.hp-chapter-mode select{border:1px solid var(--ch-rule);border-radius:10px;padding-inline:.85rem .5rem;color:var(--ch-muted);transition:border-color .15s}.hp-chapter-mode select:hover{border-color:var(--border-strong);color:var(--ink,var(--text-primary))}
 .hp-chapter-further p{margin-top:.55rem}
 .hp-chapter-further summary{display:list-item;align-content:center;padding-block:.55rem;font-size:.94rem;text-decoration:underline;text-underline-offset:.25em}
-@media(max-width:450px){.hp-chapter-index{display:none}.hp-chapter-toc{gap:0 .65rem}.hp-chapter-toc button{font-size:.8rem}}
 
-@media(max-width:699px){
-  .hp-chapter-head{display:flow-root;padding-bottom:.4rem}
-  .hp-chapter-head h1{font-size:clamp(1.4rem,6vw,1.75rem);margin:0}
-  .hp-chapter-subtitle{font-size:.98rem}
-  .hp-chapter-goal{margin-top:.15rem;line-height:1.4}
-  .hp-chapter-toc{flex-wrap:nowrap;max-width:100%;overflow-x:auto;gap:.85rem;scroll-padding-inline:.3rem}
-  .hp-chapter-toc button{white-space:nowrap;flex:none;min-height:44px}
-  .hp-chapter-body{margin-top:.35rem}
-  .hp-chapter-body>*+*{margin-top:.4rem}
-  .hp-chapter-running h2{font-size:1.1rem}
+/* Words: groups and the words of the group in a rail, the word itself beside it (one column on a phone). */
+.hp-vocab{display:grid;gap:.75rem;animation:hp-fade .25s var(--ease-out) both;scroll-margin-top:calc(45px + 3.5rem + env(safe-area-inset-top,0px))}
+.hp-vocab-rail{min-width:0}
+.hp-vocab-groups .hp-chip{gap:.5rem;padding-left:.45rem}
+.hp-vocab-gn{display:inline-grid;place-items:center;flex:none;width:1.45rem;height:1.45rem;border-radius:50%;font-size:.72rem;font-weight:700;background:var(--bg-subtle);color:var(--text-secondary)}
+.hp-vocab-groups .hp-chip[aria-pressed="true"] .hp-vocab-gn{background:var(--brand-jade);color:var(--on-action,#fff)}
+.hp-vocab-groups .hp-chip.is-done .hp-vocab-gn{background:var(--brand-jade-soft);color:var(--brand-jade)}
+.hp-chapter .hp-group-list{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:.4rem;margin:.35rem 0 0;padding:.1rem .1rem .45rem;scrollbar-width:thin;overscroll-behavior-x:contain}
+.hp-chapter .hp-group-list .hp-chip{flex:none;flex-direction:column;gap:0;min-width:3.4rem;min-height:3.6rem;padding:.25rem .6rem;border-radius:12px;font-family:var(--font-ui)}
+.hp-vocab-zh{font-family:var(--font-hanzi);font-size:1.3rem;line-height:1.2;color:var(--ink,var(--text-primary))}
+.hp-vocab-py{font-size:.68rem;line-height:1.2;color:var(--text-muted);white-space:nowrap}
+.hp-chapter .hp-group-list .hp-chip.is-seen{background:var(--bg-subtle);border-color:var(--bg-subtle)}
+.hp-chapter .hp-group-list .hp-chip[aria-pressed="true"]{background:var(--bg-surface);border-color:var(--accent-seal);box-shadow:0 0 0 1px var(--accent-seal) inset}
+.hp-chapter .hp-group-list .hp-chip[aria-pressed="true"] .hp-vocab-zh{color:var(--accent-seal)}
+.hp-vocab-main{min-width:0}
+.hp-vocab-count{margin:0;font-size:.84rem;font-weight:600;color:var(--text-muted)}
+.hp-vocab-bar{height:3px;border-radius:3px;background:var(--border-subtle);margin:.3rem 0 .6rem;overflow:hidden}
+.hp-vocab-bar span{display:block;height:100%;background:var(--accent-seal);border-radius:3px;transition:width .3s var(--ease-out)}
+@media(min-width:64rem){
+  .hp-vocab{grid-template-columns:15.5rem minmax(0,1fr);gap:2rem;align-items:start}
+  .hp-vocab-rail{position:sticky;top:calc(45px + 3.6rem);max-height:calc(100dvh - 7rem);overflow:auto;padding-right:.25rem;scrollbar-width:thin}
+  .hp-vocab-groups{flex-direction:column;flex-wrap:nowrap;overflow:visible}
+  .hp-vocab-groups .hp-chip{justify-content:flex-start;text-align:left;white-space:normal;border-radius:10px;min-height:44px}
+  .hp-chapter .hp-group-list{flex-wrap:wrap;overflow:visible;margin-top:.8rem;padding-top:.8rem;border-top:1px solid var(--ch-rule)}
+  .hp-vocab-main{max-width:46rem}
 }
+@media(max-width:450px){.hp-chapter-toc button{font-size:.8rem;padding-right:.6rem}}
+@media(max-width:699px){
+  .hp-chapter-head{padding-bottom:.5rem}
+  .hp-chapter-subtitle{font-size:clamp(1.6rem,7vw,2rem)}
+  .hp-chapter-head h1{font-size:1rem}
+  .hp-chapter-goal{margin-top:.25rem;line-height:1.45;font-size:.9rem}
+  .hp-chapter-toc{flex-wrap:nowrap;overflow-x:auto;scroll-padding-inline:.3rem;scrollbar-width:none}
+  .hp-chapter-toc button{white-space:nowrap;flex:none;min-height:42px}
+  .hp-chapter-body{margin-top:.6rem}
+  .hp-chapter-body>*+*{margin-top:.6rem}
+}
+.hp-chapter-source{font-size:.8rem;line-height:1.45;color:var(--text-muted);margin:.35rem 0 0}
+.hp-chapter-toc{scroll-margin-top:calc(45px + env(safe-area-inset-top,0px))}

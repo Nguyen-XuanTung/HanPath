@@ -37,3 +37,27 @@
 .hp-chapter .hp-reader-token{min-width:0;min-height:0}
 .hp-chapter .hp-reader{margin-inline:0}
 .hp-reader-scene{margin:1.4rem 0 .4rem;border-top:1px solid var(--border-subtle);padding-top:.8rem}.hp-reader-scene h3{margin:0;font-size:1.02rem;font-weight:650}.hp-reader-scene p{margin:.1rem 0 0;color:var(--text-secondary);font-size:.93rem}
+/* Reading as a page: a comfortable measure and line height. Dialogue lines: who speaks in a coloured label beside the
+   line (jade for the first voice, cinnabar for the second), each line compact, its tools small and inline. */
+.hp-reader{max-width:42rem}
+.hp-reader-paragraph{padding:.7rem 0;border-bottom:1px solid var(--border-subtle)}
+.hp-reader-zh{line-height:1.8;font-size:1.45rem}
+.hp-reader-paragraph[data-voice]{display:grid;grid-template-columns:minmax(0,1fr);gap:0 .9rem;padding-left:.75rem;border-left:3px solid var(--brand-jade);border-bottom:0;margin-bottom:.35rem;border-radius:0 10px 10px 0;background:var(--bg-surface)}
+.hp-reader-paragraph[data-voice="1"]{border-left-color:var(--accent-seal);background:color-mix(in srgb,var(--accent-seal-soft) 45%,var(--bg-surface))}
+.hp-reader-paragraph[data-voice] > *{grid-column:1}
+.hp-reader-speaker{border-radius:6px;font-size:.85rem;margin-bottom:.1rem}
+.hp-reader-actions{display:flex !important;flex-wrap:wrap;align-items:center;gap:.25rem .5rem;margin-top:.25rem;font-size:.8rem}
+.hp-reader-actions button{min-height:34px;padding:.15rem .5rem;border-radius:8px;color:var(--text-secondary);border:1px solid var(--border-subtle);background:var(--bg-surface)}
+.hp-chapter .hp-reader-actions button{min-height:34px;min-width:0}
+.hp-reader-actions button:hover{color:var(--brand-jade);border-color:var(--border-strong)}
+@media(min-width:40rem){
+  .hp-reader-paragraph[data-voice]{grid-template-columns:6.5rem minmax(0,1fr)}
+  .hp-reader-paragraph[data-voice] > *{grid-column:2}
+  .hp-reader-paragraph[data-voice]{grid-template-columns:9rem minmax(0,1fr);grid-auto-flow:row dense}
+  .hp-reader-paragraph[data-voice] > .hp-reader-speaker{grid-column:1;grid-row:1;align-self:start;justify-self:start;margin-top:.45rem}
+  .hp-reader-paragraph[data-voice] > .hp-reader-actions{grid-column:1;grid-row:2 / span 3;align-self:start;flex-direction:column;align-items:flex-start;margin-top:.1rem}
+}
+.hp-reader-scene{margin:1.2rem 0 .5rem;border-top:0;padding-top:0}
+.hp-reader-scene h3{font-size:1.05rem;font-weight:700}
+.hp-reader-w{white-space:nowrap}
+.hp-reader-actions button,.hp-reader-actions a{white-space:nowrap}
