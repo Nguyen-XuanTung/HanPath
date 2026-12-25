@@ -147,7 +147,7 @@ SENSES = {
                "register": "neutral", "collocations": ["切成", "变成", "翻译成"], "commonPhrases": [], "examples": []},
     "v-91": {"senseId": "v-91-s4", "pos": "动", "viMeaning": "bảo, bắt (ai làm gì: 叫他来)",
              "usageContext": "叫 + người + việc, như 让 nhưng khẩu ngữ hơn: 妈妈叫我早点儿回家 (mẹ bảo tôi về sớm), 老师叫我们写汉字.",
-             "register": "informal", "collocations": ["叫他来", "叫我去"], "commonPhrases": [], "examples": []},
+             "register": "spoken", "collocations": ["叫他来", "叫我去"], "commonPhrases": [], "examples": []},
     # 的 at the end of a clause: 是新的 "(cái) mới", 在哪儿买的 "mua ở đâu (vậy)". Taps in practice lines pick them by
     # the word before 的 (compile_practice.py, particle_sense).
     "v-30": [{"senseId": "v-30-s3", "pos": "助", "viMeaning": "cái…, người… (thay cho danh từ đã rõ: 新的 cái mới, 红的 cái màu đỏ)",
