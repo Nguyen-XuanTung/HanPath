@@ -26,11 +26,11 @@ describe("Thực hành giao tiếp, lộ trình HSK 3.0", () => {
   const turns: Record<number, [number, number]> = { 1: [4, 8], 2: [5, 10], 4: [6, 12], 5: [6, 12], 6: [6, 12] };
   const linesOf = (p: Practice) => p.scenes.flatMap((s) => s.lines.flatMap((x) => [x, ...(x.alt ?? [])]));
 
-  it("covers the lessons of HSK 1-2 and 4 with ids of real 3.0 lessons, and never the book's HSK 3 lessons", () => {
+  it("covers the lessons of HSK 1-2 and 4-5 with ids of real 3.0 lessons, and never the book's HSK 3 lessons", () => {
     const v4 = data("curriculum/v4/index.json") as { lessons: Array<{ id: string } | string> };
     const ids = new Set(v4.lessons.map((l) => (typeof l === "string" ? l : l.id)));
     for (const id of index.lessons) expect(ids.has(id), id).toBe(true);
-    for (const lv of [1, 2, 4]) expect(index.lessons.filter((id) => id.startsWith(`hp3-h${lv}-`)), `HSK ${lv}`).toHaveLength(15);
+    for (const lv of [1, 2, 4, 5]) expect(index.lessons.filter((id) => id.startsWith(`hp3-h${lv}-`)), `HSK ${lv}`).toHaveLength(15);
     expect(index.lessons.some((id) => id.startsWith("nhsk2026-"))).toBe(false);
   });
 
@@ -102,7 +102,7 @@ describe("Thực hành giao tiếp, lộ trình HSK 3.0", () => {
   };
   it("a tapped word shows the meaning of its own line", () => {
     expect(tap("hp3-h1-11", "火车要几个小时？", "要")[1]).toMatch(/^mất/);
-    expect(tap("hp3-h1-12", "下雪了？真好看！", "下")[1]).toBe("rơi");
+    expect(tap("hp3-h1-12", "下雪了？真好看！", "下")[1]).toMatch(/^rơi/);
     expect(tap("hp3-h1-12", "在哪儿买的？", "的")[1]).toMatch(/是……的/);
     expect(tap("hp3-h1-12", "谢谢！是新的。", "的")[1]).toMatch(/^cái/);
     expect(tap("hp3-h1-12", "那个商店还有很多好看的衣服。", "的")[1]).toMatch(/nối định ngữ/);
@@ -142,6 +142,23 @@ describe("Thực hành giao tiếp, lộ trình HSK 3.0", () => {
     expect(tap("hp3-h4-10", "贵是贵一点儿，不过就是多花一百块，我也觉得值得。", "就是")[1]).toMatch(/^dù/);
     expect(tap("hp3-h4-11", "不客气。有什么想法，随便来找我就是了。", "就是")[1]).toMatch(/là được/);
     expect(tap("hp3-h4-02", "好，我相信你下次能达到九十分。", "分")[1]).toMatch(/điểm/);
+    expect(tap("hp3-h4-04", "明天下大雨，我们的旅游计划怎么办？", "下")[1]).toMatch(/^rơi/);
+  });
+  it("HSK 5: taps read potential complements, measures and set phrases in their line", () => {
+    const yong = tap("hp3-h5-04", "还有一个小时呢，用不着这么着急。", "着");
+    expect(yong[0]).toBe("zháo");
+    expect(yong[1]).toMatch(/không cần/);
+    expect(tap("hp3-h5-13", "你觉得这部电影怎么样？", "部")[1]).toMatch(/^bộ/);
+    expect(tap("hp3-h5-13", "订好了，第五排，离舞台很近！", "排")[1]).toMatch(/^hàng/);
+    expect(tap("hp3-h5-10", "不是，现在拍正好。再过十分钟天就黑了。", "过")[1]).toMatch(/trải qua/);
+    expect(tap("hp3-h5-10", "不是，现在拍正好。再过十分钟天就黑了。", "黑")[1]).toMatch(/^tối/);
+    expect(tap("hp3-h5-10", "为什么下完雨才有？", "下")[1]).toMatch(/^rơi/);
+    expect(tap("hp3-h5-11", "听起来不错。那我早上用本子，晚上用软件复习。", "起来")[1]).toMatch(/nghe có vẻ/);
+    expect(tap("hp3-h5-15", "星期六上午有空。主要做什么？", "空")[1]).toMatch(/rảnh/);
+    expect(tap("hp3-h5-15", "填一张表就行，下周开始。", "表")[1]).toMatch(/đơn/);
+    expect(tap("hp3-h5-05", "你为什么不早说？我以为你睡得很熟。", "熟")[1]).toMatch(/^say/);
+    expect(tap("hp3-h5-01", "那好吧，搬家的时候叫我，我来帮你。", "那")[1]).toMatch(/^vậy thì/);
+    expect(tap("hp3-h1-04", "小林，那是谁？", "那")[1]).not.toMatch(/vậy thì/);
   });
 });
 

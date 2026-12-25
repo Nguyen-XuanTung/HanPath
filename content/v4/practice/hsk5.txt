@@ -1,0 +1,636 @@
+# Thực hành giao tiếp HSK 5, lộ trình theo đề cương HSK 3.0 (chưa có giáo trình 新HSK教程5).
+# HanPath tự soạn; chưa có người bản ngữ duyệt. Cú pháp ở đầu scripts/textbook2026/compile_practice.py.
+# Biên dịch: python scripts/textbook2026/compile_practice.py hsk5
+
+=== hp3-h5-01
+scene: Xem phòng gần trường | Bạn đi xem một căn hộ nhỏ gần trường, chủ nhà dẫn đi xem. | người thuê | chủ nhà
+A: 您好，我是来看房子的。这套公寓多大？ | Chào chị, em đến xem nhà. Căn hộ này rộng bao nhiêu ạ? | mở
+B: 面积不大，四十平方米，不过有个阳台。 | Diện tích không lớn, bốn mươi mét vuông, nhưng có ban công.
+A: 卧室朝哪边？我怕太阳太晒。 | Phòng ngủ quay về hướng nào ạ? Em sợ nắng chiếu nhiều quá.
+B: 朝南，冬天阳光充足，夏天开空调就行。 | Hướng nam, mùa đông nhiều nắng, mùa hè bật điều hòa là được.
+A: 押金要交多少？ | Tiền đặt cọc phải nộp bao nhiêu ạ? | hỏi lại
+B: 一个月的房租。你要是今天定下来，我替你把墙重新刷一遍。 | Một tháng tiền nhà. Nếu em quyết hôm nay, chị sơn lại tường cho em.
+A: 那我再考虑一下，明天给您回电话。 | Vậy em suy nghĩ thêm, mai gọi lại cho chị. | kết
+
+scene: Ở ký túc xá hay thuê ngoài | Năm hai, hai bạn bàn có nên chuyển ra ngoài ở không. | bạn muốn chuyển | bạn ở lại
+A: 我打算下学期搬出去住，你觉得怎么样？ | Mình định học kỳ sau chuyển ra ngoài ở, bạn thấy sao? | mở
+B: 宿舍不是挺方便的吗？离教室近，还便宜。 | Ký túc xá chẳng phải khá tiện sao? Gần lớp học, lại rẻ.
+A: 方便是方便，可是四个人一间，晚上太热闹了，我没法儿看书。 | Tiện thì tiện, nhưng bốn người một phòng, buổi tối náo nhiệt quá, mình không đọc sách được.
+B: 自从你开始准备考试，好像一直睡不好。 | Từ khi bạn bắt đầu ôn thi, hình như ngủ không ngon suốt.
+A: 对啊。与其每天在宿舍里着急，不如花点儿钱找个安静的地方。 | Đúng vậy. Thay vì ngày nào cũng sốt ruột trong ký túc xá, chi bằng tốn chút tiền tìm chỗ yên tĩnh.
+B: 可是你一个人住，不会觉得无聊吗？ | Nhưng bạn ở một mình, không thấy buồn chán sao?
+A: 我可以周末回来找你们玩儿。而且我还打算布置一个小书房。 | Cuối tuần mình có thể về tìm các bạn chơi. Hơn nữa mình còn định bày một góc học tập nhỏ.
+B: 房租呢？凭你打工的钱够吗？ | Còn tiền nhà? Chỉ dựa vào tiền làm thêm của bạn có đủ không?
+A: 我算过了，再找个室友一起租，就够了。 | Mình tính rồi, tìm thêm một bạn ở cùng thì đủ.
+B: 那好吧，搬家的时候叫我，我来帮你。 | Thôi được, lúc chuyển nhà gọi mình, mình đến giúp. | kết
+
+guide: grammar | Thay vì… chi bằng…: 与其……，不如…… | Nói về một lựa chọn học tập hay sinh hoạt: gạt đi cách bạn thấy kém hơn và chọn cách tốt hơn, kèm lý do.
+use: 与其……，不如……, 自从, 凭, 替
+step: Nêu hai cách, cách bị gạt đi đặt sau 与其, cách được chọn đặt sau 不如: 与其在宿舍着急，不如去图书馆。
+step: Thêm lý do bắt đầu từ một mốc thời gian: 自从……以后，……。
+step: Nói điều bạn dựa vào: 凭 + năng lực/tiền/kinh nghiệm: 凭我的成绩，可以申请奖学金。
+model: A: 你为什么每天去图书馆？ | Sao ngày nào bạn cũng đến thư viện?
+model: B: 自从换了宿舍，房间里太吵了。 | Từ khi đổi ký túc xá, trong phòng ồn quá.
+model: B: 与其在宿舍浪费时间，不如去图书馆看书。 | Thay vì phí thời gian ở ký túc xá, chi bằng đến thư viện đọc sách.
+why: 与其……不如 là cách so sánh có chủ ý: người nói đã cân nhắc và nghiêng hẳn về vế sau. Nếu chỉ đề nghị nhẹ, dùng 不如 một mình là đủ.
+mistake: 不如在宿舍，与其去图书馆。 | 与其在宿舍，不如去图书馆。 | Thay vì ở ký túc xá, chi bằng đến thư viện. | Vế bị gạt đi luôn đứng sau 与其 ở trước; vế được chọn đứng sau 不如 ở sau.
+
+guide: pair | Hỏi thuê nhà | A là người thuê, B là chủ nhà. A hỏi diện tích, hướng, đồ đạc, tiền cọc, giao thông; B trả lời và nói thêm một ưu điểm. Đổi vai.
+use: 面积, 朝, 阳台, 押金, 步行, 靠近
+step: Hỏi cụ thể từng điều: 面积多大？ / 朝哪边？ / 押金多少？
+step: Hỏi giao thông bằng thời gian: 步行到地铁站要多长时间？
+step: Kết bằng hẹn trả lời: 我考虑一下，明天给您回电话。
+model: @1
+why: 朝 + hướng (朝南, 朝东) là cách nói hướng nhà quen thuộc ở Trung Quốc. Hỏi thời gian đi bộ cụ thể hơn hỏi "có xa không".
+
+=== hp3-h5-02
+scene: Điểm mạnh, điểm yếu | Bạn tập phỏng vấn với chị khóa trên. Chị hỏi câu khó nhất. | chị khóa trên | người tập phỏng vấn
+A: 我来当面试官。请说说你的长处和短处。 | Chị làm người phỏng vấn nhé. Em hãy nói điểm mạnh và điểm yếu của mình. | mở
+B: 我的长处是善于跟人沟通，而且做事很认真。 | Điểm mạnh của em là giỏi giao tiếp với người khác, hơn nữa làm việc rất cẩn thận.
+A: 短处呢？别说“我太认真了”，面试官都听腻了。 | Còn điểm yếu? Đừng nói "em quá cẩn thận", người phỏng vấn nghe chán rồi.
+B: 那我说实话：我不太擅长在很多人面前讲话。 | Vậy em nói thật: em không giỏi nói trước đông người.
+A: 很好。你打算怎么克服？ | Tốt lắm. Em định khắc phục thế nào? | hỏi lại
+B: 我参加了学校的演讲社，每个星期练习一次。 | Em tham gia câu lạc bộ diễn thuyết của trường, mỗi tuần luyện một lần.
+A: 这样回答就很好，既诚实又能展示你在进步。 | Trả lời như vậy rất tốt, vừa thật lòng vừa cho thấy em đang tiến bộ. | kết
+
+scene: Có nên nghỉ việc | Một người bạn làm ở công ty lớn hai năm, đang phân vân nghỉ việc để làm cho một công ty nhỏ. | người phân vân | bạn thân
+A: 我在考虑辞职，去一家刚成立的小公司。 | Mình đang cân nhắc nghỉ việc, sang một công ty nhỏ mới thành lập. | mở
+B: 你现在的工作不是挺稳定的吗？为什么要换？ | Công việc hiện giờ của bạn chẳng phải khá ổn định sao? Sao lại muốn đổi?
+A: 稳定是稳定，可是每天做的事都一样，我觉得没有发挥自己的优势。 | Ổn định thì ổn định, nhưng ngày nào cũng làm việc giống nhau, mình thấy không phát huy được thế mạnh của mình.
+B: 小公司的工资怎么样？ | Lương ở công ty nhỏ thế nào? | hỏi lại
+A: 比现在低一点儿，不过有机会负责一个新项目。 | Thấp hơn bây giờ một chút, nhưng có cơ hội phụ trách một dự án mới.
+B: 假如项目失败了呢？你想过吗？ | Giả sử dự án thất bại thì sao? Bạn nghĩ đến chưa?
+A: 想过。凭我这两年的经验，再找工作应该不难。 | Nghĩ rồi. Dựa vào kinh nghiệm hai năm nay, tìm việc lại chắc không khó.
+B: 那你还犹豫什么？ | Vậy bạn còn do dự gì nữa?
+A: 我父母希望我别冒险。 | Bố mẹ mình mong mình đừng mạo hiểm.
+B: 不管怎样说，这是你自己的选择。年轻的时候接受一点儿挑战，我觉得值得。 | Dù nói thế nào, đây là lựa chọn của bạn. Lúc còn trẻ đón nhận chút thử thách, mình thấy đáng. | kết
+
+guide: grammar | Giả sử… thì…: 假如; dù sao đi nữa: 不管怎样说 | Bàn với bạn một quyết định nghề nghiệp: đặt giả thiết xấu nhất, nói bạn dựa vào gì, rồi chốt ý kiến.
+use: 假如……，（就）……, 凭, 不管怎样说, 犹豫
+step: Đặt giả thiết: 假如 + tình huống，（就）+ kết quả: 假如没通过试用期，我就再找。
+step: Nói chỗ dựa: 凭 + kinh nghiệm/năng lực: 凭我的学历，找工作不难。
+step: Chốt ý kiến dù còn tranh cãi: 不管怎样说，……。
+model: A: 假如这次面试没通过，你怎么办？ | Giả sử lần phỏng vấn này không qua, bạn làm sao?
+model: B: 凭我的实习经验，还可以投别的公司。 | Dựa vào kinh nghiệm thực tập, mình còn có thể nộp công ty khác.
+model: A: 你一点儿也不担心吗？ | Bạn không lo chút nào à?
+model: B: 担心也没用。不管怎样说，我已经尽力了。 | Lo cũng vô ích. Dù sao đi nữa, mình đã cố hết sức rồi.
+why: 假如 trang trọng hơn 如果 một chút, hay dùng khi bàn khả năng xấu. 凭 nói chỗ dựa cụ thể; nếu thiếu, lời khẳng định nghe như khoe suông.
+mistake: 凭着我有经验，所以找工作不难。 | 凭我的经验，找工作不难。 | Dựa vào kinh nghiệm của tôi, tìm việc không khó. | Sau 凭 là một danh từ hoặc cụm danh từ, không phải một câu; vế sau không cần 所以.
+
+guide: qa | Hỏi về một nghề | Hỏi một người đã đi làm (hoặc một bạn đóng vai): công việc hằng ngày, điều thích nhất, khó khăn lớn nhất, cần những điều kiện gì. Rồi nói nghề đó có hợp với bạn không.
+use: 擅长, 具备, 资格, 挑战, 平衡, 忙碌
+step: Hỏi việc hằng ngày: 你每天主要做什么？
+step: Hỏi điều kiện: 做这个工作需要具备什么条件？
+step: Hỏi khó khăn: 最大的挑战是什么？ / 工作和生活怎么平衡？
+model: @1
+why: Câu hỏi 需要具备什么条件 lịch sự và trang trọng hơn 要会什么. Hỏi về khó khăn giúp bạn có câu trả lời thật hơn là hỏi "có thích không".
+
+=== hp3-h5-03
+scene: Sau trận chung kết | Đội bóng rổ của trường vừa đá xong trận chung kết. Hai bạn bàn về trận đấu. | bạn A | bạn B
+A: 你看决赛了吗？最后比分是多少？ | Bạn xem trận chung kết chưa? Tỷ số cuối cùng là bao nhiêu? | mở
+B: 七十八比八十，我们只输了两分。 | Bảy mươi tám - tám mươi, đội mình chỉ thua hai điểm.
+A: 太可惜了！对手是去年的冠军吧？ | Tiếc quá! Đối thủ là đội vô địch năm ngoái phải không?
+B: 对，他们实力很强，可是我们配合得特别好。 | Đúng, họ thực lực rất mạnh, nhưng đội mình phối hợp cực kỳ tốt.
+A: 能跟冠军打成这样，可见我们进步很大。 | Đánh được với đội vô địch như vậy, đủ thấy đội mình tiến bộ rất nhiều.
+B: 是啊，哪怕输了，大家也很高兴。 | Đúng vậy, dù thua nhưng mọi người vẫn rất vui. | hỏi lại
+A: 明年再来，我们一定能赢！ | Năm sau đánh lại, đội mình nhất định thắng! | kết
+
+scene: Kết quả khảo sát giấc ngủ | Nhóm bạn khảo sát giấc ngủ của sinh viên. Bạn trình bày kết quả với cô giáo. | sinh viên | cô giáo
+A: 老师，我们的调查做完了。 | Thưa cô, khảo sát của nhóm em làm xong rồi ạ. | mở
+B: 好，说说结果吧。调查对象是哪些人？ | Được, nói kết quả xem. Đối tượng khảo sát là những ai?
+A: 一共两百个学生，由一、二年级的学生组成。 | Tổng cộng hai trăm sinh viên, gồm sinh viên năm nhất và năm hai.
+B: 他们平均每天睡几个小时？ | Trung bình mỗi ngày họ ngủ mấy tiếng? | hỏi lại
+A: 不到六个小时。百分之七十的人睡觉前玩一个小时以上的手机。 | Chưa đến sáu tiếng. Bảy mươi phần trăm số người trước khi ngủ chơi điện thoại hơn một tiếng.
+B: 这个数字挺吓人的。你们发现了什么问题？ | Con số này khá đáng sợ. Các em phát hiện vấn đề gì?
+A: 睡得少的学生上课时似乎更容易累，成绩也比较低。 | Sinh viên ngủ ít hình như trong giờ học dễ mệt hơn, điểm cũng thấp hơn.
+B: 这只能说明两者有关系，不一定是原因。 | Điều này chỉ cho thấy hai cái có liên quan, chưa chắc là nguyên nhân.
+A: 您说得对，我们在报告里会写清楚。 | Cô nói đúng, trong báo cáo nhóm em sẽ viết rõ.
+B: 很好。最后再给大家提几条建议，报告就完整了。 | Tốt lắm. Cuối cùng đưa thêm vài đề xuất cho mọi người, báo cáo sẽ hoàn chỉnh. | kết
+
+guide: grammar | Rút ra kết luận: 可见, 因而; nói thận trọng: 似乎 | Trình bày một con số từ khảo sát của bạn, rút ra một kết luận, và nói rõ chỗ nào còn chưa chắc.
+use: 由……组成, 可见, 因而, 似乎, 哪怕……也
+step: Nói đối tượng: 调查对象由……组成。
+step: Nêu số liệu rồi kết luận: ……，可见……。 Kết quả kéo theo: ……，因而……。
+step: Chỗ chưa chắc nói nhẹ đi: 似乎……。 / 不一定……。
+model: A: 我们调查了一百个上班族。 | Chúng tôi khảo sát một trăm người đi làm.
+model: A: 百分之八十的人每天加班，可见工作压力很大。 | Tám mươi phần trăm số người ngày nào cũng tăng ca, đủ thấy áp lực công việc rất lớn.
+model: B: 加班多的人身体都不好吗？ | Người tăng ca nhiều đều không khỏe à?
+model: A: 似乎是这样，不过还需要更多的数据。 | Hình như là vậy, nhưng còn cần thêm số liệu.
+why: 可见 nối số liệu với kết luận người nói rút ra; 因而 nối nguyên nhân với kết quả, mang sắc thái viết. Dùng 似乎 khi dữ liệu chưa đủ chắc, để người nghe không hiểu nhầm là đã chứng minh.
+mistake: 可见百分之八十的人加班。 | 百分之八十的人加班，可见压力很大。 | Tám mươi phần trăm người tăng ca, đủ thấy áp lực rất lớn. | 可见 đứng sau sự thật làm căn cứ, dẫn ra kết luận; không đặt trước chính số liệu.
+
+guide: picture | Tả một biểu đồ | Vẽ hoặc tưởng tượng một biểu đồ đơn giản (ví dụ: giờ ngủ, thời gian dùng điện thoại, môn thể thao yêu thích của lớp) và nói 4-5 câu về nó.
+use: 百分之, 平均, 比例, 超过, 可见, 似乎
+step: Nói biểu đồ về gì: 这张图是关于……的。
+step: Nói số lớn nhất, nhỏ nhất: ……最多，占百分之……；……最少。
+step: Kết luận: 可见……。 Nếu chưa chắc: 似乎……。
+model: A: 这张图是关于我们班同学最喜欢的运动的。 | Biểu đồ này là về môn thể thao bạn lớp tôi thích nhất.
+model: A: 喜欢跑步的人最多，占百分之四十；喜欢游泳的最少。 | Người thích chạy bộ nhiều nhất, chiếm bốn mươi phần trăm; người thích bơi ít nhất.
+model: A: 可见大家更喜欢简单、不用花钱的运动。 | Đủ thấy mọi người thích các môn đơn giản, không tốn tiền hơn.
+why: Biểu đồ là dạng bài nói hay gặp ở trình độ này. Đi từ tổng quan, đến con số nổi bật, rồi đến kết luận thì bài nói rõ ràng.
+
+=== hp3-h5-04
+scene: Taxi chạy nhanh | Bạn đi taxi ra ga, tài xế lái nhanh quá. | hành khách | tài xế
+A: 师傅，麻烦您开慢一点儿，我有点儿害怕。 | Bác tài ơi, phiền bác lái chậm một chút, cháu hơi sợ. | mở
+B: 你不是说要赶火车吗？ | Chẳng phải cháu nói phải đuổi kịp tàu sao?
+A: 还有一个小时呢，用不着这么着急。 | Còn một tiếng nữa, không cần vội thế đâu.
+B: 好，好。你系好安全带了吗？ | Được, được. Cháu thắt dây an toàn chưa? | hỏi lại || Hǎo, hǎo. Nǐ jì hǎo ānquándài le ma?
+A: 系好了。前面那个弯好像很急。 | Thắt rồi ạ. Khúc cua phía trước hình như gấp lắm. || Jì hǎo le. Qiánmiàn nàge wān hǎoxiàng hěn jí.
+B: 放心，我开了二十年车，从来没出过事故。 | Yên tâm, bác lái xe hai mươi năm, chưa từng xảy ra tai nạn.
+A: 那就好。平安到达最重要。 | Vậy thì tốt. Đến nơi bình an là quan trọng nhất. | kết
+
+scene: Hủy chuyến công tác | Công ty định cử nhóm sang nước ngoài gặp khách hàng nhưng lại đổi sang họp trực tuyến. Hai đồng nghiệp nói chuyện. | đồng nghiệp A | đồng nghiệp B
+A: 听说下周的出差取消了？ | Nghe nói chuyến công tác tuần sau bị hủy rồi à? | mở
+B: 对，经理昨天说取消就取消了。 | Đúng, hôm qua giám đốc nói hủy là hủy luôn.
+A: 为什么？机票都订好了。 | Sao vậy? Vé máy bay đặt xong cả rồi.
+B: 之所以取消，是因为客户那边临时改了时间。 | Sở dĩ hủy là vì phía khách hàng đột ngột đổi thời gian.
+A: 那行程改到什么时候？ | Vậy lịch trình dời đến khi nào? | hỏi lại
+B: 还没定。所以经理决定先在网上开会。 | Còn chưa định. Nên giám đốc quyết định họp trực tuyến trước.
+A: 两边的时差很大，开会的时间不好安排吧？ | Hai bên lệch múi giờ nhiều, giờ họp khó sắp xếp nhỉ?
+B: 我们早上八点，他们晚上九点，还可以。 | Bên mình tám giờ sáng, bên họ chín giờ tối, cũng tạm được.
+A: 从成本来看，在网上开会确实省了不少钱。 | Xét về chi phí, họp trực tuyến đúng là tiết kiệm được kha khá tiền.
+B: 是啊，往返的机票加上酒店，至少能省两万块。 | Đúng vậy, vé máy bay khứ hồi cộng khách sạn, ít nhất tiết kiệm được hai vạn tệ. | kết
+
+guide: grammar | Giải thích một quyết định: 之所以……，是因为……; 从……来看 | Giải thích vì sao nhóm, lớp hay công ty bạn đã đổi một kế hoạch: nêu kết quả trước, rồi lý do, rồi đánh giá từ một góc nhìn.
+use: 之所以……，是因为……, 从……来看, 用不着, 说A就A
+step: Nêu việc đã xảy ra trước, lý do sau: 之所以 + kết quả，是因为 + lý do.
+step: Đánh giá từ một góc: 从 + 成本/时间/安全 + 来看，……。
+step: Nói việc không cần nữa: 用不着 + động từ: 用不着出差了。
+model: A: 我们之所以改坐火车，是因为飞机常常晚点。 | Chúng tôi sở dĩ đổi sang đi tàu là vì máy bay hay trễ giờ.
+model: B: 火车不是更慢吗？ | Tàu chẳng phải chậm hơn sao?
+model: A: 从总时间来看，差不多，而且用不着提前两个小时去机场。 | Xét về tổng thời gian thì gần như nhau, hơn nữa không cần ra sân bay sớm hai tiếng.
+why: 之所以……是因为 đảo thứ tự thông thường (lý do trước, kết quả sau) để nhấn vào lý do; người nghe đã biết kết quả và đang chờ lời giải thích.
+mistake: 之所以飞机晚点，是因为我们改坐火车。 | 我们之所以改坐火车，是因为飞机晚点。 | Chúng tôi sở dĩ đổi sang đi tàu là vì máy bay trễ. | Sau 之所以 là kết quả (việc đã làm), sau 是因为 là lý do; đảo lại thì sai nghĩa.
+
+guide: retell | Kể lại một chuyến đi không suôn sẻ | Kể 5-6 câu về một chuyến đi có sự cố: kế hoạch ban đầu, chuyện xảy ra, bạn phản ứng thế nào, kết quả, bài học.
+use: 行程, 到达, 等待, 急忙, 刚好, 立刻
+step: Nói kế hoạch: 我们的行程是……。
+step: Kể sự cố và phản ứng: 没想到……，我们立刻/急忙……。
+step: Kết và bài học: 最后……。以后我一定……。
+model: @2
+why: 立刻 và 急忙 đều nói nhanh, nhưng 急忙 có thêm vẻ vội vàng, lo lắng. Một câu chuyện có sự cố cần nói rõ phản ứng của bạn, không chỉ kể sự việc.
+
+=== hp3-h5-05
+scene: Bà ngoại trách | Bà ngoại gọi điện, trách bạn lâu rồi không về thăm. | bà ngoại | cháu
+A: 喂，宝贝，你是不是把姥姥忘了？好久不来看我。 | Alô, cháu yêu, có phải cháu quên bà rồi không? Lâu lắm không đến thăm bà. | mở
+B: 姥姥，对不起，最近考试太多了。 | Bà ơi, cháu xin lỗi, dạo này thi nhiều quá.
+A: 再忙也得吃饭吧？周末来家里吃顿饭。 | Bận mấy cũng phải ăn cơm chứ? Cuối tuần đến nhà ăn bữa cơm. || Zài máng yě děi chī fàn ba? Zhōumò lái jiā li chī dùn fàn.
+B: 好，我周六上午去。您身体怎么样？ | Vâng, sáng thứ bảy cháu đến. Sức khỏe bà thế nào ạ? | hỏi lại
+A: 腰有点儿疼，不要紧。就是想你了。 | Lưng hơi đau, không sao. Chỉ là nhớ cháu thôi.
+B: 我也想您。我给您带您爱吃的点心。 | Cháu cũng nhớ bà. Cháu mang bánh bà thích cho bà.
+A: 什么都不用带，你人来就好。 | Không cần mang gì cả, cháu đến là được. | kết
+
+scene: Bạn cùng phòng phàn nàn | Bạn cùng phòng nói thẳng là bạn về khuya làm ồn. Bạn hơi khó chịu nhưng cố bình tĩnh. | bạn cùng phòng | người bị phàn nàn
+A: 有件事我想跟你说一下。你最近每天晚上一点才回来。 | Có việc mình muốn nói với bạn. Dạo này tối nào bạn cũng một giờ mới về. | mở
+B: 是啊，我在实验室做实验，没办法。 | Ừ, mình làm thí nghiệm ở phòng thí nghiệm, không còn cách nào.
+A: 我知道你忙，可是你开门、洗澡的声音把我吵醒好几次了。 | Mình biết bạn bận, nhưng tiếng bạn mở cửa, tắm đã làm mình tỉnh giấc mấy lần rồi.
+B: 你为什么不早说？我以为你睡得很熟。 | Sao bạn không nói sớm? Mình tưởng bạn ngủ say lắm.
+A: 我也忍了很久，不想跟你吵架。 | Mình cũng nhịn lâu rồi, không muốn cãi nhau với bạn.
+B: 对不起，我真的没注意到。你希望我怎么做？ | Xin lỗi, mình thật sự không để ý. Bạn muốn mình làm thế nào? | hỏi lại
+A: 回来以后动作轻一点儿，十二点以后别洗澡了，行吗？ | Về rồi thì nhẹ tay một chút, sau mười hai giờ đừng tắm nữa, được không?
+B: 行。毕竟我们会一起住一年，彼此都应该照顾一下。 | Được. Dù sao chúng mình cũng sẽ ở chung một năm, nên quan tâm lẫn nhau.
+A: 谢谢你这么理解。我还担心你会生气。 | Cảm ơn bạn đã hiểu cho. Mình còn lo bạn sẽ giận.
+B: 说清楚比忍着好。以后有什么不满意的，直接告诉我。 | Nói rõ ra tốt hơn là nhịn. Sau này có gì không hài lòng, cứ nói thẳng với mình. | kết
+
+guide: grammar | Đáp lại lời phàn nàn: 毕竟, 彼此, 再……也 | Có người phàn nàn về bạn. Hãy công nhận, xin lỗi, nói lý do mà không đổ lỗi, đề nghị cách làm cùng nhau.
+use: 毕竟, 彼此, 再……也……, 似乎, 不要紧
+step: Công nhận trước: 你说得对。 / 我没注意到，对不起。
+step: Nói lý do bằng 毕竟 (dù sao thì, xét cho cùng): 毕竟我们住在一起……。
+step: Đề nghị cùng làm: 彼此 + 动词: 我们彼此多照顾一下。 Nhấn mức độ: 再忙也……。
+model: A: 你最近好像不太愿意跟我说话。 | Dạo này hình như bạn không muốn nói chuyện với mình.
+model: B: 不是不愿意，是太忙了。不过你说得对，我应该注意。 | Không phải không muốn, mà là bận quá. Nhưng bạn nói đúng, mình nên chú ý.
+model: A: 毕竟我们是好朋友，再忙也可以发个消息啊。 | Dù sao chúng mình cũng là bạn thân, bận mấy cũng có thể nhắn một tin chứ.
+model: B: 好，以后我们彼此多联系。 | Được, sau này chúng mình liên lạc với nhau nhiều hơn.
+why: 毕竟 đưa ra một sự thật cả hai đều chấp nhận, làm lời đề nghị dễ nghe hơn. 彼此 (lẫn nhau) cho thấy bạn không chỉ đòi người kia thay đổi.
+mistake: 我们应该互相彼此照顾。 | 我们彼此应该照顾一下。 | Chúng ta nên quan tâm lẫn nhau. | 彼此 và 互相 cùng nghĩa "lẫn nhau", chỉ dùng một trong hai.
+
+guide: pair | Gọi điện hỏi thăm người lớn tuổi | A là ông bà hoặc họ hàng lớn tuổi, B là cháu. A trách nhẹ vì lâu không liên lạc; B xin lỗi, hỏi thăm sức khỏe, hẹn ngày đến. Đổi vai.
+use: 想念, 看望, 改天, 不要紧, 身体, 陪
+step: Người lớn trách nhẹ: 好久不来看我了。
+step: Cháu xin lỗi và hỏi thăm: 对不起，最近太忙了。您身体怎么样？
+step: Hẹn cụ thể: 我周末去看您，陪您吃饭。
+model: @1
+why: Với người lớn tuổi, dùng 您 và hẹn ngày cụ thể thể hiện sự tôn trọng hơn câu chung chung 改天去看您.
+
+=== hp3-h5-06
+scene: Gửi bưu kiện | Bạn ra bưu điện gửi một hộp quà về Việt Nam. | khách | nhân viên bưu điện
+A: 您好，我想往越南寄一个包裹。 | Chào chị, tôi muốn gửi một bưu kiện về Việt Nam. | mở
+B: 里面是什么东西？ | Bên trong là đồ gì ạ?
+A: 几本书和一套茶具，茶具容易碎。 | Mấy quyển sách và một bộ ấm chén, ấm chén dễ vỡ.
+B: 那我们帮您重新打包一下。先称一下重量，三公斤。 | Vậy chúng tôi đóng gói lại giúp anh. Cân trước đã, ba ký.
+A: 运费多少？大概几天能到？ | Phí vận chuyển bao nhiêu? Khoảng mấy ngày đến nơi? | hỏi lại
+B: 空运两百块，一个星期左右；海运便宜一半，但要一个月。 | Gửi máy bay hai trăm tệ, khoảng một tuần; gửi đường biển rẻ một nửa, nhưng mất một tháng.
+A: 我宁可多花点儿钱，也不想等一个月。就空运吧。 | Tôi thà tốn thêm tiền còn hơn đợi một tháng. Gửi máy bay đi. | kết
+
+scene: Thỏa thuận học gia sư | Một phụ huynh gặp gia sư để bàn học phí và lịch học cho con. | phụ huynh | gia sư
+A: 王老师，我想咨询一下。我儿子数学比较差，想请您每周来两次。 | Thầy Vương, tôi muốn hỏi thầy một chút. Con trai tôi toán khá kém, muốn mời thầy mỗi tuần đến hai buổi. | mở
+B: 可以。每次两个小时，一次三百块，您看行吗？ | Được ạ. Mỗi buổi hai tiếng, một buổi ba trăm tệ, chị thấy được không?
+A: 有点儿贵。听说别的老师一次两百五。 | Hơi đắt. Nghe nói thầy khác một buổi hai trăm rưỡi.
+B: 我教了八年，有经验，而且每次课后会写一份学习记录给您。 | Tôi dạy tám năm rồi, có kinh nghiệm, hơn nữa sau mỗi buổi sẽ viết một bản ghi chép học tập gửi chị.
+A: 写记录是为了什么？ | Viết ghi chép là để làm gì? | hỏi lại
+B: 为的是让您随时知道孩子的进步和问题。 | Là để chị lúc nào cũng biết con tiến bộ thế nào, có vấn đề gì.
+A: 这样挺好。那能不能先试一次课？ | Như vậy rất tốt. Vậy có thể học thử một buổi trước không?
+B: 当然可以，试课不收钱。 | Tất nhiên được, học thử không lấy tiền.
+A: 要是孩子喜欢，我们就签一个学期，按三百块算。 | Nếu cháu thích, chúng tôi ký một học kỳ, tính theo giá ba trăm tệ.
+B: 好，那这个周六下午三点，我们先试一下，确定了再签字。 | Được, vậy ba giờ chiều thứ bảy này, chúng ta học thử trước, quyết định rồi mới ký. | kết
+
+guide: grammar | Thà… chứ không…: 宁可……，也不……; để…: ……，为的是…… | Bàn điều kiện khi mua một dịch vụ (gửi hàng, học thêm, thuê nhà): nói điều bạn chấp nhận hy sinh, điều không chấp nhận, và mục đích của bạn.
+use: 宁可……，也不……, 为的是, 确定, 预约, 手续
+step: Chọn cái giá phải trả để tránh điều tệ hơn: 宁可 + cái giá，也不 + điều không muốn.
+step: Nói mục đích ở vế sau: ……，为的是 + mục đích.
+step: Chốt điều kiện: 那我们就确定……。
+model: A: 你为什么每天早上六点就去健身房？ | Sao ngày nào bạn cũng sáu giờ sáng đã đến phòng gym?
+model: B: 我宁可早起，也不想晚上跟很多人一起排队。 | Mình thà dậy sớm, chứ không muốn buổi tối xếp hàng cùng đông người.
+model: A: 那么早，不累吗？ | Sớm thế, không mệt à?
+model: B: 有点儿累，我这样做为的是下午有时间学习。 | Hơi mệt, mình làm vậy là để buổi chiều có thời gian học.
+why: 宁可……也不 cho thấy người nói đã so sánh và chấp nhận thiệt một chút. 为的是 đặt mục đích ở cuối câu để nhấn mạnh, khác 为了 thường đứng đầu câu.
+mistake: 我宁可早起，也想晚上排队。 | 我宁可早起，也不想晚上排队。 | Tôi thà dậy sớm chứ không muốn buổi tối xếp hàng. | Vế sau của 宁可 là điều không muốn, nên cần 不 hoặc 不要, 不想.
+
+guide: complete | Viết tin nhắn thỏa thuận | Viết một tin nhắn 4-5 câu gửi người cung cấp dịch vụ (gia sư, chủ nhà, cửa hàng): nhắc lại điều kiện đã bàn, hỏi một điểm chưa rõ, hẹn lần tới.
+use: 确定, 按照, 为的是, 签字, 预约, 麻烦
+step: Câu 1: chào và nhắc cuộc nói chuyện: 王老师您好，谢谢您今天跟我谈。
+step: Câu 2-3: nhắc lại điều kiện: 我们确定……；……。
+step: Câu 4-5: hỏi điểm chưa rõ và hẹn: 想问一下……？我们周六见。
+model: A: 王老师您好，谢谢您今天抽时间跟我谈。 | Thầy Vương chào thầy, cảm ơn thầy hôm nay dành thời gian nói chuyện với tôi.
+model: A: 我们确定每周二、周六上课，每次两个小时，三百块。 | Chúng ta thống nhất học thứ ba và thứ bảy hằng tuần, mỗi buổi hai tiếng, ba trăm tệ.
+model: A: 想问一下，课本需要我们自己买吗？周六下午三点见。 | Cho tôi hỏi, sách giáo khoa chúng tôi phải tự mua không ạ? Ba giờ chiều thứ bảy gặp thầy.
+why: Một tin nhắn nhắc lại điều kiện giúp hai bên tránh hiểu lầm về sau. Viết số và giờ cụ thể, mỗi ý một câu.
+
+=== hp3-h5-07
+scene: Mất ví trên phố | Bạn phát hiện ví bị mất, hỏi một người đi đường. | người mất ví | người đi đường
+A: 不好意思，我的钱包丢了，附近有派出所吗？ | Xin lỗi, ví của tôi mất rồi, gần đây có đồn công an không ạ? | mở
+B: 别着急，你最后一次用是在哪儿？ | Đừng vội, lần cuối bạn dùng là ở đâu?
+A: 在前面那家便利店，付完钱就放在口袋里了。 | Ở cửa hàng tiện lợi phía trước, trả tiền xong thì để trong túi.
+B: 你先回店里问问，说不定掉在那儿了。 | Bạn quay lại cửa hàng hỏi trước, biết đâu rơi ở đó.
+A: 要是找不到呢？ | Nếu không tìm thấy thì sao? | hỏi lại
+B: 那就立刻打电话报警，派出所就在过了红绿灯的地方。 | Thì gọi báo công an ngay, đồn công an ở ngay chỗ qua đèn giao thông.
+A: 好，谢谢您，我马上去。 | Vâng, cảm ơn anh, tôi đi ngay. | kết
+
+scene: Tin "nghỉ thi" trong nhóm | Trong nhóm lớp có người gửi tin nói kỳ thi tuần sau bị hủy. Hai bạn bàn có nên tin không. | bạn A | bạn B
+A: 你看到群里的消息了吗？说下周的考试取消了！ | Bạn thấy tin trong nhóm chưa? Nói kỳ thi tuần sau bị hủy rồi! | mở
+B: 看到了，可是谁发的？ | Thấy rồi, nhưng ai gửi?
+A: 不知道，好像是从别的班的群里转过来的。 | Không biết, hình như chuyển từ nhóm lớp khác sang.
+B: 据我所知，学校没有公布过这样的通知。 | Theo mình biết, trường chưa công bố thông báo nào như vậy.
+A: 可是大家都在说，好像是真的。 | Nhưng mọi người đều đang nói, hình như là thật.
+B: 说的人多不代表消息真实。我们先看一下学校的网站。 | Nhiều người nói không có nghĩa là tin đó thật. Mình xem trang web của trường trước đã.
+A: 网站上什么也没有。 | Trên trang web chẳng có gì cả.
+B: 那就直接问老师吧，比在群里猜来猜去好多了。 | Vậy hỏi thẳng thầy đi, tốt hơn nhiều so với đoán tới đoán lui trong nhóm.
+A: 老师立即回复了，说考试不取消！ | Thầy trả lời ngay rồi, nói kỳ thi không hủy! | hỏi lại
+B: 你看，我们没相信是对的。还是好好复习吧。 | Thấy chưa, mình không tin là đúng. Tốt hơn là ôn tập cho tốt đi. | kết
+
+guide: grammar | Theo…: 据; mức độ: ……得不得了 | Bạn nhận được một tin chưa rõ thật giả. Nói nguồn tin, nói cảm xúc của mọi người, rồi đề nghị cách kiểm tra.
+use: 据, 据说, 得不得了, 公布, 真实, 立刻
+step: Nêu nguồn: 据 + nguồn + 说/报道，……: 据新闻报道，……。 Nguồn không rõ: 据说……。
+step: Nói mức độ cảm xúc: 大家紧张得不得了。
+step: Đề nghị kiểm tra: 我们先……，再……。
+model: A: 据说明天要停电，大家着急得不得了。 | Nghe nói mai mất điện, mọi người sốt ruột ghê lắm.
+model: B: 这个消息是从哪儿来的？ | Tin này từ đâu ra vậy?
+model: A: 不清楚，群里有人发的。 | Không rõ, có người gửi trong nhóm.
+model: B: 那我们先看看物业有没有公布通知。 | Vậy mình xem ban quản lý có công bố thông báo không đã.
+why: 据 + nguồn cụ thể (据报道, 据老师说) cho thấy tin có xuất xứ; 据说 chỉ nghĩa "nghe nói", người nói không chịu trách nhiệm về độ thật. Phân biệt hai cách giúp bạn nói về tin tức trung thực hơn.
+mistake: 据我知道，考试取消了。 | 据我所知，考试没有取消。 | Theo tôi biết, kỳ thi không bị hủy. | Cụm cố định là 据我所知, không nói 据我知道.
+
+guide: read | Đọc một tin rồi kiểm tra | Tìm một tin ngắn trên mạng bằng tiếng Trung (hoặc tin bạn bè gửi). Đọc to hai lần, rồi trả lời ba câu: ai đăng, khi nào, có nguồn chính thức không.
+use: 发布, 来源, 报道, 媒体, 真实, 核实
+step: Đọc to một lần để hiểu ý chính, lần hai đọc chậm, dừng ở từ chưa biết.
+step: Trả lời: 谁发布的？什么时候发布的？有没有官方媒体报道？
+step: Kết luận một câu: 这条消息是真的/不一定是真的，因为……。
+model: @2
+why: Đọc to giúp nhớ cách đọc từ mới; ba câu hỏi về nguồn là thói quen đọc tin cần có ở mọi ngôn ngữ.
+
+=== hp3-h5-08
+scene: Đi khám vì dị ứng | Mặt bạn nổi mẩn sau khi ăn hải sản. Bạn đến bệnh viện. | người bệnh | bác sĩ
+A: 大夫，我昨天吃了海鲜，今天脸上长了很多红点。 | Bác sĩ, hôm qua tôi ăn hải sản, hôm nay mặt nổi rất nhiều chấm đỏ. | mở || Dàifu, wǒ zuótiān chī le hǎixiān, jīntiān liǎn shang zhǎng le hěn duō hóng diǎn.
+B: 以前有过这种情况吗？ | Trước đây có từng bị như vậy không?
+A: 没有。我从不过敏，这是第一次。 | Không ạ. Tôi chưa bao giờ dị ứng, đây là lần đầu.
+B: 呼吸有没有困难？ | Thở có khó không? | hỏi lại
+A: 没有，就是很痒。 | Không ạ, chỉ là rất ngứa.
+B: 应该是过敏。我给你开点儿药，这几天别吃海鲜，也别喝酒。 | Chắc là dị ứng. Tôi kê ít thuốc cho anh, mấy ngày này đừng ăn hải sản, cũng đừng uống rượu.
+A: 好的，谢谢大夫。 | Vâng, cảm ơn bác sĩ. | kết
+
+scene: Tóm tắt bài giảng | Bạn nghỉ buổi giảng hôm qua, nhờ bạn tóm tắt lại. | bạn nghỉ học | bạn đi học
+A: 昨天的讲座我没去，主要讲了什么？ | Buổi giảng hôm qua mình không đi, chủ yếu nói về gì? | mở
+B: 讲的是语言和思维的关系。简单地说，就是我们说的话会影响我们怎么想。 | Nói về quan hệ giữa ngôn ngữ và tư duy. Nói đơn giản là lời chúng ta nói ảnh hưởng đến cách chúng ta nghĩ.
+A: 有例子吗？ | Có ví dụ không? | hỏi lại
+B: 有。老师说，有的语言没有“左右”，只有“东南西北”，说这种语言的人方向感特别好。 | Có. Thầy nói có ngôn ngữ không có "trái phải", chỉ có "đông tây nam bắc", người nói ngôn ngữ đó định hướng cực kỳ giỏi.
+A: 真有意思！那学外语有什么用？ | Thú vị thật! Vậy học ngoại ngữ có tác dụng gì?
+B: 老师用了一个比喻：学一门外语，就像给自己多开了一扇窗户。 | Thầy dùng một phép so sánh: học một ngoại ngữ giống như mở thêm cho mình một cánh cửa sổ.
+A: 可是我学中文的时候，常常觉得越学越乱。 | Nhưng lúc mình học tiếng Trung, thường thấy càng học càng rối.
+B: 老师也说了，刚开始会这样，坚持下去，不但不会乱，反而会想得更清楚。 | Thầy cũng nói, lúc đầu sẽ như vậy, kiên trì tiếp, không những không rối mà ngược lại còn nghĩ rõ ràng hơn.
+A: 听你这么一说，我好像也去听了讲座似的。 | Nghe bạn nói vậy, mình cứ như là cũng đi nghe buổi giảng.
+B: 那你请我喝杯咖啡吧，就算是讲座费了。 | Vậy bạn mời mình một cốc cà phê nhé, coi như phí nghe giảng. | kết
+
+guide: grammar | Không những không… mà ngược lại…: 不但不……，反而……; như thể: ……似的 | Tóm tắt một bài giảng, một bài báo hay một video cho bạn chưa xem: ý chính, một ví dụ, một kết luận bất ngờ.
+use: 不但不……，反而……, 似的, 可见, 简单地说, 比喻
+step: Nêu ý chính bằng một câu: 简单地说，……。
+step: Đưa ví dụ: 比如……。 Nói kết quả trái với dự đoán: 不但不……，反而……。
+step: Kết bằng so sánh: 就像……一样 / ……似的。
+model: A: 这本书主要讲什么？ | Cuốn sách này chủ yếu nói về gì?
+model: B: 简单地说，就是休息也是工作的一部分。 | Nói đơn giản, nghỉ ngơi cũng là một phần của công việc.
+model: B: 作者发现，每天午睡的人不但不会浪费时间，反而工作效率更高。 | Tác giả phát hiện người ngủ trưa mỗi ngày không những không phí thời gian, mà ngược lại làm việc hiệu quả hơn.
+model: A: 听起来像是给懒人写的似的。 | Nghe cứ như là viết cho người lười vậy.
+why: 不但不……反而 nhấn vào kết quả ngược với điều người nghe chờ đợi, rất hợp khi tóm tắt một phát hiện bất ngờ. Một bản tóm tắt tốt chỉ cần ý chính, một ví dụ và một kết luận.
+mistake: 他不但不生气，而且很高兴。 | 他不但不生气，反而很高兴。 | Anh ấy không những không giận, mà ngược lại còn rất vui. | Sau 不但不 thì vế sau dùng 反而 (ngược lại), không dùng 而且 (hơn nữa).
+
+guide: retell | Kể lại một lần đi khám | Kể 5-6 câu: bị làm sao, từ khi nào, bác sĩ hỏi gì, kết luận là gì, phải kiêng gì, bây giờ thế nào.
+use: 过敏, 着凉, 挂号, 开药, 好转, 恢复
+step: Mở bằng triệu chứng và thời gian: 上个月我……，……了三天。
+step: Kể ở bệnh viện: 先挂号，大夫问我……，说是……。
+step: Kết: 吃了药以后慢慢好转，现在已经恢复了。
+model: @1
+why: 着凉 (bị nhiễm lạnh) và 过敏 (dị ứng) là hai lý do đi khám rất hay gặp. Kể theo thời gian từ lúc bị đến lúc khỏi giúp câu chuyện mạch lạc.
+
+=== hp3-h5-09
+scene: Gọi món lẩu | Hai bạn vào quán lẩu, bàn nên gọi gì. | bạn A | bạn B
+A: 这家火锅店很有名，你能吃辣吗？ | Quán lẩu này nổi tiếng lắm, bạn ăn cay được không? | mở
+B: 一点点可以，太辣的不行。 | Một chút thì được, cay quá thì không.
+A: 那我们点个鸳鸯锅，一半辣一半不辣。 | Vậy mình gọi nồi uyên ương, một nửa cay một nửa không cay. || Nà wǒmen diǎn ge yuānyāng guō, yíbàn là yíbàn bú là.
+B: 好主意。我想吃豆腐和海鲜。 | Ý hay. Mình muốn ăn đậu phụ và hải sản.
+A: 再来点儿牛肉吧，这儿的牛肉特别新鲜。 | Gọi thêm ít thịt bò nhé, thịt bò ở đây cực kỳ tươi.
+B: 够了够了，点多了吃不完，浪费。 | Đủ rồi đủ rồi, gọi nhiều ăn không hết, lãng phí. | hỏi lại
+A: 行，吃完不够再点。 | Được, ăn xong không đủ thì gọi thêm. | kết
+
+scene: Tự nấu hay ăn ngoài | Hai bạn cùng thuê nhà bàn có nên tự nấu ăn để tiết kiệm. | bạn A | bạn B
+A: 我们每天点外卖，一个月吃饭就花了两千多。 | Ngày nào mình cũng gọi đồ ăn ngoài, một tháng tiền ăn đã tốn hơn hai nghìn. | mở
+B: 这么多？那我们自己做饭吧。 | Nhiều thế? Vậy mình tự nấu cơm đi.
+A: 自己做是省钱，可是买菜、洗碗都要花时间。 | Tự nấu thì tiết kiệm, nhưng mua đồ ăn, rửa bát đều tốn thời gian.
+B: 时间可以安排。而且外卖又油又咸，热量高，没什么营养。 | Thời gian có thể sắp xếp. Hơn nữa đồ ăn ngoài vừa nhiều dầu vừa mặn, nhiều calo, chẳng có mấy dinh dưỡng.
+A: 我想来想去，还是觉得外卖方便。 | Mình nghĩ tới nghĩ lui, vẫn thấy đồ ăn ngoài tiện.
+B: 一旦习惯了外卖，就很难改了。我们先试一个星期，怎么样？ | Một khi quen ăn ngoài rồi thì rất khó bỏ. Mình thử một tuần trước, được không?
+A: 谁做饭？我只会煮面条儿。 | Ai nấu? Mình chỉ biết nấu mì. | hỏi lại
+B: 我来做，你负责洗碗和买菜。 | Mình nấu, bạn phụ trách rửa bát và đi chợ.
+A: 那周末呢？周末也做吗？ | Thế cuối tuần thì sao? Cuối tuần cũng nấu à?
+B: 周末我们出去吃顿好的，什么省钱不省钱的，偶尔放松一下。 | Cuối tuần mình ra ngoài ăn bữa ngon, tiết kiệm hay không cũng mặc, thỉnh thoảng thư giãn chút. | kết
+
+guide: grammar | Một khi… thì…: 一旦……，就……; nghĩ tới nghĩ lui: A来A去 | Nói về một thói quen ăn uống hay tiêu dùng của bạn: nó bắt đầu thế nào, bạn đã cân nhắc ra sao, và một khi đã quen thì có hậu quả gì.
+use: 一旦……，就……, A来A去, 营养, 热量, 饮食
+step: Nói hậu quả khi điều gì đã xảy ra: 一旦 + điều kiện，就 + kết quả: 一旦习惯了，就很难改。
+step: Nói việc cân nhắc nhiều lần: 想来想去 / 看来看去 / 选来选去，还是……。
+step: Kết bằng quyết định: 所以我决定……。
+model: A: 你怎么又买奶茶了？ | Sao bạn lại mua trà sữa nữa?
+model: B: 我想来想去，还是忍不住。 | Mình nghĩ tới nghĩ lui, vẫn không nhịn được.
+model: A: 奶茶热量很高，一旦每天喝，就很难停下来。 | Trà sữa nhiều calo lắm, một khi ngày nào cũng uống thì rất khó dừng lại.
+model: B: 你说得对，从下周开始我一个星期只喝一次。 | Bạn nói đúng, từ tuần sau mình mỗi tuần chỉ uống một lần.
+why: 一旦 nói về một bước ngoặt: chỉ cần điều kiện xảy ra một lần là kết quả theo sau. A来A去 (想来想去) cho thấy đã cân nhắc lâu, thường đi với 还是 ở vế sau.
+mistake: 一旦习惯了外卖，很难改了。 | 一旦习惯了外卖，就很难改了。 | Một khi đã quen ăn ngoài thì rất khó bỏ. | Vế sau của 一旦 thường có 就 nối vào kết quả; bỏ 就 câu nghe cụt.
+
+guide: qa | Hỏi về thói quen ăn uống | Hỏi hai người bạn: thường ăn ở đâu, mỗi tháng tiền ăn bao nhiêu, có tự nấu không, món ăn quê nhà nào nhớ nhất. Rồi so sánh hai người.
+use: 饮食, 口味, 外卖, 营养, 当地, 特产
+step: Hỏi thói quen: 你一般在哪儿吃饭？自己做饭吗？
+step: Hỏi chi tiêu và khẩu vị: 一个月吃饭花多少钱？你口味重还是淡？
+step: Hỏi món quê: 你老家有什么特产？
+model: @2
+why: 口味重/淡 (ăn đậm/nhạt) là cách nói tự nhiên về khẩu vị. Hỏi về đặc sản quê nhà là cách mở chuyện rất dễ với người Trung Quốc.
+
+=== hp3-h5-10
+scene: Chụp ảnh bên hồ | Chiều tối, hai bạn đi dạo bên hồ, muốn chụp ảnh. | bạn A | bạn B
+A: 你看，傍晚的天空格外漂亮！ | Bạn xem, bầu trời lúc chiều tối đẹp lạ thường! | mở
+B: 太美了，我们在湖边合个影吧。 | Đẹp quá, mình chụp chung một tấm bên hồ đi.
+A: 好。你站在那块石头上，背后正好是太阳。 | Được. Bạn đứng lên tảng đá kia, phía sau đúng là mặt trời.
+B: 光线是不是太暗了？ | Ánh sáng có tối quá không? | hỏi lại
+A: 不是，现在拍正好。再过十分钟天就黑了。 | Không đâu, bây giờ chụp là vừa. Mười phút nữa là trời tối rồi.
+B: 拍好了吗？给我看看。 | Chụp xong chưa? Cho mình xem.
+A: 拍得不错！回去我放进相册里。 | Chụp đẹp lắm! Về mình cho vào album. | kết
+
+scene: Vì sao có cầu vồng | Sau cơn mưa, em hỏi anh vì sao trên trời có cầu vồng. | em | anh
+A: 哥哥，快看！天上有一道彩虹！ | Anh ơi, nhìn nhanh! Trên trời có một dải cầu vồng! | mở
+B: 真的！刚下完雨，太阳一出来，就容易有彩虹。 | Thật kìa! Vừa mưa xong, mặt trời vừa ló ra là dễ có cầu vồng.
+A: 为什么下完雨才有？ | Sao mưa xong mới có? | hỏi lại
+B: 雨后空气里有很多小水珠，太阳光照进去，就分成了好几种颜色。 | Sau mưa trong không khí có rất nhiều giọt nước nhỏ, ánh nắng chiếu vào thì tách ra thành mấy màu.
+A: 阳光不是白色的吗？ | Ánh nắng chẳng phải màu trắng sao?
+B: 看起来是白色的，其实是由很多颜色组成的。 | Trông thì màu trắng, thật ra là do nhiều màu hợp thành.
+A: 太神秘了！我们能自己做一个吗？ | Thần kỳ quá! Mình tự làm một cái được không?
+B: 可以。背对着太阳，往空中喷一些水，就能看到。 | Được. Quay lưng về phía mặt trời, phun ít nước lên không trung, là thấy.
+A: 那我们明天在院子里试验一下！ | Vậy mai mình thử ở trong sân nhé!
+B: 好啊。记住，多观察，很多现象都有自己的规律。 | Được. Nhớ nhé, quan sát nhiều vào, nhiều hiện tượng đều có quy luật riêng. | kết
+
+guide: grammar | Giải thích hiện tượng: 一……就……, 由……组成, 似乎 | Chọn một hiện tượng bạn thấy hằng ngày (sương mù, cầu vồng, quần áo khô nhanh khi có gió) và giải thích bằng 3-4 câu: thấy gì, khi nào, vì sao.
+use: 现象, 观察, 一……就……, 由……组成, 似乎, 规律
+step: Nói hiện tượng và điều kiện: 每次……，一……就……。
+step: Giải thích bằng cấu tạo hoặc nguyên nhân: ……是由……组成的。 / 因为……，所以……。
+step: Chỗ chưa chắc thì nói 似乎: 似乎和……有关系。
+model: A: 为什么刮风的时候衣服干得快？ | Sao lúc có gió quần áo khô nhanh? || Wèi shénme guā fēng de shíhou yīfu gān de kuài?
+model: B: 我观察过，风一吹，衣服上的水就跑得更快。 | Mình quan sát rồi, gió vừa thổi thì nước trên quần áo bay đi nhanh hơn.
+model: A: 那天气热也有关系吗？ | Vậy trời nóng cũng có liên quan à?
+model: B: 似乎有关系，温度越高，干得越快。 | Hình như có liên quan, nhiệt độ càng cao, khô càng nhanh. || Sìhū yǒu guānxi, wēndù yuè gāo, gān de yuè kuài.
+why: 一……就…… cho thấy hai việc xảy ra liền nhau, rất hợp để mô tả quy luật tự nhiên. Khi giải thích khoa học bằng tiếng nước ngoài, câu ngắn và đúng quan hệ nhân quả quan trọng hơn từ khó.
+mistake: 阳光是很多颜色组成的。 | 阳光是由很多颜色组成的。 | Ánh nắng là do nhiều màu hợp thành. | 组成 cần 由 đứng trước thành phần: 由 + thành phần + 组成.
+
+guide: picture | Tả một bức ảnh phong cảnh | Chọn một bức ảnh phong cảnh bạn đã chụp. Tả 4-5 câu: chụp ở đâu, lúc nào, có gì trong ảnh, ánh sáng và màu sắc, cảm giác của bạn.
+use: 傍晚, 天空, 光线, 格外, 合影, 享受
+step: Nói nơi và lúc chụp: 这张照片是……的时候在……拍的。
+step: Tả từ xa đến gần: 远处是……，近处有……。
+step: Nói cảm giác: 那天我格外……。 / 我很享受……。
+model: @1
+why: Tả ảnh theo thứ tự xa - gần hoặc trên - dưới giúp người nghe hình dung. 格外 (đặc biệt, khác thường) thường dùng để khen cảnh đẹp hơn mọi ngày.
+
+=== hp3-h5-11
+scene: Sửa máy tính | Máy tính của bạn không sạc được, bạn mang ra tiệm sửa. | khách | thợ sửa
+A: 师傅，我的电脑充不进电了。 | Anh thợ ơi, máy tính của tôi không sạc vào được. | mở
+B: 我看看。是电池的毛病，用了几年了？ | Để tôi xem. Là pin bị hỏng, dùng mấy năm rồi?
+A: 快四年了。能修吗？ | Gần bốn năm rồi. Sửa được không? | hỏi lại
+B: 修不了，得换一块新电池。 | Không sửa được, phải thay một viên pin mới. || Xiū bu liǎo, děi huàn yí kuài xīn diànchí.
+A: 更换要多少钱？多长时间？ | Thay mất bao nhiêu tiền? Bao lâu?
+B: 三百块，一个小时就好。 | Ba trăm tệ, một tiếng là xong.
+A: 那麻烦您了，我一个小时以后来拿。 | Vậy phiền anh, một tiếng sau tôi quay lại lấy. | kết
+
+scene: Ứng dụng học hay sách giấy | Hai bạn bàn nên học từ vựng bằng ứng dụng hay bằng sách giấy. | bạn A | bạn B
+A: 你还在用本子记单词？现在大家都用学习软件了。 | Bạn còn dùng vở ghi từ vựng à? Bây giờ mọi người đều dùng phần mềm học rồi. | mở
+B: 软件我也下载过，可是一打开手机，就忍不住看别的。 | Phần mềm mình cũng tải rồi, nhưng vừa mở điện thoại là không nhịn được xem cái khác.
+A: 你可以把通知都关了，便不会被打扰了。 | Bạn có thể tắt hết thông báo, thì sẽ không bị làm phiền.
+B: 关了也没用。与其跟手机斗来斗去，不如用本子，专心一点儿。 | Tắt cũng vô ích. Thay vì giằng co với điện thoại, chi bằng dùng vở, tập trung hơn.
+A: 可是软件能随时复习，还会提醒你哪些词快忘了。 | Nhưng phần mềm có thể ôn bất cứ lúc nào, còn nhắc bạn từ nào sắp quên.
+B: 这一点确实比本子好。你用的是哪个？ | Điểm này đúng là hơn vở. Bạn dùng cái nào? | hỏi lại
+A: 我用的这个有在线测试，以及每个词的例句和录音。 | Cái mình dùng có bài kiểm tra trực tuyến, cùng với câu ví dụ và bản ghi âm của từng từ.
+B: 听起来不错。那我早上用本子，晚上用软件复习。 | Nghe được đấy. Vậy buổi sáng mình dùng vở, buổi tối dùng phần mềm ôn tập.
+A: 两种方法一起用，可能效果最好。 | Hai cách dùng cùng nhau, có khi hiệu quả nhất.
+B: 一个月以后我们比一比，看谁记得多。 | Một tháng sau mình so xem, ai nhớ được nhiều hơn. | kết
+
+guide: grammar | Liệt kê và hệ quả: 以及, 便 | Giới thiệu một công cụ học tập bạn dùng: nó có những chức năng gì (以及), dùng thế nào, và dùng rồi thì được gì (便).
+use: 以及, 便, 随时, 下载, 在线, 专心
+step: Liệt kê chức năng, mục cuối nối bằng 以及: 它有……、……以及……。
+step: Nói cách dùng: 先下载……，然后……。
+step: Nói kết quả bằng 便 (thì, liền; trang trọng hơn 就): 每天用十分钟，便能……。
+model: A: 你用什么软件学中文？ | Bạn dùng phần mềm gì để học tiếng Trung?
+model: B: 我用一个词典软件，有发音、例句以及笔顺。 | Mình dùng một phần mềm từ điển, có phát âm, câu ví dụ cùng với thứ tự nét.
+model: A: 好用吗？ | Dùng có tốt không?
+model: B: 很好用。遇到不认识的字，拍一张照片，便能查到。 | Rất tốt. Gặp chữ không biết, chụp một tấm ảnh là tra được ngay.
+why: 以及 nối mục cuối trong một danh sách, mang sắc thái viết hơn 和. 便 tương đương 就 nhưng trang trọng hơn, hay gặp trong văn bản giới thiệu sản phẩm, hướng dẫn.
+mistake: 以及发音，以及例句，以及笔顺。 | 有发音、例句以及笔顺。 | Có phát âm, câu ví dụ cùng với thứ tự nét. | 以及 chỉ dùng một lần, trước mục cuối; các mục trước ngăn bằng dấu 、.
+
+guide: pair | Báo hỏng đồ điện | A là khách, B là thợ sửa. A tả đồ bị hỏng thế nào, từ bao giờ; B hỏi thêm, nói nguyên nhân, giá và thời gian sửa. Đổi vai.
+use: 毛病, 维修, 更换, 电池, 充电, 修不了
+step: Khách tả lỗi: 我的……不能……了。 / ……一直响。
+step: Thợ nói nguyên nhân: 是……的毛病。 Nói có sửa được không: 能修。 / 修不了，得换……。
+step: Hỏi giá, thời gian rồi hẹn: 多少钱？多长时间？
+model: @1
+why: 修得了/修不了 là bổ ngữ khả năng: 了 ở đây đọc liǎo, không phải le. 毛病 vừa là "lỗi, trục trặc" của máy, vừa là "tật xấu" của người.
+
+=== hp3-h5-12
+scene: Dọn tủ quần áo của bà | Bạn giúp bà dọn tủ quần áo cũ, tìm thấy một chiếc khăn quàng. | cháu | bà
+A: 奶奶，柜子里藏着一条红围巾，是您的吗？ | Bà ơi, trong tủ có giấu một chiếc khăn quàng đỏ, là của bà ạ? | mở
+B: 哎呀，是我年轻时候的，找了好多年都没找到。 | Ôi chao, là của bà hồi trẻ, tìm bao nhiêu năm không thấy.
+A: 颜色还这么亮，一点儿也不旧。 | Màu vẫn còn tươi thế này, chẳng cũ chút nào.
+B: 这是你爷爷送我的第一件礼物。 | Đây là món quà đầu tiên ông cháu tặng bà.
+A: 真的吗？那时候你们多大？ | Thật ạ? Hồi đó ông bà bao nhiêu tuổi? | hỏi lại
+B: 都二十岁。他那时候没钱，攒了三个月才买的。 | Đều hai mươi tuổi. Hồi đó ông không có tiền, dành dụm ba tháng mới mua được.
+A: 那我帮您洗干净，冬天您就可以戴了。 | Vậy cháu giặt sạch giúp bà, mùa đông bà đeo được rồi. | kết
+
+scene: Ngày Quốc khánh năm xưa | Bạn làm bài tập phỏng vấn người lớn tuổi trong khu phố về một ngày lễ đáng nhớ. | sinh viên | bác hàng xóm
+A: 李大爷，打扰您一下，我想请您讲讲以前过国庆的事。 | Bác Lý, làm phiền bác một chút, cháu muốn nhờ bác kể chuyện đón Quốc khánh ngày trước. | mở
+B: 好啊。最难忘的是我十岁那年，全家去广场看晚会。 | Được. Đáng nhớ nhất là năm bác mười tuổi, cả nhà ra quảng trường xem buổi liên hoan.
+A: 那时候广场上人多吗？ | Hồi đó trên quảng trường đông người không ạ?
+B: 多得不得了！我们早上五点就出发了，到了那儿，前面已经站满了人。 | Đông vô cùng! Nhà bác năm giờ sáng đã xuất phát, đến nơi thì phía trước đã đứng kín người.
+A: 那您看得见吗？ | Vậy bác có nhìn thấy không ạ? | hỏi lại
+B: 我爸爸把我放在他肩上，我便什么都看见了：气球、鲜花，还有跳舞的人群。 | Bố bác cho bác ngồi lên vai, thế là bác nhìn thấy hết: bóng bay, hoa tươi, còn có đám đông đang nhảy múa.
+A: 听起来真热闹。跟现在比，有什么不同？ | Nghe thật náo nhiệt. So với bây giờ, có gì khác không ạ?
+B: 现在大家或是在家看电视，或是出去旅游，很少一起去广场了。 | Bây giờ mọi người hoặc ở nhà xem ti vi, hoặc đi du lịch, ít khi cùng nhau ra quảng trường nữa.
+A: 谢谢您！我会尽量把您说的写下来。 | Cảm ơn bác! Cháu sẽ cố gắng ghi lại những gì bác kể.
+B: 写好了给我看看，我还有很多老照片可以借给你。 | Viết xong cho bác xem, bác còn nhiều ảnh cũ có thể cho cháu mượn. | kết
+
+guide: grammar | Kể chuyện xưa: 或是……或是, ……，便…… | Phỏng vấn một người lớn tuổi về một ngày đáng nhớ, rồi kể lại bằng lời của bạn: khi nào, ở đâu, chuyện gì xảy ra, bây giờ khác thế nào.
+use: 或是……，或是……, 便, 不得了, 尽量, 当时
+step: Hỏi mở: 能讲讲……的事吗？ / 最难忘的是什么？
+step: Kể nối tiếp bằng 便 (thế là, liền): 到了广场，我们便……。
+step: So sánh xưa và nay: 现在大家或是……，或是……。
+model: A: 您小时候过年做什么？ | Hồi nhỏ bác ăn Tết làm gì ạ?
+model: B: 除夕晚上全家一起包饺子，吃完饺子便出去放鞭炮。 | Tối giao thừa cả nhà cùng gói sủi cảo, ăn xong thì ra ngoài đốt pháo.
+model: A: 现在呢？ | Còn bây giờ ạ?
+model: B: 现在年轻人或是出去旅游，或是在家玩手机。 | Bây giờ người trẻ hoặc đi du lịch, hoặc ở nhà chơi điện thoại.
+why: 便 làm câu kể chuyện gọn và trang trọng hơn 就. 或是……或是…… liệt kê các khả năng, hay dùng khi mô tả thói quen chung của nhiều người.
+mistake: 现在大家或是在家，还是出去旅游。 | 现在大家或是在家，或是出去旅游。 | Bây giờ mọi người hoặc ở nhà, hoặc đi du lịch. | 还是 dùng trong câu hỏi lựa chọn; câu kể dùng 或是……或是…… hoặc 或者.
+
+guide: retell | Kể lại câu chuyện của một món đồ cũ | Chọn một món đồ cũ trong nhà (khăn, đồng hồ, bức ảnh). Kể 5-6 câu: của ai, có từ bao giờ, vì sao giữ lại, có kỷ niệm gì.
+use: 藏, 年轻, 礼物, 纪念, 舍不得, 珍惜
+step: Giới thiệu món đồ: 我家有一……，是……的。
+step: Kể nguồn gốc: 那是……年……送给……的。
+step: Nói ý nghĩa: 虽然已经很旧了，可是……一直舍不得扔。
+model: @1
+why: Kể về đồ vật là cách dễ để luyện kể chuyện quá khứ. 舍不得 (không nỡ) là từ rất tự nhiên khi nói về đồ kỷ niệm.
+
+=== hp3-h5-13
+scene: Rủ đi xem biểu diễn | Bạn mời bạn mình đi xem một buổi biểu diễn múa cuối tuần. | người rủ | bạn
+A: 周六晚上剧场有一场舞蹈演出，你想去吗？ | Tối thứ bảy nhà hát có một buổi biểu diễn múa, bạn muốn đi không? | mở
+B: 想去！票好买吗？ | Muốn đi! Vé dễ mua không? | hỏi lại
+A: 听说很难买，我们最好现在就在网上订。 | Nghe nói khó mua lắm, tốt nhất mình đặt trên mạng ngay bây giờ.
+B: 万一买不到怎么办？ | Lỡ không mua được thì làm sao?
+A: 万一买不到，就去看电影吧。 | Lỡ không mua được thì đi xem phim vậy.
+B: 好，你先订，要不然好位子都没了。 | Được, bạn đặt trước đi, không thì chỗ tốt hết mất.
+A: 订好了，第五排，离舞台很近！ | Đặt được rồi, hàng thứ năm, gần sân khấu lắm! | kết
+
+scene: Bàn về nhân vật chính | Hai bạn xem xong một bộ phim, bàn về nhân vật chính. | bạn A | bạn B
+A: 你觉得这部电影怎么样？ | Bạn thấy bộ phim này thế nào? | mở
+B: 故事很动人，特别是那个爸爸的角色。 | Câu chuyện rất cảm động, đặc biệt là vai người bố.
+A: 我也最喜欢他。他话不多，可是很爱自己的女儿。 | Mình cũng thích ông ấy nhất. Ông ấy ít nói, nhưng rất thương con gái.
+B: 你从哪儿看出来的？ | Bạn nhìn ra từ chỗ nào? | hỏi lại
+A: 有一个细节：女儿离开家的那天，他一直站在门口，一句话也没说。 | Có một chi tiết: hôm con gái rời nhà, ông ấy cứ đứng ở cửa, không nói một câu nào.
+B: 对，那个画面里他一句话也没说，可是他的表情什么都说了。 | Đúng, trong cảnh đó ông ấy không nói câu nào, nhưng nét mặt ông ấy đã nói hết.
+A: 导演很会用细节展现人物。 | Đạo diễn rất giỏi dùng chi tiết để thể hiện nhân vật.
+B: 不过我觉得结尾有点儿太快了。 | Nhưng mình thấy đoạn kết hơi nhanh quá.
+A: 假如再多十分钟，可能会更好。 | Giả sử dài thêm mười phút, có lẽ sẽ hay hơn.
+B: 是啊。不管怎么样，这是我今年看过最好的电影。 | Đúng vậy. Dù sao đi nữa, đây là bộ phim hay nhất mình xem năm nay. | kết
+
+guide: grammar | Lỡ… thì…: 万一; nếu không thì: 要不然 | Rủ bạn đi xem một buổi biểu diễn hay một bộ phim: hẹn giờ, nghĩ trước tình huống xấu (万一), và nhắc bạn làm gì kẻo lỡ (要不然).
+use: 万一……，（就）……, 要不然, 假如, 订, 演出
+step: Đề nghị: ……有一场……，你想去吗？
+step: Tính trước tình huống không may: 万一 + tình huống xấu，就 + cách xử lý.
+step: Nhắc làm ngay: ……，要不然……。
+model: A: 明天的音乐节你去吗？ | Lễ hội âm nhạc ngày mai bạn đi không?
+model: B: 去。不过天气预报说可能下雨。 | Đi. Nhưng dự báo thời tiết nói có thể mưa.
+model: A: 万一下雨，我们就带上雨衣。 | Lỡ mưa thì mình mang áo mưa.
+model: B: 好，我们早点儿出发，要不然会堵车。 | Được, mình xuất phát sớm, không thì sẽ kẹt xe.
+why: 万一 chỉ dùng cho khả năng nhỏ và không mong muốn, khác 如果 trung tính. 要不然 (= 不然) nêu hậu quả nếu không làm theo lời khuyên ở vế trước.
+mistake: 万一天气很好，我们就去爬山。 | 如果天气好，我们就去爬山。 | Nếu trời đẹp thì chúng ta đi leo núi. | 万一 dùng cho điều không mong muốn; điều tốt thì dùng 如果, 要是.
+
+guide: read | Đọc to và nhận xét một đoạn thoại phim | Chọn một câu thoại bạn nhớ trong một bộ phim (tiếng Trung hoặc tự dịch). Đọc to ba lần với giọng của nhân vật, rồi nói 3 câu: ai nói, nói lúc nào, câu đó cho thấy nhân vật là người thế nào.
+use: 角色, 人物, 细节, 表情, 展现, 性格
+step: Đọc to lần 1 cho đúng âm, lần 2 cho đúng ngắt câu, lần 3 bằng giọng của nhân vật.
+step: Nói bối cảnh: 这句话是……在……的时候说的。
+step: Nhận xét: 从这句话可以看出，他是一个……的人。
+model: @2
+why: Đọc theo giọng nhân vật giúp nhớ ngữ điệu. Cụm 从……可以看出 là cách nhận xét nhân vật dựa trên dẫn chứng, rất hay dùng trong bài nói và bài viết.
+
+=== hp3-h5-14
+scene: Thú cưng trong thang máy | Một người hàng xóm dắt chó vào thang máy, bạn hơi sợ. | cư dân | chủ chó
+A: 不好意思，您的狗能不能先抱起来？我有点儿怕。 | Xin lỗi, chị có thể bế con chó lên trước được không? Tôi hơi sợ. | mở
+B: 别怕，它很乖，从来不咬人。 | Đừng sợ, nó ngoan lắm, chưa bao giờ cắn người.
+A: 我知道，可是电梯里地方小。 | Tôi biết, nhưng trong thang máy chật.
+B: 好吧，我抱着它。 | Thôi được, tôi bế nó.
+A: 谢谢。物业不是规定宠物要坐另一部电梯吗？ | Cảm ơn. Ban quản lý chẳng phải quy định thú cưng phải đi thang máy khác sao? | hỏi lại
+B: 那部电梯在修，我也没办法。以后我会尽量注意。 | Thang máy đó đang sửa, tôi cũng hết cách. Sau này tôi sẽ cố gắng chú ý. | kết
+
+scene: Bỏ ống hút nhựa ở căng tin | Câu lạc bộ môi trường của trường bàn có nên đề nghị căng tin bỏ ống hút dùng một lần. | thành viên A | thành viên B
+A: 我建议食堂不再提供一次性吸管。 | Tôi đề xuất căng tin không cung cấp ống hút dùng một lần nữa. | mở
+B: 我同意保护环境，可是有的饮料没有吸管很不方便。 | Tôi đồng ý bảo vệ môi trường, nhưng có loại đồ uống không có ống hút rất bất tiện.
+A: 可以用纸吸管，或者让同学们自己带。 | Có thể dùng ống hút giấy, hoặc để các bạn tự mang.
+B: 纸吸管比塑料的贵一倍，食堂会同意吗？ | Ống hút giấy đắt gấp đôi ống nhựa, căng tin có đồng ý không? | hỏi lại
+A: 我算过，全校一天用三千根吸管，换成纸的，一个月多花不到一千块。 | Tôi tính rồi, cả trường một ngày dùng ba nghìn cái ống hút, đổi sang giấy, một tháng tốn thêm chưa đến một nghìn tệ.
+B: 钱不多，可是同学们会习惯吗？ | Tiền không nhiều, nhưng các bạn có quen không?
+A: 刚开始可能会抱怨，所以我们要多宣传。 | Lúc đầu có thể sẽ phàn nàn, nên chúng ta phải tuyên truyền nhiều.
+B: 我觉得不能一下子全取消。先提倡大家尽量不用，再慢慢减少。 | Tôi thấy không thể bỏ hết một lúc. Trước tiên khuyến khích mọi người cố gắng không dùng, rồi giảm dần.
+A: 这个办法比较好，大家容易接受。 | Cách này hay hơn, mọi người dễ chấp nhận.
+B: 那我们下次开会，把这两个方案都交给老师。 | Vậy lần họp sau, mình nộp cả hai phương án cho thầy. | kết
+
+guide: grammar | Đề xuất có số liệu: 尽量, A比B + tính từ + số lượng | Đề xuất một việc làm vì môi trường ở trường hoặc khu nhà bạn: nói đề xuất, đưa một con số, trả lời một lo ngại.
+use: 尽量, 提倡, 减少, 一次性, 回收, A比B贵一倍
+step: Nêu đề xuất: 我建议……。 Đề xuất nhẹ: 提倡大家尽量……。
+step: Đưa số liệu so sánh: A比B + tính từ + 一倍/一点儿/很多: 纸袋比塑料袋贵一倍。
+step: Trả lời lo ngại: 刚开始可能……，所以我们……。
+model: A: 我建议宿舍楼放一个旧衣服回收箱。 | Tôi đề xuất đặt một thùng thu gom quần áo cũ ở tòa ký túc xá.
+model: B: 会有人用吗？ | Có người dùng không?
+model: A: 我问了三十个同学，二十个人说有不穿的衣服。 | Tôi hỏi ba mươi bạn, hai mươi người nói có quần áo không mặc.
+model: A: 我们可以提倡大家尽量把旧衣服捐出去，而不是扔掉。 | Chúng ta có thể khuyến khích mọi người cố gắng quyên góp quần áo cũ, thay vì vứt đi.
+why: 尽量 (cố gắng hết mức có thể) làm lời đề nghị mềm hơn, không bắt buộc. Một con số cụ thể, dù nhỏ, thuyết phục hơn nhiều so với "nhiều người".
+mistake: 纸吸管比塑料的一倍贵。 | 纸吸管比塑料的贵一倍。 | Ống hút giấy đắt gấp đôi ống nhựa. | Số lượng so sánh (一倍, 一点儿) đứng sau tính từ.
+
+guide: pair | Nhắc nhở hàng xóm lịch sự | A là cư dân, B là hàng xóm có thú cưng hoặc hay làm ồn. A nhắc nhẹ nhàng, nói lý do; B giải thích và hứa chú ý. Đổi vai.
+use: 宠物, 物业, 规定, 尽量, 打扰, 不好意思
+step: Mở lời mềm: 不好意思，打扰一下。
+step: Nói điều mong muốn kèm lý do: 能不能……？我……。 Nhắc quy định: 物业规定……。
+step: Người kia đáp: 对不起，以后我会尽量……。
+model: @1
+why: Mở lời bằng 不好意思, 打扰一下 và dùng câu hỏi 能不能……? giúp lời nhắc không thành lời trách. Nhắc đến quy định của ban quản lý thì không biến chuyện thành vấn đề cá nhân.
+
+=== hp3-h5-15
+scene: Đăng ký làm tình nguyện | Bạn đến văn phòng khu phố hỏi về việc làm tình nguyện viên. | sinh viên | nhân viên khu phố
+A: 您好，听说社区在找志愿者，我想参与。 | Chào chị, nghe nói khu phố đang tìm tình nguyện viên, em muốn tham gia. | mở
+B: 欢迎！你周末有时间吗？ | Hoan nghênh! Cuối tuần em có thời gian không?
+A: 星期六上午有空。主要做什么？ | Sáng thứ bảy em rảnh ạ. Chủ yếu làm gì ạ? | hỏi lại
+B: 陪社区里年纪大的居民聊聊天，教他们用手机。 | Trò chuyện với cư dân lớn tuổi trong khu phố, dạy họ dùng điện thoại.
+A: 这个我能做。需要什么手续？ | Việc này em làm được. Cần thủ tục gì ạ?
+B: 填一张表就行，下周开始。 | Điền một tờ đơn là được, tuần sau bắt đầu.
+A: 好，我现在就填。 | Vâng, em điền ngay bây giờ. | kết
+
+scene: Đề xuất kéo dài giờ thư viện | Bạn đại diện lớp đề xuất với hội sinh viên kéo dài giờ mở cửa thư viện mùa thi. | đại diện lớp | chủ tịch hội sinh viên
+A: 主席，我代表我们班提一个建议：考试期间，图书馆开到晚上十二点。 | Anh chủ tịch, em thay mặt lớp đưa ra một đề xuất: trong mùa thi, thư viện mở đến mười hai giờ đêm. | mở
+B: 现在是晚上十点关门。你们有什么依据？ | Hiện giờ mười giờ tối đóng cửa. Các bạn có căn cứ gì?
+A: 我们调查了两百个同学，百分之六十五的人说十点以后还需要学习的地方。 | Bọn em khảo sát hai trăm bạn, sáu mươi lăm phần trăm nói sau mười giờ vẫn cần chỗ học.
+B: 宿舍不能学习吗？ | Ở ký túc xá không học được sao? | hỏi lại
+A: 宿舍里人多，过于吵闹，而且十一点就关灯了。 | Ký túc xá đông người, quá ồn ào, hơn nữa mười một giờ đã tắt đèn.
+B: 可是开到十二点，工作人员的工作时间会增加。 | Nhưng mở đến mười hai giờ, giờ làm của nhân viên sẽ tăng lên.
+A: 我们想好了：只开一楼的自习室，并且可以请学生志愿者帮忙。 | Bọn em nghĩ rồi: chỉ mở phòng tự học tầng một, hơn nữa có thể nhờ sinh viên tình nguyện giúp.
+B: 这样成本不高。安全问题呢？ | Như vậy chi phí không cao. Còn vấn đề an toàn?
+A: 晚上十二点有校车，从而保证大家安全回宿舍。 | Mười hai giờ đêm có xe buýt trường, nhờ vậy bảo đảm mọi người về ký túc xá an toàn.
+B: 证据和方案都很清楚。你写一份正式的报告，我下周交给学校。 | Bằng chứng và phương án đều rõ ràng. Bạn viết một bản báo cáo chính thức, tuần sau tôi nộp lên trường. | kết
+
+guide: grammar | Thuyết phục có dẫn chứng: 依据, 从而, 过于 | Đề xuất một thay đổi với một tổ chức (lớp, trường, khu phố): nêu đề xuất, đưa căn cứ (số liệu, khảo sát), trả lời một phản đối, nói kết quả mong đợi.
+use: 依据, 证据, 从而, 过于, 毕竟, 代表
+step: Nêu đề xuất và ai đứng sau: 我代表……提一个建议：……。
+step: Đưa căn cứ: 我们的依据是……。 Chỉ ra vấn đề hiện tại: ……过于……。
+step: Nói kết quả mong đợi bằng 从而 (từ đó, nhờ đó): ……，从而……。
+model: A: 我建议食堂早上六点半开门。 | Tôi đề xuất căng tin mở cửa lúc sáu rưỡi sáng.
+model: B: 有什么依据？ | Có căn cứ gì?
+model: A: 很多同学七点有课，现在七点才开门，时间过于紧张。 | Nhiều bạn bảy giờ có tiết, bây giờ bảy giờ mới mở cửa, thời gian quá gấp.
+model: A: 早开半个小时，同学们便能吃完早饭再上课，从而提高学习效果。 | Mở sớm nửa tiếng, các bạn có thể ăn sáng xong rồi đi học, từ đó nâng cao hiệu quả học tập.
+why: 从而 nối biện pháp với kết quả tốt mà nó mang lại, mang sắc thái viết, hợp với lời đề xuất chính thức. 过于 (quá mức) trang trọng hơn 太, dùng để chỉ ra vấn đề mà không gay gắt.
+mistake: 时间过于很紧张。 | 时间过于紧张。 | Thời gian quá gấp. | 过于 đã chỉ mức độ, không thêm 很, 太 phía sau.
+
+guide: complete | Viết một đề xuất ngắn có số liệu | Viết 5-6 câu gửi hội sinh viên hoặc ban quản lý: vấn đề là gì, số liệu nào chứng minh, đề xuất cụ thể, trả lời một khó khăn, kết quả mong đợi.
+use: 建议, 调查, 依据, 从而, 方案, 希望
+step: Câu 1-2: vấn đề và số liệu: 我们调查了……，发现……。
+step: Câu 3-4: đề xuất và cách giải quyết khó khăn: 我们建议……。至于……，可以……。
+step: Câu 5-6: kết quả và lời kết: ……，从而……。希望学校考虑。
+model: A: 我们调查了一百五十个同学，发现百分之七十的人觉得自习室不够。 | Chúng tôi khảo sát một trăm năm mươi bạn, phát hiện bảy mươi phần trăm thấy phòng tự học không đủ.
+model: A: 我们建议把三楼的两间空教室改成自习室。 | Chúng tôi đề xuất đổi hai phòng học trống ở tầng ba thành phòng tự học.
+model: A: 这样不用花很多钱，从而让更多同学有地方学习。希望学校考虑。 | Như vậy không tốn nhiều tiền, nhờ đó để nhiều bạn hơn có chỗ học. Mong nhà trường xem xét.
+why: Một đề xuất viết tốt đi theo thứ tự vấn đề - căn cứ - giải pháp - kết quả. Số liệu tự khảo sát, dù nhỏ, cho thấy bạn đã tìm hiểu thật.
