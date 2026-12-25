@@ -13,7 +13,8 @@ import {
   type PlacementSkillId
 } from "@domain/placement/placementEngine";
 import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
-import { Badge, Button, Card, PageHeader } from "@ui/components/Primitives";
+import "@ui/components/learn/learn.css";
+import "./pages.css";
 
 export const PlacementTestPage: React.FC = () => {
   const { updatePrefs } = useAppState();
@@ -99,58 +100,57 @@ export const PlacementTestPage: React.FC = () => {
     setResult(null);
   };
 
+  const hasCjk = (t: string) => /[\u3400-\u9fff]/.test(t);
+  const askedSkills = new Set(result?.questionResults.map((qr) => qr.question.skill) ?? []);
+  const scoreTone = (score: number) => (score >= 75 ? "is-good" : score >= 40 ? "is-mid" : "is-low");
+
   return (
-    <div className="space-y-6">
-      <PageHeader
-        title="Kiểm tra đầu vào thích ứng"
-        subtitle="Đánh giá đủ 12 năng lực từ nhận diện chữ Hán, thanh điệu, lượng từ đến dịch câu và giao tiếp để phát hiện lỗ hổng nền tảng HSK 1 đến 2."
-        actions={
-          result && (
-            <Button variant="secondary" size="sm" onClick={resetTest}>
-              <RotateCcw className="h-4 w-4" />
+    <div className="hp-page hp-page-narrow hp-placement">
+      <header className="hp-page-head">
+        <div>
+          <h1>Kiểm tra đầu vào</h1>
+          <p className="hp-page-meta">
+            Câu hỏi đổi độ khó theo câu trả lời, phủ 12 năng lực từ chữ Hán, thanh điệu, lượng từ đến dịch câu. Kết quả đặt lại cấp gợi ý của bạn; câu sai được lưu vào Sổ tay lỗi sai.
+          </p>
+        </div>
+        {result && (
+          <div className="hp-page-actions">
+            <button type="button" className="hp-textbtn" onClick={resetTest}>
+              <RotateCcw size={16} aria-hidden="true" />
               Làm lại bài kiểm tra
-            </Button>
-          )
-        }
-      />
+            </button>
+          </div>
+        )}
+      </header>
 
       {!result && currentQuestion && (
-        <Card className="mx-auto max-w-2xl space-y-5">
-          <div className="flex items-center justify-between border-b border-[var(--border-subtle)] pb-3">
-            <div className="flex items-center gap-2">
-              <Badge tone="jade">Câu {answers.length + 1}</Badge>
-              <Badge tone="neutral">{PLACEMENT_SKILL_LABELS_VI[currentQuestion.skill]}</Badge>
-              <Badge tone="neutral">Mức tham chiếu HSK {currentQuestion.level}</Badge>
-            </div>
+        <section className="hp-sheet hp-pl-card" aria-labelledby="pl-question">
+          <div className="hp-pl-top">
+            <span><b>Câu {answers.length + 1}</b> · {PLACEMENT_SKILL_LABELS_VI[currentQuestion.skill]} · mức HSK {currentQuestion.level}</span>
             <button
               type="button"
+              className="hp-textbtn"
               onClick={() => void finishTest(answers)}
               disabled={answers.length < 5}
-              className="cursor-pointer text-xs text-[var(--text-muted)] hover:underline disabled:cursor-not-allowed disabled:opacity-40"
             >
-              Chấm điểm sớm ({answers.length} câu)
+              {answers.length < 5 ? `Chấm điểm sớm (sau 5 câu)` : `Chấm điểm ngay (${answers.length} câu)`}
             </button>
           </div>
 
-          <div>
-            <p className="text-base font-medium text-[var(--text-primary)]">
-              {currentQuestion.promptVi}
-            </p>
-            {currentQuestion.promptZh && (
-              <p className="font-hanzi mt-2 rounded-lg bg-[var(--bg-canvas)] px-4 py-3 text-xl">
-                {currentQuestion.promptZh}
-              </p>
-            )}
-          </div>
+          <p id="pl-question" className="hp-pl-ask">{currentQuestion.promptVi}</p>
+          {currentQuestion.promptZh && (
+            <p lang="zh-Hans" className="hp-zh hp-pl-zh">{currentQuestion.promptZh}</p>
+          )}
 
           {currentQuestion.inputType === "choice" && currentQuestion.options ? (
-            <div className="space-y-2">
+            <div className="hp-choices" role="group" aria-label="Chọn đáp án">
               {currentQuestion.options.map((opt) => (
                 <button
                   key={opt}
                   type="button"
+                  lang={hasCjk(opt) ? "zh-Hans" : undefined}
+                  className={`hp-choice${hasCjk(opt) ? " is-zh" : ""}`}
                   onClick={() => handleAnswer(opt)}
-                  className="w-full cursor-pointer rounded-lg border border-[var(--border-strong)] bg-[var(--bg-canvas)] px-4 py-3 text-left text-sm hover:border-[var(--brand-jade)] hover:bg-[var(--brand-jade-soft)]/40"
                 >
                   {opt}
                 </button>
@@ -162,113 +162,95 @@ export const PlacementTestPage: React.FC = () => {
                 e.preventDefault();
                 handleAnswer(draftInput);
               }}
-              className="space-y-3"
+              className="hp-form"
             >
-              <input
-                type="text"
-                value={draftInput}
-                onChange={(e) => setDraftInput(e.target.value)}
-                placeholder="Nhập câu tiếng Trung bằng chữ Hán..."
-                className="font-hanzi w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-canvas)] px-4 py-2.5 text-lg"
-              />
-              <Button type="submit" disabled={!draftInput.trim()}>
-                Xác nhận câu trả lời
-                <ArrowRight className="h-4 w-4" />
-              </Button>
+              <label className="hp-field">
+                <span className="hp-label">Câu trả lời bằng chữ Hán</span>
+                <input
+                  type="text"
+                  lang="zh-Hans"
+                  value={draftInput}
+                  onChange={(e) => setDraftInput(e.target.value)}
+                  className="hp-input is-zh"
+                />
+              </label>
+              <div>
+                <button type="submit" className="hp-btn" disabled={!draftInput.trim()}>
+                  Xác nhận câu trả lời
+                  <ArrowRight size={16} aria-hidden="true" />
+                </button>
+              </div>
             </form>
           )}
-        </Card>
+        </section>
       )}
 
       {result && (
-        <div className="space-y-6">
-          <Card className="border-[var(--brand-jade)]">
-            <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
-              <div>
-                <div className="flex items-center gap-2">
-                  <Badge tone="jade">Ước lượng: HSK {result.estimatedLevel}</Badge>
-                  <Badge tone="neutral">
-                    Đúng {result.correctCount}/{result.totalQuestions} câu
-                  </Badge>
-                </div>
-                <h2 className="mt-2 text-lg font-bold">Hồ sơ năng lực chẩn đoán</h2>
-                <p className="mt-1 text-sm text-[var(--text-secondary)]">{result.summaryVi}</p>
-              </div>
-              <div className="flex flex-wrap gap-2">
-                <Link to="/study-plan">
-                  <Button>
-                    Cập nhật kế hoạch học
-                    <ArrowRight className="h-4 w-4" />
-                  </Button>
+        <div className="hp-pl-result">
+          <section className="hp-sheet hp-pl-summary" aria-labelledby="pl-summary">
+            <p className="hp-pl-level">HSK {result.estimatedLevel}</p>
+            <div>
+              <h2 id="pl-summary">Ước lượng của bài kiểm tra</h2>
+              <p className="hp-meta">Đúng {result.correctCount}/{result.totalQuestions} câu. {result.summaryVi}</p>
+              <p className="hp-row">
+                <Link to="/" className="hp-btn">
+                  Về bài đang học
+                  <ArrowRight size={16} aria-hidden="true" />
                 </Link>
-                <Link to="/errors">
-                  <Button variant="secondary">Xem lỗi đã lưu</Button>
-                </Link>
-              </div>
+                <Link to="/study-plan" className="hp-link">Kế hoạch học</Link>
+                <Link to="/errors" className="hp-link">Câu sai đã lưu</Link>
+              </p>
             </div>
-          </Card>
+          </section>
 
-          <div className="grid gap-6 lg:grid-cols-2">
-            <Card>
-              <h3 className="text-base font-semibold">Chi tiết 12 năng lực</h3>
-              <div className="mt-4 space-y-2.5">
+          <div className="hp-pl-grid">
+            <section aria-labelledby="pl-skills">
+              <h3 id="pl-skills" className="hp-section-title">12 năng lực</h3>
+              <ul className="hp-pl-skills">
                 {(Object.keys(PLACEMENT_SKILL_LABELS_VI) as PlacementSkillId[]).map((sk) => {
                   const score = result.skillScores[sk] ?? 0;
+                  // A skill no question asked about has no score: 0% would read as "knows nothing".
+                  if (!askedSkills.has(sk)) {
+                    return (
+                      <li key={sk} className="is-unasked">
+                        <span>{PLACEMENT_SKILL_LABELS_VI[sk]}</span>
+                        <small className="hp-meta">chưa hỏi</small>
+                      </li>
+                    );
+                  }
                   return (
-                    <div key={sk} className="space-y-1">
-                      <div className="flex justify-between text-xs">
-                        <span className="font-medium">{PLACEMENT_SKILL_LABELS_VI[sk]}</span>
-                        <span className="font-mono-code">{score}%</span>
-                      </div>
-                      <div className="h-2 w-full overflow-hidden rounded-full bg-[var(--bg-subtle)]">
-                        <div
-                          className="h-full rounded-full transition-all"
-                          style={{
-                            width: `${score}%`,
-                            backgroundColor:
-                              score >= 75 ? "var(--brand-jade)" : score >= 40 ? "#d97706" : "var(--accent-seal)"
-                          }}
-                        />
-                      </div>
-                    </div>
+                    <li key={sk}>
+                      <span>{PLACEMENT_SKILL_LABELS_VI[sk]}</span>
+                      <b>{score}%</b>
+                      <span className={`hp-pl-meter ${scoreTone(score)}`} aria-hidden="true"><span style={{ width: `${score}%` }} /></span>
+                    </li>
                   );
                 })}
-              </div>
-            </Card>
+              </ul>
+            </section>
 
-            <Card>
-              <h3 className="text-base font-semibold">
-                Lỗ hổng nền tảng cần bổ sung ({result.foundationalGaps.length})
-              </h3>
+            <section aria-labelledby="pl-gaps">
+              <h3 id="pl-gaps" className="hp-section-title">Lỗ hổng nền tảng ({result.foundationalGaps.length})</h3>
               {result.foundationalGaps.length === 0 ? (
-                <div className="mt-4 flex items-start gap-2 rounded-lg bg-[var(--brand-jade-soft)]/50 p-3 text-sm text-[var(--brand-jade)]">
-                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0" />
-                  <span>Không phát hiện lỗ hổng lớn ở các câu kiểm tra HSK 1 và HSK 2.</span>
-                </div>
+                <p className="hp-status">
+                  <CheckCircle2 size={16} aria-hidden="true" className="inline align-[-3px]" /> Không thấy lỗ hổng lớn ở các câu HSK 1 và HSK 2.
+                </p>
               ) : (
-                <ul className="mt-3 space-y-2.5">
+                <ul className="hp-pl-gaps">
                   {result.foundationalGaps.map((g, i) => (
-                    <li
-                      key={`${g.area}-${i}`}
-                      className="rounded-lg border border-[var(--accent-seal)]/40 bg-[var(--accent-seal-soft)]/40 p-3 text-xs"
-                    >
-                      <div className="flex items-center gap-1.5 font-semibold text-[var(--accent-seal)]">
-                        <AlertCircle className="h-3.5 w-3.5" />
-                        <span>
-                          HSK {g.level} · {g.area}
-                        </span>
-                      </div>
-                      <p className="mt-1 text-[var(--text-primary)]">{g.descriptionVi}</p>
+                    <li key={`${g.area}-${i}`}>
+                      <b><AlertCircle size={15} aria-hidden="true" /> HSK {g.level} · {g.area}</b>
+                      <p>{g.descriptionVi}</p>
                     </li>
                   ))}
                 </ul>
               )}
-            </Card>
+            </section>
           </div>
 
-          <Card>
-            <h3 className="text-base font-semibold">Giải thích từng câu đã làm (có Pinyin và nghĩa Việt)</h3>
-            <div className="mt-3 space-y-3">
+          <details className="hp-pl-review">
+            <summary>Xem lại từng câu ({result.questionResults.length})</summary>
+            <div className="hp-pl-review-list">
               {result.questionResults.map((qr, i) => {
                 const ok = isPlacementAnswerCorrect(qr.question, qr.userAnswer);
                 return (
@@ -285,28 +267,22 @@ export const PlacementTestPage: React.FC = () => {
                 );
               })}
             </div>
-          </Card>
+          </details>
         </div>
       )}
 
       {!result && history.length > 0 && (
-        <Card>
-          <h2 className="text-sm font-semibold">Lịch sử đánh giá đầu vào gần đây</h2>
-          <div className="mt-2 space-y-2 text-xs">
+        <section className="hp-section" aria-labelledby="pl-history">
+          <h2 id="pl-history" className="hp-section-title">Các lần trước</h2>
+          <ul className="hp-rows">
             {history.slice(0, 3).map((h) => (
-              <div
-                key={h.id}
-                className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-3 py-2"
-              >
-                <span>
-                  {new Date(h.takenAt).toLocaleString("vi-VN")} · Ước lượng HSK {h.estimatedLevel} (đúng{" "}
-                  {h.correctCount}/{h.totalQuestions})
-                </span>
-                <Badge tone="neutral">{h.foundationalGaps.length} lỗ hổng nền</Badge>
-              </div>
+              <li key={h.id} className="hp-pl-hist">
+                <span><b>HSK {h.estimatedLevel}</b> · đúng {h.correctCount}/{h.totalQuestions}{h.foundationalGaps.length ? ` · ${h.foundationalGaps.length} lỗ hổng nền` : ""}</span>
+                <small className="hp-meta">{new Date(h.takenAt).toLocaleDateString("vi-VN")}</small>
+              </li>
             ))}
-          </div>
-        </Card>
+          </ul>
+        </section>
       )}
     </div>
   );

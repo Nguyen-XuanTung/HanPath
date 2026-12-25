@@ -338,3 +338,36 @@ a.hp-dict-token-zh:hover { color: var(--brand-jade); }
 }
 .hp-rv-problem { display: grid; gap: .5rem; justify-items: start; }
 .hp-rv-problem p { margin: 0; }
+
+/* Placement test: one question at a time, then the estimated level large and the skills as thin meters. */
+.hp-pl-card { display: grid; gap: .9rem; }
+.hp-pl-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .2rem 1rem; font-size: .86rem; color: var(--text-secondary); border-bottom: 1px solid var(--border-subtle); padding-bottom: .4rem; }
+.hp-pl-top b { color: var(--brand-jade); }
+.hp-pl-top .hp-textbtn { font-size: .86rem; }
+.hp-pl-ask { margin: 0; font-size: 1.08rem; font-weight: 600; line-height: 1.5; }
+.hp-pl-zh { margin: 0; font-size: clamp(1.45rem, 4.5vw, 1.9rem); line-height: 1.55; padding: .7rem 1rem; background: var(--bg-canvas); border-radius: var(--radius-m); overflow-wrap: anywhere; }
+.hp-pl-result { display: grid; gap: 1.5rem; }
+.hp-pl-summary { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.6rem; }
+.hp-pl-summary > div { flex: 1 1 18rem; min-width: 0; }
+.hp-pl-summary h2 { margin: 0; font-size: 1.1rem; font-weight: 700; }
+.hp-pl-summary .hp-meta { margin: .2rem 0 0; line-height: 1.55; }
+.hp-pl-summary .hp-row { margin-bottom: 0; }
+.hp-pl-level { margin: 0; font-size: clamp(2rem, 6vw, 2.6rem); font-weight: 750; color: var(--brand-jade); line-height: 1; }
+.hp-pl-grid { display: grid; gap: 1.5rem; }
+.hp-pl-skills { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; }
+.hp-pl-skills li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .2rem .8rem; font-size: .92rem; }
+.hp-pl-skills b { font-variant-numeric: tabular-nums; font-weight: 650; }
+.hp-pl-meter { grid-column: 1 / -1; height: 6px; border-radius: 99px; background: var(--bg-subtle); overflow: hidden; }
+.hp-pl-meter > span { display: block; height: 100%; border-radius: inherit; background: var(--brand-jade); }
+.hp-pl-meter.is-mid > span { background: var(--accent-gold); }
+.hp-pl-meter.is-low > span { background: var(--accent-seal); }
+.hp-pl-gaps { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }
+.hp-pl-gaps li { border-left: 3px solid var(--accent-seal); padding: .1rem 0 .1rem .75rem; }
+.hp-pl-gaps b { display: flex; align-items: center; gap: .35rem; color: var(--accent-seal); font-size: .9rem; }
+.hp-pl-gaps p { margin: .15rem 0 0; line-height: 1.55; font-size: .93rem; }
+.hp-pl-review { border-top: 1px solid var(--border-subtle); padding-top: .3rem; }
+.hp-pl-review summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; }
+.hp-pl-review summary:focus-visible { outline: 2px solid var(--brand-jade); outline-offset: 2px; border-radius: 4px; }
+.hp-pl-review-list { display: grid; gap: .8rem; padding-top: .4rem; }
+.hp-pl-hist { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .2rem 1rem; min-height: 52px; padding: .4rem .3rem; }
+@media (min-width: 48rem) { .hp-pl-grid { grid-template-columns: 1fr 1fr; gap: 2rem; } }
