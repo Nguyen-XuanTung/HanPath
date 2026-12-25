@@ -105,6 +105,11 @@
   - Tiến độ luyện: `pairScene` và số lần nói từng vai (`pair2A`) trong `lessonProgress.sectionPositions`, không cần migration.
   - Tô ngữ pháp trong lời thoại theo `point_forms` (mẫu có chỗ trống: `……` được qua dấu phẩy, `…` chỉ trong một vế); không tô từ đơn phổ biến (就, 在, 也不). `grammarMarks` trong `PairPractice.tsx` phải khớp `form_hits` trong script.
 - Giao diện: `curriculumV3/TextbookParts.tsx` (mọi điểm ngữ pháp của bài, bài tập, tên riêng, dòng nguồn); `CourseLesson` nhận ra bài sách qua `lesson.book`. `/words/hsk3-not-in-book`: 48 từ HSK 3 sách không dạy. Trang đầu, `focusLesson.ts` ưu tiên bài sách ở cấp 3.
+- Các cấp khác (kiểm 2026-12-25), giữ lộ trình 3.0 hiện có:
+  - 新HSK教程1 (15 bài, 300 từ, 40 điểm) và 新HSK教程2 (15 bài) mới có một phần mục lục, chưa có danh sách từ theo bài.
+  - 新HSK教程4 có 20 bài: 4上 bài 1-10, ISBN 9787521374445; 4下 bài 11-20, ISBN 9787521374452. Xuất bản 2026-09. Mục lục có trên yuntaigo.com của FLTRP, nhưng chưa có 词语表.
+  - Chưa thấy 新HSK教程5 và 6.
+  - Chỉ dựng bài theo sách khi có danh sách từ theo bài, lấy từ trang sách hoặc từ hai nguồn khớp nhau.
 
 ## Soạn bài 4.0
 
