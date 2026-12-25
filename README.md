@@ -17,7 +17,7 @@ Bản đang chạy: https://hanpath.hanpath.workers.dev
 
 - Mỗi bài có năm phần: từ mới, ngữ pháp, hội thoại, bài đọc, thực hành giao tiếp. Phần thực hành cho đọc cả hai vai hoặc tự nói một vai; chạm vào một từ để xem cách đọc và nghĩa của từ đó trong chính câu ấy.
 - Người đã học HSK 2 theo chuẩn cũ (2010) chọn một lần ở trang đầu và bắt đầu từ HSK 3. 225 từ HSK 1-2 chuẩn mới mà danh sách cũ không có được nhắc ở bài cần dùng; danh sách đủ ở `/words/background`. Ứng dụng không tự đánh dấu từ là đã biết.
-- Ôn tập FSRS ở `/review`. "Xong nhóm này" tạo một thẻ cho mỗi từ chưa có thẻ và không ghi đè thẻ cũ.
+- Ôn tập FSRS ở `/review`. "Xong nhóm này" tạo một thẻ cho mỗi từ chưa có thẻ và không ghi đè thẻ cũ; lưu từ khi đọc hoặc khi tra từ điển cũng chỉ tạo một thẻ nghĩa.
 - Dữ liệu: 5.400 từ, 1.940 chữ Hán, 571 mục ngữ pháp, câu ví dụ có pinyin và nghĩa tiếng Việt.
 - Giao diện: chữ Hán là phần nổi bật nhất (mỗi chữ trong một ô điền cách), pinyin, Hán Việt và nghĩa tách cấp rõ; trang đầu đưa thẳng vào bài đang học; có chế độ sáng và tối.
 
@@ -45,7 +45,11 @@ Soạn và biên dịch học liệu: xem `CLAUDE.md`.
 
 ## Sao lưu và chuyển máy
 
-Dữ liệu học nằm trong trình duyệt của từng máy. Để chuyển sang máy khác: `/settings` → xuất tệp `.hanpath.json`, rồi khôi phục tệp đó ở máy mới.
+Dữ liệu học nằm trong trình duyệt của từng máy. Để chuyển sang máy khác: `/settings` → xuất tệp `.hanpath.json`, rồi khôi phục tệp đó ở máy mới. Khôi phục thay toàn bộ dữ liệu trên máy, nên ứng dụng cho xem tệp có gì và hỏi lại trước khi thay.
+
+## Cập nhật
+
+Khi có bản mới, ứng dụng tự chuyển sang bản đó lúc có mạng và báo một dòng ngắn. Nếu đang gõ dở (ghi chú, câu trả lời), cửa sổ đó chờ đến khi phần đang gõ được gửi hoặc xoá. Ngày dựng và mã commit của bản đang chạy nằm ở `/settings`, kèm nút kiểm tra bản mới.
 
 ## Triển khai
 
