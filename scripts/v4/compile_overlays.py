@@ -133,7 +133,7 @@ EXTRA = {
     # Reduplicated verbs take a neutral second syllable; 长 "long" after a degree word.
     "看看": "kànkan", "试试": "shìshi", "想想": "xiǎngxiang", "走走": "zǒuzou", "问问": "wènwen",
     "听听": "tīngting", "说说": "shuōshuo", "等等": "děngdeng", "尝尝": "chángchang", "找找": "zhǎozhao",
-    "多长": "duō cháng", "很长": "hěn cháng", "太长": "tài cháng", "这么长": "zhème cháng", "那么长": "nàme cháng",
+    "多长": "duō cháng", "很长": "hěn cháng", "长一点儿": "cháng yìdiǎnr", "那条长": "nà tiáo cháng", "太长": "tài cháng", "这么长": "zhème cháng", "那么长": "nàme cháng",
     "房东": "fángdōng", "慢慢地": "mànmàn de", "好好": "hǎohǎo",
     "村子": "cūnzi", "篮球队": "lánqiú duì", "足球队": "zúqiú duì", "好多了": "hǎo duō le", "哇": "wā",
     "星期一": "xīngqīyī", "星期二": "xīngqī'èr", "星期三": "xīngqīsān", "星期四": "xīngqīsì",

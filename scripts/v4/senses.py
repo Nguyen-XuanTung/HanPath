@@ -82,8 +82,11 @@ def gloss_vi(e: dict, vi: str, counted: bool = False) -> str:
             m = re.search(r"-s(\d+)$", x[0])
             return n if n >= 0 else int(m[1]) - 1 if m and 0 < int(m[1]) <= len(allsenses) else -1
         # After a numeral or demonstrative, the measure-word sense, as rule 2 of choose_entry: 一把伞 is "cái", not "đem, lấy".
-        measure = next((n for n, x in enumerate(allsenses) if "量" in (x.get("pos") or "").replace("数量", "")), -1) if counted else -1
+        is_measure = lambda x: "量" in (x.get("pos") or "").replace("数量", "")
         by_cue = sense_at(listed[i]) if i >= 0 else -1
+        # Of two measure senses, the one the line names: 一只鸟 "con", not 只 "chiếc".
+        measure = -1 if not counted else by_cue if by_cue >= 0 and is_measure(allsenses[by_cue]) else \
+            next((n for n, x in enumerate(allsenses) if is_measure(x)), -1)
         k = measure if measure >= 0 else by_cue if by_cue >= 0 else sense_at(next((x for x in listed if x[2]), None))
         if k >= 0:
             meaning, cue = allsenses[k]["viMeaning"], found[i] if by_cue == k else ""

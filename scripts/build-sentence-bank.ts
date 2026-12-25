@@ -363,8 +363,10 @@ function glossVi(e: Entry, vi: string, counted = false): string {
       return n >= 0 ? n : m >= 0 && m < all.length ? m : -1;
     };
     // After a numeral or demonstrative, the measure-word sense, as rule 2 of chooseHomograph: 一把椅子 is "cái", not "đem, lấy".
-    const measure = counted ? all.findIndex((x) => String(x.pos ?? "").replace(/数量/g, "").includes("量")) : -1;
+    const isMeasureSense = (x: { pos?: unknown }) => String(x.pos ?? "").replace(/数量/g, "").includes("量");
     const byCue = i >= 0 ? senseAt(listed[i]) : -1;
+    // Of two measure senses, the one the line names: 一只鸟 "con", not 只 "chiếc".
+    const measure = !counted ? -1 : byCue >= 0 && isMeasureSense(all[byCue]!) ? byCue : all.findIndex(isMeasureSense);
     const k = measure >= 0 ? measure : byCue >= 0 ? byCue : senseAt(listed.find((x) => x.preferred));
     if (k >= 0) {
       const meaning = String(all[k]!.viMeaning), cue = byCue === k ? found[i]! : "";

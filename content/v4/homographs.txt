@@ -209,3 +209,6 @@ v-851-s2 特别 | rất; cực kỳ; đặc biệt là; nhất là
 v-1641-s1 身 * | người; cơ thể; thân thể; thân; mình
 v-1641-s2 身 | bộ; đầy người; khắp người
 v-252-s3 要 | mất; tốn
+v-287-s1 只 * | chiếc
+v-287-s2 只 | con
+v-91-s4 叫 | bảo; bắt

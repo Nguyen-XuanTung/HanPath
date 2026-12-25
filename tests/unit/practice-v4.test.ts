@@ -26,11 +26,11 @@ describe("Thực hành giao tiếp, lộ trình HSK 3.0", () => {
   const turns: Record<number, [number, number]> = { 1: [4, 8], 2: [5, 10], 4: [6, 12], 5: [6, 12], 6: [6, 12] };
   const linesOf = (p: Practice) => p.scenes.flatMap((s) => s.lines.flatMap((x) => [x, ...(x.alt ?? [])]));
 
-  it("covers the lessons of HSK 1 with ids of real 3.0 lessons, and never the book's HSK 3 lessons", () => {
+  it("covers the lessons of HSK 1-2 with ids of real 3.0 lessons, and never the book's HSK 3 lessons", () => {
     const v4 = data("curriculum/v4/index.json") as { lessons: Array<{ id: string } | string> };
     const ids = new Set(v4.lessons.map((l) => (typeof l === "string" ? l : l.id)));
     for (const id of index.lessons) expect(ids.has(id), id).toBe(true);
-    expect(index.lessons.filter((id) => id.startsWith("hp3-h1-"))).toHaveLength(15);
+    for (const lv of [1, 2]) expect(index.lessons.filter((id) => id.startsWith(`hp3-h${lv}-`)), `HSK ${lv}`).toHaveLength(15);
     expect(index.lessons.some((id) => id.startsWith("nhsk2026-"))).toBe(false);
   });
 
@@ -111,6 +111,16 @@ describe("Thực hành giao tiếp, lộ trình HSK 3.0", () => {
     expect(tap("hp3-h1-13", "我在学习呢。妈妈，你呢？", "呢", 1)[1]).toMatch(/^còn/);
     expect(tap("hp3-h1-04", "你弟弟呢？", "呢")[1]).toMatch(/đâu/);
     expect(tap("hp3-h1-08", "好的。还要什么？", "的")[1]).toMatch(/vâng/);
+    expect(tap("hp3-h1-15", "没有狗，有两只猫。", "只")[1]).toBe("con");
+    expect(tap("hp3-h2-01", "快点儿，八点就要上课了。", "要")[1]).toMatch(/sắp/);
+    expect(tap("hp3-h2-01", "可能还要二十分钟。你们吃吧。", "要")[1]).toMatch(/^mất/);
+    expect(tap("hp3-h2-04", "一万？太贵了！妈妈不会要的。", "要")[1]).toMatch(/^muốn/);
+    expect(tap("hp3-h2-04", "好！我再给她画一张画儿。", "画")[1]).toMatch(/^vẽ/);
+    expect(tap("hp3-h2-06", "在！门开着，你进来吧。", "在")[1]).toMatch(/^ở/);
+    expect(tap("hp3-h2-01", "不好意思，我还在吃饭呢。", "在")[1]).toBe("đang");
+    expect(tap("hp3-h2-07", "好啊，我做什么？", "好")[1]).toMatch(/đồng ý/);
+    expect(tap("hp3-h2-08", "回去。你呢？你在哪儿过年？", "呢")[1]).toMatch(/^còn/);
+    expect(tap("hp3-h2-09", "不用打电话，我回来以后叫我妻子告诉你。", "叫")[1]).toMatch(/^bảo/);
   });
 });
 

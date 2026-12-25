@@ -7,7 +7,7 @@
   上/下 "trước"/"sau" before 次, 个星期, 个月 (v-175-s3, v-226-s4), 回 "trả lời, gọi lại" (v-81-s3), and the meanings
   of three points the book teaches: 看起来/看上去 (v-418-s3, v-427-s2), 一会儿……一会儿…… (v-471-s3) and 从……起
   (v-801-s3); 长 "trông, có dáng vẻ" (v-968-s3) and 样 "kiểu, dáng" (v-5125-s2) for 长得…, 长什么样, 什么样的;
-  的 at the end of a clause, "cái…, người…" (v-30-s3), 是……的 (v-30-s4) and 会/挺……的 (v-30-s5); 要 "mất, tốn" (v-252-s3).
+  的 at the end of a clause, "cái…, người…" (v-30-s3), 是……的 (v-30-s4) and 会/挺……的 (v-30-s5); 要 "mất, tốn" (v-252-s3); 叫 "bảo, bắt" (v-91-s4).
   In hsk1/hsk2/hsk3/hsk6.json and hsk-all.json.
 
 Idempotent: a second run changes nothing. Each file keeps its JSON layout.
@@ -141,6 +141,9 @@ SENSES = {
     "v-252": {"senseId": "v-252-s3", "pos": "动", "viMeaning": "mất, tốn (thời gian, tiền: 要两个小时, 要一百块)",
               "usageContext": "要 + khoảng thời gian hoặc số tiền: 坐火车要五个小时 (đi tàu mất năm tiếng), 这件衣服要三百块 (cái áo này giá ba trăm tệ).",
               "register": "neutral", "collocations": ["要多长时间", "要多少钱"], "commonPhrases": [], "examples": []},
+    "v-91": {"senseId": "v-91-s4", "pos": "动", "viMeaning": "bảo, bắt (ai làm gì: 叫他来)",
+             "usageContext": "叫 + người + việc, như 让 nhưng khẩu ngữ hơn: 妈妈叫我早点儿回家 (mẹ bảo tôi về sớm), 老师叫我们写汉字.",
+             "register": "informal", "collocations": ["叫他来", "叫我去"], "commonPhrases": [], "examples": []},
     # 的 at the end of a clause: 是新的 "(cái) mới", 在哪儿买的 "mua ở đâu (vậy)". Taps in practice lines pick them by
     # the word before 的 (compile_practice.py, particle_sense).
     "v-30": [{"senseId": "v-30-s3", "pos": "助", "viMeaning": "cái…, người… (thay cho danh từ đã rõ: 新的 cái mới, 红的 cái màu đỏ)",

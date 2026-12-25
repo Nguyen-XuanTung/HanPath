@@ -215,13 +215,15 @@ def word_in_line(tokens: list[str], k: int, zh: str, py: str, vi: str, undecided
 CLAUSE_END = set("，。！？；：、,.!?;:")
 FINAL_PARTICLES = {"吗", "呢", "啊", "吧", "了", "啦"}
 # 呢 after these in its clause softens a question or an ongoing action ("đấy, thế"), not "còn… thì sao".
+PERSONS = {"你", "您", "你们", "他", "她", "他们", "她们", "我", "我们", "大家", "你们俩"}
 REPLIES = {"好的": "(好的) vâng, được rồi", "是的": "(是的) vâng, đúng vậy"}
 THINGS = {"吃": "(吃的) đồ ăn", "喝": "(喝的) đồ uống", "穿": "(穿的) đồ mặc, quần áo", "用": "(用的) đồ dùng"}
 ONGOING_OR_ASKING = ("在", "着", "还", "什么", "哪", "谁", "怎么", "几", "多少", "为什么")
 
 
 def particle_sense(e: dict, tokens: list[str], k: int, zh: str, start: int, vi: str) -> str | None:
-    """The sense of 的 and 呢 by the words around them, which the translation does not name. 的: "của" after a pronoun,
+    """The sense of a few words by the words around them, which the translation does not name. 要: "mất, tốn" before
+    a time or a price, "sắp" in 快要/就要……了, "muốn" at the end of a clause; 画 "vẽ" before a numeral. 的: "của" after a pronoun,
     noun or name (我的书, 是老师的); "nối định ngữ" after a describing word (好看的衣服); at the end of a clause
     "cái…, người…" (是新的), 是……的 after a verb (在哪儿买的), or "khẳng định" after 会, 挺 (挺好的). 呢: "đấy, thế" in a clause with 在, 着, 还 or a
     question word (你在做什么呢); "đâu rồi" for 你弟弟呢 when the line says "đâu"; else "còn… thì sao" (你呢)."""
@@ -257,13 +259,57 @@ def particle_sense(e: dict, tokens: list[str], k: int, zh: str, start: int, vi: 
         cut = max((n for n, c in enumerate(before) if c in CLAUSE_END), default=-1)
         clause = before[cut + 1:]
         v = unicodedata.normalize("NFC", vi).lower()
-        if any(x in clause for x in ONGOING_OR_ASKING):
+        if clause in PERSONS:  # 你呢？ "còn bạn?", whatever the line says after it
+            sid = "v-144-s1"
+        elif any(x in clause for x in ONGOING_OR_ASKING):
             sid = "v-144-s3"
         elif whole("đâu", v):  # 你弟弟呢？ "em trai bạn đâu?"
             sid = "v-144-s2"
         else:
             sid = "v-144-s1"
         return short_meaning(senses[sid]) if sid in senses else None
+    after = re.split(r"[，。！？；：,.!?;:]", zh[start + len(tokens[k]):])[0]
+    if e["id"] == "v-252":  # 要
+        if re.match(r"(还|很|好)?([零一二三四五六七八九十百千万两几半多少长]+)(个)?(分钟|分|小时|钟头|天|星期|月|年|块|元|钱|时间)", after):
+            sid = "v-252-s3"  # 还要二十分钟, 要多少钱: "mất, tốn"
+        elif start > 0 and zh[start - 1] in "快就" and "了" in after:
+            sid = "v-252-s2"  # 快要冷了, 八点就要上课了: "sắp"
+        elif after in ("", "的", "了", "吗", "吧", "呢"):
+            sid = "v-252-s1"  # 妈妈不会要的: "muốn, cần" as the main verb
+        else:
+            return None
+        return short_meaning(senses[sid]) if sid in senses else None
+    if e["id"] == "v-271":  # 在: "đang" before a verb, "ở, tại" before a place with a verb after it, else "ở, có mặt ở"
+        nxt = tokens[k + 1] if k + 1 < len(tokens) else ""
+        pos_of = lambda t: min(FORMS[t], key=lambda v: v["hskLevel"]).get("pos", "") if t in FORMS else ""
+        rest = []
+        for t in tokens[k + 1:]:
+            if t[0] in CLAUSE_END:
+                break
+            rest.append(t)
+        if pos_of(nxt).startswith(("动", "形")) and nxt not in ("在", "是", "有") and (len(rest) < 2 or rest[1] not in ("上", "中", "里", "方面")):
+            sid = "v-271-s3"
+        elif rest and any(pos_of(t).startswith("动") for t in rest[1:]):
+            sid = "v-271-s2"
+        else:
+            sid = "v-271-s1"
+        return short_meaning(senses[sid]) if sid in senses else None
+    if e["id"] == "v-91":  # 叫 + someone + a verb: "bảo" (叫我妻子告诉你), not "tên là" or "gọi"
+        pos_of = lambda t: min(FORMS[t], key=lambda v: v["hskLevel"]).get("pos", "") if t in FORMS else "名"
+        rest = []
+        for t in tokens[k + 1:]:
+            if t[0] in CLAUSE_END:
+                break
+            rest.append(t)
+        if len(rest) >= 2 and pos_of(rest[0]).startswith(("代", "名")) and rest[0] not in ("什么", "谁") and any(
+                pos_of(t).startswith("动") for t in rest[1:]) and "v-91-s4" in senses:
+            return short_meaning(senses["v-91-s4"])
+        return None
+    if e["id"] == "v-71" and re.fullmatch(r"好[啊吧的]?", re.split(r"[，。！？；：,.!?;:]", zh[start:])[0]) and (
+            start == 0 or zh[start - 1] in CLAUSE_END):  # 好啊！ 好，…: "được, đồng ý"
+        return short_meaning(senses.get("v-71-s3", e["viMeaning"]).split(";")[-1])
+    if e["id"] == "v-359" and re.match(r"(了|过)?[一二三四五六七八九十两几这那]", after):  # 画一张画儿: "vẽ"
+        return short_meaning(senses.get("v-359-s1", e["viMeaning"]))
     return None
 
 
@@ -505,7 +551,7 @@ def compile_block(b, all_texts, src_name="hsk3-practice.txt"):
     unused = [w for w in lesson_words if not any(w in t for t in tokens)]
     o["marks"]["words"] = sorted({t for t in tokens if t in lesson_words or (len(t) > 1 and any(w in t and (len(w) > 1 or t == w * 2) for w in lesson_words))})
     points_used = [n for n, fs in lesson["points"] if any(form_hits(t, fs) for t in all_lines)]
-    return o, rep, unused, points_used, diff
+    return o, rep, (unused, len(lesson_words)), points_used, diff
 
 
 # Pieces too common to mark on their own: 就 or 在 alone is in almost every line, mostly not as the lesson's point.
@@ -627,10 +673,9 @@ def main(only):
                 continue
             out_dir = OUT_DIR if b["id"] in cl.LESSONS else V4_OUT
             os.makedirs(out_dir, exist_ok=True)
-            o, rep, unused, points_used, diff = compile_block(b, lesson_texts + seen, os.path.basename(src))
+            o, rep, (unused, total), points_used, diff = compile_block(b, lesson_texts + seen, os.path.basename(src))
             seen += [(f"{o['id']} scene {k}", " ".join(l["zh"] for l in s["lines"])) for k, s in enumerate(o["scenes"], 1)]
             nturn = sum(len(s["lines"]) for s in o["scenes"])
-            total = len(o["marks"]["words"])
             print(f"--- {o['id']}: {len(o['scenes'])} scenes ({nturn} turns), {len(o['guides'])} guides "
                   f"[{', '.join(g['type'] for g in o['guides'])}]; lesson words used {total - len(unused)}/{total}; "
                   f"points with a fixed word seen: {points_used}")
