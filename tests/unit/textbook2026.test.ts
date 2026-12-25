@@ -248,6 +248,11 @@ describe("Thực hành giao tiếp (two-person practice)", () => {
     expect(tap(6, "车不是十点半吗？还早呢。", "呢")[1]).toMatch(/^đấy/);
     expect(tap(6, "我想去上海，你呢？", "呢")[1]).toMatch(/^còn/);
     expect(tap(18, "叔叔呢？", "呢")[1]).toMatch(/đâu/);
+    // 会 in 音乐会 is the noun "buổi", not 会 "biết"
+    expect(tap(5, "学校的音乐会没选我。", "会")[1]).toMatch(/hòa nhạc/);
+    expect(tap(5, "学校的音乐会没选我。", "会")[3]).toBe("v-683");
+    expect(tap(3, "好，那我们快点儿开始吧！", "点")[1]).toBe("chút, ít");
+    expect(tap(4, "晚点了？要等多久？", "多")[1]).toMatch(/^bao nhiêu/);
   });
   it("separable words and verb complements written apart open the whole word", () => {
     expect(tap(7, "对，朋友说话我听不见。", "见")[1]).toBe("nghe thấy");

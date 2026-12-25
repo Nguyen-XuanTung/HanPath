@@ -96,7 +96,7 @@ def gloss_vi(e: dict, vi: str, counted: bool = False) -> str:
                     return short_meaning(later)
             if k == measure and not cue:  # 一张桌子 "một cái bàn": all parts of the measure sense, "tờ, tấm, bức, chiếc"
                 return short_meaning(re.sub(r"[;；]", ",", meaning))
-            if k == 0 and head_of(e["viMeaning"]) == head_of(meaning):
+            if k == 0 and head_of(e["viMeaning"]) == head_of(meaning) and (not cue or whole(cue, short_meaning(e["viMeaning"]).lower())):
                 return short_meaning(e["viMeaning"])
             return short_meaning(meaning)
     phrases = lambda m: [re.sub(r"[\u3400-\u9fff]+|\.+", "", x).strip()

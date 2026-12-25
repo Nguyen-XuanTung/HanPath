@@ -378,7 +378,8 @@ function glossVi(e: Entry, vi: string, counted = false): string {
       // A measure word the line names no part of (一张桌子 "một cái bàn"): all its parts, "tờ, tấm, bức, chiếc", not only "tờ".
       if (k === measure && !cue) return glossOf(meaning.replace(/[;；]/g, ","));
       // The headline is the first sense in most entries, not in all: 把 is headed "cái, chiếc", its first sense is "đem, lấy".
-      if (k === 0 && headOf(e.vi) === headOf(meaning)) return shortVi(e.vi);
+      // Not where the line names a part the headline lacks: 要 "cần chú ý" is "muốn, cần, gọi", not "muốn".
+      if (k === 0 && headOf(e.vi) === headOf(meaning) && (!cue || wholeWords(cue).test(shortVi(e.vi).toLowerCase()))) return shortVi(e.vi);
       return glossOf(meaning);
     }
   }

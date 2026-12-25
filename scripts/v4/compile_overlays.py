@@ -246,7 +246,7 @@ def char_reading(tokens, k: int) -> str:
         return "le"
     if w == "着" and prev and HAN.match(prev[-1]):
         return "zhe"
-    if w == "过" and prev and HAN.match(prev[-1]) and nxt not in ("来", "去") and prev[-1] not in "不没太又再也都还就才刚先已":
+    if w == "过" and prev and HAN.match(prev[-1]) and nxt not in ("来", "去", "得") and prev[-1] not in "不没太又再也都还就才刚先已":
         return "guo"
     if w == "地" and len(prev) >= 2 and nxt and HAN.match(nxt[0]):
         return "de"

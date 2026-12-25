@@ -157,8 +157,12 @@ def split_words(tokens: list[str], known: set[tuple[str, str]]) -> dict[int, str
     a verb with its result only for 不/得 (听不见)."""
     words = {w for w, _ in known} & SEPARABLE
     out = {}
+    knownw = {w for w, _ in known}
     for i, a in enumerate(tokens):
         if len(a) != 1 or not ("\u3400" <= a <= "\u9fff"):
+            continue
+        if i + 1 < len(tokens) and len(tokens[i + 1]) == 2 and tokens[i + 1][0] == a and tokens[i + 1] in knownw:
+            out[i] = tokens[i + 1]  # 散散步, 聊聊天: the doubled verb belongs to the word
             continue
         gap = ""
         for j in range(i + 1, len(tokens)):
@@ -205,14 +209,22 @@ def word_in_line(tokens: list[str], k: int, zh: str, py: str, vi: str, undecided
         if len(cands) > 1:
             undecided.append(f"{w} {r} in {zh}")
         ids = [min(cands, key=lambda v: v["hskLevel"])["id"]]
+    if w == "会" and k > 0 and tokens[k - 1] in GATHERINGS and any(v["id"] == "v-683" for v in cands):
+        ids = ["v-683"]  # 音乐会: the noun 会, not 会 "biết"
     e = next(v for v in cands if v["id"] == ids[0])
     counts_next = nxt is not None and (nxt in NUMBER_UNITS or any(mainly_measure(v["id"]) for v in FORMS.get(nxt, [])))
     counted = prev is not None and (prev in NUM_BEFORE or prev in DEM_BEFORE) and not counts_next
     meaning = particle_sense(e, tokens, k, zh, start, vi) or gloss_vi(e, vi, counted)
-    return [co.DICT.get(w, r) if len(co.READINGS[w]) == 1 else r, meaning, e["hskLevel"], e["id"]]
+    shown = co.DICT.get(w, r) if len(co.READINGS[w]) == 1 else r
+    if "/" in shown:  # 熟 "shú/shóu": the reading the line says
+        said = unicodedata.normalize("NFC", py).lower()
+        shown = next((x for x in shown.split("/") if x and unicodedata.normalize("NFC", x).lower() in said), shown.split("/")[0])
+    return [shown, meaning, e["hskLevel"], e["id"]]
 
 
 CLAUSE_END = set("，。！？；：、,.!?;:")
+GATHERINGS = {"音乐": "(音乐会) buổi hòa nhạc", "演唱": "(演唱会) buổi biểu diễn ca nhạc", "晚": "(晚会) dạ hội, buổi liên hoan",
+              "运动": "(运动会) hội thao", "舞": "(舞会) buổi khiêu vũ"}
 FINAL_PARTICLES = {"吗", "呢", "啊", "吧", "了", "啦"}
 # 呢 after these in its clause softens a question or an ongoing action ("đấy, thế"), not "còn… thì sao".
 PERSONS = {"你", "您", "你们", "他", "她", "他们", "她们", "我", "我们", "大家", "你们俩"}
@@ -272,8 +284,9 @@ def particle_sense(e: dict, tokens: list[str], k: int, zh: str, start: int, vi: 
     if e["id"] == "v-252":  # 要
         if re.match(r"(还|很|好)?([零一二三四五六七八九十百千万两几半多少长]+)(个)?(分钟|分|小时|钟头|天|星期|月|年|块|元|钱|时间)", after):
             sid = "v-252-s3"  # 还要二十分钟, 要多少钱: "mất, tốn"
-        elif start > 0 and zh[start - 1] in "快就" and "了" in after:
-            sid = "v-252-s2"  # 快要冷了, 八点就要上课了: "sắp"
+        elif start > 0 and zh[start - 1] in "快就" and ("了" in after or (k + 1 < len(tokens) and tokens[k + 1] in FORMS and min(
+                FORMS[tokens[k + 1]], key=lambda v: v["hskLevel"]).get("pos", "").startswith("动"))):
+            sid = "v-252-s2"  # 快要冷了, 八点就要上课了, 昨天就要回来: "sắp, sẽ"
         elif after in ("", "的", "了", "吗", "吧", "呢"):
             sid = "v-252-s1"  # 妈妈不会要的: "muốn, cần" as the main verb
         else:
@@ -294,6 +307,34 @@ def particle_sense(e: dict, tokens: list[str], k: int, zh: str, start: int, vi: 
         else:
             sid = "v-271-s1"
         return short_meaning(senses[sid]) if sid in senses else None
+    nxt_tok = tokens[k + 1] if k + 1 < len(tokens) else ""
+    prev_tok = tokens[k - 1] if k > 0 else ""
+    pos_first = lambda t: min(FORMS[t], key=lambda v: v["hskLevel"]).get("pos", "") if t in FORMS else ""
+    if e["id"] in ("v-175", "v-226") and (nxt_tok in ("次", "回", "周", "星期", "学期") or (
+            nxt_tok == "个" and re.match(r"个(星期|月|学期)", zh[start + 1:]))) and not pos_first(prev_tok).startswith("动"):
+        sid = "v-175-s3" if e["id"] == "v-175" else "v-226-s4"  # 上次, 下次聚会, 下个月: "trước", "sau"
+        return short_meaning(senses[sid]) if sid in senses else None
+    if e["id"] == "v-683" and prev_tok in GATHERINGS:
+        return GATHERINGS[prev_tok]
+    if e["id"] == "v-82" and prev_tok == "怎么" and "v-82-s2" in senses:  # 怎么会呢: "sao có thể"
+        return short_meaning(senses["v-82-s2"])
+    if e["id"] in ("v-33", "v-336") and zh[start + 1:start + 2] == "儿" and not (start > 0 and zh[start - 1] in "零一二三四五六七八九十两几半"):
+        return "chút, ít"  # 带点儿水果, 买点儿茶叶: not "giờ"
+    if e["id"] == "v-294" and prev_tok in ("记", "站", "停", "抓", "拿", "接", "挡", "拦", "忍", "握", "抱", "盖", "关", "顶") and "v-294-s2" in senses:  # 记住, 站住, not 想住这儿
+        return short_meaning(senses["v-294-s2"])
+    if e["id"] == "v-3756" and pos_first(prev_tok).startswith("动") and "v-3756-s3" in senses:  # 切成小块, 变成
+        return short_meaning(senses["v-3756-s3"])
+    if e["id"] == "v-44" and pos_first(nxt_tok).startswith(("代", "名")) and prev_tok not in ("这", "那", "一", "两", "几") and (
+            k + 2 < len(tokens) and tokens[k + 2][0] not in CLAUSE_END) and "v-44-s2" in senses:
+        return short_meaning(senses["v-44-s2"])  # 我对自己没有信心: "đối với"
+    if e["id"] == "v-1408" and zh[start + 2:start + 3] == "了" and (start + 3 >= len(zh) or zh[start + 3] in CLAUSE_END) and "v-1408-s3" in senses:
+        return short_meaning(senses["v-1408-s3"])  # 找我就是了: "là được rồi"
+    if e["id"] in ("v-175", "v-226") and k > 0 and tokens[k - 1] in FORMS and (min(
+            FORMS[tokens[k - 1]], key=lambda v: v["hskLevel"]).get("pos", "").startswith("名") or tokens[k - 2:k] == ["在", "会"]) and not (
+            nxt_tok[:1] in NUM_BEFORE or nxt_tok in ("个", "次", "回", "星期", "周", "月", "年", "学期", "周末") or (
+                nxt_tok in FORMS and min(FORMS[nxt_tok], key=lambda v: v["hskLevel"]).get("pos", "").startswith("名"))):
+        sid = e["id"] + "-s1"  # 桌子上, 车上: "trên", not "lên"; not 今天下雪 or 上山 (a noun after it)
+        return short_meaning(senses[sid]) if sid in senses else None
     if e["id"] == "v-91":  # 叫 + someone + a verb: "bảo" (叫我妻子告诉你), not "tên là" or "gọi"
         pos_of = lambda t: min(FORMS[t], key=lambda v: v["hskLevel"]).get("pos", "") if t in FORMS else "名"
         rest = []
@@ -308,6 +349,13 @@ def particle_sense(e: dict, tokens: list[str], k: int, zh: str, start: int, vi: 
     if e["id"] == "v-71" and re.fullmatch(r"好[啊吧的]?", re.split(r"[，。！？；：,.!?;:]", zh[start:])[0]) and (
             start == 0 or zh[start - 1] in CLAUSE_END):  # 好啊！ 好，…: "được, đồng ý"
         return short_meaning(senses.get("v-71-s3", e["viMeaning"]).split(";")[-1])
+    if e["id"] == "v-347" and nxt_tok == "得" and "v-347-s2" in senses:  # 寒假过得怎么样, 时间过得真快: "trải qua, trôi qua"
+        return short_meaning(senses["v-347-s2"])
+    if e["id"] == "v-46" and nxt_tok in FORMS and min(FORMS[nxt_tok], key=lambda v: v["hskLevel"]).get("pos", "").startswith(
+            "动") and not (k > 0 and tokens[k - 1] in ("很", "太", "好", "那么", "这么", "不", "许")):
+        return "(多 + động từ) thêm, nhiều hơn"  # 多给你一百, 多花一百块, 多穿点儿
+    if e["id"] == "v-46" and nxt_tok[:1] in "大远长高久重贵宽难深厚快" and (re.match(r"[^，。！；：,.!;:]*[？?]", zh[start:]) or prev_tok in ("无论", "不管", "有")):
+        return short_meaning(senses["v-46-s3"]) if "v-46-s3" in senses else None  # 多远？ 多长时间？: "bao nhiêu"
     if e["id"] == "v-359" and re.match(r"(了|过)?[一二三四五六七八九十两几这那]", after):  # 画一张画儿: "vẽ"
         return short_meaning(senses.get("v-359-s1", e["viMeaning"]))
     return None

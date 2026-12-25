@@ -105,7 +105,7 @@ v-165-s2 请 | mời; đãi; bao
 v-384-s1 快 * | nhanh; mau
 v-384-s2 快 | sắp; sắp sửa
 v-352-s1 还是 * | hay là
-v-352-s2 还是 | vẫn
+v-352-s2 还是 | vẫn; vẫn nên; tốt hơn là
 v-376-s1 就 * | thì
 v-376-s2 就 | đã
 v-376-s3 就 | chỉ; chính là; -chỉ cần
@@ -212,3 +212,26 @@ v-252-s3 要 | mất; tốn
 v-287-s1 只 * | chiếc
 v-287-s2 只 | con
 v-91-s4 叫 | bảo; bắt
+v-55-s1 分 * | xu; phân; phút; điểm
+v-55-s2 分 | chia; tách; phân chia
+v-474-s1 意思 * | nghĩa; ý nghĩa
+v-474-s2 意思 | ý; ý kiến; ý định; ý muốn; suy nghĩ
+v-474-s3 意思 | thú vị; hay
+v-1996-s1 作为 * | với tư cách; ở cương vị; là người
+v-1996-s2 作为 | coi là; xem như; dùng làm
+v-46-s1 多 * | nhiều; đông
+v-46-s2 多 | dư; thừa
+v-46-s3 多 | bao; bao nhiêu; bao lâu; bao xa; cỡ nào
+v-1990-s1 左右 * | khoảng; chừng; xấp xỉ
+v-1990-s2 左右 | hai bên; bên trái; bên phải
+v-1494-s1 麻烦 * | làm phiền; phiền
+v-1494-s2 麻烦 | phiền phức; rắc rối; bất tiện
+v-1900-s1 原来 | hóa ra; thì ra
+v-1900-s2 原来 * | ban đầu; trước đây; vốn; lúc trước
+v-1408-s1 就是 * | chính là; đúng là; chỉ là; chỉ có điều
+v-1408-s2 就是 | dù; cho dù; dù cho; ngay cả khi
+v-1408-s3 就是 | thôi mà; là được rồi
+v-105-s1 块 * | đồng; tệ; tiền
+v-105-s2 块 | miếng; cục; tảng; mảnh; chiếc
+v-1312-s1 活动 * | cử động; vận động
+v-1312-s2 活动 | hoạt động; sự kiện; chương trình
