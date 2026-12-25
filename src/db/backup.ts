@@ -499,12 +499,73 @@ export async function exportBackup(database: HanPathDatabase = db): Promise<Back
   };
 }
 
+const TABLE_LABELS_VI: Record<keyof BackupPayload["data"], string> = {
+  preferences: "Cài đặt",
+  fsrsCards: "Thẻ ôn tập",
+  errors: "Sổ tay lỗi sai",
+  placements: "Kiểm tra đầu vào",
+  lessonProgress: "Tiến độ bài học",
+  hanziPractice: "Luyện viết chữ",
+  writingSubmissions: "Bài viết",
+  readingHistory: "Lịch sử đọc",
+  examAttempts: "Bài thi thử",
+  externalListening: "Nghe ngoài ứng dụng",
+  customDictionary: "Từ điển riêng",
+  notes: "Ghi chú",
+  bookmarks: "Đánh dấu",
+  studyLogs: "Nhật ký học",
+  speakingSessions: "Luyện nói",
+  userTemplates: "Câu đã lưu và mẫu câu",
+  contentStates: "Trạng thái truyện và nội dung",
+  offlinePacks: "Gói ngoại tuyến",
+  grammarProgress: "Tiến độ ngữ pháp",
+  personalVocab: "Từ của tôi"
+};
+const UNCHANGED = "Dữ liệu đang có trên máy chưa bị thay đổi.";
+
+/** Thrown when a file cannot be restored. The message is shown to the learner as is. */
+export class BackupFormatError extends Error {
+  constructor(message: string) {
+    super(message);
+    this.name = "BackupFormatError";
+  }
+}
+
+/** Reads and checks a backup file before anything is written, with a message the learner can act on. */
+export function parseBackup(rawJson: unknown): BackupPayload {
+  let input = rawJson;
+  if (typeof rawJson === "string") {
+    try {
+      input = JSON.parse(rawJson) as unknown;
+    } catch {
+      throw new BackupFormatError(`Không đọc được tệp: nội dung không phải JSON. Hãy chọn tệp .hanpath.json do HanPath xuất. ${UNCHANGED}`);
+    }
+  }
+  const head = input && typeof input === "object" ? (input as Record<string, unknown>) : {};
+  if (head.appName !== "HanPath" || !head.data || typeof head.data !== "object") {
+    throw new BackupFormatError(`Tệp này không phải bản sao lưu HanPath. Hãy chọn tệp .hanpath.json xuất từ mục Sao lưu. ${UNCHANGED}`);
+  }
+  if (typeof head.schemaVersion === "number" && head.schemaVersion > 1) {
+    throw new BackupFormatError(`Tệp được tạo bởi phiên bản HanPath mới hơn bản đang chạy. Hãy tải lại trang để cập nhật rồi khôi phục lại. ${UNCHANGED}`);
+  }
+  const result = BackupPayloadSchema.safeParse(input);
+  if (result.success) return result.data;
+  const issue = result.error.issues[0]!;
+  const [scope, table, index, ...field] = issue.path;
+  if (scope === "data" && typeof table === "string" && table in TABLE_LABELS_VI) {
+    const where = typeof index === "number"
+      ? `bản ghi ${index + 1}${field.length ? ", trường " + field.join(".") : ""}`
+      : "phần dữ liệu không đúng dạng";
+    throw new BackupFormatError(`Tệp sao lưu bị hỏng ở mục "${TABLE_LABELS_VI[table as keyof typeof TABLE_LABELS_VI]}" (${where}). Không khôi phục phần nào. ${UNCHANGED}`);
+  }
+  throw new BackupFormatError(`Tệp sao lưu thiếu hoặc sai thông tin ${issue.path.join(".") || "đầu tệp"}. Không khôi phục phần nào. ${UNCHANGED}`);
+}
+
 export async function importBackup(
   rawJson: unknown,
   database: HanPathDatabase = db
 ): Promise<{ importedRecords: number }> {
-  const normalizedInput = typeof rawJson === "string" ? (JSON.parse(rawJson) as unknown) : rawJson;
-  const parsed = BackupPayloadSchema.parse(normalizedInput);
+  const parsed = parseBackup(rawJson);
   const d = parsed.data;
   const speakingSessions = d.speakingSessions;
   const userTemplates = d.userTemplates;
