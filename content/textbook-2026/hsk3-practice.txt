@@ -516,3 +516,245 @@ model: 我们该上车了。 | Chúng ta phải lên tàu rồi.
 why: Trật tự cơ bản là chủ ngữ + phó từ + động từ/tính từ. 越来越 và 该 đều là phần đứng trước vị ngữ, còn 了 ở cuối câu báo tình hình đã đổi.
 also: 天气越来越冷了。 | Trời ngày càng lạnh. | Cùng khung, thay chủ ngữ và tính từ.
 mistake: 高铁越来越很方便。 | 高铁越来越方便了。 | Tàu cao tốc ngày càng tiện. | 越来越 đã chỉ mức độ tăng dần, không thêm 很.
+
+=== nhsk2026-h3-07
+scene: Mua hoa quả ở sạp | Bạn mua dưa hấu và chuối ở một sạp hoa quả. Bạn hỏi có ngọt không, giá bao nhiêu, rồi trả tiền. | khách mua | người bán
+A: 你好，这个西瓜甜不甜？ | Chào anh, quả dưa hấu này có ngọt không? | mở
+B: 甜极了，是今天早上到的，很新鲜。冰箱里的西瓜更好吃。 | Ngọt lắm, sáng nay mới về, tươi lắm. Dưa để tủ lạnh ăn còn ngon hơn.
+A: 多少钱一斤？ | Bao nhiêu tiền một cân?
+B: 两块五一斤。这个西瓜四公斤。 | Hai đồng rưỡi một cân. Quả này bốn kí.
+A: 四公斤是八斤，对吗？ | Bốn kí là tám cân phải không? | hỏi lại
+B: 对。还要别的吗？香蕉也很好。 | Đúng. Còn lấy gì nữa không? Chuối cũng ngon lắm.
+A: 那再来两斤香蕉。一共多少钱？ | Vậy lấy thêm hai cân chuối. Tổng cộng bao nhiêu tiền?
+B: 一共二十六块八毛，给二十六就行。 | Tổng cộng hai mươi sáu đồng tám hào, đưa hai mươi sáu là được.
+A: 好，谢谢！ | Vâng, cảm ơn anh! | kết
+
+scene: Thử váy | Bạn vào cửa hàng quần áo, thử một chiếc váy và hỏi màu, cỡ, giá. | khách | nhân viên bán hàng
+A: 你好，我能试试这条裙子吗？我朋友下个星期结婚。 | Chào chị, tôi thử chiếc váy này được không? Tuần sau bạn tôi cưới. | mở
+B: 可以，那边可以试。 | Được ạ, bên kia có chỗ thử.
+A: 大小挺合适的，但是我觉得颜色不太好看。 | Cỡ khá vừa, nhưng tôi thấy màu không đẹp lắm.
+B: 还有黄色的和白色的，你要试试吗？ | Còn màu vàng và màu trắng, chị muốn thử không? | hỏi lại
+A: 黄色的吧。 | Màu vàng đi.
+B: 你看，黄色的比那条更好看。 | Chị xem, màu vàng đẹp hơn chiếc kia.
+A: 是更好看。多少钱？ | Đúng là đẹp hơn. Bao nhiêu tiền?
+B: 一百二。这条裙子不比别的店贵。 | Một trăm hai. Chiếc váy này không đắt hơn ở cửa hàng khác đâu.
+A: 好，我决定买这条。还想看看短裤。 | Được, tôi quyết định mua chiếc này. Tôi còn muốn xem quần soóc.
+B: 短裤在那边，买两件可以便宜一点儿。 | Quần soóc ở bên kia, mua hai món được rẻ hơn một chút. | kết
+
+scene: Mua xe đạp cũ | Một anh khóa trên sắp tốt nghiệp bán lại chiếc xe đạp. Bạn đến xem xe, đạp thử rồi trả giá. | người mua | người bán
+A: 你好，我是来看自行车的。 | Chào anh, em đến xem xe đạp. | mở
+B: 是这辆。我骑了两年，不太旧。 | Là chiếc này. Anh đi hai năm, không cũ lắm.
+A: 我能骑着试一下吗？ | Em đạp thử một chút được không?
+B: 可以，你试试吧。 | Được, em thử đi.
+A: 车有点儿矮，但是骑着很舒服。 | Xe hơi thấp, nhưng đạp rất êm.
+B: 这辆车不但便宜，而且很好骑。 | Chiếc xe này không những rẻ mà còn dễ đi.
+A: 多少钱？ | Bao nhiêu tiền ạ?
+B: 一百五。 | Một trăm rưỡi.
+A: 一百行吗？我是学生。 | Một trăm được không anh? Em là sinh viên. | hỏi lại
+B: 好吧，一百二，不能再少了。 | Thôi được, một trăm hai, không bớt được nữa đâu.
+A: 好，我决定买了！ | Được, em quyết định mua! | kết
+
+scene: Điện thoại mới mua không có tiếng | Bạn mới mua điện thoại hôm qua, bật máy lên thì không có tiếng. Bạn mang ra cửa hàng hỏi. | khách | nhân viên cửa hàng
+A: 你好，我昨天在这儿买的手机，有问题。 | Chào anh, tôi mua điện thoại ở đây hôm qua, có vấn đề. | mở
+B: 什么问题？ | Vấn đề gì ạ?
+A: 开机的时候，一点儿声也没有。 | Lúc bật máy chẳng có chút tiếng nào.
+B: 打电话的时候也没有声音吗？ | Lúc gọi điện cũng không có tiếng à? | hỏi lại
+A: 对，朋友说话我听不见。 | Đúng, bạn tôi nói tôi không nghe thấy.
+B: 我试一下。对不起，是我们的问题。 | Để tôi xem. Xin lỗi, là lỗi của chúng tôi.
+A: 能给我换一个新的吗？ | Đổi cho tôi cái mới được không?
+B: 可以，我马上给你换。 | Được ạ, tôi đổi ngay cho anh.
+A: 好，谢谢。 | Được, cảm ơn anh. | kết
+
+guide: pair | Đóng vai: mua đồ và mặc cả | A muốn mua một món đồ (quần áo, xe đạp, hoa quả). A hỏi giá, thử đồ, nhận xét, trả giá rồi quyết định. B là người bán, giới thiệu điểm tốt và chốt giá.
+use: 试, 大小, 合适, 多少钱, 一共, 不但……而且……, 不比, 决定
+step: Mở đầu: hỏi có thể xem hoặc thử không (我能试试……吗？).
+step: Nhận xét đồ: 大小合适, 颜色不太好看, 比……更…….
+step: B giới thiệu bằng 不但……而且……, so giá bằng 不比……贵.
+step: Trả giá lịch sự (……行吗？) rồi chốt: 我决定买了.
+model: @3
+why: Người bán khen hai điểm tốt bằng 不但……而且……, nghe có sức thuyết phục. 不比别的店贵 có nghĩa "không đắt hơn", tức là bằng hoặc rẻ hơn. Trả giá bằng câu hỏi ……行吗？ nghe mềm hơn câu ra lệnh.
+also: 便宜一点儿，可以吗？ | Rẻ hơn một chút được không? | Câu trả giá ngắn, dùng ở chợ.
+mistake: 这条裙子不比那条裙子很贵。 | 这条裙子不比那条裙子贵。 | Chiếc váy này không đắt hơn chiếc kia. | Trong câu so sánh, tính từ đứng một mình, không thêm 很.
+
+guide: grammar | So sánh "không hơn" bằng 不比 | Nói ba câu so sánh hai món đồ hoặc hai người, mỗi câu có 不比, rồi giải thích ý thật của câu.
+use: A 不比 B + tính từ, 比……更……
+step: Dùng 不比 khi phản bác hoặc sửa ý người khác: người ta nghĩ A hơn B, bạn cho là không.
+step: Khung: A + 不比 + B + tính từ.
+step: Nói thêm một câu để rõ ý: hai bên gần như nhau.
+model: 这家店的东西不比那家贵。 | Đồ cửa hàng này không đắt hơn cửa hàng kia.
+model: 我妹妹不比我矮，我们差不多高。 | Em gái tôi không thấp hơn tôi, chúng tôi cao gần bằng nhau.
+model: 坐高铁不比坐飞机慢。 | Đi tàu cao tốc không chậm hơn đi máy bay.
+why: A 不比 B 贵 không có nghĩa A rẻ hơn B; chỉ là "không đắt hơn", thường là bằng nhau. Muốn nói rẻ hơn thì dùng A 比 B 便宜, hoặc A 没有 B 贵.
+also: 这条裙子没有那条贵。 | Chiếc váy này không đắt bằng chiếc kia. | 没有 nghĩa là kém hơn, khác với 不比.
+mistake: 我不比他高很多。 | 我没有他高。 | Tôi không cao bằng anh ấy. | Muốn nói kém hơn thì dùng 没有; 不比 không đi với 很多.
+
+guide: fill | Điền 极了, 更, 不但……而且…… | Điền từ thích hợp vào chỗ trống: 极了, 更, 不但, 而且. Mỗi câu dùng hết các từ cần thiết.
+use: 极了, 更, 不但……而且……
+step: Sau tính từ, cuối câu, để nói "cực kỳ": 极了.
+step: Trong câu có 比, trước tính từ, để nói "còn hơn nữa": 更.
+step: Hai ý cùng chiều, ý sau mạnh hơn: 不但 ở vế đầu, 而且 ở vế sau.
+model: 这个西瓜甜极了。 | Quả dưa hấu này ngọt cực kỳ.
+model: 黄色的比白色的更好看。 | Màu vàng còn đẹp hơn màu trắng.
+model: 这辆车不但便宜，而且很新。 | Chiếc xe này không những rẻ mà còn mới.
+why: 极了 đứng sau tính từ nên chỗ trống ở cuối câu; 更 đứng trước tính từ, hay đi cùng 比. 而且 mở vế thứ hai và thường kèm 也 hoặc 还.
+also: 他不但会说汉语，而且说得很好。 | Anh ấy không những biết nói tiếng Trung mà còn nói rất giỏi. | Vế sau đi xa hơn vế trước.
+mistake: 这个西瓜很甜极了。 | 这个西瓜甜极了。 | Quả dưa hấu này ngọt cực kỳ. | 极了 đã chỉ mức cao nhất, không dùng thêm 很.
+
+=== nhsk2026-h3-08
+scene: Xin nghỉ học vì bị cảm | Sáng nay bạn bị cảm và sốt. Bạn gọi điện cho cô giáo xin nghỉ học. | sinh viên | cô giáo
+A: 喂，王老师，我是小李。 | Alô, cô Vương ạ, em là Tiểu Lý. | mở
+B: 小李，有什么事？ | Tiểu Lý à, có việc gì thế?
+A: 我感冒了，还有点儿发烧，今天不能去上课了。 | Em bị cảm, còn hơi sốt, hôm nay em không đi học được ạ.
+B: 发烧几天了？ | Sốt mấy ngày rồi? | hỏi lại
+A: 昨天晚上开始的。 | Từ tối qua ạ.
+B: 你去医院看病了吗？ | Em đi bệnh viện khám chưa?
+A: 还没去，我打算吃了早饭就去。 | Em chưa đi, em định ăn sáng xong là đi ạ.
+B: 好，要多喝水，注意休息。 | Được, uống nhiều nước, chú ý nghỉ ngơi nhé.
+A: 谢谢老师关心！ | Em cảm ơn cô đã quan tâm! | kết
+
+scene: Đi khám vì đau tai | Tai bạn đau mấy ngày rồi. Bạn đi khám, bác sĩ hỏi bệnh và dặn dò. | bệnh nhân | bác sĩ
+A: 医生，我耳朵很疼。 | Bác sĩ ơi, tai tôi rất đau. | mở
+B: 疼了多长时间了？ | Đau bao lâu rồi? | hỏi lại
+A: 疼了三天了，最近还有点儿发烧。 | Đau ba ngày rồi, dạo này còn hơi sốt.
+B: 我看看。你最近去游泳了吗？ | Để tôi xem. Gần đây anh có đi bơi không?
+A: 去了，我每天都去游泳。 | Có, ngày nào tôi cũng đi bơi.
+B: 耳朵进水了。其他地方不疼吧？先吃这种药，这几天别游泳了。 | Tai bị vào nước rồi. Uống loại thuốc này trước, mấy hôm nay đừng bơi nữa.
+A: 药一天吃几次？ | Thuốc một ngày uống mấy lần? | hỏi lại
+B: 一天三次，饭后吃。三天以后再来看看。 | Một ngày ba lần, uống sau bữa ăn. Ba ngày sau đến khám lại.
+A: 好的，谢谢医生。 | Vâng, cảm ơn bác sĩ. | kết
+
+scene: Rủ chơi cầu lông | Một bạn thấy mình béo lên vì ít vận động, muốn tập thể thao. Người kia rủ đi chơi cầu lông. | bạn béo lên | bạn hay chơi cầu lông
+A: 最近我胖了好几斤。 | Dạo này mình béo lên mấy cân. | mở
+B: 你应该多运动。我常去体育馆打羽毛球，你也来吧。 | Bạn nên vận động nhiều hơn. Mình hay đến nhà thi đấu chơi cầu lông, bạn đến chơi cùng đi.
+A: 但是我打得不好。 | Nhưng mình chơi không giỏi.
+B: 没关系，打着打着就好了。 | Không sao, chơi dần là giỏi thôi.
+A: 你打了多长时间了？ | Bạn chơi được bao lâu rồi? | hỏi lại
+B: 打了两年了。每个星期打三次，这是锻炼身体的好方法。 | Chơi hai năm rồi. Mỗi tuần chơi ba lần, đây là cách rèn luyện thân thể rất tốt.
+A: 好，我也想有这个好习惯。 | Được, mình cũng muốn có thói quen tốt này.
+B: 你一直打下去，一定会瘦的，也会更健康。 | Bạn cứ chơi đều, nhất định sẽ gầy đi, cũng khỏe hơn.
+A: 那明天下了课就去！ | Vậy mai học xong đi luôn! | kết
+
+scene: Bạn cùng phòng vừa ra viện | Bạn cùng phòng của bạn đột nhiên phải nằm viện mấy ngày, hôm nay mới ra viện. Bạn hỏi thăm và dặn dò. | bạn ở nhà | bạn vừa ra viện
+A: 你回来了！你突然住院，大家都很担心你。 | Bạn về rồi! Bạn đột nhiên nằm viện, mọi người lo cho bạn lắm. | mở
+B: 谢谢你们关心，我现在好多了。 | Cảm ơn mọi người quan tâm, giờ mình đỡ nhiều rồi.
+A: 你住了几天院？ | Bạn nằm viện mấy ngày? | hỏi lại
+B: 住了五天院，今天上午出院的。腿已经差不多好了。 | Nằm viện năm ngày, sáng nay ra viện. Chân gần khỏi rồi.
+A: 医院里病人多吗？医生说什么了？ | Trong viện đông bệnh nhân không? Bác sĩ nói gì?
+B: 他说我得注意吃饭，不能吃太多冰的东西。 | Bác sĩ bảo mình phải chú ý ăn uống, không được ăn nhiều đồ lạnh.
+A: 以后我们一起做饭，吃得健康一点儿。 | Sau này mình cùng nấu ăn, ăn uống lành mạnh hơn.
+B: 好啊！能回来我心里真开心。 | Hay đấy! Được về nhà mình vui lắm. | kết
+
+guide: pair | Đóng vai: đi khám bệnh | A là bệnh nhân, phải nói được chỗ nào khó chịu, từ bao giờ, đã làm gì. B là bác sĩ: hỏi lại, nói nguyên nhân, dặn uống thuốc và nghỉ ngơi.
+use: 疼, 感冒, 发烧, 多长时间, 以后, 注意, 种, 得
+step: Mở đầu bằng chỗ khó chịu: 医生，我……很疼。 / 我感冒了。
+step: B hỏi lại thời gian: 疼了多长时间了？ A trả lời bằng khoảng thời gian + 了.
+step: B dặn dò: 先吃这种药, 一天……次, ……以后再来.
+step: A hỏi lại cách uống thuốc rồi cảm ơn.
+model: @2
+why: Bác sĩ cần biết đã bao lâu, nên câu hỏi 疼了多长时间了 rất thường gặp; câu trả lời giữ khung: 疼了三天了. Hai chữ 了: một sau động từ, một ở cuối câu, cho biết việc vẫn đang tiếp diễn.
+also: 我头疼，还有点儿发烧。 | Tôi đau đầu, còn hơi sốt. | Nói hai triệu chứng nối bằng 还.
+mistake: 我疼耳朵三天了。 | 我耳朵疼了三天了。 | Tai tôi đau ba ngày rồi. | Chỗ đau đứng trước 疼 (耳朵疼, 头疼), khoảng thời gian đứng sau động từ.
+
+guide: grammar | Từ ly hợp và khoảng thời gian: 住了五天院 | Nói ba câu về những việc bạn đã làm trong bao lâu, dùng từ ly hợp: 住院, 游泳, 上课, 睡觉, 见面.
+use: 住院, 游泳, 睡觉, 上课, 了, 时量补语
+step: Tách từ ly hợp làm hai: động từ (住, 游, 睡, 上) và phần sau (院, 泳, 觉, 课).
+step: Đặt 了 + khoảng thời gian vào giữa: 住了五天院.
+step: Với người gặp: 跟 + người + 见面, không nói 见面他.
+model: 他住了一个星期院。 | Anh ấy nằm viện một tuần.
+model: 我昨天睡了十个小时觉。 | Hôm qua tôi ngủ mười tiếng. || Wǒ zuótiān shuì le shí ge xiǎoshí jiào.
+model: 我想跟你见个面。 | Tôi muốn gặp bạn một lát.
+why: Từ ly hợp như 住院, 睡觉 thực ra là động từ + tân ngữ, nên khoảng thời gian chen vào giữa, giống 吃了一个小时饭. Không đặt khoảng thời gian ở cuối như từ thường.
+also: 我游了一个小时泳。 | Tôi bơi một tiếng. | Có thể nói 我游泳游了一个小时, lặp động từ.
+mistake: 我住院了五天。 | 我住了五天院。 | Tôi nằm viện năm ngày. | Khoảng thời gian không đứng sau cả từ ly hợp; phải chen vào giữa.
+
+guide: qa | Hỏi và trả lời về thói quen giữ sức khỏe | Hai người hỏi nhau về thói quen: tập thể thao gì, bao lâu một lần, đã làm được bao lâu, ăn uống ra sao.
+use: 习惯, 常, 多长时间, 了, 健康, 以后
+step: Hỏi thói quen: 你有什么好习惯？ 你常做什么运动？
+step: Hỏi khoảng thời gian: 你……了多长时间了？
+step: Trả lời bằng câu đầy đủ, có khoảng thời gian và 了.
+model: A: 你常做什么运动？ | Bạn hay chơi môn thể thao gì?
+model: B: 我常去跑步，每天跑半个小时。 | Tôi hay chạy bộ, mỗi ngày chạy nửa tiếng.
+model: A: 你跑了多长时间了？ | Bạn chạy được bao lâu rồi?
+model: B: 跑了一年了，现在身体很健康。 | Chạy một năm rồi, giờ sức khỏe rất tốt.
+why: Hai chữ 了 trong 跑了一年了 cho biết việc bắt đầu từ một năm trước và vẫn còn tiếp tục. Nếu chỉ có một 了 sau động từ (跑了一年), câu có thể là chuyện đã dừng.
+also: 我以后要早点儿睡觉。 | Sau này tôi phải ngủ sớm hơn. | Nói kế hoạch với 以后.
+mistake: 我跑步了一年。 | 我跑了一年步。 | Tôi chạy bộ một năm. | 跑步 cũng là từ ly hợp; hoặc nói 我跑步跑了一年.
+
+=== nhsk2026-h3-09
+scene: Vào sân tennis của trường | Bạn muốn vào sân tennis trong trường. Người trông sân hỏi thẻ sinh viên và giờ chơi. | sinh viên | người trông sân
+A: 你好，我想去校园里的球场打网球。 | Chào anh, em muốn vào sân trong trường chơi tennis. | mở
+B: 你有学生卡吗？ | Em có thẻ sinh viên không?
+A: 有，给你。 | Có, em gửi anh.
+B: 好。你打算打多长时间？ | Được. Em định chơi bao lâu? | hỏi lại
+A: 两个小时，可以吗？ | Hai tiếng, được không ạ?
+B: 可以。六点以前得出来，晚上有比赛。 | Được. Trước sáu giờ phải ra, buổi tối có trận đấu. || Kěyǐ. Liù diǎn yǐqián děi chūlai, wǎnshang yǒu bǐsài.
+A: 什么比赛？ | Trận đấu gì ạ?
+B: 运动会的网球比赛，你也可以来看。 | Trận tennis của hội thao, em cũng có thể đến xem.
+A: 好，谢谢！ | Vâng, cảm ơn anh! | kết
+
+scene: Rủ đăng ký hội thao | Trường sắp có hội thao. Một bạn rủ bạn cùng lớp đăng ký chạy, bạn kia sợ mình chạy không nổi. | bạn rủ | bạn còn ngại
+A: 下个月学校有运动会，你参加吗？ | Tháng sau trường có hội thao, bạn tham gia không? | mở
+B: 我们班的男生都比我快，我参加了也得不到好成绩。 | Nam sinh lớp mình đều nhanh hơn mình, mình tham gia cũng chẳng được thành tích tốt. || Wǒmen bān de nánshēng dōu bǐ wǒ kuài, wǒ cānjiā le yě dé bu dào hǎo chéngjì.
+A: 主要是为了锻炼身体，得到什么成绩不重要。 | Chủ yếu là để rèn luyện thân thể, được thành tích gì không quan trọng.
+B: 但是一千米我跑得下来吗？ | Nhưng một nghìn mét mình chạy nổi không? | hỏi lại || Dànshì yī qiān mǐ wǒ pǎo de xiàlái ma?
+A: 跑得下来。为了比赛，我们每天早上一起练习。 | Chạy nổi chứ. Để thi đấu, sáng nào mình cũng tập cùng nhau. || Pǎo de xiàlái. Wèile bǐsài, wǒmen měi tiān zǎoshang yìqǐ liànxí.
+B: 每天早上？我起不来。 | Sáng nào cũng tập? Mình không dậy nổi đâu.
+A: 我给你打电话，你一定起得来。 | Mình gọi điện cho bạn, bạn nhất định dậy được.
+B: 好吧，那我试试。 | Thôi được, vậy mình thử xem.
+A: 太好了！越练越好。 | Tốt quá! Càng tập càng giỏi. | kết
+
+scene: Xem bóng đá trên tivi | Hai bạn ngồi xem một trận bóng đá trên tivi. Một người hiểu luật, người kia mới xem lần đầu. | bạn hiểu bóng đá | bạn mới xem
+A: 快来看，比赛开始了！ | Mau ra xem, trận đấu bắt đầu rồi! | mở
+B: 来了。我第一次看足球，看得懂吗？ | Đến đây. Lần đầu mình xem bóng đá, xem có hiểu không? | hỏi lại
+A: 看得懂，很简单。我们看穿红色衣服的那边。 | Hiểu được, đơn giản lắm. Mình cổ vũ bên mặc áo đỏ.
+B: 那个运动员跑得真快！ | Cầu thủ kia chạy nhanh thật!
+A: 他是世界上很好的运动员。你看，得分了！ | Anh ấy là cầu thủ rất giỏi trên thế giới. Xem kìa, ghi bàn rồi!
+B: 太好了！我越看越喜欢了。 | Hay quá! Mình càng xem càng thích.
+A: 来，喝杯啤酒吧。 | Nào, uống cốc bia đi.
+B: 不了，我明天有体育考试，喝了会影响考试。 | Thôi, mai mình có bài thi thể dục, uống vào sẽ ảnh hưởng đến bài thi.
+A: 那喝点儿茶吧。 | Vậy uống chút trà nhé. | kết
+
+scene: Tập mãi chưa tiến bộ | Một bạn tập tennis cả tháng mà thành tích vẫn kém, thấy nản. Người kia tìm hiểu nguyên nhân và động viên. | bạn động viên | bạn đang nản
+A: 你怎么不高兴？ | Sao bạn không vui thế? | mở
+B: 我练了好多天网球，几乎每天都练，成绩还是不好。 | Mình tập tennis nhiều ngày rồi, gần như ngày nào cũng tập, mà thành tích vẫn kém.
+A: 你每天练多长时间？ | Mỗi ngày bạn tập bao lâu? | hỏi lại
+B: 一个小时，只是最近有点儿累。 | Một tiếng, chỉ là dạo này hơi mệt.
+A: 太累也会受到影响。你晚上睡觉怎么样？ | Mệt quá cũng bị ảnh hưởng. Buổi tối bạn ngủ thế nào?
+B: 不太好，比赛快到了，我很紧张。 | Ngủ không ngon, sắp thi đấu rồi, mình rất căng thẳng.
+A: 别紧张。主要是要多休息，休息好了才打得好。 | Đừng căng thẳng. Chủ yếu là phải nghỉ ngơi nhiều, nghỉ khỏe rồi mới chơi tốt được.
+B: 你说得对，今天我早点儿回家睡觉。 | Bạn nói đúng, hôm nay mình về nhà ngủ sớm. | kết
+
+guide: grammar | Làm được hay không: bổ ngữ khả năng | Nói ba câu về việc bạn làm được hoặc không làm được, dùng 得 / 不 chen giữa động từ và bổ ngữ.
+use: 看得懂, 听不懂, 跑得下来, 起不来, 买得到
+step: Lấy động từ + bổ ngữ kết quả/xu hướng: 看懂, 起来, 跑下来.
+step: Làm được: chen 得 (看得懂); không làm được: chen 不 (看不懂).
+step: Hỏi: 看得懂看不懂？ hoặc 看得懂吗？
+model: 这本书我看得懂。 | Quyển sách này tôi đọc hiểu được.
+model: 早上六点我起不来。 | Sáu giờ sáng tôi không dậy nổi.
+model: 一千米你跑得下来吗？ | Một nghìn mét bạn chạy nổi không? || Yī qiān mǐ nǐ pǎo de xiàlái ma?
+why: Bổ ngữ khả năng nói về khả năng thực hiện tới kết quả. 不能看 là không được phép đọc; 看不懂 là đọc mà không hiểu, hai nghĩa khác nhau.
+also: 你说得太快，我听不懂。 | Bạn nói nhanh quá, tôi nghe không hiểu. | Nói lý do trước, kết quả không làm được sau.
+mistake: 我不能听懂。 | 我听不懂。 | Tôi nghe không hiểu. | Muốn nói không đạt được kết quả thì dùng bổ ngữ khả năng, không dùng 不能.
+
+guide: pair | Đóng vai: rủ bạn tham gia một hoạt động | A rủ B tham gia một hoạt động (hội thao, câu lạc bộ, trận đấu). B ngại và nêu lý do; A thuyết phục bằng mục đích và lợi ích. Kết thúc khi B đồng ý thử.
+use: 参加, 为了, 主要, 得到, 越……越……, 起得来/起不来
+step: Mở đầu bằng lời rủ: ……有……，你参加吗？
+step: B nêu lý do ngại bằng bổ ngữ khả năng: 跑不快, 起不来.
+step: A thuyết phục: 主要是为了……, 为了……，我们……
+step: B đồng ý thử: 好吧，那我试试。 A kết bằng 越练越好.
+model: @2
+why: 为了 nói mục đích và đứng ở đầu vế trước. Lý do ngại thường nói bằng bổ ngữ khả năng vì đó là chuyện "làm không nổi". 越……越…… ở cuối là lời động viên quen thuộc.
+also: 参加比赛主要是为了认识新朋友。 | Tham gia thi đấu chủ yếu là để làm quen bạn mới. | Mục đích đặt sau 是为了.
+mistake: 我参加比赛为了锻炼。 | 我参加比赛是为了锻炼。 | Tôi tham gia thi đấu là để rèn luyện. | Khi mục đích đứng sau, cần 是为了; 为了 đứng trần thì đặt ở đầu câu.
+
+guide: read | Đọc tin ngắn về hội thao và trả lời | Đọc đoạn tin ngắn của HanPath dưới đây, rồi trả lời ba câu hỏi bằng tiếng Trung: Hội thao khi nào? Ai được thành tích tốt? Vì sao bạn ấy chạy nhanh?
+use: 运动会, 成绩, 为了, 越……越……
+step: Đọc câu hỏi trước, nhớ từ khóa: 什么时候, 谁, 为什么.
+step: Tìm câu có thời gian, có tên người, có 因为 hoặc 为了.
+step: Trả lời ngắn, giữ khung câu hỏi.
+model: 上个星期五，我们学校开了运动会。 | Thứ sáu tuần trước, trường chúng tôi tổ chức hội thao.
+model: 小王在一千米比赛中得到了第一名。 | Tiểu Vương giành giải nhất cuộc thi một nghìn mét.
+model: 为了这次比赛，他每天早上跑步，越跑越快。 | Để cho lần thi này, sáng nào cậu ấy cũng chạy bộ, càng chạy càng nhanh.
+why: Câu trả lời: 运动会是上个星期五。 / 小王得到了好成绩。 / 因为他每天早上练习跑步。 Câu hỏi 为什么 có thể trả lời bằng 因为 dù bài đọc dùng 为了: hiểu ý rồi diễn đạt lại.
+also: 他为了比赛每天练习。 | Cậu ấy luyện tập mỗi ngày vì cuộc thi. | Trả lời bằng chính câu trong bài cũng được, miễn đúng ý câu hỏi.
+mistake: 是上个星期五开运动会吗。 | 运动会是上个星期五开的。 | Hội thao được tổ chức vào thứ sáu tuần trước. | Câu trả lời là câu kể, không thêm 吗; muốn nhấn thời gian thì dùng 是……的.
