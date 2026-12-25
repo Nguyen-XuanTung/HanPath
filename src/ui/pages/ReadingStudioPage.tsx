@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 import { db } from "@db/hanpathDb";
 import { useAppState } from "@ui/context/AppStateContext";
-import { seedEntityDimensions } from "@domain/fsrs/fsrsEngine";
+import { scheduleLearnedWords } from "@domain/fsrs/learnedWords";
 import { isCjk } from "@domain/segmentation/segmenter";
 import { evaluateChineseWriting } from "@domain/writing-evaluator/writingEvaluator";
 import type { FSRSCardState, HskLevel, ReadingPassage, VocabEntry } from "@domain/schemas";
@@ -186,20 +186,8 @@ export const ReadingStudioPage: React.FC = () => {
   const cpm = current ? Math.round((current.charCount / Math.max(1, elapsedSec)) * 60) : 0;
 
   const saveWordToFSRS = async (v: VocabEntry) => {
-    const now = new Date().toISOString();
-    const cards = seedEntityDimensions({
-      entityType: "vocab",
-      entityId: v.id,
-      hskLevel: v.hskLevel,
-      includeListening: prefs.includeListening,
-      includeWriting: v.hskLevel >= 2,
-      nowIso: now
-    });
-    for (const card of cards) {
-      const exists = await db.fsrsCards.get(card.key);
-      if (!exists) await db.fsrsCards.put(card);
-    }
-    setStatusMsg(`Đã lưu "${v.simplified}" vào sổ từ và hàng đợi ôn FSRS 8 chiều.`);
+    await scheduleLearnedWords(db, [{ id: v.id, level: v.hskLevel }]);
+    setStatusMsg(`Đã thêm "${v.simplified}" vào hàng đợi ôn tập.`);
   };
 
   const toggleHighlightSentence = async (sentIdx: number) => {

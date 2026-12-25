@@ -461,7 +461,7 @@ export function evaluatePlacementSession(
   const summaryVi =
     gaps.length > 0
       ? `Năng lực tổng thể tương đương HSK ${estimatedLevel}, tuy nhiên bài chẩn đoán phát hiện ${gaps.length} điểm nền tảng ở HSK 1 đến 2 cần vá lại trước khi tăng tốc.`
-      : `Nền tảng HSK 1 đến ${estimatedLevel} vững vàng, em có thể học thẳng trọng tâm HSK ${estimatedLevel} và mở rộng cấp tiếp theo.`;
+      : `Nền tảng ${estimatedLevel === 1 ? "HSK 1" : `HSK 1 đến ${estimatedLevel}`} vững vàng, bạn có thể học thẳng trọng tâm HSK ${estimatedLevel} và mở rộng cấp tiếp theo.`;
 
   return {
     estimatedLevel,

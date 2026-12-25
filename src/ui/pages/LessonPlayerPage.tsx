@@ -21,6 +21,7 @@ import { db } from "@db/hanpathDb";
 import { useAppState } from "@ui/context/AppStateContext";
 import { checkExerciseAnswer, LESSON_STEPS_META } from "@domain/curriculum/lessonEngine";
 import { evaluateEntityMastery, seedEntityDimensions } from "@domain/fsrs/fsrsEngine";
+import { scheduleLearnedWords } from "@domain/fsrs/learnedWords";
 import { detectGrammarInText } from "@domain/grammar/grammarContextDetector";
 import { evaluateChineseWriting } from "@domain/writing-evaluator/writingEvaluator";
 import type {
@@ -284,20 +285,7 @@ const LegacyLessonPlayer: React.FC = () => {
       partiallyMigrated: false
     });
 
-    for (const vid of lesson.newVocabIds) {
-      const cards = seedEntityDimensions({
-        entityType: "vocab",
-        entityId: vid,
-        hskLevel: lesson.hskLevel,
-        includeListening: prefs.includeListening,
-        includeWriting: lesson.hskLevel >= 2,
-        nowIso: now
-      });
-      for (const card of cards) {
-        const exists = await db.fsrsCards.get(card.key);
-        if (!exists) await db.fsrsCards.put(card);
-      }
-    }
+    await scheduleLearnedWords(db, lesson.newVocabIds.map((id) => ({ id, level: lesson.hskLevel })), now);
     for (const ch of lesson.newHanziChars) {
       const hEntry = hanziMap.get(ch);
       const cards = seedEntityDimensions({

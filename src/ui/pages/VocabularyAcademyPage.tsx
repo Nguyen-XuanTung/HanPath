@@ -17,9 +17,9 @@ import {
   createInitialCard,
   evaluateEntityMastery,
   scheduleFSRSReview,
-  seedEntityDimensions,
   type MasteryStage
 } from "@domain/fsrs/fsrsEngine";
+import { scheduleLearnedWords } from "@domain/fsrs/learnedWords";
 import {
   buildVocabDrill,
   evaluateVocabDrillResponse,
@@ -248,27 +248,11 @@ export const VocabularyAcademyPage: React.FC = () => {
   }, [activeTarget, drillMode, activePoolForTab]);
 
   const handleEnrollInFSRS = async (v: VocabEntry) => {
-    const now = new Date().toISOString();
-    const newCards: FSRSCardState[] = [];
-    const seeded = seedEntityDimensions({
-      entityType: "vocab",
-      entityId: v.id,
-      hskLevel: v.hskLevel,
-      includeListening: prefs.includeListening,
-      includeWriting: v.hskLevel >= 2,
-      nowIso: now
-    });
-    for (const card of seeded) {
-      const existing = await db.fsrsCards.get(card.key);
-      if (!existing) {
-        await db.fsrsCards.put(card);
-        newCards.push(card);
-      }
+    if (await scheduleLearnedWords(db, [{ id: v.id, level: v.hskLevel }])) {
+      const card = await db.fsrsCards.get(`vocab:${v.id}:meaning_recall`);
+      if (card) setCards((prev) => [...prev, card]);
     }
-    if (newCards.length > 0) {
-      setCards((prev) => [...prev, ...newCards]);
-    }
-    setStatusMsg(`Đã thêm "${v.simplified}" vào hàng đợi ôn tập FSRS đủ các chiều.`);
+    setStatusMsg(`Đã thêm "${v.simplified}" vào hàng đợi ôn tập.`);
   };
 
   const handleCheckDrill = async (responseOverride?: string) => {
