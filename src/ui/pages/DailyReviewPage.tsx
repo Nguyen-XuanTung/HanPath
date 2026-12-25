@@ -22,14 +22,13 @@ import type {
   ErrorEntry,
   FSRSCardState,
   GrammarPoint,
-  HanziEntry,
-  ReadingPassage,
   SentencePlaybookGroup,
   SkillDimension,
-  TranslationItem,
   VocabEntry
 } from "@domain/schemas";
 import { loadGrammarIndex } from "@infra/data/grammarLoader";
+import { loadHanziSlim, loadLessonWords, loadWordSentences } from "@infra/data/learnData";
+import { loadAllVocabCached, loadExtraVocab, loadVocabForIds } from "@infra/data/vocabLoader";
 import { ChineseTextBlock } from "@ui/components/ChineseTextBlock";
 import { CorrectiveFeedbackCard } from "@ui/components/CorrectiveFeedbackCard";
 import { HanziStrokePad } from "@ui/components/HanziStrokePad";
@@ -53,6 +52,11 @@ type ReviewDeckFilter =
   | "error_history"
   | "visual_cards";
 
+/** What a card needs of a character: read from the slim character shards (16 files of about 70 KB), not hanzi/hsk-all.json. */
+interface ReviewHanzi { char: string; pinyin: string[]; viMeaning: string; radical: string; strokeCount: number | null }
+/** Filters that look at every card's word (or its first character) need the whole word list; the others only the cards on screen. */
+const DECKS_NEEDING_ALL_WORDS: ReviewDeckFilter[] = ["confusable_items", "same_radical", "homophones", "visual_cards"];
+
 const DECK_OPTIONS: Array<{ id: ReviewDeckFilter; labelVi: string }> = [
   { id: "due_today", labelVi: "Đến hạn hôm nay" },
   { id: "long_term_retention", labelVi: "Kiểm tra trí nhớ dài hạn" },
@@ -73,14 +77,15 @@ export const DailyReviewPage: React.FC = () => {
   const [dimFilter, setDimFilter] = useState<"all" | SkillDimension>("all");
   const [cards, setCards] = useState<FSRSCardState[]>([]);
   const [vocabMap, setVocabMap] = useState<Map<string, VocabEntry>>(new Map());
-  const [hanziMap, setHanziMap] = useState<Map<string, HanziEntry>>(new Map());
+  const [hanziMap, setHanziMap] = useState<Map<string, ReviewHanzi>>(new Map());
   const [confusables, setConfusables] = useState<ConfusableGroup[]>([]);
-  const [translations, setTranslations] = useState<TranslationItem[]>([]);
-  const [readings, setReadings] = useState<ReadingPassage[]>([]);
+  // A second sentence of the word for the context card, from the sentence bank (graded at the word's lesson).
+  const [contextLines, setContextLines] = useState<Record<string, { zh: string; vi: string } | null>>({});
   const [chunkMap, setChunkMap] = useState<Map<string, ContextualChunk>>(new Map());
   const [playbookMap, setPlaybookMap] = useState<Map<string, SentencePlaybookGroup>>(new Map());
   const [grammarMap, setGrammarMap] = useState<Map<string, GrammarPoint>>(new Map());
   const [errors, setErrors] = useState<ErrorEntry[]>([]);
+  const [missingIds, setMissingIds] = useState<Set<string>>(new Set());
   const [recallInput, setRecallInput] = useState("");
   const [selectedOption, setSelectedOption] = useState("");
   const [interactiveFeedback, setInteractiveFeedback] = useState<{ ok: boolean; msg: string } | null>(null);
@@ -88,52 +93,19 @@ export const DailyReviewPage: React.FC = () => {
   const [sessionCount, setSessionCount] = useState(0);
   const [knowledgeSentence, setKnowledgeSentence] = useState<string | null>(null);
   const [writingBlindMode, setWritingBlindMode] = useState(true);
-  const [loadState, setLoadState] = useState<"loading" | "ready" | "failed">("loading");
+  const [dbState, setDbState] = useState<"loading" | "ready" | "failed">("loading");
+  const [dbTick, setDbTick] = useState(0);
   const [toolsOpen, setToolsOpen] = useState(false);
 
+  // Cards and errors live on this device: read them first and on their own, so a failed download can never make
+  // the page say there is no card when there is one.
   useEffect(() => {
-    const ownCards = db.fsrsCards.toArray();
-    // With no card yet the page can say so at once; the word data is only needed to show a card.
-    void ownCards.then((c) => { if (c.length === 0) { setCards(c); setLoadState("ready"); } }).catch(() => undefined);
-    void Promise.all([
-      ownCards,
-      db.errors.toArray(),
-      // Words HanPath added for 新HSK教程3 (服务台, 充电宝) live in vocab/extra.json, outside the HSK lists.
-      Promise.all([
-        fetch("/data/vocab/hsk-all.json").then((r) => r.json() as Promise<VocabEntry[]>),
-        fetch("/data/vocab/extra.json").then((r) => (r.ok ? (r.json() as Promise<VocabEntry[]>) : [])).catch(() => [] as VocabEntry[])
-      ]).then(([all, extra]) => [...all, ...extra]),
-      fetch("/data/hanzi/hsk-all.json").then((r) => r.json() as Promise<HanziEntry[]>),
-      fetch("/data/confusables.json")
-        .then((r) => (r.ok ? (r.json() as Promise<ConfusableGroup[]>) : []))
-        .catch(() => [] as ConfusableGroup[]),
-      fetch("/data/translations.json")
-        .then((r) => (r.ok ? (r.json() as Promise<TranslationItem[]>) : []))
-        .catch(() => [] as TranslationItem[]),
-      fetch("/data/readings.json")
-        .then((r) => (r.ok ? (r.json() as Promise<ReadingPassage[]>) : []))
-        .catch(() => [] as ReadingPassage[]),
-      fetch("/data/discovery/chunks-index.json")
-        .then((r) => (r.ok ? (r.json() as Promise<ContextualChunk[]>) : []))
-        .catch(() => [] as ContextualChunk[]),
-      fetch("/data/playbook/sentence-playbook.json")
-        .then((r) => (r.ok ? (r.json() as Promise<SentencePlaybookGroup[]>) : []))
-        .catch(() => [] as SentencePlaybookGroup[]),
-      loadGrammarIndex().catch(() => [] as GrammarPoint[])
-    ]).then(([c, errs, vocabs, hanzis, confs, trans, rds, chs, pbs, grams]) => {
-      setCards(c);
-      setErrors(errs);
-      setVocabMap(new Map(vocabs.map((v) => [v.id, v])));
-      setHanziMap(new Map(hanzis.map((h) => [h.char, h])));
-      setConfusables(confs);
-      setTranslations(trans);
-      setReadings(rds);
-      setChunkMap(new Map(chs.map((ch) => [ch.id, ch])));
-      setPlaybookMap(new Map(pbs.map((pb) => [pb.id, pb])));
-      setGrammarMap(new Map(grams.map((g) => [g.id, g])));
-      setLoadState("ready");
-    }).catch(() => setLoadState((state) => (state === "ready" ? state : "failed")));
-  }, []);
+    let alive = true;
+    void Promise.all([db.fsrsCards.toArray(), db.errors.toArray()])
+      .then(([c, errs]) => { if (!alive) return; setCards(c); setErrors(errs); setDbState("ready"); })
+      .catch(() => { if (alive) setDbState("failed"); });
+    return () => { alive = false; };
+  }, [dbTick]);
 
   const nowIso = new Date().toISOString();
   const budget = useMemo(
@@ -160,6 +132,7 @@ export const DailyReviewPage: React.FC = () => {
     }
 
     const base = cards.filter((c) => {
+      if (missingIds.has(c.entityId)) return false;
       if (dimFilter !== "all" && c.dimension !== dimFilter) return false;
       const v = c.entityType === "vocab" ? vocabMap.get(c.entityId) : undefined;
       switch (deck) {
@@ -206,7 +179,112 @@ export const DailyReviewPage: React.FC = () => {
       return selectLongTermRetentionCards(base, nowIso, 14);
     }
     return base;
-  }, [cards, deck, dimFilter, nowIso, confusables, errors, vocabMap, hanziMap, prefs.currentEstimatedLevel]);
+  }, [cards, deck, dimFilter, nowIso, confusables, errors, vocabMap, hanziMap, prefs.currentEstimatedLevel, missingIds]);
+
+  // What the next cards need, loaded on demand: the lesson file of each word (its lesson-mates serve as answer
+  // choices), the character shards, and the grammar, chunk and playbook lists only when such a card comes up.
+  const lookahead = filteredQueue.slice(0, 5);
+  const needAll = DECKS_NEEDING_ALL_WORDS.includes(deck);
+  const needVocab = [...new Set(lookahead.filter((c) => c.entityType === "vocab").map((c) => c.entityId))].sort();
+  const needChars = [...new Set((deck === "same_radical" ? cards : lookahead).flatMap((c) =>
+    c.entityType === "hanzi" ? [c.entityId] : c.entityType === "vocab" ? [vocabMap.get(c.entityId)?.componentChars[0] ?? ""] : []
+  ).filter(Boolean))].sort();
+  const needRes = [
+    needAll ? "vocabAll" : "",
+    deck === "confusable_items" ? "confusables" : "",
+    lookahead.some((c) => c.entityType === "grammar") ? "grammar" : "",
+    lookahead.some((c) => c.entityType === "playbook") ? "playbook" : "",
+    lookahead.some((c) => c.entityType === "chunk" && !readerCardContent(c.entityId)) ? "chunks" : ""
+  ].filter(Boolean);
+  const needKey = JSON.stringify([needRes, needVocab, needChars]);
+  const loadedRes = useRef(new Set<string>());
+  const triedChars = useRef(new Set<string>());
+  const vocabRef = useRef(vocabMap);
+  vocabRef.current = vocabMap;
+  const inflight = useRef(0);
+  const [busy, setBusy] = useState(false);
+  const [contentError, setContentError] = useState(false);
+  const [retryTick, setRetryTick] = useState(0);
+
+  useEffect(() => {
+    if (dbState !== "ready") return;
+    const [res, vocabIds, chars] = JSON.parse(needKey) as [string[], string[], string[]];
+    const mergeVocab = (list: VocabEntry[]) => setVocabMap((prev) => {
+      const next = new Map(prev);
+      for (const v of list) next.set(v.id, v);
+      return next;
+    });
+    const jobs: Array<Promise<void>> = [];
+    const once = (name: string, job: () => Promise<void>) => {
+      if (res.includes(name) && !loadedRes.current.has(name)) jobs.push(job().then(() => { loadedRes.current.add(name); }));
+    };
+    once("vocabAll", async () => {
+      const [all, extra] = await Promise.all([loadAllVocabCached(), loadExtraVocab().catch(() => [] as VocabEntry[])]);
+      if (all.length === 0) throw new Error("vocab");
+      mergeVocab([...all, ...extra]);
+    });
+    once("confusables", async () => {
+      const r = await fetch("/data/confusables.json");
+      if (!r.ok) throw new Error("confusables");
+      setConfusables((await r.json()) as ConfusableGroup[]);
+    });
+    once("grammar", async () => {
+      const grams = await loadGrammarIndex();
+      if (grams.length === 0) throw new Error("grammar");
+      setGrammarMap(new Map(grams.map((g) => [g.id, g])));
+    });
+    once("playbook", async () => {
+      const r = await fetch("/data/playbook/sentence-playbook.json");
+      if (!r.ok) throw new Error("playbook");
+      setPlaybookMap(new Map(((await r.json()) as SentencePlaybookGroup[]).map((pb) => [pb.id, pb])));
+    });
+    once("chunks", async () => {
+      const r = await fetch("/data/discovery/chunks-index.json");
+      if (!r.ok) throw new Error("chunks");
+      setChunkMap(new Map(((await r.json()) as ContextualChunk[]).map((ch) => [ch.id, ch])));
+    });
+    const wanted = vocabIds.filter((id) => !vocabRef.current.has(id));
+    if (wanted.length > 0 && !loadedRes.current.has("vocabAll")) {
+      jobs.push((async () => {
+        const words = await loadLessonWords();
+        const ids = new Set(wanted);
+        for (const id of wanted) {
+          const lesson = words.lessonOf.get(id);
+          for (const other of lesson ? words.lessons[lesson] ?? [] : []) ids.add(other);
+        }
+        const list = await loadVocabForIds([...ids]);
+        mergeVocab(list);
+        const got = new Set(list.map((v) => v.id));
+        const lost = wanted.filter((id) => !got.has(id));
+        // A word the lesson index knows but that did not arrive is a failed download, not missing data.
+        if (lost.some((id) => words.lessonOf.has(id) || words.textbookOf.has(id))) throw new Error("vocab");
+        if (lost.length) setMissingIds((prev) => new Set([...prev, ...lost]));
+      })());
+    }
+    const charsToLoad = chars.filter((ch) => !triedChars.current.has(ch));
+    if (charsToLoad.length > 0) {
+      jobs.push(loadHanziSlim(charsToLoad).then((found) => {
+        for (const ch of charsToLoad) triedChars.current.add(ch);
+        setHanziMap((prev) => {
+          const next = new Map(prev);
+          for (const h of found.values()) {
+            // The shards store pinyin as a list although SlimHanzi types it as a string.
+            const py: unknown = h.py;
+            next.set(h.c, { char: h.c, pinyin: Array.isArray(py) ? py.map(String) : String(py).split(/[,，]\s*/), viMeaning: h.vi, radical: h.r, strokeCount: h.n });
+          }
+          return next;
+        });
+      }));
+    }
+    if (jobs.length === 0) return;
+    // Runs are not cancelled: what arrives is merged even if the queue moved on meanwhile.
+    inflight.current += 1;
+    setBusy(true);
+    void Promise.all(jobs)
+      .then(() => setContentError(false))
+      .catch(() => setContentError(true))
+      .finally(() => { inflight.current -= 1; setBusy(inflight.current > 0); });
+  }, [dbState, needKey, retryTick]);
 
   const currentCard = filteredQueue[0] ?? null;
   const currentVocab =
@@ -231,22 +309,12 @@ export const DailyReviewPage: React.FC = () => {
   const transferPrompt = useMemo(() => {
     if (!currentVocab) return null;
     const w = currentVocab.simplified;
-    const baseZh = currentVocab.basicExample?.zh ?? "";
-    const freshTrans = translations.find(
-      (t) => t.zh.includes(w) && t.zh !== baseZh
-    );
-    const freshReading = readings
-      .flatMap((r) => r.sentences)
-      .find((s) => s.zh.includes(w) && s.zh !== baseZh);
-
+    const line = contextLines[currentVocab.id];
     let contextZh = "";
     let contextVi = "";
-    if (freshTrans) {
-      contextZh = freshTrans.zh;
-      contextVi = freshTrans.vi;
-    } else if (freshReading) {
-      contextZh = freshReading.zh;
-      contextVi = freshReading.vi;
+    if (line) {
+      contextZh = line.zh;
+      contextVi = line.vi;
     } else {
       contextZh = `今天大家聊天时正好提到了${w}，我很快就能听懂意思。`;
       contextVi = `Hôm nay lúc trò chuyện mọi người vừa nhắc đến '${currentVocab.viMeaning.split(";")[0]}', tôi hiểu ngay ý câu.`;
@@ -267,7 +335,24 @@ export const DailyReviewPage: React.FC = () => {
     }
     const options = Array.from(new Set([w, ...distractors])).sort();
     return { maskedZh, fullZh: contextZh, contextVi, options };
-  }, [currentVocab, translations, readings, vocabPool]);
+  }, [currentVocab, contextLines, vocabPool]);
+
+  const contextPending = Boolean(currentCard?.dimension === "contextual_usage" && currentVocab && !(currentVocab.id in contextLines));
+  useEffect(() => {
+    if (!contextPending || !currentVocab) return;
+    const v = currentVocab;
+    const baseZh = v.basicExample?.zh ?? "";
+    let alive = true;
+    void loadWordSentences(v.id, v.hskLevel)
+      .then((rows) => {
+        const pick = rows.find((r) => !r.x && r.zh.includes(v.simplified) && r.zh !== baseZh)
+          ?? rows.find((r) => r.zh.includes(v.simplified) && r.zh !== baseZh);
+        return pick ? { zh: pick.zh, vi: pick.vi } : null;
+      })
+      .catch(() => null)
+      .then((line) => { if (alive) setContextLines((prev) => ({ ...prev, [v.id]: line })); });
+    return () => { alive = false; };
+  }, [contextPending, currentVocab]);
 
   const toneOptions = useMemo(() => {
     if (!currentVocab) return [];
@@ -495,7 +580,7 @@ export const DailyReviewPage: React.FC = () => {
             <div className="flex flex-col items-center gap-2">
               <HanziStrokePad
                 char={currentHanzi.char}
-                levelHint={currentHanzi.writingLevel ?? currentHanzi.recognitionLevel}
+                levelHint={currentCard.hskLevel}
                 mode={writingBlindMode ? "blind" : "faded"}
               />
               <button type="button" className="hp-btn-ghost" aria-pressed={!writingBlindMode} onClick={() => setWritingBlindMode((b) => !b)}>
@@ -723,6 +808,21 @@ export const DailyReviewPage: React.FC = () => {
   // After checking, focus moves to the answer (keys 1 to 4 grade from there); after grading, to the next card.
   useEffect(() => { if (revealed) answerRef.current?.focus(); }, [revealed]);
   useEffect(() => { if (sessionCount > 0) promptRef.current?.focus({ preventScroll: true }); }, [sessionCount]);
+  const cardReady = Boolean(currentCard && (currentVocab || currentHanzi || readerCard || currentChunk || currentPlaybook || currentGrammar) && !contextPending);
+  // A card whose word, character or pattern is not in this version's data is set aside (never deleted).
+  useEffect(() => {
+    if (!currentCard || cardReady || busy || contentError) return;
+    const t = currentCard.entityType;
+    const settled = t === "vocab" ? loadedRes.current.has("vocabAll")
+      : t === "hanzi" ? triedChars.current.has(currentCard.entityId)
+      : t === "grammar" ? loadedRes.current.has("grammar")
+      : t === "playbook" ? loadedRes.current.has("playbook")
+      : t === "chunk" ? Boolean(readerCard) || loadedRes.current.has("chunks")
+      : true;
+    if (settled) setMissingIds((prev) => new Set(prev).add(currentCard.entityId));
+  }, [currentCard, cardReady, busy, contentError, readerCard]);
+  const setAside = cards.filter((c) => missingIds.has(c.entityId)).length;
+
   const grades: Array<[FSRSGrade, string, string]> = [[1, "Quên", "is-again"], [2, "Khó", ""], [3, "Nhớ tốt", "is-good"], [4, "Rất dễ", ""]];
   const onCardKey = (e: React.KeyboardEvent) => {
     const target = e.target as HTMLElement;
@@ -736,25 +836,36 @@ export const DailyReviewPage: React.FC = () => {
       <header className="hp-page-head">
         <div>
           <h1>Ôn tập</h1>
-          <p className="hp-page-meta">{loadState === "loading" ? "Đang mở thẻ ôn…" : cards.length === 0 ? "Chưa có thẻ ôn nào."
+          <p className="hp-page-meta">{dbState === "loading" ? "Đang mở thẻ ôn…" : dbState === "failed" ? "Chưa đọc được thẻ ôn trên thiết bị." : cards.length === 0 ? "Chưa có thẻ ôn nào."
             : `${budget.dueCount} thẻ đến hạn${sessionCount ? ` · đã ôn ${sessionCount} thẻ trong phiên này` : ""}`}</p>
         </div>
         <div className="hp-page-actions"><Link className="hp-link" to="/practice?set=saved">Câu đã lưu</Link></div>
       </header>
       <div>
-      {loadState === "ready" && sessionCount > 0 && (
+      {dbState === "ready" && sessionCount > 0 && (
         <div className="hp-rv-bar" role="progressbar" aria-label="Tiến độ phiên ôn" aria-valuemin={0} aria-valuemax={sessionCount + filteredQueue.length} aria-valuenow={sessionCount}>
           <span style={{ width: `${Math.round(reviewedShare * 100)}%` }} />
         </div>
       )}
-      {loadState === "ready" && budget.throttledByBacklog && <p className="hp-callout">{budget.reasonVi}</p>}
+      {dbState === "ready" && budget.throttledByBacklog && <p className="hp-callout">{budget.reasonVi}</p>}
 
-      {loadState === "loading" ? (
+      {dbState === "loading" ? (
         <div className="hp-sheet"><p role="status" className="hp-meta">Đang mở thẻ ôn…</p></div>
-      ) : loadState === "failed" ? (
-        <div className="hp-sheet space-y-1"><p role="alert" className="font-semibold">Không mở được dữ liệu ôn tập.</p>
-          <p className="hp-meta">Thẻ ôn vẫn được giữ trên thiết bị. Kiểm tra kết nối rồi tải lại trang.</p></div>
-      ) : currentCard && (currentVocab || currentHanzi || readerCard || currentChunk || currentPlaybook || currentGrammar) ? (
+      ) : dbState === "failed" ? (
+        <div className="hp-sheet hp-rv-problem" role="alert">
+          <p className="font-semibold">Chưa đọc được thẻ ôn trên thiết bị này.</p>
+          <p className="hp-meta">Dữ liệu học không bị xoá. Thử lại; nếu vẫn lỗi, đóng các tab HanPath khác rồi mở lại.</p>
+          <button type="button" className="hp-btn" onClick={() => { setDbState("loading"); setDbTick((n) => n + 1); }}>Thử lại</button>
+        </div>
+      ) : cards.length > 0 && contentError && (!currentCard || !cardReady) ? (
+        <div className="hp-sheet hp-rv-problem" role="alert">
+          <p className="font-semibold">Không tải được nội dung thẻ ôn.</p>
+          <p className="hp-meta">Bạn có {budget.dueCount} thẻ đến hạn và thẻ vẫn nằm trên thiết bị; chỉ phần chữ và nghĩa của thẻ chưa tải về được. Kiểm tra kết nối rồi thử lại.</p>
+          <button type="button" className="hp-btn" disabled={busy} onClick={() => setRetryTick((n) => n + 1)}>{busy ? "Đang thử lại…" : "Thử lại"}</button>
+        </div>
+      ) : cards.length > 0 && ((currentCard && !cardReady) || (!currentCard && busy)) ? (
+        <div className="hp-sheet"><p role="status" className="hp-meta">Đang mở thẻ ôn…</p></div>
+      ) : currentCard && cardReady ? (
         <section className="hp-sheet hp-rv-card" key={currentCard.key} aria-label="Thẻ ôn" onKeyDown={onCardKey}>
           <div className="hp-rv-top">
             <span><b>{SKILL_DIMENSION_LABELS_VI[currentCard.dimension]}</b> · HSK {currentCard.hskLevel}{currentCard.reps > 0 ? ` · lần ôn thứ ${currentCard.reps + 1}` : ""}</span>
@@ -872,7 +983,7 @@ export const DailyReviewPage: React.FC = () => {
                 </>
               ) : (
                 currentHanzi && (
-                  <ChineseTextBlock label={`Bộ ${currentHanzi.radical} (${currentHanzi.strokeCount} nét)`} zh={currentHanzi.char} pinyin={currentHanzi.pinyin.join(", ")} vi={currentHanzi.viMeaning} mode="full" allowModeToggle showAudio size="lg" />
+                  <ChineseTextBlock label={`Bộ ${currentHanzi.radical}${currentHanzi.strokeCount ? ` (${currentHanzi.strokeCount} nét)` : ""}`} zh={currentHanzi.char} pinyin={currentHanzi.pinyin.join(", ")} vi={currentHanzi.viMeaning} mode="full" allowModeToggle showAudio size="lg" />
                 )
               )}
 
@@ -903,6 +1014,7 @@ export const DailyReviewPage: React.FC = () => {
           </> : <>
             <p className="font-semibold">{filtering ? "Không có thẻ nào trong bộ lọc này" : "Đã ôn hết thẻ đến hạn"}</p>
             <p className="hp-meta">{budget.reasonVi}</p>
+            {setAside > 0 && <p className="hp-meta">{setAside} thẻ để riêng vì nội dung không còn trong bản dữ liệu này (thẻ vẫn được giữ).</p>}
             <p className="hp-row">
               {filtering && <button type="button" className="hp-btn-ghost" onClick={() => { setDeck("due_today"); setDimFilter("all"); resetAnswer(); }}>Bỏ lọc</button>}
               <Link className="hp-link" to="/practice?set=learned">Đọc câu của từ đã học</Link>
