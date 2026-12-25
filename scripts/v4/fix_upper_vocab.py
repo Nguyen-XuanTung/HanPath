@@ -126,6 +126,7 @@ HANVIET = {
     "v-4865": ("探讨", "tham thảo", "thám thảo"),
     "v-4945": ("拖延", "đà dang", "tha diên"),
     "v-5296": ("支撑", "chi xênh", "chi xanh"),
+    "v-1029": ("毕业", "tốt nghiệp", "tất nghiệp"),     # 毕 tất; Vietnamese "tốt nghiệp" is 卒业
 }
 
 # Field text: (word, dotted path, old text, new text). A path step "*" walks every item of a list.
@@ -175,6 +176,20 @@ FIELDS = [
      "Xuất hiện trong kết cấu động tân có thể tách hoặc không tách (\"露了两次面\"), hoặc làm vị ngữ trong cụm thành ngữ bốn chữ (\"不露声色\", \"初露端倪\").",
      "Chủ yếu xuất hiện trong từ ghép (\"露天\", \"露宿\") hoặc trong thành ngữ bốn chữ (\"不露声色\", \"初露端倪\")."),
     ("v-4463", "usageDetails.nuanceVi", "như \"露面\" (lộ diện), \"露宿\"", "như \"露天\" (ngoài trời), \"露宿\""),
+    # 毕业: the Hán Việt reading is tất nghiệp; the Vietnamese word tốt nghiệp is written 卒业.
+    ("v-1029", "memoryTipVi",
+     "Chữ 毕 là kết thúc, 业 là học nghiệp; kết thúc việc học một bậc trường lớp chính là 毕业 (tốt nghiệp).",
+     "Chữ 毕 (tất) là kết thúc, 业 (nghiệp) là việc học; học xong một bậc là 毕业. Âm Hán Việt là \"tất nghiệp\"; từ \"tốt nghiệp\" của tiếng Việt ứng với chữ khác (卒业), nên đừng tìm chữ 卒 trong 毕业."),
+    # Numbered pinyin split at the wrong syllable (yang2e2 for yán gé).
+    ("v-1845", "pinyinNumbered", "yang2e2", "yan2ge2"),
+    ("v-2772", "pinyinNumbered", "ming3an3", "min3gan3"),
+    ("v-3559", "pinyinNumbered", "zhuang3ao4", "zhuan3gao4"),
+    ("v-4019", "pinyinNumbered", "gang1a4", "gan1ga4"),
+    ("v-4260", "pinyinNumbered", "jiang4e2", "jian4ge2"),
+    ("v-4518", "pinyinNumbered", "ming2e1", "min2ge1"),
+    # 过 (HSK 2, run with --levels=2): time "passes" (时间过得真快) had only "đón, trải qua".
+    ("v-347", "viMeaning", "trải qua (thời gian, cuộc sống)", "trải qua, trôi qua (thời gian, cuộc sống)"),
+    ("v-347", "senses.*.viMeaning", "trải qua (thời gian, cuộc sống)", "trải qua, trôi qua (thời gian, cuộc sống)"),
 ]
 
 
