@@ -244,6 +244,9 @@ def char_reading(tokens, k: int) -> str:
         return {"的": "de", "吗": "ma", "呢": "ne", "吧": "ba", "啊": "a", "呀": "ya", "嘛": "ma"}[w]
     if w == "了":
         return "le"
+    before = tokens[k - 2][0] if k > 1 else ""
+    if w == "着" and prev and prev[-1] in "不得" and before and HAN.match(before[-1]):
+        return "zháo"  # 用不着, 睡不着, 找得着: the result zháo
     if w == "着" and prev and HAN.match(prev[-1]):
         return "zhe"
     if w == "过" and prev and HAN.match(prev[-1]) and nxt not in ("来", "去", "得") and prev[-1] not in "不没太又再也都还就才刚先已":

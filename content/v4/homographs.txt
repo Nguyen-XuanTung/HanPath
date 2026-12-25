@@ -185,11 +185,11 @@ v-91-s1 叫 * | tên
 v-91-s2 叫 | gọi; kêu; rủ
 v-91-s3 叫 | bị
 v-844-s1 刷 * | quẹt
-v-844-s2 刷 | chải; đánh răng
+v-844-s2 刷 | chải; đánh răng; sơn; quét sơn; cọ
 v-652-s1 关 * | đóng; khép
 v-652-s2 关 | tắt; khóa
 v-460-s1 下去 * | đi xuống; xuống
-v-460-s2 下去 | tiếp tục; cứ
+v-460-s2 下去 | tiếp tục; cứ; tiếp
 v-544-s1 才 * | mới; -mới chỉ
 v-544-s2 才 | mới chỉ; chỉ mới; -chỉ có; -chỉ cần
 v-705-s1 脚 * | bàn chân; chân
@@ -235,3 +235,49 @@ v-105-s1 块 * | đồng; tệ; tiền
 v-105-s2 块 | miếng; cục; tảng; mảnh; chiếc
 v-1312-s1 活动 * | cử động; vận động
 v-1312-s2 活动 | hoạt động; sự kiện; chương trình
+v-1222-s1 赶 * | kịp; vội; bắt kịp; đuổi kịp; chạy kịp
+v-1222-s2 赶 | xua; xua đuổi
+v-3106-s1 套 * | vỏ; bao; áo khoác
+v-3106-s2 套 | lồng vào; bọc vào; khoác
+v-3106-s3 套 | bộ; căn
+v-4756-s1 社 * | tòa soạn; nhà xuất bản
+v-4756-s2 社 | câu lạc bộ; hội; đoàn thể
+v-63-s1 工作 * | làm việc; làm
+v-63-s2 工作 | công việc; việc làm; việc
+v-1218-s1 改 * | sửa; sửa lại; chữa
+v-1218-s2 改 | đổi; thay đổi; dời; chuyển
+v-316-s1 出 * | ra; đi ra; bước ra
+v-316-s2 出 | xảy ra; xuất hiện; nảy sinh
+v-1688-s1 熟 * | chín
+v-1688-s2 熟 | quen; quen thuộc; thân quen; thành thạo
+v-1688-s3 熟 | say; ngủ say; sâu; kỹ
+v-2023-s1 宝贝 * | báu vật; vật quý
+v-2023-s2 宝贝 | cưng; bé yêu; cục cưng; con yêu; cháu yêu
+v-1006-s1 按 * | ấn; nhấn; bấm
+v-1006-s2 按 | theo; dựa theo; căn cứ
+v-304-s1 班 * | lớp; lớp học
+v-304-s2 班 | ca; kíp; ca làm
+v-304-s3 班 | chuyến
+v-400-s1 门 * | cửa; cổng
+v-400-s2 门 | môn
+v-2482-s1 黑 * | đen; màu đen
+v-2482-s2 黑 | tối; tối om; trời tối
+v-97-s1 开 * | mở; bật; mở cửa
+v-97-s2 开 | lái; lái xe
+v-97-s3 开 | khởi hành; chạy; xuất phát
+v-97-s4 开 | kê; kê đơn; kê thuốc; viết hóa đơn
+v-1439-s1 空 * | để trống; chừa
+v-1439-s2 空 | trống; còn trống
+v-1439-s3 空 | rảnh; rảnh rỗi; thời gian rảnh
+v-1033-s1 表 * | đơn; bảng; biểu mẫu; tờ khai
+v-1033-s2 表 | đồng hồ
+v-1033-s3 表 | bày tỏ; thể hiện
+v-1050-s1 部 | bộ phận; phòng; ban
+v-1050-s2 部 * | bộ; cuốn; chiếc
+v-1543-s1 排 * | xếp hàng; sắp xếp
+v-1543-s2 排 | hàng; dãy
+v-1543-s3 排 | hàng; dãy
+v-2403-s1 根 * | rễ; gốc
+v-2403-s2 根 | cây; sợi; que; cái
+v-591-s1 地方 * | nơi; chỗ; địa điểm; vùng
+v-591-s2 地方 | điểm; chỗ chưa; chỗ cần

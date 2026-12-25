@@ -314,12 +314,37 @@ def particle_sense(e: dict, tokens: list[str], k: int, zh: str, start: int, vi: 
             nxt_tok == "个" and re.match(r"个(星期|月|学期)", zh[start + 1:]))) and not pos_first(prev_tok).startswith("动"):
         sid = "v-175-s3" if e["id"] == "v-175" else "v-226-s4"  # 上次, 下次聚会, 下个月: "trước", "sau"
         return short_meaning(senses[sid]) if sid in senses else None
+    if e["id"] == "v-1924" and zh[max(0, start - 2):start] == "用不":
+        return "(用不着) không cần, không đến mức phải"
+    nth = lambda n: (e.get("senses") or [])[n - 1]["viMeaning"] if len(e.get("senses") or []) >= n else None
+    if e["id"] == "v-136" and (start == 0 or zh[start - 1] in CLAUSE_END) and nxt_tok and nxt_tok[0] not in CLAUSE_END and not (
+            nxt_tok[:1] in NUM_BEFORE or any(mainly_measure(v["id"]) for v in FORMS.get(nxt_tok, [])) or pos_first(nxt_tok).startswith("名") or nxt_tok == "是") and nth(2):
+        return "vậy thì, thế thì"  # 那好吧, 那就……, 那我们走吧; not 那是谁 "kia"
+    if e["id"] == "v-82" and prev_tok in ("很", "真", "挺", "特别", "最", "太"):
+        return "(很会) giỏi, khéo"  # 导演很会用细节
+    if e["id"] == "v-82" and nxt_tok in ("习惯", "抱怨", "接受", "担心", "发生", "变", "出现", "越来越", "一直", "被", "让", "给", "觉得", "是", "有", "生气", "忘", "来", "去", "同意", "喜欢", "太", "很", "更", "再", "下雨", "成功", "失败", "影响", "相信", "这样", "那样") and "v-82-s2" in senses:
+        return short_meaning(senses["v-82-s2"])  # 不会觉得无聊吗, 会来的: "sẽ", not "biết"
     if e["id"] == "v-683" and prev_tok in GATHERINGS:
         return GATHERINGS[prev_tok]
     if e["id"] == "v-82" and prev_tok == "怎么" and "v-82-s2" in senses:  # 怎么会呢: "sao có thể"
         return short_meaning(senses["v-82-s2"])
     if e["id"] in ("v-33", "v-336") and zh[start + 1:start + 2] == "儿" and not (start > 0 and zh[start - 1] in "零一二三四五六七八九十两几半"):
         return "chút, ít"  # 带点儿水果, 买点儿茶叶: not "giờ"
+    if e["id"] == "v-294" and tokens[max(0, k - 2):k] == ["忍", "不"]:
+        return "(忍不住) không nhịn được"
+    if e["id"] == "v-294" and prev_tok == "记":
+        return "(记住) nhớ kỹ, ghi nhớ"
+    if e["id"] == "v-226" and re.match(r"(完|了|着|起|过)?(大|小)?(雨|雪)", zh[start + 1:]):
+        return "rơi (mưa, tuyết)"  # 刚下完雨, 下大雪: not "dưới"
+    if e["id"] == "v-347" and re.match(r"[零一二三四五六七八九十两几半]+(个)?(分钟|小时|天|星期|月|年|周)|不久|一会儿", zh[start + 1:]) and nth(2):
+        return short_meaning(nth(2))  # 再过十分钟: "trôi qua", not "băng qua"
+    if e["id"] == "v-44" and nxt_tok == "着" and nth(3):
+        return short_meaning(nth(3))  # 背对着太阳: "hướng về"
+    if e["id"] == "v-136" and nxt_tok in ("年", "天", "时候", "次", "时", "会儿", "阵子"):
+        return "đó, ấy"  # 那年, 那天, 那时候
+    if e["id"] == "v-418" and prev_tok in ("听", "闻", "吃", "摸", "说", "用"):
+        return {"听": "(听起来) nghe có vẻ", "闻": "(闻起来) ngửi thấy có vẻ", "吃": "(吃起来) ăn thấy, ăn vào thấy",
+                "摸": "(摸起来) sờ thấy", "说": "(说起来) nói ra thì", "用": "(用起来) dùng thấy"}[prev_tok]
     if e["id"] == "v-294" and prev_tok in ("记", "站", "停", "抓", "拿", "接", "挡", "拦", "忍", "握", "抱", "盖", "关", "顶") and "v-294-s2" in senses:  # 记住, 站住, not 想住这儿
         return short_meaning(senses["v-294-s2"])
     if e["id"] == "v-3756" and pos_first(prev_tok).startswith("动") and "v-3756-s3" in senses:  # 切成小块, 变成
