@@ -19,6 +19,15 @@ export async function migrateLegacyLessonProgress(
   idMapping: Record<string, LessonIdMappingEntry>,
   newLessons: Lesson[]
 ): Promise<MigrationResult> {
+  // One transaction: a lesson saved in another tab between the read and the write is not overwritten.
+  return database.transaction("rw", database.lessonProgress, () => migrateInTransaction(database, idMapping, newLessons));
+}
+
+async function migrateInTransaction(
+  database: HanPathDatabase,
+  idMapping: Record<string, LessonIdMappingEntry>,
+  newLessons: Lesson[]
+): Promise<MigrationResult> {
   const existingRows = await database.lessonProgress.toArray();
   const byId = new Map(existingRows.map((r) => [r.lessonId, r]));
   const newLessonById = new Map(newLessons.map((l) => [l.id, l]));
