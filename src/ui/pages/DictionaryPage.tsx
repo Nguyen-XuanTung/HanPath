@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { Bookmark, BookOpen, Plus, Search, Trash2 } from "lucide-react";
+import { ArrowRight, Bookmark, Plus, Search, Trash2, Volume2 } from "lucide-react";
 import { db, type CustomDictionaryRecord } from "@db/hanpathDb";
 import { useAppState } from "@ui/context/AppStateContext";
 import { lookupWordGrammarUsages } from "@domain/grammar/grammarContextDetector";
@@ -8,7 +8,10 @@ import { normalizePinyinQuery, numberedSyllableToMarked } from "@domain/pinyin/p
 import { ChineseSegmenter, isCjk } from "@domain/segmentation/segmenter";
 import { loadGrammarWordUsageIndex } from "@infra/data/grammarLoader";
 import { loadVocabById } from "@infra/data/vocabLoader";
-import { AudioButton, Badge, Button, Card, PageHeader, PinyinText } from "@ui/components/Primitives";
+import { PinyinText } from "@ui/components/Primitives";
+import { speakOnce } from "@ui/components/learn/speech";
+import "@ui/components/learn/learn.css";
+import "./pages.css";
 import type { GrammarWordUsageEntry, HanziEntry, HskLevel, VocabEntry } from "@domain/schemas";
 
 interface ExtendedDictRow {
@@ -237,296 +240,195 @@ export const DictionaryPage: React.FC = () => {
       .map((s) => numberedSyllableToMarked(s))
       .join(" ");
 
-  return (
-    <div className="space-y-6">
-      <PageHeader
-        title="Từ điển tiếng Trung cá nhân"
-        subtitle="Tra theo chữ Hán, Pinyin (có dấu, không dấu hoặc số thanh), nghĩa Việt, âm Hán Việt, bộ thủ và tra cứu cả câu."
-        actions={
-          <div className="flex flex-wrap gap-1.5">
-            {(
-              [
-                ["word", "Tra từ"],
-                ["sentence", "Tra câu / đoạn văn"],
-                ["radical", "Tra theo bộ thủ"],
-                ["custom", `Từ ngoài HSK (${customWords.length})`]
-              ] as Array<[SearchMode, string]>
-            ).map(([id, label]) => (
-              <Button
-                key={id}
-                size="sm"
-                variant={mode === id ? "primary" : "secondary"}
-                onClick={() => setMode(id)}
-              >
-                {label}
-              </Button>
-            ))}
-          </div>
-        }
-      />
+  const statusVi: Record<string, string> = { source_verified: "đã đối chiếu nguồn", automated_checked: "kiểm tra tự động", human_review_needed: "cần người duyệt", human_reviewed: "đã có người duyệt" };
+  const script = (simp: string, trad: string) => (prefs.scriptVariant === "traditional" ? trad || simp : simp);
+  const selectWord = (item: VocabEntry) => {
+    setSelectedWord(item);
+    // On a phone the entry is under the list: bring it into view.
+    if (window.matchMedia?.("(max-width: 63.99rem)").matches) {
+      requestAnimationFrame(() => document.getElementById("dict-entry")?.scrollIntoView({ block: "start" }));
+    }
+  };
+  const q = query.trim();
+  // A word opened by link or typed in full shows before the list on a phone.
+  const entryFirst = Boolean(selectedWord && (!q || q === selectedWord.simplified || q === selectedWord.traditional));
+  const modes: Array<[SearchMode, string]> = [["word", "Tra từ"], ["sentence", "Tách câu"], ["radical", "Bộ thủ"], ["custom", `Từ của tôi (${customWords.length})`]];
 
-      {statusMsg && (
-        <div
-          role="status"
-          className="rounded-lg border border-[var(--brand-jade)] bg-[var(--brand-jade-soft)] px-4 py-2 text-xs font-medium text-[var(--brand-jade)]"
-        >
-          {statusMsg}
+  return (
+    <div className="hp-page hp-dict">
+      <header className="hp-page-head">
+        <div>
+          <h1>Từ điển</h1>
+          <p className="hp-page-meta">Tra bằng chữ Hán, pinyin (có dấu, không dấu hoặc số thanh), nghĩa Việt hay âm Hán Việt.</p>
         </div>
-      )}
+      </header>
+      <div className="hp-toggles hp-dict-modes" role="group" aria-label="Cách tra">
+        {modes.map(([id, label]) => (
+          <button key={id} type="button" aria-pressed={mode === id} onClick={() => setMode(id)}>{label}</button>
+        ))}
+      </div>
+
+      {statusMsg && <p role="status" className="hp-status">{statusMsg}</p>}
 
       {(mode === "word" || mode === "radical") && (
-        <div className="flex flex-col gap-3 sm:flex-row">
-          <div className="relative flex-1">
-            <Search className="pointer-events-none absolute top-2.5 left-3 h-4 w-4 text-[var(--text-muted)]" />
+        <div className="hp-dict-search">
+          <label className="hp-search">
+            <Search size={18} aria-hidden="true" />
             <input
               type="search"
+              className="hp-input"
+              aria-label={mode === "word" ? "Từ cần tra" : "Bộ thủ hoặc nghĩa của bộ"}
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder={
-                mode === "word"
-                  ? "Ví dụ: 把, ba3, ban3, cà phê, tiện nghi..."
-                  : "Nhập bộ thủ (氵, 讠, 心) hoặc nghĩa bộ (nước, lời nói)..."
-              }
-              className="w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] py-2 pr-3 pl-9 text-sm"
+              placeholder={mode === "word" ? "Ví dụ: 把, ba3, xuexi, cà phê, tiện nghi" : "Bộ thủ (氵, 讠, 心) hoặc nghĩa của bộ (nước, lời nói)"}
             />
-          </div>
-          <select
-            aria-label="Lọc theo cấp độ HSK"
-            value={hskFilter}
-            onChange={(e) => setHskFilter(e.target.value)}
-            className="rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-2 text-sm"
-          >
-            <option value="all">Tất cả cấp độ</option>
+          </label>
+          <select aria-label="Lọc theo cấp HSK" value={hskFilter} onChange={(e) => setHskFilter(e.target.value)} className="hp-input">
+            <option value="all">Mọi cấp</option>
             {([1, 2, 3, 4, 5, 6] as HskLevel[]).map((lv) => (
-              <option key={lv} value={String(lv)}>
-                HSK {lv}
-              </option>
+              <option key={lv} value={String(lv)}>HSK {lv}</option>
             ))}
           </select>
         </div>
       )}
 
       {mode === "word" && (
-        <div className="grid gap-6 lg:grid-cols-12">
-          <div className="space-y-2 lg:col-span-7">
-            <p className="text-xs font-medium text-[var(--text-muted)]">
-              Kết quả chính thức HSK 3.0 ({wordResults.hsk.length} hiển thị trên tổng {vocab.length} mục từ)
+        <div className={"hp-dict-grid" + (entryFirst ? " is-entry-first" : "")}>
+          <div className="hp-dict-results">
+            <p className="hp-meta mb-1.5">
+              {vocab.length === 0 ? "Đang mở từ điển…"
+                : wordResults.hsk.length === 0 ? (q ? `Không có từ HSK nào khớp "${q}".` : "Không có từ nào ở cấp này.")
+                : q ? `${wordResults.hsk.length === 40 ? "40 từ HSK đầu tiên" : `${wordResults.hsk.length} từ HSK`} khớp "${q}"`
+                : `${wordResults.hsk.length} từ đầu tiên trong ${vocab.length.toLocaleString("vi-VN")} từ HSK 3.0`}
             </p>
-            {wordResults.hsk.map((item) => {
-              const displayChar =
-                prefs.scriptVariant === "traditional" ? item.traditional : item.simplified;
-              const isSelected = selectedWord?.id === item.id;
-              return (
-                <button
-                  key={item.id}
-                  type="button"
-                  onClick={() => setSelectedWord(item)}
-                  className={`w-full cursor-pointer rounded-xl border p-3.5 text-left transition-colors ${
-                    isSelected
-                      ? "border-[var(--brand-jade)] bg-[var(--brand-jade-soft)]/40"
-                      : "border-[var(--border-subtle)] bg-[var(--bg-surface)] hover:border-[var(--border-strong)]"
-                  }`}
-                >
-                  <div className="flex items-baseline justify-between gap-2">
-                    <div className="flex flex-wrap items-baseline gap-2">
-                      <span className="font-hanzi text-2xl font-medium">{displayChar}</span>
-                      {item.homographIndex && (
-                        <span className="text-xs text-[var(--text-muted)]">
-                          (đồng hình {item.homographIndex})
-                        </span>
-                      )}
-                      <PinyinText pinyin={item.pinyinDisplay} className="text-sm font-semibold" />
-                    </div>
-                    <div className="flex items-center gap-1.5">
-                      <Badge tone="jade">HSK {item.hskLevel}</Badge>
-                      {item.legacyHsk2Level && (
-                        <Badge tone="neutral">HSK cũ {item.legacyHsk2Level}</Badge>
-                      )}
-                    </div>
-                  </div>
-                  <p className="mt-1 text-sm text-[var(--text-primary)]">{item.viMeaning}</p>
-                </button>
-              );
-            })}
+            {wordResults.hsk.length > 0 && <ul className="hp-rows">
+              {wordResults.hsk.map((item) => (
+                <li key={item.id}>
+                  <button type="button" className="hp-dict-hit" aria-pressed={selectedWord?.id === item.id} onClick={() => selectWord(item)}>
+                    <span lang="zh-Hans" className="hp-dict-zh">{script(item.simplified, item.traditional)}</span>
+                    <span className="hp-dict-hit-text">
+                      <PinyinText pinyin={item.pinyinDisplay} className="text-[.95rem]" />
+                      {item.homographIndex && <span className="hp-meta"> (đồng hình {item.homographIndex})</span>}
+                      <span className="hp-dict-vi">{item.viMeaning}</span>
+                    </span>
+                    <span className="hp-meta whitespace-nowrap">HSK {item.hskLevel}</span>
+                  </button>
+                </li>
+              ))}
+            </ul>}
 
             {wordResults.ext.length > 0 && (
-              <div className="pt-4">
-                <p className="mb-2 text-xs font-medium text-[var(--text-muted)]">
-                  Từ điển mở rộng CVDICT ngoài danh sách HSK 1 đến 6 (CC BY-SA 4.0)
-                </p>
-                <div className="space-y-2">
+              <section className="hp-section" aria-labelledby="dict-ext">
+                <h2 className="hp-section-title" id="dict-ext">Ngoài danh sách HSK <small>CVDICT, CC BY-SA 4.0</small></h2>
+                <ul className="hp-rows">
                   {wordResults.ext.map((row, idx) => (
-                    <Card key={`${row.s}-${idx}`} padding="sm">
-                      <div className="flex items-baseline justify-between gap-2">
-                        <div className="flex items-baseline gap-2">
-                          <span className="font-hanzi text-xl">
-                            {prefs.scriptVariant === "traditional" ? row.t : row.s}
-                          </span>
-                          <PinyinText pinyin={formatExtPinyin(row.p)} className="text-sm" />
-                        </div>
-                        <Badge tone="amber">Ngoài HSK</Badge>
-                      </div>
-                      <p className="mt-1 text-sm text-[var(--text-primary)]">{row.m}</p>
-                      {row.hv && (
-                        <p className="mt-0.5 text-xs text-[var(--text-muted)]">Hán Việt: {row.hv}</p>
-                      )}
-                    </Card>
+                    <li key={`${row.s}-${idx}`} className="hp-dict-hit is-static">
+                      <span lang="zh-Hans" className="hp-dict-zh">{script(row.s, row.t)}</span>
+                      <span className="hp-dict-hit-text">
+                        <PinyinText pinyin={formatExtPinyin(row.p)} className="text-[.95rem]" />
+                        <span className="hp-dict-vi">{row.m}</span>
+                        {row.hv && <span className="hp-meta"><span className="hp-gold font-semibold">Hán Việt</span> {row.hv}</span>}
+                      </span>
+                    </li>
                   ))}
-                </div>
-              </div>
+                </ul>
+              </section>
             )}
           </div>
 
-          <div className="lg:col-span-5">
+          <div className="hp-dict-detail">
             {selectedWord ? (
-              <Card className="sticky top-16 space-y-4">
-                <div className="flex items-start justify-between gap-3">
-                  <div>
-                    <div className="flex items-baseline gap-2.5">
-                      <span className="font-hanzi text-4xl font-medium">
-                        {prefs.scriptVariant === "traditional"
-                          ? selectedWord.traditional
-                          : selectedWord.simplified}
-                      </span>
+              <article className="hp-sheet hp-dict-entry" aria-labelledby="dict-entry-title" id="dict-entry" tabIndex={-1}>
+                <div className="hp-dict-entry-head">
+                  <div className="min-w-0">
+                    <h2 id="dict-entry-title" lang="zh-Hans" className="hp-dict-entry-zh">
+                      {script(selectedWord.simplified, selectedWord.traditional)}
                       {selectedWord.traditional !== selectedWord.simplified && (
-                        <span className="font-hanzi text-lg text-[var(--text-muted)]">
-                          ({prefs.scriptVariant === "traditional"
-                            ? selectedWord.simplified
-                            : selectedWord.traditional})
-                        </span>
+                        <span className="hp-dict-trad">{prefs.scriptVariant === "traditional" ? selectedWord.simplified : selectedWord.traditional}</span>
                       )}
-                    </div>
-                    <div className="mt-1 flex flex-wrap items-center gap-2">
-                      <PinyinText pinyin={selectedWord.pinyinDisplay} className="text-base font-semibold" />
-                      <span className="font-mono-code text-xs text-[var(--text-muted)]">
-                        [{selectedWord.pinyinNumbered}]
-                      </span>
-                    </div>
+                    </h2>
+                    <p className="hp-dict-entry-py">
+                      <PinyinText pinyin={selectedWord.pinyinDisplay} />
+                      <span className="font-mono-code hp-meta">{selectedWord.pinyinNumbered}</span>
+                    </p>
+                    <p className="hp-meta">HSK {selectedWord.hskLevel} · {selectedWord.posVi}{selectedWord.legacyHsk2Level ? ` · HSK cũ cấp ${selectedWord.legacyHsk2Level}` : ""}</p>
                   </div>
-                  <div className="flex flex-col items-end gap-1.5">
-                    <AudioButton textZh={selectedWord.simplified} label="Nghe" />
-                    <Button
-                      size="sm"
-                      variant="secondary"
-                      onClick={() => void handleBookmarkVocab(selectedWord)}
-                    >
-                      <Bookmark className="h-3.5 w-3.5" />
-                      Lưu
-                    </Button>
+                  <div className="hp-dict-entry-actions">
+                    <button type="button" className="hp-say" aria-label={"Nghe " + selectedWord.simplified} onClick={() => speakOnce(selectedWord.simplified, 0.75)}>
+                      <Volume2 size={20} aria-hidden="true" />
+                    </button>
+                    <button type="button" className="hp-btn-ghost" onClick={() => void handleBookmarkVocab(selectedWord)}>
+                      <Bookmark size={16} aria-hidden="true" /> Lưu
+                    </button>
                   </div>
                 </div>
 
-                <div className="flex flex-wrap gap-1.5">
-                  <Badge tone="jade">HSK 3.0 Cấp {selectedWord.hskLevel}</Badge>
-                  <Badge tone="neutral">{selectedWord.posVi}</Badge>
-                  {selectedWord.legacyHsk2Level && (
-                    <Badge tone="neutral">HSK 2.0 cũ: Cấp {selectedWord.legacyHsk2Level}</Badge>
-                  )}
-                </div>
-
-                <div className="space-y-2 border-t border-[var(--border-subtle)] pt-3">
-                  <h3 className="text-xs font-semibold text-[var(--text-muted)]">Nghĩa và cách dùng</h3>
+                <ol className="hp-dict-senses">
                   {selectedWord.senses.map((s) => (
-                    <div key={s.senseId} className="rounded-lg bg-[var(--bg-canvas)] p-2.5 text-sm">
-                      <p className="font-medium text-[var(--text-primary)]">{s.viMeaning}</p>
-                      <p className="mt-0.5 text-xs text-[var(--text-secondary)]">{s.usageContext}</p>
-                    </div>
+                    <li key={s.senseId}><b>{s.viMeaning}</b>{s.usageContext && <span>{s.usageContext}</span>}</li>
                   ))}
-                </div>
+                </ol>
+
+                {selectedWord.hanViet && (
+                  <div>
+                    <p className="hp-word-hv">Hán Việt <b>{selectedWord.hanViet}</b></p>
+                    {selectedWord.hanVietWarning
+                      ? <p className="hp-trap"><b>Dễ hiểu nhầm: </b>{selectedWord.hanVietWarning}</p>
+                      : <p className="hp-meta">Âm Hán Việt giúp liên hệ gốc từ; nghĩa trong câu hiện đại vẫn theo phần nghĩa ở trên.</p>}
+                  </div>
+                )}
+
+                {selectedWord.compoundAnalysis && (
+                  <div className="hp-dict-block">
+                    <h3>Cấu tạo</h3>
+                    <p>{selectedWord.compoundAnalysis.summaryVi}</p>
+                    {selectedWord.memoryTipVi && (
+                      <div className="hp-mnemonic mt-2">
+                        <p className="hp-mnemonic-label">Mẹo nhớ <span>liên tưởng, không phải nguồn gốc chữ</span></p>
+                        <p>{selectedWord.memoryTipVi}</p>
+                      </div>
+                    )}
+                  </div>
+                )}
 
                 {selectedGrammarUsages.length > 0 && (
-                  <div className="space-y-2 border-t border-[var(--border-subtle)] pt-3">
-                    <h3 className="flex items-center gap-1.5 text-xs font-semibold text-[var(--brand-jade)]">
-                      <BookOpen className="h-3.5 w-3.5" />
-                      Cách dùng và ngữ pháp
-                    </h3>
+                  <div className="hp-dict-block">
+                    <h3>Trong ngữ pháp</h3>
                     {selectedGrammarUsages.slice(0, 2).map((wu) => (
-                      <div key={wu.primaryGrammarId} className="space-y-1.5 rounded-lg border border-[var(--brand-jade)]/35 bg-[var(--brand-jade-soft)]/25 p-2.5 text-xs">
-                        <p className="text-[var(--text-secondary)]">{wu.quickSummaryVi}</p>
+                      <div key={wu.primaryGrammarId} className="hp-dict-usage">
+                        <p className="hp-meta">{wu.quickSummaryVi}</p>
                         {wu.usages.slice(0, 3).map((u, idx) => (
-                          <div key={`${wu.word}-d-${idx}`} className="rounded bg-[var(--bg-surface)] px-2.5 py-1.5">
-                            <div className="flex items-center justify-between gap-2">
-                              <span className="font-semibold text-[var(--text-primary)]">{u.usageTitleVi}</span>
-                              <Badge tone="neutral">HSK {u.hskLevel}</Badge>
-                            </div>
-                            <p className="font-mono-code mt-0.5 text-[11px] text-[var(--brand-jade)]">{u.formulaText}</p>
-                            <p className="font-hanzi mt-0.5 text-xs">{u.exampleZh} ({u.examplePinyin})</p>
-                            <p className="text-[11px] text-[var(--text-secondary)]">{u.exampleVi}</p>
+                          <div key={`${wu.word}-d-${idx}`} className="hp-dict-usage-item">
+                            <p className="font-semibold">{u.usageTitleVi} <span className="hp-meta font-normal">HSK {u.hskLevel}</span></p>
+                            <p className="font-mono-code hp-seal text-[.85rem]">{u.formulaText}</p>
+                            <p lang="zh-Hans" className="hp-zh text-[1.15rem]">{u.exampleZh}</p>
+                            <p className="hp-meta">{u.examplePinyin}</p>
+                            <p className="text-[.92rem]">{u.exampleVi}</p>
                           </div>
                         ))}
-                        <div className="flex flex-wrap gap-2 pt-1">
-                          <Link
-                            to={`/grammar?id=${wu.primaryGrammarId}`}
-                            className="inline-flex items-center rounded-md bg-[var(--brand-jade)] px-2.5 py-1 text-[11px] font-semibold text-white"
-                          >
-                            Xem chi tiết trong Cẩm nang
-                          </Link>
-                          {wu.comparisonIds[0] && (
-                            <Link
-                              to={`/grammar?tab=comparisons&cmp=${wu.comparisonIds[0]}`}
-                              className="inline-flex items-center rounded-md border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1 text-[11px] font-medium"
-                            >
-                              So sánh cấu trúc gần nghĩa
-                            </Link>
-                          )}
-                        </div>
+                        <p className="flex flex-wrap gap-x-4">
+                          <Link to={`/grammar?id=${wu.primaryGrammarId}`} className="hp-link">Mở trong sổ tay ngữ pháp</Link>
+                          {wu.comparisonIds[0] && <Link to={`/grammar?tab=comparisons&cmp=${wu.comparisonIds[0]}`} className="hp-link">So sánh cấu trúc gần nghĩa</Link>}
+                        </p>
                       </div>
                     ))}
                   </div>
                 )}
 
-                {selectedWord.compoundAnalysis && (
-                  <div className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 text-xs">
-                    <p className="font-semibold text-[var(--text-primary)]">Cấu tạo từ ghép</p>
-                    <p className="mt-1 text-[var(--text-secondary)]">{selectedWord.compoundAnalysis.summaryVi}</p>
-                    {selectedWord.memoryTipVi && (
-                      <p className="mt-1 text-amber-700 dark:text-amber-300">
-                        Mẹo nhớ: {selectedWord.memoryTipVi}
-                      </p>
-                    )}
-                  </div>
-                )}
-
-                {selectedWord.hanViet && (
-                  <div className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 text-xs">
-                    <p className="font-medium text-[var(--text-primary)]">
-                      Âm Hán Việt tham khảo: {selectedWord.hanViet}
-                    </p>
-                    {selectedWord.hanVietWarning ? (
-                      <p className="mt-1 text-[var(--accent-seal)]">{selectedWord.hanVietWarning}</p>
-                    ) : (
-                      <p className="mt-1 text-[var(--text-muted)]">
-                        Âm Hán Việt hỗ trợ liên hệ gốc từ, không dùng thay cho nghĩa thực tế trong câu hiện đại.
-                      </p>
-                    )}
-                  </div>
-                )}
-
-                <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--text-muted)]">
-                  <span>
-                    Chữ cấu thành:{" "}
-                    <span className="font-hanzi text-sm text-[var(--text-primary)]">
-                      {selectedWord.componentChars.join(" · ")}
-                    </span>
-                  </span>
-                  <Link to={'/knowledge-map?word='+encodeURIComponent(selectedWord.id)} className="inline-flex min-h-11 items-center font-medium text-[var(--brand-jade)] underline">Xem trong bản đồ tri thức</Link>
-                  {selectedWord.lessonId && (
-                    <Link
-                      to={`/lessons/${selectedWord.lessonId}`}
-                      className="font-medium text-[var(--brand-jade)] hover:underline"
-                    >
-                      Mở bài học {selectedWord.lessonId}
-                    </Link>
-                  )}
+                <div className="hp-dict-next">
+                  <Link className="hp-btn" to={"/word/" + encodeURIComponent(selectedWord.id)}>Mở trang từ <ArrowRight size={16} aria-hidden="true" /></Link>
+                  <Link to={"/knowledge-map?word=" + encodeURIComponent(selectedWord.id)} className="hp-link">Bản đồ tri thức</Link>
+                  {selectedWord.lessonId && <Link to={`/lessons/${selectedWord.lessonId}`} className="hp-link">Bài học có từ này</Link>}
                 </div>
-
-                <div className="border-t border-[var(--border-subtle)] pt-2 text-[11px] text-[var(--text-muted)]">
-                  Nguồn: {selectedWord.provenance.sourceId} ({selectedWord.provenance.verificationStatus}) ·{" "}
-                  {selectedWord.provenance.notes}
-                </div>
-              </Card>
+                <p className="hp-meta">
+                  Chữ: <span lang="zh-Hans" className="hp-zh text-base text-[var(--text-primary)]">{selectedWord.componentChars.join(" · ")}</span>
+                </p>
+                <p className="hp-dict-source">
+                  Nguồn: {selectedWord.provenance.sourceId}, {statusVi[selectedWord.provenance.verificationStatus] ?? selectedWord.provenance.verificationStatus}. {selectedWord.provenance.notes}
+                </p>
+              </article>
             ) : (
-              <Card>Chọn một mục từ bên trái để xem chi tiết.</Card>
+              <p className="hp-empty">{vocab.length ? "Chọn một từ trong danh sách để xem nghĩa, cấu tạo và cách dùng." : "Đang mở từ điển…"}</p>
             )}
           </div>
         </div>
@@ -534,202 +436,95 @@ export const DictionaryPage: React.FC = () => {
 
       {mode === "sentence" && (
         <div className="space-y-4">
-          <Card>
-            <label className="block text-sm font-medium" htmlFor="sentence-analyzer-input">
-              Nhập câu hoặc đoạn văn tiếng Trung để tách từ và tra nhanh từng thành phần
+          <div className="hp-sheet-quiet hp-form">
+            <label className="hp-field" htmlFor="sentence-analyzer-input">
+              <span>Câu hoặc đoạn văn tiếng Trung</span>
+              <textarea id="sentence-analyzer-input" rows={3} value={sentenceInput} onChange={(e) => setSentenceInput(e.target.value)} className="hp-input is-zh" />
             </label>
-            <textarea
-              id="sentence-analyzer-input"
-              rows={3}
-              value={sentenceInput}
-              onChange={(e) => setSentenceInput(e.target.value)}
-              className="font-hanzi mt-2 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-canvas)] p-3 text-lg"
-            />
-            <div className="mt-3 flex items-center justify-between">
-              <span className="text-xs text-[var(--text-muted)]">
-                Tách từ dựa trên từ điển HSK 3.0 + CVDICT (không mặc định tách từng chữ đơn lẻ).
-              </span>
-              <AudioButton textZh={sentenceInput} label="Đọc cả câu" />
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <span className="hp-meta">Tách theo từ điển HSK 3.0 và CVDICT, không tách lẻ từng chữ.</span>
+              <button type="button" className="hp-btn-ghost" onClick={() => speakOnce(sentenceInput, 0.8)}><Volume2 size={16} aria-hidden="true" /> Đọc cả câu</button>
             </div>
-          </Card>
-
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {sentenceTokens
-              .filter((t) => t.isHanzi)
-              .map((t) => (
-                <Card key={t.key} padding="sm">
-                  <div className="flex items-baseline justify-between">
-                    <span className="font-hanzi text-2xl font-medium">{t.token}</span>
-                    {t.hsk ? (
-                      <Badge tone="jade">HSK {t.hsk.hskLevel}</Badge>
-                    ) : t.custom ? (
-                      <Badge tone="amber">Từ cá nhân</Badge>
-                    ) : (
-                      <Badge tone="neutral">Ngoài HSK</Badge>
-                    )}
-                  </div>
-                  {t.hsk && (
-                    <>
-                      <PinyinText pinyin={t.hsk.pinyinDisplay} className="mt-1 block text-xs font-semibold" />
-                      <p className="mt-1 text-sm">{t.hsk.viMeaning}</p>
-                    </>
-                  )}
-                  {!t.hsk && t.custom && (
-                    <>
-                      <p className="mt-1 text-xs font-semibold text-[var(--brand-jade)]">{t.custom.pinyin}</p>
-                      <p className="mt-1 text-sm">{t.custom.viMeaning}</p>
-                    </>
-                  )}
-                  {!t.hsk && !t.custom && t.ext && (
-                    <>
-                      <PinyinText pinyin={formatExtPinyin(t.ext.p)} className="mt-1 block text-xs" />
-                      <p className="mt-1 text-sm">{t.ext.m}</p>
-                    </>
-                  )}
-                  {!t.hsk && !t.custom && !t.ext && (
-                    <p className="mt-1 text-xs text-[var(--text-muted)]">Chưa có mục khớp trong từ điển cục bộ.</p>
-                  )}
-                </Card>
-              ))}
           </div>
+
+          <ul className="hp-dict-tokens">
+            {sentenceTokens.filter((t) => t.isHanzi).map((t) => (
+              <li key={t.key}>
+                {t.hsk
+                  ? <Link lang="zh-Hans" className="hp-dict-token-zh" to={"/word/" + encodeURIComponent(t.hsk.id)}>{t.token}</Link>
+                  : <span lang="zh-Hans" className="hp-dict-token-zh">{t.token}</span>}
+                {t.hsk && <><PinyinText pinyin={t.hsk.pinyinDisplay} className="block text-[.92rem]" /><p>{t.hsk.viMeaning}</p><small className="hp-meta">HSK {t.hsk.hskLevel}</small></>}
+                {!t.hsk && t.custom && <><p className="hp-meta">{t.custom.pinyin}</p><p>{t.custom.viMeaning}</p><small className="hp-meta">Từ của tôi</small></>}
+                {!t.hsk && !t.custom && t.ext && <><PinyinText pinyin={formatExtPinyin(t.ext.p)} className="block text-[.92rem]" /><p>{t.ext.m}</p><small className="hp-meta">Ngoài HSK</small></>}
+                {!t.hsk && !t.custom && !t.ext && <p className="hp-meta">Chưa có trong từ điển trên máy.</p>}
+              </li>
+            ))}
+          </ul>
         </div>
       )}
 
       {mode === "radical" && (
-        <div className="grid gap-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+        <ul className="hp-dict-chars">
           {radicalGroups.map((h) => (
-            <Card key={h.char} padding="sm">
-              <div className="flex items-baseline justify-between">
-                <span className="font-hanzi text-3xl font-medium">
-                  {prefs.scriptVariant === "traditional" ? h.traditional || h.char : h.char}
-                </span>
-                <div className="flex gap-1">
-                  <Badge tone="jade">HSK {h.recognitionLevel}</Badge>
-                  {h.writingLevel && <Badge tone="seal">Viết {h.writingLevel}</Badge>}
-                </div>
-              </div>
-              <p className="mt-1 text-xs font-medium text-[var(--brand-jade)]">
-                {h.pinyin.join(", ")} · {h.strokeCount} nét
-              </p>
-              <p className="mt-1 text-sm">{h.viMeaning}</p>
-              <p className="mt-1 text-xs text-[var(--text-muted)]">
-                Bộ thủ: {h.radical} {h.radicalMeaningVi ? `(${h.radicalMeaningVi})` : ""}
-                {h.hanViet ? ` · HV: ${h.hanViet}` : ""}
-              </p>
-            </Card>
+            <li key={h.char}>
+              <span lang="zh-Hans" className="hp-dict-char">{prefs.scriptVariant === "traditional" ? h.traditional || h.char : h.char}</span>
+              <span className="min-w-0">
+                <span className="block font-semibold">{h.pinyin.join(", ")} <span className="hp-meta font-normal">· {h.strokeCount} nét · HSK {h.recognitionLevel}{h.writingLevel ? `, viết HSK ${h.writingLevel}` : ""}</span></span>
+                <span className="block">{h.viMeaning}</span>
+                <span className="hp-meta block">Bộ <span lang="zh-Hans" className="hp-zh">{h.radical}</span>{h.radicalMeaningVi ? ` (${h.radicalMeaningVi})` : ""}{h.hanViet ? <> · <span className="hp-gold">Hán Việt {h.hanViet}</span></> : null}</span>
+              </span>
+            </li>
           ))}
-        </div>
+          {radicalGroups.length === 0 && <li className="hp-empty">Không có chữ nào khớp.</li>}
+        </ul>
       )}
 
       {mode === "custom" && (
-        <div className="grid gap-6 lg:grid-cols-12">
-          <Card className="lg:col-span-5">
-            <h2 className="text-base font-semibold">Lưu từ ngoài danh sách HSK</h2>
-            <form onSubmit={(e) => void handleAddCustomWord(e)} className="mt-4 space-y-3">
-              <div>
-                <label className="block text-xs font-medium" htmlFor="cust-simp">
-                  Chữ Giản thể (bắt buộc)
-                </label>
-                <input
-                  id="cust-simp"
-                  required
-                  value={newWord.simplified}
-                  onChange={(e) => setNewWord({ ...newWord, simplified: e.target.value })}
-                  className="font-hanzi mt-1 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-canvas)] px-3 py-2 text-base"
-                />
+        <div className="hp-dict-custom">
+          <section className="hp-sheet-quiet" aria-labelledby="custom-new">
+            <h2 id="custom-new" className="mb-3 text-base font-semibold">Thêm từ ngoài danh sách HSK</h2>
+            <form onSubmit={(e) => void handleAddCustomWord(e)} className="hp-form">
+              <label className="hp-field" htmlFor="cust-simp"><span>Chữ giản thể (bắt buộc)</span>
+                <input id="cust-simp" required value={newWord.simplified} onChange={(e) => setNewWord({ ...newWord, simplified: e.target.value })} className="hp-input is-zh" /></label>
+              <div className="hp-form-row">
+                <label className="hp-field" htmlFor="cust-trad"><span>Chữ phồn thể</span>
+                  <input id="cust-trad" value={newWord.traditional} onChange={(e) => setNewWord({ ...newWord, traditional: e.target.value })} className="hp-input is-zh" /></label>
+                <label className="hp-field" htmlFor="cust-py"><span>Pinyin</span>
+                  <input id="cust-py" value={newWord.pinyin} onChange={(e) => setNewWord({ ...newWord, pinyin: e.target.value })} className="hp-input" /></label>
               </div>
-              <div className="grid grid-cols-2 gap-2">
-                <div>
-                  <label className="block text-xs font-medium" htmlFor="cust-trad">
-                    Chữ Phồn thể
-                  </label>
-                  <input
-                    id="cust-trad"
-                    value={newWord.traditional}
-                    onChange={(e) => setNewWord({ ...newWord, traditional: e.target.value })}
-                    className="font-hanzi mt-1 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-canvas)] px-3 py-2 text-base"
-                  />
-                </div>
-                <div>
-                  <label className="block text-xs font-medium" htmlFor="cust-py">
-                    Pinyin
-                  </label>
-                  <input
-                    id="cust-py"
-                    value={newWord.pinyin}
-                    onChange={(e) => setNewWord({ ...newWord, pinyin: e.target.value })}
-                    className="mt-1 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-canvas)] px-3 py-2 text-sm"
-                  />
-                </div>
-              </div>
-              <div>
-                <label className="block text-xs font-medium" htmlFor="cust-vi">
-                  Nghĩa tiếng Việt (bắt buộc)
-                </label>
-                <input
-                  id="cust-vi"
-                  required
-                  value={newWord.viMeaning}
-                  onChange={(e) => setNewWord({ ...newWord, viMeaning: e.target.value })}
-                  className="mt-1 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-canvas)] px-3 py-2 text-sm"
-                />
-              </div>
-              <div>
-                <label className="block text-xs font-medium" htmlFor="cust-notes">
-                  Ví dụ hoặc ghi chú ngữ cảnh
-                </label>
-                <textarea
-                  id="cust-notes"
-                  rows={2}
-                  value={newWord.notes}
-                  onChange={(e) => setNewWord({ ...newWord, notes: e.target.value })}
-                  className="mt-1 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg-canvas)] px-3 py-2 text-sm"
-                />
-              </div>
-              <Button type="submit">
-                <Plus className="h-4 w-4" />
-                Lưu vào sổ từ cá nhân
-              </Button>
+              <label className="hp-field" htmlFor="cust-vi"><span>Nghĩa tiếng Việt (bắt buộc)</span>
+                <input id="cust-vi" required value={newWord.viMeaning} onChange={(e) => setNewWord({ ...newWord, viMeaning: e.target.value })} className="hp-input" /></label>
+              <label className="hp-field" htmlFor="cust-notes"><span>Ví dụ hoặc ghi chú</span>
+                <textarea id="cust-notes" rows={2} value={newWord.notes} onChange={(e) => setNewWord({ ...newWord, notes: e.target.value })} className="hp-input" /></label>
+              <p><button type="submit" className="hp-btn"><Plus size={16} aria-hidden="true" /> Lưu vào từ của tôi</button></p>
             </form>
-          </Card>
+          </section>
 
-          <div className="space-y-2 lg:col-span-7">
+          <section aria-label="Từ của tôi">
             {customWords.length === 0 ? (
-              <Card>
-                <p className="text-sm text-[var(--text-secondary)]">
-                  Chưa có từ cá nhân nào. Em có thể thêm từ chuyên ngành hoặc từ đời sống gặp ngoài giáo trình vào đây.
-                </p>
-              </Card>
+              <p className="hp-empty">Chưa có từ nào. Thêm từ chuyên ngành hoặc từ đời sống bạn gặp ngoài giáo trình.</p>
             ) : (
-              customWords.map((cw) => (
-                <Card key={cw.id} padding="sm">
-                  <div className="flex items-start justify-between gap-2">
-                    <div>
-                      <div className="flex items-baseline gap-2">
-                        <span className="font-hanzi text-2xl font-medium">
-                          {prefs.scriptVariant === "traditional" ? cw.traditional : cw.simplified}
-                        </span>
-                        <span className="text-sm font-medium text-[var(--brand-jade)]">{cw.pinyin}</span>
-                      </div>
-                      <p className="mt-1 text-sm">{cw.viMeaning}</p>
-                      {cw.notes && <p className="mt-1 text-xs text-[var(--text-muted)]">{cw.notes}</p>}
-                    </div>
-                    <div className="flex items-center gap-1.5">
-                      <AudioButton textZh={cw.simplified} label="Nghe" />
-                      <button
-                        type="button"
-                        onClick={() => void handleDeleteCustom(cw.id)}
-                        className="cursor-pointer rounded-md p-1.5 text-[var(--accent-seal)] hover:bg-[var(--accent-seal-soft)]"
-                        aria-label={`Xóa từ ${cw.simplified}`}
-                      >
-                        <Trash2 className="h-4 w-4" />
+              <ul className="hp-rows">
+                {customWords.map((cw) => (
+                  <li key={cw.id} className="hp-dict-hit is-static">
+                    <span lang="zh-Hans" className="hp-dict-zh">{prefs.scriptVariant === "traditional" ? cw.traditional : cw.simplified}</span>
+                    <span className="hp-dict-hit-text">
+                      <span className="text-[.95rem] text-[var(--text-secondary)]">{cw.pinyin}</span>
+                      <span className="hp-dict-vi">{cw.viMeaning}</span>
+                      {cw.notes && <span className="hp-meta">{cw.notes}</span>}
+                    </span>
+                    <span className="flex items-center">
+                      <button type="button" className="hp-icon-btn" aria-label={"Nghe " + cw.simplified} onClick={() => speakOnce(cw.simplified, 0.75)}><Volume2 size={18} aria-hidden="true" /></button>
+                      <button type="button" className="hp-icon-btn hp-dict-delete" aria-label={`Xóa từ ${cw.simplified}`}
+                        onClick={() => { if (window.confirm(`Xóa từ "${cw.simplified}" khỏi từ của tôi?`)) void handleDeleteCustom(cw.id); }}>
+                        <Trash2 size={18} aria-hidden="true" />
                       </button>
-                    </div>
-                  </div>
-                </Card>
-              ))
+                    </span>
+                  </li>
+                ))}
+              </ul>
             )}
-          </div>
+          </section>
         </div>
       )}
     </div>
