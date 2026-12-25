@@ -84,16 +84,24 @@ export function mergeBackups(local: BackupPayload, remote: BackupPayload): Backu
             ? a.completedAt
             : b.completedAt
           : a.completedAt ?? b.completedAt;
+      const bNewer = parseTimeMs(b.lastStudiedAt) >= parseTimeMs(a.lastStudiedAt);
+      const [older, newer] = bNewer ? [a, b] : [b, a];
+      // Word groups and parts finished on either device stay finished; the place in the lesson is the newer one's.
+      const sections = a.completedSections || b.completedSections
+        ? { completedSections: Array.from(new Set([...(a.completedSections ?? []), ...(b.completedSections ?? [])])) }
+        : {};
+      const positions = a.sectionPositions || b.sectionPositions
+        ? { sectionPositions: { ...older.sectionPositions, ...newer.sectionPositions } }
+        : {};
       return {
-        ...(parseTimeMs(b.lastStudiedAt) >= parseTimeMs(a.lastStudiedAt) ? b : a),
+        ...newer,
+        ...sections,
+        ...positions,
         completedSteps: steps,
         currentStep: Math.max(a.currentStep, b.currentStep),
         score: Math.max(a.score, b.score),
         completedAt,
-        lastStudiedAt:
-          parseTimeMs(b.lastStudiedAt) >= parseTimeMs(a.lastStudiedAt)
-            ? b.lastStudiedAt
-            : a.lastStudiedAt
+        lastStudiedAt: newer.lastStudiedAt
       };
     }
   );
