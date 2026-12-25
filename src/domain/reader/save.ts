@@ -1,7 +1,7 @@
 import { db, type HanPathDatabase } from "@db/hanpathDb";
 import { episodeById } from "@domain/cinema/catalog";
 import { eligibleReaderReview } from "./readerReviewCard";
-import { createInitialCard, seedEntityDimensions } from "@domain/fsrs/fsrsEngine";
+import { createInitialCard } from "@domain/fsrs/fsrsEngine";
 import type { HskLevel } from "@domain/schemas";
 import type { ReaderPassage, ReaderSense } from "./model";
 
@@ -73,9 +73,11 @@ export async function saveReadingEncounter(input: ReadingEncounter, database: Ha
       if (!(await database.fsrsCards.get(card.key))) await database.fsrsCards.add(card);
     }
     // Unknown expressions still belong in the notebook but do not create unusable review cards.
+    // One meaning card, as a lesson gives (src/domain/fsrs/learnedWords.ts): meeting a word in a text is no evidence
+    // for its tones, listening or writing, and seven cards a word flooded the review.
     if (sense) {
-      const cards = seedEntityDimensions({entityType:"vocab",entityId:sense.id,hskLevel:sense.level,includeListening:input.includeListening,includeWriting:false,nowIso:now});
-      for (const card of cards) if (!(await database.fsrsCards.get(card.key))) await database.fsrsCards.add(card);
+      const card = createInitialCard({entityType:"vocab",entityId:sense.id,dimension:"meaning_recall",hskLevel:sense.level,nowIso:now});
+      if (!(await database.fsrsCards.get(card.key))) await database.fsrsCards.add(card);
     }
   });
 }

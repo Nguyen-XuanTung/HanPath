@@ -21,6 +21,12 @@ describe("reader notebook",()=>{
     expect((await database.fsrsCards.get(key))?.reps).toBe(7);
     database.close();
   });
+  it("a word saved from the reader gets one meaning card, as a lesson gives it",async()=>{
+    const database=new HanPathDatabase("reader-test-"+crypto.randomUUID());
+    await saveReadingEncounter({sourceId:"story:test",sourceTitle:"Đọc truyện",passage:{id:"a",zh:"我去图书馆。"},text:"图书馆",meaning:"thư viện",level:2,includeListening:true,sense:{id:"v-test",zh:"图书馆",pinyin:"túshūguǎn",vi:"thư viện",level:2}},database);
+    expect((await database.fsrsCards.toArray()).filter(c=>c.entityType==="vocab").map(c=>c.key)).toEqual(["vocab:v-test:meaning_recall"]);
+    database.close();
+  });
   it("does not count a saved unreviewed word as mastered",()=>{
     expect(readerStudyState(true,{reps:0,state:"new",dueAt:"2000-01-01"},Date.now())).toBe("saved");
     expect(readerStudyState(false,undefined,Date.now())).toBe("unseen");

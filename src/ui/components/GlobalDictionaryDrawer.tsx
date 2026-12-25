@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { Check, ExternalLink, Plus, Search, X } from "lucide-react";
 import { db } from "@db/hanpathDb";
-import { seedEntityDimensions } from "@domain/fsrs/fsrsEngine";
+import { scheduleLearnedWords } from "@domain/fsrs/learnedWords";
 import { lookupWordGrammarUsages } from "@domain/grammar/grammarContextDetector";
 import type { GrammarWordUsageEntry, VocabEntry } from "@domain/schemas";
 import {
@@ -66,20 +66,9 @@ export const GlobalDictionaryDrawer: React.FC = () => {
     };
   }, [dictOpen, prefs.currentEstimatedLevel, vocabPool.length, coreIndex.length]);
 
+  // One meaning card per word, as a lesson gives; a card the word already has keeps its history.
   const handleSaveVocabToFsrs = async (item: VocabEntry) => {
-    const nowIso = new Date().toISOString();
-    const cards = seedEntityDimensions({
-      entityType: "vocab",
-      entityId: item.id,
-      hskLevel: item.hskLevel,
-      includeListening: prefs.includeListening,
-      includeWriting: item.hskLevel >= 2,
-      nowIso
-    });
-    for (const c of cards) {
-      const existing = await db.fsrsCards.get(c.key);
-      if (!existing) await db.fsrsCards.put(c);
-    }
+    await scheduleLearnedWords(db, [{ id: item.id, level: item.hskLevel }]);
     setSavedIds((prev) => ({ ...prev, [item.id]: true }));
   };
 
