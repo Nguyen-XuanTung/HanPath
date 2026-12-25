@@ -315,3 +315,5 @@ v-1708-s1 算 * | tính; tính toán
 v-1708-s2 算 | coi như; tính là; kể như; gọi là; coi là
 v-894-s1 向 * | hướng về; quay về
 v-894-s2 向 | về phía; đối với; với
+v-856-s1 跳 * | nhảy lên; bật lên; nhảy xuống; nhảy qua
+v-856-s2 跳 | múa; nhảy múa; khiêu vũ

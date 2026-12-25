@@ -52,3 +52,5 @@
 {音乐会}
 # 一再说 is 一再 + 说, not 一 + 再说 "để sau hãy tính"
 一再|说
+# 草地上 is 草地 + 上 (on the grass), not 草 + 地上
+草地|上

@@ -241,6 +241,10 @@ def particle_sense(e: dict, tokens: list[str], k: int, zh: str, start: int, vi: 
     question word (你在做什么呢); "đâu rồi" for 你弟弟呢 when the line says "đâu"; else "còn… thì sao" (你呢)."""
     senses = {x.get("senseId"): x["viMeaning"] for x in e.get("senses", [])}
     han = lambda t: bool(t) and "\u3400" <= t[0] <= "\u9fff"
+    if e["id"] == "v-949":  # 又 twice in one clause is 又A又B "vừa… vừa…" (又便宜又好吃), not "lại"
+        left = max((n for n, c in enumerate(zh[:start]) if c in CLAUSE_END), default=-1)
+        right = next((n for n in range(start, len(zh)) if zh[n] in CLAUSE_END), len(zh))
+        return short_meaning(senses["v-949-s2"]) if zh[left + 1:right].count("又") > 1 and "v-949-s2" in senses else None
     if e["id"] == "v-30":
         prev = tokens[k - 1] if k > 0 and han(tokens[k - 1]) else None
         nxt = tokens[k + 1] if k + 1 < len(tokens) else None
