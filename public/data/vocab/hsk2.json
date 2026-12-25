@@ -283,7 +283,7 @@
         ]
       }
     ],
-    "hanViet": "ái hảo",
+    "hanViet": "ái hiếu",
     "hskLevel": 2,
     "id": "v-302",
     "lessonId": "c-2-06",
@@ -6269,7 +6269,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "đãn",
     "hskLevel": 2,
     "id": "v-330",
     "lessonId": "c-2-14",
@@ -10942,8 +10942,8 @@
     "lessonId": "c-2-09",
     "memoryTipVi": "Thấy hai lựa chọn trong câu hỏi 'A 还是 B?' dịch là 'hay là'; thấy mẫu '还是...吧' trong câu đề nghị dịch là 'vẫn nên... đi'.",
     "nearSynonyms": [
-      "或者",
-      "仍然"
+      "或者 (huòzhě): hoặc, trong câu kể; câu hỏi lựa chọn dùng 还是. 我周末看书或者看电影。",
+      "仍然 (réngrán): vẫn, như 还是 'vẫn' nhưng trang trọng hơn. 他仍然住在那儿。"
     ],
     "pinyinDisplay": "háishi",
     "pos": "副、连",
@@ -16027,7 +16027,7 @@
     "assetId": "vis-vocab-v-375",
     "assetPath": "/assets/vocab/wp_v-375.webp",
     "visualCategory": "drinks",
-    "hanVietWarning": null,
+    "hanVietWarning": "Không phải quán rượu: 酒店 thường là khách sạn (住酒店).",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {
@@ -16124,15 +16124,15 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "tựu",
     "hskLevel": 2,
     "id": "v-376",
     "lessonId": "c-2-14",
     "memoryTipVi": "Nhớ nguyên tắc vàng: \"就 đứng sau chủ ngữ, trước động từ\" (我就去, 吃了饭就走) và mang cảm giác \"nhanh, sớm, ngay tắp lự\".",
     "nearSynonyms": [
-      "才",
-      "便",
-      "马上"
+      "才 (cái): mới, khi người nói thấy muộn, lâu; 就 là sớm, nhanh. 他八点才来。他七点就来了。",
+      "便 (biàn): như 就, dùng trong văn viết. 他一到家便睡了。",
+      "马上 (mǎshàng): ngay, sắp làm ngay; không nối điều kiện với kết quả như 就. 我马上去。"
     ],
     "pinyinDisplay": "jiù",
     "pos": "副、（介）",
@@ -17750,7 +17750,7 @@
         ]
       }
     ],
-    "hanViet": null,
+    "hanViet": "khố tử",
     "hskLevel": 2,
     "id": "v-383",
     "lessonId": "c-2-02",
@@ -21678,7 +21678,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "môn khẩu",
     "hskLevel": 2,
     "id": "v-401",
     "lessonId": "c-2-09",
@@ -25618,7 +25618,24 @@
           "听起来"
         ],
         "commonPhrases": [],
-        "examples": []
+        "examples": [
+          {
+            "id": "v-418-s3-hp1",
+            "zh": "这个菜看起来很好吃。",
+            "pinyin": "Zhège cài kàn qǐlai hěn hǎochī.",
+            "vi": "Món này trông ngon quá.",
+            "level": 2,
+            "register": "neutral"
+          },
+          {
+            "id": "v-418-s3-hp2",
+            "zh": "他看起来有点儿累。",
+            "pinyin": "Tā kàn qǐlai yǒudiǎnr lèi.",
+            "vi": "Trông anh ấy hơi mệt.",
+            "level": 2,
+            "register": "neutral"
+          }
+        ]
       }
     ],
     "simplified": "起来",
@@ -26990,7 +27007,7 @@
     "assetId": "vis-vocab-v-424",
     "assetPath": "/assets/vocab/wp_v-424.webp",
     "visualCategory": "places",
-    "hanVietWarning": null,
+    "hanVietWarning": "Không phải 'thương trường' (môi trường kinh doanh): 商场 là trung tâm mua sắm.",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {
@@ -27623,7 +27640,16 @@
           "看上去"
         ],
         "commonPhrases": [],
-        "examples": []
+        "examples": [
+          {
+            "id": "v-427-s2-hp1",
+            "zh": "她看上去很年轻。",
+            "pinyin": "Tā kàn shàngqu hěn niánqīng.",
+            "vi": "Cô ấy trông rất trẻ.",
+            "level": 2,
+            "register": "neutral"
+          }
+        ]
       }
     ],
     "simplified": "上去",
@@ -29822,7 +29848,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "tuy nhiên",
     "hskLevel": 2,
     "id": "v-438",
     "lessonId": "c-2-14",
@@ -29907,7 +29933,7 @@
       "然"
     ],
     "audioType": "tts",
-    "hanVietWarning": null,
+    "hanVietWarning": "'Tuy nhiên' tiếng Việt là 'nhưng' (但是, 不过); 虽然 là 'tuy, mặc dù', mở đầu vế thứ nhất: 虽然很累，但是很开心。",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {
@@ -30194,7 +30220,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "đông",
     "hskLevel": 2,
     "id": "v-440",
     "lessonId": "c-2-12",
@@ -32694,7 +32720,7 @@
         ]
       }
     ],
-    "hanViet": null,
+    "hanViet": "võng thượng",
     "hskLevel": 2,
     "id": "v-451",
     "lessonId": "c-2-07",
@@ -36961,7 +36987,24 @@
           "一会儿……一会儿……"
         ],
         "commonPhrases": [],
-        "examples": []
+        "examples": [
+          {
+            "id": "v-471-s3-hp1",
+            "zh": "这几天天气一会儿冷，一会儿热。",
+            "pinyin": "Zhè jǐ tiān tiānqì yíhuìr lěng, yíhuìr rè.",
+            "vi": "Mấy hôm nay trời lúc lạnh lúc nóng.",
+            "level": 2,
+            "register": "neutral"
+          },
+          {
+            "id": "v-471-s3-hp2",
+            "zh": "孩子一会儿哭，一会儿笑。",
+            "pinyin": "Háizi yíhuìr kū, yíhuìr xiào.",
+            "vi": "Đứa bé lúc khóc lúc cười.",
+            "level": 2,
+            "register": "neutral"
+          }
+        ]
       }
     ],
     "simplified": "一会儿",
@@ -41124,7 +41167,7 @@
     "hskLevel": 2,
     "id": "v-491",
     "lessonId": "c-2-01",
-    "memoryTipVi": "Chữ 正 gồm các nét ngang dọc vuông vắn ngay hàng thẳng lối nên nghĩa gốc là 'ngay, thẳng, chính'. Khi chỉ thời gian ngay tại khoảnh khắc này, nó mang nghĩa 'đang' hoặc 'đúng lúc'.",
+    "memoryTipVi": "Chữ 正 có các nét ngang dọc vuông vắn, ngay hàng thẳng lối: dễ nhớ với nghĩa 'ngay, thẳng, chính'. Nói về thời gian, 'ngay lúc này' thành nghĩa 'đang' hoặc 'đúng lúc'.",
     "nearSynonyms": [
       "正在",
       "在"
@@ -41899,7 +41942,7 @@
       "己"
     ],
     "audioType": "tts",
-    "hanVietWarning": null,
+    "hanVietWarning": "Không liên quan đến 'tự kỷ' (bệnh, là 自闭症): 自己 là tự mình, bản thân.",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {

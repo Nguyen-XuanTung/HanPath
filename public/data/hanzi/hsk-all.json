@@ -1042,7 +1042,8 @@
     "pedagogicalMnemonic": "Khi một người 亻 biết linh hoạt thay đổi 更 cách làm, mọi việc sẽ trở nên thuận tiện và dễ dàng hơn nhiều.",
     "phoneticComponent": null,
     "pinyin": [
-      "biàn"
+      "biàn",
+      "pián"
     ],
     "provenance": {
       "sourceId": "hanpath-hanzi-curated",
@@ -1057,7 +1058,7 @@
     "strokeCount": 9,
     "structureType": "left_right",
     "traditional": "便",
-    "viMeaning": "thuận tiện; tiện lợi; đơn giản; phù hợp",
+    "viMeaning": "thuận tiện; tiện lợi; đơn giản; phù hợp; (pián) rẻ (便宜)",
     "vocabIds": [
       "v-157",
       "v-619",
@@ -2098,7 +2099,7 @@
     "hanViet": "đả",
     "mnemonicKind": "component_association",
     "modernSenseNoteVi": "Trong giao tiếp hằng ngày, 打 là động từ đa năng chỉ nhiều hành động khác nhau như 打电话 (gọi điện thoại), 打球 (chơi bóng), 打字 (gõ chữ) hay 打开 (mở ra).",
-    "pedagogicalMnemonic": "Dùng bàn tay (扌) gõ đóng cái đinh (丁) vào tường, giúp nhớ nghĩa ban đầu là đánh, gõ, đập.",
+    "pedagogicalMnemonic": "Dùng bàn tay (扌) gõ đóng cái đinh (丁) vào tường, giúp nhớ nghĩa đánh, gõ, đập.",
     "phoneticComponent": "丁",
     "pinyin": [
       "dǎ"
@@ -2553,7 +2554,9 @@
     "pedagogicalMnemonic": "Bước chân đi trên đường (彳) rồi đưa tay (寸) nhặt được báu vật tỏa sáng như bình minh (旦), nghĩa là giành được, có được.",
     "phoneticComponent": null,
     "pinyin": [
-      "dé"
+      "dé",
+      "de",
+      "děi"
     ],
     "provenance": {
       "sourceId": "hanpath-hanzi-curated",
@@ -2568,7 +2571,7 @@
     "strokeCount": 11,
     "structureType": "left_right",
     "traditional": "得",
-    "viMeaning": "đạt được; nhận được; giành được",
+    "viMeaning": "đạt được; nhận được; giành được; (de) trợ từ nối động từ với bổ ngữ (跑得快); (děi) phải",
     "vocabIds": [
       "v-96",
       "v-332",
@@ -5148,7 +5151,8 @@
     "pedagogicalMnemonic": "Trên đường đi (辶) mà vẫn chưa (不) chịu dừng lại, cứ đi tiếp mãi: đó là nghĩa vẫn, còn (还).",
     "phoneticComponent": null,
     "pinyin": [
-      "hái"
+      "hái",
+      "huán"
     ],
     "provenance": {
       "sourceId": "hanpath-hanzi-curated",
@@ -5163,7 +5167,7 @@
     "strokeCount": 7,
     "structureType": "bottom_left_enclosure",
     "traditional": "还",
-    "viMeaning": "vẫn, còn, hơn nữa",
+    "viMeaning": "vẫn, còn, hơn nữa; (huán) trả lại",
     "vocabIds": [
       "v-67",
       "v-352",
@@ -5384,13 +5388,14 @@
     "etymologyConfidence": "modern_structure_only",
     "etymologyNoteVi": null,
     "etymologyType": "ideographic",
-    "hanViet": "hảo",
+    "hanViet": "hảo, hiếu",
     "mnemonicKind": "visual_story",
     "modernSenseNoteVi": "Đọc thanh 3 (hǎo) nghĩa là tốt, khỏe, dễ; khi đọc thanh 4 (hào) mang nghĩa thích, ham muốn (như 爱好 sở thích).",
     "pedagogicalMnemonic": "Người mẹ (女) âu yếm ôm đứa con (子) vào lòng, đó là hình ảnh êm ấm, tốt đẹp nhất (好).",
     "phoneticComponent": null,
     "pinyin": [
-      "hǎo"
+      "hǎo",
+      "hào"
     ],
     "provenance": {
       "sourceId": "hanpath-hanzi-curated",
@@ -5405,7 +5410,7 @@
     "strokeCount": 6,
     "structureType": "left_right",
     "traditional": "好",
-    "viMeaning": "tốt; thích hợp; đúng; (trước động từ) dễ",
+    "viMeaning": "tốt; thích hợp; đúng; (trước động từ) dễ; (hào) thích, ham (爱好)",
     "vocabIds": [
       "v-71",
       "v-72",
@@ -6373,7 +6378,7 @@
     "hanViet": "cơ",
     "mnemonicKind": "visual_story",
     "modernSenseNoteVi": "Trong chữ giản thể hiện đại, 机 đảm nhận các nghĩa mở rộng rất phổ biến như máy móc (机器), điện thoại (手机), máy bay (飞机) và cơ hội (机会).",
-    "pedagogicalMnemonic": "Từ gỗ (木) đóng thành chiếc bàn nhỏ (几), ngày xưa dùng làm khung dệt rồi phát triển thành máy móc (机) hiện đại.",
+    "pedagogicalMnemonic": "Gỗ (木) đóng thành một khung như chiếc bàn nhỏ (几, cũng gợi âm jī): hình dung cỗ máy đầu tiên bằng gỗ để nhớ nghĩa 'máy' (机).",
     "phoneticComponent": "几",
     "pinyin": [
       "jī"
@@ -6537,7 +6542,8 @@
     "pedagogicalMnemonic": "Nhìn hai nét chữ 几 như mặt bàn phẳng nối liền hai chiếc chân đứng vững: chiếc bàn nhỏ chỉ bày được vài ba món đồ.",
     "phoneticComponent": null,
     "pinyin": [
-      "jǐ"
+      "jǐ",
+      "jī"
     ],
     "provenance": {
       "sourceId": "hanpath-hanzi-curated",
@@ -6552,7 +6558,7 @@
     "strokeCount": 2,
     "structureType": "single",
     "traditional": "几",
-    "viMeaning": "mấy; vài; cái bàn nhỏ",
+    "viMeaning": "mấy; vài; (jī) cái bàn nhỏ (茶几); gần như (几乎)",
     "vocabIds": [
       "v-85",
       "v-688"
@@ -7278,7 +7284,8 @@
     "pedagogicalMnemonic": "Ba giọt suy nghĩ lóe sáng (⺍) trên mái đầu (冖) giúp đôi mắt nhận thức (见) cảm thấy và nhận ra mọi điều.",
     "phoneticComponent": "⺍",
     "pinyin": [
-      "jué"
+      "jué",
+      "jiào"
     ],
     "provenance": {
       "sourceId": "hanpath-hanzi-curated",
@@ -7293,7 +7300,7 @@
     "strokeCount": 9,
     "structureType": "top_mid_bottom",
     "traditional": "覺",
-    "viMeaning": "cảm thấy; tìm thấy; nghĩ",
+    "viMeaning": "cảm thấy; nhận ra; nghĩ; (jiào) giấc ngủ (睡觉)",
     "vocabIds": [
       "v-96",
       "v-195",
@@ -7436,7 +7443,7 @@
     "etymologyConfidence": "verified_source",
     "etymologyNoteVi": "Trong tiểu triện và văn bản cổ, hình tượng bàn tay đặt ngay phía trên con mắt thể hiện tư thế tự nhiên khi nheo mắt quan sát từ xa.",
     "etymologyType": "ideographic",
-    "hanViet": "khan",
+    "hanViet": "khán, khan",
     "mnemonicKind": "visual_story",
     "modernSenseNoteVi": "Nghĩa rất rộng trong HSK 1: nhìn (看一看), xem phim (看电影), đọc sách (看书), thăm bệnh hoặc khám bệnh (看病).",
     "pedagogicalMnemonic": "Lấy bàn tay 手 che lên phía trên đôi mắt 目 để tránh ánh nắng chói mà nhìn ra đằng xa (看).",
@@ -7848,7 +7855,7 @@
     "hanViet": "khối",
     "mnemonicKind": "component_association",
     "modernSenseNoteVi": "Trong khẩu ngữ tiếng Trung hiện đại, 块 là lượng từ thông dụng nhất chỉ đơn vị tiền Nhân dân tệ (ví dụ: 一块钱 một đồng), tương đương 元 trong văn viết.",
-    "pedagogicalMnemonic": "Một cục đất (土) bị tách rời ra (夬) thành từng miếng, từng tảng; ngày xưa tiền bạc cũng đúc thành từng thỏi, từng cục nên 块 còn dùng làm lượng từ chỉ tiền (đồng).",
+    "pedagogicalMnemonic": "Một cục đất (土) bị tách rời ra (夬) thành từng miếng, từng tảng. Đồng tiền cũng là từng miếng, nên dễ nhớ 块 còn là đơn vị tiền trong khẩu ngữ (三块钱).",
     "phoneticComponent": "夬",
     "pinyin": [
       "kuài"
@@ -9463,7 +9470,7 @@
     "etymologyConfidence": "verified_source",
     "etymologyNoteVi": "Theo dữ liệu nguồn, chữ là hình vẽ tượng hình phác họa khuôn mặt của con người.",
     "etymologyType": "pictographic",
-    "hanViet": "diện",
+    "hanViet": "diện, miến",
     "mnemonicKind": "visual_story",
     "modernSenseNoteVi": "Từ nghĩa khuôn mặt, chữ mở rộng thành bề mặt, phương hướng, diện mạo và dùng để gọi các món mì.",
     "pedagogicalMnemonic": "Nét ngang trên cùng như vầng trán, khung vuông bên dưới tựa khuôn mặt với phần sống mũi và đôi mắt nằm cân đối ở giữa (面).",
@@ -9484,7 +9491,7 @@
     "strokeCount": 9,
     "structureType": "single",
     "traditional": "面",
-    "viMeaning": "mặt; bên; bề mặt",
+    "viMeaning": "mặt; bên; bề mặt; mì, bột mì (面条, 面包)",
     "vocabIds": [
       "v-126",
       "v-127",
@@ -16711,13 +16718,14 @@
     "etymologyConfidence": "modern_structure_only",
     "etymologyNoteVi": null,
     "etymologyType": "unknown",
-    "hanViet": "hưng",
+    "hanViet": "hứng, hưng",
     "mnemonicKind": "visual_story",
     "modernSenseNoteVi": "Chữ 兴 có hai âm đọc: đọc xìng khi mang nghĩa hứng thú, vui vẻ (như 高兴, 兴趣); đọc xīng khi mang nghĩa hưng thịnh, dấy lên hoặc phấn khích (như 兴奋).",
     "pedagogicalMnemonic": "Nhìn như một chiếc bàn 一 đặt vững trên hai chân 八, phía trên có ba ngọn nến ⺍ đang thắp sáng lung linh khiến ai cũng thấy vui vẻ, hứng thú.",
     "phoneticComponent": null,
     "pinyin": [
-      "xìng"
+      "xìng",
+      "xīng"
     ],
     "provenance": {
       "sourceId": "hanpath-hanzi-curated",
@@ -16732,7 +16740,7 @@
     "strokeCount": 6,
     "structureType": "top_mid_bottom",
     "traditional": "興",
-    "viMeaning": "hứng thú; phấn khích; hưng thịnh; dấy lên",
+    "viMeaning": "hứng thú (兴趣, 高兴); (xīng) hưng thịnh; dấy lên; phấn khích (兴奋)",
     "vocabIds": [
       "v-57",
       "v-637",
@@ -17149,13 +17157,14 @@
     "etymologyConfidence": "modern_structure_only",
     "etymologyNoteVi": null,
     "etymologyType": "ideographic",
-    "hanViet": "yếu",
+    "hanViet": "yếu, yêu",
     "mnemonicKind": "visual_story",
     "modernSenseNoteVi": "Ngoài nghĩa muốn, cần, sắp sửa (đọc yào), chữ 要 còn có âm đọc yāo khi mang nghĩa yêu cầu, đòi hỏi (như trong từ 要求).",
     "pedagogicalMnemonic": "Người phụ nữ (女) chống hai tay lên hông (phần khung 覀 ở trên) tỏ thái độ dứt khoát khi nói ra điều mình muốn hoặc yêu cầu.",
     "phoneticComponent": null,
     "pinyin": [
-      "yào"
+      "yào",
+      "yāo"
     ],
     "provenance": {
       "sourceId": "hanpath-hanzi-curated",
@@ -17170,7 +17179,7 @@
     "strokeCount": 9,
     "structureType": "top_bottom",
     "traditional": "要",
-    "viMeaning": "muốn; cần; yêu cầu; sẽ; sắp; sắp sửa; cần phải; nên",
+    "viMeaning": "muốn; cần; sẽ, sắp; cần phải; nên; (yāo) đòi, yêu cầu (要求)",
     "vocabIds": [
       "v-15",
       "v-252",
@@ -17649,7 +17658,7 @@
     "semanticComponent": null,
     "strokeCount": 4,
     "structureType": "left_right",
-    "traditional": "㕥",
+    "traditional": "以",
     "viMeaning": "lấy; dùng; để",
     "vocabIds": [
       "v-102",
@@ -19209,7 +19218,7 @@
     "etymologyConfidence": "modern_structure_only",
     "etymologyNoteVi": "Chữ 只 trong tiếng Hán hiện đại gộp cả vai trò của trợ từ cổ và chữ 隻 (lượng từ cho con vật, đồ vật đơn chiếc) sau khi giản thể hóa.",
     "etymologyType": "ideographic",
-    "hanViet": "chỉ",
+    "hanViet": "chỉ, chích",
     "mnemonicKind": "visual_story",
     "modernSenseNoteVi": "Lưu ý chữ này có hai cách đọc phổ biến: đọc zhī khi làm lượng từ (một chiếc, một con) và đọc zhǐ khi mang nghĩa chỉ, chỉ có.",
     "pedagogicalMnemonic": "Một cái miệng (口) đứng trên hai chân (八): chỉ có một mình đứng đó, hoặc gợi dáng một chú chim nhỏ đậu trên hai chân (một con).",
@@ -19616,6 +19625,7 @@
     "pedagogicalMnemonic": "Em bé quấn tã gọn gàng (了) đang dang hai cánh tay nhỏ (一) đòi bế.",
     "phoneticComponent": null,
     "pinyin": [
+      "zǐ",
       "zi"
     ],
     "provenance": {
@@ -19631,7 +19641,7 @@
     "strokeCount": 3,
     "structureType": "overlay",
     "traditional": "子",
-    "viMeaning": "con cái; hạt giống; hậu tố danh từ",
+    "viMeaning": "con cái; hạt giống; (zi) hậu tố danh từ (桌子)",
     "vocabIds": [
       "v-8",
       "v-9",
@@ -21380,6 +21390,7 @@
     "pedagogicalMnemonic": "Đất (土) cũng (也) là nền tảng vững chắc nâng đỡ mọi nơi trên mặt đất.",
     "phoneticComponent": "也",
     "pinyin": [
+      "dì",
       "de"
     ],
     "provenance": {
@@ -21395,7 +21406,7 @@
     "strokeCount": 6,
     "structureType": "left_right",
     "traditional": "地",
-    "viMeaning": "trợ từ kết cấu: dùng trước động từ hoặc tính từ, liên kết với trạng ngữ bổ nghĩa đứng trước",
+    "viMeaning": "đất, mặt đất; nơi, vùng; (de) trợ từ nối trạng ngữ với động từ đứng sau (慢慢地走)",
     "vocabIds": [
       "v-333",
       "v-335",
@@ -22058,7 +22069,7 @@
     "etymologyConfidence": "verified_source",
     "etymologyNoteVi": "Chữ hình thanh ghép bộ túc 足 (bàn chân) và 艮 (ghi âm), nghĩa gốc là phần gót chân, sau mở rộng thành đi theo gót, theo cùng.",
     "etymologyType": "pictophonetic",
-    "hanViet": "căn",
+    "hanViet": "cân",
     "mnemonicKind": "component_association",
     "modernSenseNoteVi": "Ngoài nghĩa danh từ là gót chân (脚后跟), chữ cực kỳ phổ biến với vai trò động từ và giới từ mang nghĩa đi cùng, với.",
     "pedagogicalMnemonic": "Dùng bàn chân (足) bước sát phía sau gót, đọc gần âm với 艮 (gèn) là đi theo, đi cùng (跟).",
@@ -22232,7 +22243,8 @@
     "pedagogicalMnemonic": "Bước chân trên con đường (辶) chỉ cần nhích thêm một tấc (寸) nữa là bạn đã đi qua (过) vạch đích.",
     "phoneticComponent": null,
     "pinyin": [
-      "guò"
+      "guò",
+      "guo"
     ],
     "provenance": {
       "sourceId": "hanpath-hanzi-curated",
@@ -22247,7 +22259,7 @@
     "strokeCount": 6,
     "structureType": "bottom_left_enclosure",
     "traditional": "过",
-    "viMeaning": "băng qua, đi qua, trải qua",
+    "viMeaning": "băng qua, đi qua, trải qua; (guo) trợ từ chỉ việc đã từng làm (去过)",
     "vocabIds": [
       "v-347",
       "v-348",
@@ -22988,6 +23000,7 @@
     "pedagogicalMnemonic": "Người thầy cầm chiếc gậy nhỏ (攵) ân cần chỉ bảo cho học trò học chữ hiếu (孝), đó chính là việc dạy học (教).",
     "phoneticComponent": "孝",
     "pinyin": [
+      "jiāo",
       "jiào"
     ],
     "provenance": {
@@ -23003,7 +23016,7 @@
     "strokeCount": 11,
     "structureType": "left_right",
     "traditional": "教",
-    "viMeaning": "dạy; dạy bảo; giáo dục",
+    "viMeaning": "dạy; dạy bảo; (jiào) giáo dục, việc dạy học (教室, 教育)",
     "vocabIds": [
       "v-367",
       "v-368",
@@ -24074,13 +24087,14 @@
     "etymologyConfidence": "verified_source",
     "etymologyNoteVi": "Dạng phồn thể 樂 vốn vẽ hình một nhạc cụ bằng gỗ (木) có gắn dây tơ (幺) và bộ phận gảy đàn (白), vì thế mang cả nghĩa âm nhạc lẫn niềm vui. Dạng giản thể 乐 kế thừa nét viết thảo để rút gọn còn 5 nét.",
     "etymologyType": "ideographic",
-    "hanViet": "lạc",
+    "hanViet": "lạc, nhạc",
     "mnemonicKind": "visual_story",
     "modernSenseNoteVi": "Đọc là lè khi mang nghĩa vui vẻ (快乐 vui vẻ, 可乐 nước ngọt Coca) và đọc là yuè (nhạc) khi ghép trong từ chỉ âm nhạc (音乐 âm nhạc, 乐器 nhạc cụ).",
     "pedagogicalMnemonic": "Dáng chữ như một chiếc đàn nhỏ (小) treo dây uốn lượn bên trên phát ra tiếng nhạc khiến lòng người vui vẻ (乐).",
     "phoneticComponent": null,
     "pinyin": [
-      "lè"
+      "lè",
+      "yuè"
     ],
     "provenance": {
       "sourceId": "hanpath-hanzi-curated",
@@ -24095,7 +24109,7 @@
     "strokeCount": 5,
     "structureType": "overlay",
     "traditional": "乐",
-    "viMeaning": "vui, vui vẻ; cười",
+    "viMeaning": "vui, vui vẻ; cười; (yuè) âm nhạc (音乐)",
     "vocabIds": [
       "v-385",
       "v-935",
@@ -24343,7 +24357,7 @@
     "semanticComponent": "田",
     "strokeCount": 10,
     "structureType": "top_bottom",
-    "traditional": "㽞",
+    "traditional": "留",
     "viMeaning": "ở lại; giữ lại; để lại",
     "vocabIds": [
       "v-759",
@@ -24993,7 +25007,7 @@
     "semanticComponent": null,
     "strokeCount": 10,
     "structureType": "top_bottom",
-    "traditional": "㧱",
+    "traditional": "拿",
     "viMeaning": "cầm; nắm; lấy",
     "vocabIds": [
       "v-405"
@@ -27910,13 +27924,14 @@
     "etymologyConfidence": "modern_structure_only",
     "etymologyNoteVi": null,
     "etymologyType": "unknown",
-    "hanViet": "vị",
+    "hanViet": "vị, vi",
     "mnemonicKind": "visual_story",
     "modernSenseNoteVi": "Chữ 为 có hai cách đọc chính: wèi (vì, để, như trong 因为 bởi vì, 为什么 tại sao) và wéi (làm, trở thành, như trong 认为 cho rằng, 作为 với tư cách là). Cần chú ý thứ tự viết chuẩn: chấm trên, phẩy dài, ngang gập móc, rồi chấm trong cùng.",
     "pedagogicalMnemonic": "Một giọt mồ hôi (丶) rơi xuống đôi tay gồng sức (力) và thêm một giọt (丶) nữa khi làm việc hết mình vì (为) mục tiêu.",
     "phoneticComponent": null,
     "pinyin": [
-      "wèi"
+      "wèi",
+      "wéi"
     ],
     "provenance": {
       "sourceId": "hanpath-hanzi-curated",
@@ -27931,7 +27946,7 @@
     "strokeCount": 4,
     "structureType": "overlay",
     "traditional": "為",
-    "viMeaning": "vì, bởi vì; để, cho",
+    "viMeaning": "vì, bởi vì; để, cho; (wéi) làm, là, trở thành (成为, 以为)",
     "vocabIds": [
       "v-454",
       "v-476",
@@ -29649,12 +29664,13 @@
     "etymologyConfidence": "modern_structure_only",
     "etymologyNoteVi": null,
     "etymologyType": "unknown",
-    "hanViet": "trưởng",
+    "hanViet": "trường, trưởng",
     "mnemonicKind": "visual_story",
     "modernSenseNoteVi": "Là chữ đa âm: đọc là zhǎng khi mang nghĩa lớn lên, trưởng thành, người đứng đầu; đọc là cháng khi mang nghĩa dài.",
     "pedagogicalMnemonic": "Nét phẩy trên cao như mái tóc bạc, nét ngang là đôi vai, còn nét sổ hất và nét mác vươn ra giống hình người trưởng lão chống gậy bước đi.",
     "phoneticComponent": null,
     "pinyin": [
+      "cháng",
       "zhǎng"
     ],
     "provenance": {
@@ -29670,7 +29686,7 @@
     "strokeCount": 4,
     "structureType": "single",
     "traditional": "長",
-    "viMeaning": "trưởng, đứng đầu, lớn lên, người lớn",
+    "viMeaning": "dài; (zhǎng) lớn lên, mọc; trưởng, người đứng đầu",
     "vocabIds": [
       "v-314",
       "v-900",
@@ -29902,7 +29918,9 @@
     "pedagogicalMnemonic": "Đưa mắt (目) nhìn chăm chú theo dáng con dê (羊) đang gặm cỏ, thấy hành động đang tiếp diễn (着).",
     "phoneticComponent": null,
     "pinyin": [
-      "zhe"
+      "zhe",
+      "zháo",
+      "zhuó"
     ],
     "provenance": {
       "sourceId": "hanpath-hanzi-curated",
@@ -29917,7 +29935,7 @@
     "strokeCount": 11,
     "structureType": "top_left_enclosure",
     "traditional": "着",
-    "viMeaning": "đang (trợ từ động thái); chạm vào, bén; mặc",
+    "viMeaning": "đang (trợ từ chỉ trạng thái tiếp diễn: 坐着); (zháo) chạm vào, bén; được (睡着, 找着); (zhuó) mặc",
     "vocabIds": [
       "v-490",
       "v-969",
@@ -30328,7 +30346,7 @@
     "semanticComponent": null,
     "strokeCount": 12,
     "structureType": "top_bottom",
-    "traditional": "㝡",
+    "traditional": "最",
     "viMeaning": "nhất; cực kỳ",
     "vocabIds": [
       "v-498",
@@ -33806,7 +33824,8 @@
     "pedagogicalMnemonic": "Dùng lời nói (讠) bàn bạc chu đáo khắp nơi (周) để điều tra tình hình, điều động nhân sự và điều chỉnh mọi việc hài hòa.",
     "phoneticComponent": "周",
     "pinyin": [
-      "diào"
+      "diào",
+      "tiáo"
     ],
     "provenance": {
       "sourceId": "hanpath-hanzi-curated",
@@ -33821,7 +33840,7 @@
     "strokeCount": 10,
     "structureType": "left_right",
     "traditional": "調",
-    "viMeaning": "điều chuyển; di chuyển (quân đội hoặc cán bộ); điều tra",
+    "viMeaning": "điều chuyển; điều tra (调查); giọng, thanh điệu (声调); (tiáo) điều chỉnh, pha (空调)",
     "vocabIds": [
       "v-739",
       "v-1162",
@@ -34782,7 +34801,7 @@
     "semanticComponent": null,
     "strokeCount": 8,
     "structureType": "left_right",
-    "traditional": "㳒",
+    "traditional": "法",
     "viMeaning": "phép tắc; phương pháp; pháp luật",
     "vocabIds": [
       "v-511",
@@ -35579,7 +35598,8 @@
     "pedagogicalMnemonic": "Hình chữ giống một chiếc cột chống (十) đỡ thanh ngang (一) vững chắc trên đầu, gợi hình ảnh thân cây đứng thẳng hay người đứng ra gánh vác công việc.",
     "phoneticComponent": null,
     "pinyin": [
-      "gàn"
+      "gàn",
+      "gān"
     ],
     "provenance": {
       "sourceId": "hanpath-hanzi-curated",
@@ -35594,7 +35614,7 @@
     "strokeCount": 3,
     "structureType": "top_bottom",
     "traditional": "乾",
-    "viMeaning": "làm; thân cây; phần chính; phụ trách",
+    "viMeaning": "làm; thân cây; phần chính; phụ trách; (gān) khô; sạch (干净)",
     "vocabIds": [
       "v-636",
       "v-640",
@@ -37915,7 +37935,7 @@
     "pedagogicalMnemonic": "Hoàn thành trọn vẹn phần việc dệt tơ (纟) đúng với trách nhiệm (责) được giao sẽ tạo nên thành tích (绩).",
     "phoneticComponent": "责",
     "pinyin": [
-      "jī"
+      "jì"
     ],
     "provenance": {
       "sourceId": "hanpath-hanzi-curated",
@@ -38076,7 +38096,8 @@
     "pedagogicalMnemonic": "Người (亻) làm bộ mặt không thật (叚) để đóng giả hoặc mượn cớ xin nghỉ.",
     "phoneticComponent": "叚",
     "pinyin": [
-      "jiǎ"
+      "jiǎ",
+      "jià"
     ],
     "provenance": {
       "sourceId": "hanpath-hanzi-curated",
@@ -38091,7 +38112,7 @@
     "strokeCount": 11,
     "structureType": "left_right",
     "traditional": "假",
-    "viMeaning": "giả; sai; nhân tạo",
+    "viMeaning": "giả; sai; nhân tạo; (jià) kỳ nghỉ (放假, 请假)",
     "vocabIds": [
       "v-625",
       "v-696",
@@ -39432,7 +39453,7 @@
     "hanViet": "cân",
     "mnemonicKind": "visual_story",
     "modernSenseNoteVi": "Trong tiếng Trung hiện đại dùng làm đơn vị đo khối lượng một cân (bằng 500 g ở Trung Quốc đại lục hoặc 600 g ở Đài Loan), phổ biến trong mua bán hoa quả, thực phẩm.",
-    "pedagogicalMnemonic": "Bốn nét của chữ 斤 ghép thành hình chiếc rìu: lưỡi rìu vát nghiêng ở trên và cán rìu thẳng đứng ở dưới, ngày xưa dùng rìu để đối chiếu sức nặng thành đơn vị cân.",
+    "pedagogicalMnemonic": "Bốn nét của chữ 斤 ghép thành hình chiếc rìu: lưỡi rìu vát nghiêng ở trên và cán rìu thẳng đứng ở dưới. Để nhớ nghĩa 'cân' (nửa ki-lô-gam): một chiếc rìu nặng chừng một cân.",
     "phoneticComponent": null,
     "pinyin": [
       "jīn"
@@ -39884,7 +39905,7 @@
         "diffVi": "Cùng chứa chữ 古 ở bên trong, nhưng 固 bao kín bốn phía bằng bộ 囗, còn 居 chỉ che hai phía trên và trái bằng 尸."
       }
     ],
-    "decomposition": "⿸户古",
+    "decomposition": "⿸尸古",
     "etymologyConfidence": "verified_source",
     "etymologyNoteVi": "Chữ 居 ghép phần biểu thị dáng ngồi nghỉ dưới mái che (尸) với thanh phù 古, mang nghĩa ngồi yên, cư trú và sinh sống ở một nơi.",
     "etymologyType": "pictophonetic",
@@ -39902,8 +39923,8 @@
       "verificationStatus": "automated_checked",
       "notes": "Phân tích cấu tạo đối chiếu IDS/Unihan/Makemeahanzi và mẹo liên tưởng sư phạm; kiểm định tự động."
     },
-    "radical": "户",
-    "radicalMeaningVi": "cửa một cánh, hộ gia đình",
+    "radical": "尸",
+    "radicalMeaningVi": "thân thể, mái che",
     "recognitionLevel": 3,
     "semanticComponent": "尸",
     "strokeCount": 8,
@@ -44522,7 +44543,7 @@
     "hanViet": "quần",
     "mnemonicKind": "component_association",
     "modernSenseNoteVi": "Khác với tiếng Việt (cái quần là 裤子), chữ 裙 (âm Hán Việt là quần) trong tiếng Trung hiện đại luôn mang nghĩa là váy (như 裙子, qúnzi).",
-    "pedagogicalMnemonic": "Trang phục (衤) thướt tha mà bậc quân vương (君) hay hoàng hậu ngày xưa thường mặc chính là chiếc váy (裙).",
+    "pedagogicalMnemonic": "Bộ y (衤) chỉ quần áo, 君 (quân) gợi âm. Âm 'quân' gần 'quần', nhưng 裙 là váy; quần là 裤.",
     "phoneticComponent": "君",
     "pinyin": [
       "qún"
@@ -47219,7 +47240,7 @@
     ],
     "decomposition": "⿰石宛",
     "etymologyConfidence": "verified_source",
-    "etymologyNoteVi": "Thời cổ bát đĩa từng được làm từ đá mài hoặc đất nung (gắn với bộ 石, trong văn bản cổ còn ghi bằng 㼝 với bộ 瓦 đồ gốm), ghép cùng 宛 để ghi âm. Cả chữ giản thể và phồn thể chuẩn hiện đại đều viết là 碗.",
+    "etymologyNoteVi": "Chữ này từng có nhiều dạng viết: 盌 (bộ 皿, đồ đựng), 椀 (bộ 木), 㼝 (bộ 瓦, đồ gốm) và 碗 (bộ 石); dạng nào cũng lấy 宛 làm phần ghi âm. Dạng chuẩn hiện nay, cả giản thể lẫn phồn thể, là 碗.",
     "etymologyType": "pictophonetic",
     "hanViet": "oản",
     "mnemonicKind": "visual_story",
@@ -47241,7 +47262,7 @@
     "semanticComponent": "石",
     "strokeCount": 13,
     "structureType": "left_right",
-    "traditional": "㼝",
+    "traditional": "碗",
     "viMeaning": "cái bát",
     "vocabIds": [
       "v-869"
@@ -47932,13 +47953,14 @@
     "etymologyConfidence": "verified_source",
     "etymologyNoteVi": "Chữ hội ý kết hợp giữa 目 (con mắt) và 木 (cái cây), nghĩa gốc là nhìn ngắm, xem xét kỹ càng.",
     "etymologyType": "ideographic",
-    "hanViet": "tương",
+    "hanViet": "tương, tướng",
     "mnemonicKind": "visual_story",
     "modernSenseNoteVi": "Khi đọc xiāng, chữ mang nghĩa lẫn nhau, tương đối (như 相信 tin tưởng lẫn nhau); khi đọc thanh bốn xiàng, chữ chỉ diện mạo, ảnh chụp (như 照相 chụp ảnh) hoặc chức tể tướng ngày xưa.",
     "pedagogicalMnemonic": "Đứng cạnh cái cây (木) và mở to đôi mắt (目) quan sát cẩn thận, từ việc nhìn nhận đối chiếu nhau mà thành nghĩa lẫn nhau (相).",
     "phoneticComponent": null,
     "pinyin": [
-      "xiāng"
+      "xiāng",
+      "xiàng"
     ],
     "provenance": {
       "sourceId": "hanpath-hanzi-curated",
@@ -47953,7 +47975,7 @@
     "strokeCount": 9,
     "structureType": "left_right",
     "traditional": "相",
-    "viMeaning": "lẫn nhau, tương hỗ, tướng mạo",
+    "viMeaning": "lẫn nhau, tương hỗ; (xiàng) tướng mạo; ảnh (照相)",
     "vocabIds": [
       "v-892",
       "v-896",
@@ -48604,13 +48626,14 @@
     "etymologyConfidence": "verified_source",
     "etymologyNoteVi": "Trên giáp cốt văn, 行 giống hình ngã tư đường giao nhau. Sau tách thành 彳 và 亍 chỉ bước chân đi lại trên đường, mở rộng sang nghĩa hành động, lưu hành và hàng ngũ (khi đọc háng).",
     "etymologyType": "ideographic",
-    "hanViet": "hành",
+    "hanViet": "hành, hàng",
     "mnemonicKind": "visual_story",
     "modernSenseNoteVi": "Chữ đa âm quan trọng: đọc xíng nghĩa là đi, thực hiện, được/ổn (như 不行, 步行); đọc háng nghĩa là hàng, ngành nghề, ngân hàng (như 银行).",
     "pedagogicalMnemonic": "Bên trái một bước (彳), bên phải một bước (亍) nối tiếp nhau tạo thành con đường đi (行).",
     "phoneticComponent": null,
     "pinyin": [
-      "xíng"
+      "xíng",
+      "háng"
     ],
     "provenance": {
       "sourceId": "hanpath-hanzi-curated",
@@ -48625,7 +48648,7 @@
     "strokeCount": 6,
     "structureType": "left_right",
     "traditional": "行",
-    "viMeaning": "đi, đi lại; làm, thực hiện; được, ổn",
+    "viMeaning": "đi, đi lại; làm, thực hiện; được, ổn; (háng) hàng, dãy; ngành nghề (银行)",
     "vocabIds": [
       "v-543",
       "v-908",
@@ -49631,7 +49654,7 @@
     "etymologyConfidence": "verified_source",
     "etymologyNoteVi": "Trong chữ 姨, bộ nữ (女) xác định phạm trù thân tộc nữ giới, còn 夷 đóng vai trò thanh phù gợi âm yí, dùng để chỉ chị em gái của mẹ (dì) hoặc chị em gái của vợ.",
     "etymologyType": "pictophonetic",
-    "hanViet": "dì",
+    "hanViet": "di",
     "mnemonicKind": "phonetic_bridge",
     "modernSenseNoteVi": "Trong giao tiếp hàng ngày, người Trung Quốc hay gọi là 阿姨 (cô, dì, bác gái) hoặc 小姨 (dì út).",
     "pedagogicalMnemonic": "Người phụ nữ (女) có âm đọc gắn với chữ di (夷) chính là dì (姨), chị hoặc em gái của mẹ.",
@@ -49793,7 +49816,7 @@
     "etymologyConfidence": "uncertain",
     "etymologyNoteVi": null,
     "etymologyType": "unknown",
-    "hanViet": "dịch",
+    "hanViet": "dị, dịch",
     "mnemonicKind": "component_association",
     "modernSenseNoteVi": "Rất thông dụng trong từ dễ dàng (容易), dễ gần (平易近人) và trao đổi, buôn bán (交易, 贸易).",
     "pedagogicalMnemonic": "Ngày (日) qua ngày đổi thay liên tục không ngừng (勿), sự biến đổi tự nhiên đó khiến mọi việc trở nên dễ dàng hơn.",
@@ -51150,6 +51173,7 @@
     "pedagogicalMnemonic": "Các cơ quan nội tạng (脏) là phần thịt (⺼) nằm trú ngụ bên trong ngôi nhà cơ thể (庄 có bộ quảng 广 giống mái nhà).",
     "phoneticComponent": "庄",
     "pinyin": [
+      "zāng",
       "zàng"
     ],
     "provenance": {
@@ -51165,7 +51189,7 @@
     "strokeCount": 10,
     "structureType": "left_right",
     "traditional": "臟",
-    "viMeaning": "nội tạng, cơ quan bên trong cơ thể",
+    "viMeaning": "bẩn; (zàng) nội tạng, cơ quan trong cơ thể (心脏)",
     "vocabIds": [
       "v-963",
       "v-5072"
@@ -52104,7 +52128,7 @@
     "etymologyConfidence": "verified_source",
     "etymologyNoteVi": "Chữ tượng hình vẽ ngọn đèn dầu (thân chân đế bên dưới và ngọn lửa là nét chấm trên đỉnh), nghĩa gốc là tim đèn rồi mở rộng thành người làm chủ, trọng tâm.",
     "etymologyType": "pictographic",
-    "hanViet": "chúa",
+    "hanViet": "chủ",
     "mnemonicKind": "visual_story",
     "modernSenseNoteVi": "Thường gặp trong các từ chỉ chủ nhân, chủ nhà, chủ động hoặc ý chính (主要).",
     "pedagogicalMnemonic": "Người đứng trên cả vị vua (王) thêm một dấu chấm quyền lực (丶) ở trên đỉnh đầu chính là người làm chủ (主).",

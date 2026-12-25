@@ -6976,7 +6976,16 @@
           "我的"
         ],
         "commonPhrases": [],
-        "examples": []
+        "examples": [
+          {
+            "id": "v-30-s3-hp1",
+            "zh": "我不要红的，我要白的。",
+            "pinyin": "Wǒ bú yào hóng de, wǒ yào bái de.",
+            "vi": "Tôi không lấy cái màu đỏ, tôi lấy cái màu trắng.",
+            "level": 1,
+            "register": "neutral"
+          }
+        ]
       },
       {
         "senseId": "v-30-s4",
@@ -6989,7 +6998,24 @@
           "在哪儿买的"
         ],
         "commonPhrases": [],
-        "examples": []
+        "examples": [
+          {
+            "id": "v-30-s4-hp1",
+            "zh": "你是怎么来的？",
+            "pinyin": "Nǐ shì zěnme lái de?",
+            "vi": "Bạn đến bằng gì?",
+            "level": 1,
+            "register": "neutral"
+          },
+          {
+            "id": "v-30-s4-hp2",
+            "zh": "我是坐飞机来的。",
+            "pinyin": "Wǒ shì zuò fēijī lái de.",
+            "vi": "Tôi đến bằng máy bay.",
+            "level": 1,
+            "register": "neutral"
+          }
+        ]
       },
       {
         "senseId": "v-30-s5",
@@ -7002,7 +7028,16 @@
           "挺……的"
         ],
         "commonPhrases": [],
-        "examples": []
+        "examples": [
+          {
+            "id": "v-30-s5-hp1",
+            "zh": "别着急，他会来的。",
+            "pinyin": "Bié zháojí, tā huì lái de.",
+            "vi": "Đừng sốt ruột, anh ấy sẽ đến mà.",
+            "level": 1,
+            "register": "neutral"
+          }
+        ]
       }
     ],
     "simplified": "的",
@@ -8060,7 +8095,7 @@
         ]
       }
     ],
-    "hanViet": null,
+    "hanViet": "điện thoại",
     "hskLevel": 1,
     "id": "v-35",
     "lessonId": "c-1-21",
@@ -14536,7 +14571,7 @@
         ]
       }
     ],
-    "hanViet": null,
+    "hanViet": "cấp",
     "hskLevel": 1,
     "id": "v-61",
     "lessonId": "c-1-21",
@@ -15963,7 +15998,7 @@
       "还在",
       "还好"
     ],
-    "commonMistake": "Rất dễ nhầm âm đọc 'hái' (phó từ: vẫn, còn) với 'huán' (động từ: trả lại, hoàn lại) khi viết cùng chữ '还'. Ngoài ra, khi diễn tả thêm một hành động chưa xảy ra trong tương lai như 'ngày mai lại đến', tiếng Trung dùng '再' (zài), không dùng '还'.",
+    "commonMistake": "Rất dễ nhầm âm đọc 'hái' (phó từ: vẫn, còn) với 'huán' (động từ: trả lại, hoàn lại) khi viết cùng chữ '还'. Lời mời, đề nghị làm lại lần sau dùng 再 (明天再来吧); 还 cho việc sẽ lặp lại thường đi với 要, 想, 会 hoặc trong câu hỏi (你明天还来吗？).",
     "compoundAnalysis": {
       "kind": "single_char",
       "summaryVi": "Chữ đơn âm tiết có bộ quay xước (辶) gợi nghĩa chuyển động, quay lại, phồn thể viết là '還'. Khi dùng làm phó từ đọc là 'hái' mang nghĩa vẫn, còn, thêm nữa.",
@@ -16056,8 +16091,9 @@
     "lessonId": "c-1-14",
     "memoryTipVi": "Nhớ quy tắc phân biệt phát âm: khi đi trước động từ hoặc tính từ để nối ý ('còn muốn', 'vẫn tốt'), chữ 还 đọc là 'hái' (phó từ).",
     "nearSynonyms": [
-      "再 (zài)",
-      "也 (yě)"
+      "再 (zài): lại, lần sau mới làm; dùng cho lời mời, đề nghị. 明天再来吧。",
+      "又 (yòu): lại, cho việc đã lặp lại rồi. 他昨天又迟到了。",
+      "也 (yě): cũng, người khác làm cùng việc. 我去，他也去。"
     ],
     "pinyinDisplay": "hái",
     "pos": "副",
@@ -16184,6 +16220,50 @@
             "zh": "我们还在饭店里等朋友。",
             "pinyin": "Wǒmen hái zài fàndiàn lǐ děng péngyou.",
             "vi": "Chúng tôi vẫn đang ở trong nhà hàng đợi bạn.",
+            "level": 1,
+            "register": "spoken"
+          }
+        ]
+      },
+      {
+        "senseId": "v-67-s3",
+        "pos": "副",
+        "viMeaning": "còn (hơn), trong so sánh 比……还",
+        "usageContext": "A 比 B 还 + tính từ: B đã vậy rồi, A còn hơn nữa (弟弟比哥哥还高).",
+        "register": "neutral",
+        "collocations": [
+          "比……还"
+        ],
+        "commonPhrases": [],
+        "examples": [
+          {
+            "id": "v-67-s3-hp1",
+            "zh": "弟弟比哥哥还高。",
+            "pinyin": "Dìdi bǐ gēge hái gāo.",
+            "vi": "Em trai còn cao hơn cả anh trai.",
+            "level": 1,
+            "register": "neutral"
+          }
+        ]
+      },
+      {
+        "senseId": "v-67-s4",
+        "pos": "副",
+        "viMeaning": "cũng được, tạm (还可以, 还好, 还行)",
+        "usageContext": "Trước tính từ khen để nói mức vừa phải, không chê: 还可以 (cũng được), 还不错 (khá ổn).",
+        "register": "spoken",
+        "collocations": [
+          "还可以",
+          "还好",
+          "还不错"
+        ],
+        "commonPhrases": [],
+        "examples": [
+          {
+            "id": "v-67-s4-hp1",
+            "zh": "这家饭馆的菜还可以。",
+            "pinyin": "Zhè jiā fànguǎn de cài hái kěyǐ.",
+            "vi": "Món ăn của quán này cũng được.",
             "level": 1,
             "register": "spoken"
           }
@@ -19888,6 +19968,14 @@
             "vi": "Tết năm nay tôi đi tàu hỏa về quê, trên đường chỉ dừng lại đúng một lần.",
             "level": 1,
             "register": "neutral"
+          },
+          {
+            "id": "v-81-s2-hp1",
+            "zh": "这个电影我看过两回。",
+            "pinyin": "Zhège diànyǐng wǒ kànguo liǎng huí.",
+            "vi": "Bộ phim này tôi xem hai lần rồi.",
+            "level": 1,
+            "register": "spoken"
           }
         ]
       },
@@ -19903,7 +19991,24 @@
           "回信"
         ],
         "commonPhrases": [],
-        "examples": []
+        "examples": [
+          {
+            "id": "v-81-s3-hp1",
+            "zh": "我现在有点儿忙，一会儿给你回电话。",
+            "pinyin": "Wǒ xiànzài yǒudiǎnr máng, yíhuìr gěi nǐ huí diànhuà.",
+            "vi": "Bây giờ tôi hơi bận, lát nữa tôi gọi lại cho bạn.",
+            "level": 1,
+            "register": "spoken"
+          },
+          {
+            "id": "v-81-s3-hp2",
+            "zh": "我给他打了两次电话，他都没回。",
+            "pinyin": "Wǒ gěi tā dǎle liǎng cì diànhuà, tā dōu méi huí.",
+            "vi": "Tôi gọi cho anh ấy hai lần, anh ấy đều không gọi lại.",
+            "level": 1,
+            "register": "spoken"
+          }
+        ]
       }
     ],
     "simplified": "回",
@@ -21549,7 +21654,7 @@
         ]
       }
     ],
-    "hanViet": null,
+    "hanViet": "kiến",
     "hskLevel": 1,
     "id": "v-88",
     "lessonId": "c-1-21",
@@ -22051,7 +22156,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": "giáo tử",
+    "hanViet": "giảo tử",
     "hskLevel": 1,
     "id": "v-90",
     "lessonId": "c-1-11",
@@ -22470,7 +22575,24 @@
           "叫我去"
         ],
         "commonPhrases": [],
-        "examples": []
+        "examples": [
+          {
+            "id": "v-91-s4-hp1",
+            "zh": "妈妈叫我早点儿回家。",
+            "pinyin": "Māma jiào wǒ zǎo diǎnr huí jiā.",
+            "vi": "Mẹ bảo tôi về nhà sớm một chút.",
+            "level": 1,
+            "register": "spoken"
+          },
+          {
+            "id": "v-91-s4-hp2",
+            "zh": "老师叫我们明天早点儿来。",
+            "pinyin": "Lǎoshī jiào wǒmen míngtiān zǎo diǎnr lái.",
+            "vi": "Thầy giáo bảo chúng tôi mai đến sớm một chút.",
+            "level": 1,
+            "register": "spoken"
+          }
+        ]
       }
     ],
     "simplified": "叫",
@@ -23465,9 +23587,9 @@
     "lessonId": "c-1-24",
     "memoryTipVi": "\"觉\" là cảm giác (giác), \"觉得\" là cảm nhận thấy hoặc nghĩ rằng; nhớ đọc \"juéde\", phân biệt với \"jiào\" trong \"睡觉\" (ngủ).",
     "nearSynonyms": [
-      "感觉",
-      "认为",
-      "以为"
+      "感觉 (gǎnjué): cảm thấy; còn là danh từ 'cảm giác'. 我感觉有点儿冷。",
+      "认为 (rènwéi): cho rằng, nhận định đã cân nhắc, trang trọng hơn 觉得. 我认为这个办法很好。",
+      "以为 (yǐwéi): tưởng, mà thực tế không phải vậy. 我以为他走了，原来他还在。"
     ],
     "pinyinDisplay": "juéde",
     "pos": "动",
@@ -30679,7 +30801,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": "diện bao",
+    "hanViet": "miến bao",
     "hskLevel": 1,
     "id": "v-126",
     "lessonId": "c-1-11",
@@ -35497,7 +35619,7 @@
         ]
       }
     ],
-    "hanViet": "nhĩ",
+    "hanViet": "nễ",
     "hskLevel": 1,
     "id": "v-146",
     "lessonId": "c-1-01",
@@ -35739,7 +35861,7 @@
         ]
       }
     ],
-    "hanViet": "nhĩ hảo",
+    "hanViet": "nễ hảo",
     "hskLevel": 1,
     "id": "v-147",
     "lessonId": "c-1-01",
@@ -35977,7 +36099,7 @@
         ]
       }
     ],
-    "hanViet": "nhĩ môn",
+    "hanViet": "nễ môn",
     "hskLevel": 1,
     "id": "v-148",
     "lessonId": "c-1-01",
@@ -42744,7 +42866,24 @@
           "上学期"
         ],
         "commonPhrases": [],
-        "examples": []
+        "examples": [
+          {
+            "id": "v-175-s3-hp1",
+            "zh": "上个月我去了北京。",
+            "pinyin": "Shàng ge yuè wǒ qùle Běijīng.",
+            "vi": "Tháng trước tôi đi Bắc Kinh.",
+            "level": 1,
+            "register": "neutral"
+          },
+          {
+            "id": "v-175-s3-hp2",
+            "zh": "上次的考试很难。",
+            "pinyin": "Shàng cì de kǎoshì hěn nán.",
+            "vi": "Bài thi lần trước rất khó.",
+            "level": 1,
+            "register": "neutral"
+          }
+        ]
       }
     ],
     "simplified": "上",
@@ -55301,7 +55440,24 @@
           "下个月"
         ],
         "commonPhrases": [],
-        "examples": []
+        "examples": [
+          {
+            "id": "v-226-s4-hp1",
+            "zh": "下次我请你吃饭。",
+            "pinyin": "Xià cì wǒ qǐng nǐ chī fàn.",
+            "vi": "Lần sau tôi mời bạn ăn cơm.",
+            "level": 1,
+            "register": "neutral"
+          },
+          {
+            "id": "v-226-s4-hp2",
+            "zh": "下个星期我们考试。",
+            "pinyin": "Xià ge xīngqī wǒmen kǎoshì.",
+            "vi": "Tuần sau chúng tôi thi.",
+            "level": 1,
+            "register": "neutral"
+          }
+        ]
       }
     ],
     "simplified": "下",
@@ -62273,7 +62429,24 @@
           "要多少钱"
         ],
         "commonPhrases": [],
-        "examples": []
+        "examples": [
+          {
+            "id": "v-252-s3-hp1",
+            "zh": "从这儿到机场要一个小时。",
+            "pinyin": "Cóng zhèr dào jīchǎng yào yí ge xiǎoshí.",
+            "vi": "Từ đây ra sân bay mất một tiếng.",
+            "level": 1,
+            "register": "neutral"
+          },
+          {
+            "id": "v-252-s3-hp2",
+            "zh": "这件衣服要三百块。",
+            "pinyin": "Zhè jiàn yīfu yào sānbǎi kuài.",
+            "vi": "Cái áo này giá ba trăm tệ.",
+            "level": 1,
+            "register": "neutral"
+          }
+        ]
       }
     ],
     "simplified": "要",
@@ -63510,7 +63683,7 @@
     "assetId": "vis-vocab-v-257",
     "assetPath": "/assets/vocab/wp_v-257.webp",
     "visualCategory": "places",
-    "hanVietWarning": "Nghĩa là 'bệnh viện', không phải 'y viện' nhỏ.",
+    "hanVietWarning": "医院 là bệnh viện; phòng khám nhỏ là 诊所 (zhěnsuǒ).",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {
@@ -64494,8 +64667,8 @@
     "lessonId": "c-1-14",
     "memoryTipVi": "Nghĩ tới hình ảnh '一' (một) '点' (chấm nhỏ): chỉ bằng một chấm nhỏ nên có nghĩa là 'một chút, một ít'. Nhớ đặt '一点儿' SAU tính từ (大一点儿) hoặc TRƯỚC danh từ (一点儿水).",
     "nearSynonyms": [
-      "一些 (yìxiē)",
-      "有点儿 (yǒudiǎnr)"
+      "有点儿 (yǒudiǎnr): hơi, đứng trước tính từ, hay dùng khi chê, than. 今天有点儿冷。 一点儿 đứng sau: 便宜一点儿吧。",
+      "一些 (yìxiē): một ít, một vài, dùng được với vật đếm được. 我买了一些水果。"
     ],
     "pinyinDisplay": "yìdiǎnr",
     "pos": "数量",
@@ -65544,8 +65717,9 @@
     "lessonId": "c-1-25",
     "memoryTipVi": "Nhớ quy tắc 'Có (有) đứng trước, Một (一) đứng sau': 有点儿 luôn đứng trước tính từ (有点儿冷), còn 一点儿 đứng sau tính từ (冷一点儿).",
     "nearSynonyms": [
-      "有些 (yǒuxiē)",
-      "稍微 (shāowēi)"
+      "一点儿 (yìdiǎnr): một chút, đứng sau tính từ hoặc trước danh từ. 快一点儿！ 喝一点儿水。",
+      "有些 (yǒuxiē): hơi, như 有点儿 nhưng nghe trang nhã hơn. 我有些累了。",
+      "稍微 (shāowēi): hơi, một chút, thường đi với 一点儿, 一下. 请稍微等一下。"
     ],
     "pinyinDisplay": "yǒudiǎnr",
     "pos": "副",
@@ -65953,6 +66127,14 @@
             "zh": "听到这个消息，他心里有些不高兴。",
             "pinyin": "Tīngdào zhège xiāoxi, tā xīnlǐ yǒuxiē bù gāoxìng.",
             "vi": "Nghe tin này, trong lòng anh ấy có phần không vui.",
+            "level": 1,
+            "register": "neutral"
+          },
+          {
+            "id": "v-266-s2-hp1",
+            "zh": "我有些累了，想休息一下。",
+            "pinyin": "Wǒ yǒuxiē lèi le, xiǎng xiūxi yíxià.",
+            "vi": "Tôi hơi mệt rồi, muốn nghỉ một lát.",
             "level": 1,
             "register": "neutral"
           }
@@ -66838,8 +67020,9 @@
     "lessonId": "c-1-20",
     "memoryTipVi": "Nhớ ngay câu chào tạm biệt 再见 (tái kiến, hẹn gặp lại) để biết 再 là 'lại một lần nữa' trong tương lai. Khi kể trình tự sinh hoạt từ sáng tới tối, dùng mẫu làm A rồi 再 làm B.",
     "nearSynonyms": [
-      "又",
-      "然后"
+      "又 (yòu): lại, cho việc đã lặp lại rồi. 他昨天来了，今天又来了。",
+      "还 (hái): còn, vẫn; việc sẽ lặp lại cũng dùng 还 khi có 要, 想 hoặc trong câu hỏi. 你明天还来吗？",
+      "然后 (ránhòu): sau đó, chỉ nối thứ tự; 先……再…… nhấn việc sau chờ việc trước xong. 先吃饭，再看电视。"
     ],
     "pinyinDisplay": "zài",
     "pos": "副",
@@ -74471,7 +74654,7 @@
         ]
       }
     ],
-    "hanViet": "tác phạn",
+    "hanViet": "tố phạn",
     "hskLevel": 1,
     "id": "v-300",
     "lessonId": "c-1-20",

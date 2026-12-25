@@ -5316,7 +5316,7 @@
         ]
       }
     ],
-    "hanViet": null,
+    "hanViet": "tất tu",
     "hskLevel": 3,
     "id": "v-525",
     "lessonId": "c-3-11",
@@ -8036,7 +8036,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "bất đãn",
     "hskLevel": 3,
     "id": "v-538",
     "lessonId": "c-3-20",
@@ -9243,8 +9243,9 @@
     "lessonId": "c-3-28",
     "memoryTipVi": "Nhớ cặp đối lập vàng: 就 (đã, sớm) đối với 才 (mới, muộn). Khi việc gì mãi mới xong, số lượng ít ỏi hoặc phải đợi điều kiện mới xảy ra, hãy đặt 才 ngay trước động từ.",
     "nearSynonyms": [
-      "刚刚",
-      "只"
+      "就 (jiù): đã, khi người nói thấy sớm, nhanh; 才 là muộn, chậm. 他六点就起床了。",
+      "刚刚 (gānggāng): vừa mới, chỉ nói thời gian. 我刚刚到家。",
+      "只 (zhǐ): chỉ, nói số lượng; 才 + số còn có ý chê ít. 他才十岁。"
     ],
     "pinyinDisplay": "cái",
     "pos": "副",
@@ -13054,7 +13055,7 @@
         ]
       }
     ],
-    "hanViet": null,
+    "hanViet": "trì đáo",
     "hskLevel": 3,
     "id": "v-561",
     "lessonId": "c-3-25",
@@ -17128,7 +17129,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "đản cao",
     "hskLevel": 3,
     "id": "v-580",
     "lessonId": "c-3-04",
@@ -17211,7 +17212,7 @@
     "legacyHsk2Level": 3,
     "homographIndex": null,
     "levelLabel": "3",
-    "pinyinNumbered": "dang4ao1",
+    "pinyinNumbered": "dan4gao1",
     "pinyinPlain": "dangao",
     "componentChars": [
       "蛋",
@@ -18537,9 +18538,9 @@
     "lessonId": "c-3-09",
     "memoryTipVi": "Khi thấy 得 đứng ngay trước động từ để diễn đạt nghĩa bắt buộc phải làm gì, hãy đọc là děi (thanh 3) thay vì đọc thanh nhẹ de.",
     "nearSynonyms": [
-      "必须",
-      "应该",
-      "要"
+      "必须 (bìxū): bắt buộc phải, mạnh và trang trọng hơn 得. 进门必须换鞋。",
+      "应该 (yīnggāi): nên (lời khuyên, lẽ phải), không nhấn sự bắt buộc. 你应该多喝水。",
+      "要 (yào): cần, phải; phủ định cũng là 不用. 明天要早起。"
     ],
     "pinyinDisplay": "děi",
     "pos": "动",
@@ -22970,7 +22971,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "đoản khố",
     "hskLevel": 3,
     "id": "v-606",
     "lessonId": "c-3-05",
@@ -23975,7 +23976,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "nhi thả",
     "hskLevel": 3,
     "id": "v-611",
     "lessonId": "c-3-20",
@@ -24835,7 +24836,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "phát thiêu",
     "hskLevel": 3,
     "id": "v-615",
     "lessonId": "c-3-09",
@@ -25025,7 +25026,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "phát sinh",
     "hskLevel": 3,
     "id": "v-616",
     "lessonId": "c-3-25",
@@ -25903,7 +25904,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "phương tiện miến",
     "hskLevel": 3,
     "id": "v-620",
     "lessonId": "c-3-04",
@@ -26623,7 +26624,7 @@
     "assetId": "vis-vocab-v-623",
     "assetPath": "/assets/vocab/wp_v-623.webp",
     "visualCategory": "home",
-    "hanVietWarning": null,
+    "hanVietWarning": "Không phải 'phòng': 房子 là ngôi nhà, căn hộ; một phòng là 房间.",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {
@@ -29081,15 +29082,15 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "cai",
     "hskLevel": 3,
     "id": "v-635",
     "lessonId": "c-3-09",
     "memoryTipVi": "Nhớ hai công thức vàng của 该: dùng trước động từ thay cho 应该 (nên làm gì), và dùng trong khung 该...了 để báo hiệu đã đến lúc hoặc đến lượt.",
     "nearSynonyms": [
-      "应该",
-      "应当",
-      "得"
+      "应该 (yīnggāi): nên, nghĩa như 该; 该……了 hay dùng để báo đã đến lúc. 我们该走了。",
+      "应当 (yīngdāng): như 应该, trang trọng hơn.",
+      "得 (děi): phải, vì hoàn cảnh bắt buộc (khẩu ngữ). 太晚了，我得回家了。"
     ],
     "pinyinDisplay": "gāi",
     "pos": "动",
@@ -30398,9 +30399,9 @@
     "lessonId": "c-3-08",
     "memoryTipVi": "Nhớ quy tắc vị trí của bộ ba 刚: 刚 ngắn nhất nên bám sát động từ ngay sau chủ ngữ (我刚到), khác hẳn danh từ 刚才 có thể đứng đầu câu.",
     "nearSynonyms": [
-      "刚刚",
-      "刚才",
-      "才"
+      "刚刚 (gānggāng): vừa mới, như 刚 nhưng nhấn hơn. 我刚刚到。",
+      "刚才 (gāngcái): lúc nãy, danh từ thời gian, đứng được trước chủ ngữ. 刚才他来过。 Nói 他刚来两天, không nói 刚才来两天.",
+      "才 (cái): mới, muộn hơn mong đợi. 他十点才起床。"
     ],
     "pinyinDisplay": "gāng",
     "pos": "副",
@@ -30604,8 +30605,8 @@
     "lessonId": "c-3-08",
     "memoryTipVi": "Nhớ chữ 才 ở cuối của 刚才: nó hoạt động như một danh từ chỉ thời điểm (lúc nãy), nên đặt đầu câu hay ghép với 的 (刚才的事) đều chuẩn.",
     "nearSynonyms": [
-      "刚",
-      "刚刚"
+      "刚 (gāng): vừa mới, phó từ đứng sau chủ ngữ; theo sau được khoảng thời gian. 他刚来两天。",
+      "刚刚 (gānggāng): vừa mới, phó từ như 刚. 我刚刚吃完饭。"
     ],
     "pinyinDisplay": "gāngcái",
     "pos": "名",
@@ -33680,7 +33681,7 @@
       "心"
     ],
     "audioType": "tts",
-    "hanVietWarning": "Nghĩa là 'quan tâm, chăm lo', không phải 'quan tâm' kiểu tò mò.",
+    "hanVietWarning": "关心 là quan tâm, lo cho người hay việc (关心父母); 'quan tâm đến' theo nghĩa thích thú nói 对……感兴趣 (我对音乐感兴趣).",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {
@@ -36361,7 +36362,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "hợp thích",
     "hskLevel": 3,
     "id": "v-668",
     "lessonId": "c-3-05",
@@ -36766,7 +36767,7 @@
         ]
       }
     ],
-    "hanViet": null,
+    "hanViet": "hồng lục đăng",
     "hskLevel": 3,
     "id": "v-670",
     "lessonId": "c-3-11",
@@ -37507,7 +37508,7 @@
       "天"
     ],
     "audioType": "tts",
-    "hanVietWarning": null,
+    "hanVietWarning": "Hằng ngày 后天 là ngày kia, không phải 'hậu thiên' (do học mà có).",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {
@@ -42927,7 +42928,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "kiểm tra",
     "hskLevel": 3,
     "id": "v-698",
     "lessonId": "c-3-09",
@@ -43227,7 +43228,7 @@
     "assetId": "vis-vocab-v-699",
     "assetPath": "/assets/vocab/wp_v-699.webp",
     "visualCategory": "objects",
-    "hanVietWarning": "Nghĩa là 'đơn giản', không phải 'đơn giản hóa' kiểu thiếu thốn.",
+    "hanVietWarning": "Tiếng Việt nói 'đơn giản', tiếng Trung là 简单 (giản đơn), hai chữ theo thứ tự ngược lại.",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {
@@ -43486,7 +43487,7 @@
       "票"
     ],
     "audioType": "tts",
-    "hanVietWarning": null,
+    "hanVietWarning": "Không phải 'kiểm phiếu' bầu cử (计票): 检票 là soát vé (ở ga, rạp).",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {
@@ -44393,7 +44394,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "cước",
     "hskLevel": 3,
     "id": "v-705",
     "lessonId": "c-3-09",
@@ -44845,7 +44846,7 @@
         ]
       }
     ],
-    "hanViet": null,
+    "hanViet": "nhai",
     "hskLevel": 3,
     "id": "v-707",
     "lessonId": "c-3-11",
@@ -49547,7 +49548,7 @@
       "心"
     ],
     "audioType": "tts",
-    "hanVietWarning": null,
+    "hanVietWarning": "'Khai tâm' không có nghĩa trong tiếng Việt hằng ngày: 开心 là vui vẻ (玩得很开心).",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {
@@ -49648,7 +49649,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "khán lai",
     "hskLevel": 3,
     "id": "v-730",
     "lessonId": "c-3-20",
@@ -52177,7 +52178,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "khoáng tuyền thủy",
     "hskLevel": 3,
     "id": "v-742",
     "lessonId": "c-3-04",
@@ -52555,7 +52556,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "lam",
     "hskLevel": 3,
     "id": "v-744",
     "lessonId": "c-3-05",
@@ -53283,7 +53284,7 @@
       "开"
     ],
     "audioType": "tts",
-    "hanVietWarning": null,
+    "hanVietWarning": "Không phải 'ly khai' (tách khỏi một tổ chức, quốc gia): 离开 chỉ là rời khỏi (离开家).",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {
@@ -53818,7 +53819,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "kiểm",
     "hskLevel": 3,
     "id": "v-750",
     "lessonId": "c-3-09",
@@ -54678,7 +54679,7 @@
         ]
       }
     ],
-    "hanViet": null,
+    "hanViet": "lượng",
     "hskLevel": 3,
     "id": "v-754",
     "lessonId": "c-3-11",
@@ -56957,7 +56958,7 @@
     "commonMistake": "Người Việt hay dịch 'qua đường' thành '过路', nhưng 过路 nghĩa là 'đi ngang qua nơi nào đó'. Muốn nói 'băng qua đường', bắt buộc phải dùng cụm 过马路.",
     "compoundAnalysis": {
       "kind": "semi_compositional",
-      "summaryVi": "Vốn chỉ con đường rộng rãi cho xe ngựa đi lại ngày xưa, nay dùng phổ biến để chỉ đường cái, lòng đường rộng trong đô thị.",
+      "summaryVi": "马 (ngựa) + 路 (đường). Nghĩa nay là đường cái, lòng đường cho xe chạy trong thành phố (过马路: qua đường); chữ 马 không còn mang nghĩa ngựa trong từ này.",
       "parts": [
         {
           "segment": "马",
@@ -57025,7 +57026,7 @@
         ]
       }
     ],
-    "hanViet": null,
+    "hanViet": "mã lộ",
     "hskLevel": 3,
     "id": "v-765",
     "lessonId": "c-3-11",
@@ -59809,7 +59810,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "nan khán",
     "hskLevel": 3,
     "id": "v-778",
     "lessonId": "c-3-05",
@@ -62050,7 +62051,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": "ba",
+    "hanViet": "bà",
     "hskLevel": 3,
     "id": "v-789",
     "lessonId": "c-3-22",
@@ -63769,7 +63770,7 @@
         ]
       }
     ],
-    "hanViet": null,
+    "hanViet": "kỵ",
     "hskLevel": 3,
     "id": "v-797",
     "lessonId": "c-3-11",
@@ -63996,7 +63997,7 @@
         ]
       }
     ],
-    "hanViet": null,
+    "hanViet": "kỳ quái",
     "hskLevel": 3,
     "id": "v-798",
     "lessonId": "c-3-25",
@@ -64214,7 +64215,7 @@
         ]
       }
     ],
-    "hanViet": null,
+    "hanViet": "kỳ thực",
     "hskLevel": 3,
     "id": "v-799",
     "lessonId": "c-3-25",
@@ -64727,7 +64728,16 @@
           "从今天起"
         ],
         "commonPhrases": [],
-        "examples": []
+        "examples": [
+          {
+            "id": "v-801-s3-hp1",
+            "zh": "从明天起，我每天早上跑步。",
+            "pinyin": "Cóng míngtiān qǐ, wǒ měi tiān zǎoshang pǎobù.",
+            "vi": "Từ mai trở đi, sáng nào tôi cũng chạy bộ.",
+            "level": 3,
+            "register": "neutral"
+          }
+        ]
       }
     ],
     "simplified": "起",
@@ -66299,7 +66309,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "thỉnh giả",
     "hskLevel": 3,
     "id": "v-808",
     "lessonId": "c-3-09",
@@ -67097,7 +67107,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": "quần tí",
+    "hanViet": "quần tử",
     "hskLevel": 3,
     "id": "v-812",
     "lessonId": "c-3-05",
@@ -67187,7 +67197,7 @@
     "assetId": "vis-vocab-v-812",
     "assetPath": "/assets/vocab/wp_v-812.webp",
     "visualCategory": "clothing",
-    "hanVietWarning": null,
+    "hanVietWarning": "Hán Việt 'quần' nhưng 裙子 là váy; quần là 裤子 (kùzi).",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {
@@ -68267,7 +68277,7 @@
     "assetId": "vis-vocab-v-817",
     "assetPath": "/assets/vocab/om_v-817.svg",
     "visualCategory": "body",
-    "hanVietWarning": "Nghĩa là 'nghiêm túc, chăm chỉ', không phải 'nhận chân'.",
+    "hanVietWarning": "Âm 'nhận chân' không gợi ra nghĩa: 认真 là nghiêm túc, chăm chú (认真学习).",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {
@@ -68523,7 +68533,7 @@
     "assetId": "vis-vocab-v-818",
     "assetPath": "/assets/vocab/wp_v-818.webp",
     "visualCategory": "objects",
-    "hanVietWarning": null,
+    "hanVietWarning": "Âm 'dung dị' không dùng trong tiếng Việt hằng ngày: 容易 là dễ, hoặc dễ (xảy ra) như 容易感冒.",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {
@@ -68863,7 +68873,7 @@
         ]
       }
     ],
-    "hanViet": null,
+    "hanViet": "tản",
     "hskLevel": 3,
     "id": "v-820",
     "lessonId": "c-3-25",
@@ -70371,7 +70381,7 @@
     "legacyHsk2Level": null,
     "homographIndex": null,
     "levelLabel": "3",
-    "pinyinNumbered": "sheng1ao1",
+    "pinyinNumbered": "shen1gao1",
     "pinyinPlain": "shengao",
     "componentChars": [
       "身",
@@ -71605,7 +71615,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "thí",
     "hskLevel": 3,
     "id": "v-833",
     "lessonId": "c-3-05",
@@ -73898,7 +73908,7 @@
     "assetId": "vis-vocab-v-843",
     "assetPath": "/assets/vocab/wp_v-843.webp",
     "visualCategory": "objects",
-    "hanVietWarning": null,
+    "hanVietWarning": "Hán Việt 'số học' nhưng 数学 là toán học, môn toán nói chung.",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {
@@ -75869,7 +75879,7 @@
       "高"
     ],
     "audioType": "tts",
-    "hanVietWarning": null,
+    "hanVietWarning": "Không phải 'đề cao' (coi trọng, tôn vinh): 提高 là nâng cao, làm tăng lên (提高水平).",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {
@@ -79496,7 +79506,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "oản",
     "hskLevel": 3,
     "id": "v-869",
     "lessonId": "c-3-03",
@@ -82996,7 +83006,7 @@
       "惯"
     ],
     "audioType": "tts",
-    "hanVietWarning": null,
+    "hanVietWarning": "Không phải 'tập quán' của cả cộng đồng (风俗, 习俗): 习惯 là thói quen của một người, hoặc động từ 'quen' (习惯了).",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {
@@ -86691,7 +86701,7 @@
     "assetId": "vis-vocab-v-902",
     "assetPath": "/assets/vocab/om_v-902.svg",
     "visualCategory": "body",
-    "hanVietWarning": null,
+    "hanVietWarning": "Âm 'tâm lý' nhưng 心里 là trong lòng (心里很高兴); 'tâm lý' tiếng Việt là 心理 (cũng đọc xīnlǐ).",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {
@@ -87273,7 +87283,7 @@
         ]
       }
     ],
-    "hanViet": null,
+    "hanViet": "tân tiên",
     "hskLevel": 3,
     "id": "v-905",
     "lessonId": "c-3-04",
@@ -88169,7 +88179,7 @@
     "commonMistake": "Không dùng lượng từ '个' với '行李' ('一个行李' là sai); lượng từ chuẩn cho hành lý là '件' (一件行李: một kiện hành lý). Cũng lưu ý âm thứ hai '李' đọc thanh nhẹ 'xíngli', không đọc thanh 3.",
     "compoundAnalysis": {
       "kind": "semi_compositional",
-      "summaryVi": "Nghĩa toàn từ là 'hành lý' mang theo khi đi xa. Trong chữ ghép có chữ '行' (đi lại) kết hợp với '李' (đọc thanh nhẹ, vốn bắt nguồn từ cách gọi đồ dùng hoặc người đi sứ thời xưa).",
+      "summaryVi": "Nghĩa cả từ là hành lý mang theo khi đi xa. 行 là đi; 李 đọc thanh nhẹ, không mang nghĩa 'quả mận' hay họ Lý trong từ này (trong văn cổ, 行李 từng chỉ người đi sứ).",
       "parts": [
         {
           "segment": "行",
@@ -88180,7 +88190,7 @@
         {
           "segment": "李",
           "pinyin": "li",
-          "meaningVi": "họ Lý (trong từ cổ chỉ người đi sứ hoặc đồ mang theo trên đường)",
+          "meaningVi": "đọc thanh nhẹ, không mang nghĩa riêng trong từ này",
           "roleVi": "thành tố cổ gắn liền tạo thành danh từ ghép, đọc thanh nhẹ"
         }
       ]
@@ -90668,7 +90678,7 @@
         ]
       }
     ],
-    "hanViet": "yếu cầu",
+    "hanViet": "yêu cầu",
     "hskLevel": 3,
     "id": "v-920",
     "lessonId": "c-3-16",
@@ -92931,14 +92941,14 @@
         ]
       }
     ],
-    "hanViet": null,
+    "hanViet": "dĩ vi",
     "hskLevel": 3,
     "id": "v-930",
     "lessonId": "c-3-25",
     "memoryTipVi": "Cứ hễ muốn nói \"tôi cứ tưởng... hóa ra không phải thế\" thì bật ngay cụm 我还以为; giữ nguyên 觉得 hoặc 认为 cho ý kiến thông thường.",
     "nearSynonyms": [
-      "认为 (rènwéi, cho rằng, nêu quan điểm khách quan)",
-      "觉得 (juéde, cảm thấy, thấy rằng)"
+      "认为 (rènwéi): cho rằng, nêu nhận định của mình, không hàm ý là sai. 我认为这个办法很好。",
+      "觉得 (juéde): cảm thấy, thấy rằng; nói ý kiến nhẹ nhàng. 我觉得有点儿冷。"
     ],
     "pinyinDisplay": "yǐwéi",
     "pos": "动",
@@ -94013,7 +94023,7 @@
         {
           "segment": "乐",
           "pinyin": "yuè",
-          "meaningVi": "nhạc, khúc nhạc",
+          "meaningVi": "âm nhạc, nhạc",
           "roleVi": "yếu tố chỉ loại hình nghệ thuật"
         }
       ]
@@ -94683,7 +94693,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "ẩm liệu",
     "hskLevel": 3,
     "id": "v-938",
     "lessonId": "c-3-04",
@@ -94905,9 +94915,9 @@
     "lessonId": "c-3-11",
     "memoryTipVi": "Trong tiếng Hán hiện đại, cả 应 và 该 đều có nghĩa là \"nên\", ghép lại thành 应该 (ứng cai) để nhấn mạnh điều hợp lý cần làm hoặc suy đoán khả năng cao.",
     "nearSynonyms": [
-      "应当",
-      "必须",
-      "得"
+      "必须 (bìxū): bắt buộc phải, mạnh hơn 应该 (nên). 上课必须带书。",
+      "得 (děi): phải, vì hoàn cảnh (khẩu ngữ). 九点上课，我得走了。",
+      "应当 (yīngdāng): như 应该, trang trọng hơn."
     ],
     "pinyinDisplay": "yīnggāi",
     "pos": "动",
@@ -95685,7 +95695,7 @@
     "assetId": "vis-vocab-v-942",
     "assetPath": "/assets/vocab/wp_v-942.webp",
     "visualCategory": "objects",
-    "hanVietWarning": null,
+    "hanVietWarning": "Hán Việt 'bưu kiện' nhưng 邮件 nay thường là email (发邮件); gói hàng gửi qua bưu điện là 包裹.",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {
@@ -96076,7 +96086,7 @@
     "assetId": "vis-vocab-v-944",
     "assetPath": "/assets/vocab/wp_v-944.webp",
     "visualCategory": "objects",
-    "hanVietWarning": null,
+    "hanVietWarning": "Hán Việt 'du hí' (vui chơi); 游戏 là trò chơi, kể cả trò chơi điện tử (玩游戏).",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {
@@ -97069,14 +97079,14 @@
         ]
       }
     ],
-    "hanViet": "lại",
+    "hanViet": "hựu",
     "hskLevel": 3,
     "id": "v-949",
     "lessonId": "c-3-25",
     "memoryTipVi": "Nhớ cặp quy tắc vàng \"Đã 又, Chưa 再\": chuyện vừa lặp lại trước mắt (又下雨了, 又迟到了) dùng 又; hẹn lần sau làm tiếp (明天再来) dùng 再. Còn cặp 又...又... dịch là \"vừa... vừa...\".",
     "nearSynonyms": [
-      "再 (zài, lặp lại trong tương lai chưa xảy ra)",
-      "还 (hái, vẫn còn, thêm nữa)"
+      "再 (zài): lại, cho việc chưa xảy ra. 明天再来吧。",
+      "还 (hái): vẫn, còn; thêm nữa. 他还在睡觉。"
     ],
     "pinyinDisplay": "yòu",
     "pos": "副",
@@ -97805,7 +97815,7 @@
         ]
       }
     ],
-    "hanViet": null,
+    "hanViet": "vũ y",
     "hskLevel": 3,
     "id": "v-952",
     "lessonId": "c-3-25",
@@ -101246,6 +101256,14 @@
             "vi": "Cô ấy kinh ngạc há to miệng, chẳng nói nên lời nào.",
             "level": 3,
             "register": "neutral"
+          },
+          {
+            "id": "v-967-s2-hp1",
+            "zh": "医生让我张开嘴。",
+            "pinyin": "Yīshēng ràng wǒ zhāngkāi zuǐ.",
+            "vi": "Bác sĩ bảo tôi há miệng ra.",
+            "level": 3,
+            "register": "neutral"
           }
         ]
       }
@@ -101504,7 +101522,24 @@
           "长什么样"
         ],
         "commonPhrases": [],
-        "examples": []
+        "examples": [
+          {
+            "id": "v-968-s3-hp1",
+            "zh": "他长得很高。",
+            "pinyin": "Tā zhǎng de hěn gāo.",
+            "vi": "Anh ấy dáng người cao.",
+            "level": 3,
+            "register": "neutral"
+          },
+          {
+            "id": "v-968-s3-hp2",
+            "zh": "你妹妹长什么样？",
+            "pinyin": "Nǐ mèimei zhǎng shénme yàng?",
+            "vi": "Em gái bạn trông thế nào?",
+            "level": 3,
+            "register": "neutral"
+          }
+        ]
       }
     ],
     "simplified": "长",
@@ -103645,7 +103680,7 @@
       "是"
     ],
     "audioType": "tts",
-    "hanVietWarning": null,
+    "hanVietWarning": "Không phải 'chỉ thị' (mệnh lệnh, là 指示): 只是 là chỉ là, chỉ có điều.",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {
@@ -104572,7 +104607,7 @@
     "assetId": "vis-vocab-v-982",
     "assetPath": "/assets/vocab/edu_v-982.svg",
     "visualCategory": "objects",
-    "hanVietWarning": null,
+    "hanVietWarning": "Không phải 'trung gian' (người môi giới là 中介): 中间 là ở giữa, khoảng giữa (我坐在他们中间).",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {
@@ -107269,7 +107304,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "chủy",
     "hskLevel": 3,
     "id": "v-995",
     "lessonId": "c-3-02",
@@ -108101,7 +108136,7 @@
         "kind": "extended"
       }
     ],
-    "hanViet": null,
+    "hanViet": "tố khách",
     "hskLevel": 3,
     "id": "v-999",
     "lessonId": "c-3-01",
@@ -108379,7 +108414,7 @@
     "assetId": "vis-vocab-v-1000",
     "assetPath": "/assets/vocab/om_v-1000.svg",
     "visualCategory": "school",
-    "hanVietWarning": null,
+    "hanVietWarning": "Không phải 'tác nghiệp' ở công trường: với học sinh, 作业 là bài tập về nhà (做作业).",
     "curriculumSource": "hsk_core",
     "commonPhrases": [],
     "basicExample": {
