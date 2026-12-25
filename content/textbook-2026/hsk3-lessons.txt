@@ -424,7 +424,7 @@ frame: 我吃了早饭就___。 | Xong việc này là làm ngay việc kia.
 - 出去照相 | Tôi ăn sáng xong là ra ngoài chụp ảnh ngay.
 - 去上课 | Tôi ăn sáng xong là đi học ngay.
 order: 他拍的照片 / 张张 / 都 / 很好看。 | Ảnh anh ấy chụp, tấm nào cũng đẹp.
-order: 我 / 下了课 / 就 / 去找你。 | Tan học là mình đi tìm cậu ngay.
+order: 我看了 / 邮件 / 就给你 / 回电话。 | Đọc thư xong là mình gọi lại cho cậu ngay.
 choose: 爬完山，我累___。 | *得很 / 很 | Leo núi xong tôi mệt lắm. | Tính từ + 得很. Tiếng Việt nói "mệt lắm" nhưng không nói 累很: 很 đứng trước tính từ (很累), 得很 đứng sau.
 choose: 我吃___早饭就去锻炼。 | *了 / 过 | Tôi ăn sáng xong là đi tập ngay. | Xong việc 1 rồi làm ngay việc 2: động từ + 了 + … + 就.
 choose: 前面走过来___。 | *一个人 / 那个人 | Phía trước có một người đi tới. | Người xuất hiện trong câu tồn hiện thường chưa xác định.
