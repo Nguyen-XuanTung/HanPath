@@ -57,6 +57,8 @@ export default defineConfig({
         ]
       },
       workbox: {
+        // Reloads windows still running an older build when this worker takes over (public/sw-update.js).
+        importScripts: ["/sw-update.js"],
         maximumFileSizeToCacheInBytes: 15 * 1024 * 1024,
         globPatterns: ["**/*.{js,css,html,webmanifest}", "icons/*.{svg,png}"],
         globIgnores: ["**/node_modules/**/*", "ocr/**", "assets/map-slices/**"],

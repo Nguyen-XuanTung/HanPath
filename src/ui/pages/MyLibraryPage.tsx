@@ -91,7 +91,10 @@ export const MyLibraryPage: React.FC = () => {
       const known=manifest.packs.find(p=>p.packId===pack.packId);
       if(!known) return;
       for(const url of known.urls) if(!keep.has(url)) await cache.delete(url);
-      await db.offlinePacks.delete(pack.packId);
+      // Older-version records of the same pack go too: otherwise the pack would read as installed under an older
+      // version, and the next start would download it again (refreshOutdatedPacks).
+      const family=pack.packId.split("@")[0]!;
+      await db.offlinePacks.bulkDelete(installed.map(r=>r.packId).filter(id=>id===pack.packId || new RegExp("^"+family+"@[a-f0-9]{24}$").test(id)));
       await loadSnapshot();
       setProfileMsg("Đã gỡ gói. Tiến độ học và dấu trang vẫn được giữ.");
     } catch {setProfileMsg("Chưa gỡ được gói. Vui lòng thử lại.");}

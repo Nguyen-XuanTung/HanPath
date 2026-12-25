@@ -50,6 +50,29 @@ export async function fetchPack(pack:OfflinePack,manifest:OfflineManifest,cache:
   }
   return bytes;
 }
+/** After an update the service worker reads packs from this version's cache only, so a pack installed under an older
+ *  version would stop working offline. Bring each installed pack to this version: identical files are copied from the
+ *  older cache, changed ones are downloaded and verified. Older caches and records are left as they are. A pack that
+ *  fails now keeps its old record and is tried again next time. */
+export async function refreshOutdatedPacks(
+  manifest:OfflineManifest, records:OfflinePackRecord[], storage:Pick<CacheStorage,"has"|"open">,
+  request:typeof fetch, save:(record:OfflinePackRecord)=>Promise<unknown>, now:()=>string=()=>new Date().toISOString()
+) {
+  let updated=0, failed=0;
+  for(const pack of manifest.packs){
+    if(records.some(r=>r.packId===pack.packId)) continue;
+    const names=priorCacheNames(pack,records);
+    if(!names.length) continue;
+    try {
+      const prior:Cache[]=[];
+      for(const name of names) if(await storage.has(name)) prior.push(await storage.open(name));
+      const bytes=await fetchPack(pack,manifest,await storage.open(manifest.cacheName),request,prior);
+      await save({...pack,bytes,downloadedAt:now()});
+      updated++;
+    } catch { failed++; /* offline or a file did not verify: the old record stays */ }
+  }
+  return {updated,failed};
+}
 export async function readyIds(records:OfflinePackRecord[],manifest:OfflineManifest,storage:CacheStorage|undefined) {
   if(!storage || !(await storage.has(manifest.cacheName))) return new Set<string>();
   const keys=new Set((await (await storage.open(manifest.cacheName)).keys()).map(r=>new URL(r.url).pathname));
