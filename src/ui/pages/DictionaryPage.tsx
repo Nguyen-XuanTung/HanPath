@@ -25,6 +25,12 @@ interface ExtendedDictRow {
 
 type SearchMode = "word" | "sentence" | "radical" | "custom";
 
+async function getJson<T>(url: string): Promise<T> {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(`${url}: ${r.status}`);
+  return (await r.json()) as T;
+}
+
 export const DictionaryPage: React.FC = () => {
   const { prefs } = useAppState();
   const [params] = useSearchParams();
@@ -49,27 +55,40 @@ export const DictionaryPage: React.FC = () => {
   });
   const [statusMsg, setStatusMsg] = useState("");
 
+  // "loading" until the HSK list arrives; "failed" says so and offers a retry instead of an empty list.
+  const [loadState, setLoadState] = useState<"loading" | "ready" | "failed">("loading");
+  const [loadTick, setLoadTick] = useState(0);
+  const [extFailed, setExtFailed] = useState(false);
   useEffect(() => {
     let active = true;
+    void db.customDictionary.toArray().then((cust) => { if (active) setCustomWords(cust); }).catch(() => undefined);
     void Promise.all([
-      fetch("/data/vocab/hsk-all.json").then((r) => r.json() as Promise<VocabEntry[]>),
-      fetch("/data/hanzi/hsk-all.json").then((r) => r.json() as Promise<HanziEntry[]>),
-      fetch("/data/dict/cedict-vi-extended.json").then((r) => r.json() as Promise<ExtendedDictRow[]>),
-      db.customDictionary.toArray(),
+      getJson<VocabEntry[]>("/data/vocab/hsk-all.json"),
+      getJson<ExtendedDictRow[]>("/data/dict/cedict-vi-extended.json").catch(() => null),
       loadGrammarWordUsageIndex().catch(() => [] as GrammarWordUsageEntry[])
-    ]).then(([v, h, ext, cust, wu]) => {
+    ]).then(([v, ext, wu]) => {
       if (!active) return;
       setVocab(v);
-      setHanzi(h);
-      setExtDict(ext);
-      setCustomWords(cust);
+      setExtDict(ext ?? []);
+      setExtFailed(ext === null);
       setWordUsageIndex(wu);
-
-    });
+      setLoadState("ready");
+    }).catch(() => { if (active) setLoadState("failed"); });
     return () => {
       active = false;
     };
-  }, []);
+  }, [loadTick]);
+
+  // Characters (hanzi/hsk-all.json, about 6 MB) are only for the radical view: loaded when it is opened.
+  const [hanziState, setHanziState] = useState<"idle" | "loading" | "ready" | "failed">("idle");
+  useEffect(() => {
+    if (mode !== "radical" || hanziState !== "idle") return;
+    setHanziState("loading");
+    void getJson<HanziEntry[]>("/data/hanzi/hsk-all.json")
+      .then((h) => { setHanzi(h); setHanziState("ready"); })
+      .catch(() => setHanziState("failed"));
+  }, [mode, hanziState]);
+  const retryLoad = () => { setLoadState("loading"); setLoadTick((n) => n + 1); };
 
   useEffect(() => {
     if (!vocab.length) return;
@@ -295,12 +314,18 @@ export const DictionaryPage: React.FC = () => {
       {mode === "word" && (
         <div className={"hp-dict-grid" + (entryFirst ? " is-entry-first" : "")}>
           <div className="hp-dict-results">
-            <p className="hp-meta mb-1.5">
-              {vocab.length === 0 ? "Đang mở từ điển…"
+            {loadState === "failed" ? (
+              <div className="hp-empty" role="alert">
+                <b>Không tải được dữ liệu từ điển.</b>
+                Kiểm tra kết nối mạng rồi thử lại. Từ của tôi vẫn tra được ở thẻ bên cạnh.
+                <p className="hp-row"><button type="button" className="hp-btn" onClick={retryLoad}>Thử lại</button></p>
+              </div>
+            ) : <p className="hp-meta mb-1.5" role="status">
+              {loadState === "loading" ? "Đang mở từ điển…"
                 : wordResults.hsk.length === 0 ? (q ? `Không có từ HSK nào khớp "${q}".` : "Không có từ nào ở cấp này.")
                 : q ? `${wordResults.hsk.length === 40 ? "40 từ HSK đầu tiên" : `${wordResults.hsk.length} từ HSK`} khớp "${q}"`
                 : `${wordResults.hsk.length} từ đầu tiên trong ${vocab.length.toLocaleString("vi-VN")} từ HSK 3.0`}
-            </p>
+            </p>}
             {wordResults.hsk.length > 0 && <ul className="hp-rows">
               {wordResults.hsk.map((item) => (
                 <li key={item.id}>
@@ -316,6 +341,13 @@ export const DictionaryPage: React.FC = () => {
                 </li>
               ))}
             </ul>}
+
+            {extFailed && q && (
+              <p className="hp-meta">
+                Phần từ ngoài HSK (CVDICT) chưa tải được.{" "}
+                <button type="button" className="hp-textbtn" onClick={retryLoad}>Thử lại</button>
+              </p>
+            )}
 
             {wordResults.ext.length > 0 && (
               <section className="hp-section" aria-labelledby="dict-ext">
@@ -428,7 +460,7 @@ export const DictionaryPage: React.FC = () => {
                 </p>
               </article>
             ) : (
-              <p className="hp-empty">{vocab.length ? "Chọn một từ trong danh sách để xem nghĩa, cấu tạo và cách dùng." : "Đang mở từ điển…"}</p>
+              loadState === "ready" && <p className="hp-empty">Chọn một từ trong danh sách để xem nghĩa, cấu tạo và cách dùng.</p>
             )}
           </div>
         </div>
@@ -447,6 +479,12 @@ export const DictionaryPage: React.FC = () => {
             </div>
           </div>
 
+          {loadState === "failed" && (
+            <div className="hp-empty" role="alert">
+              <b>Chưa tải được từ điển nên chưa tách được câu.</b>
+              <p className="hp-row"><button type="button" className="hp-btn" onClick={retryLoad}>Thử lại</button></p>
+            </div>
+          )}
           <ul className="hp-dict-tokens">
             {sentenceTokens.filter((t) => t.isHanzi).map((t) => (
               <li key={t.key}>
@@ -463,7 +501,15 @@ export const DictionaryPage: React.FC = () => {
         </div>
       )}
 
-      {mode === "radical" && (
+      {mode === "radical" && hanziState === "failed" && (
+        <div className="hp-empty" role="alert">
+          <b>Không tải được dữ liệu chữ Hán.</b>
+          Kiểm tra kết nối mạng rồi thử lại.
+          <p className="hp-row"><button type="button" className="hp-btn" onClick={() => setHanziState("idle")}>Thử lại</button></p>
+        </div>
+      )}
+      {mode === "radical" && hanziState === "loading" && <p className="hp-meta" role="status">Đang mở danh sách chữ…</p>}
+      {mode === "radical" && hanziState === "ready" && (
         <ul className="hp-dict-chars">
           {radicalGroups.map((h) => (
             <li key={h.char}>
