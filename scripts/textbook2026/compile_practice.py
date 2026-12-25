@@ -37,6 +37,7 @@ import unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import compile_lessons as cl  # noqa: E402  (segmentation, pinyin, names and glosses of the textbook lessons)
+from senses import DEM_BEFORE, NUM_BEFORE, SENSE_CUES, best_cue, gloss_vi, head_of, short_meaning, whole  # noqa: E402
 
 co = cl.co
 ROOT = cl.ROOT
@@ -53,6 +54,16 @@ for _w, _p in NAMES.items():
     co.DICT[_w] = _p
     co.MAXLEN = max(co.MAXLEN, len(_w))
 
+# The HSK 3.0 track (hp3-hN-NN lessons, levels 1-2 and 4-6): content/v4/practice/hskN.txt ->
+# public/data/curriculum/v4/practice/<lessonId>.json (+ index.json). Same syntax and checks, with these differences:
+# 2-4 scenes, turns by level (TURNS), words familiar = the words of every hp3 lesson up to this one, grammar marks from
+# the headwords of the lesson's grammar points (head_forms), and the basis names the syllabus track, not a book.
+V4_SRC_DIR = os.path.join(ROOT, "content", "v4", "practice")
+V4_OUT = os.path.join(cl.DATA, "curriculum", "v4", "practice")
+V4_ORDER = list(co.LESSONS)
+TURNS = {1: (4, 8), 2: (5, 10), 3: (6, 12), 4: (6, 12), 5: (6, 12), 6: (6, 12)}
+HANDBOOK = {e["id"]: e for n in range(1, 7) for e in co.load(f"grammar/handbook-hsk{n}.json")}
+
 BG = co.load("curriculum/v4/background-hsk2.json")
 # Bridge words of tier 1 are compounds of characters the HSK 2.0 lists had (电话, 没有, 这里): readable, so not glossed.
 BRIDGE = {w["id"] for w in BG["words"] if w["tier"] != 1}
@@ -67,16 +78,11 @@ for v in [*co.VOCAB, *cl.EXTRA_VOCAB]:
 # scripts/build-sentence-bank.ts, with the same rule file, content/v4/homographs.txt (entries with the same form and
 # reading: 会 "biết" / "cuộc họp"; senses of one entry: 接 "nghe máy" / "đón"). Keep the two in step.
 HOMOGRAPHS: dict[str, tuple[list[str], bool]] = {}
-SENSE_CUES: dict[str, list[tuple[str, list[str], bool]]] = {}
 for raw in open(os.path.join(cl.ROOT, "content", "v4", "homographs.txt"), encoding="utf-8"):
     raw = raw.strip()
     cues_of = lambda t: [c.strip().lower() for c in t.split(";") if c.strip()]
     if m := re.match(r"^(v-\d+)\s+\S+\s*(\*)?\s*\|\s*(.*)$", raw):
         HOMOGRAPHS[m[1]] = (cues_of(m[3]), bool(m[2]))
-    if m := re.match(r"^((v-\d+)-s\d+)\s+\S+\s*(\*)?\s*\|\s*(.*)$", raw):
-        SENSE_CUES.setdefault(m[2], []).append((m[1], cues_of(m[4]), bool(m[3])))
-NUM_BEFORE = set("零一二三四五六七八九十百千万两几半多")
-DEM_BEFORE = set("这那哪每某整")
 NUMBER_UNITS = set("百千万亿")
 POS = {v["id"]: v.get("pos", "") for v in [*co.VOCAB, *cl.EXTRA_VOCAB]}
 FORMS: dict[str, list[dict]] = {}
@@ -85,11 +91,6 @@ for v in [*co.VOCAB, *cl.EXTRA_VOCAB]:
 is_measure = lambda i: "量" in POS.get(i, "")
 mainly_measure = lambda i: POS.get(i, "").startswith("量")
 only_measure = lambda i: all("量" in x for x in re.split(r"[、,，]", re.sub(r"[（）()]", "", POS.get(i, ""))))
-
-
-def whole(phrase: str, text: str) -> bool:
-    """A Vietnamese phrase found as whole words: "an" is not found in "bạn"."""
-    return re.search(r"(?<![^\W\d_])" + re.escape(phrase) + r"(?![^\W\d_])", text) is not None
 
 
 def cue_hit(i: str, vi: str, taken: str) -> int:
@@ -125,63 +126,6 @@ def choose_entry(ids: list[str], zh: str, vi: str, prev: str | None, nxt: str | 
         if len(rest) == 1:
             return rest
     return []
-
-
-head_of = lambda m: co.short_meaning(m).split(",")[0].strip()
-
-
-def best_cue(cues: list[str], vi: str) -> str:
-    """The longest cue of a sense line found in the Vietnamese, after the -phrases are taken out; "" if none."""
-    for neg in [c for c in cues if c.startswith("-")]:
-        vi = " ".join(vi.split(neg[1:].strip()))
-    return max([c for c in cues if not c.startswith("-") and whole(c, vi)], key=len, default="")
-
-
-def gloss_vi(e: dict, vi: str, counted: bool = False) -> str:
-    """The meaning a line uses: as glossVi, the sense with the longest cue of homographs.txt found in the Vietnamese,
-    else the sense marked *, else another sense whose words the Vietnamese uses and the first one's not."""
-    allsenses = e.get("senses", [])
-    senses = [x.get("viMeaning", "") for x in allsenses if x.get("viMeaning")]
-    if len(senses) < 2:
-        return co.short_meaning(e["viMeaning"])
-    v = unicodedata.normalize("NFC", vi).lower()
-    listed = SENSE_CUES.get(e["id"])
-    if listed:
-        found = [best_cue(cues, v) for _, cues, _ in listed]
-        hits = [len(c) for c in found]
-        top = max(hits)
-        i = hits.index(top) if top > 0 and hits.count(top) == 1 else -1
-        def sense_at(x):  # v-506-s1 is the first sense also where the entry writes its ids another way (s-v506-1)
-            if x is None:
-                return -1
-            n = next((n for n, s in enumerate(allsenses) if s.get("senseId") == x[0]), -1)
-            m = re.search(r"-s(\d+)$", x[0])
-            return n if n >= 0 else int(m[1]) - 1 if m and 0 < int(m[1]) <= len(allsenses) else -1
-        # After a numeral or demonstrative, the measure-word sense, as rule 2 of choose_entry: 一把伞 is "cái", not "đem, lấy".
-        measure = next((n for n, x in enumerate(allsenses) if "量" in (x.get("pos") or "").replace("数量", "")), -1) if counted else -1
-        by_cue = sense_at(listed[i]) if i >= 0 else -1
-        k = measure if measure >= 0 else by_cue if by_cue >= 0 else sense_at(next((x for x in listed if x[2]), None))
-        if k >= 0:
-            meaning, cue = allsenses[k]["viMeaning"], found[i] if by_cue == k else ""
-            if cue and not whole(cue, co.short_meaning(meaning).lower()):  # 就 "chính là; chỉ": the line says "chỉ"
-                later = next((x for x in re.split(r"[;；]", meaning)[1:] if whole(cue, unicodedata.normalize("NFC", x).lower())), None)
-                if later:
-                    return co.short_meaning(later)
-            if k == 0 and head_of(e["viMeaning"]) == head_of(meaning):
-                return co.short_meaning(e["viMeaning"])
-            return co.short_meaning(meaning)
-    phrases = lambda m: [re.sub(r"[\u3400-\u9fff]+|\.+", "", x).strip()
-                         for x in re.split(r"[,;；，()（）/]", unicodedata.normalize("NFC", m).lower())]
-    for ok in (lambda x: " " in x, lambda x: len(x) >= 4):
-        hit = lambda m: any(ok(x) and whole(x, v) for x in phrases(m))
-        if hit(senses[0]) or hit(re.split(r"[;；]", e["viMeaning"])[0]):
-            return co.short_meaning(e["viMeaning"])
-        others = [x for x in senses[1:] if hit(x)]
-        if len(others) > 1:
-            return co.short_meaning(e["viMeaning"])
-        if len(others) == 1:
-            return co.short_meaning(others[0])
-    return co.short_meaning(e["viMeaning"])
 
 
 # Separable words, as the vocabulary itself names them ("睡觉 là động từ ly hợp"), and directional complements.
@@ -264,10 +208,73 @@ def word_in_line(tokens: list[str], k: int, zh: str, py: str, vi: str, undecided
     e = next(v for v in cands if v["id"] == ids[0])
     counts_next = nxt is not None and (nxt in NUMBER_UNITS or any(mainly_measure(v["id"]) for v in FORMS.get(nxt, [])))
     counted = prev is not None and (prev in NUM_BEFORE or prev in DEM_BEFORE) and not counts_next
-    return [co.DICT.get(w, r) if len(co.READINGS[w]) == 1 else r, gloss_vi(e, vi, counted), e["hskLevel"], e["id"]]
+    meaning = particle_sense(e, tokens, k, zh, start, vi) or gloss_vi(e, vi, counted)
+    return [co.DICT.get(w, r) if len(co.READINGS[w]) == 1 else r, meaning, e["hskLevel"], e["id"]]
+
+
+CLAUSE_END = set("，。！？；：、,.!?;:")
+FINAL_PARTICLES = {"吗", "呢", "啊", "吧", "了", "啦"}
+# 呢 after these in its clause softens a question or an ongoing action ("đấy, thế"), not "còn… thì sao".
+REPLIES = {"好的": "(好的) vâng, được rồi", "是的": "(是的) vâng, đúng vậy"}
+THINGS = {"吃": "(吃的) đồ ăn", "喝": "(喝的) đồ uống", "穿": "(穿的) đồ mặc, quần áo", "用": "(用的) đồ dùng"}
+ONGOING_OR_ASKING = ("在", "着", "还", "什么", "哪", "谁", "怎么", "几", "多少", "为什么")
+
+
+def particle_sense(e: dict, tokens: list[str], k: int, zh: str, start: int, vi: str) -> str | None:
+    """The sense of 的 and 呢 by the words around them, which the translation does not name. 的: "của" after a pronoun,
+    noun or name (我的书, 是老师的); "nối định ngữ" after a describing word (好看的衣服); at the end of a clause
+    "cái…, người…" (是新的), 是……的 after a verb (在哪儿买的), or "khẳng định" after 会, 挺 (挺好的). 呢: "đấy, thế" in a clause with 在, 着, 还 or a
+    question word (你在做什么呢); "đâu rồi" for 你弟弟呢 when the line says "đâu"; else "còn… thì sao" (你呢)."""
+    senses = {x.get("senseId"): x["viMeaning"] for x in e.get("senses", [])}
+    han = lambda t: bool(t) and "\u3400" <= t[0] <= "\u9fff"
+    if e["id"] == "v-30":
+        prev = tokens[k - 1] if k > 0 and han(tokens[k - 1]) else None
+        nxt = tokens[k + 1] if k + 1 < len(tokens) else None
+        pos = min(FORMS[prev], key=lambda v: v["hskLevel"]).get("pos", "") if prev in FORMS else "名" if prev else ""
+        final = nxt is None or nxt[0] in CLAUSE_END or nxt in FINAL_PARTICLES
+        here = re.split(r"[，。！？；：,.!?;:]", zh[:start + 1])[-1]  # the clause up to 的
+        before = here[:len(here) - 1 - len(prev or "")]
+        if here in REPLIES and (nxt is None or nxt[0] in CLAUSE_END):  # a reply on its own: 好的。 是的。
+            return REPLIES[here]
+        if final and prev == "真":
+            return "(真的) thật, thật sự"
+        two_back = tokens[k - 2] if k > 1 else ""
+        if prev in THINGS and (two_back in ("点儿", "一点儿", "儿", "点", "些", "有", "没有") or (two_back in FORMS and min(
+                FORMS[two_back], key=lambda v: v["hskLevel"]).get("pos", "").startswith("动"))):
+            return THINGS[prev]  # 找吃的, 给它点儿吃的: "đồ ăn"
+        if pos.startswith(("代", "名")):
+            sid = "v-30-s1"
+        elif final and any(x in before for x in ("会", "挺", "一定", "肯定")):  # 他会来的, 挺好的
+            sid = "v-30-s5"
+        elif final:
+            sid = "v-30-s4" if pos.startswith("动") and prev != "是" and "有" not in before else "v-30-s3"
+        else:  # the entry's own short wording, "trợ từ nối định ngữ với danh từ"
+            parts = re.split(r"[;；]", e["viMeaning"])
+            return parts[1].strip() if len(parts) > 1 else short_meaning(senses.get("v-30-s2", e["viMeaning"]))
+        return short_meaning(senses[sid]) if sid in senses else None
+    if e["id"] == "v-144":
+        before = zh[:start]
+        cut = max((n for n, c in enumerate(before) if c in CLAUSE_END), default=-1)
+        clause = before[cut + 1:]
+        v = unicodedata.normalize("NFC", vi).lower()
+        if any(x in clause for x in ONGOING_OR_ASKING):
+            sid = "v-144-s3"
+        elif whole("đâu", v):  # 你弟弟呢？ "em trai bạn đâu?"
+            sid = "v-144-s2"
+        else:
+            sid = "v-144-s1"
+        return short_meaning(senses[sid]) if sid in senses else None
+    return None
 
 
 def familiar_at(lid: str) -> set[tuple[str, str]]:
+    if lid in co.LESSONS:  # HSK 3.0 track: the words of every lesson up to this one
+        out = set()
+        for x in V4_ORDER[:V4_ORDER.index(lid) + 1]:
+            for i in co.LESSONS[x]["newVocabIds"]:
+                v = co.BY_ID[i]
+                out.add((v["simplified"], cl.reading_of(v)))
+        return out
     pos = cl.ORDER.index(lid)
     out = set()
     for v in co.VOCAB:
@@ -295,17 +302,34 @@ def similarity(a: str, b: str) -> float:
     return len(x & y) / max(1, min(len(x), len(y)))
 
 
-def compile_block(b, all_texts):
+def lesson_info(lid: str) -> dict | None:
+    """What the checks need of a lesson, on either track."""
+    if lid in cl.LESSONS:
+        l = cl.LESSONS[lid]
+        return {"book": True, "level": 3, "words": l["newVocabIds"], "scenes": (3, 5), "turns": TURNS[3],
+                "points": [(p["n"], point_forms(p["nameZh"])) for p in l["book"]["points"]],
+                "basis": f"Tình huống và bài luyện HanPath soạn cho bài {l['ordinal']} sách 新HSK教程3 (2026), dùng từ và điểm ngữ pháp của bài; không chép hội thoại hay bài tập của sách"}
+    if lid in co.LESSONS:
+        l, lv = co.LESSONS[lid], co.LESSONS[lid]["level"]
+        ov = os.path.join(cl.DATA, "curriculum", "v4", "lessons", lid + ".json")
+        focus = json.load(open(ov, encoding="utf-8")).get("focusGrammarId") if os.path.exists(ov) else None
+        gids = [g for g in dict.fromkeys([*([focus] if focus else []), *l["grammarIds"]]) if g in HANDBOOK]
+        return {"book": False, "level": lv, "words": l["newVocabIds"], "scenes": (2, 4), "turns": TURNS[lv],
+                "points": [(g, head_forms(HANDBOOK[g]["hanziHeadword"])) for g in gids],
+                "basis": f"Tình huống và bài luyện HanPath soạn cho bài {l['ordinal']} HSK {lv}, theo đề cương HSK 3.0 (chưa đối chiếu giáo trình 新HSK教程), dùng từ và điểm ngữ pháp của bài"}
+    return None
+
+
+def compile_block(b, all_texts, src_name="hsk3-practice.txt"):
     lid = b["id"]
-    lesson = cl.LESSONS.get(lid)
+    lesson = lesson_info(lid)
     if not lesson:
-        raise SystemExit(f"unknown textbook lesson {lid}")
+        raise SystemExit(f"unknown lesson {lid}")
     known = familiar_at(lid)
-    lesson_words = [co.BY_ID[i]["simplified"] for i in lesson["newVocabIds"]]
-    marks = sorted({f for p in lesson["book"]["points"] for f in point_forms(p["nameZh"])}, key=lambda f: (-len(f), f))
+    lesson_words = [co.BY_ID[i]["simplified"] for i in lesson["words"]]
+    marks = sorted({f for _, fs in lesson["points"] for f in fs}, key=lambda f: (-len(f), f))
     o = {"id": lid, "reviewStatus": cl.REVIEW,
-         "provenance": {"author": "HanPath", "official": False, "nativeReview": False,
-                        "basis": f"Tình huống và bài luyện HanPath soạn cho bài {lesson['ordinal']} sách 新HSK教程3 (2026), dùng từ và điểm ngữ pháp của bài; không chép hội thoại hay bài tập của sách"},
+         "provenance": {"author": "HanPath", "official": False, "nativeReview": False, "basis": lesson["basis"]},
          "marks": {"words": lesson_words, "grammar": marks}, "dict": {}, "scenes": [], "guides": []}
     rep = {"errors": [], "warnings": [], "poly": [], "rare": set(), "above": set(), "undecided": []}
     line_target, guide = None, None
@@ -314,14 +338,14 @@ def compile_block(b, all_texts):
         zh, vi = zh.strip(), vi.strip()
         py = given or co.to_pinyin(zh)
         out = {"sp": sp, "zh": zh, "py": py, "vi": vi} if sp else {"zh": zh, "py": py, "vi": vi}
-        gl = cl.gloss(zh, py, known)
+        gl = cl.gloss(zh, py, known, vi)
         if gl:
             out["gl"] = gl
             rep["above"].update(g[0] for g in gl)
             if len(gl) > 2:
                 rep["errors"].append(f"{where} {len(gl)} unfamiliar words in one turn: {' '.join(g[0] for g in gl)}")
             for g in gl:
-                if g[3] >= 5:
+                if g[3] >= lesson["level"] + 2:
                     rep["rare"].add(g[0])
         if not vi:
             rep["errors"].append(f"{where} no Vietnamese")
@@ -364,7 +388,7 @@ def compile_block(b, all_texts):
         return out
 
     for n, raw in b["lines"]:
-        where = f"hsk3-practice.txt:{n}"
+        where = f"{src_name}:{n}"
         body, given = co.split_py(raw)
         if raw.startswith("scene:"):
             parts = [p.strip() for p in raw.split(":", 1)[1].split("|")]
@@ -430,18 +454,18 @@ def compile_block(b, all_texts):
             rep["errors"].append(f"{where} unexpected line: {raw[:40]}")
 
     # Checks of the lesson as a whole.
-    if not 3 <= len(o["scenes"]) <= 5:
-        rep["errors"].append(f"{len(o['scenes'])} scenes (3-5 wanted)")
+    lo, hi = lesson["scenes"]
+    if not lo <= len(o["scenes"]) <= hi:
+        rep["errors"].append(f"{len(o['scenes'])} scenes ({lo}-{hi} wanted)")
     diff = []
     for k, s in enumerate(o["scenes"], 1):
         n = len(s["lines"])
-        if not 6 <= n <= 12:
-            rep["errors"].append(f"scene {k} has {n} turns (6-12)")
+        if not lesson["turns"][0] <= n <= lesson["turns"][1]:
+            rep["errors"].append(f"scene {k} has {n} turns ({lesson['turns'][0]}-{lesson['turns'][1]})")
         if {l["sp"] for l in s["lines"]} != {"A", "B"}:
             rep["errors"].append(f"scene {k}: both A and B must speak")
-        fns = {l.get("fn") for l in s["lines"]}
-        if "open" not in fns or "close" not in fns:
-            rep["errors"].append(f"scene {k}: mark one opening (mở) and one closing (kết) turn")
+        if s["lines"][0].get("fn") != "open" or s["lines"][-1].get("fn") != "close":
+            rep["errors"].append(f"scene {k}: the first turn opens (mở) and the last one closes (kết)")
         unfamiliar = {g[0] for l in s["lines"] for g in l.get("gl", [])}
         chars = sum(len(re.sub(r"[^\u3400-\u9fff]", "", l["zh"])) for l in s["lines"]) / max(1, n)
         used = {w for w in lesson_words if any(w in t for l in s["lines"] for t in l["tk"])}
@@ -454,7 +478,7 @@ def compile_block(b, all_texts):
     if not any(l.get("fn") == "ask" for s in o["scenes"] for l in s["lines"]):
         rep["errors"].append("no turn marked hỏi lại (asking again / checking) in the lesson")
     if len(rep["rare"]) > 2:
-        rep["errors"].append(f"HSK 5-6 words: {' '.join(sorted(rep['rare']))} (at most 2 a lesson)")
+        rep["errors"].append(f"words of HSK {lesson['level'] + 2}+: {' '.join(sorted(rep['rare']))} (at most 2 a lesson)")
     texts = [" ".join(l["zh"] for l in s["lines"]) for s in o["scenes"]]
     for i in range(len(texts)):
         for j in range(i + 1, len(texts)):
@@ -480,7 +504,7 @@ def compile_block(b, all_texts):
     # A lesson word inside a longer token counts (服务 in 服务员, 尝 in 尝尝); those tokens are marked too.
     unused = [w for w in lesson_words if not any(w in t for t in tokens)]
     o["marks"]["words"] = sorted({t for t in tokens if t in lesson_words or (len(t) > 1 and any(w in t and (len(w) > 1 or t == w * 2) for w in lesson_words))})
-    points_used = [p["n"] for p in lesson["book"]["points"] if any(form_hits(t, point_forms(p["nameZh"])) for t in all_lines)]
+    points_used = [n for n, fs in lesson["points"] if any(form_hits(t, fs) for t in all_lines)]
     return o, rep, unused, points_used, diff
 
 
@@ -541,6 +565,25 @@ def point_forms(name: str) -> list[str]:
     return sorted(forms)
 
 
+# Slot names in the headwords of the grammar handbook (主语+把+宾语+动词+了): they become gaps.
+SLOT_TERMS = sorted(["主语", "谓语", "宾语1", "宾语2", "宾语", "补语", "定语", "状语", "疑问代词", "人称代词", "代词", "动词短语",
+                     "动词性短语", "形容词性短语", "心理动词", "动词", "形容词", "名词", "数词", "量词", "数量短语", "数量补语",
+                     "动量补语", "时量补语", "趋向补语", "结果补语", "动态助词", "处所词", "处所", "其他成分", "人/物", "短语"], key=len, reverse=True)
+# One character alone that the lines use all the time: marking every 我 or 这 would hide the point.
+PLAIN_ONE = set("我你他她它这那哪多本小个的了是在有不没也都很和")
+
+
+def head_forms(head: str) -> list[str]:
+    """The forms of a handbook grammar point for the light mark in HSK 3.0 practice lines, through point_forms:
+    numbering and notes in ASCII brackets go, slot names become gaps, 、 lists alternatives (谁、什么 -> 谁/什么)."""
+    h = re.sub(r"^\s*(?:[（(]\d+[）)]|[①-⑩])\s*", "", head)
+    h = re.sub(r"\([^)]*\)", "", h)
+    for t in SLOT_TERMS:
+        h = h.replace(t, "…")
+    h = h.replace("、", "/").replace(" ", "")
+    return [f for f in point_forms(f"“{h}”") if len(f) > 1 or f not in PLAIN_ONE]
+
+
 def form_hits(zh: str, forms: list[str]) -> list[tuple[int, int]]:
     """Where the forms show in a line; the same rule as grammarMarks in PairPractice.tsx."""
     out = []
@@ -564,53 +607,61 @@ def form_hits(zh: str, forms: list[str]) -> list[tuple[int, int]]:
 
 
 def main(only):
-    os.makedirs(OUT_DIR, exist_ok=True)
-    blocks = co.parse(SRC)
-    # Texts the practice must not repeat: the lesson dialogues and readings of every textbook lesson.
+    """only: lesson ids, or hsk1..hsk6 / book for a whole source; empty compiles every source."""
+    sources = [("book", SRC)] + [(f[:-4], os.path.join(V4_SRC_DIR, f)) for f in sorted(os.listdir(V4_SRC_DIR))
+                                 if re.fullmatch(r"hsk[1-6]\.txt", f)] if os.path.isdir(V4_SRC_DIR) else [("book", SRC)]
+    # Texts the practice must not repeat: the lesson dialogues and readings of every lesson, on both tracks.
     lesson_texts = []
-    for f in sorted(os.listdir(LESSON_DIR)):
-        if f.startswith("nhsk2026-"):
-            ov = json.load(open(os.path.join(LESSON_DIR, f), encoding="utf-8"))
-            for d in ov.get("dialogues", []):
-                lesson_texts.append((f"{f[:-5]} dialogue {d['titleVi']}", " ".join(l["zh"] for l in d["lines"])))
-            if ov.get("reading"):
-                lesson_texts.append((f"{f[:-5]} reading", " ".join(l["zh"] for l in ov["reading"]["lines"])))
-    written, failed, seen = [], False, []
-    for b in blocks:
-        if only and b["id"] not in only:
+    for d_, prefix in ((LESSON_DIR, "nhsk2026-"), (os.path.join(cl.DATA, "curriculum", "v4", "lessons"), "hp3-")):
+        for f in sorted(os.listdir(d_)):
+            if f.startswith(prefix):
+                ov = json.load(open(os.path.join(d_, f), encoding="utf-8"))
+                for d in ov.get("dialogues", []):
+                    lesson_texts.append((f"{f[:-5]} dialogue {d['titleVi']}", " ".join(l["zh"] for l in d["lines"])))
+                if ov.get("reading"):
+                    lesson_texts.append((f"{f[:-5]} reading", " ".join(l["zh"] for l in ov["reading"]["lines"])))
+    written, failed, seen = {OUT_DIR: [], V4_OUT: []}, False, []
+    for name, src in sources:
+        for b in co.parse(src):
+            if only and b["id"] not in only and name not in only:
+                continue
+            out_dir = OUT_DIR if b["id"] in cl.LESSONS else V4_OUT
+            os.makedirs(out_dir, exist_ok=True)
+            o, rep, unused, points_used, diff = compile_block(b, lesson_texts + seen, os.path.basename(src))
+            seen += [(f"{o['id']} scene {k}", " ".join(l["zh"] for l in s["lines"])) for k, s in enumerate(o["scenes"], 1)]
+            nturn = sum(len(s["lines"]) for s in o["scenes"])
+            total = len(o["marks"]["words"])
+            print(f"--- {o['id']}: {len(o['scenes'])} scenes ({nturn} turns), {len(o['guides'])} guides "
+                  f"[{', '.join(g['type'] for g in o['guides'])}]; lesson words used {total - len(unused)}/{total}; "
+                  f"points with a fixed word seen: {points_used}")
+            print("  difficulty (unfamiliar words, chars/turn):", [(d[0], round(d[1], 1)) for d in diff])
+            for k, s in enumerate(o["scenes"], 1):
+                print(f"  scene {k}:", " ".join(sorted({g[0] for l in s["lines"] for g in l.get("gl", [])})) or "-")
+            for e in rep["errors"]:
+                print("  ERROR", e)
+                failed = True
+            for p_ in rep["poly"]:
+                print("  check", p_)
+            for u in rep["undecided"]:
+                print("  same reading, entry not decided (lowest level shown):", u)
+            if rep["above"]:
+                print("  glossed:", " ".join(sorted(rep["above"])))
+            if unused and out_dir == OUT_DIR:
+                print("  lesson words not used:", " ".join(unused))
+            with open(os.path.join(out_dir, o["id"] + ".json"), "w", encoding="utf-8", newline="\n") as fh:
+                json.dump(o, fh, ensure_ascii=False, separators=(",", ":"))
+                fh.write("\n")
+            written[out_dir].append(o["id"])
+    for out_dir, order, rel in ((OUT_DIR, cl.ORDER, "textbook-2026/practice"), (V4_OUT, V4_ORDER, "v4/practice")):
+        if not os.path.isdir(out_dir):
             continue
-        o, rep, unused, points_used, diff = compile_block(b, lesson_texts + seen)
-        seen += [(f"{o['id']} scene {k}", " ".join(l["zh"] for l in s["lines"])) for k, s in enumerate(o["scenes"], 1)]
-        nturn = sum(len(s["lines"]) for s in o["scenes"])
-        total = len(o["marks"]["words"])
-        print(f"--- {o['id']}: {len(o['scenes'])} scenes ({nturn} turns), {len(o['guides'])} guides "
-              f"[{', '.join(g['type'] for g in o['guides'])}]; lesson words used {total - len(unused)}/{total}; "
-              f"points with a fixed word seen: {points_used}")
-        print("  difficulty (unfamiliar words, chars/turn):", [(d[0], round(d[1], 1)) for d in diff])
-        for k, s in enumerate(o["scenes"], 1):
-            print(f"  scene {k}:", " ".join(sorted({g[0] for l in s["lines"] for g in l.get("gl", [])})) or "-")
-        for e in rep["errors"]:
-            print("  ERROR", e)
-            failed = True
-        for p in rep["poly"]:
-            print("  check", p)
-        for u in rep["undecided"]:
-            print("  same reading, entry not decided (lowest level shown):", u)
-        if rep["above"]:
-            print("  glossed:", " ".join(sorted(rep["above"])))
-        if unused:
-            print("  lesson words not used:", " ".join(unused))
-        with open(os.path.join(OUT_DIR, o["id"] + ".json"), "w", encoding="utf-8", newline="\n") as fh:
-            json.dump(o, fh, ensure_ascii=False, separators=(",", ":"))
+        have = {f[:-5] for f in os.listdir(out_dir) if f.endswith(".json") and f != "index.json"}
+        with open(os.path.join(out_dir, "index.json"), "w", encoding="utf-8", newline="\n") as fh:
+            json.dump({"lessons": [l for l in order if l in have]}, fh, ensure_ascii=False, indent=1)
             fh.write("\n")
-        written.append(o["id"])
-    have = {f[:-5] for f in os.listdir(OUT_DIR) if f.endswith(".json") and f != "index.json"}
-    with open(os.path.join(OUT_DIR, "index.json"), "w", encoding="utf-8", newline="\n") as fh:
-        json.dump({"lessons": [l for l in cl.ORDER if l in have]}, fh, ensure_ascii=False, indent=1)
-        fh.write("\n")
-    if written:
-        r = subprocess.run(["node", os.path.join(ROOT, "scripts", "v4", "finalize.ts"), "--dir=textbook-2026/practice", "--compact", *written], cwd=ROOT)
-        failed = failed or r.returncode != 0
+        if written[out_dir]:
+            r = subprocess.run(["node", os.path.join(ROOT, "scripts", "v4", "finalize.ts"), f"--dir={rel}", "--compact", *written[out_dir]], cwd=ROOT)
+            failed = failed or r.returncode != 0
     if failed:
         sys.exit(1)
 

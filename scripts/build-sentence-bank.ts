@@ -373,6 +373,8 @@ function glossVi(e: Entry, vi: string, counted = false): string {
         const later = meaning.split(/[;；]/).slice(1).find((x) => wholeWords(cue).test(x.normalize("NFC").toLowerCase()));
         if (later) return glossOf(later);
       }
+      // A measure word the line names no part of (一张桌子 "một cái bàn"): all its parts, "tờ, tấm, bức, chiếc", not only "tờ".
+      if (k === measure && !cue) return glossOf(meaning.replace(/[;；]/g, ","));
       // The headline is the first sense in most entries, not in all: 把 is headed "cái, chiếc", its first sense is "đem, lấy".
       if (k === 0 && headOf(e.vi) === headOf(meaning)) return shortVi(e.vi);
       return glossOf(meaning);

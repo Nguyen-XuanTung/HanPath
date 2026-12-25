@@ -232,6 +232,22 @@ describe("Thực hành giao tiếp (two-person practice)", () => {
     expect(tap(16, "关于野生动物的。你看，这只小动物一会儿跑，一会儿跳。", "一会儿")[1]).toMatch(/^lúc thì/);
     expect(tap(18, "从明天起，我每天早上跑步。", "起")[1]).toMatch(/trở đi/);
     expect(tap(11, "可以。别人发来的邮件，我都要回吗？", "回")[1]).toMatch(/^trả lời/);
+    // 长什么样: "trông", "kiểu, dáng", not "lớn lên" and "loại"
+    expect(tap(1, "你长什么样？", "长")[1]).toMatch(/^trông/);
+    expect(tap(1, "你长什么样？", "样")[1]).toMatch(/^kiểu/);
+    expect(tap(3, "你好，我想在你们银行办一张信用卡。", "张")[1]).toBe("tờ, tấm, bức, chiếc");
+    expect(tap(16, "找吃的要很长时间吗？", "要")[1]).toMatch(/^mất/);
+  });
+  it("的 and 呢 take their sense from the words around them", () => {
+    expect(tap(10, "你说的外语是英语吗？", "的")[1]).toMatch(/nối định ngữ/);
+    expect(tap(7, "能给我换一个新的吗？", "的")[1]).toMatch(/^cái/);
+    expect(tap(8, "昨天晚上开始的。", "的")[1]).toMatch(/是……的/);
+    expect(tap(3, "冰箱挺好的，不用打扫。", "的")[1]).toMatch(/khẳng định/);
+    expect(tap(16, "其实它是在找吃的。", "的")[1]).toMatch(/đồ ăn/);
+    expect(tap(11, "对我来说，好的工作机会很重要。", "的")[1]).toMatch(/nối định ngữ/);
+    expect(tap(6, "车不是十点半吗？还早呢。", "呢")[1]).toMatch(/^đấy/);
+    expect(tap(6, "我想去上海，你呢？", "呢")[1]).toMatch(/^còn/);
+    expect(tap(18, "叔叔呢？", "呢")[1]).toMatch(/đâu/);
   });
   it("separable words and verb complements written apart open the whole word", () => {
     expect(tap(7, "对，朋友说话我听不见。", "见")[1]).toBe("nghe thấy");

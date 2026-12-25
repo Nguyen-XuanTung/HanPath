@@ -47,6 +47,7 @@ for v in EXTRA_VOCAB:
     r = re.sub(r"\s+", " ", v["pinyinDisplay"].replace("…", "")).strip()
     co.READINGS.setdefault(w, set()).add(r)
     co.BY_READING.setdefault((w, r), (v["hskLevel"], co.short_meaning(v["viMeaning"])))
+    co.ENTRY_BY_READING.setdefault((w, r), v)
     co.LEVEL.setdefault(w, v["hskLevel"])
     co.MEANING.setdefault(w, co.short_meaning(v["viMeaning"]))
     if len(w) > 1 and len(co.READINGS[w]) == 1:
@@ -252,16 +253,17 @@ def split_parts(zh: str, known: set[tuple[str, str]]) -> set[str]:
     return out
 
 
-def gloss(zh: str, py: str, known: set[tuple[str, str]]):
-    seen, gl = set(), []
+def gloss(zh: str, py: str, known: set[tuple[str, str]], vi: str | None = None):
+    seen, gl, at = set(), [], 0
     inside = split_parts(zh, known)
     for w, _ in co.segment(zh):
+        start, at = at, at + len(w)
         if w in seen or w not in co.LEVEL or w in inside:
             continue
         r = co.reading_in_line(w, py)
         if r is None or (w, r) in known:
             continue
-        lv, meaning = co.BY_READING[(w, r)]
+        lv, meaning = co.BY_READING[(w, r)][0], co.meaning_here(w, r, zh, start, vi)
         seen.add(w)
         gl.append([w, co.DICT.get(w, r) if len(co.READINGS[w]) == 1 else r, meaning, lv])
     return gl
@@ -291,7 +293,7 @@ def compile_block(b):
     def make_line(zh: str, vi: str, sp: str | None = None, given: str | None = None):
         py = given or co.to_pinyin(zh)
         line = {"sp": sp, "zh": zh, "py": py, "vi": vi} if sp else {"zh": zh, "py": py, "vi": vi}
-        gl = gloss(zh, py, known)
+        gl = gloss(zh, py, known, vi)
         if gl:
             line["gl"] = gl
             report["above"].update(g[0] for g in gl)

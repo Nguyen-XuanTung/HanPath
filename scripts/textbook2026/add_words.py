@@ -6,7 +6,9 @@
 - Senses the lessons and their practice dialogues use: 开 "kê (thuốc)" (v-97-s4), 错 "lỗi" as a noun (v-326-s3),
   上/下 "trước"/"sau" before 次, 个星期, 个月 (v-175-s3, v-226-s4), 回 "trả lời, gọi lại" (v-81-s3), and the meanings
   of three points the book teaches: 看起来/看上去 (v-418-s3, v-427-s2), 一会儿……一会儿…… (v-471-s3) and 从……起
-  (v-801-s3). In hsk1/hsk2/hsk3.json and hsk-all.json.
+  (v-801-s3); 长 "trông, có dáng vẻ" (v-968-s3) and 样 "kiểu, dáng" (v-5125-s2) for 长得…, 长什么样, 什么样的;
+  的 at the end of a clause, "cái…, người…" (v-30-s3), 是……的 (v-30-s4) and 会/挺……的 (v-30-s5); 要 "mất, tốn" (v-252-s3).
+  In hsk1/hsk2/hsk3/hsk6.json and hsk-all.json.
 
 Idempotent: a second run changes nothing. Each file keeps its JSON layout.
 Run: python scripts/textbook2026/add_words.py
@@ -129,6 +131,27 @@ SENSES = {
     "v-801": {"senseId": "v-801-s3", "pos": "动", "viMeaning": "trở đi, bắt đầu từ (从……起)",
               "usageContext": "Sau mốc thời gian trong 从……起: 从明天起 (từ mai trở đi).",
               "register": "neutral", "collocations": ["从……起", "从今天起"], "commonPhrases": [], "examples": []},
+    # 你长什么样？: 长 is the look a person has and 样 the kind, not "lớn lên" and the measure word "loại".
+    "v-968": {"senseId": "v-968-s3", "pos": "动", "viMeaning": "trông, có dáng vẻ (nói về dáng người, mặt mũi: 长得…, 长什么样)",
+              "usageContext": "Vẻ ngoài vốn có của người, con vật: 长得很高 (cao), 长得像妈妈 (trông giống mẹ); hỏi 长什么样？ (trông thế nào?). Khác 看上去: ấn tượng lúc nhìn.",
+              "register": "neutral", "collocations": ["长得很像", "长什么样"], "commonPhrases": [], "examples": []},
+    "v-5125": {"senseId": "v-5125-s2", "pos": "名", "viMeaning": "kiểu, dáng (什么样: như thế nào, kiểu gì)",
+               "usageContext": "Trong 什么样 (+ 的 + danh từ) để hỏi kiểu, dáng của người, vật: 什么样的箱子？ (vali kiểu gì?), 她长什么样？ (cô ấy trông thế nào?).",
+               "register": "neutral", "collocations": ["什么样", "什么样的"], "commonPhrases": [], "examples": []},
+    "v-252": {"senseId": "v-252-s3", "pos": "动", "viMeaning": "mất, tốn (thời gian, tiền: 要两个小时, 要一百块)",
+              "usageContext": "要 + khoảng thời gian hoặc số tiền: 坐火车要五个小时 (đi tàu mất năm tiếng), 这件衣服要三百块 (cái áo này giá ba trăm tệ).",
+              "register": "neutral", "collocations": ["要多长时间", "要多少钱"], "commonPhrases": [], "examples": []},
+    # 的 at the end of a clause: 是新的 "(cái) mới", 在哪儿买的 "mua ở đâu (vậy)". Taps in practice lines pick them by
+    # the word before 的 (compile_practice.py, particle_sense).
+    "v-30": [{"senseId": "v-30-s3", "pos": "助", "viMeaning": "cái…, người… (thay cho danh từ đã rõ: 新的 cái mới, 红的 cái màu đỏ)",
+              "usageContext": "Tính từ, động từ hay cụm từ + 的 đứng thay danh từ đã nói tới: 这件是新的 (cái này là cái mới), 我要大的 (tôi lấy cái to), 开车的 (người lái xe).",
+              "register": "neutral", "collocations": ["新的", "大的", "我的"], "commonPhrases": [], "examples": []},
+             {"senseId": "v-30-s4", "pos": "助", "viMeaning": "trợ từ nhấn mạnh trong 是……的 (thời gian, nơi chốn, cách thức của việc đã xảy ra)",
+              "usageContext": "Việc đã xảy ra, hỏi hay nói rõ lúc nào, ở đâu, bằng gì: 你是什么时候来的？ (bạn đến lúc nào?), 在哪儿买的？ (mua ở đâu?), 我是坐飞机来的 (tôi đi máy bay đến). 是 có thể lược.",
+              "register": "neutral", "collocations": ["是……的", "在哪儿买的"], "commonPhrases": [], "examples": []},
+             {"senseId": "v-30-s5", "pos": "助", "viMeaning": "trợ từ cuối câu, khẳng định (会……的: chắc chắn sẽ; 挺……的: khá)",
+              "usageContext": "Cuối câu nhận định để nói chắc, nói nhẹ: 他会来的 (anh ấy sẽ đến mà), 这儿挺好的 (ở đây khá tốt), 你一定会成功的.",
+              "register": "neutral", "collocations": ["会……的", "挺……的"], "commonPhrases": [], "examples": []}],
 }
 # An earlier run also appended the new sense to viMeaning; the summary stays as it was (the visual cards and
 # glosses use it), and the taught sense is shown from senses[] on the lesson's word page. Removed if present.
@@ -151,10 +174,11 @@ def patch(name):
     dump, nl = layout(raw, data)
     changed = 0
     for v in data:
-        s = SENSES.get(v["id"])
-        if s and all(x["senseId"] != s["senseId"] for x in v["senses"]):
-            v["senses"].append(s)
-            changed += 1
+        added = SENSES.get(v["id"], [])
+        for s in added if isinstance(added, list) else [added]:
+            if all(x["senseId"] != s["senseId"] for x in v["senses"]):
+                v["senses"].append(s)
+                changed += 1
         suffix = MEANING_ADDED_BEFORE.get(v["id"])
         if suffix and v["viMeaning"].endswith(suffix):
             v["viMeaning"] = v["viMeaning"][: -len(suffix)]
@@ -172,5 +196,5 @@ if old != body:
     with open(extra_path, "w", encoding="utf-8", newline="\n") as fh:
         fh.write(body)
 print("extra.json", "written" if old != body else "unchanged", len(EXTRA), "entries")
-for f in ("hsk1.json", "hsk2.json", "hsk3.json", "hsk-all.json"):
+for f in ("hsk1.json", "hsk2.json", "hsk3.json", "hsk6.json", "hsk-all.json"):
     print(f, "senses added:", patch(f))

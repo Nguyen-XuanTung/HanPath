@@ -6963,6 +6963,46 @@
             "register": "neutral"
           }
         ]
+      },
+      {
+        "senseId": "v-30-s3",
+        "pos": "助",
+        "viMeaning": "cái…, người… (thay cho danh từ đã rõ: 新的 cái mới, 红的 cái màu đỏ)",
+        "usageContext": "Tính từ, động từ hay cụm từ + 的 đứng thay danh từ đã nói tới: 这件是新的 (cái này là cái mới), 我要大的 (tôi lấy cái to), 开车的 (người lái xe).",
+        "register": "neutral",
+        "collocations": [
+          "新的",
+          "大的",
+          "我的"
+        ],
+        "commonPhrases": [],
+        "examples": []
+      },
+      {
+        "senseId": "v-30-s4",
+        "pos": "助",
+        "viMeaning": "trợ từ nhấn mạnh trong 是……的 (thời gian, nơi chốn, cách thức của việc đã xảy ra)",
+        "usageContext": "Việc đã xảy ra, hỏi hay nói rõ lúc nào, ở đâu, bằng gì: 你是什么时候来的？ (bạn đến lúc nào?), 在哪儿买的？ (mua ở đâu?), 我是坐飞机来的 (tôi đi máy bay đến). 是 có thể lược.",
+        "register": "neutral",
+        "collocations": [
+          "是……的",
+          "在哪儿买的"
+        ],
+        "commonPhrases": [],
+        "examples": []
+      },
+      {
+        "senseId": "v-30-s5",
+        "pos": "助",
+        "viMeaning": "trợ từ cuối câu, khẳng định (会……的: chắc chắn sẽ; 挺……的: khá)",
+        "usageContext": "Cuối câu nhận định để nói chắc, nói nhẹ: 他会来的 (anh ấy sẽ đến mà), 这儿挺好的 (ở đây khá tốt), 你一定会成功的.",
+        "register": "neutral",
+        "collocations": [
+          "会……的",
+          "挺……的"
+        ],
+        "commonPhrases": [],
+        "examples": []
       }
     ],
     "simplified": "的",
@@ -62208,6 +62248,19 @@
             "register": "spoken"
           }
         ]
+      },
+      {
+        "senseId": "v-252-s3",
+        "pos": "动",
+        "viMeaning": "mất, tốn (thời gian, tiền: 要两个小时, 要一百块)",
+        "usageContext": "要 + khoảng thời gian hoặc số tiền: 坐火车要五个小时 (đi tàu mất năm tiếng), 这件衣服要三百块 (cái áo này giá ba trăm tệ).",
+        "register": "neutral",
+        "collocations": [
+          "要多长时间",
+          "要多少钱"
+        ],
+        "commonPhrases": [],
+        "examples": []
       }
     ],
     "simplified": "要",

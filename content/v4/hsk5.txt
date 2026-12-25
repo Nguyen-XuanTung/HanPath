@@ -290,7 +290,7 @@ dialogue: Vì sao đá trong hồ lại nổi? | Hai bạn đi dã ngoại, th�
 小林: 那怎么检查呢？ | Thế kiểm tra thế nào?
 小安: 我们可以带一块回实验室，把它放进水里，看它能浮多长时间；再把它压碎，看碎块会不会沉下去。 | Chúng ta có thể mang một hòn về phòng thí nghiệm, thả vào nước, xem nó nổi được bao lâu; rồi đập vụn nó, xem mảnh vụn có chìm xuống không.
 小林: 如果碎块沉了，就说明是洞里的空气让它浮起来的。 | Nếu mảnh vụn chìm, thì chứng tỏ không khí trong lỗ làm nó nổi lên.
-小安: 对，这就是科学的方法：先观察，再假设，最后用实验证明。 | Đúng, đây chính là phương pháp khoa học: quan sát trước, rồi giả thuyết, cuối cùng dùng thí nghiệm chứng minh.
+小安: 对，这就是科学的方法：先观察，再假设，最后用实验证明。 | Đúng, đây chính là phương pháp khoa học: quan sát trước, rồi đặt giả thiết, cuối cùng dùng thí nghiệm chứng minh.
 reading: Sương mù buổi sáng
 傍晚的时候，天空还很晴，第二天早上却起了大雾。 | Lúc chiều tối, bầu trời còn rất quang, sáng hôm sau lại nổi sương mù dày.
 我很好奇：雾到底是怎么形成的？ | Tôi rất tò mò: rốt cuộc sương mù hình thành thế nào?

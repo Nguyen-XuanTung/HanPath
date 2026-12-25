@@ -20,12 +20,20 @@ const weekdays = new Map<string, Topic>([
   ["星期天", { vi: "Chủ nhật", pinyin: "xīngqītiān" }],
 ]);
 
+// Phrases whose words alone mislead: 长 is not "lớn lên" here and 样 not the measure word "loại".
+const fixed = new Map<string, Topic>([
+  ["长什么样", { vi: "trông thế nào (hỏi dáng người, mặt mũi)", pinyin: "zhǎng shénme yàng" }],
+  ["什么样", { vi: "như thế nào, kiểu gì (hỏi kiểu, dáng)", pinyin: "shénmeyàng" }],
+]);
+
 type ReaderPhrase = { label: string; vi: string; pinyin?: string; pattern?: string };
 
 export function readerPhrase(raw: string): ReaderPhrase | undefined {
   const text = raw.trim().replace(/[。！？.!?]$/u, "");
   const weekday = weekdays.get(text);
   if (weekday) return { label: "Ngày trong tuần", ...weekday };
+  const phrase = fixed.get(text);
+  if (phrase) return { label: "Cụm từ", ...phrase };
   if (text === "入乡随俗" || text === "入鄉隨俗") return {
     label: "Thành ngữ", pinyin: "rù xiāng suí sú",
     vi: "Nhập gia tùy tục: đến nơi nào thì làm theo phong tục nơi đó.",

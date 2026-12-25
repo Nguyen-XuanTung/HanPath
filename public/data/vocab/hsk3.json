@@ -101492,6 +101492,19 @@
             "register": "neutral"
           }
         ]
+      },
+      {
+        "senseId": "v-968-s3",
+        "pos": "动",
+        "viMeaning": "trông, có dáng vẻ (nói về dáng người, mặt mũi: 长得…, 长什么样)",
+        "usageContext": "Vẻ ngoài vốn có của người, con vật: 长得很高 (cao), 长得像妈妈 (trông giống mẹ); hỏi 长什么样？ (trông thế nào?). Khác 看上去: ấn tượng lúc nhìn.",
+        "register": "neutral",
+        "collocations": [
+          "长得很像",
+          "长什么样"
+        ],
+        "commonPhrases": [],
+        "examples": []
       }
     ],
     "simplified": "长",

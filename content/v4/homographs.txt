@@ -198,3 +198,14 @@ v-619-s1 方便 * | tiện lợi; thuận tiện; tiện
 v-619-s2 方便 | có tiện; tiện không; không tiện
 v-102-s1 可以 * | có thể; được phép; được không
 v-102-s2 可以 | cũng được; là được; tạm được; khá ổn; không tệ
+# 长 zhǎng "trông" (长得…, 长什么样) and 样 "kiểu, dáng" (什么样): not "lớn lên" and the measure word "loại".
+v-968-s1 长 * | lớn lên; mọc; trưởng thành
+v-968-s3 长 | trông; giống; ngoại hình; dáng người
+v-5125-s1 样 * | món; loại; thứ
+v-5125-s2 样 | thế nào; như thế nào; kiểu gì; ra sao; kiểu; dáng
+# 特别是 "nhất là" (s2), not "rất"; 身上 "người, mình" (s1), the measure sense only for 一身 "đầy người", "bộ".
+v-851-s1 特别 * | đặc biệt; khác thường; độc đáo
+v-851-s2 特别 | rất; cực kỳ; đặc biệt là; nhất là
+v-1641-s1 身 * | người; cơ thể; thân thể; thân; mình
+v-1641-s2 身 | bộ; đầy người; khắp người
+v-252-s3 要 | mất; tốn

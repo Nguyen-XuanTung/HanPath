@@ -52,22 +52,7 @@ BY_ID = {v["id"]: v for v in VOCAB}
 LESSONS = {l["id"]: l for n in range(1, 7) for l in load(f"curriculum/v3/hsk{n}.json")["lessons"]}
 HANDBOOK = {g["id"] for n in range(1, 7) for g in load(f"grammar/handbook-hsk{n}.json")}
 
-def short_meaning(vi: str) -> str:
-    """A meaning short enough for a gloss, as shortVi in scripts/build-sentence-bank.ts: the first part before ";",
-    without bracketed labels ("(tính từ)", "(máy bay)"), then whole comma parts up to 36 characters. Never empty and
-    never cut inside a word: a first part over 40 characters ends at a space with "…"."""
-    head = re.split(r"[;；]", vi or "")[0].strip()
-    core = re.sub(r"\s+", " ", re.sub(r"\s*[(（][^)）]*([)）]|$)", " ", head)).strip() or re.sub(r"[()（）]", "", head).strip()
-    parts = [x for x in re.split(r"\s*[,，]\s*", core) if x]
-    out = parts[0] if parts else ""
-    for x in parts[1:]:
-        if len(out) + 2 + len(x) > 36:
-            break
-        out += ", " + x
-    if len(out) > 40:
-        cut = out[:40]
-        out = re.sub(r"[\s,.;:]+$", "", cut[:max(cut.rfind(" "), 1)]) + "…"
-    return out
+from senses import counted_before, gloss_vi, short_meaning  # noqa: E402  (shared with the book compilers)
 
 
 # word -> pinyin for words with one reading; level = lowest HSK level of the word
@@ -75,6 +60,7 @@ READINGS: dict[str, set[str]] = {}
 LEVEL: dict[str, int] = {}
 MEANING: dict[str, str] = {}
 BY_READING: dict[tuple[str, str], tuple[int, str]] = {}  # (word, reading) -> (level, short meaning)
+ENTRY_BY_READING: dict[tuple[str, str], dict] = {}  # (word, reading) -> the entry BY_READING describes
 for v in VOCAB:
     w = v["simplified"]
     r = re.sub(r"\s+", " ", v["pinyinDisplay"].replace("…", "")).strip()
@@ -82,6 +68,7 @@ for v in VOCAB:
     short = short_meaning(v["viMeaning"])
     if (w, r) not in BY_READING or v["hskLevel"] < BY_READING[(w, r)][0]:
         BY_READING[(w, r)] = (v["hskLevel"], short)
+        ENTRY_BY_READING[(w, r)] = v
     if w not in LEVEL or v["hskLevel"] < LEVEL[w]:
         LEVEL[w] = v["hskLevel"]
         MEANING[w] = short_meaning(v["viMeaning"])
@@ -98,6 +85,7 @@ EXTRA = {
     "王经理": "Wáng jīnglǐ", "李经理": "Lǐ jīnglǐ", "张经理": "Zhāng jīnglǐ", "陈经理": "Chén jīnglǐ",
     "王医生": "Wáng yīshēng", "李医生": "Lǐ yīshēng", "张医生": "Zhāng yīshēng",
     "王阿姨": "Wáng āyí", "李阿姨": "Lǐ āyí", "张阿姨": "Zhāng āyí", "刘阿姨": "Liú āyí",
+    "张奶奶": "Zhāng nǎinai", "王奶奶": "Wáng nǎinai", "李奶奶": "Lǐ nǎinai", "张爷爷": "Zhāng yéye", "王爷爷": "Wáng yéye", "李爷爷": "Lǐ yéye",
     "王先生": "Wáng xiānsheng", "李先生": "Lǐ xiānsheng", "张先生": "Zhāng xiānsheng",
     "王小姐": "Wáng xiǎojiě", "李小姐": "Lǐ xiǎojiě", "李明": "Lǐ Míng", "王芳": "Wáng Fāng",
     "张伟": "Zhāng Wěi", "刘洋": "Liú Yáng", "陈静": "Chén Jìng", "林华": "Lín Huá", "王平": "Wáng Píng",
@@ -361,15 +349,23 @@ def reading_in_line(w: str, py: str):
     return hits[0] if len(hits) == 1 else None
 
 
-def above_level(zh: str, level: int, py: str):
-    seen, gl = set(), []
+def meaning_here(w: str, r: str, zh: str, start: int, vi: str | None) -> str:
+    """The short meaning of (w, r) as this line uses it: the sense homographs.txt picks from the translation."""
+    e = ENTRY_BY_READING.get((w, r))
+    return gloss_vi(e, vi, counted_before(zh, start)) if e and vi else BY_READING[(w, r)][1]
+
+
+def above_level(zh: str, level: int, py: str, vi: str | None = None):
+    seen, gl, at = set(), [], 0
     for w, _ in segment(zh):
+        start, at = at, at + len(w)
         if w in seen or w not in LEVEL:
             continue
         r = reading_in_line(w, py)
         if r is None:
             continue
         lv, meaning = BY_READING[(w, r)]
+        meaning = meaning_here(w, r, zh, start, vi)
         if lv > level:
             seen.add(w)
             gl.append([w, DICT.get(w, r) if len(READINGS[w]) == 1 else r, meaning, lv])
@@ -443,7 +439,7 @@ def compile_block(b, path):
     def make_line(zh: str, vi: str, sp: str | None = None, given: str | None = None):
         py = given or to_pinyin(zh)
         line = {"sp": sp, "zh": zh, "py": py, "vi": vi} if sp else {"zh": zh, "py": py, "vi": vi}
-        gl = above_level(zh, level, py)
+        gl = above_level(zh, level, py, vi)
         if gl:
             line["gl"] = gl
             report["above"].update(g[0] for g in gl)
