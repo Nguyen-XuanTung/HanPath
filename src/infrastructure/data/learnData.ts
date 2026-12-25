@@ -214,12 +214,14 @@ export async function loadLessonPractice(lessonId: string): Promise<LessonPracti
   return index.lessons.includes(lessonId) ? json<LessonPractice>(`${practiceDir(lessonId)}/${lessonId}.json`) : null;
 }
 
+/** null: the lesson has no overlay. Throws when the index or the file cannot be loaded: a lesson opened without its
+ * overlay would show other word groups (and save progress under their ids), so the page should offer to try again. */
 export async function loadLessonOverlay(lessonId: string): Promise<LessonOverlay | null> {
   if (lessonId.startsWith("nhsk2026-")) {
-    const index = await loadTextbookOverlayIndex().catch(() => ({ lessons: [] as string[] }));
+    const index = await loadTextbookOverlayIndex();
     return index.lessons.includes(lessonId) ? json<LessonOverlay>(`/data/curriculum/textbook-2026/lessons/${lessonId}.json`) : null;
   }
-  const index = await loadOverlayIndex().catch(() => ({ lessons: [] as string[] }));
+  const index = await loadOverlayIndex();
   if (!index.lessons.includes(lessonId)) return null;
   return json<LessonOverlay>(`/data/curriculum/v4/lessons/${lessonId}.json`);
 }
