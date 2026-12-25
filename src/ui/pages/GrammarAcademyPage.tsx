@@ -127,6 +127,9 @@ export const GrammarAcademyPage: React.FC = () => {
 
   const [activeTab, setActiveTab] = useState<AcademyTab>(initialTab);
   const [grammarList, setGrammarList] = useState<GrammarPoint[]>([]);
+  // The loader answers an empty list when the file cannot be fetched; the index is never empty, so empty means failed.
+  const [indexFailed, setIndexFailed] = useState(false);
+  const [indexRetry, setIndexRetry] = useState(0);
   const [visualDiagrams, setVisualDiagrams] = useState<VisualGrammar[]>([]);
   const [comparisons, setComparisons] = useState<GrammarComparisonGroup[]>([]);
   const [thinkScenes, setThinkScenes] = useState<ThinkInChineseScene[]>([]);
@@ -177,6 +180,7 @@ export const GrammarAcademyPage: React.FC = () => {
         .catch(() => [] as ThinkInChineseScene[])
     ]).then(([grams, diags, cmps, progRows, tics]) => {
       if (!active) return;
+      setIndexFailed(grams.length === 0);
       setGrammarList(grams);
       setVisualDiagrams(diags);
       setComparisons(cmps);
@@ -197,7 +201,7 @@ export const GrammarAcademyPage: React.FC = () => {
     return () => {
       active = false;
     };
-  }, [prefs.currentEstimatedLevel, searchParams, selectedId]);
+  }, [prefs.currentEstimatedLevel, searchParams, selectedId, indexRetry]);
 
   const grammarById = useMemo(
     () => new Map(grammarList.map((g) => [g.id, g])),
@@ -363,6 +367,12 @@ export const GrammarAcademyPage: React.FC = () => {
           </div>
         }
       />
+      {indexFailed && (
+        <p role="alert" className="flex flex-wrap items-center gap-2 text-sm text-[var(--accent-seal)]">
+          Chưa tải được danh sách ngữ pháp{typeof navigator !== "undefined" && !navigator.onLine ? " (đang ngoại tuyến)" : ""}.
+          <Button size="sm" variant="secondary" onClick={() => setIndexRetry((n) => n + 1)}>Thử lại</Button>
+        </p>
+      )}
 
       {/* Dải tóm tắt tiến độ + 4 tab chính */}
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
